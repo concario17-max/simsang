@@ -15,7 +15,6 @@
 
 document.addEventListener('DOMContentLoaded', async () => {
   const initialMode=location.hash.startsWith('#book')?'book':location.hash.startsWith('#video')?'video':'story';
-  try { await window.loadShinjiData(initialMode); } catch { document.getElementById('heroSubtitle').textContent='자료를 불러오지 못했어요. 새로고침해 다시 시도해주세요.'; return; }
   const storage = {
     getItem(key) { try { return window.localStorage.getItem('simsang-' + key); } catch { return null; } },
     setItem(key, value) { try { window.localStorage.setItem('simsang-' + key, value); return true; } catch { Simsang.warn(); return false; } }
@@ -33,7 +32,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // ==========================================
   // 1. Global State
   // ==========================================
-  let currentMode = 'story'; // 'story' | 'book' | 'video'
+  let currentMode = null; // 'story' | 'book' | 'video'
   let storyChapter = 'all';  // 'all' | '1' | '2' | '3' | '4' | '5' | 'bookmark'
   let videoCategory = 'all'; // 'all' | '노래' | 'DVD' | 'CD'
   let currentBookId = 'lectures'; // 'lectures' | 'shin_buhwal'
@@ -224,7 +223,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   let modeRequest=0;
   init();
 
-  function init() {
+  async function init() {
     applyViewerTheme(currentViewerTheme);
     applyBookReaderTheme(bookReaderTheme);
     applyBookFontSize(bookFontSizePercent);
@@ -232,10 +231,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     checkContinueReading();
     setupEventListeners();
     setupIntersectionObservers();
-    updateStoriesData();
-    renderBooksSection();
-    updateVideosData();
-    checkUrlHash();
+    if (await switchMode(initialMode)) await checkUrlHash();
   }
 
   function setupEventListeners() {
@@ -493,9 +489,20 @@ document.addEventListener('DOMContentLoaded', async () => {
   // 6. Mode Switching Logic
   // ==========================================
   async function switchMode(mode) {
-    const request=++modeRequest;
-    try { const rows=await window.loadShinjiData(mode); if(request!==modeRequest)return false; if(mode==='story')activeStories=[...rows];if(mode==='book')activeBooks=[...rows];if(mode==='video')activeLectures=[...rows]; } catch { Simsang.announce('자료를 불러오지 못했어요. 메뉴를 다시 선택해주세요.'); return false; }
+    const request = ++modeRequest;
     if (currentMode === mode) return true;
+    try {
+      const rows = await window.loadShinjiData(mode);
+      if (request !== modeRequest) return false;
+      if (mode === 'book') activeBooks = rows;
+    } catch {
+      if (request === modeRequest) {
+        const message = '자료를 불러오지 못했어요. 메뉴를 다시 선택해주세요.';
+        heroSubtitle.textContent = message;
+        Simsang.announce(message);
+      }
+      return false;
+    }
     currentMode = mode;
 
     modeStoryBtn.classList.toggle('active', mode === 'story');
@@ -1533,7 +1540,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   async function openCommandPalette() {
-    try { const rows=await Promise.all(['story','book','video'].map(window.loadShinjiData)); activeStories=rows[0];activeBooks=rows[1];activeLectures=rows[2]; } catch { Simsang.announce('검색 자료를 불러오지 못했어요. 다시 시도해주세요.');return; }
+    try { const rows=await Promise.all(['story','book','video'].map(window.loadShinjiData)); activeBooks=rows[1]; } catch { Simsang.announce('검색 자료를 불러오지 못했어요. 다시 시도해주세요.');return; }
     if (!cmdPaletteModal) return;
     cmdPaletteModal.classList.add('active');
     cmdPaletteInput.value = '';
