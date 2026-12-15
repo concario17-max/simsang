@@ -51,6 +51,11 @@ async function init() {
     state.fontSize = savedFont;
     document.documentElement.style.setProperty("--font-size", `${savedFont}px`);
   }
+  const savedFamily = localStorage.getItem("steiner_font_family") || "serif";
+  if (savedFamily === "sans") {
+    document.body.classList.add("font-sans");
+    if ($("btnFontFamily")) $("btnFontFamily").textContent = "고딕";
+  }
 
   bindControls();
   state.catalog = await fetchJson("data/catalog.json");
@@ -73,6 +78,14 @@ function bindControls() {
     $("btnTheme").textContent = isDark ? "☀" : "☾";
   });
 
+  if ($("btnFontFamily")) {
+    $("btnFontFamily").addEventListener("click", () => {
+      document.body.classList.toggle("font-sans");
+      const isSans = document.body.classList.contains("font-sans");
+      localStorage.setItem("steiner_font_family", isSans ? "sans" : "serif");
+      $("btnFontFamily").textContent = isSans ? "고딕" : "명조";
+    });
+  }
   $("btnFontDec").addEventListener("click", () => adjustFont(-1));
   $("btnFontInc").addEventListener("click", () => adjustFont(1));
 

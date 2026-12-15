@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "RIDIBatang";
+  src: url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/RIDIBatang.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg: #f7f6f0;
   --surface: #fcfbf7;
@@ -11,8 +19,8 @@
   --highlight: #eee0a8;
   --shadow: 0 2px 12px rgba(40, 56, 39, 0.06);
   --font-size: 17px;
-  --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
-  --font-serif: "Noto Serif KR", Georgia, "Batang", serif;
+  --font-sans: "Pretendard Variable", "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-serif: "RIDIBatang", "Noto Serif KR", Georgia, "Batang", serif;
 }
 
 body.dark {
@@ -523,6 +531,11 @@ body.dark .btn-primary {
   font-size: var(--font-size);
   line-height: 1.92;
   word-break: keep-all;
+}
+
+body.font-sans .cell {
+  font-family: var(--font-sans);
+  line-height: 1.85;
 }
 
 .cell-de, .cell-en {
