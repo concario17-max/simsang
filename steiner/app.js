@@ -135,38 +135,93 @@ function updateLangButtons() {
   });
 }
 
-function renderCatalog() {
-  const grid = $("volumeGrid");
-  grid.innerHTML = state.catalog.volumes
-    .map((v) => {
-      const langBadges = v.languages.map((l) => `<span class="badge">${LANG_SHORT[l] || l}</span>`).join("");
-      const docxBtn = v.exports?.docx
-        ? `<a class="export-pill" href="${escapeHtml(v.exports.docx)}" download>DOCX</a>`
-        : "";
-      const pdfBtn = v.exports?.pdf
-        ? `<a class="export-pill" href="${escapeHtml(v.exports.pdf)}" target="_blank">PDF</a>`
-        : "";
-      return `
-        <div class="vol-card">
-          ${v.cover ? `<img class="vol-cover" src="${escapeHtml(v.cover)}" alt="${escapeHtml(v.ga)}">` : ""}
-          <div class="vol-info">
-            <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
-            <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>
-            <p class="vol-title-orig">${escapeHtml(v.title.de)}<br>${escapeHtml(v.title.en)}</p>
-            <div class="vol-badges">
-              ${langBadges}
-              <span class="badge">서문 ${v.front_count}편</span>
-              <span class="badge">강의 ${v.lecture_count}편</span>
-            </div>
-            <div class="vol-actions">
-              <a class="btn-primary" href="#${escapeHtml(v.ga)}">비교 뷰어 열기</a>
-              ${docxBtn}${pdfBtn}
-            </div>
-          </div>
+const THEME_ORDER = [
+  { id: "eurythmy", label: "오이리트미", desc: "보이는 말·보이는 노래·치유 오이리트미·기원과 발전 (7권 시리즈)" },
+  { id: "foundations", label: "인지학 기초·자연과학", desc: "괴테 자연과학 저작 서설 및 인식론·철학 기본서" },
+  { id: "other", label: "기타 전집", desc: "루돌프 슈타이너 전집 수록본" },
+];
+
+function getVolumeTheme(v) {
+  if (v.theme) return v.theme;
+  if (["GA277a", "GA277b", "GA277c", "GA277d", "GA278", "GA279", "GA315"].includes(v.ga)) return "eurythmy";
+  if (["GA001", "GA002", "GA003", "GA004", "GA009", "GA010", "GA013"].includes(v.ga)) return "foundations";
+  return "other";
+}
+
+let activeThemeFilter = "all";
+
+function renderVolCard(v) {
+  const langBadges = v.languages.map((l) => `<span class="badge">${LANG_SHORT[l] || l}</span>`).join("");
+  const docxBtn = v.exports?.docx
+    ? `<a class="export-pill" href="${escapeHtml(v.exports.docx)}" download>DOCX</a>`
+    : "";
+  const pdfBtn = v.exports?.pdf
+    ? `<a class="export-pill" href="${escapeHtml(v.exports.pdf)}" target="_blank">PDF</a>`
+    : "";
+  return `
+    <div class="vol-card">
+      ${v.cover ? `<img class="vol-cover" src="${escapeHtml(v.cover)}" alt="${escapeHtml(v.ga)}">` : ""}
+      <div class="vol-info">
+        <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
+        <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>
+        <p class="vol-title-orig">${escapeHtml(v.title.de)}<br>${escapeHtml(v.title.en)}</p>
+        <div class="vol-badges">
+          ${langBadges}
+          <span class="badge">서문 ${v.front_count}편</span>
+          <span class="badge">강의 ${v.lecture_count}편</span>
         </div>
-      `;
-    })
+        <div class="vol-actions">
+          <a class="btn-primary" href="#${escapeHtml(v.ga)}">비교 뷰어 열기</a>
+          ${docxBtn}${pdfBtn}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderCatalog() {
+  const container = $("volumeGrid");
+  container.classList.add("themed-catalog");
+  const allVols = state.catalog.volumes || [];
+  const grouped = {};
+  for (const v of allVols) {
+    const tid = getVolumeTheme(v);
+    (grouped[tid] = grouped[tid] || []).push(v);
+  }
+
+  const activeThemes = THEME_ORDER.filter((t) => (grouped[t.id] || []).length > 0);
+  const filterBtns = [
+    `<button class="theme-filter-btn ${activeThemeFilter === "all" ? "active" : ""}" data-theme="all">전체 <small>${allVols.length}</small></button>`,
+    ...activeThemes.map(
+      (t) =>
+        `<button class="theme-filter-btn ${activeThemeFilter === t.id ? "active" : ""}" data-theme="${t.id}">${escapeHtml(t.label)} <small>${grouped[t.id].length}</small></button>`
+    ),
+  ].join("");
+
+  const sectionsHtml = activeThemes
+    .filter((t) => activeThemeFilter === "all" || activeThemeFilter === t.id)
+    .map(
+      (t) => `
+      <section class="theme-section" id="theme-${t.id}">
+        <div class="theme-section-head">
+          <h2>${escapeHtml(t.label)} <span class="theme-count">${grouped[t.id].length}권</span></h2>
+          <p class="theme-desc">${escapeHtml(t.desc)}</p>
+        </div>
+        <div class="theme-vol-grid">
+          ${grouped[t.id].map(renderVolCard).join("")}
+        </div>
+      </section>
+    `
+    )
     .join("");
+
+  container.innerHTML = `<div class="theme-filters" role="tablist" aria-label="주제별 필터">${filterBtns}</div>${sectionsHtml}`;
+  container.querySelectorAll(".theme-filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeThemeFilter = btn.dataset.theme;
+      renderCatalog();
+    });
+  });
 }
 
 async function handleRoute() {
