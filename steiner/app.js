@@ -171,9 +171,17 @@ function renderVolCard(v) {
   const pdfBtn = v.exports?.pdf
     ? `<a class="export-pill" href="${escapeHtml(v.exports.pdf)}" target="_blank">PDF</a>`
     : "";
+  const shortTitle = (v.title.ko || v.ga).replace(/\s*\([^)]*\)\s*$/, "");
+  const coverHtml = v.cover
+    ? `<img class="vol-cover" src="${escapeHtml(v.cover)}" alt="${escapeHtml(v.ga)}">`
+    : `<div class="vol-cover vol-cover-generated" aria-hidden="true">
+         <span class="gen-ga">${escapeHtml(v.ga)}</span>
+         <span class="gen-title">${escapeHtml(shortTitle)}</span>
+         <span class="gen-year">${escapeHtml(v.date_range || "")}</span>
+       </div>`;
   return `
     <div class="vol-card">
-      ${v.cover ? `<img class="vol-cover" src="${escapeHtml(v.cover)}" alt="${escapeHtml(v.ga)}">` : ""}
+      ${coverHtml}
       <div class="vol-info">
         <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
         <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>

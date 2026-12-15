@@ -806,3 +806,59 @@ mark {
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 20px;
 }
+
+
+/* Auto-generated Hardcover Book Cover (for volumes without cover image) */
+.vol-cover-generated {
+  width: 108px;
+  min-width: 108px;
+  min-height: 152px;
+  padding: 12px 10px 10px 12px;
+  border-radius: 4px 8px 8px 4px;
+  background: linear-gradient(155deg, #324631 0%, #223122 100%);
+  border-left: 5px solid #192419;
+  box-shadow: inset 1px 0 0 rgba(255, 255, 255, 0.14), 0 4px 12px rgba(34, 49, 34, 0.18);
+  color: #f4f2e8;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  text-align: left;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.vol-cover-generated::after {
+  content: "";
+  position: absolute;
+  inset: 6px 6px 6px 8px;
+  border: 1px solid rgba(238, 224, 168, 0.25);
+  border-radius: 2px 5px 5px 2px;
+  pointer-events: none;
+}
+
+.gen-ga {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #e6d8a3;
+  text-transform: uppercase;
+}
+
+.gen-title {
+  font-family: var(--font-serif);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.42;
+  color: #faf8f0;
+  word-break: keep-all;
+  margin: 6px 0;
+}
+
+.gen-year {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  color: rgba(244, 242, 232, 0.72);
+  letter-spacing: 0.03em;
+}
