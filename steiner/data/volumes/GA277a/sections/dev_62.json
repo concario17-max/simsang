@@ -1,0 +1,36 @@
+{
+  "ga": "GA277a",
+  "section_id": "dev_62",
+  "group": "lecture",
+  "order": 62,
+  "date": "1915-11-07",
+  "city": "Dornach",
+  "title": {
+    "ko": "오이리트미의 발전에 관한 기록 (1915년 11월 7일)",
+    "de": "",
+    "en": "Program Poster for a Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b003_01",
+      "type": "paragraph",
+      "ko": "오이리트미.\n《영혼의 달력》 중 잠언\n〈오르페우스의 노래(Orphisches Lied)〉\n낭송\n〈캄파냐의 뇌우(Campagna-Gewitter)〉\n〈로마의 거리 풍경(Römisches Straßenbild)〉\n〈로마의 일몰(Römischer Sonnenuntergang)〉\n〈시스티나 예배당(Capella Sistina)〉 — 마리 오이게니 델레 그라치에(M. E. delle Grazie) 작",
+      "en": "",
+      "de": ""
+    },
+    {
+      "id": "img3_473",
+      "type": "image",
+      "src": "data/volumes/GA277a/images/277a-328.webp",
+      "caption": {
+        "ko": "도판 473",
+        "en": "277a-328",
+        "de": ""
+      }
+    }
+  ]
+}

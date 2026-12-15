@@ -1,0 +1,115 @@
+{
+  "ga": "GA278",
+  "section_id": "front_02_tpref",
+  "group": "front",
+  "order": 2,
+  "title": {
+    "ko": "영역자 서문 및 감사의 글",
+    "en": "Translator's Preface and Acknowledgments",
+    "de": ""
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "quote",
+      "ko": "“번역은 마치 그 책이 처음부터 그 나라의 언어로 쓰인 것처럼, 그 나라 언어의 정신으로부터 이루어져야 한다.” (루돌프 슈타이너, 『영혼 경제와 발도르프 교육(Soul Economy and Waldorf Education)』, 제14강, 1922년 1월 5일, GA 303 [RSP/AP 1986])",
+      "en": "‘A translation has to be made out of the spirit of the language of the country just as if the respective book were written in this language’ (R. Steiner, Soul Economy and Waldorf Education , Lecture 14, 5.1.22, GA303 [RSP/AP 1986]).",
+      "de": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이 문장에서 슈타이너는 번역가의 이상을 집약적으로 제시한다. 이는 제럴드 밴(Gerald Vann)의 말과도 일맥상통한다. “번역은 물론 언제나 단어 대 단어가 아니라 사상 대 사상으로 옮기는 일이어야 한다. 한 글자씩 옮겨 적는 데 만족한다면 글을 읽을 줄 모르는 셈이다.” (제럴드 밴, 테야르 드 샤르댕의 『우주의 찬가(Hymn of the Universe)』 역자 주 [Collins, London 1965]) 슈타이너의 용어에 대해 경직된 ‘근본주의적’ 태도를 고수할 수 있다고 믿는 번역가는 없을 것이다. 저자가 누구이든 게르만어 어근을 가진 단어가 저절로 신성하거나 정확해지는 것은 아니다. 프랑스어 ‘pommes de terre(감자, 직역하면 땅의 사과)’가 사과와 무슨 관련이 있다고 주장하는 사람도 없다! 진지한 담론에서는 피해야 할 전문어 남용 습관, 이른바 ‘인지학식 어투(anthrospeak)’에 대해서는 누구나 들어 보았을 것이다. 언어는 살아 있는 실재이며, 우리는 언어의 변화와 발전에 민감하게 반응하고자 노력한다.",
+      "en": "With this sentence, Steiner encapsulates the translator's ideal. It is echoed by Gerald Vann: ‘Translation must always of course be a rendering not of word for word but of idea for idea; to be content to transliterate is merely illiterate’ (G. Vann, ‘Translator's Note to Teilhard de Chardin, Hymn of the Universe [Collins, London 1965]). I do not think any translator believes a fixed ‘fundamentalist’ view concerning Steiner's terms is a tenable position. Words with Teutonic roots are not automatically holy or accurate, whoever the author might be. Nor does anybody claim pommes de terre has anything to do with apples! We have all heard of ‘anthrospeak’, that habit of jargonizing which we try to avoid in serious discourse. We all know that language is a living reality, and we try to be sensitive to its development.",
+      "de": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이러한 이야기를 꺼내는 까닭은 우리의 언어 사용에 대한 일반적 인식이 기대만큼 정밀하지 않으며, 여기에는 여러 요인이 얽혀 있기 때문이다. 음악에 관한 텍스트를 번역하는 이는 어렵고 논란이 많은 상황을 물려받기 마련이지만, 그럼에도 나는 이 상황에서 많은 좋은 결실이 맺어질 수 있다고 확신한다. 용어 문제는 마침내 『영국 및 아일랜드 공화국 오이리트미스트 협회 소식지(Newsletter of the Association of Eurythmists in the United Kingdom and the Republic of Ireland)』(애버딘, 1993년 겨울호)에서 본격적으로 논의되기 시작하였다. 장차 비평에 나설 이들은 안나 모이스(Anna Meuss)가 「루돌프 슈타이너의 강의 번역하기」(『오늘날의 인지학(Anthroposophy Today)』 제20호, RSP 1993년 가을호)에서 밝힌 목표가 나의 목표와 일치한다는 점을 알아 두면 좋을 것이다. 영어로 작업하는 대부분의 번역가는 그녀의 모범에 큰 빚을 지고 있다. 철자법과 이탤릭체 표기 문제에서는 『옥스퍼드 저술가 및 편집자 사전(The Oxford Dictionary for Writers and Editors)』(1991)을 따랐다. 미국식으로 달리 쓰이는 몇몇 음악 용어는 괄호 안에 병기하였다.",
+      "en": "These remarks arise from a perception that general awareness of our use of language is not as precise as it might be, that several factors are involved, and that a translator of a text on music inherits a difficult and controversial situation from which, nevertheless, I am convinced much good can result. Questions of terminology began to be aired at last in the Newsletter of the Association of Eurythmists in the United Kingdom and the Republic of Ireland , Aberdeen, Winter 1993. Potential critics may care to know that the aims expressed in Anna Meuss' article ‘Translating Rudolf Steiner's lectures’ (in Anthroposophy Today No. 20, RSP Autumn 1993) match my own. Most translators working in English owe much to her example. With the question of spelling and what to italicize, I have followed The Oxford Dictionary for Writers and Editors (1991). The few alternative American musical terms are included in brackets.",
+      "de": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이 책에 번역된 음악 오이리트미 강의 과정은 1924년 2월 오이리트미스트와 음악가 청중을 대상으로 열렸다. 이는 음악 분야에 남긴 슈타이너의 가장 위대한 공헌으로서, 모든 예술가에게 깊은 흥미를 불러일으킬 만하다. 음악가들을 위한 강의를 포함해 다른 강의 과정들도 계획되어 있었으나, 1925년 슈타이너의 서거로 실현되지 못하였다. 그럼에도 예술가들이 작업을 시작할 수 있는 풍부한 통찰의 보고가 남겨져 있다. 『음악적인 것의 본질(Das Wesen des Musikalischen)』(GA 283, 대부분 『음악의 내적 본성과 음의 체험(The Inner Nature of Music and the Experience of Tone)』[AP 1983]에 수록)이라는 제목으로 출간된 강의들을 비롯해, 『비의 지혜의 빛으로 본 예술(Art as seen in the Light of Mystery Wisdom)』(GA 275, AP 1984), 『예술과 그 사명(The Arts and their Mission)』(GA 276, AP 1964) 등이 그것이다. 도르나흐의 대표적인 오이리트미스트인 레아 판 데르 팔스(Lea van der Pals)는 자신의 저서 『음악으로서의 인간(The Human Being as Music)』(The Robinswood Press, Stourbridge 1992)에서 슈타이너가 이 주제에 관해 제시한 바를 창조적으로 종합해 내었다.",
+      "en": "The course of lectures on music eurythmy translated here was held in February, 1924, for an audience of eurythmists and musicians. It represents the greatest of Steiner's contributions to music, and should interest all artists. Other lecture courses were planned, including one for musicians, but Steiner's death in 1925 prevented this. Nevertheless a rich fund of insights was offered with which artists can begin working: the lectures published under the title Das Wesen des Musikalischen GA283, most of which are published in The Inner Nature of Music and the Experience of Tone (AP 1983), also Art as seen in the Light of Mystery Wisdom GA275 (AP 1984), and The Arts and their Mission GA276 (AP 1964). Lea van der Pals, a leading eurythmist in Dornach, has achieved a creative synthesis of what Steiner gave on the subject in her book, The Human Being as Music (The Robinswood Press, Stourbridge 1992).",
+      "de": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "『보이는 노래로서의 오이리트미(Eurythmie als sichtbarer Gesang)』(GA 278)는 1932년 『보이는 노래로서의 오이리트미(Eurythmy as Visible Song)』라는 제목으로 처음 영문 출간되었다. 1977년 제2판에서는 이 제목이 『보이는 음악으로서의 오이리트미(Eurythmy as Visible Music)』로 바뀌었는데, 아마도 오이리트미가 성악가와 함께 수행되지 않는다는 까닭(그 이유는 슈타이너가 아래 제7강에서 밝힌다) 때문이었을 것이다. 그러나 원래의 명칭인 ‘sichtbarer Gesang’은 독일어에서도 이례적인 표현이다. 문자 그대로의 번역인 ‘보이는 노래하기(visible singing)’야말로 슈타이너가 염두에 둔 바이며, 이는 ‘보이는 음악’이나 ‘보이는 노래(song)’보다 훨씬 능동적인 의미를 지닌다. (슈타이너는 때때로 ‘sichtbares Singen’, 즉 ‘보이는 노래하기’라고 말했으며[GA 277 및 Tb 642의 1920년 2월 14일 강연, 그리고 GA 36 및 Tb 635, 142쪽의 에세이 「괴테아눔...」 IV, 1924], 제6강에서는 기악 음악과 관련해 ‘Gesangseurythmie’, 즉 ‘노래하는 오이리트미’라고 표현하였다.) ‘Gesang’을 ‘노래하기(singing)’로 번역한 것은 다음 세 가지 핵심 사안을 가리키기 때문이다.",
+      "en": "Eurythmie als Sichtbarer Gesang GA278, was first published in English as Eurythmy as Visible Song in 1932. In the second edition (1977) this title was changed to Eurythmy as Visible Music , presumably on the grounds that eurythmy is not practised with singers (for reasons Steiner gives in Lecture 7 below). However, the original designation sichtbarer Gesang is unusual in German, too. The literal translation ‘visible singing’ is what Steiner had in mind, more active than either ‘visible music’ or ‘visible song’. (Steiner sometimes said sichtbares Singen , ‘visible singing’ [14.2.20 in GA277 and Tb642, and in the essay ‘Das Goetheanum ...’ IV, 1924 in GA36 and Tb635, p. 142]; and in Lecture 6, in connection with instrumental music, he said Gesangseurythmie —‘a singing eurythmy’.) Gesang is translated as ‘singing’ because it points to three central issues:",
+      "de": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "(1) 음악의 창조적 원천으로서의 인간,",
+      "en": "(1) the human being as creative source of music;",
+      "de": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "(2) 본질적으로나 역사적으로나 모든 기악 음악의 기원이 노래하기에 있다는 사실,",
+      "en": "(2) the origin of all instrumental music in singing, intrinsically and historically;",
+      "de": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "(3) 이러한 인간의 본질을 예술적 움직임으로 표현할 수 있는 가능성.",
+      "en": "(3) the possibility of expressing this human essence in artistic movement.",
+      "de": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "슈타이너는 이를 다음과 같이 요약한다. “오이리트미는 움직임을 통한 노래하기이며, 곧 노래하기입니다. 그것은 춤이 아니며, 마임도 아닙니다.”(제7강; GA 277, 337쪽도 참조). 랄프 쿡스(Ralph Kux)는 이렇게 설명한다. “오이리트미 예술가는 ... 귀를 통해 기악 음악을 지각하고 이를 즉각 내면으로 들리는 노래하기로 변환하며, 이 노래하기를 보이는 움직임으로 형상화한다. 따라서 우리는 ‘보이는 음악’이 아니라 ‘보이는 노래하기’라고 말할 수 있다.” (랄프 쿡스, 『루돌프 슈타이너에 대한 회상(Erinnerungen an Rudolf Steiner)』, Mellinger Verlag [슈투트가르트 1976], 52쪽; 앨런 스톳 역).",
+      "en": "Steiner sums it up: ‘Eurythmy is a singing through movement; it is singing. It is not dancing; it is not mime’ (Lecture 7; see GA277, p. 337 too). Ralph Kux explains: The eurythmic artist ... perceives instrumental music through the ear and straight away transforms it into an inwardly heard singing, and fashions this singing into visible movement. Consequently we can speak of a “visible singing” and not of a “visible music” ’ (R. Kux, Erinnerungen an Rudolf Steiner , Mellinger Verlag [Stuttgart 1976], p. 52; translation A. S.).",
+      "de": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "양심적인 번역가라면 영어의 주요 지역 변종 가운데 하나를 택해 그 용법을 일관되게 따르는 것이 합당해 보인다. 그래야 의미의 명료성도 높아진다. 이 번역은 우선 영국에서 사용되는 영어의 정확성을 지향하므로, 세 단어를 명확히 해 둘 필요가 있다. 독일어 ‘Ton’은 ‘소리(sound)’, 더 구체적으로는 ‘악음(musical sound)’, 그리고 하나의 ‘음(note)’을 뜻한다. 미국에서는 ‘tone’이라는 용어가 이 용법 중 일부를 포괄할 수 있지만 전부는 아니다. 영국에서든 미국에서든 음악가들은 노래하거나 악기로 연주하는 음을 ‘notes’라고 부른다. 영국 음악가들에게 ‘tone’이라는 단어는 장2도(온음)를 가리키며, 또한 음색(소리의 질)을 뜻하기도 한다. 흥미롭게도 셰익스피어의 티타니아는 “부탁하오, 온화한 인간이여, 다시 노래해 주오 / 내 귀는 그대의 음(note)에 깊이 매료되었소”라고 간청하며, 돈 페드로는 “가락에 실어 하시오(do it in notes)”고 조언한다. 슈타이너 역시 강의에서 때때로 ‘Note’와 ‘Noten’을 사용한다. 오이리트미는 소리를 원재료로 삼는다. 즉 ‘Laut’는 말소리(언어음)이고, ‘Ton’은 악음(음악 소리)이다. ‘Lauteurythmie’를 ‘언어 오이리트미(speech eurythmy)’라고 부르는 것이 마땅하듯, ‘Toneurythmie’는 논리적으로 ‘음악 오이리트미(music eurythmy)’가 된다. 이 용어는 오해를 피할 수 있어 국제적으로도 통용될 만한 명칭으로 자연스럽게 떠오른다. 그러나 ‘국제적으로 통용되는’ 용어를 갖는 것이 진정으로 바람직한 일은 아닐 수도 있다.",
+      "en": "It also seems reasonable that a conscientious translator should be consistent in following the use of one of the main branches of the English language. Clarity of meaning is thereby encouraged. As this translation aims, in the first place, for accuracy in English as it is used in Britain, we should clarify three words. The German Ton means ‘sound’, more specifically ‘musical sound’, and ‘note’. In the USA the term ‘tone’ might cover some, but not all, of the uses: both English and American musicians sing and play ‘notes’. To British musicians, the word ‘tone’ denotes a major second; it also refers to the quality of sound. Interestingly, Shakespeare's Titania begs, ‘I pray you gentle mortal, sing again / Mine ear is much enamoured of thy note’; Don Pedro advises: ‘do it in notes’. Steiner, too, sometimes uses Note and Noten in his lectures. Eurythmy employs sound as its raw material: Laut —speech sound, Ton —musical sound. For Lauteurythmie we rightly say ‘speech eurythmy’, and for Toneurythmie , logically ‘music eurythmy’. This term suggests itself as one which avoids misunderstanding and consequently one which could be internationally acceptable. But it may genuinely not be desirable to have an ‘internationally acceptable’ term.",
+      "de": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "덧붙이자면, 슈타이너는 제5강에서 ‘musikalische Eurythmie’(음악적 오이리트미)와 ‘musikalisches Eurythmisieren’(직역하면 음악적 오이리트미 수행하기)이라는 표현을 사용하고, 제6강에서는 ‘musikalische Eurythmisierende’(음악 오이리트미를 수행하는 사람), 제1강에서는 ‘Musikgebärde’(음악 [오이리트미의] 몸짓)라는 표현을 사용한다. 오언 바필드(Owen Barfield)도 『골든 블레이드(The Golden Blade)』(런던 1954)에 실린 논문 「오이리트미의 예술」에서 ‘언어 오이리트미(speech eurythmy)’, ‘음악적 오이리트미(musical eurythmy)’, 그리고 단순히 ‘오이리트미(eurythmy)’라는 표현을 사용한다.",
+      "en": "Incidentally, Steiner uses the expressions musikalische Eurythmie (‘musical eurythmy’) and musikalisches Eurythmisieren (literally ‘musical eurythmizing’) in Lecture 5; musikalische Eurythmisierende (‘the person engaged in music eurythmy’) in Lecture 6, and Musikgebärde (‘gestures of music [eurythmy]’) in Lecture 1. Owen Barfield, in his article ‘The Art of Eurythmy’, in The Golden Blade (London 1954), speaks of ‘speech eurythmy’, ‘musical eurythmy’, and simply ‘eurythmy’.",
+      "de": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "로망스어권 언어들은 ‘음악(music)’과 ‘음악적(musical)’에 해당하는 단어를 사용한다. 프랑스어의 ‘eurythmie musicale’, 이탈리아어의 ‘euritmia musicale’, 포르투갈어의 ‘eurythmia da musica’, 스페인어의 ‘eurythmia de la musica’가 그러하다. 히브리어에는 악음과 말소리를 모두 가리키는 단어가 하나(‘tzlil’)뿐이므로 역시 ‘음악’을 사용하여 ‘oritmia im-musica’라고 한다. 동유럽에서도 ‘음악적’이라는 단어를 쓰는데, 예를 들어 러시아어의 ‘muzikalaija evritmija’, 불가리아어의 ‘musikalna evritmia’ 등이 있다. 일본어에서도 ‘음악’에 해당하는 단어를 사용한다. 이 번역은 영국 영어를 사용하므로, 문맥에 따라 ‘Ton’을 ‘소리(sound)’, ‘악음(musical sound)’, ‘음(note)’으로 옮겼다. 여기에서도 전반적으로 『옥스퍼드 음악 사전(Oxford Dictionary of Music)』(1985), 『신 옥스퍼드 음악 편람(The New Oxford Companion to Music)』(1983), 『뉴 그로브 음악 및 음악가 사전(The New Grove Dictionary of Music and Musicians)』(1980), 『콜린스 음악 백과사전(Collins Encyclopaedia of Music)』(1976)의 지침을 따랐다. 게르만 전통에 더 친숙함을 느끼며 오랜 관행으로 권위를 얻은 ‘tone’과 ‘tone-eurythmy’라는 기존 용어를 선호하는 이들도, 적어도 영국에서는 이 말들이 특정 분야 사람들끼리 쓰는 전문어처럼 들린다는 사실을 깨닫게 될 것이다. 또한 음향학과 전자공학에서 ‘tone’이라는 단어가 지니는 현대적 의미, 예컨대 “배음이 없는 악음”(오스카 톰프슨 편 『국제 음악 및 음악가 백과사전(The International Cyclopaedia of Music and Musicians)』 [Dodd, Mead and Co, 뉴욕·토론토 / Dent, 런던; 제10판 1975], 2293쪽 ‘Tone’ 항목의 첫 문장)에 함축된 의미는 슈타이너가 ‘Ton’으로 뜻하는 바와 정반대라는 점도 지적해 두어야 한다. 하지만 요청에 따라 강의 본문에서는 ‘음향 오이리트미(tone eurythmy)’라는 용어를 유지하였다.",
+      "en": "The Romance languages use the words ‘music’ and ‘musical’: eurythmie musicale (French), euritmia musicale (Italian), eurythmia da musica (Portuguese), eurythmia de la musica (Spanish). Hebrew possesses only one word for both musical and speech sound ( tzlil ), and so uses ‘music’ too: oritmia im-musica . Eastern Europe uses the word ‘musical’, for example: muzikalaija evritmija (Russian), musikalna evritmia (Bulgarian). The Japanese, too, use their equivalent word for ‘music’. Since this translation uses English as it is spoken in Britain, Ton is translated as ‘sound’, ‘musical sound’ and ‘note’ according to the context. Here, as in general, I have been guided by the Oxford Dictionary of Music (1985) and The New Oxford Companion to Music (1983), The New Grove Dictionary of Music and Musicians (1980), and Collins Encyclopaedia of Music (1976). Those who feel they are closer to the Teutonic tradition, and who prefer the earlier terms ‘tone’ and ‘tone-eurythmy’ that have been hallowed by use, will realize that these terms sound like jargon, at least in Britain. It should also be said that the modern meaning of the word ‘tone’ for acoustics and electronics, for example, as implied in ‘a musical note, without its harmonics’ (from the first sentence of the entry ‘Tone’ in The International Cyclopaedia of Music and Musicians , ed. Oscar Thompson [Dodd, Mead and Co, New York and Toronto / Dent, London; 10th edition 1975], p. 2293), is the opposite of what Steiner means by Ton . However, I have been asked to retain the term ‘tone eurythmy’ in the lectures.",
+      "de": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "슈타이너는 오이리트미스트가 자신의 몸(곧 자신의 악기)이 마치 에테르 영역에서 움직이는 것처럼 보이도록 ‘작업을 통해’ 몸을 ‘끌어올려야’ 한다고 설명한다. 마찬가지로 번역가도 자신의 사고를 ‘끌어올려야’ 한다. 실제로 이를 해내는 사람은 누구나 ‘[대천사] 미카엘에게 다가갈 수 있다’(GA 233a, 1924년 1월 13일 강연). 슈타이너는 다른 곳(1915년 8월 1일 강연)에서 “그리스도론은 인간과 인류를 가르는 어떠한 분열과도 무관하다”고 말한다. 그러나 그는 깨달음이 오직 내면으로부터만 온다는 점을 강조한다. 앞서 말한 이러한 ‘끌어올림’은 이 책에 사랑의 노고를 보탠 모든 이들도 함께 시도한 바이다. 물론 어떤 번역도 ‘완벽하다’고 주장할 수는 없다. 이 번역이 설령 훌륭하다 해도 더 나아질 여지는 여전히 남아 있다. 제4판이 필요해질 날을 준비하는 데 도움이 될 어떤 의견이든 감사히 받겠다. 대괄호 안의 미주 번호는 이 강의들의 자매편에 수록된 ‘강의 주석(Notes to the Lectures)’ 항목을 가리킨다. 이 자매편에는 특정 주제들에 관한 여덟 편의 부록도 함께 실려 있다.",
+      "en": "Eurythmists, Steiner explains, have to ‘raise’ their bodies ‘through work’, so that their bodies (their instruments) can appear as if moving in the etheric realm. Translators, similarly, have to ‘raise’ their thinking. In fact, anyone who manages to do this can ‘approach [the archangel] Michael’ (lecture 13.1.24 in GA233a). ‘Christology,’ Steiner says elsewhere (Lecture 1.8.15), ‘has nothing to do with any division of man and mankind.’ But he does emphasize that realization comes only from within. The ‘raising’ mentioned above is also attempted by all those who have contributed their labour of love to the present work. No translation, of course, can claim to be ‘perfect’. Even were this translation good, it could still be better. Any comments in this direction that would assist preparation for the day when a fourth edition is needed, will be appreciated. Endnote numbers in square brackets refer to the section ‘Notes to the Lectures’ in the companion volume to the present lectures. This companion volume also contains eight Appendices on specific subjects.",
+      "de": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "오이리트미스트들은 오이리트미에 헤아릴 수 없는 공헌을 한 마리 슈타이너(Marie Steiner)에게 영원히 감사할 것이다. 그러나 그녀의 주된 관심사는 언어 작업이었다. 초판(『Eurythmy as Visible Song』)에 실렸던 이 강의들에 대한 그녀의 요약에는 간혹 오해를 불러일으키는 진술마저 포함되어 있다. 그녀가 붙였던 원래의 강의 제목들은 여기에서 약간 수정되었다. 『보이는 노래로서의 오이리트미(Eurythmy as Visible Singing)』의 이번 제3판은 실러의 『미학 편지』(1794) 출간 200주년이자 슈타이너 자신의 『자유의 철학』(1894) 출간 100주년에 맞춰 출간되도록 기획되었다. 두 책 모두 슈타이너가 오이리트미 학생들에게 추천한 저작들이다. 이 강의 과정은 유물론을 넘어서기 위해 예술에서 자연주의와 추상 사이에 새로운 길을 개척하려는 시도이다. 여기에 이보다 더 걸맞은 동반자를 상상할 수 있을까? 강의가 열린 지 70년이 되는 1994년에 출간될 예정인 이 판본이, 괴테가 ‘자연의 가장 가치 있는 해석자, 예술’이라 부른 바를 실현하는 데 한 걸음 더 나아가는 계기가 되기를 바란다.",
+      "en": "Eurythmists will be for ever grateful to Marie Steiner for her incalculable contribution to eurythmy. Her main concern, however, was the speech work. Her synopsis of the present lectures which appeared in the first edition ( Eurythmy as Visible Song ) even contains an occasional misleading statement. Her original titles for these lectures have been slightly revised here. This third edition of Eurythmy as Visible Singing is planned to appear during the bicentenary of Schiller's Aesthetic Letters (1794) and the centenary of Steiner's own The Philosophy of Freedom (1894). Both books are recommended by Steiner for eurythmy students. What worthier companions could be imagined for the present lecture course, which is an attempt to blaze a trail between naturalism and abstraction in art, in order to get beyond materialism? May this edition, planned to appear in 1994 (seventy years after the lectures were held), encourage a further step in bringing about that which Goethe called ‘Nature's worthiest exponent, Art’.",
+      "de": ""
+    }
+  ]
+}

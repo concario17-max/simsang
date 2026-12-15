@@ -1,0 +1,55 @@
+{
+  "ga": "GA315",
+  "section_id": "foreword",
+  "group": "front",
+  "order": 1,
+  "date": "",
+  "city": "",
+  "title": {
+    "ko": "영문판 서문",
+    "de": "",
+    "en": "Foreword to the English Edition"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "heading",
+      "level": 3,
+      "ko": "영문판 서문",
+      "en": "Foreword to the English Edition",
+      "de": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "치유 오이리트미 강좌를 번역하는 데에는 많은 어려움이 따른다. 루돌프 슈타이너의 의도에 가능한 한 가까이 다가가기 위해, 필요한 만큼 최대한 직역하기로 합의하였다. 따라서 이 본문이 자연스러운 영어 작문처럼 읽히지는 않을 것이라는 점이 처음부터 분명했다. 독일어 원문은 물론 구어(口語)로 된 강연이므로 문어체 텍스트보다 표현이 덜 명료하게 정돈되어 있다. 더 나아가 이 강좌에서 슈타이너는 처음으로 정식화되는 개념들을 전개한다. 이러한 사상을 적절하게 전달할 수단을 찾는 데 겪은 그의 어려움은, 우선 그 자체로 복잡한 비유들에서 드러나며, 여기서 더욱 중요하게는 사유의 윤곽을 따라가기 위해 독일어를 구부리고 새롭게 빚어내는 방식에서 드러난다. 오이리트미스트들을 대상으로 한 강연이었기에 정당화되는 바이기도 하지만, 그의 의도는 단어의 의미보다는 오히려 단어의 울림과 그 배열 순서에서 더 분명하게 드러나는 경우가 많다. 우리가 이해한 그의 의미를 지성적으로 풀어 옮김으로써 영어 독자가 슈타이너를 직접 따라가는 수고를 덜어 주려는 시도는 하지 않았다. 이해하기 어려운 문장들은 대조해 보면 독일어 원문에서도 대체로 똑같이 어렵다는 것을 알 수 있을 것이다. 독일어 원문에 불확실성이 남아 있는 부분은 영문에서도 그대로 남겨 두었다.",
+      "en": "There are many difficulties involved in translating the curative eurythmy course. In order to remain as close to Rudolf Steiner's meaning as possible, it was agreed to make as literal a translation as was necessary. It was therefore clear from the beginning that the text could not read like an English composition. In the German, one has of course to do with the spoken word, which is less clearly formulated than a written text. Furthermore, in this course Steiner develops concepts which are being formulated for the first time. His difficulty in finding the means to convey these ideas adequately is evident to begin with in the analogies he brings, which are in themselves complicated, and, what is here more important, in the way he bends and reshapes the German language to follow the contours of the thoughts. His intent is often more evident in the sound of the words and their sequence rather than in their meaning, as was justified in speaking to eurythmists. No attempt has been made to spare the English reader the work of following Steiner by translating intellectually what we understand his meaning to be. Sentences which are difficult to understand will on comparison generally be found to be equally difficult in German. Where an uncertainty arose in the German text it has been left as such in the English.",
+      "de": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "본문에는 오직 가장 기본적인 골격만으로 표현되어 있는 이 강좌의 보이지 않는 본질을 따라가고자 시도하는 것이 중요하다. 강연들을 반복해서 읽다 보면 처음에는 드러나지 않던 내적 설계가 모습을 드러낼 것이다. 이 강좌는 치유 오이리트미의 내적 구조를, 그리고 이를 통해 고유한 방식으로 인간의 내적 구조를 개괄하고 있다.",
+      "en": "It is important to attempt to follow the invisible being of this course which is expressed only in its barest substance by the text. Repeated readings of the lectures will reveal an inner plan which is not at first apparent. The course outlines the inner structure of curative eurythmy and thus in its own way that of the human being.",
+      "de": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "치유 오이리트미를 실천하는 모든 이들이 이미 이 용법에 익숙할 것이라 전제하고, 알파벳의 독일어 발음 표기를 전체에 걸쳐 그대로 유지하였다.",
+      "en": "The German pronunciation of the alphabet has been retained throughout as it is assumed that all practitioners of curative eurythmy will already be familiar with this usage.",
+      "de": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "서독 도르트문트, 1982년 12월, 크리스티나 크로(Kristina Kroh)",
+      "en": "Dortmund, West Germany December 1982 Kristina Kroh",
+      "de": ""
+    }
+  ]
+}

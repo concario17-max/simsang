@@ -1,0 +1,219 @@
+{
+  "ga": "GA315",
+  "ga_num": 315,
+  "title": {
+    "ko": "치유 오이리트미",
+    "de": "Heileurythmie",
+    "en": "Therapeutic Eurythmy"
+  },
+  "author": "루돌프 슈타이너 (Rudolf Steiner)",
+  "date_range": "1921-04-12 ~ 1922-10-28",
+  "city": "도르나흐 / 슈투트가르트",
+  "source_url": "https://rsarchive.org/Lectures/GA315/",
+  "cover": "",
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA315_%EC%B9%98%EC%9C%A0_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA315_%EC%B9%98%EC%9C%A0_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "sections": [
+    {
+      "section_id": "foreword",
+      "group": "front",
+      "order": 1,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "영문판 서문",
+        "de": "",
+        "en": "Foreword to the English Edition"
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 6
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "order": 1,
+      "date": "1921-04-12",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제1강 (1921-04-12)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 23
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "order": 2,
+      "date": "1921-04-13",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제2강 (1921-04-13)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 39
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "order": 3,
+      "date": "1921-04-14",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제3강 (1921-04-14)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 31
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "order": 4,
+      "date": "1921-04-15",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제4강 (1921-04-15)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture IV"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 20
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "order": 5,
+      "date": "1921-04-16",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제5강 (1921-04-16)",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture V"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 28
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "order": 6,
+      "date": "1921-04-17",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제6강 (1921-04-17)",
+        "de": "Sechster Vortrag",
+        "en": "Lecture VI"
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 27
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "order": 7,
+      "date": "1921-04-18",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제7강 (1921-04-18)",
+        "de": "Siebenter Vortrag",
+        "en": "Lecture VII"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 33
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "order": 8,
+      "date": "1922-10-28",
+      "city": "Dornach / Stuttgart",
+      "title": {
+        "ko": "제8강 (1922-10-28)",
+        "de": "Achter Vortrag",
+        "en": "Lecture VIII"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 20
+    },
+    {
+      "section_id": "editor_comments",
+      "group": "front",
+      "order": 2,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "독일어 제3판 편집자 해설",
+        "de": "",
+        "en": "Comments by the Editor of the Third German Edition"
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 18
+    },
+    {
+      "section_id": "references",
+      "group": "front",
+      "order": 3,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "독일어 제4판 참고문헌 및 주석",
+        "de": "",
+        "en": "References to the Fourth German Edition"
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 31
+    }
+  ]
+}

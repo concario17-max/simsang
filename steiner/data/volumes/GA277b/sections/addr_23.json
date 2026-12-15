@@ -1,0 +1,29 @@
+{
+  "ga": "GA277b",
+  "section_id": "addr_23",
+  "group": "lecture",
+  "order": 23,
+  "date": "1919-09-21",
+  "city": "Dornach / Stuttgart / Basel",
+  "title": {
+    "ko": "오이리트미 강연 (1919년 9월 21일)",
+    "de": "",
+    "en": "Eurythmy Address"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "img2_001",
+      "type": "image",
+      "src": "data/volumes/GA277b/images/277b-20.webp",
+      "caption": {
+        "ko": "도판 1",
+        "en": "277b-20",
+        "de": ""
+      }
+    }
+  ]
+}

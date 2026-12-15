@@ -1,0 +1,626 @@
+{
+  "ga": "GA279",
+  "section_id": "lecture_09",
+  "group": "lecture",
+  "order": 9,
+  "date": "1924-07-04",
+  "city": "Dornach",
+  "title": {
+    "ko": "제9강 (1924-07-04)",
+    "de": "Neunter Vortrag",
+    "en": "Ninth Lecture"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 친구 여러분!",
+      "en": "My dear friends!",
+      "de": ""
+    },
+    {
+      "id": "p001",
+      "type": "paragraph",
+      "ko": "그럼 오늘은 형성된 말과 더불어 말의 전체 맥락을 점차 예술의 영역으로 이끌어 가는 몇 가지 사항에 대해 이야기하고자 합니다. 우리가 오이리트미를 수행할 때는 — 이 점을 분명히 해 둡시다 — 제자리에 서서 유기체로 움직임을 수행할 수도 있고, 아니면 걸어 나아갈 수도 있습니다. 그리고 걷기(Schreiten)가 본질적으로 어떤 의미를 지니는지도 이미 살펴본 바 있습니다.",
+      "en": "So today let’s discuss a few things that, through the art of speech, gradually transform the context of speech into something artistic. When we perform eurythmy—let’s be clear about this—we can either stand and execute movements with our bodies, or we can walk, and we have already seen what significance walking actually holds.",
+      "de": "So wollen wir dann heute einiges besprechen, das mit der gestalteten Rede mehr den Redezusammenhang allmählich ins Künstlerische hinüberführt. Wenn wir Eurythmie ausführen, können wir ja — machen wir uns das klar — entweder stehend also Bewegungen an dem Organismus ausführen oder aber wir schreiten, und wir haben auch schon gesehen, welche Bedeutung das Schreiten eigentlich hat.",
+      "marker": 1
+    },
+    {
+      "id": "p002",
+      "type": "paragraph",
+      "ko": "그런데 걷기는 근본적으로 의지 충동이 흘러나온 결과입니다. 오이리트미에서 중요한 것은 언어와, 따라서 가시적인 언어와 연관된 사물들을 그 본질에 따라 파악하는 일입니다. 우리는 걷기에서 서로 구별되는 세 가지 단계를 분명히 나눌 수 있습니다. 첫째는 발을 들어 올리는 것(Heben), 둘째는 발을 공중에 띄워 옮기는 것(Tragen), 그리고 셋째는 발을 내려놓아 딛는 것(Aufstellen)입니다. 이 세 단계 안에서 하나의 온전한 형성이 표현될 수 있다는 사실을 의식해야 합니다. 먼저 들어 올림이 있습니다. 그다음 발은 땅에 닿지 않은 채 잠시 머물며 떠받쳐져 옮겨집니다. 그러므로 두 번째는 옮김(Tragen)입니다. 그리고 세 번째는 딛음(Stellen)입니다.",
+      "en": "Walking is essentially the result of a volitional impulse. In eurythmy, the aim is to understand the true nature of things that are connected to language—including visible language. In walking, we can clearly distinguish three distinct phases: first, the lifting of the foot; second, the carrying of the foot; and third, the setting down of the foot. One must be aware that an entire form of expression can emerge within these three phases. First, there is the lifting. Then the foot remains slightly off the ground; it is suspended—so the second phase is the suspension. And the third is the setting down.",
+      "de": "Nun ist das Schreiten im Grunde ein Ausfluss eines Willensimpulses. Bei der Eurythmie handelt es sich darum, dass man die Dinge ihrem Wesen nach kennt, die mit der Sprache, also auch mit der sichtbaren Sprache Zusammenhängen. Am Schreiten können wir deutlich drei voneinander verschiedene Phasen unterscheiden: erstens das Heben des Fußes, zweitens das Tragen des Fußes und drittens das Aufstellen des Fußes. Man muss sich bewusst sein, dass da in diesen drei Phasen eine ganze Gestaltung zur Darstellung kommen kann. Wir haben zunächst das Heben. Dann bleibt der Fuß etwas unaufgesetzt, er bleibt getragen; das Zweite ist also das Tragen. Und das Dritte ist das Stellen.",
+      "marker": 2
+    },
+    {
+      "id": "p003",
+      "type": "paragraph",
+      "ko": "물론 일상생활에서 걸을 때는 이런 사항들을 세세하게 신경 쓸 필요가 없지만, 오이리트미에서는 모든 것이 의식되어야 합니다. 따라서 걷기의 이 세 단계를 어떻게 수행하느냐에 따라 커다란 차이가 생겨납니다.",
+      "en": "In everyday life, of course, one does not need to pay close attention to these details, but in eurythmy, everything must be done consciously. And so there is a great difference between the ways in which these three phases of walking can be performed.",
+      "de": "Wenn man im gewöhnlichen Leben geht, braucht man natürlich sich nicht um diese Dinge im Genaueren zu kümmern, aber im Eurythmischen muss alles bewusst werden. Und so ist ein großer Unterschied zwischen den Arten, wie diese drei Phasen des Schreitens ausgeführt werden können.",
+      "marker": 3
+    },
+    {
+      "id": "p004",
+      "type": "paragraph",
+      "ko": "먼저 발을 들어 올리는 것을 살펴보면, 이는 걷기라는 행위 안에 깃든 의지 충동을 분명하게 가리킵니다. 즉, 발을 들어 올릴 때 우리는 걷는 행위 안에 들어 있는 의지 충동을 다루게 됩니다. 반면 발을 띄워 옮기는 것(Tragen)을 바라보면, 우리는 모든 의지 행위의 바탕에 놓여 있는 생각(Gedanke)을 다루게 됩니다. 그러므로 첫째로 우리는 의지 충동 그 자체를 다루며, 둘째로 옮기는 동작에서는 이 의지 충동 속에서 표현되는 생각, 곧 그 생각이 나타내는 바를 다룹니다. 그리고 발을 디딜 때 의지 행위는 완결되며, 딛음에서 우리는 행위(Tat)를 다루게 됩니다.",
+      "en": "If we first consider the lifting of the foot, this clearly points to the volitional impulse inherent in the act of walking. So, in the lifting, we are dealing with the volitional impulse inherent in the act of walking. If, on the other hand, we look at what carrying is, then we are dealing with the thought that underlies every volitional act. So, first, we are dealing with the volitional impulse as such. Second, in the act of carrying, we are dealing with the thought that finds expression in this volitional impulse—that is, what the thought represents. And in the act of placing, the volitional act is completed; in the act of placing, we are dealing with the deed.",
+      "de": "Wenn wir zunächst das Heben des Fußes nehmen, so deutet das klar hin auf den Willensimpuls, der in der Handlung des Schreitens liegt. Also beim Heben haben wir es mit dem Willensimpuls, der in der Handlung des Schreitens liegt, zu tun. Wenn wir dagegen auf dasjenige schauen, was das Tragen ist, dann haben wir es zu tun mit dem Gedanken, der ja jeder Willenshandlung zugrunde liegt. Also erstens haben wir es mit dem Willensimpuls als solchem zu tun. Zweitens haben wir es zu tun beim Tragen mit demjenigen, was der Gedanke, der zum Ausdrucke kommt in diesem Willensimpulse, was der Gedanke darstellt. Und im Stellen ist der Willensakt vollendet, im Stellen haben wir es mit der Tat zu tun.",
+      "marker": 4
+    },
+    {
+      "id": "img001",
+      "type": "image",
+      "src": "data/volumes/GA279/images/279-T18.webp",
+      "caption": {
+        "ko": "도판: 279-T18",
+        "en": "279-T18",
+        "de": "279-T18"
+      }
+    },
+    {
+      "id": "p005",
+      "type": "paragraph",
+      "ko": "이제 친애하는 친구 여러분, 여러분이 중간 단계를 더 길게 하거나 더 짧게 할 수 있고, 또 보폭을 더 넓게 내딛거나 더 좁게 내딛을 수 있다는 사실만으로도 여기에 풍부한 다양성이 들어올 수 있습니다. 따라서 중간 단계에 놓여 있는 것은 주로 의지 행위를 통해 표현되는 생각에 형상을 부여하고, 그 생각을 조형하는 역할을 하게 됩니다.",
+      "en": "Now, a great deal of variety can be introduced into the matter simply by the fact that you, my dear friends, can make the middle phase longer or shorter, or extend it further or less far. That which lies within the middle phase, therefore, will primarily serve to give form to the thought expressed through the act of the will—to shape this thought.",
+      "de": "Nun kann schon dadurch eine Mannigfaltigkeit hineinkommen in die Sache, dass Sie die mittlere Phase, meine lieben Freunde, länger oder kürzer machen können, auch weiter oder weniger weit ausschreiten können. Dasjenige also, was in der mittleren Phase liegt, wird vorzugsweise dazu zu dienen haben, den Gedanken, der durch die Willenshandlung zum Ausdrucke kommt, diesen Gedanken zu figurieren, diesem Gedanken Gestalt zu geben.",
+      "marker": 5
+    },
+    {
+      "id": "p006",
+      "type": "paragraph",
+      "ko": "반면 발을 내려놓아 딛는 방식에서는 의지 충동이 자신의 목표에 도달했다고 느끼는지, 아니면 목표에 미치지 못했다고 느끼는지를 언제나 표현할 수 있습니다. 마치 얇은 얼음 위를 밟듯 불안정하게 발을 디딘다면, 그러한 걸음걸이 속에서 목표의 불확실성을 표현하게 될 것입니다. 반대로 단단한 땅을 밟고 있다는 확신이 들도록 발을 힘차게 디딘다면, 그로써 자신 앞에 확실한 목표가 있음을 표현하게 됩니다. 여기서도 역시 한 편의 시를 표현하고자 할 때는 시를 분석하여, 그 시 안에 이 둘 중 어느 것이 담겨 있는지 스스로 물어보아야 합니다. 물론 이러한 사항들은 특히 실제로 적용해 볼 때 비로소 완전히 분명해질 것입니다.",
+      "en": "On the other hand, you can always express—through the way you place your foot—whether you feel the impulse of the will has reached its goal or whether it falls short of it. If you place your foot uncertainly, as if stepping onto thin ice, you will express the uncertainty of the goal in such a stride. If you place your foot firmly, so that you are certain you are touching solid ground, then you are thereby expressing that you have a secure goal ahead of you. Again, when it comes to the presentation of a poem, you must analyze it and ask yourself whether one or the other is present within the poem. Of course, these things will only become fully clear, especially in practice.",
+      "de": "Dagegen können Sie stets in dem Aufstellen des Fußes zum Ausdrucke bringen, ob Sie finden, dass der Willensimpuls sein Ziel erreicht oder ob er hinter seinem Ziel zurückbleibt. Setzen Sie den Fuß unsicher auf, so wie wenn Sie auf dünnes Eis treten würden, so werden Sie in einem solchen Schreiten die Unsicherheit des Zieles ausdrücken. Setzen Sie den Fuß stark auf, sodass Sie sicher sind, Sie treffen festen Boden, dann drücken Sie dadurch aus, dass Sie ein sicheres Ziel vor sich haben. Sie müssen wiederum, wenn es sich um die Darstellung eines Gedichtes handelt, es analysieren und sich fragen, ob das eine oder das andere in dem Gedichte drinnen ist. Nun werden ja diese Dinge natürlich insbesondere in der Anwendung erst ganz klar werden.",
+      "marker": 6
+    },
+    {
+      "id": "p007",
+      "type": "paragraph",
+      "ko": "이제 걷기의 또 다른 고유한 특성들로 눈을 돌려 봅시다. 여기서 우리는 리듬감 있는 걷기, 나아가 시적 표현 전반의 영역으로 들어가게 됩니다. 시적 표현은 마땅히 오이리트미와 그 움직임, 그리고 그 형태 속으로 흘러 들어가야 하기 때문입니다.",
+      "en": "But now let us turn to further peculiarities of walking. And this brings us to rhythmic walking, and thus to poetic expression itself—which must, after all, flow into eurythmy, into its movements, and into its forms.",
+      "de": "Aber nun wollen wir uns zu weiteren Eigentümlichkeiten des Schreitens wenden. Und da kommen wir in das rhythmische Schreiten hinein, damit in die poetische Darstellung überhaupt — die ja in die Eurythmie, in ihre Bewegungen, in ihre Formen hineinfließen muss.",
+      "marker": 7
+    },
+    {
+      "id": "p008",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 여기서 우리는 무엇보다도 음절의 강세에 의해서든 장단에 의해서든 언어 속에 리듬이 불어넣어진다는 사실을 영혼 앞에 분명히 떠올려야 합니다. 이 리듬은 바로 우리가 오이리트미로 수행하는 것 안에서도 드러나야 합니다. 만약 우리가 진정으로 리듬을 고려하지 않는다면, 우리가 다루고 있는 이 예술을 애초에 오이리트미(Eurythmie, 아름다운 리듬)라고 부를 수도 없었을 것입니다.",
+      "en": "Now you see, we must above all keep in mind that rhythm is brought into the language—whether through emphasis or through the length and brevity of the syllables. This rhythm must also be evident in what we are performing eurythmically. After all, the art we are dealing with could not have been called eurythmy at all if rhythm were not truly a fundamental part of it.",
+      "de": "Nun sehen Sie, da müssen wir uns vor allen Dingen vor die Seele führen, dass ja, sei es durch die Betonung, sei es durch die Länge und Kürze der Silben, Rhythmus in die Sprache hineingebracht wird. Dieser Rhythmus muss auch erscheinen in demjenigen, was wir eben eurythmisch ausführen. Man hätte ja die Kunst, mit der wir es zu tun haben, gar nicht Eurythmie nennen können, wenn man nicht wirklich auch mit dem Rhythmus rechnen würde.",
+      "marker": 8
+    },
+    {
+      "id": "p009",
+      "type": "paragraph",
+      "ko": "그런데 이 지점에서 우리는 언어 오이리트미의 특성을 다룰 때 반드시 논의해야 하며, 어떤 방식으로든 언어와 예술적으로 관계 맺는 사람이라면 누구나 마음 깊이 새겨야 할 문제에 곧바로 다다르게 됩니다. 문명화된 인간 사회 안에서 우리에게는 산문 언어와 시적 언어가 존재합니다. 인류 진화의 과거로 거슬러 올라갈수록 본래 시적 언어가 유일한 언어였으며, 인간이 말을 할 때는 언제나 언어의 시적인 차원, 언어의 예술적인 차원으로 파고들고자 하는 동경을 품고 있었음을 더욱 분명히 발견하게 됩니다. 보십시오. 언어의 본질은 바로 생각과 감정 한가운데에 자리하고 있다는 점에 있습니다. 한쪽에는 생각이 있고, 다른 한쪽에는 감정이 있습니다. 우리는 인간으로서 생각과 감정 둘 다를 내면에서 체험합니다. 그리고 우리가 자신을 표현하고 드러낼 때, 바로 생각과 감정 사이에 언어를 세워 놓는 것입니다.",
+      "en": "Well, this immediately brings us to something that must be discussed when it comes to the characteristics of eurythmy—something that really must be deeply ingrained in anyone who is involved in any way with language from an artistic perspective. Within our civilized human context, we have prose language, and we have poetic language. The further back we go in human development, the more we find that poetic language is actually the only one, and that when human beings speak at all, they always have a longing to penetrate into the poetic and artistic aspects of language. You see, the very essence of language is that it lies right in the middle between thought and feeling. On one side is thought; on the other side is feeling. We experience both—thought and feeling—internally as human beings. By expressing ourselves, by revealing ourselves, we insert language right between thought and feeling.",
+      "de": "Nun, dabei aber kommen wir sogleich auf etwas, was nun doch besprochen werden muss, wenn es sich um die Charakteristik der Lauteurythmie handelt, was eigentlich sich ganz tief einprägen muss demjenigen, der in irgendeiner Weise künstlerisch mit der Sprache zu tun hat. Wir haben nun eben einmal innerhalb unserer zivilisierten Menschenzusammenhänge, wir haben nun einmal da die Prosasprache, und wir haben die poetische Sprache. Je weiter wir zurückgehen in der Menschheitsentwicklung, desto mehr finden wir, dass eigentlich die poetische Sprache die einzige ist, und dass der Mensch, wenn er überhaupt spricht, immer die Sehnsucht hat, ins Poetische der Sprache, ins Künstlerische der Sprache einzudringen. Sehen Sie, es hat eben die Sprache das zu ihrem Wesen, dass sie mitten drinnen liegt zwischen Gedanke und Gefühl. Auf der einen Seite ist der Gedanke, auf der andern Seite ist das Gefühl. Beide, Gedanke und Gefühl, erleben wir innerlich als Menschen. Wir stellen, indem wir uns äußern, indem wir uns offenbaren, zwischen den Gedanken und das Gefühl eben die Sprache hinein.",
+      "marker": 9
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "이전 발전 단계의 인간은 오늘날 우리가 감정 생활에서 지니고 있는 것과 같은 내면화를 아직 갖추지 못했습니다. 그는 무언가를 느낄 때, 곧 자신의 영혼 상태 속에서 어떤 감정을 체험할 때면 언제나 내면에서 말들을 느끼고자 하는 동경을 품고 있었습니다. 그 말들은 오늘날 우리의 단어들처럼 뚜렷하게 형태가 잡혀 있지는 않았지만, 분명히 내적으로 분절된 울림을 뜻했습니다. 그는 느낄 때 내면으로 들었던 것입니다.",
+      "en": "Human beings at an earlier stage of development did not yet possess the kind of inner life that we experience today in our emotional lives. In fact, whenever they felt something—whenever they experienced a feeling in their soul—they always had a longing to perceive words inwardly: words that were not as clearly defined as our words, but which certainly constituted an inwardly articulated sound. They heard inwardly whenever they felt.",
+      "de": "Der Mensch einer früheren Entwickelung hatte jene Verinnerlichung, die wir heute im Gefühlsleben haben, noch nicht. Er hatte immer eigentlich die Sehnsucht, wenn er etwas fühlte, wenn er ein Gefühl als Erlebnis hatte in seiner Seelenverfassung, innerlich Worte zu empfinden, Worte, die nicht so deutlich figuriert sind wie unsere Worte, die aber durchaus ein innerliches artikuliertes Tönen bedeuteten. Er hörte innerlich, wenn er fühlte.",
+      "marker": 10
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "또한 원시 시대의 인간은 오늘날 우리가 사유하듯이 사유하지 않았고, 말 속에서 사유했습니다. 다만 그가 사유할 때 쓰던 말들은 느낄 때 쓰던 말들보다 더 명확했을 뿐입니다. 그러므로 그에게는 오늘날 우리가 지닌 것과 같은 추상적 사유가 아니라 말 속에서 일어나는 내적인 울림이 있었으며, 오늘날처럼 말을 필요로 하지 않는 내면화된 감정이 아니라 역시 말 속에서 일어나는 내적인 울림이 있었습니다. 원시적인 영혼 생활이 내적인 단어 형상, 소리 형상과 얼마나 긴밀하게 결합되어 있었는지를 표상할 수 있는 사람만이, 언어와 사유 등의 발전 근저에 한때 인간의 사유와 감정 속에 제가 ‘내적 낭송’이라 부르고 싶은 것이 놓여 있었음을 통찰할 것입니다. 이 내적 낭송은 이후 한쪽으로는 예술성을 간직한 언어로 분화되었고, 다른 한쪽으로는 오직 음높이 등에 의해서만 작용하는 순수하게 음악적이고 말 없는 음들의 울림으로 분화되었습니다. 이 후자의 영역은 우리가 음향 오이리트미를 논의할 때 영혼 앞에 세워 두었던 부분입니다.",
+      "en": "But the more primitive human being did not think the way we do today; rather, he thought in words. It was just that the words in which he thought were more definite than those in which he felt. So he had an inner resonance in words, not the kind of abstract thinking that we have; he had an inner resonance in words, not the kind of internalized feeling that requires no words, as we do today. Only those who have a mental image of how closely the primitive life of the soul was connected to the inner configuration of words and sounds will realize that at the root of the development of language, thought, and so on, this— I would say, this “inner recitation” once lay at the heart of human thinking and feeling—an inner recitation that then differentiated, on the one hand, into language, which remained artistic, and, on the other hand, into the musical, purely musical, wordless resonance of tones that take effect solely through their pitch and so on. We have set this aspect before our souls in our discussion of tone eurythmy.",
+      "de": "Er dachte aber auch nicht so, wie wir heute denken, der primitivere Mensch, sondern er dachte in Worten. Nur waren diese Worte, in denen er dachte, bestimmter als diejenigen, in denen er fühlte. Also er hatte ein innerliches Erklingen in Worten, nicht ein solches abstraktes Denken, wie wir es haben; er hatte ein innerliches Erklingen in Worten, nicht ein solches verinnerlichtes Fühlen, das der Worte nicht bedarf, wie wir heute. Nur wer sich vorstellt, wie eng verbunden war das primitive Seelenleben mit der innerlichen Wortkonfiguration, Tonkonfiguration, der wird einsehen, dass auf dem Grunde der Sprach- und Gedanken- und so weiter Entwicklung dieses, ich möchte sagen innerliche Rezitieren einmal im Denken und Fühlen der Menschen lag — ein innerliches Rezitieren, das sich dann differenzierte auf der einen Seite in die Sprache, die künstlerisch blieb, auf der anderen Seite in das musikalische, rein musikalische, wortlose Erklingen von Tönen, die nur nach ihren Tonhöhen und so weiter wirken. Diesen Teil haben wir in der Besprechung der Toneurythmie vor unsere Seele hingestellt.",
+      "marker": 11
+    },
+    {
+      "id": "p012",
+      "type": "paragraph",
+      "ko": "그리고 세 번째로 본래의 생각(Gedanke)이 거기서 갈라져 나왔습니다. 오늘 우리가 다루고자 하는 것은 오직 예술적으로 형성되는 언어와, 오늘날 완전히 산문 언어가 되어 오직 생각의 의미와 내용만을 언어로 전달할 뿐 언어 그 자체를 형성하려는 욕구가 더 이상 존재하지 않는 언어 사이의 분화입니다.",
+      "en": "But thirdly, the actual idea then began to take shape. And today we shall concern ourselves only with this distinction between language that is artistically shaped and language that has now become entirely prose, where only the thought—in its meaning and content—is expressed through language, and where there is no longer any need to shape language as such.",
+      "de": "Aber als Drittes gliederte sich dann ab der eigentliche Gedanke. Und heute soll uns nur beschäftigen diese Differenzierung in die Sprache, die künstlerisch gestaltet wird, und in die Sprache, die heute ganz zur Prosasprache wird, wo nur noch der Gedanke in seiner Bedeutung, in seinem Inhalte durch die Sprache ausgedrückt wird, beschäftigen, wo gar kein Bedürfnis mehr vorliegt, die Sprache als solche zu gestalten.",
+      "marker": 12
+    },
+    {
+      "id": "p013",
+      "type": "paragraph",
+      "ko": "추상적 사유의 산문적 성격이 유물론과 결부되어 있기 때문에, 점점 더 유물론적이 되어 온 최근의 시대에는 언어를 예술적으로 형성하는 일에 대한 올바른 감각 자체가 상실되고 말았습니다. 그리하여 오늘날에는 언어의 예술적 형성에 대한 감각을 전혀 지니지 못한 채, 언어를 그저 생각의 표현 수단 — 표현 그 자체는 사실상 아무래도 상관없는 수단 — 으로만 바라보는 사람들이 헤아릴 수 없이 많습니다.",
+      "en": "In this latest era, which has become increasingly materialistic—because materialism is linked to the prosaic nature of abstract thought—the proper sensibility for the artistic shaping of language has been lost altogether. And today there are countless people who no longer have any sense of the artistic shaping of language at all, who see in language only the expression of thoughts, which, as an expression, remains essentially indifferent.",
+      "de": "Es ist in dem letzten Zeitalter, das immer materialistischer und materialistischer geworden ist, weil mit dem Materialismus verknüpft ist das Prosaische des abstrakten Denkens, überhaupt das rechte Gefühl verlorengegangen für die künstlerische Gestaltung der Sprache. Und es gibt heute unzählige Menschen, die überhaupt nicht mehr ein Gefühl für das künstlerische Gestalten der Sprache haben, die in der Sprache nur noch sehen den Ausdruck von Gedanken, welcher als Ausdruck eigentlich gleichgültig bleibt.",
+      "marker": 13
+    },
+    {
+      "id": "p014",
+      "type": "paragraph",
+      "ko": "만약 이러한 사항들이 오이리트미를 파악하는 데 엄청나게 중요하지 않다면, 제가 이렇게까지 자세히 말씀드리지는 않을 것입니다. 왜냐하면 보십시오, 우리는 오이리트미에서 이미 소리를 논의할 때부터 예술적 요소를 품고 있는 어떤 것에서 출발해야 했기 때문입니다. 우리는 소리가 지닌 내적인 영혼의 내용을 표현해야 했으며, 말하자면 말 안에서 영혼이 소리 속에 체험하는 바를 느끼던 시대, 곧 진정한 ‘소리 언어(Lautsprache)’가 아직 살아 있던 시대로 거슬러 올라가야 했습니다. 오늘날에는 더 이상 소리 언어가 없고, 오직 생각의 의미만을 겨냥하는 ‘의미 언어(Sinnsprache)’만 있습니다. 바로 거기에서 낭송과 낭독을 할 때 언어의 예술적 형성, 언어의 음악성, 언어의 조형성에 주목하지 않고 산문 언어에서와 마찬가지로 논점을 강조하는(Pointieren) 데에만 치중하는 오류가 생겨나는 것입니다.",
+      "en": "I would not discuss these matters in such detail if they were not of the utmost importance for understanding eurythmy. For, you see, even when discussing sounds in eurythmy, we had to start from something that contains an artistic element. We had to give expression to the inner soul content of sound; we had to go back, so to speak, to a time when people felt within the word what the soul experiences in sound—a time when people still had a true “language of sound.” Today, of course, we no longer have a language of sound; today we have a “language of meaning,” in which only the meaning of thoughts is conveyed. And hence that aberration, which consists in the fact that, in recitation and declamation, one no longer focuses on the artistic shaping of language, on the musicality of language, on the pictorial quality of language, but rather on emphasis, as is also the case in prose.",
+      "de": "Ich würde diese Dinge nicht so ausführlich besprechen, wenn sie nicht gerade für das Erfassen des Eurythmischen von ungeheuerster Bedeutung wären. Denn, sehen Sie, wir mussten von etwas ausgehen in der Eurythmie schon bei der Besprechung der Laute, was ein künstlerisches Element enthält. Wir mussten den inneren Seelengehalt des Lautlichen zum Ausdrucke bringen, mussten sozusagen zurückgehen auf eine Zeit, wo man fühlte im Worte drinnen dasjenige, was die Seele erlebt im Laute, wo man also eine eigentliche Lautsprache noch hatte. Heute hat man ja keine Lautsprache mehr, heute hat man eine Sinnsprache, wo nur der Sinn der Gedanken getroffen wird. Und daher jene Verirrung, die darinnen besteht, dass man im Rezitieren und Deklamieren nicht mehr auf das künstlerische Gestalten der Sprache, auf das Musikalische der Sprache, auf das Bildnerische der Sprache schaut, sondern schaut auf das Pointieren, wie man’s in der Prosasprache auch hat.",
+      "marker": 14
+    },
+    {
+      "id": "p015",
+      "type": "paragraph",
+      "ko": "오이리트미스트는 산문 언어와 시적·예술적 언어 사이의 이러한 차이를 근본적으로 자신의 것으로 체화해야 합니다. 왜냐하면 보십시오, 어떤 사안을 이해하는 데 있어서는 그것을 아름답게 말하든 추하게 말하든, 숭고하게 말하든 덜 숭고하게 말하든 결국 아무런 상관이 없기 때문입니다. 그러나 언어의 예술적 형성에서는 바로 이 감정적 성격이 결정적으로 중요합니다. 그러므로 우리는 언어의 예술적 형성을 이해하는 길로 깊이 파고들어 가야 합니다.",
+      "en": "The eurythmist must essentially internalize this distinction between prosaic and poetic or artistic language. For, you see, ultimately it makes no difference to one’s understanding of a matter whether it is expressed beautifully or ugly, whether it is expressed in a sublime or less sublime way. For the artistic shaping of language, however, it is precisely this emotional character that matters. Therefore, we must work our way toward an understanding of the artistic shaping of language.",
+      "de": "Diesen Unterschied zwischen prosaischer und poetischer oder künstlerischer Sprache muss sich der Eurythmist ganz im Wesentlichen aneignen. Denn, sehen Sie, schließlich ist es ja für das Verstehen einer Sache gleichgültig, ob man sie schön oder hässlich sagt, ob man sie erhaben oder weniger erhaben sagt. Für das künstlerische Gestalten der Sprache kommt es aber gerade auf diesen Gefühlscharakter an. Daher müssen wir uns hineinarbeiten in ein Verstehen des künstlerischen Gestaltens der Sprache.",
+      "marker": 15
+    },
+    {
+      "id": "p016",
+      "type": "paragraph",
+      "ko": "이를 위해 먼저 약강격(얌부스, Jambus)과 강약격(트로케우스, Trochäus)에 대한 감각을 길러야 합니다. 약강격을 약하게 강조된 음절 뒤에 강하게 강조된 음절이 따르는 데서 찾든, 짧은 음절 뒤에 긴 음절이 따르는 데서 찾든, 오늘만큼은 그 구분을 문제 삼지 않도록 하겠습니다.",
+      "en": "And that is where one first begins to develop a feel for the iambic and the trochaic. Let us leave it open for now as to whether we define the iambic meter by having a lightly stressed syllable precede a strongly stressed syllable, or by having a short syllable precede a long syllable.",
+      "de": "Und da hat man zunächst das Gefühl zu entwickeln für das Jambische und für das Trochäische. Wollen wir es heute noch gleichgültig sein lassen, ob wir das Jambische darinnen suchen, dass wir eine wenig betonte Silbe vorangehen lassen und eine stark betonte Silbe folgen lassen, oder eine kurze Silbe vorangehen lassen und eine lange Silbe folgen lassen.",
+      "marker": 16
+    },
+    {
+      "id": "p017",
+      "type": "paragraph",
+      "ko": "낭송과 낭독의 차이를 규정하는 이러한 고유한 특성들에 대해서는 앞으로 더 이야기하겠습니다. 지금 우리가 느껴야 할 것은, 제가 약음절(무강세 음절)을 먼저 두고 강음절(강세 음절)을 뒤따르게 하여 이러한 리듬으로 계속 앞으로 나아갈 때 그것이 본질적으로 무엇을 의미하는가 하는 점입니다.",
+      "en": "We will discuss these peculiarities—which ultimately determine the difference between recitation and declamation—later. One must now grasp what it actually means when I let an unstressed syllable come first, followed by a stressed syllable, and continue moving forward in this rhythm:",
+      "de": "Von diesen Eigentümlichkeiten, die dann den Unterschied des Rezitierens und Deklamierens bedingen, wollen wir noch sprechen. Man muss nun fühlen, was es eigentlich bedeutet, wenn ich eine unbetonte Silbe vorangehen lasse, eine betonte Silbe folgen lasse und in diesem Rhythmus mich weiter vorwärtsbewege:",
+      "marker": 17
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "산들 위에 불꽃이 타오르네. (Auf Bergen flammen Feuer.)",
+      "en": "Fires are blazing on the mountains.",
+      "de": ""
+    },
+    {
+      "id": "p018",
+      "type": "paragraph",
+      "ko": "여기에는 약음절, 강음절, [약음절, 강음절, 약음절,] 강음절, 약음절이 있으며 — 마지막 약음절은 빠져나갑니다.",
+      "en": "We have an unstressed syllable, a stressed syllable, [an unstressed syllable, a stressed syllable, an unstressed syllable,] a stressed syllable, an unstressed syllable — that part is omitted:",
+      "de": "Wir haben eine unbetonte Silbe, eine betonte Silbe, [eine unbetonte Silbe, eine betonte Silbe, eine unbetonte Silbe,] eine betonte Silbe, eine unbetonte Silbe — das fällt heraus:",
+      "marker": 18
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "산들 위에 불꽃이 타오르네. (Auf Bergen flammen Feuer.)",
+      "en": "Fires are blazing on the mountains.",
+      "de": ""
+    },
+    {
+      "id": "p019",
+      "type": "paragraph",
+      "ko": "우리는 더 고요한 것, 덜 고양된 것에서 출발하여 더 강한 것으로 나아갑니다. 약한 것에서 강한 것으로 이행하는 것입니다. 이것이 걸음걸이에 무언가를 향해 다가가는, 무언가에 도달하고자 하는 특별한 성격을 부여합니다. 그리고 이렇게 걸으면서 이 리듬을 타기 시작하면 — 이 리듬은 첫째 음절과 둘째 음절에서 박자를 짚기만 해도 형성됩니다 — 우리가 여기서 의욕함(Wollen)이라는 내적 요소를 다루고 있음을 느끼게 될 것입니다.",
+      "en": "We start from something quieter, from something less elevated, and move on to something stronger; we move from the weaker to the stronger. This gives our stride the special character of moving toward something, of wanting to reach something. And as we walk in this way, we will feel that we are setting this rhythm—and it takes shape when we set it only on the first and second syllables—we will feel that we are dealing here with the inner element of volition.",
+      "de": "Wir gehen von etwas Stillerem, von etwas weniger in Hebung Begriffenem aus, gehen über zu etwas Stärkerem; von Schwächerem zu Stärkerem gehen wir über. Das gibt dem Schreiten den besonderen Charakter des Hinkommens zu irgendetwas, des Erreichen-Wollens von irgendetwas. Und wir werden fühlen, wenn wir so schreiten, dass wir diesen Rhythmus anschlagen — und er bildet sich dann aus, wenn wir ihn nur bei der ersten und zweiten Silbe anschlagen —, wir werden fühlen, wir haben es da mit dem inneren Elemente des Wollens zu tun.",
+      "marker": 19
+    },
+    {
+      "id": "p020",
+      "type": "paragraph",
+      "ko": "언어의 약강격적 본성은 언어에 의지의 성격을 부여합니다.",
+      "en": "The iambic nature of the language lends it a volitional character.",
+      "de": "Einen Willenscharakter gibt das jambische Wesen der Sprache.",
+      "marker": 20
+    },
+    {
+      "id": "p021",
+      "type": "paragraph",
+      "ko": "이제 그 반대를 취해 봅시다. 우리는 강음절에서 출발하여 약음절로 나아갑니다.",
+      "en": "Let's consider the opposite. We start with the stressed and move to the unstressed:",
+      "de": "Nehmen wir das Umgekehrte. Wir gehen aus von Betontem, gehen zu Unbetontem:",
+      "marker": 21
+    },
+    {
+      "id": "b026",
+      "type": "quote",
+      "ko": "내게 물을 가져다 내려오너라. (Trag mir Wasser herab.)",
+      "en": "Bring me some water.",
+      "de": ""
+    },
+    {
+      "id": "p022",
+      "type": "paragraph",
+      "ko": "방금 여러분은 정확히 반대의 것을 체험하셨습니다. 강하고 중요하게 여겨야 할 것에서 출발하여 더 약하고 덜 중요한 것으로 넘어가는 것입니다. 그러면 여러분은 느끼게 될 것입니다. 이러한 리듬으로 나아갈 때 여러분은 처음부터 어떤 분명한 것에서 출발하게 됩니다. 그리고 이 분명한 것은 여러분 안에 뚜렷한 표상, 뚜렷한 생각이 있을 때만 여러분 안에 존재할 수 있습니다. 여러분은 무언가를 얻으려 애쓰는 것이 아니라, 오히려 자신의 뚜렷한 생각을 단호하게 선언하고(diktieren) 있는 것입니다. 따라서 여기서 우리가 다루는 것은 물론 행위 속에서 표현되기는 하지만, 사유가 지배하는 사유 활동입니다.",
+      "en": "You have just experienced the opposite: starting from something strong and significant, and moving on to something weaker and less significant. You will then feel: When you continue moving in such a rhythm, you are proceeding directly from something specific. And this specific thing can only be within you if you have a clear mental image, a clear thought. You are not striving for something, but rather you are actively dictating your clear thought in the process. So what we are dealing with here is thinking, which, of course, expresses itself in action; but thinking prevails.",
+      "de": "Sie haben gerade das Umgekehrte, das Ausgehen von etwas Starkem, Wichtig-zu-Nehmendem, das Übergehen zu Schwächerem, Wenigerwichtigzu-Nehmendem. Sie werden fühlen dann: Wenn Sie in einem solchen Rhythmus sich weiterbewegen, gehen Sie gleich von etwas Bestimmten aus. Und dieses Bestimmte kann nur in Ihnen sein, wenn Sie eine deutliche Vorstellung, einen deutlichen Gedanken haben. Sie erstreben nicht etwas, sondern Sie diktieren geradezu Ihren deutlichen Gedanken dabei. Sodass man es hier zu tun hat mit Denken, das sich aber natürlich ausdrückt im Tun; aber es herrscht das Denken vor.",
+      "marker": 22
+    },
+    {
+      "id": "p023",
+      "type": "paragraph",
+      "ko": "약강격 운율에서는 의욕함과 추구함이 지배합니다. 반면 강약격 운율에서는 사유, 성취, 그리고 생각의 실현이 지배합니다.",
+      "en": "Will and striving prevail in iambic meter. Thought, achievement, and the realization of thought prevail in trochaic meter.",
+      "de": "Das Wollen, das Streben herrscht vor im jambischen Versmaß. Das Denken, das Vollbringen, das Verwirklichen des Denkens, das herrscht vor im trochäischen Versmaß.",
+      "marker": 23
+    },
+    {
+      "id": "p024",
+      "type": "paragraph",
+      "ko": "이 모든 것에서 의미를 억지로 끼워 맞춰서는 안 됩니다. 물론 어떤 사람은 이 사유의 역동성, 마치 산에서 걸어 내려오는 듯한 이 움직임을 느끼면서 이것도 역시 ‘의지’라 부르고, 앞의 약강격은 운율 속의 ‘동경’이라 부르고 싶어질 수도 있습니다. 그러나 이러한 사항들을 깊이 파고들어 보시면, 제가 먼저 말씀드린 의미가 옳으며, 여기에 힘차게 발을 내딛는 동작(das starke Auftreten)이 결부된다는 사실을 알게 되실 것입니다.",
+      "en": "With all these things, one must not force the meanings. Of course, someone might sense this energy of thought, this descent from a mountain—and it might occur to them to call this “will,” while the other could be called “longing” in the verse. But if you examine these things closely, you will find that the meaning I mentioned first is the correct one, and that this is linked to that powerful presence.",
+      "de": "Bei all diesen Dingen darf man die Bedeutungen nicht pressen. Natürlich kann jemand fühlen dieses Energische des Denkens, dieses Herunterschreiten von einem Berg — und es könnte ihm einfallen, auch das das Wollen zu nennen, während das andere das Sehnen genannt werden könnte im Versmaß. Aber wenn Sie auf diese Dinge eingehen, werden Sie doch finden, dass diese Bedeutung das Richtige ist , die ich erst anführte, und verbunden mit diesem das starke Auftreten.",
+      "marker": 24
+    },
+    {
+      "id": "p025",
+      "type": "paragraph",
+      "ko": "이제 과제는 약강격과 강약격을 실제 걷기 속으로 불어넣는 것입니다. 이 역시 아마 이미 연습해 보셨을 것입니다. 젠프트 양(Fräulein Senft), 먼저 약강격을 우리에게 시범 보여 주시겠습니까?",
+      "en": "Now the task is to incorporate iambic and trochaic rhythms into our actual walking. We’ve probably already practiced that, too. Miss Senft, would you please demonstrate an iambic rhythm for us first?",
+      "de": "Nun handelt es sich darum, Jambisches und Trochäisches in das wirkliche Schreiten hineinzubringen. Auch das ist ja wohl schon geübt worden. Fräulein Senft, wollen Sie uns also zunächst ein Jambisches vormachen.",
+      "marker": 25
+    },
+    {
+      "id": "p026",
+      "type": "paragraph",
+      "ko": "이제 성격이 뚜렷이 드러나도록 곧바로 대조하여 다음을 수행해 보십시오.",
+      "en": "Now you can immediately create a contrast to really bring out the character's personality:",
+      "de": "Jetzt können Sie gleich als Gegensatz, damit der Charakter stark hervortritt, machen:",
+      "marker": 26
+    },
+    {
+      "id": "b032",
+      "type": "quote",
+      "ko": "내게 물을 가져다 내려오너라. (Trag mir Wasser herab.)",
+      "en": "Bring me some water.",
+      "de": ""
+    },
+    {
+      "id": "p027",
+      "type": "paragraph",
+      "ko": "그런데 여기서 여러분이 하지 않으신 것은 바로 여기에 힘차게 발을 내딛는 동작(das starke Auftreten)을 결합하는 일입니다. 즉, 약음절(Tiefton)을 표현할 때는 걸어 나아가고, 강음절(Hochton)이 올 때는 발을 힘차게 내딛으며 이를 일관되게 수행하는 것이 중요합니다. 그렇다면 어떻게 내디뎌야 할까요? 발끝(발가락)으로 먼저 땅을 딛고, 그다음 발 전체를 내려놓는 방식으로 디뎌야 합니다. [발끝으로 통통 튀며 나아가지 말고, 발뒤꿈치를 내려놓아야 합니다.] 바로 이것이 여기서 오이리트미스트들이 마침내 제대로 보아야 할 점입니다. 정상적인 걷기란 발끝으로 땅을 딛고 발 전체를 내려놓음으로써 수행하는 것입니다. 그러므로 발끝으로 종종걸음 치는 것이 아니라, 발끝으로 딛고 발 전체를 내려놓아야 합니다.",
+      "en": "But what you haven’t done here is to combine this with a strong presence. So the point is that when you produce a low tone, you should stride forward; when you have a high tone, you should step forward and carry this out. And how exactly should you step forward? Step forward so that you land on your toes first, then plant your foot. [Don’t hop on your toes; set your heel down.] This is what eurythmists finally need to understand properly. The point is to walk normally by stepping down with your toes and then setting your foot down. So not by tripping along on your toes, but by stepping down with your toes and setting your foot down.",
+      "de": "Was Sie aber hier nicht getan haben, das ist also nun mit diesem das starke Auftreten. Also es wird sich also darum handeln, dass Sie, wenn Sie den Tiefton machen, schreiten, wenn Sie den Hochton haben, auftreten und das durchführen. Und zwar wie auftreten? Auftreten so, dass Sie mit den Zehen zuerst auftreten, dann den Fuß stellen. [Nicht forthüpfen auf den Zehen, Ferse niedersetzen.] Das ist dasjenige, was also hier endlich einmal von den Eurythmisten ordentlich gesehen werden soll. Es handelt sich darum, dass man das normale Schreiten dadurch ausführt, dass man mit der Zehe auftritt und den Fuß stellt. Also nicht, dass man mit den Zehen forttrippelt, sondern dass man mit der Zehe auftritt und den Fuß stellt.",
+      "marker": 27
+    },
+    {
+      "id": "b034",
+      "type": "quote",
+      "ko": "산들 위에 불꽃이 타오르네. / 내게 물을 가져다 내려오너라. (Auf Bergen flammen Feuer. / Trag mir Wasser herab.)",
+      "en": "Fires are blazing on the mountains. Bring me some water down from there.",
+      "de": ""
+    },
+    {
+      "id": "p028",
+      "type": "paragraph",
+      "ko": "친애하는 친구 여러분, 지금까지 설명해 드린 바가 실제로 사물 자체에 살아 들어간다는 점은 시의 운율 구조에 한층 더 강한 형상을 불어넣어 보면 곧바로 드러날 것입니다. 동경과 의지와 갈망을 말하자면 곧바로 충족될 것을 전제하듯 형성하는 대신, 동경이 의지보다 뒤처져 머무르는 모습을 두 개의 약음절(저음)과 하나의 강음절(고음), 다시 두 개의 약음절과 하나의 강음절, 또 두 개의 약음절과 하나의 강음절로 표현할 수도 있습니다. 그러면 우리는 약약강격(아나페스트, Anapäst)의 걷기를 얻게 됩니다.",
+      "en": "Now, my dear friends, you will see right away that these things truly bring what has been explained into the matter itself if you introduce a stronger structure into the verse form. Instead of shaping the longing, the will, and the desire in such a way that—let’s say—we anticipate their fulfillment right away, we can also express the fact that the longing lags behind the will by using two low notes, one high note, two low notes, one high note, two low notes, and one high note. Then we have an anapestic progression.",
+      "de": "Nun dass diese Dinge wirklich das, was ausgeführt worden ist, in die Sache hineinbringen, meine lieben Freunde, das wird sich Ihnen ja sogleich zeigen, wenn Sie eine stärkere Konfiguration in den Versbau hineinbringen. Statt dass wir das Sehnen, das Wollen, das Begehren so gestalten, sagen wir, [dass wir] sozusagen gleich auf seine Erfüllung rechnen, können wir ja auch das Zurückbleiben des Sehnens hinter dem Wollen dadurch ausdrücken, dass wir zwei Tieftöne haben, einen Hochton, zwei Tieftöne, einen Hochton, zwei Tieftöne, einen Hochton. Dann haben wir ein anapästisches Schreiten.",
+      "marker": 28
+    },
+    {
+      "id": "p029",
+      "type": "paragraph",
+      "ko": "말의 약약강격적 흐름을 따라가며 이를 예컨대 약강격적 흐름과 비교해 보는 사람이라면 누구나 그 차이를 분명히 알아차릴 것입니다. 사실 그것은 실로 엄청난 차이입니다. 여러분이 약약강격으로 다음 구절을 표현해야 한다고 가정해 봅시다.",
+      "en": "Now, anyone who follows the anapestic rhythm of a speech and compares it, say, to an iambic rhythm will certainly notice the difference; it is actually a very striking difference. Suppose you have to express the following in anapestic meter:",
+      "de": "Nun wird jeder, der den anapästischen Gang einer Rede verfolgt und ihn vergleicht etwa mit einem jambischen Gang, den Unterschied ja bemerken; es ist eigentlich ein ganz gewaltiger Unterschied. Nehmen Sie an, Sie haben als Anapästisches auszudrücken:",
+      "marker": 29
+    },
+    {
+      "id": "b037",
+      "type": "quote",
+      "ko": "나로 말미암아 너는 인간으로 빚어졌도다. (Von mir bist du zum Menschen gebildet.)",
+      "en": "You have made me into a human being.",
+      "de": ""
+    },
+    {
+      "id": "p030",
+      "type": "paragraph",
+      "ko": "보시다시피 우리는 무게 있는 강음절에 도달하기가 더 어렵습니다. 이 ‘도달하기 어려움’은 언어를 한층 더 내밀하게 형성함을 의미합니다. 이처럼 언어를 더 내밀하게 형성하는 일은 언어를 정신화하며, 그리하여 약약강격으로 말할 때 우리는 언어의 정신화, 언어의 내면화를 체험하게 됩니다. 자, 젠프트 양, 약약강격도 시범 보여 주십시오.",
+      "en": "You see, we find it harder to reach the stressed syllable. This “harder” [to reach] aspect signifies a more intimate shaping of language. This more intimate shaping of language spiritualizes language, so that in anapestic speech we have a spiritualization of language, an internalization of language. Now, Miss Senft, please give us an example of anapaestic speech:",
+      "de": "Sie sehen, wir kommen schwerer zu der gewichtigen Silbe. Dieses Schwerer-[dazu-]Kommen, das bedeutet ein intimeres Gestalten der Sprache. Dieses intimere Gestalten der Sprache vergeistigt die Sprache, sodass wir im anapästischen Sprechen ein Vergeistigen der Sprache haben, ein Verinnerlichen der Sprache. Nun, Fräulein Senft, machen Sie uns auch das Anapästische:",
+      "marker": 30
+    },
+    {
+      "id": "b039",
+      "type": "quote",
+      "ko": "나로 말미암아 너는 인간으로 빚어졌도다. (Von mir bist du zum Menschen gebildet.)",
+      "en": "You have made me into a human being.",
+      "de": ""
+    },
+    {
+      "id": "p031",
+      "type": "paragraph",
+      "ko": "이제 분명한 약약강격(아나페스트)이 되었습니다.",
+      "en": "Now you have a clear anapaest.",
+      "de": "Jetzt haben Sie einen deutlichen Anapäst.",
+      "marker": 31
+    },
+    {
+      "id": "p032",
+      "type": "paragraph",
+      "ko": "물론 오이리트미에서는 그것을 귀로 듣는 것이 아니라 [젠프트 양이 크게 발을 굴렀다] 눈으로 보는 것이 중요합니다. 오이리트미는 가시적인 언어여야 하기 때문입니다. 이를 위해서는 강음절에서 발을 힘차게 딛는 동작을 눈으로 보이게 하는 습관을 들이셔야 합니다. 그러면 약하게 딛는 동작도 저절로 눈에 보이게 될 것입니다. 그것을 몸을 일으켜 세우거나 낮춤으로써 보여 줄 때 비로소 참으로 오이리트미적이 됩니다. 그러니 한 번 더 해 보시되, 몸을 들어 올리고 낮추는 동작으로 분명하게 보여 주십시오. 바로 이렇게 할 때 오이리트미적이 되는 것입니다.",
+      "en": "Of course, in eurythmy, it’s not about hearing it [Senft stamped his foot loudly], but about seeing it—after all, it’s supposed to be a visible language. And for that, it’s necessary that you get into the habit of showing the strong upright posture with the [high pitch]; then the weaker upright posture will become visible on its own. When you show it by raising or lowering your body, that’s when it actually becomes eurythmic. So do it one more time and show [it] clearly by raising or lowering your body. That’s how it becomes eurythmic.",
+      "de": "Nun kommt’s natürlich beim Eurythmischen nicht darauf an, dass man’s hört [Senft stampfte laut], aber darauf kommt’s an, dass man’s sieht, es soll ja eine sichtbare Sprache sein. Und dazu ist nötig, dass Sie nun schon sich angewöhnen, bei dem [Hochton] das starke Aufstellen zu zeigen, dann wird schon das schwächere Aufstellen von selber sichtbar. Wenn Sie es zeigen durch das Heben oder Senken des Leibes, dann wird es eigentlich erst eurythmisch. Also machen Sie es noch einmal und zeigen Sie [es] deutlich durch ein Heben oder Senken des Leibes. So also wird es eurythmisch.",
+      "marker": 32
+    },
+    {
+      "id": "p033",
+      "type": "paragraph",
+      "ko": "이제 다른 한쪽을 살펴봅시다. 강약격에 형상을 더 확장해 나가면 강약약격(닥틸루스, Daktylus) 운율이 생겨납니다. 곧 강음절, 약음절, 약음절; 강음절, 약음절, 약음절; 강음절, 약음절, 약음절입니다.",
+      "en": "Now for the other one. If you extend the trochaic meter further, you get the dactylic meter: stressed, unstressed, unstressed; stressed, unstressed, unstressed; stressed, unstressed, unstressed.",
+      "de": "Nun das andere. Wenn man das Trochäische konfiguriert weiter, so entsteht ja das daktylische Versmaß: betont, unbetont, unbetont; betont, unbetont, unbetont; betont, unbetont, unbetont.",
+      "marker": 33
+    },
+    {
+      "id": "p034",
+      "type": "paragraph",
+      "ko": "물론 기호들은 반대로 표기해도 무방합니다. 그것은 아무래도 상관없습니다. 자, 이에 대한 예로 다음 구절을 취해 봅시다.",
+      "en": "Of course, you can also reverse the order of the characters; it doesn't really matter. Now let's take this as an example:",
+      "de": "Man kann natürlich die Zeichen auch umgekehrt machen, das ist ja gleichgültig. Nun wollen [wir] als Beispiel für dieses nehmen:",
+      "marker": 34
+    },
+    {
+      "id": "b044",
+      "type": "quote",
+      "ko": "불멸의 영혼아, 죄지은 인간들의 구원을 내게 노래하라. (Sing mir, unsterbliche Seele, der sündigen Menschen Erlösung.)",
+      "en": "Sing to me, immortal soul, of the redemption of sinful mankind.",
+      "de": ""
+    },
+    {
+      "id": "img002",
+      "type": "image",
+      "src": "data/volumes/GA279/images/279-T19.webp",
+      "caption": {
+        "ko": "도판: 279-T19",
+        "en": "279-T19",
+        "de": "279-T19"
+      }
+    },
+    {
+      "id": "p035",
+      "type": "paragraph",
+      "ko": "이 구절이 어떻게 한층 더 단호한 선언이자, 말함이요, 주장인지를 보여 주기 위해 강약약격으로 걸어 보십시오. 다만 그 성격을 순수하게 끌어내려면 몸이 앞으로 끌려 따라가지 말고, 뒤쪽에서 곧게 세운 자세를 유지해야 합니다. 내일부터는 이미 오이리트미를 실습할 것이므로 내일은 무대를 열어 두겠습니다.",
+      "en": "Try walking this out in dactylic meter to show how this is more of a dictation, a statement, an assertion. But if you want to capture the character fully, you’ll have to use your body—not to follow along, but to stay upright and still. We’ll set up the stage tomorrow, since we’ll be practicing eurythmy tomorrow, after all.",
+      "de": "Versuchen Sie uns einmal, das abzuschreiten daktylisch, um zu zeigen, wie das ein Mehr-Diktieren, ein Sagen, ein Behaupten ist. Sie werden aber müssen mit Ihrem Körper, wenn Sie den Charakter rein herauskriegen, nicht nachlaufen, sondern zurück gerade bleiben. Wir werden morgen die Bühne aufmachen, weil wir morgen ja schon Eurythmie üben.",
+      "marker": 35
+    },
+    {
+      "id": "p036",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 이로써 여러분은 시간의 흐름 속에서 오이리트미를 통해 표현될 수 있는 것들의 표현 수단을 얻게 되셨습니다. 여기서 오이리트미를 통해 표현되는 것은 바로 시간의 경과입니다. 오이리트미가 이토록 표현력이 풍부하고 그토록 거대한 표현 가능성을 지니는 까닭은, 그것이 시간과 공간 속에서 동시에 표현할 수 있기 때문입니다. 물론 한 사람만 있을 때는 공간적 표현의 폭이 다소 좁고 특히 여러 사람으로 이루어진 집단일 때 크게 발휘되지만, 한 사람일 때도 어느 정도는 가능합니다. 한 사람이라도 오른팔과 오른다리를 왼팔과 왼다리에 대하여 다양하게 변주된 대칭 형상으로 이끌어 낼 수 있습니다. 인간이 자기 몸 자체에서 움직임의 형태를 보여 주기만 해도 거기에는 이미 공간 속의 형성 가능성이 열려 있는 것입니다.",
+      "en": "Well, you see, there you have the expressions for what can be portrayed through eurythmy as time unfolds. It is the passage of time that is portrayed through eurythmy. Eurythmy is so expressive and has such vast expressive possibilities precisely because it can express itself in both time and space simultaneously. It is, of course, less capable of this when it comes to a single person, but especially when it comes to groups of people—and, to a certain extent, even when it comes to a single person. A person can use their right arm and right leg to create various symmetrical forms in relation to their left arm and leg. A form of expression is also possible in space when a person merely demonstrates forms of movement on their own body.",
+      "de": "Nun, sehen Sie, da haben Sie die Ausdrücke für dasjenige, was im Zeitenlauf durch die Eurythmie zur Darstellung kommen kann. Der Zeitverlauf ist es, der da durch die Eurythmie zur Darstellung kommt. Es ist die Eurythmie deshalb so ausdrucksvoll, hat so große Ausdrucksmöglichkeiten, weil sie ja in der Zeit und im Raume zugleich ausdrücken kann. Sie kann ja allerdings weniger, wenn es sich um einen Menschen handelt, aber namentlich, wenn es sich um Menschengruppen handelt — schon auch in einer gewissen Beziehung, wenn es sich um einen Menschen handelt. Er kann mit dem rechten Arm und rechten Bein irgendwelche variierten SymmetrieGestaltungen [zu] dem linken Arm und Bein herbeiführen. Eine Gestaltungsmöglichkeit ist auch da im Raume möglich, wenn der Mensch nur Bewegungsformen an sich selbst zeigt.",
+      "marker": 36
+    },
+    {
+      "id": "p037",
+      "type": "paragraph",
+      "ko": "하지만 집단을 다룰 때는 실로 강력한 조형과 형성이 충분히 가능합니다. 그리고 친애하는 친구 여러분, 바로 그러한 공간적 형태들, 즉 공간적인 영역 속에서 우리는 언어의 시적 본성 속으로 깊이 스며들어 갈 가능성을 얻게 되며, 심지어 낭송이나 낭독을 할 때보다도 훨씬 더 쉽고 유연하게 그 안으로 들어갈 수 있습니다.",
+      "en": "But when dealing with groups, it is certainly possible to shape and structure them in a powerful way. And there, my dear friends, it is precisely in such spatial forms—in the spatial realm—that one has the opportunity to slip into the poetic nature of language, to enter it even more easily and smoothly than one can when reciting or declaiming.",
+      "de": "Aber wenn man es mit Gruppen zu tun hat, ist ja eine starke Formung, Gestaltung durchaus möglich. Und da, meine lieben Freunde, wird man gerade in solchen Raumesformen, in dem Räumlichen die Möglichkeit haben, in das Poetische der Sprache hineinzukriechen, sogar leichter und geschmeidiger hineinzugehen, als man hineingehen kann beim Rezitieren und Deklamieren.",
+      "marker": 37
+    },
+    {
+      "id": "p038",
+      "type": "paragraph",
+      "ko": "물론 완벽한 낭송과 낭독 역시 언어를 통해 드러나는 내적 예술성을 포착하고자 애써야 하지만, [오이리트미보다] 그 내적 예술성을 포착하기가 더 어렵습니다. 보십시오, 산문 언어에서 중요한 것은 한 단어나 한 문장으로 표현하고자 하는 바를 이른바 가능한 한 명확하게 포괄하는 일입니다. 적어도 자신이 그것을 명확히 파악했다고 믿어야 합니다. 심지어 산문 언어에서는 명확성을 극도로 밀어붙이기 위해 이른바 ‘정의(Definition)’라는 것까지 사용합니다. 물론 이 정의란 것은 끔찍한 물건입니다. 왜냐하면 그것은 기껏해야 현학적으로 표현할 뿐이면서 마치 무언가를 명쾌하게 표현했다는 착각을 불러일으키기 때문입니다. 사람들이 단어의 의미를 명확히 알지 못하는 한 어떠한 정의도 전혀 도움이 되지 않습니다. 게다가 비교적 단순한 대상이라 하더라도 그것을 남김없이 포괄하는 정의를 내리려면 끝없는 우여곡절을 거쳐야 할 것입니다. 그렇지 않으면 제가 이미 여러 번 인용한 저 유명한 일화와 같은 일이 벌어지고 맙니다. 누군가 인간을 두고 “인간은 두 다리가 있고 깃털이 없는 존재다”라고 정의하자, 다음 날 다른 사람이 거위 한 마리를 데려와 두 다리가 있고 깃털이 없으니 정의에 따르면 이것이 인간이라고 말했다는 이야기 말입니다 — 그 거위는 털이 다 뽑혀 있었습니다! 자, 그렇지 않습니까? 거위가 언제나 인간인 것은 아니니, 이 경우에 그 정의는 사실상 들어맞지 않았던 것입니다. 보십시오, 친애하는 친구 여러분, 산문 언어를 다룰 때는 적어도 뚜렷한 윤곽으로 [대상을 명확히] 지시하는 표현을 추구합니다. 그러나 언어의 예술적 형성에서는 이러한 말하기 방식에 머물 수도 없고 머물 필요도 없습니다. 언어의 예술적 형성에서는 상상력(Phantasie)에 호소합니다. 그리고 우리의 동경은 언제나 진정으로 상상력에 호소하는 데, 곧 상상력에게 활동할 거리를 제공하는 데로 향해야 합니다. 그런데 이는 눈앞에 있는 것을 그저 투박하고 뭉뚱그려 지칭함으로써 이루어지는 것이 아니라, 상상력이 내적인 형성을 거쳐 비로소 우리가 뜻하는 사물에 도달할 수 있게 해 주는 하나의 표상을 끌어옴으로써 달성됩니다.",
+      "en": "A perfect recitation and declamation must, however, also strive to capture the inner artistic essence that emerges through language, [but it has a harder time than eurythmy] in doing so. You see, with prose language, the point is to grasp—as clearly as possible, so to speak—what one intends to express through a word or a sentence. At the very least, one must believe that one has grasped it. After all, in order to achieve a particularly high degree of clarity, even in prose we have what is called a “definition.” This definition is, of course, a dreadful thing, because it gives rise to the belief that one is thereby expressing something clearly, whereas one is merely expressing it pedantically. As soon as people are unclear about the meaning of words, no definition helps at all. Moreover, even for a relatively simple subject, an exhaustive definition would be something that would have to wind its way through endless twists and turns. Otherwise, you end up with what happened in that example I’ve often cited, where someone defined a human being as: “It is a thing that has two legs and no feathers.” The next day, someone brought a goose and said that, according to the definition, it was a human being, since it had two legs and no feathers—the goose had been plucked! Well, isn’t it true that a goose isn’t always a human being? So the definition didn’t really apply in this case. You see, my dear friends, the point is that when dealing with prose, one should at least strive for an expression that directly and clearly defines an object with sharp contours. With this way of speaking, one can—and indeed need not—remain within the realm of artistic language; in artistic language, one appeals to the imagination. And one’s longing must always be directed toward truly appealing to the imagination—that is, toward giving the imagination something to work with. But this is achieved not by crudely and clumsily describing what one has before one, but by introducing a mental image that gives the imagination the opportunity to arrive at the thing one means only through inner formation.",
+      "de": "Eine vollkommene Rezitation und Deklamation muss allerdings auch darauf hinarbeiten, das Innerlich-Künstlerische, das durch die Sprache herauskommt, zu erfassen, [aber sie hat es schwerer als die Eurythmie,] das Innerlich-Künstlerische. Sehen Sie, bei der Prosasprache handelt es sich ja darum, dass man möglichst, wie man sagt, deutlich umfasst dasjenige, was man durch ein Wort oder durch einen Satz ausdrücken will. Wenigstens muss man das glauben, dass man’s erfasst. Man hat ja, um in der Deutlichkeit besonders weit zu dringen, sogar in der Prosasprache die sogenannte Definition. Das ist ja natürlich ein schreckliches Ding, diese Definition, weil sie den Glauben erweckt, dass man dadurch deutlich etwas zum Ausdrucke bringt, während man es nur pedantisch zum Ausdrucke bringt. Sobald die Menschen über die Bedeutung der Worte nicht im Klaren sind, hilft alle Definition nichts. Außerdem wäre eine erschöpfende Definition schon bei einem verhältnismäßig einfachen Gegenstände etwas, was in unendlichen Windungen und so weiter sich bewegen müsste. Sonst kommt das heraus, was in jenem Beispiel herausgekommen ist, das ich ja öfter angeführt habe, wo einer einen Menschen definierte: «Das ist ein Ding, das zwei Beine und keine Federn hat.» Am nächsten Tag brachte einer eine Gans und sagte, nach der Definition wäre das ein Mensch, denn es habe zwei Beine und keine Federn — sie war gerupft, die Gans! Nun, nicht wahr, ist ja eine Gans nicht immer ein Mensch, also die Definition, die traf in diesem Falle nicht eigentlich zu. Sie sehen, meine lieben Freunde, es handelt sich darum, dass man wenigstens anstrebt, wenn man die Prosasprache vor sich hat, einen Ausdruck, der unmittelbar in scharfen Konturen [einen Gegenstand deutlich] bezeichnet. Bei dieser Art zu sprechen kann man und braucht man auch nicht zu bleiben in dem künstlerischen Gestalten der Sprache; in dem künstlerischen Gestalten der Sprache wendet man sich an die Phantasie. Und darauf muss eigentlich immer die Sehnsucht gehen, sich wirklich an die Phantasie zu wenden, das heißt, der Phantasie etwas zu tun zu geben. Das aber erreicht man dadurch, dass man nicht grobklotzig einfach das bezeichnet, was man vor sich hat, sondern dass man eine Vorstellung heranbringt, welche der Phantasie die Möglichkeit gibt, zu dem Ding, das man meint, erst in innerer Gestaltung hinzukommen.",
+      "marker": 38
+    },
+    {
+      "id": "p039",
+      "type": "paragraph",
+      "ko": "누군가 수련(Wasserrose)을 가리키며 “여기에 수련이 있다”라고 말한다면, 그는 산문으로 말하고 있는 것입니다.",
+      "en": "If someone says, “Here is a water lily”—and points to this water lily—then he is speaking in prose.",
+      "de": "Wenn einer sagt: «Hier ist eine Wasserrose» — und er zeigt hin auf diese Wasserrose, so wird er Prosa sprechen.",
+      "marker": 39
+    },
+    {
+      "id": "p040",
+      "type": "paragraph",
+      "ko": "반면 그가 “오 피어나는 백조여(O blühender Schwan)”라고 말한다면, 그때 그는 형상적이고 시적으로 말하는 것입니다. 왜냐하면 물 위로 하얗게 솟아오른 수련을 ‘피어나는 백조’로 표상하는 것은 충분히 정당하기 때문입니다. 반대로 — 이것은 아마도 가이벨[실제로는 프루츠]이 남긴 가장 아름다운 구절일 것입니다 —",
+      "en": "When he says, “O blooming swan”—he is speaking in a figurative, poetic way; for one can certainly create a mental image of the water lily, which is white and rises out of the water, as the “blooming swan.” Conversely—and this is perhaps the most beautiful thing Geibel [Prutz] has done:",
+      "de": "Wenn er sagt: «O blühender Schwan» — da spricht er bildhaft poetisch; denn man darf sich durchaus die Wasserrose, die weiß ist, aus dem Wasser sich heraus hebt, als den «blühenden Schwan» vorstellen. Man kann sich umgekehrt — und es ist vielleicht das Schönste, was Geibel [Prutz] gemacht hat:",
+      "marker": 40
+    },
+    {
+      "id": "b052",
+      "type": "quote",
+      "ko": "[로베르트 프루츠(Robert Prutz): 「호숫가의 여름 저녁(Sommerabend am See)」]",
+      "en": "[Robert Prutz: “Summer Evening by the Lake”]",
+      "de": ""
+    },
+    {
+      "id": "b053",
+      "type": "quote",
+      "ko": "오 수련이여, 피어나는 백조여, / 오 백조여, 헤엄치는 장미여 (O Wasserrose, du blühender Schwan, / O Schwan, du schwimmende Rose)",
+      "en": "O water lily, you blooming swan, O swan, you floating rose",
+      "de": ""
+    },
+    {
+      "id": "p041",
+      "type": "paragraph",
+      "ko": "— 이와 같이 백조를 헤엄치는 수련으로 표상할 수도 있습니다. 이를 통해 우리가 얻는 것은 사물과 똑 떨어지게 일치하는 표현이 아니라 근사적인 표현이지만, 그럼에도 우리가 지시하고자 하는 대상으로 확실하게 이끌어 주는 표현입니다. 자, 그렇다면 “오 피어나는 백조여”라는 이 이미지(형상)는 무엇에 바탕을 두고 있을까요? 이미지로서의 ‘피어나는 백조’는 그 자체 안에 직접적인 현실이 아니라는 성격을 지니고 있습니다. 이미지는 반드시 그러한 성격을 지녀야 합니다. 우리는 그 이미지에서 직접적인 현실이 담겨 있지 않음을 감지해야 합니다. 그러나 다른 한편으로 우리는 그 이미지를 넘어서 나아가야 할 계기 또한 느껴야 합니다. 백조는 꽃피는 존재가 아니라는 사실, 바로 그 점이 우리가 ‘피어나는 백조’라고 말할 때 그것을 이미지로 만들어 줍니다. 그리고 바로 거기에 우리를 이끌어 주는 무언가가 암시되어 있음을 느낄 때, 우리는 본래 말하고자 했던 그 대상으로 나아가게 되는 것입니다.",
+      "en": "—, one might just as well have a mental image of the swan as a floating water lily, and this does not provide an adequate expression, but rather an approximate one—one that nevertheless certainly leads to what one intends to describe. Now, what is the basis of this image—“O blooming swan”? The “blooming swan” as an image possesses the characteristic that it is not something immediately real. That is what the image must have. We must sense that it contains nothing immediately real. But on the other hand, we must also sense the impulse to go beyond the image. The fact that a swan is not something that blooms is precisely what makes it an image when we say “blooming swan.” But precisely when we sense that this is meant to hint at something that guides us, we are driven toward what should actually be expressed.",
+      "de": "—, man kann sich ebenso gut den Schwan als eine schwimmende Wasserrose vorstellen, und man bekommt dadurch nicht den adäquaten Ausdruck, sondern man bekommt dadurch einen angenäherten Ausdruck, der aber sicher zu demjenigen führt, das man bezeichnen will. Nun, worauf beruht denn dieses Bild — «O blühender Schwan»? Der «blühende Schwan» als Bild trägt in sich den Charakter, dass er nichts unmittelbar Wirkliches ist. Das muss das Bild haben. Wir müssen ihm anspüren, dass es nichts unmittelbar Wirkliches hat. Aber wir müssen auf der anderen Seite auch den Anlass verspüren, hinauszugehen über das Bild. Dass ein Schwan nichts Blühendes ist, das macht eben das zum Bild, wenn wir sagen «blühender Schwan». Aber gerade, wenn wir verspüren, dass damit etwas uns Führendes angedeutet werden soll, so werden wir getrieben zu demjenigen, was eigentlich ausgesprochen werden sollte.",
+      "marker": 41
+    },
+    {
+      "id": "p042",
+      "type": "paragraph",
+      "ko": "언어의 내적 형성은 바로 이렇게 이미지를 발견할 수 있는 가능성에 바탕을 두고 있습니다. 그리고 친애하는 친구 여러분, 소리 그 자체가 언제나 하나의 이미지이며, 소리와 그 소리가 지칭하는 대상 사이의 관계가 사실상 제가 수련을 향해 “오 피어나는 백조여”라고 말할 때의 관계보다 더 가깝지 않다는 사실 속에 살아 들어가신다면, 이미지를 발견할 가능성은 여러분께 자연스럽게 열릴 것입니다. 왜냐하면 소리와 그 소리가 지칭하는 바의 연관성은 추상에 바탕을 두는 것이 아니라 직접적인 생명에 바탕을 두기 때문입니다.",
+      "en": "Well, the inner structure of language is based on the possibility of finding images. And the possibility of finding images will simply present itself to you, my dear friends, if you come to terms with the fact that the sound as such is always an image that actually has no closer relationship to what that sound designates than when I say “O blooming swan” to the water lily; for the connection between the sound and what it designates does not rest on abstraction, but on immediate life.",
+      "de": "Nun, auf der Möglichkeit, Bilder zu finden, beruht ja die innere Gestaltung der Sprache. Und es wird sich einfach für Sie, meine lieben Freunde, ergeben die Möglichkeit, Bilder zu finden, wenn Sie sich einleben in die Tatsache, dass der Laut als solcher immer ein Bild ist, das eigentlich in keinem engeren Verhältnisse zu dem steht, das dieser Laut bezeichnet, als wenn ich sage «O blühender Schwan» zu der Wasserrose; denn es beruht der Zusammenhang des Lautes mit dem, was der Laut bezeichnet, nicht auf Abstraktion, sondern auf dem unmittelbaren Leben.",
+      "marker": 42
+    },
+    {
+      "id": "p043",
+      "type": "paragraph",
+      "ko": "그리하여 사실상 모든 소리의 사용은 근본적으로 소리가 자신이 본래 지칭하려는 바의 이미지라는 토대 위에 세워져 있습니다. 따라서 소리 속에서 이미지를 보는 습관을 들이면, 점차 이미지의 사용에 대한 감각도 길러지게 되며, 시적 언어, 곧 형성된 언어로서의 예술적 언어는 반드시 이미지를 지녀야 한다는 사실을 알게 될 것입니다.",
+      "en": "And so, in fact, all use of sound is fundamentally based on the idea that the sound is an image of that which it is actually meant to denote. If one gets into the habit of seeing images in sounds, then one will gradually develop a sensitivity to the use of images and come to understand that poetic language—artistic language, as a form of shaped language—must contain images.",
+      "de": "Und so ist eigentlich aller Lautgebrauch im Grunde genommen gebaut darauf, dass der Laut ein Bild ist für dasjenige, was er eigentlich bezeichnen soll. Gewöhnt man sich also an, Bilder in den Lauten zu sehen, dann wird man sich auch nach und nach angewöhnen, die Empfindungen zu haben für den Gebrauch von Bildern, und wird wissen lernen, dass die poetische Sprache, die künstlerische Sprache als gestaltete Sprache Bilder haben muss.",
+      "marker": 43
+    },
+    {
+      "id": "p044",
+      "type": "paragraph",
+      "ko": "그리고 보십시오, 제가 수련을 두고 “오 피어나는 백조여”라고 말하거나, 백조를 향해 “오 헤엄치는 장미여”라고 부를 때, 사실 두 대상을 이어 주는 특징은 단 하나, 바로 눈부신 흰빛뿐입니다. 실로 눈부신 흰빛 하나뿐이며, 그 밖의 모든 점에서는 둘이 서로 다릅니다. 이 관계를 공간적으로 암시하고자 한다면, 눈부신 흰빛은 두 대상이 공통으로 지니고 있으며 그 밖의 모든 것은 둘이 서로 다르다고 말함으로써만 암시할 수 있습니다.",
+      "en": "And you see, when I say, “O blooming swan,” referring to the water lily, or when I address the swan and say, “O swimming rose,” I actually have only one characteristic that connects the two: the dazzling whiteness. In fact, it is the dazzling whiteness; in every other respect, the two are different. If I want to suggest this relationship spatially, I can only do so by saying that they share the dazzling whiteness, while in every other respect, the two are different:",
+      "de": "Und sehen Sie, wenn ich sage: «O blühender Schwan» für die Wasserrose, oder wenn ich den Schwan anspreche und sage: «O schwimmende Rose», so habe ich eigentlich ein Charakteristikon nur, das beide verbindet: die blendende Weiße. Eigentlich ist es die blendende Weiße; alles andere haben die beiden verschieden. Will ich räumlich dieses Verhältnis andeuten, so kann ich’s ja nur so andeuten, dass ich sage, die blendende Weiße haben sie gemeinschaftlich, alles andere haben die beiden verschieden:",
+      "marker": 44
+    },
+    {
+      "id": "p045",
+      "type": "paragraph",
+      "ko": "우리는 이처럼 이미지를 만들어 낼 수 있습니다. 이러한 이미지는 언제나 은유(Metapher)입니다. 그러므로 은유란 본질적으로, 표현하고자 하는 두 [대상] 사이의 친연성을 느끼기 위해 하나 또는 몇 가지 특징을 활용하고, 그렇게 하여 본래 뜻하는 한 대상을, 본래 뜻하는 바는 아니지만 다른 대상의 무언가를 넘겨받은 또 다른 대상을 통해 표현하는 이미지입니다.",
+      "en": "One can form such images. They are always metaphors. Thus, a metaphor is essentially an image that uses one or more characteristics to establish a connection between two [things] to be represented, and then represents the one that is meant through the other—which is not meant, but takes on something of the other.",
+      "de": "Man kann solche Bilder bilden. Sie sind immer Metapher. Also die Metapher ist im Wesentlichen dasjenige Bild, welches ein oder einige Merkmale benützt, um Verwandtschaft zu empfinden zwischen zwei darzustellenden [Dingen], und dann das eine, was gemeint ist, darstellt durch das andere, was nicht gemeint ist, aber hinübernimmt etwas von dem anderen.",
+      "marker": 45
+    },
+    {
+      "id": "p046",
+      "type": "paragraph",
+      "ko": "이렇게 해서 우리는 은유에 도달합니다. 저는 의도적으로 은유를 흔히들 설명하는 방식으로 특징짓지 않습니다. 그런 방식은 비예술적이기 때문입니다. 저는 은유를 논리적으로 규정하지 않고, 그것의 고유한 요소들로부터 끌어내려 하는 것입니다.",
+      "en": "This is how we arrive at the metaphor. I deliberately choose not to characterize it in the way it is usually characterized, because that is inartistic. I do not characterize it logically; rather, I try to extract it from its constituent elements.",
+      "de": "Auf diese Weise bekommen wir die Metapher. Ich charakterisiere sie ganz absichtlich nicht so, wie man sie gewöhnlich sieht charakterisiert, weil das unkünstlerisch ist. Ich charakterisiere sie nicht logisch, sondern ich versuche, sie aus ihren Elementen herauszuholen.",
+      "marker": 46
+    },
+    {
+      "id": "p047",
+      "type": "paragraph",
+      "ko": "계속 나아가 봅시다. 보십시오, 우리는 다음과 같은 방식도 취할 수 있습니다. 더 좁은 대상을 가리키는 표상을 사용하면서 더 넓은 대상을 뜻하는 것입니다. 예컨대 ‘맹수들(Raubtiere)’을 뜻하고자 한다고 합시다. 이때 더 생생하고 직관적으로 말하고 싶다면 ‘맹수들’이라 하지 않고 대신 ‘사자들’, 또는 ‘사자라 불리는 것(was Löwe ist)’이라고 말합니다. 이처럼 ‘사자라 불리는 것’이라는 말로 모든 맹수를 지칭할 때 우리는 비유적으로 말하는 것입니다. 다만 더 제한된 표현을 더 포괄적인 대상을 위해 사용하고 있다는 점이 문맥상 분명하기만 하면 됩니다. 그러면 우리는 ‘맹수들’을 얻게 됩니다. 더 포괄적인 것을 뜻하면서 표현으로는 더 제한된 것을 사용하는 것입니다. 그 제한된 표현이 우리를 더 포괄적인 것으로 이끌어 가도록 하는 것입니다.",
+      "en": "Let's move on. You see, we can also do the following. We can use a mental image that refers to a narrower concept to mean something broader. For example, one might say: “predators.” But if one wants to be more specific, one does not say “predators,” but rather “lions,” or “what a lion is.” However, if by the phrase “what a lion is” one refers to all predators, one is speaking figuratively. It must simply be clear from the context that the more specific term is used to denote the more general one; in that case, we would be referring to predators. One means the more general concept, but uses the more specific term for expression. It is meant to lead one to the more general concept.",
+      "de": "Gehen wir weiter. Sehen Sie, wir können auch das Folgende machen. Wir können eine Vorstellung für etwas Engeres gebrauchen und etwas Weiteres meinen. So zum Beispiel kann man meinen: die Raubtiere. Aber will man anschaulicher sein, sagt man nicht «die Raubtiere», sondern sagt dafür «die Löwen», oder: «was Löwe ist». Wenn man aber mit dem Worte «was Löwe ist», alle Raubtiere bezeichnet, spricht man bildlich. Es muss nur aus dem Zusammenhänge klar sein, dass man das Eingeschränktere für das Umfassendere braucht, dann würden wir die Raubtiere haben. Man meint das Umfassendere, man würde das Eingeschränktere brauchen zum Ausdrucke. Es soll einen hinleiten auf das Umfassendere.",
+      "marker": 47
+    },
+    {
+      "id": "p048",
+      "type": "paragraph",
+      "ko": "우리는 심지어 일상생활에서도 이러한 이미지 형식을 매우 자주 사용합니다. 예컨대 제가 “슈투텐(Stuten)은 뛰어난 음악적 머리(Kopf)이다”라고 말할 때, 저는 거기에 정말로 머리 하나만 있다는 뜻으로 말하는 것이 아닙니다. 슈투텐의 한 부분을 사용하여 슈투텐 전체를 표현하는 것입니다. 그럼에도 보십시오, 이 표현은 산문적으로 “슈투텐은 뛰어난 음악적 인간이다”라고 말할 수 있는 바를 훨씬 더 함축적이고 무엇보다 상상력에 더 강하게 호소하는 방식으로 형상화하여 드러냅니다. 후자는 물론 산문에 불과합니다. 물론 아주 고지식한 현학자를 만난다면, 이런 식으로 말했다고 트집을 잡힐 수도 있습니다.",
+      "en": "We use this figurative form very frequently, even in everyday life. For example, when I say, “Stuten has an excellent musical mind”—I don’t actually mean that there is merely a mind there. I am using a part of Stuten to express the whole of Stuten. But you see, this expresses figuratively—in a more concise way, and above all in a way that appeals more to the imagination—what can be expressed in prose by saying, “Stuten is an excellent musician.” That, of course, is just prose. It could happen—if you happen to run into a particularly pedantic person—that he might hold it against you if you say something like that.",
+      "de": "Wir gebrauchen sogar im Leben sehr häufig diese Bildform. Denn wenn ich zum Beispiel sage: «Stuten ist ein ausgezeichneter musikalischer Kopf» —, so meine ich eigentlich nicht, dass da bloß ein Kopf ist. Ich gebrauche einen Teil von Stuten, um den ganzen Stuten auszudrücken. Sehen Sie aber dennoch, es ist damit in prägnanterer, vor allen Dingen aber in mehr zur Phantasie sprechender Weise dasjenige ausgedrückt bildlich, was man prosaisch ausdrücken kann, indem man sagt: «Stuten ist ein ausgezeichneter musikalischer Mensch.» Das ist halt natürlich die Prosa. Es könnte einem passieren, wenn man ganz an einen ausgepichten Pedanten kommt, dass er einem das ankreidet, wenn man so etwas sagt.",
+      "marker": 48
+    },
+    {
+      "id": "p049",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 여기서 우리가 다루고 있는 것이 바로 제유(Synekdoche)입니다. 이것은 다시 말해 더 제한된 것을 더 포괄적인 것 대신 사용하는 이미지입니다.",
+      "en": "Well, you see, that’s where synecdoche comes into play. That, in turn, is the figure of speech in which a more limited concept is used to represent a broader one.",
+      "de": "Nun, sehen Sie, da hat man es dann zu tun mit der Synekdoche. Das ist nun wiederum das Bild, wo man gebraucht ein Eingeschränkteres für ein Umfassendes.",
+      "marker": 49
+    },
+    {
+      "id": "p050",
+      "type": "paragraph",
+      "ko": "그 반대의 경우도 가능합니다. 더 포괄적인 것을 더 제한된 것 대신 사용할 수도 있습니다. 무언가를 특히 강렬하게 표현하고자 할 때, 더 제한된 것 대신 더 포괄적인 것을 쓸 수 있습니다. 예컨대 바이런(Byron)이 크산티페(Xanthippe) 같은 성미를 지닌 어느 부인의 행동을 표현하기 위해 쓴 아름다운 이미지를 예로 들어 봅시다. 그는 이렇게 말합니다.",
+      "en": "It can also work the other way around. One can use a more general term to refer to a more specific one. If one wants to express something particularly strongly, one can use a more general term to refer to a more specific one. Take, for example, the beautiful image Byron uses to describe the behavior of a lady who has something of Xanthippe’s nature, where he says:",
+      "de": "Es kann auch umgekehrt sein. Man kann das Umfassendere für ein Eingeschränktes gebrauchen. Wenn man ausdrücken will irgendetwas besonders stark, so kann man ein Umfassenderes für Eingeschränkteres gebrauchen. Sagen wir zum Beispiel, das schöne Byron’sche Bild, das er gebraucht, um auszudrücken, was eine Dame tut, die schon etwas hat von Xanthippen-Natur, wo er sagt:",
+      "marker": 50
+    },
+    {
+      "id": "b064",
+      "type": "quote",
+      "ko": "그녀는 눈빛으로 침실 잔소리를 한다. (Sie blickt Gardinenpredigten.)",
+      "en": "She gives lectures from behind the curtains.",
+      "de": ""
+    },
+    {
+      "id": "p051",
+      "type": "paragraph",
+      "ko": "여기에는 본래 말로만 표현할 수 있거나 말로 이루어지는 포괄적인 행위가 담겨 있습니다. ‘침실 잔소리(Gardinenpredigten)’라는 표현을 눈빛(Blick) 속에 담긴 더 제한된 것을 가리키는 데 사용한 것입니다. 지독한 악처 크산티페의 눈빛 속에만 담길 수 있는 그것을 표현하기 위해, 바가지를 긁고 꾸짖고 호통치는 온갖 ‘침실 잔소리’의 풍성함을 눈빛 안으로 불어넣는 것은 실로 경이로운 효과를 내는 제유입니다. 즉, 여기서는 더 제한된 것 대신 더 포괄적인 것을 끌어들인 것입니다.",
+      "en": "There, of course, you have something comprehensive—something that can otherwise only be expressed through words, or that otherwise consists of words, and so on. “Lectures from behind the curtains”—you used that term for the more limited aspect of what lies before one’s eyes. It is an incredibly effective synecdoche when, for that which can only be seen through the eyes of the worst shrew—when one expresses this by bringing the full range of “lectures from behind the curtains”—that is, when there is ranting, raving, and rumbling—into that perspective. So you have brought the more comprehensive into the limited.",
+      "de": "Da haben Sie natürlich ein Umfassendes, was man sonst nur ausdrücken kann durch Worte oder was sonst also besteht in Worten und so weiter. «Gardinenpredigten» — das haben Sie für das Eingeschränktere desjenigen, was im Blicke liegt, gebraucht. Es ist ein ungeheuer wundervoll wirkendes Synekdoche, wenn man für dasjenige, was nur im Blicke der ärgsten Xanthippe liegen kann, wenn man das dadurch ausdrückt, dass man die ganze Fülle von «Gardinenpredigten » — wenn also gezetert, geschimpft, gepoltert wird —, wenn man das in den Blick hineinbringt. Sie haben also da das Umfassendere für ein Eingeschränktes hineingebracht.",
+      "marker": 51
+    },
+    {
+      "id": "p052",
+      "type": "paragraph",
+      "ko": "이제 중요한 것은 이러한 것들을 오이리트미로도 표현할 수 있어야 한다는 점입니다. [속기록에 불완전한 문장이 이어짐.] 먼저 가장 단순한 방식부터 제시해 보겠습니다. 은유를 표현해야 하는 곳이라면 어디서나 여러분은 오른쪽이든 왼쪽이든 옆으로 내딛는 걸음(Seitwärtsschreiten)으로 그것을 표현할 수 있습니다. 은유적인 요소가 나타나는 곳마다 이 움직임이 자연스럽게 형태 속으로 흘러 들어가게 될 것입니다.",
+      "en": "Now, it is also a matter of being able to express this through eurythmy. [A fragmentary sentence follows in the stenographic transcript.] Let’s start by presenting the simplest method. Whenever you need to express a metaphor, you can do so by taking a sideways step, either to the right or to the left. This will naturally flow into the form whenever something metaphorical arises.",
+      "de": "Nun handelt es sich auch darum, dass man auch eurythmisch das zum Ausdrucke bringen kann. [Es folgt ein lückenhafter Satz im Stenogramm.] Wir wollen zunächst die einfachste Art zur Darstellung bringen. Sie können überall, wo Sie eine Metapher auszudrücken haben, können Sie das ausdrücken durch den seitwärts schreitenden Schritt, so oder so (rechts oder links). Das wird schon, wo irgendetwas Metaphorisches auftritt, in die Form hineinfließen.",
+      "marker": 52
+    },
+    {
+      "id": "p053",
+      "type": "paragraph",
+      "ko": "제유적인 것을 표현하고자 할 때는, 더 포괄적인 것을 더 제한된 것 대신 사용할 경우 오이리트미적으로 뒤로 걸어 나아갑니다. 반면 더 제한된 것을 더 포괄적인 것 대신 사용할 경우에는 앞으로 걸어 나아갑니다. 이것이 형태 안에 담겨 있는 원리입니다. 그러므로 “그녀는 눈빛으로 침실 잔소리를 한다”는 언제나 뒤로 걷기(Rückwärtsschreiten)로 표현하게 될 것이며, 맹수들 대신 ‘사자’를 놓을 때는 앞으로 걷기(Vorwärtsschreiten)로 표현하게 될 것입니다.",
+      "en": "When you want to express something synecdochical—that is, when you want to use the general to represent the particular—you will move backward in a eurythmic manner. If you use the more specific term for the general one, you move forward. This is inherent in the form. So you will always express “she delivers lectures behind closed curtains” with the backward movement; if you use “lion” to refer to predators, you will express that with the forward movement.",
+      "de": "Wo Sie etwas Synekdochisches ausdrücken wollen, werden Sie, wenn Sie das Umfassende für das Eingeschränkte gebrauchen wollen, werden Sie eurythmisch nach rückwärts gehen. Wenn Sie das Eingeschränktere für das Umfassende gebrauchen, nach vorwärts gehen. Das liegt in der Form. Also Sie werden immer «Sie blickt Gardinenpredigten» mit dem Rückwärtsschreiten ausdrücken; Sie werden, wenn Sie für Raubtiere «Löwe» setzen, das mit dem Vorwärtsschreiten ausdrücken.",
+      "marker": 53
+    },
+    {
+      "id": "p054",
+      "type": "paragraph",
+      "ko": "이로써 여러분은 동시에 오이리트미를 수행하는 공간 안에서 뒤로 움직이는 모든 동작, 곧 후진하는 움직임은 언제나 더 포괄적인 것을 향해 상승함을 의미한다는 직관을 얻게 됩니다. 반면 앞으로 나아가는 걸음은 덜 포괄적인 것 안으로 들어감을 의미합니다. 자, 이것이 어떤 모습인지 보실 수 있도록 — 후제만 박사(Frau Doktor Husemann)님, 이러한 방식으로 다음 구절을 걸음으로 표현해 주십시오.",
+      "en": "This gives you the insight that everything that constitutes a backward movement in the space where eurythmy is performed—that is, any backward movement—always signifies an ascent toward something more comprehensive. A step forward, on the other hand, means entering into something less comprehensive. Now, so that you can see what this is like—Dr. Husemann, please demonstrate this through your walking in the following way:",
+      "de": "Sie bekommen dadurch zu gleicher Zeit die Anschauung, dass alles dasjenige, was eine Rückwärtsbewegung ist in dem Raume, in dem man die Eurythmie ausführt, was da ein Rückwärtsbewegen ist, das bedeutet immer das Aufsteigen zu einem Umfassenderen. Ein Vorwärtsschreiten bedeutet ein Hineingehen in ein weniger Umfassendes. Nun möchte ich, damit Sie sehen, wie das ist — Frau Doktor Husemann, drücken Sie also auf diese Art durch das Schreiten aus:",
+      "marker": 54
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "하늘의 힘들을 향해 나는 나아가노라 (Zu Himmelsmächten streb’ ich)",
+      "en": "I strive toward the powers of heaven",
+      "de": ""
+    },
+    {
+      "id": "p055",
+      "type": "paragraph",
+      "ko": "— 뒤로 나아가십시오. 그 차이를 느끼실 수 있도록 곧바로 대조되는 구절을 제시하겠습니다.",
+      "en": "— backward. I'll contrast it with something in a moment so you can see the difference:",
+      "de": "— rückwärts. Ich werde gleich etwas dagegenstellen, damit Sie den Unterschied dagegen merken:",
+      "marker": 55
+    },
+    {
+      "id": "b071",
+      "type": "quote",
+      "ko": "나의 작은 방 안에 나는 나를 가두노라. (In mein Kämmerchen verschließ’ ich mich.)",
+      "en": "I lock myself away in my little room.",
+      "de": ""
+    },
+    {
+      "id": "p056",
+      "type": "paragraph",
+      "ko": "지금은 단지 첫 번째 구절에서 더 포괄적인 것을 향해 나아가고 있다는 점만 걸음으로 표현해 보십시오. 그것이 형태 안에 담겨 있어야 합니다. 곧 뒤로 나아가는 것입니다.",
+      "en": "Now just express this: that you strive for the comprehensive from the very beginning; just express that through the steps. It must be included in this form: backward.",
+      "de": "Jetzt drücken Sie nur dieses aus, dass Sie beim Ersten nach einem Umfassenden streben, drücken Sie nur das durch die Schritte aus. Das muss in der Form drinnen liegen: rückwärts.",
+      "marker": 56
+    },
+    {
+      "id": "p057",
+      "type": "paragraph",
+      "ko": "「나의 작은 방 안에 나는 나를 가두노라 (In mein Kämmerchen verschließ’ ich mich)」",
+      "en": "I shut myself away in my little room",
+      "de": "In mein Kämmerchen verschließ’ ich mich",
+      "marker": 57
+    },
+    {
+      "id": "p058",
+      "type": "paragraph",
+      "ko": "— 앞으로 나아가십시오. 보시다시피 이렇게 해서 우리는 앞으로 걷고 뒤로 걷는 움직임을 통해 여기 암시된 온전한 내적 의미를 표현할 수 있는 가능성을 얻게 됩니다.",
+      "en": "— forward. You see, this gives us the opportunity to express, through moving forward and backward, the full inner meaning contained in what has been hinted at here.",
+      "de": "— vorwärts. Sehen Sie, so haben wir die Möglichkeit, im Vor- und Rückwärtsschreiten auszudrücken den ganzen inneren Sinn, der in diesem Angedeuteten liegt.",
+      "marker": 58
+    },
+    {
+      "id": "p059",
+      "type": "paragraph",
+      "ko": "이러한 점은 무대 예술 전반에 있어서도 특히 중요합니다. 왜냐하면 앞으로 걷고 뒤로 걷고 옆으로 걷는 것의 의미를 깨달을 때 비로소 무대 위에서 걷는 법을 배우게 되기 때문입니다. 그렇지 않으면 무대 위에서 기도를 낭송할 때 자칫 앞으로 걸어 나아가며 기도 같은 말을 읊는 일이 벌어질 수도 있는데 — 이는 실로 끔찍한 일입니다 — 반면 기도할 때 뒤로 물러서며 걷는 것은 지극히 자연스러운 일입니다. 반대로 무언가를 가르치려 한다는 뜻, 곧 그것을 생각 속으로 밀어 넣고자 한다는 뜻을 표현할 때는 뒤로 걷지 않고 앞으로 걸어 나아가야 합니다. 그리고 대화를 나눌 때는 뒤로도 앞으로도 걷지 않고 옆으로 걸어야 합니다. 왜냐하면 품격 있는 대화의 어조는 은유적으로 형성되어 있기 때문입니다.",
+      "en": "This is particularly important for the performing arts in general. For it is only by learning the meaning of stepping forward, backward, and sideways that one learns to walk on stage. Otherwise, one might end up reciting a prayer on stage in such a way that, under certain circumstances, one says something prayer-like while stepping forward—which is terrible—whereas stepping backward is the natural thing to do when praying. When one expresses the intention to teach something—that is, to drive it into the mind—one does not step backward, but rather steps forward. In conversation, one does not step backward or forward, but rather steps to the side, for a proper conversational tone is formed metaphorically.",
+      "de": "So etwas ist nun ganz besonders wichtig überhaupt für die Bühnenkunst. Denn nur dadurch, dass man den Sinn von Vor- und Rückwärts- und Seitwärtsschreiten kennenlernt, nur dadurch lernt man auf der Bühne gehen. Sonst wird man es zuwege bringen, dass, wenn man ein Gebet auf der Bühne spricht, man unter Umständen vorwärts etwas Gebetartiges spricht, vorwärts schreitend — was etwas Schreckliches ist —, während dem das Rückwärtsschreiten beim Gebet das Selbstverständliche ist. Wenn man zum Ausdrucke bringt, dass man etwas lehren will, also es in die Gedanken treiben will, wird man nicht nach rückwärts schreiten, sondern dann wird man nach vorwärts schreiten. Bei Konversation wird man nicht nach rückwärts, nicht nach vorwärts schreiten, sondern man wird nach der Seite schreiten, denn ein ordentlicher Konversationston ist metaphorisch gebildet.",
+      "marker": 59
+    },
+    {
+      "id": "p060",
+      "type": "paragraph",
+      "ko": "이로써 오늘 저는 여러분께 몇 가지 사항을 암시해 드렸습니다. 이것들이 앞으로 더 발전해 나가면 오이리트미 안에서 새로운 결실들을 낳아, 점차 이 언어 오이리트미를 하나의 진정한 예술로 완성해 가게 될 것입니다.",
+      "en": "Today I have hinted at a number of things that, as they are further developed, will lead to new insights in eurythmy—insights that will gradually round out this musical eurythmy into a true art form.",
+      "de": "Damit habe ich Ihnen heute einiges angedeutet, das dann in seiner weiteren Ausführung eben gerade wiederum in der Eurythmie Dinge ergeben wird, die nach und nach dann diese Lauteurythmie abrunden zu einer wirklichen Kunst.",
+      "marker": 60
+    },
+    {
+      "id": "p061",
+      "type": "paragraph",
+      "ko": "우리가 이틀 늦게 시작했으므로 이틀 더 시간이 필요할 것입니다. 따라서 7월 12일까지 수업을 진행하겠습니다. [속기록에 불완전한 문장이 이어짐.] 다음 수업은 월요일 오후 4시 30분입니다.",
+      "en": "We started two days later, so we’ll need two extra days; that means we’ll have the classes through the 12th [of July]. [A fragmentary sentence follows.] Next class is Monday at 5:30 p.m.",
+      "de": "Wir haben zwei Tage später angefangen, werden auch zwei Tage länger brauchen, also bis zum zwölften [Juli] werden wir die Stunden haben. [Es folgt ein lückenhafter Satz.] Nächste Stunde am Montag halb sechs.",
+      "marker": 61
+    }
+  ]
+}

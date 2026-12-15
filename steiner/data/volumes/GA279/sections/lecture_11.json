@@ -1,0 +1,555 @@
+{
+  "ga": "GA279",
+  "section_id": "lecture_11",
+  "group": "lecture",
+  "order": 11,
+  "date": "1924-07-08",
+  "city": "Dornach",
+  "title": {
+    "ko": "제11강 (1924-07-08)",
+    "de": "Elfter Vortrag",
+    "en": "Eleventh Lecture"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분!",
+      "en": "My dear friends!",
+      "de": ""
+    },
+    {
+      "id": "p001",
+      "type": "paragraph",
+      "ko": "어제 우리가 배운 것처럼 조형과 움직임을 내면화하는 데서 출발하여 작업하지 못할 때, 오이리트미를 수행하는 과정에서 어떻게 여러 어려움이 생겨날 수밖에 없는지 이제 살펴보고자 합니다. 그 어려움은, 예를 들어 단순히 한 자음에서 다른 자음으로 넘어가게 하거나 한 모음에서 다른 모음으로 넘어가게 해야 할 때 생겨납니다. 그리고 제가 이미 드린 말씀들을 통해 아실 수 있듯이, 언어의 정신적인 면에서 가장 중요한 것은 소리들과 소리들 사이에 놓여 있는 것입니다. 이는 마치 진정으로 음악적인 것, 곧 정신적으로 음악적인 것이 음들과 음들 사이에 놓여 있는 것과 꼭 같습니다. 음들은 물질적인 것, 말하자면 물리적인 것이며, 한 음에서 다른 음으로 움직여 나가는 것이야말로 정신적인 것입니다.",
+      "en": "We will now see how certain difficulties in eurythmy are bound to arise if one cannot work from an internalization of the forms and movements, as we learned yesterday. The difficulties arise, for example, when one is simply supposed to let one consonant flow into another, or one vowel flow into another. And you will be able to see from remarks I have already made that, for the spiritual aspect of speech, what is most important is what lies between the sounds, just as the truly musical—the spiritual aspect of music—is what lies between the notes. The tones are the physical, the material, so to speak; what moves from one tone to the next is the spiritual.",
+      "de": "Wir wollen nun sehen, wie manche Schwierigkeiten im Eurythmisieren entstehen müssen, wenn man nicht aus einer Verinnerlichung der Gestaltungen und Bewegungen, wie wir sie gestern kennengelernt haben, heraus arbeiten kann. Die Schwierigkeiten ergeben sich dann, wenn man einfach zum Beispiel einen Konsonanten in den anderen übergehen lassen soll, einen Vokal in den anderen übergehen lassen soll. Und Sie werden aus Bemerkungen, die ich schon gemacht habe, ersehen können, dass ja für das Geistige der Rede dasjenige das Allerwichtigste ist, was zwischen den Lauten steht, geradeso wie das eigentlich Musikalische, das geistig Musikalische dasjenige ist, was zwischen den Tönen steht. Die Töne sind das Physische, gewissermaßen das Materielle; dasjenige, was von dem einen Ton zum anderen hin bewegt, ist das Geistige.",
+      "marker": 1
+    },
+    {
+      "id": "p002",
+      "type": "paragraph",
+      "ko": "마찬가지로 말하기에서도 정신은 실상 한 소리에서 다른 소리로 이행이 이루어지는 바로 그곳에 존재합니다. 그러므로 제가 모든 물질적인 것 안에 정신적인 것이 깃들어 있음을 의식하고, 또 다른 한편으로 소리는 [단지] 물질적·물리적인 표지일 뿐임을 의식한다면, 정신적인 것이 한 소리에서 다른 소리로 넘어가는 이행 속에 놓여 있어야 한다는 사실을 쉽게 통찰할 수 있을 것입니다.",
+      "en": "Likewise, in speech, the spirit is actually present where the transition is made from one sound to the next. So if I am aware that I have a spiritual aspect within everything material, and if, on the other hand, I am aware that a sound is [merely] a material-physical designation, then I will easily be able to see that the spiritual must lie in the transition from one sound to another.",
+      "de": "Ebenso ist im Sprechen eigentlich der Geist dort, wo von Laut zu Laut der Übergang gemacht wird. Wenn ich also mir bewusst bin, dass ich Geistiges in allem Materiellen habe, und mir auf der anderen Seite bewusst bin, dass ja der Laut [nur] eine materiell-physische Bezeichnung ist, so werde ich leicht einsehen können, dass das Geistige im Übergang von einem Laute zum anderen liegen muss.",
+      "marker": 2
+    },
+    {
+      "id": "p003",
+      "type": "paragraph",
+      "ko": "그런데 어제 우리는 특정한 조형들과 특정한 움직임들 배후에 놓여 있는 정신적인 의미들, 정신적으로 본질적인 것들을 알게 되었습니다. 이제 어제 배운 바를 우리가 소리들의 오이리트미적 형상화로서 알게 된 영역으로 점차 끌어내려 보고자 합니다.",
+      "en": "Yesterday, we actually became acquainted with spiritual significance—spiritual essence—that lies behind certain forms and certain movements. Let us gradually bring what we learned yesterday down to what we have come to know as the eurythmic expression of sounds.",
+      "de": "Nun haben wir gestern eigentlich geistige Bedeutsamkeiten, geistig Wesenhaftes, das hinter gewissen Gestaltungen und hinter gewissen Bewegungen liegt, kennengelernt. Wir wollen dasjenige, was wir gestern kennengelernt haben, allmählich herunterbringen zu dem, was wir als die eurythmische Ausgestaltung der Laute kennengelernt haben.",
+      "marker": 3
+    },
+    {
+      "id": "p004",
+      "type": "paragraph",
+      "ko": "이를 위해 오늘은 다음과 같은 작업을 해 보겠습니다. 어제 황도십이궁(Tierkreis)을 맡았던 오이리트미스트 여러분께 어제와 똑같은 위치로 단상에 올라서 주시기를 다시 한번 부탁드립니다. 그리고 이제 행성들도 자리해 주십시오. 여러분은 어제 내용을 통해 자신이 이제 어떤 동물(별자리)인지 이미 들으셨을 터이니, 다음 사항을 잘 기억해 두시기를 부탁드립니다. 이제 우리는 황도십이궁의 형상들에 각각의 자음들을 배정하겠습니다.",
+      "en": "To that end, here is what we will do today. I will once again ask those eurythmists who performed the zodiac yesterday to take their places on the podium in the same positions as they did yesterday, and now the planets. You already heard yesterday what animals you are now, so I ask you to remember the following. We will now assign the individual consonants to the figures of the zodiac:",
+      "de": "Zu diesem Zwecke wollen wir heute Folgendes machen. Ich werde noch einmal diejenigen Eurythmisten bitten, welche gestern Tierkreis waren, sich in derselben Stellung auf das Podium zu begeben, wie sie das gestern getan haben, und jetzt die Planeten. Sie haben schon aus dem Gestrigen vernommen, was für Tiere Sie nun sind, also ich bitte Sie nun, das Folgende sich zu merken. Wir werden jetzt mit einzelnen Konsonanten die Gestalten des Tierkreises belegen:",
+      "marker": 4
+    },
+    {
+      "id": "b006",
+      "type": "quote",
+      "ko": "양자리(Aries): w  /  황소자리(Taurus): a [그리고 r]",
+      "en": "Aries: w Taurus: a [and r]",
+      "de": ""
+    },
+    {
+      "id": "p005",
+      "type": "paragraph",
+      "ko": "— 이것들은 반모음, 곧 자음의 성격을 지닌 것으로 이해해야 할 모음들입니다.",
+      "en": "— these are semivowels, vowels that are treated as consonants.",
+      "de": "— das sind Halbvokale, konsonantisch aufzufassende Vokale.",
+      "marker": 5
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "쌍둥이자리(Gemini): h  /  게자리(Cancer): v(또는 [f]일 수도 있음)  /  사수자리(Sagittarius): g  /  염소자리(Capricorn): l  /  물병자리(Aquarius): m  /  물고기자리(Pisces): n  /  사자자리(Leo): t(Tao)  /  처녀자리(Virgo): b  /  천칭자리(Libra): c  /  전갈자리(Scorpio): z",
+      "en": "Gemini: h Cancer: v, or it could also be Sagittarius: g Capricorn: l Aquarius: m Pisces: n Leo: t Tao Virgo: b Libra: c Scorpio: z",
+      "de": ""
+    },
+    {
+      "id": "p006",
+      "type": "paragraph",
+      "ko": "이제 모두 자신의 문자를 받으셨습니다. 이제 가운데에 있는 행성들 차례입니다.",
+      "en": "Now everyone has their letters. Next up are the middle ones, the planets:",
+      "de": "Jetzt haben alle ihre Buchstaben. Nun noch die Mittleren, die Planeten:",
+      "marker": 6
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "태양: 아우(au)  /  금성: 아(a)  /  수성: 이(i)  /  달: 아이(ei)  /  화성: 에(e)  /  목성: 오(o)  /  토성: 우(u)",
+      "en": "Sun: au Venus: a Mercury: i Moon: ei Mars: e Jupiter: o Saturn: u",
+      "de": ""
+    },
+    {
+      "id": "p007",
+      "type": "paragraph",
+      "ko": "이제 여러분께 다음을 수행해 주시기를 부탁드립니다. 지금 어제 하셨던 몸짓 속에 자신을 세워 보시거나, 혹은 어제 하셨던 움직임의 몸짓을 행하시어 그 안으로 온전히 들어가 보십시오. 그리고 이제 그 몸짓들에서 넘어가십시오. 즉 제가 말을 마치면 어제의 움직임의 몸짓을 행하시고, 거기서 제가 오늘 여러분께 지정해 드린 소리로 넘어가십시오. 그런 다음 그 소리에서 다시 자신의 움직임의 몸짓으로 되돌아가십시오.",
+      "en": "And now I’d like you to do the following. Try to get into the gesture—or rather, make the movement gesture you made yesterday—so really immerse yourself in it. And now transition from these gestures—that is, when I have finished speaking, perform yesterday’s movement gesture, then transition from it to the sound I assigned to you today. And from that sound, return once again to your movement gesture.",
+      "de": "Und jetzt bitte ich Sie, das Folgende zu machen. Versuchen Sie, sich jetzt zu stellen in die Gebärde, beziehungsweise machen Sie die Bewegungsgebärde, die Sie gestern gemacht haben, also ganz sich da hineinstellen. Und jetzt gehen Sie aus diesen Gebärden über — also machen Sie, wenn ich ausgesprochen haben werde, machen Sie die gestrige Bewegungsgebärde, gehen von dieser über zu dem Laute, als den ich Sie heute bezeichnet habe. Und aus diesem Laut gehen Sie wiederum zu Ihrer Bewegungsgebärde zurück.",
+      "marker": 7
+    },
+    {
+      "id": "p008",
+      "type": "paragraph",
+      "ko": "보십시오, 이러한 방식으로 여러분은 한 소리에서 다른 소리로 넘어가는 이행의 몸짓으로서, 그 소리에 상응하여 소리에 앞서고 뒤따르는 몸짓으로서 본래 찾아내야 할 바를 얻게 됩니다.",
+      "en": "You see, this is how you get what you should actually be looking for—the signs preceding and following the sound—as transitional signs from one sound to another.",
+      "de": "Sehen Sie, auf diese Weise bekommen Sie dasjenige, was Sie dem Laute entsprechend als dem Laute vorangehende und nachfolgende Gebärde eigentlich aufsuchen sollten als Übergangsgebärde von einem Laute zum anderen.",
+      "marker": 8
+    },
+    {
+      "id": "p009",
+      "type": "paragraph",
+      "ko": "물론 소리들 사이에 있는 것을 지나치게 길게 늘이지 않도록 이를 앞으로 어떻게 전개해 나갈지는 차차 살펴보아야 할 것입니다. 그러나 오늘은 우선 우리가 여기 형성해 놓은 이 배치(별자리 구도)에서 무엇이 생겨날 수 있는지 한번 끌어내 보고자 합니다. 각자 자신의 소리를 알고 계십니다. 이제 제가 짧은 시 한 편을 낭송할 것이니, 소리들이 서로 어떻게 이어지는지 잘 주의해 주시기를 부탁드립니다. 그리고 해당 소리를 맡은 분이 그 소리를 표현함으로써, 시 전체가 열둘 더하기 일곱으로부터 생겨나도록 하여, 이러한 배치로부터 어떻게 한 편의 시가 태어날 수 있는지 살펴보겠습니다. 그러니 제가 시를 아주 천천히 낭송하겠습니다. 이제 출발 자세나 출발 움직임을 취해 주십시오. 자, 시작하겠습니다—그 안에 그대로 머물러 계십시오—자, 이제 시작합니다. 이제 해당 소리를 맡은 분만 자신의 움직임 속에서 그 소리를 표현하고 다시 움직임으로 돌아가는 것입니다. 물론 여러분은 이제 사냥개처럼 바짝 주의를 기울이셔야 합니다. 소리들의 전체 복합체로부터 시가 하나의 전체로서 생겨나게 하기 위해 여러분 모두가 그곳에 서 계시기 때문입니다 [원들이 움직이며, 각자는 자신의 소리에 반응하여 소리 앞뒤로 해당하는 자세나 움직임을 취합니다].",
+      "en": "Well, of course, you’ll first have to see how this is carried out going forward, so that you don’t have to stretch out the space between the sounds too much. But today, let’s take what we’ve formed here and extract what can emerge from this constellation we now have. Everyone knows their sound. Now I’m going to recite a short poem, and I ask you to pay attention to how the sounds follow one another. And the one who has the sound will produce it in such a way that the entire poem will emerge from the Twelve plus Seven, and we’ll see how, in this way, a poem can emerge from such a constellation. So I will recite a poem very slowly. You will now assume the starting posture or starting movement. Now let’s begin—you remain in that posture—and now let’s begin. So now, only the person who has the sound in question produces the sound from within their movement and then returns to the movement. But of course you must now pay attention like a hawk, because you’re all standing there to let the poem emerge as a whole from the entire complex of sounds [the circles move; each person reacts to their sound with the corresponding posture or movement before and after the sound]:",
+      "de": "Nun, natürlich werden Sie erst sehen müssen, wie das dann im Weiteren durchgeführt wird, damit Sie nicht übergroß dehnen müssen dasjenige, was zwischen den Lauten ist. Aber heute wollen wir einmal aus dem, was wir da gebildet haben, herausholen dasjenige, was entstehen kann aus dieser Konstellation, die wir nun da haben. Jede kennt ihren Laut. Jetzt werde ich ein kleines Gedicht sprechen, und ich bitte Sie, achtzugeben darauf, wie die Laute aufeinanderfolgen. Und diejenige, welche den Laut hat, die macht ihn so, dass also das ganze Gedicht aus den Zwölf plus Sieben hervorgehen wird und wir sehen werden, wie auf diese Weise ein Gedicht hervorgehen kann aus einer solchen Konstellation. Also ich werde ein Gedicht ganz langsam sprechen. Sie setzen sich nun in die Ausgangsgebärde oder Ausgangsbewegung. Nun fangen wir an — Sie bleiben darinnen —, und nun fangen wir an. Also jetzt nur immer diejenige, welche den betreffenden Laut hat, macht den Laut aus ihrer Bewegung heraus, geht wieder in die Bewegung zurück. Aber Sie müssen natürlich jetzt aufpassen wie ein Schießhund, weil Sie alle da stehen, um im Ganzen, aus dem ganzen Komplex der Laute heraus das Gedicht entstehen zu lassen [die Kreise bewegen sich, jeder reagiert auf seinen Laut mit der entsprechenden Stellung oder Bewegung vor und nach dem Laut]:",
+      "marker": 9
+    },
+    {
+      "id": "b014",
+      "type": "quote",
+      "ko": "J. W. 괴테: 〈신적인 것(Das Göttliche)〉, 1783",
+      "en": "J. W. Goethe: “The Divine,” 1783",
+      "de": ""
+    },
+    {
+      "id": "b015",
+      "type": "quote",
+      "ko": "인간은 고귀하고\n남을 도우며 선할지어다!\n오직 그것만이\n인간을 우리가 아는\n모든 존재들과\n구별해 주나니.\n(Edel sei der Mensch, / Hilfreich und gut! / Denn das allein / Unterscheidet ihn / Von allen Wesen, / Die wir kennen.)",
+      "en": "May man be noble, Helpful and good! For that alone Distinguishes him From all beings That we know.",
+      "de": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "우리가 어렴풋이 느끼는\n알지 못하는 높으신 존재들에게\n경배를!\n인간은 그분들을 닮을지어다!\n인간의 모범이 우리에게\n그분들을 믿도록 가르치기를.\n(Heil den unbekannten / Höhern Wesen, / Die wir ahnen! / Ihnen gleiche der Mensch; / Sein Beispiel lehr’ uns / Jene glauben.)",
+      "en": "Hail to the unknown Sublime Being, Whom we sense! May humanity be like them! Let us follow their example Those who believe.",
+      "de": ""
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "자, 이제 시의 나머지 부분을 제가 낭송하겠습니다. 여러분은 어제 황도십이궁의 원과 행성의 원으로 행하셨던 움직임들을 수행해 주십시오. 그렇게 자신의 몸짓 속에서 움직이시다가, 시의 텍스트에 의해 호출될 때 해당하는 소리들을 표현하시면, 그것이 한층 더 아름답게 드러나는 것을 보시게 될 것입니다.",
+      "en": "Now, I will recite the rest of the poem, and you will perform the movements you did yesterday—the zodiac and the circle of the planets. So as you move through your gestures, when the text calls for it, you will make the corresponding sounds, and then you will see that it comes out even more beautifully:",
+      "de": "Nun, das Weitere des Gedichtes werde ich sprechen und Sie werden die Bewegungen, die Sie gestern gemacht haben als Tierkreis und als Planetenkreis, vollziehen. Während Sie also sich in Ihren Gebärden bewegen, werden Sie, wenn Sie durch den Text aufgerufen sind, die betreffenden Laute machen, dann werden Sie sehen, dass das noch schöner herauskommt:",
+      "marker": 10
+    },
+    {
+      "id": "b018",
+      "type": "quote",
+      "ko": "자연은 무심하나니,\n태양은 악인에게도\n선인에게도 비추며,\n죄인에게도\n가장 선한 자에게와 똑같이\n달과 별이 빛나느니라.\n(Denn unfühlend / Ist die Natur: / Es leuchtet die Sonne / Über Bös’ und Gute, / Und dem Verbrecher / Glänzen, wie dem Besten, / Der Mond und die Sterne.)",
+      "en": "For nature is indifferent The sun shines On the good and the evil alike, And to the criminal As to the best of men The moon and the stars shine brightly.",
+      "de": ""
+    },
+    {
+      "id": "b019",
+      "type": "quote",
+      "ko": "바람과 격류,\n천둥과 우박은\n제 갈 길을 휘몰아치며\n스쳐 지나가면서\n이 사람 저 사람을\n차례로 휩쓸어 가느니라.\n(Wind und Ströme, / Donner und Hagel / Rauschen ihren Weg / Und ergreifen, / Vorübereilend, / Einen um den andern.)",
+      "en": "Wind and currents, Thunder and hail Rush along their path And sweep up, Hurrying by, One after another.",
+      "de": ""
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "행운 역시 그와 같아서\n군중 속을 더듬어 가며\n때로는 소년의\n곱슬머리 순수함을 붙잡고,\n때로는 또한 죄지은 자의\n벗겨진 정수리를 붙잡느니라.\n(Auch so das Glück / Tappt unter die Menge, / Fasst bald des Knaben / Lockige Unschuld, / Bald auch den kahlen / Schuldigen Scheitel.)",
+      "en": "Happiness, too, Makes its way through the crowd, Soon touching the boy’s Curly innocence, And soon also the bald Guilty crown of his head.",
+      "de": ""
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 여러분이 알맞은 거리를 항상 유지하도록 주의만 기울이신다면, 우리가 이 일을 이처럼 현실로부터, 즉 실제 원운동과 정신적 몸짓으로부터 끌어냄으로써 바로 개별 소리들이 그것들을 철저히 정신화해 주는 상응하는 배경 위에 나타나게 된다는 것을 보실 수 있을 것입니다.",
+      "en": "Well, you see, if you just make sure to always maintain the appropriate distances, then you will see that precisely because we extract the matter in this way from reality—from the actual circular motion and from the spiritual gesture—it is precisely through this that the individual sounds appear against a corresponding background that thoroughly spiritualizes them.",
+      "de": "Nun, sehen Sie, wenn Sie nur achtgeben, dass Sie die entsprechenden Entfernungen immer behalten, dann werden Sie sehen, dass gerade dadurch, dass wir die Sache so aus dem Wirklichen, aus der wirklichen Rundbewegung und aus der geistigen Gebärde herausholen, dass gerade dadurch die einzelnen Laute auf einem entsprechenden Hintergrund erscheinen, der sie durchaus vergeistigt.",
+      "marker": 11
+    },
+    {
+      "id": "p012",
+      "type": "paragraph",
+      "ko": "방금 제가 여러분께 말씀드린 내용은, 무엇보다도 이미 오이리트미를 조금 배워서—예를 하나 들어 보겠습니다—가령 여기서 〈마법사의 제자(Zauberlehrling)〉로 시연된 것과 대략 비슷한 수준으로 수행할 수 있는 분들께 대단히 중요합니다. 그렇지요, 그 정도가 되면 어느 정도까지는 그 자체로 완결된 표현을 갖추게 됩니다. 오이리트미에서 대략 그 정도 수준에 이르렀다면, 이제 바로 지금 제시된 방향을 따라 많이 연습하는 것이 중요합니다. 왜냐하면 어제 여러분께 말씀드린 이 몸짓들과 이 몸짓들에서 개별 소리들로 넘어가는 이행을 연습함으로써, 소리를 형성하는 데 있어서 매우 크고도 필수적인 유연성을 얻게 되기 때문입니다.",
+      "en": "And what I just told you is, above all, extremely important for those who have already learned a little eurythmy and are capable of—well, let me give an example—can perform something roughly similar to what was demonstrated here in *The Sorcerer’s Apprentice*; isn’t that right? In that case, you have a performance that is, to a certain extent, quite self-contained. If you’ve reached roughly that level in eurythmy, then the task is to practice extensively in the direction that has just been outlined. For by practicing the gestures I showed you yesterday and the transition of these gestures into the individual sounds, you’ll develop a great—and necessary—flexibility in the formation of sounds.",
+      "de": "Und dasjenige, was ich Ihnen da gesagt habe, das ist vor allen Dingen außerordentlich wichtig für diejenigen, die nun schon ein bisschen Eurythmie gelernt haben und so viel können, dass sie — nun, ich will ein Beispiel anführen —, dass sie ausführen können so annähernd, sagen wir wie es hier vorgeführt worden ist im «Zauberlehrling »; nicht wahr, da hat man dann eine bis zu einem gewissen Grade ganz in sich geschlossene Darstellung. Wenn man so viel ungefähr kann in der Eurythmie, dann handelt es sich darum, dass man viel in der Richtung übt, die jetzt eben gerade angeschlagen wird. Denn dadurch, dass Sie diese gestern Ihnen angeführten Gebärden und den Übergang dieser Gebärden in die einzelnen Laute üben, bekommen Sie eine ganz große, aber auch notwendige Geschmeidigkeit in der Bildung der Laute.",
+      "marker": 12
+    },
+    {
+      "id": "p013",
+      "type": "paragraph",
+      "ko": "한번 생각해 보십시오. 여기 이 염소자리[에미카 젠프트(Emica Senft)]—실제로도 염소자리에서 태어나셨고, 또 염소자리 외에 다른 무엇일 수도 없는 분이지요—가 자신의 소리 앞뒤로 이 몸짓이 드러나도록 소리를 감싸 안을 때 그것이 얼마나 아름다워질지 말입니다! 그러니 자신의 몸짓 속에서 문자를 만들어 내고, 그 문자가 다시 그 몸짓 속으로 되돌아가게 하십시오. 보십시오, 이렇게 하면 문자를 감싸는 그 몸짓을 다시 얻게 됩니다. 다시 말해, 어떤 소리가 오이리트미적으로 올바르게 서 있으려면—여기서 저는 '대략(annähernd)'이라는 말을 일부러 강조하여 씁니다—그 소리가 대략 이 몸짓에서 자라나와 다시 이 몸짓으로 되돌아갈 수 있어야 합니다. 물론 실제 수행에서는 이 몸짓을 아주 짧게 스치듯 짚고 넘어갈 수밖에 없을 것입니다.",
+      "en": "Just think for a moment how beautiful it will be when this Capricorn here [Emica Senft]—who, as it happens, was actually born under the sign of Capricorn, but then again, he can’t be anything other than a Capricorn—frames his sound in such a way that this gesture becomes apparent both before and after the sound! So form your letter from your gesture, and let the letter recede back into the gesture. You see, in this way you have the gesture again that frames the letter. In other words: A sound is properly expressed in eurythmy when it—and here I am deliberately using the word “approximately”—grows out of this gesture and can return to it again. Of course, this gesture can only be performed very briefly.",
+      "de": "Denken Sie doch nur einmal, wie schön es wird, wenn also dieser Steinbock hier [Emica Senft] — bei dem das vorliegt, dass er nun wirklich gerade im Steinbock seine Geburt hat, aber er kann ja auch nichts anderes sein als ein Steinbock — einrahmt seinen Laut so, dass vor und nach dem Laute diese Gebärde zutage tritt! Also machen Sie aus Ihrer Gebärde heraus Ihren Buchstaben, und lassen Sie den Buchstaben wieder in die Gebärde zurücktreten. Sehen Sie, auf diese Weise haben Sie diejenige Gebärde wieder, welche den Buchstaben einrahmt. Das heißt, mit anderen Worten: Ein Laut steht dann richtig eurythmisch da, wenn er — jetzt spreche ich das Wort «annähernd» geflissentlich annähernd aus dieser Gebärde herauswächst und wiederum in diese Gebärde zurückkehren kann. Natürlich wird es sich darum handeln, dass diese Gebärde da nur rasch angeschlagen werden kann.",
+      "marker": 13
+    },
+    {
+      "id": "p014",
+      "type": "paragraph",
+      "ko": "그런데 이제 여러분은—아직 실제 무대 공연을 위해서라기보다(공연에 대해서는 나중에 다시 말씀드리겠습니다) 배움의 과정을 위해서—독무 오이리트미나 2인무, 3인무 등에서도 이러한 작업들을 적절히 수행하신다면 실로 엄청난 소득을 얻으실 것입니다. 다만 거기서는 예를 들어 염소자리가 혼자 있을 때, 모음은 빼고 자음만으로 한 편의 시를 표현하라는 지시를 받았다고 합시다. 그러면 그는 단순히 가장 짧은 경로를 따라 해당하는 자음이 자리한 곳을 매번 찾아가 그곳에서 그 자음을 표현하며, 한 자음에서 다음 자음으로 이동할 때 언제나 다음에 올 자음에 상응하는 몸짓을 행하는 것이 핵심이 됩니다.",
+      "en": "But now: You will gain an immense amount—not just from the performance itself, which I will discuss later, but from the learning process—if you also perform these movements appropriately for solo eurythmy or for duets, trios, and so on. But there, the point will be that—for example, let’s say the Capricorn, when he is all alone and is told, to recite a poem using only consonants—omitting the vowels—he then simply takes the shortest path to the location of the corresponding consonant and forms that consonant there, making the gesture corresponding to the next consonant as he transitions from one to the next.",
+      "de": "Nun aber: Sie werden ungeheuer viel gewinnen — nicht schon für die Ausführung, über diese werde ich noch sprechen, aber für das Lernen —, wenn Sie auch für die Solo-Eurythmie oder für Duette, Trios und so weiter diese Dinge entsprechend ausführen. Da aber wird es sich darum handeln, dass — zum Beispiel sagen wir der Steinbock, wenn er ganz allein ist und man ihm sagt, er soll ein Gedicht in Konsonanten geben, soll die Vokale weglassen —, dass er dann einfach auf dem kürzesten Wege denjenigen Ort immer aufsucht, wo der entsprechende Konsonant steht und dort den Konsonanten macht, wobei er beim Übergang von dem einen zum anderen immer nun diejenige Gebärde macht, die dem Folgenden entspricht.",
+      "marker": 14
+    },
+    {
+      "id": "p015",
+      "type": "paragraph",
+      "ko": "이러한 작업들이 무엇보다 중요한 이유는, 이를 통해 오이리트미적인 요소가 차츰차츰 진정으로 인간 안으로 온전히 스며들기 때문입니다. 왜냐하면 이 몸짓들은 인간의 본질에 맞추어져 있기 때문입니다. 그리고 이러한 방식으로 우리는 한 편의 시를 오이리트미적으로 형상화할 때, 개별 수행자 내부의 법칙성만이 아니라—여러 사람이 함께할 경우에는—다른 수행자와의 관계, 혹은 공간과의 관계까지도 생겨나도록 구축할 수 있는 가능성에 이르게 됩니다.",
+      "en": "These things are important, above all, because through them the eurythmic element gradually becomes truly integrated into the human being, for the gestures are designed to correspond to the human essence. And in this way, we are able to structure the eurythmic shaping of a poem in such a way that not only an inner regularity within the individual performer emerges, but also a relationship either to another performer—if there are several—or to the space itself.",
+      "de": "Diese Dinge sind also vor allen Dingen deshalb wichtig, weil dadurch das Eurythmische nach und nach wirklich ganz in den Menschen übergeht, denn die Gebärden sind so, dass sie auf die Wesenheit des Menschen berechnet sind. Und wir kommen auf diese Weise in die Möglichkeit, die Formung, die eurythmische Formung eines Gedichtes in solcher Weise aufzubauen, dass eine nicht nur innere Gesetzmäßigkeit des einzelnen Darstellers, sondern auch eine Beziehung entweder zu einem anderen Darsteller, wenn wir mehrere haben, oder zum Raum entsteht.",
+      "marker": 15
+    },
+    {
+      "id": "p016",
+      "type": "paragraph",
+      "ko": "물론 오늘 당장 여러분이 자신이 직접 배정받은 것 외에 다른 것을 해내실 수는 없을 것입니다. 하지만 지금은 관객 쪽을 향해 서지 말고 중심점을 향해 시선을 두도록 해 봅시다. 그리하여 해당 위치에서 자음을 만드는 사람을 바라볼 수 있게 하고, 직전에 자음을 만든 사람이—모음들은 일단 그대로 두기로 합시다—그 위치로 다가가 그 사람을 마주 보고 움직임을 행하게 해 보겠습니다. 그러면 일이 어떻게 전개되는지 바로 보시게 될 것입니다.",
+      "en": "Well, today, of course, you won’t yet be able to do anything other than what you’ve been taught. But let’s take a moment now not to face the audience, but to turn our eyes toward the center so that you can look at the person who is producing the consonant at that particular point; and then the person who produced the consonant earlier—let’s leave the vowels aside for now—moves toward that spot and meets the movement. Then you’ll see how it all works.",
+      "de": "Nun, heute werden Sie ja natürlich noch nicht in der Lage sein, etwas anderes zu können als dasjenige, was Sie selber bekommen haben. Aber wir werden jetzt uns einmal gestatten, uns nicht gegen das Publikum zu stellen, sondern nach dem Mittelpunkt hin mit den Augen zu stellen so, dass Sie anschauen können denjenigen, der an der betreffenden Stelle den Konsonanten macht; und dann bewegt sich derjenige, der vorher den Konsonanten gemacht hat — wollen wir die Vokale jetzt einstweilen stehen lassen —, er bewegt sich nach demjenigen Orte hin und macht ihm die Bewegung entgegen. Dann werden Sie schon sehen, wie die Sache verläuft.",
+      "marker": 16
+    },
+    {
+      "id": "p017",
+      "type": "paragraph",
+      "ko": "그러니 바깥쪽에 서 계신 열두 분은 이제 자신의 소리에 주의를 기울여 주십시오. 그리고 첫 번째로 소리를 받는 분이 그 소리를 표현합니다. 가장 민첩하시니 젠프트(Senft) 양께서 한번 이것을 시도해 보시지요. 그런 다음 이어지는 자음에 주의를 기울여 그 자음을 맡은 분에게 다가가십시오. 그분은 여러분께 그 자음을 시범으로 보여 주시되, 그분 역시 주의를 기울이고 계시다가 여러분과 얼굴을 마주 보고 함께 그 소리를 표현하는 것입니다. 이것이 매우 아름다운 움직임을 만들어 낸다는 것을 보시게 될 것입니다.",
+      "en": "So the twelve outsiders are now paying attention to their sounds. And the first one to receive a sound will make that sound. Let’s say, since you’re the most agile, you should try this once (Miss Senft)—then pay attention to the next consonant, move toward the person who has that consonant, who demonstrates it to you, but who is also paying attention, and then you’ll make the sound face-to-face with them. You’ll see that this creates a very beautiful movement.",
+      "de": "Also die zwölf Außenstehenden geben jetzt acht auf ihre Laute. Und es wird also der erste, der einen Laut bekommt, diesen Laut machen. Nehmen wir an, weil Sie die Behendeste sind, Sie müssen einmal das probieren (Fräulein Senft), dann geben Sie acht auf den nächsten Konsonanten, bewegen sich zu dem hin, der diesen Konsonanten hat, der ihn Ihnen vormacht, aber gibt seinerseits auch acht und dann machen Sie ihn Angesicht im Angesicht auch. Sie werden sehen, dass das eine sehr schöne Bewegung gibt.",
+      "marker": 17
+    },
+    {
+      "id": "p018",
+      "type": "paragraph",
+      "ko": "다만 나중에는 다른 사람이 거기 서 있는 대신 여러분이 완전히 혼자서 그 일을 해내는 것으로 대체되어야 합니다. 즉 말하자면 그 자리에 유령이 서 있는 것을 보고, 그 유령에게서 해당 움직임이 나오는 것까지도 함께 바라보며 수행하는 것입니다.",
+      "en": "However, this must later be replaced by the fact that the other person is not there, but that you are doing it all by yourself—that is, that you see, as it were, a ghost in that place and also observe the movement in question coming from the ghost.",
+      "de": "Nur muss sie später ersetzt werden dadurch, dass der andere nicht dasteht, sondern dass Sie das ganz allein machen, dass Sie also gewissermaßen an dem Orte ein Gespenst sehen und auch von dem Gespenst die betreffende Bewegung.",
+      "marker": 18
+    },
+    {
+      "id": "p019",
+      "type": "paragraph",
+      "ko": "제가 짧은 시 한 편을 아주 천천히 낭송할 테니, 그것을 수행해 보십시오. 다른 분들은 제자리에 그대로 서 계십시오. 이제 여러분 자신의 자음은 신경 쓰지 않으셔도 됩니다.",
+      "en": "I'm going to recite a short little poem very slowly, and then you'll act it out; the others will stay where they are. Your consonants are none of your business anymore.",
+      "de": "Ich werde ganz langsam ein kurzes Gedichtchen sprechen, und führen Sie das dann aus; die anderen bleiben stehen. Ihre Konsonanten gehen Sie gar nichts mehr an.",
+      "marker": 19
+    },
+    {
+      "id": "b030",
+      "type": "quote",
+      "ko": "[J. W. 괴테: 〈인간의 감정(Menschengefühl)〉]",
+      "en": "[J. W. Goethe: “Human Feeling”]",
+      "de": ""
+    },
+    {
+      "id": "b031",
+      "type": "quote",
+      "ko": "아(Ach),",
+      "en": "Oh,",
+      "de": ""
+    },
+    {
+      "id": "p020",
+      "type": "paragraph",
+      "ko": "— 이제 이동하십시오.",
+      "en": "— go now",
+      "de": "— jetzt gehen",
+      "marker": 20
+    },
+    {
+      "id": "b033",
+      "type": "quote",
+      "ko": "아, 신들이여! 위대한 신들이여\n(Ach, ihr Götter! große Götter)",
+      "en": "O gods, great gods",
+      "de": ""
+    },
+    {
+      "id": "p021",
+      "type": "paragraph",
+      "ko": "— r의 경우에는 r이 a와 같으므로, 젠프트 양께서 혼자 다 수행하시고 다른 분들은 그대로 서 계십시오.",
+      "en": "— With “r,” it's like this: the ‘r’ is like an “a”; Miss Senft should do everything, and the others should stand still.",
+      "de": "— bei r ist es so, dass das r ist wie a, Fräulein Senft sollte alles machen, die anderen bleiben stehen.",
+      "marker": 21
+    },
+    {
+      "id": "b035",
+      "type": "quote",
+      "ko": "저 드높고 넓은 하늘에 계신 이여!\n그대들이 여기 지상에 있는 우리에게\n굳건한 정신과 선한 용기를 주신다면,\n아, 선하신 그대들이여, 우리는 그대들에게\n그대들의 드넓은 하늘을 그대로 맡겨 두리라!\n(In dem weiten Himmel droben! / Gäbet ihr uns auf der Erde / Festen Sinn und guten Mut, / O wir ließen euch, ihr Guten, / Euren weiten Himmel droben!)",
+      "en": "In that vast heaven above! If only you would grant us here on earth A steadfast spirit and good courage: Oh, we would let you, you good ones, Keep your vast heaven above!",
+      "de": ""
+    },
+    {
+      "id": "p022",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 이로써 여러분은 우리가 만드는 형태들이 결코 자의적이어서는 안 되며, 철저히 근거를 지녀야 한다는 개념을 동시에 얻으시게 됩니다. 여기서 근거라 함은 어떤 형태를 일반적이고 진부하게 본떠서 꾸미는 것—가령 시에 '배(Bauch)'라는 말이 나온다고 해서 배 모양 같은 형태를 만드는 것은 결코 우리가 다루는 바가 아닙니다—이 아니라, 언제나 실제로 언어 그 자체로부터, 즉 여기서는 소리들 속에 그리고 어제 우리가 논의한 정신적 몸짓들 속에 이미 내재해 있는 형태들로부터 우리가 표현해야 할 바를 형상화해 내는 것을 뜻합니다.",
+      "en": "Now you see, this gives you an idea of how the forms one creates are not arbitrary, but rather how they are thoroughly grounded—and not, mind you, in some general, trivial manifestation of any form—when, for example, in a poem “belly” appears, creating a form like that is never the point—but rather, it is always a matter of actually drawing from language itself—that is, in this case, from the forms already present in the sounds and in the mental gestures we discussed yesterday—and using these to shape what is actually at stake.",
+      "de": "Nun sehen Sie, da bekommen Sie zugleich einen Begriff, wie nicht willkürlich zu sein haben Formen, die man macht, sondern wie Formen durchaus begründet sind, und zwar jetzt nicht in einer allgemeinen trivialen Ausgestaltung irgendeiner Form — wenn in einem Gedicht «Bauch» vorkommt, dass man etwa eine solche Form macht, das ist niemals dasjenige, um was es sich handelt —, sondern es handelt sich immer darum, dass man tatsächlich aus der Sprache selbst heraus — das heißt hier aus den Formen heraus, die schon in den Lauten und in den geistigen Gebärden liegen, die wir gestern besprochen haben —, dass man aus diesem heraus dasjenige forme, um was es sich handelt.",
+      "marker": 22
+    },
+    {
+      "id": "p023",
+      "type": "paragraph",
+      "ko": "이제 같은 것을 모음으로 보실 때 그것이 얼마나 아름답게 드러나는지 확인해 보십시오. 이제 헨젤(Hensel) 양께서 같은 방식으로 해 보시고, 다른 분들도 모음 열(列)에서 함께해 주십시오.",
+      "en": "Now you can see how beautiful it looks when you see the same thing with vowels. Do the same thing now, Miss Hensel, and have the others join in with the vowel series:",
+      "de": "Nun sehen Sie, wie schön sich das ausnimmt, wenn Sie dasselbe jetzt vokalisch sehen werden. Machen Sie jetzt dasselbe, Fräulein Hensel, und die anderen mit in der Vokalreihe:",
+      "marker": 23
+    },
+    {
+      "id": "b038",
+      "type": "quote",
+      "ko": "아, 신들이여! 위대한 신들이여\n저 드높고 넓은 하늘에 계신 이여!\n그대들이 여기 지상에 있는 우리에게\n굳건한 정신과 선한 용기를 주신다면,\n아, 선하신 그대들이여, 우리는 그대들에게\n그대들의 드넓은 하늘을 그대로 맡겨 두리라!\n(Ach, ihr Götter! große Götter / In dem weiten Himmel droben! / Gäbet ihr uns auf der Erde / Festen Sinn und guten Mut, / O wir ließen euch, ihr Guten, / Euren weiten Himmel droben!)",
+      "en": "Oh, gods, great gods In the vast heavens above! If you would grant us here on earth A steadfast spirit and good courage— Oh, we would leave you, O good ones, In your vast heavens above!",
+      "de": ""
+    },
+    {
+      "id": "p024",
+      "type": "paragraph",
+      "ko": "자, 우선은 모음적인 요소만 움직여 보겠습니다. '자음'을 맡으신 분들은 잠시 제자리로 돌아가 계시기를 부탁드립니다. 그리고 '모음'을 맡으신 분들, 모음 한 분 한 분께 지금 부탁드립니다. 각자 서 계신 자리에서 차례대로 자신의 모음을 향해 걸어 들어가십시오. 이제 헨젤 양께서 혼자서 첫 행을 해 보십시오. 해당하는 문자들이 어디에 서 있는지 이미 알고 계시니까요.",
+      "en": "Now, to begin with, we will set only the vowels in motion. I ask the “consonants” to take their places for the time being. But I now ask the “vowels”—each and every one of them—to step forward one by one from where you are standing, with your vowels in place. Now you (Miss Hensel) will do the first line all by yourself, since you know where the relevant letters are.",
+      "de": "Nun werden wir zunächst nur das Vokalische in Bewegung setzen. Ich bitte die «Konsonanten», sich einstweilen auf ihre Plätze zu begeben. Aber die «Vokale», jeden der Vokale, bitte ich jetzt: Nacheinander schreiten Sie am Platz, wo Sie darauf stehen, Ihre Vokale darauf. Jetzt machen Sie ganz allein (Fräulein Hensel) die erste Zeile, indem Sie wissen ja, wo die betreffenden Buchstaben stehen.",
+      "marker": 24
+    },
+    {
+      "id": "b040",
+      "type": "quote",
+      "ko": "아, 신들이여! 위대한 신들이여\n(Ach, ihr Götter! große Götter)",
+      "en": "Oh, gods, great gods",
+      "de": ""
+    },
+    {
+      "id": "p025",
+      "type": "paragraph",
+      "ko": "— 뢰를레(Röhrle) 양, 그 사이사이에—혹시 사이에 움직임을 넣으실 수 있더라도—우선은 아무 움직임도 하지 마시고, 모음이 나오지 않을 때는 그대로 멈춰 서 계십시오. 두 개의 모음이 연달아 나올 때 해당 지점에 그대로 머물러 쉬는 것은 참으로 아름답습니다.",
+      "en": "— Miss Röhrle, in between—if you’re able to make any movements at all—don’t make any movement at first; instead, stay still when there’s no vowel. It’s very nice when you have two vowels right after each other, and you remain still at that point.",
+      "de": "— Fräulein Röhrle, dazwischen machen Sie, wenn Sie überhaupt dazwischen Bewegungen machen können, machen Sie zunächst keine Bewegung, sondern bleiben Sie stehen, wenn kein Vokal kommt. Es ist ja sehr schön, wenn man unmittelbar hintereinander zwei Vokale hat, und man bleibt ruhen auf dem betreffenden Punkt.",
+      "marker": 25
+    },
+    {
+      "id": "p026",
+      "type": "paragraph",
+      "ko": "저 드높고 넓은 하늘에 계신 이여! (In dem weiten Himmel droben!)",
+      "en": "In the vast sky above!",
+      "de": "In dem weiten Himmel droben!",
+      "marker": 26
+    },
+    {
+      "id": "b043",
+      "type": "quote",
+      "ko": "도나트(Donath) 양:",
+      "en": "Miss Donath:",
+      "de": ""
+    },
+    {
+      "id": "p027",
+      "type": "paragraph",
+      "ko": "그대들이 여기 지상에 있는 우리에게 주신다면 (Gäbet ihr uns auf der Erde)",
+      "en": "If you would grant us on earth",
+      "de": "Gäbet ihr uns auf der Erde",
+      "marker": 27
+    },
+    {
+      "id": "p028",
+      "type": "paragraph",
+      "ko": "여러분께서 여기 실로 강력한 연습 수단을 얻으셨다는 점을 한번 생각해 보십시오. 어떤 모음의 자리에 서 있다가 그 모음이 되풀이될 때 실제로 그 자리에 그대로 멈춰 서 있게 된다는 사실만 보아도 그것을 곧바로 알 수 있습니다.",
+      "en": "Just consider for a moment that you have a powerful tool for practice here. You can see this right away: when you reach a vowel and that vowel is repeated, you actually pause there.",
+      "de": "Bedenken Sie nur einmal, dass Sie da ein mächtiges Mittel zur Übung haben. Das sehen Sie gleich daran, dass Sie an dem Orte, wo Sie mit einem Vokal stehen, wenn der Vokal sich wiederholt, dass Sie da auch wirklich stehenbleiben.",
+      "marker": 28
+    },
+    {
+      "id": "p029",
+      "type": "paragraph",
+      "ko": "이제 여기에 실제로 담겨 있는 바를 제대로 느끼기 위해서는, 언어 속에 살아 움직이는 것에 대한 감각이 있어야 합니다. 보십시오, 이를 위해 저는 첫 세 행을—'낭송(rezitieren)'이라고도 할 수 없고 '낭독(deklamieren)'이라고도 할 수 없지만—두 가지 방식으로 한번 음조를 붙여 발성해 보고자 합니다. 그리하여 실제로 언어 속에 무엇이 들어 있으며 오이리트미스트가 반드시 무엇을 느껴야만 하는지, 그렇지 않으면 자신이 표현해야 할 바가 왜 드러나지 않는지를 여러분이 보실 수 있게 하려는 것입니다. [먼저 모든 자음을 생략하고 모음만 발성한 뒤, 이어서 모든 모음을 생략하고 자음만 발성합니다.]",
+      "en": "Now, in order to truly appreciate what is actually presented here, you must have a feel for what is alive in the language. You see, for this purpose, I would like to present the first three lines to you—I cannot say “recite” them, nor can I say “declame” them, but rather intonate them in two different ways so that you can see what actually lies within the language and what the eurythmist absolutely must feel; otherwise, what he is meant to express will not come through. [First, I will speak only the vowels, omitting all consonants; then only the consonants, omitting all vowels:]",
+      "de": "Nun müssen Sie, um das, was da eigentlich vorliegt, recht zu empfinden, eben Gefühl haben für dasjenige, was in der Sprache lebt. Sehen Sie, zu diesem Zwecke möchte ich Ihnen die ersten drei Zeilen — ich kann nicht sagen rezitieren, ich kann nicht sagen deklamieren, aber einmal intonieren in zweifacher Art so, dass Sie sehen können, was eigentlich in der Sprache liegt und was der Eurythmist eigentlich unbedingt fühlen muss, sonst kommt nicht heraus dasjenige, was er auszudrücken hat. [Zuerst werde ich nur die Vokale sprechen mit Fortlassung aller Konsonanten, dann nur die Konsonanten mit Fortlassung aller Vokale:]",
+      "marker": 29
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "아(a) 이(i) 외(ö) 에(e) 오(o) 에(e) 외(ö) 에(e) 이·에(ie) 아이(ei) 에(e) 이(i) 에(e) 오(o) 에(e) 애(ä) 에(e) 이(i) 우(u)[원문 표기 n] 아우(au) 에(e) 에(e) 에(e)",
+      "en": "a i ö e o e ö e ie ei e i e o e ä e i n au e e e",
+      "de": ""
+    },
+    {
+      "id": "p030",
+      "type": "paragraph",
+      "ko": "모음 뒤에 다른 모음이 이어질 때와 비교하여, 우리가 'der Erde(데어 에어데) = 에(e) 에(e) 에(e)'를 가질 때 여기 얼마나 전혀 다른 느낌이 있는지 생각해 보십시오. 이 연습을 해 보시면 바로 그 점을 특히 강렬하게 느끼는 법을 배우게 되십니다.",
+      "en": "Consider what a completely different sensation there is here when we have: the “e” sound = e e e, as opposed to when a vowel follows a vowel. You'll feel this particularly strongly when you do this exercise.",
+      "de": "Bedenken Sie, was da hier für eine ganz andere Empfindung ist, wenn wir haben: der Erde = e e e, gegenüber dem, wenn Vokal auf Vokal folgt. Das eben lernen Sie ganz besonders stark spüren, wenn Sie diese Übung machen.",
+      "marker": 30
+    },
+    {
+      "id": "p031",
+      "type": "paragraph",
+      "ko": "그러나 자음들 속에도 이와 똑같은 것이 놓여 있으며, 사실 시의 아름다움은 바로 거기에 바탕을 두고 있습니다. 그리고 근본적으로 말해, 먼저 모음들을 울려 퍼지게 하고 자음들은 반쯤 내려놓았다가, 이어서 다시 모음들을 반쯤 내려놓고 자음들을 울려 퍼지게 하는 식으로 시를 준비하지 않는다면, 언어를 진정으로 다룰 수가 없습니다. 다음과 같은 소리를 지닐 때 그것이 어떤 성격을 띠는지 한번 생각해 보십시오.",
+      "en": "But there is also a commonality in the consonants, and that is actually what the poem’s beauty rests upon. And, when it comes down to it, you can’t truly master the language unless you prepare a poem in such a way that you first let the vowels ring out and let the consonants fade away a little, and then, in turn, let the vowels fade away a little and let the consonants ring out. For consider what kind of character you have if you have:",
+      "de": "Aber auch in den Konsonanten liegt ja ein Gleiches, und darauf beruht eigentlich die Schönheit des Gedichtes. Und im Grunde genommen kann man gar nicht die Sprache beherrschen, wenn man nicht eigentlich vorbereitet ein Gedicht darauf, dass man zunächst einmal die Vokale erklingen lässt und die Konsonanten halb fallen lässt, und dann wiederum die Vokale halb fallen lässt und die Konsonanten erklingen lässt. Denn bedenken Sie, was Sie für einen Charakter haben, wenn Sie haben:",
+      "marker": 31
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "ch hr g tt r gr ß g tt r n d m w t n h m m l dr b n g b t hr ns f d r rd fst n s nn nd g t n m t",
+      "en": "ch hr g tt r gr ß g tt r n d m w t n h m m l dr b n g b t hr ns f d r rd fst n s nn nd g t n m t",
+      "de": ""
+    },
+    {
+      "id": "p032",
+      "type": "paragraph",
+      "ko": "— 여기서는 오직 자음들만 가지고 계신 것입니다.",
+      "en": "— where on earth are the consonants?",
+      "de": "— wo Sie bloß die Konsonanten haben.",
+      "marker": 32
+    },
+    {
+      "id": "p033",
+      "type": "paragraph",
+      "ko": "거기서 여러분은 모음들과 자음들을 연이어 느껴야 했습니다. 그런데 바로 그것이 오이리트미스트가 실제로 연습해야 하는 바입니다. 그렇게 할 때 그는 유연해지고, 그의 몸은 마땅히 되어야 할 바가 됩니다. 왜냐하면 보십시오, 오이리트미를 수행하고자 한다면 여러분은 정말로 오이리트미에 대한 일정한 경외심을 가져야 하기 때문입니다. 이 경외심은 하나의 마음가짐이 되어야 합니다. 여러분의 후두가 조금이라도 복잡한 문장을 발음할 때 행하는 모든 움직임들을 실제로 그에 상응하게 모방해야 한다면, 여러분은 참으로 많은 것을 배워야 할 것입니다. 여러분은 그 모든 것을 지상 이전의 존재 속에서 이미 배우셨습니다. 지상 생애에서는 단지 작은 복습 수업이 이루어질 뿐인데, 후두가 주위에서 듣는 소리들을 모방함으로써 그 소리들에 맞추어 진동하게 되는 것입니다. 그러나 정신적 영역에서의 그러한 배움은 지성주의적인 배움이 아니라 감정에서 우러나오는 배움입니다. 그렇기 때문에 지금 여기서 행하는 것과 같은 연습을 통해 감정이 일깨워지는 것입니다.",
+      "en": "There you had to sense a succession of vowels and consonants. But that is precisely what the eurythmist must practice; then he becomes supple, and his body becomes what it must be. For, you see, you really must have a certain respect for eurythmy if you want to practice it. This respect must become a state of mind. If you were to imitate all the movements your larynx makes when it utters even a moderately complex sentence, you would have a great deal to learn. You learned all of this in your pre-earthly existence. Here, in earthly life, there is merely a brief review lesson, in which the larynx attunes itself to what it imitates in the sounds it hears in its surroundings, by imitating them. But such learning in the spiritual realm is not intellectual in nature; rather, it springs from the heart. Therefore, through such practice as is being done here now, the heart is stirred.",
+      "de": "Da haben Sie hintereinander Vokale und Konsonanten zu empfinden gehabt. Das ist aber dasjenige, was tatsächlich der Eurythmist üben muss; dann wird er geschmeidig, dann wird sein Körper dasjenige, was er werden muss. Denn, sehen Sie, Sie müssen wirklich eine gewisse Achtung haben vor der Eurythmie, wenn Sie eurythmisieren wollen. Diese Achtung muss Gesinnung werden. Wenn Sie tatsächlich alle Bewegungen, die Ihr Kehlkopf macht, wenn er nur einigermaßen einen komplizierten Satz ausspricht, wenn Sie diesen entsprechend nachahmen sollten, dann müssten Sie viel lernen. Das haben Sie alles gelernt in Ihrem vorirdischen Dasein. Da wird nur eine kleine Wiederholungslektion gemacht im irdischen Dasein, indem der Kehlkopf sich einschwingt in dasjenige, was er nachahmt an den Lauten, die er in der Umgebung hört, indem er nachahmt das. Aber solch ein Lernen im Geistigen ist ja nicht ein intellektualistisches, sondern es ist ein solches, das aus dem Gefühl heraus geht. Daher wird durch solch ein Üben, wie es jetzt hier gemacht wird, wird das Gefühl angeregt.",
+      "marker": 33
+    },
+    {
+      "id": "p034",
+      "type": "paragraph",
+      "ko": "그렇다고 지금 당장 우리가 행성 무용을 공연해야겠다고 생각하자는 것은 아닙니다. 행성 무용을 공연하려면 열둘 더하기 일곱, 곧 열아홉 명이 필요하지 않습니까. 그러면 오이리트미 공연을 열려는 사람들이 와서 이렇게 말합니다. '하지만 의상 담당자까지 포함해서 오이리트미스트 일곱 명만 데려오셔야 합니다. 그 이상은 예산이 없거든요.' — 자, 그러면 이 일을 어떻게 해야 하겠습니까? — 그러므로 이 사안이 올바르게 이해되려면, 지금 당장 그러한 행성 무용을 무대에 올리는 것이 문제가 아니라, 바로 이 두 시간 동안 '정신 몸짓(Geistgebärde)'에서 '소리 몸짓(Lautgebärde)'으로 넘어가는 이행 과정에서 주어진 바를 여러분의 유기체를 유연하게 만들기 위해 자기 것으로 체득하는 것이 핵심입니다. 그렇게 되면 여러분은 오이리트미에 꼭 필요한 바를 섬세하게 느끼는 경지 안으로 들어가게 됩니다. 우리는 이 강좌에서 단지 기존의 것을 반복하기만 하려는 것이 아니라, 오이리트미를 한 걸음 더 앞으로 나아가게 할 수 있는 모든 일을 행하고자 하기 때문입니다.",
+      "en": "It’s not that we immediately think we have to perform a planetary dance, and then—you know—it turns out that if you want to perform a planetary dance, you need twelve and seven people—that’s nineteen people, isn’t it? Then the people who are organizing the eurythmy performances come and say, “But you can only bring us seven eurythmists, including the dressers, because we don’t have the money for more.” — Well, how are we supposed to handle that then? — Well, if this is to be properly understood, it cannot be a matter of you immediately performing such a “planetary dance,” but rather it can only be a matter of you assimilating what is being taught right now in these two hours—during the transition from the “spirit gesture” to the “sound gesture”—in order to make your organism more supple. Then you will develop a subtle sense of what you need for eurythmy. After all, in this course we don’t just want to repeat things; we also want to do everything that can advance eurythmy.",
+      "de": "Es handelt sich nicht darum, dass wir jetzt gleich denken, wir müssen einen Planetentanz aufführen und dann, nicht wahr, kommt das zustande, dass, wenn man einen Planetentanz aufführen will, man zwölf und sieben Personen braucht, das sind ja neunzehn Personen, nicht wahr. Dann kommen die Leute, wo Eurythmie-Aufführungen gemacht werden sollen, und sagen: «Ihr dürft uns aber nur sieben Eurythmisten mitbringen mit den Ankleiderinnen, denn für mehr haben wir nicht Geld.» — Ja, wie soll man denn die Sache dann machen? — Also, wenn die Sache richtig verstanden werden soll, so kann es sich nicht darum handeln, dass Sie gleich einen solchen Planetentanz etwa aufführen, sondern es kann sich nur darum handeln, dass Sie dasjenige, was gerade in diesen zwei Stunden jetzt gegeben wird beim Übergang von der Geistgebärde zu der Lautgebärde, dass Sie dasjenige sich aneignen zum Geschmeidig-Machen des Organismus. Dann kommen Sie hinein in ein feines Fühlen desjenigen, was Sie notwendig haben für die Eurythmie. Wir wollen ja in diesem Kursus nicht bloß wiederholen, sondern wir wollen eben auch alles dasjenige tun, was die Eurythmie vorwärtsbringen kann.",
+      "marker": 34
+    },
+    {
+      "id": "p035",
+      "type": "paragraph",
+      "ko": "그런데 오이리트미의 발전을 가로막는 장애물은, 오이리트미를 잘하기 위해 항상—아니, 흔히—그것을 배울 필요가 있다고 믿지 않는다는 데 있습니다. 심지어 2주나 3주 동안 오이리트미 공연을 구경하고 나서는 곧바로 남녀 교사가 되려 하는 사람들까지 있습니다. 자, 생각해 보십시오. 만약 음악이나 회화에서 그런 요구를 한다면 그것이 얼마나 터무니없는 일이겠습니까! 정말로 중요한 것은, 오이리트미가 인간을 그 [유기적 가능성] 전체에 따라 표현 수단으로 만들어 주는 예술임을 통찰하는 것입니다. 그러나 이는 실제 무대 위에서는 직접 선보이지 않더라도, 실제 공연에서 그에 상응하는 유연성을 갖추는 데 기여하는 요소들까지 함께 연습할 때 비로소 이룰 수 있습니다. 다른 예술 분야에서 [얼마나 많은 것들이] 행해지는지 한번 생각해 보십시오. 여러분 모두—아마 다른 작곡가들도 가지고 있었겠지만—건반은 있되 현은 없는 그 유명한 리스트 피아노(Liszt-Klavier)를 잘 아실 것입니다. 리스트는 이 피아노로 끊임없이 연습했습니다. 그는 늘 그것을 지니고 다니며 끊임없이 연습했습니다. 물론 그는 당장 음악 소리를 만들어 내기 위해 그런 연습을 한 것이 아니라, 자신의 유기체 안에 [일정한] 민첩성을 불어넣기 위해 그렇게 한 것입니다. 다른 작곡가들도 그렇게 하는지는 모르겠지만, 리스트는 그런 피아노, 즉 건반만 있는 피아노를 가지고 거기서 연주했으며 아무 소리도 듣지 못했습니다. 물론 이런 방식으로 연습하는 것은 다른 사람들에게도 좋은 일입니다. 밤새도록 이웃을 방해할 필요가 없으니까요. 그런 피아노로는 밤새 연습해도 아무에게도 방해가 되지 않습니다. 바로 유기체 안에 유연한 움직임을 불어넣기 위한 것입니다.",
+      "en": "Now, what stands in the way of progress in eurythmy is that, in order to be able to do it—I mean, often—people don’t believe they need to learn it; in fact, there are even people who have watched eurythmy for two or three weeks and then want to become teachers. Well, isn’t that so? Just consider how outrageous it would be if such demands were made in music or painting! The point is really to realize that eurythmy is something that makes the human being a means of expression in accordance with their full [organic potential]. But this can only be achieved if one also practices those elements that are not actually performed, but which simply contribute to having the necessary suppleness in the performance itself. Just think of [all] that is done in other arts. You are all familiar—and other composers have likely had it as well—with the famous Liszt piano, which had keys but no strings. Liszt practiced constantly on this piano; he always had it with him, and he practiced on it constantly. Of course, he didn’t do these exercises to actually produce music, but to instill [a certain] agility into his body. I don’t know if other composers do this as well, but Liszt had one of these—that is, a piano that had only keys—on which he played, and he heard nothing from it—it’s naturally good for others, too, to practice in this way. You don’t have to disturb your neighbors all night long; you can practice on a piano like that all night long without disturbing anyone. That’s the point—to instill that flexibility into the body.",
+      "de": "Nun steht ja dem Vorwärtskommen in der Eurythmie das entgegen, dass man, um sie zu können, nicht immer — ich meine oftmals —, um sie zu können, glaubt man nicht, dass man sie zu lernen braucht, sondern es gibt sogar Menschen, welche durch zwei Wochen oder drei Wochen angeschaut haben das Eurythmisieren und wollen dann Lehrer werden oder Lehrerinnen. Nun, nicht wahr, bedenken Sie nur, wie ungeheuerlich das wäre, wenn solche Anforderungen in der Musik gemacht würden oder in der Malerei! Es handelt sich wirklich darum, dass man einsehe: Eurythmie ist etwas, was den Menschen ganz seinen [organischen Möglichkeiten] nach zum Ausdrucksmittel macht. Das kann aber nur erreicht werden, wenn auch dasjenige geübt wird, was dann nicht ausgeführt wird, sondern was nur dazu beiträgt, dass man in der Ausführung die entsprechende Geschmeidigkeit hat. Denken Sie nur, was in anderen Künsten [alles] gemacht wird. Sie kennen ja alle — wahrscheinlich haben es auch andere Komponisten gehabt — doch wohl das berühmte LisztKlavier, das zwar Tasten hatte, aber keine Saiten. Auf diesem Klavier übte Liszt fortwährend; das hatte er immer bei sich, darauf übte er fortwährend. Diese Übungen machte er natürlich nicht, um nun Musik zu erzeugen, sondern um in den Organismus hineinzubekommen [eine gewisse] Beweglichkeit. Ich weiß nicht, ob’s andere Komponisten auch machen, aber Liszt hatte ein solches, also ein Klavier, das nur Tasten hatte, auf dem spielte er, und er hörte nichts davon — für die anderen ist natürlich auch gut, wenn auf diese Weise geübt wird. Man braucht nicht seine Nachbarn die ganze Nacht zu stören; man kann auf einem solchen Klavier die ganze Nacht üben, man stört niemanden. Es ist das ja, um in den Organismus hinein die Beweglichkeit zu bringen.",
+      "marker": 35
+    },
+    {
+      "id": "p036",
+      "type": "paragraph",
+      "ko": "지금 이 두 시간 동안 우리가 다룬 내용은 바로 이러한 점에서 [순수한 형태의] 오이리트미를 위한 토대가 되며, 유기체 안으로 바로 그 오이리트미적인 움직임과 자세 잡기를 불어넣어 줍니다.",
+      "en": "What we have just experienced during these two hours actually serves as a foundation for eurythmy [in its pure form, which] instills precisely this eurythmic movement and posture into the organism.",
+      "de": "Dasjenige, was wir jetzt in diesen zwei Stunden hatten, ist eigentlich insofern ein Fundament für die Eurythmie [in reiner Form, was] in den Organismus eben gerade das eurythmische Sich-Bewegen und Sich-Stellen hineinbringt.",
+      "marker": 36
+    },
+    {
+      "id": "p037",
+      "type": "paragraph",
+      "ko": "자, 부가예프(Bugaieff) 부인, 다음 행을 해 보십시오.",
+      "en": "Well, Ms. Bugaieff, please type the next line:",
+      "de": "Nun, Frau Bugaieff, machen Sie die nächste Zeile:",
+      "marker": 37
+    },
+    {
+      "id": "b057",
+      "type": "quote",
+      "ko": "굳건한 정신과 선한 용기를\n(Festen Sinn und guten Mut)",
+      "en": "Steadfast resolve and good cheer",
+      "de": ""
+    },
+    {
+      "id": "p038",
+      "type": "paragraph",
+      "ko": "이 과정에서 사람이 자기 안으로 받아들이게 되는 온갖 사실들의 연쇄가 바로 여기 여러분이 보시는 것 안에 얼마나 깊이 담겨 있는지 생각해 보십시오.",
+      "en": "Just think of the whole series of facts that one takes in in the process—it’s all contained within what you have here:",
+      "de": "Denken Sie, was liegt für eine ganze Tatsachenreihe, die man dabei in sich aufnimmt, liegt drinnen in diesem, was Sie hier haben:",
+      "marker": 38
+    },
+    {
+      "id": "b059",
+      "type": "quote",
+      "ko": "그리고 선한(und gu-)",
+      "en": "and gu",
+      "de": ""
+    },
+    {
+      "id": "p039",
+      "type": "paragraph",
+      "ko": "(— 그녀는 우(u)에 고요히 머무릅니다 —)",
+      "en": "(— it remains constant at u —)",
+      "de": "(— sie bleibt ruhig in u —)",
+      "marker": 39
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "(-ten)",
+      "en": "ten",
+      "de": ""
+    },
+    {
+      "id": "p040",
+      "type": "paragraph",
+      "ko": "— 그녀는 다시 원래 자리로 돌아갑니다.",
+      "en": "— she returns to her old place",
+      "de": "— sie geht wieder zurück an den alten Ort",
+      "marker": 40
+    },
+    {
+      "id": "b063",
+      "type": "quote",
+      "ko": "용기를(Mut).",
+      "en": "Courage.",
+      "de": ""
+    },
+    {
+      "id": "p041",
+      "type": "paragraph",
+      "ko": "한 모음에서 다른 모음으로 넘어갈 때 자연스럽게 느껴지는 그 움직임, 혹은 두 개의 같은 모음이 연달아 나오거나 동일한 모음이 뒤따를 때 자연스럽게 느껴지는 그 움직임 속으로 자신을 찾아 들어가는 바로 이것이야말로 올바른 느낌을 길러 줍니다. 빌케(Wilke) 양:",
+      "en": "This sense of finding one’s way into that flow—which feels natural when moving from one vowel to another, or when two identical vowels follow one another, or when the same vowel is repeated—is precisely what gives one the right feeling. Miss Wilke:",
+      "de": "Dieses Sich-Hineinfinden in jene Bewegung, die man als natürliche empfindet, wenn man von einem Vokal zu dem anderen übergeht, oder die man als natürlich empfindet, wenn zwei gleiche Vokale aufeinanderfolgen, wenn derselbe Vokal sich folgt, das ist dasjenige, was eben das richtige Gefühl gibt. Fräulein Wilke:",
+      "marker": 41
+    },
+    {
+      "id": "b065",
+      "type": "quote",
+      "ko": "아, 선하신 그대들이여, 우리는 그대들에게 맡겨 두리라,\n(O wir ließen euch, ihr Guten,)",
+      "en": "Oh, we left you, you good people,",
+      "de": ""
+    },
+    {
+      "id": "p042",
+      "type": "paragraph",
+      "ko": "리우에(Rihouët) 양:",
+      "en": "Miss Rihouët:",
+      "de": "Fräulein Rihouët:",
+      "marker": 42
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "그대들의 드넓은 하늘을!\n(Euren weiten Himmel droben!)",
+      "en": "Your vast sky up above!",
+      "de": ""
+    },
+    {
+      "id": "p043",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 이로써 우리는 모음들과 자음들이 서로 어떤 위치 관계로 마주 서 있는지를 느낄 수 있는 가능성을 마련했습니다. 왜냐하면 저는 여기서 절대적인 위치가 중요한 것이 아님을 분명히 강조해야 하기 때문입니다. 저 뒤쪽에 사자자리와 함께 't'를 맡아 서 계셨던 사비치(Savitch) 양을 저는 똑같이 바로 이곳에 세워 둘 수도 있었습니다. 그러면 다른 분들도 그에 맞추어 자리를 잡으셨겠지요—어차피 원 전체가 움직일 때 그분 역시 이곳으로 오시게 됩니다. 그러니 중요한 것은 절대적인 위치가 아니라, 서로에 대해 어떤 관계로 서 있는가 하는 상대적인 위치입니다. 그리고 이로부터 어떤 형태적 가능성들이 열리는지 생각해 보십시오. 이러한 형태적 가능성들은 우리가 어딘가에서 시작을 한다는 데서 비롯됩니다. 가령 어떤 시를 't'로 시작한다고 하면, 저는 이어지는 형태를 끌어내기 위해 여기에서 't'를 취함으로써 하나의 기준점을 얻게 됩니다. 형태들을 그에 맞게 만들어 나가기 위해, 이제 형태를 가지고 어느 방향으로 나아가야 하는지에 대한 기준점을 얻게 되는 것입니다.",
+      "en": "Now you see, this has given us the opportunity to perceive the vowels and consonants in relation to one another. For I must expressly emphasize that these absolute positions here are not what matters; I could just as easily have placed Miss Savitch, who was standing back there with her “t,” with the lion—she could absolutely have been placed right here. The others would then have been positioned accordingly—she does come here, after all, when the whole circle moves. But it’s not the absolute location that matters, but rather the relative location—how they relate to one another. And with that, think about what formal possibilities exist. These formal possibilities arise from the fact that one starts somewhere; that we begin some poem with “t”—I place the “t” here to determine the rest of the form, to get a point of reference. To shape the forms accordingly, I get a point of reference for where I need to go with the form and so on.",
+      "de": "Nun sehen Sie, damit haben wir also die Möglichkeit gegeben, die Vokale und Konsonanten so zu empfinden, wie sie gegeneinander stehen. Denn ich muss ausdrücklich betonen, auf diese absoluten Orte hier kommt’s nicht an; ich hätte ebenso gut Fräulein Savitch, die da hinten gestanden hat mit ihrem t, mit dem Löwen, sie hätte absolut hierher gestellt werden können. Die andern wären dann entsprechend so gestanden — sie kommt ja auch hierher, wenn sich der ganze Kreis bewegt. Aber auf diesen absoluten Ort kommt es nicht an, sondern auf den relativen Ort, wie sie zueinander stehen. Und damit denken Sie, was es für Formmöglichkeiten gibt. Diese Formmöglichkeiten, die ergeben sich ja jetzt dann daraus, dass man irgendwo den Anfang macht; dass wir irgendein Gedicht beginnen mit t — ich mache, um die weitere Form heraus zu bekommen, das t hier, bekomme einen Anhaltspunkt. Um die Formen entsprechend zu machen, bekomme ich einen Anhaltspunkt, wohin ich jetzt zu gehen habe mit der Form und so weiter.",
+      "marker": 43
+    },
+    {
+      "id": "p044",
+      "type": "paragraph",
+      "ko": "그러므로 여러분은 무엇보다도 어제와 오늘 우리가 제시한 내용 속에 몸짓과 형태를 내면에서 체험하는 길이 담겨 있음을 이해하셔야 합니다.",
+      "en": "So, above all, they should understand that what we have described yesterday and today involves immersing oneself in gesture and form.",
+      "de": "Also, sie sollen also vor allen Dingen begreifen, dass in dem, was wir gestern und heute angegeben haben, liegt ein Sich-Hineinleben in Gebärde und Form.",
+      "marker": 44
+    },
+    {
+      "id": "p045",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 오늘 한 가지 꼭 유념해 주셔야 할 점이 있습니다. 지금 강의를 마치면 30초 안에 강당에 사람이 한 명도 남지 않도록 비워 주셔야 한다는 것입니다. 왜냐하면 지금부터 다음 강연까지의 시간이 짧고, 다음 공연을 위해 오이리트미 연습을 해야 하기 때문입니다.",
+      "en": "There is one thing we must keep in mind today, my dear friends, and that is that we have decided the hall must be completely empty of people in half a minute, because the time between now and the lecture is short, and we need to rehearse eurythmy for the next performance.",
+      "de": "Es muss heute eines berücksichtigt werden, meine lieben Freunde, das ist, dass, wenn wir jetzt beschlossen haben, in einer halben Minute der Saal ganz frei von Menschen [sein muss], weil nämlich die Zeit zwischen jetzt und dem Vortrag eine kurze ist und Eurythmie geprobt werden muss für die nächste Vorstellung.",
+      "marker": 45
+    }
+  ]
+}

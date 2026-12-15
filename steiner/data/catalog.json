@@ -1,0 +1,140 @@
+{
+  "volumes": [
+    {
+      "ga": "GA001",
+      "ga_num": 1,
+      "title": {
+        "ko": "괴테 자연과학 저작 서설",
+        "de": "Einleitungen zu Goethes Naturwissenschaftlichen Schriften",
+        "en": "Introductions to Goethe's Scientific Writings"
+      },
+      "date_range": "1883 ~ 1897",
+      "city": "바이마르 / 빈",
+      "cover": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA001_%EA%B4%B4%ED%85%8C_%EC%9E%90%EC%97%B0%EA%B3%BC%ED%95%99_%EC%A0%80%EC%9E%91_%EC%84%9C%EC%84%A4_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA001_%EA%B4%B4%ED%85%8C_%EC%9E%90%EC%97%B0%EA%B3%BC%ED%95%99_%EC%A0%80%EC%9E%91_%EC%84%9C%EC%84%A4_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+      }
+    },
+    {
+      "ga": "GA277a",
+      "ga_num": 277,
+      "title": {
+        "ko": "오이리트미의 기원과 발전 1912–1918 (전권 완결)",
+        "de": "Die Entstehung und Entwickelung der Eurythmie",
+        "en": "The Origin and Development of Eurythmy 1912–1918 (Part 1)"
+      },
+      "date_range": "1908-05-18 ~ 1918",
+      "city": "보트밍겐 / 도르나흐",
+      "cover": "",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 6,
+      "lecture_count": 76,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA277a_%EC%A0%9C1%EB%B6%80_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8%EC%9D%98_%EA%B8%B0%EC%9B%90%EA%B3%BC_%EB%94%94%EC%98%A4%EB%8B%88%EC%86%8C%EC%8A%A4_%EA%B0%95%EC%A2%8C_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA277a_%EC%A0%9C1%EB%B6%80_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8%EC%9D%98_%EA%B8%B0%EC%9B%90%EA%B3%BC_%EB%94%94%EC%98%A4%EB%8B%88%EC%86%8C%EC%8A%A4_%EA%B0%95%EC%A2%8C_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+      }
+    },
+    {
+      "ga": "GA277b",
+      "ga_num": 277.2,
+      "title": {
+        "ko": "오이리트미의 기원과 발전 1918–1920 (전권 완결)",
+        "de": "Die Entstehung und Entwickelung der Eurythmie 1918–1920",
+        "en": "The Origin and Development of Eurythmy 1918–1920 (Part 1)"
+      },
+      "date_range": "1918-08-25 ~ 1920-09-12",
+      "city": "도르나흐 / 슈투트가르트 / 취리히",
+      "cover": "",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 79,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA277b_%EC%A0%9C1%EB%B6%80_1918_1919%EB%85%84_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EA%B0%95%EC%97%B0_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA277b_%EC%A0%9C1%EB%B6%80_1918_1919%EB%85%84_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EA%B0%95%EC%97%B0_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+      }
+    },
+    {
+      "ga": "GA278",
+      "ga_num": 278,
+      "title": {
+        "ko": "보이는 노래로서의 오이리트미",
+        "de": "Eurythmie als sichtbarer Gesang",
+        "en": "Eurythmy as Visible Singing"
+      },
+      "date_range": "1924-02-19 ~ 1924-02-27",
+      "city": "도르나흐 (Dornach)",
+      "cover": "data/volumes/GA278/images/eurythmyvisiblesing_covs.jpg",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 7,
+      "lecture_count": 8,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA278_%EB%B3%B4%EC%9D%B4%EB%8A%94_%EB%85%B8%EB%9E%98%EB%A1%9C%EC%84%9C%EC%9D%98_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA278_%EB%B3%B4%EC%9D%B4%EB%8A%94_%EB%85%B8%EB%9E%98%EB%A1%9C%EC%84%9C%EC%9D%98_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+      }
+    },
+    {
+      "ga": "GA279",
+      "ga_num": 279,
+      "title": {
+        "ko": "보이는 말로서의 오이리트미",
+        "de": "Eurythmie als sichtbare Sprache",
+        "en": "Eurythmy as Visible Speech"
+      },
+      "date_range": "1924-06-24 ~ 1924-07-12",
+      "city": "도르나흐 (Dornach)",
+      "cover": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 15,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA279_%EB%B3%B4%EC%9D%B4%EB%8A%94_%EB%A7%90%EB%A1%9C%EC%84%9C%EC%9D%98_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA279_%EB%B3%B4%EC%9D%B4%EB%8A%94_%EB%A7%90%EB%A1%9C%EC%84%9C%EC%9D%98_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+      }
+    },
+    {
+      "ga": "GA315",
+      "ga_num": 315,
+      "title": {
+        "ko": "치유 오이리트미",
+        "de": "Heileurythmie",
+        "en": "Therapeutic Eurythmy"
+      },
+      "date_range": "1921-04-12 ~ 1922-10-28",
+      "city": "도르나흐 / 슈투트가르트",
+      "cover": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 3,
+      "lecture_count": 8,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA315_%EC%B9%98%EC%9C%A0_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA315_%EC%B9%98%EC%9C%A0_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+      }
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "ga": "GA001",
+  "ga_num": 1,
+  "title": {
+    "ko": "괴테 자연과학 저작 서설",
+    "de": "Einleitungen zu Goethes Naturwissenschaftlichen Schriften",
+    "en": "Introductions to Goethe's Scientific Writings"
+  },
+  "author": "루돌프 슈타이너 (Rudolf Steiner)",
+  "date_range": "1883 ~ 1897",
+  "city": "바이마르 / 빈",
+  "source_url": "https://rsarchive.org/Books/GA001/",
+  "cover": "",
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA001_%EA%B4%B4%ED%85%8C_%EC%9E%90%EC%97%B0%EA%B3%BC%ED%95%99_%EC%A0%80%EC%9E%91_%EC%84%9C%EC%84%A4_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA001_%EA%B4%B4%ED%85%8C_%EC%9E%90%EC%97%B0%EA%B3%BC%ED%95%99_%EC%A0%80%EC%9E%91_%EC%84%9C%EC%84%A4_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "sections": [
+    {
+      "section_id": "chapter_01",
+      "group": "lecture",
+      "order": 1,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제1장. 서론",
+        "de": "1. Einleitung",
+        "en": "1. Introduction"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 3
+    },
+    {
+      "section_id": "chapter_02",
+      "group": "lecture",
+      "order": 2,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제2장. 괴테의 변태론은 어떻게 성립하였는가",
+        "de": "2. Die Entstehung der Metamorphosenlehre",
+        "en": "2. How Goethe's Theory of Metamorphosis Arose"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 27
+    },
+    {
+      "section_id": "chapter_03",
+      "group": "lecture",
+      "order": 3,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제3장. 동물 형성에 관한 괴테 사상의 성립",
+        "de": "3. Die Entstehung von Goethes Gedanken über die Bildung der Tiere",
+        "en": "3. How Goethe's Thoughts on the Development of the Animals Arose"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 33
+    },
+    {
+      "section_id": "chapter_04",
+      "group": "lecture",
+      "order": 4,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제4장. 괴테의 유기적 형성에 관한 저술의 본질과 의의",
+        "de": "4. Über das Wesen und die Bedeutung von Goethes Schriften über organische Bildung",
+        "en": "4. The Nature and Significance of Goethe's Writings on Organic Development"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 44
+    },
+    {
+      "section_id": "chapter_05",
+      "group": "lecture",
+      "order": 5,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제5장. 괴테의 형태학적 견해에 대한 맺음말",
+        "de": "5. Abschluss über Goethes morphologische Anschauungen",
+        "en": "5. Concluding Remarks on Goethe's Morphological Views"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 14
+    },
+    {
+      "section_id": "chapter_06",
+      "group": "lecture",
+      "order": 6,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제6장. 괴테의 인식 방법",
+        "de": "6. Goethes Erkenntnis-Art",
+        "en": "6. Goethe's Way of Knowledge"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 14
+    },
+    {
+      "section_id": "chapter_07",
+      "group": "lecture",
+      "order": 7,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제7장. 괴테 자연과학 저작의 배열",
+        "de": "7. Über die Anordnung der naturwissenschaftlichen Schriften Goethes",
+        "en": "7. The Arrangement of Goethe's Natural-scientific Writings"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 4
+    },
+    {
+      "section_id": "chapter_08",
+      "group": "lecture",
+      "order": 8,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제8장. 예술에서 과학으로",
+        "de": "8. Von der Kunst zur Wissenschaft",
+        "en": "8. From Art to Science"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 13
+    },
+    {
+      "section_id": "chapter_09",
+      "group": "lecture",
+      "order": 9,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제9장. 괴테의 인식론",
+        "de": "9. Goethes Erkenntnistheorie",
+        "en": "9. Goethe's Epistemology"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 38
+    },
+    {
+      "section_id": "chapter_10",
+      "group": "lecture",
+      "order": 10,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제10장. 괴테적 사유 방식의 빛 속에서 본 인식과 인간의 행위",
+        "de": "10. Wissen und Handeln im Lichte der Goetheschen Denkweise",
+        "en": "10. Knowing and Human Action in the Light of the Goethean Way of Thinking"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 40
+    },
+    {
+      "section_id": "chapter_11",
+      "group": "lecture",
+      "order": 11,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제11장. 괴테적 사유 방식과 다른 견해들의 관계",
+        "de": "11. Verhältnis der Goetheschen Denkweise zu anderen Ansichten",
+        "en": "11. Relationship of the Goethean Way of Thinking to Other Views"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 19
+    },
+    {
+      "section_id": "chapter_12",
+      "group": "lecture",
+      "order": 12,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제12장. 괴테와 수학",
+        "de": "12. Goethe und die Mathematik",
+        "en": "12. Goethe and Mathematics"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 6
+    },
+    {
+      "section_id": "chapter_13",
+      "group": "lecture",
+      "order": 13,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제13장. 괴테의 지질학적 근본 원리",
+        "de": "13. Das geologische Grundprinzip Goethes",
+        "en": "13. Goethe's Basic Geological Principle"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 7
+    },
+    {
+      "section_id": "chapter_14",
+      "group": "lecture",
+      "order": 14,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제14장. 괴테의 기상학적 관념",
+        "de": "14. Die meteorologischen Vorstellungen Goethes",
+        "en": "14. Goethe's Meteorological Conceptions"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 1
+    },
+    {
+      "section_id": "chapter_15",
+      "group": "lecture",
+      "order": 15,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제15장. 괴테와 자연과학적 환영주의",
+        "de": "15. Goethe und der naturwissenschaftliche Illusionismus",
+        "en": "15. Goethe and Natural-scientific Illusionism"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 14
+    },
+    {
+      "section_id": "chapter_16",
+      "group": "lecture",
+      "order": 16,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제16장. 사상가이자 탐구자로서의 괴테",
+        "de": "16. Goethe als Denker und Forscher",
+        "en": "16. Goethe as Thinker and Investigator"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 94
+    },
+    {
+      "section_id": "chapter_17",
+      "group": "lecture",
+      "order": 17,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제17장. 원자론에 맞선 괴테",
+        "de": "17. Goethe gegen den Atomismus",
+        "en": "17. Goethe Against Atomism"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 42
+    },
+    {
+      "section_id": "chapter_18",
+      "group": "lecture",
+      "order": 18,
+      "date": "",
+      "city": "",
+      "title": {
+        "ko": "제18장. 『산문 격언집』에 나타난 괴테의 세계관",
+        "de": "18. Goethes Weltanschauung in Seinen «Sprüchen in Prosa»",
+        "en": "18. Goethe's World View in his Aphorisms in Prose"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 14
+    }
+  ]
+}

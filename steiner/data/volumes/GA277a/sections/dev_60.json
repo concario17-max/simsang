@@ -1,0 +1,36 @@
+{
+  "ga": "GA277a",
+  "section_id": "dev_60",
+  "group": "lecture",
+  "order": 60,
+  "date": "1915-09-12",
+  "city": "Dornach",
+  "title": {
+    "ko": "아폴론 강좌 (1915년 9월 12일)",
+    "de": "",
+    "en": "Program Poster for a Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b003_01",
+      "type": "paragraph",
+      "ko": "오이리트미.\n《영혼의 달력》 중 잠언\n〈12가지 기분(12 Stimmungen)〉\n어린이와 젊은이들을 위한 형식들\n〈입문의 노래(Das Lied von der Initiation)〉\n풍자극.\n요르단(Jordan)의 《데미우르고스(Demiurgos)》 중 시구들",
+      "en": "",
+      "de": ""
+    },
+    {
+      "id": "img3_471",
+      "type": "image",
+      "src": "data/volumes/GA277a/images/277a-327.webp",
+      "caption": {
+        "ko": "도판 471",
+        "en": "277a-327",
+        "de": ""
+      }
+    }
+  ]
+}

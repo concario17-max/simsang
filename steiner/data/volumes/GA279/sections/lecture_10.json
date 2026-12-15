@@ -1,0 +1,565 @@
+{
+  "ga": "GA279",
+  "section_id": "lecture_10",
+  "group": "lecture",
+  "order": 10,
+  "date": "1924-07-07",
+  "city": "Dornach",
+  "title": {
+    "ko": "제10강 (1924-07-07)",
+    "de": "Zehnter Vortrag",
+    "en": "Tenth Lecture"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 여러분!",
+      "en": "My dear friends!",
+      "de": ""
+    },
+    {
+      "id": "p001",
+      "type": "paragraph",
+      "ko": "지금까지 우리는 오이리트미 몸짓의 특성을 규정하기 위해 음성 언어에서, 적어도 어떤 의미에서는 음성 언어로부터 출발점을 삼아 왔습니다. 우리가 분명히 알아야 할 점은, 오이리트미 몸짓으로 표현될 수 있는 모든 것 — 곧 인간이 말하는 단어 자체가 자기 자신의 계시이듯이, 어떤 의미에서 인간의 계시인 모든 것 — 이 인간 유기체가 지닌 운동과 형태의 가능성들에 근거하고 있다는 사실입니다. 그러므로 우리는 이제 또 다른 출발점을 선택할 수도 있습니다. 그것은 궁극적으로 인간의 본질을 있는 그대로 취하여 거기에서부터 형태와 운동의 가능성들을 전개해 나가고, 인간 유기체로부터 어떠한 형태들이 도출될 수 있는지 살펴본 다음, 거기에서 더 나아가 결국 각각의 형태가 어떻게 가시적 음(音)의 성격을 띠게 되는지 일종의 발견에 이르는 길입니다.",
+      "en": "So far, we have based our characterization of the eurythmic gesture on spoken language—or at least, in a certain sense, on spoken language. We must simply be clear that everything that can find expression in eurythmic gestures—that is, everything that is, in a certain sense, a revelation of the human being—just as the word itself that a person speaks is a revelation of the self—is grounded in the possibilities of movement and form inherent in the human organism. We can therefore choose yet another starting point: namely, to take the human being’s essence as it is and, starting from there, to develop the possibilities of form and movement, to see what kinds of forms can arise from the human organism, and then, proceeding from there, to arrive, as it were, at how the individual form now takes on the character of the visible sound.",
+      "de": "Wir haben bisher unseren Ausgang genommen für die Charakteristik der eurythmischen Geste von der Lautsprache her, wenigstens in gewissem Sinne von der Lautsprache her. Wir müssen uns nur klar sein darüber, dass alles dasjenige, was an eurythmischen Gesten zum Ausdrucke kommen kann, was also in gewissem Sinne eine Offenbarung des Menschen ist — wie das Wort selber, das der Mensch spricht, eine Offenbarung seiner selbst ist —, dass alles das in den Bewegungs- und Formmöglichkeiten des menschlichen Organismus begründet ist. Wir können daher auch jetzt einen anderen Ausgangspunkt noch wählen: Das ist der, die Wesenheit des Menschen zuletzt, wie sie ist, heranzunehmen und von da ausgehend die Form- und Bewegungsmöglichkeiten entwickeln, sehen, was für Formen aus dem menschlichen Organismus folgen können, und dann von da ausgehend zuletzt gewissermaßen aufstoßen darauf, wie die einzelne Form nun den Charakter des sichtbaren Lautes annimmt.",
+      "marker": 1
+    },
+    {
+      "id": "p002",
+      "type": "paragraph",
+      "ko": "그러니 오늘은 우선 인간의 본질에서 출발하여 인간의 본질로부터 생겨날 수 있는 형태들을 찾아보고, 그런 다음 더 나아가 ‘이 해당 형태들과 더불어 어떠한 소리들을 생각해 낼 수 있는가?’ 하고 스스로에게 묻는 시도를 해 보고자 합니다.",
+      "en": "So let us begin today by starting with the essence of the human being, seeking the forms that can arise from that essence, and then move on to ask ourselves: What sounds can be conceived with these particular forms?",
+      "de": "So wollen wir zunächst einmal heute den Versuch machen, von der Wesenheit des Menschen auszugehen, die Formen zu suchen, die sich aus der Wesenheit des Menschen ergeben können, und dann weitergehen und uns fragen: Welche Laute können gedacht werden mit diesen betreffenden Formen?",
+      "marker": 2
+    },
+    {
+      "id": "p003",
+      "type": "paragraph",
+      "ko": "이를 위해서는 꽤 많은 여성 오이리트미스트들이 필요합니다. 숨어 계신 분들도 포함해서 말입니다. 슈르만 부인, 바라발레 양, 실바흐 양, 키셀레프 부인, 데 야거 부인, 주바뉴크 양, 포초 부인, 지몬스 양, 레지 포어베크, 젠프트 양, 슈타인 박사 부인, 자비치 양. 이제 무대 위로 올라와 주시기를 부탁드립니다. 모두 같은 간격을 유지하도록 원형으로 서 주십시오. 제대로 된 원을 만들어 주십시오. 자, 이제 여러분은 원형으로 서 계십니다.",
+      "en": "For this, I will need quite a few eurythmists—including those who are hiding: Mrs. Schuurman, Miss Baravalle, Miss Schilbach, Mrs. Kisseleff, Mrs. de Jaager, Miss Dziubanjuk, Mrs. Pozzo, Miss Simons, Resi Vorbeck, Miss Senft, Dr. Stein, and Miss Savitch. Now I’d like to ask you to come up on stage. Please line up in a circle so that you’re all evenly spaced. But make sure it’s a proper circle. Now you’re standing in a circle.",
+      "de": "Dazu werde ich eine ganze Anzahl aber von Eurythmistinnen — auch diejenigen, die sich verstecken — brauchen: Frau Schuurman, Fräulein Baravalle, Fräulein Schilbach, Frau Kisseleff, Frau de Jaager, Fräulein Dziubanjuk, Frau Pozzo, Fräulein Simons, Resi Vorbeck, Fräulein Senft, Frau Doktor Stein, Fräulein Savitch. Nun werde ich Sie bitten, heraufzukommen auf die Bühne. Jetzt stellen Sie sich in einem Kreise auf so, dass Sie alle gleiche Abstände haben. Aber in einen richtigen Kreis. Jetzt stehen sie in einem Kreis.",
+      "marker": 3
+    },
+    {
+      "id": "p004",
+      "type": "paragraph",
+      "ko": "이제 두 팔을 높이 들어 올려 바깥쪽으로 향하게 하고, 손가락을 모두 벌리십시오. (자비치)",
+      "en": "Now raise both arms high, arms pointing outward, and spread all your fingers. (Savitch)",
+      "de": "Jetzt heben Sie beide Arme in die Höhe, Arme auswärts, spreizen Sie alle Finger. (Savitch)",
+      "marker": 4
+    },
+    {
+      "id": "p005",
+      "type": "paragraph",
+      "ko": "두 팔을 온몸에 바짝 붙여 유지하십시오. (슈타인)",
+      "en": "Keep your arms close to your body. (Stein)",
+      "de": "Halten Sie die Arme an den ganzen Körper. (Stein)",
+      "marker": 5
+    },
+    {
+      "id": "p006",
+      "type": "paragraph",
+      "ko": "두 팔을 앞으로 뻗어 서로 겹쳐 놓으십시오. (실바흐)",
+      "en": "Both arms extended forward, crossed over each other. (Schilbach)",
+      "de": "Beide Arme nach vorn, übereinandergelegt. (Schilbach)",
+      "marker": 6
+    },
+    {
+      "id": "p007",
+      "type": "paragraph",
+      "ko": "두 팔을 몸을 따라 내리되, 이쪽 팔은 이렇게 바깥으로 약간 떼어 두십시오. (슈르만)",
+      "en": "The arms are held along the body, with this arm sticking out slightly. (Schuurman)",
+      "de": "Die Arme entlang dem Körper, dieser Arm so abstehend. (Schuurman)",
+      "marker": 7
+    },
+    {
+      "id": "p008",
+      "type": "paragraph",
+      "ko": "한 발을 앞으로 내딛고, 왼손으로 오른팔의 팔꿈치를 잡으십시오. (포어베크)",
+      "en": "Step one foot forward; the left hand grasps the right elbow. (Vorbeck)",
+      "de": "Einen Fuß vorgestellt, die linke Hand fasst den Ellbogen der rechten. (Vorbeck)",
+      "marker": 8
+    },
+    {
+      "id": "p009",
+      "type": "paragraph",
+      "ko": "왼손을 약간 주먹 쥐어 이마에 대시고, 좀 더 앞으로 내민 이 오른손으로는 이런 몸짓을 취하십시오. (젠프트)",
+      "en": "Clench your left hand slightly into a fist and place it against your forehead; make this gesture with your (right) hand, which is positioned slightly further forward. (Senft)",
+      "de": "Ballen Sie die linke Hand etwas zur Faust, geben Sie sie an die Stirne; machen Sie mit dieser (rechten) etwas weiter nach vorne gestellten Hand diese Geste. (Senft)",
+      "marker": 9
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "두 손을 앞으로 내밀되, 왼손은 아래로, 오른손은 위로 향하게 하십시오. (데 야거)",
+      "en": "Both hands forward, the left hand down, the right hand up, (de Jaager)",
+      "de": "Beide Hände nach vorn, die linke nach unten, die rechte nach oben, (de Jaager)",
+      "marker": 10
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "왼발로만 서시고, 오른발은 약간 들어 올린 채, 오른손은 수직으로 세우고 왼손은 약간 구부리십시오. (포초)",
+      "en": "You stand only on your left foot, keeping your right foot slightly raised, your right hand held vertically, and your left hand slightly bent. (Pozzo)",
+      "de": "Sie stehen bloß auf dem linken Fuß, den rechten halten Sie etwas gehoben, die rechte Hand vertikal, die linke Hand etwas gebeugt. (Pozzo)",
+      "marker": 11
+    },
+    {
+      "id": "p012",
+      "type": "paragraph",
+      "ko": "머리를 앞쪽 아래로 숙이고, 오른손으로 턱을 만지며 왼손은 아래로 늘어뜨리십시오. (바라발레)",
+      "en": "Tilt your head forward and down, touch your chin with your right hand, and let your left hand hang down. (Baravalle)",
+      "de": "Kopf nach vorn abwärts, mit der rechten Hand das Kinn berühren, die linke Hand hängen lassen. (Baravalle)",
+      "marker": 12
+    },
+    {
+      "id": "p013",
+      "type": "paragraph",
+      "ko": "오른팔로 머리를 감싸 안고, 왼손으로 목 앞쪽의 후두를 덮으십시오. (지몬스)",
+      "en": "Wrap your right arm around the head and cover the larynx with your left hand. (Simons)",
+      "de": "Umschlingen Sie mit dem rechten Arm den Kopf und bedecken Sie mit der linken Hand den Kehlkopf. (Simons)",
+      "marker": 13
+    },
+    {
+      "id": "p014",
+      "type": "paragraph",
+      "ko": "두 발끝을 안쪽으로 모으고, 두 팔을 교차시키십시오. (주바뉴크)",
+      "en": "Turn your feet inward and cross your arms. (Dziubanjuk)",
+      "de": "Stellen Sie die Füße nach einwärts, und kreuzen Sie die Arme. (Dziubanjuk)",
+      "marker": 14
+    },
+    {
+      "id": "p015",
+      "type": "paragraph",
+      "ko": "왼팔은 가슴 위에, 오른팔은 등 뒤에 두십시오. (키셀레프)",
+      "en": "Left arm across the chest, right arm behind the back. (Kisseleff)",
+      "de": "Linken Arm über der Brust, rechten auf dem Rücken. (Kisseleff)",
+      "marker": 15
+    },
+    {
+      "id": "p016",
+      "type": "paragraph",
+      "ko": "이제 그 같은 몸짓을 유지한 채 한 바퀴 돌아 보십시오. 이제 여러분은 여러 개의 몸짓을 보고 계십니다. 이 몸짓들은 그 전체 범위에 걸쳐 실은 온전한 인간 본질을 여러분 앞에 보여 주고 있습니다. 말하자면 온전한 인간 본질이 열두 개의 개별 요소로 나누어진 것이지만, 여전히 온전한 인간 본질인 것입니다.",
+      "en": "Now turn around once, using the same gesture. You will now see a number of gestures. These gestures actually represent the entire human being in all its dimensions. One might say that the entire human being is broken down into twelve individual elements, but it is still the entire human being.",
+      "de": "Jetzt drehen Sie sich einmal in derselben Geste. Nun sehen Sie eine Anzahl von Gesten. Diese Gesten stellen Ihnen dar in ihrem gesamten Umfange eigentlich das ganze Menschenwesen. Man möchte sagen, das ganze Menschenwesen in zwölf einzelne Elemente zersplittert, aber das ganze Menschenwesen.",
+      "marker": 16
+    },
+    {
+      "id": "p017",
+      "type": "paragraph",
+      "ko": "여러분은 또한 한 사람이 이 몸짓들을 연이어 행하는 모습을 표상해 보실 수도 있습니다. 만일 한 사람이 이 몸짓들을 연이어 행하는 모습을 상상해 보신다면, 실제로 이런 방식으로 — 곧 한 사람이 이 모든 몸짓을 행함으로써 — 인간의 본질이 실로 비범하게 강렬한 방식으로 표현된다는 것을 더욱 뚜렷이 보시게 될 것입니다.",
+      "en": "You could also have a mental image of a person making these gestures one after another. If you were to create a mental image of a person making these gestures one after another, you would see even more clearly that it is actually in this way—through a person making all of these gestures—that the human being expresses itself in an extraordinarily powerful way.",
+      "de": "Sie könnten sich auch vorstellen, dass ein Mensch hintereinander diese Gesten machen würde. Wenn Sie sich das vorstellen würden, dass ein Mensch hintereinander diese Gesten machen würde, dann würden Sie noch deutlicher sehen, dass eigentlich auf die Weise — dass ein Mensch diese sämtlichen Gesten macht —, dass dadurch sich das menschliche Wesen in einer ganz außerordentlich starken Weise zum Ausdruck bringt.",
+      "marker": 17
+    },
+    {
+      "id": "p018",
+      "type": "paragraph",
+      "ko": "자, 이제 이 인간 본질을 하나씩 살펴보겠습니다. 우선 여기에서 시작해 보겠습니다. 인간 안에서 주로 지성, 곧 ‘오성(Verstand)’에 해당하는 요소가 바로 저렇게 서 있다고 상상해 보십시오. 이것을 우리 영혼에 깊이 새겨 두도록 합시다. 여기 이 몸짓 — 바로 슈르만 부인이 서 계신 이 자리입니다 — 여기에 이해의 표현, 곧 오성의 표현인 몸짓이 있습니다.",
+      "en": "Let’s take a closer look at this human being. Let’s start here. Please imagine that there stands that element within the human being which is primarily the intellect, the “mind.” Let us engrave this deeply in our souls: Here we have the gesture—Ms. Schuurman is standing roughly here—here we have the gesture that is the expression of understanding, of the mind.",
+      "de": "Wollen wir es nun einmal durchgehen, dieses menschliche Wesen. Beginnen wir einmal hier. Stellen Sie sich bitte vor, dass so da steht jenes Element im Menschen, das vorzugsweise der Intellekt, der «Verstand» ist. Wollen wir uns das nur gut in unsere Seele einschreiben: Wir haben hier die Geste — hier steht ja ungefähr Frau Schuurman —, wir haben hier die Geste, welche der Ausdruck des Verstehens, des Verstandes ist.",
+      "marker": 18
+    },
+    {
+      "id": "p019",
+      "type": "paragraph",
+      "ko": "우리는 곧 문자(소리)들로 내려가게 될 것입니다. 다만 그것은 차근차근 진행될 것입니다.",
+      "en": "We'll get to the letters soon enough. It'll just have to happen little by little.",
+      "de": "Wir werden schon zu den Buchstaben dann herunterkommen. Das wird nur nach und nach gehen.",
+      "marker": 19
+    },
+    {
+      "id": "p020",
+      "type": "paragraph",
+      "ko": "이제 이 몸짓을 보겠습니다. 이 몸짓을 보십시오. ‘열정(Begeisterung)’의 요소라고 부를 수 있는 것, 특히 가슴에 그 근원을 둔 요소가 인간으로부터 태양처럼 흘러나오고 있습니다. 그러므로 우리는 이렇게 말할 수 있습니다. 슈르만 부인은 머리, 자비치 부인은 가슴, 곧 열정입니다.",
+      "en": "Now let’s take a look at this gesture. Take a look at this gesture: What one might call the element of “enthusiasm”—the element that originates specifically in the chest—radiates from the person like sunlight. So we can say: Ms. Schuurman: head; Ms. Savitch: chest, enthusiasm.",
+      "de": "Jetzt wollen wir sehen diese Geste. Sehen Sie sich diese Geste an: Es strömt sonnenhaft vom Menschen dasjenige aus, was man nennen kann das Element der «Begeisterung», das Element, das namentlich in der Brust seinen Ursprung hat. Sodass wir also sagen können: Frau Schuurman: Kopf; Frau Savitch: Brust, die Begeisterung.",
+      "marker": 20
+    },
+    {
+      "id": "p021",
+      "type": "paragraph",
+      "ko": "이제 이쪽으로 가 보겠습니다(지몬스). 그저 작은 꿀벌 같기는 합니다만, 상관없습니다 — 어차피 어느 정도 우연히 그렇게 된 것이니까요. 지몬스 양의 체격과 완전히 맞아떨어지지 않을 뿐이지만, 괜찮습니다. 우리는 이제 그 몸짓을 연구해 보겠습니다. 여기에 오른팔로 머리를 감싸 안고 왼손으로 후두를 덮은 자세가 있습니다. 여기에는 인간 안에서 의지의 표현인 모든 것 — 말은 침묵해야 합니다 — 곧 인간이 굳건히 서서 의지를 대표할 때 나타나는 의지의 표현이 담겨 있습니다. 의지의 표현이며 ‘행위(Tat)’가 될 수 있는 모든 것이 여기에 있습니다. 그러므로 우리는 이렇게 말할 수 있습니다. 사지, 의지, 행위입니다.",
+      "en": "Now let’s go here (Simons). It’s just a little bee, but that doesn’t matter—it happened more or less by chance. It just doesn’t quite match Miss Simons’s figure, but that doesn’t matter; let’s study the gesture now. There we have it: her head encircled by her right arm, her left hand covering her throat. Here we have everything that constitutes the expression of will in a human being—let the word be silent—that is, the expression of will when a person stands and represents that will. We have here everything that constitutes an expression of will, everything that can become “action.” We can therefore say: limbs, will, action.",
+      "de": "Jetzt gehen wir hierher (Simons). Es ist nur ein Bienchen, aber das macht nichts — das hat sich ja mehr oder weniger zufällig ergeben. Es ist nur nicht ganz mit der Gestalt von Fräulein Simons zusammenfallend, aber das macht nichts, wir wollen jetzt die Geste studieren. Da haben wir: Kopf vom rechten Arm umschlungen, mit der linken Hand den Kehlkopf bedeckend. Hier haben wir alles dasjenige, was im Menschen Willensausdruck ist — das Wort soll schweigen —, was Willensausdruck ist, wenn sich der Mensch hinstellt und den Willen repräsentiert. Alles dasjenige haben wir, was Willensausdruck ist, was zur «Tat» werden kann. Wir können also sagen: Gliedmaßen, Wille, Tat.",
+      "marker": 21
+    },
+    {
+      "id": "p022",
+      "type": "paragraph",
+      "ko": "이렇게 해서 우리는 근본적으로 인간 본성의 세 구성 요소, 즉 오성, 감정, 의지를 갖게 되었습니다.",
+      "en": "So, essentially, we now have the three aspects of human nature: intellect, feeling, and will.",
+      "de": "So haben wir eigentlich im Grunde genommen jetzt die drei Glieder der menschlichen Natur: Verstand, Gefühl, Wille.",
+      "marker": 22
+    },
+    {
+      "id": "p023",
+      "type": "paragraph",
+      "ko": "이제 우리에게는 우리가 지닌 이 모든 것을 하나로 종합하는 몸짓도 있습니다. 여기 이분이 어떻게 균형을 찾고 있는지 한번 보십시오(데 야거). 이 몸짓은 다른 모든 것들 사이에서 균형을 찾고 있습니다. 팔들도 균형을 찾으려는 방식으로 움직인다고 생각해 볼 수 있습니다. 그러니까 여기서는 균형이 추구되고 있으며, 온전한 인간이 균형을 찾고 있습니다. 우리는 이를 ‘인간 그 자체’, 혹은 사유·감정·의지라는 세 힘의 균형 속에 있는 인간이라고 말할 수 있습니다. 저는 간단히 ‘균형 속에 있는 인간’이라고 적겠습니다.",
+      "en": "Now we also have the gesture that sums up everything we have. Look how this one here seeks balance (de Jaager). It seeks balance among all the others. One can imagine that the arms also move in such a way as to seek balance. So here, balance is being sought; the whole person is seeking balance. We can say: the human being as such—or the human being who is in balance between his three forces of thinking, feeling, and willing. I will simply write: “the human being in balance.”",
+      "de": "Nun haben wir auch noch die Geste, welche alles das, was wir haben, zusammenfasst. Sehen Sie einmal, wie diese hier das Gleichgewicht sucht (de Jaager). Sie sucht das Gleichgewicht zwischen allen anderen. Man kann sich denken, dass die Arme auch so sich bewegen, dass dadurch das Gleichgewicht gesucht wird. Also hier wird gesucht das Gleichgewicht; der ganze Mensch sucht das Gleichgewicht. Wir können sagen: der Mensch als solcher — oder auch der im Gleichgewichte seiner drei Kräfte Denken, Fühlen und Wollen befindliche Mensch. Ich werde nur schreiben: «der im Gleichgewichte befindliche Mensch».",
+      "marker": 23
+    },
+    {
+      "id": "p024",
+      "type": "paragraph",
+      "ko": "제가 여기에 적어 두는 이 명칭들을 매우 의미심장한 것으로 받아들여 주십시오.",
+      "en": "Consider these terms that I am writing down here to be very significant.",
+      "de": "Nehmen Sie diese Bezeichnungen, die ich hier aufschreibe, als etwas sehr Bedeutsames.",
+      "marker": 24
+    },
+    {
+      "id": "img001",
+      "type": "image",
+      "src": "data/volumes/GA279/images/279-T21.webp",
+      "caption": {
+        "ko": "도판: 279-T21",
+        "en": "279-T21",
+        "de": "279-T21"
+      }
+    },
+    {
+      "id": "p025",
+      "type": "paragraph",
+      "ko": "이제 자기들이 찬밥 신세를 당하고 있다고 벌써부터 생각하고 있을 다른 분들에게로 넘어가겠습니다. 보십시오, 여기 사유하는 인간으로부터 자신의 균형을 찾는 인간 쪽으로 오다 보면, 그 둘 사이에 우리가 무언가를 숙고한 뒤 사유로부터 도달하게 되는 지점이 놓여 있습니다. 사유로부터 어디에 도달하게 됩니까? 결단(Entschluss)입니다. 여기에 결단이 있습니다. 따라서 레지 포어베크는 ‘결단’, 곧 현실 속으로 실현되고자 하는 사유, 바로 결단입니다.",
+      "en": "Now let’s move on to the others, who already believe they are being neglected. So here we have—when you come from the thinking person to the person seeking balance—between the two lies that point to which one arrives from thinking after having reflected on something. Where does one arrive from thinking? To a decision. Here is the decision. So Resi Vorbeck is the “decision”—the thought that wants to be realized in reality, the decision.",
+      "de": "Jetzt gehen wir zu den anderen über, die schon glauben, dass sie stiefmütterlich behandelt werden. Da haben wir also hier, wenn Sie hier kommen, von dem denkenden Menschen zu dem sein Gleichgewicht suchenden Menschen kommen, so haben Sie zwischen beiden dasjenige, wo man vom Denken hinkommt, wenn man etwas bedacht hat. Wohin kommt man vom Denken? Zum Entschluss. Hier ist der Entschluss. Also Resi Vorbeck ist der «Entschluss», der Gedanke, der sich in die Wirklichkeit umsetzen will, der Entschluss.",
+      "marker": 25
+    },
+    {
+      "id": "p026",
+      "type": "paragraph",
+      "ko": "이제 이분에게로 오겠습니다. 몸짓만 보아도 여기에 실로 중요한 무언가가 놓여 있음을 아실 수 있습니다. 저것은 아직 사유일 뿐입니다. 그 사유가 매우 영리할 수는 있지만, 반드시 실현되는 것은 아닙니다. 심지어 결단에 이를 만큼 나아가지 못할 수도 있습니다. 그것은 사유이지만, 여전히 외부의 여건에 부딪혀 좌절할 수 있습니다. 바로 거기서 사유는 외부 여건들과 씨름합니다. 즉 사유와 세계의 대결(Auseinandersetzung)입니다. 이 몸짓을 한번 보십시오. 그러므로 여기에는 ‘사유와 세계의 대결’이 있습니다(젠프트).",
+      "en": "Now let’s turn to this one. You can tell from the gesture that something significant is actually at play here. That is merely the thought. It may be very clever, but it does not have to be realized. It does not even have to reach the point of becoming a decision. That is the thought; but it can still fail due to external circumstances. There it struggles with external circumstances: the confrontation of the thought with the world. Take a look at the gesture. Here, then, you have the “confrontation of the thought with the world” (Senft).",
+      "de": "Nun kommen wir zu diesem. Da sehen Sie ja der Geste an, dass eigentlich etwas Bedeutsames vorliegt. Das ist erst der Gedanke. Der mag sehr gescheit sein, aber er braucht nicht sich zu verwirklichen. Er braucht nicht einmal so weit zu kommen, dass er Entschluss wird. Das ist der Gedanke; der kann aber immer noch an den äußeren Verhältnissen scheitern. Da kämpft er mit den äußeren Verhältnissen: Auseinandersetzung des Gedankens mit der Welt. Sehen Sie sich einmal an die Geste. Hier haben Sie also die «Auseinandersetzung des Gedankens mit der Welt» (Senft).",
+      "marker": 26
+    },
+    {
+      "id": "p027",
+      "type": "paragraph",
+      "ko": "이러한 대결은 그다음에 온전한 인간 안에서 소화되어야 합니다. 세계와 먼저 대결을 거치고 난 뒤에야 비로소 균형 속에 서서 세계를 헤쳐 나가는 인간이 자신의 행위들을 수행할 수 있게 되는 것입니다.",
+      "en": "This process of coming to terms with the world must then be worked through by the whole person; only then will the person who is in balance and walking through the world be able to carry out his or her actions, once he or she has first come to terms with the world.",
+      "de": "Das muss dann im ganzen Menschen verarbeitet werden, diese Auseinandersetzung; dann wird eben der im Gleichgewicht befindliche Mensch, der durch die Welt geht, seine Taten ausführen können, wenn er sich erst auseinandergesetzt hat mit der Welt.",
+      "marker": 27
+    },
+    {
+      "id": "p028",
+      "type": "paragraph",
+      "ko": "이제 오성으로부터 반대쪽으로 가 보겠습니다. 거기에는 — 글쎄요, 사람이 하나의 사유를 품기 전에는 어떤 상태입니까? 그것은 오성으로 이끌려야 합니다. 하나의 사유를 품기 전에 우리는 사유의 전제를 저울질하는 과정을 거칩니다. 그러므로 여러분은 여기 이 몸짓(실바흐)에서 ‘사유의 전제를 저울질함’을 보시는 것입니다. 실바흐 양은 사유의 전제를 저울질하는 요소입니다.",
+      "en": "Now let’s move from the intellect to the other side. There we have—well, what is it like before one forms a thought? It is supposed to lead to the intellect. Before one forms a thought, we have the weighing of the premises of a thought. So you see here in this gesture (Schilbach) the “weighing of the premises of the thought.” Schilbach is the act of weighing the premises of the thought.",
+      "de": "Jetzt gehen wir vom Verstand nach der anderen Seite. Da haben wir — nun, wie ist’s denn, bevor man einen Gedanken fasst? Es soll ja zu dem Verstände führen. Bevor man einen Gedanken fasst, haben wir das Abwägen der Voraussetzung eines Gedankens. Also Sie sehen hier in dieser Geste (Schilbach) das «Abwägen der Voraussetzung des Gedankens». Schilbach ist das Abwägende der Voraussetzung des Gedankens.",
+      "marker": 28
+    },
+    {
+      "id": "p029",
+      "type": "paragraph",
+      "ko": "그런데 그다음에, 그러한 전제의 저울질은 도대체 어떻게 이루어지는 것입니까? 여기서 우리는 이제 올바른 의미에서 슈타인 부인을 주목해야 합니다. 그것은 어떻게 이루어집니까? 생각해 보십시오. 우리는 감정에서, 곧 열정에서 출발합니다. 이것이 바로 인지학회에서 그토록 아쉬워하는 ‘타오르는 열정’인데, 적어도 여기서는 이렇게 표현되고 있습니다. — 자비치 양에서 실바흐 양으로 가는 길 위에서, 차분한 저울질에 이르기 전에 먼저 이성적으로 냉정해짐이 찾아와야 합니다. 곧 ‘냉정해짐(Ernüchterung)’입니다. 자, 한번 보십시오. 여러분이 진정으로 편견 없이 느끼신다면, 이 몸짓에서 그것을 아주 잘 알아차리실 수 있을 것입니다.",
+      "en": "But then—how does such an assessment of the prerequisites actually come about? Here we must now truly take a close look at Mrs. Stein. How does this come about? Just think: we start from feeling, from enthusiasm. This is the “blazing enthusiasm” that is so sorely missed in the Anthroposophical Society, but now it is at least portrayed here. — Before one arrives at that calm weighing of options, on the path from Savitch to Schilbach, a rational sobering-up must first take place: “sobering-up.” Now see for yourself—if you feel truly unbiased, you can perceive this very clearly in her gesture.",
+      "de": "Dann aber — wie kommt denn solch ein Abwägen der Voraussetzung nun zustande? Da müssen wir in richtigem Sinne jetzt die Frau Stein ins Auge fassen. Wie kommt das zustande? Denken Sie nur, wir gehen vom Gefühl, von der Begeisterung aus. Das ist die «lodernde Begeisterung», die man in der Anthroposophischen Gesellschaft so sehr vermisst, aber nun wird sie wenigstens hier dargestellt. — Bevor man zu dem ruhigen Abwägen kommt, auf dem Wege von Savitch zu Schilbach, muss erst die vernünftige Ernüchterung eintreten: «Ernüchterung ». Nun sehen Sie einmal, das können Sie, wenn Sie richtig unbefangen fühlen, dieser Gebärde sehr gut anmerken.",
+      "marker": 29
+    },
+    {
+      "id": "p030",
+      "type": "paragraph",
+      "ko": "자, 이제 우리에게는 가슴에 자리한 ‘열정’이 있습니다. 이제 이쪽으로 오겠습니다. 이것은 아직 열정이 아닌 것, 아니 차라리 더 이상 열정이 아닌 것이라고 말해 둡시다. 열정이 이쪽 방향에서는 저울질이나 판단으로 넘어가는 것이 아니라, 행위로, 의지의 표현으로 넘어갑니다. 그 사이, 곧 열정과 의지 사이에는 우선 충동, 자기 자신 밖으로 나아가게 하는 ‘행위를 향한 충동(Antrieb zur Tat)’이 놓여 있습니다. 열정에 사로잡혀 있을 때 사람은 우선 타오르기만 합니다. 하지만 거기서 행위가 생겨나려면 하나의 임펄스, 곧 행위를 향한 충동이 일어나야 합니다. 따라서 우리는 키셀레프 부인에게서 바로 이 ‘행위를 향한 충동’을 보게 됩니다.",
+      "en": "Now we have this “enthusiasm” that resides in our hearts. Now we come to this point. This is not yet enthusiasm—or rather, let us say, it is no longer enthusiasm—but enthusiasm, at this stage, does not turn into deliberation or judgment; instead, it turns into action, into the expression of the will. First, there lies something in between: between enthusiasm and the will lies the impulse—the impulse to act—that drives one to step outside oneself. When one is enthusiastic, one merely blazes for the time being. But when action is to follow, an impulse—a drive toward action—must arise. We must therefore see in Ms. Kisseleff this “drive toward action.”",
+      "de": "Nun haben wir dann die «Begeisterung», die in der Brust sitzt. Nun kommen wir hierher. Das ist noch nicht die Begeisterung, oder vielmehr, sagen wir, nicht mehr die Begeisterung, sondern die Begeisterung geht nach dieser Seite nicht ins Abwägen, nicht ins Urteilen über, sondern sie geht in die Tat über, in den Willensausdruck. Da liegt zunächst dazwischen, zwischen der Begeisterung und dem Willen liegt zunächst der Antrieb, wo man aus sich herausgeht, der Antrieb zur Tat. Wenn man begeistert ist, lodert man vorläufig nur. Wenn aber dann die Tat werden soll, muss ein Impuls, ein Antrieb zur Tat entstehen. Wir haben also dann in Frau Kisseleff zu sehen den «Antrieb zur Tat».",
+      "marker": 30
+    },
+    {
+      "id": "p031",
+      "type": "paragraph",
+      "ko": "이제 더 나아가 보겠습니다. 그다음에 어떤 일이 일어나는지 보십시오. 보시다시피 여기서는 이미 온전한 인간이 첫째로 자신이 그 행위를 기어코 해낼 것이라고 확신하고 있으며(주바뉴크 양) — 거의 나폴레옹이 서 있는 것 같지 않습니까 — 그뿐만 아니라 다리에도 이미 능숙함이 표현되어, 다른 사람들처럼 서 있는 것이 아니라 두 발을 단단히 딛고 서 있습니다. 배 위의 제독들이 언제나 저렇게 서 있는 것을 보실 수 있을 것입니다. 저는 여러분께도 일반적으로 배 위를 걸을 때는 항상 저렇게 걸으시라고 권해 드립니다. 그러면 흔들림을 덜 타게 되어 뱃멀미도 쉽게 나지 않을 것입니다. 이것은 단순한 충동이 아니라 행위할 수 있는 능력입니다. 그러므로 여기에는 이미 ‘행위 능력(Fähigkeit zur Tat)’이 있습니다.",
+      "en": "Now let’s move on. Look at what happens next. You see, here the person is already, first of all, convinced that he will indeed carry out the act (Miss Dziubanjuk)—he’s standing there almost like Napoleon—but he also displays a certain agility in his legs, standing not like the others, but planted firmly on his feet. You’ll always see admirals standing like that on ships. I advise you, in general, whenever you walk on a ship, to always walk this way; you’ll then be less affected by the rocking and won’t get seasick as easily. This isn’t just drive, but the “capacity for action.” So here we already have the “capacity for action.”",
+      "de": "Nun gehen wir weiter. Sehen Sie sich an, was dann wird. Sie sehen, hier ist schon der ganze Mensch erstens einmal überzeugt, dass er die Tat doch tun wird (Fräulein Dziubanjuk) — es steht ja fast Napoleon da —, aber außerdem schon Geschicklichkeit ausdrückend in den Beinen, dass er nicht wie die anderen steht, sondern fest sich hinstellt. Admirale werden Sie auf den Schiffen immer so stehen sehen. Ich rate Ihnen überhaupt, wenn Sie auf einem Schiffe gehen, immer so zu gehen, Sie werden dann das Schaukeln nicht so stark mitmachen und die Seekrankheit nicht so leicht kriegen. Das ist nicht bloß der Antrieb, sondern die Fähigkeit zur Tat. Also hier haben wir die «Fähigkeit zur Tat» bereits.",
+      "marker": 31
+    },
+    {
+      "id": "p032",
+      "type": "paragraph",
+      "ko": "그리고 이제 지몬스 양에게서 우리는 행위 그 자체를 보게 됩니다.",
+      "en": "And now, in Miss Simons, we have the crime itself.",
+      "de": "Und jetzt haben wir in Fräulein Simons die Tat selber.",
+      "marker": 32
+    },
+    {
+      "id": "p033",
+      "type": "paragraph",
+      "ko": "그런데 이제 다시 저쪽으로 넘어갑니다. 행위가 완수되면, 그 행위를 통해 인간 바깥에 놓이게 되는 것은 무엇입니까? 보십시오, 인간은 세계 안에 서 있습니다. 그는 그 행위를 통해 이루어진 것을 바라봅니다. 그것은 더 이상 행위만이 아닙니다. 그는 이미 그 행위로부터 물러나와 그것을 바라볼 수 있습니다. 그것은 이미 사건(Ereignis), 곧 사실 — 그를 통해, 그의 행위를 통해 일어난 사건인 것입니다. 그러므로 여기에 ‘사건’이 있습니다(바라발레).",
+      "en": "But now we move on. Once the deed is done, what then lies outside of the person as a result of the deed? You see, the person stands within the world. He looks toward that which has come into being through the deed. It is no longer the act alone. He has already moved away from the act; he can already look at it—it is already the event, the fact—the event that took place through him, that took place through his act. — So we have the “event” (Baravalle).",
+      "de": "Jetzt geht es aber weiter herüber. Wenn die Tat vollbracht wird, was liegt denn dann durch die Tat außerhalb des Menschen? Sie sehen, der Mensch steht in der Welt drinnen. Er sieht auf dasjenige hin, was durch die Tat geworden ist. Es ist nicht mehr die Tat allein. Er ist schon weggegangen von der Tat, er kann sie schon anschauen, es ist schon das Ereignis, die Tatsache — das Ereignis, das durch ihn geschehen ist, das durch seine Tat geschehen ist. — Wir haben also das «Ereignis» (Baravalle).",
+      "marker": 33
+    },
+    {
+      "id": "p034",
+      "type": "paragraph",
+      "ko": "그리고 이제 더 나아가 보겠습니다 — 포초 부인입니다. 보십시오, 포초 부인이 서 있는 모습을 보면 그 사건이 그녀 자신에게 깊은 인상을 남겼음을 알아보실 수 있습니다. 그녀가 그 사건을 일으켰고, 그 사건이 그녀에게 인상을 남겼으며, 그 사건은 이제 운명이 되었습니다. 그러므로 우리는 이렇게 말할 수 있습니다. ‘사건이 운명이 되었다.’",
+      "en": "And now let’s move on—Ms. Pozzo. Look, she’s standing there; you can see that the event has made an impression on her. She brought about the event; the event has made an impression on her; the event has become her fate. So we can say: “The event has become fate.”",
+      "de": "Und jetzt gehen wir weiter — Frau Pozzo. Sehen Sie, sie steht da, dass Sie ihr ansehen können das Ereignis hat auf sie selber einen Eindruck gemacht. Sie hat das Ereignis getan, das Ereignis hat auf sie einen Eindruck gemacht, es ist zum Schicksal geworden das Ereignis. Wir können also sagen: «Das Ereignis ist zum Schicksal geworden».",
+      "marker": 34
+    },
+    {
+      "id": "p035",
+      "type": "paragraph",
+      "ko": "이제 우리는 인간을 그 구성 요소들에 따라 사방으로 온전히 다 살펴보아 운명에까지 이르렀습니다. 보시다시피 인간을 열두 개의 요소로 표현할 수 있으며, 이 열두 요소에 상응하는 몸짓들을 충분히 찾아낼 수 있습니다.",
+      "en": "Now, through these elements, we have fully explored the human being in all its aspects; it has become destiny. As you can see, one can represent the human being through twelve elements and can certainly find gestures that correspond to these twelve elements.",
+      "de": "Nun haben wir in seinen Elementen den Menschen ringsherum erschöpft, zum Schicksal geworden. Sie sehen, man kann den Menschen in zwölf Elementen darstellen und kann durchaus Gesten finden, welche diesen zwölf Elementen entsprechen.",
+      "marker": 35
+    },
+    {
+      "id": "p036",
+      "type": "paragraph",
+      "ko": "그런데 이제 일곱 명의 오이리트미스트가 더 필요합니다. 앞으로 나와 주십시오. 마드모아젤 리우에, 부가예프 부인, 빌케 양, 뢰를레 양, 퓌츠 양, 헨젤 양, 도나트 양. 여기서부터 시작하겠습니다(리우에). 두 팔을 뻗으십시오. 오른팔은 앞으로, 왼팔은 뒤로 뻗으십시오. 모두 지시를 받고 난 뒤에 실행하게 될 것입니다. 이제 이 몸짓을 수행하셔야 합니다 — 앞쪽 팔은 이렇게, 뒤쪽 팔은 이렇게 동시에(서로 반대 방향으로 돌리며) 움직이십시오. 이렇게 해서 저는 다시 첫 번째 분을 여러분 앞에 세워 드렸습니다. 이분은 이제 단순한 자세가 아니라 운동의 몸짓을 지니고 있습니다. 그리고 이 운동의 몸짓을 취해 보면, 이것이야말로 우리가 ‘온전한 인간의 표현’으로 사용할 수 있는 몸짓입니다. 온전한 인간이 자신을 드러내고 있습니다.",
+      "en": "But now I still need seven eurythmists. Please come forward: Mademoiselle Rihouët, Mrs. Bugaieff, Miss Wilke, Miss Röhrle, Miss Pütz, Miss Hensel, Miss Donath. Let’s start here (Rihouët): Stretch out your arms—the right arm forward, the left arm backward. You’ll only perform this once everyone has received their instructions. Now you must execute this gesture—with the front arm like this, and the back arm like that, at the same time (rotating in opposite directions). So I have once again placed the first one in front of you, who now has not merely a posture but a gesture of movement. And when you take this gesture of movement, it is precisely this that we can use as the “expression of the whole human being.” The whole human being asserts itself.",
+      "de": "Nun brauche ich aber noch sieben Eurythmisten. Kommen Sie einmal: Mademoiselle Rihouët, Frau Bugaieff, Fräulein Wilke, Fräulein Röhrle, Fräulein Pütz, Fräulein Hensel, Fräulein Donath. Fangen wir hier an (Rihouët): Strecken Sie die Arme aus, den rechten Arm nach vorne, den linken nach hinten. Jetzt werden Sie das erst dann durchführen, wenn alle ihre Anweisungen bekommen haben. Jetzt müssen Sie diese Gebärde ausführen — mit dem vorderen Arm so, mit dem hinteren so zugleich (in entgegengesetzter Richtung drehen). So habe ich wiederum zunächst die Erste vor Sie hingestellt, die nun nicht bloß eine Haltung hat, sondern die eine Bewegungsgeste hat. Und wenn Sie diese Bewegungsgeste nehmen, so ist sie diese, die wir brauchen können als der «Ausdruck des ganzen Menschen». Der ganze Mensch macht sich geltend.",
+      "marker": 36
+    },
+    {
+      "id": "p037",
+      "type": "paragraph",
+      "ko": "이제 왼팔은 뒤로, 오른팔은 앞으로 [뻗은 채], 앞쪽 팔은 가만히 두고 왼팔을 원형으로 돌리십시오(부가예프 부인). 이렇게 해서 두 번째 분을 여러분 앞에 세워 드렸습니다. 이것은 인간 안에서 사랑하며 헌신하는 본질에 속한 모든 것의 표현입니다. 곧 ‘사랑하며 헌신하는 본질’입니다.",
+      "en": "Now: Left arm back, right arm [extended] forward; rotate the left arm in a circle while keeping the front arm still (Mrs. Bugaieff). So we have placed the Second in front of you. This is the expression of everything that is loving and self-sacrificing in human nature. In other words: “loving, self-sacrificing nature.”",
+      "de": "Jetzt: Linker Arm nach hinten, rechter Arm [gestreckt] nach vorn, den linken Arm drehen Sie im Kreise, der vordere bleibt ruhig (Frau Bugaieff). Also haben wir die Zweite vor Sie hingestellt. Das ist der Ausdruck für alles dasjenige, was im Menschen liebender, hingehender Wesenheit ist. Also: «liebende, hingebende Wesenheit».",
+      "marker": 37
+    },
+    {
+      "id": "p038",
+      "type": "paragraph",
+      "ko": "이제 빌케 양 차례입니다. 오른팔은 앞으로, 왼팔은 뒤로 [뻗어 유지한 채], 오른팔을 원형으로 돌리십시오. 그러니까 이것은 방금 전 몸짓의 정반대입니다. 사랑하며 다가가는 본질의 사랑스러운 방식에 대한 정반대입니다. 저 다른 쪽은 곧 ‘이기적인 본질’입니다.",
+      "en": "Now comes Miss Wilke: right arm forward, left arm back [held outstretched], rotate the right arm in a circle. So this is the exact opposite of that [the previous gesture]. That is the opposite of it—the loving, reaching-out manner of the loving being. The other one is the “egoistic being.”",
+      "de": "Jetzt kommt Fräulein Wilke: Rechter Arm nach vorn, linker Arm nach hinten [gestreckt halten], den rechten Arm im Kreise drehen. Also das ist der gerade Gegensatz von dieser [der vorhergehenden Geste]. Das ist der Gegensatz davon — die liebende, hingehende Art der liebenden Wesenheit. Das, das andere, ist die «egoistische Wesenheit».",
+      "marker": 38
+    },
+    {
+      "id": "p039",
+      "type": "paragraph",
+      "ko": "헨젤 양, 두 팔을 이렇게 앞으로 뻗어 두 아래팔을 서로 교차시키십시오. 이것은 그대로 고요히 머무르는 몸짓입니다. 이것은 인간 안에서 창조하는 모든 것, 곧 ‘창조적 능력’입니다.",
+      "en": "Miss Hensel: Stretch your arms out like this, and cross your forearms over each other. That is the gesture that remains still. That is everything that constitutes the creative aspect of a person—the “creative ability.”",
+      "de": "Fräulein Hensel: Strecken Sie die Arme so vor, kreuzen Sie die Unterarme übereinander. Das ist die Geste, die dann ruhig bleibt. Das ist alles dasjenige, was das Schaffende im Menschen ist, «schaffende Fähigkeit».",
+      "marker": 39
+    },
+    {
+      "id": "p040",
+      "type": "paragraph",
+      "ko": "이제 도나트 양에게로 오겠습니다. 두 팔을 앞으로 들고, 손가락을 안으로 오므린 다음, 몸으로 위아래로 흔드는 동작을 수행하셔야 합니다. 여기에는 공격적인 것을 의미하는 인간의 특성, 곧 ‘공격적 능력’이 있습니다. 따라서 도나트 양은 공격적인 존재입니다.",
+      "en": "Now let’s turn to Miss Donath: You must hold your arms out in front of you, tuck your fingers in, and then move your body up and down in a rocking motion. This brings us to this human characteristic, which signifies aggression—that is, the “aggressive capacity.” Miss Donath, then, is the aggressive one.",
+      "de": "Jetzt kommen wir zu Fräulein Donath: Sie müssen die Arme vorhalten, die Finger einziehen und mit dem Körper dann die Bewegung ausführen, auf und ab wiegen. Da haben wir dann diese Eigenschaft des Menschen, die da bedeutet das Aggressive, also die «aggressive Fähigkeit». Fräulein Donath ist also die Aggressive.",
+      "marker": 40
+    },
+    {
+      "id": "p041",
+      "type": "paragraph",
+      "ko": "뢰를레 양, 왼팔은 [구부린 채] 가만히 두고, 오른팔로 그 주위를 돌리십시오. 사람들에게 이렇게 분명히 보여 주십시오. 그러면 여기에는 아직 공격적 능력이 아니라 ‘지혜를 작용시키는 활동’이 나타나게 됩니다.",
+      "en": "Miss Röhrle: Keep your left arm still [bent], and rotate it with your right. This is how you make it clear to people: So here we still do not have the aggressive ability, but rather the “wisdom-inducing activity.”",
+      "de": "Fräulein Röhrle: Den linken Arm ruhig [gebeugt] halten, mit dem rechten darum drehen. So machen Sie den Leuten klar: Dann haben wir hier also noch jetzt nicht die aggressive Fähigkeit, sondern die «weisheitwirkende Tätigkeit».",
+      "marker": 41
+    },
+    {
+      "id": "p042",
+      "type": "paragraph",
+      "ko": "그리고 이제 마지막 분입니다(퓌츠 양). 두 손을 여기 이마에 대되 약간 겹쳐 놓고, 위로 미끄러져 올라갔다가 다시 아래로, 다시 위로, 다시 아래로 미끄러지게 하십시오. 운동의 몸짓을 해 주십시오. 그러면 여기 안에는 깊은 사색(Tiefsinn), 곧 자기 내면으로 닫혀 집중된 상태를 표현하는 모든 것이 담기게 됩니다. 저는 이를 ‘깊은 사색’이라 부르겠습니다.",
+      "en": "And now the last one (Miss Pütz): Place your hands here on your forehead, but slightly one on top of the other; let them glide up, then down again, up again, and down. Make the gesture of movement. Then we have here within us everything that expresses profundity, self-containment—I’ll call it “profundity.”",
+      "de": "Und jetzt noch die letzte (Fräulein Pütz): Machen Sie hier die Hände an die Stirne, aber etwas übereinander; lassen Sie sie hinauf-, wieder hinabgleiten, wieder hinauf, herab. Machen Sie die Bewegungsgeste. Dann haben wir hier drinnen alles dasjenige, was Tiefsinn ist zum Ausdruck bringend, In-sich-Geschlossenheit, «Tiefsinn» will ich’s nennen.",
+      "marker": 42
+    },
+    {
+      "id": "p043",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 우리는 이렇게 큰 원을 하나 세웠고 작은 원을 하나 세웠습니다. 바깥쪽의 큰 원에는 자세와 형태를 표현하는 바깥쪽의 열두 인물이 있습니다. 여기 [안쪽 원에는] 운동을 표현하는 일곱 인물이 있는데, 다만 그중 한 사람만은 예외적으로 역시 형태만을 표현합니다. 즉 정지에 이른 운동을 표현하는 것입니다. 여기에는 일곱 명이 있습니다. 자, 이 형태들이 동시에 여기 서 있을 때 어떠한 조화가 생겨나는지 한번 보십시오. 안쪽 사람들은 각자에게 속한 운동을 행하고, 바깥쪽 사람들은 자신들의 형태를 취합니다.",
+      "en": "Now you see, we have drawn a large circle and a small circle; in the outer, large circle, we have the twelve outer figures, which express postures and forms. Here [in the inner circle] we have seven figures that [express] movements, with the exception of one, which expresses only a form—namely, movement that has come to rest. Here we have seven. Now take a look at the harmony that arises when these forms are all present at once. The inner figures perform the movements that belong to them, while the outer figures express their forms.",
+      "de": "Nun sehen Sie, wir haben also einen großen Kreis aufgestellt, haben einen kleinen Kreis aufgestellt, haben in dem äußeren, großen Kreis die äußeren zwölf Gestalten, welche Haltungen, Formen zum Ausdruck bringen. Hier haben wir [im inneren Kreis] sieben Gestalten, welche Bewegungen [zum Ausdruck bringen], nur mit Ausnahme der einen, welche auch nur eine Form zum Ausdruck bringt, nämlich die zur Ruhe gekommene Bewegung. Hier haben wir sieben. Nun sehen Sie sich einmal an, wenn hier die Formen zugleich dastehen, was das für eine Harmonie gibt. Die Inneren machen ihre Bewegung[en], die ihnen zugehören, die Äußeren machen ihre Formen.",
+      "marker": 43
+    },
+    {
+      "id": "p044",
+      "type": "paragraph",
+      "ko": "이제 한 걸음 더 나아가 보겠습니다. 안쪽 사람들은 자신들의 운동을 행하고, 바깥쪽 사람들은 모두 자신들의 형태를 유지한 채 원형으로 왼쪽에서 오른쪽으로 이동합니다. 그 내내 안쪽 사람들은 계속해서 자신들의 운동을 행합니다. 보십시오, 이것은 실로 한 인간이 사방에서 세계를 바라보며 자신의 모든 능력을 움직임 속에 두는 것과 같습니다.",
+      "en": "But now let’s go further. The inner ones perform their movements; the outer ones all move in a circle from left to right, maintaining their forms. Throughout this entire time, the others continue their movements. You see, this is actually like a person looking at the world from all sides, putting all their abilities into motion.",
+      "de": "Jetzt aber noch weiter. Die Inneren machen ihre Bewegungen; die Äußeren bewegen sich alle von links nach rechts im Kreise, indem sie ihre Formen halten. Während der ganzen Zeit machen die anderen ihre Bewegungen. Sehen Sie, das ist eigentlich, wie wenn ein Mensch sich die Welt von allen Seiten anschaut, alle seine Fähigkeiten in Bewegung bringt.",
+      "marker": 44
+    },
+    {
+      "id": "p045",
+      "type": "paragraph",
+      "ko": "이제 바깥쪽 원의 여러분은 다시 각자의 형태를 취해 서 주십시오. — 한 가지 짚어 두고 싶은 것은, 오이리트미에서 왼쪽에서 오른쪽으로 간다고 할 때는 사실 반대 방향을 의미하며, 또 반대로 말하자면 왼쪽에서 오른쪽이라는 것입니다. 방금 여러분은 오른쪽에서 왼쪽으로 도셨지만, 상관없습니다. — 바깥쪽 원은 적당한 속도로 왼쪽에서 오른쪽으로 움직이고, 안쪽 원은 자신들의 몸짓을 행하면서 바깥쪽 원보다 더 빠른 속도로 원을 그리며 [역시 왼쪽에서 오른쪽으로] 움직입니다. 즉 안쪽 원은 빠르게 돌며 춤추고, 바깥쪽 원은 더 천천히 춤추는 것입니다.",
+      "en": "Now take your places again in your forms in the outer circle. — I just want to point out that in eurythmy, what is described as moving from left to right is actually meant in the opposite direction, and vice versa—I would say it is from left to right. You did it from right to left, but that doesn’t matter. — The outer circle moves from left to right at a moderate speed; the inner circle performs its gestures, moving [also from left to right] in a circle at a faster speed than the outer circle. So the inner circle dances quickly around, while the outer circle dances more slowly.",
+      "de": "Nun stellen Sie sich wieder auf in Ihren Formen im äußeren Kreis. — Ich mache nur darauf aufmerksam, dass in der Eurythmie das, was von links nach rechts ist, umgekehrt gemeint ist, und wieder umgekehrt, ich möchte sagen von links nach rechts ist. Man hat’s von rechts nach links gemacht, aber das macht nichts. — Der äußere Kreis bewegt sich von links nach rechts mit mäßiger Geschwindigkeit; der innere Kreis macht seine Gesten, bewegt sich [auch von links nach rechts] aber mit größerer Geschwindigkeit herum im Kreis als der äußere. Der innere Kreis also tanzt schnell herum, der äußere Kreis tanzt langsamer.",
+      "marker": 45
+    },
+    {
+      "id": "p046",
+      "type": "paragraph",
+      "ko": "자, 이제 그 안에서 몸짓들을 행해 보십시오. 저 전체의 조화를 한번 바라보십시오. 보시다시피 여기서 하나의 가능성이 추구되고 있습니다. 우리가 온전한 인간을 고려할 때, 유기체로부터 운동과 형태의 가능성들을 끌어내는 첫 번째 요소를 얻게 되는 것입니다. 우리는 실제로 이제 이러한 요소로부터 형태 가능성들과 운동 가능성들이 어떻게 점차 전개될 수 있는지를 보게 될 것입니다.",
+      "en": "And now make the gestures within it. Look at the overall harmony there. So you see, a possibility is being sought here. We have the first element of drawing out possibilities of movement and form from the organism when we take the whole person into account. We will see, in fact, how the possibilities of form and movement can now be gradually developed from this element.",
+      "de": "Und nun machen Sie die Gesten darinnen. Sehen Sie sich die ganze Harmonie da an. Sie sehen also, hier ist eine Möglichkeit angestrebt. Wir haben das erste Element des Herausholens von Bewegungs- und Formmöglichkeiten aus dem Organismus, wenn wir den ganzen Menschen dabei berücksichtigen. Wir werden sehen nämlich, wie sich nunmehr die Formmöglichkeiten und die Bewegungsmöglichkeiten aus diesem Elemente allmählich entwickeln lassen.",
+      "marker": 46
+    },
+    {
+      "id": "p047",
+      "type": "paragraph",
+      "ko": "보십시오, 인간은 결코 오늘날의 과학이 알고 받아들이는 힘들에 의해서만 자라난 것이 아니라, 온 우주 전체로부터 자라난 존재입니다. 그러므로 인간은 오직 온 우주 전체와의 연관 속에서 파악할 때에만 참으로 이해될 수 있습니다. 그리고 우리가 방금 본 것을 취해 찬찬히 들여다보면, 그것은 말하자면 인간이 자신의 다양한 능력과 본질 구성체, 그리고 힘들로 나누어져 펼쳐진 모습입니다.",
+      "en": "You see, human beings have truly not evolved solely from those forces known and accepted by modern science, but rather from the entire universe, and one can only understand them if one truly understands them in the context of the entire universe. And if one takes what we have just seen and examines it carefully, it is, in a sense, the human being broken down into his various abilities, constitutional elements, and forces.",
+      "de": "Sehen Sie, der Mensch ist ja wahrhaftig nicht bloß aus jenen Kräften heraus erwachsen, welche von der heutigen Wissenschaft gekannt und angenommen werden, sondern der Mensch ist aus dem ganzen Weltenall heraus erwachsen, und man versteht ihn nur, wenn man ihn aus dem ganzen Weltenall heraus wirklich versteht. Und wenn man das, was wir jetzt gesehen haben, nimmt, es ordentlich sich anschaut, dann ist’s gewissermaßen der Mensch, aufgeteilt in seine verschiedenen Fähigkeiten, Wesensglieder und Kräfte.",
+      "marker": 47
+    },
+    {
+      "id": "p048",
+      "type": "paragraph",
+      "ko": "그런데 인간은 이미 바깥 세계에서 자신의 다양한 본질 구성체들로 나누어져 존재합니다. 그것이 바로 동물들입니다. 인간은 가장 주요한 동물들의 모든 능력을 자기 안에 지니고 있습니다. 그것들은 인간 안에서 균형을 이루고 있으며, 말하자면 하나의 더 높은 종합으로 결합되어 있습니다.",
+      "en": "But human beings are already divided into their various constituent elements out in the world. These are, in fact, the animals. Human beings possess within themselves all the abilities of the most important animals. These abilities are balanced within them. In a sense, they are fused into a higher synthesis.",
+      "de": "Aber der Mensch ist schon draußen in der Welt aufgeteilt in seine verschiedenen Wesensglieder. Das sind nämlich die Tiere. Der Mensch hat alle Fähigkeiten der hauptsächlichsten Tiere in sich tragend. Sie sind ausgeglichen in ihm. Sie sind gewissermaßen zu einer höheren Synthese zusammengefügt.",
+      "marker": 48
+    },
+    {
+      "id": "p049",
+      "type": "paragraph",
+      "ko": "그리하여 우리는 우선 네 가지 주요 동물을 갖게 됩니다. 여기에 열정, 곧 가슴의 요소가 있습니다(자비치 양). 사자(Löwe)는 여러분이 저 상응하는 몸짓을 통해 보신 바로 그것을 자신의 특징으로서 일면적으로 지니고 있습니다.",
+      "en": "And so, first of all, we have the four main animals. Here we have enthusiasm, the chest element (Miss Savitch). The lion embodies, on one side, as its defining characteristic, that which you express through the corresponding gesture.",
+      "de": "Und so haben wir zunächst die vier Haupttiere. Hier haben wir Begeisterung, Brustelement (Fräulein Savitch). Der Löwe, der trägt einseitig als seine Charakteristik dasjenige an sich, was Sie durch die entsprechende Gebärde haben.",
+      "marker": 49
+    },
+    {
+      "id": "p050",
+      "type": "paragraph",
+      "ko": "계속해 보겠습니다. 여기 서 계신 분(지몬스 양) — 그렇습니다, 체격이 그리 잘 맞지는 않는다고 제가 말씀드렸지요 — 여기에는 외부의 행위, 곧 의지의 영향 아래 있는 것으로 바깥 세계에 일면적으로 실현된 요소가 있습니다. 바로 황소(Stier)입니다.",
+      "en": "Continuing: Here stood (Miss Simons)—yes, I did say that something wasn’t quite right with her stature—there is that element which is then realized one-sidedly on the outside in that which is under the influence of external action, of the will: Taurus.",
+      "de": "Weiter: Hier stand (Fräulein Simons) — ja ich sagte wohl, es stimmte nicht recht mit der Statur — da ist dasjenige Element, was dann einseitig draußen realisiert ist in demjenigen, was unter dem Eindruck des äußeren Tuns steht, des Willens steht: der Stier.",
+      "marker": 50
+    },
+    {
+      "id": "p051",
+      "type": "paragraph",
+      "ko": "그다음 여기(데 야거)에는 체험이고 행위인 것을 온전한 인간 안에서 소화해 내려는 요소가 있습니다. 여러분도 그것을 알아보셨을 것입니다. 이것은 마치 에테르체가 물질체의 지체들을 하나로 묶어 주듯이 모든 개별적인 것들을 하나로 종합하는 요소입니다. 옛날에는 에테르 존재를 물의 존재라고도 불렀습니다. 사실 여기에는 ‘에테르 인간(Äthermensch)’이라고 적어야 할 것입니다. 그런데 이를 ‘물사람(Wassermensch)’이라고 불렀습니다. 그것이 오래된 명칭에 따른 것입니다. 그러므로 저는 여기 마음 놓고 ‘물병자리(Wassermann, 물사람)’라고 적을 수 있습니다. 여러분도 아시다시피 그것이 바로 에테르 인간입니다.",
+      "en": "Here (de Jaager) you have that which seeks to integrate into the whole human being that which is experience, that which is action. You have observed this. This is what brings all the details together, just as the etheric body brings together the limbs of the physical body. In the past, the etheric being was also called a water being. One should actually write here: the etheric human. Well, that was called the water human. That is according to an old designation. I can therefore safely write here: water man. You know, that is the etheric human.",
+      "de": "Sie haben dann hier (de Jaager) dasjenige, was da sucht im ganzen Menschen zu verarbeiten dasjenige, was Erlebnis, was Tat ist. Sie haben das dem angesehen. Das ist, was alle die Einzelheiten zusammenfasst, wie der ätherische Leib die Glieder des physischen Leibes zusammenfasst. Früher hat man das Ätherwesen auch Wasserwesen genannt. Man müsste hierher schreiben eigentlich: der Äthermensch. Nun, das hat man den Wassermenschen genannt. Das ist nach einer alten Bezeichnung. Ich kann daher ruhig herschreiben: Wassermann. Sie wissen, das ist der Äthermensch.",
+      "marker": 51
+    },
+    {
+      "id": "p052",
+      "type": "paragraph",
+      "ko": "그다음에 영리함의 매력, 깊은 인상을 주는 요소가 있었습니다(슈르만 부인). 그런데 여기서 전승은 엄청난 어리석음을 저질렀습니다. 진실로 여기서 문제 되는 것은 머리 조직의 가장 깊은 내면과 연관된 모든 것입니다. 그러므로 저는 사실 여기 ‘독수리(Adler)’라고 적어야 합니다. 하지만 독수리를 전갈과 혼동한 일은 아마도 비교적 후대에 생겨났을 것입니다. 그러므로 여기서 우리는 사실 독수리를 떠올려야 합니다. 그러나 오늘날 그것은 일반적으로 ‘전갈(Skorpion)’이라 불립니다. 사람들이 점차 오성을 자신을 찌르는 무언가로 여기게 되었다고 말하려는 것은 아닙니다.",
+      "en": "Then there was the allure of cleverness, that which makes an impression (Mrs. Schuurman). Tradition has made some huge mistakes here. In truth, this refers to everything connected with the innermost core of the head’s organization. So I should actually write “eagle” here. But this confusion of the eagle with the scorpion probably arose at a relatively late stage. So one should actually think of the eagle here. Today, however, it is generally referred to as a scorpion. I do not mean to say that people have gradually come to regard the intellect as something that stings them.",
+      "de": "Dann hatten wir den Reiz der Gescheitheit, dasjenige, was Eindruck macht (Frau Schuurman). Da hat die Tradition nun riesige Dummheiten gemacht. In Wahrheit handelt es sich da um alles dasjenige, was mit dem Innersten der Kopforganisation zusammenhängt. Sodass ich eigentlich hierher schreiben müsste: Adler. Aber wahrscheinlich ist diese Verwechslung des Adlers mit dem Skorpion in verhältnismäßig später Zeit entstanden. Man hat sich hier also eigentlich den Adler zu denken. Es wird aber heute das allgemein als Skorpion bezeichnet. Ich will nicht sagen, dass die Leute allmählich den Verstand als etwas ansehen gelernt haben, was sie sticht.",
+      "marker": 52
+    },
+    {
+      "id": "p053",
+      "type": "paragraph",
+      "ko": "자, 보시다시피 여기에 인간의 가장 주요한 특성들이 있습니다. 나머지 것들은 그 사이에 놓여 있습니다. 왜냐하면 열정이 곧바로 행위로 넘어가는 것이 아니기 때문입니다. 나머지 것들이 그 사이에 놓여 있습니다. 충동이 여기에 있었습니다. 우리가 열정에서 행위로 넘어가며 자기 자신 밖으로 나아가는 이 충동은 인간에게서 흉곽의 느낌으로 구현됩니다. 고대의 생리학 언어에서는 흉곽을 ‘게(der Krebs)’라고 불렀습니다. 그래서 저도 여기에 ‘게(Krebs)’라는 표현을 적을 수 있습니다. 고대 동물학에서 ‘게’란 오늘날 우리가 아는 게들만을 뜻한 것이 아니라, 흉곽이 유난히 강하게 발달한 모든 동물을 가리켰습니다. 원래 그것들이 게였습니다. 흉곽이 강하게 발달한 것은 모두 게였던 것입니다.",
+      "en": "Well, you see, there you have the most fundamental characteristics of human beings. The rest lies in between, for enthusiasm does not immediately turn into action; the rest lies in between. The impulse was here. This impulse, where we transition from enthusiasm to action, where we step outside of ourselves—this is embodied in human beings through the sensation in the chest. In ancient physiological terminology, the thorax was called “the crab.” That is why I can also use the term “crab” here. In ancient zoology, “crabs” were not merely the crabs we know today, but all animals that had a particularly well-developed thorax. Those were originally crabs. Anything with a well-developed thorax was a crab.",
+      "de": "Nun, sehen Sie, da haben Sie die hauptsächlichsten Eigenschaften des Menschen. Das andere liegt dazwischen, denn nicht gleich geht die Begeisterung über in die Tat; das andere liegt dazwischen. Der Antrieb war hier. Dieser Antrieb, wo wir übergehen von der Begeisterung in die Tat hinüber, wo wir aus uns herausgehen, das ist am Menschen verkörpert durch das Fühlen des Brustkorbes. Der Brustkorb hat in der alten physiologischen Sprache «der Krebs» geheißen. Daher kann ich hier auch den Ausdruck Krebs herschreiben. Krebse waren in der alten Zoologie nicht bloß unsere heutigen Krebse, sondern all die Tiere, die einen besonders stark ausgebildeten Brustkorb hatten. Das waren Krebse ursprünglich. Alles, was einen stark ausgebildeten Brustkorb hat, war ein Krebs.",
+      "marker": 53
+    },
+    {
+      "id": "p054",
+      "type": "paragraph",
+      "ko": "행위로 나아가려 한다면 제대로 [붙잡고] 자신의 양쪽 반신, 곧 서로 조화를 이루어야 하는 왼쪽 인간과 오른쪽 인간을 제대로 움직이게 해야 합니다. 우리는 동물들이 왼쪽 반신과 오른쪽 반신을 끊임없이 대칭적으로 조화시켜야 하는 동물적 특성들을 바라봅니다. 어떤 동물들은 특히 달릴 때부터 그렇게 해야 합니다. 바로 ‘쌍둥이(Zwillinge)’입니다.",
+      "en": "If one wants to take action, one must [reach out] properly, set both halves of one’s body in motion properly—the left and right sides of oneself, which must be in harmony—and set them in motion. We look to those animal characteristics where the animals must continuously bring their left and right halves of the body into symmetrical harmony. Certain animals must do this especially while running: twins.",
+      "de": "Wenn man übergehen will zur Tat, muss man ordentlich [zugreifen], seine beiden Körperhälften ordentlich in Bewegung bringen, den linken und den rechten Menschen, die zusammenstimmen müssen, in Bewegung bringen. Wir sehen auf diejenigen Tiereigenschaften hin, wo die Tiere linke und rechte Körperhälfte symmetrisch fortwährend in Einklang zu bringen haben. Gewisse Tiere müssen das insbesondere schon beim Laufen tun: Zwillinge.",
+      "marker": 54
+    },
+    {
+      "id": "p055",
+      "type": "paragraph",
+      "ko": "저는 우리가 행위로 나아가고, 행위로부터 사건으로 나아간다고 말씀드렸습니다. 행위에서 사건으로의 이행을 찾을 때, 우리는 동물계에서 이를 가장 아름답게 상징하는 것으로 굽은 뿔을 가진 동물들을 발견합니다. 거기서 사건 쪽으로 나아가는 것입니다. 바로 ‘숫양(Widder)’입니다. 물론 그 전체 근거를 다 설명하려면 아주 많은 이야기를 해야 할 것입니다.",
+      "en": "I said that we move from the act to the event. When we seek the transition from the act to the event, we find in the animal kingdom—as the most beautiful symbol of this—those animals that have curved horns. There, it leads out into the event: the ram. Of course, I’d have to say a lot if I were to explain the whole rationale.",
+      "de": "Ich sagte, wir kommen heraus zur Tat, von der Tat zum Ereignis. Wenn wir den Übergang suchen von der Tat zum Ereignis, da finden wir im Tierreiche als schönstes Symbol dafür diejenigen Tiere, die gebogene Hörner haben. Da geht’s ins Ereignis hinaus: Widder. Natürlich müsste ich viel reden, wenn ich die ganze Rechtfertigung sagen würde.",
+      "marker": 55
+    },
+    {
+      "id": "p056",
+      "type": "paragraph",
+      "ko": "그런 다음 그것은 인간이 외부 세계와 완전히 뒤섞여 녹아드는 지점, 외부 세계로 넘어가 자신이 행한 것이 운명이 되는 지점으로 이어집니다. 거기서 인간은 마치 물속의 물고기처럼 도덕적인 요소 안에 살아갑니다. 물고기들이 물과 한데 어우러져 하나가 되듯, 인간은 자신의 운명과 함께 도덕적 외부 세계 안에 살아갑니다. 그러므로 ‘물고기(Fische)’입니다.",
+      "en": "Then it transitions into a state where the human being becomes completely indistinguishable from the external world, where he merges into the external world, where what he does becomes destiny. There, the human being lives within the moral realm just as fish live in water. Just as fish blend into the water, becoming one with it, so does the human being live with his or her destiny in the moral external world. In short: fish.",
+      "de": "Dann geht es über in das, wo der Mensch mit der Außenwelt ganz verschwimmt, wo er in die Außenwelt übergeht, wo dasjenige, was er tut, Schicksal wird. Da lebt der Mensch in dem Elemente des Moralischen drinnen wie die Fische im Wasser. Wie die Fische mit dem Wasser verschwimmen, mehr eins werden, so lebt der Mensch mit seinem Schicksal in der moralischen Außenwelt. Also: Fische.",
+      "marker": 56
+    },
+    {
+      "id": "p057",
+      "type": "paragraph",
+      "ko": "[이제 열정으로부터 반대쪽으로 나아가 보겠습니다.] 앞서 말씀드렸듯이, 여기 열정으로부터는 점차 차분한 사유 쪽으로 넘어와야 합니다. 타오르는 열정을 냉정하게 가라앉힐 때 그쪽으로 넘어오게 됩니다. 곧 냉정해짐, 타오르는 열정을 식히는 것입니다. 아직 불이 붙지 않은 채 차가워지는 요소가 동물계에 각인된 것을 옛사람들은 ‘처녀(Jungfrau)’라고 불렀습니다. 그리고 냉정해짐 뒤에는 차분한 저울질, 곧 신중한 숙고가 따릅니다. 바로 ‘천칭(Waage, 저울)’입니다. 모든 것을 숙고하는 동물들을 아득한 고대에는 ‘천칭’이라고 불렀습니다.",
+      "en": "[Now let us move on from the enthusiasm to the other side.] Now I have told you that here, from enthusiasm, we must gradually transition to calm thought. One makes this transition by tempering the blazing enthusiasm: tempering—that is, bringing the blazing enthusiasm back to earth. The cooling element, which has not yet caught fire, is pronounced in the animal kingdom; in ancient times, it was called the “Virgin.” And after sobering up comes calm deliberation, the calm weighing of options: the Scales. Those animals that weigh everything were called “Scales” in ancient times.",
+      "de": "[Nun wollen wir von der Begeisterung auf der anderen Seite weitergehen.] Nun habe ich Ihnen gesagt, hier von der Begeisterung muss es allmählich zum ruhigen Gedanken herüberkommen. Man kommt herüber, wenn man die lodernde Begeisterung ernüchtert: die Ernüchterung, die lodernde Begeisterung ernüchtern. Das kühlwerdende Element, das noch nicht Feuer gefangen hat, im Tierreiche ausgeprägt, nannte man in älteren Zeiten die «Jungfrau». Und nach der Ernüchterung kommt die ruhige Abwägung, das ruhige Abwägen: die Waage. Diejenigen Tiere, die alles überlegen, hieß man im grauen Altertum «Waage».",
+      "marker": 57
+    },
+    {
+      "id": "p058",
+      "type": "paragraph",
+      "ko": "이제 슈르만 부인에게서 데 야거 부인 쪽으로, 곧 전갈 내지는 독수리로부터 물병자리, 즉 에테르 인간 쪽으로 넘어갑니다. 먼저 사유가 세계 밖으로 나아가려 하는 결단이 있습니다. 숲속의 어떤 동물들처럼 일종의 예민함 때문에 언제나 휙 쏘아 달려가는(hinschießen) 동물들을 고대에 ‘사수(Schütze)’라는 말로 불렀다는 것은 쉽게 이해할 수 있습니다. 이것은 후대 사람들이 상상한 그런 모습이 아니라, 바로 하나의 동물적 특성인 ‘사수’입니다. 오늘날에는 아마 어떤 방언에서 부엌에서 휙휙 돌아다니는 작은 벌레들을 가리킬 때만 ‘사수(Schütze)’라는 말을 쓰는 줄 압니다. 그리고 이제 여건들과의 대결입니다. 사방에 부딪히고 나면 사람은 그 일이 인간적 종합의 영역으로, 그리고 운명의 영역으로 넘어가기 전에 벌써 ‘염소(Steinbock, 산양)’가 되고 맙니다. 그러므로 여기에 ‘염소’가 있습니다. 이렇게 해서 온전한 인간이 동물들의 원, 곧 황도대 안에 종합되었습니다. 그러나 이 모든 것은 사실 인간의 능력들을 표현하며, 그 인간의 능력들은 다시금 고요히 유지되는 몸짓을 통해 모습을 드러내는 것입니다.",
+      "en": "And now we move from Mrs. Schuurman to Mrs. de Jaager, from Scorpio and the Eagle, respectively, to Aquarius, to the etheric human. First, we have the decision regarding where the thought is headed out into the world. It’s easy to see that for those animals that shoot off like certain forest animals—which, out of a certain nervousness, are always shooting off—the ancient term was “Sagittarius.” This is not the mental image people had later, but rather it is precisely an animal characteristic: Sagittarius—today, I believe, “Sagittarius” is used only in certain dialects to refer to those little pests that dart about in kitchens. And now the examination of the circumstances. One becomes an “Ibex” when one comes up against resistance everywhere, before the matter transitions into the human-synthesizing realm and then into the realm of fate. So here, too: “Ibex.” The whole human being has just been synthesized within the circle of animals. But all of this actually expresses human abilities, and these human abilities, in turn, come to light through the calm, steady posture.",
+      "de": "Und jetzt geht’s herüber von Frau Schuurman zu Frau de Jaager, vom Skorpion respektive vom Adler zum Wassermann, zum Äthermenschen. Zuerst haben wir den Entschluss, wo der Gedanke hinauswill in die Welt. Da ist leicht einzusehen, dass man für diejenigen Tiere, die hinschießen wie gewisse Tiere des Waldes, die schon aus einer gewissen Nervosität heraus immer hinschießen, die hatten im Altertum den Ausdruck «Schütze». Es ist das nicht dasjenige, was man sich später vorgestellt hat, sondern es ist gerade eine tierische Eigenschaft: Schütze — heute heißt, glaube ich, nur noch «Schütze» in gewissen Dialekten so kleines Ungeziefer, was so hinschießt in den Küchen. Und nun die Auseinandersetzung mit den Verhältnissen. Da wird man schon zum Steinbock, wenn man überall anstößt, bevor die Sache übergeht in das Menschlich-Zusammenfassende und dann in das Schicksalsmäßige. Also hier noch: Steinbock. Der ganze Mensch wurde eben zusammengefasst in dem Kreise der Tiere. Aber das alles drückt eigentlich menschliche Fähigkeiten aus, und die menschlichen Fähigkeiten kommen wiederum durch die ruhig haltende Gebärde zum Vorschein.",
+      "marker": 58
+    },
+    {
+      "id": "p059",
+      "type": "paragraph",
+      "ko": "이제 우리에게는 다른 이들, 곧 온전한 인간의 표현이 있습니다. ‘태양(Sonne)’입니다. 그다음 우리는 사랑하며 다가가는 본질, 곧 ‘금성(Venus)’으로, 좀 더 이기적인 본질인 ‘수성(Merkur)’으로, 창조적이고 생산적인 본질인 ‘달(Mond)’로 넘어왔습니다. 그다음에는 공격적인 도나트 양, 곧 ‘화성(Mars)’이 있었고, 그다음에는 지혜를 방사하는 본질이 있었습니다. 누구였지요? 뢰를레 양이었던 것 같습니다. 지혜를 방사하는 존재, 곧 ‘목성(Jupiter)’입니다. 그리고 마지막으로 우울함과 내적 지탱, 깊은 사색 속으로 들어가는 존재가 있습니다. 바로 ‘토성(Saturn)’입니다.",
+      "en": "Now we have the others, the expression of the whole human being: the Sun. Now we have come to the loving, reaching-out being: Venus; to the more egoistic being: Mercury; to the creative, productive being: the Moon. Then we had Miss Donath, the aggressive one: Mars. Then we had the being who radiates wisdom. Yes, who was it again? Miss Röhrle, I believe—the one who radiates wisdom, Jupiter. And then we have the one who delves into melancholy, into inner stillness, into profundity: Saturn.",
+      "de": "Nun haben wir die anderen, den Ausdruck des ganzen Menschen: Sonne. Nun sind wir herübergekommen zu der liebenden, hingehenden Wesenheit: Venus; zu der mehr egoistischen Wesenheit: Merkur; zu der schaffenden, produktiven Wesenheit: Mond. Dann hatten wir Fräulein Donath, die Aggressive: den Mars. Dann hatten wir die weisheitstrahlende Wesenheit. Ja, wer war’s denn? Fräulein Röhrle, glaube ich, diejenige, die die Weisheit ausstrahlt, den Jupiter. Und dann haben wir dasjenige, was ins Melancholische hineingeht, in das innere Halten, in den Tiefsinn: Saturn.",
+      "marker": 59
+    },
+    {
+      "id": "p060",
+      "type": "paragraph",
+      "ko": "우리가 인간의 이러한 표현들로 넘어오면서, 우리는 고요한 자세의 몸짓에서 운동의 몸짓으로 넘어가게 됩니다. 그리고 그 전체를 하나로 종합하고자 한다면, 제가 여러분께 보여 드린 그대로 원들을 움직이게 함으로써 종합할 수 있습니다. 바깥쪽에는 온전한 인간을 구성하는 것, 곧 모든 동물적 특질과 동물적 성격의 종합이 있는 것입니다.",
+      "en": "As we move on to these expressions of the human being, we are shifting from calm postural gestures to gestures of movement. And if we then want to summarize the whole thing, we can do so exactly as I have presented it to you, by setting the circles in motion; outwardly, that which constitutes the whole human being—the synthesis of all animal qualities, all animal characters.",
+      "de": "Indem wir da herüberkommen zu diesen Äußerungen des Menschen, gehen wir eben über von den ruhigen Haltungsgesten zu den Bewegungsgesten. Und wenn wir dann das Ganze zusammenfassen wollen, so können wir es eben so zusammenfassen, wie ich’s Ihnen dargestellt habe, indem wir die Kreise in Bewegung haben bringen lassen; äußerlich dasjenige, was den ganzen Menschen ausmacht, die Zusammenfassung aller Tierqualitäten, aller Tiercharaktere.",
+      "marker": 60
+    },
+    {
+      "id": "p061",
+      "type": "paragraph",
+      "ko": "색채론에 이런 실험이 있습니다. 원판을 부채꼴 구역으로 나누어 일곱 가지 색 — 빨강, 주황, 노랑, 초록, 파랑, 보라 — 을 모두 칠한 다음, 전체를 움직여 점점 더 빠르게 회전시키면 결국 전체가 회색으로 보이게 됩니다. 물리학자들은 흰색이 된다고 주장하지만 흰색은 나오지 않고 회색이 됩니다. 더 이상 개별 색채는 보이지 않고 하나의 회색만 보입니다. 마찬가지로 여기 계신 여성분들이 너무나 빠르게 움직여서 더 이상 개별 몸짓은 보이지 않고 모든 몸짓이 서로 어우러져 진동하는 모습만 보게 되었다면, 여러분은 실로 엄청나게 흥미로운 것, 곧 자신의 형태를 통해 자기 본질을 표현하는 인간의 상(像)을 보시게 되었을 것입니다.",
+      "en": "There’s an experiment in color theory where you paint all seven colors—red, orange, yellow, green, blue, and violet—onto a circle divided into sectors. Then you set the whole thing in motion and spin it faster and faster until it appears gray. Physicists claim it’s white—but there is no white, only gray. You no longer see any single color, but rather a gray. If the ladies here had moved so quickly that one could no longer see individual gestures, but rather the interplay of all the gestures, then you would have seen what is so incredibly interesting: the image of a person expressing their essence through their form.",
+      "de": "Es gibt so ein Experiment in der Farbenlehre, da streicht man auf einen Kreis in Sektoren alle sieben Farben auf: Rot, Orange, Gelb, Grün, Blau, Violett. Dann bringt man das Ganze in Bewegung und dreht immer schneller und schneller, bis das Ganze ein Grau gibt. Die Physiker behaupten: Weiß — aber es gibt kein Weiß, sondern ein Grau. Man sieht keine einzelne Farbe mehr, sondern ein Grau. Wenn nun die Damen hier sich so rasch bewegt hätten, dass man nicht mehr die einzelne Geste sieht, sondern das Ineinander-Schwingen aller Gesten, dann würden Sie gesehen haben, was das ungeheuer Interessante ist: das Bild des sein Wesen durch seine Form ausdrückenden Menschen.",
+      "marker": 61
+    },
+    {
+      "id": "p062",
+      "type": "paragraph",
+      "ko": "자, 여기에 여러분은 인간이 바깥으로 나아가는 활동 속에서 지니는 모든 것을 행성적인 것 안에서 보셨습니다. 그것은 내적인 활동 가능성들을 나타내며, 이를 통해 동물적인 것이 점차 인간적인 것으로 이끌려 갑니다. 그리하여 바깥쪽에는 인간으로서의 모든 동물들이 있고, 여기 안쪽에는 칠원성(七元性)을 통해 동물적인 것을 인간적인 것으로 종합하는 작용이 있습니다. 이제 여러분께 다음을 함께 파악해 주시기를 부탁드립니다 — 그 구체적인 대응 관계는 다음 시간에 알려 드리겠습니다 — 아(a), 에(e), 이(i), 오(o), 우(u), 아이(ei), 아우(au) — 이 일곱 개의 모음을 함께 떠올려 보십시오.",
+      "en": "Well, here you have everything that the human being possesses in his activities as he moves outward into the planetary realm—which represents the inner possibilities for activity—whereby the animal nature is gradually transformed into the human nature. So that on the outside we have: all animals as human beings; here on the inside: a synthesis of the animal into the human through the Sevenfold. And now I ask you to take in the following—I will point out the correspondences next time—take in: a, e, i, o, u, ei, au—seven vowels.",
+      "de": "Nun, hier haben Sie alles dasjenige, was der Mensch an seinen Betätigungen in seinem Nach-auswärts-Gehen hat, in dem Planetarischen, was darstellt die inneren Betätigungsmöglichkeiten, wobei das Tierische allmählich übergeleitet wird in das Menschliche. Sodass wir außen haben: alle Tiere als Mensch; hier innen: Zusammenfassung des Tierischen ins Menschliche durch die Siebenheit. Und nun bitte ich Sie, fassen Sie das Folgende hinzu — die Koinzidenzien werde ich dann das nächste Mal angeben —, fassen Sie auf: a, e, i, o, u, ei, au — sieben Vokale.",
+      "marker": 62
+    },
+    {
+      "id": "p063",
+      "type": "paragraph",
+      "ko": "우리가 자음들을 참으로 그 내적 본성에 따라 취하고, 소리가 다소 비슷한 것들을 함께 묶어 보면 열두 개의 자음을 얻게 됩니다. 그리하여 여기에는 열두 개의 자음과 일곱 개의 모음이 있게 됩니다. 황도대(동물원)에서 자음적인 것을, 행성들의 원무(圓舞)에서 모음적인 것을 봄으로써 우리는 열아홉 가지 음(音)의 가능성을 얻게 됩니다. 하늘이 말하고 있는 것입니다. 하나의 행성이 두 황도대 별자리 사이에 설 때마다, 하나의 모음이 두 자음 사이에 서게 됩니다. 그리고 행성들이 이루는 별자리 배치 속에서 하늘은 가장 다채로운 방식으로 말하며, 거기서 말해지는 것이 바로 인간의 본질입니다. 그러므로 인간의 몸짓과 운동 가능성들을 통해 바로 우주적인 것이 표현된다는 것은 조금도 놀라운 일이 아닙니다.",
+      "en": "If we truly consider the consonants according to their inner nature and also group together those that sound somewhat similar, we arrive at twelve consonants. So here we would have: twelve consonants, seven vowels. We arrive at the nineteen possible sounds by seeing the consonantal in the zodiac and the vocal in the dance of the planets. The heavens speak: Every time a planet stands between two signs of the zodiac, a vowel stands between two consonants. And in the constellations formed by the planets, the heavens speak—speak in the most manifold ways—and what is spoken there is, in fact, the essence of the human being. Therefore, it is no wonder that human gestures and movements express precisely something cosmic.",
+      "de": "Wenn wir die Konsonanten wirklich ihrer inneren Natur nach nehmen und diejenigen, die etwas ähnlich klingen, auch zusammennehmen, bekommen wir zwölf Konsonanten. Sodass wir hier haben würden: zwölf Konsonanten, sieben Vokale. Wir bekommen die neunzehn Lautmöglichkeiten, indem wir im Tierkreis das Konsonantische, im Reigen der Planeten das Vokalische sehen. Der Himmel spricht: Jedes Mal, wenn ein Planet zwischen zwei Tierkreisbildern steht, steht ein Vokal zwischen zwei Konsonanten. Und in den Konstellationen, die durch die Planeten entstehen, spricht der Himmel, spricht in der mannigfaltigsten Weise, und dasjenige, was da gesprochen wird, ist eigentlich die Wesenheit des Menschen. Daher ist es kein Wunder, dass durch menschliche Gesten und Bewegungsmöglichkeiten gerade ein Kosmisches ausgedrückt wird.",
+      "marker": 63
+    },
+    {
+      "id": "p064",
+      "type": "paragraph",
+      "ko": "이로써 우리는 우리가 오이리트미 안에서 태고의 밀의(密儀)에서 신전 무용이었던 것, 곧 별들의 원무를 모방하고 신들이 하늘로부터 인간에게 내려보내 말씀하신 것을 모방하던 일을 새롭게 되살리고 있다는 표상을 품을 수 있게 됩니다. 우리 시대에는 오직 정신적 인식의 요소로부터 출발하여, 상응하는 몸짓들의 내적 의미를 참으로 탐구할 가능성을 다시금 찾아내기만 하면 되었던 것입니다.",
+      "en": "This gives us the opportunity to create a mental image of what we are reviving through eurythmy: the imitation of the dance of the stars, the imitation of what was spoken down from heaven to humankind by the gods. All that was needed was to find, once again in our time and from the element of spiritual knowledge, the possibility of truly seeking the inner meaning of the corresponding gestures.",
+      "de": "Damit haben wir die Möglichkeit, uns vorzustellen, dass wir in der Eurythmie erneuern dasjenige, was in den uralten Mysterien Tempeltanze waren: die Nachahmung des Sternenreigens, die Nachahmung desjenigen, was durch Götter vom Himmel herunter zum Menschen gesprochen wurde. Es musste nur wiederum aus dem Elemente des geistigen Erkennens heraus in unserer Zeit die Möglichkeit gefunden werden, den inneren Sinn der entsprechenden Gesten wirklich zu suchen.",
+      "marker": 64
+    },
+    {
+      "id": "p065",
+      "type": "paragraph",
+      "ko": "이렇게 해서 오늘 우리는 열아홉 가지 몸짓, 곧 열두 개의 정지된 몸짓과 일곱 개의 움직이는 몸짓을 얻었습니다. 그중 하나가 정지해 있는 것은 정지란 단순히 운동의 반대이기 때문입니다. 속도가 0인 운동 역시 달 안에서 그 가운데 포함되어 있는 것입니다. 우리는 이렇게 이 몸짓들을 알게 되었고, 이 몸짓들이 어떻게 음(音)의 영역으로 이끌어 들어가는지도 이미 암시할 수 있었습니다. 우리는 이제 인간으로부터 출발하여 반대 방향의 길을 걷고 있습니다. 처음에는 소리들로부터 출발하여 소리로부터 몸짓을 찾았습니다. 이제는 운동과 형태의 가능성들로부터 출발하여 인간을 향해, 가시적 언어를 향해, 그리고 소리들을 향해 가는 길을 추적하고 있는 것입니다.",
+      "en": "And so today we have nineteen gestures: twelve static and seven dynamic gestures, one of which is static only because stillness is simply the opposite of movement. Only movement with zero velocity is also included among them, in the moon. We have thus become acquainted with these gestures and have already been able to hint at how they lead into the realm of sound. We have thus started with the human being and are now taking the other path. First, we began with sounds, seeking the gesture from the sound. Now we start with the possibilities of movement and form and trace the path toward the human being, toward visible language, and toward sounds.",
+      "de": "Und so haben wir heute neunzehn Gesten, zwölf ruhende und sieben bewegte Gesten, von denen die eine nur ruhend ist, weil die Ruhe einfach der Gegensatz zu der Bewegung ist. Nur die Bewegung, die an Geschwindigkeit gleich Null ist, ist auch darunter, im Monde. Wir haben also diese Gesten kennengelernt und haben auch schon andeuten können, wie diese Gesten hineinführen in das Lautliche. Wir sind also ausgegangen jetzt vom Menschen und gehen den anderen Weg. Erst gingen wir von den Lauten aus, suchten uns von dem Laute aus die Geste. Jetzt gehen wir von den Bewegungfs- und Formjmöglichkeiten aus und verfolgen den Weg zum Menschen, zu der sichtbaren Sprache, zu den Lauten hin.",
+      "marker": 65
+    },
+    {
+      "id": "p066",
+      "type": "paragraph",
+      "ko": "그럼 내일 다시 같은 시간에 뵙겠습니다.",
+      "en": "So, tomorrow at [the] same time again.",
+      "de": "Morgen also wiederum um [die] gleiche Zeit.",
+      "marker": 66
+    }
+  ]
+}

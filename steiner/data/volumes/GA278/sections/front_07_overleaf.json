@@ -1,0 +1,65 @@
+{
+  "ga": "GA278",
+  "section_id": "front_07_overleaf",
+  "group": "front",
+  "order": 7,
+  "title": {
+    "ko": "장·단3화음의 오이리트미 인형",
+    "en": "Overleaf: The Eurythmy Figures",
+    "de": ""
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "1921년 조각가 에디트 마리온(Edith Maryon)은 오이리트미 몸짓의 모형을 제작하려 시도하였다. 그러나 오이리트미는 이러한 매체로는 적절히 표현될 수 없다는 사실이 밝혀졌고, 이에 슈타이너는 이후 널리 알려지게 된 목조 오이리트미 인형을 직접 고안하였다. 그는 이 인형들을 어떻게 만들고 색칠할지 알려 주었다. 오늘날까지 남은 인형 가운데에는 원작도 있고 에디트 마리온이 만든 복제본도 있다. 전체 세트는 『오이리트미 인형을 위한 스케치(Skizzen zu den Eurythmiefiguren)』[도르나흐 1957]로 출간되었다. 장화음과 단화음을 위한 다음 두 가지 사례(음악을 위한 유일한 도판들)는 원래 크기에서 약 3분의 1만큼 축소된 것이다. 안네마리 베슐린(Annemarie Bäschlin)이 이 인형들을 다시 그리고 새롭게 채색하여, 『루돌프 슈타이너의 오이리트미 인형(Die Eurythmie-Figuren von Rudolf Steiner)』[도르나흐 1989]으로 출간하였다.",
+      "en": "In 1921 the sculptress Edith Maryon endeavoured to make models of the eurythmy gestures. However, it was found that eurythmy could not be suitably represented in this medium, and Steiner then designed the wooden eurythmy figures that have since become well known. He gave indications regarding the production and colouring of these figures, some of which remain extant in the original and some in copies by Edith Maryon. The complete set was published as Skizzen zu den Eurythmiefiguren [Dornach 1957] (‘Sketches for the eurythmy figures’). The two following examples (the only ones for music) for the major and minor chords are reduced in size by about one third. The figures have been redrawn and newly coloured by Annemarie Bäschlin, and are published as Die Eurythmie-Figuren von Rudolf Steiner [Dornach 1989] (Rudolf Steiner's eurythmy figures’).",
+      "de": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "두 스케치 안에 적힌 단어들은 다음과 같다. ‘orange’ — 주황색, ‘violett’ — 보라색, ‘rot-Karmin’ — 카민 적색, ‘blaurot’ — 푸른 기가 도는 빨강, ‘grün’ — 녹색, ‘Melos’ — 멜로스(선율), ‘Rhythmus’ — 리듬, ‘Takt’ — 박자. (영어판 제2권 미주 47도 참조.)",
+      "en": "The words written in the two sketches are : orange —orange, violett —violet, rot-Karmin —carmine red, blaurot —bluish red, grün —green, Melos —Melos, Rhythmus —rhythm, Takt —beat. (See also Endnote 47 in Vol. 2.)",
+      "de": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "장3화음을 위한 오이리트미 인형",
+      "en": "Eurythmy figure for the major triad",
+      "de": ""
+    },
+    {
+      "id": "img001",
+      "type": "image",
+      "src": "data/volumes/GA278/images/278-major-triad.jpg",
+      "caption": {
+        "ko": "도판: 장3화음 오이리트미 인형",
+        "en": "278-major-triad",
+        "de": "278-major-triad"
+      }
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "단3화음을 위한 오이리트미 인형",
+      "en": "Eurythmy figure for the minor triad",
+      "de": ""
+    },
+    {
+      "id": "img002",
+      "type": "image",
+      "src": "data/volumes/GA278/images/278-minor-triad.jpg",
+      "caption": {
+        "ko": "도판: 단3화음 오이리트미 인형",
+        "en": "278-minor-triad",
+        "de": "278-minor-triad"
+      }
+    }
+  ]
+}

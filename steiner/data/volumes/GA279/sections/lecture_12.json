@@ -1,0 +1,592 @@
+{
+  "ga": "GA279",
+  "section_id": "lecture_12",
+  "group": "lecture",
+  "order": 12,
+  "date": "1924-07-09",
+  "city": "Dornach",
+  "title": {
+    "ko": "제12강 (1924-07-09)",
+    "de": "Zwölfter Vortrag",
+    "en": "Twelfth Lecture"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 여러분!",
+      "en": "My dear friends!",
+      "de": ""
+    },
+    {
+      "id": "p001",
+      "type": "paragraph",
+      "ko": "이제 앞으로 나아가면서 — 우리에게는 아직 7월 12일까지 강의 시간이 남아 있으니 — 우리가 다루어야 할 주제를 충분히 모두 다룰 수 있을 것입니다. 이제 우리는 오이리트미의 토대에서 이끌어 낸 내용에 이어서, 여러분이 이미 — 적어도 부분적으로는 — 알고 계신 것들 가운데 몇 가지를 함께 살펴보고, 앞서 논의한 내용과 여러분이 이미 알고 계신 것 사이의 연결을 만들어 가고자 합니다.",
+      "en": "We will now continue—since we still have classes until July 12— so we will be able to cover all the material, and now, following up on what we’ve explored more deeply from the foundations of eurythmy, we will discuss some of what you already know—at least in part—and we will then establish a connection between what we’ve discussed and what you already know.",
+      "de": "Wir werden jetzt im Fortgänge — wir haben ja noch bis zum 12. Juli die Stunden —, wir werden also unseren Stoff schon erschöpfen können, und wir werden jetzt, anschließend an dasjenige, was wir mehr aus den Fundamenten des Eurythmischen herausgeholt haben, einiges von dem durchsprechen, das Sie schon — wenigstens zum Teil — kennen und wir werden dann eine Verbindung herstellen zwischen dem Besprochenen und dem Ihnen Bekannten.",
+      "marker": 1
+    },
+    {
+      "id": "p002",
+      "type": "paragraph",
+      "ko": "제가 가장 먼저 말씀드리고 싶은 것은 이것입니다. 우리는 12수와 7수 속에서 우리 영혼 앞에 세워 두었던 어떤, 말하자면 도덕적 충동들이 인간의 몸짓 — 정지해 있는 인간의 몸짓이나 움직이는 몸짓 — 속에서 어떻게 표현을 찾는지 보았습니다. 따라서 오이리트미에서도 인간의 영혼이 체험하며 판단하는 것 — 바로 이것이 핵심입니다 —, 곧 인간의 영혼이 체험하며 판단하거나 판단하며 체험하는 것으로부터, 그리고 이어서 소리(음성)로 흘러넘치는 것으로부터 마찬가지로 충분히 사유해 나갈 수 있습니다.",
+      "en": "The first thing I would like to discuss is this: we have seen how certain—I would say moral—impulses, which we have placed before our soul in the number twelve and in the number seven, find their expression in human gesture—whether in a still gesture or a moving one— just as it can just as well be conceived in eurythmy from what the human soul judges through experience—for that is what this is all about—from what the human soul judges through experience or experiences through judgment, and from what then flows into sound.",
+      "de": "Das Erste, was ich besprechen möchte, ist dieses, dass wir ja gesehen haben, wie gewisse, ich möchte sagen moralische Impulse, die wir in der Zwölfzahl vor unsere Seele gestellt haben und in der Siebenzahl, wie diese moralischen Impulse ihren Ausdruck finden in der Gebärde des Menschen, in der stillgehaltenen Gebärde des Menschen oder auch in der bewegten Gebärde, wie also ebenso gut im Eurythmischen heraus gedacht werden kann aus demjenigen, was die Menschenseele erlebend urteilt — denn das ist das, um was es sich handelt —, aus demjenigen, was die Menschenseele erlebend urteilt oder auch urteilend erlebt, und demjenigen, was dann in den Laut überfließt.",
+      "marker": 2
+    },
+    {
+      "id": "p003",
+      "type": "paragraph",
+      "ko": "그러나 마찬가지로, 이런 식으로 말하자면 인간의 영혼으로부터 형태와 움직임 속으로 흘러나오는 것은 다시금 인간 전체에게 되돌아와 작용할 수 있습니다. 그리고 바로 여기에 오이리트미의 치유 효과가 근거하고 있습니다. 이러한 치유 효과는 도덕적·영혼적 측면뿐만 아니라 전적으로 생리적·물질적 측면에서도 나타날 수 있습니다.",
+      "en": "Likewise, however, what in this way—I would say—flows out of the human soul in form and movement can, in turn, have an effect on the whole person. And this is the basis for the healing effects of eurythmy—healing effects that can manifest both in moral and spiritual terms and also in purely physiological and physical terms.",
+      "de": "Ebenso aber kann auch dann dasjenige, was auf diese Weise, ich möchte sagen ausströmt aus der Menschenseele in Form und Bewegung, das kann auch wiederum auf den ganzen Menschen zurückwirken. Und darauf beruhen dann die Heilwirkungen des Eurythmischen, Heilwirkungen, die da sein können sowohl in moralischseelischer Beziehung wie auch durchaus in physiologischphysischer Beziehung.",
+      "marker": 3
+    },
+    {
+      "id": "p004",
+      "type": "paragraph",
+      "ko": "도덕적·영혼적 치유 효과는 특히 어린 시절에 일정한 오이리트미적 조치가 취해지고 일정한 오이리트미적 사실들이 표현될 때 두드러지게 드러납니다.",
+      "en": "Moral and spiritual healing effects will become particularly evident when certain eurythmy practices are undertaken and certain eurythmy elements are presented during childhood.",
+      "de": "Moralisch-seelische Heilwirkungen werden sich ja insbesondere herausstellen, wenn gewisse eurythmische Maßnahmen getroffen werden, gewisse eurythmische Tatsachen dargestellt werden im kindlichen Alter.",
+      "marker": 4
+    },
+    {
+      "id": "p005",
+      "type": "paragraph",
+      "ko": "이제 이러한 관점 — 곧 한편으로는 영혼의 분위기와 영혼의 상태로부터 어떻게 형태와 움직임이 생겨나고 그것이 다시 되돌아와 작용하는지에서 출발하는 관점 — 에서, 예전에 이미 다루었던 몇 가지 내용을 다시 살펴보고자 합니다. 그렇게 함으로써 우리는 더 큰 맥락을 얻고, 앞으로 며칠 동안 오이리트미, 특히 언어 오이리트미를 조금 더 깊이 발전시켜 나갈 수 있을 것입니다.",
+      "en": "Now, from this perspective—which, on the one hand, considers how form and movement arise from the soul’s mood and state of being and, in turn, exert a reciprocal influence—I would like to revisit some of what has already been discussed, so that we may gain a broader context and also be able to delve a little deeper into eurythmy, particularly vocal eurythmy, in the coming days.",
+      "de": "Nun möchte ich von diesem Gesichtspunkte — der also auf der einen Seite davon ausgeht, wie aus der Seelenstimmung, aus der Seelenverfassung heraus Form und Bewegung entstehen und wiederum zurückwirken —, möchte ich einiges von dem, was schon früher besprochen worden ist, wieder besprechen, damit wir dann einen größeren Zusammenhang gewinnen und auch das Eurythmische, das Lauteurythmische dann in den nächsten Tagen etwas weiterführen können.",
+      "marker": 5
+    },
+    {
+      "id": "p006",
+      "type": "paragraph",
+      "ko": "자, 여러분은 한 사람과 말하자면 가장 가까운 이웃, 곧 다른 사람을 하나로 묶어 주는 연습, 이른바 ‘나와 너’ 연습(Ich-und-Du-Übung)을 이미 잘 알고 계실 것입니다. 그럼 먼저 이름난 오이리트미스트들이 ‘나와 너’ 연습을 어떻게 기억하고 계신지 한번 보도록 하겠습니다(젠프트 양, 헨젤 양, 슈타인 박사 부인, 레지 포어베크). 어떻게 서 계십니까? 정사각형 대형으로 서 계시는군요 — 그렇습니다, 아주 정확하게 정사각형 대형으로 서 계십니다 — 다만 관객을 배려해서 뒤쪽에 서 계신 분들은 아주 조금만, 너무 심하지 않게 안쪽으로 모여 주셔야 합니다. 이제 다음과 같은 방식으로 이 연습을 해 보십시오.",
+      "en": "Now, you are certainly familiar with the exercise that brings together the individual and, in a sense, the other person: the so-called “I and You” exercise. Now let’s first see how those who are renowned eurythmists have performed the “I and You” exercise (Miss Senft, Miss Hensel, Dr. Stein, Resi Vorbeck). How are you standing? You’re standing in a square—that is, standing perfectly in a square—but out of consideration for the audience, those standing at the back need to move in a little, not too much. And now you can do this exercise as follows:",
+      "de": "Nun ist Ihnen ja bekannt diejenige Übung, welche zusammenfasst den Menschen und gewissermaßen den nächsten, den anderen Menschen: die sogenannte Ich-und-Du-Übung. Nun wollen wir zunächst einmal sehen, wie sich diejenigen, die renommierte Eurythmistinnen sind, die Ich-und-Du-Übung gemerkt haben (Fräulein Senft, Fräulein Hensel, Frau Doktor Stein, Resi Vorbeck). Wie stehen Sie? Sie stehen doch im Geviert — also ganz richtig im Geviert stehen —, nur mit Rücksicht auf die Zuschauer müssen diejenigen, die rückwärts stehen, ein wenig zusammenrücken, nicht sehr stark. Und jetzt können Sie diese Übung machen in der folgenden Weise:",
+      "marker": 6
+    },
+    {
+      "id": "p007",
+      "type": "paragraph",
+      "ko": "나와 너, 너와 나, 나와 너, 너와 나 — 우리입니다. (Ich und du, du und ich, ich und du, du und ich — sind wir.)",
+      "en": "Me and you, you and me, me and you, you and me—that's us.",
+      "de": "Ich und du, du und ich, ich und du, du und ich — sind wir.",
+      "marker": 7
+    },
+    {
+      "id": "p008",
+      "type": "paragraph",
+      "ko": "이제 여러분은 참된 «우리(Wir)», 즉 마지막에 «우리» 안에서 하나로 합쳐지는 모습(원)을 이루었습니다. 대각선으로 마주 보고 서 있는 두 사람이 바로 «나와 너(Ich und du)»에 해당합니다. 서로 가까이 다가감으로써 여러분은 서로 함께 속하고자 한다는 것, 그리고 다른 이들도 거기에 속하고자 하며 다시금 서로 함께 속하고자 한다는 것을 단순하게 표현하는 것입니다. 대각선 상에서는 이렇게 ‘나(Ich)’에서 ‘너(Du)’로 건너간다는 것이 «너와 나(Du und ich)»로 표현됩니다. 다시금 건너가며 — 이것은 여러 차례 거듭할 수 있습니다 — 마지막에 전체가 의식적으로 하나로 모입니다: «우리입니다(sind wir)».",
+      "en": "Now you have a true “we”—that is, a final unification within the “we” (circle). The two who face each other diagonally are referred to as “I and you”—by drawing closer, you simply express that you want to belong together, that the others also want to belong and, in turn, want to belong together; this is expressed diagonally as a transition from “I” to “you”: “You and I.” Transitioning again—which can now be done in a series of cases—the whole then consciously comes together: “we are.”",
+      "de": "Jetzt haben Sie ein richtiges «Wir», also ein Zuletzt-Vereinigen im «Wir» (Kreis). Die beiden, die [sich] in der Diagonale gegenüberstehen, sind gemeint mit dem «Ich und du» — indem Sie sich nähern, drücken Sie einfach das aus, dass Sie zusammengehören wollen, dass die anderen auch dazu gehören wollen und wiederum zusammengehören wollen; in der Diagonale wird so ausgedrückt, dass Sie also von dem Ich zu dem Du übergehen: «Du und ich». Wiederum übergehen — das kann nun in einer Reihe von Fällen gemacht werden —, dann fasst das Ganze sich zusammen, bewusst: «sind wir».",
+      "marker": 8
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "너와 나,",
+      "en": "You and me,",
+      "de": ""
+    },
+    {
+      "id": "p009",
+      "type": "paragraph",
+      "ko": "앞으로",
+      "en": "forward",
+      "de": "vorwärts",
+      "marker": 9
+    },
+    {
+      "id": "b012",
+      "type": "quote",
+      "ko": "너와 나",
+      "en": "you and me",
+      "de": ""
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "뒤로",
+      "en": "back",
+      "de": "rückwärts",
+      "marker": 10
+    },
+    {
+      "id": "b014",
+      "type": "quote",
+      "ko": "너와 나, 나와 너 — 우리입니다.",
+      "en": "You and me, me and you—that's us.",
+      "de": ""
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "그런데 여기서 중요한 것은, 우리가 요 며칠 동안 알아 온 그런 분위기들로부터 이와 같은 연습을 아주 다양한 방식으로 이끌어 낼 수 있다는 점입니다. 자, 이제 여러분은 이렇게 한번 상상해 보십시오. 당신(포어베크 양)은 독수리, 당신(슈타인 부인)은 물병자리, 당신(젠프트 양)은 황소, 그리고 당신(헨젤 양)은 사자입니다. 이 몸짓에서 출발하여 전체 순서를 마친 뒤, 다시 이 몸짓으로 돌아오십시오.",
+      "en": "The point is, however, that one can also draw out something like this in a wide variety of ways from the kinds of moods we have come to know in recent days. Now, create a mental image of yourself (Miss Vorbeck) as the Eagle, yourself (Mrs. Stein) as Aquarius, yourself (Miss Senft) as Taurus, and yourself (Miss Hensel) as Leo. Start with this gesture, and when you have completed the whole sequence, return to this gesture again.",
+      "de": "Nun handelt es sich aber darum, dass man so etwas auch herausarbeiten kann in der verschiedensten Weise aus solchen Stimmungen, wie wir sie in diesen Tagen kennengelernt haben. Nun können Sie sich einmal das so vorstellen, dass Sie (Fräulein Vorbeck) der Adler sind, Sie (Frau Stein) der Wassermann, Sie (Fräulein Senft) der Stier und Sie (Fräulein Hensel) der Löwe. Von dieser Gebärde gehen Sie aus, und wenn Sie das Ganze vollendet haben, gehen Sie wiederum zu dieser Gebärde zurück.",
+      "marker": 11
+    },
+    {
+      "id": "p012",
+      "type": "paragraph",
+      "ko": "그렇게 했을 때 여러분이 실제로 무엇을 표현했는지 주목해 보십시오. 여러분은 이 연습을 통해 인간이 이 네 동물을 네 가지 도덕적 성질로서 자기 안에 품고 있으며, 자신의 자아를 의식하게 됨으로써 사실상 온 인류를 자기 안에 담고 있으면서도, 인간으로서 동시에 바로 그 «우리(Wir)»를 지니고 있다는 사실을 표현한 것입니다. 이 출발 몸짓에서 시작하여 연습을 행하시고, 그다음 우아하게 다시 이 출발 몸짓으로 변화시켜 돌아오십시오. 그렇게 함으로써 여러분은 방금 배운 것을 실제로 적용하게 됩니다.",
+      "en": "Notice what you have actually expressed. Through this exercise, you have expressed that human beings embody these four animals as four moral qualities and that, by becoming aware of their own self, they actually contain the entire human race within themselves, yet as human beings they also possess the “we.” Start from this initial gesture, then do the exercise; you will then gracefully transform it back into this initial gesture. In doing so, you are applying what you have just learned.",
+      "de": "Beachten Sie, was Sie dann eigentlich ausgedrückt haben. Sie haben dann durch diese Übung dieses ausgedrückt, dass der Mensch in sich schließt diese vier Tiere als vier moralische Qualitäten und dass er, indem er seines eigenen Selbstes bewusst wird, das ganze Menschengeschlecht eigentlich in sich enthält, aber als Mensch zugleich eben das «Wir» hat. Gehen Sie aus von dieser Ausgangsgebärde, dann die Übung; die verwandeln Sie dann graziös in diese Ausgangsgebärde. Dadurch wenden Sie dasjenige an, was Sie eben da kennengelernt haben.",
+      "marker": 12
+    },
+    {
+      "id": "b017",
+      "type": "quote",
+      "ko": "너와 나, 나와 너, 너와 나, 나와 너 — 우리입니다.",
+      "en": "You and me, me and you, you and me, me and you — that's us.",
+      "de": ""
+    },
+    {
+      "id": "p013",
+      "type": "paragraph",
+      "ko": "[«우리입니다(sind wir)»에서 모두 교차한 뒤, 가운데에서 손을 잡습니다.]",
+      "en": "[For “we are,” everyone crosses their arms, and then joins hands in the middle.]",
+      "de": "[Bei «sind wir» alle kreuzen, und dann in der Mitte die Hände fassen.]",
+      "marker": 13
+    },
+    {
+      "id": "p014",
+      "type": "paragraph",
+      "ko": "이런 식으로 여러분은 온전한 마무리 — 온전한 도입과 온전한 마무리 — 를 얻게 되며, 전체가 하나의 틀 안에 정연하게 담기게 됩니다.",
+      "en": "This way, you'll have a proper conclusion—a proper introduction and a proper conclusion—and the whole thing will be contained within a framework.",
+      "de": "Auf diese Weise bekommen Sie einen richtigen Abschluss — eine richtige Einleitung und einen richtigen Abschluss, und das Ganze steht in einem Rahmen drinnen.",
+      "marker": 14
+    },
+    {
+      "id": "p015",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 바로 이 연습은 오이리트미와 관련된 교육학에 있어서 대단히 훌륭합니다. 즉, 아이들에게서 질투심이 많거나 지나치게 야심이 강한 성향 — 아이들에게서 당연히 개선해 주고 싶은 성향들 — 이 관찰될 때, 아이들로 하여금 각별한 열정을 담아 이 연습을 하게 하면 다음과 같은 일을 이루어 낼 수 있습니다. 그렇지 않습니까? 교육 예술에서는 마술적이라고 불릴 만한 그 어떤 것도 아주 미미한 방식으로조차 끌어들여서는 안 된다는 것은 지극히 당연합니다. 모든 마술적인 것은 교육 예술에서 강한 암시적 효과를 낳기 때문입니다. 그러면 아이의 무의식에 되돌아와 작용하게 됩니다. 그러나 그러한 방식은 지적 장애가 있는 아이들, 이른바 «발달이 뒤처진» 아이들에게서만 가능하며, 또한 오직 «발달이 뒤처진» 아이들에게서만 허용됩니다. 비정상적인 성격의 특성들이 영혼적 특성으로 머물러 있는 한, 모든 암시적·마술적인 것을 배제하고 순수하게 영혼적으로 작용하는 것이 절대적으로 필요합니다.",
+      "en": "Well, you see, this particular exercise is excellent for teaching eurythmy. Namely, when you observe that children are envious or ambitious—traits that we naturally want to improve in children—let them perform this exercise with particular fervor, and you will thereby bring about the following. Isn’t it true that, quite naturally, in the art of education one should not introduce, even in the slightest way, anything that could be called magical, for anything magical would have a strongly suggestive effect in the art of education. It would have an effect on the child’s unconscious. But this is only possible with mentally disabled children, with <“inferior”> children; [it is] also permitted only with “inferior” children. However, as long as traits of an abnormal nature remain psychological traits, it is absolutely necessary that, apart from anything suggestive or magical, one also work purely on a psychological level.",
+      "de": "Nun, sehen Sie, ist gerade diese Übung ausgezeichnet für die Pädagogik in Bezug auf die Eurythmie. Und zwar, wenn man beobachtet bei Kindern, dass sie neidisch sind oder ehrgeizig sind — Eigenschaften, die man ja bei Kindern verbessern will —, so lasse man sie mit einer besonderen Inbrunst diese Übung machen, und man wird das Folgende dadurch zur Ausführung bringen. Nicht wahr, man soll ganz selbstverständlich in der Erziehungskunst auch nicht einmal in der leisesten Art irgendetwas anbringen, was genannt werden könnte magisch, denn alles Magische würde in der Erziehungskunst stark suggestiv wirken. Man würde auf das Unbewusste des Kindes zurückwirken. Das aber ist man nur in der Lage bei schwachsinnigen Kindern, bei Kindern, [es ist] auch nur erlaubt bei «minderwertigem Kindern. Solange aber Eigenschaften abnormer Natur seelische Eigenschaften bleiben, ist es durchaus notwendig, dass abgesehen von allem Suggestiv-Magischen auch rein seelisch gewirkt wird.",
+      "marker": 15
+    },
+    {
+      "id": "p016",
+      "type": "paragraph",
+      "ko": "네 명의 아이에게 이 연습을 시키면 여기에서 어떤 일이 일어날까요? 아이들은 서로의 말을 들으며 «나와 너»를 되풀이합니다. 이를 통해 함께 속함, 사교성, 사람들이 서로 관계를 맺고 있음이라는 요소가 의식에 떠오르게 되고, 그것은 이어서 «우리입니다»라는 말 속에서 의식화됩니다. 그리고 이때 행해지는 몸짓에서는 아이가 자신에게 영혼적으로 작용하는 것에 주의를 기울이는 힘을 기른다는 사실만이 표현됩니다. 따라서 거기에는 암시적인 요소가 털끝만큼도 들어 있지 않습니다. 그러므로 이렇게 말할 수 있습니다. 이 춤 속에 우리는 질투심을 품거나 그릇된 야심을 갖는 성향에 맞서는 수단을 지니고 있다고 말입니다. — 건강한 아이들에게는 이 연습을 시킴으로써, 곧 어떠한 암시나 마술도 없이 온전한 의식 속에서 이를 적용해야만 합니다.",
+      "en": "What happens here when I have four children do this exercise? They listen to each other, repeating: “Me and you.” This brings to consciousness the element of togetherness, sociability, and the relationships people have with one another—which is then brought to consciousness in the phrase “we are.” And the gesture performed during this exercise simply expresses that the child is developing an awareness of what is affecting them emotionally. There is therefore not the slightest element of suggestion involved. So one can say: This dance provides a remedy for traits such as envy and false ambition. — This can only be applied to healthy children by having them perform this exercise, applying it to them while they are fully conscious, without any suggestion or magic.",
+      "de": "Was geht denn hier vor, wenn ich vier Kinder diese Übung machen lasse? Sie hören sich an, wiederholt: «Ich und du». Dadurch kommt zum Bewusstsein das Element des Zusammengehörens, der Geselligkeit, des Miteinander-Beziehung-Habens der Menschen, das dann zum Bewusstsein gebracht wird in dem «sind wir». Und bei der Gebärde, die dabei gemacht wird, kommt lediglich das zum Ausdrucke, dass das Kind die Aufmerksamkeit auf dasjenige, was seelisch auf es wirkt, entwickelt. Es ist also nicht das geringste Suggestive dabei. Sodass man also sagen kann: In diesem Tanz hat man ein Mittel gegen die Eigenschaften, neidisch zu sein, falschen Ehrgeiz zu haben. — Man kann nur die Anwendung davon machen bei gesunden Kindern, indem man sie diese Übung machen lässt, sie bei vollem Bewusstsein, ohne jede Suggestion, ohne jede Magie an wendet.",
+      "marker": 16
+    },
+    {
+      "id": "p017",
+      "type": "paragraph",
+      "ko": "그러나 여러분은 이렇게 물으실 것입니다. 그렇다면 병리적인 상태에 있는 아이들의 경우는 어떠합니까? 병리적인 아이들의 경우에는 어차피 흐려지고 억눌린 의식, 곧 이미 가라앉아 있는 의식을 전제로 해야 합니다. 그런 경우에는 확실히 이 연습이 다소 암시적으로 작용하기 시작합니다. 그러므로 아이에게서 병리적인 양상이 시작되는 순간에는, 이 연습이 의식이 가라앉아 있는 아이들에게는 큰 유익을 주며 적용될 수 있지만, 반대로 의식이 흥분되어 있는 아이들에게는 적용해서는 안 된다는 점을 분명히 알고 있어야 합니다.",
+      "en": "But you will ask: What about children with pathological conditions? With children who have pathological conditions, one must in any case expect a clouded, subdued consciousness—that is, consciousness that is already subdued. In such cases, however, the exercise begins to have a somewhat suggestive effect. Therefore, the moment a child begins to show signs of pathology, one must be clear that this exercise can be applied with great benefit to children with a subdued consciousness, but not to children with an agitated consciousness.",
+      "de": "Aber Sie werden sagen: Wie ist es denn nun bei pathologischen Kindern? Bei pathologischen Kindern ist es so, dass man ja ohnedies mit einem getrübten, gedämpften Bewusstsein zu rechnen hat, dass also das Bewusstsein schon herabgedämpft ist. Da beginnt es dann allerdings etwas suggestiv zu wirken. Deshalb muss man in dem Augenblicke, wo das Pathologische beim Kinde anfängt, sich darüber klar sein, dass man sie für Kinder mit herabgedämpftem Bewusstsein mit großem Nutzen anwenden kann, diese Übung, dagegen nicht bei Kindern mit einem erregten Bewusstsein.",
+      "marker": 17
+    },
+    {
+      "id": "p018",
+      "type": "paragraph",
+      "ko": "바로 이러한 이유들 때문에 치유 오이리트미에 관련된 모든 것은 본래 의사의 지속적인 협력과 처방 아래에서만 적용될 수 있습니다. 어디에서 병리적인 영역이 시작되는지를 판단할 자격을 갖춘 사람은 오직 의사뿐이기 때문입니다.",
+      "en": "These are the factors that mean everything related to therapeutic eurythmy can only truly be applied under the ongoing supervision and guidance of a physician; for only a physician is qualified to determine where pathology begins.",
+      "de": "Das sind die Dinge, die dann dazu führen, dass man alles dasjenige, was sich auf das Heileurythmische bezieht, nur eigentlich anwenden kann unter der fortwährenden Mitwirkung und Verordnung des Arztes; denn wo das Pathologische anfängt, ist ja nur der Arzt zu urteilen berufen.",
+      "marker": 18
+    },
+    {
+      "id": "p019",
+      "type": "paragraph",
+      "ko": "이제 영혼의 상태로부터 비롯되는 또 다른 춤과 같은 움직임으로 넘어가 보겠습니다. 우리는 그저 이름을 붙이기 위해 이를 «평화의 춤(Friedenstanz)»이라고 불렀습니다. 그리고 이 평화의 춤은 또 다른 춤과의 연관 속에서, 영혼의 상태가 지닌 특정한 뉘앙스가 어떻게 형태 속으로 흘러들어가는지를 우리에게 동시에 가르쳐 줄 수 있습니다.",
+      "en": "Let’s move on to another dance-like movement that stems from the state of mind. We have called it the “Dance of Peace,” simply to give it a name. And this Dance of Peace can simultaneously teach us, in connection with another, how a certain nuance of the state of mind pours itself into the form.",
+      "de": "Gehen wir zu einem anderen tanzartigen Bewegen über, das herstammt aus der Seelenverfassung. Wir haben es, gerade bloß um einen Namen zu haben, «Friedenstanz» genannt. Und dieser Friedenstanz kann einen zugleich lehren im Zusammenhänge mit einem anderen, wie in die Form sich eine bestimmte Nuance der Seelenverfassung hinein ergießt.",
+      "marker": 19
+    },
+    {
+      "id": "p020",
+      "type": "paragraph",
+      "ko": "여러분이 어떤 방식으로 삼각형을 하나 그린다고 가정해 보십시오. 극단적으로 표현하자면, 다음과 같은 모양이 되도록 삼각형을 형성할 수 있습니다.",
+      "en": "Suppose you form a triangle in a certain way. You can form it so that, to put it simply, it looks like this:",
+      "de": "Nehmen Sie an, Sie formen in einer gewissen Art ein Dreieck. Sie können es so formen, dass es, radikal ausgedrückt, so ausschaut:",
+      "marker": 20
+    },
+    {
+      "id": "p021",
+      "type": "paragraph",
+      "ko": "그러면 움직임 속에서 이 삼각형을 따라 걸어가는 한 사람을 둘 수도 있고,",
+      "en": "We can then have a person who either walks the perimeter of the triangle as it moves:",
+      "de": "Wir können dann haben einen Menschen, entweder der das Dreieck abschreitet in der Bewegung:",
+      "marker": 21
+    },
+    {
+      "id": "p022",
+      "type": "paragraph",
+      "ko": "혹은 세 사람을 두어, 첫 번째 사람은 이 길을 가고,",
+      "en": "Or we could also have three people, the first of whom takes this path,",
+      "de": "Oder wir können auch drei Menschen haben, von denen der erste diesen Weg macht,",
+      "marker": 22
+    },
+    {
+      "id": "p023",
+      "type": "paragraph",
+      "ko": "두 번째 사람은 이 길을 가며,",
+      "en": "the second took this path,",
+      "de": "der zweite diesen Weg,",
+      "marker": 23
+    },
+    {
+      "id": "p024",
+      "type": "paragraph",
+      "ko": "세 번째 사람은 이 길을 가게 할 수도 있습니다.",
+      "en": "the third took this path:",
+      "de": "der dritte diesen Weg:",
+      "marker": 24
+    },
+    {
+      "id": "img001",
+      "type": "image",
+      "src": "data/volumes/GA279/images/279-T22.webp",
+      "caption": {
+        "ko": "도판: 279-T22",
+        "en": "279-T22",
+        "de": "279-T22"
+      }
+    },
+    {
+      "id": "p025",
+      "type": "paragraph",
+      "ko": "이제 여기 있는 삼각형의 형태를 저쪽 삼각형의 형태와 비교해 보시면, 한쪽에서는 한 선이 다른 두 선에 비해 무엇보다 그 길이 때문에 두드러져 보이고, 다른 쪽에서는 한 선이 다른 두 선에 비해 그 짧음 때문에 두드러져 보인다는 차이를 발견하시게 됩니다.",
+      "en": "If you now take the shape of the triangle here and compare it with this shape of the triangle, you’ll see that the difference is that, in one case, one line stands out above all others in relation to the other two because of its length. In the other case, it stands out here because of its shortness compared to the other two.",
+      "de": "Wenn Sie nun hier die Form des Dreiecks nehmen und sie vergleichen mit dieser Form des Dreiecks, so haben Sie den Unterschied, dass einmal die eine Linie vor allen Dingen auffällt in Bezug auf die beiden anderen durch ihre Länge. Das andere Mal ist sie auffällig hier durch ihre Kürze gegenüber den beiden anderen.",
+      "marker": 25
+    },
+    {
+      "id": "p026",
+      "type": "paragraph",
+      "ko": "그다음 이 연습을 똑같은 방식으로 수행하더라도 우리는 완전히 다른 인상을 받게 됩니다. 첫 번째 경우에는 평화의 인상을 받으며, 두 번째 경우에는 이런 식으로 연습을 행할 때 형태를 통해 에너지의 인상을 받게 됩니다. 그리하여 우리는 첫 번째 경우는 평화의 춤(Friedenstanz)이고, 두 번째 경우는 에너지의 춤(Energietanz)이라고 말할 수 있습니다.",
+      "en": "If the exercise is then performed in exactly the same way, we nevertheless have a completely different impression. First, we have the impression of peace; second, when we perform the exercise this way, we have the impression conveyed by the form of the energy, so that we can say: In the first case, we are dealing with a dance of peace; in the second case, with a dance of energy.",
+      "de": "Wenn die Übung dann genau in derselben Weise gemacht wird, so haben wir dennoch einen ganz verschiedenen Eindruck. Wir haben zuerst den Eindruck des Friedens; wir haben zum Zweiten, wenn wir die Übung so machen, den Eindruck durch die Form der Energie, sodass wir sagen können: Wir haben es in dem ersten Falle mit einem Friedenstanz, im zweiten Falle mit einem Energietanz zu tun.",
+      "marker": 26
+    },
+    {
+      "id": "p027",
+      "type": "paragraph",
+      "ko": "여기서 가장 본질적인 점은 이러한 오이리트미 움직임을 또한 리듬감 있게 수행하는 것입니다. 그리고 이제 우리가 스스로에게 ‘이러한 움직임은 어떻게 수행되기를 원하는가?’ 하고 묻는다면, 여러분은 하강하는 리듬을 지니고 있을 때의 느낌을 되새겨 보셔야 합니다. 제가 여러분께 말씀드렸듯이, 하강하는 리듬 속에는 무언가 명령하고 지시하는 성격이 들어 있습니다. 반면에 상승하는 리듬 속에는 무언가 추구하고 의지하는 성격이 들어 있습니다.",
+      "en": "The most essential thing here is that we also perform such a eurythmic movement rhythmically. And when we ask ourselves: How should such a movement be performed? — you will have to reflect on the feeling that you have a descending rhythm. In a falling rhythm, we have something like what I told you—something commanding, directive; in a rising rhythm, however, we have something of striving, of will.",
+      "de": "Das Wesentlichste dabei ist, dass wir solch eine eurythmische Bewegung auch rhythmisch ausführen. Und wenn wir uns nun fragen: Wie will eine solche Bewegung ausgeführt werden? — so werden Sie sich darauf besinnen müssen, zu empfinden, dass Sie einen fallenden Rhythmus haben. In einem fallenden Rhythmus haben wir etwas wie ich Ihnen gesagt habe — Befehlendes, Anordnendes; in einem steigenden Rhythmus aber haben wir etwas von Erstreben, Wollen.",
+      "marker": 27
+    },
+    {
+      "id": "p028",
+      "type": "paragraph",
+      "ko": "자, 평화의 분위기로 들어가는 것이나 에너지, 곧 활력 넘치는 분위기로 들어가는 것은 둘 다 추구함, 무언가를 향해 나아감과 관련이 있습니다. 이것은 가령 군대식 구령을 수행하는 것과 같은 경우에는 결코 적용될 수 없는 것입니다. 제가 이 말을 들리는 것만큼 나쁜 뜻으로 하는 것은 아닙니다. 군대식 구령이란 예를 들어 일정한 움직임을 통해 아이들에게 순종하는 습관을 길러 주는 데에 단순히 쓰일 수도 있기 때문입니다. 그러나 명령하거나 지시하는 것과 관련된 모든 것은 여기 이 영혼의 상태에서는 표현될 수 없으며, 오직 상승하는 주제, 곧 아나페스트(단단장격, anapästisch) 리듬만이 문제가 될 수 있습니다.",
+      "en": "Well, both entering into a peaceful state of mind and entering into a state of energy—an energetic mood—are things that have to do with striving, with reaching toward a goal, which certainly cannot be applied when, say, carrying out a military command is involved. I don’t mean that in as negative a sense as it might sound, but a military command can simply consist of, for example, accustoming children to obedience through certain movements. But everything that has to do with orders and commands cannot find expression here in this state of mind; it can only be a rising theme, an anapestic rhythm.",
+      "de": "Nun, sowohl das Hineintreten in die Friedensstimmung wie das Hineintreten in die Energie, in die energische Stimmung, ist etwas, was mit Streben, mit Hinstreben zu tun hat, was jedenfalls nicht angewendet werden kann, wenn es sich, sagen wir um die Ausführung eines militärischen Kommandos handelt. Ich meine das nicht gleich so schlimm, wie es klingen könnte, aber es kann ja das militärische Kommando einfach auch darinnen bestehen, dass man zum Beispiel Kinder gewöhnt an Gehorsam durch gewisse Bewegungen. Aber das alles, was etwas zu tun hat mit Befehlen, Anordnen, das kann hier bei dieser Seelenverfassung nicht zum Ausdrucke kommen, es kann sich nur um ein ansteigendes Thema, um einen anapästischen Rhythmus handeln.",
+      "marker": 28
+    },
+    {
+      "id": "p029",
+      "type": "paragraph",
+      "ko": "이제 젠프트 양께 제가 방금 설명한 대로 첫 번째 삼각형을 우리 앞에서 한번 보여 주시기를 부탁드리겠습니다. 제가 다음과 같이 말할 때, 이 삼각형을 다소 아나페스트적인 형태로 걸어 보십시오.",
+      "en": "Now I would like Miss Senft to demonstrate the first triangle in front of us, just as I have described it. Let’s say you walk through this triangle in a somewhat anapestic manner when I say:",
+      "de": "Nun bitte ich Fräulein Senft einmal das erste Dreieck vor uns zu zeigen, so wie ich es beschrieben habe. Sagen wir, Sie schreiten dieses Dreieck etwas anapästisch in der Form, wenn ich sage:",
+      "marker": 29
+    },
+    {
+      "id": "b036",
+      "type": "quote",
+      "ko": "평화를 추구하라, 평화 속에 살라, 평화를 사랑하라.",
+      "en": "Strive for peace, Live in peace, Love peace.",
+      "de": ""
+    },
+    {
+      "id": "p030",
+      "type": "paragraph",
+      "ko": "긴 선을 관객 앞에 펼쳐 보이도록 하시고, 그 긴 선이 고조(강화)가 되도록 여기에서부터 출발하십시오.",
+      "en": "Make sure to spread out the long line in front of the audience, and let the long line be the crescendo, so you start from here.",
+      "de": "Machen Sie es so, dass Sie die lange Linie vor dem Zuschauer ausbreiten und die lange Linie die Steigerung ist, sodass Sie also von hier ausgehen.",
+      "marker": 30
+    },
+    {
+      "id": "p031",
+      "type": "paragraph",
+      "ko": "그냥 뒤로 걸어가십시오. 관객이 여러분을 볼 수 있어야 한다는 점을 언제나 염두에 두셔야 하기 때문입니다. 그렇지 않습니까? 문장들이 언어적으로는 아나페스트 격률로 짜여 있지 않아서 귀에 거슬리겠지만, 그것은 상관없습니다. 언어적으로는 아나페스트가 아닌 리듬이라 하더라도, 여러분은 아나페스트적인 움직임 속으로 들어갈 수 있어야 합니다. 바로 그 점을 통해 오이리트미 언어는 말의 리듬 속에서는 온전히 표현될 수 없는 것을 표현해 냅니다. 예를 들어 독일어에는 평화(Friede)를 뜻하는 단어 가운데 강세 음절로 끝나는 단어가 없기 때문입니다. 자, 다시 한번 해 보겠습니다.",
+      "en": "Just walk backward, because you should always keep in mind that the audience needs to see you. Isn’t it true that it’s unpleasant to your ear when the sentences aren’t built on an anapaestic meter, but that doesn’t matter; you must be able to enter into the rhythm that, while not anapaestic in language, still follows an anapaestic movement. It is precisely through this that eurythmic speech expresses what cannot be fully expressed in the rhythm of language, because we do not have a word, for example in the German language, that ends with a stressed syllable for “peace.” So, once again:",
+      "de": "Gehen Sie nur nach rückwärts, weil Sie immer beachten sollen, dass der Zuschauer Sie sehen soll. Nicht wahr, es ist für Ihr Gehör unangenehm, dass die Sätze im Worte nicht anapästisch gebaut sind, aber das macht nichts, Sie müssen hineinkommen können auch in den Rhythmus, der in der Sprache nicht anapästisch ist, dennoch in die anapästische Bewegung. Gerade dadurch drückt dann die eurythmische Sprache dasjenige aus, was in dem Rhythmus der Sprache nicht voll ausgedrückt werden kann, weil wir nicht ein Wort haben zum Beispiel in der deutschen Sprache, das mit einer betonten Silbe für Friede schließt. Also noch einmal:",
+      "marker": 31
+    },
+    {
+      "id": "b039",
+      "type": "quote",
+      "ko": "평화를 추구하라, 평화 속에 살라, 평화를 사랑하라.",
+      "en": "Strive for peace, Live in peace, Love peace.",
+      "de": ""
+    },
+    {
+      "id": "p032",
+      "type": "paragraph",
+      "ko": "아나페스트 움직임을 더욱 분명하게 해 주십시오. 말로는 닥틸로스(장단단격, Daktylen)이지만, 그럼에도 여러분은 아나페스트를 행하셔야 합니다. 문장과는 일치하지 않지만, 그래도 아나페스트적으로 하십시오. 말에 방해받지 마시고 우리에게 이 춤을 보여 주십시오. 물론 이를 위해서는 아나페스트로 구성된 텍스트가 있어야 할 것입니다. 그렇지 않으면 언제나 부조화가 생겨 자연히 청각을 거스르게 되기 때문입니다.",
+      "en": "Make the anapaestic rhythms even clearer. In terms of words, these are dactyls, but you should still use anapaests; it doesn’t match the sentences, but still, make it anapaestic. Perform this dance for us without letting the words distract you. Now, one would need a text for this that is also structured in anapests; otherwise, there would always be a disharmony that naturally disturbs the ear.",
+      "de": "Machen Sie noch deutlicher die anapästischen Bewegungen. Es sind in Worten Daktylen, aber Sie sollen dennoch Anapäste machen; es stimmt nicht überein mit den Sätzen, aber dennoch machen Sie es anapästisch. Machen Sie uns diesen Tanz, ohne dass Sie durch die Worte gestört werden. Nun müsste man einen Text dazu haben, der auch in Anapästen aufgebaut ist, sonst würde immer eine Disharmonie sein, die natürlich das Gehör stört.",
+      "marker": 32
+    },
+    {
+      "id": "p033",
+      "type": "paragraph",
+      "ko": "이제 포어베크 양께 다음 연습을 부탁드리겠습니다. 여기서는 짧은 밑변을 가진 삼각형 안에서 아나페스트를 행하게 됩니다. 다시 여기에서 출발하시되, 긴 양옆 변은 빠르게 걸어가고 짧은 밑변은 아주 천천히 아나페스트 리듬으로 걸어감으로써 삼각형의 형태를 암시해 보도록 하십시오.",
+      "en": "Now we will ask Miss Vorbeck to do the next exercise. This involves performing the anapaests within the triangle that has the short base. Start from here again, and try to suggest the triangular shape by quickly pacing the long sides and very slowly pacing the short base in an anapaestic rhythm.",
+      "de": "Nun werden wir Fräulein Vorbeck dann bitten, dass sie das Nächste macht. Da würden die Anapäste zu machen sein in dem Dreieck, das die kleine Grundlinie hat. Gehen Sie wiederum von hier aus, versuchen Sie die Dreiecksform auch dadurch anzudeuten, dass Sie die Seitenlinien, welche lang sind, rasch abschreiten, die kurze Grundlinie ganz langsam anapästisch abschreiten.",
+      "marker": 33
+    },
+    {
+      "id": "p034",
+      "type": "paragraph",
+      "ko": "그것이 바로 «에너지의 춤(Energietanz)»이라고 부를 수 있는 것입니다.",
+      "en": "So that will be what can then be called “energy dance.”",
+      "de": "Das wird also dasjenige sein, was dann «Energietanz» genannt werden kann.",
+      "marker": 34
+    },
+    {
+      "id": "p035",
+      "type": "paragraph",
+      "ko": "그런데 이 두 움직임은 여러 사람이 함께 군무로 수행할 수도 있습니다. 그러니 먼저 한 조를 구성해 보겠습니다. 지몬스 양, 슈르만 부인, 빌케 양께서 삼각형으로 대형을 갖추고 각자 한 선씩만 걸어가며 첫 번째 [형태], 곧 평화의 춤을 수행해 주십시오. 물론 이 전체도 텍스트를 깔고 할 수 있는데, 그 텍스트는 반드시 아나페스트 격률이어야 합니다.",
+      "en": "However, these two movements can also be performed by a group. So let’s first take a group: Miss Simons, Mrs. Schuurman, and Miss Wilke, and have them perform the first [form], the Peace Dance, by lining up in a triangle [and] each forming a single line. Of course, the whole thing can also be performed with accompanying text, which must be in anapestic meter.",
+      "de": "Nun können diese beiden Bewegungen aber auch von einer Gruppe ausgeführt werden. Nehmen wir also zuerst eine Gruppe: Fräulein Simons, Frau Schuurman, Fräulein Wilke, und führen Sie die erste [Form], den Friedenstanz aus, indem Sie sich im Dreieck aufstellen [und] je nur eine Linie machen. Das Ganze kann natürlich auch mit unterlegtem Text gemacht werden, der ein anapästischer sein muss.",
+      "marker": 35
+    },
+    {
+      "id": "p036",
+      "type": "paragraph",
+      "ko": "이제 또 다른 방식으로도 해 볼 수 있습니다. 저쪽 구석에[레지 포어베크, 노라 슈타인, 에미카 젠프트] 똑같은 구조와 형태이되 크기만 작은 삼각형을 하나 만드십시오. 그리고 저편 구석에도 그러한 삼각형을 만듭니다. 실바흐 양, 뢰를레 양, 지우바뉴크 양; 폰 몰나르 부인, 그로데크 양, 헨젤 양; 포초 부인, 젠프트 [양], 포어베크 [양]. 물론 이 일은 아주 다양한 방식으로 행할 수 있습니다. 여기 이 구석에 계신 몰나르 부인, 여러분이 삼각형을 시범으로 보여 주시겠습니다. 아주 다양한 방식으로 할 수 있지만, 그 다양한 방식들은 저마다 다른 아름다움을 지닐 것입니다. 가장 좋은 방법은 다음 분들이 움직임을 시작하는 것입니다. 그로데크 양, 빌케 양 [속기록 누락], 여러분이 시작해서 — 각자의 방식으로 — 개개의 삼각형을 모두 동시에 수행하십시오. 오이리트미는 본래 깨어 있는 정신력(Geistesgegenwart)에 바탕을 두고 있으니까요. 그러므로 모든 삼각형이 동시에 움직임을 수행해야 합니다. 개개의 삼각형이 앞서 무대 전체에 걸쳐 수행했던 것과 똑같은 움직임을 수행하는 것입니다.",
+      "en": "Now there are other ways to do it. Now you can form a triangle over there in the corner [Resi Vorbeck, Nora Stein, Emica Senft], but it’s constructed and shaped that way—it’s just small. Now, in that corner over there, a similar triangle is forming: Miss Schilbach, Miss Röhrle, Miss Dziubanjuk; Mrs. von Molnar, Miss Groddeck, Miss Hensel; Mrs. Pozzo, [Miss] Senft, [Miss] Vorbeck. Now, of course, this can be done in a wide variety of ways. Mrs. Molnar, in this corner here, you will demonstrate] a triangle. Now, this can be done in a wide variety of ways, but the various ways will each have their own beauty. The best way will be for the following people to begin making the movements: Miss Groddeck, Miss Wilke [gap in the transcript], you begin and perform—each in your own way—each individual triangle, but all at the same time. After all, eurythmy is based on presence of mind. So each triangle must perform the movement simultaneously. Each individual triangle performs the same movement that you performed earlier across the entire stage.",
+      "de": "Jetzt kann es noch auf andere Arten gemacht werden. Jetzt können Sie dort in der Ecke [Resi Vorbeck, Nora Stein, Emica Senft] ein Dreieck formieren, das aber so gebaut, geformt ist, nur eben klein ist. Jetzt in dieser Ecke dorthin bildet sich auch solch ein Dreieck, Fräulein Schilbach, Fräulein Röhrle, Fräulein Dziubanjuk; Frau von Molnar, Fräulein Groddeck, Fräulein Hensel; Frau Pozzo, [Fräulein] Senft, [Fräulein] Vorbeck. Nun kann natürlich die Sache in der mannigfaltigsten Weise gemacht werden. Frau Molnar in der Ecke hier, Sie werden vorfmachen] ein Dreieck. Nun kann das in der mannigfaltigsten Weise gemacht werden, aber die mannigfaltigsten Weisen werden verschieden schön sein. Am besten wird es so sein, dass beginnen zu machen die Bewegungen die Folgenden: Fräulein Groddeck, Fräulein Wilke [Lücke im Stenogramm], Sie beginnen und führen — jeder in seiner Weise — jedes einzelne Dreieck aus, aber gleichzeitig. Es beruht ja Eurythmie auf Geistesgegenwart. Also jedes Dreieck muss die Sache gleichzeitig ausführen. Jedes einzelne Dreieck führt dasselbe aus, was Sie vorhin ausgeführt haben über die ganze Bühne.",
+      "marker": 36
+    },
+    {
+      "id": "p037",
+      "type": "paragraph",
+      "ko": "이제 삼각형에서 뒤쪽에 서 있는 모든 분들 — 다른 분들은 그 자리에 서 계시고, 삼각형에서 뒤쪽에 서 있는 분들, 곧 제가 구석에 배치한 분들 — 은 이제 두 번째 부분으로 ‘나와 너’ 연습을 해 주십시오.",
+      "en": "Now, everyone standing facing backward in the triangle—the others stay where they are—and everyone standing facing backward in the triangle, that is, the ones I’ve placed in the corner, will now do the “I and You” exercise as the second part:",
+      "de": "Jetzt machen alle diejenigen, die im Dreieck rückwärts stehen — die anderen bleiben stehen, und alle diejenigen, die im Dreieck rückwärts stehen, also die ich in die Ecke gestellt habe, die machen jetzt die Ich-und-Du-Übung als das Zweite:",
+      "marker": 37
+    },
+    {
+      "id": "b046",
+      "type": "quote",
+      "ko": "나와 너, 너와 나, 나와 너, 너와 나 — 우리입니다.",
+      "en": "Me and you, you and me, me and you, you and me—that's us.",
+      "de": ""
+    },
+    {
+      "id": "p038",
+      "type": "paragraph",
+      "ko": "가운데에 서 계신 분들은 그냥 몸을 돌리십시오. 이제 여러분은 다른 방식으로 삼각형들을 형성하셨습니다. 지금 여기에서 정사각형을 이루고 계신 분들은 지금 서 계신 그대로 이 평화의 춤을 다시 한번 해 보십시오.",
+      "en": "Just turn around, those of you standing in the middle. Now you’ve formed the triangles in a different way. Those of you who now make up the square here, do this peace dance again, just as you’re standing now.",
+      "de": "Drehen Sie sich einfach um, die in der Mitte stehen. Jetzt haben Sie die Dreiecke auf eine andere Art gebildet. Diejenigen, die jetzt hier das Geviert ausmachen, machen Sie noch einmal diesen Friedenstanz, so wie Sie jetzt stehen.",
+      "marker": 38
+    },
+    {
+      "id": "p039",
+      "type": "paragraph",
+      "ko": "이제 여러분 차례입니다. 헨젤 양이 시작합니다. 그 움직임을 세 번 하십시오. 자, 보십시오. 이것을 이제 정말 부드럽고 유연하게 수행하시면 하나의 일관된 연습이 완성됩니다.",
+      "en": "Now it's your turn. Miss Hensel will start. Do the movement three times. Well, you see, if you perform it smoothly now, you've created a coherent exercise.",
+      "de": "Jetzt sind Sie dann dran. Fräulein Hensel fängt an. Die Bewegung dreimal. Nun, sehen Sie, wenn Sie das jetzt wirklich geschmeidig ausführen, so haben Sie eine zusammenhängende Übung gebildet.",
+      "marker": 39
+    },
+    {
+      "id": "p040",
+      "type": "paragraph",
+      "ko": "처음에 서 계셨던 위치에 다시 한번 서셔서, 제가 아무 말도 하지 않고 가만히 있는 동안 순전히 여러분 자신의 독창성으로 똑같은 순서를 끝까지 수행해 보십시오. 먼저 네 모퉁이 모두에서 평화의 춤을 추고, 그다음 «나와 너 — 우리입니다»를 한 뒤, 다시 평화의 춤으로 이어서 방금 우리가 했던 대로 계속해 보십시오.",
+      "en": "Stand once again in the same position you were in at the beginning, and perform the same sequence—with me remaining completely silent—drawing purely on your own ingenuity. First, the Peace Dance at all four corners, then “You and I—we are”; then, returning from the Peace Dance, continue as we just did.",
+      "de": "Stellen Sie sich noch einmal so auf, wie Sie ursprünglich gestanden haben und führen Sie dasselbe, indem ich ganz stumm bleibe, rein aus Ihrer Genialität heraus durch. Zuerst Friedenstanz auf allen vier Ecken, dann «Ich und Du — sind wir»; dann wiederum aus dem Friedenstanz anschließen, wie wir’s jetzt getan haben.",
+      "marker": 40
+    },
+    {
+      "id": "p041",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 교육학적으로나 치유교육학적으로 볼 때, 우리가 지금 하고 있는 바로 이 연습은 실행하기에 더없이 훌륭합니다. 물론 모둠을 더 작게 — 세 명이나 심지어 두 명으로 — 만들 수도 있지만, 가령 학급 안에 도무지 제어하기 어려운 담즙질 아이들이 있을 때 이와 비슷한 방식으로 아주 효과적으로 실행할 수 있습니다. 아이들에게 이 연습을 하게 해 보십시오. 그리고 이 연습을 매일 — 혹은 오이리트미 수업이 있을 때마다 — 2주에서 3주 동안 꾸준히 실행하면, 이미 아이들을 진정시키는 성과를 거두게 될 것입니다. 그러니 서로 치고받고 싸우거나 소란을 피우거나 — 발도르프 학교에서도 우리가 실제로 겪은 일입니다만 — 심지어 선생님을 때리는 아이들, 그런 모든 아이들에게 이 연습을 시켜 보십시오. 그러면 그것이 아이들을 놀라울 만큼 차분하게 가라앉히는 효과가 있음을 보시게 될 것입니다.",
+      "en": "Now, from an educational standpoint—including special education—this exercise, as we’re doing it now, is exceptionally well-suited for implementation. You can, of course, make the groups smaller—three, or even two—but you can carry them out in a similar way, and carry them out particularly well, if, say, you have a class with choleric children who are impossible to control. Just have them perform these exercises, and if this exercise is carried out every day—or as often as there are eurythmy lessons—for two or three weeks, you will already see success in reining them in. So all those children who fight, who make a racket, or—as we’ve also experienced at the Waldorf school—who hit the teacher—let all such children do these exercises; then you’ll see that it has an extraordinarily calming effect on the children.",
+      "de": "Nun sehen Sie, pädagogisch, auch heilpädagogisch, ist zum Beispiel diese Übung, wie wir sie jetzt haben, ganz außerordentlich gut durchzuführen. Man kann ja auch die Gruppen kleiner machen, drei, auch zwei, aber Sie können sie in einer ähnlichen Weise durchführen, besonders gut durchführen, wenn man, sagen wir eine Klasse hat und hat darinnen cholerische Kinder, welche nicht zu bändigen sind. Man lasse sie nur diese Übungen ausführen, und wenn diese Übung jeden Tag — oder so oft halt Eurythmiestunden sind — durchgeführt werden, zwei, drei Wochen, so wird man schon einen Erfolg im Bändigen haben. Also alle diejenigen Kinder, die sich schlagen, die poltern oder — wir haben ja auch solche Erfahrungen in der Waldorfschule gemacht — die den Lehrer schlagen, alle solche Kinder lasse man diese Übungen machen; dann werden Sie sehen, dass das außerordentlich besänftigend auf die Kinder wirkt.",
+      "marker": 41
+    },
+    {
+      "id": "p042",
+      "type": "paragraph",
+      "ko": "이제 여기 나와 계신 숙녀분들은 곧바로 에너지의 춤도 수행해 보실 수 있습니다. 이를 위해서는 우선 이전과 완전히 똑같은 방식이되 뾰족한 삼각형들을 형성하시기만 하면 됩니다. 자, 다시 삼각형 움직임을 세 번 해 보겠습니다.",
+      "en": "Now the ladies who are here can go ahead and perform the energy dance. All you need to do is first form pointed triangles, just as you did before. Now let’s do the triangle movement three times again.",
+      "de": "Nun können ja die Damen, die da sind, auch gleich den Energietanz aufführen. Da wird es nur notwendig sein, dass Sie zunächst ganz in derselben Weise, wie es war, aber spitze Dreiecke formieren. Jetzt machen wir wiederum dreimal die Dreiecksbewegung.",
+      "marker": 42
+    },
+    {
+      "id": "p043",
+      "type": "paragraph",
+      "ko": "이제 네 분의 숙녀가 구석에 서 계십니다. 구석에 서 계신 이분들은 이제 다음과 같은 연습을 합니다. 우(u)에서 출발합니다.",
+      "en": "Now four of the ladies are standing in the corner. These ladies, who are standing in the corner, are now doing the following exercise. They start from the u:",
+      "de": "Jetzt stehen vier der Damen in der Ecke. Diese Damen, die in der Ecke stehen, machen jetzt folgende Übung. Sie gehen aus von dem u:",
+      "marker": 43
+    },
+    {
+      "id": "b053",
+      "type": "quote",
+      "ko": "너와 나",
+      "en": "You and Me",
+      "de": ""
+    },
+    {
+      "id": "p044",
+      "type": "paragraph",
+      "ko": "— 이제 여러분은 가운데에서 «나(Ich)»에 와 계십니다. 그러므로 «너(Du)»일 때와 같은 몸짓이 아니라, 함께 마주 섰을 때 마치 서로를 향해 공격 태세를 취한 듯한 바로 이 몸짓[이(i)]을 취하고, 이어서 «나»에서 «너»로 되돌아갑니다 — 이것을 세 번 하십시오.",
+      "en": "— now you’re at the “I” in the middle, so you don’t have the same gesture as you do with the “You,” but rather you have this gesture [i], as if you were in a confrontational stance facing each other; when you stand together, move back from the “I” to the “You”—and do this three times.",
+      "de": "— jetzt sind Sie beim «Ich» in der Mitte, haben also nicht dieselbe Geste, die Sie beim «Du» haben, sondern Sie haben diese Geste [i], wie wenn Sie in Angriffsstellung gegeneinander wären, wenn Sie zusammenstehen, gehen dann aus dem «Ich» in das «Du» zurück — und machen Sie das dreimal.",
+      "marker": 44
+    },
+    {
+      "id": "p045",
+      "type": "paragraph",
+      "ko": "그러고 나면, 자, 우리가 앞으로 더 나아갈 출발 위치에 도달하게 됩니다. 우선은 말하자면 거꾸로 된 ‘나와 너’ 연습을 하는 식으로 해 보십시오.",
+      "en": "And then, well, then you’ve arrived at a position from which we’ll proceed. Start by doing what is, in a sense, a reverse “I and You” exercise:",
+      "de": "Und dann, nun, dann sind Sie angekommen bei einer Stellung, von der wir dann weiter ausgehen werden. Machen Sie das zunächst so, dass Sie gewissermaßen eine umgekehrte Ich-und-Du-Übung machen:",
+      "marker": 45
+    },
+    {
+      "id": "b056",
+      "type": "quote",
+      "ko": "너와 나, 나와 너, 너와 나, 나와 너, 너와 나, 나와 너",
+      "en": "You and me, me and you, you and me, me and you, you and me, me and you",
+      "de": ""
+    },
+    {
+      "id": "p046",
+      "type": "paragraph",
+      "ko": "자 — 이제 뒤쪽에 서 계시고, 이어서 서로를 가로질러 지나가도록(바깥쪽 네 사람이 [대각선으로] 자리를 바꾸도록) 해 보십시오.",
+      "en": "So—now stand in the back, and now do this so that you cross over each other (the four on the outside switch places [diagonally]).",
+      "de": "So — jetzt stehen Sie hinten, und jetzt machen Sie noch dieses so, dass Sie übereinander hinweggehen (die vier Äußeren die Plätze wechseln [in der Diagonale]).",
+      "marker": 46
+    },
+    {
+      "id": "p047",
+      "type": "paragraph",
+      "ko": "그럼 가운데를 향해 이 연습을 해 보겠습니다.",
+      "en": "So let's do this exercise in the middle:",
+      "de": "Machen wir also diese Übung in die Mitte hinein:",
+      "marker": 47
+    },
+    {
+      "id": "b059",
+      "type": "quote",
+      "ko": "너와 나, 나와 너, 너와 나, 나와 너, 너와 나, 나와 너,",
+      "en": "You and me, me and you, you and me, me and you, you and me, me and you,",
+      "de": ""
+    },
+    {
+      "id": "p048",
+      "type": "paragraph",
+      "ko": "— 자 —",
+      "en": "— well —",
+      "de": "— nun —",
+      "marker": 48
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "서로 격렬하게 다투고 있네, 서로 격렬하게 다투고 있네!",
+      "en": "They're arguing fiercely with each other, arguing fiercely with each other!",
+      "de": ""
+    },
+    {
+      "id": "p049",
+      "type": "paragraph",
+      "ko": "이제 다시 원래의 삼각형들을 형성하십시오 — 세 번 합니다.",
+      "en": "Now form the original triangles again—three times.",
+      "de": "Jetzt wiederum die ursprünglichen Dreiecke bilden — dreimal.",
+      "marker": 49
+    },
+    {
+      "id": "p050",
+      "type": "paragraph",
+      "ko": "이제 전체 연습을 다시 한번 보여 주십시오. 삼각형 연습을 세 번 하고, 그다음 서로 갈라지는 연습을 한 뒤, 다시 삼각형 연습을 합니다.",
+      "en": "Now demonstrate the entire exercise again: the triangle exercise three times, then the moving-apart exercise, and then the triangle exercise again.",
+      "de": "Jetzt führen Sie die ganze Übung noch einmal vor: Dreimal Dreiecksübung, dann die Übung des Auseinandergehens, dann wiederum die Dreiecksübung.",
+      "marker": 50
+    },
+    {
+      "id": "p051",
+      "type": "paragraph",
+      "ko": "그러나 이런 것들을 어떻게 더욱 다양하게 확장할 수 있는지 보실 수 있도록 이제 이렇게 해 보십시오. 첫 번째 삼각형 연습, 두 번째 삼각형 연습, 세 번째 삼각형 연습을 하신 다음, 삼각형 안에 서 있는 여러분 자신을 서로 다투는 당사자들로 여기시고 모두 함께 다음 움직임을 해 보십시오.",
+      "en": "But so that you can see how such things can be multiplied even further, do the following: Do the first triangle exercise, the second triangle exercise, and the third triangle exercise; then imagine yourselves—as the ones standing in a triangle—as the disputants, and all of you perform the movement:",
+      "de": "Damit Sie aber sehen, wie man solche Dinge noch weiter vervielfältigen kann, machen Sie jetzt so: Machen Sie die erste Dreiecksübung, die zweite Dreiecksübung, dritte Dreiecksübung, dann betrachten Sie sich — als diejenigen, die in einem Dreieck stehen — als die Streitenden, machen also alle die Bewegung:",
+      "marker": 51
+    },
+    {
+      "id": "b065",
+      "type": "quote",
+      "ko": "너와 나, 나와 너, 너와 나, 나와 너.",
+      "en": "You and me, me and you, you and me, me and you.",
+      "de": ""
+    },
+    {
+      "id": "p052",
+      "type": "paragraph",
+      "ko": "그러니까 왼쪽과 왼쪽에 있는 분들만 [속기록 불분명], 그 밖에는 곧장 앞으로 나아갑니다.",
+      "en": "So, only those on the left and left [unclear in the transcript]; otherwise, straight ahead.",
+      "de": "Also allein, die da sind links und links [undeutlich im Stenogramm], sonst im Übrigen geradeaus.",
+      "marker": 52
+    },
+    {
+      "id": "p053",
+      "type": "paragraph",
+      "ko": "그런 다음 삼각형을 형성하고 다시 삼각형 연습을 세 번 하십시오. [속기록에 불분명한 문장이 이어집니다.] 둘째, 처음에 서 계셨던 대로 대형을 갖추십시오.",
+      "en": "Form a triangle and do the triangle exercise three more times. [An unclear sentence follows in the transcript.] Second: Line up the way you were standing at the beginning.",
+      "de": "Formieren Sie sich zu dem Dreieck dann und machen Sie wieder dreimal die Dreiecksübung. [Es folgt ein unklarer Satz im Stenogramm.] Zweitens: Stellen Sie sich so auf, wie Sie zuerst gestanden haben.",
+      "marker": 53
+    },
+    {
+      "id": "p054",
+      "type": "paragraph",
+      "ko": "모든 것을 이전과 똑같이 하시되, 가운데 연습만큼은 여기 구석에 서 계신 분들만이 아니라 전원이 함께 하도록 하십시오. 그러니까 이제 예를 들어 포초 부인과 당신은 서로를 상대방(적수)으로 여기고 그에 맞게 움직이시면 됩니다.",
+      "en": "Do everything just as it was, except that for the middle exercise, have everyone do it—not just the ones standing in this corner, but everyone should do this exercise. So now, for example, Ms. Pozzo and you should consider yourselves opponents and act accordingly.",
+      "de": "Machen Sie alles so, wie es war, nur dass Sie die mittlere Übung so machen, dass sie alle machen, nicht bloß diejenigen, die in der Ecke hier stehen, sondern alle machen diese Übung. Jetzt betrachten also zum Beispiel Frau Pozzo und Sie, [Sie] betrachten sich als die Gegner und so entsprechend.",
+      "marker": 54
+    },
+    {
+      "id": "p055",
+      "type": "paragraph",
+      "ko": "생각해 보십시오. 이 형태를 구현할 수 있도록 짜인 3연짜리 시들을 몸짓 표현을 위해 얼마든지 찾아낼 수 있습니다. 이제 여기에 한 가지만 더 덧붙이고자 합니다. 방금 마지막으로 보신 것도 교육학적·치유교육학적 의미로 충분히 적용할 수 있습니다. 즉, 이것은 점액질의 나른하고 졸린 아이들에게 놀라울 만큼 좋은 효과를 발휘할 것입니다. 그 아이들은 내면적으로 좀 더 생동감 있게 깨어나도록 자극을 받게 됩니다. 이것이 바로 이에 대해 말씀드려야 할 내용입니다.",
+      "en": "Do you think it is entirely possible to find poems in sign language with three stanzas structured in such a way that this form can be realized? Now I would just like to add this: It is entirely possible to apply what you have just seen in an educational and curative-educational context. Namely, it will have an exceptionally beneficial effect on phlegmatic, sleepy children. They will be stimulated to become a little more lively on the inside. So that is what needs to be said about it.",
+      "de": "Denken Sie, es können durchaus Gedichte in der Gebärde gefunden werden mit drei Strophen, die so gebaut sind, dass diese Form durchgeführt werden kann. Nun will ich nur dazu noch sagen: Es ist durchaus möglich, dass man auch dasjenige, was Sie jetzt zuletzt gesehen haben, anwendet in pädagogischem und heilpädagogischem Sinne. Nämlich es wird außerordentlich günstig wirken auf phlegmatische, schläfrige Kinder. Sie werden angeregt werden, etwas innerlich lebendiger zu werden. Das ist also dasjenige, was darüber zu sagen wäre.",
+      "marker": 55
+    },
+    {
+      "id": "p056",
+      "type": "paragraph",
+      "ko": "오늘 마지막으로 형태 자체로부터 창조되는 것을 한 가지만 더 말씀드리고 싶습니다. 그런데 그 형태를 통해서도 그것이 무엇을 뜻하는지 직접 느껴 보실 수 있습니다. 부가예프 부인, 일어나셔서 안에서 바깥으로 퍼져 나가는 나선을 한번 만들어 보십시오. 그렇습니다, 아주 정확하게 하셨습니다. 방금 시작하신 그 움직임을 잘 기억해 두십시오 — 그리고 두 팔을 뒤로 젖히며 마무리하셨습니다. 이 움직임을 가만히 바라보시면, 이것이 인간의 영혼이 자기 자신으로부터 바깥으로 걸어 나가는 것, 세계에 관심을 품는 것, 그리고 마침내 뒤로 젖혀진 두 팔로 표현되듯이 세계를 향해 온전히 자신을 내어 맡기는 데에 이르는 과정을 아주 잘 드러내는 표현이 될 수 있음을 발견하시게 됩니다. 이러한 의식을 품고 다시 한번 해 주십시오(부가예프 부인). 보시다시피, 그것은 마치 처음에는 자기 안에서 무언가를 찾다가 나중에는 세계에 주의를 기울이게 되고, 세계에 온전히 헌신하게 되는 모습과 같습니다.",
+      "en": "Today, I would just like to mention what is created more from the form itself. But you can sense what is meant by “form.” Ms. Bugaieff, stand up and try to form a spiral from the inside out. You did that quite correctly; you began with the movement—please remember it—and concluded with both arms extended backward. If you observe this movement, you will find that it can be a good expression of the human soul stepping out of itself, of taking an interest in the world—which ultimately leads to a complete surrender to the world, as expressed by the arms bent backward. Please do it one more time with this awareness in mind (Ms. Bugaieff). You see, it is like a search—first within oneself and then becoming attentive to the world, a surrender to the world.",
+      "de": "Nun möchte ich nur heute noch anführen dasjenige, was mehr aus der Form heraus geschaffen wird. Der Form kann aber dann angefühlt werden, was damit gemeint ist. Frau Bugaieff, Sie stellen sich auf und versuchen, eine Spirale von innen nach außen zu formen. Also Sie haben das ja ganz richtig gemacht, Sie begannen mit der Bewegung, die Sie sich bitte merken und Sie schlossen mit den beiden Armen nach rückwärts gelegt. Wenn Sie sich diese Bewegung anschauen, so werden Sie finden, dass diese Bewegung gut der Ausdruck sein kann des Herausgehens der Menschenseele aus sich selber, des Interesse-Fassens an der Welt, was zuletzt darinnen mündet, dass man sich ganz hingibt an die Welt, was in den zurückgebeugten Armen zum Ausdrucke kommt. Machen Sie es bitte mit diesem Bewusstsein noch einmal (Frau Bugaieff). Sie sehen, es ist wie ein Suchen zuerst in sich selber und nachher ein Aufmerksam-Werden auf die Welt, ein Hingegebensein an die Welt.",
+      "marker": 56
+    },
+    {
+      "id": "p057",
+      "type": "paragraph",
+      "ko": "이제 거꾸로 된 나선을 해 보십시오. 바깥에서 안으로 걸어 들어가되, 전반부에는 두 손을 허리에 단단히 짚고 후반부에는 가슴(심장) 위에 얹으십시오. 보십시오, 이것은 앞선 것의 정반대입니다. 이것은 자기 안으로 단단히 파고들어 버티는 것, 곧 바깥세상으로부터 자아(Ich)로 되돌아가는 것입니다.",
+      "en": "Now do the reverse spiral, moving from the outside to the inside, keeping your hands on your hips during the first half and placing them on your heart during the second half. You see, this is the opposite of that—it is turning inward, retreating to the self from the outside world.",
+      "de": "Jetzt machen Sie die umgekehrte Spirale, gehen Sie von außen nach innen, wobei Sie in der ersten Hälfte die Hände gestemmt halten und in der zweiten Hälfte aufs Herz gelegt. Sie sehen, das ist das Gegenteil davon, das ist das In-sich-hinein-sich-Verstemmen, das Auf-das-Ich-Zurückgehen von der Außenwelt aus.",
+      "marker": 57
+    },
+    {
+      "id": "p058",
+      "type": "paragraph",
+      "ko": "첫 번째 연습은 치유교육학적 의미에서 — 특히 아이들이 빈혈이 아니라 혈기가 왕성할 때 — 아이들의 이기심을 극복하기 위해 적용할 수 있습니다. 반면에 두 번째 연습은 자아(Ich)가 약한 아이들이나 빈혈이 있는 아이들에게 치유교육학적 의미로 아주 효과적으로 적용할 수 있습니다.",
+      "en": "The first exercise can be used in a curative education context—especially if the children are not anemic but have a healthy blood count—to combat the children’s selfishness; the other [can] be effectively applied in a curative education context for children with a weak sense of self or for anemic children.",
+      "de": "Die erste Übung kann in heilpädagogischem Sinne — besonders wenn die Kinder nicht blutarm sind, sondern vollblütig sind —, kann im heilpädagogischen Sinne angewendet werden, um den Egoismus der Kinder zu bekämpfen; das andere [kann] bei Ich-schwachen Kindern oder bei blutarmen Kindern in heilpädagogischem Sinne gut angewendet werden.",
+      "marker": 58
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "속기록에 두 문장이 더 있으나 뚜렷하게 판독되지 않습니다.",
+      "en": "There are two more sentences in the transcript that are not clearly legible.",
+      "de": ""
+    }
+  ]
+}

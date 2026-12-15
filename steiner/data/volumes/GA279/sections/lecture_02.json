@@ -1,0 +1,439 @@
+{
+  "ga": "GA279",
+  "section_id": "lecture_02",
+  "group": "lecture",
+  "order": 2,
+  "date": "1924-06-25",
+  "city": "Dornach",
+  "title": {
+    "ko": "제2강 (1924-06-25)",
+    "de": "Zweiter Vortrag",
+    "en": "Second Lecture"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 여러분!",
+      "en": "My dear friends!",
+      "de": ""
+    },
+    {
+      "id": "p001",
+      "type": "paragraph",
+      "ko": "어제 저는 언어 그 자체의 성격, 즉 이 특별한 언어인 오이리트미의 가시적 언어의 성격을 전반적으로 논해 보려 하였습니다. 오늘은 우선 개별 음소들의 성격을 여러분 앞에 제시하고자 합니다. 개별 음소들의 성격, 곧 그 내적 본질이 우리 앞에 분명히 설 때 비로소 오이리트미의 요소들을 진정으로 이해할 수 있기 때문입니다. 여기서 제가 강조하고 싶은 것은, 인류의 삶과 발전 과정 속에서 이에 대한 다소간 분명한 의식이 늘 존재해 왔다는 사실입니다. 다만 제가 어제 말씀드렸듯이 우리 시대에 이르러 언어를 다루는 우리의 능력이 지나치게 위축되어 버렸을 뿐입니다. 낱말 안에 담긴 이 음소들의 흐름 속에서, 자음에는 언제나 외부의 형태나 외부의 사건을 모방한 모상이 들어 있고, 모음에는 내면의 체험이 들어 있다는 점에 대한 다소간 분명한 의식이 늘 존재해 왔습니다.",
+      "en": "After attempting yesterday to discuss, in general terms, the nature of language as such—the nature of this particular language, the visible language of eurythmy—I would like today to begin by presenting to you the nature of the individual sounds. For only when the character—the inner essence—of the individual sounds is before us will we truly be able to understand the elements of eurythmy. I would like to point out that throughout human history, in the development of humanity, there has always been a more or less clear awareness of this; it is only in our time, as I said yesterday, that we have become so limited in our mastery of language. There has always been a more or less clear awareness that in this sequence of sounds—which lies within the word—there is, after all, everywhere present in the consonants a reflection of external forms or external events, and in the vowels an inner experience.",
+      "de": "Nachdem ich gestern versucht habe, im Allgemeinen den Charakter des Sprachlichen als solchen, den Charakter dieser besonderen Sprache, sichtbaren Sprache der Eurythmie zu erörtern, möchte ich heute zunächst vor Sie hinstellen den Charakter der einzelnen Laute. Denn erst dann, wenn der Charakter, die innere Wesenheit der einzelnen Laute vor uns steht, werden wir die Elemente des Eurythmischen auch wirklich verstehen können. Ich mache dabei aufmerksam, dass ja durchaus im Leben der Menschheit, in der Entwicklung der Menschheit immer ein mehr oder weniger deutliches Bewusstsein davon vorhanden war, nur in unserer Zeit sind wir, wie ich gestern sagte, so zusammengeschrumpelt in Bezug auf die Handhabe der Sprache. Es war immer mehr oder weniger ein deutliches Bewusstsein vorhanden, dass in diesem Durchlaufen der Laute, das im Worte liegt, eben doch überall vorhanden ist in den Konsonanten ein Nachbild äußerer Formen oder äußeren Geschehens und in den Vokalen ein inneres Erleben.",
+      "marker": 1
+    },
+    {
+      "id": "p002",
+      "type": "paragraph",
+      "ko": "이러한 의식은 다소간 문자 형태 속으로 스며들었습니다. 그래서 보다 원초적인 문자 형태, 특히 히브리 문자 형태를 보면 — 히브리어의 경우 자음에서 — 실제로 공기 형태, 곧 공기의 형성 속에서 일어나는 일을 일종의 모방으로 표현한 것을 확인할 수 있습니다. 보다 새로운 언어들 — 여기서 저는 물론 라틴어 무렵부터 시작되는 모든 언어들을 새로운 언어에 포함시키며, 그리스어에는 제가 지금 말씀드리는 바가 아직 어느 정도 남아 있습니다 — 에서는 해당 문자 체계에서 그러한 성격이 다소간 상실되었습니다. 하지만 자음적 요소, 즉 외부 세계의 모방과, 그 과정에서 영혼으로부터 비롯되어 내면에서 우러나오는 체험 및 느낌을 결합하여 낱말을 빚어낼 때, 그 낱말의 형성과 조형 속에 본래 담겨 있는 바를 문자 형태로 본뜨려 했던 흔적이 여전히 적지 않게 남아 있습니다. 오늘날 진정한 의미에서 그러한 성격이 뚜렷하게 남아 있는 것은 실상 어떤 감탄어, 곧 특정한 감정 음소나 감정 낱말들뿐이라고 말할 수 있습니다. 보십시오, 한 가지 예를 연구해 보도록 합시다. 바로 이러한 예가 우리를 오이리트미의 본질 깊숙이 이끌어 줄 수 있을 것입니다.",
+      "en": "This awareness has, to a greater or lesser extent, been incorporated into the shapes of letters, so that even in more primitive letter forms—namely, in Hebrew letter forms—one can already see, for example, a kind of imitation of what is happening there—specifically, in Hebrew, with the consonants—a kind of imitation of what is actually taking place in the form of the air, in the shaping of the air. In the newer languages—and here, of course, I include among the newer languages all those that, let’s say, begin with Latin; Greek still retains something of what I just meant—in the newer languages, this aspect has more or less been lost in the corresponding script. But there are still [many] elements that clearly remind us that people attempted to reproduce in the shapes of the letters what actually lies in the formation, in the shaping of the word, when one forms the word from the consonants—that is, the imitation of the external—and what one feels in the process, what one experiences as coming from within, originating from the soul. We can say: Today, something like this in the true sense of the word is actually only clearly present in certain words of feeling, in certain sounds or words of feeling. Look, let’s study an example; precisely such an example might lead us deep into the essence of eurythmy.",
+      "de": "Dieses Bewusstsein ist mehr oder weniger in die Buchstabenformen übergegangen so, dass man schon in ursprünglicheren Buchstabenformen, namentlich in hebräischen Buchstabenformen, zum Beispiel sehen kann eine Art Nachahmung desjenigen, was da — und zwar im Hebräischen bei den Konsonanten —, eine Art Nachahmung desjenigen, was da eigentlich in der Luftform, in der Luftgestaltung geschieht. In den neueren Sprachen — und da rechne ich natürlich unter die neueren Sprachen alle diejenigen, die etwa, sagen wir beim Lateinischen beginnen, das Griechische hat noch etwas von dem, was ich jetzt eben meine —, in den neueren Sprachen ist dann das der entsprechenden Schrift mehr oder weniger verlorengegangen. Aber es erinnert noch [manches] durchaus daran, dass man versuchte, in den Buchstabenformen nachzubilden dasjenige, was eigentlich in der Formierung, in der Gestaltung des Wortes liegt, wenn man das Wort herausbildet aus dem Konsonantischen — das ist der Imitation des Äußeren — und dem, was man dabei empfindet, was man erlebt als von innen kommend, von der Seele her stammend. Wir können sagen: Heute ist eigentlich so etwas im eigentlichen Sinne nur noch vorhanden deutlich in gewissen Empfindungsworten, in gewissen Empfindungslauten oder -worten. Sehen Sie, wollen wir einmal ein Beispiel studieren; gerade solch ein Beispiel kann uns vielleicht tief in das Wesen des Eurythmischen hineinführen.",
+      "marker": 2
+    },
+    {
+      "id": "p003",
+      "type": "paragraph",
+      "ko": "보십시오, 우리가 그저 숨결로만 내쉬는 것이 아니라 소리로 발음할 때 h라고 부르는 것, 즉 h 음소는 사실상 자음적 요소와 모음적 요소의 한가운데에 서 있는 소리입니다. 이는 어떤 의미에서든 호흡과 관계되는 모든 것에서 나타나는 현상입니다. 호흡은 늘 인간이 부분적으로는 내면에서 체험하되, 부분적으로는 이미 외부로 나아가는 무엇으로 느껴져 왔습니다.",
+      "en": "You see, what we—when we pronounce it, when we don’t just whisper it—call the h, the h sound, is something that actually lies right in the middle between the consonantal and the vocalic. This is the case with everything that, in a certain sense, is related to breathing. Breathing has always been perceived as something that a person experiences partly inwardly, but partly also outwardly.",
+      "de": "Sehen Sie, dasjenige, was wir — wenn wir es aussprechen, wenn wir’s nicht bloß hauchen —, dasjenige, was wir das h nennen, der h-Laut, das ist so etwas, was eigentlich mitten drinnen steht zwischen dem Konsonantischen und dem Vokalischen. Es ist das bei allem der Fall, was in einer gewissen Beziehung mit dem Atmen in Beziehung steht. Das Atmen wurde immer empfunden wie etwas, wo der Mensch zum Teil innerlich erlebt, zum Teil aber schon nach außen geht.",
+      "marker": 3
+    },
+    {
+      "id": "p004",
+      "type": "paragraph",
+      "ko": "자, 이 h, 곧 단순한 기식음(Hauchlaut)인 이 h는, 마치 숨결이나 호흡하는 공기가 우리에게 불어오듯이, 이쪽으로 불어오는 것(das Heranwehende)을 공기 속에서 모방하여 형성하는 것으로 느낄 수 있으며, 원초적인 인간들도 그렇게 느꼈습니다. 그러므로 이렇게 말할 수 있습니다. h는 이쪽으로 불어오는 것, 이렇게 불어오는 것으로 느낄 수 있습니다. 이쪽으로 불어오는 무엇으로 체험되는 것은 모두 이 h 음소가 들어 있는 어떤 낱말로 표현될 것입니다. h 자체가 바로 이쪽으로 불어오는 것으로 느껴지기 때문입니다.",
+      "en": "Well, this h, the simple consonant, this h—it can be perceived, and was also perceived by primitive people, as the imitation, the formation in the air—that is, the imitative formation in the air of that which blows toward us, just as the breath, the air we breathe, blows toward us: [that] which blows toward us. So we say: The h can be perceived as that which blows toward us, that which blows toward us in this way—that which blows toward us. Everything that is experienced as something blowing toward us will be expressed by some word that contains this h sound, because the h itself is perceived precisely as that which blows toward us.",
+      "de": "Nun, dieses h, der einfache Hauchlaut, dieses h, das kann empfunden werden und wurde auch von den primitiven Menschen empfunden als die Nachahmung, die Gestaltung in der Luft, also die nachahmende Gestaltung in der Luft des Heranwehenden, so wie der Atem, die Atemluft heranweht: [das] Heranwehende. Also sagen wir: Das h kann man empfinden als das Heranwehende, was so heranweht, das Heranwehende. Alles, was erlebt wird als ein Heranwehendes, wird durch irgendein Wort ausgedrückt werden, in dem dieser h-Laut drinnen ist, weil das h selbst empfunden wird eben als das Heranwehende.",
+      "marker": 4
+    },
+    {
+      "id": "p005",
+      "type": "paragraph",
+      "ko": "우(u) — 곧 모음입니다 — 이 우(u)는 영혼의 내면을 차갑게 식히고, 굳어지게 하며, 얼어붙게 하는 것으로 느낄 수 있습니다. 따라서 우(u)의 내면적 체험은 차갑게 식히고, 굳어지게 하며, 얼어붙게 하여 몸을 떨게 만드는 우(u)입니다. 그러므로 우(u)는 차갑게 식히고 굳어지게 하는 것입니다.",
+      "en": "The u—that is, a vowel—the u can be perceived as that which, on a spiritual and inner level, chills, stiffens, and freezes. Thus, the inner experience of u is: u—that which chills, stiffens, and freezes, causing one to shiver. Thus, w—that which chills and stiffens.",
+      "de": "Das u — also ein Vokal —, das u kann empfunden werden als dasjenige, was seelisch-innerlich erkältet, versteift, erstarrt. So ist das innerliche Erlebnis des u: u — was erkältet, was versteift, erstarrt, wobei einen friert. Also w. das Erkältende, Versteifende.",
+      "marker": 5
+    },
+    {
+      "id": "p006",
+      "type": "paragraph",
+      "ko": "그리고 sch(슈)는 불어 날려 보내는 것(das Wegblasende), 무엇인가를 불어 치워 버리는 것, 스쳐 지나가며 불어 버리는 것으로 느껴지는 모든 것입니다. 여기서 이 낱말 「후슈(husch)」를 오이리트미로 표현해 보십시오(바라발레). 두 번, 「후슈-후슈(husch-husch)」입니다. 지금 제시된 이 형태에서 — 개별 음소들과 그 오이리트미적 형태에 대해서는 나중에 자세히 다루겠습니다만, 지금은 그저 일급 오이리트미스트가 표현할 때 어떤 모습이 되는지 시범으로 보여 드리고자 했습니다 — 보시다시피 「후슈-후슈(husch-husch)」라는 음소 결합이 두 번 연달아 「후슈-후슈, 후슈-후슈」로 오이리트미화됩니다.",
+      "en": "And the sch—that is the blowing-away, everything that blows something away, what one perceives as the blowing-away, what blows past. Please perform this word “husch” (Baravalle) in eurythmy: twice, “husch-husch.” And in this form that has been presented—we’ll discuss the individual sounds and their eurythmic form later; I just wanted to demonstrate how it looks when performed by a first-degree eurythmist—well, you’ll see that the sound combination “husch-husch” is eurythmized twice in a row: “husch-husch, husch-husch.”",
+      "de": "Und das sch, das ist das Wegblasende, alles, was etwas wegbläst, was man so empfindet als das Wegblasende, was vorüberbläst. Eurythmisieren Sie hier dieses Wort «husch» (Baravalle): zweimal «husch-husch». Und Sie können in dieser Gestaltung, die da gegeben worden ist — wir werden die einzelnen Laute schon noch besprechen in ihrer eurythmischen Gestaltung, ich wollte es eben jetzt nur vormachen lassen, wie es sich eben gerade bei einer Eurythmistin ersten Grades eben ausnimmt —, nun, Sie werden sehen, es wird da eurythmisiert die Lautzusammenstellung «husch-husch» zweimal hintereinander: «husch-husch, husch-husch».",
+      "marker": 6
+    },
+    {
+      "id": "img001",
+      "type": "image",
+      "src": "data/volumes/GA279/images/279-T04.webp",
+      "caption": {
+        "ko": "도판: 279-T04",
+        "en": "279-T04",
+        "de": "279-T04"
+      }
+    },
+    {
+      "id": "p007",
+      "type": "paragraph",
+      "ko": "자, 어떤 지방에서는 차가운 바람이 불어와 몸을 다소 얼어붙고 굳어지게 만들면서 스쳐 지나갈 때 「후슈-후슈, 후슈-후슈(husch-husch, husch-husch)」라고 말합니다. 여러분은 성탄극에서도 이 표현을 알고 계실 것입니다. 보시다시피 그 감정어, 곧 감탄사 안에는 온전히 체험된 h, 우(u), sch가 그대로 살아 있습니다. 「후슈-후슈(husch-husch)」 말입니다. 원초 언어(Ursprachen)에서는 모든 낱말이 — 때로는 복잡한 형태였을지라도 — 예외 없이 감탄사요 감정어였습니다.",
+      "en": "Well, in certain regions, when a cold wind blows—blowing in, making you feel a bit numb and stiff—as it blows past, they say: “husch-husch, husch-husch.” You know it from the Christmas plays. You see, in that onomatopoeic word, in that interjection, you still have the fully felt h u sch right there: “husch-husch.” In the proto-languages, all words were interjections, onomatopoeic words—even if sometimes complicated ones—but they were definitely interjections, onomatopoeic words.",
+      "de": "Nun, in gewissen Gegenden sagt man, wenn ein kalter Wind bläst, heranbläst, einen etwas erstarren, versteifen macht, da bläst er vorüber: «husch-husch, husch-husch». Sie kennen es aus den Weihnachtsspielen. Sie sehen, in dem Empfindungswort, in der Interjektion, haben Sie noch vollständig das durchfühlte h u sch drinnen: «husch-husch». In den Ursprachen waren alle Worte Interjektionen, Empfindungsworte — wenn auch manchmal komplizierte —, durchaus Interjektionen, Empfindungsworte.",
+      "marker": 7
+    },
+    {
+      "id": "p008",
+      "type": "paragraph",
+      "ko": "이제 다른 음소 결합을 하나 만들어 보겠습니다. 여러분 모두 r을 아시지요. 한번 해 보십시오(바라발레), 흔히 r-r-r이라고 부르는 것입니다. r은 회전하는 것(das Drehende)으로 느낄 때 비로소 올바르게 체험됩니다.",
+      "en": "Now let's try a different combination of sounds. Don’t you all know the r? Try it (Baravalle)—it’s what’s called the r-r-r. So you truly experience the r when you perceive it as something that rotates.",
+      "de": "Nun wollen wir einmal eine andere Zusammenstellung von Lauten machen. Nicht wahr, Sie kennen alle das r. Machen Sie es (Baravalle), was man das r-r-r nennt. Also erlebt wird richtig das r, wenn man es als das Drehende empfindet.",
+      "marker": 8
+    },
+    {
+      "id": "p009",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 일제 바라발레가 저기서 온몸을 거의 돌려세우는 모습을 보십시오. r을 회전하는 것, 곧 바퀴(Rad)처럼 느낄 때 그렇게 됩니다. r 말입니다.",
+      "en": "Well, you see, she [Ilse Baravalle] almost turns around there—the whole [person], if you perceive it as the turning part, that r, a wheel: r.",
+      "de": "Nun, Sie sehen, sie [Ilse Baravalle] dreht sich da fast um, der ganze [Mensch], wenn man es als das Drehende empfindet, das r, ein Rad empfindet: r.",
+      "marker": 9
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "아(a)에 대해서는 어제 이미 말씀드렸습니다. 그러니까 r은 회전하고, 굴러가고, 도는 것입니다. 어떻게든 r-r-r-t 하며 돌아가고, 구르고, 뒹구는 인상을 주는 모든 것입니다. 그렇게 생각하고 직관해야 합니다.",
+      "en": "I already spoke about the a yesterday. So the r is the spinning, rolling, turning. Everything that somehow gives the impression that it is r r r t—the spinning, rolling, and tumbling. That is how it must be conceived and viewed.",
+      "de": "Von dem a sprach ich schon gestern. Also das r ist das Drehende, Wälzende, Drehende. Alles das, was irgendwie den Eindruck macht, dass es r r r t — das Drehende, Wälzende, Rollende. So muss es gedacht, angeschaut werden.",
+      "marker": 10
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "아(a)에 대해서는 어제 이미 말씀드렸듯이, 아(a)는 경이로움, 곧 놀라움(Verwunderung)입니다. 그리고 다시 sch는 이미 살펴보았습니다. 그것은 불어 날려 보내는 것, 스쳐 지나가며 불어 버리는 것입니다. 이제 「라슈(rasch, 재빠른)」라는 낱말을 느껴 보십시오. 눈앞에 그려 보실 수 있습니다. 무언가가 재빠르게(rasch) 지나갈 때, 그것은 휙 굴러 지나가면서 약간의 놀라움을 불러일으키고는 곧바로 사라져 불어 날아가 버립니다. 바로 「라슈(rasch)」입니다. 한번 해 보십시오(바라발레). 개별 음소들에 대해서는 이어서 더 말씀드리겠습니다.",
+      "en": "I already spoke yesterday about the a; a, as I said yesterday, is astonishment. And again—we already have the sch; that is what blows away, what blows past = sch. And now let’s consider the word “rasch.” You can see it—when something is “rasch,” it rolls past, causes a bit of wonder, and moves on, blown away: “rasch.” Try it yourself (Baravalle). We’ll talk about the individual sounds later.",
+      "de": "Von dem a sprach ich schon gestern, a, habe ich schon gestern gesagt, ist die Verwunderung. Und wiederum — das sch haben wir schon; das ist das Wegblasende, das Vorbeiblasende = sch. Und jetzt empfinden wir das Wort «rasch». Sie können es anschauen — wenn etwas rasch ist, so wälzt es sich vorbei, es verursacht einige Verwunderung und geht fort, wird weggeblasen: «rasch». Machen Sie es einmal (Baravalle). Über die einzelnen Laute werden wir dann noch sprechen.",
+      "marker": 11
+    },
+    {
+      "id": "p012",
+      "type": "paragraph",
+      "ko": "그러므로 보시다시피, 모든 자음에서 무언가의 모방을 느끼는 것이 핵심입니다. r에서는 구르고 뒹굴며 스스로 회전하는 것을, 모음 아(a)에서는 내면의 놀라움을, sch에서는 떠나가고 스쳐 지나가는 것을 느끼는 것입니다.",
+      "en": "So you see, it may well be a matter of perceiving the imitation of something in every consonant. In the “r,” the rolling, tumbling, spinning; in the a, vocally, the inner wonder; in the sch, that which goes away, passes by.",
+      "de": "Sie sehen also, es kann sich schon darum handeln, in den Konsonanten überall die Nachahmung von irgendetwas zu empfinden. In dem r das Wälzende, Rollende, Sich-Drehende; in dem a vokalisch das innere Verwundern; in dem sch das, was weggeht, vorübergeht.",
+      "marker": 12
+    },
+    {
+      "id": "p013",
+      "type": "paragraph",
+      "ko": "이제 여러분께서는 '원초 언어(Ursprache)'를 말하는 데에 일정한 정당성이 있다는 것을 느끼실 것입니다. 만약 인간들이 음소들을 온전히 올바로 꿰뚫어 느낀다면, 모든 사람이 똑같이 말하게 될 것이기 때문입니다. 그렇게 되면 인간은 자신의 본성과 조직 구조로부터 자연스럽게 모든 사물을 동일한 방식으로 지칭하게 될 것입니다.",
+      "en": "You will now feel that there is some justification for speaking of a “primordial language,” for you will realize that if people were to truly feel the sounds, they would all speak the same way; they would then, by nature and as a result of their constitution, designate everything in the same manner.",
+      "de": "Sie werden jetzt empfinden, dass es eine gewisse Berechtigung hat, von einer Ursprache zu sprechen, denn Sie werden empfinden, wenn die Menschen ganz richtig die Laute durchfühlen würden, so würden sie alle gleich reden; sie würden dann naturgemäß aus ihrer Organisation heraus alles in gleicher Weise bezeichnen.",
+      "marker": 13
+    },
+    {
+      "id": "p014",
+      "type": "paragraph",
+      "ko": "실제로도 — 정신과학이 우리에게 보여 주는 바에 따르면 — 한때 지구상에 그러한 언어가 존재했습니다. 그것은 단순한 신화나 전설이 아닙니다. 물론 여러분 모두 신화와 전설로서 그것을 알고 계시지만, 그것은 단순한 신화나 전설이 아니라 실제로 모든 언어의 토대에 놓여 있는 무엇, 방금 묘사한 바로 그러한 방식으로 구축된 원초 언어입니다.",
+      "en": "Well, in fact—as Spiritual Science shows us—something like this once existed on Earth, and it is not merely a myth or legend; you are all familiar with myths and legends— it is not merely myth or legend, but rather something that truly underlies all languages—a proto-language structured in the manner just described.",
+      "de": "Nun, in der Tat, so etwas — es zeigt uns das die Geisteswissenschaft — gab’s einmal auf der Erde, und es ist nicht bloß Mythe, Legende als Mythe, Legende kennen Sie es ja alle —, es ist nicht bloß Mythe, Legende, sondern es ist irgendetwas, was wirklich allen Sprachen zugrunde liegt, eine in dieser eben geschilderten Weise aufgebaute Ursprache.",
+      "marker": 14
+    },
+    {
+      "id": "p015",
+      "type": "paragraph",
+      "ko": "보십시오, 삶의 어떤 사실들이 엄청난 지혜를 품은 병렬적 명칭들로 나타나는 것을 살펴보면, 예컨대 인간의 생성, 나아가 세계의 생성 전체를 지배하는 지혜에 크게 놀라게 됩니다. 친애하는 여러분, 다음의 사실만 잠시 생각해 보십시오. 제가 여러분께 보여 드리는 이것은 결코 말장난이 아니라, 인류의 진정한 원초적 느낌에서 비롯된 것입니다. 보십시오, 특히 인식의 문제들을 진지하게 숙고하는 사람에게는, 삶의 더 내밀한 곳에 자리하고 있는 어떤 것들이 문제로, 수수께끼로 다가옵니다. 다른 사람들은 그저 무심하고 거칠게 지나쳐 버리는 것들 말입니다. 예컨대 「모유(Muttermilch)」와 「모국어(Muttersprache)」 사이에 병렬적 명칭이 존재한다는 사실도 하나의 수수께끼가 될 수 있습니다. 「부유(Vatermilch)」라고 말하지 않는 것은 당연히 이해가 됩니다. 하지만 「부국어(Vatersprache)」라고 말하지 않는 것은 그만큼 쉽게 이해되지는 않습니다. 왜 「모유」와 「모국어」라는 병렬적 명칭이 존재하는 것일까요?",
+      "en": "You see, when one considers certain facts of life as they appear in parallel descriptions with immense wisdom, one is extraordinarily surprised by the wisdom that prevails in the entire process of becoming—for example, in the case of human beings, and indeed in the becoming of the world as a whole. Just consider the following for a moment, my dear friends—this is not some mere game I am presenting to you, but rather it stems from a genuine, primordial human feeling. You see, especially for those who truly reflect on questions of knowledge, certain things—which, I would say, lie more intimately at the heart of life—become problems, become mysteries that other people simply pass by without a second thought. Thus, it can indeed be a mystery that a parallel term exists between “mother’s milk” and “mother tongue.” It’s understandable that we don’t say “father’s milk”; but it’s less understandable that we don’t say “father’s language.” Why is there this parallel terminology—“mother’s milk” and “mother tongue”?",
+      "de": "Sehen Sie, wenn man auf gewisse Tatsachen des Lebens sieht, wie sie in Parallelbenennungen auftreten mit ungeheurer Weisheit, so wird man außerordentlich überrascht von der Weisheit, die da waltet in dem ganzen Werden zum Beispiel des Menschen, überhaupt in dem Werden der Welt. Bedenken Sie doch nur einmal das Folgende, meine lieben Freunde — es ist keine Spielerei, die ich Ihnen da vorführe, sondern es rührt von einer wirklichen Urempfindung der Menschen her. Sehen Sie, gerade für den, der wirklich über Erkenntnisprobleme nachdenkt, werden eben gewisse Dinge, die intimer, möchte ich sagen, drinnen stehen im Leben, werden Probleme, werden Rätsel, an denen der andere Mensch eben einfach grobschlächtig vorbeigeht. So kann es einem schon zum Rätsel werden, dass eine Parallelbenennung existiert zwischen «Muttermilch» und «Muttersprache». Dass man nicht «Vatermilch» sagt, ist ja begreiflich; aber dass man nicht «Vatersprache» sagt, das ist schon weniger begreiflich. Warum ist da die Parallelbenennung — «Muttermilch» und «Muttersprache»?",
+      "marker": 15
+    },
+    {
+      "id": "p016",
+      "type": "paragraph",
+      "ko": "이러한 일들에는 어디에나 내적인 이유가 있습니다. 비록 외적인 이유들이 때로는 눈부시게 증명될 수 있다 하더라도, 인류 생성의 이러한 내밀한 측면들에는 언제나 내적인 이유가 존재합니다. 아이가 세상에 태어나면 모유가 물질체의 형성을 가장 잘 돌봅니다. 모유는 신체의 물질적 형성을 가장 잘 담당합니다. 시간이 있다면 그것도 다룰 수 있겠습니다만, 사실 오이리트미 강의에 속하는 주제는 아닙니다. 만약 우리가 모유를 죽은 화학적 방식이 아니라 살아 있는 생명 화학적 방식으로 올바로 연구한다면, 왜 모유가 인생의 첫 시기에 인간의 물질체를 가장 잘 양육하는지 — 의학·자연과학적으로 정확히 말하자면, 왜 물질체를 가장 잘 관통하여 형성(durchgestalten)하는지 — 분명히 발견하게 될 것입니다. 그것이 첫 번째입니다. 모유는 물질체를 형성합니다. 그리고 모국어는 — 어제 말씀드렸듯이 언어는 에테르체입니다 — 다시금 에테르체를 계속해서 형성합니다. 바로 여기에서 이러한 병렬적 명칭이 유래합니다. 먼저 물질체가 모유와 함께 차례를 맞고, 그다음에 에테르체가 모국어와 함께 차례를 맞는 것입니다.",
+      "en": "There are certainly inner reasons for such things everywhere; even if the outer reasons can sometimes be proven beyond a shadow of a doubt, there are still inner reasons for these intimate aspects of human development. When a child is born, breast milk is best for the formation of the physical body. Mother’s milk is best for the physical formation of the body. If we have the time, we can certainly do that, but it doesn’t really belong in the eurythmy lectures—if we were to examine breast milk properly, not in a dead, chemical way but in a living, chemical way, we would indeed find why breast milk is precisely the best at nourishing—or, to be precise, shaping, as one would say from a medically and scientifically correct perspective—the human physical body, especially in the first stage of life. That is the first thing: breast milk, which shapes the physical body. And the mother tongue—as we said yesterday, language is the etheric body—in turn continues to shape the etheric body. Hence this parallel naming: First comes the physical body, shaped by breast milk; then comes the etheric body, shaped by the mother tongue.",
+      "de": "Für solche Dinge gibt es durchaus überall innere Gründe; wenn auch die äußeren Gründe manchmal blendend bewiesen werden können, aber für diese Intimitäten des Werdens in der Menschheit gibt es überall innere Gründe. Wenn das Kind zur Welt kommt, sorgt die Muttermilch für die Gestaltung des physischen Leibes am besten. Die Muttermilch sorgt für die physische Gestaltung des Leibes am besten. Wenn wir dazu die Zeit haben, können wir das ja auch tun, aber es gehört da eigentlich nicht in die eurythmischen Vorträge — wenn wir untersuchen würden richtig, aber nicht tot-chemisch, sondern lebens-chemisch die Muttermilch, so würden wir schon finden, warum die Muttermilch gerade am besten in der ersten Lebensepoche den physischen Leib des Menschen ernährt, durchgestaltet eigentlich, müsste man sagen, wenn man medizinisch-naturwissenschaftlich richtig spricht, durchgestaltet. Das ist das Erste, die Muttermilch, die gestaltet den physischen Leib. Und die Muttersprache — wir haben ja gestern gesagt, die Sprache ist der Atherleib —, die gestaltet wiederum weiter den Ätherleib. Daher diese Parallelbenennung: Da kommt zuerst der physische Leib dran mit der Muttermilch, dann kommt der Atherleib dran mit der Muttersprache.",
+      "marker": 16
+    },
+    {
+      "id": "p017",
+      "type": "paragraph",
+      "ko": "이러한 것들 속에는 참으로 깊은 지혜가 담겨 있습니다. 오래된 시대로 거슬러 올라가는 낱말의 형성 속에서뿐 아니라, 많은 속담적 직관 속에서도 우리는 깊은 지혜를 발견합니다. 예컨대 민간의 속담 속에 지혜의 격언으로 나타나는 모든 것을 단순히 미신으로 치부해서는 안 되며, 그 안에는 때로 장대하고 의미심장한 전통이 담겨 있음을 알아야 합니다.",
+      "en": "There is indeed profound wisdom in such things; we find profound wisdom both in the phrasing that dates back to ancient times and in many proverbial insights. We must not regard everything that appears, for example, in folk proverbs as mere superstition, but rather recognize that they sometimes contain magnificent, significant traditions.",
+      "de": "In solchen Dingen ist schon eine tiefe Weisheit; sowohl in derjenigen Wortgestaltung, die auf frühe Zeiten zurückgeht, wie auch in manchen sprichwörtlichen Anschauungen, finden wir tiefe Weisheiten. Wir dürfen nicht alles, was zum Beispiel in Volkssprichworten auftritt als Weisheitssprüche, etwa bloß als Aberglaube ansehen, sondern da sind manchmal großartige, bedeutsame Traditionen drinnen.",
+      "marker": 17
+    },
+    {
+      "id": "p018",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 이제 여러분께 이 점을 말씀드리고 본래 의도하는 바를 생생하게 보여 드렸으니, 이제 음소들의 본질적 성격을 규명하는 작업으로 들어가고자 합니다. 음소들이 무엇을 나타내는지 — 곧 모음은 내면의 체험을, 자음은 외부 세계의 모방을 나타낸다는 사실 — 를 우리가 개별적으로 이해하게 되면, 한쪽으로는 예술적 오이리트미로, 두 번째로는 교육적 오이리트미로, 세 번째로는 개별 음소의 치유교육적 측면으로 이끌리게 될 것입니다. 저는 지금 말하자면 동원할 수 있는 모든 것을 활용하여 개별 음소들의 본질을 여러분 눈앞에 펼쳐 보이려 합니다. 그리하여 내일 우리가 이 음소들을 위해 찾고자 하는 오이리트미적 형태들을 여러분께서 아주 깊은 이해 속에서 받아들이실 수 있도록 하겠습니다.",
+      "en": "Well, you see, now that I have told you this and made clear to you what is actually meant, let us now turn to the characteristics of the nature of sounds. And once we understand what sounds represent — just as the vowels represent inner experience and the consonants represent the imitation of the external world —, once we understand how this works in detail, we will be introduced, on the one hand, to the artistic aspect of eurythmy; on the second hand, to the pedagogical aspect of eurythmy; and on the third hand, to the curative-pedagogical aspect of the individual sounds. I will now, so to speak, draw on everything available to help you visualize the essence of the individual sounds, so that tomorrow you will be able to take in the eurythmic forms we are seeking for these sounds in a way that is, I would say, fully comprehensible.",
+      "de": "Nun, sehen Sie, nachdem ich Ihnen dieses gesagt habe, Ihnen anschaulich gemacht habe dasjenige, was eigentlich gemeint ist, wollen wir jetzt an die Charakteristik des Wesens der Laute gehen und werden nun gerade, wenn wir verstehen, was die Laute darstellen — wie die Vokale das innere Erlebnis, die Konsonanten das Nachbilden des Äußeren darstellen —, wenn wir das verstehen, wie’s im Einzelnen der Fall ist, dann werden wir auf der einen Seite an das KünstlerischEurythmische, auf der zweiten Seite an das Pädagogisch-Eurythmische, auf der dritten Seite an das Heilpädagogische der einzelnen Laute herangeführt. Ich werde jetzt sozusagen alles, was es gibt, zu Hilfe nehmen, um Ihnen die einzelnen Laute in ihrer Wesenheit vor Augen zu führen, damit Sie dann die Gestaltungen, die wir suchen eurythmisch für diese Laute, morgen in ganz, ich möchte sagen verständnisvoller Weise aufnehmen können.",
+      "marker": 18
+    },
+    {
+      "id": "p019",
+      "type": "paragraph",
+      "ko": "아(a)에 대해서는 이미 말씀드렸습니다. 경이로움, 놀라움입니다. b — 이에 대해서도 어제 이미 말씀드렸습니다 — 이 b는 어디에서나 무언가를 감싸 안고 외부로부터 보호를 제공하는 것의 모방입니다. b는 감싸 안는 것(das Einhüllende)입니다. 이는 문자 B에서도 여전히 추적해 볼 수 있습니다. 다만 보다 새롭고 현대적인 문자에서는 B 안에 감싸 안는 작용이 이중으로 들어 있습니다. 한 번 감싸 안고, 감싸 안긴 것을 또 한 번 감싸 안는 것입니다. b는 언제나 감싸 안음이며 보호를 베푸는 것입니다.",
+      "en": "As we already mentioned regarding a: wonder, amazement. b — I also spoke about this yesterday —, b is everywhere an imitation of something that envelops, that provides protection from the outside world; b is the enveloping element. You can still trace this in the letter B. Only in the newer, modern letters is the act of enveloping doubled within B: first enveloping, then enveloping what is already enveloped. It is always the b that envelops, that provides protection.",
+      "de": "Beim a haben wir ja schon gesagt: Verwunderung, Erstaunen. b — ich habe auch darüber gestern schon gesprochen —, b ist überall eine Nachahmung von etwas, das einhüllt, das Schutz vor dem Äußeren gibt, b ist das Einhüllende. Das können Sie noch im Buchstaben B verfolgen. Nur in den neueren, modernen Buchstaben ist im B das Einhüllen doppelt darinnen: Einmal einhüllen, einhüllen das Eingehüllte. Es ist immer das b ein Einhüllen, ein Schutzgewähren.",
+      "marker": 19
+    },
+    {
+      "id": "p020",
+      "type": "paragraph",
+      "ko": "아주 투박하게 표현하자면, 사람이 그 안에 들어가 있는 집과 같습니다. b가 바로 이 집입니다. 이제 저는 독일어 문자들을 기준으로 삼고자 합니다. 더 오래된 문자들을 취할 수도 있겠지만, 우리는 독일어 문자와 독일어 음소의 방식으로 언어 오이리트미를 다루고자 하기 때문입니다. 그리하여 독일어 문자와 독일어 음소들이 실제로 그 본질을 어떻게 드러내는지에 따라 성격을 규명해 보겠습니다.",
+      "en": "To put it very simply: the house you’re inside. The b is this house. So now I want to use the German letters—we could just as easily use older ones, but we want our sound-rhythm to be in the style of the German letters and German sounds. And so we want to characterize them according to how the German letters and German sounds actually reveal their essence.",
+      "de": "Ganz grob dargestellt: Das Haus, in dem man drinnen ist. Das b ist dieses Haus. Ich will also jetzt die deutschen Buchstaben nehmen — wir könnten ebenso gut ältere nehmen, aber wir wollen ja die Lauteurythmie in der Art der deutschen Buchstaben, der deutschen Laute haben. Und so wollen wir charakterisieren nach dem, wie die deutschen Buchstaben, die deutschen Laute eigentlich in ihrem Wesen sich offenbaren.",
+      "marker": 20
+    },
+    {
+      "id": "p021",
+      "type": "paragraph",
+      "ko": "그다음 c로 넘어가 보겠습니다. 이 c는 — 물론 개별 음소를 다룰 때마다 문자 형태에 일일이 들어가려는 것은 아닙니다. 문자 형태들은 여러모로 변질되었고, 쓰인 글자 자체는 오이리트미를 위해 우리가 관심을 둘 대상이 아니기 때문입니다 — 자, 이 c에서, 곧 c-c(츠-츠)라는 소리에서 여러분은 무언가 움직이고 있는 것이 모방되고 있음을 느끼실 것입니다. c라는 음소로 모방하려는 대상이 정지 상태에 있다고는 도무지 느낄 수 없습니다. c(츠)는 밀어내는 충격(Stoßen)입니다. 그런데 c 안에 무엇이 담겨 있는지 내면으로 느껴 보시면, c, z(츠)라고 말할 때 무언가 무거운 것을 들고 있는 모습은 도저히 떠올릴 수 없다는 점이 눈에 띌 것입니다. 땀을 뻘뻘 흘리며 다루어야 할 무언가를 c, z로 모방할 생각은 들지 않을 것입니다. 그것은 이 음소로 모방할 수 없습니다. 오직 무겁지 않은 것, 가벼운 것만이 모방될 수 있습니다. 가벼움이라는 성질이 바로 이 c 음소 안에서 모방되는 것입니다. 그러므로 저는 간단히 이렇게 말할 수 있습니다. c 안에서는 가벼움(das Leichtsein)이 모방됩니다.",
+      "en": "When you then come to the c: The c—of course, I don’t want to go into the shapes of the letters for the individual sounds; they have been corrupted in many cases, and the written letters are of no concern to us for the purposes of eurythmy—the c: You will sense in the sound c, c-c, that something in motion is being imitated. You will not be able to feel that what you are trying to imitate with the sound c is at rest: c—it is a thrust, c. But if you sense inwardly what lies in c, you will notice that when you say c, z, you cannot possibly create a mental image of yourself carrying something heavy. It won’t occur to you that you’re supposed to imitate something with c, z if you’re doing it in a way that makes you sweat. That cannot be imitated with this sound. Only that which is not heavy—that which is light—can be imitated. The quality of being light is imitated in the c sound. So I can simply say: In the c, lightness is imitated.",
+      "de": "Wenn Sie dann zum c kommen: Das c — ich will ja natürlich nicht bei den einzelnen Lauten auf die Buchstabenformen eingehen, die sind vielfach korrumpiert, die geschriebenen Buchstaben brauchen uns für das Eurythmische nicht zu interessieren —, das c: Sie werden in dem Laute c empfinden, c-c, dass da etwas nachgeahmt wird, was in Bewegung ist. Man wird nicht fühlen können, dass dasjenige, was man mit dem Laute c nachahmen will, dass das in Ruhe ist: c, es ist ein Stoßen, c. Aber wenn Sie innerlich erfühlen, was in dem c liegt, so wird Ihnen auffallen, dass Sie sich unmöglich vorstellen können, wenn Sie c, z sagen, dass Sie etwas Schweres haben. Sie werden nicht auf die Idee kommen, dass Sie mit dem c, z etwas nachahmen sollen, wenn Sie’s so handhaben, dass Sie schwitzen dabei. Das lässt sich nicht mit diesem Laute nachahmen. Es lässt sich nur dasjenige nachahmen, was nicht schwer, was leicht ist. Die Eigenschaft des Leichtseins, die wird nachgeahmt in dem c-Laute. Ich kann also einfach sagen: In dem c wird nachgeahmt das Leichtsein.",
+      "marker": 21
+    },
+    {
+      "id": "img002",
+      "type": "image",
+      "src": "data/volumes/GA279/images/279-T05.webp",
+      "caption": {
+        "ko": "도판: 279-T05",
+        "en": "279-T05",
+        "de": "279-T05"
+      }
+    },
+    {
+      "id": "p022",
+      "type": "paragraph",
+      "ko": "이처럼 소리를 내고 발성하는 일의 내밀한 측면에 들어가 보시면, 예컨대 서커스에서 흔히 보듯이 '1000킬로그램'이라고 쓰인 겉보기 쇠공을 어릿광대가 순식간에 번쩍 들어 올릴 때 여러분이 어떤 반응을 보일지 이미 느끼실 수 있을 것입니다. 여러분이 천 킬로그램, 아니 열 킬로그램쯤 나가는 쇠공이 있다고 믿고 다가가서 그것을 들어 올렸는데 뜻밖에 너무 가볍다면, 여러분은 c-c(츠-츠)와 비슷한 소리를 내뱉게 될 것입니다. 자연도 그렇게 합니다. 재채기가 거의 c와 비슷하기 때문입니다. 재채기는 몸을 가볍게 해 주는 해소(Erleichterung)입니다. 그리고 옛 오컬티스트들은 이렇게 말했습니다. '원초의 말씀 안에서 c는 건강의 주재자이다.' 오스트리아에서는 오늘날에도 누군가 재채기를 하면 '건강을 빕니다!(Zur G'sundheit!)'라고 외쳐 줍니다. 바로 이러한 느낌들을 음소들과 연결 지어야 합니다. 그렇지 않으면 음소의 본질을 이해할 수 없습니다.",
+      "en": "If you delve into such intricacies of sound and the art of producing sound, you can already sense what you would do if, say, as you sometimes see in the circus, you had balls—apparent iron balls—with “1,000 kilograms” written on them—and then the clown quickly picks them up! Suppose you were to believe that there was an iron ball weighing a thousand kilograms—or let’s say ten kilograms—and you were to approach it, pick it up, and you would emit something similar to the sound c-c. Nature does it too, for a sneeze is almost similar to c. Sneezing is a release. And the ancient occultists said: The c—in the primordial word, this is the ruler of health. In Austria, even today, when someone sneezes, people call out to them, “To your health!” These are precisely the feelings that must be linked to the sounds; otherwise, one cannot understand the essence of the sounds.",
+      "de": "Sie können, wenn Sie eingehen auf solche Intimitäten des Lautens, des Lautierens, Sie können schon empfinden, was Sie tun würden, wenn Sie, sagen wir, wie man’s manchmal im Zirkus sieht, Kugeln haben, scheinbare Eisenkugeln, wo draufsteht «1000 Kilogramm» — dann hebt sie der Clown rasch auf! Nehmen Sie einmal an, Sie würden in dem Glauben, da wäre eine Eisenkugel mit tausend Kilogramm oder sagen wir, die zehn Kilogramm wiegt, Sie würden herankommen, heben sie auf und Sie werden so etwas Ähnliches ausstoßen wie den Laut c-c. Die Natur macht’s auch, denn das Niesen ist fast dem c ähnlich. Das Niesen ist eine Erleichterung. Und die alten Okkultisten haben gesagt: Das c, das ist in dem Urworte der Regent für die Gesundheit. In Österreich sagt man noch heute, wenn einer niest, man ruft ihm zu: «Zur G’sundheit!» Das sind eben Empfindungen, die muss man an die Laute anknüpfen, sonst versteht man das Wesen der Laute nicht.",
+      "marker": 22
+    },
+    {
+      "id": "p023",
+      "type": "paragraph",
+      "ko": "보십시오, d는 언제 자연스럽게 내뱉게 되겠습니까? d, d, d — 여러분도 공감하실 수 있을 것입니다. 누군가가 여러분에게 무언가 어디에 있느냐고 물었을 때 여러분이 그것을 알고 있다면, 여러분은 손으로 가리키는 몸짓을 하면서 가장 자연스럽게 d라는 음소를 곁들이게 될 것입니다. 그리고 만약 상대방이 여러분의 신속한 안내에 놀라고 경탄하기를 바라는 마음까지 표현하고 싶다면, 그때 바로 「다(Da, 거기/여기!)」라고 말하게 됩니다. 거기서 놀라움을 빼면 d만 남습니다. 그때 여러분은 상대방을 놀라게 하려는 허영심 없이 그저 그곳을 가리켜 줄 뿐입니다. 여러분은 d와 함께 사방으로 가리킴의 빛을 내뿜습니다. 그리하여 우리는 이렇게 말할 수 있습니다. d는 가리킴(Hindeuten)이며 빛을 내뻗음(Hinstrahlen), 곧 사방으로 가리키고 빛을 내뻗는 것입니다.",
+      "en": "You see, the d—when will you naturally come to pronounce the d? d, d, d—I think you can relate to this: when someone asks you where something is and you know the answer, you’re most likely to accompany the pointing gesture you make with the sound d. And if you also want to express that they should be amazed by how quickly you’ve provided the information—that they should be astonished—then you simply say: “There.” If you leave out the astonishment: d. Then you’re not so vain as to want to astonish them; you’re just pointing it out to them. You radiate indications in all directions with the d, and you can perceive it in such a way that we can say: The d is pointing, radiating—pointing everywhere, radiating everywhere.",
+      "de": "Sehen Sie, das d — wann werden Sie auf naturgemäße Weise zum Ausstößen des d kommen? d, d, d, ich glaube, Sie können es nachempfinden, wenn Sie jemand frägt, wo etwas ist, und Sie wissen’s, so werden Sie die Gebärde des Hinweisens, die Sie machen, am ehesten begleiten mit dem Laute d. Und wenn Sie noch ausdrücken wollen, dass er über Ihr schnelles Informieren erstaunt sein soll, verwundert sein soll, dann sagen Sie eben: «Da». Wenn Sie das Verwundern weglassen: d. Da sind Sie nicht so eitel, ihn in Verwunderung bringen zu wollen, sondern Sie deuten ihm nur hin. Sie strahlen nach allen Seiten Deutungen aus mit dem d, und Sie können das empfinden so, dass wir sagen können: Das d ist Hindeuten, Hinstrahlen, überall Hindeuten, Hinstrahlen.",
+      "marker": 23
+    },
+    {
+      "id": "p024",
+      "type": "paragraph",
+      "ko": "무언가 있는 곳을 가리키고 그쪽으로 빛을 뻗어 주의를 끄는 움직임, 바로 그것을 d가 본뜹니다.",
+      "en": "The imitation of this pointing, this radiating—this drawing attention to the fact that something is there—lies in the d.",
+      "de": "Die Nachahmung dieses Hindeutens, Hinstrahlens, das AufmerksamMachen, dass etwas da ist, das liegt in dem d.",
+      "marker": 24
+    },
+    {
+      "id": "p025",
+      "type": "paragraph",
+      "ko": "에(e)는 실로 언제나 사람들의 각별한 관심을 끌어 온 음소입니다. 어제 이미 말씀드렸듯이, 에(e)는 사실 '무언가가 내게 작용을 가했으나 나는 그에 맞서 나 자신을 꼿꼿이 지켰다'는 것을 가리키는 소리입니다. 자신에게 일어나는 일에 흔들리지 않고 버티어 서는 것입니다. 우리는 이 에(e)를 나중에 다시 살펴보겠습니다만, 지금 바로 한 가지를 덧붙여 t 음소 — 타오(Tao), t — 가 무엇을 의미하는지 함께 끼워 넣어 볼 수 있습니다. 대부분의 인지학자들은 타오(Tao), 즉 t — 여기서는 d가 아니라 t, 타오(Tao)입니다 — 안에 무엇이 살아 있는지 이해할 때, 그 t에 대해 깊은 경외심을 품게 된다는 것을 알고 있습니다. 이 타오(Tao), t는 사실상 묵직한 것, 나아가 창조적인 것, 역시 가리키며 빛을 내뻗되 특별히 하늘에서 땅으로 내리비추는 것을 나타내는 표상입니다. 그것은 중대한 빛 내리비춤입니다. 그러므로 여기서 알파벳을 엄격한 순서대로 따질 필요는 없으니, 이 t에 대해서는 '위에서 아래로 의미심장하게 빛을 내리비춤'이라고 말해 두겠습니다.",
+      "en": "The e is a sound that has always held people’s extraordinary interest. As I said yesterday, e is the sound that actually indicates: Something has affected you, and you have stood your ground against it: e. One does not allow oneself to be shaken by something that happens to one. We will study this e again later; we can do it right now, too—we can insert what the sound t signifies—Tao—t. Most anthroposophists know that one feels a deep reverence for the Tao, t—not the d, but the t, Tao—that one feels a deep reverence for the t when one understands what lives within it. This Tao, t, is actually the mental image one must have of what represents the weighty, even the creative, that which also radiates meaning, but in particular radiates from heaven to earth. It is the significant radiance. So let’s say this t—we don’t need to have the alphabet [in strict order] here—radiates significance from top to bottom.",
+      "de": "Das e ist ein Laut, der immer eigentlich die Menschen außerordentlich interessiert hat. Ich sagte schon gestern, e ist der Laut, der eigentlich darauf hinweist: Etwas hat einem was getan, und man hat sich dagegen aufrechterhalten: e. Man lässt sich nicht anfechten durch etwas, was einem geschieht. Wir werden dieses e nachher noch einmal studieren, wir können es auch gleich machen, können ja einfügen dasjenige, was der Laut t bedeutet — Tao — t. Die meisten Anthroposophen wissen, dass man dem Tao, t — jetzt nicht dem d, sondern dem t, Tao —, dass man dem t ja eine tiefe Ehrfurcht entgegenbringt, wenn man versteht, was darinnen lebt. Dieses Tao, t, ist eigentlich das, unter dem man sich vorzustellen hat, dass es darstellt das Gewichtige, sogar das Schöpferische, dasjenige, was auch deutend strahlt, aber im Besonderen vom Himmel auf die Erde strahlt. Es ist das wichtige Strahlen. Sagen wir also, dieses t — wir brauchen ja nicht hier das Alphabet [in strenger Reihenfolge] zu haben Bedeutsam von oben nach unten strahlen.",
+      "marker": 25
+    },
+    {
+      "id": "p026",
+      "type": "paragraph",
+      "ko": "하지만 어떤 맥락에서 장엄하고 위대한 것으로 느껴지는 것이 물론 일상생활 속에서도 나타날 수 있습니다. 이 세 음소를 함께 취해 봅시다. 우리가 배운 대로 에(e)는 '그것이 내게 무언가 작용을 가했으나 나는 그에 맞서 나 자신을 지켜 낸다'는 체험을 나타냅니다. t, 곧 타오(Tao)는 '그것이 내리꽂혔다'는 뜻입니다. 이제 이 체험에 걸맞은 바를 표현해 보겠습니다. 무언가가 나를 건드렸으나 나는 그에 맞서 나를 지켜 냅니다 — 에(e). 그것은 내리꽂힌 사건이지만 스쳐 지나가 버립니다. 스쳐 지나가며 불어 날려 보내는 소리 — sch. 그러면 우리는 「에치(etsch)」라는 음소 결합을 얻게 됩니다. 여러분은 언제 「에치(etsch)」라고 말합니까? 예컨대 누군가가 아주 묵직하고 대단한 말을 하려는데 그것이 틀렸고, 여러분이 곧바로 '그건 틀렸어'라고 간파했을 때입니다. 상대방이 번개처럼 묵직하게 내리꽂으려 할 때, 그것이 여러분에게 닿자마자 여러분이 그것을 산산조각 내어 재빨리 불어 날려 버릴 수 있다면, 여러분은 그것을 불어 날려 보내며 「에치(etsch)」라고 할 것입니다. 바로 거기에 이 음소 결합이 있습니다. 그 안에서 여러분은 에(e), 곧 '건드려짐(Berührt-Werden)'을 느끼실 수 있습니다. 그런 경우에 「이치(itsch)」나 「아치(atsch)」라고 말할 수는 도저히 없을 것입니다. 자신이 건드려진 대상을 다시 불어 날려 버릴 수 있는 체험이 주어졌을 때, 그것은 자연스럽고 당연하게 「에치(etsch)」일 수밖에 없습니다.",
+      "en": "But of course, something that is perceived as majestic and grand in a certain context can also occur in everyday life. Let’s take these three sounds: e, as we’ve learned, would thus represent: It affected me, but I stand my ground against it. That is this experience. The t, Tao: It made an impact. So let’s try to express what corresponds to this experience: Something has touched me, and I stand my ground against it: e. It is an event that has made an impact, but it passes. It passes—the sound that blows away: sch. We get the sound combination “etsch.” When do you say “etsch”? Well, let’s say, for example, when someone wants to say something weighty, but it’s wrong, and you immediately point it out: It’s wrong. So if you can quickly blow it away when it touches you—when he wants to strike with the force of lightning, but you shatter it for him—you’ll blow it away: “etsch.” There you have that combination of sounds. In it, you can feel the e, the act of being touched. One couldn’t imagine saying “itsch” or “atsch” in such a case; rather, it just has to be natural—when the experience is such that you can blow away what has touched you—it has to be “etsch.”",
+      "de": "Nun aber kann natürlich etwas, was als etwas Majestätisch-Großes in gewissem Zusammenhänge empfunden wird, auch im gewöhnlichen Leben auftreten. Nehmen wir diese drei Laute: e, wie wir’s kennengelernt haben, das würde also darstellen: Es hat mir etwas getan, aber ich behaupte mich dagegen. Es ist dieses Erlebnis. Das t, Tao: Es hat eingeschlagen. Wollen wir also das ausdrücken einmal, das dem Erlebnis gemäß ist: Irgendetwas hat mich berührt, ich behaupte mich dagegen: e. Es ist ein Ereignis, das eingeschlagen hat, aber es geht vorüber. Es geht vorüber, das Wegblasende: sch. Wir bekommen die Lautzusammenstellung «etsch». Wann sagen Sie «etsch»? Nun, sagen wir zum Beispiel, wenn einer irgendetwas Gewichtiges sagen will, das aber falsch ist, und Sie kommen gleich darauf: Es ist falsch. Wenn Sie’s also rasch wegblasen können, wenn es Sie berührt, wenn er wie ein Blitz gewichtig einschlagen will, aber Sie zersplittern es ihm, Sie werden’s wegblasen: «etsch». Da haben Sie diese Lautzusammensetzung. Darinnen können Sie fühlen das e, das Berührt-Werden. Man könnte sich nicht vorstellen, dass man «itsch» oder «atsch» sagen könnte in solchem Fall, sondern man muss es halt einfach selbstverständlich, wenn das Erlebnis so vorliegt, dass man das, wovon man berührt ist, wieder wegblasen kann, man muss es als «etsch» haben.",
+      "marker": 26
+    },
+    {
+      "id": "p027",
+      "type": "paragraph",
+      "ko": "이제 우리가 에(e)를 형성하는 방식을 통해, 여러분께서는 어떤 지방에서 여전히 함께 행해지는 몸짓을 오이리트미 안에서 온전히 느끼시게 될 것입니다. 그 몸짓으로부터 오이리트미의 에(e)가 형성됩니다. 바로 「에치, 에치(etsch, etsch)」입니다.",
+      "en": "Now, through the way we shape the e, you will perceive it fully in eurythmy—something that is still practiced in some regions. The eurythmic e is formed from the gesture: “etsch, etsch.”",
+      "de": "Nun werden Sie dann in der Art, wie wir das e gestalten, eurythmisch eben völlig empfinden, was in manchen Gegenden noch dazu gemacht wird. Es wird aus der Gebärde heraus das eurythmische e geformt: «etsch, etsch».",
+      "marker": 27
+    },
+    {
+      "id": "p028",
+      "type": "paragraph",
+      "ko": "오이리트미화된 에(e)는 바로 이것입니다. 실제로 그녀[바라발레]는 빈에서부터 그것을 알고 있습니다만, 거기서는 그저 「에치(etsch)」라고 말만 하는 것이 아니라 이렇게 합니다[에(e)의 형태로 손가락을 엇갈려 긁는 동작을 하며]. 거기서 이미 그 안에 에(e)를 오이리트미화하고 있는 것입니다. 이처럼 자연스럽고 자명한 느낌들입니다.",
+      "en": "The eurythmized e is, in fact—and she [Baravalle] knows this from Vienna—not pronounced like “etsch,” but rather like this [scraping with the fingers on the e]: There, you’re already eurythmizing the e inside. These are such natural, self-evident sensations.",
+      "de": "Das eurythmisierte e ist ja dieses — nun tatsächlich, sie [Baravalle] weiß es von Wien aus —, da sagt man nicht so «etsch», sondern da macht man so [mit den Fingern im e schaben]: Da eurythmisiert man schon das e drinnen. Das sind solche natürlichen, selbstverständlichen Empfindungen.",
+      "marker": 28
+    },
+    {
+      "id": "p029",
+      "type": "paragraph",
+      "ko": "그러므로 에(e) 안에는 '건드려짐(Berührt-Werden)'과 '스스로를 꼿꼿이 지킴(Sich-aufrecht-Erhalten)', 곧 접촉 속에서 자기 자신을 지켜 냄이 담겨 있습니다. 물론 이런 것들을 말로 묘사하면 언제나 조금 서투르게 들리기 마련이지만, 중요한 것은 그것을 직접 느껴 보는 것입니다.",
+      "en": "So, in e, we have the “being touched” and the “maintaining one’s rightful place,” maintaining oneself in the touch. Of course, when you describe these things, it always sounds a bit clumsy, but you just have to feel it.",
+      "de": "Also wir haben im e das Berührt-Wer den und Sich-auf-recht-Erhalten, Sich-Erhalten in der Berührung. Es ist natürlich, wenn man die Dinge beschreibt, so nimmt es sich immer ein bisschen ungeschickt aus, aber man muss es eben empfinden.",
+      "marker": 29
+    },
+    {
+      "id": "p030",
+      "type": "paragraph",
+      "ko": "f: 언어적으로 이토록 위축된 오늘날의 삶에서는 이 음소를 느끼기가 어려울 수도 있습니다. 하지만 친애하는 여러분, 여러분 모두가 알고 있으며 실제로 널리 쓰이는 한 관용구가 여러분께 도움이 될 수 있습니다. 누군가 어떤 일에 정통할 때 사람들은 이렇게 말합니다. 「그는 그 일을 ff(에프에프)까지 꿰뚫고 있다(Er kennt die Sache aus dem ff).」 참으로 흥미로운 느낌입니다. 「누군가 그 일을 ff까지 꿰뚫고 있다.」 오늘날 길거리에서 들려오는 「그는 그 일을 ff까지 꿰뚫고 있다」라는 말을 — 앞서 말씀드렸듯이 저는 음소들을 느낄 수 있게 하기 위해서라면 학문적으로 가져올 수 있는 것이든, 대개는 물론 비학문적인 것이든 가리지 않고 무엇이든 끌어다 쓸 것입니다 — 옛 밀의(Mysterien)에서 f에 대해 말하던 바와 비교해 보면 아주 기이한 사실이 드러납니다. 「태초에 말씀이 계셨다. 그리고 그 말씀은 신과 함께 계셨다」는 구절이 살아 숨 쉬던 옛 밀의, 곧 어제 제가 여러분께 설명해 드린 바가 살아 있어 말씀(Logos)의 창조적 힘을 진정으로 느끼던 곳에서는 — 왜냐하면 로고스(Logos)는 일부 현대인들이 고대의 사안에 대한 자신들의 무지를 드러내듯 '지혜'로 번역할 것이 아니라, 분명히 베르붐(Verbum), 곧 '말씀(Wort)'으로 번역해야 하며, 다만 그 말씀을 어제 우리가 설명한 방식으로 이해해야 하기 때문입니다 — 자, 옛 밀의에서 f에 대해 이야기할 때 사람들은 대략 다음과 같이 말했습니다. 특히 서아시아·아프리카·남아시아의 밀의에서는 이렇게 말했습니다. 누군가 f를 발음할 때는 숨결 전체를 내뱉는다고 말했습니다. 그런데 숨결은 신들이 인간을 창조할 때 사용한 매개이므로, 바람 속에, 공기 속에, 바람의 숨결 속에 인간의 모든 지혜를 담고 있습니다. 그리하여 예컨대 인도인이 요가 철학에서 호흡을 다스리는 법을 배움으로써 익힐 수 있었던 모든 것이 그를 내면의 지혜로 채워 주었습니다. 그는 f를 내뿜을 때 바로 이것을 느꼈으며, 오래된 인도의 요가 수행에서도 실제로 그렇게 느꼈습니다. 사람들은 요가 수행을 하며 그 기법을 통해 인간의 조직 구조와 지혜의 충만함을 내면으로 느꼈습니다. 그리고 f를 발음하는 가운데, 말씀 안에서 자신에게 지혜가 의식되는 것을 느꼈던 것입니다. 그러므로 f는 [그에 대한 일종의 경외심을 품고,] 세상에는 잘 알려지지 않았으나 실제로 존재했던 이집트 밀의의 한 정식이 어떻게 울려 퍼졌는지를 함께 되새겨 느낄 때 비로소 올바로 느낄 수 있습니다. '과거와 현재와 미래를 알며 결코 온전히 베일이 벗겨질 수 없는 이시스(Isis)가 무엇인지 가리키고자 한다면, 너는 그것을 f라는 음소 안에서 행해야 한다.'",
+      "en": "f: This may be hard to grasp in today’s world, where language has become so stunted. But there is something that can help you, my dear friends—an idiom you all know, one that is actually in common use. Namely, when someone knows something inside and out, people say: “He knows the subject inside and out ff.” It’s an extraordinarily interesting sensation: “Someone knows the subject inside and out ff .” If you compare what you hear on the street today—“Someone knows the subject by heart ff”—I said I’ll use whatever I can find to help convey the sounds, whether drawn from scholarly sources or, more often, from everyday, unschooled speech—if you compare what you hear on the street: “He knows the matter inside out ff,” with what was said about the f in the ancient mysteries, then something quite remarkable emerges. In the ancient mysteries, where it was alive: “In the beginning was the Word. And the Word was with God”—where, in other words, what I explained to you yesterday was alive, where one truly sensed the creative power of the Word, of the Logos—for Logos is not to be translated as “wisdom,” a term some modern people use to reveal their lack of understanding of ancient matters; Logos is indeed to be translated as “Verbum,” Word—only one must then understand the Word as we explained it yesterday—well, when the f was discussed, people in the ancient mysteries would say something like the following. Specifically in the Near Eastern, African, and South Asian mysteries, the following was said: It was said that when someone utters the f, they exhale their entire breath. But the breath is that through which the deities created humankind; it thus contains all human wisdom in the wind, in the air, in the breath of the wind, so that everything an Indian, for example, could learn by mastering the breath in yoga philosophy filled him with inner wisdom. He felt [this] when he uttered the “f”—and in the ancient Indian yoga practices, this was also experienced in this way. People performed their yoga exercises, the technique of which consisted in inwardly sensing the human constitution, the fullness of wisdom. And in pronouncing the f, one felt how wisdom became conscious within the word. f can therefore only be truly felt [if one has a certain reverence for it], if one also senses how a certain formula—which has become little known in the world but which did exist—resonated in the Egyptian mysteries: “If you wish to indicate what Isis is—she who knows the past, the present, and the future, who can never be fully revealed—you must do so through the sound f.”",
+      "de": "f: Das ist vielleicht schwer zu empfinden in dem heutigen, sprachlich so verschrumpelten Leben. Aber es kann einem dann etwas zu Hilfe kommen, meine lieben Freunde, eine Redensart, die Sie alle kennen, kann Ihnen zu Hilfe kommen, die eigentlich allgemein gebraucht wird. Man sagt nämlich, wenn einer über etwas Bescheid weiß: «Er kennt die Sache aus dem ff.» Es ist eine außerordentlich interessante Empfindung: «Einer kennt die Sache aus dem ff » Wenn man das, was man heute auf der Straße findet: «Einer kennt die Sache aus dem ff», vergleicht — ich sagte, ich werde alles gebrauchen, was sich nur herbeitragen lässt, damit die Laute empfunden werden können, wo es auch immer gelehrt herbeigeholt werden kann, meistens aber ungelehrt selbstverständlich —, wenn man das, was man also auf der Straße findet: «Er kennt die Sache aus dem ff», vergleicht mit dem, was über das f in alten Mysterien gesagt worden ist, dann stellt sich etwas ganz Merkwürdiges heraus. In alten Mysterien, wo lebendig war: «Im Urbeginn war das Wort. Und das Wort war bei Gott», wo also das lebendig war, was ich Ihnen gestern auseinandergesetzt habe, wo man wirklich das Schöpferische des Wortes, des Logos empfand — denn Logos ist nicht zu übersetzen mit Weisheit, mit dem manche Moderne zeigen möchten ihr Unverständnis für die alten Sachen, Logos ist schon zu übersetzen mit Verbum, Wort, nur muss man es dann, das Wort, so nehmen, wie wir’s gestern auseinandergesetzt haben —, nun, wenn über das f gesprochen worden ist, da sagte man etwa das Folgende in alten Mysterien. Namentlich in den vorderasiatischen, afrikanischen, südasiatischen Mysterien sagte man das Folgende: Man sagte, wenn jemand das f spricht, stößt er den ganzen Atem aus. Der Atem aber ist dasjenige, wodurch die Gottheiten den Menschen geschaffen haben, was also die ganze menschliche Weisheit im Winde enthält, in der Luft enthält, im Windhauch enthält, sodass alles dasjenige, was etwa der Inder lernen konnte, indem er in der Yogaphilosophie den Atem beherrschen lernte, dadurch sich mit innerer Weisheit füllte. [Das] fühlte er, wenn er das f ausstieß — und im älteren indischen Yoga-Üben empfand man das auch so. Man machte seine Yogaübungen, deren Technik darinnen bestand, dass man fühlte innerlich die Organisation des Menschen, die Fülle der Weisheit. Und im Aussprechen des f fühlte man, wie einem die Weisheit im Worte bewusst wurde. f kann daher nur dann richtig empfunden werden, [wenn man eine gewisse Scheu vor ihm hat,] wenn man auch noch nachfühlt, wie eine gewisse Formel, die wenig bekannt geworden ist in der Welt, die aber vorhanden war, wie eine gewisse Formel in den ägyptischen Mysterien lautete: «Willst du anzeigen, was die Isis ist, die da weiß das Vergangene, das Gegenwärtige und das Zukünftige, die niemals ganz enthüllt werden kann, so musst du es in dem Laute f tun.»",
+      "marker": 30
+    },
+    {
+      "id": "p031",
+      "type": "paragraph",
+      "ko": "호흡의 기법 안에서 이시스로 스스로를 채우는 것, 내쉬는 호흡의 과정 속에서 이시스를 체험하는 것이 바로 f 안에 담겨 있습니다. 그래서 f는 아주 정확하지는 않더라도 대략 「나는 안다(Ich weiß)」로 느낄 수 있습니다. 하지만 f를 제대로 느낄 때 그 안에는 「나는 안다」 이상의 것이 들어 있습니다. 「나는 안다」는 아직 빈약한 표현입니다. 그렇기 때문에 f에 대한 느낌은 가장 이른 시기에 상실되었습니다. 그것은 사실상 이렇게 느낄 수 있습니다. 「너는 알라(Wisse du)」 — 자신이 말을 건네는 상대방에게, 내가 그를 가르칠 수 있음을 알리기 위해 f라고 말하면서 — 「내가 알고 있음을 알라(wisse, dass ich weiß)」는 것입니다.",
+      "en": "The fulfillment of oneself with Isis through the technique of breathing—the experience of Isis in the act of exhalation—is found in f, so that f can be felt, not exactly but approximately, as: “I know.” But there is more to it than “I know”; “I know” is still meager when one perceives the f. The f perception was therefore lost earliest. It can actually be felt as: “Know this,”—the other person to whom one is speaking, f I say to him, to draw his attention to the fact that I can instruct him—“know that I know.”",
+      "de": "Das Sich-Erfüllen mit der Isis in der Technik des Atems, das Erleben der Isis im ausgehauchten Atmungsvorgange ist im f sodass eigentlich f nicht ganz genau, aber annähernd gefühlt werden kann als: «Ich weiß.» Aber es ist mehr drinnen als das «Ich weiß»; «Ich weiß» ist noch ärmlich, wenn man das f empfindet. Es wurde daher am frühesten verloren die f-Empfindung. Es lässt sich eigentlich fühlen als: «Wisse du,» — der andere, zu dem man spricht, f sage ich zu ihm, um ihn aufmerksam zu machen, dass ich ihn belehren kann —, «wisse, dass ich weiß.»",
+      "marker": 31
+    },
+    {
+      "id": "p032",
+      "type": "paragraph",
+      "ko": "그러므로 누군가가 다른 사람을 가르치려 들며 그에게 다가가 어떤 형태로든 f를 숨결로 내뿜을 때, 저는 그것을 아주 자연스럽게, 참으로 자연스럽게 느낄 것입니다. 이제 f가 어떤 맥락으로든 들어가는 흥미로운 낱말들을 연구해 볼 수 있겠습니다만, 그것은 여러분께 맡겨 두겠습니다. 그러면 제가 지금 f에 대한 내밀한 느낌으로서 여러분께 말씀드린 바가 분명 떠오르실 것입니다.",
+      "en": "I will therefore find it natural—absolutely natural—when someone tries to lecture me, lashes out at me, and in some way “breathes” f. One could now study some interesting words—but I’ll leave that up to you—in which the f appears in some context. You will surely recall what I have just told you as an intimate feeling about the f.",
+      "de": "Ich werde es daher als natürlich empfinden, durchaus als natürlich empfinden, wenn jemand einen belehren will und auf ihn losgeht und in irgendeiner Form/haucht, f. Es ließen sich nun interessante Worte studieren — doch das kann ich Ihnen selber überlassen —, in denen das f in irgendeinem Zusammenhänge vorkommt. Sie werden schon erinnert werden an dasjenige, was ich Ihnen jetzt als eine intime Empfindung über das f gesagt habe.",
+      "marker": 32
+    },
+    {
+      "id": "p033",
+      "type": "paragraph",
+      "ko": "h에 대해서는 앞서 말씀드렸습니다. 그것은 이쪽으로 불어오는 것입니다.",
+      "en": "I spoke earlier about the h; it is that which is approaching.",
+      "de": "Über das h habe ich vorhin gesprochen; es ist das Heranwehende.",
+      "marker": 33
+    },
+    {
+      "id": "p034",
+      "type": "paragraph",
+      "ko": "이제 이(i)입니다. 이(i)는 자기 주장(Selbstbehauptung), 곧 확고한 자기 주장으로 쉽게 느낄 수 있습니다. 독일어에는 아주 절묘한 낱말이 하나 있는데, 바로 긍정의 낱말인 「야(Ja, 예)」입니다. 여기서는 비록 자음적 요소로 전환되긴 했으나 이(i)가 들어 있고, 그 뒤를 이어 놀라움, 곧 경이로움(a)이 따릅니다. 경이로움의 자기 주장보다 긍정을 더 잘 표현할 길은 없습니다. 어제 우리는 경이로움이 곧 인간이라고 말씀드렸습니다. 여기에 자기 주장을 덧붙여 「야(ja)」라고 하면, 우리는 분명한 긍정을 얻게 됩니다. 그러므로 이(i)는 자기 주장입니다. 이(i)가 언제나 스스로를 방어하는 자기 주장을 나타낸다는 사실이 오이리트미적 표현에서 어떤 의미를 지니는지는 앞으로 보게 될 것입니다.",
+      "en": "And now i; i is easily perceived as self-assertion, as firm self-assertion. In the German language, there is a very apt word, namely the word for affirmation: “Ja”—where, however, when reinterpreted in consonantal terms, the i is present, and astonishment follows—wonder. One cannot express affirmation better than through the self-assertion of wonder. We said yesterday that wonder is, in fact, the human being. If we add self-assertion—“yes”—we have clear affirmation; i is thus self-assertion. We will see what significance this has for eurythmic expression: that i always represents a self-assertion that defends itself.",
+      "de": "Und nun i; i ist leicht zu empfinden als die Selbstbehauptung, als die feste Selbstbehauptung. In der deutschen Sprache gibt es ein sehr glückliches Wort, das ist das Wort der Bejahung: «Ja» — wo allerdings in Konsonantisches umgedeutet das i da ist und nachher das Erstaunen folgt, die Verwunderung. Man kann die Bejahung nicht besser ausdrücken als durch die Selbstbehauptung der Verwunderung. Wir haben gestern gesagt, die Verwunderung ist eigentlich der Mensch. Wenn wir die Selbstbehauptung noch hinzufügen: «ja» —, so haben wir die deutliche Bejahung, i ist also die Selbstbehauptung. Wir werden sehen, was das für eine Bedeutung für die eurythmische Darstellung hat, dass i immer eine sich verteidigende Selbstbehauptung darstellt.",
+      "marker": 34
+    },
+    {
+      "id": "p035",
+      "type": "paragraph",
+      "ko": "보십시오, 아주 기이한 음소가 바로 l입니다 — 여기에는 에(e)가 함께 들어 있습니다 — 단순한 음소 l 말입니다. 여러분이 l 소리를 낼 때 그 속에서 무엇을 하고 있는지 잠시만 생각해 보십시오. l 소리를 낼 때 여러분의 혀를 생각해 보십시오. l-l-l 하고 소리를 낼 때 여러분은 혀를 아주 정교하고 예술적인 방식으로 사용합니다. 여러분은 l 소리를 내는 가운데 창조적인 것, 형태를 빚는 것을 느끼게 됩니다. 몹시 배고픈 상태가 아니라면, l을 아주 길고 아주 또렷하게 발음하는 것만으로도 거의 배가 부를 정도라고 말할 수 있을 것입니다. 그만큼 우리는 l을 실재적인 무엇으로 느낍니다. 마치 아주 맛있고 딱딱하지 않으며 부드러운 경단을 먹으면서 내면의 기쁨 속에 혀 위에서 살살 녹여 먹는 듯한 느낌입니다. l-l-l을 또렷하게 발음할 때 바로 이러한 체험을 할 수 있습니다. 그 안에는 창조적인 무엇, 형성하는 무엇이 들어 있습니다. 그리고 조각가, 조소가는 l 소리를 직접 내지 않고서도 자신이 빚어내는 형태들을 혀의 움직임으로 시험해 보고 싶은 유혹을 쉽게 느낍니다. 혀가 특별히 민감하기 때문이며, 이때 혀의 움직임은 l을 발음할 때 혀가 만드는 움직임과 흡사합니다. 만약 누군가가 l의 형성 작용이 강하게 깃든 채로 혀를 통해 코의 형태를 느낄 수 있다면, 그는 코를 조형하는 데 틀림없이 훌륭한 조각가일 것입니다.",
+      "en": "You see, the l is a strange sound—it has an “e” in it—[even] in the simple sound l. Just think for a moment about everything you do when you pronounce an l. Think about your tongue when you pronounce an l. You use your tongue in a very artful way when you pronounce an l: l-l-l. You feel the creative, the formative, as you pronounce an l. One could say that if you aren’t particularly hungry, and you pronounce an l—quite long and quite clearly—it could almost fill you up. That is how one experiences the l as something real—as if one were eating a dumpling that is particularly tasty and that, because it is not hard but soft, one allows to melt easily on the tongue with inner delight. You can experience this by clearly pronouncing l-l-l. There is something creative in there, something formative. And the sculptor will be easily tempted, without even beginning to pronounce the l, to try to shape the forms he creates with a movement of the tongue—because the tongue is particularly sensitive—with a movement of the tongue similar to the movements it makes when articulating the l sound. If someone can sense a nose with their tongue, while strongly incorporating the shaping of the l into it, then they are most certainly a skilled sculptor when it comes to shaping a nose.",
+      "de": "Sehen Sie, ein merkwürdiger Laut ist das l — da ist das e dabei —, [beim] bloßen Laut l. Denken Sie nur einmal, was Sie da alles tun, wenn Sie ein l lauten lassen. Denken Sie an Ihre Zunge, wenn Sie ein l lauten lassen. Sie gebrauchen Ihre Zunge in einer sehr kunstvollen Weise, wenn Sie ein l lauten lassen: l-l-l. Sie fühlen das Schöpferische, das Formende, indem Sie ein l lauten lassen. Man könnte sagen, wenn man nicht besonders stark hungrig ist, und man spricht ein l aus, recht lang und recht deutlich, das könnte einen fast satt machen. So empfindet man das l als etwas Reales, wie wenn man einen Kloß essen würde, der besonders schmackhaft ist und den man, weil er nicht hart ist, sondern weich ist, an der Zunge leicht zerschmelzen lässt in innerem Wohlgefallen. Dieses Erlebnis kann man so haben im deutlichen Aussprechen des l-l-l. Es ist etwas Schöpferisches da drinnen, etwas Gestaltendes. Und der Plastiker, der Bildhauer, der wird leicht versucht werden, ohne das l anlauten zu lassen, zu probieren die Formen, die er schafft, mit einer Bewegung der Zunge, weil die besonders empfindlich ist — mit der Bewegung der Zunge, die ähnlich ist den Bewegungen, die die Zunge macht bei dem l-Lautieren. Wenn einer eine Nase mit der Zunge empfinden kann, wobei stark das Formen des l drinnen steckt, dann ist er ganz gewiss ein guter Plastiker für das Gestalten einer Nase.",
+      "marker": 35
+    },
+    {
+      "id": "p036",
+      "type": "paragraph",
+      "ko": "옛 밀의에서는 이렇게 말했습니다. '엘(el, 즉 l)은 모든 사물과 존재 안에서 창조하고 형성하는 힘이며, 물질을 극복하는 형성력(Formkraft)이다.'",
+      "en": "In the ancient mysteries, it was said: The ei is the creative, formative power present in all things and beings—the formative force that overcomes matter.",
+      "de": "In den alten Mysterien hat man gesagt: Das ei ist das in allen Dingen und Wesen Schöpferische, Gestaltende, die die Materie überwindende Formkraft.",
+      "marker": 36
+    },
+    {
+      "id": "p037",
+      "type": "paragraph",
+      "ko": "보십시오, 이중모음 ei(아이)가 사랑스럽게 다가앉아 밀착함(ein liebevolles Anschmiegen)과 같은 의미를 지닌다는 것은 쉽게 이해하실 것입니다. 아이를 돌볼 때 실제로 이 「아이-아이(ei-ei)」라는 소리를 쓰지 않습니까. 사랑스럽게 다가앉아 밀착함입니다.",
+      "en": "You see, you will easily understand that ei, the diphthong, means something like a loving cuddle. When caring for a child, one uses this sound ei-ei—a loving cuddle.",
+      "de": "Sehen Sie, Sie werden leicht begreifen, dass ei, der Doppelvokal, so etwas wie ein liebevolles Anschmiegen bedeutet. In der Behandlung des Kindes gebraucht man ja diesen Laut ei-ei — liebevolles Anschmiegen.",
+      "marker": 37
+    },
+    {
+      "id": "p038",
+      "type": "paragraph",
+      "ko": "m에 대해서는 곧바로 이어서 말씀드리겠습니다만, m은 모든 것에 호응하여 모든 것의 형태를 받아들이는 성격을 지니고 있음을 보게 될 것입니다. 친애하는 여러분, 이제 한 가지를 가정해 봅시다 — 이것 역시 결코 말장난이 아니라, 제가 지금 여러분께 말씀드릴 내용은 실로 아주 아득한 역사에서 가져온 것입니다 — 우리에게 어떤 물질이 있는데, 그 물질은 질료(Materie)를 형태(Form)로 변형시키는 역할을 한다고 전제해 봅시다. 이 이야기를 하나씩 조립해 보겠습니다. 먼저 우리는 이 물질에게 질료를 형태로 변형시키라고 요구합니다. 그것이 이 물질 고유의 본질이어야 합니다. 그것은 질료를 형태로 빚어내야 합니다[l]. 그러나 그렇게 할 때, 마치 어린아이를 쓰다듬을 때 「아이-아이(ei-ei)」 하며 무언가를 가까이 기대게 하듯이, 다른 무언가에 사랑스럽게 밀착하는 방식으로 해야 합니다. 그러므로 그것은 밀착해야 합니다. 그리고 그런 다음에는 이 밀착을 유지하면서 말하자면 낯선 형태를 자기 자신 안으로 받아들여, 그 낯선 형태와 똑같이 보이도록, 곧 이해력을 가지고 그 낯선 형태를 모방해야 합니다. 이제 우리가 이것을 소리로 표현해야 한다고 가정해 봅시다. 질료를 형태로 변형시키는 것 — 우리는 l이라고 말할 것입니다. 밀착하는 것 — ei. 낯선 형태를 받아들이는 것 — m. 그러면 우리는 온갖 부차적인 어원 파생 등을 제쳐 두고서라도, 독일어에서 참으로 특징적인 한 낱말[l-ei-m, 즉 Leim(아교/풀)]을 얻게 됩니다.",
+      "en": "We’ll discuss the m in a moment; we’ll see that the m has something that responds to everything, that takes on the form of everything. Now let’s suppose, my dear friends—and this is no mere game, but something I’m about to tell you that really stems from a long, long history—let’s suppose we had a substance that we assumed was meant to transform matter into form. Let’s piece the story together. So, first of all, we require this substance to transform matter into form. That is to be its very essence. It is to shape matter into form [l], but it is to do so in such a way that it nestles lovingly against something else, just as one would stroke a little child: ei-ei, when one nestles something close. It is, therefore, to nestle. And then, while maintaining this clinging, it should, so to speak, take the foreign form into itself, so that it looks exactly like the foreign form—that is, it intelligently imitates the foreign form. And now let’s assume we should give this a name. We should transform matter into form—we will say: l; to nestle: ei; to take on the foreign form: m. —And we have a word that is particularly characteristic of the German language, apart from all secondary derivations and so on.",
+      "de": "Wir werden gleich nachher noch das m besprechen, werden sehen, dass das m etwas hat, was auf alles eingeht, die Form von allem annimmt. Nehmen wir jetzt einmal an, meine lieben Freunde — es ist auch das keine Spielerei, sondern ist wirklich aus einer weit, weiten Geschichte hergeholt, was ich Ihnen jetzt sagen werde —, nehmen wir an, wir hätten eine Substanz, von welcher wir voraussetzten, sie soll Materie in Form umgestalten. Setzen wir die Geschichte einmal zusammen. Also von dieser Substanz fordern wir zuerst, sie soll Materie in Form umgestalten. Das soll ihr eigenes Wesen sein. Sie soll Materie in Form gestalten [l], aber sie soll das so tun, dass sie sich so liebevoll anschmiegt an etwas anderes, wie wenn man ein Kindchen streichelt: ei-ei, wenn man da etwas anschmiegt. Sie soll sich also anschmiegen. Und sie soll dann, dieses Anschmiegen beibehaltend, gewissermaßen die fremde Form in sich selber aufnehmen, sodass es gerade so ausschaut wie die fremde Form, also verständig nachahmt die fremde Form. Und nun nehmen wir an, wir sollten das lauten. Wir sollten die Materie in Form umgestalten — wir werden sagen: l; sich anschmiegen: ei; die fremde Form annehmen: m. — und wir haben ein Wort, das ganz besonders in der deutschen Sprache charakteristisch ist, abgesehen aller Nebenableitungen und so weiter.",
+      "marker": 38
+    },
+    {
+      "id": "p039",
+      "type": "paragraph",
+      "ko": "이러한 낱말들이 애초에 형성된다는 사실, 곧 이러한 것이 작용하고 생성되는 언어의 수호령(Sprachgenius)의 비밀 속에 담겨 있을 수 있다는 사실이야말로 바로 이 언어 수호령의 생명이 근거하고 있는 바입니다. 때로는 어떤 언어에 어떤 낱말이 아직 불분명하게나마 존재할 때, 나중에 발달한 다른 언어로 그것이 변형되어 들어오면서도, 그것을 받아들이는 민족에게 그 원초적 느낌이 살아 있다면 다시금 원래의 느낌들에 가까워지는 일도 일어납니다. 언어를 이해한다는 것은 실로 사람들이 보통 생각하는 것보다 훨씬 더 복잡한 일입니다. 오늘날 사람들은 언어와 관련하여 끔찍한 일, 정말이지 무시무시한 일을 저지르고 있습니다. 오늘날 관습과 피상성에 기반을 둔 외적인 삶에는 — 뭐, 그럭저럭 쓸모가 있겠지요. 하지만 인간의 영혼에는 말로 다 할 수 없을 만큼 엄청나게 파괴적인 영향을 되돌려 미칩니다. 사람들은 예컨대 어떤 언어로 쓰인 책이나 시를 집어 들어 다른 언어로 표현하고자 합니다. 그때 사전이나 자기 기억을 뒤져서 그 낱말이 상대 언어에서 무슨 뜻인지를 찾아봅니다. 그런 다음 그것을 옮겨 놓고는 자기가 그것을 '번역했다(übersetzt)'고 말합니다. 그러나 실제로는 문제의 핵심을 정말로 '뛰어넘어 버린(übersetzt)' 것입니다. 즉, 사실상 그 위를 그냥 지나쳐 달려가 버린 것입니다. 한 언어에서 다른 언어로 그렇게 건너가는 방식이야말로 실로 일어날 수 있는 가장 끔찍한 일입니다.",
+      "en": "The very fact that these form at all—that this may lie within the mystery of the active, evolving linguistic genius—is precisely what this life of the linguistic genius is based upon. It also happens at times that, if a certain word is already present—albeit indistinctly—in some language, it is then transformed into a language that develops later, yet it comes to resemble the original feelings again if that original feeling is present among the people receiving it. Understanding language is, in fact, far more complicated than people usually think. Today, people are doing something appalling with regard to languages—something truly dreadful. For outward life, which today is based on convention and superficiality—well, it serves that purpose just fine; but it has an enormously devastating effect on the human soul—one cannot even begin to describe how devastating. You take something—let’s say, for example, a book or a poem in any language—and want to express it in another language. Yes, you look it up in the dictionary or in your memory to see what the word means in the corresponding language. And then you carry it over and say you’ve translated it. In reality, one has not truly what is at issue; rather, one has merely glossed over it. It is this very act of moving from one language to another that is, in fact, the most appalling thing that can happen.",
+      "de": "Dass sich diese überhaupt bilden, dass das im Geheimnis des wirkenden, werdenden Sprachgenius drin liegen kann, darauf beruht eben gerade dieses Leben des Sprachgenius. Es geschieht zuweilen das auch, wenn in irgendeiner Sprache nicht irgendein Wort schon undeutlich da ist, dann wird es herein umgestaltet in einer Sprache, die später ausgebildet wird, aber anähnelt wiederum den ursprünglichen Empfindungen, wenn bei dem empfangenden Volke dieses ursprüngliche Empfinden da ist. Das Sprache-Verstehen ist eben durchaus viel komplizierter, als man gewöhnlich denkt. Heute macht man ja etwas Entsetzliches in Bezug auf die Sprachen, etwas ganz Fürchterliches. Für das äußere Leben, das heute ja auf Konvention und Oberflächlichkeit beruht — nun ja, da taugt es gerade; aber auf die menschliche Seele wirkt es riesig verheerend zurück, man kann gar nicht sagen wie verheerend. Man nimmt irgendetwas — sagen wir zum Beispiel ein Buch oder ein Gedicht in irgendeiner Sprache — und will das in einer anderen Sprache zum Ausdruck bringen. Ja, da schaut man nach im Wörterbuch oder in seinem Gedächtnis, was das Wort in der entsprechenden Sprache bedeutet. Und dann nimmt man’s herüber und sagt, man hat es übersetzt. Man hat eigentlich wirklich dasjenige, was da in Betracht kommt, richtig <übersetzt>, nämlich man ist darüber hinweggelaufen eigentlich. Es ist diese Art, so von einer Sprache in die andere hinüberzugehen, eben eigentlich das Entsetzlichste, was passieren kann.",
+      "marker": 39
+    },
+    {
+      "id": "p040",
+      "type": "paragraph",
+      "ko": "친애하는 여러분, 이 문제를 다음과 같은 관점에서 한번 살펴보십시오. 만약 우리가 원초 언어가 가능하다고 — 그렇다면 그것은 모든 사람에게 같아야 하며, 실제로 한때 존재했습니다 — 말한다면, 도대체 그 수많은 언어들은 어디서 온 것입니까? 어째서 우리는 번역을 해야만 하는 것입니까? 예컨대 독일어 낱말 「코프(Kopf, 머리)」를 취해 봅시다. 이것을 이탈리아어로 어떻게 번역하겠습니까? 「테스타(testa)」입니다. 그러니까 독일어 낱말은 「코프(Kopf)」이고, 이탈리아어 낱말은 「테스타(testa)」입니다.",
+      "en": "Consider this matter from the following perspectives, my dear friends. If we say it is possible that there was a proto-language—which would then have to be the same for everyone, since it once existed—where do all these different languages come from? How is it, then, that—let’s say—we have to translate? And if we take a German word, “Kopf,” how would we translate it into Italian? “testa.” So the German word is “Kopf,” and the Italian word is “testa.”",
+      "de": "Denn betrachten Sie diese Sache einmal von folgenden Gesichtspunkten aus, meine lieben Freunde. Wenn wir sagen, es ist möglich eine Ursprache — die dann für alle gleich sein muss, sie war auch da einmal —, woher kommen denn die vielen Sprachen? Woher kommt es denn, dass also, sagen wir, wir übersetzen müssen? Und wenn wir ein deutsches Wort nehmen, «Kopf», wie würden wir es im Italienischen übersetzen? «testa». Also das deutsche Wort: «Kopf», das italienische Wort: «testa».",
+      "marker": 40
+    },
+    {
+      "id": "p041",
+      "type": "paragraph",
+      "ko": "자, 사물들이 이처럼 온전히 느껴져서 이름 붙여지는 것이라면, 독일인이 「코프(Kopf)」를 느낄 때 어째서 이탈리아인은 완전히 다른 음소들인 「테스타(testa)」를 느끼는 것입니까? 번역상으로는 똑같은 것을 의미해야 하지 않습니까. 「코프(Kopf)」가 어떻게든 진정으로 느껴진 것이라면, 이탈리아인도, 심지어 중국인도 역시 「코프(Kopf)」라고 말해야 할 것입니다. 도대체 어째서 이토록 다른 언어들이 존재하는 것일까요?",
+      "en": "Well, if things are perceived in this way, how is it that an Italian perceives the very different sounds of “testa” when a German perceives “Kopf”? According to the translation, it’s supposed to mean the same thing. If “Kopf” is somehow truly perceived, then an Italian—and even a Chinese person—would also have to say “Kopf.” So why do these different languages exist?",
+      "de": "Nun, wenn die Dinge so durchempfunden sind, wie kommt es denn, dass der Italiener die ganz verschiedenen Laute «testa» empfindet, wenn der Deutsche «Kopf» empfindet? Ubersetzungsgemäß soll es doch dasselbe bedeuten. Wenn «Kopf» irgendwie wirklich empfunden ist, so müsste ja ein Italiener und sogar der Chinese auch «Kopf» sagen. Woher kommt es denn, dass diese verschiedenen Sprachen da sind?",
+      "marker": 41
+    },
+    {
+      "id": "p042",
+      "type": "paragraph",
+      "ko": "이제 여러분이 웃다가 바닥을 구르실지도 모를 이야기를 하나 드리겠습니다만, 그래도 사실입니다. 친애하는 여러분, 독일인이 「코프(Kopf)」라고 부르는 바로 그것에 대해, 이탈리아인 역시 그것을 명명하기만 한다면 「코프(Kopf)」라고 말할 것입니다. 하지만 그는 결코 그것을 명명하지 않습니다. 그것은 그의 시야 전체 바깥에 놓여 있습니다. 우리가 독일어에서 「코프(Kopf)」라고 지칭하는 것 — 어쨌든 그렇게 부르는 것 — 은 그의 어휘 세계 안에 등장하지 않습니다. 만약 그것이 등장한다면, 그도 독일인과 똑같이 「코프(Kopf)」라고 말할 것입니다. 도대체 독일인은 「코프(Kopf)」라고 말할 때 무엇을 뜻합니까? 친애하는 여러분, 독일인이 「코프(Kopf)」라고 말할 때 그가 뜻하는 것은 형태, 곧 둥근 형태입니다. 「코프(Kopf)」라는 낱말 안에는 둥근 형태가 온전히 느껴져 들어 있습니다. 나중에 k와 우리가 필요한 모든 음소를 다 갖추게 되면 이 점을 다시 짚어 드릴 수 있을 것입니다. 그러니까 독일인은 둥근 형태를 뜻합니다. 「코프(Kopf)」라는 낱말이 오이리트미로 표현될 때 그 한가운데에 둥글림이 어떻게 자리 잡는지 한번 보십시오(바라발레). 바로 거기 한가운데에 둥글림이 들어 있습니다. 독일인은 몸 위에 얹혀 있는 그 둥근 부분을 「코프(Kopf)」라고 지칭하는 것입니다.",
+      "en": "Now I’m going to tell you something that might make you roll on the floor laughing, but it’s true nonetheless. The Italian would also say “head” for the same thing, my dear friends, that the German calls “Kopf”—if he were to name it at all. But he never names it. It lies entirely outside his field of vision. What we in German refer to as the “head”—or at least call it that—does not exist in his vocabulary. If it did, he would say “head” just as the German does. What does the German mean when he says “head”? My dear friends, when the German says “head,” he means the shape—the round shape. The round shape is truly felt within the word “head.” We will be able to draw attention to this once we have the “k” and everything else we need. So he means the round shape. Try to see, when the [word] “Kopf” is expressed in eurythmy, how the roundness will be in the center (Baravalle). There you have the roundness in the center. Germans refer to the roundness situated on the body as “Kopf.”",
+      "de": "Nun werde ich Ihnen etwas sagen, worüber Sie sich vielleicht kugeln möchten vor Lachen, aber es ist doch wahr. Zu demselben, meine lieben Freunde, zu dem der Deutsche «Kopf» sagt, würde der Italiener auch «Kopf» sagen, wenn er es überhaupt benennen würde. Aber er benennt das niemals. Das liegt außerhalb seines ganzen Gesichtskreises. Dasjenige, was wir im Deutschen als den «Kopf» bezeichnen — jedenfalls so benennen —, das kommt für ihn nicht vor in seinem Sprachschatz. Würde es vorkommen, so würde er geradeso wie der Deutsche sagen: «Kopf». Was meint denn der Deutsche, wenn er sagt «Kopf»? Meine lieben Freunde, wenn der Deutsche sagt «Kopf», dann meint er die Form, die runde Form. Es ist in dem Worte «Kopf» richtig durchempfunden die runde Form. Wir werden dann, wenn wir das k und alles beisammen haben, was wir brauchen, darauf schon aufmerksam machen können. Er meint also die runde Form. Versuchen Sie einmal zu sehen, wenn das [Wort] «Kopf» eurythmisiert wird, wie das Runden in der Mitte sein wird (Baravalle). Da haben Sie das Runden in der Mitte drinnen. Der Deutsche bezeichnet die auf dem Körper aufsitzende Rundung als «Kopf».",
+      "marker": 42
+    },
+    {
+      "id": "p043",
+      "type": "paragraph",
+      "ko": "만약 이탈리아인이 몸 위에 얹혀 있는 그 둥근 부분을 느낀다면, 그 역시 「테스타(testa)」가 아니라 「코프(Kopf)」라고 말할 것입니다. 그런데 이탈리아인은 무엇을 느낍니까? 이탈리아인은 둥근 형태는 전혀 느끼지 않고, 우리가 진술하는 것, 무언가를 증언하는(testieren) 것, 곧 「테스타멘트(Testament, 유언/증언)」라는 낱말 안에 담겨 있는 바로 그것을 느낍니다. 즉, 무언가를 증언하고, 진술하고, 확언하는 것을 느끼기 때문에 「테스타(testa)」라고 말하는 것입니다. 그는 완전히 다른 것을 뜻하고 있습니다. 「테스타(testa)」와 「코프(Kopf)」는 겉보기에만 같은 것처럼 보일 뿐, 실제로는 근본적으로 다릅니다. 한쪽에서는 저 위에 얹혀 있는 것이 독일어에서 그 형태로 표현됩니다. 그리고 때로는 경멸적인 뜻을 담아 그것을 아주 분명히 드러내고 싶을 때면, 그 둥근 형태를 더욱 강조하여 「콜코프(Kohlkopf, 양배추 머리)」라고 말할 수도 있습니다. 그러면 둥근 모양을 뜻한다는 것을 곧바로 알 수 있지 않습니까.",
+      "en": "If the Italian were to perceive the curve on the body, he would also say “head,” not “testa.” But what does the Italian perceive? The Italian does not perceive the curve at all, but rather perceives that which we say, that which attests to something—the very same thing contained in the word “testament.” So what attests, states, or affirms something—that is what he perceives, and that is why he says “testa.” He means something entirely different. It only looks as if they were the same thing—“testa” and “head”; in reality, they are fundamentally different. In one case, what sits up there is expressed in German through its shape. And if one wants to make it perfectly clear—sometimes with a derogatory connotation—one can specifically emphasize the round shape and say, “cabbage head.” Then you know right away that it’s the roundness that’s meant, don’t you?",
+      "de": "Würde der Italiener die auf dem Körper aufsitzende Rundung empfinden, so würde er auch sagen «Kopf», nicht «testa». Was empfindet aber der Italiener? Der Italiener empfindet gar nicht die Rundung, sondern er empfindet dasjenige, was wir aussagen, was etwas testiert, dasselbe, was im Worte Testament liegt. Also was etwas testiert, aussagt, bekräftigt, das empfindet er, da sagt er «testa». Er meint etwas ganz anderes. Es schaut nur so aus, als ob’s dasselbe wäre — «testa» und «Kopf»; in Wahrheit ist es grundverschieden. Das eine Mal wird das, was da oben sitzt, im Deutschen in seiner Form ausgedrückt. Und will man es ganz deutlich machen, mit einer manchmal verächtlichen Bedeutung, so kann man ja die runde Form noch besonders andeuten und kann sagen: «Kohlkopf». Dann weiß man schon, dass die Rundung gemeint ist, nicht wahr.",
+      "marker": 43
+    },
+    {
+      "id": "p044",
+      "type": "paragraph",
+      "ko": "반면 저 위 몸 위에 얹혀 있는 그것을 이탈리아인은 둥근 것으로 느끼지 않고, 무언가를 주장하고 진술하며 확정 짓는 것으로 느낍니다. 그래서 그는 「테스타(testa)」라고 말합니다. 바로 그것이 이 낱말 안에서 느껴지는 바입니다.",
+      "en": "But what sits up there on the body—the Italian does not perceive that as the round shape, but rather as that which asserts, which makes a statement, which establishes something. That is why he says “testa.” That is what is perceived in this word.",
+      "de": "Nun aber dasjenige, was da droben auf dem Körper sitzt, das empfindet der Italiener nicht als das Runde, sondern er empfindet dasjenige, was behauptet, was etwas aussagt, was etwas feststellt. Da sagt er «testa». Das wird in diesem Worte empfunden.",
+      "marker": 44
+    },
+    {
+      "id": "p045",
+      "type": "paragraph",
+      "ko": "우리가 번역하는 모든 곳에서 사정은 이러합니다. 우리는 먼저 다른 언어에서 겨냥하고자 하는 의미로 미끄러져 건너가야 한다는 의식조차 전혀 없이 번역합니다. 단순히 사전적으로(lexikographisch) 번역하는 것이 얼마나 피상적인 일인지 생각해 보십시오! 본질적인 것을 그대로 지나쳐 버리는 것입니다. 그러면서도 그 사실을 전혀 의식하지 못합니다.",
+      "en": "And that’s how it is everywhere we translate. We translate without any awareness that we first have to make our way over to the meaning we want to convey in the other language. Just think how superficial it is to simply translate lexically! You completely overlook the essence. You’re not even aware of it.",
+      "de": "Und so ist’s überall, wo wir übersetzen. Wir übersetzen ganz ohne Bewusstsein davon, dass wir erst hinübergleiten müssen zu dem Sinn, den man treffen will in der anderen Sprache. Denken Sie nur, wie äußerlich es ist, wenn man einfach lexikographisch übersetzt! Man geht über das Wesentliche gerade hinweg. Man hat kein Bewusstsein davon.",
+      "marker": 45
+    },
+    {
+      "id": "p046",
+      "type": "paragraph",
+      "ko": "여기에 m을 하나 더 보태 봅시다. 인도의 신성한 말씀인 「옴(Aum)」을 그토록 장엄하게 맺어 주는 바로 그 음소, 모든 것을 이해하며 숨결을 타고 건너가 모든 것에 밀착하고 모든 것을 이해하는 그 m 말입니다. 이 m은 오늘날에도 여전히 깊이 느껴집니다. 보십시오, 옛날 제 시골 학교 선생님은 제가 무언가를 올바로 대답했다는 뜻을 표현하고 싶으실 때면 「음흔(Mhn)」이라고 말씀하셨습니다. 선생님이 그것을 이해하셨고 그것이 맞다는 뜻이며, 뒤의 hn은 그저 그에 대한 기쁨일 뿐입니다. 그러므로 m은 '조화를 이루고 있다, 딱 들어맞는다'는 표현입니다. 밀착하여 딱 들어맞는 것, 바로 「라임(Leim, 아교/풀)」이라는 낱말의 끝에 붙은 m처럼 말입니다.",
+      "en": "Let’s add the “m”—that sound which so magnificently concludes the sacred word of India: Aum, the one that understands everything, that flows through the breath in such a way that it clings to everything and understands everything, m—that is still deeply felt. You see, when my village schoolteacher wanted to express that I had said something correctly, he would say, “Mhn”—he understood it; it’s true that the hn is simply the joy of it. The m is thus the expression of this: it is in harmony; it is correct. It nestles in; it’s right, just like the m at the end of the word “Leim.”",
+      "de": "Wollen wir noch das m hinzufügen, jenen Laut, der in so großartiger Weise schließt das heilige Wort Indiens: Aum, dasjenige, was alles versteht, was so hinübergeht im Atem, dass es sich allem anschmiegt und alles versteht, m, das ist noch tief empfunden. Sehen Sie, wenn mein Dorfschullehrer ausdrücken wollte, dass ich etwas richtig gesagt habe, da sagte er: «Mhn», er hat’s verstanden, es stimmt das hn ist nur die Freude darüber. Das m ist also das Ausdrücken dessen: Es steht im Einklänge, es stimmt. Es schmiegt sich an, es stimmt, wie das m am Ende des Wortes «Leim».",
+      "marker": 46
+    },
+    {
+      "id": "p047",
+      "type": "paragraph",
+      "ko": "우리는 우선 이러한 예들을 통해, 실제로 모든 음소 하나하나 안에 온전한 하나의 생명이 담겨 있다는 사실을 보았습니다. 그리고 만약 사람들이 오늘날의 낱말 대신 음소들로 말한다면, 비록 표현되는 바는 더 원초적이고 단순하겠지만, 동시에 사물들과 그리고 자기 자신과 훨씬 더 깊은 친밀함을 이루게 되리라는 점을 이미 느끼실 수 있을 것입니다.",
+      "en": "We have already seen in these examples how, in fact, a whole life is contained within every sound. And one can already sense that if one were to speak in sounds, what one expresses—instead of our words—would indeed be more primitive and simpler, but at the same time it would represent a much greater intimacy with things and with oneself.",
+      "de": "Wir werden nun in diesen Beispielen zunächst schon gesehen haben, wie eigentlich in jedem Laute ein ganzes Leben drinnen liegt. Und man kann schon empfinden, wenn man Laute sprechen würde, so würde zwar das, was man ausdrückt statt unseren Worten, es würde zwar das, was man ausdrückt, primitiver und einfacher sein, aber es würde zu gleicher Zeit eine viel größere Intimität mit den Dingen und mit sich selbst darstellen.",
+      "marker": 47
+    },
+    {
+      "id": "p048",
+      "type": "paragraph",
+      "ko": "보십시오, 오이리트미 안으로 들어가고자 한다면 여러분께서는 바로 이처럼 음소들을 느끼셔야 합니다. 왜냐하면 오이리트미를 행한다는 것은 어떤 의미에서 몸짓(Gebärde)과 제스처(Geste)를 빚어내는 일이되, 덧없고 자의적인 몸짓이 아니라 우주적이고 의미 충만한 몸짓, 곧 달리 될 수 없으며 인간 영혼의 자의성에서 비롯되지 않는 몸짓을 빚어내는 일이기 때문입니다.",
+      "en": "You see, this is simply how you must perceive the sounds if you want to find your way into eurythmy, for eurythmy is, in a certain sense, the formation of gestures and movements, but not fleeting, arbitrary gestures, rather cosmic, meaningful gestures—those that cannot be otherwise, those that do not arise from the arbitrariness of the human soul.",
+      "de": "Sehen Sie, so müssen Sie eben einfach die Laute empfinden, wenn Sie sich hineinfinden wollen in das Eurythmisieren, denn das Eurythmisieren ist in gewissem Sinne ein Bilden von Gebärde und Geste, aber nicht von vorübergehenden, willkürlichen Gebärden, sondern von den kosmischen, bedeutungsvollen Gebärden, von denjenigen, die nicht anders sein können, die keiner Willkür der menschlichen Seele entstammen.",
+      "marker": 48
+    },
+    {
+      "id": "p049",
+      "type": "paragraph",
+      "ko": "내일은 오늘 다루지 못한 나머지 음소들의 성격을 규명하고, 이어서 우리가 오이리트미에서 사용하는 형태들의 성격 규명으로 점차 옮겨 가고자 합니다. 이 형태들은 음소들 자체가 공기 속으로 불어 넣고 공기 속에 빚어내는 바로 그 본질을, 실로 몸짓을 통해 정확히 똑같이 표현하는 것들입니다.",
+      "en": "Tomorrow I will describe the other sounds that were not described today, and then we will gradually move on to describing the forms we use in eurythmy—forms that, in their essence, express exactly the same thing through gesture as the sounds themselves breathe into the air and shape within it.",
+      "de": "Ich werde nun morgen noch die anderen Laute charakterisieren, die heute nicht charakterisiert worden sind, und dann wollen wir allmählich den Übergang finden zu der Charakteristik der Formen, die wir in der Eurythmie gebrauchen und die wirklich nun gebärdenhaft ganz genau dasselbe ausdrücken in ihrem Wesen, was die Laute selber in die Luft hineinblasen, in die Luft hineingestalten.",
+      "marker": 49
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "ga": "GA278",
+  "section_id": "front_04_pronunc",
+  "group": "front",
+  "order": 4,
+  "title": {
+    "ko": "발음 안내",
+    "en": "Pronunciation",
+    "de": ""
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "quote",
+      "ko": "A(아) — 영문 표기 ‘ah’, father의 발음 / E(에) — 영문 표기 ‘a’, mate의 발음 / I(이) — 영문 표기 ‘ee’, meet의 발음 / O(오) — 영문 표기 ‘o’, ought의 발음 / U(우) — 영문 표기 ‘oo’, moot의 발음 / Ö(외) — 영문 표기 ‘ir’, birth와 유사한 발음 / Ü(위) — 영문 표기 ‘eu’, feud와 유사한 발음 / AI(아이) — 영문 표기 ‘ei’, height의 발음 / AU(아우) — 영문 표기 ‘ow’, how의 발음 / W [v] — 영어 volume의 첫 자음. 아랫입술에 윗니를 가볍게 대고 소리 낸다.",
+      "en": "A, ‘ ah ’, as in father E, ‘ a ’, as in mate I, ‘ ee ’, as in meet 0, ‘ o ’, as in ought U, ‘ oo ’, as in moot Ö, ‘ ir ’, similar in birth Ü,‘ eu ’, similar in feud AI, ‘ ei ’, as in height AU, ‘ ow ’, as in how W, ‘ v ’, as in volume",
+      "de": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "위에 제시한 것은 대략적인 영어 대응 발음이다(예를 들어 영어의 ‘a’는 실제로는 이중모음이다). 독일어의 모음은 미국, 호주, 뉴질랜드, 남아프리카공화국 등지에서 쓰이는 일부 영어 발음보다는 스코틀랜드식 영어 발음에 더 가깝다. (모음에 대한 오이리트미 몸짓은 독일어를 포함한 각 지역과 국가별 발음 차이의 배후에 놓인 원형적 몸짓이라는 점을 유념해야 한다.)",
+      "en": "The above are approximate English equivalents (for example, ‘ a ’ and is actually a dipthong). The vowels of German resemble Scots pronunciation of English, rather than that of some English as spoken in America, Australia, New Zealand, South Africa, and so on. (The eurythmy gestures for the vowels, it should be noted, are archetypal gestures, standing behind local and national variations of pronunciation, including those of the German language.)",
+      "de": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "본문에서의 혼동을 피하기 위해, 영문판에서는 발음 표기를 이탤릭체로 구분하였다. 괴테의 시를 다루는 제4강에서는 일부 독일어 소리도 함께 제시되며, 위에 열거한 발음 안내가 덧붙여진다.",
+      "en": "To avoid possible confusion in the text, phonetic spelling has been reproduced in italics. In Lecture 4, where a poem by Goethe is discussed, some German sounds are also given, with phonetic reminders as listed above.",
+      "de": ""
+    }
+  ]
+}

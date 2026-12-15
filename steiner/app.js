@@ -1,0 +1,403 @@
+const LANG_LABELS = {
+  ko: "한국어 (완역·교열)",
+  de: "Deutsch (독일어 원문)",
+  en: "English (Alan P. Stott)",
+};
+
+const LANG_SHORT = { ko: "한", de: "독", en: "영" };
+
+const state = {
+  catalog: null,
+  currentGa: null,
+  volumeMeta: null,
+  currentSectionId: null,
+  sectionData: null,
+  activeLangs: ["ko", "de"],
+  layoutMode: "columns", // 'columns' | 'stacked'
+  fontSize: 16,
+  searchQuery: "",
+  sidebarOpen: window.innerWidth > 920,
+};
+
+const $ = (id) => document.getElementById(id);
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function highlightText(str, query) {
+  const safe = escapeHtml(str);
+  if (!query) return safe;
+  const escapedQ = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return safe.replace(new RegExp(`(${escapedQ})`, "gi"), "<mark>$1</mark>");
+}
+
+async function fetchJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`Failed to load ${path} (${res.status})`);
+  return res.json();
+}
+
+async function init() {
+  // Restore user preferences
+  const savedTheme = localStorage.getItem("steiner_theme");
+  if (savedTheme === "dark") document.body.classList.add("dark");
+  const savedFont = Number(localStorage.getItem("steiner_font"));
+  if (savedFont >= 13 && savedFont <= 24) {
+    state.fontSize = savedFont;
+    document.documentElement.style.setProperty("--font-size", `${savedFont}px`);
+  }
+
+  bindControls();
+  state.catalog = await fetchJson("data/catalog.json");
+  renderCatalog();
+
+  window.addEventListener("hashchange", handleRoute);
+  handleRoute();
+}
+
+function bindControls() {
+  $("btnSidebar").addEventListener("click", () => {
+    state.sidebarOpen = !state.sidebarOpen;
+    updateSidebarVisibility();
+  });
+
+  $("btnTheme").addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    const isDark = document.body.classList.contains("dark");
+    localStorage.setItem("steiner_theme", isDark ? "dark" : "light");
+    $("btnTheme").textContent = isDark ? "☀" : "☾";
+  });
+
+  $("btnFontDec").addEventListener("click", () => adjustFont(-1));
+  $("btnFontInc").addEventListener("click", () => adjustFont(1));
+
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const lang = btn.dataset.lang;
+      if (btn.disabled) return;
+      if (state.activeLangs.includes(lang)) {
+        if (state.activeLangs.length === 1) return; // Keep at least 1 language active
+        state.activeLangs = state.activeLangs.filter((l) => l !== lang);
+      } else {
+        const order = ["ko", "de", "en"];
+        state.activeLangs = order.filter((l) => l === lang || state.activeLangs.includes(l));
+      }
+      updateLangButtons();
+      renderSectionContent();
+    });
+  });
+
+  document.querySelectorAll(".mode-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.layoutMode = btn.dataset.mode;
+      document.querySelectorAll(".mode-btn").forEach((b) => b.classList.toggle("active", b === btn));
+      renderSectionContent();
+    });
+  });
+
+  $("searchInput").addEventListener("input", (e) => {
+    state.searchQuery = e.target.value.trim();
+    renderSectionContent();
+  });
+
+  $("lightboxClose").addEventListener("click", closeLightbox);
+  $("lightbox").addEventListener("click", (e) => {
+    if (e.target === $("lightbox")) closeLightbox();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeLightbox();
+  });
+}
+
+function adjustFont(delta) {
+  state.fontSize = Math.min(24, Math.max(13, state.fontSize + delta));
+  document.documentElement.style.setProperty("--font-size", `${state.fontSize}px`);
+  localStorage.setItem("steiner_font", String(state.fontSize));
+}
+
+function updateSidebarVisibility() {
+  const show = Boolean(state.currentGa) && state.sidebarOpen;
+  $("sidebar").hidden = !show;
+}
+
+function updateLangButtons() {
+  const available = state.sectionData?.languages || ["ko", "de", "en"];
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    const lang = btn.dataset.lang;
+    const isAvail = available.includes(lang);
+    btn.disabled = !isAvail;
+    btn.classList.toggle("active", isAvail && state.activeLangs.includes(lang));
+  });
+}
+
+function renderCatalog() {
+  const grid = $("volumeGrid");
+  grid.innerHTML = state.catalog.volumes
+    .map((v) => {
+      const langBadges = v.languages.map((l) => `<span class="badge">${LANG_SHORT[l] || l}</span>`).join("");
+      const docxBtn = v.exports?.docx
+        ? `<a class="export-pill" href="${escapeHtml(v.exports.docx)}" download>DOCX</a>`
+        : "";
+      const pdfBtn = v.exports?.pdf
+        ? `<a class="export-pill" href="${escapeHtml(v.exports.pdf)}" target="_blank">PDF</a>`
+        : "";
+      return `
+        <div class="vol-card">
+          ${v.cover ? `<img class="vol-cover" src="${escapeHtml(v.cover)}" alt="${escapeHtml(v.ga)}">` : ""}
+          <div class="vol-info">
+            <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
+            <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>
+            <p class="vol-title-orig">${escapeHtml(v.title.de)}<br>${escapeHtml(v.title.en)}</p>
+            <div class="vol-badges">
+              ${langBadges}
+              <span class="badge">서문 ${v.front_count}편</span>
+              <span class="badge">강의 ${v.lecture_count}편</span>
+            </div>
+            <div class="vol-actions">
+              <a class="btn-primary" href="#${escapeHtml(v.ga)}">비교 뷰어 열기</a>
+              ${docxBtn}${pdfBtn}
+            </div>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+async function handleRoute() {
+  const rawHash = location.hash.replace(/^#/, "");
+  if (!rawHash || rawHash === "catalog") {
+    state.currentGa = null;
+    state.currentSectionId = null;
+    $("catalogView").hidden = false;
+    $("readerView").hidden = true;
+    $("readerControls").hidden = true;
+    updateSidebarVisibility();
+    document.title = "루돌프 슈타이너 아카이브 — 한·독·영 비교 뷰어";
+    return;
+  }
+
+  const [ga, secId] = rawHash.split("/");
+  await openVolumeSection(ga, secId || null);
+}
+
+async function openVolumeSection(ga, secId) {
+  $("catalogView").hidden = true;
+  $("readerView").hidden = false;
+  $("readerControls").hidden = false;
+
+  if (state.currentGa !== ga) {
+    state.currentGa = ga;
+    state.volumeMeta = await fetchJson(`data/volumes/${ga}/meta.json`);
+    renderSidebar();
+  }
+
+  if (!secId) {
+    const firstLec = state.volumeMeta.sections.find((s) => s.group === "lecture") || state.volumeMeta.sections[0];
+    secId = firstLec.section_id;
+  }
+
+  state.currentSectionId = secId;
+  state.sectionData = await fetchJson(`data/volumes/${ga}/sections/${secId}.json`);
+  state.searchQuery = "";
+  $("searchInput").value = "";
+
+  // Ensure at least one available language is active
+  const avail = state.sectionData.languages || ["ko", "en"];
+  const validActive = state.activeLangs.filter((l) => avail.includes(l));
+  if (validActive.length === 0) {
+    state.activeLangs = avail.includes("ko") ? ["ko"] : [avail[0]];
+  } else {
+    state.activeLangs = validActive;
+  }
+
+  updateLangButtons();
+  updateSidebarVisibility();
+  highlightActiveSidebarLink();
+  renderSectionHeader();
+  renderSectionContent();
+  renderSectionNav();
+
+  document.title = `${state.sectionData.title.ko} — ${state.volumeMeta.title.ko} (${ga})`;
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function renderSidebar() {
+  const meta = state.volumeMeta;
+  const fronts = meta.sections.filter((s) => s.group === "front");
+  const lecs = meta.sections.filter((s) => s.group === "lecture");
+
+  const makeLinks = (list) =>
+    list
+      .map(
+        (s) => `
+      <li>
+        <a class="side-link" data-sec="${escapeHtml(s.section_id)}" href="#${escapeHtml(meta.ga)}/${escapeHtml(s.section_id)}">
+          ${escapeHtml(s.title.ko)}
+          ${s.date ? `<span class="side-link-date">${escapeHtml(s.date)}</span>` : ""}
+        </a>
+      </li>`
+      )
+      .join("");
+
+  const docx = meta.exports?.docx ? `<a class="export-pill" href="${escapeHtml(meta.exports.docx)}" download>⬇ DOCX</a>` : "";
+  const pdf = meta.exports?.pdf ? `<a class="export-pill" href="${escapeHtml(meta.exports.pdf)}" target="_blank">📄 PDF</a>` : "";
+
+  $("sidebarContent").innerHTML = `
+    <div class="side-vol-header">
+      <span class="side-ga-badge">${escapeHtml(meta.ga)}</span>
+      <h2 class="side-vol-title">${escapeHtml(meta.title.ko)}</h2>
+      <p class="side-vol-sub">${escapeHtml(meta.title.de)}<br>${escapeHtml(meta.date_range)} · ${escapeHtml(meta.city)}</p>
+      <div class="export-links">${docx}${pdf}</div>
+    </div>
+    <div class="side-group-title">제1부. 서문 및 해제 (${fronts.length})</div>
+    <ul class="side-list">${makeLinks(fronts)}</ul>
+    <div class="side-group-title">제2부. 본 강의 (${lecs.length})</div>
+    <ul class="side-list">${makeLinks(lecs)}</ul>
+  `;
+}
+
+function highlightActiveSidebarLink() {
+  document.querySelectorAll(".side-link").forEach((a) => {
+    a.classList.toggle("active", a.dataset.sec === state.currentSectionId);
+  });
+}
+
+function renderSectionHeader() {
+  const sec = state.sectionData;
+  const meta = state.volumeMeta;
+  const metaLine = sec.group === "lecture"
+    ? `${meta.ga} · ${sec.date} · ${sec.city || "Dornach"}`
+    : `${meta.ga} · 제1부 서문 및 해제`;
+
+  const otherTitles = [];
+  if (sec.title.de) otherTitles.push(`<span>DE: ${escapeHtml(sec.title.de)}</span>`);
+  if (sec.title.en) otherTitles.push(`<span>EN: ${escapeHtml(sec.title.en)}</span>`);
+
+  $("sectionHeader").innerHTML = `
+    <div class="sec-meta">${escapeHtml(metaLine)}</div>
+    <h1 class="sec-title-ko">${escapeHtml(sec.title.ko)}</h1>
+    <div class="sec-title-others">${otherTitles.join("")}</div>
+  `;
+}
+
+function renderSectionContent() {
+  const sec = state.sectionData;
+  const avail = sec.languages || ["ko", "en"];
+  const langs = state.activeLangs.filter((l) => avail.includes(l));
+  const isStacked = state.layoutMode === "stacked" || langs.length === 1;
+
+  $("readerView").classList.toggle("single-col", langs.length === 1 || state.layoutMode === "stacked");
+
+  const colHeaders = $("colHeaders");
+  if (!isStacked && langs.length > 1) {
+    colHeaders.hidden = false;
+    colHeaders.style.gridTemplateColumns = `repeat(${langs.length}, minmax(0, 1fr))`;
+    colHeaders.innerHTML = langs.map((l) => `<div>${LANG_LABELS[l]}</div>`).join("");
+  } else {
+    colHeaders.hidden = true;
+  }
+
+  const q = state.searchQuery;
+  let matchCount = 0;
+
+  const htmlParts = sec.blocks.map((b) => {
+    if (b.type === "image") {
+      if (q) return "";
+      const cap = b.caption?.ko || "";
+      return `
+        <figure class="block-figure">
+          <img src="${escapeHtml(b.src)}" alt="${escapeHtml(cap)}" data-cap="${escapeHtml(cap)}">
+          <figcaption>${escapeHtml(cap)} (클릭하여 확대)</figcaption>
+        </figure>
+      `;
+    }
+
+    // Search filtering
+    if (q) {
+      const hay = [b.ko, b.de, b.en, ...(b.items_ko || []), ...(b.items_en || [])].filter(Boolean).join(" ").toLowerCase();
+      if (!hay.includes(q.toLowerCase())) return "";
+      matchCount++;
+    }
+
+    const cellsHtml = langs
+      .map((l) => {
+        const tag = isStacked && langs.length > 1 ? `<span class="cell-tag">${LANG_SHORT[l]}</span>` : "";
+        const marker = b.marker != null && (l === langs[0] || !isStacked) ? `<span class="marker">[${b.marker}]</span>` : "";
+
+        if (b.type === "list") {
+          const items = l === "ko" ? (b.items_ko || []) : (b.items_en || []);
+          const listTag = b.ordered ? "ol" : "ul";
+          return `<div class="cell cell-${l}">${tag}<${listTag} class="block-list">${items.map((it) => `<li>${highlightText(it, q)}</li>`).join("")}</${listTag}></div>`;
+        }
+        if (b.type === "table") {
+          const rows = l === "ko" ? (b.rows_ko || []) : (b.rows_en || []);
+          const trs = rows
+            .map((r, ri) => `<tr>${r.map((c) => (ri === 0 ? `<th>${highlightText(c, q)}</th>` : `<td>${highlightText(c, q)}</td>`)).join("")}</tr>`)
+            .join("");
+          return `<div class="cell cell-${l}">${tag}<table class="block-table">${trs}</table></div>`;
+        }
+
+        const txt = b[l] || "";
+        const extraClass = b.type === "heading" ? " block-heading" : b.type === "quote" ? " block-quote" : "";
+        return `<div class="cell cell-${l}${extraClass}">${tag}${marker}${highlightText(txt, q)}</div>`;
+      })
+      .join("");
+
+    const gridStyle = !isStacked ? `style="grid-template-columns: repeat(${langs.length}, minmax(0, 1fr))"` : "";
+    const rowClass = isStacked ? "block-row stacked" : "block-row";
+    return `<div class="${rowClass}" ${gridStyle}>${cellsHtml}</div>`;
+  });
+
+  $("blocksContainer").innerHTML = htmlParts.join("") || `<p style="color:var(--text-muted);text-align:center;padding:40px 0;">검색 결과가 없습니다.</p>`;
+  $("searchCount").textContent = q ? `${matchCount}개 문단` : "";
+
+  // Click-to-highlight row & click-to-zoom images
+  $("blocksContainer").querySelectorAll(".block-row").forEach((row) => {
+    row.addEventListener("click", () => {
+      const wasSelected = row.classList.contains("selected");
+      $("blocksContainer").querySelectorAll(".block-row.selected").forEach((r) => r.classList.remove("selected"));
+      if (!wasSelected) row.classList.add("selected");
+    });
+  });
+
+  $("blocksContainer").querySelectorAll(".block-figure img").forEach((img) => {
+    img.addEventListener("click", () => openLightbox(img.src, img.dataset.cap || ""));
+  });
+}
+
+function renderSectionNav() {
+  const list = state.volumeMeta.sections;
+  const idx = list.findIndex((s) => s.section_id === state.currentSectionId);
+  const prev = idx > 0 ? list[idx - 1] : null;
+  const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+
+  $("sectionNav").innerHTML = `
+    ${prev ? `<a class="nav-btn prev" href="#${state.currentGa}/${prev.section_id}"><small>← 이전 글</small><strong>${escapeHtml(prev.title.ko)}</strong></a>` : "<span></span>"}
+    ${next ? `<a class="nav-btn next" href="#${state.currentGa}/${next.section_id}"><small>다음 글 →</small><strong>${escapeHtml(next.title.ko)}</strong></a>` : ""}
+  `;
+}
+
+function openLightbox(src, cap) {
+  $("lightboxImg").src = src;
+  $("lightboxCap").textContent = cap;
+  $("lightbox").hidden = false;
+}
+
+function closeLightbox() {
+  $("lightbox").hidden = true;
+}
+
+init().catch((err) => {
+  console.error(err);
+  $("main").innerHTML = `<div style="max-width:600px;margin:48px auto;padding:24px;background:var(--surface);border:1px solid var(--border);border-radius:12px;">
+    <h2>데이터를 불러오지 못했습니다</h2>
+    <p>${escapeHtml(err.message)}</p>
+    <p style="font-size:13px;color:var(--text-muted);">로컬에서 보실 때는 <code>python -m http.server 8000</code>으로 로컬 서버를 실행한 뒤 <code>http://localhost:8000</code>으로 접속해 주세요.</p>
+  </div>`;
+});

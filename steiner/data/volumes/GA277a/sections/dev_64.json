@@ -1,0 +1,36 @@
+{
+  "ga": "GA277a",
+  "section_id": "dev_64",
+  "group": "lecture",
+  "order": 64,
+  "date": "1916-08-13",
+  "city": "Dornach / Berlin",
+  "title": {
+    "ko": "오이리트미 공연 포스터 (1916년 8월 13일)",
+    "de": "",
+    "en": "Program Poster for a Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "힐데 폴라크(Hilde Pollak), 공연 프로그램 포스터\n프로그램 / 1916년 8월 13일 / 모차르트의 「아베 베룸(Ave verum)」(성악) / 오이리트미 / 『영혼의 달력』 주간 명상구 / 괴테의 「마음에 새김(Beherzigung)」 / 베토벤의 삼중주 다단조, Op. 1.",
+      "en": "Program Poster Program / August 13, 1916 / Ave verum by Mozart (vocal) / Eurythmy. / Quote from the Soul Calendar. / Beherzigung by Goethe / Trio in C minor, Op. 1 by Beethoven. Hilde Pollak, Programmplakat zur Aufführung Programm / 13. August 1916 / Ave verum von Mozart (Gesang) / Eurythmie. / Spruch aus dem Seelenkalender. / Beherzigung von Goethe / Trio in c-moll, op. 1. von Beethoven.",
+      "de": ""
+    },
+    {
+      "id": "img4_017",
+      "type": "image",
+      "src": "data/volumes/GA277a/images/277a-337.webp",
+      "caption": {
+        "ko": "도판 17",
+        "en": "277a-337",
+        "de": ""
+      }
+    }
+  ]
+}

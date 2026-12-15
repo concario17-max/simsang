@@ -1,0 +1,714 @@
+{
+  "ga": "GA279",
+  "section_id": "lecture_05",
+  "group": "lecture",
+  "order": 5,
+  "date": "1924-06-30",
+  "city": "Dornach",
+  "title": {
+    "ko": "제5강 (1924-06-30)",
+    "de": "Fünfter Vortrag",
+    "en": "Fifth Lecture"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 여러분!",
+      "en": "My dear friends!",
+      "de": ""
+    },
+    {
+      "id": "p001",
+      "type": "paragraph",
+      "ko": "먼저 우리가 시작했던 고찰을 계속 이어 나가고자 합니다. 우리는 소리의 정서적 내용에 대한 고찰에서 출발하여, 발화된 언어의 보다 일반적인 특성들에 대한 고찰로 나아갔습니다. 이로써 우리는 단순한 음성적 차원에서 벗어나 발화된 언어의 논리적 차원이나 감정적 차원으로 넘어가게 됩니다.",
+      "en": "Let us first continue with the analysis we have begun. We started by examining the emotional content of sounds and moved on to examining the more general characteristics of spoken language. This leads us from the purely phonetic to the logical or emotional aspects of spoken language.",
+      "de": "Wir wollen zunächst einmal in der Betrachtung fortfahren, die wir begonnen haben. Wir sind ausgegangen von der Betrachtung des Stimmungsinhaltes der Laute zu der Betrachtung von allgemeineren Charakteren des Gesprochenen. Damit geht man dann über von dem bloß Lautlichen zu dem Logischen oder Gefühlsmäßigen des Gesprochenen.",
+      "marker": 1
+    },
+    {
+      "id": "p002",
+      "type": "paragraph",
+      "ko": "이제 오늘은 단순한 음성적 차원을 넘어 한 편의 시에서 영혼의 정서적 내용을 부여하는 요소들 가운데 몇 가지를 살펴보고자 합니다. 보다 일반적인 사항은 나중에 요약해서 말씀드리겠습니다만, 우선 단어 곧 음성의 조직을 통해 이루어지는 것에 일종의 미묘한 뉘앙스와 음영을 더해 줄 수 있는 요소가 있습니다. 우리는 어떤 말을 발음하면서, 그 말을 발음할 때의 억양(강세)을 통해 그 말에 담긴 우리의 심정 상태를 표현할 수 있기 때문입니다. 그렇지요, 억양에는 참으로 많은 것이 달려 있으며, 글에서는 억양 속에 담긴 바를 물음표나 느낌표 같은 부호로 표시합니다.",
+      "en": "Today, let us turn our attention to some of the elements—beyond the purely phonetic—that contribute to the emotional content of the soul in a poem. First of all—we’ll summarize the more general points later—we have something that can, so to speak, serve to nuance and shade what is brought about by the word, that is, by the organization of sound. For we can say something and, through the intonation with which we say it, convey what our state of mind is regarding what has been said. Isn’t it true that intonation matters a great deal, and in writing, what is conveyed by intonation is indicated by such things as question marks, exclamation points, and the like.",
+      "de": "Nun wollen wir heute einmal [auf] einiges von dem, was über das Lautliche hinaus den Stimmungsgehalt der Seele bei einer Dichtung gibt, zu sprechen kommen. Da haben wir zunächst einmal — wir werden das mehr Allgemeine dann zusammenfassend sagen —, da haben wir aber zunächst einmal etwas, das gewissermaßen zur Nuancierung, zur Schattierung desjenigen dienen kann, was durch das Wort, also durch die Organisation des Lautlichen, zustande kommt. Wir können nämlich etwas aussprechen und durch die Betonung beim Aussprechen dann zur Darstellung bringen, was unser Gemütszustand bei dem Ausgesprochenen ist. Nicht wahr, es kommt sehr auf die Betonung an, und in der Schrift bezeichnet man dasjenige, was in der Betonung liegt, ja durch solche Dinge wie Fragezeichen, Ausrufezeichen und dergleichen.",
+      "marker": 2
+    },
+    {
+      "id": "p003",
+      "type": "paragraph",
+      "ko": "억양에 얼마나 많은 것이 달려 있는지는 다음과 같은 간단한 일화에서 보실 수 있습니다. 제가 기억하기로 헝가리의 세게드(Szegedin)에서 있었던 일인데, 언젠가 한 유랑 극단이 소 외양간과 맞닿아 있는 헛간에서 실러의 『군도(Die Räuber)』를 공연했습니다. 그런데 배우가 대사를 제대로 외우지 못했을 뿐 아니라 프롬프터의 말도 알아듣지 못했고, 어쩌면 프롬프터의 대본 자체가 잘못 적혀 있었는지도 모르겠습니다만, 어쨌든 공연은 다소 조잡했습니다. 게다가 관객 앞에서 진짜 실랑이가 벌어지면서 그 조잡함은 한층 더 심해졌습니다. 어느 순간 황소 한 마리가 벽을 뚫고 무대 안으로 고개를 들이밀어, 황소의 뿔과 주둥이가 무대 공간 안으로 쑥 들어와 버리는 바람에 실랑이가 벌어진 것입니다. 그러자 약간 놀란 배우가 어쩔 줄 모르고 멍하니 바라보며 말했습니다. “혹시 정말 제 아버지이십니까?(Seid Ihr auch wohl mein Vater?)” 그러자 누군가 배역의 대사를 불러 주었고, 배우가 되물었습니다. “혹시 제가 ‘아버지, 안녕하십니까?(Seid Ihr auch wohl, mein Vater?)’라고 말해야 합니까?” 그러자 연출가 역시 마음에 들지 않아 소리쳤습니다. “그럼 제가 ‘정말 제 아버지이십니까?(Seid Ihr auch wohl mein Vater?)’라고 말해야 합니다!”",
+      "en": "You can see from the following simple example just how much depends on emphasis. You see, I believe it was in Szeged, Hungary, where there was once a troupe of actors who performed Schiller’s The Robbers in a barn adjacent to an ox stall. And the actor didn’t know his lines very well; [but] he also couldn’t understand the prompter—perhaps the prompter’s script was even misspelled—in any case, the performance was rather crude. And the crudeness only intensified when a real dispute broke out right in front of the audience. The dispute arose because, at a certain moment, an ox broke through the wall and peered into the stage area, so that the ox’s horns and snout were sticking into the stage. Now the actor, who was somewhat startled, didn’t quite know what to do next, and stared in bewilderment, said]: “Are you perhaps my father?” [Then someone prompted him with the lines of his role, and he said:] “Should I perhaps say: ‘Are you, by any chance, my father?’” The director wasn’t satisfied with that either, so he shouted: “I have to say: ‘Are you, by any chance, my father?’”",
+      "de": "Dass in der Betonung viel liegt, das können Sie an folgendem einfachen Beispiel ersehen. Sehen Sie, ich glaube, es war in Szegedin in Ungarn, da war einmal eine Schauspielerbande, welche aufführte Schillers «Räuber», und zwar in einer Scheune, die angrenzte an einen Ochsenstall. Und der Schauspieler kannte nicht gut den Text, konnte [aber] auch den Souffleur nicht verstehen, vielleicht war auch das Souffleurbuch falsch geschrieben, jedenfalls war die Geschichte etwas primitiv. Und die Primitivität steigerte sich noch, als vor dem Publikum ein wirklicher Disput entstand. Der Disput entstand dadurch, dass in einem bestimmten Momente durch die Wand ein Ochs durchbrach und in den Bühnenraum hineinschaute, sodass also die Hörner des Ochsen und die Schnauze in den Bühnenraum hineinschauten. Nun sagte der Schauspieler, der etwas erschrocken war, nicht recht weiter wusste und verdutzt hinstarrte]: «Seid Ihr auch wohl mein Vater?» [Da soufflierte man ihm die Worte seiner Rolle, und er sagte:] «Soll ich vielleicht sagen: Seid Ihr auch wohl, mein Vater?» Das war wiederum dem Regisseur nicht recht , da schrie er: «Da muss ich sagen: Seid Ihr auch wohl mein Vater?»",
+      "marker": 3
+    },
+    {
+      "id": "p004",
+      "type": "paragraph",
+      "ko": "이처럼 결국 중요한 것은 억양입니다. 그리고 우리는 언어의 토대에 놓여 있는 모든 것을 오이리트미로 표현해야 하므로, 평소에는 억양으로 드러내고 글에서는 물음표나 느낌표로 나타내는 것 역시 오이리트미로 표현할 수 있어야 합니다. 이를 위해 우리에게는 음성의 흐름 속에서 느낌표나 물음표가 뜻하는 바를 느낄 수 있게 해 주는 하나의 몸짓이 있습니다. 그것은 다음과 같은 방식으로 표현됩니다. 오이리트미를 행하는 사람은 오른팔을 이 위치에, 왼팔을 이 위치에 두고, 동시에 손을 이런 형태로 만듭니다(손을 약간 안쪽으로 돌리고 손가락은 힘을 빼고 부드럽게 둡니다).",
+      "en": "So you see, it all comes down to intonation. And since we must express everything in eurythmy that underlies language, we must also have the means to convey in movement what is otherwise expressed through intonation and, in writing, by a question mark or an exclamation point. And for this purpose, we have a gesture that conveys something of what, in the course of speech, an exclamation mark or a question mark signifies. And this would then be represented in the following way: The eurythmist places the right arm in this position, the left arm in this position, and at the same time forms the hand in this way (turned slightly inward, fingers held loosely).",
+      "de": "Also Sie sehen, es kommt einfach auf die Betonung an. Und da wir alles ausdrücken müssen in der Eurythmie, was der Sprache zugrunde liegt, so müssen wir auch die Möglichkeit haben, so etwas, was man sonst in der Betonung bringt und in der Schrift etwa durch ein Fragezeichen oder durch ein Rufzeichen, das auch zum Ausdrucke zu bringen. Und zu diesem Zwecke haben wir eine Gebärde, der man anfühlen kann, sie hat etwas von dem, was in dem Verlauf des Lautlichen das Ausrufe- oder das Fragezeichen bedeutet. Und dies würde dann in der folgenden Weise darzustellen sein: Der Eurythmisierende legt den rechten Arm in diese Lage, den linken Arm in diese Lage und bringt dabei die Hand in diese Gestaltung (etwas nach innen gedreht, Finger locker gehalten).",
+      "marker": 4
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "물음표 또는 느낌표",
+      "en": "Question or Exclamation",
+      "de": ""
+    },
+    {
+      "id": "img001",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Question.webp",
+      "caption": {
+        "ko": "도판: Question",
+        "en": "Question",
+        "de": "Question"
+      }
+    },
+    {
+      "id": "p005",
+      "type": "paragraph",
+      "ko": "따라서 이 몸짓은 적절한 자리에 배치되어야 합니다. 색채에 대해서는 나중에 말씀드리겠습니다. 물론 여기서 중요한 것은 오이리트미를 행하는 사람이 전체 맥락 속에서 이러한 몸짓을 어디에 넣어야 할지 언제나 적절하게 찾아내는 일입니다. 물론 이 작업은 먼저 충분히 연습되어 있어야 합니다. 즉 낭송가가 낭송 도중 어디에서 호흡을 끊고 짧은 휴지(休止)를 두는지 정확하게 정해져 있어야 합니다. 그리고 오이리트미를 행하는 사람이 문장 속에 본래 들어 있는 움직임에서 벗어나 상대적인 정지 상태로, 나아가 완전한 정지 상태로 옮겨 가는 모습이 분명히 보여야 하며, 이 몸짓을 취하는 바로 그 자리에서 실제로 하나의 뚜렷한 단절을 이루어 내야 합니다. 예를 들어 제가 이렇게 말한다고 해 봅시다.",
+      "en": "So that would then need to be placed in the appropriate spot. [The transcript contains an incomplete sentence here.] I will speak about the colors later. Now, of course, the point is that the eurythmist must always determine, in the appropriate way, where to insert such a gesture within the context. Of course, this must first be rehearsed; that is, it must be precisely stipulated where the reciter makes a break in his speech—a short pause. And then it must be such that one can clearly see that the eurythmist moves from the rhythm inherent in the sentence to relative stillness and then to complete stillness; he must then truly make a pause at the very point where he performs this gesture. So, for example, if I say:",
+      "de": "Das wäre also dann an geeigneter Stelle unterzubringen. [Im Stenogramm folgt ein lückenhafter Satz.] Uber die Farben werde ich später sprechen. Nun wird es sich natürlich darum handeln, dass der Eurythmisierende immer in der entsprechenden Weise herausfindet, wo er eine solche Gebärde anbringt im Zusammenhänge. Selbstverständlich muss die Sache zunächst einstudiert sein, das heißt, es muss genau stipuliert sein, wo der Rezitierende einen Einschnitt in seiner Rede macht, eine kleine Pause. Und dann muss [es so sein], dass man deutlich sieht, es geht der Eurythmisierende über aus der Bewegung, die sonst im Satze liegt, zu relativem und dann vollkommenem Ruhigen, dann muss er wirklich an der Stelle, wo er diese Gebärde macht, einen Einschnitt absolvieren. Wenn ich also zum Beispiel sage:",
+      "marker": 5
+    },
+    {
+      "id": "b009",
+      "type": "quote",
+      "ko": "오늘 해가 참 아름답게 빛나는구나! 함께 즐기자!",
+      "en": "The sun is shining so beautifully today! Let's enjoy it!",
+      "de": ""
+    },
+    {
+      "id": "p006",
+      "type": "paragraph",
+      "ko": "— 여기서 중요한 것은 이 감탄을 적절한 방식으로 오이리트미로 표현하는 것입니다. 그러므로 우리는 그 자리에서 진행 중이던 움직임을 멈추고, 이 몸짓을 차분하게 세워 보인 다음 다시 표현을 이어 나가게 됩니다. 바라발레(Baravalle) 양, 이것을 한번 해 보십시오.",
+      "en": "— the point here is to express this exclamation eurythmically in the appropriate way. So at this point, we will pause the movement we are currently performing, execute this gesture calmly, and then continue with the presentation. Miss Baravalle, please do this:",
+      "de": "— da handelt es sich darum, diesen Ausruf in der entsprechenden Weise eurythmisch zur Darstellung zu bringen. Wir werden also an der Stelle mit der Bewegung, die sonst im Gange ist, innehalten, diese Gebärde in aller Ruhe hinstellen und dann weitergehen zur Darstellung. Fräulein Baravalle, machen Sie das:",
+      "marker": 6
+    },
+    {
+      "id": "b011",
+      "type": "quote",
+      "ko": "오늘 해가 참 아름답게 빛나는구나! 함께 즐기자!",
+      "en": "The sun is shining so beautifully today! Let's enjoy it!",
+      "de": ""
+    },
+    {
+      "id": "p007",
+      "type": "paragraph",
+      "ko": "보십시오, 이렇게 하면 글의 각 대목을 뚜렷이 구분해 힘 있게 표현할 수 있습니다.",
+      "en": "See, this gives you the opportunity to express yourself clearly within the text.",
+      "de": "Sehen Sie, da haben Sie die Möglichkeit, stark zu artikulieren innerhalb des Textes.",
+      "marker": 7
+    },
+    {
+      "id": "p008",
+      "type": "paragraph",
+      "ko": "그리고 실제로 감탄이 등장하는 「마법사의 제자(Der Zauberlehrling)」에 이 움직임을 불어넣을 수 있다면 특히나 멋질 것입니다. 진정한 예술적 의미에서의 유머라 부를 수 있는 분위기 속에 이 움직임이 참으로 잘 어우러지기 때문입니다. 예를 들어 이런 대목이 있지요.",
+      "en": "And it would be particularly nice if you could incorporate this movement into The Sorcerer’s Apprentice —where there actually are such exclamations—because it would fit right in with what one might call humor in the true artistic sense. For example, the passage where [it says]:",
+      "de": "Und besonders fein würde ja die Sache sein, wenn Sie hineinbringen könnten in den «Zauberlehrling», wo tatsächlich Ausrufe da sind, diese Bewegung, denn die würde sich drinnen ausnehmen, in dem, was man im echt künstlerischen Sinne Humor nennen kann. Zum Beispiel die Stelle, nicht wahr, wo [steht]:",
+      "marker": 8
+    },
+    {
+      "id": "b014",
+      "type": "quote",
+      "ko": "구석으로 가라, 빗자루야, 빗자루야! 그것으로 끝이다! (In die Ecke, Besen, Besen! Seid's gewesen!)",
+      "en": "In the corner, brooms, brooms, That's it!",
+      "de": ""
+    },
+    {
+      "id": "p009",
+      "type": "paragraph",
+      "ko": "그러니까 이 “그것으로 끝이다(Seid’s gewesen)” 다음에 느낌표 몸짓을 취하는 것입니다. 이어서 다음 행인 “영(靈)들로서……!(Denn als Geister ...!)”에서도 마찬가지입니다. 마법사 자신에게는 이 몸짓이 어울리지 않습니다. 그는 위엄 있는 존재이기 때문입니다. 하지만 [‘마법사의 제자’ 역을 맡은 실바흐(Schilbach) 양] 여러분이 “멋지게 맞혔다(brav getroffen)”와 “자유로이 숨 쉬노라!(atme frei!)” 다음에 해당하는 [느낌표의] 몸짓으로 그 말을 동반한다면 참으로 좋을 것입니다. [다른 대목인 “우지끈 소리를 내며 매끄러운 칼날이 내리친다(Krachend trifft die glatte Schärfe)” 다음에도 이 몸짓을 취합니다.]",
+      "en": "So, after this “That’s it,” make the exclamation mark. Then the next line: “For as spirits …!” It wouldn’t be appropriate for the sorcerer himself, since he is a dignified being, but if you [Miss Schilbach as the “sorcerer’s apprentice”] were to accompany his [words] with the corresponding gesture [of the exclamation mark] after “well done,” my dear friends, and “breathe freely!” [The other passage, “With a crash, the sharp edge strikes”—followed by the gesture.]",
+      "de": "Also nach diesem «Seid’s gewesen» das Rufzeichen machen. Dann die nächste Zeile: «Denn als Geister ...!» Beim Hexenmeister selber wäre es nicht schön, denn der ist eine würdige Wesenheit, aber wenn Sie [Fräulein Schilbach als \"Zauberlehrling] begleiten würden seine [Worte] mit der entsprechenden Gebärde [des Ausrufzeichens] nach «brav getroffen», meine lieben Freunde, und «atme frei!» [Die andere Stelle «Krachend trifft die glatte Schärfe» — danach die Gebärde.]",
+      "marker": 9
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "이제 우리가 표현할 수 있는 또 다른 정서는 명랑함입니다. 여러분도 분명 경험해 보셨을 이 명랑함의 정서는 다음과 같이 표현됩니다. 발끝으로 서서 — 즉 명랑함이 차오를 때는 발끝으로 선 자세를 취해야 합니다 — 여기가 머리라고 할 때 팔을 이런 위치에 두고 손가락을 가능한 한 활짝 펼치는 것입니다. 제가 ‘펼친다’고 말하는 것은 이런 동작입니다.",
+      "en": "Now, another emotion we can express is that of cheerfulness. This emotion of cheerfulness, which you have surely experienced before, consists of the following: while standing on your tiptoes—that is, when cheerfulness comes over you, you must assume the position of standing on your tiptoes—then, if that is your head, you can place your arms in this position and spread your fingers as wide as possible. By “spreading,” I mean this:",
+      "de": "[hahaha! Gebärde —]",
+      "marker": 10
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "명랑함",
+      "en": "Cheerfulness",
+      "de": ""
+    },
+    {
+      "id": "img002",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Cheerfulness.webp",
+      "caption": {
+        "ko": "도판: Cheerfulness",
+        "en": "Cheerfulness",
+        "de": "Cheerfulness"
+      }
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "이것이 바로 명랑함의 움직임입니다. 이때 손가락을 유연하게 펼치면 명랑함이 특히 더 잘 드러납니다(젠프트(Senft) 양). 웃음은 그 자체로 명랑함입니다. 이러한 요소들을 결합하면, 이 명랑한 웃음의 몸짓은 특히 강한 효과를 내며 지극히 우아해집니다. 다음 문장을 예로 들어 봅시다.",
+      "en": "So that would then be the movement of cheerfulness. If you then spread your fingers in a flexible manner, the cheerfulness will come across particularly well (Miss Senft). Laughter is cheerfulness itself. When you combine these elements, this gesture of cheerful laughter has a particularly strong effect and is exceptionally graceful. Let’s take the sentence:",
+      "de": "Sie sehen ja, selbst Sie, die Sie schon selbst innerfhalb] der Sache sind, nicht draußen, sind in die naturgemäße Heiterkeit verfallen. Und diese Heiterkeit drückt sich durch die entsprechende Gebärde, wie mir scheint, ganz gut aus.",
+      "marker": 11
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "그가 연단에 올라 발표를 시작하려는 바로 그 순간, 파리 한 마리가 그의 코에 앉았다!",
+      "en": "He stepped up to the podium, and just before he began his presentation, a fly landed on his nose!",
+      "de": ""
+    },
+    {
+      "id": "p010",
+      "type": "paragraph",
+      "ko": "[하하하! 몸짓 —]",
+      "en": "[hahaha! Gesture —]",
+      "de": "[hahaha! Gebärde —]",
+      "marker": 10
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "모두가 당황했다.",
+      "en": "Everyone was dismayed.",
+      "de": ""
+    },
+    {
+      "id": "p011",
+      "type": "paragraph",
+      "ko": "보십시오, 바깥에 있는 관객이 아니라 이미 이 일 안에 들어와 있는 여러분 자신마저도 자연스러운 명랑함에 빠져들었습니다. 제가 보기에 이 명랑함은 그에 상응하는 몸짓을 통해 아주 잘 표현됩니다.",
+      "en": "You see, even you—who are already [part of] the matter itself, not on the outside—have succumbed to this natural cheerfulness. And this cheerfulness, it seems to me, is expressed quite well through the corresponding gesture.",
+      "de": "Sie sehen ja, selbst Sie, die Sie schon selbst innerfhalb] der Sache sind, nicht draußen, sind in die naturgemäße Heiterkeit verfallen. Und diese Heiterkeit drückt sich durch die entsprechende Gebärde, wie mir scheint, ganz gut aus.",
+      "marker": 11
+    },
+    {
+      "id": "p012",
+      "type": "paragraph",
+      "ko": "사람이 말할 때의 수많은 대목에서, 특히 극적인 장면에서 어떤 내용을 극적으로 오이리트미로 표현할 때 여러분은 놀라울 정도로 생생하게 말을 건네는 듯한 하나의 몸짓에 이르게 됩니다. 위팔을 아래로 쭉 뻗고, 여기서는(검지로) 위쪽을 가리키며, 왼팔은 여기 옆구리에 바짝 [짚고 있는] 모습을 떠올려 보십시오. 바로 이 몸짓을 생각해 보십시오.",
+      "en": "In many situations when people speak, in many situations where people are speaking—especially in dramatic contexts, when you express something dramatically through eurythmy—you will arrive at a gesture that can be extraordinarily expressive. Imagine the upper arm stretched downward, pointing upward here (with the index finger), and the left arm [braced] fully to the side here—imagine this gesture.",
+      "de": "An sehr vielen Stellen, wenn der Mensch redet, an sehr vielen Stellen, wo Menschen reden, namentlich im Dramatischen, wenn Sie etwas dramatisch eurythmisieren, werden Sie zu einer Gebärde kommen, die außerordentlich sprechend sein kann. Da denken Sie sich da den Oberarm nach unten gestreckt, hier hinaufweisend (mit dem Zeigefinger), und den linken Arm ganz in die Seite hier [gestemmt], denken Sie sich diese Gebärde.",
+      "marker": 12
+    },
+    {
+      "id": "p013",
+      "type": "paragraph",
+      "ko": "이제 누군가가 “그 일은 내가 너보다 훨씬 더 현명하게 해냈을 텐데(Das hätte ich viel klüger gemacht als du)”라고 말한다고 상상해 보십시오. 그러면 “그 일은 내가 너보다 훨씬 더 현명하게 해냈을 텐데”를 바로 이 몸짓과 함께 오이리트미로 표현하게 됩니다. 여기서 나오는 몸짓은 다음과 같습니다. 이쪽을 힘 있게 꺾어 대고, 이쪽(왼쪽)은 [팔을 단단히 옆구리에 짚고, 다른 손은 거기에 바짝 붙인 채 검지를 위로 향하게 합니다].",
+      "en": "Now imagine someone saying, “I would have handled that much more wisely than you did”—then you would express that in eurythmy—“I would have handled that much more wisely than you did”—with this gesture, because that’s when this gesture comes in, which looks like this: hook in strongly here, here (left) [arm firmly braced, other hand pressed against it, index finger pointing upward].",
+      "de": "Jetzt denken Sie sich, dass einer sagt: «Das hätte ich viel klüger gemacht als du», — dann wird man das eurythmisieren — «Das hätte ich viel klüger gemacht als du» — mit dieser Gebärde, denn dann kommt diese Gebärde, die also so ist: hier stark einhaken, hier (links) [Den Arm fest eingestemmt, andere Hand angedrückt, Zeigefinger nach oben].",
+      "marker": 13
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "잘난 체함(거만함)",
+      "en": "Arrogance",
+      "de": ""
+    },
+    {
+      "id": "img003",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Arrogance.webp",
+      "caption": {
+        "ko": "도판: Arrogance",
+        "en": "Arrogance",
+        "de": "Arrogance"
+      }
+    },
+    {
+      "id": "p014",
+      "type": "paragraph",
+      "ko": "이것이 바로 “지독히 똑똑함(Verflucht gescheit)”의 몸짓입니다. 그러니까 느낌표, 명랑함, 그리고 “지독히 똑똑함” — 즉 스스로를 아주 똑똑하다고 여기는 태도 — 의 몸짓을 살펴본 것입니다.",
+      "en": "That’s the sign for “damn smart.” So, an exclamation mark, laughter, and the sign for “damn smart”—meaning that one considers oneself very smart:",
+      "de": "Das ist die Gebärde von «Verflucht gescheit». Also Rufzeichen oder Ausrufungszeichen, Heiterkeit und die Gebärde von «Verflucht gescheit» — dass man schon sehr gescheit sich findet:",
+      "marker": 14
+    },
+    {
+      "id": "b029",
+      "type": "quote",
+      "ko": "그 일은 내가 너보다 훨씬 더 현명하게 해냈을 텐데—",
+      "en": "I could have done that much better than you—",
+      "de": ""
+    },
+    {
+      "id": "p015",
+      "type": "paragraph",
+      "ko": "자, 이제 그 몸짓을 해 봅시다(슈르만(Schuurman) 부인),",
+      "en": "Now let's do the gesture (Ms. Schuurman),",
+      "de": "jetzt machen wir die Gebärde (Frau Schuurman),",
+      "marker": 15
+    },
+    {
+      "id": "b031",
+      "type": "quote",
+      "ko": "이 강보에 싸인 어린애 같은 녀석아.",
+      "en": "You, the swaddled child.",
+      "de": ""
+    },
+    {
+      "id": "p016",
+      "type": "paragraph",
+      "ko": "보십시오, 바로 이것이 스스로를 아주 똑똑하다고 여기는 몸짓입니다. 여러분은 이 몸짓을 동시에 아주 세심하게 연구하셔야 합니다. 위쪽 손을 이러한 자세로 가져가 검지를 위로 움직이는 이 몸짓은, 언제나 본질적으로 통찰(Einsicht)을 가리킨다는 고유한 특징을 지니고 있기 때문입니다. 이 몸짓이 어떤 형태로든 나타날 때, 누군가를 향해 가리키는 것이 아니라 뻗은 손가락을 이렇게 유지하고 있으면 그것은 언제나 본질적으로 통찰을 가리키며, 그 결과 “지독히 똑똑함”의 몸짓은 진지한 인식(Erkenntnis)의 몸짓으로도 옮겨 갈 수 있습니다.",
+      "en": "Look, here’s the gesture for thinking someone is very smart. This is something you have to observe in such a way that you carefully study this particular gesture, which consists of placing the upper hand in this position and moving the index finger upward, because this gesture always has the distinctive feature that it actually points to insight. Whenever this gesture appears in any form, it actually signifies insight—not when one points, but when one holds the extended finger in such a way that the gesture of “damn smart” can also transition into the serious gesture of recognition.",
+      "de": "Sehen Sie, hier haben Sie die Gebärde für das Sehr-gescheit-Finden. Das ist etwas, was Sie zu gleicher Zeit so ansehen müssen, dass Sie gerade diese Gebärde fein studieren, die darinnen besteht, dass man die obere Hand in diese Haltung bringt und den Zeigefinger nach oben bewegt, denn diese Gebärde, die hat immer das Eigentümliche, dass sie eigentlich hinweist auf die Einsicht. Es ist immer, wo diese Gebärde irgendwie auftritt, weist sie eigentlich auf Einsicht dann, wenn man nicht zeigt, sondern wenn man den gestreckten Finger hält so, dass die Gebärde des «verflucht Gescheiten» auch in die ernste Gebärde der Erkenntnis übergehen kann.",
+      "marker": 16
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "인식(통찰)",
+      "en": "Insight",
+      "de": ""
+    },
+    {
+      "id": "img004",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Insight.webp",
+      "caption": {
+        "ko": "도판: Insight",
+        "en": "Insight",
+        "de": "Insight"
+      }
+    },
+    {
+      "id": "p017",
+      "type": "paragraph",
+      "ko": "이 동작을 이렇게 취한 다음, 인식할 때 주로 작용해야 하는 부분인 리듬 인간과 머리를 아래쪽 인간으로부터 분리해 내듯이 이 동작을 덧붙여, 한 손을 팔꿈치 아래를 받치듯 대고 다른 쪽으로 위로 향하는 이 몸짓을 취하면, 바로 그것이 인식의 몸짓이 됩니다.",
+      "en": "If you do this and then add this to it—by emphasizing what must primarily be engaged in the act of cognition, namely the rhythmic human being and the head, and by separating this from the lower human being, so that, with your hand resting here below the elbow, you make this other gesture upward—then you have the gesture of cognition.",
+      "de": "Wenn Sie dieses so machen und dann dieses so dazu tun, indem Sie dasjenige, was vorzugsweise bei der Erkenntnis in Anspruch genommen werden muss, rhythmischer Mensch und Kopf, indem Sie das von dem unteren Menschen abschneiden, sodass Sie die Hand tragend hier unter dem Ellenbogen, diese andere Gebärde hinauf machen, so haben Sie die Gebärde der Erkenntnis.",
+      "marker": 17
+    },
+    {
+      "id": "p018",
+      "type": "paragraph",
+      "ko": "이 인식의 몸짓은 본질적으로 아주 많은 곳에 적용될 수 있습니다. 무언가를 지각하고 무언가를 자기 안으로 받아들인다는 뜻을 담은 표현이라면, 삶에서 모두 인식으로 볼 수 있기 때문입니다. 그리고 예를 들어 한 행의 끝부분에 그 내용을 자기 안으로 받아들였다는 표시로 이 몸짓을 넣으면, 시의 정서에 엄청난 도움을 줄 수 있습니다. 실제로 이러한 요소를 삽입함으로써 돋보이는 시들이 참으로 많습니다. 그러나 시를 이 몸짓으로 시작할 때에도 시는 큰 힘을 얻습니다. 예를 들어 울란트(Uhland)의 「음유시인의 저주(Des Sängers Fluch)」 같은 시를 보십시오.",
+      "en": "This gesture of insight can, in essence, be applied in many contexts. For any wording that suggests one perceives something, that one takes something in, can indeed be regarded as insight in life. And one can greatly enhance the mood of a poem by including—say, at the end of a line—an indication that one has taken in what is being described. Many a poem will benefit from the inclusion of such an element. But it can also benefit if the poem begins with it. For example, a poem like Uhland’s “Des Sängers Fluch” (“The Singer’s Curse”):",
+      "de": "Diese Gebärde der Erkenntnis, sie kann im Grunde genommen viel angebracht werden. Denn jeder Wortlaut, der darauf hindeutet, dass man irgendetwas wahrnimmt, dass man irgendetwas in sich aufnimmt, kann ja im Leben als Erkenntnis gelten. Und man kann der Stimmung einer Dichtung außerordentlich zu Hilfe kommen, wenn man — sagen wir am Ende einer Zeile — dieses anbringt, dass man das Betreffende aufgenommen hat. So wird gerade manche Dichtung gewinnen, wenn man so etwas einfügt. Aber sie kann auch dann gewinnen, wenn man die Dichtung damit beginnt. Zum Beispiel eine solche Dichtung wie die von Uhland: «Des Sängers Fluch»:",
+      "marker": 18
+    },
+    {
+      "id": "b037",
+      "type": "quote",
+      "ko": "옛날에 한 성(城)이 서 있었네, 그토록 높고 장엄하게 (Es stand in alten Zeiten ein Schloss, so hoch und hehr)",
+      "en": "Once upon a time, there stood a castle, so tall and majestic.",
+      "de": ""
+    },
+    {
+      "id": "p019",
+      "type": "paragraph",
+      "ko": "시가 시작되기 전에 그저 인식의 몸짓을 먼저 앞세워 시를 펼쳐 보십시오. 그러면 그 뒤에 이어지는 시가 우리가 내면으로 받아들인 무언가로서 얼마나 큰 힘을 얻는지 보시게 될 것입니다. 이제 온몸으로 다시 한번 해 보십시오. 젠프트 양, 인식의 몸짓입니다. 아무렇지도 않은 평범한 몸짓에서 출발하여 인식의 몸짓으로 옮겨 가십시오. 그러면 이 시가 전체 정서상 깊이 음미되어야 할 의미 있는 작품임을 알리는 토대 위에서 시 전체를 전개하게 됩니다. 시에 단번에 일정한 기조(基調)를 부여하게 되는 것입니다.",
+      "en": "Simply present the poem, before it begins, in such a way that you let the gesture of insight come first. Then you will see how the poem gains significance afterward as something you have taken in. Now do this again with your whole body. Miss Senft: The gesture of insight. Start with any casual gesture and transition into the gesture of insight. From there, you’ll develop the entire poem from something that indicates the poem is actually meant to be understood as meaningful in its overall mood. You immediately give the poem a certain underlying tone.",
+      "de": "Einfach das Gedicht, bevor es beginnt, so hinstellen, dass Sie die Erkenntnisgebärde vorausgehen lassen. Dann werden Sie sehen, wie das Gedicht hinterher gewinnt als etwas, was man aufgenommen hat. Wiederum jetzt so in Ihrem ganzen Körper. Fräulein Senft: Gebärde der Erkenntnis. Gehen Sie von irgendeiner gleichgültigen Gebärde heraus in die Gebärde der Erkenntnis. Da entwickeln Sie dann das ganze Gedicht aus etwas heraus, was darauf hinweist, dass das Gedicht eigentlich in seiner ganzen Stimmung als sinnig aufgefasst werden soll. Sie geben dem Gedichte sogleich einen bestimmten Grundton.",
+      "marker": 19
+    },
+    {
+      "id": "p020",
+      "type": "paragraph",
+      "ko": "포어베크(Vorbeck) 양, 연단 위로 올라오셔서 제가 지금 말씀드릴 문장의 끝부분에 오이리트미를 통해, 즉 이 몸짓으로 흘러 들어가게 함으로써 과대망상(Größenwahnsinn)을 표현해 보십시오.",
+      "en": "Miss Vorbeck, please step onto the podium and, at the end of the sentence I am about to say, express megalomania through eurythmy—by letting this gesture unfold:",
+      "de": "Fräulein Vorbeck, stellen Sie sich auf das Podium und machen Sie am Ende des Satzes, den ich sagen werde, durch Eurythmisieren, durch Hinauslaufenlassen in diese Gebärde den Größenwahnsinn:",
+      "marker": 20
+    },
+    {
+      "id": "b040",
+      "type": "quote",
+      "ko": "내가 바로 중국의 황제가 아니던가? — (몸짓).",
+      "en": "Aren't I the Emperor of China? — (Gesture).",
+      "de": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "과대망상",
+      "en": "Megalomania",
+      "de": ""
+    },
+    {
+      "id": "img005",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Megalomania.webp",
+      "caption": {
+        "ko": "도판: Megalomania",
+        "en": "Megalomania",
+        "de": "Megalomania"
+      }
+    },
+    {
+      "id": "p021",
+      "type": "paragraph",
+      "ko": "이런 식으로 우리가 표현해야 할 것 속에 생명이 불어넣어집니다. 그리고 바로 이 점, 즉 이러한 것들 속에 생명이 들어온다는 점이 가장 본질적이고 중요한 것입니다.",
+      "en": "In this way, life is breathed into what one is meant to portray, and that—precisely that—is what is essential and significant: that life is breathed into these things.",
+      "de": "Auf diese Weise kommt dann Leben in dasjenige hinein, was man darzustellen hat, und gerade das ist das Wesentliche und das Bedeutende, dass Leben in diese Dinge hineinkommt.",
+      "marker": 21
+    },
+    {
+      "id": "p022",
+      "type": "paragraph",
+      "ko": "무엇보다도 가능한 한 발을 넓게 벌리고 선 다음 이 움직임(팔을 높이 들어 올림)을 취하는 몸짓이 있습니다. 이것은 끊임없이 더 많이, 더 많이 원할 때 나타나는 끝없는 욕구(Unersättlichkeit)의 움직임, 즉 강한 갈망의 몸짓입니다. 두 발바닥 전체를 땅에 단단히 딛고 넓게 서서 팔을 이런 식으로 취합니다.",
+      "en": "First and foremost, there is a gesture that consists of standing as wide as possible, then making this movement (arms raised)—this is the movement of insatiability, when one wants more and more—that is, of intense desire; the gesture of intense desire. You stand with your feet spread wide, both feet firmly planted on the ground, arms positioned like this.",
+      "de": "Da ist vor allen Dingen eine Gebärde, die darinnen besteht, dass Sie sich möglichst breit hinstellen, dann diese Bewegung machen (Arme hoch genommen), das ist die Bewegung der Unersättlichkeit, wenn man immer mehr und mehr will — also des starken Begehrens, die Gebärde des starken Begehrens. Man stellt sich breit hin, mit dem ganzen Fuße auf die Erde gestellt, die Arme in dieser Weise.",
+      "marker": 22
+    },
+    {
+      "id": "p023",
+      "type": "paragraph",
+      "ko": "그때 손은 이런 모양이 됩니다. 예를 들어 다음 문장을 취해 봅시다. 이번에는 아주 진지한 문장을 하나 골라 보겠습니다. 제가 낭송할 문장의 끝에서 곧바로 이 ‘더 갖고자 함’의 몸짓으로 넘어가십시오.",
+      "en": "That, then, is the hand. Take the following sentence, for example—let’s choose a very serious sentence for now. At the end of the sentence I’m about to say, you immediately transition into this gesture of wanting more:",
+      "de": "Das ist dann die Hand. Nehmen Sie zum Beispiel folgenden Satz — wollen wir jetzt einmal einen ganz ernsthaften Satz nehmen. Am Ende des Satzes wiederum, den ich sprechen werde, gehen Sie gleich über in diese Gebärde des Mehrhabenwollens:",
+      "marker": 23
+    },
+    {
+      "id": "b046",
+      "type": "quote",
+      "ko": "당신은 나에게 주셨소, 내가 청한 모든 것을 나에게 주셨소. (Du gabst mir, gabst mir alles, worum ich bat.)",
+      "en": "You gave me, gave me everything, Whatever I asked for.",
+      "de": ""
+    },
+    {
+      "id": "p024",
+      "type": "paragraph",
+      "ko": "[손을] 바깥쪽으로 보내지 마십시오. 그렇게 하면 그것을 밀어내는 셈이 됩니다. 여러분은 더 많이 원하고 있습니다. 더 갖고자 하는 몸짓은 안쪽으로 향해야 하며, 두 발을 땅에 대고 넓게 서 있어야 합니다.",
+      "en": "Don't [gesture outward with your hands], because that shows you're rejecting it. You want more; the gesture of wanting more must be directed inward—you must stand with your feet firmly planted on the ground.",
+      "de": "Nicht auswärts [gehen mit den Händen], da weisen Sie es ab. Sie wollen mehr; die Gebärde des Mehrhabenwollens muss nach innen gehen, Sie müssen breit dastehen, mit beiden Füßen auf dem Erdboden.",
+      "marker": 24
+    },
+    {
+      "id": "b048",
+      "type": "quote",
+      "ko": "온 집안이 물에 잠겨야만 하겠느냐?",
+      "en": "Should the whole house be flooded?",
+      "de": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "끝없는 욕구(탐욕)",
+      "en": "Insatiable",
+      "de": ""
+    },
+    {
+      "id": "img006",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Insatiable.webp",
+      "caption": {
+        "ko": "도판: Insatiable",
+        "en": "Insatiable",
+        "de": "Insatiable"
+      }
+    },
+    {
+      "id": "p025",
+      "type": "paragraph",
+      "ko": "계속해서 끝없이 이어져야 한다는 것입니다! 바로 거기에 채워지지 않는 욕구가 들어 있습니다.",
+      "en": "It’s supposed to just keep going! That insatiable drive is always there.",
+      "de": "Es soll ja immer weitergehen! Da ist das Unersättliche da.",
+      "marker": 25
+    },
+    {
+      "id": "b052",
+      "type": "quote",
+      "ko": "짐 진 자들아, 내게로 오라.",
+      "en": "Let those who are burdened come to me.",
+      "de": ""
+    },
+    {
+      "id": "p026",
+      "type": "paragraph",
+      "ko": "이제 이것을 오이리트미로 표현해 보십시오. 자, 몸짓을 취해 보십시오. 예, 이것은 우선 서정적입니다. 만약 이것을 서정적인 차원에서 끌어올려, 말하자면 좀 더 기념비적으로 형상화하고 싶다면, 이 깊은 내면성(Innigkeit)의 몸짓을 취한 뒤에 끝부분에 느낌표, 즉 이 부호를 덧붙일 수 있습니다. 그 몸짓을 해 보십시오.",
+      "en": "Now try to express this through eurythmy. Now the gesture. Yes, this is lyrical at first. If you want to take it out of the lyrical realm and—I would say—make it more monumental, then after you’ve made this gesture of intimacy, you can add the exclamation mark at the end—this symbol. Make the gesture.",
+      "de": "Nun versuchen Sie das zu eurythmisieren. Jetzt die Gebärde. Ja, nun ist das nun zunächst lyrisch. Wollen Sie es jetzt aus der Lyrik herausheben und, ich möchte sagen monumentaler gestalten, dann können Sie, nachdem Sie diese Gebärde der Innigkeit gemacht haben, das Rufzeichen noch an das Ende setzen, dieses Zeichen. Machen Sie die Gebärde.",
+      "marker": 26
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "깊은 내면성",
+      "en": "Intimacy",
+      "de": ""
+    },
+    {
+      "id": "img007",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Intimacy.webp",
+      "caption": {
+        "ko": "도판: Intimacy",
+        "en": "Intimacy",
+        "de": "Intimacy"
+      }
+    },
+    {
+      "id": "p027",
+      "type": "paragraph",
+      "ko": "그러니까 이렇게 됩니다.",
+      "en": "So:",
+      "de": "Also:",
+      "marker": 27
+    },
+    {
+      "id": "b057",
+      "type": "quote",
+      "ko": "짐 진 자들아, 내게로 오라.",
+      "en": "Let those who are burdened come to me.",
+      "de": ""
+    },
+    {
+      "id": "p028",
+      "type": "paragraph",
+      "ko": "먼저 깊은 내면성, 그다음 느낌표입니다. 원하는 적절한 템포에 맞추어 이것을 행하면, 이 대목을 아주 기념비적으로 세워 보일 수 있습니다. 이것이 바로 깊은 내면성을 뜻하는 몸짓입니다. 아주 숙련된 오이리트미스트(젠프트 양)께서 한번 더 보여 주시겠습니까? 너무 거만해지지는 않으시기를 바랍니다. 이것도 한번 해 보십시오.",
+      "en": "First “Intimacy,” then “Call Sign.” At the appropriate tempo—whatever tempo one might choose—this could present the piece in a very monumental way. That, then, would be what “Intimacy” means. Perhaps a very advanced eurythmist (Senft) will show us this. I hope you won’t get too high and mighty. Try this, too:",
+      "de": "Erst innig, dann Rufzeichen. Das würde in entsprechendem Tempo, wie man’s dann haben will, die Sache sehr monumental hinstellen können. Das würde also das Innig-Sein bedeuten. Vielleicht macht uns das noch eine ganz vorgerückte Eurythmistin (Senft). Ich hoffe, Sie werden nicht hochnäsig. Machen Sie auch das:",
+      "marker": 28
+    },
+    {
+      "id": "b059",
+      "type": "quote",
+      "ko": "짐 진 자들아, 내게로 오라. (깊은 내면성, 느낌표)",
+      "en": "Let those who are burdened come to me. Sincerely, Ruf.",
+      "de": ""
+    },
+    {
+      "id": "p029",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 심정 상태 면에서 깊은 내면성과 친연성이 있으면서도 또 완전히 다른 것이 바로 누군가에게 다정하게 대하는 마음, 즉 사랑스러움(Liebenswürdigkeit)이라는 영혼의 정서입니다. 이 역시 발뒤꿈치를 살며시 들어 올리면서 표현하지만, 한쪽 [왼쪽] 팔을 이 위쪽으로 들어 올려 앞서 했던 몸짓을 말하자면 위쪽에서 취하고, 다른 쪽 몸짓은 이쪽으로 [오른팔은 아래쪽 옆으로] 가져가서 이러한 몸짓을 만들게 됩니다. 이것이 바로 사랑스러움의 몸짓입니다. 물론 이것이 사랑스러움의 몸짓이라는 사실을 내면으로 느끼셔야 합니다. 그렇지 않습니까, 팔을 가볍게 유지하는 태도와 자기 자신을 넘어 바깥을 가리키는 동작 속에 이 사랑스러움이 담겨 있습니다. 아이들에게 “네가 얼마나 크니?” 하고 보여 주도록 가르칠 때 아이들이 얼마나 사랑스러운지 한번 떠올려 보십시오. 바로 그때 아이들은 유난히 사랑스러워집니다. 그것은 자연스러운 본성의 몸짓입니다. 뢰를레(Röhrle) 양께서 한번 해 보시겠습니까? 잠시 사랑스러운 모습을 보여 주십시오. 예를 들어 우리가 다음 문장을 오이리트미로 표현하고자 한다면,",
+      "en": "Well, you see, what is related to intimacy in terms of one’s state of mind, yet is entirely different, is being in love with someone—the affection, the emotional state of affection. This is also expressed by gently lifting the heel, then raising the one [left] arm up here—that is, making the gesture you had earlier up here, and the other gesture over here [right arm, down at the side]—so that you end up with this gesture. That is the gesture of amiability. Of course, you must feel that this is the gesture of amiability. Isn’t it true that this amiability lies in the light way the arm is held and in the gesture of pointing beyond oneself? Just think for a moment how charming children are when you teach them to demonstrate: “How tall are you?”—That’s when children become especially charming. That is a natural gesture. Perhaps Miss Röhrle? Be charming for a moment. So if we were to express this sentence through eurythmy",
+      "de": "Nun, Sie sehen, was da in seiner Gemütsverfassung verwandt ist der Innigkeit, doch aber wieder ganz verschieden, ist das Liebsein mit jemand, die Liebenswürdigkeit, die Seelenstimmung der Liebenswürdigkeit. Diese wird auch dadurch ausgedrückt, dass man die Ferse leise hebt, dann aber den einen [linken] Arm hier hinaufhebt, also dass man gewissermaßen die Gebärde, die man früher hat, hier oben macht, und die andere Gebärde hier herüber [rechter Arm, unten seitlich], sodass man also diese Gebärde hat. Das ist die Gebärde der Liebenswürdigkeit. Sie müssen natürlich fühlen, dass das die Gebärde der Liebenswürdigkeit ist. Nicht wahr, in dem leichten Halten des Armes und in dem Über-sich-Hinausweisen liegt diese Liebenswürdigkeit. Denken Sie nur einmal, wie liebenswürdig Kinder sind, wenn man ihnen angewöhnt, sie sollen zeigen: «Wie groß bist du?» — Da werden Kinder ganz besonders liebenswürdig. Das ist eine NaturGebärde. Vielleicht Fräulein Röhrle? Seien Sie einmal liebenswürdig. Wenn wir also etwa den Satz eurythmisieren wollten",
+      "marker": 29
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "그대의 미소 덕분에 나는 행복한 한순간을 얻었소.",
+      "en": "I owe a happy moment to your smile",
+      "de": ""
+    },
+    {
+      "id": "p030",
+      "type": "paragraph",
+      "ko": "— 이 문장이 사랑스러움의 몸짓으로 자연스럽게 흘러 들어가게 하십시오.",
+      "en": "— let this sentence flow into a gesture of kindness.",
+      "de": "— lassen Sie diesen Satz einlaufen in die Gebärde der Liebenswürdigkeit.",
+      "marker": 30
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "사랑스러움(상냥함)",
+      "en": "Kindness",
+      "de": ""
+    },
+    {
+      "id": "img008",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Kindness.webp",
+      "caption": {
+        "ko": "도판: Kindness",
+        "en": "Kindness",
+        "de": "Kindness"
+      }
+    },
+    {
+      "id": "p031",
+      "type": "paragraph",
+      "ko": "보십시오, 젠프트 양은 이런 동작을 이렇게 해냅니다.",
+      "en": "You see, Miss Senft does things like that.",
+      "de": "Sehen Sie, Fräulein Senft macht so etwas.",
+      "marker": 31
+    },
+    {
+      "id": "p032",
+      "type": "paragraph",
+      "ko": "저는 훗날 널리 유명해진 한 빈(Wien)의 작곡가를 알고 있었습니다. 그는 어디서나 매우 환영받는 손님이었고, 안주인은 요리를 구성할 때 각별한 솜씨를 발휘하려 애쓰곤 했습니다. 그 역시 그에 대한 섬세한 안목이 있어서, 자리를 뜰 때면 늘 이렇게 말하곤 했습니다.",
+      "en": "I knew a Viennese composer who went on to become very famous. He was a very welcome guest, and the hostess took great care to display her culinary artistry in the selection of dishes. He had a keen appreciation for this, and he would usually say as he was leaving:",
+      "de": "Ich kannte einen Wiener Komponisten, der wurde dann weit berühmt. Der war sehr gerne eingeladen, und die Hausfrau bemühte sich, in der Zusammenstellung der Speisen ganz besondere Kunst zu entfalten. Dafür hatte er auch ein feines Verständnis, und er sagte dann gewöhnlich, wenn er wegging:",
+      "marker": 32
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "오늘 우리가 얼마나 멋진 교향곡을 음미했는지 모릅니다.",
+      "en": "What a wonderful symphony we savored today.",
+      "de": ""
+    },
+    {
+      "id": "p033",
+      "type": "paragraph",
+      "ko": "보십시오, 그것이 그가 안주인에게 건네던 변함없는 찬사였습니다. 늘 똑같고 판에 박힌 말이었지만 — 그래도 그는 위대한 인물이었습니다. 이것을 한번 해 보시고, 그 문장이 사랑스러움의 몸짓으로 마무리되도록 해 보십시오. 보십시오, 금세 그 느낌 속으로 들어갑니다. 여기에서 여러분은 이 몸짓이 실제로 내면으로 느껴질 수 있음을 알 수 있습니다. 하지만 그 말을 했던 당사자는 [젠프트 양] 여러분처럼 이 오이리트미 몸짓을 그렇게 쉽게 해내지는 못했을 것입니다. 그는 바로 브람스였기 때문입니다 [손짓으로 불룩한 배를 가리키며].",
+      "en": "You see, that was always the compliment he paid to the housewife. It was constant, formulaic, but—he was, after all, a great man. Try this once, and then let that sentence flow into a gesture of kindness. You see, she gets right into it; from that you can see that it can actually be felt. But the person who said that wouldn’t have been able to make this eurythmic gesture as easily as you [Senft], because it was Brahms [hand gesture, indicating the stomach].",
+      "de": "Sehen Sie, das war immer das Kompliment, das er der Hausfrau sagte. Es war ständig, stereotyp, aber — er war ja ein großer Mann. Machen Sie dies einmal, und dann lassen Sie diesen Satz auslaufen in die Gebärde der Liebenswürdigkeit. Sehen Sie, sie findet sich gleich hinein; daraus können Sie ersehen, dass es eigentlich empfunden werden kann. Aber derjenige, der das gesagt hat, hätte nicht so leicht wie Sie [Senft] diese eurythmische Gebärde machen können, denn es war der Brahms [Handbewegung, Bauch andeutend].",
+      "marker": 33
+    },
+    {
+      "id": "p034",
+      "type": "paragraph",
+      "ko": "그리고 보십시오, 외부 세계 및 다른 사람들과 관계를 맺는 또 하나의 몸짓은 어떤 맥락 속에서 누군가에게 무언가를 알리고 전달(Mitteilung)할 때의 몸짓입니다. 이 전달의 몸짓은 다음과 같이 이루어집니다. [왼손은 마치 물을 담고 있듯, 무언가를 퍼 올리듯 앞으로 내밀고, 오른팔은 두 손가락으로 무언가를 가리키듯 내밉니다. 나머지 손가락은 함께 모읍니다.] 물론 한쪽 발로 서 있어야 하지만, 다른 발은 뒤꿈치를 가볍게 바닥에 댑니다. 오른발을 그렇게 두고, 이 몸짓과 이 몸짓을 취하는 것입니다.",
+      "en": "And then, you see, another gesture of relating to the outside world, to other people, is this one, where, in a given context, you communicate something to someone—you make a statement. This statement is made as follows. [Hold your left hand forward as if holding water, as if scooping something up. Point your right arm with two fingers toward something. Keep the other fingers together.] Of course, you must stand on one foot, but rest the other lightly on your heel. Right foot—then make this gesture and this gesture.",
+      "de": "Und dann, sehen Sie, eine andere Gebärde des In-Beziehung-Tretens zur Außenwelt, zu anderen Menschen ist diese, wo man im Zusammenhänge jemandem etwas mitteilt, eine Mitteilung macht. Diese Mitteilung wird so gemacht. [Die linke Hand, als ob sie Wasser hielte, als ob sie etwas schöpft, nach vorne halten. Den rechten Arm deutend mit zwei Fingern auf etwas hinweisend. Die anderen Finger zusammennehmen.] Mit dem einen Fuß müssen Sie natürlich stehen, den andern aber setzen Sie leicht auf die Ferse auf. Rechter Fuß, dann machen Sie diese Gebärde und diese Gebärde.",
+      "marker": 34
+    },
+    {
+      "id": "p035",
+      "type": "paragraph",
+      "ko": "여기서 여러분은 무언가를 건네주고 있지만, 물건을 선물로 주는 것이 아니라 언어를 통해 하나의 소식을 전달하고 있는 것입니다. 따라서 여러분은 건네주는 바를 동시에 가리켜 보이고 있으며, 바로 여기에서 전달의 몸짓, 곧 “나는 전달한다(Ich teile mit)”의 몸짓을 얻게 됩니다.",
+      "en": "Here you are giving, but you are not giving a gift; rather, you are conveying a message through language. So you are simultaneously interpreting what is given, and here you have the gesture of communication: “I am communicating.”",
+      "de": "Hier geben Sie, aber Sie geben nicht eine Gabe, sondern eine Mitteilung in der Sprache. Sie deuten also zu gleicher Zeit das Gegebene und Sie haben hier die Gebärde der Mitteilung: «Ich teile mit.»",
+      "marker": 35
+    },
+    {
+      "id": "p036",
+      "type": "paragraph",
+      "ko": "이것이 바로 여기서 다루는 바의 의미입니다. 예를 들어 우리에게 다음과 같은 문구가 있다고 해 봅시다.",
+      "en": "That would be the wording of what we're talking about. Let's say, for example, we had the following wording:",
+      "de": "Das würde der Wortlaut dessen sein, um was es sich handelt. Sagen wir zum Beispiel, wir hätten folgenden Wortlaut:",
+      "marker": 36
+    },
+    {
+      "id": "b072",
+      "type": "quote",
+      "ko": "진실로, 진실로 내가 너희에게 이르노니.",
+      "en": "Truly, truly, I say to you.",
+      "de": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "전달",
+      "en": "Communication",
+      "de": ""
+    },
+    {
+      "id": "img009",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Communication.webp",
+      "caption": {
+        "ko": "도판: Communication",
+        "en": "Communication",
+        "de": "Communication"
+      }
+    },
+    {
+      "id": "p037",
+      "type": "paragraph",
+      "ko": "이 문구 자체에 이미 전달하고자 하는 의지가 담겨 있으며, 이 문장은 바로 이 몸짓으로 마무리할 때 참으로 빼어나게 표현될 수 있습니다. 폰 몰나르(von Molnar) 부인, 지금 한번 시도해 봅시다. 한번 해 보십시오.",
+      "en": "That in itself already expresses the desire to communicate, and it is a sentence that can be conveyed in a truly exquisite way through this very gesture. Let’s just try it once, Mrs. von Molnar, let’s give it a try:",
+      "de": "Darinnen liegt schon der Wille zur Mitteilung, und es ist das ein Satz, den man in ganz vorzüglicher Weise gerade in diese Gebärde auslaufen lassen kann. Probieren wir es jetzt nur einmal, Frau von Molnar, probieren wir es einmal:",
+      "marker": 37
+    },
+    {
+      "id": "b076",
+      "type": "quote",
+      "ko": "진실로, (몸짓) 진실로 내가 너희에게 이르노니.",
+      "en": "Truly, (gesture) truly, I tell you.",
+      "de": ""
+    },
+    {
+      "id": "p038",
+      "type": "paragraph",
+      "ko": "이제 다음으로 나올 몸짓은, 어떤 일이 벌어질 때마다 두 발을 단단히 딛고 서서 팔을 아래로 완전히 뻗은 채 꽉 쥔 두 주먹을 몸에 바짝 붙이고 머리를 곧게 세울 때 비로소 그 고유한 성격을 띠게 되는 몸짓입니다. 그리고 이때 오이리트미스트는 자신의 눈이 실제로 무엇을 보고 있는 것이 아니라 굳어져 버린 듯한 느낌을 받을 정도로 눈을 그런 상태로 유지해야 합니다. 그러면 그 움직임이 아주 잘 살아납니다. 이것은 하나의 텍스트가 진행되는 동안 여러 번 취할 수 있는 움직임입니다.",
+      "en": "Now comes a gesture that actually takes on its character—that is, it truly acquires its character—when, whenever something is at stake, one stands firmly, presses the clenched fists against the body with the arms stretched all the way down, and keeps the head straight. And then the eurythmist must have his eyes in such a state that he feels as though he is not actually seeing with them, but rather that they become fixed. Then the movement comes out quite well. This is the movement that can be performed several times throughout a text:",
+      "de": "Nun kommt eine Gebärde, die eigentlich den Charakter hat, die ja ihren Charakter eigentlich bekommt, wenn man immer, wenn es sich um irgendetwas handelt, fest aufsteht, die in sich geballten Hände mit ganz nach unten gestreckten Armen an den Körper andrückt und den Kopf gerade hält. Und dann muss der Eurythmist die Augen in einer solchen Verfassung haben, dass er das Gefühl hat, er sieht eigentlich nicht mit ihnen, sondern sie werden starr. Dann kommt die Bewegung ganz gut heraus. Das ist die Bewegung, die man im Verlaufe eines Textes mehrmals machen kann:",
+      "marker": 38
+    },
+    {
+      "id": "b078",
+      "type": "quote",
+      "ko": "병자는 창백하게 누워 있었고, 그의 눈은 어두워졌으며, 흐느낌이 그를 둘러쌌다.",
+      "en": "The sick man lay pale, His eyes went dark, Sobs surrounded him.",
+      "de": ""
+    },
+    {
+      "id": "p039",
+      "type": "paragraph",
+      "ko": "이때 오이리트미를 행하는 사람이 제가 가리키는 자리마다 앞서 설명한 이 몸짓을 취하는 데 성공한다면, 이와 같은 문장은 특히 생생하게 다가올 것입니다. 바로 이것이 그 몸짓입니다. 이로써 표현이 얼마나 개별화될 수 있는지 생각해 보십시오. 이것이 바로 슬픔(Traurigkeit)의 몸짓입니다.",
+      "en": "Now, such a phrase will be particularly vivid if the eurythmist succeeds in always making the gesture I have described at the points I have indicated. That is the gesture. Think of how individualized it can become as a result. So that is the gesture of sadness.",
+      "de": "Nun wird besonders anschaulich ein solcher Satz sein, wenn es dem Eurythmisierenden gelingt, an diesen Stellen, die ich bezeichne, immer diese Gebärde, die ich bezeichnet habe, zu machen. Das ist die Gebärde. Denken Sie, wie individualisiert das werden kann dadurch. Also das ist die Gebärde der Traurigkeit.",
+      "marker": 39
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "슬픔",
+      "en": "Sadness",
+      "de": ""
+    },
+    {
+      "id": "img010",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Sadness.webp",
+      "caption": {
+        "ko": "도판: Sadness",
+        "en": "Sadness",
+        "de": "Sadness"
+      }
+    },
+    {
+      "id": "p040",
+      "type": "paragraph",
+      "ko": "이제 우리에게는 두 발을 단단히 딛고 서서 팔을 뒤쪽으로 [뒤로 쭉 뻗어] 유지하되, 손은 이런 식으로 [위쪽으로 경련하듯 꺾어 올리고 손가락을 펼친] 상태로 두는 몸짓이 있습니다. 바로 이것이 그 몸짓입니다.",
+      "en": "Now we have a gesture that consists of standing firmly with the feet planted, the arms held backward [stretched backward], but with the hands [convulsively bent upward, fingers spread]. That is the gesture.",
+      "de": "Nun haben wir eine Gebärde, welche besteht im festen Aufstellen der Füße, in den nach rückwärts gehaltenen [nach hinten gestreckten] Armen, aber so in dieser Weise die Hände [nach oben krampfhaft umgebogen, Finger gespreizt]. Das ist die Gebärde.",
+      "marker": 40
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "절망",
+      "en": "Despair",
+      "de": ""
+    },
+    {
+      "id": "img011",
+      "type": "image",
+      "src": "data/volumes/GA279/images/Despair.webp",
+      "caption": {
+        "ko": "도판: Despair",
+        "en": "Despair",
+        "de": "Despair"
+      }
+    },
+    {
+      "id": "p041",
+      "type": "paragraph",
+      "ko": "특히 팔 안쪽 근육에서 뚜렷이 드러나는 그 특유한 느낌을 체험하게 되시면, 곧바로 “이것이 절망을, 절망을 표현하는구나” 하는 감정을 느끼실 것입니다. 최프리츠(Zoeppritz) 박사 부인, 먼저 이 절망의 몸짓을 우리에게 보여 주십시오. 좋습니다. 이제 『파우스트』 독백의 첫 행들을 행하고, “공부했건만(studiert)” 다음에 절망의 몸짓을 취해 보십시오.",
+      "en": "You’ll know when you feel that peculiar sensation—which manifests itself particularly in the inner arm muscles—and then you’ll have the feeling: This expresses despair, despair. Dr. Zoeppritz, please first demonstrate this gesture of despair for us. All right, and now we’ll perform the first lines of the Faust monologue, and after “studied,” make the gesture of despair:",
+      "de": "Sie werden schon spüren, wenn Sie das eigentümliche Gefühl haben, das sich dann namentlich in den inneren Armmuskeln ausdrückt, dann werden Sie haben das Gefühl: Das drückt die Verzweiflung aus, die Verzweiflung. Frau Doktor Zoeppritz, machen Sie uns zuerst diese Gebärde der Verzweiflung vor. So und nun werden wir die ersten Zeilen des Faust-Monologes machen, und nach «studiert» machen Sie die Gebärde der Verzweiflung:",
+      "marker": 41
+    },
+    {
+      "id": "b086",
+      "type": "quote",
+      "ko": "아, 이제 나는 철학도, 법학도, 의학도, 그리고 안타깝게도 신학까지도! 철저히 공부했건만 (Habe nun, ach! Philosophie, Juristerei und Medizin, und leider auch Theologie! Durchaus studiert)",
+      "en": "Alas, I have now studied philosophy, law, and medicine, and, unfortunately, theology as well! I have studied them all thoroughly",
+      "de": ""
+    },
+    {
+      "id": "p042",
+      "type": "paragraph",
+      "ko": "— 그리고 이제 절망의 몸짓을 취하는 것입니다. 보십시오, 이러한 몸짓이 실제로 심정 상태를 표현해 낸다면, 그것은 앞선 내용에 극적으로 자연스럽게 이어지게 됩니다.",
+      "en": "— and now make the gesture of despair. You see, if such a gesture truly expresses one’s state of mind, then it naturally follows dramatically from what came before.",
+      "de": "— und jetzt die Gebärde der Verzweiflung machen. Sie sehen, wenn eine solche Gebärde tatsächlich die Gemütsverfassung zum Ausdrucke bringt, so ist es schon so, dass sie sich dramatisch an das Vorhergehende anschließt.",
+      "marker": 42
+    },
+    {
+      "id": "p043",
+      "type": "paragraph",
+      "ko": "이제 오늘은 우선 — 내일은 경건함 등의 다른 몸짓들로 더 나아가겠습니다 — 이러한 몸짓들을 통해 수행할 수 있는 연구에 다음과 같은 말씀을 덧붙여 약간의 색채를 더하고자 합니다. 이러한 몸짓들을 연구하십시오. 그러면 여러분은 이 몸짓들을 통해 다양한 심정 상태들을 조형적·오이리트미적 표현으로 살려 낼 수 있는 [가능성을 갖게 될] 것입니다. 나아가 한 편의 시가 지닌 내면의 극적·서정적·서사적 흐름을 있는 그대로 연구할 수 있게 될 것입니다. 그리고 이 몸짓들 속으로 깊이 마음을 기울여 느껴 보십시오. 그러면 여러분의 오이리트미를 진정으로 극적인 경지로 끌어올릴 수 있을 것입니다.",
+      "en": "Now, for today, I would like to start by—I will move on to the other gestures of devotion and so on tomorrow— I’d just like to add some color to these studies that can be done on these gestures by telling you this: If you study such gestures, you will [have the opportunity] to bring the states of mind to life through plastic-eurythmic expression through these gestures. You will be able to study the very inner dramatic, lyrical, or epic course of a poem. And if you immerse yourselves in these gestures, you will be able to make your eurythmy truly dramatic.",
+      "de": "Nun möchte ich zunächst für heute — ich werde morgen mehr zu den anderen Gebärden der Andacht und so weiter übergehen —, ich möchte heute Ihnen nur diese Studien, die an diesen Gebärden gemacht werden können, damit etwas kolorieren, dass ich Ihnen sage: Studieren Sie solche Gebärden, dann werden Sie [die Möglichkeit haben,] an diesen Gebärden die Gemütsverfassungen zum plastisch-eurythmischen Ausdruck [zu] bringen. Da werden Sie studieren können geradezu den inneren dramatischen oder lyrischen oder epischen Gang eines Gedichtes. Und fühlen Sie sich in diese Gebärden hinein, dann wird es Ihnen möglich sein, Ihr Eurythmisieren zu einem wirklich Dramatischen zu bringen.",
+      "marker": 43
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ga": "GA277b",
+  "section_id": "addr_14",
+  "group": "lecture",
+  "order": 14,
+  "date": "1919-06-22",
+  "city": "Dornach / Stuttgart / Zurich",
+  "title": {
+    "ko": "오이리트미 강연 (1919년 6월 22일)",
+    "de": "",
+    "en": "Eurythmy Address"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "img1_025",
+      "type": "image",
+      "src": "data/volumes/GA277b/images/277b-13.webp",
+      "caption": {
+        "ko": "도판 25",
+        "en": "277b-13",
+        "de": ""
+      }
+    }
+  ]
+}

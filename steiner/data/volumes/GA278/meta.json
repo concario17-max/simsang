@@ -1,0 +1,278 @@
+{
+  "ga": "GA278",
+  "ga_num": 278,
+  "title": {
+    "ko": "보이는 노래로서의 오이리트미",
+    "de": "Eurythmie als sichtbarer Gesang",
+    "en": "Eurythmy as Visible Singing"
+  },
+  "author": "루돌프 슈타이너 (Rudolf Steiner)",
+  "date_range": "1924-02-19 ~ 1924-02-27",
+  "city": "도르나흐 (Dornach)",
+  "translators": {
+    "en": "Alan P. Stott (AMTRP 1996)",
+    "ko": "독일어 원문 및 영문판 병렬 대조 완역·교열"
+  },
+  "source_url": "https://rsarchive.org/Lectures/GA278",
+  "cover": "data/volumes/GA278/images/eurythmyvisiblesing_covs.jpg",
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA278_%EB%B3%B4%EC%9D%B4%EB%8A%94_%EB%85%B8%EB%9E%98%EB%A1%9C%EC%84%9C%EC%9D%98_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA278_%EB%B3%B4%EC%9D%B4%EB%8A%94_%EB%85%B8%EB%9E%98%EB%A1%9C%EC%84%9C%EC%9D%98_%EC%98%A4%EC%9D%B4%EB%A6%AC%ED%8A%B8%EB%AF%B8_%EC%99%84%EC%97%AD%EB%B3%B8.pdf"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "sections": [
+    {
+      "section_id": "front_01_foreword",
+      "group": "front",
+      "order": 1,
+      "title": {
+        "ko": "서문",
+        "en": "Foreword",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 7
+    },
+    {
+      "section_id": "front_02_tpref",
+      "group": "front",
+      "order": 2,
+      "title": {
+        "ko": "영역자 서문 및 감사의 글",
+        "en": "Translator's Preface and Acknowledgments",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 14
+    },
+    {
+      "section_id": "front_03_acknow",
+      "group": "front",
+      "order": 3,
+      "title": {
+        "ko": "감사의 글",
+        "en": "Acknowledgments",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 2
+    },
+    {
+      "section_id": "front_04_pronunc",
+      "group": "front",
+      "order": 4,
+      "title": {
+        "ko": "발음 안내",
+        "en": "Pronunciation",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 3
+    },
+    {
+      "section_id": "front_05_intro",
+      "group": "front",
+      "order": 5,
+      "title": {
+        "ko": "영어 제3판 서론",
+        "en": "Introduction to the Third English Edition",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 29
+    },
+    {
+      "section_id": "front_06_tone",
+      "group": "front",
+      "order": 6,
+      "title": {
+        "ko": "음향 오이리트미 강의 과정에 대한 루돌프 슈타이너의 글",
+        "en": "Rudolf Steiner on the Tone Eurythmy Lecture Course",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 6
+    },
+    {
+      "section_id": "front_07_overleaf",
+      "group": "front",
+      "order": 7,
+      "title": {
+        "ko": "장·단3화음의 오이리트미 인형",
+        "en": "Overleaf: The Eurythmy Figures",
+        "de": ""
+      },
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "block_count": 6
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "order": 1,
+      "date": "1924-02-19",
+      "city": "Dornach",
+      "title": {
+        "ko": "제1강. 장조와 단조의 체험",
+        "en": "1. The Experience of Major and Minor",
+        "de": "Erster Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 51
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "order": 2,
+      "date": "1924-02-20",
+      "city": "Dornach",
+      "title": {
+        "ko": "제2강. 체험과 몸짓; 음정",
+        "en": "2. Experience and Gesture; the Intervals",
+        "de": "Zweiter Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 41
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "order": 3,
+      "date": "1924-02-21",
+      "city": "Dornach",
+      "title": {
+        "ko": "제3강. 선율적 움직임: 음높이, 리듬, 박자를 통한 세 차원의 영혼화",
+        "en": "3. Melodic Movement; the Ensouling of the Three Dimensions through Pitch, Rhythm and Beat",
+        "de": "Dritter Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 41
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "order": 4,
+      "date": "1924-02-22",
+      "city": "Dornach",
+      "title": {
+        "ko": "제4강. 음악적 동기의 진행, 도약하며 넘어가기, 마디줄",
+        "en": "4. The Progression of Musical Phrases; Swinging Over; the Bar Line",
+        "de": "Vierter Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 33
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "order": 5,
+      "date": "1924-02-23",
+      "city": "Dornach",
+      "title": {
+        "ko": "제5강. 합창 오이리트미",
+        "en": "5. Choral Eurythmy",
+        "de": "Fünfter Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 47
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "order": 6,
+      "date": "1924-02-25",
+      "city": "Dornach",
+      "title": {
+        "ko": "제6강. 지속음, 쉼표, 불협화음",
+        "en": "6. The Sustained Note; the Rest; Discords",
+        "de": "Sechster Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 39
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "order": 7,
+      "date": "1924-02-26",
+      "city": "Dornach",
+      "title": {
+        "ko": "제7강. 음악 생리학, 출발점(기점), 음정, 종지",
+        "en": "7. Musical Physiology; the Point of Departure; Intervals; Cadences",
+        "de": "Siebenter Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 39
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "order": 8,
+      "date": "1924-02-27",
+      "city": "Dornach",
+      "title": {
+        "ko": "제8강. 음높이(에토스와 파토스), 음가, 셈여림, 빠르기의 변화",
+        "en": "8. Pitch (ethos and pathos), Note Values, Dynamics, Changes of Tempo",
+        "de": "Achter Vortrag"
+      },
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "block_count": 36
+    }
+  ]
+}

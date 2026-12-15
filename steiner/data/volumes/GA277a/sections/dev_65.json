@@ -1,0 +1,36 @@
+{
+  "ga": "GA277a",
+  "section_id": "dev_65",
+  "group": "lecture",
+  "order": 65,
+  "date": "1916-08-26",
+  "city": "Dornach / Berlin",
+  "title": {
+    "ko": "오이리트미 공연 포스터 (1916년 8월 26일)",
+    "de": "",
+    "en": "Program Poster for a Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "힐데 폴라크(Hilde Pollak), 공연 프로그램 포스터\n프로그램 / 1916년 8월 26일 / 괴테의 「헌사(Zueignung)」 / 괴테의 『파우스트』 「서곡(Vorspiel)」 / 괴테의 『파우스트』 제1부 「천상의 서막(Prolog im Himmel)」",
+      "en": "Program Poster Program / August 26, 1916 / Dedication by Goethe / Prelude to Faust by Goethe / Prologue in Heaven Faust Part 1 by Goethe Hilde Pollak, Programmplakat zur Aufführung Programm / 26. August 1916 / Zueignung von Goethe / Vorspiel zu Faust von Goethe / Prolog im Himmel Faust 1. Theil von Goethe",
+      "de": ""
+    },
+    {
+      "id": "img4_019",
+      "type": "image",
+      "src": "data/volumes/GA277a/images/277a-338.webp",
+      "caption": {
+        "ko": "도판 19",
+        "en": "277a-338",
+        "de": ""
+      }
+    }
+  ]
+}
