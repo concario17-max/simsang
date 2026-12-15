@@ -1,0 +1,53 @@
+{
+  "ga": "GA277d",
+  "section_id": "addr_081",
+  "group": "lecture",
+  "date": "1924-01-05",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1923–1925 (GA 277d)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1923–1925GA 277d"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1924년 1월 5일, 도르나흐",
+      "de": "",
+      "en": "5 January 1924, Dornach"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연",
+      "de": "",
+      "en": "Eurythmy Performance Prelude in E-flat minor by J. S. Bach “Treue, Leben, ewig” (Faithfulness, Life, Eternal) by Albert Steffen “Es ist in meinem Herzen” (It Is in My Heart) by Albert Steffen “Du hebst die Hände” (You Raise Your Hands) by Albert Steffen Larghetto in D major by G. F. Handel “Die Jüngerin” (The Disciple) by Albert Steffen “Christmas” by Vladimir Solovyov Arioso by G. F. Handel “Repos en Egypte” by Albert Samain “Claire de June” by Claude Debussy “Epiphanie” by Jose Maria de Hérédia Old French melody “Les Papillons” by Jean-Philippe Rameau “Waldesrauschen” by Franz Liszt Präludium in es-moll von J. S. Bach «Treue, Leben, ewig» von Albert Steffen «Es ist in meinem Herzen» von Albert Steffen «Du hebst die Hände» von Albert Steffen Larghetto in D-Dur von G. F. Händel «Die Jüngerin» von Albert Steffen «Weihnacht» von Wladimir Solowjow Arioso von G. F. Händel «Repos en Egypte» von Albert Samain «Claire de June» von Claude Debussy «Epiphanie» von Jose Maria de Hérédia Altfranzösische Melodie «Les Papillons» von Jean-Philippe Rameau «Waldesrauschen» von Franz Liszt"
+    },
+    {
+      "id": "b003_01",
+      "type": "paragraph",
+      "ko": "요한 제바스티안 바흐(J. S. Bach), e♭단조 전주곡\n알베르트 슈테펜(Albert Steffen), 〈충실함, 생명, 영원(Treue, Leben, ewig)〉\n알베르트 슈테펜, 〈내 마음속에 있네(Es ist in meinem Herzen)〉\n알베르트 슈테펜, 〈그대는 두 손을 들어 올리네(Du hebst die Hände)〉\n게오르크 프리드리히 헨델(G. F. Händel), D장조 라르게토\n알베르트 슈테펜, 〈여제자(Die Jüngerin)〉\n블라디미르 솔로비요프(Wladimir Solowjow), 〈성탄(Weihnacht)〉\n게오르크 프리드리히 헨델, 아리오소\n알베르 사맹(Albert Samain), 〈이집트에서의 휴식(Repos en Égypte)〉\n클로드 드뷔시(Claude Debussy), 〈달빛(Clair de lune)〉\n호세 마리아 데 에레디아(José Maria de Hérédia), 〈주현절(Épiphanie)〉\n옛 프랑스 선율\n장 필리프 라모(Jean-Philippe Rameau), 〈나비(Les Papillons)〉\n프란츠 리스트(Franz Liszt), 〈숲의 속삭임(Waldesrauschen)〉",
+      "de": "",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-36.webp",
+      "image_file": "277d-36.webp",
+      "caption": "도판 1"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ga": "GA277d",
+  "section_id": "addr_064",
+  "group": "lecture",
+  "date": "1923-10-22",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1923–1925 (GA 277d)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1923–1925GA 277d"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1923년 10월 22일, 장크트갈렌(St. Gallen)",
+      "de": "",
+      "en": "22 October 1923, St. Gallen"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연",
+      "de": "",
+      "en": "Eurythmy Performance"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-33.webp",
+      "image_file": "277d-33.webp",
+      "caption": "도판 14"
+    }
+  ]
+}

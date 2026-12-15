@@ -1,0 +1,46 @@
+{
+  "ga": "GA277c",
+  "section_id": "addr_104",
+  "group": "lecture",
+  "date": "1922-11-15",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연 프로그램",
+    "de": "",
+    "en": "Eurythmy Program"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1920–1922 (GA 277c)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1920–1922GA 277c"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1922년 11월 15일, 런던",
+      "de": "",
+      "en": "15 November 1922, London"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "공연 프로그램",
+      "de": "",
+      "en": "Eurythmy Program Programm zu den Aufführungen"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-57.webp",
+      "image_file": "277c-57.webp",
+      "caption": "도판 13"
+    }
+  ]
+}

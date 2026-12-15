@@ -1,0 +1,46 @@
+{
+  "ga": "GA277d",
+  "section_id": "addr_060",
+  "group": "lecture",
+  "date": "1923-09-30",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1923–1925 (GA 277d)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1923–1925GA 277d"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1923년 9월 30일, 빈",
+      "de": "",
+      "en": "30 September 1923, Vienna"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연",
+      "de": "",
+      "en": "Eurythmy Performance"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-30.webp",
+      "image_file": "277d-30.webp",
+      "caption": "도판 11"
+    }
+  ]
+}

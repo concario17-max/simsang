@@ -1,0 +1,67 @@
+{
+  "ga": "GA277c",
+  "section_id": "addr_051",
+  "group": "lecture",
+  "date": "1921-09-18",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연 프로그램",
+    "de": "",
+    "en": "Program for a Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1920–1922 (GA 277c)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1920–1922GA 277c"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1921년 9월 18일, 베를린",
+      "de": "",
+      "en": "18 September 1921, Berlin"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "51. 오이리트미 공연 프로그램",
+      "de": "",
+      "en": "51. Program for a Eurythmy Performance A series of performances took place in Berlin: on September 17 and 18, 20, 22, 28 and 29, 1921; in between a performance in Dresden on September 25. However, Rudolf Steiner was probably only able to give a speech (not available) at the performance in the Deutsches Theater. Poster for the performance Program for the performance Program zur Aufführung In Berlin fanden eine Reihe von Aufführungen statt: am 17. und 18.,20,22., 28. und 29. September 1921; dazwischen eine Aufführung in Dresden am 25. September. Rudolf Steiner konnte aber wohl nur eine (nicht vorliegende) Ansprache bei der Aufführung im Deutschen Theater halten. Plakat für die Aufführung Programm zur Aufführung"
+    },
+    {
+      "id": "b003_01",
+      "type": "paragraph",
+      "ko": "베를린에서 일련의 공연이 열렸다. 1921년 9월 17일과 18일, 20일, 22일, 28일, 29일에 공연이 있었고, 그 사이인 9월 25일에는 드레스덴에서 공연이 열렸다. 그러나 루돌프 슈타이너는 도이체스 테아터(Deutsches Theater) 공연에서만 한 차례 연설(기록은 남아 있지 않음)을 할 수 있었던 것으로 보인다.",
+      "de": "",
+      "en": ""
+    },
+    {
+      "id": "b003_02",
+      "type": "paragraph",
+      "ko": "공연 포스터 / 공연 프로그램",
+      "de": "",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-15.webp",
+      "image_file": "277c-15.webp",
+      "caption": "도판 2"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-16.webp",
+      "image_file": "277c-16.webp",
+      "caption": "도판 3"
+    }
+  ]
+}

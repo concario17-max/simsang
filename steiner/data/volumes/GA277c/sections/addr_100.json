@@ -1,0 +1,67 @@
+{
+  "ga": "GA277c",
+  "section_id": "addr_100",
+  "group": "lecture",
+  "date": "1922-10-29",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 프로그램",
+    "de": "",
+    "en": "Eurythmy Program"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1920–1922 (GA 277c)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1920–1922GA 277c"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1922년 10월 29일, 쾰른",
+      "de": "",
+      "en": "29 October 1922, Cologne"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 프로그램",
+      "de": "",
+      "en": "Eurythmy Program Poster for the performance The same program was performed in Berlin on December 1, 1922, Plakat für die Aufführung Das gleiche Programm wurde in Berlin am 1. Dezember 1922 aufgeführt,"
+    },
+    {
+      "id": "b003_01",
+      "type": "paragraph",
+      "ko": "공연 포스터\n동일한 프로그램이 1922년 12월 1일 베를린에서도 공연되었다.",
+      "de": "",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-49.webp",
+      "image_file": "277c-49.webp",
+      "caption": "도판 4"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-50.webp",
+      "image_file": "277c-50.webp",
+      "caption": "도판 5"
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-51.webp",
+      "image_file": "277c-51.webp",
+      "caption": "도판 6"
+    }
+  ]
+}

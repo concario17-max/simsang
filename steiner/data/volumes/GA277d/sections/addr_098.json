@@ -1,0 +1,46 @@
+{
+  "ga": "GA277d",
+  "section_id": "addr_098",
+  "group": "lecture",
+  "date": "1924-03-21",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1923–1925 (GA 277d)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1923–1925GA 277d"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1924년 3월 21~22일, 슈투트가르트",
+      "de": "",
+      "en": "21-22 March 1924, Stuttgart"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연",
+      "de": "",
+      "en": "Eurythmy Performance"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-46.webp",
+      "image_file": "277d-46.webp",
+      "caption": "도판 11"
+    }
+  ]
+}

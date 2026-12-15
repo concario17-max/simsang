@@ -1,0 +1,46 @@
+{
+  "ga": "GA277c",
+  "section_id": "addr_079",
+  "group": "lecture",
+  "date": "1922-06-12",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1920–1922 (GA 277c)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1920–1922GA 277c"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1922년 6월 12일, 빈",
+      "de": "",
+      "en": "12 June 1922, Vienna"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연 프로그램",
+      "de": "",
+      "en": "Program for a Eurythmy Performance Programm zur Eurythmie-Aufführung"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-37.webp",
+      "image_file": "277c-37.webp",
+      "caption": "도판 14"
+    }
+  ]
+}

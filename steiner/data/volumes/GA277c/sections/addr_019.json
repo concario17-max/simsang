@@ -1,0 +1,53 @@
+{
+  "ga": "GA277c",
+  "section_id": "addr_019",
+  "group": "lecture",
+  "date": "1921-01-09",
+  "location": "",
+  "title": {
+    "ko": "19. 오이리트미 공연 프로그램 (1921년 1월 9일)",
+    "de": "",
+    "en": "Eurythmy Address"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1920–1922 (GA 277c)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1920–1922GA 277c"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1921년 1월 9일, 슈투트가르트",
+      "de": "",
+      "en": "9 January 1921, Stuttgart"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "19. 오이리트미 공연 프로그램",
+      "de": "",
+      "en": "19. Eurythmy Performance 19. Programm zur Aufführung"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-04.webp",
+      "image_file": "277c-04.webp",
+      "caption": "도판 1"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-05.webp",
+      "image_file": "277c-05.webp",
+      "caption": "도판 2"
+    }
+  ]
+}

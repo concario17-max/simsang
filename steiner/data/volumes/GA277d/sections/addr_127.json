@@ -1,0 +1,46 @@
+{
+  "ga": "GA277d",
+  "section_id": "addr_127",
+  "group": "lecture",
+  "date": "1924-06-05",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1923–1925 (GA 277d)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1923–1925GA 277d"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1924년 6월 5일, 할레(Halle)",
+      "de": "",
+      "en": "5 June 1924, Halle"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연",
+      "de": "",
+      "en": "Eurythmy Performance"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-64a.webp",
+      "image_file": "277d-64a.webp",
+      "caption": "도판 1"
+    }
+  ]
+}

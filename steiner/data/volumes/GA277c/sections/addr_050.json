@@ -1,0 +1,53 @@
+{
+  "ga": "GA277c",
+  "section_id": "addr_050",
+  "group": "lecture",
+  "date": "1921-09-03",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연 프로그램",
+    "de": "",
+    "en": "Program for a Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1920–1922 (GA 277c)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1920–1922GA 277c"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1921년 9월 3일~4일, 칸슈타트",
+      "de": "",
+      "en": "3–4 September 1921, Cannstatt"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "50. 오이리트미 공연 프로그램",
+      "de": "",
+      "en": "50. Program for a Eurythmy Performance As part of the public congress “Cultural Outlook of the Anthroposophical Movement” in Stuttgart, public performances took place in the Wilhelma Theater in Cannstatt on September 3 (4 pm) and 4 (11 am), 1921. No recordings of the speeches have survived. Programm zur Aufführung Im Rahmen des öffentlichen Kongresses «Kulturausblicke der anthroposophischen Bewegung» in Stuttgart fanden am 3. (16 Uhr) und 4. September (11 Uhr) 1921 öffentliche Aufführungen im Wilhelma-Theater in Cannstatt statt. Aufzeichnungen zu den Ansprachen haben sich nicht erhalten."
+    },
+    {
+      "id": "b003_01",
+      "type": "paragraph",
+      "ko": "슈투트가르트에서 열린 공개 학술대회 “인지학 운동의 문화적 전망”의 일환으로 1921년 9월 3일(오후 4시)과 4일(오전 11시)에 칸슈타트(Cannstatt)의 빌헬마 극장(Wilhelma-Theater)에서 공개 공연이 열렸다. 당시 연설에 관한 기록은 남아 있지 않다.",
+      "de": "",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277c/images/277c-14.webp",
+      "image_file": "277c-14.webp",
+      "caption": "도판 1"
+    }
+  ]
+}

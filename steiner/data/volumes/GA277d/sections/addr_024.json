@@ -1,0 +1,53 @@
+{
+  "ga": "GA277d",
+  "section_id": "addr_024",
+  "group": "lecture",
+  "date": "1923-04-29",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연",
+    "de": "",
+    "en": "Eurythmy Performance"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000_00",
+      "type": "paragraph",
+      "ko": "오이리트미의 기원과 발전 1923–1925 (GA 277d)",
+      "de": "",
+      "en": "The Origin and Development of Eurythmy1923–1925GA 277d"
+    },
+    {
+      "id": "b001_00",
+      "type": "paragraph",
+      "ko": "1923년 4월 29일, 프라하",
+      "de": "",
+      "en": "29 April 1923, Prague"
+    },
+    {
+      "id": "b003_00",
+      "type": "paragraph",
+      "ko": "오이리트미 공연",
+      "de": "",
+      "en": "Eurythmy Performance"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-16.webp",
+      "image_file": "277d-16.webp",
+      "caption": "도판 15"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA277d/images/277d-17.webp",
+      "image_file": "277d-17.webp",
+      "caption": "도판 16"
+    }
+  ]
+}
