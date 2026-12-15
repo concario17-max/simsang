@@ -12,7 +12,7 @@ const state = {
   volumeMeta: null,
   currentSectionId: null,
   sectionData: null,
-  activeLangs: ["ko", "de"],
+  activeLangs: ["ko", "en"],
   layoutMode: "columns", // 'columns' | 'stacked'
   fontSize: 16,
   searchQuery: "",
