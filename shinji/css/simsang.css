@@ -11,3 +11,105 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 .toc-item-title,.toc-item-meta{display:block}.toc-item-meta{font-size:10px;color:var(--muted);margin-top:4px}.reader-chap-title{flex:1}.story-viewer-backdrop,.book-reader-backdrop{height:100dvh}.btn-theme-icon{display:none}
 @media(max-width:700px){.viewer-actions-right,.reader-actions-right{position:fixed;top:auto;bottom:0;transform:none;padding:10px 8px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);border-bottom:0}.viewer-actions-right .viewer-close-btn,.reader-actions-right .viewer-close-btn{position:fixed;right:12px;top:16px;bottom:auto}.viewer-main-stage,.reader-main-stage{margin-top:0;margin-bottom:calc(60px + env(safe-area-inset-bottom))}.reader-toc-toggle-btn{padding:6px!important}.reader-chap-title{font-size:11px}.reader-meta-left{padding-right:74px}.reader-actions-right{gap:6px}}
+
+
+/* Unified RIDIBatang (serif) / Pretendard (sans) + Thematic Sections */
+@font-face {
+  font-family: 'RIDIBatang';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/RIDIBatang.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+body { font-family: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', sans-serif; }
+.reader-body, .reader-body-paragraphs {
+  font-family: 'RIDIBatang', 'Noto Serif KR', Georgia, serif;
+  line-height: 1.92;
+}
+body.font-sans .reader-body, body.font-sans .reader-body-paragraphs {
+  font-family: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', sans-serif;
+  line-height: 1.85;
+}
+.reader-article-wrapper { max-width: 740px; }
+.shinji-theme-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 22px;
+}
+.shinji-theme-btn {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.shinji-theme-btn small { margin-left: 4px; opacity: .75; }
+.shinji-theme-btn:hover { border-color: var(--accent); color: var(--accent); }
+.shinji-theme-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.shinji-section-divider {
+  grid-column: 1 / -1;
+  padding: 18px 0 10px;
+  margin-top: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.shinji-section-divider:first-child { margin-top: 0; padding-top: 4px; }
+.shinji-section-divider h4 {
+  font-family: 'Noto Serif KR', serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.shinji-section-divider .sec-count {
+  font-family: 'Pretendard Variable', 'Noto Sans KR', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: var(--soft);
+  color: var(--accent);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.shinji-section-divider p {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+
+/* Steiner-twin Unified Catalog Overview for shinji/ */
+.sh-cat-view { max-width: 1180px; margin: 0 auto; padding: 36px 0 64px; }
+.sh-cat-hero { text-align: center; max-width: 680px; margin: 0 auto 34px; }
+.sh-cat-eyebrow { font-size: 11.5px; letter-spacing: 0.14em; color: var(--muted); font-weight: 600; margin-bottom: 10px; }
+.sh-cat-hero h1 { font-family: 'Noto Serif KR', serif; font-size: 30px; font-weight: 600; color: #283827; margin-bottom: 12px; }
+.sh-cat-desc { font-size: 14px; color: var(--muted); line-height: 1.75; }
+.sh-cat-filters { margin-bottom: 28px; }
+.sh-cat-section { margin-bottom: 42px; }
+.sh-cat-head { padding-bottom: 12px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+.sh-cat-head h2 { font-family: 'Noto Serif KR', serif; font-size: 21px; font-weight: 600; color: #283827; display: flex; align-items: center; gap: 10px; }
+.sh-cat-count { font-family: 'Pretendard Variable', 'Noto Sans KR', sans-serif; font-size: 12px; font-weight: 600; color: #64784e; background: #e6ece0; padding: 2px 9px; border-radius: 999px; }
+.sh-cat-head p { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+.sh-vol-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; }
+.sh-vol-card { display: flex; gap: 18px; padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 2px 10px rgba(40,56,39,0.05); align-items: flex-start; }
+.sh-vol-cover { width: 102px; min-width: 102px; min-height: 144px; padding: 16px 12px; border-radius: 3px 6px 6px 3px; background: linear-gradient(90deg, #efeee7 0%, #fdfcf9 9%, #ffffff 100%); border: 1px solid #d5d8ce; border-left: 3px solid #c6cbbd; box-shadow: 0 3px 10px rgba(40,56,39,0.08); display: flex; flex-direction: column; justify-content: space-between; align-items: center; position: relative; flex-shrink: 0; }
+.sh-vol-cover::after { content: ""; position: absolute; inset: 7px 7px 7px 9px; border: 1px solid #e2e5dc; border-radius: 1px 3px 3px 1px; pointer-events: none; }
+.sh-vol-cover .paper-rule-top, .sh-vol-cover .paper-rule-bottom { display: block; width: 46%; height: 1px; background: #cfd4c7; }
+.sh-vol-cover .paper-emblem { font-family: Georgia, serif; font-size: 19px; color: #8b9684; opacity: .8; line-height: 1; }
+.sh-vol-cover .paper-lines { display: flex; flex-direction: column; align-items: center; gap: 5px; width: 68%; }
+.sh-vol-cover .paper-lines i { display: block; height: 1.5px; background: #dce0d5; width: 100%; }
+.sh-vol-cover .paper-lines i:nth-child(2) { width: 72%; }
+.sh-vol-cover .paper-lines i:nth-child(3) { width: 48%; }
+.sh-vol-info { flex: 1; min-width: 0; }
+.sh-vol-meta { display: block; font-size: 11.5px; font-weight: 600; color: #64784e; margin-bottom: 4px; }
+.sh-vol-title { font-family: 'Noto Serif KR', serif; font-size: 17px; font-weight: 600; color: #283827; line-height: 1.4; margin-bottom: 6px; word-break: keep-all; }
+.sh-vol-orig { font-size: 12.5px; color: var(--muted); line-height: 1.5; margin-bottom: 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sh-vol-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.sh-badge { font-size: 11px; font-weight: 600; color: var(--muted); background: var(--soft); padding: 2px 8px; border-radius: 6px; }
+.sh-vol-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.sh-btn-primary { background: #283827; color: #fcfbf7; border: 1px solid #283827; border-radius: 8px; padding: 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.sh-btn-primary:hover { background: #364b35; }

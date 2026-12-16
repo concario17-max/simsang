@@ -651,11 +651,60 @@ document.addEventListener('DOMContentLoaded', async () => {
       }
 
       const chapterFragment = document.createDocumentFragment();
-      chapters.forEach(chap => {
-        const originalIndex = currentBook.chapters.findIndex(c => c.id === chap.id);
-        const card = createChapterCard(currentBook, chap, originalIndex);
-        chapterFragment.appendChild(card);
-      });
+      const BOOK_THEMES = [
+        { id: 'mind', label: '마음·팔정도·반성', desc: '마음의 구조, 팔정도, 반성과 자기 정화', re: /마음|팔정도|반성|상념|의식|조화|사랑|자비|평화|기도|수행/ },
+        { id: 'spirit', label: '영혼·전생·사후세계', desc: '영혼의 영원성, 전생, 천상계와 저승의 세계', re: /영혼|전생|사후|저승|천상|영계|죽음|부활|수호령|지도령|천사|빛의/ },
+        { id: 'truth', label: '신리·우주·예언', desc: '우주의 법칙, 신리, 인류와 지구의 사명', re: /신리|우주|법칙|진리|창조|신|메시아|석가|예수|모세|예언|인류|지구|정법/ },
+        { id: 'life', label: '가정·일상 실천', desc: '가정, 부부, 부모자식, 직장, 인간관계 속의 정법', re: /가정|부부|부모|자녀|아이|가족|일상|사회|직장|인간관계|행복|삶|인생/ },
+        { id: 'healing', label: '치유·조화', desc: '병의 원인과 마음의 치유, 영적 각성', re: /병|치유|건강|고통|괴로움|악령|빙의|기적|치병|조화/ },
+      ];
+      function classifyBookChapter(c) {
+        const hay = `${c.title || ''} ${c.summary || ''} ${(c.tags || []).join(' ')}`;
+        for (const t of BOOK_THEMES) {
+          if (t.re.test(hay)) return t.id;
+        }
+        return 'truth';
+      }
+      if (!window._shinjiBookTheme) window._shinjiBookTheme = 'order';
+      const themeBar = document.getElementById('bookThemeFilters');
+      if (themeBar) {
+        const counts = {};
+        chapters.forEach(c => { const tid = classifyBookChapter(c); counts[tid] = (counts[tid] || 0) + 1; });
+        const pills = [
+          `<button type="button" class="shinji-theme-btn ${window._shinjiBookTheme === 'order' ? 'active' : ''}" data-btheme="order">목차순 <small>${chapters.length}</small></button>`,
+          `<button type="button" class="shinji-theme-btn ${window._shinjiBookTheme === 'all' ? 'active' : ''}" data-btheme="all">주제별 전체 <small>${chapters.length}</small></button>`,
+          ...BOOK_THEMES.filter(t => counts[t.id]).map(t =>
+            `<button type="button" class="shinji-theme-btn ${window._shinjiBookTheme === t.id ? 'active' : ''}" data-btheme="${t.id}">${t.label} <small>${counts[t.id]}</small></button>`
+          ),
+        ].join('');
+        themeBar.innerHTML = pills;
+        themeBar.querySelectorAll('.shinji-theme-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            window._shinjiBookTheme = btn.dataset.btheme;
+            renderBooksMode();
+          });
+        });
+      }
+      if (window._shinjiBookTheme === 'order') {
+        chapters.forEach(chap => {
+          const originalIndex = currentBook.chapters.findIndex(c => c.id === chap.id);
+          chapterFragment.appendChild(createChapterCard(currentBook, chap, originalIndex));
+        });
+      } else {
+        const activeThemes = BOOK_THEMES.filter(t => window._shinjiBookTheme === 'all' || window._shinjiBookTheme === t.id);
+        activeThemes.forEach(t => {
+          const group = chapters.filter(c => classifyBookChapter(c) === t.id);
+          if (!group.length) return;
+          const hdr = document.createElement('div');
+          hdr.className = 'shinji-section-divider';
+          hdr.innerHTML = `<h4>${t.label} <span class="sec-count">${group.length}편</span></h4><p>${t.desc}</p>`;
+          chapterFragment.appendChild(hdr);
+          group.forEach(chap => {
+            const originalIndex = currentBook.chapters.findIndex(c => c.id === chap.id);
+            chapterFragment.appendChild(createChapterCard(currentBook, chap, originalIndex));
+          });
+        });
+      }
       bookChaptersGrid.appendChild(chapterFragment);
     }
   }
@@ -1076,7 +1125,16 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     const nextChunk = activeStories.slice(loadedStoryCount, loadedStoryCount + STORY_CHUNK);
     const fragment = document.createDocumentFragment();
+    let lastChap = loadedStoryCount > 0 ? activeStories[loadedStoryCount - 1].chapter : null;
     nextChunk.forEach(story => {
+      if (storyChapter === 'all' && !searchQuery && story.chapter !== lastChap) {
+        const ci = getChapterInfo(story.chapter);
+        const hdr = document.createElement('div');
+        hdr.className = 'shinji-section-divider';
+        hdr.innerHTML = `<h4>${ci.badge} · ${ci.title} <span class="sec-count">${ci.range}</span></h4><p>${ci.flow}</p>`;
+        fragment.appendChild(hdr);
+        lastChap = story.chapter;
+      }
       fragment.appendChild(createStoryCard(story));
     });
     storyGrid.appendChild(fragment);

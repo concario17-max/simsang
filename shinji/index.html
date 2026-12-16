@@ -17,8 +17,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   
-  <link rel="stylesheet" href="css/simsang.css?v=5">
+  <link rel="stylesheet" href="css/simsang.css?v=6">
 <link rel="stylesheet" href="../shared.css?v=1"><script src="../shared.js?v=1"></script></head>
 <body>
 
@@ -39,13 +40,16 @@
 
       <!-- Main Navigation Mode Switcher -->
       <nav class="main-mode-nav" aria-label="메인 뷰 모드">
-        <button class="mode-nav-btn active" id="modeStoryBtn" data-mode="story">
+        <button class="mode-nav-btn active" id="modeHomeBtn" data-mode="home">
+          <span class="mode-label">아카이브 홈</span>
+        </button>
+        <button class="mode-nav-btn" id="modeStoryBtn" data-mode="story">
           <span class="mode-icon">📖</span>
-          <span class="mode-label">이야기 <small class="count-badge">237편</small></span>
+          <span class="mode-label">일대기 <small class="count-badge">237편</small></span>
         </button>
         <button class="mode-nav-btn" id="modeBookBtn" data-mode="book">
           <span class="mode-icon">📚</span>
-          <span class="mode-label">책 <small class="count-badge">3권 (80편)</small></span>
+          <span class="mode-label">강연록 <small class="count-badge">3권 (80편)</small></span>
         </button>
         <button class="mode-nav-btn" id="modeVideoBtn" data-mode="video">
           <span class="mode-icon">🎬</span>
@@ -72,6 +76,8 @@
 
   <!-- Main Content Container -->
   <main class="app-container">
+    <!-- Steiner-twin Unified Catalog Overview -->
+    <section id="shinjiCatalogView" class="sh-cat-view"></section>
     
     <!-- Hero Banner -->
     <section class="hero-banner" id="heroBanner">
@@ -191,7 +197,7 @@
         <span class="chapters-count-tag" id="bookChaptersCountTag">총 11개 챕터</span>
       </div>
 
-      <label class="saved-book-filter"><input type="checkbox" id="savedBooksOnly"> 이 책의 책갈피만 보기</label><div class="book-chapters-grid" id="bookChaptersGrid">
+      <label class="saved-book-filter"><input type="checkbox" id="savedBooksOnly"> 이 책의 책갈피만 보기</label><div class="shinji-theme-filters" id="bookThemeFilters"></div><div class="book-chapters-grid" id="bookChaptersGrid">
         <!-- Dynamically rendered via js/app.js -->
       </div>
 
@@ -313,6 +319,7 @@
         <!-- Reader Action Toolbar -->
         <div class="reader-toolbar">
           <div class="font-size-controls">
+            <button type="button" class="font-btn shinji-font-family-btn" title="본문 서체 전환 (명조: 리디바탕 / 고딕: 프리텐다드)">명조</button>
             <span class="toolbar-label">글자 크기</span>
             <button class="font-btn" id="btnFontDecrease" title="글자 작게">A-</button>
             <span class="font-indicator" id="fontIndicator">100%</span>
@@ -455,6 +462,7 @@
 
         <!-- Font Size Controls -->
         <div class="reader-font-controls">
+          <button type="button" class="font-btn shinji-font-family-btn" title="본문 서체 전환 (명조: 리디바탕 / 고딕: 프리텐다드)">명조</button>
           <button class="font-btn" id="btnBookFontDecrease" title="글자 작게">A-</button>
           <span class="font-indicator" id="bookFontIndicator">100%</span>
           <button class="font-btn" id="btnBookFontIncrease" title="글자 크게">A+</button>
@@ -575,12 +583,13 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-brand">심상 서재 · 다카하시 신지</div>
-    <p>이야기 237편 · 책 3권 · 영상과 음원 47개</p>
+    <p>일대기 237편 · 강연록 3권 · 영상과 음원 47개</p>
   </footer>
 
   <!-- Scripts -->
   <script src="js/data-loader.js?v=1"></script>
-  <script src="js/app.js?v=7"></script>
+  <script src="js/app.js?v=8"></script>
+  <script src="js/catalog-ui.js?v=1" defer></script>
 </body>
 </html>
 
