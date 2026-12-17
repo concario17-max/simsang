@@ -1,0 +1,150 @@
+{
+  "ga": "GA103",
+  "title": {
+    "ko": "요한복음",
+    "de": "Das Johannes-Evangelium",
+    "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+  },
+  "date_range": "1908",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA103.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA103.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "서문",
+        "de": "",
+        "en": "Introduction"
+      }
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1908-05-18",
+      "title": {
+        "ko": "제1강. 로고스론",
+        "de": "",
+        "en": "The Doctrine of the Logos"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1908-05-19",
+      "title": {
+        "ko": "제2강. 비의적 그리스도교",
+        "de": "",
+        "en": "Esoteric Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1908-05-20",
+      "title": {
+        "ko": "지구의 사명",
+        "de": "",
+        "en": "The Mission of the Earth"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1908-05-22",
+      "title": {
+        "ko": "나사로의 소생",
+        "de": "",
+        "en": "The Raising of Lazarus"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1908-05-23",
+      "title": {
+        "ko": "입문의 일곱 단계",
+        "de": "",
+        "en": "The Seven Degrees of Initiation"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1908-05-25",
+      "title": {
+        "ko": "제6강. 「나는 있다(Ich-bin)」",
+        "de": "",
+        "en": "The “I AM”"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1908-05-26",
+      "title": {
+        "ko": "제7강. 골고다의 비의",
+        "de": "",
+        "en": "The Mystery of Golgotha"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1908-05-27",
+      "title": {
+        "ko": "제8강. 그리스도 원리와 연관된 인간의 진화",
+        "de": "",
+        "en": "Human Evolution in Its Relation to the Christ Principle"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1908-05-29",
+      "title": {
+        "ko": "예언적 문서와 그리스도교의 기원",
+        "de": "",
+        "en": "The Prophetical Documents and the Origin of Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1908-05-30",
+      "title": {
+        "ko": "인류 안에서 작용하는 그리스도 충동",
+        "de": "",
+        "en": "The Effect of the Christ Impulse Within Mankind"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1908-05-30",
+      "title": {
+        "ko": "제11강. 그리스도교적 입문",
+        "de": "",
+        "en": "Christian Initiation"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1908-05-31",
+      "title": {
+        "ko": "제12강. 동정녀 소피아와 성령의 본질",
+        "de": "",
+        "en": "The Nature of the Virgin Sophia and of the Holy Spirit"
+      }
+    }
+  ]
+}

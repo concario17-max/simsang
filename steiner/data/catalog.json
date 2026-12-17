@@ -87,6 +87,27 @@
       }
     },
     {
+      "ga": "GA103",
+      "theme": "christology",
+      "title": {
+        "ko": "요한복음",
+        "de": "Das Johannes-Evangelium",
+        "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+      },
+      "date_range": "1908",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 12,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA103.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA103.pdf"
+      }
+    },
+    {
       "ga": "GA109",
       "theme": "rosicrucian",
       "title": {

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 15,
+  "total_done": 16,
   "sections": [
     {
       "num": 1,
@@ -878,7 +878,7 @@
           "ga": "GA103",
           "raw_id": "GA103",
           "label": "요한복음 (1908)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA104",
@@ -1002,7 +1002,7 @@
         }
       ],
       "total": 22,
-      "done_count": 0
+      "done_count": 1
     },
     {
       "num": 7,
