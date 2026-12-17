@@ -151,7 +151,11 @@ function updateLangButtons() {
 const THEME_ORDER = [
   { id: "eurythmy", label: "오이리트미", desc: "보이는 말·보이는 노래·치유 오이리트미·기원과 발전 (7권 시리즈)" },
   { id: "foundations", label: "인지학 기초·자연과학", desc: "괴테 자연과학 저작 서설 및 인식론·철학 기본서" },
-  { id: "esoteric", label: "카르마·영적 탐구", desc: "환생·카르마·영적 경제·그리스도학·장미십자회 비의 강연" },
+  { id: "rosicrucian", label: "장미십자회·비의학", desc: "장미십자회 신지학, 비의학, 영적 경제의 원리" },
+  { id: "karma", label: "카르마·환생·사후세계", desc: "카르마의 법칙, 환생, 죽음과 재탄생 사이의 삶" },
+  { id: "cosmology", label: "우주 진화·천사론(위계)", desc: "아카샤 연대기, 영적 위계, 지구와 우주의 진화" },
+  { id: "christology", label: "복음서·그리스도학", desc: "4복음서 강해, 제5복음서, 그리스도 충동" },
+  { id: "lectures", label: "공개 강연·역사·명상", desc: "베를린 공개 강연, 시대 징후, 영혼의 달력과 명상" },
   { id: "other", label: "기타 전집", desc: "루돌프 슈타이너 전집 수록본" },
 ];
 
