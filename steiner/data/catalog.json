@@ -24,6 +24,27 @@
       }
     },
     {
+      "ga": "GA093",
+      "theme": "rosicrucian",
+      "title": {
+        "ko": "성전 기사단 전설과 황금 전설",
+        "de": "Die Tempellegende und die Goldene Legende",
+        "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+      },
+      "date_range": "1904–1906",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 4,
+      "lecture_count": 20,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093.pdf"
+      }
+    },
+    {
       "ga": "GA099",
       "theme": "rosicrucian",
       "title": {
