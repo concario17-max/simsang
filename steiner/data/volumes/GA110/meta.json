@@ -1,0 +1,120 @@
+{
+  "ga": "GA110",
+  "title": {
+    "ko": "영적 위계와 물리적 세계에서의 그 반영",
+    "de": "Geistige Hierarchien und ihre Widerspiegelung in der physischen Welt",
+    "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+  },
+  "date_range": "1909",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA110.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA110.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_00",
+      "group": "lecture",
+      "date": "1909-04-12",
+      "title": {
+        "ko": "제1강",
+        "de": "",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1909-04-12",
+      "title": {
+        "ko": "제2강",
+        "de": "",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1909-04-13",
+      "title": {
+        "ko": "제3강",
+        "de": "",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1909-04-13",
+      "title": {
+        "ko": "제4강",
+        "de": "",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1909-04-14",
+      "title": {
+        "ko": "제5강",
+        "de": "",
+        "en": "Lecture V"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1909-04-15",
+      "title": {
+        "ko": "제6강",
+        "de": "",
+        "en": "Lecture VI"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1909-04-16",
+      "title": {
+        "ko": "제7강",
+        "de": "",
+        "en": "Lecture VII"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1909-04-17",
+      "title": {
+        "ko": "제8강",
+        "de": "",
+        "en": "Lecture VIII"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1909-04-18",
+      "title": {
+        "ko": "제9강",
+        "de": "",
+        "en": "Lecture IX"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1909-04-18",
+      "title": {
+        "ko": "제10강",
+        "de": "",
+        "en": "Lecture X"
+      }
+    }
+  ]
+}

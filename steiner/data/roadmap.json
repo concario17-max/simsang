@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 14,
+  "total_done": 15,
   "sections": [
     {
       "num": 1,
@@ -802,7 +802,7 @@
           "ga": "GA110",
           "raw_id": "GA110",
           "label": "영적 위계와 물리적 세계에서의 그 반영 (1909) — 천사론 대표작",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA111",
@@ -860,7 +860,7 @@
         }
       ],
       "total": 28,
-      "done_count": 0
+      "done_count": 1
     },
     {
       "num": 6,
