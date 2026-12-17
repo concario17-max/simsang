@@ -151,6 +151,7 @@ function updateLangButtons() {
 const THEME_ORDER = [
   { id: "eurythmy", label: "오이리트미", desc: "보이는 말·보이는 노래·치유 오이리트미·기원과 발전 (7권 시리즈)" },
   { id: "foundations", label: "인지학 기초·자연과학", desc: "괴테 자연과학 저작 서설 및 인식론·철학 기본서" },
+  { id: "esoteric", label: "카르마·영적 탐구", desc: "환생·카르마·영적 경제·그리스도학·장미십자회 비의 강연" },
   { id: "other", label: "기타 전집", desc: "루돌프 슈타이너 전집 수록본" },
 ];
 

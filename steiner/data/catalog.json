@@ -24,6 +24,27 @@
       }
     },
     {
+      "ga": "GA109",
+      "theme": "esoteric",
+      "title": {
+        "ko": "영적 경제의 원리 · 장미십자회의 비의 (전권 완결)",
+        "de": "Das Prinzip der spirituellen Ökonomie im Zusammenhang mit Wiederverkörperungsfragen",
+        "en": "The Principle of Spiritual Economy / Rosicrucian Esotericism"
+      },
+      "date_range": "1909",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 2,
+      "lecture_count": 21,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA109_Part2.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA109_Part2.pdf"
+      }
+    },
+    {
       "ga": "GA277a",
       "ga_num": 277,
       "title": {
