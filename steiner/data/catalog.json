@@ -45,6 +45,27 @@
       }
     },
     {
+      "ga": "GA093a",
+      "theme": "rosicrucian",
+      "title": {
+        "ko": "비의학의 기초",
+        "de": "Grundelemente der Esoterik",
+        "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+      },
+      "date_range": "1905",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 5,
+      "lecture_count": 31,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093a.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093a.pdf"
+      }
+    },
+    {
       "ga": "GA099",
       "theme": "rosicrucian",
       "title": {

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 12,
+  "total_done": 13,
   "sections": [
     {
       "num": 1,
@@ -654,7 +654,7 @@
           "ga": "GA093a",
           "raw_id": "GA093a",
           "label": "비의학의 기초 (Grundelemente der Esoterik) (1905) · 장미십자회·비의학 입문",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA099",
@@ -682,7 +682,7 @@
         }
       ],
       "total": 6,
-      "done_count": 4
+      "done_count": 5
     },
     {
       "num": 5,

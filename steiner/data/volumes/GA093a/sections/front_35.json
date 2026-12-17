@@ -1,0 +1,53 @@
+{
+  "ga": "GA093a",
+  "section_id": "front_35",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "진화에 관한 추가 도표",
+    "de": "",
+    "en": "Further Diagrams of Evolution"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "비의학의 기초 (GA 93a)",
+      "de": "",
+      "en": "The Foundations of EsotericismGA 93a"
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "진화에 관한 추가 도표",
+      "de": "",
+      "en": "Further Diagram of Evolution"
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA093a/images/Foundations_of_Esotericism25.jpg",
+      "image_file": "Foundations_of_Esotericism25.jpg",
+      "caption": "도판 26"
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA093a/images/Foundations_of_Esotericism24.jpg",
+      "image_file": "Foundations_of_Esotericism24.jpg",
+      "caption": "도판 27"
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "본문 상자 끝",
+      "de": "",
+      "en": "End Article Box"
+    }
+  ]
+}
