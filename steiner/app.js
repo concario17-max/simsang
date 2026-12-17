@@ -59,6 +59,7 @@ async function init() {
 
   bindControls();
   state.catalog = await fetchJson("data/catalog.json");
+  state.roadmap = await fetchJson("data/roadmap.json").catch(() => null);
   renderCatalog();
 
   window.addEventListener("hashchange", handleRoute);
@@ -167,6 +168,7 @@ function getVolumeTheme(v) {
 }
 
 let activeThemeFilter = "all";
+let activeCatalogTab = "archive"; // "archive" | "roadmap"
 
 function renderVolCard(v) {
   const langBadges = v.languages.map((l) => `<span class="badge">${LANG_SHORT[l] || l}</span>`).join("");
@@ -205,10 +207,84 @@ function renderVolCard(v) {
   `;
 }
 
+function renderRoadmapView() {
+  const rm = state.roadmap;
+  if (!rm || !rm.sections) {
+    return `<p class="roadmap-empty">전집 로드맵 데이터를 불러올 수 없습니다.</p>`;
+  }
+  const pctTotal = rm.total_volumes ? ((rm.total_done / rm.total_volumes) * 100).toFixed(1) : "0.0";
+  const cards = rm.sections
+    .map((sec) => {
+      const pct = sec.total ? Math.round((sec.done_count / sec.total) * 100) : 0;
+      const isOpen = sec.done_count > 0 ? " open" : "";
+      const itemsHtml = sec.items
+        .map((it) => {
+          if (it.done) {
+            return `<li class="rm-item rm-done"><a href="#${escapeHtml(it.ga)}" class="rm-link"><span class="rm-ga">${escapeHtml(it.ga)}</span><span class="rm-label">${escapeHtml(it.label)}</span><span class="rm-badge rm-badge-done">완역</span></a></li>`;
+          }
+          return `<li class="rm-item rm-pending"><span class="rm-ga">${escapeHtml(it.ga)}</span><span class="rm-label">${escapeHtml(it.label)}</span><span class="rm-badge rm-badge-pending">예정</span></li>`;
+        })
+        .join("");
+      return `
+        <details class="rm-section"${isOpen}>
+          <summary class="rm-summary">
+            <div class="rm-summary-main">
+              <span class="rm-num">${String(sec.num).padStart(2, "0")}</span>
+              <div class="rm-title-wrap">
+                <h3 class="rm-title">${escapeHtml(sec.title)}</h3>
+                <p class="rm-desc">${escapeHtml(sec.desc)}</p>
+              </div>
+            </div>
+            <div class="rm-progress-wrap">
+              <span class="rm-count">${sec.done_count} / ${sec.total}권</span>
+              <div class="rm-bar"><div class="rm-bar-fill" style="width:${pct}%"></div></div>
+            </div>
+          </summary>
+          <ul class="rm-list">${itemsHtml}</ul>
+        </details>
+      `;
+    })
+    .join("");
+
+  return `
+    <div class="rm-overview">
+      <div class="rm-overview-text">
+        <strong>루돌프 슈타이너 전집(GA) 12개 주제 섹션</strong>
+        <span>전체 ${rm.total_volumes}권 중 <b>${rm.total_done}권 완역</b> (${pctTotal}%) · 완료된 권을 클릭하면 비교 뷰어로 바로 이동합니다.</span>
+      </div>
+    </div>
+    <div class="rm-grid">${cards}</div>
+  `;
+}
+
 function renderCatalog() {
   const container = $("volumeGrid");
   container.classList.add("themed-catalog");
   const allVols = state.catalog.volumes || [];
+  const totalRoadmap = state.roadmap?.total_volumes || 387;
+
+  const topTabsHtml = `
+    <div class="catalog-mode-tabs" role="tablist" aria-label="아카이브 보기 전환">
+      <button class="catalog-mode-tab ${activeCatalogTab === "archive" ? "active" : ""}" data-tab="archive" role="tab" aria-selected="${activeCatalogTab === "archive"}">
+        완역 아카이브 <small>${allVols.length}권</small>
+      </button>
+      <button class="catalog-mode-tab ${activeCatalogTab === "roadmap" ? "active" : ""}" data-tab="roadmap" role="tab" aria-selected="${activeCatalogTab === "roadmap"}">
+        전집 ${totalRoadmap}권 로드맵 <small>12개 섹션</small>
+      </button>
+    </div>
+  `;
+
+  if (activeCatalogTab === "roadmap") {
+    container.innerHTML = `${topTabsHtml}${renderRoadmapView()}`;
+    container.querySelectorAll(".catalog-mode-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCatalogTab = btn.dataset.tab;
+        renderCatalog();
+      });
+    });
+    return;
+  }
+
   const grouped = {};
   for (const v of allVols) {
     const tid = getVolumeTheme(v);
@@ -241,7 +317,13 @@ function renderCatalog() {
     )
     .join("");
 
-  container.innerHTML = `<div class="theme-filters" role="tablist" aria-label="주제별 필터">${filterBtns}</div>${sectionsHtml}`;
+  container.innerHTML = `${topTabsHtml}<div class="theme-filters" role="tablist" aria-label="주제별 필터">${filterBtns}</div>${sectionsHtml}`;
+  container.querySelectorAll(".catalog-mode-tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      activeCatalogTab = btn.dataset.tab;
+      renderCatalog();
+    });
+  });
   container.querySelectorAll(".theme-filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       activeThemeFilter = btn.dataset.theme;

@@ -1,0 +1,2448 @@
+{
+  "total_volumes": 387,
+  "total_done": 12,
+  "sections": [
+    {
+      "num": 1,
+      "id": "foundations",
+      "title": "철학 · 인식론 · 인지학 기본서",
+      "desc": "슈타이너가 직접 집필·출간한 핵심 저서군 (GA 1 ~ 28)",
+      "items": [
+        {
+          "ga": "GA001",
+          "raw_id": "GA001",
+          "label": "괴테 자연과학 저작 서설 (1883–1897)",
+          "done": true
+        },
+        {
+          "ga": "GA001f",
+          "raw_id": "GA001f",
+          "label": "괴테 자연과학 저작 서설 부록/단편",
+          "done": false
+        },
+        {
+          "ga": "GA002",
+          "raw_id": "GA002",
+          "label": "괴테 세계관의 인식론 개론 (1886)",
+          "done": false
+        },
+        {
+          "ga": "GA003",
+          "raw_id": "GA003",
+          "label": "진리와 학문 (1892)",
+          "done": false
+        },
+        {
+          "ga": "GA004",
+          "raw_id": "GA004",
+          "label": "자유의 철학 (1894) — 인지학 철학의 핵심",
+          "done": false
+        },
+        {
+          "ga": "GA004a",
+          "raw_id": "GA004a",
+          "label": "철학과 인지학 관련 보충 문서",
+          "done": false
+        },
+        {
+          "ga": "GA005",
+          "raw_id": "GA005",
+          "label": "프리드리히 니체: 시대에 맞선 투사 (1895)",
+          "done": false
+        },
+        {
+          "ga": "GA006",
+          "raw_id": "GA006",
+          "label": "괴테의 세계관 (1897)",
+          "done": false
+        },
+        {
+          "ga": "GA007",
+          "raw_id": "GA007",
+          "label": "근대 정신생활의 여명기 신비주의 (1901)",
+          "done": false
+        },
+        {
+          "ga": "GA008",
+          "raw_id": "GA008",
+          "label": "신비적 사실로서의 그리스도교와 고대의 밀의 (1902)",
+          "done": false
+        },
+        {
+          "ga": "GA009",
+          "raw_id": "GA009",
+          "label": "신지학 (Theosophie) (1904) — 인지학 4대 기본서",
+          "done": false
+        },
+        {
+          "ga": "GA010",
+          "raw_id": "GA010",
+          "label": "고차 세계의 인식에 이르는 길 (1904–1905) — 인지학 4대 기본서",
+          "done": false
+        },
+        {
+          "ga": "GA011",
+          "raw_id": "GA011",
+          "label": "아카샤 연대기에서 (1904–1908)",
+          "done": false
+        },
+        {
+          "ga": "GA012",
+          "raw_id": "GA012",
+          "label": "고차 인식의 단계들 (1905–1908)",
+          "done": false
+        },
+        {
+          "ga": "GA013",
+          "raw_id": "GA013",
+          "label": "신비학 개론 (Geheimwissenschaft im Umriss) (1910) — 인지학 4대 기본서",
+          "done": false
+        },
+        {
+          "ga": "GA014",
+          "raw_id": "GA014",
+          "label": "네 편의 신비극 (1910–1913)",
+          "done": false
+        },
+        {
+          "ga": "GA015",
+          "raw_id": "GA015",
+          "label": "인간과 인류의 영적 지도 (1911)",
+          "done": false
+        },
+        {
+          "ga": "GA016",
+          "raw_id": "GA016",
+          "label": "자기 인식으로 가는 길 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA017",
+          "raw_id": "GA017",
+          "label": "영계의 문턱 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA018",
+          "raw_id": "GA018",
+          "label": "철학의 수수께끼 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA018a",
+          "raw_id": "GA018a",
+          "label": "철학의 수수께끼 보충",
+          "done": false
+        },
+        {
+          "ga": "GA019",
+          "raw_id": "GA019",
+          "label": "인간 존재의 수수께끼에 관하여 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA020",
+          "raw_id": "GA020",
+          "label": "영혼의 수수께끼에 관하여 (1917)",
+          "done": false
+        },
+        {
+          "ga": "GA021",
+          "raw_id": "GA021",
+          "label": "영혼의 탐구에서 (1917)",
+          "done": false
+        },
+        {
+          "ga": "GA022",
+          "raw_id": "GA022",
+          "label": "괴테의 정신적 특성 (1918)",
+          "done": false
+        },
+        {
+          "ga": "GA023",
+          "raw_id": "GA023",
+          "label": "사회문제의 핵심점 (1919) — 사회삼원론 기본서",
+          "done": false
+        },
+        {
+          "ga": "GA024",
+          "raw_id": "GA024",
+          "label": "사회유기체 삼원화 논문집 (1915–1921)",
+          "done": false
+        },
+        {
+          "ga": "GA025",
+          "raw_id": "GA025",
+          "label": "우주론, 종교, 철학 (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA026",
+          "raw_id": "GA026",
+          "label": "인지학의 지도 명제들 (1924–1925)",
+          "done": false
+        },
+        {
+          "ga": "GA027",
+          "raw_id": "GA027",
+          "label": "치료예술의 확장을 위한 기초 (이타 베그만 공저, 1925) — 인지학 의학 기본서",
+          "done": false
+        },
+        {
+          "ga": "GA028",
+          "raw_id": "GA028",
+          "label": "나의 생애 (자서전) (1923–1925)",
+          "done": false
+        }
+      ],
+      "total": 31,
+      "done_count": 1
+    },
+    {
+      "num": 2,
+      "id": "articles",
+      "title": "논문 · 기고 · 서간 · 명상시",
+      "desc": "초기 평론, 잡지 기고, 서간집, 영혼의 달력 (GA 29 ~ 46)",
+      "items": [
+        {
+          "ga": "GA029",
+          "raw_id": "GA029",
+          "label": "연극·문학 평론집 (1889–1900)",
+          "done": false
+        },
+        {
+          "ga": "GA030",
+          "raw_id": "GA030",
+          "label": "방법론적 기초와 문화사 논문 (1884–1901)",
+          "done": false
+        },
+        {
+          "ga": "GA031",
+          "raw_id": "GA031",
+          "label": "문화사·시사 논문집 (1887–1901)",
+          "done": false
+        },
+        {
+          "ga": "GA032",
+          "raw_id": "GA032",
+          "label": "문학·정신사 논문집 (1886–1902)",
+          "done": false
+        },
+        {
+          "ga": "GA033",
+          "raw_id": "GA033",
+          "label": "전기적 소묘 및 인물 평전 (1884–1902)",
+          "done": false
+        },
+        {
+          "ga": "GA034",
+          "raw_id": "GA034",
+          "label": "루치퍼-그노시스 논문집 (1903–1908)",
+          "done": false
+        },
+        {
+          "ga": "GA035",
+          "raw_id": "GA035",
+          "label": "철학과 인지학 논문집 (1904–1923)",
+          "done": false
+        },
+        {
+          "ga": "GA036",
+          "raw_id": "GA036",
+          "label": "괴테아눔 사상 논문집 (1921–1925)",
+          "done": false
+        },
+        {
+          "ga": "GA037",
+          "raw_id": "GA037",
+          "label": "인지학 관련 단편·기고",
+          "done": false
+        },
+        {
+          "ga": "GA038_I",
+          "raw_id": "GA038_I",
+          "label": "서간집 (편지) (3권) (GA038_I)",
+          "done": false
+        },
+        {
+          "ga": "GA038_II",
+          "raw_id": "GA038_II",
+          "label": "서간집 (편지) (3권) (GA038_II)",
+          "done": false
+        },
+        {
+          "ga": "GA038_III",
+          "raw_id": "GA038_III",
+          "label": "서간집 (편지) (3권) (GA038_III)",
+          "done": false
+        },
+        {
+          "ga": "GA040",
+          "raw_id": "GA040",
+          "label": "진리의 말씀 (영혼의 달력 · 명상시)",
+          "done": false
+        },
+        {
+          "ga": "GA040a",
+          "raw_id": "GA040a",
+          "label": "영혼의 달력 원고·해설",
+          "done": false
+        },
+        {
+          "ga": "GA041a",
+          "raw_id": "GA041a",
+          "label": "괴테 자연과학 저작 편집 서문/주석 (2권) (GA041a)",
+          "done": false
+        },
+        {
+          "ga": "GA041b",
+          "raw_id": "GA041b",
+          "label": "괴테 자연과학 저작 편집 서문/주석 (2권) (GA041b)",
+          "done": false
+        },
+        {
+          "ga": "GA042",
+          "raw_id": "GA042",
+          "label": "쇼펜하우어·장 파울 등 편집 서문",
+          "done": false
+        },
+        {
+          "ga": "GA043",
+          "raw_id": "GA043",
+          "label": "문헌·서평 모음",
+          "done": false
+        },
+        {
+          "ga": "GA044",
+          "raw_id": "GA044",
+          "label": "초기 시·문학 습작",
+          "done": false
+        },
+        {
+          "ga": "GA045",
+          "raw_id": "GA045",
+          "label": "인지학 개요 단편",
+          "done": false
+        },
+        {
+          "ga": "GA046",
+          "raw_id": "GA046",
+          "label": "수첩·노트 발췌",
+          "done": false
+        }
+      ],
+      "total": 21,
+      "done_count": 0
+    },
+    {
+      "num": 3,
+      "id": "public_lectures",
+      "title": "공개 강연 (베를린 · 유럽 · 대학)",
+      "desc": "일반 대중과 학자들을 대상으로 한 공개 강연 (GA 51 ~ 87)",
+      "items": [
+        {
+          "ga": "GA051",
+          "raw_id": "GA051",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA051)",
+          "done": false
+        },
+        {
+          "ga": "GA067",
+          "raw_id": "GA067",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA067)",
+          "done": false
+        },
+        {
+          "ga": "GA052",
+          "raw_id": "GA052",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA052)",
+          "done": false
+        },
+        {
+          "ga": "GA053",
+          "raw_id": "GA053",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA053)",
+          "done": false
+        },
+        {
+          "ga": "GA054",
+          "raw_id": "GA054",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA054)",
+          "done": false
+        },
+        {
+          "ga": "GA055",
+          "raw_id": "GA055",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA055)",
+          "done": false
+        },
+        {
+          "ga": "GA056",
+          "raw_id": "GA056",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA056)",
+          "done": false
+        },
+        {
+          "ga": "GA057",
+          "raw_id": "GA057",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA057)",
+          "done": false
+        },
+        {
+          "ga": "GA058",
+          "raw_id": "GA058",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA058)",
+          "done": false
+        },
+        {
+          "ga": "GA059",
+          "raw_id": "GA059",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA059)",
+          "done": false
+        },
+        {
+          "ga": "GA060",
+          "raw_id": "GA060",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA060)",
+          "done": false
+        },
+        {
+          "ga": "GA061",
+          "raw_id": "GA061",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA061)",
+          "done": false
+        },
+        {
+          "ga": "GA062",
+          "raw_id": "GA062",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA062)",
+          "done": false
+        },
+        {
+          "ga": "GA063",
+          "raw_id": "GA063",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA063)",
+          "done": false
+        },
+        {
+          "ga": "GA064",
+          "raw_id": "GA064",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA064)",
+          "done": false
+        },
+        {
+          "ga": "GA065",
+          "raw_id": "GA065",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA065)",
+          "done": false
+        },
+        {
+          "ga": "GA066",
+          "raw_id": "GA066",
+          "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA066)",
+          "done": false
+        },
+        {
+          "ga": "GA068a",
+          "raw_id": "GA068a",
+          "label": "유럽 순회 공개 강연 (1906–1911) (4권) (GA068a)",
+          "done": false
+        },
+        {
+          "ga": "GA068b",
+          "raw_id": "GA068b",
+          "label": "유럽 순회 공개 강연 (1906–1911) (4권) (GA068b)",
+          "done": false
+        },
+        {
+          "ga": "GA068c",
+          "raw_id": "GA068c",
+          "label": "유럽 순회 공개 강연 (1906–1911) (4권) (GA068c)",
+          "done": false
+        },
+        {
+          "ga": "GA068d",
+          "raw_id": "GA068d",
+          "label": "유럽 순회 공개 강연 (1906–1911) (4권) (GA068d)",
+          "done": false
+        },
+        {
+          "ga": "GA069a",
+          "raw_id": "GA069a",
+          "label": "유럽 순회 공개 강연 (1910–1914) (5권) (GA069a)",
+          "done": false
+        },
+        {
+          "ga": "GA069b",
+          "raw_id": "GA069b",
+          "label": "유럽 순회 공개 강연 (1910–1914) (5권) (GA069b)",
+          "done": false
+        },
+        {
+          "ga": "GA069c",
+          "raw_id": "GA069c",
+          "label": "유럽 순회 공개 강연 (1910–1914) (5권) (GA069c)",
+          "done": false
+        },
+        {
+          "ga": "GA069d",
+          "raw_id": "GA069d",
+          "label": "유럽 순회 공개 강연 (1910–1914) (5권) (GA069d)",
+          "done": false
+        },
+        {
+          "ga": "GA069e",
+          "raw_id": "GA069e",
+          "label": "유럽 순회 공개 강연 (1910–1914) (5권) (GA069e)",
+          "done": false
+        },
+        {
+          "ga": "GA070a",
+          "raw_id": "GA070a",
+          "label": "제1차 세계대전기 공개 강연 (4권) (GA070a)",
+          "done": false
+        },
+        {
+          "ga": "GA070b",
+          "raw_id": "GA070b",
+          "label": "제1차 세계대전기 공개 강연 (4권) (GA070b)",
+          "done": false
+        },
+        {
+          "ga": "GA071a",
+          "raw_id": "GA071a",
+          "label": "제1차 세계대전기 공개 강연 (4권) (GA071a)",
+          "done": false
+        },
+        {
+          "ga": "GA071b",
+          "raw_id": "GA071b",
+          "label": "제1차 세계대전기 공개 강연 (4권) (GA071b)",
+          "done": false
+        },
+        {
+          "ga": "GA072",
+          "raw_id": "GA072",
+          "label": "자유와 정신적 삶 (1917–1918)",
+          "done": false
+        },
+        {
+          "ga": "GA073",
+          "raw_id": "GA073",
+          "label": "자연과학과 정신과학 (1917–1920, 2권) (GA073)",
+          "done": false
+        },
+        {
+          "ga": "GA073a",
+          "raw_id": "GA073a",
+          "label": "자연과학과 정신과학 (1917–1920, 2권) (GA073a)",
+          "done": false
+        },
+        {
+          "ga": "GA074",
+          "raw_id": "GA074",
+          "label": "토마스 아퀴나스의 철학 (1920)",
+          "done": false
+        },
+        {
+          "ga": "GA075",
+          "raw_id": "GA075",
+          "label": "인지학의 철학적 기초 (1920)",
+          "done": false
+        },
+        {
+          "ga": "GA076",
+          "raw_id": "GA076",
+          "label": "인지학의 학문적 정당성 (1921)",
+          "done": false
+        },
+        {
+          "ga": "GA077a",
+          "raw_id": "GA077a",
+          "label": "다름슈타트 대학 강좌 (1921, 2권) (GA077a)",
+          "done": false
+        },
+        {
+          "ga": "GA077b",
+          "raw_id": "GA077b",
+          "label": "다름슈타트 대학 강좌 (1921, 2권) (GA077b)",
+          "done": false
+        },
+        {
+          "ga": "GA078",
+          "raw_id": "GA078",
+          "label": "인지학과 학문 (1921)",
+          "done": false
+        },
+        {
+          "ga": "GA079",
+          "raw_id": "GA079",
+          "label": "현대 정신생활과 인지학 (1921)",
+          "done": false
+        },
+        {
+          "ga": "GA080a",
+          "raw_id": "GA080a",
+          "label": "독일·유럽 순회 공개 강연 (1921–1922) (3권) (GA080a)",
+          "done": false
+        },
+        {
+          "ga": "GA080b",
+          "raw_id": "GA080b",
+          "label": "독일·유럽 순회 공개 강연 (1921–1922) (3권) (GA080b)",
+          "done": false
+        },
+        {
+          "ga": "GA080c",
+          "raw_id": "GA080c",
+          "label": "독일·유럽 순회 공개 강연 (1921–1922) (3권) (GA080c)",
+          "done": false
+        },
+        {
+          "ga": "GA081",
+          "raw_id": "GA081",
+          "label": "인지학과 현대 학문 (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA082",
+          "raw_id": "GA082",
+          "label": "인지학이 현대인에게 주는 의미 (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA083",
+          "raw_id": "GA083",
+          "label": "서방과 동방의 정신생활 (빈 회의) (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA084",
+          "raw_id": "GA084",
+          "label": "인지학의 본질 (1923)",
+          "done": false
+        },
+        {
+          "ga": "GA085",
+          "raw_id": "GA085",
+          "label": "인간 인식과 세계 인식 (1923)",
+          "done": false
+        },
+        {
+          "ga": "GA087",
+          "raw_id": "GA087",
+          "label": "인지학 공개 강연 모음",
+          "done": false
+        }
+      ],
+      "total": 49,
+      "done_count": 0
+    },
+    {
+      "num": 4,
+      "id": "rosicrucian",
+      "title": "장미십자회 · 비의학 · 프리메이슨",
+      "desc": "장미십자회 전통, 성전 기사단, 비의적 수행, 밀교적 그리스도교",
+      "items": [
+        {
+          "ga": "GA093",
+          "raw_id": "GA093",
+          "label": "성전 기사단 전설과 황금 전설 (1904–1906) · 프리메이슨·솔로몬 성전·장미십자회 비의",
+          "done": true
+        },
+        {
+          "ga": "GA093a",
+          "raw_id": "GA093a",
+          "label": "비의학의 기초 (Grundelemente der Esoterik) (1905) · 장미십자회·비의학 입문",
+          "done": false
+        },
+        {
+          "ga": "GA099",
+          "raw_id": "GA099",
+          "label": "장미십자회의 신지학 (1907)",
+          "done": true
+        },
+        {
+          "ga": "GA109",
+          "raw_id": "GA109",
+          "label": "영적 경제의 원리 · 장미십자회의 비의 (1909)",
+          "done": true
+        },
+        {
+          "ga": "GA130",
+          "raw_id": "GA130",
+          "label": "밀교적 그리스도교와 인류의 영적 지도 (1911–1912)",
+          "done": true
+        },
+        {
+          "ga": "GA245",
+          "raw_id": "GuidEsot.index.html",
+          "label": "비의적 수행을 위한 지침 (Guidance in Esoteric Training) (1904–1924)",
+          "done": false
+        }
+      ],
+      "total": 6,
+      "done_count": 4
+    },
+    {
+      "num": 5,
+      "id": "cosmology",
+      "title": "초기 신지학 · 우주 진화 · 천사론",
+      "desc": "우주·지구 진화, 영적 위계(천사론), 고대 밀의와 신화",
+      "items": [
+        {
+          "ga": "GA088",
+          "raw_id": "GA088",
+          "label": "인간의 내면과 영혼의 삶 (1903–1904)",
+          "done": false
+        },
+        {
+          "ga": "GA089",
+          "raw_id": "GA089",
+          "label": "의식, 생명, 형태 (1903–1905)",
+          "done": false
+        },
+        {
+          "ga": "GA090a",
+          "raw_id": "GA090a",
+          "label": "자기 인식과 세계 인식 (1903–1906, 3권) (GA090a)",
+          "done": false
+        },
+        {
+          "ga": "GA090b",
+          "raw_id": "GA090b",
+          "label": "자기 인식과 세계 인식 (1903–1906, 3권) (GA090b)",
+          "done": false
+        },
+        {
+          "ga": "GA090c",
+          "raw_id": "GA090c",
+          "label": "자기 인식과 세계 인식 (1903–1906, 3권) (GA090c)",
+          "done": false
+        },
+        {
+          "ga": "GA091",
+          "raw_id": "GA091",
+          "label": "세계와 인간의 진화 (1904–1905)",
+          "done": false
+        },
+        {
+          "ga": "GA092",
+          "raw_id": "GA092",
+          "label": "오컬트 진리들: 신화·전설·인류의 영적 진화 (1904–1905)",
+          "done": false
+        },
+        {
+          "ga": "GA094",
+          "raw_id": "GA094",
+          "label": "신지학 우주론 (1906)",
+          "done": false
+        },
+        {
+          "ga": "GA095",
+          "raw_id": "GA095",
+          "label": "신지학의 관문에서 (1906)",
+          "done": false
+        },
+        {
+          "ga": "GA096",
+          "raw_id": "GA096",
+          "label": "초감각적 인식의 원천 (1906–1907)",
+          "done": false
+        },
+        {
+          "ga": "GA097",
+          "raw_id": "GA097",
+          "label": "그리스도교적 신비 (1906–1907)",
+          "done": false
+        },
+        {
+          "ga": "GA098",
+          "raw_id": "GA098",
+          "label": "자연과 영적 존재들 (1907–1908)",
+          "done": false
+        },
+        {
+          "ga": "GA101",
+          "raw_id": "GA101",
+          "label": "신화와 전설 속의 비의적 진리 (1907)",
+          "done": false
+        },
+        {
+          "ga": "GA102",
+          "raw_id": "GA102",
+          "label": "영계의 영향과 인간의 진화 (1907–1908)",
+          "done": false
+        },
+        {
+          "ga": "GA105",
+          "raw_id": "GA105",
+          "label": "우주, 지구, 그리고 인간 (1908)",
+          "done": false
+        },
+        {
+          "ga": "GA106",
+          "raw_id": "GA106",
+          "label": "이집트 신화와 밀의 (1908)",
+          "done": false
+        },
+        {
+          "ga": "GA107",
+          "raw_id": "GA107",
+          "label": "영적 과학의 관점에서 본 인간의 본질 (1908–1909)",
+          "done": false
+        },
+        {
+          "ga": "GA108",
+          "raw_id": "GA108",
+          "label": "인간의 영적 진화와 카르마 (1908–1909)",
+          "done": false
+        },
+        {
+          "ga": "GA110",
+          "raw_id": "GA110",
+          "label": "영적 위계와 물리적 세계에서의 그 반영 (1909) — 천사론 대표작",
+          "done": false
+        },
+        {
+          "ga": "GA111",
+          "raw_id": "GA111",
+          "label": "동방과 서방의 영적 흐름 (1909)",
+          "done": false
+        },
+        {
+          "ga": "GA115",
+          "raw_id": "GA115",
+          "label": "인지학 · 심리학 · 영지학 (1909–1911)",
+          "done": false
+        },
+        {
+          "ga": "GA116",
+          "raw_id": "GA116",
+          "label": "그리스도 충동과 자아의식의 발전 (1909–1910)",
+          "done": false
+        },
+        {
+          "ga": "GA121",
+          "raw_id": "GA121",
+          "label": "민족 영혼들의 사명 (1910) — 대천사·민족혼",
+          "done": false
+        },
+        {
+          "ga": "GA122",
+          "raw_id": "GA122",
+          "label": "창세기의 비밀 (우주 창조 7일) (1910)",
+          "done": false
+        },
+        {
+          "ga": "GA126",
+          "raw_id": "GA126",
+          "label": "오컬트 역사 (1910–1911)",
+          "done": false
+        },
+        {
+          "ga": "GA127",
+          "raw_id": "GA127",
+          "label": "신지학에서 인지학으로 (1911)",
+          "done": false
+        },
+        {
+          "ga": "GA128",
+          "raw_id": "GA128",
+          "label": "오컬트 생리학 (1911)",
+          "done": false
+        },
+        {
+          "ga": "GA129",
+          "raw_id": "GA129",
+          "label": "우주의 경이, 영혼의 시련, 정신의 계시 (1911)",
+          "done": false
+        }
+      ],
+      "total": 28,
+      "done_count": 0
+    },
+    {
+      "num": 6,
+      "id": "christology",
+      "title": "복음서 · 그리스도학 · 사제 강연",
+      "desc": "4복음서·요한계시록·제5복음서 강해 및 기독교 공동체 사제 강연",
+      "items": [
+        {
+          "ga": "GA100",
+          "raw_id": "GA100",
+          "label": "인류와 그리스도 — 요한복음 서설 (1907)",
+          "done": false
+        },
+        {
+          "ga": "GA103",
+          "raw_id": "GA103",
+          "label": "요한복음 (1908)",
+          "done": false
+        },
+        {
+          "ga": "GA104",
+          "raw_id": "GA104",
+          "label": "요한계시록 (1908, 2권) (GA104)",
+          "done": false
+        },
+        {
+          "ga": "GA104a",
+          "raw_id": "GA104a",
+          "label": "요한계시록 (1908, 2권) (GA104a)",
+          "done": false
+        },
+        {
+          "ga": "GA112",
+          "raw_id": "GA112",
+          "label": "요한복음과 세 공관복음서의 관계 (1909)",
+          "done": false
+        },
+        {
+          "ga": "GA113",
+          "raw_id": "GA113",
+          "label": "동방과 서방의 빛 속에서 본 그리스도 (1909)",
+          "done": false
+        },
+        {
+          "ga": "GA114",
+          "raw_id": "GA114",
+          "label": "누가복음 (1909)",
+          "done": false
+        },
+        {
+          "ga": "GA117",
+          "raw_id": "GA117",
+          "label": "그리스도 사건의 심층적 비밀 (1909, 2권) (GA117)",
+          "done": false
+        },
+        {
+          "ga": "GA117a",
+          "raw_id": "GA117a",
+          "label": "그리스도 사건의 심층적 비밀 (1909, 2권) (GA117a)",
+          "done": false
+        },
+        {
+          "ga": "GA118",
+          "raw_id": "GA118",
+          "label": "에테르계에서의 그리스도 재림 (1910)",
+          "done": false
+        },
+        {
+          "ga": "GA119",
+          "raw_id": "GA119",
+          "label": "대우주와 소우주 (1910)",
+          "done": false
+        },
+        {
+          "ga": "GA123",
+          "raw_id": "GA123",
+          "label": "마태복음 (1910)",
+          "done": false
+        },
+        {
+          "ga": "GA124",
+          "raw_id": "GA124",
+          "label": "성배와 골고다의 신비 (1910–1911)",
+          "done": false
+        },
+        {
+          "ga": "GA125",
+          "raw_id": "GA125",
+          "label": "예수에서 그리스도로 (1911)",
+          "done": false
+        },
+        {
+          "ga": "GA131",
+          "raw_id": "GA131",
+          "label": "예수에서 그리스도로 (카를스루에) (1911)",
+          "done": false
+        },
+        {
+          "ga": "GA139",
+          "raw_id": "GA139",
+          "label": "마가복음 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA148",
+          "raw_id": "GA148",
+          "label": "제5복음서 (아카샤 연대기에서) (1913–1914)",
+          "done": false
+        },
+        {
+          "ga": "GA342",
+          "raw_id": "GA342",
+          "label": "기독교 공동체 사제 강연 시리즈 (1921–1924, 5권: GA342, GA343, GA344, GA345, GA346 요한계시록과 사제의 활동) (GA342)",
+          "done": false
+        },
+        {
+          "ga": "GA346",
+          "raw_id": "GA346",
+          "label": "기독교 공동체 사제 강연 시리즈 (1921–1924, 5권: GA342, GA343, GA344, GA345, GA346 요한계시록과 사제의 활동) (GA346)",
+          "done": false
+        },
+        {
+          "ga": "GA343",
+          "raw_id": "GA343",
+          "label": "기독교 공동체 사제 강연 시리즈 (1921–1924, 5권: GA342, GA343, GA344, GA345, GA346 요한계시록과 사제의 활동) (GA343)",
+          "done": false
+        },
+        {
+          "ga": "GA344",
+          "raw_id": "GA344",
+          "label": "기독교 공동체 사제 강연 시리즈 (1921–1924, 5권: GA342, GA343, GA344, GA345, GA346 요한계시록과 사제의 활동) (GA344)",
+          "done": false
+        },
+        {
+          "ga": "GA345",
+          "raw_id": "GA345",
+          "label": "기독교 공동체 사제 강연 시리즈 (1921–1924, 5권: GA342, GA343, GA344, GA345, GA346 요한계시록과 사제의 활동) (GA345)",
+          "done": false
+        }
+      ],
+      "total": 22,
+      "done_count": 0
+    },
+    {
+      "num": 7,
+      "id": "karma",
+      "title": "카르마 · 환생 · 사후 세계 · 역사",
+      "desc": "카르마 대강좌, 사후 세계, 영적 탐구, 역사적 증상학",
+      "items": [
+        {
+          "ga": "GA120",
+          "raw_id": "GA120",
+          "label": "카르마의 현현 (1910) — 카르마 입문 대표작",
+          "done": false
+        },
+        {
+          "ga": "GA135",
+          "raw_id": "GA135",
+          "label": "환생과 카르마 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA235",
+          "raw_id": "GA235",
+          "label": "카르마적 관계에 관한 비의적 고찰 (전 6권) (1924) — 카르마 대강좌 (GA235)",
+          "done": false
+        },
+        {
+          "ga": "GA236",
+          "raw_id": "GA236",
+          "label": "카르마적 관계에 관한 비의적 고찰 (전 6권) (1924) — 카르마 대강좌 (GA236)",
+          "done": false
+        },
+        {
+          "ga": "GA237",
+          "raw_id": "GA237",
+          "label": "카르마적 관계에 관한 비의적 고찰 (전 6권) (1924) — 카르마 대강좌 (GA237)",
+          "done": false
+        },
+        {
+          "ga": "GA238",
+          "raw_id": "GA238",
+          "label": "카르마적 관계에 관한 비의적 고찰 (전 6권) (1924) — 카르마 대강좌 (GA238)",
+          "done": false
+        },
+        {
+          "ga": "GA239",
+          "raw_id": "GA239",
+          "label": "카르마적 관계에 관한 비의적 고찰 (전 6권) (1924) — 카르마 대강좌 (GA239)",
+          "done": false
+        },
+        {
+          "ga": "GA240",
+          "raw_id": "GA240",
+          "label": "카르마적 관계에 관한 비의적 고찰 (전 6권) (1924) — 카르마 대강좌 (GA240)",
+          "done": false
+        },
+        {
+          "ga": "GA243",
+          "raw_id": "GA243",
+          "label": "인지학 운동과 카르마 (1924)",
+          "done": false
+        },
+        {
+          "ga": "GA244",
+          "raw_id": "GA244",
+          "label": "영적 탐구와 카르마 (1924)",
+          "done": false
+        },
+        {
+          "ga": "GA140",
+          "raw_id": "GA140",
+          "label": "죽음과 새로운 탄생 사이의 삶 (1912–1913)",
+          "done": false
+        },
+        {
+          "ga": "GA141",
+          "raw_id": "GA141",
+          "label": "죽음과 부활 사이의 삶 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA153",
+          "raw_id": "GA153",
+          "label": "죽음의 문턱을 넘은 영혼들과의 연결 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA154",
+          "raw_id": "GA154",
+          "label": "죽음 이후의 삶 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA157",
+          "raw_id": "GA157",
+          "label": "운명 형성과 죽음 이후의 삶 (1914–1915, 2권) (GA157)",
+          "done": false
+        },
+        {
+          "ga": "GA157a",
+          "raw_id": "GA157a",
+          "label": "운명 형성과 죽음 이후의 삶 (1914–1915, 2권) (GA157a)",
+          "done": false
+        },
+        {
+          "ga": "GA159",
+          "raw_id": "GA159",
+          "label": "죽음과 삶의 비밀 (1915)",
+          "done": false
+        },
+        {
+          "ga": "GA161",
+          "raw_id": "GA161",
+          "label": "삶과 죽음의 영적 연결 (1915)",
+          "done": false
+        },
+        {
+          "ga": "GA168",
+          "raw_id": "GA168",
+          "label": "산 자와 죽은 자의 관계 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA174a",
+          "raw_id": "GA174a",
+          "label": "시대의 카르마와 영계 (1916–1917, 2권) (GA174a)",
+          "done": false
+        },
+        {
+          "ga": "GA174b",
+          "raw_id": "GA174b",
+          "label": "시대의 카르마와 영계 (1916–1917, 2권) (GA174b)",
+          "done": false
+        },
+        {
+          "ga": "GA181",
+          "raw_id": "GA181",
+          "label": "지상의 죽음과 우주의 삶 (1918)",
+          "done": false
+        },
+        {
+          "ga": "GA182",
+          "raw_id": "GA182",
+          "label": "죽음은 삶의 전환 (1918)",
+          "done": false
+        },
+        {
+          "ga": "GA218",
+          "raw_id": "GA218",
+          "label": "인간 영혼과 우주의 영적 연결 (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA246",
+          "raw_id": "GA246",
+          "label": "영계 인식과 수행",
+          "done": false
+        },
+        {
+          "ga": "GA132",
+          "raw_id": "GA132",
+          "label": "인간 영혼의 진화 (1911)",
+          "done": false
+        },
+        {
+          "ga": "GA133",
+          "raw_id": "GA133",
+          "label": "지상의 존재와 우주의 존재 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA134",
+          "raw_id": "GA134",
+          "label": "인간 본질과 영계 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA136",
+          "raw_id": "GA136",
+          "label": "영적 존재들과 천체 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA137",
+          "raw_id": "GA137",
+          "label": "인간과 영계의 관계 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA138",
+          "raw_id": "GA138",
+          "label": "비의적 입문의 길 (1912)",
+          "done": false
+        },
+        {
+          "ga": "GA142",
+          "raw_id": "GA142",
+          "label": "바가바드기타와 바울 서신 (1912–1913)",
+          "done": false
+        },
+        {
+          "ga": "GA143",
+          "raw_id": "GA143",
+          "label": "인간 영혼의 경험 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA144",
+          "raw_id": "GA144",
+          "label": "성배의 신비 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA145",
+          "raw_id": "GA145",
+          "label": "영계의 인간 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA146",
+          "raw_id": "GA146",
+          "label": "바가바드기타의 비의적 기초 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA147",
+          "raw_id": "GA147",
+          "label": "성경 창세기와 영적 진화 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA149",
+          "raw_id": "GA149",
+          "label": "그리스도와 영계 (1913)",
+          "done": false
+        },
+        {
+          "ga": "GA150",
+          "raw_id": "GA150",
+          "label": "인간 영혼의 우주적 기원 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA151",
+          "raw_id": "GA151",
+          "label": "인간과 우주 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA152",
+          "raw_id": "GA152",
+          "label": "그리스도 사건의 예비 단계 (1913–1914)",
+          "done": false
+        },
+        {
+          "ga": "GA155",
+          "raw_id": "GA155",
+          "label": "그리스도와 인간 영혼 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA156",
+          "raw_id": "GA156",
+          "label": "오컬트 독해와 오컬트 청취 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA158",
+          "raw_id": "GA158",
+          "label": "인간과 영계의 연결 (1914)",
+          "done": false
+        },
+        {
+          "ga": "GA162",
+          "raw_id": "GA162",
+          "label": "예술과 영적 과학 (1915)",
+          "done": false
+        },
+        {
+          "ga": "GA163",
+          "raw_id": "GA163",
+          "label": "우연, 필연, 섭리 (1915)",
+          "done": false
+        },
+        {
+          "ga": "GA164",
+          "raw_id": "GA164",
+          "label": "인지학의 가치 (1915)",
+          "done": false
+        },
+        {
+          "ga": "GA165",
+          "raw_id": "GA165",
+          "label": "세계와 인간의 영적 통합 (1915–1916)",
+          "done": false
+        },
+        {
+          "ga": "GA166",
+          "raw_id": "GA166",
+          "label": "필연과 자유 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA167",
+          "raw_id": "GA167",
+          "label": "현재와 과거의 인간 정신 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA169",
+          "raw_id": "GA169",
+          "label": "세계 존재와 자아 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA170",
+          "raw_id": "GA170",
+          "label": "인간의 수수께끼 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA171",
+          "raw_id": "GA171",
+          "label": "영적 진화의 내적 충동 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA172",
+          "raw_id": "GA172",
+          "label": "현재의 카르마 (1916)",
+          "done": false
+        },
+        {
+          "ga": "GA173a",
+          "raw_id": "GA173a",
+          "label": "시대사적 고찰 (1916–1917) (3권) (GA173a)",
+          "done": false
+        },
+        {
+          "ga": "GA173b",
+          "raw_id": "GA173b",
+          "label": "시대사적 고찰 (1916–1917) (3권) (GA173b)",
+          "done": false
+        },
+        {
+          "ga": "GA173c",
+          "raw_id": "GA173c",
+          "label": "시대사적 고찰 (1916–1917) (3권) (GA173c)",
+          "done": false
+        },
+        {
+          "ga": "GA175",
+          "raw_id": "GA175",
+          "label": "제1차 세계대전기 역사·영적 배경 강연 (6권: GA175, GA176, GA177, GA178, GA179, GA180) (GA175)",
+          "done": false
+        },
+        {
+          "ga": "GA180",
+          "raw_id": "GA180",
+          "label": "제1차 세계대전기 역사·영적 배경 강연 (6권: GA175, GA176, GA177, GA178, GA179, GA180) (GA180)",
+          "done": false
+        },
+        {
+          "ga": "GA176",
+          "raw_id": "GA176",
+          "label": "제1차 세계대전기 역사·영적 배경 강연 (6권: GA175, GA176, GA177, GA178, GA179, GA180) (GA176)",
+          "done": false
+        },
+        {
+          "ga": "GA177",
+          "raw_id": "GA177",
+          "label": "제1차 세계대전기 역사·영적 배경 강연 (6권: GA175, GA176, GA177, GA178, GA179, GA180) (GA177)",
+          "done": false
+        },
+        {
+          "ga": "GA178",
+          "raw_id": "GA178",
+          "label": "제1차 세계대전기 역사·영적 배경 강연 (6권: GA175, GA176, GA177, GA178, GA179, GA180) (GA178)",
+          "done": false
+        },
+        {
+          "ga": "GA179",
+          "raw_id": "GA179",
+          "label": "제1차 세계대전기 역사·영적 배경 강연 (6권: GA175, GA176, GA177, GA178, GA179, GA180) (GA179)",
+          "done": false
+        },
+        {
+          "ga": "GA183",
+          "raw_id": "GA183",
+          "label": "역사적 증상학 (Geschichtliche Symptomatologie) (4권: GA183, GA184, GA185, GA185a) (GA183)",
+          "done": false
+        },
+        {
+          "ga": "GA185a",
+          "raw_id": "GA185a",
+          "label": "역사적 증상학 (Geschichtliche Symptomatologie) (4권: GA183, GA184, GA185, GA185a) (GA185a)",
+          "done": false
+        },
+        {
+          "ga": "GA184",
+          "raw_id": "GA184",
+          "label": "역사적 증상학 (Geschichtliche Symptomatologie) (4권: GA183, GA184, GA185, GA185a) (GA184)",
+          "done": false
+        },
+        {
+          "ga": "GA185",
+          "raw_id": "GA185",
+          "label": "역사적 증상학 (Geschichtliche Symptomatologie) (4권: GA183, GA184, GA185, GA185a) (GA185)",
+          "done": false
+        },
+        {
+          "ga": "GA186",
+          "raw_id": "GA186",
+          "label": "사회적 전환기와 영적 배경 (6권: GA186, GA187, GA188, GA189, GA190, GA191) (GA186)",
+          "done": false
+        },
+        {
+          "ga": "GA191",
+          "raw_id": "GA191",
+          "label": "사회적 전환기와 영적 배경 (6권: GA186, GA187, GA188, GA189, GA190, GA191) (GA191)",
+          "done": false
+        },
+        {
+          "ga": "GA187",
+          "raw_id": "GA187",
+          "label": "사회적 전환기와 영적 배경 (6권: GA186, GA187, GA188, GA189, GA190, GA191) (GA187)",
+          "done": false
+        },
+        {
+          "ga": "GA188",
+          "raw_id": "GA188",
+          "label": "사회적 전환기와 영적 배경 (6권: GA186, GA187, GA188, GA189, GA190, GA191) (GA188)",
+          "done": false
+        },
+        {
+          "ga": "GA189",
+          "raw_id": "GA189",
+          "label": "사회적 전환기와 영적 배경 (6권: GA186, GA187, GA188, GA189, GA190, GA191) (GA189)",
+          "done": false
+        },
+        {
+          "ga": "GA190",
+          "raw_id": "GA190",
+          "label": "사회적 전환기와 영적 배경 (6권: GA186, GA187, GA188, GA189, GA190, GA191) (GA190)",
+          "done": false
+        },
+        {
+          "ga": "GA192",
+          "raw_id": "GA192",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA192)",
+          "done": false
+        },
+        {
+          "ga": "GA199",
+          "raw_id": "GA199",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA199)",
+          "done": false
+        },
+        {
+          "ga": "GA193",
+          "raw_id": "GA193",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA193)",
+          "done": false
+        },
+        {
+          "ga": "GA194",
+          "raw_id": "GA194",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA194)",
+          "done": false
+        },
+        {
+          "ga": "GA195",
+          "raw_id": "GA195",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA195)",
+          "done": false
+        },
+        {
+          "ga": "GA196",
+          "raw_id": "GA196",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA196)",
+          "done": false
+        },
+        {
+          "ga": "GA197",
+          "raw_id": "GA197",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA197)",
+          "done": false
+        },
+        {
+          "ga": "GA198",
+          "raw_id": "GA198",
+          "label": "루치퍼와 아리만의 작용, 정신적 전환 (8권: GA192, GA193, GA194, GA195, GA196, GA197, GA198, GA199) (GA198)",
+          "done": false
+        },
+        {
+          "ga": "GA200",
+          "raw_id": "GA200",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA200)",
+          "done": false
+        },
+        {
+          "ga": "GA217a",
+          "raw_id": "GA217a",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA217a)",
+          "done": false
+        },
+        {
+          "ga": "GA201",
+          "raw_id": "GA201",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA201)",
+          "done": false
+        },
+        {
+          "ga": "GA202",
+          "raw_id": "GA202",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA202)",
+          "done": false
+        },
+        {
+          "ga": "GA203",
+          "raw_id": "GA203",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA203)",
+          "done": false
+        },
+        {
+          "ga": "GA204",
+          "raw_id": "GA204",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA204)",
+          "done": false
+        },
+        {
+          "ga": "GA205",
+          "raw_id": "GA205",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA205)",
+          "done": false
+        },
+        {
+          "ga": "GA206",
+          "raw_id": "GA206",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA206)",
+          "done": false
+        },
+        {
+          "ga": "GA207",
+          "raw_id": "GA207",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA207)",
+          "done": false
+        },
+        {
+          "ga": "GA208",
+          "raw_id": "GA208",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA208)",
+          "done": false
+        },
+        {
+          "ga": "GA209",
+          "raw_id": "GA209",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA209)",
+          "done": false
+        },
+        {
+          "ga": "GA210",
+          "raw_id": "GA210",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA210)",
+          "done": false
+        },
+        {
+          "ga": "GA211",
+          "raw_id": "GA211",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA211)",
+          "done": false
+        },
+        {
+          "ga": "GA212",
+          "raw_id": "GA212",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA212)",
+          "done": false
+        },
+        {
+          "ga": "GA213",
+          "raw_id": "GA213",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA213)",
+          "done": false
+        },
+        {
+          "ga": "GA214",
+          "raw_id": "GA214",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA214)",
+          "done": false
+        },
+        {
+          "ga": "GA215",
+          "raw_id": "GA215",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA215)",
+          "done": false
+        },
+        {
+          "ga": "GA216",
+          "raw_id": "GA216",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA216)",
+          "done": false
+        },
+        {
+          "ga": "GA217",
+          "raw_id": "GA217",
+          "label": "후기 우주론·인간학·별자리·자연의 영들 (19권: GA200, GA201, GA202, GA203, GA204, GA205, GA206, GA207, GA208, GA209, GA210, GA211, GA212, GA213, GA214, GA215, GA216, GA217, GA217a) (GA217)",
+          "done": false
+        },
+        {
+          "ga": "GA219",
+          "raw_id": "GA219",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA219)",
+          "done": false
+        },
+        {
+          "ga": "GA234",
+          "raw_id": "GA234",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA234)",
+          "done": false
+        },
+        {
+          "ga": "GA220",
+          "raw_id": "GA220",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA220)",
+          "done": false
+        },
+        {
+          "ga": "GA221",
+          "raw_id": "GA221",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA221)",
+          "done": false
+        },
+        {
+          "ga": "GA222",
+          "raw_id": "GA222",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA222)",
+          "done": false
+        },
+        {
+          "ga": "GA223",
+          "raw_id": "GA223",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA223)",
+          "done": false
+        },
+        {
+          "ga": "GA224",
+          "raw_id": "GA224",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA224)",
+          "done": false
+        },
+        {
+          "ga": "GA225",
+          "raw_id": "GA225",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA225)",
+          "done": false
+        },
+        {
+          "ga": "GA226",
+          "raw_id": "GA226",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA226)",
+          "done": false
+        },
+        {
+          "ga": "GA227",
+          "raw_id": "GA227",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA227)",
+          "done": false
+        },
+        {
+          "ga": "GA228",
+          "raw_id": "GA228",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA228)",
+          "done": false
+        },
+        {
+          "ga": "GA229",
+          "raw_id": "GA229",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA229)",
+          "done": false
+        },
+        {
+          "ga": "GA230",
+          "raw_id": "GA230",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA230)",
+          "done": false
+        },
+        {
+          "ga": "GA231",
+          "raw_id": "GA231",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA231)",
+          "done": false
+        },
+        {
+          "ga": "GA232",
+          "raw_id": "GA232",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA232)",
+          "done": false
+        },
+        {
+          "ga": "GA233",
+          "raw_id": "GA233",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA233)",
+          "done": false
+        },
+        {
+          "ga": "GA233a",
+          "raw_id": "GA233a",
+          "label": "사계절 축제(미카엘·성탄·부활·성요한), 자연의 정령, 12감각, 우주와 인간 (17권: GA219, GA220, GA221, GA222, GA223, GA224, GA225, GA226, GA227, GA228, GA229, GA230, GA231, GA232, GA233, GA233a, GA234) (GA233a)",
+          "done": false
+        }
+      ],
+      "total": 117,
+      "done_count": 0
+    },
+    {
+      "num": 8,
+      "id": "society",
+      "title": "인지학회 역사 · 비의학교(1급반)",
+      "desc": "인지학회 운영, 성탄총회, 비의학교 제1급반 만트라 강연",
+      "items": [
+        {
+          "ga": "GA250",
+          "raw_id": "GA250",
+          "label": "인지학회 초기 역사 및 조직 강연 (6권: GA250, GA251, GA252, GA253, GA254, GA255b) (GA250)",
+          "done": false
+        },
+        {
+          "ga": "GA255b",
+          "raw_id": "GA255b",
+          "label": "인지학회 초기 역사 및 조직 강연 (6권: GA250, GA251, GA252, GA253, GA254, GA255b) (GA255b)",
+          "done": false
+        },
+        {
+          "ga": "GA251",
+          "raw_id": "GA251",
+          "label": "인지학회 초기 역사 및 조직 강연 (6권: GA250, GA251, GA252, GA253, GA254, GA255b) (GA251)",
+          "done": false
+        },
+        {
+          "ga": "GA252",
+          "raw_id": "GA252",
+          "label": "인지학회 초기 역사 및 조직 강연 (6권: GA250, GA251, GA252, GA253, GA254, GA255b) (GA252)",
+          "done": false
+        },
+        {
+          "ga": "GA253",
+          "raw_id": "GA253",
+          "label": "인지학회 초기 역사 및 조직 강연 (6권: GA250, GA251, GA252, GA253, GA254, GA255b) (GA253)",
+          "done": false
+        },
+        {
+          "ga": "GA254",
+          "raw_id": "GA254",
+          "label": "인지학회 초기 역사 및 조직 강연 (6권: GA250, GA251, GA252, GA253, GA254, GA255b) (GA254)",
+          "done": false
+        },
+        {
+          "ga": "GA257",
+          "raw_id": "GA257",
+          "label": "인지학회 재건과 성탄총회 (1923) (5권: GA257, GA258, GA259, GA260, GA260a) (GA257)",
+          "done": false
+        },
+        {
+          "ga": "GA260a",
+          "raw_id": "GA260a",
+          "label": "인지학회 재건과 성탄총회 (1923) (5권: GA257, GA258, GA259, GA260, GA260a) (GA260a)",
+          "done": false
+        },
+        {
+          "ga": "GA258",
+          "raw_id": "GA258",
+          "label": "인지학회 재건과 성탄총회 (1923) (5권: GA257, GA258, GA259, GA260, GA260a) (GA258)",
+          "done": false
+        },
+        {
+          "ga": "GA259",
+          "raw_id": "GA259",
+          "label": "인지학회 재건과 성탄총회 (1923) (5권: GA257, GA258, GA259, GA260, GA260a) (GA259)",
+          "done": false
+        },
+        {
+          "ga": "GA260",
+          "raw_id": "GA260",
+          "label": "인지학회 재건과 성탄총회 (1923) (5권: GA257, GA258, GA259, GA260, GA260a) (GA260)",
+          "done": false
+        },
+        {
+          "ga": "GA261",
+          "raw_id": "GA261",
+          "label": "인지학회 내적 삶과 프리메이슨·비의학교 문서 (6권: GA261, GA262, GA263, GA264, GA265, GA265a) (GA261)",
+          "done": false
+        },
+        {
+          "ga": "GA265a",
+          "raw_id": "GA265a",
+          "label": "인지학회 내적 삶과 프리메이슨·비의학교 문서 (6권: GA261, GA262, GA263, GA264, GA265, GA265a) (GA265a)",
+          "done": false
+        },
+        {
+          "ga": "GA262",
+          "raw_id": "GA262",
+          "label": "인지학회 내적 삶과 프리메이슨·비의학교 문서 (6권: GA261, GA262, GA263, GA264, GA265, GA265a) (GA262)",
+          "done": false
+        },
+        {
+          "ga": "GA263",
+          "raw_id": "GA263",
+          "label": "인지학회 내적 삶과 프리메이슨·비의학교 문서 (6권: GA261, GA262, GA263, GA264, GA265, GA265a) (GA263)",
+          "done": false
+        },
+        {
+          "ga": "GA264",
+          "raw_id": "GA264",
+          "label": "인지학회 내적 삶과 프리메이슨·비의학교 문서 (6권: GA261, GA262, GA263, GA264, GA265, GA265a) (GA264)",
+          "done": false
+        },
+        {
+          "ga": "GA265",
+          "raw_id": "GA265",
+          "label": "인지학회 내적 삶과 프리메이슨·비의학교 문서 (6권: GA261, GA262, GA263, GA264, GA265, GA265a) (GA265)",
+          "done": false
+        },
+        {
+          "ga": "GA266I",
+          "raw_id": "GA266I",
+          "label": "비의학교 강연록 (1904–1914) (3권) (GA266I)",
+          "done": false
+        },
+        {
+          "ga": "GA266II",
+          "raw_id": "GA266II",
+          "label": "비의학교 강연록 (1904–1914) (3권) (GA266II)",
+          "done": false
+        },
+        {
+          "ga": "GA266III",
+          "raw_id": "GA266III",
+          "label": "비의학교 강연록 (1904–1914) (3권) (GA266III)",
+          "done": false
+        },
+        {
+          "ga": "GA267",
+          "raw_id": "GA267",
+          "label": "명상·만트라·비의적 수행 문서 (3권) (GA267)",
+          "done": false
+        },
+        {
+          "ga": "GA268",
+          "raw_id": "GA268",
+          "label": "명상·만트라·비의적 수행 문서 (3권) (GA268)",
+          "done": false
+        },
+        {
+          "ga": "GA269",
+          "raw_id": "GA269",
+          "label": "명상·만트라·비의적 수행 문서 (3권) (GA269)",
+          "done": false
+        },
+        {
+          "ga": "GA270",
+          "raw_id": "GA270",
+          "label": "자유 정신과학 대학 비의학교 제1급반 (19개 강의) (1924)",
+          "done": false
+        }
+      ],
+      "total": 24,
+      "done_count": 0
+    },
+    {
+      "num": 9,
+      "id": "eurythmy",
+      "title": "오이리트미 · 예술 · 언어형성 · 건축",
+      "desc": "오이리트미 전집(완결), 언어형성, 색채의 본질, 괴테아눔 건축",
+      "items": [
+        {
+          "ga": "GA271",
+          "raw_id": "GA271",
+          "label": "예술과 예술학 (1888–1921)",
+          "done": false
+        },
+        {
+          "ga": "GA272",
+          "raw_id": "GA272",
+          "label": "괴테아눔 건축과 예술적 충동 (5권: GA272, GA273, GA274, GA275, GA276) (GA272)",
+          "done": false
+        },
+        {
+          "ga": "GA276",
+          "raw_id": "GA276",
+          "label": "괴테아눔 건축과 예술적 충동 (5권: GA272, GA273, GA274, GA275, GA276) (GA276)",
+          "done": false
+        },
+        {
+          "ga": "GA273",
+          "raw_id": "GA273",
+          "label": "괴테아눔 건축과 예술적 충동 (5권: GA272, GA273, GA274, GA275, GA276) (GA273)",
+          "done": false
+        },
+        {
+          "ga": "GA274",
+          "raw_id": "GA274",
+          "label": "괴테아눔 건축과 예술적 충동 (5권: GA272, GA273, GA274, GA275, GA276) (GA274)",
+          "done": false
+        },
+        {
+          "ga": "GA275",
+          "raw_id": "GA275",
+          "label": "괴테아눔 건축과 예술적 충동 (5권: GA272, GA273, GA274, GA275, GA276) (GA275)",
+          "done": false
+        },
+        {
+          "ga": "GA277a",
+          "raw_id": "GA277a",
+          "label": "오이리트미의 기원과 발전 (1912–1918)",
+          "done": true
+        },
+        {
+          "ga": "GA277b",
+          "raw_id": "GA277b",
+          "label": "오이리트미의 기원과 발전 (1918–1920)",
+          "done": true
+        },
+        {
+          "ga": "GA277c",
+          "raw_id": "GA277c",
+          "label": "오이리트미의 기원과 발전 (1920–1922)",
+          "done": true
+        },
+        {
+          "ga": "GA277d",
+          "raw_id": "GA277d",
+          "label": "오이리트미의 기원과 발전 (1923–1925)",
+          "done": true
+        },
+        {
+          "ga": "GA278",
+          "raw_id": "GA278",
+          "label": "보이는 노래로서의 오이리트미 (음향 오이리트미) (1924)",
+          "done": true
+        },
+        {
+          "ga": "GA279",
+          "raw_id": "GA279",
+          "label": "보이는 말로서의 오이리트미 (언어 오이리트미) (1924)",
+          "done": true
+        },
+        {
+          "ga": "GA280",
+          "raw_id": "GA280",
+          "label": "언어형성과 연극예술 (3권) (GA280)",
+          "done": false
+        },
+        {
+          "ga": "GA281",
+          "raw_id": "GA281",
+          "label": "언어형성과 연극예술 (3권) (GA281)",
+          "done": false
+        },
+        {
+          "ga": "GA282",
+          "raw_id": "GA282",
+          "label": "언어형성과 연극예술 (3권) (GA282)",
+          "done": false
+        },
+        {
+          "ga": "GA283",
+          "raw_id": "GA283",
+          "label": "음악의 본질과 음향 체험 (1906–1923)",
+          "done": false
+        },
+        {
+          "ga": "GA284",
+          "raw_id": "GA284",
+          "label": "조형예술·건축·괴테아눔의 길 (5권) (GA284)",
+          "done": false
+        },
+        {
+          "ga": "GA286",
+          "raw_id": "GA286",
+          "label": "조형예술·건축·괴테아눔의 길 (5권) (GA286)",
+          "done": false
+        },
+        {
+          "ga": "GA287",
+          "raw_id": "GA287",
+          "label": "조형예술·건축·괴테아눔의 길 (5권) (GA287)",
+          "done": false
+        },
+        {
+          "ga": "GA288",
+          "raw_id": "GA288",
+          "label": "조형예술·건축·괴테아눔의 길 (5권) (GA288)",
+          "done": false
+        },
+        {
+          "ga": "GA289",
+          "raw_id": "GA289",
+          "label": "조형예술·건축·괴테아눔의 길 (5권) (GA289)",
+          "done": false
+        },
+        {
+          "ga": "GA291",
+          "raw_id": "GA291",
+          "label": "색채의 본질 (1921)",
+          "done": false
+        },
+        {
+          "ga": "GA292",
+          "raw_id": "GA292",
+          "label": "예술사 (회화·조각) (1916–1917)",
+          "done": false
+        }
+      ],
+      "total": 23,
+      "done_count": 6
+    },
+    {
+      "num": 10,
+      "id": "education",
+      "title": "발도르프 교육학",
+      "desc": "발도르프 학교 설립 강좌, 일반인간학, 교사 회의록 (GA 293 ~ 311)",
+      "items": [
+        {
+          "ga": "GA293",
+          "raw_id": "GA293",
+          "label": "교육의 기초로서의 일반인간학 (1919) — 발도르프 핵심 3부작 ①",
+          "done": false
+        },
+        {
+          "ga": "GA294",
+          "raw_id": "GA294",
+          "label": "교육예술: 방법론과 교수법 (1919) — 발도르프 핵심 3부작 ②",
+          "done": false
+        },
+        {
+          "ga": "GA295",
+          "raw_id": "GA295",
+          "label": "교육예술: 세미나 토론과 수업 지도 (1919) — 발도르프 핵심 3부작 ③",
+          "done": false
+        },
+        {
+          "ga": "GA296",
+          "raw_id": "GA296",
+          "label": "교육 문제와 정신과학적 교육학 (5권: GA296, GA297, GA297a, GA298, GA299) (GA296)",
+          "done": false
+        },
+        {
+          "ga": "GA299",
+          "raw_id": "GA299",
+          "label": "교육 문제와 정신과학적 교육학 (5권: GA296, GA297, GA297a, GA298, GA299) (GA299)",
+          "done": false
+        },
+        {
+          "ga": "GA297",
+          "raw_id": "GA297",
+          "label": "교육 문제와 정신과학적 교육학 (5권: GA296, GA297, GA297a, GA298, GA299) (GA297)",
+          "done": false
+        },
+        {
+          "ga": "GA297a",
+          "raw_id": "GA297a",
+          "label": "교육 문제와 정신과학적 교육학 (5권: GA296, GA297, GA297a, GA298, GA299) (GA297a)",
+          "done": false
+        },
+        {
+          "ga": "GA298",
+          "raw_id": "GA298",
+          "label": "교육 문제와 정신과학적 교육학 (5권: GA296, GA297, GA297a, GA298, GA299) (GA298)",
+          "done": false
+        },
+        {
+          "ga": "GA300a",
+          "raw_id": "GA300a",
+          "label": "발도르프 학교 교사 회의록 (전 3권) (1919–1924) (GA300a)",
+          "done": false
+        },
+        {
+          "ga": "GA300b",
+          "raw_id": "GA300b",
+          "label": "발도르프 학교 교사 회의록 (전 3권) (1919–1924) (GA300b)",
+          "done": false
+        },
+        {
+          "ga": "GA300c",
+          "raw_id": "GA300c",
+          "label": "발도르프 학교 교사 회의록 (전 3권) (1919–1924) (GA300c)",
+          "done": false
+        },
+        {
+          "ga": "GA301",
+          "raw_id": "GA301",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA301)",
+          "done": false
+        },
+        {
+          "ga": "GA311",
+          "raw_id": "GA311",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA311)",
+          "done": false
+        },
+        {
+          "ga": "GA302",
+          "raw_id": "GA302",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA302)",
+          "done": false
+        },
+        {
+          "ga": "GA302a",
+          "raw_id": "GA302a",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA302a)",
+          "done": false
+        },
+        {
+          "ga": "GA303",
+          "raw_id": "GA303",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA303)",
+          "done": false
+        },
+        {
+          "ga": "GA304",
+          "raw_id": "GA304",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA304)",
+          "done": false
+        },
+        {
+          "ga": "GA304a",
+          "raw_id": "GA304a",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA304a)",
+          "done": false
+        },
+        {
+          "ga": "GA305",
+          "raw_id": "GA305",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA305)",
+          "done": false
+        },
+        {
+          "ga": "GA306",
+          "raw_id": "GA306",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA306)",
+          "done": false
+        },
+        {
+          "ga": "GA307",
+          "raw_id": "GA307",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA307)",
+          "done": false
+        },
+        {
+          "ga": "GA308",
+          "raw_id": "GA308",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA308)",
+          "done": false
+        },
+        {
+          "ga": "GA309",
+          "raw_id": "GA309",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA309)",
+          "done": false
+        },
+        {
+          "ga": "GA310",
+          "raw_id": "GA310",
+          "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA310)",
+          "done": false
+        }
+      ],
+      "total": 24,
+      "done_count": 0
+    },
+    {
+      "num": 11,
+      "id": "medicine",
+      "title": "인지학 의학 · 치유 오이리트미",
+      "desc": "의학 강좌, 치유 오이리트미, 치유교육학 (GA 312 ~ 319)",
+      "items": [
+        {
+          "ga": "GA312",
+          "raw_id": "GA312",
+          "label": "정신과학과 의학 (제1차 의학 강좌) (1920)",
+          "done": false
+        },
+        {
+          "ga": "GA313",
+          "raw_id": "GA313",
+          "label": "의학의 정신과학적 기초 (제2차 의학 강좌) (1921)",
+          "done": false
+        },
+        {
+          "ga": "GA314",
+          "raw_id": "GA314",
+          "label": "생리학과 치료법 (1920–1924)",
+          "done": false
+        },
+        {
+          "ga": "GA315",
+          "raw_id": "GA315",
+          "label": "치유 오이리트미 (1921)",
+          "done": true
+        },
+        {
+          "ga": "GA316",
+          "raw_id": "GA316",
+          "label": "인지학 의학의 확장 (부활절 강좌) (1924)",
+          "done": false
+        },
+        {
+          "ga": "GA317",
+          "raw_id": "GA317",
+          "label": "치유교육학 강좌 (1924)",
+          "done": false
+        },
+        {
+          "ga": "GA318",
+          "raw_id": "GA318",
+          "label": "목회 의학 (사제와 의사의 협력) (1924)",
+          "done": false
+        },
+        {
+          "ga": "GA319",
+          "raw_id": "GA319",
+          "label": "인지학 인간학과 의학 (1923–1924)",
+          "done": false
+        }
+      ],
+      "total": 8,
+      "done_count": 1
+    },
+    {
+      "num": 12,
+      "id": "science_social",
+      "title": "자연과학 · 농업 · 사회삼원론 · 노동자 강연",
+      "desc": "빛·열·천문학·생명역동농업, 사회삼원론·경제학, 괴테아눔 노동자 강연",
+      "items": [
+        {
+          "ga": "GA320",
+          "raw_id": "GA320",
+          "label": "빛 강좌 (광학·색채·전자기) (1919–1920)",
+          "done": false
+        },
+        {
+          "ga": "GA321",
+          "raw_id": "GA321",
+          "label": "열 강좌 (1920)",
+          "done": false
+        },
+        {
+          "ga": "GA322",
+          "raw_id": "GA322",
+          "label": "자연과학의 한계 (1920)",
+          "done": false
+        },
+        {
+          "ga": "GA323",
+          "raw_id": "GA323",
+          "label": "천문학 강좌 (1921)",
+          "done": false
+        },
+        {
+          "ga": "GA324",
+          "raw_id": "GA324",
+          "label": "자연관찰·수학·실험 (1921, 2권) (GA324)",
+          "done": false
+        },
+        {
+          "ga": "GA324a",
+          "raw_id": "GA324a",
+          "label": "자연관찰·수학·실험 (1921, 2권) (GA324a)",
+          "done": false
+        },
+        {
+          "ga": "GA325",
+          "raw_id": "GA325",
+          "label": "자연과학의 역사적 발전 (1922–1923, 2권) (GA325)",
+          "done": false
+        },
+        {
+          "ga": "GA326",
+          "raw_id": "GA326",
+          "label": "자연과학의 역사적 발전 (1922–1923, 2권) (GA326)",
+          "done": false
+        },
+        {
+          "ga": "GA327",
+          "raw_id": "GA327",
+          "label": "농업 강좌 (생명역동농업/바이오다이나믹 원전) (1924)",
+          "done": false
+        },
+        {
+          "ga": "GA328",
+          "raw_id": "GA328",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA328)",
+          "done": false
+        },
+        {
+          "ga": "GA339",
+          "raw_id": "GA339",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA339)",
+          "done": false
+        },
+        {
+          "ga": "GA329",
+          "raw_id": "GA329",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA329)",
+          "done": false
+        },
+        {
+          "ga": "GA330",
+          "raw_id": "GA330",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA330)",
+          "done": false
+        },
+        {
+          "ga": "GA331",
+          "raw_id": "GA331",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA331)",
+          "done": false
+        },
+        {
+          "ga": "GA331a",
+          "raw_id": "GA331a",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA331a)",
+          "done": false
+        },
+        {
+          "ga": "GA332a",
+          "raw_id": "GA332a",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA332a)",
+          "done": false
+        },
+        {
+          "ga": "GA332b",
+          "raw_id": "GA332b",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA332b)",
+          "done": false
+        },
+        {
+          "ga": "GA333",
+          "raw_id": "GA333",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA333)",
+          "done": false
+        },
+        {
+          "ga": "GA334",
+          "raw_id": "GA334",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA334)",
+          "done": false
+        },
+        {
+          "ga": "GA335",
+          "raw_id": "GA335",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA335)",
+          "done": false
+        },
+        {
+          "ga": "GA336",
+          "raw_id": "GA336",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA336)",
+          "done": false
+        },
+        {
+          "ga": "GA337a",
+          "raw_id": "GA337a",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA337a)",
+          "done": false
+        },
+        {
+          "ga": "GA337b",
+          "raw_id": "GA337b",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA337b)",
+          "done": false
+        },
+        {
+          "ga": "GA338",
+          "raw_id": "GA338",
+          "label": "사회삼원론 강연 및 토론 (15권: GA328, GA329, GA330, GA331, GA331a, GA332a, GA332b, GA333, GA334, GA335, GA336, GA337a, GA337b, GA338, GA339) (GA338)",
+          "done": false
+        },
+        {
+          "ga": "GA340",
+          "raw_id": "GA340",
+          "label": "국민경제학 강좌 (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA341",
+          "raw_id": "GA341",
+          "label": "국민경제학 세미나 (1922)",
+          "done": false
+        },
+        {
+          "ga": "GA347",
+          "raw_id": "GA347",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA347)",
+          "done": false
+        },
+        {
+          "ga": "GA354",
+          "raw_id": "GA354",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA354)",
+          "done": false
+        },
+        {
+          "ga": "GA348",
+          "raw_id": "GA348",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA348)",
+          "done": false
+        },
+        {
+          "ga": "GA349",
+          "raw_id": "GA349",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA349)",
+          "done": false
+        },
+        {
+          "ga": "GA350",
+          "raw_id": "GA350",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA350)",
+          "done": false
+        },
+        {
+          "ga": "GA351",
+          "raw_id": "GA351",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA351)",
+          "done": false
+        },
+        {
+          "ga": "GA352",
+          "raw_id": "GA352",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA352)",
+          "done": false
+        },
+        {
+          "ga": "GA353",
+          "raw_id": "GA353",
+          "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA353)",
+          "done": false
+        }
+      ],
+      "total": 34,
+      "done_count": 0
+    }
+  ]
+}
