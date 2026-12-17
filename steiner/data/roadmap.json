@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 13,
+  "total_done": 14,
   "sections": [
     {
       "num": 1,
@@ -676,13 +676,13 @@
         },
         {
           "ga": "GA245",
-          "raw_id": "GuidEsot.index.html",
+          "raw_id": "GA245",
           "label": "비의적 수행을 위한 지침 (Guidance in Esoteric Training) (1904–1924)",
-          "done": false
+          "done": true
         }
       ],
       "total": 6,
-      "done_count": 5
+      "done_count": 6
     },
     {
       "num": 5,
