@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 16,
+  "total_done": 17,
   "sections": [
     {
       "num": 1,
@@ -908,7 +908,7 @@
           "ga": "GA114",
           "raw_id": "GA114",
           "label": "누가복음 (1909)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA117",
@@ -1002,7 +1002,7 @@
         }
       ],
       "total": 22,
-      "done_count": 1
+      "done_count": 2
     },
     {
       "num": 7,

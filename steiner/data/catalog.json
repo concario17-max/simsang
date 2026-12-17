@@ -150,6 +150,27 @@
       }
     },
     {
+      "ga": "GA114",
+      "theme": "christology",
+      "title": {
+        "ko": "누가복음",
+        "de": "Das Lukas-Evangelium",
+        "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+      },
+      "date_range": "1909",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA114.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA114.pdf"
+      }
+    },
+    {
       "ga": "GA130",
       "theme": "rosicrucian",
       "title": {
