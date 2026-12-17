@@ -1,0 +1,170 @@
+{
+  "ga": "GA099",
+  "title": {
+    "ko": "장미십자회의 신지학",
+    "de": "Die Theosophie des Rosenkreuzers",
+    "en": "The Theosophy of the Rosicrucians"
+  },
+  "date_range": "1907-05-22 – 1907-06-06",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA099.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA099.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "제목에 대한 주석",
+        "de": "",
+        "en": "Title Notes"
+      }
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1907-05-22",
+      "title": {
+        "ko": "지혜의 새로운 형태",
+        "de": "",
+        "en": "The New Form of Wisdom"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1907-05-25",
+      "title": {
+        "ko": "인간의 구중(九重) 구성",
+        "de": "",
+        "en": "The Ninefold Constitution of Man"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1907-05-26",
+      "title": {
+        "ko": "원소계와 천상계. 깨어 있음, 잠, 그리고 죽음",
+        "de": "",
+        "en": "The Elemental World and the Heaven World. Waking Life, Sleep and Death"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1907-05-28",
+      "title": {
+        "ko": "새로운 탄생을 향한 하강",
+        "de": "",
+        "en": "The Descent to a New Birth"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1907-05-29",
+      "title": {
+        "ko": "죽음과 새로운 탄생 사이 인간의 공동 삶. 물질계로의 탄생",
+        "de": "",
+        "en": "Mans Communal Life Between Death and a New Birth. Birth into the Physical World"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1907-05-30",
+      "title": {
+        "ko": "운명의 법칙",
+        "de": "",
+        "en": "The Law of Destiny"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1907-05-31",
+      "title": {
+        "ko": "카르마의 기제",
+        "de": "",
+        "en": "The Technique of Karma"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1907-06-01",
+      "title": {
+        "ko": "일곱 행성 상태에서의 인간 의식",
+        "de": "",
+        "en": "Human Consciousness in the Seven Planetary Conditions"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1907-06-02",
+      "title": {
+        "ko": "행성의 진화 I",
+        "de": "",
+        "en": "Planetary Evolution I"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1907-06-03",
+      "title": {
+        "ko": "행성의 진화 II",
+        "de": "",
+        "en": "Planetary Evolution II"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1907-06-04",
+      "title": {
+        "ko": "지구에서의 인류 진화 I",
+        "de": "",
+        "en": "Evolution of Mankind on the Earth I"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1907-06-04",
+      "title": {
+        "ko": "지구에서의 인류 진화 II",
+        "de": "",
+        "en": "Evolution of Mankind on the Earth II"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1907-06-05",
+      "title": {
+        "ko": "인간의 미래",
+        "de": "",
+        "en": "The Future of Man"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1907-06-06",
+      "title": {
+        "ko": "입문의 본질",
+        "de": "",
+        "en": "The Nature of Initiation"
+      }
+    }
+  ]
+}

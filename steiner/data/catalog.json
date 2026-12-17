@@ -24,6 +24,27 @@
       }
     },
     {
+      "ga": "GA099",
+      "theme": "rosicrucian",
+      "title": {
+        "ko": "장미십자회의 신지학",
+        "de": "Die Theosophie des Rosenkreuzers",
+        "en": "The Theosophy of the Rosicrucians"
+      },
+      "date_range": "1907-05-22 – 1907-06-06",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 14,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA099.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA099.pdf"
+      }
+    },
+    {
       "ga": "GA109",
       "theme": "rosicrucian",
       "title": {
