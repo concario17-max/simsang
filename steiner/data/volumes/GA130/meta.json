@@ -1,0 +1,160 @@
+{
+  "ga": "GA130",
+  "title": {
+    "ko": "밀교적 그리스도교와 인류의 영적 지도",
+    "de": "Das esoterische Christentum und die geistige Führung der Menschheit",
+    "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+  },
+  "date_range": "1911–1912",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA130.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA130.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "서문",
+        "de": "",
+        "en": "Foreword"
+      }
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1911-09-17",
+      "title": {
+        "ko": "역사적 발전 과정 속의 그리스도 충동 I",
+        "de": "",
+        "en": "The Christ Impulse in Historical Development I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1911-09-19",
+      "title": {
+        "ko": "역사적 발전 과정 속의 그리스도 충동 II",
+        "de": "",
+        "en": "The Christ Impulse in Historical Development II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1911-09-27",
+      "title": {
+        "ko": "장미십자회 그리스도교 I",
+        "de": "",
+        "en": "Rosicrucian Christianity I"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1911-09-28",
+      "title": {
+        "ko": "장미십자회 그리스도교 II",
+        "de": "",
+        "en": "Rosicrucian Christianity II"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1911-11-04",
+      "title": {
+        "ko": "예슈 벤 판디라 I",
+        "de": "",
+        "en": "Jeshu ben Pandira I"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1911-11-05",
+      "title": {
+        "ko": "예슈 벤 판디라 II",
+        "de": "",
+        "en": "Jeshu ben Pandira II"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1911-11-18",
+      "title": {
+        "ko": "살아 있는 현실로서의 그리스도 충동 I",
+        "de": "",
+        "en": "The Christ Impulse as Living Reality I"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1911-11-20",
+      "title": {
+        "ko": "살아 있는 현실로서의 그리스도 충동 II",
+        "de": "",
+        "en": "The Christ Impulse as Living Reality II"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1912-01-27",
+      "title": {
+        "ko": "근대 오컬티즘의 여명 I",
+        "de": "",
+        "en": "The Dawn of Occultism in the Modern Age I"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1912-01-29",
+      "title": {
+        "ko": "근대 오컬티즘의 여명 II",
+        "de": "",
+        "en": "The Dawn of Occultism in the Modern Age II"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1912-02-08",
+      "title": {
+        "ko": "카르마에 대한 참된 태도",
+        "de": "",
+        "en": "The True Attitude To Karma"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1912-02-09",
+      "title": {
+        "ko": "카르마의 내밀한 작용",
+        "de": "",
+        "en": "Intimate Workings of Karma"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1912-12-18",
+      "title": {
+        "ko": "크리스티안 로젠크로이츠의 사명",
+        "de": "",
+        "en": "The Mission of Christian Rosenkreutz"
+      }
+    }
+  ]
+}

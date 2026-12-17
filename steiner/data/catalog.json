@@ -66,6 +66,27 @@
       }
     },
     {
+      "ga": "GA130",
+      "theme": "rosicrucian",
+      "title": {
+        "ko": "밀교적 그리스도교와 인류의 영적 지도",
+        "de": "Das esoterische Christentum und die geistige Führung der Menschheit",
+        "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+      },
+      "date_range": "1911–1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 13,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA130.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA130.pdf"
+      }
+    },
+    {
       "ga": "GA277a",
       "ga_num": 277,
       "title": {
