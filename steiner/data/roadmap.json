@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 23,
+  "total_done": 24,
   "sections": [
     {
       "num": 1,
@@ -1224,7 +1224,7 @@
           "ga": "GA146",
           "raw_id": "GA146",
           "label": "바가바드기타의 비의적 기초 (1913)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA147",
@@ -1714,7 +1714,7 @@
         }
       ],
       "total": 117,
-      "done_count": 3
+      "done_count": 4
     },
     {
       "num": 8,
