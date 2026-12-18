@@ -1,0 +1,70 @@
+{
+  "ga": "GA142",
+  "title": {
+    "ko": "바가바드 기타와 바울 서신",
+    "de": "Die Bhagavad Gita und die Paulusbriefe",
+    "en": "The Bhagavad Gita and The Epistles of Paul"
+  },
+  "date_range": "1912–1913",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1912-12-28",
+      "title": {
+        "ko": "제1강",
+        "de": "",
+        "en": "Lecture One"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1912-12-29",
+      "title": {
+        "ko": "제2강",
+        "de": "",
+        "en": "Lecture Two"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1912-12-30",
+      "title": {
+        "ko": "제3강",
+        "de": "",
+        "en": "Lecture Three"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1912-12-31",
+      "title": {
+        "ko": "제4강",
+        "de": "",
+        "en": "Lecture Four"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1913-01-01",
+      "title": {
+        "ko": "제5강",
+        "de": "",
+        "en": "Lecture Five"
+      }
+    }
+  ]
+}

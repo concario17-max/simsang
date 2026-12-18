@@ -276,6 +276,27 @@
       }
     },
     {
+      "ga": "GA142",
+      "theme": "christology",
+      "title": {
+        "ko": "바가바드 기타와 바울 서신",
+        "de": "Die Bhagavad Gita und die Paulusbriefe",
+        "en": "The Bhagavad Gita and The Epistles of Paul"
+      },
+      "date_range": "1912–1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 5,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.pdf"
+      }
+    },
+    {
       "ga": "GA153",
       "theme": "karma",
       "title": {

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 22,
+  "total_done": 23,
   "sections": [
     {
       "num": 1,
@@ -1200,7 +1200,7 @@
           "ga": "GA142",
           "raw_id": "GA142",
           "label": "바가바드기타와 바울 서신 (1912–1913)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA143",
@@ -1714,7 +1714,7 @@
         }
       ],
       "total": 117,
-      "done_count": 2
+      "done_count": 3
     },
     {
       "num": 8,
