@@ -171,6 +171,27 @@
       }
     },
     {
+      "ga": "GA126",
+      "theme": "karma",
+      "title": {
+        "ko": "오컬트 역사",
+        "de": "Okkulte Geschichte",
+        "en": "Occult History"
+      },
+      "date_range": "1910–1911",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 6,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA126.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA126.pdf"
+      }
+    },
+    {
       "ga": "GA128",
       "theme": "cosmology",
       "title": {

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 20,
+  "total_done": 21,
   "sections": [
     {
       "num": 1,
@@ -838,7 +838,7 @@
           "ga": "GA126",
           "raw_id": "GA126",
           "label": "오컬트 역사 (1910–1911)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA127",
@@ -860,7 +860,7 @@
         }
       ],
       "total": 28,
-      "done_count": 2
+      "done_count": 3
     },
     {
       "num": 6,
