@@ -488,6 +488,27 @@
       }
     },
     {
+      "ga": "GA301",
+      "theme": "lectures",
+      "title": {
+        "ko": "교육의 혁신",
+        "de": "Die Erneuerung der pädagogisch-didaktischen Kunst durch Geisteswissenschaft",
+        "en": "The Renewal of Education"
+      },
+      "date_range": "1920",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 2,
+      "lecture_count": 14,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA301.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA301.pdf"
+      }
+    },
+    {
       "ga": "GA315",
       "ga_num": 315,
       "title": {

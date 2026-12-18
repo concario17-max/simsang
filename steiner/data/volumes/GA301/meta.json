@@ -1,0 +1,180 @@
+{
+  "ga": "GA301",
+  "title": {
+    "ko": "교육의 혁신",
+    "de": "Die Erneuerung der pädagogisch-didaktischen Kunst durch Geisteswissenschaft",
+    "en": "The Renewal of Education"
+  },
+  "date_range": "1920",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA301.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA301.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1920-04-20",
+      "title": {
+        "ko": "제1강. 정신과학과 현대 교육",
+        "de": "",
+        "en": "Spiritual Science and Modern Education"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1920-04-21",
+      "title": {
+        "ko": "제2강. 인간의 세 가지 측면",
+        "de": "",
+        "en": "Three Aspects of the Human Being"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1920-04-22",
+      "title": {
+        "ko": "제3강. 인간 이해: 교육의 토대",
+        "de": "",
+        "en": "Understanding the Human Being: A Foundation for Education"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1920-04-23",
+      "title": {
+        "ko": "제4강. 인간 영혼의 조각가로서의 교사",
+        "de": "",
+        "en": "The Teacher as Sculptor of the Human Soul"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1920-04-26",
+      "title": {
+        "ko": "제5강. 교육과정에 관한 몇 가지 고찰",
+        "de": "",
+        "en": "Some Remarks About Curriculum"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1920-04-28",
+      "title": {
+        "ko": "제6강. 오이리트미, 음악, 그리기 및 언어 수업",
+        "de": "",
+        "en": "Teaching Eurythmy, Music, Drawing, and Language"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1920-04-29",
+      "title": {
+        "ko": "제7강. 교사 양성의 문제",
+        "de": "",
+        "en": "The Problem of Teacher Training"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1920-05-03",
+      "title": {
+        "ko": "제8강. 9세에서 12세 아이들을 위한 동물학과 식물학 수업",
+        "de": "",
+        "en": "Teaching Zoology and Botany to Children Nine through Twelve"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1920-05-04",
+      "title": {
+        "ko": "제9강. 방언과 표준어",
+        "de": "",
+        "en": "Dialect and Standard Language"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1920-05-05",
+      "title": {
+        "ko": "제10강. 인간 본성과 교육에서의 종합과 분석",
+        "de": "",
+        "en": "Synthesis and Analysis in Human Nature and Education"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1920-05-06",
+      "title": {
+        "ko": "제11강. 교육에서의 리듬",
+        "de": "",
+        "en": "Rhythm in Education"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1920-05-07",
+      "title": {
+        "ko": "제12강. 역사와 지리 교육",
+        "de": "",
+        "en": "Teaching History and Geography"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1920-05-10",
+      "title": {
+        "ko": "제13강. 아이들의 놀이",
+        "de": "",
+        "en": "Children's Play"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1920-05-11",
+      "title": {
+        "ko": "제14강. 더 넓은 전망과 질의응답",
+        "de": "",
+        "en": "Further Perspectives and Answers to Questions"
+      }
+    },
+    {
+      "section_id": "appendix_01",
+      "group": "front",
+      "date": "1920-05-15",
+      "title": {
+        "ko": "부록 1. 오이리트미 공연 서문",
+        "de": "",
+        "en": "Introduction to a Eurythmy Performance"
+      }
+    },
+    {
+      "section_id": "appendix_02",
+      "group": "front",
+      "date": "1920-05-16",
+      "title": {
+        "ko": "부록 2. 오이리트미 공연 서문",
+        "de": "",
+        "en": "Introduction to a Eurythmy Performance"
+      }
+    }
+  ]
+}

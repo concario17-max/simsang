@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 24,
+  "total_done": 25,
   "sections": [
     {
       "num": 1,
@@ -2094,7 +2094,7 @@
           "ga": "GA301",
           "raw_id": "GA301",
           "label": "유럽 각지 교육예술 강좌 (바젤·옥스퍼드·도르나흐·토키 등) (13권: GA301, GA302, GA302a, GA303, GA304, GA304a, GA305, GA306, GA307, GA308, GA309, GA310, GA311) (GA301)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA311",
@@ -2170,7 +2170,7 @@
         }
       ],
       "total": 24,
-      "done_count": 0
+      "done_count": 1
     },
     {
       "num": 11,
