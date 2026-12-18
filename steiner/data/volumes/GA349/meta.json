@@ -1,0 +1,40 @@
+{
+  "ga": "GA349",
+  "title": {
+    "ko": "색채와 인종",
+    "de": "Vom Leben des Menschen und der Erde — Über das Wesen des Christentums",
+    "en": "Color and the Human Races (from GA 349)"
+  },
+  "date_range": "1923",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA349.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA349.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1923-02-21",
+      "title": {
+        "ko": "제1강. 색채의 본질",
+        "de": "",
+        "en": "The Nature of Color"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1923-03-03",
+      "title": {
+        "ko": "제2강. 색채와 인류의 인종",
+        "de": "",
+        "en": "Color and the Human Races"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 33,
+  "total_done": 34,
   "sections": [
     {
       "num": 1,
@@ -2414,7 +2414,7 @@
           "ga": "GA349",
           "raw_id": "GA349",
           "label": "괴테아눔 노동자 강연 시리즈 (1922–1924, 8권: GA347, GA348, GA349, GA350, GA351, GA352, GA353, GA354) (GA349)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA350",
@@ -2442,7 +2442,7 @@
         }
       ],
       "total": 34,
-      "done_count": 0
+      "done_count": 1
     }
   ]
 }
