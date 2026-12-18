@@ -84,6 +84,27 @@
       }
     },
     {
+      "ga": "GA040",
+      "theme": "lectures",
+      "title": {
+        "ko": "영혼의 달력",
+        "de": "Anthroposophischer Seelenkalender",
+        "en": "The Calendar of the Soul"
+      },
+      "date_range": "1912–1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 4,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA040.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA040.pdf"
+      }
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {

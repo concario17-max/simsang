@@ -1,0 +1,70 @@
+{
+  "ga": "GA040",
+  "title": {
+    "ko": "영혼의 달력",
+    "de": "Anthroposophischer Seelenkalender",
+    "en": "The Calendar of the Soul"
+  },
+  "date_range": "1912–1913",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA040.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA040.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "서문 (1912/13년 및 1918년)",
+        "de": "",
+        "en": "Forewords (1912/13 & 1918)"
+      }
+    },
+    {
+      "section_id": "season_01",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "봄 (제1주–제13주)",
+        "de": "",
+        "en": "Spring (Weeks 1–13)"
+      }
+    },
+    {
+      "section_id": "season_02",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "여름 (제14주–제26주)",
+        "de": "",
+        "en": "Summer (Weeks 14–26)"
+      }
+    },
+    {
+      "section_id": "season_03",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "가을 (제27주–제39주)",
+        "de": "",
+        "en": "Autumn (Weeks 27–39)"
+      }
+    },
+    {
+      "section_id": "season_04",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "겨울 (제40주–제52주)",
+        "de": "",
+        "en": "Winter (Weeks 40–52)"
+      }
+    }
+  ]
+}

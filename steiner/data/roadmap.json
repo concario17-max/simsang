@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 28,
+  "total_done": 29,
   "sections": [
     {
       "num": 1,
@@ -280,7 +280,7 @@
           "ga": "GA040",
           "raw_id": "GA040",
           "label": "진리의 말씀 (영혼의 달력 · 명상시)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA040a",
@@ -332,7 +332,7 @@
         }
       ],
       "total": 21,
-      "done_count": 0
+      "done_count": 1
     },
     {
       "num": 3,
