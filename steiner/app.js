@@ -167,10 +167,19 @@ function getVolumeTheme(v) {
   return "other";
 }
 
+const CAFE_GA_SET = new Set([
+  "GA013", "GA026", "GA027", "GA040", "GA055",
+  "GA099", "GA107", "GA109", "GA114", "GA115",
+  "GA126", "GA128", "GA131", "GA134", "GA135",
+  "GA142", "GA146", "GA153", "GA301", "GA349",
+]);
+
 let activeThemeFilter = "all";
 let activeCatalogTab = "archive"; // "archive" | "roadmap"
 
 function renderVolCard(v) {
+  const isCafe = CAFE_GA_SET.has(v.ga);
+  const cafeBadge = isCafe ? `<span class="cafe-badge">★ 심상 카페 연재</span>` : "";
   const langBadges = v.languages.map((l) => `<span class="badge">${LANG_SHORT[l] || l}</span>`).join("");
   const docxBtn = v.exports?.docx
     ? `<a class="export-pill" href="${escapeHtml(v.exports.docx)}" download>DOCX</a>`
@@ -187,10 +196,13 @@ function renderVolCard(v) {
          <span class="paper-rule-bottom"></span>
        </div>`;
   return `
-    <div class="vol-card">
+    <div class="vol-card${isCafe ? " vol-card-cafe" : ""}">
       ${coverHtml}
       <div class="vol-info">
-        <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
+        <div class="vol-meta-row">
+          <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
+          ${cafeBadge}
+        </div>
         <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>
         <p class="vol-title-orig">${escapeHtml(v.title.de)}<br>${escapeHtml(v.title.en)}</p>
         <div class="vol-badges">
@@ -219,10 +231,13 @@ function renderRoadmapView() {
       const isOpen = sec.done_count > 0 ? " open" : "";
       const itemsHtml = sec.items
         .map((it) => {
+          const star = CAFE_GA_SET.has(it.ga)
+            ? `<span class="rm-cafe-star" title="심상 카페 연재작">★</span>`
+            : "";
           if (it.done) {
-            return `<li class="rm-item rm-done"><a href="#${escapeHtml(it.ga)}" class="rm-link"><span class="rm-ga">${escapeHtml(it.ga)}</span><span class="rm-label">${escapeHtml(it.label)}</span><span class="rm-badge rm-badge-done">완역</span></a></li>`;
+            return `<li class="rm-item rm-done"><a href="#${escapeHtml(it.ga)}" class="rm-link"><span class="rm-ga">${escapeHtml(it.ga)}</span><span class="rm-label">${star}${escapeHtml(it.label)}</span><span class="rm-badge rm-badge-done">완역</span></a></li>`;
           }
-          return `<li class="rm-item rm-pending"><span class="rm-ga">${escapeHtml(it.ga)}</span><span class="rm-label">${escapeHtml(it.label)}</span><span class="rm-badge rm-badge-pending">예정</span></li>`;
+          return `<li class="rm-item rm-pending"><span class="rm-ga">${escapeHtml(it.ga)}</span><span class="rm-label">${star}${escapeHtml(it.label)}</span><span class="rm-badge rm-badge-pending">예정</span></li>`;
         })
         .join("");
       return `
@@ -291,19 +306,36 @@ function renderCatalog() {
     (grouped[tid] = grouped[tid] || []).push(v);
   }
 
+  const cafeVols = allVols.filter((v) => CAFE_GA_SET.has(v.ga));
   const activeThemes = THEME_ORDER.filter((t) => (grouped[t.id] || []).length > 0);
   const filterBtns = [
     `<button class="theme-filter-btn ${activeThemeFilter === "all" ? "active" : ""}" data-theme="all">전체 <small>${allVols.length}</small></button>`,
+    cafeVols.length > 0
+      ? `<button class="theme-filter-btn theme-filter-cafe ${activeThemeFilter === "cafe" ? "active" : ""}" data-theme="cafe">★ 심상 카페 연재 <small>${cafeVols.length}</small></button>`
+      : "",
     ...activeThemes.map(
       (t) =>
         `<button class="theme-filter-btn ${activeThemeFilter === t.id ? "active" : ""}" data-theme="${t.id}">${escapeHtml(t.label)} <small>${grouped[t.id].length}</small></button>`
     ),
   ].join("");
 
-  const sectionsHtml = activeThemes
-    .filter((t) => activeThemeFilter === "all" || activeThemeFilter === t.id)
-    .map(
-      (t) => `
+  const sectionsHtml =
+    activeThemeFilter === "cafe"
+      ? `
+      <section class="theme-section" id="theme-cafe">
+        <div class="theme-section-head">
+          <h2>★ 심상 카페 연재 <span class="theme-count">${cafeVols.length}권</span></h2>
+          <p class="theme-desc">심상 네이버 카페 인지학 게시판에 소개된 핵심 강연·저작을 독일어 원문 대조 완역본으로 모았습니다.</p>
+        </div>
+        <div class="theme-vol-grid">
+          ${cafeVols.map(renderVolCard).join("")}
+        </div>
+      </section>
+    `
+      : activeThemes
+          .filter((t) => activeThemeFilter === "all" || activeThemeFilter === t.id)
+          .map(
+            (t) => `
       <section class="theme-section" id="theme-${t.id}">
         <div class="theme-section-head">
           <h2>${escapeHtml(t.label)} <span class="theme-count">${grouped[t.id].length}권</span></h2>
@@ -314,8 +346,8 @@ function renderCatalog() {
         </div>
       </section>
     `
-    )
-    .join("");
+          )
+          .join("");
 
   container.innerHTML = `${topTabsHtml}<div class="theme-filters" role="tablist" aria-label="주제별 필터">${filterBtns}</div>${sectionsHtml}`;
   container.querySelectorAll(".catalog-mode-tab").forEach((btn) => {
