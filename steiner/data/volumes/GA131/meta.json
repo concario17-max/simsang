@@ -1,0 +1,120 @@
+{
+  "ga": "GA131",
+  "title": {
+    "ko": "예수에서 그리스도로",
+    "de": "Von Jesus zu Christus",
+    "en": "From Jesus to Christ"
+  },
+  "date_range": "1911",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA131.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA131.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1911-10-05",
+      "title": {
+        "ko": "제1강. 예수회 수련과 장미십자회 수련",
+        "de": "",
+        "en": "Jesuit and Rosicrucian Training"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1911-10-06",
+      "title": {
+        "ko": "제2강. 장미십자 수련과 인지학 수련",
+        "de": "",
+        "en": "Rosicrucian Training and Anthroposophical Training"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1911-10-07",
+      "title": {
+        "ko": "제3강. 카르마의 주님이신 그리스도에 관한 인식의 원천들",
+        "de": "",
+        "en": "Sources of Knowledge of Christ, Lord of Karma"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1911-10-08",
+      "title": {
+        "ko": "제4강. 그리스도 충동의 체험, 히에로니무스와 마태오 복음서",
+        "de": "",
+        "en": "Experiencing the Christ Impulse, Jerome and the Gospel of St. Matthew"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1911-10-09",
+      "title": {
+        "ko": "제5강. 물질체의 구원",
+        "de": "",
+        "en": "Redemption of the Physical Body"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1911-10-10",
+      "title": {
+        "ko": "제6강. 성 요한과 성 바울로, 첫째 아담과 둘째 아담",
+        "de": "",
+        "en": "St. John and St. Paul, First Adam and Second Adam"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1911-10-11",
+      "title": {
+        "ko": "제7강. 골고타의 비의와 그리스·히브리·불교 사상",
+        "de": "",
+        "en": "The Mystery of Golgotha, Greek, Hebrew and Buddhist Thought"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1911-10-12",
+      "title": {
+        "ko": "제8강. 두 예수 소년, 자라투스트라와 붓다",
+        "de": "",
+        "en": "The Two Jesus Children, Zoroaster and Buddha"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1911-10-13",
+      "title": {
+        "ko": "제9강. 그리스도에게 이르는 외적 길",
+        "de": "",
+        "en": "The Exoteric Path to Christ"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1911-10-14",
+      "title": {
+        "ko": "제10강. 그리스도에게 이르는 내적 길",
+        "de": "",
+        "en": "The Esoteric Path to Christ"
+      }
+    }
+  ]
+}

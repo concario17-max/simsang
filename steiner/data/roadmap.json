@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 21,
+  "total_done": 22,
   "sections": [
     {
       "num": 1,
@@ -956,7 +956,7 @@
           "ga": "GA131",
           "raw_id": "GA131",
           "label": "예수에서 그리스도로 (카를스루에) (1911)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA139",
@@ -1002,7 +1002,7 @@
         }
       ],
       "total": 22,
-      "done_count": 2
+      "done_count": 3
     },
     {
       "num": 7,

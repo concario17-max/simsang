@@ -234,6 +234,27 @@
       }
     },
     {
+      "ga": "GA131",
+      "theme": "christology",
+      "title": {
+        "ko": "예수에서 그리스도로",
+        "de": "Von Jesus zu Christus",
+        "en": "From Jesus to Christ"
+      },
+      "date_range": "1911",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA131.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA131.pdf"
+      }
+    },
+    {
       "ga": "GA135",
       "theme": "karma",
       "title": {
