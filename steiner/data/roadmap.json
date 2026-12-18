@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 31,
+  "total_done": 32,
   "sections": [
     {
       "num": 1,
@@ -374,7 +374,7 @@
           "ga": "GA055",
           "raw_id": "GA055",
           "label": "베를린 건축가 회관 공개 강연 시리즈 (1903–1918, 17권: GA051, GA052, GA053, GA054, GA055, GA056, GA057, GA058, GA059, GA060, GA061, GA062, GA063, GA064, GA065, GA066, GA067) (GA055)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA056",
@@ -636,7 +636,7 @@
         }
       ],
       "total": 49,
-      "done_count": 0
+      "done_count": 1
     },
     {
       "num": 4,
