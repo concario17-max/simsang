@@ -10,7 +10,6 @@
       },
       "date_range": "1883 ~ 1897",
       "city": "바이마르 / 빈",
-      "cover": "",
       "languages": [
         "ko",
         "de",
@@ -21,7 +20,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA001.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA001.pdf"
-      }
+      },
+      "cover": "data/volumes/GA001/cover.jpg"
     },
     {
       "ga": "GA013",
@@ -41,7 +41,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA013.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA013.pdf"
-      }
+      },
+      "cover": "data/volumes/GA013/cover.jpg"
     },
     {
       "ga": "GA026",
@@ -61,7 +62,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA026.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA026.pdf"
-      }
+      },
+      "cover": "data/volumes/GA026/cover.png"
     },
     {
       "ga": "GA027",
@@ -81,7 +83,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA027.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA027.pdf"
-      }
+      },
+      "cover": "data/volumes/GA027/cover.jpg"
     },
     {
       "ga": "GA040",
@@ -102,7 +105,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA040.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA040.pdf"
-      }
+      },
+      "cover": "data/volumes/GA040/cover.jpg"
     },
     {
       "ga": "GA055",
@@ -123,7 +127,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA055.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA055.pdf"
-      }
+      },
+      "cover": "data/volumes/GA055/cover.jpg"
     },
     {
       "ga": "GA093",
@@ -144,7 +149,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093.pdf"
-      }
+      },
+      "cover": "data/volumes/GA093/cover.jpg"
     },
     {
       "ga": "GA093a",
@@ -165,7 +171,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093a.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA093a.pdf"
-      }
+      },
+      "cover": "data/volumes/GA093a/cover.jpg"
     },
     {
       "ga": "GA099",
@@ -186,7 +193,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA099.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA099.pdf"
-      }
+      },
+      "cover": "data/volumes/GA099/cover.jpg"
     },
     {
       "ga": "GA103",
@@ -207,7 +215,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA103.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA103.pdf"
-      }
+      },
+      "cover": "data/volumes/GA103/cover.jpg"
     },
     {
       "ga": "GA107",
@@ -228,7 +237,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA107.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA107.pdf"
-      }
+      },
+      "cover": "data/volumes/GA107/cover.jpg"
     },
     {
       "ga": "GA109",
@@ -249,7 +259,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA109_Part2.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA109_Part2.pdf"
-      }
+      },
+      "cover": "data/volumes/GA109/cover.jpg"
     },
     {
       "ga": "GA110",
@@ -270,7 +281,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA110.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA110.pdf"
-      }
+      },
+      "cover": "data/volumes/GA110/cover.jpg"
     },
     {
       "ga": "GA114",
@@ -291,7 +303,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA114.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA114.pdf"
-      }
+      },
+      "cover": "data/volumes/GA114/cover.jpg"
     },
     {
       "ga": "GA115",
@@ -333,7 +346,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA126.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA126.pdf"
-      }
+      },
+      "cover": "data/volumes/GA126/cover.jpg"
     },
     {
       "ga": "GA128",
@@ -354,7 +368,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA128.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA128.pdf"
-      }
+      },
+      "cover": "data/volumes/GA128/cover.jpg"
     },
     {
       "ga": "GA130",
@@ -375,7 +390,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA130.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA130.pdf"
-      }
+      },
+      "cover": "data/volumes/GA130/cover.jpg"
     },
     {
       "ga": "GA131",
@@ -396,7 +412,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA131.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA131.pdf"
-      }
+      },
+      "cover": "data/volumes/GA131/cover.jpg"
     },
     {
       "ga": "GA134",
@@ -417,7 +434,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA134.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA134.pdf"
-      }
+      },
+      "cover": "data/volumes/GA134/cover.jpg"
     },
     {
       "ga": "GA135",
@@ -438,7 +456,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA135.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA135.pdf"
-      }
+      },
+      "cover": "data/volumes/GA135/cover.jpg"
     },
     {
       "ga": "GA142",
@@ -459,7 +478,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.pdf"
-      }
+      },
+      "cover": "data/volumes/GA142/cover.jpg"
     },
     {
       "ga": "GA146",
@@ -480,7 +500,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA146.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA146.pdf"
-      }
+      },
+      "cover": "data/volumes/GA146/cover.jpg"
     },
     {
       "ga": "GA153",
@@ -501,7 +522,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA153.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA153.pdf"
-      }
+      },
+      "cover": "data/volumes/GA153/cover.jpg"
     },
     {
       "ga": "GA245",
@@ -522,7 +544,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA245.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA245.pdf"
-      }
+      },
+      "cover": "data/volumes/GA245/cover.jpg"
     },
     {
       "ga": "GA277a",
@@ -534,7 +557,6 @@
       },
       "date_range": "1908-05-18 ~ 1918",
       "city": "보트밍겐 / 도르나흐",
-      "cover": "",
       "languages": [
         "ko",
         "en"
@@ -556,7 +578,6 @@
       },
       "date_range": "1918-08-25 ~ 1920-09-12",
       "city": "도르나흐 / 슈투트가르트 / 취리히",
-      "cover": "",
       "languages": [
         "ko",
         "en"
@@ -639,7 +660,6 @@
       },
       "date_range": "1924-06-24 ~ 1924-07-12",
       "city": "도르나흐 (Dornach)",
-      "cover": "",
       "languages": [
         "ko",
         "de",
@@ -671,7 +691,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA301.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA301.pdf"
-      }
+      },
+      "cover": "data/volumes/GA301/cover.webp"
     },
     {
       "ga": "GA315",
@@ -683,7 +704,6 @@
       },
       "date_range": "1921-04-12 ~ 1922-10-28",
       "city": "도르나흐 / 슈투트가르트",
-      "cover": "",
       "languages": [
         "ko",
         "de",
@@ -694,7 +714,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA315.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA315.pdf"
-      }
+      },
+      "cover": "data/volumes/GA315/cover.jpg"
     },
     {
       "ga": "GA349",
@@ -715,7 +736,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA349.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA349.pdf"
-      }
+      },
+      "cover": "data/volumes/GA349/cover.jpg"
     }
   ]
 }
