@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 17,
+  "total_done": 18,
   "sections": [
     {
       "num": 1,
@@ -1086,7 +1086,7 @@
           "ga": "GA153",
           "raw_id": "GA153",
           "label": "죽음의 문턱을 넘은 영혼들과의 연결 (1914)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA154",
@@ -1714,7 +1714,7 @@
         }
       ],
       "total": 117,
-      "done_count": 0
+      "done_count": 1
     },
     {
       "num": 8,

@@ -1,0 +1,80 @@
+{
+  "ga": "GA153",
+  "title": {
+    "ko": "인간의 내면 본성과 죽음과 재탄생 사이의 삶",
+    "de": "Inneres Wesen des Menschen und Leben zwischen Tod und neuer Geburt",
+    "en": "Esoteric Christianity and the Spiritual Guidance of Humanity"
+  },
+  "date_range": "1914",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA153.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA153.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_00",
+      "group": "lecture",
+      "date": "1914-04-09",
+      "title": {
+        "ko": "내면생활의 네 영역",
+        "de": "",
+        "en": "The Four Spheres of the Inner Life"
+      }
+    },
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1914-04-10",
+      "title": {
+        "ko": "이상적 인간상의 관조",
+        "de": "",
+        "en": "The Vision of the Ideal Human Being"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1914-04-11",
+      "title": {
+        "ko": "감각들과 루치퍼적 유혹",
+        "de": "",
+        "en": "The Senses and the Luciferic Temptation"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1914-04-12",
+      "title": {
+        "ko": "정신계 속의 지혜",
+        "de": "",
+        "en": "Wisdom in the Spiritual World"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1914-04-13",
+      "title": {
+        "ko": "죽음과 ‘우주의 자정’ 사이에서",
+        "de": "",
+        "en": "Between Death and the ‘Cosmic Midnight Hour’"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1914-04-14",
+      "title": {
+        "ko": "저편의 삶에서의 기쁨과 고통",
+        "de": "",
+        "en": "Pleasures and Sufferings in the Life Beyond"
+      }
+    }
+  ]
+}
