@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 30,
+  "total_done": 31,
   "sections": [
     {
       "num": 1,
@@ -1176,7 +1176,7 @@
           "ga": "GA134",
           "raw_id": "GA134",
           "label": "인간 본질과 영계 (1912)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA136",
@@ -1714,7 +1714,7 @@
         }
       ],
       "total": 117,
-      "done_count": 4
+      "done_count": 5
     },
     {
       "num": 8,
