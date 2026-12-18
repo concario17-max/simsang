@@ -1,0 +1,24 @@
+{
+  "volumes": [
+    {
+      "ga": "FB01",
+      "theme": "introspection",
+      "title": {
+        "ko": "내면 성찰과 자기 인식의 길잡이",
+        "de": "The Universal Master Key",
+        "en": "An Aid for Introspection, or Self-Knowledge"
+      },
+      "date_range": "4원소 성격 거울 (499항목)",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 4,
+      "lecture_count": 8,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01.pdf"
+      }
+    }
+  ]
+}

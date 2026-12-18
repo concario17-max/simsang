@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>프란츠 바르돈 자료실 · 심상 서재</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="btnSidebar" class="icon-btn" title="목차 열기/닫기" aria-label="목차 열기/닫기">☰</button>
+      <a href="../" class="simsang-home-link" title="심상 서재 홈으로 돌아가기">
+        <span class="simsang-seal">心</span>
+        <span class="simsang-home-text">심상 서재</span>
+      </a>
+      <span class="topbar-sep" aria-hidden="true">/</span>
+      <a href="#catalog" class="brand" id="brandHome">
+        <span class="brand-text">프란츠 바르돈 자료실</span>
+      </a>
+    </div>
+
+    <div class="topbar-center" id="readerControls" hidden>
+      <div class="lang-group" role="group" aria-label="언어 선택">
+        <button class="lang-btn active" data-lang="ko">한국어</button>
+        <button class="lang-btn" data-lang="de">Deutsch</button>
+        <button class="lang-btn active" data-lang="en">English</button>
+      </div>
+
+      <div class="layout-group" role="group" aria-label="보기 방식">
+        <button class="mode-btn active" data-mode="columns" title="가로 나란히 비교">나란히</button>
+        <button class="mode-btn" data-mode="stacked" title="문단별 위아래 교차 비교">교차</button>
+      </div>
+
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="현재 글 내 검색 (한/영)..." autocomplete="off">
+        <span id="searchCount" class="search-count"></span>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <button id="btnFontFamily" class="icon-btn" title="본문 서체 전환 (명조: 리디바탕 / 고딕: 프리텐다드)">명조</button>
+      <button id="btnFontDec" class="icon-btn" title="글자 작게">A-</button>
+      <button id="btnFontInc" class="icon-btn" title="글자 크게">A+</button>
+      <button id="btnTheme" class="icon-btn" title="주간/야간 모드 전환">☾</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" hidden>
+      <div id="sidebarContent" class="sidebar-inner"></div>
+    </aside>
+
+    <main id="main" class="main">
+      <!-- Catalog View -->
+      <section id="catalogView" class="catalog-view">
+        <div class="catalog-hero">
+          <p class="eyebrow">FRANZ BARDON ARCHIVE</p>
+          <h1>프란츠 바르돈 다국어 아카이브</h1>
+          <p class="hero-desc">프란츠 바르돈 체계의 핵심 저작과 내면 성찰 지침서를 영문 원문과 한국어 번역본으로 문단 단위로 나란히 비교하며 읽을 수 있는 아카이브입니다.</p>
+        </div>
+        <div id="volumeGrid" class="volume-grid"></div>
+      </section>
+
+      <!-- Reader View -->
+      <article id="readerView" class="reader-view" hidden>
+        <div id="sectionHeader" class="section-header"></div>
+        <div id="colHeaders" class="col-headers"></div>
+        <div id="blocksContainer" class="blocks-container"></div>
+        <nav id="sectionNav" class="section-nav"></nav>
+      </article>
+    </main>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lightboxClose" class="lightbox-close" aria-label="닫기">×</button>
+    <img id="lightboxImg" src="" alt="">
+    <p id="lightboxCap"></p>
+  </div>
+
+  <script src="app.js?v=6"></script>
+</body>
+</html>

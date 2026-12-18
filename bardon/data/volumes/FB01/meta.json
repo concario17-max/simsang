@@ -1,0 +1,139 @@
+{
+  "ga": "FB01",
+  "title": {
+    "ko": "내면 성찰과 자기 인식의 길잡이",
+    "de": "The Universal Master Key",
+    "en": "An Aid for Introspection, or Self-Knowledge"
+  },
+  "date_range": "4원소 성격 거울 (499항목)",
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "ch_01_fire_positive",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "화 · 긍정적(능동적) 특성 · 40항목",
+        "de": "",
+        "en": "Fire Positive"
+      }
+    },
+    {
+      "section_id": "ch_02_fire_negative",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "화 · 부정적(수동적) 특성 · 서론과 62항목",
+        "de": "",
+        "en": "Fire Negative"
+      }
+    },
+    {
+      "section_id": "ch_03_fire_appendix",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "화 · 부록 — 용어표와 번역 검토 기록",
+        "de": "",
+        "en": "Fire Appendix"
+      }
+    },
+    {
+      "section_id": "ch_04_air_positive",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "풍 · 긍정적(능동적) 특성 · 58항목",
+        "de": "",
+        "en": "Air Positive"
+      }
+    },
+    {
+      "section_id": "ch_05_air_negative",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "풍 · 부정적(수동적) 특성 · 69항목",
+        "de": "",
+        "en": "Air Negative"
+      }
+    },
+    {
+      "section_id": "ch_06_air_appendix",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "풍 · 부록 — 번역 검토 기록",
+        "de": "",
+        "en": "Air Appendix"
+      }
+    },
+    {
+      "section_id": "ch_07_water_positive",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "수 · 긍정적(능동적) 특성 · 36항목",
+        "de": "",
+        "en": "Water Positive"
+      }
+    },
+    {
+      "section_id": "ch_08_water_negative",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "수 · 부정적(수동적) 특성 · 80항목",
+        "de": "",
+        "en": "Water Negative"
+      }
+    },
+    {
+      "section_id": "ch_09_water_appendix",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "수 · 부록 — 번역 검토 기록과 공통 용어",
+        "de": "",
+        "en": "Water Appendix"
+      }
+    },
+    {
+      "section_id": "ch_10_earth_positive",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "지 · 긍정적(능동적) 특성 · 60항목",
+        "de": "",
+        "en": "Earth Positive"
+      }
+    },
+    {
+      "section_id": "ch_11_earth_negative",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "지 · 부정적(수동적) 특성 · 86항목",
+        "de": "",
+        "en": "Earth Negative"
+      }
+    },
+    {
+      "section_id": "ch_12_earth_appendix",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "지 · 부록과 검수 기록",
+        "de": "",
+        "en": "Earth Appendix"
+      }
+    }
+  ]
+}
