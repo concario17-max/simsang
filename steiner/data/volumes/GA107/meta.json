@@ -1,0 +1,50 @@
+{
+  "ga": "GA107",
+  "title": {
+    "ko": "영적 과학의 관점에서 본 인간의 본질",
+    "de": "Geisteswissenschaftliche Menschenkunde",
+    "en": "Spiritual-Scientific Anthropology"
+  },
+  "date_range": "1908–1909",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA107.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA107.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1908-10-19",
+      "title": {
+        "ko": "제1강. 아스트랄계",
+        "de": "",
+        "en": "The Astral World"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1908-10-21",
+      "title": {
+        "ko": "제2강. 아스트랄계의 몇 가지 특성",
+        "de": "",
+        "en": "Some Characteristics of the Astral World"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1908-10-26",
+      "title": {
+        "ko": "제3강. 아스트랄계의 법칙: 단념 / 데바찬계의 법칙: 희생",
+        "de": "",
+        "en": "The Law of the Astral Plane: Renunciation; The Law of the Devachanic Plane: Sacrifice"
+      }
+    }
+  ]
+}
