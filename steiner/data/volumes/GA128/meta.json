@@ -1,0 +1,100 @@
+{
+  "ga": "GA128",
+  "title": {
+    "ko": "오컬트 생리학",
+    "de": "Eine okkulte Physiologie",
+    "en": "An Occult Physiology"
+  },
+  "date_range": "1911",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA128.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA128.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1911-03-20",
+      "title": {
+        "ko": "제1강. 인간의 본질",
+        "de": "",
+        "en": "The Being of Man"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1911-03-21",
+      "title": {
+        "ko": "제2강. 인간의 이중성",
+        "de": "",
+        "en": "Human Duality"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1911-03-22",
+      "title": {
+        "ko": "제3강. 인간의 이원성 속에서의 협동",
+        "de": "",
+        "en": "Co-operation in the Human Duality"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1911-03-23",
+      "title": {
+        "ko": "제4강. 인간의 내적 우주 체계",
+        "de": "",
+        "en": "Man's Inner Cosmic System"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1911-03-24",
+      "title": {
+        "ko": "제5강. 초감각적 힘의 체계들",
+        "de": "",
+        "en": "The Systems of Supersensible Forces"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1911-03-26",
+      "title": {
+        "ko": "제6강. 인간 자아의 발현이자 도구로서의 혈액",
+        "de": "",
+        "en": "The Blood as Manifestation and Instrument of the Human Ego"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1911-03-27",
+      "title": {
+        "ko": "제7강. 인간의 의식적 삶",
+        "de": "",
+        "en": "The Conscious Life of Man"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1911-03-28",
+      "title": {
+        "ko": "제8강. 인간의 형태와 힘의 조화",
+        "de": "",
+        "en": "The Human Form and its Co-ordination of Forces"
+      }
+    }
+  ]
+}

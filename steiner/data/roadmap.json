@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 18,
+  "total_done": 19,
   "sections": [
     {
       "num": 1,
@@ -850,7 +850,7 @@
           "ga": "GA128",
           "raw_id": "GA128",
           "label": "오컬트 생리학 (1911)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA129",
@@ -860,7 +860,7 @@
         }
       ],
       "total": 28,
-      "done_count": 1
+      "done_count": 2
     },
     {
       "num": 6,
