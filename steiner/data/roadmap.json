@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 26,
+  "total_done": 27,
   "sections": [
     {
       "num": 1,
@@ -180,7 +180,7 @@
           "ga": "GA026",
           "raw_id": "GA026",
           "label": "인지학의 지도 명제들 (1924–1925)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA027",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 2
+      "done_count": 3
     },
     {
       "num": 2,

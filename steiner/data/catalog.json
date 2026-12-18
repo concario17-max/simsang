@@ -44,6 +44,26 @@
       }
     },
     {
+      "ga": "GA026",
+      "theme": "foundations",
+      "title": {
+        "ko": "인지학의 지도 명제들",
+        "de": "Anthroposophische Leitsätze",
+        "en": "Anthroposophical Leading Thoughts"
+      },
+      "date_range": "1924–1925",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 29,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA026.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA026.pdf"
+      }
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {
