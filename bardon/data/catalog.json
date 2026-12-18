@@ -1,23 +1,83 @@
 {
   "volumes": [
     {
-      "ga": "FB01",
+      "ga": "FB01a",
       "theme": "introspection",
       "title": {
-        "ko": "내면 성찰과 자기 인식의 길잡이",
-        "de": "The Universal Master Key",
-        "en": "An Aid for Introspection, or Self-Knowledge"
+        "ko": "내면 성찰과 자기 인식의 길잡이: 화(火) 원소",
+        "de": "The Universal Master Key — Fire Element",
+        "en": "An Aid for Introspection: Fire Element"
       },
-      "date_range": "4원소 성격 거울 (499항목)",
+      "date_range": "화 원소 (긍정 40 · 부정 63)",
       "languages": [
         "ko",
         "en"
       ],
-      "front_count": 4,
-      "lecture_count": 8,
+      "front_count": 1,
+      "lecture_count": 2,
       "exports": {
-        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01.docx",
-        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01.pdf"
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01a.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01a.pdf"
+      }
+    },
+    {
+      "ga": "FB01b",
+      "theme": "introspection",
+      "title": {
+        "ko": "내면 성찰과 자기 인식의 길잡이: 풍(風) 원소",
+        "de": "The Universal Master Key — Air Element",
+        "en": "An Aid for Introspection: Air Element"
+      },
+      "date_range": "풍 원소 (긍정 58 · 부정 69)",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 2,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01b.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01b.pdf"
+      }
+    },
+    {
+      "ga": "FB01c",
+      "theme": "introspection",
+      "title": {
+        "ko": "내면 성찰과 자기 인식의 길잡이: 수(水) 원소",
+        "de": "The Universal Master Key — Water Element",
+        "en": "An Aid for Introspection: Water Element"
+      },
+      "date_range": "수 원소 (긍정 36 · 부정 80)",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 2,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01c.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01c.pdf"
+      }
+    },
+    {
+      "ga": "FB01d",
+      "theme": "introspection",
+      "title": {
+        "ko": "내면 성찰과 자기 인식의 길잡이: 지(地) 원소",
+        "de": "The Universal Master Key — Earth Element",
+        "en": "An Aid for Introspection: Earth Element"
+      },
+      "date_range": "지 원소 (긍정 60 · 부정 86)",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 2,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01d.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01d.pdf"
       }
     }
   ]

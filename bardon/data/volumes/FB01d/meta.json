@@ -1,0 +1,49 @@
+{
+  "ga": "FB01d",
+  "title": {
+    "ko": "내면 성찰과 자기 인식의 길잡이: 지(地) 원소",
+    "de": "The Universal Master Key — Earth Element",
+    "en": "An Aid for Introspection: Earth Element"
+  },
+  "date_range": "지 원소 (긍정 60 · 부정 86)",
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01d.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01d.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "positive",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "지 · 긍정적(능동적) 특성 · 60항목",
+        "de": "",
+        "en": "Earth Positive"
+      }
+    },
+    {
+      "section_id": "negative",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "지 · 부정적(수동적) 특성 · 86항목",
+        "de": "",
+        "en": "Earth Negative"
+      }
+    },
+    {
+      "section_id": "appendix",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "지 · 부록과 검수 기록",
+        "de": "",
+        "en": "Earth Appendix"
+      }
+    }
+  ]
+}

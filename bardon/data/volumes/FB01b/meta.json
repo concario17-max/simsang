@@ -1,0 +1,49 @@
+{
+  "ga": "FB01b",
+  "title": {
+    "ko": "내면 성찰과 자기 인식의 길잡이: 풍(風) 원소",
+    "de": "The Universal Master Key — Air Element",
+    "en": "An Aid for Introspection: Air Element"
+  },
+  "date_range": "풍 원소 (긍정 58 · 부정 69)",
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01b.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01b.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "positive",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "풍 · 긍정적(능동적) 특성 · 58항목",
+        "de": "",
+        "en": "Air Positive"
+      }
+    },
+    {
+      "section_id": "negative",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "풍 · 부정적(수동적) 특성 · 69항목",
+        "de": "",
+        "en": "Air Negative"
+      }
+    },
+    {
+      "section_id": "appendix",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "풍 · 부록 — 번역 검토 기록",
+        "de": "",
+        "en": "Air Appendix"
+      }
+    }
+  ]
+}
