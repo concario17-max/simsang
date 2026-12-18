@@ -18,7 +18,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01a.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01a.pdf"
-      }
+      },
+      "cover": "data/volumes/FB01a/cover.jpg"
     },
     {
       "ga": "FB01b",
@@ -38,7 +39,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01b.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01b.pdf"
-      }
+      },
+      "cover": "data/volumes/FB01b/cover.jpg"
     },
     {
       "ga": "FB01c",
@@ -58,7 +60,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01c.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01c.pdf"
-      }
+      },
+      "cover": "data/volumes/FB01c/cover.jpg"
     },
     {
       "ga": "FB01d",
@@ -78,7 +81,8 @@
       "exports": {
         "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01d.docx",
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/FB01d.pdf"
-      }
+      },
+      "cover": "data/volumes/FB01d/cover.jpg"
     }
   ]
 }
