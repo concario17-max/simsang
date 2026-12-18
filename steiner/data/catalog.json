@@ -213,6 +213,27 @@
       }
     },
     {
+      "ga": "GA135",
+      "theme": "karma",
+      "title": {
+        "ko": "재육화와 카르마, 그리고 현대 문화에 대한 그 의의",
+        "de": "Wiederverkörperung und Karma und ihre Bedeutung für die Kultur der Gegenwart",
+        "en": "Reincarnation and Karma and their Significance for Contemporary Culture"
+      },
+      "date_range": "1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 5,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA135.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA135.pdf"
+      }
+    },
+    {
       "ga": "GA153",
       "theme": "karma",
       "title": {

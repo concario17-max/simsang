@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 19,
+  "total_done": 20,
   "sections": [
     {
       "num": 1,
@@ -1020,7 +1020,7 @@
           "ga": "GA135",
           "raw_id": "GA135",
           "label": "환생과 카르마 (1912)",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA235",
@@ -1714,7 +1714,7 @@
         }
       ],
       "total": 117,
-      "done_count": 1
+      "done_count": 2
     },
     {
       "num": 8,
