@@ -24,6 +24,26 @@
       }
     },
     {
+      "ga": "GA013",
+      "theme": "foundations",
+      "title": {
+        "ko": "신비학 개론",
+        "de": "Die Geheimwissenschaft im Umriß",
+        "en": "An Outline of Occult Science"
+      },
+      "date_range": "1910",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 4,
+      "lecture_count": 7,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA013.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA013.pdf"
+      }
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {

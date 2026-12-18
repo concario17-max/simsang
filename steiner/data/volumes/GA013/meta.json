@@ -1,0 +1,129 @@
+{
+  "ga": "GA013",
+  "title": {
+    "ko": "신비학 개론",
+    "de": "Die Geheimwissenschaft im Umriß",
+    "en": "An Outline of Occult Science"
+  },
+  "date_range": "1910",
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA013.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA013.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1925년판 서문",
+        "de": "",
+        "en": "Preface to the 1925 edition"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1920년판 서문",
+        "de": "",
+        "en": "Preface to the 1920 edition"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1913년판 서문",
+        "de": "",
+        "en": "Preface to the 1913 edition"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1909년판(초판) 서문",
+        "de": "",
+        "en": "Preface to the 1909 edition (first)"
+      }
+    },
+    {
+      "section_id": "chapter_01",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제1장. 신비학의 성격",
+        "de": "",
+        "en": "The Character of Occult Science"
+      }
+    },
+    {
+      "section_id": "chapter_02",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제2장. 인간의 본질",
+        "de": "",
+        "en": "The Nature of Humanity"
+      }
+    },
+    {
+      "section_id": "chapter_03",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제3장. 잠과 죽음",
+        "de": "",
+        "en": "Sleep And Death"
+      }
+    },
+    {
+      "section_id": "chapter_04",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제4장. 인간과 세계의 진화",
+        "de": "",
+        "en": "Man and the Evolution of the World"
+      }
+    },
+    {
+      "section_id": "chapter_05",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제5장. 더 높은 세계의 인식(입문에 관하여)",
+        "de": "",
+        "en": "Knowledge of the Higher Worlds (Concerning Initiation)"
+      }
+    },
+    {
+      "section_id": "chapter_06",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제6장. 세계와 인류의 현재와 미래의 진화",
+        "de": "",
+        "en": "Present and Future Evolution of the World and of Mankind"
+      }
+    },
+    {
+      "section_id": "chapter_07",
+      "group": "lecture",
+      "date": "",
+      "title": {
+        "ko": "제7장. 정신과학 영역의 세부 사항들",
+        "de": "",
+        "en": "Details From the Domain of Spiritual Science"
+      }
+    }
+  ]
+}

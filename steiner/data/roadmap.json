@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 25,
+  "total_done": 26,
   "sections": [
     {
       "num": 1,
@@ -96,7 +96,7 @@
           "ga": "GA013",
           "raw_id": "GA013",
           "label": "신비학 개론 (Geheimwissenschaft im Umriss) (1910) — 인지학 4대 기본서",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA014",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 1
+      "done_count": 2
     },
     {
       "num": 2,
