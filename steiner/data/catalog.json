@@ -252,6 +252,27 @@
       }
     },
     {
+      "ga": "GA115",
+      "theme": "cosmology",
+      "title": {
+        "ko": "인지학 · 영혼학 · 정신학",
+        "de": "Anthroposophie, Psychosophie, Pneumatosophie",
+        "en": "Anthroposophy, Psychosophy, Pneumatosophy"
+      },
+      "date_range": "1909–1911",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA115.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA115.pdf"
+      }
+    },
+    {
       "ga": "GA126",
       "theme": "karma",
       "title": {

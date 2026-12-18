@@ -1,0 +1,130 @@
+{
+  "ga": "GA115",
+  "title": {
+    "ko": "인지학 · 영혼학 · 정신학",
+    "de": "Anthroposophie, Psychosophie, Pneumatosophie",
+    "en": "Anthroposophy, Psychosophy, Pneumatosophy"
+  },
+  "date_range": "1909–1911",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {
+    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA115.docx",
+    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA115.pdf"
+  },
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1909-10-23",
+      "title": {
+        "ko": "제1강. 인지학 I",
+        "de": "",
+        "en": "Anthroposophy I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1909-10-25",
+      "title": {
+        "ko": "제2강. 인지학 II",
+        "de": "",
+        "en": "Anthroposophy II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1909-10-26",
+      "title": {
+        "ko": "제3강. 인지학 III",
+        "de": "",
+        "en": "Anthroposophy III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1909-10-27",
+      "title": {
+        "ko": "제4강. 인지학 IV",
+        "de": "",
+        "en": "Anthroposophy IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1910-11-01",
+      "title": {
+        "ko": "제5강. 심혼학 I",
+        "de": "",
+        "en": "Psychosophy I"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1910-11-02",
+      "title": {
+        "ko": "제6강. 심혼학 II",
+        "de": "",
+        "en": "Psychosophy II"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1910-11-03",
+      "title": {
+        "ko": "제7강. 심지학(Psychosophie) III",
+        "de": "",
+        "en": "Psychosophy III"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1910-11-04",
+      "title": {
+        "ko": "제8강. 심지학(Psychosophie) IV",
+        "de": "",
+        "en": "Psychosophy IV"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1911-12-12",
+      "title": {
+        "ko": "제9강. 정신지학 I",
+        "de": "",
+        "en": "Pneumatosophy I"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1911-12-13",
+      "title": {
+        "ko": "제10강. 정신지학 II",
+        "de": "",
+        "en": "Pneumatosophy II"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1911-12-15",
+      "title": {
+        "ko": "제11강. 정신지학 III",
+        "de": "",
+        "en": "Pneumatosophy IV"
+      }
+    }
+  ]
+}
