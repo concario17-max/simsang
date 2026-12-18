@@ -64,6 +64,26 @@
       }
     },
     {
+      "ga": "GA027",
+      "theme": "foundations",
+      "title": {
+        "ko": "치료예술의 확장을 위한 기초",
+        "de": "Grundlegendes für eine Erweiterung der Heilkunst nach geisteswissenschaftlichen Erkenntnissen",
+        "en": "Fundamentals of Therapy"
+      },
+      "date_range": "1925",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "front_count": 3,
+      "lecture_count": 20,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA027.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA027.pdf"
+      }
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {

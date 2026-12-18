@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 27,
+  "total_done": 28,
   "sections": [
     {
       "num": 1,
@@ -186,7 +186,7 @@
           "ga": "GA027",
           "raw_id": "GA027",
           "label": "치료예술의 확장을 위한 기초 (이타 베그만 공저, 1925) — 인지학 의학 기본서",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA028",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 3
+      "done_count": 4
     },
     {
       "num": 2,
