@@ -1,0 +1,46 @@
+{
+  "ga": "GA236",
+  "section_id": "front_02",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "편집자의 말",
+    "de": "",
+    "en": "Editorial Note"
+  },
+  "languages": [
+    "ko",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "카르마적 관계 II (GA 236)",
+      "de": "",
+      "en": "Karmic Relationships IIGA 236"
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "편집자의 말",
+      "de": "",
+      "en": "Editorial Note"
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "카르마의 법칙과 조건에 관해 루돌프 슈타이너가 제시한 근본적인 설명은 이 시리즈의 제1권에 수록되어 있음을 독자들에게 알려 둔다. 따라서 앞선 강연들에 대한 지식은 이후 권들에 담긴 강연들을 연구하기 위한 필수적인 토대로 간주되어야 한다.",
+      "de": "",
+      "en": "The attention of readers is called to the fact that the fundamental explanations given by Rudolf Steiner of the laws and conditions of karma are contained in Vol. I of the series. Knowledge of the earlier lectures should therefore be regarded as an essential basis for study of those contained in the later volumes."
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "기사 상자 끝",
+      "de": "",
+      "en": "End Article Box"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 36,
+  "total_done": 37,
   "sections": [
     {
       "num": 1,
@@ -1031,8 +1031,8 @@
         {
           "ga": "GA236",
           "raw_id": "GA236",
-          "label": "카르마적 관계의 신지학적 관찰 총 6권 중 2권",
-          "done": false
+          "label": "카르마적 관계의 신지학적 관찰 2권",
+          "done": true
         },
         {
           "ga": "GA237",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 4
+      "done_count": 5
     },
     {
       "num": 8,

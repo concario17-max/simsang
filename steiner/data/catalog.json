@@ -571,6 +571,28 @@
       "cover": "data/volumes/GA235/cover.jpg"
     },
     {
+      "ga": "GA236",
+      "theme": "karma",
+      "title": {
+        "ko": "카르마적 관계의 신지학적 관찰 2권",
+        "de": "Esoterische Betrachtungen karmischer Zusammenhänge Band II",
+        "en": "Esoteric Considerations of Karmic Connections Volume II"
+      },
+      "date_range": "1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 2,
+      "lecture_count": 16,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA236.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA236.pdf"
+      },
+      "cover": "data/volumes/GA236/cover.jpg"
+    },
+    {
       "ga": "GA245",
       "theme": "rosicrucian",
       "title": {
