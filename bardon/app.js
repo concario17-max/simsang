@@ -374,11 +374,29 @@ async function handleRoute() {
     return;
   }
 
-  const [ga, secId] = rawHash.split("/");
-  await openVolumeSection(ga, secId || null);
+  const [ga, secId, itemParam] = rawHash.split("/");
+  await openVolumeSection(ga, secId || null, itemParam ? Number(itemParam) : 1);
 }
 
-async function openVolumeSection(ga, secId) {
+function splitSectionItems(blocks) {
+  const items = [];
+  let cur = null;
+  for (const b of blocks || []) {
+    if (b.type === "heading") {
+      cur = { heading: b, blocks: [b] };
+      items.push(cur);
+    } else {
+      if (!cur) {
+        cur = { heading: null, blocks: [] };
+        items.push(cur);
+      }
+      cur.blocks.push(b);
+    }
+  }
+  return items;
+}
+
+async function openVolumeSection(ga, secId, itemNum = 1) {
   $("catalogView").hidden = true;
   $("readerView").hidden = false;
   $("readerControls").hidden = false;
@@ -386,6 +404,7 @@ async function openVolumeSection(ga, secId) {
   if (state.currentGa !== ga) {
     state.currentGa = ga;
     state.volumeMeta = await fetchJson(`data/volumes/${ga}/meta.json`);
+    state.currentSectionId = null;
     renderSidebar();
   }
 
@@ -394,10 +413,21 @@ async function openVolumeSection(ga, secId) {
     secId = firstLec.section_id;
   }
 
-  state.currentSectionId = secId;
-  state.sectionData = await fetchJson(`data/volumes/${ga}/sections/${secId}.json`);
-  state.searchQuery = "";
-  $("searchInput").value = "";
+  if (state.currentSectionId !== secId || !state.sectionData) {
+    state.currentSectionId = secId;
+    state.sectionData = await fetchJson(`data/volumes/${ga}/sections/${secId}.json`);
+    state.sectionItems = state.sectionData.group === "lecture" ? splitSectionItems(state.sectionData.blocks) : [];
+    state.searchQuery = "";
+    $("searchInput").value = "";
+  }
+
+  const items = state.sectionItems || [];
+  if (state.sectionData.group === "lecture" && items.length > 0) {
+    const idx = Math.min(Math.max((Number.isFinite(itemNum) ? itemNum : 1) - 1, 0), items.length - 1);
+    state.currentItemIndex = idx;
+  } else {
+    state.currentItemIndex = 0;
+  }
 
   // Ensure at least one available language is active
   const avail = state.sectionData.languages || ["ko", "en"];
@@ -416,7 +446,9 @@ async function openVolumeSection(ga, secId) {
   renderSectionContent();
   renderSectionNav();
 
-  document.title = `${state.sectionData.title.ko} — ${state.volumeMeta.title.ko} (${ga})`;
+  const curItem = items[state.currentItemIndex];
+  const pageTitle = curItem?.heading?.ko || state.sectionData.title.ko;
+  document.title = `${pageTitle} — ${state.volumeMeta.title.ko}`;
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
@@ -462,31 +494,25 @@ function renderSidebarSubItems() {
     ul.hidden = true;
   });
   const sec = state.sectionData;
-  if (!sec || !sec.blocks) return;
+  if (!sec || sec.group !== "lecture") return;
+  const items = state.sectionItems || [];
+  if (items.length === 0) return;
   const targetUl = document.querySelector(`.side-sublist[data-sublist="${sec.section_id}"]`);
   if (!targetUl) return;
-  const headings = sec.blocks.filter((b) => b.type === "heading" && b.ko);
-  if (headings.length === 0) return;
 
-  targetUl.innerHTML = headings
-    .map(
-      (b) =>
-        `<li><button type="button" class="side-sublink" data-target-block="${escapeHtml(b.id)}">${escapeHtml(b.ko)}</button></li>`
-    )
+  targetUl.innerHTML = items
+    .map((it, i) => {
+      const label = it.heading?.ko || `항목 ${i + 1}`;
+      const isAct = i === state.currentItemIndex ? " active" : "";
+      return `<li><a class="side-sublink${isAct}" href="#${escapeHtml(state.currentGa)}/${escapeHtml(sec.section_id)}/${i + 1}">${escapeHtml(label)}</a></li>`;
+    })
     .join("");
   targetUl.hidden = false;
 
-  targetUl.querySelectorAll(".side-sublink").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const el = document.getElementById(`block-${btn.dataset.targetBlock}`);
-      if (!el) return;
-      targetUl.querySelectorAll(".side-sublink").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-      document.querySelectorAll(".block-row.selected").forEach((r) => r.classList.remove("selected"));
-      el.classList.add("selected");
-    });
-  });
+  const activeLink = targetUl.querySelector(".side-sublink.active");
+  if (activeLink) {
+    activeLink.scrollIntoView({ block: "nearest" });
+  }
 }
 
 function renderMarkdown(md, q) {
@@ -558,7 +584,20 @@ function highlightActiveSidebarLink() {
 
 function renderSectionHeader() {
   const sec = state.sectionData;
-  const meta = state.volumeMeta;
+  const items = state.sectionItems || [];
+  const curItem = sec.group === "lecture" ? items[state.currentItemIndex] : null;
+
+  if (curItem && curItem.heading) {
+    const metaLine = `유니버셜 마스터키 · 1부 본편 · ${sec.title.ko} (${state.currentItemIndex + 1} / ${items.length})`;
+    const enTitle = curItem.heading.en ? `<span>EN: ${escapeHtml(curItem.heading.en)}</span>` : "";
+    $("sectionHeader").innerHTML = `
+      <div class="sec-meta">${escapeHtml(metaLine)}</div>
+      <h1 class="sec-title-ko">${escapeHtml(curItem.heading.ko)}</h1>
+      <div class="sec-title-others">${enTitle}</div>
+    `;
+    return;
+  }
+
   const metaLine = sec.group === "lecture"
     ? `유니버셜 마스터키 · 1부 본편`
     : `유니버셜 마스터키 · 2부 부록`;
@@ -594,7 +633,15 @@ function renderSectionContent() {
   const q = state.searchQuery;
   let matchCount = 0;
 
-  const htmlParts = sec.blocks.map((b) => {
+  let blocksToRender = sec.blocks;
+  if (!q && sec.group === "lecture" && state.sectionItems && state.sectionItems.length > 0) {
+    const curItem = state.sectionItems[state.currentItemIndex];
+    if (curItem) {
+      blocksToRender = curItem.blocks.filter((b, bi) => !(bi === 0 && b.type === "heading"));
+    }
+  }
+
+  const htmlParts = blocksToRender.map((b) => {
     if (b.type === "image") {
       if (q) return "";
       const cap = b.caption?.ko || "";
@@ -664,10 +711,38 @@ function renderSectionContent() {
 }
 
 function renderSectionNav() {
+  const sec = state.sectionData;
   const list = state.volumeMeta.sections;
-  const idx = list.findIndex((s) => s.section_id === state.currentSectionId);
-  const prev = idx > 0 ? list[idx - 1] : null;
-  const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+  const secIdx = list.findIndex((s) => s.section_id === state.currentSectionId);
+
+  if (sec.group === "lecture" && state.sectionItems && state.sectionItems.length > 0) {
+    const items = state.sectionItems;
+    const i = state.currentItemIndex;
+    let prevHtml = "<span></span>";
+    let nextHtml = "";
+
+    if (i > 0) {
+      const pTitle = items[i - 1].heading?.ko || `항목 ${i}`;
+      prevHtml = `<a class="nav-btn prev" href="#${state.currentGa}/${sec.section_id}/${i}"><small>← 이전 항목</small><strong>${escapeHtml(pTitle)}</strong></a>`;
+    } else if (secIdx > 0) {
+      const pSec = list[secIdx - 1];
+      prevHtml = `<a class="nav-btn prev" href="#${state.currentGa}/${pSec.section_id}"><small>← 이전 편</small><strong>${escapeHtml(pSec.title.ko)}</strong></a>`;
+    }
+
+    if (i < items.length - 1) {
+      const nTitle = items[i + 1].heading?.ko || `항목 ${i + 2}`;
+      nextHtml = `<a class="nav-btn next" href="#${state.currentGa}/${sec.section_id}/${i + 2}"><small>다음 항목 →</small><strong>${escapeHtml(nTitle)}</strong></a>`;
+    } else if (secIdx >= 0 && secIdx < list.length - 1) {
+      const nSec = list[secIdx + 1];
+      nextHtml = `<a class="nav-btn next" href="#${state.currentGa}/${nSec.section_id}"><small>다음 편 →</small><strong>${escapeHtml(nSec.title.ko)}</strong></a>`;
+    }
+
+    $("sectionNav").innerHTML = `${prevHtml}${nextHtml}`;
+    return;
+  }
+
+  const prev = secIdx > 0 ? list[secIdx - 1] : null;
+  const next = secIdx >= 0 && secIdx < list.length - 1 ? list[secIdx + 1] : null;
 
   $("sectionNav").innerHTML = `
     ${prev ? `<a class="nav-btn prev" href="#${state.currentGa}/${prev.section_id}"><small>← 이전 글</small><strong>${escapeHtml(prev.title.ko)}</strong></a>` : "<span></span>"}

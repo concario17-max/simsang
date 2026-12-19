@@ -1170,6 +1170,7 @@ body.dark .rm-cafe-star {
   display: block;
   width: 100%;
   text-align: left;
+  text-decoration: none;
   background: transparent;
   border: 0;
   padding: 5px 8px;
