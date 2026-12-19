@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 34,
+  "total_done": 35,
   "sections": [
     {
       "num": 1,
@@ -1014,7 +1014,7 @@
           "ga": "GA120",
           "raw_id": "GA120",
           "label": "카르마의 드러남",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA135",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 2
+      "done_count": 3
     },
     {
       "num": 8,
