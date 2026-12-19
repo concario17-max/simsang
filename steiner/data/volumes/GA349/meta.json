@@ -1,9 +1,9 @@
 {
   "ga": "GA349",
   "title": {
-    "ko": "색채와 인종",
+    "ko": "인간과 지구의 삶에 관하여 — 그리스도교의 본질",
     "de": "Vom Leben des Menschen und der Erde — Über das Wesen des Christentums",
-    "en": "Color and the Human Races (from GA 349)"
+    "en": "Man's Life on Earth and the Essence of Christianity"
   },
   "date_range": "1923",
   "languages": [
@@ -19,21 +19,131 @@
     {
       "section_id": "lecture_01",
       "group": "lecture",
-      "date": "1923-02-21",
+      "date": "1923-02-17",
       "title": {
-        "ko": "제1강. 색채의 본질",
+        "ko": "제1강. : 과거와 미래의 지구 생명",
         "de": "",
-        "en": "The Nature of Color"
+        "en": "The Rudolf Steiner Archive"
       }
     },
     {
       "section_id": "lecture_02",
       "group": "lecture",
+      "date": "1923-02-21",
+      "title": {
+        "ko": "제2강. 색채의 본질",
+        "de": "",
+        "en": "The Nature of Color"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
       "date": "1923-03-03",
       "title": {
-        "ko": "제2강. 색채와 인류의 인종",
+        "ko": "제3강. 색채와 인류의 인종",
         "de": "",
         "en": "Color and the Human Races"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1923-03-14",
+      "title": {
+        "ko": "제4강. 단테의 세계상과 자연과학 시대의 도래",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1923-03-17",
+      "title": {
+        "ko": "제5강. 인간 본질의 구조",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1923-03-21",
+      "title": {
+        "ko": "제6강. 잠과 죽음 속의 인간의 삶",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1923-04-04",
+      "title": {
+        "ko": "제7강. 인간 본질의 구조",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1923-04-09",
+      "title": {
+        "ko": "제8강. 꿈, 죽음, 그리고 귀환",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1923-04-14",
+      "title": {
+        "ko": "제9강. 아스트랄체의 징후적 고찰에 관하여",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1923-04-18",
+      "title": {
+        "ko": "제10강. 왜 우리는 이전의 지구 생애를 기억하지 못하는가?",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1923-04-21",
+      "title": {
+        "ko": "제11강. 잠과 깨어남 — 사후의 삶 — 그리스도의 본질 — 두 명의 예수 소년",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1923-05-07",
+      "title": {
+        "ko": "제12강. 인간과의 관계에서 본 그리스도, 아리만, 루치퍼의 본질에 관하여",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1923-05-09",
+      "title": {
+        "ko": "제13강. 그리스도의 죽음, 부활, 승천에 관하여",
+        "de": "",
+        "en": "The Rudolf Steiner Archive"
       }
     }
   ]
