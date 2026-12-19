@@ -150,7 +150,7 @@ function updateLangButtons() {
 }
 
 const THEME_ORDER = [
-  { id: "introspection", label: "내면 성찰 · 4원소", desc: "4원소 성격 거울과 자기 인식을 위한 내면 성찰 지침서" },
+  { id: "introspection", label: "유니버셜 마스터키", desc: "4원소 성격 거울과 자기 인식을 위한 내면 성찰 지침서" },
   { id: "hermetics", label: "헤르메스학 기본서", desc: "프란츠 바르돈 헤르메스학 입문 및 수행서" },
   { id: "other", label: "기타 저작", desc: "프란츠 바르돈 자료실 수록본" },
 ];
@@ -185,15 +185,20 @@ function renderVolCard(v) {
          <span class="paper-lines"><i></i><i></i><i></i></span>
          <span class="paper-rule-bottom"></span>
        </div>`;
+  const isMasterKey = v.theme === "introspection";
+  const headerHtml = isMasterKey
+    ? `<h2 class="vol-title-ko">유니버셜 마스터키</h2>
+        <p class="vol-subtitle-ko">${escapeHtml(v.title.ko)}</p>`
+    : `<div class="vol-meta-row">
+          <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
+          ${cafeBadge}
+        </div>
+        <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>`;
   return `
     <div class="vol-card${isCafe ? " vol-card-cafe" : ""}">
       ${coverHtml}
       <div class="vol-info">
-        <div class="vol-meta-row">
-          <span class="vol-ga">${escapeHtml(v.ga)} · ${escapeHtml(v.date_range)}</span>
-          ${cafeBadge}
-        </div>
-        <h2 class="vol-title-ko">${escapeHtml(v.title.ko)}</h2>
+        ${headerHtml}
         <p class="vol-title-orig">${escapeHtml(v.title.de)}<br>${escapeHtml(v.title.en)}</p>
         <div class="vol-badges">
           ${langBadges}
