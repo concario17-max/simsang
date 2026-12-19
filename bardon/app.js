@@ -370,7 +370,7 @@ async function handleRoute() {
     $("readerView").hidden = true;
     $("readerControls").hidden = true;
     updateSidebarVisibility();
-    document.title = "루돌프 슈타이너 아카이브 — 한·독·영 비교 뷰어";
+    document.title = "프란츠 바르돈 자료실 · 심상 서재";
     return;
   }
 
@@ -411,6 +411,7 @@ async function openVolumeSection(ga, secId) {
   updateLangButtons();
   updateSidebarVisibility();
   highlightActiveSidebarLink();
+  renderSidebarSubItems();
   renderSectionHeader();
   renderSectionContent();
   renderSectionNav();
@@ -428,11 +429,12 @@ function renderSidebar() {
     list
       .map(
         (s) => `
-      <li>
+      <li data-sec-li="${escapeHtml(s.section_id)}">
         <a class="side-link" data-sec="${escapeHtml(s.section_id)}" href="#${escapeHtml(meta.ga)}/${escapeHtml(s.section_id)}">
           ${escapeHtml(s.title.ko)}
           ${s.date ? `<span class="side-link-date">${escapeHtml(s.date)}</span>` : ""}
         </a>
+        <ul class="side-sublist" data-sublist="${escapeHtml(s.section_id)}" hidden></ul>
       </li>`
       )
       .join("");
@@ -442,16 +444,110 @@ function renderSidebar() {
 
   $("sidebarContent").innerHTML = `
     <div class="side-vol-header">
-      <span class="side-ga-badge">${escapeHtml(meta.ga)}</span>
+      <span class="side-ga-badge">유니버셜 마스터키</span>
       <h2 class="side-vol-title">${escapeHtml(meta.title.ko)}</h2>
-      <p class="side-vol-sub">${escapeHtml(meta.title.de)}<br>${escapeHtml(meta.date_range)} · ${escapeHtml(meta.city)}</p>
+      <p class="side-vol-sub">${escapeHtml(meta.title.en)}<br>${escapeHtml(meta.date_range)}</p>
       <div class="export-links">${docx}${pdf}</div>
     </div>
-    <div class="side-group-title">제1부. 서문 및 해제 (${fronts.length})</div>
-    <ul class="side-list">${makeLinks(fronts)}</ul>
-    <div class="side-group-title">제2부. 본 강의 (${lecs.length})</div>
+    <div class="side-group-title">1부. 본편 (${lecs.length})</div>
     <ul class="side-list">${makeLinks(lecs)}</ul>
+    <div class="side-group-title">2부. 부록 (${fronts.length})</div>
+    <ul class="side-list">${makeLinks(fronts)}</ul>
   `;
+}
+
+function renderSidebarSubItems() {
+  document.querySelectorAll(".side-sublist").forEach((ul) => {
+    ul.innerHTML = "";
+    ul.hidden = true;
+  });
+  const sec = state.sectionData;
+  if (!sec || !sec.blocks) return;
+  const targetUl = document.querySelector(`.side-sublist[data-sublist="${sec.section_id}"]`);
+  if (!targetUl) return;
+  const headings = sec.blocks.filter((b) => b.type === "heading" && b.ko);
+  if (headings.length === 0) return;
+
+  targetUl.innerHTML = headings
+    .map(
+      (b) =>
+        `<li><button type="button" class="side-sublink" data-target-block="${escapeHtml(b.id)}">${escapeHtml(b.ko)}</button></li>`
+    )
+    .join("");
+  targetUl.hidden = false;
+
+  targetUl.querySelectorAll(".side-sublink").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const el = document.getElementById(`block-${btn.dataset.targetBlock}`);
+      if (!el) return;
+      targetUl.querySelectorAll(".side-sublink").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      document.querySelectorAll(".block-row.selected").forEach((r) => r.classList.remove("selected"));
+      el.classList.add("selected");
+    });
+  });
+}
+
+function renderMarkdown(md, q) {
+  const lines = String(md || "").replace(/\r\n/g, "\n").split("\n");
+  const out = [];
+  let inUl = false;
+  let inTable = false;
+  let tableHeaderDone = false;
+
+  const fmtInline = (s) => {
+    let h = highlightText(s, q);
+    h = h.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    h = h.replace(/`([^`]+)`/g, "<code>$1</code>");
+    return h;
+  };
+  const closeLists = () => {
+    if (inUl) { out.push("</ul>"); inUl = false; }
+    if (inTable) { out.push("</tbody></table></div>"); inTable = false; tableHeaderDone = false; }
+  };
+
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i].trim();
+    if (!raw) {
+      closeLists();
+      continue;
+    }
+    if (raw.startsWith("|") && raw.endsWith("|")) {
+      const cells = raw.slice(1, -1).split("|").map((c) => c.trim());
+      if (cells.every((c) => /^[-:]+$/.test(c))) continue;
+      if (!inTable) {
+        if (inUl) { out.push("</ul>"); inUl = false; }
+        out.push('<div class="md-table-wrap"><table class="block-table"><thead><tr>' +
+          cells.map((c) => `<th>${fmtInline(c)}</th>`).join("") +
+          "</tr></thead><tbody>");
+        inTable = true;
+        tableHeaderDone = true;
+      } else {
+        out.push("<tr>" + cells.map((c) => `<td>${fmtInline(c)}</td>`).join("") + "</tr>");
+      }
+      continue;
+    }
+    if (inTable) { out.push("</tbody></table></div>"); inTable = false; tableHeaderDone = false; }
+
+    const hm = raw.match(/^(#{1,4})\s+(.+)$/);
+    if (hm) {
+      if (inUl) { out.push("</ul>"); inUl = false; }
+      const lvl = Math.min(hm[1].length + 2, 6);
+      out.push(`<h${lvl} class="md-h md-h${hm[1].length}">${fmtInline(hm[2])}</h${lvl}>`);
+      continue;
+    }
+    const lm = raw.match(/^[-*]\s+(.+)$/);
+    if (lm) {
+      if (!inUl) { out.push('<ul class="block-list md-list">'); inUl = true; }
+      out.push(`<li>${fmtInline(lm[1])}</li>`);
+      continue;
+    }
+    if (inUl) { out.push("</ul>"); inUl = false; }
+    out.push(`<p class="md-p">${fmtInline(raw)}</p>`);
+  }
+  closeLists();
+  return `<div class="md-body">${out.join("")}</div>`;
 }
 
 function highlightActiveSidebarLink() {
@@ -464,8 +560,8 @@ function renderSectionHeader() {
   const sec = state.sectionData;
   const meta = state.volumeMeta;
   const metaLine = sec.group === "lecture"
-    ? `${meta.ga} · ${sec.date} · ${sec.city || "Dornach"}`
-    : `${meta.ga} · 제1부 서문 및 해제`;
+    ? `유니버셜 마스터키 · 1부 본편`
+    : `유니버셜 마스터키 · 2부 부록`;
 
   const otherTitles = [];
   if (sec.title.de) otherTitles.push(`<span>DE: ${escapeHtml(sec.title.de)}</span>`);
@@ -537,13 +633,17 @@ function renderSectionContent() {
 
         const txt = b[l] || "";
         const extraClass = b.type === "heading" ? " block-heading" : b.type === "quote" ? " block-quote" : "";
-        return `<div class="cell cell-${l}${extraClass}">${tag}${marker}${highlightText(txt, q)}</div>`;
+        const contentHtml =
+          sec.group === "front" && b.type === "paragraph" && txt
+            ? renderMarkdown(txt, q)
+            : highlightText(txt, q);
+        return `<div class="cell cell-${l}${extraClass}">${tag}${marker}${contentHtml}</div>`;
       })
       .join("");
 
     const gridStyle = !isStacked ? `style="grid-template-columns: repeat(${langs.length}, minmax(0, 1fr))"` : "";
     const rowClass = isStacked ? "block-row stacked" : "block-row";
-    return `<div class="${rowClass}" ${gridStyle}>${cellsHtml}</div>`;
+    return `<div id="block-${escapeHtml(b.id)}" class="${rowClass}" ${gridStyle}>${cellsHtml}</div>`;
   });
 
   $("blocksContainer").innerHTML = htmlParts.join("") || `<p style="color:var(--text-muted);text-align:center;padding:40px 0;">검색 결과가 없습니다.</p>`;
