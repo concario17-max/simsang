@@ -150,7 +150,7 @@ function updateLangButtons() {
 }
 
 const THEME_ORDER = [
-  { id: "introspection", label: "유니버셜 마스터키", desc: "4원소 성격 거울과 자기 인식을 위한 내면 성찰 지침서" },
+  { id: "introspection", label: "유니버셜 마스터키", desc: "화·풍·수·지 4원소의 빛으로 마음을 비추어 보는 영혼의 거울" },
   { id: "hermetics", label: "헤르메스학 기본서", desc: "프란츠 바르돈 헤르메스학 입문 및 수행서" },
   { id: "other", label: "기타 저작", desc: "프란츠 바르돈 자료실 수록본" },
 ];
