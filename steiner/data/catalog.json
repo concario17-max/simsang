@@ -549,6 +549,28 @@
       "cover": "data/volumes/GA153/cover.jpg"
     },
     {
+      "ga": "GA235",
+      "theme": "karma",
+      "title": {
+        "ko": "카르마적 관계의 신지학적 관찰 1권",
+        "de": "Esoterische Betrachtungen karmischer Zusammenhänge Band I",
+        "en": "Esoteric Considerations of Karmic Connections Volume I"
+      },
+      "date_range": "1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {
+        "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA235.docx",
+        "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA235.pdf"
+      },
+      "cover": "data/volumes/GA235/cover.jpg"
+    },
+    {
       "ga": "GA245",
       "theme": "rosicrucian",
       "title": {
