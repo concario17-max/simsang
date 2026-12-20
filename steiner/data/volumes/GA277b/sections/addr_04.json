@@ -12,6 +12,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -20,21 +21,21 @@
       "type": "paragraph",
       "ko": "최초의 공개 오이리트미 공연은 원래 1918년 10월 취리히에서 열릴 예정이었으나 당국에 의해 취소되었다(원서 44쪽 이하의 문서 참조). 대신 이 공연은 1919년 2월 24일에 열렸으며, 루돌프 슈타이너는 신문 안내문과 프로그램 책자 원고를 직접 작성하여 세심하게 준비했다. 이어 1919년에는 빈터투어, 슈투트가르트, 만하임, 드레스덴, 베른에서도 공개 공연이 열렸으며, 괴테아눔에서도 공개 공연이 이어졌다.",
       "en": "",
-      "de": ""
+      "de": "Die erste öffentliche Eurythmie-Aufführung hätte in Zürich stattfinden sollen und war ursprünglich für den Oktober 1918 geplant, war aber behördlicherseits abgesagt worden (siehe die Dokumente S. 44f.). Stattdessen fand sie dann am 24. Februar 1919 statt, von Rudolf Steiner sorgfältig vorbereitet mit Texten für die Ankündigung in der Zeitung und einem Text für das Programmheft. - Es folgten 1919 weitere öffentliche Darstellungen in Winterthur, Stuttgart, Mannheim, Dresden und Bern sowie öffentliche Aufführungen am Goetheanum."
     },
     {
       "id": "b003_02",
       "type": "paragraph",
       "ko": "공연 포스터 도안(발로 폰 마이, Walo von May)",
       "en": "",
-      "de": ""
+      "de": "Plakatentwürfe für die Aufführung (Walo von May)"
     },
     {
       "id": "b003_03",
       "type": "paragraph",
       "ko": "지금까지 좁은 범위에서만 가꾸어져 온 오이리트미라는 움직임 예술은, 모든 예술은 그러한 계시가 없다면 감추어져 있을 숨겨진 자연 법칙의 계시라는 괴테의 직관에서 출발했다. 이 사상은 역시 괴테에게서 나온 또 하나의 사상과 결합될 수 있다. 인간의 개별 기관 하나하나에서 우리는 인간 전체 형상의 법칙적 표현을 발견한다. 괴테식으로 생각할 때 식물의 잎이 축소된 식물 전체이듯, 인간의 개별 지체 하나하나는 말하자면 축소된 인간 전체이다. 이 사상을 뒤집어, 인간 전체를 그의 한 기관이 나타내는 바의 총체적 표현으로 바라볼 수도 있다.",
       "en": "",
-      "de": ""
+      "de": "Die als Eurythmie bezeichnete Bewegungskunst, die bisher nur in einem engeren Kreise gepflegt wurde, hat ihren Ausgangspunkt von der Anschauung Goethes genommen, dass alle Kunst die Offenbarung ist verborgener Naturgesetze, die ohne solche Offenbarung verborgen blieben. Mit diesem Gedanken lässt sich ein anderer, ebenfalls Goethe’scher, verbinden. In jedem menschlichen Einzelorgane findet man einen gesetzmäßigen Ausdruck der menschlichen Gesamtform. Jedes einzelne Glied des Menschen ist gewissermaßen ein Mensch im Kleinen wie - goethisch gedacht - das Pflanzenblatt eine Pflanze im Kleinen ist. Man kann diesen Gedanken umkehren und im Menschen einen Gesamtausdruck dessen schen, was eines seiner Organe darstellt. Im Kehlkopf und den Organen, die im Sprechen und Singen mit ihm verbunden sind, werden durch diese Betätigungen Bewegungen ausgeführt oder auch nur intendiert, die sich in Lauten oder Lautverbindungen offenbaren, während sie selbst im gewöhnlichen Leben unbeobachtet bleiben. Weniger diese Bewegungen selbst als vielmehr die Bewegungsintentionen sollen nun durch die Eurythmie umgesetzt werden in Bewegungen des Gesamtkörpers. Durch den ganzen Menschen soll sich als Bewegung und Haltung sichtbar machen, was sich im Bilden der Laute und Töne in einem einzelnen Organsysteme unwahrnehmbar abspielt. Durch Bewegungen der Glieder am Menschen kommt zur Offenbarung, was sich im Sprechen und Singen im Kehlkopf und seinen Nachbarorganen vollzieht; in der Bewegung im Raume und in den Formen und Bewegungen von Gruppen wird dargestellt, was durch das Menschengemüt in Ton und Sprache lebt. Dadurch ist mit dieser eurythmischen Bewegungskunst etwas geschaffen, bei dessen Entstehung die Impulse gewaltet haben, die in der Entwickelung aller Kunstformen gewirkt haben. Alles willkürlich Mimische oder Pantomimische, alles Symbolisieren von Seelischem durch Bewegungen ist ausgeschlossen; der Ausdruck wird durch einen gesetzmäßigen inneren Zusammenhang erreicht wie in der Musik. Wovon im Wesen des Künstlerischen die Tanzkunst einmal ihren Ausgang genommen hat, wovon sie aber im Laufe der Zeit sich weit entfernt hat, darauf soll die Eurythmie wieder zurückführen. Sie will dies aber im Sinne einer wahrhaft modernen Kunstauffassung, nicht durch Nachahmung oder bloße Wiederherstellung eines Alten. Es liegt in der Natur der Sache, dass die eurythmische Kunst sich verbindet mit dem Musikalischen. Die im Verlaufe der Darstellung auftretenden musikalischen Beigaben zu den eurythmischen Aufführungen hat van der Pals geliefert. Was jetzt schon als Eurythmie auftritt, ist ein Anfang; die mit dieser Kunst verbundenen Absichten werden wohl eine weitere Entwickelung finden. Sie möchten aber als ein Anfang genommen werden."
     },
     {
       "id": "b003_04",
@@ -58,21 +59,21 @@
       "type": "paragraph",
       "ko": "이로써 이 오이리트미 움직임 예술을 통해, 모든 예술 형식의 발전에 작용해 온 충동들이 지배하는 무언가가 창조되었다. 자의적인 표정 연기나 판토마임, 움직임을 통한 영혼적 요소의 모든 상징화는 배제되며, 음악에서와 마찬가지로 법칙적인 내적 연관에 의해 표현이 이루어진다. 오이리트미는 예술의 본질 속에서 무용 예술이 한때 출발했으나 세월이 흐르며 멀리 벗어나 버린 그 원천으로 다시 이끌고자 한다. 그러나 옛 형식을 모방하거나 단순히 복원하는 방식이 아니라, 진정으로 현대적인 예술관의 의미에서 그렇게 하고자 한다. 오이리트미 예술이 음악적인 것과 결합하는 것은 사물의 본성에 부합한다. 공연 도중 등장하는 오이리트미 공연의 반주 음악은 판 데르 팔스가 작곡했다. 지금 오이리트미로 선보이는 것은 하나의 시작이다. 이 예술에 담긴 의도는 앞으로 더욱 발전해 나갈 것이다. 다만 지금은 하나의 시작으로 받아들여지기를 바란다.",
       "en": "",
-      "de": ""
+      "de": "Die als Eurythmie bezeichnete Bewegungskunst, die bisher nur in einem engeren Kreise gepflegt wurde, hat ihren Ausgangspunkt von der Anschauung Goethes genommen, dass alle Kunst die Offenbarung ist verborgener Naturgesetze, die ohne solche Offenbarung verborgen blieben. Mit diesem Gedanken lässt sich ein anderer, ebenfalls Goethe’scher, verbinden. In jedem menschlichen Einzelorgane findet man einen gesetzmäßigen Ausdruck der menschlichen Gesamtform. Jedes einzelne Glied des Menschen ist gewissermaßen ein Mensch im Kleinen wie - goethisch gedacht - das Pflanzenblatt eine Pflanze im Kleinen ist. Man kann diesen Gedanken umkehren und im Menschen einen Gesamtausdruck dessen schen, was eines seiner Organe darstellt. Im Kehlkopf und den Organen, die im Sprechen und Singen mit ihm verbunden sind, werden durch diese Betätigungen Bewegungen ausgeführt oder auch nur intendiert, die sich in Lauten oder Lautverbindungen offenbaren, während sie selbst im gewöhnlichen Leben unbeobachtet bleiben. Weniger diese Bewegungen selbst als vielmehr die Bewegungsintentionen sollen nun durch die Eurythmie umgesetzt werden in Bewegungen des Gesamtkörpers. Durch den ganzen Menschen soll sich als Bewegung und Haltung sichtbar machen, was sich im Bilden der Laute und Töne in einem einzelnen Organsysteme unwahrnehmbar abspielt. Durch Bewegungen der Glieder am Menschen kommt zur Offenbarung, was sich im Sprechen und Singen im Kehlkopf und seinen Nachbarorganen vollzieht; in der Bewegung im Raume und in den Formen und Bewegungen von Gruppen wird dargestellt, was durch das Menschengemüt in Ton und Sprache lebt. Dadurch ist mit dieser eurythmischen Bewegungskunst etwas geschaffen, bei dessen Entstehung die Impulse gewaltet haben, die in der Entwickelung aller Kunstformen gewirkt haben. Alles willkürlich Mimische oder Pantomimische, alles Symbolisieren von Seelischem durch Bewegungen ist ausgeschlossen; der Ausdruck wird durch einen gesetzmäßigen inneren Zusammenhang erreicht wie in der Musik. Wovon im Wesen des Künstlerischen die Tanzkunst einmal ihren Ausgang genommen hat, wovon sie aber im Laufe der Zeit sich weit entfernt hat, darauf soll die Eurythmie wieder zurückführen. Sie will dies aber im Sinne einer wahrhaft modernen Kunstauffassung, nicht durch Nachahmung oder bloße Wiederherstellung eines Alten. Es liegt in der Natur der Sache, dass die eurythmische Kunst sich verbindet mit dem Musikalischen. Die im Verlaufe der Darstellung auftretenden musikalischen Beigaben zu den eurythmischen Aufführungen hat van der Pals geliefert. Was jetzt schon als Eurythmie auftritt, ist ein Anfang; die mit dieser Kunst verbundenen Absichten werden wohl eine weitere Entwickelung finden. Sie möchten aber als ein Anfang genommen werden."
     },
     {
       "id": "b003_06",
       "type": "paragraph",
       "ko": "1919년 2월 24일 취리히 공연 프로그램",
       "en": "",
-      "de": ""
+      "de": "Programm zur Aufführung Zürich, 24. Februar 1919\nSehr verehrte Anwesende!"
     },
     {
       "id": "b003_07",
       "type": "paragraph",
       "ko": "존경하는 청중 여러분!\n우리의 공연에 앞서 몇 마디 말씀을 드리고자 합니다. 미리 말씀드려 두어야 하겠기에 이 말씀은 더욱 필요합니다. 오늘 이 공연은 이미 완성된 어떤 예술 형식을 보여 드리는 것이 아니라, 하나의 의지, 어쩌면 하나의 의지를 향한 소질을 보여 드리는 자리이기 때문입니다. 그러니 오늘 우리의 이 시도를 바로 그러한 의미로 이해하고 받아들여 주시기를 부탁드립니다.",
       "en": "",
-      "de": ""
+      "de": "Gestatten Sie, dass ich unserer Aufführung einige wenige Worte vorausschicke. Dies wird umso notwendiger sein, als es sich bei dieser Aufführung durchaus, wie ich von vornherein bemerken darf, nicht um irgendeine schon vollendete Kunstform handelt, sondern um ein Wollen, vielleicht könnte ich sogar sagen: um die Anlage zu einem Wollen. Und in diesem Sinne bitte ich Sie, diesen unseren heutigen Versuch noch aufzufassen und aufzunehmen. Wir wollen durchaus nicht mit irgendeiner, unserer Kunstform scheinbar ähnlichen Tanzkunstform oder dergleichen in irgendeiner Weise konkurrieren. Wir wissen sehr gut, dass man in allen diesen Nachbarkünsten unendlich viel Vollkommeneres in der Gegenwart darzubieten versteht, als wir noch auf unserem speziellen Gebiete können. Doch handelt es sich für uns auch gar nicht darum, irgendetwas zu geben, was in irgendeiner anderen Form schon da ist. Es handelt sich um eine besondere Form von Kunst, hervorgebracht durch Bewegungen des menschlichen Körpers, durch gegenseitige Bewegungen und Stellungen von zu Gruppen verteilten Persönlichkeiten."
     },
     {
       "id": "b003_08",
@@ -96,7 +97,7 @@
       "type": "paragraph",
       "ko": "우리 오이리트미 예술의 전체 의미는 괴테의 세계관에 바탕을 두고 있습니다. 특히 예술적 느낌으로 받아들일 때 가장 심오하고 앞으로의 예술 발전에 가장 풍요로운 결실을 맺을 것으로 보이는 괴테 세계관의 바로 그 부분에 뿌리를 두고 있습니다. 다소 이론적으로 들릴지 모르나, 무대에 오를 집단 구성을 설명하기 위해 이 점에 관해 몇 마디 말씀을 드리고자 합니다.",
       "en": "",
-      "de": ""
+      "de": "Der ganze Sinn dieser unserer eurythmischen Kunst fußt auf der Goethe’schen Weltanschauung, und zwar gerade auf denjenigen Teilen der Goethe’schen Weltanschauung, die, wenn man sie in seine künstlerische Empfindung aufnimmt, wohl [als] die grundtiefsten und für die Zukunft der künstlerischen Entwickelung vielleicht fruchtbarsten erscheinen."
     },
     {
       "id": "b003_10",
@@ -110,49 +111,49 @@
       "type": "paragraph",
       "ko": "이 자연 통찰 속에 깃든 직관에 깊이 침잠하면, 이 통찰을 예술적 느낌과 예술적 형상으로 옮기는 것이 가능합니다. 여기 우리 오이리트미 예술에서는 인간 신체 자체의 일정한 예술적 움직임을 통해 바로 그것을 시도했습니다. 즉, 괴테가 우선 형태의 차원에서 직관한 바를 여기서는 예술적으로 움직임으로 옮김으로써 이를 이루고자 합니다.",
       "en": "",
-      "de": ""
+      "de": "Durchdringt man sich mit dem, was für die Intuition in dieser Natureinsicht liegt, so ist es möglich, diese Einsicht in künstlerische Empfindung und künstlerische Gestaltung umzusetzen. Das ist versucht worden hier in unserer eurythmischen Kunst für gewisse künstlerisch ausgestaltete Bewegungen des menschlichen Körpers selbst. Und zwar soll das dadurch erreicht werden, dass das, was Goethe angeschaut hat zunächst für die Form, hier künstlerisch umgesetzt wird in Bewegung."
     },
     {
       "id": "b003_12",
       "type": "paragraph",
       "ko": "이 오이리트미 예술에서 우리의 의도가 본래 무엇인지 요약하여 말씀드리자면 이렇습니다. 인간 전체가 하나의 개별 기관, 그러나 실로 탁월하고 의미심장한 기관인 후두의 변태가 되어야 합니다. 인간의 후두가 말과 음향을 통해 영혼 속에 살아 있는 것을 표현하듯, 음소 형성과 음향 형성 시 후두와 그 인접 기관에서 작용하는 힘들을 직관적으로 포착한다면, 그 힘들을 인간 유기체 전체의 움직임 형태로 옮길 수 있습니다. 인간 유기체 전체가 말하자면 눈에 보이는 후두가 될 수 있는 것입니다. 이때 분명히 염두에 두어야 할 점은, 인간의 후두가 말과 음향, 화성, 그리고 음소와 음향의 법칙적 연속 속에서 표현하는 바는 사실 공기 덩어리 자체 안에서 일어나는 특정한 움직임을 향한 소질일 뿐이며, 말과 음향이라는 것은 본래 바로 그 공기 덩어리 속에서 감각적·물질적 표현에 이른다는 사실입니다. 그러므로 이렇게 말씀드릴 수 있겠습니다. 인간의 후두 움직임이 하나의 형성 형태로서 공기 덩어리 속으로 내보내는 바로 그것을, 우리는 인간 유기체 전체를 통해 표현하고자 합니다.",
       "en": "",
-      "de": ""
+      "de": "Wenn ich zusammenfassend ausdrücken will, was eigentlich in dieser eurythmischen Kunst unsere Absicht ist, so möchte ich sagen: Der ganze Mensch soll werden zu einer Metamorphose eines einzelnen Organes, eines allerdings hervorragenden, bedeutungsvollen Organes, des Kehlkopfes. - So wie der menschliche Kehlkopf durch das Wort, durch den Ton ausdrückt dasjenige, was in der Seele lebt, so ist es möglich, dass, wenn man intuitiv erfasst die Kräfte, die im Kehlkopf und seinen Nachbarorganen bei der Lautformung, bei der Tonformung wirksam sind, wenn man diese Kräfte intuitiv fasst, so kann man sie umsetzen in Bewegungsformen des ganzen menschlichen Organismus. Der ganze menschliche Organismus kann gewissermaßen ein sichtbarer Kehlkopf werden, wobei man sich nur klar vor Augen halten muss, dass dasjenige, was der menschliche Kehlkopf zum Ausdrucke bringt in Wort, in Ton, in der Harmonie, in der gesetzmäßigen Aufeinanderfolge der Laute und der Töne, dass das nur die Anlage zu gewissen Bewegungen innerhalb der Luftmassen selber ist, in denen ja eigentlich dasjenige, was Wort und Ton ist, zu seinem sinnlich-physischen Ausdrucke kommt.\nSo möchte ich sagen: Das, was als Gestaltungsform die Bewegung des menschlichen Kehlkopfes hineinschickt in eine Luftmasse, das versuchen wir durch den ganzen menschlichen Organismus zum Ausdruck zu bringen."
     },
     {
       "id": "b003_13",
       "type": "paragraph",
       "ko": "나아가 음향과 언어를 관통하여 영혼의 분위기, 내면의 느낌으로 울려 퍼지는 것, 곧 리듬, 각운, 두운, 모음운 등 언어의 예술적 형성 속에서 울려 퍼지는 것 역시 표현되어야 합니다. 우리는 이를 위해 집단을 형성하여, 개별 인물이 자신의 움직임으로 표현하는 바에 집단의 개별 구성원들이 리듬, 순수한 내면의 영혼 분위기, 느낌의 엮임 등을 덧붙이게 합니다.",
       "en": "",
-      "de": ""
+      "de": "Dann soll auch dasjenige, was Ton und Rede durchklingt als Seelenstimmung, als innere Empfindung, was erklingt in der künstlerischen Gestaltung der Rede in Rhythmus, in Reim, in Alliteration, in Assonanz und so weiter, das soll nun zum Ausdruck dadurch kommen, dass wir Gruppen bilden, deren einzelne Glieder eben Rhythmus, rein innere Seelenstimmung, Weben der Empfindung und dergleichen zu dem noch hinzufügen, was die einzelne Persönlichkeit durch ihre Bewegungen zum Ausdruck bringt."
     },
     {
       "id": "b003_14",
       "type": "paragraph",
       "ko": "우리에게서는 영혼 안에서 일어나는 일을 단지 순간적으로 표현하는 것에 불과한 모든 요소가 철저히, 본질적으로 배제되어 있습니다. 우리의 후두가 영혼 안에서 일어나는 일을 어떤 즉흥적이고 인위적인 움직임으로 표현하는 것이 아니라, 음소와 음향의 연속 속에 후두 고유의 법칙성이 주어져 있듯, 여기 이 오이리트미 예술에서도 움직임의 연속 속에 법칙성이 주어져 있습니다. 모든 표정 연기(Mimik)와 단순한 제스처에 머무는 모든 표현 형식은 피해야 합니다. 그러므로 오늘 무대에서 혹시 표정 연기가 나타난다면, 그것은 아직 우리 예술 형식에 남아 있는 불완전함으로 보아 주시기를 부탁드립니다. 우리는 아직 우리가 원하는 수준에 전혀 도달하지 못했습니다.",
       "en": "",
-      "de": ""
+      "de": "Vermieden, wesentlich vermieden ist bei uns alles dasjenige, was irgendwie nur ein augenblicklicher Ausdruck wäre desjenigen, was in der Seele vorgeht. So wie unser Kehlkopf nicht in irgendeiner augenblicklichen, erfundenen Bewegung zum Ausdrucke bringt, was in der Seele vorgeht, sondern so, wie im Kehlkopf eine Gesetzmäßigkeit gegeben ist in der Aufeinanderfolge der Laute und der Töne, so ist hier in dieser eurythmischen Kunst eine Gesetzmäßigkeit gegeben in der Aufeinanderfolge der Bewegung. Alle Mimik, alle Ausdrucksform, die bloß in der Geste liegen, sollen vermieden werden. Und alle Mimiken, wo sie heute auftreten werden, da bitte ich Sie, dies noch als in unserer Kunstform bestehende Unvollkommenheit aufzufassen. Wir sind noch durchaus nicht so weit, als wir schon gerne wären."
     },
     {
       "id": "b003_15",
       "type": "paragraph",
       "ko": "이 말씀에서 이미 짐작하셨겠지만, 우리 오이리트미 예술은 단순히 다리만이 아니라 인간 신체 전체가 움직인다는 점에서도 다른 유사한 예술 형식들과 구별됩니다. 여기서는 특히 다리로 무용적인 움직임 예술을 펼치는 것이 아니라, 오히려 인간의 팔이 이 움직임 예술의 주된 기관이라고 말씀드릴 수 있겠습니다.",
       "en": "",
-      "de": ""
+      "de": "Von anderen ähnlichen Kunstformen unterscheidet sich ja, wie Sie aus diesen Worten schon werden entnehmen können, unsere eurythmische Kunst noch dadurch, dass der ganze menschliche Körper, nicht bloß etwa die Beine, in Bewegung kommt. Ich möchte sagen: Es wird hier in besonders hervorragendem Maße gar nicht mit den Beinen eine tanzartige Bewegungskunst entfaltet, sondern die Hauptorgane für diese Bewegungskunst sind gerade die menschlichen Arme."
     },
     {
       "id": "b003_16",
       "type": "paragraph",
       "ko": "이처럼 우리는 아주 특정한 영역에서 괴테의 세계관 속에 담긴 충동을 우리 오이리트미 예술로 선보이고자 합니다. 오늘 우리를 공정하게 평가하고자 하는 분이라면, 우리가 내놓을 수 있는 것을 어디까지나 아주 첫 번째 시작, 시작이기에 불완전할 수밖에 없는 것으로 받아들여 주셔야 합니다. 그러나 동시에, 이러한 것을 예술적으로 수용하는 기존의 습관이 우리 오이리트미 예술에서 본질적으로 작용하는 바와 상충한다는 점도 고려해 주셔야 합니다. 여기에는 순간적인 표현이란 전혀 없으며, 모든 것이 인간 유기체의 움직임 가능성에 대한 직관적 연구에 바탕을 둔 내적 법칙성에 복종합니다. 이는 마치 음악 자체에서 음향의 연속이 법칙성에 복종하고, 말하기와 시 짓기에서 음소와 단어의 연속이 아주 특정한 법칙성에 복종하는 것과 같습니다. 따라서 이 오이리트미 예술에서는 순간적인 자의성에서 비롯되는 것이 결코 생겨날 수 없으며, 개성이 서로 크게 다른 두 사람이나 두 집단이 오이리트미 예술로 어떤 작품을 표현할 때, 그 차이는 오직 서로 다른 피아니스트가 똑같은 베토벤 소나타를 연주할 때 나타나는 해석의 차이 정도에 머물 뿐입니다. 요컨대 모든 주관적인 것, 모든 자의적인 것을 우리 오이리트미 예술에서 배제하는 것이 핵심입니다.",
       "en": "",
-      "de": ""
+      "de": "So versuchen wir auf einem ganz bestimmten Gebiete dasjenige, was als Impuls in der Goethe’schen Weltanschauung liegt, in unserer eurythmischen Kunst vorzuführen. Derjenige, welcher uns heute richtig beurteilen will, muss dasjenige, was wir bieten können, durchaus nur als einen allerersten Anfang, der als Anfang nur unvollkommen sein kann, aufnehmen. Er muss aber auch berücksichtigen, dass jene Gewohnheiten des künstlerischen Aufnehmens solcher Dinge entgegenstehen demjenigen, was in unserer eurythmischen Kunst eigentlich als das Wesentlichste wirkt. Hier ist nichts eben augenblicklicher Ausdruck, sondern alles ist einer innerlichen Gesetzmäßigkeit unterworfen, die auf einem intuitiven Studium der Bewegungsmöglichkeiten des menschlichen Organismus beruht, wie in der Musik selbst die Aufeinanderfolge der Töne einer Gesetzmäßigkeit unterworfen ist, wie im Sprechen, im Versemachen die Aufeinanderfolge der Laute und Worte einer ganz bestimmten Gesetzmäßigkeit unterworfen ist, sodass niemals irgendetwas aus augenblicklicher Willkür bei dieser eurythmischen Kunst entstehen kann, sondern wenn zwei Menschen, die vielleicht in ihrer Individualität schr verschieden voneinander sind, in eurythmischer Kunst etwas darstellen, oder zwei verschiedene Gruppen etwas darstellen, so kann die Verschiedenheit nur so weit gehen, wie etwa die Verschiedenheit der Auffassung verschiedener Klavierspieler, die eine und dieselbe Beethovensonate spielen. - Es handelt sich also darum, dass alles Subjektive, alles Willkürliche aus unserer eurythmischen Kunst ausgeschaltet ist."
     },
     {
       "id": "b003_17",
       "type": "paragraph",
       "ko": "이 몇 마디 말씀을 미리 드리며 부탁드리고자 합니다. 우리 오이리트미 예술이 어디까지나 하나의 시작, 아직 미약한 시작에 불과하지만 앞으로 더욱 완성될 수 있다고 믿는 시작임을 헤아려 주십시오. 그리하여 우리가 선보일 수 있는 것을 이러한 일에 베풀 수 있는 최대한의 아량으로 받아들여 주시기를 부탁드립니다. 여러분께서 우리를 그렇게 대해 주신다면, 이 첫 시도 이후 우리의 힘이 자라나 우리—혹은 언젠가 다른 이들이—이 예술 형식의 영역에서 오늘보다 더 나은 성과를 이루어 낼 수 있으리라 희망합니다.",
       "en": "",
-      "de": ""
+      "de": "Indem ich mir erlaubt habe, diese paar Worte vorauszuschicken, bitte ich Sie, dass Sie erkennen, dass Sie durchaus wissen, dass es sich durchaus um einen Anfang nur handelt, um einen schwachen Anfang bei unserer eurythmischen Kunst handelt, von dem wir allerdings glauben, dass er einer weiteren Vervollkommnung fähig ist. Und so bitten wir Sie, das, was wir darstellen können, mit aller Nachsicht, die in solchen Dingen möglich ist, aufzunehmen. Wenn Sie uns so behandeln, dann hoffen wir, dass nach diesem ersten Versuch unsere Kräfte wachsen und wir - oder vielleicht andere einmal - auf diesem Gebiete in solchen Kunstformen auch etwas Besseres leisten können als schon heute."
     }
   ]
 }

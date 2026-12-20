@@ -12,6 +12,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -27,63 +28,63 @@
       "type": "paragraph",
       "ko": "발의 자세, 발 위치",
       "en": "",
-      "de": ""
+      "de": "Haltung der Füße, Fußstellungen"
     },
     {
       "id": "b003_03",
       "type": "paragraph",
       "ko": "영혼적인 것은 발 위치를 통해서도 표현될 수 있다. 예컨대 오늘 다루는 영혼적 표현들을 이전에 배운 것들 대신 사용할 수도 있겠다는 생각이 쉽게 들 것이다. 이 요소들은 자주 교차[혼합]된다. 이 모든 움직임은 서 있을 때뿐만 아니라, 하나의 감정이 다른 감정으로 이행할 때 걸으면서도 행할 수 있다. 이렇게 시에서 가장 중요한 감정들을 가려내어 전주에서 표현할 수 있다. 약강격(iambic) 운율로 쓰인 시에는 앞서 보여 준, 몸과 팔의 움직임에 더 무게를 두는 동작[영혼의 자세]이 더 잘 어울린다. 강약격(trochaic) 운율로 쓰인 시에는 이러한 발 움직임이 더 적합하다.",
       "en": "",
-      "de": ""
+      "de": "Auch durch Fußstellungen kann Seelisches ausgedrückt werden. Sie werden z.B. leicht zu der Meinung kommen, dass die seelischen Ausdrücke, die wir heute geben, anstatt den früheren auch angewendet werden könnten. Die Dinge werden sich oft kreuzen [mischen]. Man kann all diese Bewegungen auch im Gehen machen, nicht nur im Stehen, wenn ein Gefühl ins andere übergeht. So kann man die wichtigsten Gefühle aussuchen aus dem Gedicht und sie in dem Auftakt so ausdrücken.\nDie im jambischen Maße geschriebenen Gedichte werden besser mit den früher gezeigten Bewegungen, die mehr in der Bewegung des Körpers, der Arme liegen [Seelenhaltungen]. Die im trochäischen Maße besser mit diesen Fußbewegungen."
     },
     {
       "id": "b003_04",
       "type": "paragraph",
       "ko": "[아래의 도판들은 관객의 시점에서 그려졌다.]",
       "en": "",
-      "de": ""
+      "de": "[Die folgenden Zeichnungen sind vom Standpunkt des Zuschauers aus gezeichnet.]"
     },
     {
       "id": "b003_05",
       "type": "paragraph",
       "ko": "용기, 활동\n오른쪽 왼쪽 / 용기 활동\n용기, 활동 = 오른발을 대각선 앞으로 내딛는다. // 오른발 전체를 비스듬히 앞으로 놓는다. (용기·활동의 예: 괴테의 『판도라』 중 「군대의 행진(Heereszug)」)",
       "en": "",
-      "de": ""
+      "de": "Mut, Tätigkeit\nrechts links / Mut Tätigkeit\nMut, Tätigkeit = Rechter Fuß nach vorn in der Diagonale. // Der ganze rechte Fuß schräg vor.\n(Beispiel für Mut, Tätigkeit: «Heereszug» in Goethes Pandora)\nErregende Gefühle"
     },
     {
       "id": "b003_06",
       "type": "paragraph",
       "ko": "흥분시키는 감정\n흥분 = 오른발을 발끝으로 앞으로 내딛는다. // 발끝을 비스듬히 앞으로, 대각선 방향으로. // 오른발을 발끝으로 세워 앞으로.",
       "en": "",
-      "de": ""
+      "de": "Erregung = Rechter Fuß nach vorn mit der Zehenspitze. // Die Spitze schräg vor, in die Diagonale. // Rechter Fuß nach vorn auf Zehenspitze.\nBefehl, Aufforderung"
     },
     {
       "id": "b003_07",
       "type": "paragraph",
       "ko": "명령, 요청\n명령, 요청 = 용기·활동을 두 번(두 걸음). (흥분 또는 명령의 예: 괴테의 「마법사의 제자」)",
       "en": "",
-      "de": ""
+      "de": "Befehl, Aufforderung = Zweimal Mut, Tätigkeit (zwei Schritte)\n(Beispiel für erregend oder Befehl: Goethes «Zauberlehrling»)\nBotschaft"
     },
     {
       "id": "b003_08",
       "type": "paragraph",
       "ko": "전언(메시지)\n전언 = 오른발에 체중을 싣고 왼발은 발끝을 세운다.",
       "en": "",
-      "de": ""
+      "de": "Botschaft = rechts Gewicht aufsetzen, links auf Zehen.\nLeiden und Gefühl der Schwäche"
     },
     {
       "id": "b003_09",
       "type": "paragraph",
       "ko": "고통과 나약함의 느낌\n오른발로 서 있음\n고통과 나약함의 느낌 = 오른발로 서서 왼발을 앞으로 내딛는다. // 왼발을 앞으로 하고 오른발로 서 있음. // 오른발은 서 있고, 왼발을 대각선 앞으로 놓는다. (고통과 나약함의 예: 괴테의 『판도라』 중 에피메테우스)",
       "en": "",
-      "de": ""
+      "de": "Leiden und Gefühl der Schwäche = Rechts stehen und die Bewegung des linken Fußes nach vorne aufsetzen. // Links nach vorn und rechts stehend. // Rechter Fuß steht, linken Fuß in die Diagonale nach vorn setzen.\n(Beispiel für Leiden und Schwäche: Epimetheus in Goethes Pandora)\nBeruhigende Gefühle"
     },
     {
       "id": "b003_10",
       "type": "paragraph",
       "ko": "진정시키는 감정\n진정시키는 감정 = 발끝을 비스듬히 앞으로 두고, 왼발 전체를 비스듬히 앞으로 내딛는다. 오른발은 뒤에서 발끝을 세우고 체중은 왼발에 싣는다. // 뒤는 발끝, 앞으로 왼발을 내딛는다. // 체중이 앞발에 실리고 뒷발은 발끝이 되도록 움직임을 옮길 때. (예: 「폭풍이 가라앉는다」 또는 「병자가 회복된다」)\n고통, 나약함 / 왼쪽 / 뒤 발끝: 진정시킴 / a) 나는 나를 진정시킨다 / b) 나는 너를 진정시킨다\n진정시킴 = 뒤 발끝\na) = 나는 나를 진정시킨다\nb) = 나는 너를 진정시킨다",
       "en": "",
-      "de": ""
+      "de": "Beruhigende Gefühle = Die Spitze schräg vor, mit dem linken schräg vor auf den ganzen Fuß. Der rechte hinten auf Zehen, Körpergewicht auf dem linken. // Hinten Zehenspitze, nach vorn linken Fuß aufstellen. // Wenn man die Bewegung überführt, sodass das Gewicht auf dem vorderen Fuß, hinten Zehenspitze.\n(Beispiel: «Der Sturm legt sich», oder: «Der Kranke wird gesund»).\nLeiden, Schwäche / links / hinten Z.spitze: beruhigend / a) ich beruhige mich /b) ich beruhige Dich\nBeruhigend = hinten Zehenspitze a) = ich beruhige mich b) = ich beruhige dich\nBeharren, ruhige Stärke"
     },
     {
       "id": "img3_293",
@@ -110,14 +111,14 @@
       "type": "paragraph",
       "ko": "지속, 고요한 힘\n지속하는 고요한 힘 // 고요한 힘의 느낌, 지속 = 한쪽 발을 옆으로, 즉 왼발로 서서 오른쪽 옆으로 나아간다. // 왼발은 서 있고 오른발이 옆으로 나아간다. // 오른발이 움직이고 왼발은 서 있다. 1915년의 내 노트에 이렇게 적혀 있다: 한쪽 발을 밖으로 내딛기 = 지속, 고요한 힘. 그러므로 반드시 오른발일 필요는 없다. 박사님께서 칠판에 쓰신 말: 「고요한 힘, 지속」.",
       "en": "",
-      "de": ""
+      "de": "Beharrende, ruhige Stärke // Das Gefühl ruhiger Stärke, Beharren = Mit einem Fuß nach der Seite, links stehen und seitwärts rechts gehen. // Linker Fuß steht, rechter seitwärts heraus. // Der rechte Fuß bewegt sich, der linke steht.\nIn meinem Heft von 1915 steht: Mit einem Fuß heraustreten = Beharren, ruhige Stärke. Es muss also nicht immer der rechte Fuß sein.\nDr. auf der Tafel: «ruhige Stärke, Beharren».\nZufriedenheit, Heiterkeit\nlinks / Zufriedenheit / Heiterkeit"
     },
     {
       "id": "b003_12",
       "type": "paragraph",
       "ko": "만족, 명랑함\n왼쪽 / 만족 / 명랑함\n만족의 표현, 또한 명랑함 = 오른발을 똑바로 앞으로 내딛는다. // 오른발 전체를 정면으로 똑바로 놓는다.",
       "en": "",
-      "de": ""
+      "de": "Ausdruck der Zufriedenheit, auch Heiterkeit = Rechter Fuß gerade NzAKIS,, nach vorn. // Den ganzen rechten Fuß grade vor setzen."
     },
     {
       "id": "img3_295",
@@ -134,7 +135,7 @@
       "type": "paragraph",
       "ko": "공감(Sympathie)\n공감을 불러일으키는 모든 것 = 앞으로 내디딘 발을 발끝으로 세워 놓는다. // 발끝을 정면으로 똑바로. (예: 「가끔 노인을 만나러 가는 것을 좋아하지」, 「천상의 서곡」의 메피스토)",
       "en": "",
-      "de": ""
+      "de": "Sympathie\nAlles, was Sympathie einflößt = Den vorgesetzten Fuß auf die Zehenspitze setzen, stellen. // Die Spitze gerade vor.\n(Beispiel: «Von Zeit zu Zeit sch’ ich den Alten gern», Mephisto im «Prolog im Himmel»)\nUnzufriedenheit, Ernst"
     },
     {
       "id": "img3_296",
@@ -151,7 +152,7 @@
       "type": "paragraph",
       "ko": "불만, 진지함\n불만, 진지함 = 왼발로 서고 오른발을 뒤로 뺀다. // 발 전체를 똑바로 뒤로. // 왼발은 서 있고 오른발을 똑바로 뒤로. 이처럼 진지함과 불만은 실제로 단 하나의 발 위치로만 [...] 제시되었다. 나 개인적으로는 이 경우 머리의 자세로 보완했다. 진지함에서는 가능한 한 정면을 똑바로 바라보았고(최대한의 응집), 불만에서는 「나는 무언가가 이런 식인 것을 원치 않는다」는 태도를 취했다.",
       "en": "",
-      "de": ""
+      "de": "Unzufriedenheit, Ernst = Links stehend, rechts nach hinten. // Der ganze Fuß gerade zurück. // Linker Fuß steht, rechter gerade nach rückwärts.\nSo ist Ernst und Unzufriedenheit wirklich nur als eine Fußstellung [...] angegeben. Ich persönlich habe mir in diesem Fall durch Kopfhaltungen geholfen.\nBei Ernst möglichst geradeaus geschaut (größte Geschlossenheit) und bei Unzufriedenkeit: Ich will nicht, dass etwas so ist.\nAntipathie"
     },
     {
       "id": "img3_297",
@@ -168,7 +169,7 @@
       "type": "paragraph",
       "ko": "반감(Antipathie)\n반감 = 뒤에서 발끝을 세워 설 때. // 발을 뒤로 움직이며 발끝을 세운다. // 발끝을 똑바로 뒤로(강하게 딛는다).",
       "en": "",
-      "de": ""
+      "de": "Antipathie = Wenn man [sich] hinten auf die Zehenspitze stellt. // Fuß, indem Sie ihn nach rückwärts bewegen, auf Zehe stellen. // Die Spitze gerade zurück (stark auftreten).\nNicht-Verstehen"
     },
     {
       "id": "img3_298",
@@ -185,21 +186,21 @@
       "type": "paragraph",
       "ko": "이해하지 못함\n무언가를 이해하지 못함 = 양발을 나란히 둔 상태에서 오른발을 왼발에서 옆으로 떼어 4분의 1 원호를 그리며 뒤로 돌린다. // 발 전체를 4분의 1 원호로 왼발 뒤에 놓는다(가볍게).",
       "en": "",
-      "de": ""
+      "de": "Nicht-Verstehen von etwas = Füße nebeneinander, rechter Fuß von linkem seitwärts entfernt, im Viertelkreis nach hinten gedreht. // Der ganze Fuß im Viertelbogen hinter den linken (leicht).\nVerneinung"
     },
     {
       "id": "b003_17",
       "type": "paragraph",
       "ko": "부정(否認)\n부정(뚜렷하고 강조된) = 발 전체를 4분의 1 원호로 왼발 뒤에 놓는다(단단하게). // 이어서 같은 동작을 강하게 딛으며 행한다. // 같은 움직임을 하되, 발을 강하게 딛는 것이 눈에 띄도록 한다.",
       "en": "",
-      "de": ""
+      "de": "Verneinung (auffällig, nachdrücklich) = Der ganze Fuß im Viertelbogen hinter den linken (fest). // Dann dasselbe mit starkem Auftreten. // Bewegung ebenso machen, aber sichtbar machen, dass der Fuß stark auftritt.\nAbscheu, Hassgefühle"
     },
     {
       "id": "b003_18",
       "type": "paragraph",
       "ko": "혐오, 증오감\n혐오, 증오감 = 발 전체를 4분의 1 원호로 왼발 뒤에 놓는다(강하게 딛으며). // 오른발을 왼발에서 떼어 4분의 1 원호로 돌려 왼발 뒤에 놓는다.",
       "en": "",
-      "de": ""
+      "de": "Abscheu, Hassgefühle = Der ganze Fuß im Viertelbogen hinter den linken (mit starkem Auftreten). // Entfernen rechten Fuß von linkem Fuß und im Viertelkreis gedreht hinter den linken.\nSpannung"
     },
     {
       "id": "img3_299",
@@ -223,14 +224,14 @@
       "type": "paragraph",
       "ko": "무언가를 이해함\n나는 무언가를 이해한다 = 오른발로 서서 왼발을 옆으로 떼어 4분의 1 회전하여 앞으로 내딛는다. // 왼발 전체를 4분의 1 원호로 오른발 앞에 놓는다(가볍게).",
       "en": "",
-      "de": ""
+      "de": "Ich verstehe etwas = Rechter Fuß stehen, linker Fuß seitwärts, Vierteldrehung nach vorn. // Der ganze linke Fuß im Viertelbogen vor den rechten (leicht).\nBegründung, Ich begründe etwas"
     },
     {
       "id": "b003_21",
       "type": "paragraph",
       "ko": "근거 제시(이유를 댐)\n나는 무언가에 근거를 댄다 = 같은 동작을 강하게 딛으며 행한다. // 이제 왼발로 강하게 딛는다. // 왼발 전체를 4분의 1 원호로 오른발 앞에 놓는다(단단하게).",
       "en": "",
-      "de": ""
+      "de": "Ich begründe etwas = Dasselbe mit starkem Auftreten. // Nun mit linkem Fuß stark auftreten. // Der ganze linke Fuß im Viertelbogen vor den rechten (fest).\nBehauptung"
     },
     {
       "id": "img3_300",
@@ -247,28 +248,28 @@
       "type": "paragraph",
       "ko": "주장\n주장 = 왼발 전체를 4분의 1 원호로 오른발 앞에 놓는다(강하게 딛으며, 강조하여).",
       "en": "",
-      "de": ""
+      "de": "Behauptung = Der ganze linke Fuß im Viertelbogen vor den rechten (mit starkem Auftreten, mit Nachdruck)."
     },
     {
       "id": "b003_23",
       "type": "paragraph",
       "ko": "해소, 이완\n감정의 이완, 해소 = 발끝을 4분의 1 원호(4분의 1 원)로 오른발 앞에 놓는다. // 같은 동작을 발끝을 세워 행한다.",
       "en": "",
-      "de": ""
+      "de": "Entspannung, Lösung in den Gefühlen = Die Spitze im Viertelbogen, Viertelkreis vor den rechten. // Dasselbe, auf Zehenspitze gestellt.\nErinnerung"
     },
     {
       "id": "b003_24",
       "type": "paragraph",
       "ko": "기억\n기억에 해당하는 모든 것 = 무릎 굽히기(앉았다 일어나기). (예: 「그리고 너는 평소에도 나를 기꺼이 보았지」, 「천상의 서곡」의 메피스토)",
       "en": "",
-      "de": ""
+      "de": "Alles, was Erinnerung ist = Kniebeuge. (Beispiel: «Und du mich sonst gewöhnlich gerne sahst», Mephisto im «Prolog im Himmel»)\nÜberblick zur Haltung der Füße"
     },
     {
       "id": "b003_25",
       "type": "paragraph",
       "ko": "발 자세 개관\n오른쪽 용기, 활동 / 앞(발끝: 흥분시킴)\n오른발로 서고, 왼쪽 고통, 나약함 / 뒤(발끝 = 진정시킴)\n지속하는 고요한 힘\n만족, 명랑함 / 앞 발끝 공감\n정지, 불만, 진지함 / 뒤 발끝 반감\n서 있음: 나는 무언가를 이해한다 / 강하게 딛기: 근거 제시 / 발끝: 해소\n혐오, 이해하지 못함, 강하게 딛기: 부정 / 발끝 — 긴장\n무릎 굽히기: 기억",
       "en": "",
-      "de": ""
+      "de": "rechts Mut, Tätigkeit / Vorn (zehen Spitze: erregend rechts stehend, links Leiden, Schwäche / hinten (zehen Spitze = beruhigend) beharrende ruhige Stärke Zufriedenheit Heiterkeit / vorn zehen Spitze Sympathie Ruhend, Unzufriedenheit Ernst / hinten zehen Spitze Antipathie / stehen Ich verstehe etwas / Starkes Auftreten: Begründung / zehen Spitze: Lösung Abscheu, Nicht-Verstehen, Starkes Auftreten, Verneinung / zehen Spitze — Spannung Kniebeuge: Erinnerung"
     },
     {
       "id": "img3_301",
@@ -285,35 +286,35 @@
       "type": "paragraph",
       "ko": "몸과 사지의 움직임을 통한 듣기·보기·느끼기의 표현",
       "en": "",
-      "de": ""
+      "de": "Hören, Sehen, Fühlen im Ausdruck durch Körper- und Gliederbewegung"
     },
     {
       "id": "b003_27",
       "type": "paragraph",
       "ko": "한편으로 「몸의 움직임(Bewegungen des Körpers)」과 다른 한편으로 「사지의 움직임(Bewegungen der Glieder)」을 어떻게 이해해야 하는지에 대해서는 보존된 문서에 아무런 설명이 없다. 1965년판 GA 277a의 편집자들은 전승에서 유래했을 가능성이 있는 해석을 덧붙였으므로, 여기에도 그대로 기록해 둔다.",
       "en": "",
-      "de": ""
+      "de": "Wie die «Bewegungen des Körpers» auf der einen und die «Bewegungen der Glieder» auf der anderen Seite zu verstehen sind, dazu finden sich in den erhaltenen Dokumenten keine Angaben. Die Herausgeber von GA 277a ‹1965› haben eine Interpretation dazu gegeben, die möglicherweise aus der Überlieferung stammt und deshalb auch hier dokumentiert wird."
     },
     {
       "id": "b003_28",
       "type": "paragraph",
       "ko": "구체명사, 추상명사, 동사 등을 표현하고자 할 때 다음 기준에 따라 구분한다: (1.) 듣기 – (2.) 보기 – (3.) 느끼기. // 구체명사, 추상명사 등은 듣는 것, 보는 것, 느끼는 것에 따라 나누어야 한다. // 동사가 많은 시에서는 듣는 것, 보는 것, 느끼는 것으로 분류하는 데 주의를 기울이는 것이 좋다.\n1. 듣기와 관련된 모든 것. // 들리는 것: 몸과 사지의 큰 움직임.\n2. 보기와 관련된 모든 것. // 보이는 것: 작은 몸 움직임, 그러나 큰 사지 움직임. // 더 작은 몸 움직임, 그러나 더 큰 사지 움직임. // 더 작은 몸 움직임, 그러나 큰 사지 움직임.\n3. 느낄 수 있는 모든 것. // 느껴지는 것: 몸과 사지의 움직임 모두 절제되고 작게. // 몸과 사지의 움직임 모두 절제되게.\n「보기」에서 작은 몸 움직임과 큰 사지 움직임을 행함으로써 환시적(visionär)인 인상이 생겨난다. 이는 C. F. 마이어(Conrad Ferdinand Meyer)의 「죄 없는 어린아이들의 예배당(Die Kapelle der unschuldigen Kindlein)」으로 연습하였다. 각 연의 마지막 행을 「환시(Vision)」로 표현한다. 들리는 것의 표현을 연습하기 위해서는 C. F. 마이어의 「새해의 종소리(Neujahrsglocken)」를 사용하였다.\n몸의 움직임(= 형태)과 사지의 움직임(= 소리)",
       "en": "",
-      "de": ""
+      "de": "Wo sie Konkrete, Abstrakte, Zeitwörter usw. machen wollen, die Einteilung machen nach: (1.) Hören - (2.) Sehen - (3.) Fühlen. // Konkrete, abstrakte Substantive usw. hat man sich einzuteilen nach dem, was man hört, was man sieht, was man fühlt. // Bei Gedichten mit vielen Zeitwörtern ist es gut, darauf zu achten, dass man einteilt in das, was man hört, sieht, fühlt.\n1. Alles, was auf das Hören Bezug hat. // Gehörtes: große Bewegungen des Körpers und der Glieder.\n2. Alles, was sich auf das Sehen bezieht. // Geschenes: kleine Körperbewegungen, trotzdem große Gliederbewegung, // Kleinere Bewegungen des Körpers und trotzdem größere Gliederbewegungen. // Kleinere Bewegungen des Körpers und trotzdem große Gliederbewegungen.\n3. Alles, was gefühlt werden kann. // Gefühltes: sowohl Körperwie Gliederbewegungen gemessen, kleiner. // sowohl Körperwie Gliederbewegungen gemessen.\nDadurch, dass beim «Sehen» kleine Körperbewegungen und große Gliederbewegungen gemacht werden, entsteht der Eindruck des Visionären; geübt an «Die Kapelle der unschuldigen Kindlein» (C. F. Meyer). Jede letzte Zeile der Strophe als «Vision». «Neujahrsglocken» (C. F. Meyer), um die Darstellung des Gehörten zu üben.\nBewegungen des Körpers (= Formen) und der Glieder (= Laute)"
     },
     {
       "id": "b003_29",
       "type": "paragraph",
       "ko": "듣기·보기·느끼기 구분의 텍스트 예",
       "en": "",
-      "de": ""
+      "de": "Textbeispiel für die Einteilung in Hören, Sehen, Fühlen"
     },
     {
       "id": "b003_30",
       "type": "paragraph",
       "ko": "아래에는 「천상의 서곡」 예문에서 듣기·보기·느끼기로 구분한 지시 사항들을 정리하였다. 로리 마이어-스미츠[LMS:]와 마리 슈타이너[MSt:]의 서로 다른 기록은 각각의 약어로 표시하였다.",
       "en": "",
-      "de": ""
+      "de": "Im Folgenden werden die Angaben zur Einteilung nach Hören, Sehen und Fühlen im Beispieltext aus dem «Prolog im Himmel» dokumentiert. Abweichende Notizen von Lory Maier-Smits [LMS:] und Marie Steiner [MSt:] werden durch die entsprechenden Kürzel ausgewiesen.\nDas schönste Beispiel:"
     },
     {
       "id": "b003_31",
@@ -327,28 +328,28 @@
       "type": "paragraph",
       "ko": "라파엘:\n태양은 옛 방식대로 울려 퍼지네 (큰 몸 움직임, 큰 사지 움직임)\n형제 천구들의 노래 경연 속에서,\n그리고 미리 정해진 그 여정을\n천둥 같은 걸음으로 완수하네.\n그 모습은 천사들에게 힘을 주지만, (보이는 것으로 이행)\n아무도 그것을 헤아릴 수 없으니;\n헤아릴 수 없이 드높은 창조물들은\n첫날처럼 장엄하구나.\n[LMS:] 「헤아릴 수 없이」는 느끼기가 아닌가? 그것을 통해 내적인 체험으로 이끌리지 않는가?",
       "en": "",
-      "de": ""
+      "de": "Raphael: Die Sonne tönt nach alter Weise große Körperbewegung, große Gliederbewegung In Brudersphären Wettgesang, Und ihre vorgeschrieb’ne Reise Vollendet sie mit Donnergang. Ihr Anblick gibt den Engeln Stärke, geht über in das Geschene Wenn keiner sie ergründen mag; Die unbegreiflich hohen Werke Sind herrlich wie am ersten Tag. [LMS:] Ist das nicht Fühlen «unbegreiflich», dadurch wird man doch zu einem inneren Erleben aufgefordert?"
     },
     {
       "id": "b003_33",
       "type": "paragraph",
       "ko": "가브리엘:\n그리고 빠르게, 헤아릴 수 없이 빠르게 (모두 보기 [MSt 노트 138: 듣기])\n대지의 장엄함이 회전하네;\n낙원의 밝음이 교차하네\n깊고 전율스러운 밤과 함께;\n바다는 넓은 물줄기로 거품 일며 솟구치네 ([MSt 노트 138:] 보기 [LMS:] 여기서는 「그리고 폭풍이 경쟁하듯 울부짖네」와 마찬가지로 듣기로 느낄 수도 있을 것이다.)\n바위의 깊은 밑바닥에서,\n그리고 바위와 바다는 휩쓸려 가네 (보기)\n영원히 빠른 천구의 운행 속에서.",
       "en": "",
-      "de": ""
+      "de": "Gabriel: Und schnell und unbegreiflich schnelle Alles auf Sehen [MSt Nb 138: Hören] Dreht sich umher der Erde Pracht; Es wechselt Paradieses-Helle Mit tiefer, schauervoller Nacht; Es schäumt das Meer in breiten Flüssen [MSt Nb 138:]Schen [LMS:] Hier könnte analog zu: «Und Stürme brausen um die Wette» Hören empfunden werden. Am tiefen Grund der Felsen auf, Und Fels und Meer wird fortgerissen Gesicht [Sehen] In ewig schnellem Sphärenlauf."
     },
     {
       "id": "b003_34",
       "type": "paragraph",
       "ko": "미카엘:\n그리고 폭풍이 경쟁하듯 울부짖네, (듣기)\n바다에서 육지로, 육지에서 바다로,\n그리고 사납게 사슬을 이루네\n가장 깊은 작용으로 사방에 둘러쳐진.\n거기 번쩍이는 파괴가 타오르며 ([MSt 노트 161:] 보이는 것)\n벼락의 길을 앞서 비추네; (듣기 [LMS:] 아마도 「벼락(Donnerschlag)」이라는 말은 듣기로 표현할 수 있을 것이며, 그렇게 하면 「느끼기」로의 이행이 특히 인상적일 것이다.)\n그러나 주여, 당신의 사자들은 경배하나이다 ([느끼기])\n당신 날의 온화한 운행을.",
       "en": "",
-      "de": ""
+      "de": "Michael: Und Stürme brausen um die Wette, Gehör Vom Meer auf’s Land, vom Land auf’s Meer, Und bilden wütend eine Kette Der tiefsten Wirkung rings umher. Da flammt ein blitzendes Verheeren [MSt Nb 161:] Gesehenes Dem Pfade vor des Donnerschlags; Hören [LMS:] Vielleicht könnte das Wort «Donnerschlag» als Hören gemacht werden, dann wäre der Übergang zu «Fühlen» besonders eindrucksvoll. Doch deine Boten, Herr, verehren [Gefühl] Das sanfte Wandeln deines Tags."
     },
     {
       "id": "b003_35",
       "type": "paragraph",
       "ko": "셋이 함께:\n그 모습은 천사들에게 힘을 주지만 ([MSt 노트 138:] 보기 [LMS:] 느끼기로의 빠른 이행)\n아무도 당신을 헤아릴 수 없으니,\n당신의 모든 드높은 창조물들은\n첫날처럼 장엄하나이다.",
       "en": "",
-      "de": ""
+      "de": "Zu drei: Der Anblick gibt den Engeln Stärke [MSt Nb 138:] Sehen [LMS:] rascher Über gang zum Fühlen Da keiner dich ergründen mag, Und alle deine hohen Werke Sind herrlich wie am ersten Tag.\n[Weiteres Beispiel für «Hören-Sehen-Fühlen»]"
     },
     {
       "id": "b003_36",
@@ -362,14 +363,14 @@
       "type": "paragraph",
       "ko": "지상의 경계가 없는 고향이 (느끼기)\n내 마음을 애타게 그리워하게 하네!\n인간의 고뇌 속에서 나는 그리워하네\n영원한 하늘의 도성을.",
       "en": "",
-      "de": ""
+      "de": "Mir ist nach einer Heimat weh, (Fühlen) die keine Erdengrenzen hat! Ich sehne mich aus Menschennot nach einer ew’gen Himmelsstadt. Groß glänzt und klar das Abendrot, (Sehen) sanft rauscht der Quell im Wasgenwald. (Hören) Wie bald verging mein Erdentag (Fühlen) und all mein Tagewerk wie bald! O komm, du weltallweite Nacht, die keine Erdenmaße kennt, Aus deren Tiefen Stern an Stern (Sehen) auf unser winzig Sternlein brennt! Nicht müd’ bin ich vom Tagewerk, und doch bin ich des Tages satt — Nach deinen Weiten sehn’ ich mich, du unbegrenzte Himmelsstadt!"
     },
     {
       "id": "b003_38",
       "type": "paragraph",
       "ko": "크고 맑게 빛나는 저녁놀, (보기)\n바스겐발트 숲에서는 샘물이 부드럽게 속삭이네. (듣기)\n나의 지상 하루가 얼마나 빨리 지나갔는가 (느끼기)\n그리고 나의 모든 하루의 일도 얼마나 빨리!",
       "en": "",
-      "de": ""
+      "de": "Mir ist nach einer Heimat weh, (Fühlen) die keine Erdengrenzen hat! Ich sehne mich aus Menschennot nach einer ew’gen Himmelsstadt. Groß glänzt und klar das Abendrot, (Sehen) sanft rauscht der Quell im Wasgenwald. (Hören) Wie bald verging mein Erdentag (Fühlen) und all mein Tagewerk wie bald! O komm, du weltallweite Nacht, die keine Erdenmaße kennt, Aus deren Tiefen Stern an Stern (Sehen) auf unser winzig Sternlein brennt! Nicht müd’ bin ich vom Tagewerk, und doch bin ich des Tages satt — Nach deinen Weiten sehn’ ich mich, du unbegrenzte Himmelsstadt!"
     },
     {
       "id": "b003_39",
@@ -383,21 +384,21 @@
       "type": "paragraph",
       "ko": "나는 하루의 일에 지친 것이 아니나,\n그래도 이 하루에 싫증이 났노라 —\n너의 광활함을 나는 그리워하네,\n끝없는 하늘의 도성이여!",
       "en": "",
-      "de": ""
+      "de": "Mir ist nach einer Heimat weh, (Fühlen) die keine Erdengrenzen hat! Ich sehne mich aus Menschennot nach einer ew’gen Himmelsstadt. Groß glänzt und klar das Abendrot, (Sehen) sanft rauscht der Quell im Wasgenwald. (Hören) Wie bald verging mein Erdentag (Fühlen) und all mein Tagewerk wie bald! O komm, du weltallweite Nacht, die keine Erdenmaße kennt, Aus deren Tiefen Stern an Stern (Sehen) auf unser winzig Sternlein brennt! Nicht müd’ bin ich vom Tagewerk, und doch bin ich des Tages satt — Nach deinen Weiten sehn’ ich mich, du unbegrenzte Himmelsstadt!"
     },
     {
       "id": "b003_41",
       "type": "paragraph",
       "ko": "[발의 자세, 발 위치의 예]\n요한 볼프강 괴테, 『파우스트』, 「서재」, 1538~1544행",
       "en": "",
-      "de": ""
+      "de": "[Beispiel für Haltung der Fuße, Fußstellungen]\nAus: Johann Wolfgang Goethe, «Faust», Studierzimmer, V. 1538-1544"
     },
     {
       "id": "b003_42",
       "type": "paragraph",
       "ko": "나는 언제나 부정하는 정신이다! [부정]\n그것도 정당하게; 생겨나는 모든 것은 [근거 제시]\n멸망해 마땅하니;\n그러니 아무것도 생겨나지 않는 편이 나았을 것이다. [부정]\n그러므로 너희가 죄악, [반감]\n파괴, 요컨대 악이라 부르는 모든 것이\n바로 나의 본래 원소다. [공감]",
       "en": "",
-      "de": ""
+      "de": "Ich bin der Geist, der stets verneint! [Verneinung] Und das mit Recht; denn alles, was entsteht [Begründung] Ist wert dass es zu Grunde geht; Drum besser wär's dass nichts entstünde. [Verneinung] So ist denn alles, was ihr Sünde, [Antipathie] Zerstörung, kurz das Böse nennt, Mein eigentliches Element. [Sympathie]"
     }
   ]
 }

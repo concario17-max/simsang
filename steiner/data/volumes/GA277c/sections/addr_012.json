@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -39,28 +40,28 @@
       "id": "b003_01",
       "type": "paragraph",
       "ko": "존경하는 참석자 여러분! 우리 오이리트미 공연을 해설하기 위해 미리 몇 마디 말씀을 드리는 것은 아닙니다. 예술 작품은 어디까지나 그 자체의 인상과 직접적인 지각을 통해 말해야 하며, 그것을 설명하려 드는 것은 비예술적인 일이기 때문입니다. 그럼에도 제가 미리 몇 마디 말씀을 드리고자 하는 이유는, 우리가 이곳 괴테아눔에서 오이리트미로 시도하는 바가 지금까지 예술에서 거의 주목하지 않았던 예술적 원천을 탐구하고 길어 올리려는 것이며, 또한 이 오이리트미가 지금까지 거의 쓰이지 않던 특별한 예술적 조형 언어를 통해 자신을 표현하고자 하기 때문입니다.",
-      "de": "",
+      "de": "Nicht um unsere Eurythmiedarbietung zu erklären, gestatte ich mir diese Worte vorauszusenden - denn Künstlerisches muss durchaus durch seinen eigenen Eindruck, durch die unmittelbare Wahrnchmung sprechen, und es erklären wollen, wäre ja unkünstlerisch -, sondern aus dem Grunde möchte ich die paar Worte vorausschicken, weil dasjenige, was wir hier als Eurythmie am Goetheanum versuchen, forschen will, schöpfen will aus künstlerischen Quellen, die bisher wenig berücksichtigt worden sind von der Kunst, und weil diese Eurythmie sich ausdrücken will durch eine besondere künstlerische Formensprache, die man auch bisher wenig gebraucht hat.",
       "en": ""
     },
     {
       "id": "b003_02",
       "type": "paragraph",
       "ko": "무대 위에서 움직이는 개인과 인간 집단을 보면서 이를 어떤 인접 예술과 혼동하기는 매우 쉽습니다. 그러나 오이리트미는 무용 예술이나 팬터마임, 마임 공연 등이 되고자 하는 것이 전혀 아닙니다. 오이리트미는 특별한 ‘눈에 보이는 언어’ 위에 서서 하나의 예술로 발전하고자 합니다. 그리고 움직이는 인간을 통해 드러나는 이 눈에 보이는 언어는 결코 임의로 고안된 것이 아닙니다. 여러분이 보시는 개개의 몸짓과 움직임 역시 조금도 임의로 꾸며낸 것이 아니라, 인간의 언어 곧 음성 언어가 법칙에 따라 성립하는 것과 똑같은 법칙성으로 성립한 것입니다.",
-      "de": "",
+      "de": "Man kann sehr leicht dasjenige, was man hier sieht durch den bewegten Menschen und durch bewegte Menschengruppen auf der Bühne, verwechseln mit irgendwelchen Nachbarkünsten. Aber das alles soll Eurythmie nicht sein, was etwa Tanzkunst ist, was Pantomime ist, was mimische Darbietung ist und so weiter, sondern Eurythmie will sich - als aufbauend auf einer besonderen sichtbaren Sprache - als Kunst ausgestalten. Und diese sichtbare Sprache, die durch den bewegten Menschen sich offenbart, sie ist nichts willkürlich Erdachtes. Die einzelnen Gebärden, die einzelnen Bewegungen, die sie sehen, sind ebenso durchaus nicht irgendwie willkürlich erdacht, sondern sie sind so gesetzmäßig zustande gekommen, wie die menschliche Sprache, die Tonsprache selber gesetzmäßig zustande kommt.",
       "en": ""
     },
     {
       "id": "b003_03",
       "type": "paragraph",
       "ko": "음성 언어로 표현되는 것은 후두와 그 밖의 발성 기관의 움직임에 바탕을 두고 있습니다. 다만 이 움직임은 특수한 방식으로 일어나는데, 본질적으로 발성 기관이 그 움직임을 시도하기만 할 뿐, 움직임은 억눌려 공기의 움직임으로 전환됩니다. 그리고 공기의 진동을 통해 음성 언어의 소리와 음이 전달됩니다. 일상적인 말하기에서는 발성 기관 안에 잠재해 있다가 외부의 공기 움직임이 되기 위해 억눌리는 바로 그것을, 괴테의 표현을 빌리자면 ‘감각적-초감각적 직관’을 통해 진정으로 인식할 수 있습니다. 감각적-초감각적 직관으로 후두와 다른 발성 기관의 이러한 움직임 경향에 주의를 기울일 수 있다면, 이 개별 기관 집단의 어떤 언어적 소질로부터 음성 언어가 실제로 생겨나는지 인식할 수 있습니다. 그리고 괴테의 예술적 태도와 예술관에 바탕을 두고, 발성 기관 안에 본래 갖추어져 음성 언어로 전환되는 바로 그 움직임을 인간 전체나 인간 집단이 수행하게 함으로써 침묵의 언어, 눈에 보이는 언어를 구축할 수 있습니다. 이로써 인간 전체—또는 인간 집단—가 침묵의 언어의 담지자가 됩니다.",
-      "de": "",
+      "de": "Dasjenige, was sich als Tonsprache äußert, beruht ja auf Bewegungen des Kehlkopfes und der anderen Sprachorgane. Bewegungen, die allerdings in einer besonderen Form verlaufen, so verlaufen, dass im Grunde genommen diese Sprachorgane die Bewegung nur versuchen; die Bewegung wird aufgehalten und setzt sich um in Luftbewegungen. Und durch die Schwingen der Luft werden ja dann die Laute, werden die Töne der Tonsprache vermittelt.\nDasjenige aber, was eigentlich bei der gewöhnlichen Sprache in den Sprachorganen nur veranlagt ist, was aufgehalten wird, um äußere Luftbewegung zu werden, das kann, wenn ich mich des Goethe’schen Ausdruckes bedienen darf, durch sinnlich-übersinnliches Schauen wirklich erkannt werden. Man kann erkennen, wenn man in der Lage ist, durch sinnlich-übersinnliches Schauen die Aufmerksamkeit darauf zu wenden, auf diese Bewegungstendenzen des Kehlkopfes und der anderen Sprachorgane, man kann erkennen, aus welchen Sprachveranlagungen dieser einzelnen Organgruppen die Lautsprache eigentlich zustande kommt. Und dann kann man wiederum aus Goethe’scher Kunstgesinnung und Kunstanschauung heraus eine stumme Sprache bauen, eine sichtbare Sprache aufbauen, dadurch, dass man den ganzen Menschen oder Menschengruppen diejenigen Bewegungen dann ausführen lässt, die eigentlich veranlagt sind in den Sprachorganen und sich umsetzen in die Tonsprache.",
       "en": ""
     },
     {
       "id": "b003_04",
       "type": "paragraph",
       "ko": "물론 처음에는 이 침묵의 언어가 곧바로 명쾌하게 이해되지 않는다는 인상을 받을 수 있습니다. 그러나 존경하는 여러분, 우리는 일상적인 음성 언어 역시 어떤 형태로든 처음부터 곧바로 이해하는 것이 아니라 배워야 한다는 사실을 분명히 알아야 합니다. 오이리트미 언어를 그런 식으로 배울 필요는 없지만, 한 개인이 사지를 움직이는 모습을 볼 때—편견(Vorurteile)에 빗대어 말하자면—많은 ‘선입감(Vorempfindungen)’이 작용하기 때문에, 처음에는 그 낯섦을 조금 극복해야 합니다. 그러나 그 낯섦을 조금만 넘어서고 나면, 여기서 수행되는 움직임과 움직임의 흐름을 통해 내면의 영혼 생활이 음성 언어를 통해서와 똑같이 드러날 수 있음을 분명히 느끼시게 될 것입니다.",
-      "de": "",
+      "de": "Dadurch wird der ganze Mensch - oder werden Menschengruppen - zum Träger einer stummen Sprache. Allerdings: Zunächst hat man den Eindruck, dass diese stumme Sprache nicht ohne Weiteres einleuchtend zu verstehen ist. Aber, meine sehr verehrten Anwesenden, man muss sich klar sein darüber, dass man auch die gewöhnliche Tonsprache in irgendeiner Form nicht gleich versteht, dass man sie lernen muss.\nNun, so zu lernen braucht man die eurythmische Sprache nicht, aber es bestehen viele Vorempfindungen - wenn ich das Wort in Analogie mit Vorurteilen bilden darf - dagegen, wenn man so sieht den einzelnen Menschen in seinen Gliedern sich bewegen, und man hat zunächst das Ungewohnte ein bisschen zu überwinden. Dann aber, wenn man nur dieses Ungewohnte ein wenig überwunden hat, dann wird man durchaus empfinden, dass sich gerade durch die Bewegungen und Bewegungsfolgen, welche hier ausgeführt werden, das innere Seelenleben ebenso offenbaren kann, wie es sich offenbart durch die Tonsprache. Und dass dasjenige, was durch die Tonsprache sich äußert, umgesetzt werden kann, ich möchte sagen, meine sehr verehrten Anwesenden, in Sichtbares, dafür haben wir ja eine ganz gewöhnliche Tatsache vorliegend in unserer Schrift.",
       "en": ""
     },
     {
@@ -74,49 +75,49 @@
       "id": "b003_06",
       "type": "paragraph",
       "ko": "언어가 문자로 발전할 때 언어는 관습적인 영역 속으로 들어가게 됩니다. 문자에 관한 한 우리는 우리가 속한 민족과 인간 공동체에 크게 의존하며, 그 공동체에 맞추어 문자를 완전히 바깥으로 흘려보냅니다. 거기에는 개인적인 것이 전혀 없거나 극히 적습니다. 인간은 문자를 통해 자신의 영혼 생활을 드러내지 않으며, 설령 드러낸다 해도 극히 일부분에 지나지 않습니다. 문자는 인간으로부터 분리되어 산문적인 영역으로 옮겨지고, 말하자면 도식화됩니다. 문자는 무엇을 위한 침묵의 언어입니까? 문자는 우리 언어 속에 ‘사고의 삶’으로 들어 있는 것을 위한 침묵의 언어입니다. 그리하여 문자는 비예술적인 것이 됩니다. 그리고 사고에 완전히 맞추려 하는 훈련된 문자, 곧 속기(Stenografie)는 실로 끔찍할 만큼 비예술적인 것이 되며, 말해진 것을 언어의 비예술성 속으로 몰아넣으려 합니다. 요컨대 사고야말로 모든 예술을 죽이는 것입니다. 예술은 심정과 의지와 감각의 요소 속에 살아 있습니다.",
-      "de": "",
+      "de": "Nur ist diese Ausbildung der Schrift, ich möchte sagen auf dem entgegengesetzten Pole gelegen wie die Eurythmie. Wenn man die Sprache zur Schrift ausbildet, so lässt man sie eindringen in das Konventionelle. In Bezug auf die Schrift sind wir viel von dem Volk, von der Menschengemeinschaft abhängig, innerhalb welcher wir stehen. Und wir müssen uns anpassen dieser Menschengemeinschaft, der volksmäßigen Gemeinschaft - man lässt sie ganz ausfließen in der Schrift. Nichts Persönliches oder wenigstens sehr wenig Persönliches liegt da noch darinnen. Der Mensch offenbart sich nicht in seinem Seelenleben durch die Schrift oder wenigstens nur zum kleinen Teil. Die Schrift wird abgesondert, wird in das Prosaische herausgetragen, wird verbildlicht ja eigentlich. Für was ist die Schrift eine stumme Sprache? Die Schrift ist eine stumme Sprache für dasjenige, was in unserer Sprache als Gedankenleben liegt. Dadurch wird die Schrift etwas Unkünstlerisches. - Und etwas gräulich Unkünstlerisches wird die ausgebildete Schrift, die sich ganz anpassen will dem Gedanken: die Stenografie selbstverständlich, die etwas empörend Unkünstlerisches ist, die eben strebt, was gesprochen ist, ins Unkünstlerische der Sprache hineinzutreiben.\nDas Denken also ist dasjenige, was alle Kunst ertötet. Die Kunst lebt in dem Gemüts-, Willens-, Empfindungselement.",
       "en": ""
     },
     {
       "id": "b003_07",
       "type": "paragraph",
       "ko": "반면 오이리트미는 언어를 정반대 방향으로 발전시킵니다. 언어를 인간에게서 다시 되비추어 나오게 하고, 인간 안으로 되돌려 받습니다. 언어가 문자 기호로 넘어가는 대신 인간이 그것을 다시 자기 안으로 거두어들이는 것입니다. 그리하여 오이리트미로 표현되는 움직임을 통해 인간의 의지 요소, 곧 인격적 요소가 활발히 작용하게 됩니다. 우리가 인간이나 인간 집단을 마치 움직이는 후두처럼 바라보고 이 오이리트미의 침묵의 언어가 드러날 때, 우리는 인간 유기체라는 도구 자체를 통해 인간의 영혼 생활이 침묵의 언어로 직접 드러나는 광경을 눈앞에 두게 됩니다.",
-      "de": "",
+      "de": "Die Eurythmie bildet nun die Sprache nach der entgegengesetzten Seite aus. Sie lässt sie gewissermaßen vom Menschen wieder zurückstrahlen, vom Menschen zurückgenommen werden. Statt dass übergeht die Sprache in das Schriftzeichen, wird es zurückgenommen vom Menschen. Dadurch betätigt sich - durch diejenigen Bewegungen, die bei der Eurythmie zum Ausdruck kommen - namentlich das Willenselement des Menschen, das persönliche Element. Und indem wir den Menschen gewissermaßen wie einen bewegten Kehlkopf sehen - oder Gruppen von Menschen -, indem sich diese stumme Sprache der Eurythmie offenbart, haben wir etwas vor uns, wodurch sich unmittelbar das Scelenleben des Menschen durch das Werkzeug des Menschenorganismus selber in stummer Sprache offenbaren kann.",
       "en": ""
     },
     {
       "id": "b003_08",
       "type": "paragraph",
       "ko": "따라서 한편으로 무대 위에서 음악 반주와 함께 펼쳐지는 것은 오이리트미의 또 다른 표현으로 볼 수 있지만, 특히 언어로부터 시 예술로 솟아오르는 것이야말로 오이리트미로 표현되어야 할 대상입니다. 그러므로 공연에는 낭송과 낭독이 함께할 수 있으며 실제로 함께하게 됩니다. 이는 오이리트미 움직임 속에서 사고적 요소가 벗겨져 나갈 때 시의 예술적 요소가 어떻게 작용하는지를 분명히 보여 줍니다. 그러나 오늘날 흔히 생각하는 식의 순전히 산문적이고 비예술적인 낭송—우리가 비예술적인 시대에 살고 있기 때문에 비예술적인 줄도 모르는 그런 낭송—으로는 오이리트미를 반주할 수 없습니다. 시를 낭송하거나 낭독하는 순간 형식적 요소가 즉각 살아나야 한다는 감각을 잃어버린 것 자체가 우리 시대의 비예술성을 보여 주는 징표입니다. 예술적인 낭독에서는 시의 산문적 내용이 주가 되어서는 안 됩니다. 산문적 내용은 시의 리듬, 박자, 음악성, 회화적 심상이 펼쳐지기 위한 하나의 디딤돌일 뿐입니다.",
-      "de": "",
+      "de": "Und so können wir auf der einen Seite das, was musikalisch vor uns auftreten kann — was hier begleitet wird auf der einen Seite, was auf der Bühne dargestellt wird -, als einen anderen Ausdruck des Eurythmischen betrachten, aber namentlich noch dasjenige, was aus der Sprache heraus zur dichterischen Kunst wird, das soll durch die Eurythmie dargestellt werden. Es wird daher begleitet sein können und wird begleitet sein die Darstellung von der Rezitation, Deklamation. Diese stellt gerade heraus, wie in Abstreifung des gedanklichen Elementes in der eurythmischen Bewegung das Künstlerische der Dichtung wirkt.\nAber man kann nicht so, wie man heute glaubt, dass man rezitieren oder deklamieren soll, man kann nicht so die Eurythmie begleiten - mit diesem rein prosaischen, unkünstlerischen Rezitieren, das heute gerade dadurch, dass wir in einer unkünstlerischen Zeit leben, gar nicht als unkünstlerisch angesehen wird. Mit dem könnte man die Eurythmie nicht begleiten. Das ist nur ein Zeichen für das Unkünstlerische unserer Zeit, dass man [keine] Neigung mehr hat, dass in dem Augenblicke, wo eine Dichtung rezitiert oder deklamiert werden soll, sogleich das formale Element in Geltung treten muss.",
       "en": ""
     },
     {
       "id": "b003_09",
       "type": "paragraph",
       "ko": "그래서 오늘날 시가 언어로부터 진정한 예술로 솟아오르기는 근본적으로 어렵습니다. 문명화된 언어들은 한편으로는 추상적 사고의 표현이 되어 비예술적이 되고, 다른 한편으로는 사람과 사람 사이의 관습적인 의사소통 수단이 되어 역시 비예술적이 됩니다. 언어는 오직 영혼의 직접적인 표현, 내면에서 움직이는 영혼 감정의 표현일 때만 예술적으로 작용합니다. 실러 같은 진정한 시인들은 모든 시를 쓸 때 먼저 영혼 속에 막연한 선율을 품고 있었으며, 시의 산문적 내용은 그 선율 뒤에 따라왔습니다. 반면 오늘날 산문 쪽으로 치우친 낭송 예술에서 많은 이들이 즐기는 방식은 진정한 낭송 예술과는 아무런 관련이 없습니다. 진정한 낭송 예술은 산문적 내용이 아니라 리듬, 박자, 음악성, 혹은 시의 시적 내용에 주목해야 합니다.",
-      "de": "",
+      "de": "In dem künstlerischen Deklamieren muss nicht wirken der Prosainhalt der Dichtung, der ja vorzugsweise nur, ich möchte sagen als ein Anhalt da sein soll, durch den sich entwickelt Rhythmus, Takt, das Musikalische und das Bildhafte der Dichtung. Daher hat es heute die Dichtung im Grunde genommen schwer, aus der Sprache heraus zur wirklichen Kunst sich zu erheben. Gerade zivilisierte Sprachen werden auf der einen Seite der abstrakte Ausdruck des Gedankens. Das ist unkünstlerisch. Oder aber sie werden Ausdruck des konventionellen Verkehrs zwischen Mensch und Mensch - wiederum unkünstlerisch. Künstlerisch nur wirkt die Sprache, wenn sie unmittelbar Ausdruck des Seelischen, der innerlich bewegte Empfindungsausdruck der Seele ist. Wirkliche Dichter, wie zum Beispiel Schiller, haben zunächst eine unbestimmte Melodie bei jedem ihrer Gedichte in der Seele gehabt. Und bei Schiller reihte sich an diese Melodie der Prosainhalt der Gedichte erst auf.",
       "en": ""
     },
     {
       "id": "b003_10",
       "type": "paragraph",
       "ko": "진정한 오이리트미는 시 속에서 내용적으로나 음악적으로 깊이 체험되어야 할 것을 [원문 공백] 보여 줍니다. 반면 문명화된 언어에서 비롯된 시의 비예술적인 부분, 곧 아무리 아름답거나 재치 있더라도 단순한 산문적 내용을 오이리트미로 표현하려 하면 극도로 어려워집니다. 그러므로 여러분이 곧 보시게 될, 인간이 자신의 느낌과 생각으로 올라갈 수 있는 정신 영역을 묘사한 제 작품처럼, 처음부터 단순한 언어로 쓰였거나 혹은 처음부터 오이리트미적으로 사고하고 직관한 것을 위해 새로운 단어 결합을 빚어낸 시들은 저절로 오이리트미가 됩니다. 반면 재치 있는 내용에 중점을 두는 오늘날의 문명화된 언어로 쓰인 예술 시에서는 오이리트미 형식을 찾기가 대단히 어렵습니다.",
-      "de": "",
+      "de": "Wirkliche Eurythmie zeigt, dass, wenn in einer Dichtung dasjenige, das inhaltlich oder was musikalisch durchempfunden werden soll [Lücke im Text]. Wenn dagegen eurythmisiert werden soll dasjenige, was aus einer gerade zivilisierten Sprache heraus im Grunde genommen unkünstlerisch in der Dichtung ist, das bloßer Prosainhalt - wenn auch noch so schöner oder geistreicher Prosainhalt - ist, wenn das eurythmisiert werden soll, so wird das außerordentlich schwierig. Daher machen sich solche Dichtungen, wie sie versucht sind gerade in dem, was Sie hier zunächst sehen werden in meiner Darstellung des geistigen Gebietes, zu dem sich der Mensch mit seinem Empfinden, seinem Gedanken erheben kann, bei dem, was von vornherein in einer einfachen Sprache oder in einer komplizierteren Sprache nur dann geschrieben ist, wenn man neue Wortzusammenhänge bildet für das, was von vornherein eurythmisch gedacht ist, eurythmisch angeschaut ist - das eurythmisiert sich mehr oder weniger ganz von selbst. Währenddem dasjenige, was aus einer zivilisierten Sprache herausgetragen ist, wie es bei unseren Kunstdichtern zumeist der Fall ist, wo es auf den geistreichen Inhalt ankommt, während da außerordentlich schwer die eurythmische Form zu finden ist.",
       "en": ""
     },
     {
       "id": "b003_11",
       "type": "paragraph",
       "ko": "바로 이 점이 오이리트미 예술의 고유한 특성입니다. 오이리트미를 통해 인간 영혼의 표현인 시가 다시 인간 안으로 되돌아올 수 있습니다. 그리하여 한쪽 극단에서 언어를 침묵의 문자 언어로 만들어 가는 사고적·추상적 흐름에 맞서, 오이리트미에서는 개인적인 것, 사고적인 것, 의지적인 것 모두가 움직임 속으로 담겨 인간에게로 되돌아오는 예술적 극점이 발전합니다. 그러므로 여러 면에서 이토록 비예술적인 우리 시대에, 우리는 바로 오이리트미를 통해 진정한 예술적 감각, 예술적인 것에 대한 진정한 느낌을 체험할 수 있습니다.",
-      "de": "",
+      "de": "Das ist gerade das Eigentümliche, dass durch die eurythmische Kunst die Dichtung als der Ausdruck der menschlichen Seele wieder zurückgenommen werden kann in den Menschen. Daher wird der künstlerische Pol in der Eurythmie ausgebildet gegenüber dem Geistigen, das nach der einen Seite hin die Sprache zur stummen Sprache ausbildet, herangetragen an den Menschen so, dass alles Persönliche, alles Gedankenhafte, alles Willenshafte in die Bewegung hineingetragen wird. Daher wird man gerade mit dem Eurythmischen erleben können in unserer, in vieler Bezichung so unkünstlerischen Zeit, eine echte künstlerische Empfindung, eine echte Empfindung für das Künstlerische. Dies wäre auf der einen Seite zu sagen über das Künstlerische, das versucht wird mit unserer eurythmie.",
       "en": ""
     },
     {
       "id": "b003_12",
       "type": "paragraph",
       "ko": "지금까지 우리 오이리트미가 시도하는 예술적 측면에 대해 말씀드렸습니다. 그러나 오이리트미에는 다른 측면도 있습니다. 예술적인 영역에서 오이리트미의 침묵의 언어를 이끌어 낸 것처럼, 인간의 본성에 부합하는 치료적·보건적 측면도 이끌어 냈습니다. 이에 대해서는 이야기가 너무 길어지므로 오늘은 다루지 않겠습니다. 다만 이 오이리트미가 매우 중요한 교육적·교수법적 측면을 지니고 있다는 점만 짧게 언급하겠습니다.",
-      "de": "",
+      "de": "Aber die Eurythmie hat auch noch andere Seite. So wie sie aus dem Künstlerischen die stumme Sprache der Eurythmie herausholt, so hat sie auch eine naturgemäße Seite des Menschen herausgeholt, die therapeutisch-hygienische Seite. Darauf will ich heute nicht eingehen, es würde zu weit führen. Aber ganz kurz möchte ich erwähnen, dass diese Eurythmie auch eine bedeutsame pädagogisch-didaktische Seite hat. Wir haben sie daher in der Waldorfschule in Stuttgart als obligatorischen Unterrichtsgegenstand eingeführt, und schon im ersten Jahre zeigt sich, wie das bewegte, beseelte Turnen - so wirkt es zunächst auf das Kind - neben dem gewöhnlichen Turnen einen außerordentlich günstigen Einfluss hat. Das Kind findet, indem es die Bewegungen ausführt, dass der Körper wie von selber in die Bewegungen hineinläuft. Es empfindet das als etwas ganz anderes wie das Turnen, das an das Kind herangebracht wird. Ich will gewiss nicht so weit gehen wie ein berühmter Physiologe in der Gegenwart, der mir vor einiger Zeit gesagt hat, das Turnen sei überhaupt kein Erziehungsmittel, sondern eine Barbarei. Wenn man einmal unbefangener und objektiver denken wird als heute, wird man schon einsehen, was das anderes ist für das Kind, ob man bloß aus physiologischer Beobachtung heraus diejenigen Bewegungen aussinnt, die beim Turnen benützt werden, oder ob ein durchseeltes, durchgeistigtes Turnen, wie es die Eurythmie für das Kind ist, wirksam ist, wo es seelischgeistig fühlt bei den Bewegungen, die es ausführt, wo es sich ganz drinnen weiß, nicht, möchte ich sagen zwangsweise durch gewissermaßen ausgedachte Körperbewegungen, denen es nachfolgen muss.",
       "en": ""
     },
     {
@@ -130,14 +131,14 @@
       "id": "b003_14",
       "type": "paragraph",
       "ko": "오이리트미가 학교 교과로 도입되어야 하는 이유도 바로 여기에 있습니다. 오이리트미는 특히 아이들의 의지적 주도력을 키워 주고 인간의 영혼에 능동적인 힘을 불어넣어 주며, 어른들이 오이리트미를 배울 때는 더 이상 강하게 나타나지 않지만 아이들에게서는 가장 강하게 드러나는 또 하나의 요소를 일깨워 줍니다. 그것은 우리의 언어, 특히 문명화된 언어가 점점 더 공허한 말장난(Phantasterei)으로 기울어 간다는 점입니다. 사람들은 그저 말해야 하니까 말합니다. 이 방면에서 진정한 영혼 연구를 할 수 있는 사람이라면 누구나 알아차리겠지만, 언어는 문명화될수록 점차 더 진실하지 않게 됩니다. 인간이 언어를 다시 자기 몸의 움직임 속으로 거두어들일 때, 그는 영혼이 표현하고자 하는 모든 것 속에 온전히 함께해야 합니다. 이것이 적절한 시기에 아이에게 주어지면, 아이 안에서 진실성 감각, 곧 모든 상투적인 미사여구(Phraseologie)에 맞서는 감각이 함께 솟아납니다.",
-      "de": "",
+      "de": "Das ist dasjenige, was ich zu sagen hätte über die Eurythmie, wenn sie als Unterrichtsgegenstand in den Schulen eingeführt wird. Und sie muss auftreten, weil sie insbesondere die Willensinitiative bei den Kindern entwickeln wird, weil sie Initiative in die Menschenseelen hereinbringen wird und ein anderes Element, das ja, wenn die Erwachsenen Eurythmie lernen, nicht mehr so stark hervortreten kann, was aber beim Kinde im stärksten Maße hervortreten wird: Das ist, dass unsere Sprache, gerade wenn sie eine zivilisierte Sprache ist, ja immer mehr und mehr zur Phantasterei neigt. Man spricht, weil eben einmal gesprochen werden soll. Und es wird die Sprache - das bemerkt derjenige, der in dieser Bezichung wirkliche Seelenstudien machen kann -, es wird die Sprache nach und nach, gerade je zivilisierter sie wird, desto unwahrer wird sie.\nIndem der Mensch die Sprache wiederum zurücknimmt in die Bewegungen seines eigenen Leibes, muss er bei alledem, was die Seele ausdrücken will, dabei sein. Das wirkt auf das Kind, wenn es zur rechten Zeit an es herangebracht wird, so, dass zu gleicher Zeit der Wahrheitssinn, der Sinn für das Gegenteil von aller Phraseologie, beim Kinde hervorkommen wird. In diesen Dingen wird man ja in der Zukunft viel unbefangener denken. Es sind die Dinge erst im Anfang.",
       "en": ""
     },
     {
       "id": "b003_15",
       "type": "paragraph",
       "ko": "미래에는 사람들이 이 문제에 대해 훨씬 더 편견 없이 생각하게 될 것입니다. 이 모든 것은 아직 시작 단계에 있습니다. 그렇기 때문에 우리가 여기서 오이리트미의 시도를 선보일 때마다 저는 늘 존경하는 관객 여러분께 너그러운 양해를 구해야 합니다. 우리 자신이 가장 엄격한 비평가이며, 오늘날 우리가 오이리트미 예술로 어느 정도까지 해낼 수 있는지 잘 알고 있습니다. 그러나 오늘 막 싹트기 시작한 것이 우리 자신에 의해서든—아니면 아마도 다른 사람들에 의해서든—앞으로 끊임없이 발전해 나갈 수 있음을 우리는 알고 있습니다. 그러면 가장 고귀한 도구인 소우주 자체, 곧 인간을 도구로 삼아 괴테의 말씀에 그토록 가까이 다가가는 성숙한 오이리트미의 시대가 반드시 올 것입니다. 괴테는 이렇게 말했습니다. “인간이 자연의 정상에 서게 될 때, 그는 자기 자신을 다시 하나의 자연의 정상으로 바라보며 조화와 척도와 의미를 하나로 모아 예술 작품의 창조로 고양된다.” 인간은 [원문 공백] 때가 아니라, 자기 자신을 예술적 계시의 도구로 삼을 때 예술 작품의 창조로 고양됩니다. 그러므로 오늘날 우리가 아직 오이리트미 예술의 시작에 서 있을지라도, 이 모든 발전 가능성이 이미 오이리트미 예술 안에 내재해 있음을 강조하고 싶습니다. 편견 없이 사물을 바라본다면, 오이리트미가 앞으로 계속 발전하여 미래에는 오래된 온전한 자매 예술들과 나란히 서는 당당한 막내 예술이 될 수 있음을 확신하게 될 것입니다.",
-      "de": "",
+      "de": "Aus diesem Grunde heraus muss ich ja auch immer, wenn wir hier einen eurythmischen Versuch darbieten, um die Nachsicht der verehrten Zuschauer bitten. Wir sind selbst unsere strengsten Kritiker und wissen ganz genau, was wir heute erst mit unserer eurythmischen Kunst können, heute schon vollbringen können. Aber wir wissen auch, dass dasjenige, was heute im Anfange seines Werdens ist, sich durch uns selbst - oder wahrscheinlich durch andere - immer weiter und weiter ausbilden kann. Dann wird ganz gewiss die Zeit kommen, wo sich die ausgebildete Eurythmie, die sich des edelsten Werkzeuges bedient, des Mikrokosmos selber, die den Menschen als Werkzeug benützt und dadurch dem Goethe’schen Worte so nahekommt: Wenn der Mensch an den Gipfel der Natur gestellt ist, sieht er sich selbst wiederum als einen Gipfel der Natur an, nimmt Harmonie, Maß und Bedeutung zusammen und erhebt sich zur Produktion des Kunstwerks.\nDer Mensch erhebt sich zur Produktion des Kunstwerks, nicht wenn er [Lücke im Text], sondern, wenn er sich selbst zum Werkzeug der künstlerischen Offenbarung macht. Aus diesem Grunde, obwohl wir heute erst im Anfange der eurythmischen Kunst stehen, möchte ich sehr betonen, dass das alles schon an Entwicklungsmöglichkelten in der eurythmischen Kunst drinnen liegt. Deshalb muss man überzeugt sein, wenn man unbefangen die Dinge anschaut, dass die Eurythmie sich weiter entwickeln kann und als vollberechtigte jüngste Kunst sich neben die älteren vollberechtigten Schwesterkünste wird hinstellen können künftig.",
       "en": ""
     }
   ]

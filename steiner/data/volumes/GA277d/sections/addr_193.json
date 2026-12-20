@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -39,7 +40,7 @@
       "id": "b003_01",
       "type": "paragraph",
       "ko": "발도르프 학교 학생들을 위한 공연.",
-      "de": "",
+      "de": "Aufführung für die Schüler der Waldorfschule.",
       "en": ""
     },
     {
@@ -53,28 +54,28 @@
       "id": "b003_03",
       "type": "paragraph",
       "ko": "루돌프 슈타이너가 마리 슈타이너에게 보낸 편지 중에서, 도르나흐, 1925년 3월 23일",
-      "de": "",
+      "de": "Aus einem Brief von Rudolf Steiner an Marie Steiner, Dornach, 23. März 1925",
       "en": ""
     },
     {
       "id": "b003_04",
       "type": "paragraph",
       "ko": "사랑하는 M.(M. l. M.),\n당신의 헌신적인 활동을 내가 얼마나 경탄하고 있으며, 당신이 그토록 축복되게 이루어 내는 모든 일에 얼마나 감사하고 있는지 정말 말로 다 표현할 수 없소. 당신이 학교 일까지 돌보아 주는 것은 특히 뜻깊은 일이오. 아이들은 지금 나를 볼 수 없기에 충동(임펄스)이 필요하기 때문이오. 그리고 무엇보다 당신은 학교에 절실히 필요한 요소인 예술적인 것을 학교 안으로 불어넣어 주고 있소.",
-      "de": "",
+      "de": "M. l. M. Ich kann Dir wirklich nicht ausdrücken, wie ich Deine hingebungsvolle Tätigkeit bewundere, und wie dankbar ich Dir für alles bin, was Du so segensreich vollbringst. Dass Du Dich auch der Schule annimmst, ist besonders bedeutsam. Denn die Kinder brauchen jetzt, da sie mich nicht sehen Impulse. Und vor allem bringst Du Künstlerisches in die Schule hinein, ein Element, das sie so sehr braucht.",
       "en": ""
     },
     {
       "id": "b003_05",
       "type": "paragraph",
       "ko": "마리 슈타이너가 루돌프 슈타이너에게 보낸 편지 중에서, 슈투트가르트, 1925년 3월 25일",
-      "de": "",
+      "de": "Aus einem Brief von Marie Steiner an Rudolf Steiner, Stuttgart, 25. März 1925",
       "en": ""
     },
     {
       "id": "b003_06",
       "type": "paragraph",
       "ko": "학교 아이들이 공연에 매료되었다고 하오. 온갖 아름다운 이야기들이 전해지고 있소.",
-      "de": "",
+      "de": "Die Kinder der Schule sollen entzückt gewesen sein von der Vorstellung. Man erzählt allerhand Hübsches.",
       "en": ""
     }
   ]

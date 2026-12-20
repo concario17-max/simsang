@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -32,14 +33,14 @@
       "id": "b003_00",
       "type": "paragraph",
       "ko": "공연 프로그램",
-      "de": "",
+      "de": "Programm zur Aufführung",
       "en": "Eurythmy Program See Cologne, October 29, 1922 Programm zur Aufführung Siehe unter Köln, 29. Oktober 1922"
     },
     {
       "id": "b003_01",
       "type": "paragraph",
       "ko": "1922년 10월 29일 쾰른 항목을 참조하라.",
-      "de": "",
+      "de": "Siehe unter Köln, 29. Oktober 1922",
       "en": ""
     }
   ]

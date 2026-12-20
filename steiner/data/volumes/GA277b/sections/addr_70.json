@@ -12,6 +12,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -20,7 +21,7 @@
       "type": "paragraph",
       "ko": "요한 볼프강 폰 괴테, 「오소서 창조주 성령이여(Veni Creator Spiritus)」\n루돌프 슈타이너, 『영혼의 달력』 주간 잠언(제8주)\n콘라트 페르디난트 마이어, 「모두(Alle)」\n루돌프 슈타이너, 『영혼의 달력』 주간 잠언(제9주)\n레오폴트 판 데르 팔스 음악에 맞춘 서곡 「그대 안을 보라(Schau in Dich)」\n요한 볼프강 폰 괴테, 「달에게(An den Mond)」\n레오폴트 판 데르 팔스 음악에 맞춘 서곡 「그대 안을 보라(Schau in Dich)」\n요한 볼프강 폰 괴테, 「기쁨(Die Freude)」\n루트비히 야코보프스키, 「선율(Melodie)」(레오폴트 판 데르 팔스 음악 반주)\n크리스티안 모르겐슈테른, 「제비들(Schwalben)」\n루돌프 슈타이너, 『영혼의 달력』 주간 잠언(제10주)\n크리스티안 모르겐슈테른, 「숲의 음악회(Waldkonzerte)」\n레오폴트 판 데르 팔스 음악에 맞춘 여러 가지 어린이 공연\n페르허 폰 슈타인반트, 「나의 송아지에게(An mein Kalb)」\n어린이 공연(막스 슈르만의 음악에 맞춘 아나페스트 운율; 루돌프 슈타이너의 「수수께끼(Ein Rätsel)」; 콘라트 페르디난트 마이어의 「승리자 봄(Lenz Triumphator)」)\n요한 제바스티안 바흐, 「작은 춤곡(Kleiner Tanz)」(어린이 그룹과 오이리트미스트들)\n크리스티안 모르겐슈테른, 「기인들에게(Den Originalen)」\n막스 슈르만 음악에 맞춘 어린이 공연\n크리스티안 모르겐슈테른, 「까치(Elster)」 연작\n레오폴트 판 데르 팔스 음악에 맞춘 「물방울 서곡(Tropfenauftakt)」",
       "en": "",
-      "de": ""
+      "de": "«Veni Creator Spiritus» von J. W. v. Goethe Spruch aus dem Seelenkalender (8.) von Rudolf Steiner «Alle» von C. F. Meyer Spruch aus dem Seelenkalender (9.) von Rudolf Steiner Auftakt «Schau in Dich» mit Musik von Leopold van der Pals «An den Mond» von J. W. v. Goethe Auftakt «Schau in Dich» mit Musik von Leopold van der Pals «Die Freude» von J. W. v. Goethe «Melodie» von Ludwig Jacobowski mit musikalischer Beigabe von Leopold van der Pals «Schwalben» von Christian Morgenstern Spruch aus dem Seelenkalender (10.) von Rudolf Steiner «Waldkonzerte» von Christian Morgenstern Kinderdarbietungen aller Art, mit Musik von Leopold van der Pals «An mein Kalb» von Fercher von Steinwand Kinderdarbietungen (Anapäste mit Musik von Max Schuurman; «Ein Rätsel» von Rudolf Steiner; «Lenz Triumphator» von C.F. Meyer) «Kleiner Tanz» von J. S. Bach (Kindergruppe mit Eurythmisten) «Den Originalen» von Christian Morgenstern Kinderdarbietungen mit Musik von Max Schuurman Die «Elster»-Serie von Christian Morgenstern Tropfenauftakt mit Musik von Leopold van der Pals"
     },
     {
       "id": "b003_02",
@@ -41,28 +42,28 @@
       "type": "paragraph",
       "ko": "존경하는 청중 여러분!\n먼저 저 자신은 물론 우리 괴테아눔 이사회를 대표하여, 여러분께서 오늘 방문해 주셔서 우리에게 영광을 베풀어 주신 데 대해 가장 깊은 만족을 표하고자 합니다. 현대 정신 발전을 여러분께 조금이나마 소개하려는 우리의 미약한 시도에 여러분의 모임과 협회에서 관심을 보여 주셔서 우리에게는 특별한 기쁨이 됩니다. 여러분께 남은 시간이 많지 않으므로, 이제 우리 오이리트미 가운데 일부만 짧게 시연해 드리고자 합니다.",
       "en": "",
-      "de": ""
+      "de": "Lassen Sie mich erst die tiefste Befriedigung aussprechen - sowohl was mich selbst betrifft als auch, was den Vorstand unseres Goetheanums betrifft - darüber, dass Sie uns heute mit Ihrem Besuche beehren konnten. Es gereicht uns zur besonderen Freude, in Ihrem Kreise, in Ihrem Vereine für unsern schwachen Versuch, Sie etwas einzuführen in die moderne Geistesentwicklung, Interesse zu finden. Wir werden uns jetzt, da Sie nur noch wenig Zeit haben, erlauben, Ihnen kurz einiges nur von unserer Eurythmie vorzuführen."
     },
     {
       "id": "b003_05",
       "type": "paragraph",
       "ko": "서두에 많은 말씀을 드리지는 않고, 다만 이 오이리트미 예술에는 두 가지 측면이 있다는 점만 말씀드리겠습니다. 무엇보다 예술적 측면이 있고, 이어서 교육학적·교수법적 측면이 있으며 — 여기서는 이것을 특별히 다루지는 않겠습니다 — 그 밖에 위생적·치유적 측면도 있습니다. 먼저 예술적 측면에 대해 말씀드리고자 합니다. 우리 오이리트미 예술은 괴테의 예술관과 예술 정신에 바탕을 두고, 보이는 언어의 토대가 되는 음의 흐름과 움직임을 연구하여 얻어 낸 일종의 예술적 언어입니다. 이 오이리트미 예술, 곧 소리 없는 보이는 언어인 오이리트미는 — 오늘 여기서는 짧게 암시만 드릴 수 있겠지만 — 미래에 중요한 역할을 하게 될 것입니다. 마찬가지로 교육학적·교수법적 방향 역시 특별한 의의를 얻게 될 것입니다. 훗날 사람들이 이러한 문제에 대해 좀 더 객관적으로 생각하게 되면, 이 예술은 분명 많은 벗을 얻고 관객들의 관심을 불러일으킬 것입니다.",
       "en": "",
-      "de": ""
+      "de": "Ich will nicht viele Worte [im] Voraus sagen, sondern nur sagen, dass diese eurythmische Kunst zwei Seiten hat. Besonders hat sie allerdings die künstlerische Seite, dann noch die pädagogisch-didaktische, die ich aber hier nicht berühren möchte im Besonderen, und sie hat noch eine hygienisch-therapeutische Seite. Als erstes möchte ich über die künstlerische Seite sprechen. Unsere eurythmische Kunst ist tatsächlich eine Art künstlerische Sprache, studiert an den Tonfolgen und Bewegungen, die der sichtbaren Sprache zugrunde liegen auf Grund der Goethe’schen Kunstanschauung und Kunstgesinnung. Diese eurythmische Kunst, diese stumme sichtbare Sprache der Eurythmie, das darf ich wohl heute bloß kurz andeuten, ist auch etwas, was in der Zukunft noch eine bedeutende Rolle spielen wird. Ebenso wird die pädagogisch-didaktische Richtung eine besondere Bedeutung erlangen. Diese Kunst wird, wenn man einmal über diese Dinge etwas objektiver denken wird, sicher viele Freunde finden und Interesse erregen bei den Zuschauern."
     },
     {
       "id": "b003_06",
       "type": "paragraph",
       "ko": "교육학적·교수법적 부분과 관련해서는, 우리가 이미 슈투트가르트 발도르프 학교의 시간표에 오이리트미를 일종의 영혼 체조로서 필수 교과로 편입하여 최상의 경험을 거두었다고 말씀드릴 수 있습니다. 체조를 대체하기 위해서가 아니라, 일반 체조와 나란히 이 오이리트미 수업이 함께 진행되며, 말하자면 몸과 영혼과 정신을 위한 체조입니다. 일반 체조가 주로 신체 단련을 이루는 반면, 영혼이 깃든 체조로서의 이 오이리트미는 특히 의지의 주도력, 곧 인간 영혼의 주도력을 길러 내는 데 작용합니다.",
       "en": "",
-      "de": ""
+      "de": "In Bezug auf den pädagogisch-didaktischen Teil können wir sagen, dass wir bereits die besten Erfahrungen damit gemacht haben, da wir die Eurythmie als obligatorischen Unterrichtsgegenstand dem Stundenplan der Stuttgarter Waldorfschule eingefügt haben, als eine Art seelisches Turnen. Nicht etwa, um sie anstelle des Turnens zu verwenden, sondern neben dem gewöhnlichen Turnen geht dieser Unterricht in der Eurythmie einher, gewissermaßen ein Turnen für Leib, Seele und Geist. Während das gewöhnliche Turnen mehr eine Körperausbildung bewirkt, wirkt diese Eurythmie als beseeltes Turnen insbesondere auf die Initiative des Willens, auf die Herausgestaltung desjenigen, was menschliche Seeleninitiative ist. Das wollte ich nur vorausschicken in Bezug auf die Vorstellung."
     },
     {
       "id": "b003_07",
       "type": "paragraph",
       "ko": "공연에 앞서 이 점만 말씀드리고자 했습니다. 여러분께 허락된 시간이 짧아 어린이 오이리트미에 대해서는 특별히 더 설명해 드릴 수가 없습니다. 그중 몇 곡만 보여 드릴 수 있을 뿐입니다. 그러나 오이리트미에서 앞으로 펼쳐질 것과 오늘 이미 보여 드릴 수 있는 모든 것을, 이곳의 다른 모든 것과 마찬가지로 아직 시작 단계에 있는 것으로 보아 주시기를 부탁드립니다. 많은 것이 아직 발전 과정 중에 있습니다. 우리는 스스로에게 가장 엄격한 비평가이지만, 이 예술이 계속해서 더욱 완성될 수 있다는 것을 알고 있습니다. 그리고 동시대인들의 관심을 얻게 된다면, 시간이 흐르면서 이 오이리트미 예술은 오래된 자매 예술들 곁에 하나의 특별한 예술로 자리 잡게 될 것입니다. 마찬가지로 젊은이들을 길러 내는 데 있어서 이 중요한 교육학적·교수법적 측면도 미래에 큰 역할을 할 수 있을 것입니다. 여러분께서 우리의 행사에 관심을 기울여 주시기를 바라며, 시간이 짧아 몇 편밖에 보여 드리지 못하는 이 공연으로 여러분을 아주 실망시켜 드리지 않기를 희망합니다.",
       "en": "",
-      "de": ""
+      "de": "Es ist mir nicht möglich wegen der Kürze der Zeit, die Ihnen noch gestattet ist, etwas Besonderes in Bezug auf die Kindereurythmie auszuführen. Wir können ihnen davon nur ein paar Nummern geben. Aber ich bitte Sie, dasjenige, was kommt in der Eurythmie und überhaupt dasjenige, was heute schon gegeben werden kann, wie alles Übrige hier als etwas zu betrachten, was im Anfange erst steht. Vieles ist noch in der Entwicklung begriffen. Wir sind selbst unsere strengsten Kritiker, aber wir wissen, dass sich diese Kunst immer weiter vervollkommnen kann. Und wenn sie das Interesse der Zeitgenossen finden wird, dann wird sich mit der Zeit diese eurythmische Kunst als eine besondere Kunst neben den älteren Schwesterkünsten hinstellen. Ebenso wird eine bedeutungsvolle pädagogisch-didaktische Seite zur Heranbildung der jungen Menschen einmal eine große Rolle spielen können in der Zukunft. Ich hoffe, dass Sie Ihr Interesse unseren Veranstaltungen zuwenden können und dass wir Sie mit unseren Darbietungen, die ja nur wenige sein können der Kürze der Zeit wegen, nicht ganz werden enttäuschen müssen."
     }
   ]
 }

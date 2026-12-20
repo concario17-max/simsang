@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -39,7 +40,7 @@
       "id": "b003_01",
       "type": "paragraph",
       "ko": "공연 포스터\n동일한 프로그램이 1922년 12월 1일 베를린에서도 공연되었다.",
-      "de": "",
+      "de": "Das gleiche Programm wurde in Berlin am 1. Dezember 1922 aufgeführt,",
       "en": ""
     },
     {

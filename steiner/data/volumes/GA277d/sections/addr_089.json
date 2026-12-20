@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -39,21 +40,21 @@
       "id": "b003_01",
       "type": "paragraph",
       "ko": "게오르크 프리드리히 헨델(G. F. Händel), 라르게토(Larghetto)\n알베르트 슈테펜(Albert Steffen), 〈나는 창백한 빛을 보았네(Ich sah ein bleiches Licht)〉\n알베르트 슈테펜, 〈거대한 얼굴(Ein riesenhaftes Antlitz)〉\n게오르크 프리드리히 헨델, 라르고(Largo)\n알베르트 슈테펜, 〈그대는 하늘을 응시하네(Du starrst den Himmel)〉\n알베르트 슈테펜, 〈아담과 하와의 날에(Zum Adam und Eva Tag)〉\n세자르 프랑크(César Franck), 바이올린 소나타 제1번 가장조 중 알레그로\n알베르트 슈테펜, 〈신부는 꿈을 꾸네(Es träumt die Braut)〉\n요한 에른스트 갈리아르트(Johann Ernst Galliard), 알레그로 다단조\n피오나 매클라우드(Fiona Macleod), 〈네 바람의 룬(The Rune of the Four Winds)〉\n얀 슈투텐(Jan Stuten), 〈3월의 작은 시내(Bächlein im März)〉\n윌리엄 셰익스피어(W. Shakespeare), 《한여름 밤의 꿈》 중 〈언덕 너머, 골짜기 너머(Over Hill, over dale)〉 (레오폴트 판 데르 팔스[Leopold van der Pals] 음악)\n윌리엄 셰익스피어, 《한여름 밤의 꿈》 중 〈요정의 자장가(Fairy’s lullaby)〉 (막스 슈르만[Max Schuurman] 음악)\n프란츠 리스트(Franz Liszt), 〈숲의 속삭임(Waldesrauschen)〉\n윌리엄 셰익스피어, 《사랑의 헛수고》 중 〈봄(Frühling)〉 (얀 슈투텐 음악)\n윌리엄 셰익스피어, 《사랑의 헛수고》 중 〈겨울(Winter)〉",
-      "de": "",
+      "de": "Larghetto von G. F. Händel «Ich sah ein bleiches Licht» von Albert Steffen «Ein riesenhaftes Antlitz» von Albert Steffen Largo von G. F. Händel «Du starrst den Himmel» von Albert Steffen «Zum Adam und Eva Tag» von Albert Steffen Allegro aus der 1. Violin-Sonate in A-Dur von César Franck «Es träumt die Braut» von Albert Steffen Allegro in c-moll von Johann Ernst Galliard «The rune of the four winds» von Fiona Macleod «Bächlein im März» von Jan Stuten «Over Hill, over dale» aus «Midsummer-Night’s-Dream» von W. Shakespeare mit Musik von Leopold van der Pals «Fairy’s lullaby» aus «Midsummer-Night’s-Dream» von W. Shakespeare mit Musik von Max Schuurman «Waldesrauschen» von Franz Liszt «Frühling» aus «Love’s Labour lost» von William Shakespeare mit Musik von Jan Stuten «Winter» aus «Love’s labour lost» von William Shakespeare",
       "en": ""
     },
     {
       "id": "b003_02",
       "type": "paragraph",
       "ko": "존경하는 청중 여러분!",
-      "de": "",
+      "de": "Meine sehr verehrten Anwesenden!",
       "en": ""
     },
     {
       "id": "b003_03",
       "type": "paragraph",
       "ko": "우리의 예술 공연을 설명하기 위해서가 아니라, 몇 마디 말씀을 먼저 드리고자 합니다. 예술은 스스로 말해야 하며, 그렇지 않다면 예술적이지 못할 것입니다. 그러나 우리가 여기서 예술로서 선보이는 것은 오늘날에는 아직 낯선 예술 수단과 예술의 원천, 그리고 고유한 예술적 형태 언어를 다루고 있습니다. 그러므로 앞서 말씀드렸듯 예술적인 것을 설명하기 위해서가 아니라—그것은 비예술적일 것입니다—이해를 돕기 위해 몇 마디 서두를 말씀드리는 것이 필요합니다.",
-      "de": "",
+      "de": "Nicht um unsere künstlerische Darbietung zu erklären, möchte ich ein paar Worte vorausschicken; Kunst muss durch sich selbst sprechen, sonst wäre sie unkünstlerisch. Bei dem aber, was wir hier als Kunst bringen, handelt es sich um Kunstmittel, Kunstquellen und eine besondere künstlerische Formensprache, die heute noch ungewohnt sind. Und da ist - nicht um das Künstlerische zu erklären, das wäre wie gesagt unkünstlerisch, aber zur Verständigung vielleicht ein paar Worte vorauszuschicken vonnöten. Sie werden auf der Bühne, meine sehr verehrten Anwesenden, den bewegten Menschen sehen und an diesem bewegten Menschen vorzugsweise die bewegten menschlichen Arme und Hände; dann aber auch Menschengruppen, welche Bewegungen im Raume ausführen. Das schaut zunächst aus wie Kunst in Gesten, mimische Kunst, auch Tanzkunst. Beides ist aber nicht unmittelbar gemeint. Nicht soll gegen mimische Kunst oder auch gegen Tanzkunst selbstverständlich etwas eingewendet werden; sie haben ihre volle Berechtigung; aber eurythmische Kunst will eben etwas ganz anderes sein. Sie will eine wirkliche Sprache, eine sichtbare Sprache sein, eine Sprache, die durch die Bewegungen des Menschen an sich zum Ausdrucke kommt, oder eben auch durch die Bewegung von Menschen im Raume.",
       "en": ""
     },
     {
@@ -67,63 +68,63 @@
       "id": "b003_05",
       "type": "paragraph",
       "ko": "음성 언어는 우리가 공기를 움직이게 하여 그 공기가 다른 사람의 귀에 닿게 하는 것으로 이루어집니다. 이 공기의 움직임 역시 일종의 몸짓, 곧 공기 속에 표현된 몸짓이며, 이것이 한 인간의 영혼이 다른 인간의 영혼에게 드러내고자 하는 바를 전달합니다. 오늘날에는 인간의 움직임과 음성 언어 사이의 특정한 관계가 어느 정도 알려져 있습니다. 이것은 더 자세히 인식될 때 오이리트미 예술로 이끌어 줄 수 있는 것의 아주 작은 일부, 극히 작은 일부라고 말씀드리고 싶습니다. 오늘날 우리는 언어 중추가 뇌의 왼쪽에 위치한다는 사실을 알고 있습니다. 이 언어 중추가 손상되면 인간은 빠르게 이어져 음성 언어가 되는 이 음성 몸짓을 수행할 수 없게 됩니다. 그런데 언어 중추가 제3전두회(第三前頭回)의 왼쪽에 위치한다는 사실은 대부분의 사람, 압도적 다수의 사람에게 해당되는데, 이는 그들이 오른손잡이이기 때문입니다. 그리고 놀라운 점은 왼손잡이의 경우 언어 중추가 오른쪽에 있다는 것입니다. 여기서 우리는 아주 작은 인식 하나를 얻게 됩니다. 즉 어린아이가 자신의 영혼의 체험과 충동을 왼팔보다 늘 더 많이 움직이는 오른팔의 몸짓 속에 쏟아부을 때, 그것이 왼쪽 뇌 반구에서 형성되는 것과 내적으로 연결되어 있다는 사실입니다. 반면 보통 사람의 오른쪽 뇌 반구에서 이에 상응하는 기관 역시 주름을 보이기는 하지만 물리적 의미에서는 발달하지 않은 상태로 남아 있습니다. 그러므로 팔과 손가락의 특정한 움직임은 뇌 속에서 언어로 형성되는 것과 내적인 연관을 지니고 있음이 분명합니다.",
-      "de": "",
+      "de": "Die Lautsprache, sie besteht ja darinnen, dass wir die Luft in Bewegung bringen, die dann an das Ohr des Anderen herandringt, und dass die Luftbewegung, die ja auch eine Art von Geste ist, eben eine in Luft ausgedrückte Geste ist, dass diese vermittelt dasjenige, was die Seele des einen Menschen zu der Seele des anderen Menschen hin offenbaren will. Nun geht das heutzutage durch eine bestimmte Beziehung zwischen menschlicher Bewegung und der Lautsprache. Das ist, ich möchte sagen ein kleines Stück von dem, ein ganz kleines Stück von dem, was dann - in ausführlicherer Art erkannt - zu der eurythmischen Kunst führen kann.\nMan weiß heute, dass das Sprachzentrum auf der linken Seite des Gehirns liegt. Wenn dieses Sprachzentrum verletzt ist, so kann der Mensch diese Lautgebärden, die dann in ihrer Schnelligkeit /?] eben Lautsprache werden, nicht ausführen. Das aber, dass das Sprachzentrum auf der linken Seite der dritten Stirnwindung liegt, das ist bei den meisten Menschen vorhanden, bei der überwiegend großen Anzahl von Menschen, weil diese Rechtshänder sind. Und das Merkwürdige ist, dass bei Linkshändern das Sprachzentrum auf der rechten Seite ist. Daraus geht eben diese winzige Erkenntnis hervor, dass dasjenige, was das Kind hineingießt als Erlebnisse seiner Seele, von Impulsen seiner Seele in die Gebärden des rechten Armes, der immer mehr sich bewegt als der linke, dass das in einer inneren Verbindung steht mit dem, was sich in der linken Gehirnhälfte ausbildet, während das entsprechende Organ der rechten Gehirnhälfte beim normalen Menschen auch Windungen zeigt, aber unausgebildet im physischen Sinne. Man kann also sagen: Es muss eine bestimmte Bewegung des Armes, der Finger, eine innere Verbindung haben mit demjenigen, was sich im Gehirn zur Sprache gestaltet.",
       "en": ""
     },
     {
       "id": "b003_06",
       "type": "paragraph",
       "ko": "존경하는 청중 여러분, 여러분 모두가 이해하시듯, 그렇다면 우리는 다시 어떤 음—이(i), 우(u), 엘(l), 엠(m), 엔(n)—으로 되돌아가 음들을 단어나 문장으로 결합할 수 있으며, 또한 음이나 단어의 리듬적·박자적 형성은 전환된 움직임이므로, 이를 다시 움직임으로 되돌려 놓을 수도 있어야 합니다. 인간은 말을 할 때 조금 더 생동감이 넘치면 일상적인 몸짓으로 자신의 음성에 동반함으로써 이미 그렇게 하고 있습니다. 그러나 일상생활에서 음성 언어의 보조 수단으로 나타나는 몸짓은, 완전히 분절된 언어에 대한 어린아이의 옹알이와 같은 관계로 우리의 오이리트미와 마주합니다. 여기서 인지학 또는 정신과학으로 제시되는 바를 통해 인간의 움직임과 언어 사이의 연관성을 더 깊이 추적해 보면, 언어 속에 있는 모든 것이 움직임 속에 그 상응하는 짝을 지니고 있음을 발견하게 됩니다.",
-      "de": "",
+      "de": "Man könnte dann, wie Sie alle begreifen, meine sehr verehrten Anwesenden, wiederum zu irgendeinem Laut zurückgehen - i, u, l, m, n -, Laute zu Worten oder Sätzen zusammenfügen oder, da eine rhythmische oder taktmäßige Gestaltung von Lauten oder Worten eine umgesetzte Bewegung ist, so muss man sie auch wiederum zurückverwandeln können in die Bewegung. Der Mensch tut das, indem er seinen Laut mit den gewöhnlichen Gebärden, wenn er etwas lebhafter wird, in der Sprache begleitet. Aber was da als Unterstützung des lautlich Gesprochenen im gewöhnlichen Leben zustande kommt, das verhält sich zu unserer Eurythmie wie das Lallen des Kindes zur vollständig artikulierten Sprache. Wenn man nämlich mit dem, was hier als Anthroposophie oder Geisteswissenschaft dargestellt wird, den Zusammenhang zwischen der menschlichen Bewegung und der Sprache weiterverfolgt, so findet man, dass alles in der Sprache sein Gegenbild in der Bewegung hat.",
       "en": ""
     },
     {
       "id": "b003_07",
       "type": "paragraph",
       "ko": "언어에는 가령 음의 강화, 곧 음의 강세가 있습니다. 이 음의 강세는 우리가 자신의 성격으로부터, 어떤 일을 얼마나 중요하게 여기느냐에 따라 그에 무게를 둘 때, 즉 어떤 단어나 문장의 일부를 특별히 강조할 때 나타납니다. 이러한 강세는 특히 우리의 다리와 발이 하는 움직임 속에서 표현됩니다. 따라서 발을 디디는 방식과 다리의 움직임을 통해, 언어 속에 비밀스럽게 담겨 있는 것—저는 이를 비밀스러운 오이리트미라고 부르고 싶습니다—을 이 눈에 보이는 언어의 움직임으로 표현할 수 있습니다. 또 머리의 움직임을 통해서는 언어 속에 특별히 숨겨져 있는 것, 말하자면 언어의 아이러니, 언어의 웃음, 혹은 언어의 진지함 같은 것을 표현할 수 있습니다. 그러나 깊은 영혼적인 것은 박자적이고 리듬적인 움직임 속에서 표현됩니다. 그리하여 언어 속에 존재하는 모든 것을 개개인의 움직임이나 여러분이 여기서 보시는 바와 같은 형태를 이루는 집단의 움직임으로 다시 옮겨 놓을 수 있는 것입니다.",
-      "de": "",
+      "de": "Wir haben in der Sprache, sagen wir die Verstärkung des Lautes, die Betonung des Lautes. Diese Betonung des Lautes tritt ein, wenn wir aus unserem Charakter heraus, aus dem, wie wir eine Sache wichtig nehmen, Gewicht darauflegen, wenn wir ein Wort, einen Teil eines Satzes ganz besonders betonen. Das, was so die Betonung ist, das drückt sich insbesondere aus in dem, was unsere Beine und Füße machen. Und man kann durch die Art der Aufstellung der Füße, durch die Bewegung der Beine dasjenige, was in die Sprache hineingeheimnisst ist, ich möchte sagen als eine geheime Eurythmie, in der Bewegung in dieser sichtbaren Sprache zum Ausdrucke bringen. Man kann in Bewegungen des Kopfes dasjenige zum Ausdrucke bringen, was insbesondere in die Sprache hineingeheimnisst wird, sagen wir als Ironie der Sprache, als Lachen der Sprache oder auch als Ernst der Sprache. Das tiefe Seelische aber, es wird in der taktmäßigen, in der rhythmischen Bewegung zum Ausdrucke kommen.",
       "en": ""
     },
     {
       "id": "b003_08",
       "type": "paragraph",
       "ko": "따라서 우리는 오이리트미로 나타나는, 잘 훈련된 움직임의 언어를 마주하고 있습니다. 그렇다고 해서 개개의 오이리트미스트가 “나는 이(i)를 이렇게 하고, 다른 음을 이렇게 한다”고 배우는 방식을 관객이 일일이 이해해야 한다고 생각하실 필요는 없습니다. 음악 작품을 감상할 때 음악가처럼 음악의 법칙을 공부하는 것이 중요하지 않은 것과 마찬가지로, 그것은 중요하지 않습니다. 이 오이리트미에서 주로 중요한 것은 움직임 그 자체가 아름답고, 흡족하며, 기쁜 인상을 주는 것, 요컨대 평소 음성 언어가 주는 것과 같은 인상을 주는 것입니다.",
-      "de": "",
+      "de": "Und so kann man alles dasjenige, was in der Sprache vorhanden ist, zurückversetzen in Bewegungen des einzelnen Menschen oder auch in Bewegungen von Menschengruppen, von solchen Formen, wie Sie sie hier sehen. - Man hat es also mit einer ausgebildeten Bewegungssprache zu tun, die als Eurythmie auftritt.\nNun braucht man sich aber nicht vorzustellen, dass man verstehen müsste, wie der einzelne Eurythmist lernt: So mache ich das i, so mache ich das #. Darauf kommt es nicht an, ebenso wenig, wie es beim Anhören eines Musikwerkes darauf ankommt, dass man die Gesetze des Musikalischen so studiert wie ein Musiker. Vorzugsweise kommt es bei dieser Eurythmie darauf an, dass die Bewegungen als solche einen Eindruck des Schönen, Wohlgefälligen, Freudigen machen, kurz, den Eindruck machen, den sonst die Lautsprache macht.",
       "en": ""
     },
     {
       "id": "b003_09",
       "type": "paragraph",
       "ko": "이제 가령 시 작품에 담긴 바가 이 눈에 보이는 움직임의 언어 속에서 올바르게 이해될 수 있도록, 오이리트미는 한편으로 낭송이나 낭독을 동반합니다. 그런데 이때 오늘날 특히 유행하는 방식으로 오이리트미에 맞춰 낭송하거나 낭독할 수는 없으며, 마리 슈타이너 여사(Frau Doktor Steiner)께서 여러 해에 걸쳐 발전시켜 오신 방식으로 낭송하고 낭독해야 함이 분명히 드러납니다. 오늘날 사람들은 낭독과 낭송에서 산문적 내용의 요점을 강조하는 데 주력하기를 좋아합니다. 하지만 영혼이 진정으로 드러내고자 하는 것은 시의 산문적 내용을 통해서도, 이해나 사상을 통해서도, 단어의 사고 내용을 통해서도 드러나지 않으며, 오직 리듬과 박자, 그리고 언어의 선율적이고 회화적인 성격을 통해 표현됩니다. 낭송과 낭독에서도 바로 이 점을 정복해야 합니다. 오늘날 흔히 선호되는 방식으로는 오이리트미에 맞춰 낭송하고 낭독할 수 없으며, 시인이 내면에 간직하고 있는 비밀스러운 오이리트미가 언어 자체를 다루는 방식 속에 이미 온전히 담겨 있어야 합니다.",
-      "de": "",
+      "de": "Damit nun in der richtigen Weise dasjenige, was zum Beispiel in der Dichtung gegeben ist, in dieser sichtbaren Sprache der Bewegung verstanden werden kann, wird das Eurythmische auf der einen Seite von der Rezitation oder Deklamation begleitet. Da sieht man allerdings dann, dass man nicht in der Weise, wie es heute besonders beliebt ist, zur Eurythmie rezitieren oder deklamieren kann, sondern man muss so rezitieren und deklamieren, wie es Frau Doktor Steiner seit vielen Jahren ausgebildet hat. Heute liebt man, im Deklamieren und Rezitieren den Hauptwert auf das Pointieren des Prosainhaltes zu legen. Allein dasjenige, was die Seele eigentlich offenbaren will, kommt im Gedichte nicht durch den Prosainhalt des Gedichtes zum Vorschein, nicht durch Begreifen, durch Gedanken, nicht durch den Gedankeninhalt der Worte, sondern es kommt durch Rhythmus, Takt, durch das Melodiöse, Bildmäßige der Sprache zum Ausdruck. Das muss man nun aber auch bezwingen im Rezitieren und Deklamieren. Man würde nicht so, wie es heute vielfach beliebt ist, zur Eurythmie rezitieren und deklamieren können, sondern es muss die geheime Eurythmie, die der Dichter in sich hegt, eben durchaus schon in der Behandlung der Sprache selber liegen.",
       "en": ""
     },
     {
       "id": "b003_10",
       "type": "paragraph",
       "ko": "실러(Schiller)는 자신의 가장 뛰어난 시들을 쓰기 전에 단어의 내용이 아니라 규정할 수 없는 선율성, 곧 선율적인 분위기를 영혼 속에 품고 있었습니다. 실러가 자신의 시 속에서 그토록 자유롭게 물결치던 이 내면의 선율적 흐름을 〈잠수부(Der Taucher)〉로 빚어내는 대신, 전혀 다른 내용을 가진 완전히 다른 시로 빚어낼 수도 있었으리라고 충분히 상상할 수 있습니다. 거기서 중요했던 것은 바로 음악성이었기 때문입니다. 마찬가지로 괴테(Goethe)의 《파우스트》처럼 그토록 이마기나치온적이고 회화적인 작품이 영혼 앞에 서 있을 때, 그가 《파우스트》 제2부의 마지막 장면을 마치 그림처럼, [이마기나치온적으로] 그려진 무언가로 눈앞에 두고 그것을 옮겨 적었다고 상상할 수 있습니다. 이처럼 언어는 진정으로 음악적인 것뿐만 아니라 조형적·회화적인 것도 표현할 수 있으므로, 오이리트미를 동반하는 낭독과 낭송에서도 바로 이러한 점을 표현해야 합니다.",
-      "de": "",
+      "de": "Schiller hatte vor jedem gerade seiner bedeutendsten Gedichte nicht den Wortinhalt in der Seele, sondern ein unbestimmtes Melodiöses, eine melodiöse Stimmung. Man könnte sich ganz gut vorstellen, dass Schiller diese innere melodiöse Strömung, die so dahinwellte in seiner Dichtung, statt dass er den «Taucher» daraus gestaltete, zu einem ganz anderen Gedicht hätte gestalten können, mit ganz anderem Inhalte. Es kam eben da auf das Musikalische an. Ebenso kann man sich vorstellen, wenn vor einem so etwas Imaginatives, Bildhaftes dasteht vor der Seele, wie Goethes «Faust», dass er die letzte «Faust»-Szene des zweiten Teiles wie etwas bildhaft, [imaginativ] Gemaltes vor sich hatte, das er dann abgeschrieben hat. - So muss man auch, da ja die Sprache wirklich nicht nur das Musikalische, sondern auch das Plastisch-Bildhafte in der Sprache zum Ausdruck bringen kann, so muss man auch dies als deklamatorische und rezitatorische Begleitung der Eurythmie zum Ausdrucke bringen.",
       "en": ""
     },
     {
       "id": "b003_11",
       "type": "paragraph",
       "ko": "다른 한편으로 오이리트미는 기악 음악을 동반합니다. 기악 음악에 맞추어 음으로 노래를 부를 수 있듯이, 그에 맞추어 눈에 보이는 노래인 오이리트미를 펼칠 수 있습니다. 그리고 기악 음악을 동반하는 오이리트미에 대해 더 섬세한 감각을 기르게 되면, 오이리트미와 무용의 차이를 한눈에 파악하게 될 것입니다. 오이리트미를 동반하는 것은 춤이 아니라 눈에 보이는 노래입니다. 이 차이는 오직 느끼고 감지함으로써만 알 수 있습니다.",
-      "de": "",
+      "de": "Auf der andern Seite wird die Eurythmie von dem InstrumentalMusikalischen begleitet. Man kann geradeso, wie man zum Instrumental-Musikalischen in Tönen singen kann, so kann man den sichtbaren Gesang der Eurythmie dabei entwickeln. Und gerade wenn man sich eine feinere Empfindung dafür verschafft, für die Eurythmie, welche das Instrumental-Musikalische begleitet, wird man den Unterschied von Eurythmie und Tanz übersehen. Es ist eben nicht ein Tanzen, es ist ein sichtbares Singen, das da die Eurythmie begleitet. Den Unterschied kann man ja nur fühlen, empfinden.",
       "en": ""
     },
     {
       "id": "b003_12",
       "type": "paragraph",
       "ko": "그리하여 오이리트미에서는 이른바 ‘움직이는 조각(bewegte Plastik)’이라 부를 수 있는 것이 이루어집니다. 조각은 무엇을 펼치고자 합니까? 조각은 인간 안에 주로 정지된 형태로 깃들어 있는 것을 정지된 형태로 표현합니다. 이러한 것에 감각이 있는 사람은 조각 작품의 직접적인 인상으로부터 스스로에게 이렇게 말합니다. 이 정지된 형태 속에는 주로 침묵하는 인간 영혼의 체험이 표현되어 있다고 말입니다. 인간 영혼은 극적이거나 서정적이거나 서사적인 체험을 하지 않을 때는 말하지 않습니다. 따라서 영혼이 침묵에서 말함으로 나아갈 때, 조각은 움직임으로 이행해야 합니다. 이는 누구나 충분히 느낄 수 있습니다. 정지된 형태의 인간 손은 그 자체로 하나의 모순입니다. 우리가 정지된 형태의 인간 손을 표현할 수 있는 것은 오직 삶에 대한 생생한 감각을 가지고 “손가락과 손 전체의 형태는 이 손이 움직임으로 넘어가 온갖 움직임을 만들어 낼 때 비로소 의미를 지닌다”고 스스로에게 말할 때뿐입니다. 정지된 손은 움직임을 요구하는 것이며, 움직임은 정지를 요구하는 것입니다. 그러므로 이렇게 말해야 합니다. 인간의 형태를 이해하는 사람은 이 인간의 형태가 어떻게 인간의 움직임으로 넘어가는지도 이해한다고 말입니다. 그리하여 고요한 형태를 나타내는 조형 예술을 올바르게 체험하는 데서 바로 움직이는 형태, 곧 오이리트미 예술이 생겨나는 것입니다.",
-      "de": "",
+      "de": "Und so kommt in der Eurythmie das zustande, was man eine bewegte Plastik nennen könnte. Was will die Bildhauerei entwickeln? Diese drückt in ruhenden Formen dasjenige aus, was im Menschen vorzugsweise in ruhenden Formen liegt. Derjenige, der für so etwas eine Empfindung hat, der sagt sich aus dem unmittelbaren Eindruck eines solchen Bildwerkes: In dieser ruhenden Form kommt vorzugsweise das Erlebnis der schweigenden Menschenseele zum Ausdruck. Die Menschenseele redet nicht, wenn sie nicht dramatische, lyrische, epische Erlebnisse hat.\nWenn sie also aus dem Schweigen in das Reden kommt, muss die Plastik in die Bewegung übergehen. Das empfindet man auch durchaus. Eine menschliche Hand in ihrer ruhenden Form ist ein Widerspruch an sich. Man kann die menschliche Hand in ihrer ruhenden Form nur ausdrücken, wenn man für das Leben sich auch die lebendige Empfindung sagt: Die Form der Finger, der ganzen Hand, hat nur einen Sinn so, dass diese Hand auch in Bewegung übergeht und alle möglichen Bewegungen macht. Die ruhende Hand ist das, was die Bewegung verlangt. Und die Bewegung ist das, was die Ruhe fordert. Und so ist zu sagen: Derjenige, der die menschliche Form versteht, versteht auch, wie diese menschliche Form übergeht in die Bewegung des Menschen. Und so entsteht aus dem richtigen Erlebnis der plastischen Kunst, die die ruhige Form darstellt, eben die bewegte Form, die eurythmische Kunst.",
       "en": ""
     },
     {
       "id": "b003_13",
       "type": "paragraph",
       "ko": "전체적으로 저는 거듭 말씀드리고 싶습니다. 우리는 스스로 가장 엄격한 비평가이기에, 오이리트미 예술에 오늘날 아직 많은 불완전한 점이 있다는 사실을 누구보다 잘 알고 있습니다. 그러나 오이리트미는 반드시 완성되어 갈 것이며, 우리는 이 완성에 대해 매우 좋은 기대를 품을 수 있습니다. 왜냐하면 인간은 본래 축소된 세계(소우주)이기 때문입니다. 우주 전체에 존재하는 모든 법칙이 축소된 형태로—정지된 상태가 아니라 인간의 움직임 가능성 속에—존재하고 있습니다. 그리고 오이리트미는 외부의 도구가 아니라 인간 자신, 곧 우리가 가질 수 있는 가장 고귀하고 가장 완전한 도구를 사용하므로, 인간의 감정적이고 내면적인 체험과 느낄 수 있는 모든 인간의 비밀—즉 움직이는 인간의 세계 속에서 예술 작품으로서의 온 세계—을 표현하는 데 점점 더 성공하게 되리라고 희망할 수 있습니다. 그리고 이것이 사실이기에, 우리가 추구하는 가장 젊은 예술인 오이리트미가 점차 온전한 자격을 갖춘 예술로서 오래된 예술들 곁에 나란히 설 수 있게 되기를 희망해도 좋을 것입니다.",
-      "de": "",
+      "de": "Im Ganzen möchte ich immer wiederum sagen, dass wir ganz gut wissen - denn wir sind selbst unsere strengsten Kritiker -, dass die eurythmische Kunst heute noch vieles Unvollkommene hat. Allein sie wird sich schon vervollkommnen, und man kann ganz gute Erwartungen haben von dieser Vervollkommnung. Denn der Mensch ist einmal eine Welt im Kleinen. Alles, was an Gesetzmäßigkeiten im Weltenall vorhanden ist, das ist, im Kleinen eben, aber nicht im Ruhenden, sondern in den Bewegungsmöglichkeiten des Menschen vorhanden. Und da die Eurythmie sich des Menschen selbst bedient, nicht eines äußeren Werkzeuges, sondern dieses edelsten, vollkommensten Werkzeuges, das man haben kann, so darf man hoffen, dass es ihr immer mehr und mehr gelingen wird, dem gefühlsmäßigen, inneren Erlebnis des Menschen, allen Menschengeheimnissen, die man erfühlen kann - die ganze Welt als Kunstwerk in der Welt des bewegten Menschen Ausdruck zu geben. - Und weil dies so ist, darf man hoffen, dass die Eurythmie als die jüngste Kunst, die wir anstreben, sich allmählich als vollberechtigte neben die älteren Künste wird hinstellen können.",
       "en": ""
     },
     {

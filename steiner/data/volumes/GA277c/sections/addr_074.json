@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -46,14 +47,14 @@
       "id": "b003_02",
       "type": "paragraph",
       "ko": "친애하는 참석자 여러분! 제가 몇 마디 말씀으로 우리의 오이리트미 공연을 여는 것을 허락해 주신다면, 그것은 예술적으로 제시될 내용을 설명하려는 것이 아닙니다. 예술적인 것은 설명 없이도 그 자체로 직관과 파악 속에서 직접 힘을 발휘해야 하기 때문입니다. 그러나 우리가 오이리트미라 부르는 것은 지금까지 생소했던 예술적 전제 위에 놓여 있으며, 마찬가지로 지금까지 생소했던 예술적 표현 수단, 곧 특별한 형식 언어를 사용합니다. 그래서 이 형식 언어와 그 토대에 관해 몇 가지 말씀을 먼저 드리고자 합니다.",
-      "de": "",
+      "de": "Meine sehr verehrten Anwesenden! Wenn ich mir gestatte, unsere eurythmische Vorstellung mit ein paar Worten einzuleiten, so geschieht es nicht zur Erklärung desjenigen, was künstlerisch geboten werden soll. Denn Künstlerisches muss ohne Erklärung durch sich selbst unmittelbar in der Anschauung, in der Auffassung wirken. Aber das, was wir als Eurythmie bezeichnen, ruht auf bisher ungewohnten künstlerischen Voraussetzungen und bedient sich auch ebenso bisher ungewohnter künstlerischer Ausdrucksmittel, einer besonderen Formensprache. Und über diese Formensprache und die Grundlagen möchte ich ein paar Worte voraussenden.",
       "en": ""
     },
     {
       "id": "b003_03",
       "type": "paragraph",
       "ko": "여러분이 무대 위에서 보시게 될 것은 움직이는 개인, 움직이는 사람들의 집단 등입니다. 여기에는 그것이 드러내야 할 대상—시적·예술적으로 형성된 작품이나 음악적·성악적으로 형성된 작품—에 임의로 혹은 막연한 느낌에 따라 덧붙인 몸짓이 담겨 있지 않습니다. 이것은 몸짓 예술도, 표정 연기나 팬터마임도, 어떤 무용 예술도 아니며, 오이리트미는 진정으로 눈에 보이는 언어(sichtbare Sprache)입니다.",
-      "de": "",
+      "de": "Dasjenige, was Sie sehen auf der Bühne, wird sein der bewegte Mensch, bewegte Menschengruppen und so weiter. Es handelt sich dabei nicht um Gebärden, die immer willkürlich erwa oder nach einer allgemeinen Empfindung hinzugefügt würden zu dem, was sie offenbaren sollen - ein dichterisch-künstlerisch Gestaltetes oder auch ein musikalisch-sanglich Gestaltetes. Es handelt sich eben nicht um eine Gebärdenkunst, um keine Mimik oder Pantomime, auch nicht um irgendeine Tanzkunst, sondern es handelt sich bei der Eurythmie um eine wirklich sichtbare Sprache.",
       "en": ""
     },
     {
@@ -81,21 +82,21 @@
       "id": "b003_07",
       "type": "paragraph",
       "ko": "이로써 다른 예술 형식들 곁에 하나의 진정한 예술 형식이 새롭게 더해지는 듯합니다. 첫째로, 우리는 조각, 곧 인간을 다루는 한에서의 조각 예술에 대해 예술적 대조를 이루면서도 동시에 예술적 보완을 이루는 것과 마주하게 됩니다. 조각은 말하자면 인간의 침묵을 붙잡아 두며, 우리가 무언가를 조각으로 형상화했을 때에는 언제나 침묵을 구현했다는 느낌을 가져야 합니다. 반면 인간 형상—물론 살아 있는 인간 형상으로만 가능한 일입니다—을 움직이게 함으로써 우리는 영혼의 말함을 표현하며, 이런 점에서 오이리트미는 실로 조각에 대한 보완적 대조를 이룹니다.",
-      "de": "",
+      "de": "Damit aber scheint eine wirkliche Kunstform zu den anderen Kunstformen hinzugeschaffen zu sein. Erstens hat man es ja zu tun mit dem was sich, ich möchte sagen wie der künstlerische Gegensatz, aber doch wiederum wie die künstlerische Ergänzung hinzustellt zu der Plastik, zu der Bildhauerkunst, insofern diese es mit dem Menschen zu tun hat. Die Plastik hält gewissermaßen das menschliche Schweigen fest, und wir müssen immer das Gefühl haben: Wenn wir etwas bildhauerisch ausgestaltet haben, so haben wir das Schweigen verkörpert. Indem wir die menschliche Gestalt - wir können es dann natürlich nur mit der lebendigen menschlichen Gestalt machen -, indem wir die menschliche Gestalt in Bewegung bringen, drücken wir das Reden der Seele aus, und insofern ist die Eurythmie tatsächlich ein ergänzender Gegensatz zur Plastik.",
       "en": ""
     },
     {
       "id": "b003_08",
       "type": "paragraph",
       "ko": "그러나 오이리트미는 눈에 보이는 언어로서 청각 예술들에도 일종의 보완을 이루며 그 안에 자리 잡습니다. 인간의 영혼이 외부 세계와 맺는 관계를 살펴보면, 우선 우리는 감각과 감정 속에서 외부 세계와 일정한 관계를 맺고 있습니다. 우리 감정 속에 내적으로 살아 있는 바를 우리는 예술적으로 형성할 수 있으며, 그것을 음악과 노래로 형성합니다. 예술적으로 형성된 음 속에는 주로 우리의 감정이 살아 있습니다. 이제 이미 우리의 표상을 받아들인 감정의 외적 표현을 예술적으로 형성할 때, 우리는 시(Dichtung)에 이르게 됩니다. 시 예술은 예술적으로 형성된 언어이며, 언어는 본질적으로 감정에 더하여 표상의 삶을 받아들이는 것입니다. 그런데 우리에게는 감정과 언어와 표상 외에도 외부 세계와 맺는 본질적으로 다른 관계가 하나 더 있습니다. 그것이 바로 지각 자체를 통한 관계입니다. 우리가 외부 세계를 향해 감각을 열 때, 우리는 우선 감각 지각을 얻지만, 동시에 사물 자체에서 체험하는 바—이제는 표상을 통해서도, 감정을 통해서도 아니라, 감각 세계에 온전히 자신을 내맡김으로써 체험하는 바—도 얻습니다. 이것 역시 예술적으로 형성될 수 있지만, 오직 인간 전체에서 움직임으로 드러나는 바를 통해서만 가능합니다.",
-      "de": "",
+      "de": "Aber es stellt sich die Eurythmie auch in die hörbaren Künste hinein, insofern sie auch zu diesen eine Art Ergänzung bildet als sichtbare Sprache. Wenn wir das menschliche Seelische, wie es mit der Außenwelt in Beziehung tritt, betrachten, so handelt es sich zunächst ja darum, dass wir in unseren Empfindungen, in unseren Gefühlen mit der Außenwelt in einer gewissen Beziehung stehen. Was in unseren Gefühlen innerlich lebt, können wir künstlerisch gestalten - und gestalten es in Musik und Gesang. In dem künstlerisch gestalteten Ton leben vorzugsweise unsere Gefühle. - Wenn wir die äußere Ausgestaltung unserer Gefühle, die nun schon aufgenommen haben unsere Vorstellungen, wenn wir diese künstlerisch gestalten, so kommen wir zu der Dichtung. Die Dichtkunst ist ja die künstlerisch gestaltete Sprache, und die Sprache ist im Wesentlichen dasjenige, was zu den Gefühlen hinzu das Vorstellungsleben annimmt.\nAber wir haben ja außer unseren Gefühlen und außer unserer Sprache und den Vorstellungen noch eine wesentlich andere Beziehung zur Außenwelt, das ist diese durch die Wahrnehmung selber. Wenn wir unsere Sinne der Außenwelt öffnen, so haben wir zunächst unsere Sinneswahrnehmungen, aber auch das, was wir da an den Dingen selber erleben - jetzt nicht durch Vorstellungen, auch nicht durch Gefühle, sondern indem wir uns hingeben an die Sinneswelt. Auch das kann künstlerisch gestaltet werden, aber nur durch dasjenige, was als Bewegung am ganzen Menschen hervorgeht.",
       "en": ""
     },
     {
       "id": "b003_09",
       "type": "paragraph",
       "ko": "그러므로 우리는 이렇게 말할 수 있습니다. 예컨대 공포의 인상 아래 창백해지거나 수치심의 인상 아래 얼굴이 붉어질 때, 혹은 더 강할 경우 머리털이 곤두설 때에야 비로소 인간의 외적 유기체에 은밀하게 드러나는, 말하자면 수줍게만 모습을 드러내는 친밀한 감정의 세계—이 내면의 감정 세계가 예술적으로 형성될 때 음악 속에서 드러납니다. 인간이 표상 속에서 체험하는 바는 일상에서 음성 언어로 표현됨으로써 드러납니다. 예술적으로 형성된 음성 언어는 겉으로만 들리는 낭송과 낭독 속에서 드러납니다. 그러나 인간이 외부 세계에 온전히 내맡겨져 있는 영역, 곧 감정의 친밀함이 살아 있는 곳도 아니고 말로 전달되는 사상과 표상의 내적 침투가 살아 있는 곳도 아니라, 바깥의 색채들, 세계의 감각 현상 전반이 살아 있는 그 영역을 인간은 자기 밖으로 더 나아가며 형성할 수 있습니다. 음악에서는 아주 수줍게만 드러나는 것이 말하자면 형성되어야 합니다. 언어에서는 평소 내면의 사상 속에 살아 있는 것이 형성됩니다. 그러나 감각을 통해 외부 세계와 나누는 우리의 교류는 인간 전체를 움직이게 함으로써, 그것도 그 움직임들이 언어의 소리 자체만큼이나 표현력을 지니도록 함으로써 형성될 수 있습니다. 그리고 바로 이것이 오이리트미의 언어를 통해 이루어져야 합니다.",
-      "de": "",
+      "de": "Wir können daher sagen: Die intime Gefühlswelt, die eigentlich nur, ich möchte sagen verschämt im Menschen zutage tritt, wenn er zum Beispiel unter dem Eindruck der Furcht erblasst, wenn er unter dem Eindruck des Schamgefühls errötet, also die innere Gefühlswelt, die nur intim in dem äußeren Organismus des Menschen durch Rotheit oder Blassheit oder auch wohl durch das Sträuben der Haare, wenn es stärker ist, zutage tritt, das ist eine Art, die sich dann, künstlerisch gestaltet, im Musikalischen offenbart.\nWas der Mensch in seinen Vorstellungen erlebt, das tritt ja in der Alltäglichkeit zutage, indem der Mensch es durch die Wortsprache offenbart. Die künstlerisch gestaltete Wortsprache, sie tritt in der bloß äußerlich hörbaren Rezitation und Deklamation zutage. Dasjenige aber, wo der Mensch ganz hingegeben ist an die Außenwelt, wo nicht die Intimität seiner Gefühle lebt, nicht das innere Durchdrungensein seiner Gedanken und Vorstellungen, das sich dem Worte mitteilt, sondern wo dasjenige lebt, was draußen die Farben, was draußen die Sinneserscheinungen der Welt überhaupt sind, das kann der Mensch dann mehr aus sich herausgehend gestalten. Im Musikalischen muss gewissermaßen das, was nur ganz verschämt zutage tritt, gestaltet werden. In der Sprache wird dasjenige gestaltet, was sonst innerlich in Gedanken lebt. Aber unser Verkehr mit der Außenwelt durch unsere Sinne, er kann gestaltet werden, indem wir den ganzen Menschen in Bewegung bringen, und zwar so, dass diese Bewegungen ausdrucksvoll sind wie die Laute der Sprache selbst. Und das soll eben gerade durch die Sprache der Eurythmie geschehen. Sodass die Eurythmie als eine dritte Kunst hinzutritt zu dem Musikalisch-Gesanglichen, zu dem DichterischRezitatorischen, und diese hörbaren Künste ergänzt, wie sie auf der andern Seite eine Art von Gegensatz zu der Bildhauerkunst ist, der aber wiederum ergänzend wirkt.",
       "en": ""
     },
     {
@@ -116,7 +117,7 @@
       "id": "b003_12",
       "type": "paragraph",
       "ko": "우선 이것이 오이리트미의 예술적 측면에 관한 것입니다. 오이리트미에는 두 가지 다른 측면도 있는데, 이를 간략히 언급하고자 합니다. 첫째로, 치료적·의학적·위생적 측면이 있습니다. 오이리트미에서 움직임으로 드러나는 것은 인간 전체 유기체에서 비롯됩니다. 여기서 여러분이 보시게 될 것은 예술 오이리트미이지만, 여기서 예술 영역에 나타나는 것과는 변태되어 또 다른 성격을 띠는 움직임들도 있습니다. 유기체로부터 치유 효과와 위생적 효과를 지닌 움직임들을 이끌어 낼 수도 있는 것입니다. 그리고 그것이 바로 이미 우리 운동 안에서 실천되고 있는 치유 오이리트미(Heileurythmie)입니다.",
-      "de": "",
+      "de": "Das zunächst über das Künstlerische der Eurythmie. Sie hat auch noch zwei andere Seiten, die ich kurz erwähnen will. Wir haben zunächst die therapeutische, medizinische Seite, hygienische Seite. Was an Bewegungen in der Eurythmie zutage tritt, das geht aus dem ganzen menschlichen Organismus hervor. Hier werden Sie ja die künstlerische Eurythmie sehen; aber es gibt Bewegungen, die metamorphosiert, aber doch wiederum anders sind als das, was hier im Künstlerischen auftritt. Es können auch Bewegungen aus dem Organismus hervorgeholt werden, die dann Heilwirksamkeit, hygienische Wirksamkeit haben. Und das ist ja auch etwas, was schon innerhalb unserer Bewegung ausgeführt wird: die Heileurythmie.",
       "en": ""
     },
     {
@@ -130,14 +131,14 @@
       "id": "b003_14",
       "type": "paragraph",
       "ko": "물론 오이리트미처럼 새롭게 등장하는 모든 것은, 사람들이 낡은 전제에서 비롯되어 아주 자연스럽게 품게 되는 온갖 편견을 뚫고 나아가야 합니다. 그러나 오이리트미는 그 도구 자체에, 점차 다른 예술들 곁에서 진정으로 정당한 예술로 자리 잡고 인정받을 것이라는 일정한 보증을 처음부터 지니고 있음을 거듭 지적할 수 있습니다. 무엇이 어떤 것을 예술적으로 만드는 것일까요? 괴테는 자신의 예술관으로부터 이를 참으로 아름답게 표현했습니다. 그는 한편으로 이렇게 말합니다. “예술은 그것이 없다면—즉 예술 자체가 없다면—결코 드러나지 않았을 비밀스러운 자연법칙의 계시이다.” 인간이 무엇보다 가장 깊은 관심을 가지고 바라보아야 할 자연법칙이 있다면, 그것은 바로 인간 유기체로부터 눈에 보이게 이끌어 낼 때 인간 유기체 자체에서 드러날 수 있는 자연법칙입니다. 그리고 바로 그것이 오이리트미를 통해 일어납니다. 거기서는 나머지 자연의 토대에 놓인 것만이 예술적으로 고양되는 것이 아니라, 인간 본성 자체의 토대에 놓인 것이 고양됩니다.",
-      "de": "",
+      "de": "Man kann an der Selbstverständlichkeit, mit der die Kinder sich hineinfinden in dieses beseelte Turnen, sehen, dass es hervorgeholt ist aus der natürlichen gesunden Grundlage des menschlichen Organismus. So, wie sich das kleinere Kind auch mit innerer Befriedigung, innerer Behaglichkeit, weil das notwendig eine Offenbarung seines Organismus sein muss, in das Sprachliche hineinfindet, in das hörbar Sprachliche, so findet sich das erwachsenere Kind durchaus hinein wie in etwas Selbstverständliches in das, was nun auch noch weiter Kräfte aus seinem Organismus hervorholt, in das Eurythmische. Insbesondere ist es die Initiative des Willens, die außerordentlich gut geschult wird gerade durch diese Eurythmie und die ja durch das gewöhnliche Turnen eben nicht geschult werden kann - nebst anderen Kräften im Menschen. Sodass man sagen kann: Die Eurythmie ist ein wesentliches Hilfsmittel auch in pädagogisch-didaktischer Beziehung und kann als solches durchaus bei der heutigen Erziehung, beim heutigen Unterricht verwendet werden.\nGewiss, alles, was in der Art auftritt wie die Eurythmie, hat zunächst sich durchzubeißen, möchte ich sagen, durch alle die Vorurteile, die man ja ganz naturgemäß aus alten Voraussetzungen heraus einer solchen Sache entgegenbringt. Allein, man darf wohl immer wieder darauf hinweisen, dass ja diese Eurythmie als ihr Werkzeug etwas hat, was von vornherein eine gewisse Garantie bietet, dass sich diese Eurythmie durchdringen muss und anerkannt werden muss nach und nach als eine wirklich berechtigte Kunst neben den anderen.",
       "en": ""
     },
     {
       "id": "b003_15",
       "type": "paragraph",
       "ko": "다른 한편으로 괴테는 이렇게 말합니다. “인간이 자연의 정상에 놓일 때, 그는 자신을 다시 하나의 전체 자연으로 느끼며, 질서와 조화와 척도와 의미를 모아 예술 작품의 창조로 고양된다.” 그런데 인간은 자신의 유기적 조직으로 서 있는 그대로, 큰 세계인 대우주(Makrokosmos)에 대응하는 하나의 작은 세계, 곧 소우주(Mikrokosmos)입니다. 인간은—그것을 찾아내기만 하면 분명히 드러나듯—큰 세계의 모든 비밀과 모든 법칙성을 자기 안에 담고 있습니다. 그러므로 오이리트미와 함께 우리는 인간 바깥의 모든 것에서 질서와 조화와 척도와 의미를 모아 자연에서 더 높은 자연으로 고양될 뿐만 아니라, 인간 유기체 자체로부터 질서와 조화와 척도와 의미를 길어 올려 인간을—그의 더 높은 본성과 관련하여 말하자면—자기 자신으로부터 끌어올리는 것입니다. 오이리트미의 눈에 보이는 언어를 통해 관객의 눈앞에 나설 수 있는 것은 바로 평범하고 겉으로 드러난 인간 안에 숨어 있는 비밀스러운 인간입니다. 이처럼 외부의 악기가 아니라, 표정 연기나 연극 예술에서는 아직 불충분하게만 기능하던 이 가장 귀중한 악기—거기서는 말하자면 제한된 범위에서만 악기로 작용하던 인간의 고유한 본성 자체—를 온전한 의미의 예술적 악기로 삼음으로써, 우리는 오이리트미가 점점 더 완벽해질 수 있으리라 희망할 수 있습니다.",
-      "de": "",
+      "de": "Denn, was macht etwas zum Künstlerischen? Goethe hat das aus sich, aus seiner Kunstanschauung heraus in so schöner Weise zum Ausdrucke gebracht, indem er einerseits sagt: Die Kunst ist eine Offenbarung geheimer Naturgesetze, die ohne sie - nämlich ohne die Kunst selber - niemals offenbar würden. Und wenn es Naturgesetze gibt, auf die der Mensch vor allen Dingen mit höchstem Interesse hinzuschauen hat, so sind es die Naturgesetze, die an dem menschlichen Organismus selber zutage treten können, wenn sie aus ihm sichtbarlich hervorgeholt werden. Das geschieht aber gerade durch die Eurythmie. Da wird nicht nur das, was der übrigen Natur zugrunde liegt, künstlerisch gehoben, sondern dasjenige, was der menschlichen Natur selbst zugrunde liegt. Andererseits sagt Goethe: Wenn der Mensch an den Gipfel der Natur gestellt ist, fühlt er sich wiederum als eine ganze Natur, nimmt Ordnung, Harmonie, Maß und Bedeutung zusammen und erhebt sich zur Schöpfung des Kunstwerks.",
       "en": ""
     },
     {

@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -46,14 +47,14 @@
       "id": "b003_02",
       "type": "paragraph",
       "ko": "존경하는 청중 여러분!",
-      "de": "",
+      "de": "Meine sehr verehrten Anwesenden!",
       "en": ""
     },
     {
       "id": "b003_03",
       "type": "paragraph",
       "ko": "오늘 다시 여러분께 선보이고자 하는 오이리트미는 오늘날 아직 익숙하지 않은 예술적 원천에서, 그리고 마찬가지로 생소한 예술적 형식 언어로 작업하는 예술입니다. 이에 대해 먼저 몇 말씀 드리는 것을 허락해 주십시오.",
-      "de": "",
+      "de": "Die Eurythmie, von der wir auch jetzt wieder vorführen wollen, arbeitet künstlerisch aus heute noch nicht gewohnten künstlerischen Quellen und mit einer ebenso ungewohnten künstlerischen Formensprache. Über diese gestatten Sie, dass ich einige Worte vorausschicke. Man wird sehen auf der Bühne den bewegten Menschen und bewegte Menschengruppen. Das sieht zunächst so aus, als ob dasjenige, was rezitatorisch und deklamatorisch die Aufführung begleitet, illustriert würde durch die Menschen auf der Bühne, in dem Sinne, dass durch eine Art Gebärde ausgedrückt würde irgendetwas von dem seelischen Gehalt der Dichtung und so weiter, welche parallellaufend rezitiert und deklamiert wird. Oder auch könnte man bei denjenigen Darstellungen, welche von Instrumental-Musikalischem begleitet werden, daran denken, dass die Gebärden von Menschen und Menschengruppen tanzartige Bewegungen seien. Aber Eurythmie ist weder zunächst in Bezug auf die Lautsprache, die ihr parallelgeht, ein Mimisches, noch ist sie in Bezug auf das Musikalische, das ihr parallel geht, etwas Tanzartiges. Gewiss, gegen diese Nachbarkünste, die voll gewürdigt werden sollen, wird hiermit nicht das Geringste eingewendet; aber Eurythmie will eben etwas wesentlich anderes sein.",
       "en": ""
     },
     {
@@ -67,7 +68,7 @@
       "id": "b003_05",
       "type": "paragraph",
       "ko": "방금 말씀드렸듯 여러분은 무대 위에서 움직이는 개인이나 움직이는 인간 집단을 보십니다. 이때 쓰이는 움직임들은 인간 유기체에 대한 정밀한 인식을 통해 인간의 모습, 그 전체 형태로부터 이끌어 낸 것입니다. 오이리트미에서 인간이 어떻게 자신의 정지된 형태로부터 움직임으로 옮겨가는지를 분명히 이해해야 합니다. 인간의 손과 팔을 한번 살펴봅시다. 우리는 인간의 손이 일정한 형태, 일정한 모습을 지니고 있음을 봅니다. 조각에서는 이 형태와 모습을 조소적으로, 예술적으로 드러내고자 합니다. 그러나 손의 이 정지된 형태는 사실 그 자체로 완결된 것이 아닙니다. 인간의 손을 정지된 것으로만 파악한다면 손의 전체 구조를 결코 이해하지 못할 것입니다. 내가 손을 통해 어떤 영혼적 내용을 표현할 때, 나는 손을 움직여 가리키고, 붙잡고, 빚어낼 수 있습니다. 예를 들어 손짓 하나만으로 온전히 느껴진 문장을 표현할 수도 있습니다. 누군가 무언가를 말할 때, 우리가 그저 “자, 이것 좀 보게” 하고 더 이상 아무 말도 하지 않아도, 그 손짓 하나로 문장 전체가 온전히 표현됩니다. 여기서 출발해 보면 인간 유기체 전체에서도 똑같은 사실을 보게 됩니다. 인간 유기체는 본래 단지 형태와 모습 속에 갇혀 있으려는 존재가 아니라, 언제나 움직임으로 넘어가려 합니다. 형태는 “이 형태로부터 어떻게 특정한 움직임이 생겨날 수 있는가?”라고 파악할 때 비로소 의미를 지닙니다.",
-      "de": "",
+      "de": "Sie sehen ja, wie ich schon sagte, den bewegten Menschen oder bewegte Menschengruppen auf der Bühne. Die Bewegungen, die dabei in Betracht kommen, sind nun durch eine genaue Erkenntnis des menschlichen Organismus aus der Gestalt des Menschen, aus seiner ganzen Form herausgeholt. Man muss sich klarmachen, wie da in der Eurythmie der Mensch übergeführt wird von seiner ruhenden Form in die Bewegung. Betrachten [wir] einmal die menschliche Hand, den menschlichen Arm. Wir können ersehen, wie diese menschliche Hand eine bestimmte Form, eine bestimmte Gestalt hat. Diese Form, diese Gestalt versuchen wir ja bildhauerisch in der Plastik künstlerisch zu offenbaren. Aber diese ruhende Form der Hand ist ja eigentlich nichts in sich Abgeschlossenes.\nMan würde niemals die ganze Gliederung der menschlichen Hand verstehen, wenn man sie nur als eine ruhende auffassen würde. [Ich kann die Hand zum Deuten bewegen, zum Greifen bewegen, formen,] wenn ich irgendwelche seelischen Inhalte durch die Hand zum Ausdruck bringe. Wie zum Beispiel - man kann ja ganz vollständig empfundene Sätze zum Ausdruck bringen durch eine Handbewegung -: Jemand spricht etwas, man sagt, nun sich einmal und nichts weiter - und doch wird der Satz vollständig durch diese Handbewegung zum Ausdruck gebracht. Und wenn man von ihr ausgeht, so sieht man das für den ganzen menschlichen Organismus. Der menschliche Organismus ist zunächst nichts, was bloß in der Form, in der Gestalt beschlossen sein will, er will immer übergehen in die Bewegung. Die Form hat nur einen Sinn, wenn wir sie so auffassen: Wie kann sich aus dieser Form eine bestimmte Bewegung ergeben?",
       "en": ""
     },
     {
@@ -81,7 +82,7 @@
       "id": "b003_07",
       "type": "paragraph",
       "ko": "어린아이는 옹알이를 합니다. 처음에는 영혼 생활의 혼돈스러운 표현에 불과하던 아이의 옹알이가 스스로 분절되고 형성되어 완전히 발달한 언어에 이릅니다. 우리가 일상생활에서 말로 표현하는 바를 온전히 다 담아내지 못할 때도 아직 옹알이 상태에 있는 일종의 언어가 드러납니다. 언어 속에 더 개인적이고 더 영혼적인 것을 담아내고 싶을 때, 우리는 방금 말씀드린 것과 같은 몸짓을 필요로 합니다. 하지만 그것은 아직 옹알이입니다. 아이의 옹알이가 자연스레 분절된 언어로 발전하듯, 우리도 몸짓 속의 이 옹알이를 똑같이 분절하고 발전시킬 수 있습니다. 그러면 인간의 움직임 속에서 발전된 몸짓이 완성된 몸짓, 곧 인간 형태의 온전한 계시로 태어납니다. 이를 통해 진정한, 눈에 보이는 언어가 생겨납니다.",
-      "de": "",
+      "de": "Dieses Lallen in Gebärden können wir nun ebenso artikulieren und ausbilden, wie auf selbstverständliche Art das Lallen des Kindes zur artikulierten Sprache ausgebildet wird. Dann entsteht aber in den menschlichen Bewegungen die ausgebildete Gebärde als vervollkommnete Gebärde, vollkommene Offenbarung der menschlichen Form. Dadurch entsteht eine wirkliche, sichtbare Sprache. Diese sichtbare Sprache ist ebenso im menschlichen Organismus begründet wie die Lautsprache. Wer den menschlichen Organismus betrachten kann, der weiß, dass man mit jeder Handbewegung entsprechen kann einem Ausdruck - sagen wir Verwunderung und dergleichen.",
       "en": ""
     },
     {
@@ -95,42 +96,42 @@
       "id": "b003_09",
       "type": "paragraph",
       "ko": "이것이 바로 우리가 여기 무대 위에서 보는 것입니다. 우리는 오이리트미의 눈에 보이는 언어로 시를 표현하는 방식에 맞추어 낭독과 낭송이 울려 퍼지는 것을 듣습니다. 심지어 사람들이 음성 언어에 대해 갖는 것과 똑같은 이해를 오이리트미의 눈에 보이는 언어에 대해서도 갖추게 되는 일도 충분히 상상해 볼 수 있습니다. 그렇다면 오이리트미만으로도 한 편의 시가 지닌 예술적인 면모를 온전히 선보일 수 있을 것입니다. 저는 산문적 내용이 아니라 ‘예술적인 면모’라고 말씀드립니다. 예술적 감수성 앞에서는 다음 사실을 분명히 의식해야 하기 때문입니다. 시인은 궁극적으로 자신의 시에서 산문적 내용을 표현하려는 것이 아니라, 그것을 단지 일종의 제재, 일종의 재료로 여길 뿐입니다. 시인은 이 산문적 내용을 형상화합니다. 문장의 배열에 따라, 멜로스(Melos) 곧 소리의 선율에 따라, 고저와 장단에 따라, 운율(박자)에 따라, 그리고 각운이나 두운에 따라 형상화합니다. 시인이 재료로부터, 곧 산문적 내용을 넘어서서 만들어 내는 것 속에는 이미 일종의 오이리트미가 들어 있습니다. 설령 낭송과 낭독이 동반되지 않더라도 공연 속에서 그것을 남김없이 볼 수 있을 것입니다. 하지만 여기서 펼쳐지는 것처럼 낭송과 낭독이 오이리트미와 함께 작용할 때는, 말하자면 오케스트라처럼 어우러져 두 개의 서로 다른 악기가 함께 울리며 시의 전체를 이루는 것을 우리가 듣게 됩니다.",
-      "de": "",
+      "de": "Es wäre sogar gut denkbar, dass Menschen sich aneigneten ein ebensolches Verständnis für die sichtbare Sprache der Eurythmie wie für die Lautsprache; dann wäre es möglich, gerade das Künstlerische einer Dichtung bloß durch Eurythmie vorzuführen. Ich sage: des Künstlerischen, nicht den Prosainhalt. Denn man muss gerade vor der künstlerischen Empfindung das Folgende sich zum Bewusstsein bringen. Der Dichter will eigentlich letzten Endes nicht in seiner Dichtung dasjenige zum Ausdruck bringen, was der Prosainhalt ist, sondern er betrachtet diesen nur als eine Art von Vorwurf, als eine Art von Stoff. Er formt diesen Prosainhalt. Er formt ihn nach der Satzfolge, nach dem Melos, der Melodie der Laute, er formt ihn nach Hoch- und Tiefton, Länge und Kürze, nach dem Metrum. Also er formt ihn nach Reim oder Alliteration. Es ist schon eine gewisse Eurythmie dasjenige, was dann der Dichter aus dem Stoffe macht, was er macht über den Prosainhalt hinaus. Das würde man restlos sehen können in einer Darbietung, wenn sie sogar nicht von Rezitation und Deklamation begleitet würde. Aber so, wie das hier auftritt, wirkt die Rezitation und Deklamation mit der Eurythmie zusammen, ich möchte sagen orchestral, sodass wir von zwei verschiedenen Instrumenten dasjenige [zusammenwirkend] vernehmen, was das Ganze der Dichtung ausmacht.",
       "en": ""
     },
     {
       "id": "b003_10",
       "type": "paragraph",
       "ko": "음악에서도 마찬가지로, 여러분이 무대 위에서 움직이는 개인이나 집단에게서 보시는 것은 춤이 아니라 진정한, 눈에 보이는 노래입니다. 노래할 때 음을 형성하고 음의 연결을 형성하듯이, 음을 형성할 때 영혼이 체험하는 바는 단지 음의 형성을 통해서만이 아니라 움직임을 통해서도 표현될 수 있습니다. 그리하여 언어 오이리트미 곁에는 그와 뚜렷이 구별되는 음향 오이리트미가 있으며, 이는 기악 음악을 동반하되 춤이 아니라 진정으로 눈에 보이는 노래입니다.",
-      "de": "",
+      "de": "Im Musikalischen ist es wiederum so, dass dasjenige, was sie auf der Bühne in einem bewegten Menschen oder Menschengruppen sehen, nicht ein Tanz ist, sondern ein wirklicher, sichtbarer Gesang. Geradeso, wie man den Ton formt im Gesange, den Tonzusammenhang formt im Gesange, so lässt sich dasjenige, was die Seele erlebt beim Formen des Tones, nicht bloß ausdrücken durch dieses Tonformen, sondern auch ausdrücken durch die Bewegung. Und so gibt es neben der Lauteurythmie eine sich sehr von ihr unterscheidende Toneurythmie, die nun wiederum das Musikalisch-Instrumentale begleitet, die nicht ein Tanz ist, sondern die da ist ein wirklich sichtbarer Gesang.",
       "en": ""
     },
     {
       "id": "b003_11",
       "type": "paragraph",
       "ko": "이 모든 일에서 예술적으로 무엇보다 중요한 것은, 우리가 움직이는 인간을 우리의 재료이자 동시에 우리의 도구로 삼고 있다는 점, 곧 예술적 표현을 위해 얻을 수 있는 가장 완벽한 도구를 지니고 있다는 점입니다. 인간은 소우주, 곧 작은 세계로서 모든 세계의 법칙성과 모든 세계의 비밀을 자기 안에 품고 있기 때문입니다. 특히 문명화된 언어들에서는 언어가 사실상 관습적이 되어 버렸습니다. 언어는 인식의 추상적 표현이자 사회생활의 추상적 표현입니다. 그래서 시인은 옳게도 이렇게 말했습니다. “영혼이 말할 때, 아아, 말하는 것은 이미 영혼이 아니네.” 그러나 우리가 눈에 보이는 언어로 나아가거나 눈에 보이는 언어에서 시작할 때, 영혼은 더없이 분명하게 말합니다. 사실 시인이 자신의 시 속에 은밀히 담아 넣는 것 — 가령 약강격(Jambus)이나 강약격(Trochäus) 같은 운율을 사용하고, 선율적으로 작용하는 특정한 소리의 배열을 사용함으로써 담아 넣는 것 — 이 모든 형상화하는 요소, 형식적인 요소, 진정으로 예술적인 요소가 오이리트미 속에서 표현됩니다. 그리하여 움직이는 인간을 통해 자기 안에서 꿈틀대는 영혼, 그 가장 깊은 내용을 전하고자 하는 영혼이 표현됩니다. 침묵하는 영혼, 정지된 영혼은 조소, 곧 조각에서 표현됩니다. 그리고 오이리트미에서 우리는 실로 움직이는 조소, 움직이는 조각을 갖게 됩니다.",
-      "de": "",
+      "de": "Bei allen diesen Dingen kommt künstlerisch vor allem in Betracht, dass wir den bewegten Menschen zu unserem Stoffe und zugleich zu unserem Werkzeug haben, also eigentlich das vollkommenste Werkzeug, das wir uns für künstlerische Darstellungen verschaffen können. Denn der Mensch enthält doch als ein Mikrokosmos, als eine kleine Welt alle Weltgesetzlichkeit und alle Weltgeheimnisse in sich.\nUnd gerade bei zivilisierten Sprachen ist eigentlich die Sprache konventionell geworden. Sie ist der abstrakte Ausdruck der Erkenntnis und der abstrakte Ausdruck des sozialen Lebens. Daher sagt der Dichter mit Recht: «Spricht die Seele, so spricht, / ach, schon die Seele nicht mehr.» Aber wenn wir übergehen zu der sichtbaren Sprache, oder mit der sichtbaren Sprache anfangen, dann spricht nur allzu deutlich die Seele. Und eigentlich kann man sagen: Dasjenige, was der Dichter dadurch hineingeheimnisst in seine Dichtung - sagen wir dadurch, dass er ein Metrum gebraucht, das Jambische oder Trochäische, dass er eine bestimmte Aufeinanderfolge von Lauten gebraucht, die Sie sehen als ein Melos wirken: All dieses Gestaltende, dieses Formelle, dieses eigentlich Künstlerische, das wird in der Eurythmie zum Ausdrucke gebracht. Sodass durch den bewegten Menschen zum Ausdrucke gebracht wird die [sich] in sich regende Seele, die Seele, die das Tiefste ihres Inhalts mitteilen will. Die schweigende Seele, die ruhende Seele, die kommt in der Plastik, in der Bildhauerei zum Ausdruck. Und man hat eigentlich in der Eurythmie eine bewegte Plastik, eine bewegte Bildhauerei.",
       "en": ""
     },
     {
       "id": "b003_12",
       "type": "paragraph",
       "ko": "물론 낭송이나 낭독이 오이리트미를 동반할 때는, 오늘날 다소 비예술적인 시대에 유행하듯 시의 산문적 내용을 강조하면서 그것이 의미에 맞게 제대로 낭송하는 것이라고 믿어서는 안 됩니다. 그렇게 해서는 시의 본질에 가닿지 못합니다. 괴테 자신도 자신의 약강격 희곡들 — 비교적 단순한 운율인데도 — 을 마치 지휘봉을 손에 든 지휘자처럼 연습시켰는데, 이는 그가 산문적 내용을 강조하는 것보다 시와 운율에 훨씬 더 주목했음을 보여 주는 증거입니다. 그러므로 오늘날에도 비록 생소하지만 오늘날보다 더 예술적인 시대에 걸맞은 고유한 낭송과 낭독 예술이 펼쳐져야 하며, 바로 여기서 그것이 펼쳐지고 있습니다.",
-      "de": "",
+      "de": "Natürlich muss dann, wenn rezitatorisch oder deklamatorisch Eurythmie begleitet wird - nicht wie man’s heute in einem etwas unkünstlerischen Zeitalter liebt, [dass] der Prosainhalt pointiert wird in der Dichtung, wobei man gerade glaubt, dass man richtig sinngemäß rezitiere. Aber man trifft damit nicht die Dichtung. Goethe hat selbst seine jambischen Dramen - das heißt ein verhältnismäßig einfaches Metrum — wie ein Kapellmeister mit dem Taktstock in der Hand einstudiert, zum Zeugnis dafür, dass er viel mehr gesehen hat auf die Dichtung, das Versmaß, als auf das Pointieren des Prosainhaltes. Daher muss auch heute eine ungewohnte, aber einem künstlerischeren Zeitalter, als es heute ist, entsprechende eigene Rezitations- und Deklamationskunst entfaltet werden, die hier eben entfaltet wird.",
       "en": ""
     },
     {
       "id": "b003_13",
       "type": "paragraph",
       "ko": "이로써 오이리트미가 본래 무엇을 지향하는지를 몇 마디로 말씀드렸다고 생각합니다. 예술을 진정으로 이해하고자 하는 사람은 예술에 대한 기쁨 없이는 결코 그렇게 할 수 없습니다. 그러나 그 기쁨을 지닌 사람은 모든 예술적인 것에서 기쁨을 느낍니다. 그리고 우리는 그런 사람들에게서 예술과 예술 수단을 확장하려는 시도에 대한 이해를 만나게 될 것입니다. 오직 진정으로 예술적인 태도로 예술을 대하지 않는 사람만이, 옛 예술들을 통해 익숙해진 바를 기준 삼아 새로운 예술에 이의를 제기할 것입니다. 참으로 예술적인 인간 본성이 예술 앞에서 무엇을 느끼는지에 진정으로 귀 기울이는 사람은 그런 반론을 제기하지 않을 것입니다. 저는 헤르만 그림(Herman Grimm)이 라파엘로에 관해 쓴 마지막 논문에서 “예술이란 무엇인가?”라는 물음에 답한 구절을 읽었을 때, 그것을 참으로 아름다운 — 정의라고는 하고 싶지 않지만 — 예술에 대한 아름다운 묘사라고 여겼습니다. 진정으로 예술적인 인간이었던 헤르만 그림은 말합니다. “예술은 기쁨을 주는 것이다.” 사실 근본적으로 이것이 예술에 대한 유일하게 참된 정의입니다. 예술은 기쁨을 주는 것입니다. 그리고 우리가 “예술은 기쁨을 주는 것이다”라는 말을 진정으로 마음속에 받아들인다면, 새로운 예술 수단이 발견될 때 기쁨은 확장되고 더 포괄적이 될 수 있으므로, 우리는 오이리트미 역시 점점 더 정당한 예술로 바라보게 될 것입니다.",
-      "de": "",
+      "de": "Damit glaube ich, mit ein paar Worten charakterisiert zu haben dasjenige, was Eurythmie eigentlich will. Wer Kunst wirklich verstehen will, kann das eigentlich nicht anders, als wenn er Freude an der Kunst hat. Dann hat er aber an allem Künstlerischen Freude. Und da müssen wir sagen: Bei solchen Menschen wird man auf Verständnis treffen, wenn der Versuch gemacht wird nach einer Erweiterung der Kunst und der Kunstmittel. Nur derjenige, der eigentlich nicht in richtig künstlerischem Sinne zur Kunst steht, der wird Einwände erheben in Anbetracht dessen, was er gewohnt ist durch die alten Künste gegenüber einer neuen Kunst. Wer aber wirklich beachtet, was eine echt künstlerische Menschenwesenheit der Kunst gegenüber empfindet, der wird solche Einsprüche nicht erheben.\nEs war mir immer eine außerordentlich schöne - ja, wie soll ich sagen, Definition möchte ich nicht sagen, eine schöne Umschreibung der Kunst, als ich im letzten Raffael-Aufsatz von Herman Grimm las: Was ist Kunst? So sagt Herman Grimm, der eine wirklich künstlerische Menschennatur war: Kunst ist, was Freude macht. Es ist eigentlich im Grunde genommen die einzig wahre Definition der Kunst: Kunst ist, was Freude macht. Und wenn wir so wirklich in unser Empfinden aufnehmen: Kunst ist, was Freude macht, dann wird man schon, weil die Freude erweitert werden kann, umfassender werden kann, wenn neue Kunstmittel gefunden werden, auch die Eurythmie immer mehr als eine berechtigte Kunst ansehen. Und das ist es, dem wir uns als einer Hoffnung hingeben.",
       "en": ""
     },
     {
       "id": "b003_14",
       "type": "paragraph",
       "ko": "이것이 바로 우리가 품고 있는 희망입니다. 우리는 오늘날 오이리트미가 아직 시작 단계에 있음을 아주 잘 알고 있습니다. 바로 얼마 전에도 저는 여기 음향 오이리트미 강좌에서 이 작업을 한 걸음 더 확장했습니다. 또한 얼마 전에야 비로소 조명 오이리트미와 무대 전체 구성을 어느 정도 마무리하여, 인간의 움직임 속에 드러나는 것이 빛의 효과의 움직임 속에서도 이어져 계시되도록 할 수 있었습니다. 말씀드렸듯 이 확장을 이룬 지는 얼마 되지 않았습니다. 그리고 아마 우리 자신이 아니라 다른 이들에 의해서라 하더라도, 오이리트미는 점점 더 완성되어 갈 것임을 말씀드리고 싶습니다. 그것은 오이리트미가 가장 완벽한 악기인 인간을, 그리고 인간 자신을 예술로 삼기 때문입니다. 바로 이러한 토대 위에서, 다른 예술들에서와 마찬가지로 점점 더 많은 사람들이 오이리트미에서도 기쁨을 누리게 되기를 희망해도 좋을 것입니다. 그러면 오이리트미는 다른 예술들과 나란히 세상 속에서 자신의 길을 계속 걸어 나갈 것입니다.",
-      "de": "",
+      "de": "Wir wissen ganz gut: Heute ist Eurythmie noch im Anfange. Erst vor kurzem habe ich an einem Toneurythmie-Kurs hier wiederum die Sache ein Stück erweitert. Vor kurzem haben wir auch erst die Beleuchtungseurythmie und das ganze Bühnenbild in gewissem Sinne so zum Abschlusse bringen können, dass dasjenige, was in menschlichen Bewegungen zum Vorschein kommt, sich in der Bewegung der Lichteffekte weiterhin offenbart. Erst vor kurzem haben wir, wie gesagt, diese Erweiterung gemacht. Und ich möchte noch darauf hinweisen, dass - wenn auch wahrscheinlich nicht mehr durch uns selbst, aber durch andere - Eurythmie immer mehr und mehr vervollkommnet werden wird. Das liegt eben darinnen, dass sie sich des vollkommensten Instrumentes bedient, des Menschen, und auch seiner als Kunst selber. Gerade aus diesen Untergründen wird es sein, dass man hoffen darf, dass an der Eurythmie immer mehr und mehr Menschen ihre Freude haben werden - wie an den anderen Künsten auch. Und dann wird schon Eurythmie neben den anderen Künsten auch ihren weiteren Lauf in der Welt durchmachen.",
       "en": ""
     }
   ]

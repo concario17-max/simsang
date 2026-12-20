@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -25,42 +26,42 @@
       "id": "b001",
       "type": "paragraph",
       "ko": "단백질은 살아 있는 신체의 형성력에 의해 야기되는 다양한 변형에 가장 잘 순응하는 물질로서, 변형된 단백질 물질의 결과가 기관들과 전체 유기체의 구조로 나타난다. 이러한 쓰임에 적합하기 위해 단백질은 유기체 안에서 유기체가 필요로 하는 형태에 봉사하도록 부름받는 순간, 자신의 물질적 구성 요소들의 본성에서 비롯될 수 있는 어떠한 형태라도 잃어버릴 수 있는 고유한 능력을 지니고 있어야 한다.",
-      "de": "",
+      "de": "[ 1 ] Das Eiweiß ist diejenige Substanz des lebenden Körpers, die von seinen Bildekräften in der mannigfaltigsten Art umgewandelt werden kann, so daß, was sich aus der umgeformten Eiweißsubstanz ergibt, in den Formen der Organe und des ganzen Organismus erscheint. Um in solcher Art verwendet werden zu können, muß das Eiweiß die Fähigkeit haben, jede Form, die sich aus der Natur seiner materiellen Teile ergibt, in dem Augenblicke zu verlieren, in dem es im Organismus aufgerufen wird, einer von ihm geforderten Form zu dienen.",
       "en": "Protein is that substance of the living body which best lends itself to the various transformations brought about by the body's formative forces, so that what results from the transformed protein substance appears in the structures of the organs and of the whole organism. To be suitable for such use, protein must have the inherent capacity to lose whatever form may result from the nature of its material constituents the moment it is called upon, within the organism, to be of service to a form the organism needs."
     },
     {
       "id": "b002",
       "type": "paragraph",
       "ko": "그리하여 우리는 단백질 안에서 수소, 산소, 질소, 탄소의 본성과 상호관계에서 나오는 힘들이 해체됨을 지각한다. 무기적 화학 결합은 멈추고, 단백질의 해체 속에서 유기적 형성력이 작용하기 시작한다.",
-      "de": "",
+      "de": "[ 2 ] Man erkennt daraus, daß im Eiweiß die Kräfte, die aus der Natur des Wasserstoffes, Sauerstoffes, Stickstoffes und Kohlenstoffes und deren gegenseitigen Beziehungen folgen, in sich zerfallen. Die unorganischen Stoffbindungen hören auf, und die organischen Bildekräfte beginnen im Eiweißzerfall zu wirken.",
       "en": "We thus perceive that in protein the forces proceeding from the natures and mutual relationships of hydrogen, oxygen, nitrogen, and carbon, disintegrate. The inorganic chemical bonding ceases and in the disintegration of the protein, organic formative forces begin to work."
     },
     {
       "id": "b003",
       "type": "paragraph",
       "ko": "이제 이 형성력은 에테르체에 의존한다. 단백질은 끊임없이 에테르체의 활동 속으로 받아들여지거나 그로부터 석출(析出)되기 직전의 상태에 있다. 한때 속해 있던 유기체로부터 분리되면, 단백질은 수소, 산소, 질소, 탄소의 화학적 힘에 종속된 화합물이 되려는 경향을 띤다. 살아 있는 유기체의 구성 요소로 남아 있는 단백질은 자신 안의 이러한 경향을 억누르고 에테르체의 형성력에 스스로를 정렬시킨다.",
-      "de": "",
+      "de": "[ 3 ] Diese Bildekräfte sind an den ätherischen Leib gebunden. Das Eiweiß ist immer auf dem Sprung, entweder in die Tätigkeit des ätherischen Leibes aufgenommen zu werden, oder aus diesem herauszufallen. Eiweiß, das aus dem Organismus, dem es angehört hat, herausgenommen ist, nimmt in sich die Neigung auf, eine zusammengesetzte Substanz zu werden, die sich den unorganischen Kräften des Wasserstoffes, Sauerstoffes, Stickstoffes und Kohlenstoffes fügt. Eiweiß, das ein Bestandteil des lebenden Organismus bleibt, verdrängt in sich diese Neigung, und fügt sich den Bildekräften des ätherischen Leibes ein.",
       "en": "Now these formative forces are dependent on the etheric body. Protein is constantly on the point of being taken up in the activity of the etheric body or of being precipitated out. Removed from the organism to which it once belonged, it assumes the tendency to become a compound, subject to the chemical forces of hydrogen, oxygen, nitrogen and carbon. Protein that remains a constituent of the living organism suppresses this tendency in itself and aligns itself to the formative forces of the etheric body."
     },
     {
       "id": "b004",
       "type": "paragraph",
       "ko": "인간은 섭취하는 음식의 구성 요소로서 단백질을 소비한다. 위의 펩신은 외부로부터 섭취된 단백질을 펩티드로 변형시키는데, 이들은 우선 가용성 단백질 물질들이다. 이러한 변형은 췌액에 의해 계속된다.",
-      "de": "",
+      "de": "[ 4 ] Mit den Nahrungsmitteln nimmt der Mensch das Eiweiß auf. Von dem Pepsin des Magens wird das von außen aufgenommene Eiweiß bis zu den Peptonen, die zunächst lösliche Eiweißsubstanzen sind, verwandelt. Diese Verwandlung wird durch den Pankreassaft fortgesetzt.",
       "en": "Man consumes protein as a constituent of the food he takes. The Pepsin of the stomach transforms the protein which is taken in from outside, to peptides, these, to begin with, are soluble protein substances. This transformation is continued by the pancreatic juice."
     },
     {
       "id": "b005",
       "type": "paragraph",
       "ko": "음식의 구성 요소로 섭취된 단백질은 처음에는 인간 유기체 안에서 이물질이다. 그것은 여전히 자신이 유래한 생명체의 에테르 과정으로부터 남은 잔류 활동들을 지니고 있다. 이들은 단백질로부터 완전히 제거되어야 한다. 이제 그것은 인간 유기체의 에테르 활동 속으로 흡수되어야 한다.",
-      "de": "",
+      "de": "[ 5 ] Das aufgenommene Eiweiß ist zunächst, wenn es als Nahrungsmittel aufgenommen wird, ein Fremdkörper des menschlichen Organismus. Es enthält die Nachwirkungen der Äthervorgänge desjenigen Lebewesens, aus dem es entnommen wird. Diese müssen ganz von ihm entfernt werden. Es muß in die Ätherwirkungen des menschlichen Organismus aufgenommen werden.",
       "en": "The protein ingested as a constituent of food is, to begin with, a foreign body in the human organism. It still contains residual activities from the etheric processes of the living being whence it was derived. These must be entirely removed from it. It now has to be absorbed into the etheric activities of the human organism."
     },
     {
       "id": "b006",
       "type": "paragraph",
       "ko": "그러므로 인간의 소화 과정이 진행됨에 따라 우리는 두 종류의 단백질 물질을 다루게 된다. 이 과정의 시작에서는 단백질이 인간 유기체에 낯선 이물질이다. 끝에서는 그것이 유기체에 속하게 된다. 이 두 상태 사이에는 음식으로 받아들인 단백질이 이전의 에테르 작용을 아직 완전히 벗어버리지 못했고 새로운 작용도 아직 완전히 취하지 못한 중간 상태가 있다. 이 단계에서 그것은 사실상 완전히 무기적이다. 그러면 그것은 오직 인간의 육체의 영향 아래에만 놓이게 된다. 그 형태 면에서 자아 조직의 산물인 인간의 이 육체는 무기적으로 활동하는 힘들의 담지자이다. 그리하여 그것은 살아 있는 모든 것에 치명적인 효과를 미친다. 자아 조직의 영역으로 들어가는 모든 것은 죽는다. 그러므로 육체 안에서 자아 조직은 순수하게 무기적인 물질들을 편입시킨다. 인간의 물질 유기체 안에서 이들은 인간 외부의 무생명 자연에서와 같은 방식으로 작용하지는 않지만, 무기적으로 즉 죽음을 일으키는 방식으로 작용한다. 알부민에 대한 이러한 사멸 작용은 췌액의 구성 성분인 트립신이 활동하는 소화관 부위에서 일어난다. 트립신의 작용에 무기적 힘들이 관여한다는 것은, 트립신이 알칼리의 도움을 받아 자신의 활동을 펼친다는 사실에서도 추론할 수 있다.",
-      "de": "",
+      "de": "[ 6 ] Man hat es daher im Verlaufe des menschlichen Verdauungsvorganges mit zweierlei Eiweißsubstanzen zu tun. Im Beginne dieses Vorganges ist das Eiweiß etwas dem menschlichen Organismus Fremdes. Am Ende ist es dem Organismus Eigenes. Dazwischen liegt ein Zustand, in dem das aufgenommene Nahrungseiweiß die vorigen Ätherwirkungen noch nicht ganz abgegeben, die neuen noch nicht ganz aufgenommen hat. Da ist es fast ganz unorganisch geworden. Es ist da allein unter der Einwirkung des menschlichen physischen Leibes. Dieser, der in seiner Form ein Ergebnis der menschlichen Ich-Organisation ist, trägt in sich unorganische Wirkungskräfte. Er wirkt dadurch auf das Lebendige ertötend. Alles, was in den Bereich der Ich-Organisation kommt, erstirbt. Daher gliedert sich die Ich-Organisation im physischen Leib rein unorganische Substanzen ein. Diese wirken im menschlichen physischen Organismus nicht so wie in der leblosen Natur außerhalb des Menschen; aber sie wirken doch eben unorganisch, d.h. ertötend. Diese ertötende Wirkung wird auf das Eiweiß da ausgeübt, wo in der Verdauungsregion das Trypsin tätig ist, ein Bestandteil des Pankreassaftes. -",
       "en": "Hence, as the human process of digestion takes its course, we are dealing with two kinds of protein substances. At the beginning of this process the protein is foreign to the human organism. At the end it belongs to the organism. Between these two conditions there is an intermediate one, where the protein received as food has not yet entirely discarded its previous etheric actions, not yet entirely assumed the new. At this stage it is virtually completely inorganic. It is then subject to the influences of the human physical body alone. This physical body of man, in its form a product of the ego organization, is the bearer of inorganically active forces. It thus has a lethal effect on anything that is alive. Everything that enters the realm of the ego-organization dies. Hence, in the physical body the ego-organization incorporates purely inorganic substances. In the human physical organism these do not work in the same way as in lifeless nature outside man; but they work inorganically, that is to say, causing death. This deadening effect upon the albumen takes place in that part of the digestive tract where trypsin, a constituent of the pancreatic juice, is active. That inorganic forces are concerned in the action of trypsin, may be gathered also from the fact that it unfolds its activity with the help of alkali."
     },
     {
@@ -74,21 +75,21 @@
       "id": "b008",
       "type": "paragraph",
       "ko": "그러나 인간 유기체 안에서 단백질이 무생명 상태에 있는 것은 말하자면 오직 한순간뿐이다. 그다음 그것은 자아 조직에 따라 육체 안으로 흡수된다. 자아 조직은 이제 알부민이 변해 이루어진 그것을 인간의 에테르체 영역으로 옮겨 놓을 힘을 지니고 있어야 한다. 이런 방식으로 음식의 단백질 구성 요소들은 인간 유기체를 위한 형성 재료가 된다. 본래 그것들에 속해 있던 낯선 에테르적 영향들은 인간을 떠난다.",
-      "de": "",
+      "de": "[ 8 ] Bis zur Begegnung mit dem Trypsin des Bauchspeichels lebt die Eiweiß-Nahrung auf fremde Art; auf die Art des Organismus, aus dem sie genommen ist. Bei der Begegnung mit dem Trypsin wird das Eiweiß leblos. Man möchte sagen, es wird nur für einen Augenblick im menschlichen Organismus leblos. Da wird es aufgenommen in den physischen Leib gemäß der Ich-Organisation. Diese muß nun die Kraft haben, das, was aus der Eiweißsubstanz geworden ist, in den Bereich des menschlichen Ätherleibes überzuführen. Das Nahrungs-Eiweiß wird damit Bildestoff für den menschlichen Organismus. Die ätherischen Fremdwirkungen, die ihm vorher anhafteten, treten aus dem Menschen aus.",
       "en": "But it is only for a moment, as it were, that the protein is lifeless in the human organism. Then it is absorbed into the physical body in accordance with the organization of the ego. The latter must have the force to carry over what the albumen has now become, into the domain of the human etheric body. In this way the protein constituents of food become formative material for the human organism. The foreign etheric influences, pertaining to them originally, leave the human being."
     },
     {
       "id": "b009",
       "type": "paragraph",
       "ko": "음식의 단백질 구성 요소를 건강하게 소화하려면, 인간은 유기체가 필요로 하는 모든 단백질이 인간의 에테르체 영역으로 이행할 수 있게 해 줄 만큼 충분히 강한 자아 조직을 지니고 있어야 한다. 그렇지 못하면 이 에테르체의 과도한 활동이 초래된다. 자아 조직에 의해 준비되어 에테르체가 받아들이는 단백질의 양이 에테르체의 활동에 비해 불충분하기 때문이다. 그 결과, 자아 조직에 의해 흡수된 단백질을 생동하게 하도록 정향된 활동이 여전히 낯선 에테르적 작용을 지니고 있는 단백질을 압도하게 된다. 인간은 자신의 에테르체 안에 그것에 속하지 않는 수많은 영향들을 받아들이게 된다. 이제 이들은 비정상적인 방식으로 배설되어야 한다. 이는 병리적인 배설 과정으로 이어진다. 이러한 병리적 배설이 바로 단백뇨로 나타난다. 에테르체 영역으로 받아들여져야 할 알부민이 배설되는 것이다. 그것은 자아 조직의 약화로 인해 거의 무생명에 가까운 중간 단계를 취하지 못한 알부민이다.",
-      "de": "",
+      "de": "[ 9 ] Es ist nun notwendig, daß der Mensch, um das Nahrungs-Eiweiß gesund zu verdauen, eine so starke Ich-Organisation habe, daß alles für den menschlichen Organismus notwendige Eiweiß in den Bereich des menschlichen Ätherleibes übergehen kann. Ist das nicht der Fall, so entsteht eine überschüssige Tätigkeit dieses Ätherleibes. Der erhält nicht genug von der Ich-Organisation vorbereitete Eiweißsubstanz für seine Tätigkeit. Die Folge davon ist, daß die auf die Belebung des von der Ich-Organisation aufgenommenen Eiweißes orientierte Tätigkeit sich des Eiweißes bemächtigt, das noch fremde Ätherwirkungen enthält. Der Mensch erhält in seinem eigenen Ätherleibe eine Summe von Wirkungen, die nicht hineingehören. Diese müssen auf unregelmäßige Art ausgeschieden werden. Es entsteht eine krankhafte Ausscheidung. Diese krankhafte Ausscheidung tritt in der Albuminurie zu Tage. Es wird da Eiweiß ausgeschieden, das in den Bereich des Ätherleibes aufgenommen werden sollte. Es ist solches Eiweiß, das durch die Schwäche der Ich-Organisation nicht den Durchgangszustand des fast Leblosen hat annehmen können.",
       "en": "For the healthy digestion of the protein constituent of food, man must possess a sufficiently strong ego-organization to enable all the protein, which the human organism needs, to pass into the domain of the human etheric body. If this is not the case, the result is an excessive activity of this etheric body. The quantity of protein prepared by the ego organization, which the etheric body receives, is insufficient for its activity. The consequence is that the activity orientated towards enlivening that protein absorbed by the ego-organization overwhelms that protein still containing foreign etheric effects. The human being receives in his own etheric body a multitude of influences that do not belong to it. These must now be excreted in an abnormal manner. This results in a pathological process of excretion. This pathological excretion appears in albuminuria. The albumen which should be received into the domain of the etheric body is excreted. It is albumen, which, owing to the weakness of the ego-organization, has not been able to assume the well-nigh lifeless intermediate stage."
     },
     {
       "id": "b010",
       "type": "paragraph",
       "ko": "그런데 인간 안에서 배설을 일으키는 힘들은 아스트랄체의 영역과 결부되어 있다. 단백뇨에서는 아스트랄체가 본래 자신에게 적합하지 않은 활동을 수행하도록 강요받으며, 그 결과 본래 펼쳐져야 할 유기체의 영역들에서는 그 활동이 위축된다. 그곳이 바로 신장 상피(腎臟上皮)이다. 신장 상피의 퇴화는 이들 기관을 위해 의도된 아스트랄체의 활동이 다른 곳으로 돌려졌음을 보여 주는 증상이다.",
-      "de": "",
+      "de": "[ 10 ] Nun sind die Kräfte, die im Menschen die Ausscheidung bewirken, an den Bereich des astralischen Leibes gebunden. Indem dieser bei der Albuminurie gezwungen ist, eine Tätigkeit auszuführen, auf die hin er nicht orientiert ist, verkümmert seine Tätigkeit für diejenigen Stellen des menschlichen Organismus, an denen sie sich entfalten sollte. Das ist in den Nierenepithelien. In der Schädigung der Nierenepithelien ist ein Symptom vorhanden für die Ablenkung der für sie bestimmten Tätigkeit des astralischen Leibes.",
       "en": "Now the forces in man which bring about excretion are bound up with the domain of the astral body. In albuminuria, the astral body is forced to carry out an activity for which it is not properly adapted, its activity becomes atrophied in those regions of the organism where it ought properly to unfold. This is in the renal epithelia. The degeneration of the epithelia in the kidneys is a symptom showing that the activity of the astral body which is intended for these organs has been diverted."
     },
     {

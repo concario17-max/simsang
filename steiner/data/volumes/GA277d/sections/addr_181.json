@@ -11,6 +11,7 @@
   },
   "languages": [
     "ko",
+    "de",
     "en"
   ],
   "blocks": [
@@ -39,14 +40,14 @@
       "id": "b003_01",
       "type": "paragraph",
       "ko": "공연 일지에는 이에 대해 “지부에서 열린 박사님의 생신 기념 행사”라고 기록되어 있다.",
-      "de": "",
+      "de": "Im Aufführungstagebuch ist dazu vermerkt: «Feier für Herrn Dr.’s Geburtstag im Zweig».",
       "en": ""
     },
     {
       "id": "b003_02",
       "type": "paragraph",
       "ko": "루트비히 판 베토벤의 라르고\n루돌프 슈타이너의 “영혼의 달력(Seelenkalender)” 중 잠언(제49주)\nJ. S. 바흐의 그라베 아다지오\n루돌프 슈타이너의 “영혼의 달력(Seelenkalender)” 중 잠언(제47주)\n루트비히 판 베토벤의 아다지오 에스프레시보 작품번호 96\n프리드리히 횔덜린의 “히페리온의 운명의 노래(Hyperions Schicksalslied)”\n프리데만 바흐의 라르고\n알베르트 슈테펜의 “순례자(Der Pilger)”\n알베르트 슈테펜의 “세 번의 탄식(Drei Seufzer)”\n로베르트 슈만의 “어찌하여(Warum)”\n프리드리히 횔덜린의 “어린 시절: 내가 소년이었을 때(Die Jugend: Da ich ein Knabe)”\nG. W. F. 헤겔의 “엘레우시스(횔덜린에게)(Eleusis (An Hölderlin))”",
-      "de": "",
+      "de": "Largo von Ludwig van Beethoven Spruch aus dem «Seelenkalender» (49.) von Rudolf Steiner Grave adagio von J. S. Bach Spruch aus dem «Seelenkalender» (47.) von Rudolf Steiner Adagio espressivo op. 96 von Ludwig van Beethoven «Hyperions Schicksalslied» von Friedrich Hölderlin Largo von Friedemann Bach «Der Pilger» von Albert Steffen «Drei Seufzer» von Albert Steffen «Warum» von Robert Schumann «Die Jugend: Da ich ein Knabe» von Friedrich Hölderlin «Eleusis (An Hölderlin)» von G. W. F. Hegel",
       "en": ""
     }
   ]
