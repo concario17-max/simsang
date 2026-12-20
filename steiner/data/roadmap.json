@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 37,
+  "total_done": 38,
   "sections": [
     {
       "num": 1,
@@ -1037,8 +1037,8 @@
         {
           "ga": "GA237",
           "raw_id": "GA237",
-          "label": "카르마적 관계의 신지학적 관찰 총 6권 중 3권: 인지학 운동의 카르마적 관계",
-          "done": false
+          "label": "카르마적 관계의 신지학적 관찰 3권: 인지학 운동의 카르마적 관계",
+          "done": true
         },
         {
           "ga": "GA238",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 5
+      "done_count": 6
     },
     {
       "num": 8,
