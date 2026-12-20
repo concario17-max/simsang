@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 41,
+  "total_done": 42,
   "sections": [
     {
       "num": 1,
@@ -1062,7 +1062,7 @@
           "ga": "GA243",
           "raw_id": "GA243",
           "label": "입문-의식. 정신적 탐구의 진실한 길과 거짓된 길",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA244",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 9
+      "done_count": 10
     },
     {
       "num": 8,

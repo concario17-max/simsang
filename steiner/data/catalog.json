@@ -669,6 +669,25 @@
       "cover": "data/volumes/GA240/cover.jpg"
     },
     {
+      "ga": "GA243",
+      "theme": "karma",
+      "title": {
+        "ko": "입문-의식. 정신적 탐구의 진실한 길과 거짓된 길",
+        "de": "Initiaten-Bewußtsein. Die wahren und die falschen Wege der geistigen Forschung",
+        "en": "Initiate Consciousness: True and False Paths of Spiritual Research"
+      },
+      "date_range": "1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA243/cover.jpg"
+    },
+    {
       "ga": "GA245",
       "theme": "rosicrucian",
       "title": {
