@@ -650,6 +650,25 @@
       "cover": "data/volumes/GA239/cover.jpg"
     },
     {
+      "ga": "GA240",
+      "theme": "karma",
+      "title": {
+        "ko": "카르마적 관계의 신지학적 관찰 6권",
+        "de": "Esoterische Betrachtungen karmischer Zusammenhänge Band VI",
+        "en": "Esoteric Considerations of Karmic Connections Volume VI"
+      },
+      "date_range": "1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA240/cover.jpg"
+    },
+    {
       "ga": "GA245",
       "theme": "rosicrucian",
       "title": {
