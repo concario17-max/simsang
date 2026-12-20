@@ -483,6 +483,25 @@
       "cover": "data/volumes/GA135/cover.jpg"
     },
     {
+      "ga": "GA140",
+      "theme": "karma",
+      "title": {
+        "ko": "죽음과 새로운 출생 사이 삶에 대한 신비학적 연구. 삶과 죽음의 살아 있는 상호 관계",
+        "de": "Okkulte Untersuchungen über das Leben zwischen Tod und neuer Geburt",
+        "en": "Occult Investigations into Life Between Death and Rebirth"
+      },
+      "date_range": "1912–1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 20,
+      "exports": {},
+      "cover": "data/volumes/GA140/cover.jpg"
+    },
+    {
       "ga": "GA142",
       "theme": "christology",
       "title": {

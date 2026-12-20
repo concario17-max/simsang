@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 42,
+  "total_done": 43,
   "sections": [
     {
       "num": 1,
@@ -1074,7 +1074,7 @@
           "ga": "GA140",
           "raw_id": "GA140",
           "label": "죽음과 새로운 출생 사이 삶에 대한 신비학적 연구. 삶과 죽음의 살아 있는 상호 관계",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA141",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 10
+      "done_count": 11
     },
     {
       "num": 8,
