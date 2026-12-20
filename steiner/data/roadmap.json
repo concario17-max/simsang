@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 38,
+  "total_done": 39,
   "sections": [
     {
       "num": 1,
@@ -1043,8 +1043,8 @@
         {
           "ga": "GA238",
           "raw_id": "GA238",
-          "label": "카르마적 관계의 신지학적 관찰 총 6권 중 4권: 인지학 운동과의 관계 속 현재의 정신적 삶",
-          "done": false
+          "label": "카르마적 관계의 신지학적 관찰 4권: 인지학 운동과의 관계 속 현재의 정신적 삶",
+          "done": true
         },
         {
           "ga": "GA239",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 6
+      "done_count": 7
     },
     {
       "num": 8,
