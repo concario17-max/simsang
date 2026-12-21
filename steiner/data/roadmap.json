@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 65,
+  "total_done": 69,
   "sections": [
     {
       "num": 1,
@@ -1251,26 +1251,26 @@
         {
           "ga": "GA152",
           "raw_id": "GA152",
-          "label": "골고다 신비에 이르는 필수 준비 단계",
-          "done": false
+          "label": "골고다의 신비의 전단계",
+          "done": true
         },
         {
           "ga": "GA155",
           "raw_id": "GA155",
-          "label": "그리스도와 인간 영혼. 삶의 의미에 관하여. 신지학적 도덕성. 인지학과 그리스도교",
-          "done": false
+          "label": "그리스도와 인간의 영혼",
+          "done": true
         },
         {
           "ga": "GA156",
           "raw_id": "GA156",
-          "label": "신비학적 읽기와 신비학적 듣기",
-          "done": false
+          "label": "비의적 읽기와 비의적 듣기",
+          "done": true
         },
         {
           "ga": "GA158",
           "raw_id": "GA158",
-          "label": "인간과 요소 세계의 관련성. 칼레발라 - 올라프 에스테손 - 러시아 민족 - 중용의 힘의 영향의 결과인 세계",
-          "done": false
+          "label": "인간과 원소 세계의 연관",
+          "done": true
         },
         {
           "ga": "GA162",
@@ -1316,7 +1316,7 @@
         }
       ],
       "total": 26,
-      "done_count": 15
+      "done_count": 19
     },
     {
       "num": 9,

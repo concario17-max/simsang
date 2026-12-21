@@ -1,0 +1,593 @@
+{
+  "ga": "GA152",
+  "section_id": "lecture_01",
+  "group": "lecture",
+  "date": "1913-05-01",
+  "location": "런던 · 코펜하겐 · 파리 · 바젤 외",
+  "title": {
+    "ko": "제1강. : 오컬트 과학과 오컬트 발달 — 입문 (런던, 1913년 5월 1일)",
+    "de": "1. Okkulte Wissenschaft und okkulte Entwickelung Einweihung",
+    "en": "Occult Science and Occult Development"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "1. 오컬트 과학과 오컬트 발달 — 입문",
+      "de": "1. Okkulte Wissenschaft und okkulte Entwickelung Einweihung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "오늘 처음으로 이 나라에서 우리 친구 여러분을 맞이하게 되어 대단히 기쁩니다. 여러분의 모국어로 직접 말씀드리지 못해 유감입니다만, 이 어려움을 극복하기 위해 오늘 우리 친구 발렌 남작께서 제가 말씀드리는 문장을 하나하나 통역해 주실 것입니다. 그리고 내일은 제가 중단 없이 강연을 진행하고, 발렌 남작께서 친절하게도 영어로 요약을 해 주실 것입니다.",
+      "de": "[ 1 ] Es ist mir eine große Befriedigung, heute zum ersten Mal hier in diesem Lande unsere Freunde zu begrüßen. Ich bedauere, daß ich nicht in Ihrer eigenen Sprache zu Ihnen sprechen kann, aber um diese Schwierigkeit zu überwinden, wird unser Freund Baron Walleen heute Satz für Satz, den ich sprechen werde, übersetzen, und morgen werde ich den Vortrag ohne Unterbrechung halten, und Baron Walleen wird die Güte haben, eine Zusammenfassung auf Englisch zu geben.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "대륙에 있는 우리를 자주 방문해 주셨던 이 나라의 친애하는 친구 여러분은 이곳의 친구들과 저편 대륙의 친구들 사이에 가장 아름다운 방식으로 내적인 유대를 맺어 주셨습니다. 오늘 우리가 모여 있는 이 아름다운 공간은 이 나라의 친구 여러분이 얼마나 깊은 내적 감정을 가지고 인지학의 보급을 위해 우리와 하나 되어 일하고 있는지를 보여주는 증거입니다. 또한 영국 친구들을 방문하기 위해 대륙에서 건너온 이들도, 우리의 마음에 그토록 깊이 자리 잡고 우리 영혼에 그토록 깊이 뿌리내린 바를 담아낼 이토록 아름다운 터전을 이 지부에서 발견하게 되어 진정으로 기뻐할 것입니다.",
+      "de": "[ 2 ] Unsere lieben Freunde in diesem Lande, die uns öfters besucht haben auf dem Kontinent, haben in der schönsten Weise ein inneres Band geknüpft zwischen unseren Freunden hier und denjenigen auf jener Seite. Das schöne Heim, in welchem wir heute versammelt sind, ist ein Beweis dafür, mit welchem tief innerlichen Empfinden unsere Freunde in diesem Lande sich mit uns vereinen, um für die Verbreitung der Anthroposophie zu arbeiten. Und diejenigen, welche vom Kontinent herübergekommen sind, um unsere englischen Freunde zu besuchen, werden sich wahrhaft freuen, in diesem Zweige einen so schönen Rahmen für dasjenige zu finden, was uns so sehr am Herzen liegt, was in unseren Seelen so tief wurzelt.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "인지학에 속하며, 인종이나 피부색 등의 모든 차이를 넘어 지상의 모든 인간이 그 안에서 하나 되어야 할 그 깊은 내적 일치의 감정을 가지고, 오늘 처음으로 여러분께 말씀드리며 진심으로 환영의 인사를 드립니다. 그리고 이처럼 큰 내적 열정을 품고 이 나라에서의 일을 맡아 준 친구들을 만났다는 것은 앞으로의 우리 작업을 위한 훌륭한 보증이 될 것입니다.",
+      "de": "[ 3 ] Mit jenem tiefen inneren Gefühl der Einheit, welches zur Anthroposophie gehört und in welchem alle menschlichen Wesen auf der Erde sich vereinigen sollten ohne Unterschied der Rasse, Farbe oder dergleichen, mit diesem Gefühl erlauben Sie mir, heute zum ersten Mal zu Ihnen zu sprechen und Sie aufs herzlichste zu begrüßen. Und es sollte eine gute Gewähr sein für unsere Arbeit in der Zukunft, daß wir Freunde gefunden haben, die mit so großem innerlichen Enthusiasmus die Arbeit hier in diesem Lande übernommen haben.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "오늘 우리가 논의하고자 하는 주제는 우리를 곧장 모든 차이를 초월하여 전 인류에게 속한 영역으로 이끌어 줍니다.",
+      "de": "[ 4 ] Das Thema, welches wir heute besprechen wollen, führt uns sogleich in ein Gebiet, welches der ganzen Menschheit angehört, abgesehen von allen Unterschieden.",
+      "en": "The theme we are to consider today leads at once into a sphere which belongs to all humanity, apart from distinctions."
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "먼저 우리는 인간의 노력 가운데 그 참된 모습으로는 어떤 인간의 언어로도 서술될 수 없고, 본래의 형태로는 오직 사고의 언어로만 표현될 수 있는 영역에 대해 말씀드려야 합니다. 그것이 바로 오컬트 과학의 영역입니다.",
+      "de": "[ 5 ] Zunächst haben wir von dem Gebiet des menschlichen Strebens zu sprechen, welches in seiner wahren Gestalt in keiner menschlichen Sprache beschrieben werden kann, sondern in seiner ursprünglichen Form nur in der Sprache des Gedankens: das ist das Gebiet der okkulten Wissenschaft.",
+      "en": "We are to speak, in the first place, of that realm of man's aspiration which in its true, original form can be described in no human language but only in the language of thought—I refer to the realm of occult science."
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "인간은 자신의 인간적 능력을 통해 오컬트 인식을 추구하며 또한 그것을 획득할 수 있습니다. 그러나 오컬트 인식은 단지 인간의 영혼 안에서만 지니는 의미보다 세계 전체에 대해 훨씬 더 큰 의미를 지닙니다. 우리를 둘러싼 세계에서 우리는 다양한 현상과 계시가 표현되는 여러 가지 물질과 질료를 구별할 수 있습니다. 인간의 언어로는 거의 표현할 수 없는 저 근원적 원리 속에 지상의 모든 피조물과 만물, 그리고 모든 세계가 뿌리를 두고 있습니다. 그러나 물질계에서는 이 첫 번째 원리의 개별적 분화들이 흙, 물, 공기, 불, 에테르 등의 물질로 표현됩니다.",
+      "de": "[ 6 ] Durch seine menschlichen Fähigkeiten strebt der Mensch nach okkulter Erkenntnis und kann sie auch erlangen. Aber okkulte Erkenntnis hat eine größere Bedeutung für die Welt als die, welche sie nur innerhalb der menschlichen Seele hat. In der Welt, die uns umgibt, können wir verschiedene Substanzen und Stoffe unterscheiden, durch die ihre verschiedenen Phänomene und Offenbarungen ausgedrückt werden. In jenem Urprinzip, welches kaum ausgedrückt werden kann in menschlicher Sprache, wurzeln alle Kreaturen und alle Dinge der Erde und alle Welten. Aber in der physischen Welt drücken sich die einzelnen Differenzierungen dieses ersten Prinzips aus in den Substanzen der Erde, des Wassers, der Luft, des Feuers, des Äthers und so weiter.",
+      "en": "Through his human faculties man strives for occult knowledge and may also acquire it, but occult knowledge has a greater significance for the world than it has merely within the human soul. In the world around us we can distinguish different substances and materials through which its various phenomena and manifestations are given expression. In the Primal Principle, the essential nature of which can hardly be expressed in words of human language, all creatures, all things of the earth and all worlds are rooted. But the individual differentiations of this Primal Principle come to expression in the physical world in the substances of earth, of water, of air, of fire, of ether, and so forth."
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "인간의 노력이 여전히 닿을 수 있는 가장 미세한 물질 가운데 하나를 아카샤라고 부릅니다. 그리고 아카샤 물질 속에서 나타나는 존재들과 현상들의 계시는 인간이 접근할 수 있는 모든 것 가운데 가장 미세합니다. 인간이 오컬트 인식을 통해 얻은 것은 단지 그의 영혼 안에만 머무는 것이 아니라, 세계의 아카샤 물질 속에도 각인됩니다. 우리가 오컬트 과학의 사유 하나를 우리 영혼 안에서 생생하게 일깨울 때, 그것은 즉시 아카샤 물질 속에 새겨집니다. 그리고 이러한 각인이 아카샤 물질 속에 이루어지는 것은 세계의 보편적 진화를 위해 매우 중요합니다. 왜냐하면 인류가 만들어 낼 수 있고 우리가 오컬트 과학이라고 부르는 이 각인은 온 세계의 다른 어떤 존재도 아닌 오직 인간만이 아카샤 물질 속에 새겨 넣을 수 있기 때문입니다.",
+      "de": "[ 7 ] Eine der subtilsten Substanzen, die dem menschlichen Streben noch zugänglich ist, wird Akasha genannt. Und die Offenbarungen von Wesenheiten und Phänomenen in der Akasha-Substanz sind die subtilsten von allen, die dem Menschen zugänglich sind. Das, was der Mensch sich erwirbt in okkulter Erkenntnis, wohnt nicht nur in seiner Seele, sondern es wird auch eingeprägt in die Akasha-Substanz der Welt. Wenn wir einen Gedanken der okkulten Wissenschaft lebendig in unserer Seele machen, wird er sofort in die Akasha-Substanz eingeschrieben, und es ist von Bedeutung für die allgemeine Entwickelung der Welt, daß solche Einprägungen in die Akasha-Substanz gemacht werden, denn diese Einprägungen, die gemacht werden können von der Menschheit und welche wir beschreiben als okkulte Wissenschaft, können von keiner anderen Wesenheit in der ganzen Welt in die Akasha-Substanz eingeschrieben werden als nur vom Menschen.",
+      "en": "One of the finest, most highly attenuated substances within the reach of human faculties is called Akasha . The manifestations of beings and of phenomena in the Akasha are the most delicate and ethereal of any that are accessible to man. What a man acquires in the way of occult knowledge lives not only in his soul but is inscribed into the Akasha-substance of the world. When we make a thought of occult science come alive in our souls, it is at once inscribed into the Akasha-substance and this is of significance for the general evolution of the world. For no being in the whole world other than man is able to make in the Akasha-substance the inscriptions that can be called by the name of Occult Science."
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "우리가 아카샤 물질의 한 가지 특징을 주목하는 것이 중요합니다. 그것은 곧 인간이 죽음과 새로운 탄생 사이의 기간에 정신계에서 아카샤 물질 속에 살아간다는 점입니다. 이는 마치 우리가 여기 지상에서 대기 속에 살아가는 것과 똑같습니다.",
+      "de": "[ 8 ] Es ist wichtig für uns, daß wir ein Charakteristikum der AkashaSubstanz beachten, nämlich, daß der Mensch zwischen Tod und neuer Geburt in der geistigen Welt in der Akasha-Substanz lebt, genauso wie wir zum Beispiel hier auf der Erde innerhalb der Atmosphäre leben.",
+      "en": "It is important to bear in mind one characteristic feature of the Akasha-substance, namely that in the spiritual world between death and a new birth, man lives in this substance, just as here on the earth he lives in the atmosphere."
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "만약 어떤 영시자가 자신에게 주어진 수단을 통해 죽음과 새로운 탄생 사이에 살아가는 인간의 영혼들과 관계를 맺게 된다면, 그는 다음과 같은 사실을 관찰할 수 있을 것입니다. 현재의 진화 주기에서 여기 지상에 살면서—예전에는 달랐습니다—정신과학의 사유와 이념을 자신 안에서 결코 일깨우지 못하는 사람은, 비록 곁에 있더라도 죽음과 새로운 탄생 사이에 살아가는 인간 영혼에게 관찰되거나 보이지 않습니다. 반면 여기 지상에 사는 사람이 정신과학의 사유나 이념을 자신 안에서 생생하게 일깨워 그것이 아카샤 물질 속에 새겨지게 되면, 그는 죽음과 새로운 탄생 사이에 살아가는 다른 영혼들에게 보이게 됩니다. 영시의 재능을 위해 인내하며 준비해 온 영시자가 죽음의 문을 통과한 영혼들과 관계를 맺을 때, 그는 깊이 마음을 울리는 인상을 받을 수 있습니다. 그러한 사례 하나를 정확히 말씀드리겠습니다.",
+      "de": "[ 9 ] Wenn ein Seher mit den Mitteln, die ihm zur Verfügung stehen, in Beziehung treten sollte mit menschlichen Seelen, die zwischen Tod und neuer Geburt leben, so würde er folgendes bemerken können. Ein Mensch, der in dem gegenwärtigen Entwickelungszyklus hier auf Erden — früher war dies anders — nie in der Lage ist, geisteswissenschaftliche Gedanken und Ideen in sich rege zu machen, ein solcher kann nicht beobachtet oder gesehen werden, wenn er auch zugegen ist, von einer menschlichen Seele, die zwischen Tod und neuer Geburt lebt. Wenn ein Mensch, der hier auf der Erde lebt, einen geisteswissenschaftlichen Gedanken, eine Idee in sich rege macht, so daß sie in die Akasha-Substanz eingeschrieben werden können, dann wird er sichtbar den anderen Seelen, die zwischen Tod und neuer Geburt leben. Ein Seher, der sich in Geduld vorbereitet hat für die Gabe des Sehertums, kann, wenn er in Beziehung tritt zu Seelen, die durch die Pforte des Todes gegangen sind, tief erschütternde Eindrücke bekommen. Ich will Ihnen ein genaues Beispiel geben von einem solchen Fall.",
+      "en": "If a seer, using the means at his disposal, were to come into contact with human souls living between death and rebirth he would be able to observe the following. — In the present cycle of evolution—formerly it was different—a man who here on the earth is never able to kindle to life within him thoughts and ideas belonging to Spiritual Science, cannot be seen, even when he is actually present, by a soul living between death and a new birth. But when a man living on the earth causes a thought or an idea from the domain of Spiritual Science to quicken within him so that it can be inscribed into the Akasha-substance, he becomes visible to the souls who are living between death and rebirth. Profoundly shattering impressions may come to a seer who has prepared himself patiently for clairvoyant vision when he enters into relation with souls who have passed through the gate of death. I will give you an actual example."
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "한 영시자가 죽음의 문을 통과한 어느 남자를 만났습니다. 그는 자신이 매우 사랑하던 아내와 그에 못지않게 사랑하던 아이들을 지상에 남겨 두고 떠났습니다. 이 남자와 그의 가족은 다정하고 선량한 사람들이었지만, 영혼 속에 정신적 인식을 받아들이려는 성향은 없었고, 오늘날에도 여전히 일부 영혼들이 정신계와 연결되어 있다고 느끼게 해 주는 전통적인 종교적 전승을 넘어서지 못했습니다.",
+      "de": "[ 10 ] Ein Seher fand einen Mann, der durch die Pforte des Todes gegangen war und der seine Frau, die er sehr liebte, und seine Kinder, die er nicht minder liebte, zurückgelassen hatte. Dieser Mann und seine Familie waren liebe, gute Leute, aber sie hatten keine Neigung, geistige Erkenntnisse in ihre Seele aufzunehmen, und sie waren nicht über die religiösen Überlieferungen hinausgewachsen, durch welche gewisse Seelen sich heute noch verbunden fühlen mit der geistigen Welt.",
+      "en": "A seer found a man who had passed through the gate of death, leaving behind him his wife and children whom he dearly loved. This man and his family were kindly, good-hearted people but had no inclination whatever for spiritual knowledge; they had not outgrown the religious traditions through which certain souls today still feel connected with the spiritual world."
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "죽음의 문을 통과하고 얼마의 시간이 지난 뒤, 이 남자는 혼잣말로 이렇게 말했습니다. ‘나는 내 삶의 햇살이었던 사랑하는 아내와 아이들을 지상에 남겨 두고 왔는데, 나의 영적 시선으로는 그들에게 닿을 수가 없구나. 내게 남은 것은 지상에 있을 때 그들과 함께 보냈던 시간에 대한 기억뿐이구나.’",
+      "de": "[ 11 ] Und einige Zeit, nachdem er durch die Pforte des Todes gegangen war, sagte dieser Mann zu sich: Ich habe meine liebe Frau und Kinder auf der Erde zurückgelassen, die der Sonnenschein meines Lebens waren; mit meinem geistigen Schauen kann ich sie aber nicht erreichen. Ich habe nur die Erinnerung an die Zeit, die ich mit ihnen zusammen verbracht habe auf Erden.",
+      "en": "Some little time after he had passed through the gate of death, this man said to himself: ‘I have left behind on the earth my wife and children; they were the very sunshine of my life, but my spiritual sight cannot reach them. I have nothing but the remembrance of the time I spent together with them on the earth.’"
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "그러나 아직 지상에 남아 있는 영혼이 명료하고 힘찬 정신적 사유와 이념을 형성할 때에는 전혀 다른 모습이 나타납니다. 죽음과 새로운 탄생 사이에 살아가는 다른 영혼이 자신이 남겨 두고 온 이 영혼을 내려다볼 때, 그 영혼의 삶이 아카샤 물질 속에 새겨지기 때문에 현재의 시점에서도 그 영혼의 삶을 지켜볼 수 있습니다.",
+      "de": "[ 12 ] Ein ganz anderes Bild kann gesehen werden, wenn eine Seele, die noch auf Erden ist, sich klare, starke geistige Gedanken und Ideen bildet. Wenn eine andere Seele, die zwischen Tod und neuer Geburt lebt, hinunterschaut auf diese Seele, die sie zurückgelassen hat, kann sie deren Seelenleben verfolgen in der gegenwärtigen Zeit, weil dieses Seelenleben sich in die Akasha-Substanz einschreibt.",
+      "en": "An entirely different picture can be seen if a soul still on the earth forms strongly spiritual thoughts and ideas. In this case, when another soul, living between death and a new birth, looks down upon one he has left behind, he can follow his soul-life at the present time because it is inscribing itself into the Akasha-substance."
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "여기서 우리는 인지학의 가르침이 이른바 산 자와 이른바 죽은 자 사이의 간극을 어떻게 없애 줄 것인지를 보여주는 지점에 닿게 됩니다. 그리고 이미 오늘날에도 정신적인 것에 대한 이해를 지닌 사람들이 이른바 죽은 자들에게 생각 속에서 정신과학의 진리를 읽어 줌으로써 그들에게 큰 축복이 될 수 있음을 우리는 알 수 있습니다. 우리가 소리 내어 읽든 마음속으로 읽든 정신과학의 이념과 개념을 생각으로 따라가면서, 동시에 죽음의 문을 통과한 한 사람 또는 여러 사람이 우리가 읽는 동안 우리 앞에 앉아 있다고 느낀다면, 그러한 사유들이 아카샤 물질 속에 새겨지기 때문에 이 낭독은 그들에게 매우 실재적인 것이 됩니다. 그리고 이 낭독은 지상에 살던 시절에 정신과학을 공부했던 죽음 너머의 이들에게뿐만 아니라, 여기에 살 때에는 정신과학과 아무런 관련도 맺고 싶어 하지 않았던 이들에게도 가장 큰 도움이 될 수 있습니다.",
+      "de": "[ 13 ] Hier berühren wir einen Punkt, der uns zeigt, wie die anthroposophische Lehre die Kluft abschaffen wird zwischen den sogenannten Lebenden und den sogenannten Toten. Und schon in der gegenwärtigen Zeit können wir sehen, wie Menschen, die ein Verständnis haben für das Geistige, von großem Segen sein können für die sogenannten Toten dadurch, daß sie ihnen in Gedanken die Wahrheiten der Geisteswissenschaft vorlesen. Wenn wir folgen in Gedanken, entweder laut oder uns selbst vorlesend, den Ideen und Begriffen der Geisteswissenschaft und zu gleicher Zeit empfinden, daß einer oder mehrere, die durch die Pforte des Todes gegangen sind, vor uns sitzen, während wir lesen, dann wird dieses Lesen — weil solche Gedanken in die Akasha-Substanz eingeschrieben werden — etwas sehr Reales für sie werden. Und dieses Lesen kann nicht nur denjenigen jenseits des Todes von größtem Nutzen sein, die, während sie auf Erden waren, sich mit dem Studium der Geisteswissenschaft beschäftigten, sondern auch denjenigen, die, während sie hier waren, nichts damit zu tun haben wollten.",
+      "en": "This is an indication of how anthroposophical teaching will bridge the gulf between the so-called living and the so-called dead; and already now we can see how human beings who have some understanding of the spiritual may be a blessing to the so-called dead by reading to them in thought the truths of Spiritual Science. If, either reading aloud or to ourselves, we follow in thought the ideas and concepts of Spiritual Science, at the same time feeling that one or more who have passed through death are there in front of us while we read, then this reading becomes very real to them, because such thoughts are inscribed into the Akasha-substance. Such reading may be of the greatest service, not only to those on the other side of death who while they were on earth concerned themselves with Spiritual Science, but also to those who during their earthly life would have nothing to do with it."
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "여기서 이런 질문이 제기될 수 있습니다. ‘죽은 자들은 이미 정신계에서 계속 살아가고 있는데, 굳이 그런 낭독이 필요할까요?’ 죽음의 문만 통과하면 지상에서는 정신과학을 통해 큰 노력을 기울여야만 도달할 수 있는 모든 것을 저절로 알게 된다고 믿는 사람들이 많습니다. 그런 사람들은 죽기만 하면 정신계에 있게 되므로 사후에 모든 오컬트 지식을 저절로 얻을 수 있다고 생각합니다. 하지만 이는 사실이 아닙니다.",
+      "de": "[ 14 ] Nun könnte die Frage gestellt werden: Da doch die Toten fortleben in der geistigen Welt, brauchen sie denn ein solches Vorlesen? Es gibt viele, die glauben, daß man nur durch die Pforte des Todes zu gehen braucht, um alles das zu erfahren, was auf der Erde nur mit großer Mühe durch Geisteswissenschaft erreicht werden kann. Solche Menschen glauben auch, daß jemand nur zu sterben braucht, um sich nach dem Tode das ganze okkulte Wissen erwerben zu können, weil er dann in der geistigen Welt sein wird. Aber dies ist nicht der Fall.",
+      "en": "The question may be asked: As the dead are living in the spiritual world, do they need such reading of Spiritual Science by those on the earth? There are many who believe that it is only necessary to have passed through the gate of death in order to experience everything that can be attained only by dint of great effort on the earth, through Spiritual Science. Such people also believe that after death a man will be able to acquire all occult knowledge, because he will then be in the spiritual world. This, however, is not the case."
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "여기 지상에 인간 외의 다른 존재들, 예컨대 동물들이 있어서 인간이 감각으로 보는 모든 것을 똑같이 보면서도 그것에 대한 이념과 개념을 형성할 수 없는 것과 마찬가지로, 초감각적 세계에 살아가는 영혼들도 더 높은 정신계의 존재들과 사실들을 보기는 하지만, 여기 지상의 인간들이 그러한 개념과 이념을 아카샤 연대기에 새겨 넣지 않는다면 그것들에 대한 개념과 이념을 스스로 형성할 수 없습니다.",
+      "de": "[ 15 ] Genauso wie es hier auf der Erde andere Wesenheiten als die Menschen gibt, wie es zum Beispiel bei den Tieren der Fall ist, die alles sehen, was der Mensch durch seine Sinne sehen kann, während es ihnen nicht möglich ist, sich darüber Ideen und Begriffe zu bilden, so ist es mit den Seelen, die in den übersinnlichen Welten leben, die, obgleich sie die Wesenheiten und Tatsachen der höheren geistigen Welt sehen, sich keine Begriffe und Ideen darüber bilden können, wenn die Menschen hier auf Erden nicht solche Begriffe und Ideen in die Akasha-Chronik einschreiben.",
+      "en": "Just as here on the earth there live beings other than man, who perceive everything that man is able to perceive by means of his senses, whereas—as in the case of the animals—they are unable to form ideas or concepts of it, so it is with souls living in the super-sensible worlds. Although these souls see the beings and facts of the higher spiritual worlds, they can form no concepts or ideas of them if men here on the earth do not inscribe such concepts and ideas into the Akasha Chronicle."
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "지상에서 살아가는 인간 삶의 사명은 결코 무의미한 것이 아니라, 오히려 대단히 큰 의미를 지닙니다. 만약 인간의 영혼들이 결코 지상에 거주한 적이 없었다면, 정신계는 여전히 존재했겠지만 이 정신계에 대한 오컬트 지식은 존재하지 않았을 것입니다. 지구는 세계 진화의 과정 속에서, 지상의 인간처럼 조직되고 구성된 정신적 존재들을 통해 정신과학이 발전할 수 있는 지점에 도달했습니다. 그리고 정신과학을 통해 아카샤 물질 속에 기록된 것은 만약 지상에 정신과학이 존재하지 않았다면 결코 그 안에 담기지 못했을 것입니다.",
+      "de": "[ 16 ] Die Mission des menschlichen Lebens auf der Erde ist nicht ohne Bedeutung, sondern sie ist im Gegenteil von großer Bedeutung. Wenn menschliche Seelen nie auf der Erde gewohnt hätten, so würden doch die geistigen Welten da sein, aber es würde kein okkultes Wissen von diesen geistigen Welten geben. Die Erde hat im Laufe der Evolution der Welt einen Punkt erreicht, wo Geisteswissenschaft entwickelt werden kann durch geistige Wesenheiten, die so organisiert und konstituiert sind wie die Menschen auf der Erde. Und das, was durch Geisteswissenschaft eingetragen worden ist in die Akasha-Substanz, wäre nie darin gewesen, wenn es nicht Geisteswissenschaft auf der Erde gegeben hätte.",
+      "en": "This mission of human life upon earth is by no means without purpose; on the contrary it has very deep meaning and purpose. If human souls had never lived on the earth, the spiritual worlds would still be in existence but there would be no occult knowledge of these spiritual worlds. In the course of world-evolution the earth has reached a point at which spiritual knowledge can be developed by spiritual beings organised and constituted as men are on the earth. What has been inscribed into the Akasha-substance through Spiritual Science would never have been there if this science had not existed on the earth."
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "누구든 지상에서의 자신의 영혼 삶을 살펴보려 한다면, 먼저 우리 현시대에 자신이 인식을 획득하기 위한 활동을 정신과학을 얻는 데가 아니라 다른 목적들을 위해 사용해 왔음을 발견하게 될 것입니다. 이러한 인간의 학습 능력은 감각과 인간의 뇌에 묶인 오성을 통해 불러일으켜진 인식을 획득하는 데 사용되어 왔습니다. 그리하여 우리에게는 두 종류의 인간 인식이 존재합니다. 한 종류는 감각을 통해 얻어지는 경험에만 속하며 그것을 인식으로 전환하기 위해 오성이라는 기관을 필요로 하는 것이고, 다른 한 종류는 정신과학입니다. 감각계에만 속하는 인식이 하나의 흐름을 이루고, 인간이 정신과학을 통해 아카샤 연대기에 새겨 넣는 것이 다른 하나의 흐름을 이룹니다. 왜냐하면 정신과학은 아카샤 연대기 속에 영원히 새겨져 남는 이념과 개념을 형성하기 때문입니다.",
+      "de": "[ 17 ] Wenn jemand versucht, sein Seelenleben auf der Erde zu prüfen, so wird er zunächst entdecken, daß er während unseres jetzigen Zeitalters seine Tätigkeiten für das Erwerben von Erkenntnis für andere Zwecke verwendet hat als für das Erwerben von Geisteswissenschaft. Diese menschlichen Fähigkeiten des Lernens sind dazu verwendet worden, um Erkenntnisse zu erwerben, die ins Leben gerufen worden sind durch die Sinne und durch den Verstand, der an das menschliche Gehirn gebunden ist. So haben wir menschliche Erkenntnis von zweierlei Art: die eine Art gehört nur zu der Erfahrung, die durch die Sinne erworben wird, die das Organ des Verstandes braucht, um sie in Erkenntnis umzuwandeln, die andere Art ist die Geisteswissenschaft. Die Erkenntnis, die der Sinnenwelt allein angehört, bildet die eine Strömung, die andere besteht aus dem, was die Menschen durch die Geisteswissenschaft in die Akasha-Chronik einschreiben. Denn die Geisteswissenschaft bildet Ideen und Begriffe aus, die dann ewig in der Akasha-Chronik eingeschrieben bleiben.",
+      "en": "If a man tries to put the life of his soul on the earth to the test, he will discover in the first place that during our present age he has applied his faculties for the acquisition of knowledge to aims other than the attainment of spiritual knowledge. These faculties have been used for the acquisition of data of knowledge produced by means of the senses and through the intellect that is bound to the brain. Thus human knowledge is of two kinds: the one pertains only to experience acquired by means of the senses, which needs the organ of the intellect in order to transform it into knowledge; the other kind is Spiritual Science. The knowledge that belongs only to the sense-world forms the one stream; the other consists of what men inscribe through Spiritual Science into the Akasha Chronicle. For Spiritual Science develops ideas and concepts which are then inscribed forever in the Akasha Chronicle."
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "감각을 통한 경험, 기술적인 것, 인류의 상업적·산업적 삶에 속하는 모든 지식과 인식은 아카샤 물질 속에 새겨질 때, 아카샤 물질이 이 이념과 개념의 집합체를 다시 밀어내도록 작용합니다. 다시 말해 그것들은 지워져 버립니다. 방금 언급한 사실들을 영시자의 눈으로 바라보면, 아카샤 물질 속에서 인간의 오컬트 과학을 통해 그 안에 새겨져 영원히 남는 각인들과, 감각의 결과에 바탕을 두고 있어 일시적일 뿐인 각인들 사이에 하나의 투쟁이 벌어지고 있음을 관찰할 수 있습니다. 이 투쟁은 인간이 처음으로 인간으로서 지구에 거주하기 시작했을 때—즉 아득한 레무리아 시대에—이미 높은 정신적 존재들에 의해 정신과학을 획득하도록 예정되어 있었다는 사실에서 비롯됩니다.",
+      "de": "[ 18 ] Alles Wissen, alle Erkenntnis, die zu den Erfahrungen durch die Sinne gehören, zu den technischen Dingen, zu dem geschäftlichen und industriellen Leben der Menschheit, wirkt so, wenn es in die AkashaSubstanz eingeschrieben wird, daß die Akasha-Substanz dieses Konglomerat von Ideen und Begriffen wieder ausstößt, mit anderen Worten, sie werden ausgelöscht. Wenn man die eben erwähnten Tatsachen mit den Augen eines Sehers betrachtet, so kann man beobachten, daß ein Streit stattfindet in der Akasha-Substanz zwischen den Eindrücken, die durch menschliche okkulte Wissenschaft da hinein gemacht werden und die ewig sind, und zwischen denjenigen, die auf Sinnesergebnissen beruhen, die nur vorübergehend sind. Dieser Streit entsteht aus dem Umstand, daß der Mensch, als er zuerst anfing die Erde zu bewohnen als Mensch — das heißt in der uralten lemurischen Epoche —, schon damals durch hohe geistige Wesenheiten dazu bestimmt war, Geisteswissenschaft zu erwerben.",
+      "en": "All science, all knowledge pertaining to experiences acquired through the senses, to technical things, to the commercial and industrial life of mankind, when inscribed in the Akasha-substance has this effect: the Akasha-substance discards it, thrusts it away, and the medley of ideas and concepts is obliterated. If these facts are perceived with the eyes of a seer, a conflict may be observed in the Akasha-substance between the impressions made by the occult knowledge acquired by man—impressions which are eternal—and those made by thoughts based upon the senses, which are only transitory. This conflict arises from the fact that when man first began to inhabit the earth as man (that is to say, in the ancient epoch of Lemuria), he was already then destined by sublime spiritual Beings to acquire Spiritual Science."
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "그러나 우리가 루치퍼적 영향이라고 부르는 것, 곧 루치퍼적 존재들의 개입을 통해 인간은 원래 오컬트 이념과 개념을 획득하는 데에만 사용했을 자신의 사고력과 다른 영혼의 힘들을 오직 물질계에만 속하는 것들을 연구하는 방향으로 돌려놓았습니다.",
+      "de": "[ 19 ] Aber durch das, was wir den luziferischen Einfluß nennen, durch das Eingreifen von luziferischen Wesenheiten, lenkte der Mensch seine Gedankenkraft und andere Seelenkräfte, die er sonst nur auf das Erwerben von okkulten Ideen und Begriffen verwendet haben würde, ab auf das Studium solcher Dinge, die nur der physischen Welt angehören.",
+      "en": "But through what we call the Luciferic influence, through the encroachment of Luciferic beings, man diverted his power of thought and other powers of soul which he would otherwise have used for the acquisition of occult knowledge only, to the study of things belonging exclusively to the physical world."
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "오늘날 많은 사람들은 일반 과학은 모든 이에게 열려 있는 반면, 정신과학은 오직 정신계를 들여다볼 수 있는 사람들에게만 가까이 다가갈 수 있다고 말합니다.",
+      "de": "[ 20 ] Es gibt jetzt viele Menschen, die sagen, während die gewöhnliche Wissenschaft allen offen sei, so könne doch Geisteswissenschaft nur denen nahegebracht werden, die in die geistigen Welten schauen können.",
+      "en": "There are many who say that whereas ordinary science is accessible to everybody, spiritual or occult science can be made intelligible only to those who are able to see into the spiritual worlds."
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "여기에는 근본적인 오류가 있습니다. 왜냐하면 모든 인간은 영시자가 되기 전에도 이미 자신의 영혼 깊은 곳에 정신과학의 진리를 인식할 수 있는 능력과 힘을 지니고 있기 때문입니다. 오컬트 진리가 오직 영시자에 의해서만 발견될 수 있다는 것은 사실입니다. 그러나 일단 발견되어 인간 이성의 평범하고 정상적인 언어로 표현되고 나면, 그러한 이해를 가로막는 장애물을 자기 내면에서 치우고자 하는 모든 인간 영혼은 그것을 이해할 수 있습니다.",
+      "de": "[ 21 ] Darin liegt ein Grundirrtum, denn innerhalb der Tiefen seiner eigenen Seele besitzt jeder Mensch die Fähigkeit und die Kraft, sogar ehe er ein Seher wird, die Wahrheiten der Geisteswissenschaft zu erkennen. Es ist wahr, daß okkulte Wahrheiten nur von dem Seher entdeckt werden können; aber wenn sie einmal entdeckt und in der gewöhnlichen normalen Sprache der menschlichen Vernunft ausgedrückt worden sind, so können sie von jeder menschlichen Seele verstanden werden, welche die Hindernisse für ein solches Verständnis aus ihrem Innern wegräumen will.",
+      "en": "This is a fundamental error, for in the depths of his own soul every man is capable, even before he becomes a seer, of recognising the truths of Spiritual Science. Admittedly, occult truths can be discovered only by the seer, but when they have been discovered, and expressed in the normal language of human reason, they can be intelligible to every human soul who has the will to remove the obstacles to such understanding that exist within himself."
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "루치퍼적 임펄스의 결과로, 지구 진화의 후기 단계에서 우리가 아리만이라고 부르는 또 다른 존재가 인간의 영혼에 영향력을 행사할 수 있게 되었습니다. 그리고 정신과학에 대한 이해의 가능성이 영혼 안의 아리만적 영향에 의해 억눌려 있을 때에만, 정신과학에 대한 이해는 도달할 수 없는 것으로 남게 됩니다. 만약 우리가 아리만이라고 부르는 존재가 모든 인간의 영혼 안에서 작용하지 않는다면, 즉 우리 영혼이 그의 영향에서 벗어나 있다면, 정신과학의 이념이나 사유가 입 밖으로 나오기만 해도 인간 영혼은 이 진리에 대한 자신의 잠재의식적 관계를 통해 가장 깊은 내면에서 다음과 같이 느낄 것입니다. ‘이 이념, 이 정신과학의 언명은 참되다.’ 모든 인간의 영혼 안에는 일상적 의식이 이해하고 스스로 설명할 수 있는 삶이 있는가 하면, 바다 깊은 곳에 묻혀 있다가 때때로만 빛으로 드러나는 잠재의식적 영혼의 삶도 있습니다. 영혼의 깊은 곳에 속하는 것으로는 예컨대 모든 인간 안에 존재하는 저 두려움, 곧 순수하게 정신적인 것에 대한 두려움이 있습니다. 이 두려움은 아리만의 영향의 결과이며, 아리만이 인류의 영혼에 대해 권력을 얻지 않았더라면 존재하지 않았을 것입니다. 인간이 대체로 이러한 두려움을 의식하지 못하는 이유는, 그것이 영혼의 가장 깊은 밑바닥에서 작용하며 일상적 의식으로 파악하는 영역에서는 아무런 역할도 하지 않기 때문입니다.",
+      "de": "[ 22 ] Als Resultat der luziferischen Impulse wurde es später in der Entwickelung der Erde einer anderen Wesenheit, die wir Ahriman nennen, möglich, Einflüsse über die Seelen der Menschen zu gewinnen. Und nur dann, wenn die Möglichkeit des Verständnisses für die Geisteswissenschaft durch ahrimanische Einflüsse in der Seele zurückgehalten wird, bleibt dieses Verständnis für die Geisteswissenschaft unerreichbar. Wenn die Wesenheit, die wir Ahriman nennen, nicht in jeder menschlichen Seele arbeitete, wenn unsere Seelen ohne seinen Einfluß wären, dann brauchte eine Idee oder ein Gedanke der Geisteswissenschaft nur ausgesprochen zu werden und eine menschliche Seele würde durch ihr unterbewußtes Verhältnis zu dieser Wahrheit in ihrem innersten Wesen folgendes fühlen: Diese Idee, die Behauptung der Geisteswissenschaft ist wahr. — In jeder menschlichen Seele gibt es ein Leben, welches das alltägliche Bewußtsein versteht und worüber es. sich Rechenschaft geben kann, und ein unterbewußtes Seelenleben, das begraben liegt wie in den Tiefen des Ozeans und das nur von Zeit zu Zeit ans Licht gebracht wird. Zu den Tiefen der Seele gehört zum Beispiel jene Furcht, die in jedem Menschen vorhanden ist: die Furcht vor dem rein Geistigen. Diese Furcht ist das Resultat von Ahrimans Einfluß und würde nicht existieren, hätte Ahriman nicht Macht erlangt über die Seelen der Menschheit. Der Grund, warum der Mensch sich einer solchen Furcht meist nicht bewußt ist, liegt darin, daß diese in den tiefsten Untergründen der Seele arbeitet und keine Rolle spielt in dem, worüber er sich mit seinem alltäglichen Bewußtsein Rechenschaft geben kann.",
+      "en": "As a result of the Luciferic impulses it became possible at a later period in the evolution of the earth for another Being whom we call Ahriman, to acquire influence over the souls of men. And only when the possibility of understanding Spiritual Science is held back through Ahrimanic influence in the soul does that understanding remain unattainable. If the Being we call Ahriman did not work in every human soul, if our souls were free from his influence, then an idea or thought belonging to Spiritual Science would need only to be spoken and the soul, through its subconscious relationship to this truth, would feel: This idea, this statement of Spiritual Science, is true. In every human soul there is a life which the everyday consciousness understands and can account for, and a subconscious soul-life which lies submerged as if in the depths of an ocean and only from time to time is brought to light. In the depths of the soul there lies, for example, the fear that is present in every human being—the fear of the spiritual. This fear is the outcome of Ahriman's influence and would not exist if Ahriman had not gained power over the souls of men. The reason why a man is usually unconscious of such fear is that it works in the deepest foundations of his soul and plays no part in what he can account for with his everyday consciousness."
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "때때로 이 두려움은 한 사람의 일상적 의식의 문을 두드리지만, 그는 영혼 깊은 곳에서 자신을 불안하게 만드는 것이 무엇인지 알지 못합니다. 그러면 그는 마취 작용을 하는 무언가, 즉 자신이 알고 싶지 않은 그 두려움의 감정을 무디게 만들어 줄 무언가를 찾게 됩니다. 그는 이 마취제를 유물론적 사유와 이론과 이념 속에서 찾아냅니다. 유물론적 이론들은 사람들이 그렇게 믿기 쉽듯 논리적 근거에서 발명되는 것이 아니라, 아리만이 영혼에 미친 영향의 결과인 정신적인 것에 대한 두려움에서 고안되는 것입니다. 그러므로 영적 진리를 직접 이해하기 위한 예비 조건은 자연과학에 대한 지식이라기보다는 도덕적 용기, 곧 내적인 정신적 용기라는 덕목으로 영혼을 교육하는 것입니다. 따라서 우리는 오컬트 지식은 영시자에 의해 탐구되어야 하지만, 어떤 인간 영혼이든 자신이 지닌 모든 도덕적 용기를 내면에서 자유롭게 일깨워 아리만으로부터 비롯된 장애물들을 제거하고자 하기만 한다면 누구나 그것을 이해할 수 있다고 말할 수 있습니다.",
+      "de": "[ 23 ] Zuweilen klopft diese Furcht an die Tür des gewöhnlichen Bewußtseins eines Menschen, ohne daß er weiß, was es ist, das ihn aus der Tiefe seiner Seele heraus beunruhigt, und dann sucht er etwas, das betäubend wirkt, das sein Gefühl der Furcht, von dem er nichts wissen will, abstumpfen soll. Dieses Betäubungsmittel findet er in den materialistischen Gedanken, Theorien und Ideen. Materialistische Theorien werden nicht aus logischen Gründen erfunden, obgleich man glauben könnte, daß das der Fall wäre, sondern sie werden ausgedacht aus einer Furcht vor dem Geistigen, die das Resultat von Ahrimans Einfluß auf die Seele ist. Deshalb ist die vorbereitende Bedingung für das unmittelbare Verständnis der spirituellen Wahrheiten viel weniger eine Kenntnis der physischen Wissenschaft als eine Erziehung der Seele in der Tugend des moralischen Mutes, des innerlichen geistigen Mutes. Und deshalb können wir sagen, daß das okkulte Wissen von dem Seher erforscht werden muß, aber es kann dann von jeder menschlichen Seele verstanden werden, wenn diese Seele nur den ganzen moralischen Mut, den sie besitzt, in sich frei machen will, so daß sie die Hindernisse, die von Ahriman herrühren, beseitigen kann.",
+      "en": "Sometimes this fear knocks at the door of a man's ordinary consciousness without any knowledge on his part of what is inwardly disquieting him; and then he looks for something that will act as an opiate, that will deaden this feeling of fear. He finds this opiate in materialistic thoughts, theories and ideas. Materialistic theories are not devised on a logical basis, although it may be believed that this is the case; they are devised as the result of a dread of the spiritual, which is the consequence of Ahriman's influence upon the soul. Hence the preparatory condition for actual understanding of spiritual truths is much less a knowledge of physical science than an education of the soul in the virtue of moral courage, spiritual courage. Therefore we may say that occult science must be explored by the seer, but it can be understood by every human soul if this soul will only liberate within itself all the moral courage at its command and so frustrate the obstacles proceeding from Ahriman."
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "만약 누군가가 자기 영혼의 본래적인 도덕적 힘을 통해 오컬트 진리를 이해하고자 한다면, 그는 다음과 같은 시도를 해 볼 수 있습니다. 그는 미리 ‘나는 이것에 동의한다’거나 ‘나는 이것에 동의하지 않는다’라고 스스로 말하지 않고, 정신과학이 자신의 마음에 작용하도록 내버려 둘 수 있습니다. 영시자가 전해 준 정신과학의 이념과 개념들을 받아들여 그것이 자신의 마음에 작용하게 하는 것입니다. 그리고 그가 단순한 호기심에서가 아니라 내적 열정을 가지고 오컬트 지식을 받아들였다면, 그는 발밑에 땅이 없이 허공에 떠 있는 듯한 물리적 부유감, 마치 공중에 떠 있는 듯한 느낌과 비교할 수 있는 무언가를 경험하게 될 것입니다.",
+      "de": "[ 24 ] Sollte jemand den Wunsch haben, die okkulten Wahrheiten durch die ursprünglichen moralischen Kräfte seiner Seele zu verstehen, so kann er den folgenden Versuch machen. Er kann Geisteswissenschaft auf seinGemüt wirken lassen, ohne daß er sich vorher sagt: Ich stimme hiermit überein oder ich stimme nicht damit überein. — Er kann die geisteswissenschaftlichen Ideen und Begriffe, die von dem Seher gegeben worden sind, aufnehmen und sie auf sein Gemüt wirken lassen. Und wenn er dann das okkulte Wissen mit innerem Enthusiasmus und nicht aus bloßer Neugierde aufgenommen hat, so wird er etwas erfahren, was mit einem physischen Schweben ohne Boden unter den Füßen verglichen werden kann, mit einem Gefühl, als schwebte er in der Luft.",
+      "en": "Should anyone wish to understand occult truths through the original moral forces of his soul he may make the following attempt: he may allow Spiritual Science to work upon his soul without saying to himself, ‘I agree with this’, or, ‘I do not agree with it’. He may assimilate the ideas and concepts given by the seer and allow them to work upon his soul; and if he has absorbed the occult knowledge with inner enthusiasm and not as the result of mere curiosity, he will have an experience that may be compared with a feeling of soaring without physical ground under his feet, with a feeling as if he were hovering in the air."
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "이 시도는 정신적 삶에 대해 종교적이고 경건한 성향을 지닌 사람이 할 때와 유물론적으로 사고하는 데 익숙한 사람이 할 때 전혀 다른 효과를 낳습니다. 오컬트 지식은 없지만 정신계에 대한 성향과 감정이 종교적인 사람은 이 시도의 결과로 약간의 불안감을 느낄 수는 있으나, 정신계에 대한 끌림이 전혀 없는 유물론자보다는 훨씬 덜할 것입니다. 후자는 강한 두려움과 불안정하게 떠 있는 느낌을 체험하게 됩니다. 유물론자는 이 체험을 통해 오컬트 이념과 개념이 자신에게 두려움과 공포를 불러일으키는 방식으로 다가온다는 사실을 확신할 수 있습니다. 그리고 그러한 체험을 통해 유물론자는 자신이 아직 얼마나 두려움으로 가득 차 있는지를 깨닫고 스스로에게 이렇게 말할 수 있습니다. ‘이것은 내가 이 영역에 대한 두려움으로 가득 차 있을 뿐만 아니라, 두려워하는 것이 나의 근본 성향 중 하나임을 증명해 준다.’",
+      "de": "[ 25 ] Dieser Versuch wird eine völlig verschiedene Wirkung hervorrufen, je nachdem er von jemand mit religiösen, ehrfurchtsvollen Neigungen gegenüber dem geistigen Leben gemacht wird oder von jemand, der gewohnt ist, materialistisch zu denken. Jemand, der kein okkultes Wissen besitzt, dessen Neigungen und Gefühle jedoch der geistigen Welt gegenüber von religiöser Art sind, kann sich etwas unsicher fühlen als Resultat dieses Versuches, aber viel weniger als ein Materialist, der kein Gefühl der Anziehung zur geistigen Welt hat. Der letztere wird ein starkes Gefühl von Furcht, von unsicherem Schweben erleben. Der Materialist kann sich durch dieses Erlebnis überzeugen, daß okkulte Ideen und Begriffe ihn auf eine solche Weise berühren, daß sie Furcht und Schrecken hervorrufen. Und durch ein solches Erlebnis kann der Materialist erkennen, wie voll von Furcht er noch steckt, und kann zu sich sagen: Dieses beweist mir nicht nur, daß ich erfüllt bin von Furcht vor diesem Gebiet, sondern daß das Fürchten eine meiner Grundneigungen ist.",
+      "en": "This attempt will have a completely different effect according to whether it is carried out by a person with religious, reverential inclinations towards spiritual life, or by someone accustomed to materialistic thinking. One who has no actual occult knowledge, but whose inclinations and feelings with regard to the spiritual world have nevertheless a religious quality may feel somewhat insecure as the result of this attempt but very much less so than a materialist who has no feeling of attraction to the spiritual world. The latter will experience a strong feeling of fear, of insecurity. The materialist may convince himself through this experience that the effect of occult ideas and concepts upon him is that they give rise to dread and terror. And then he may say to himself: ‘This proves to me, not only that I am full of fear of this realm, but that fear is one of my intrinsic tendencies.’"
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "예를 들어 에른스트 헤켈이나 허버트 스펜서가 이 시도를 해 보았더라면, 그들은 오컬트 지식이 모순투성이거나 믿을 수 없는 것이 아니라, 자신들이 영혼의 가장 깊은 곳에서 두려움으로 가득 차 있다는 사실을 확신했을 것입니다. 그리고 그들은 정신적 가르침의 환상이라고 여기곤 했던 것에 대한 모든 의심과 불신을 곧 잊어버리고, 이 두려움을 극복하는 것이 대단히 중요하다는 점을 스스로 인정했을 것입니다. 일단 그렇게 고백하고 나면, 그들은 정신적 가르침의 환상에 대한 저항을 곧 포기했을 것입니다. 그들은 스스로에게 ‘나는 내 안의 도덕적 용기를 강화하려고 노력해야 한다’고 말했을 것이며, 아마도 자기 교육을 손수 시작했을 것입니다. 그리고 그들이 이 두려움을 극복하는 데 성공했더라면, ‘이제 우리가 더 강한 영혼이 되었으므로 정신과학의 진리에 대해 더 이상 의심하지 않는다’고 말했을 것입니다. 영혼 안의 도덕적 용기를 강화함으로써 얻는 이 체험은 곧 아리만에 대한 승리이며, 아리만의 영향은 에른스트 헤켈의 과학과 허버트 스펜서의 철학 속에서 찾아볼 수 있습니다. 영혼들에게 유물론적 방향을 취하도록 영감을 불어넣은 존재가 바로 아리만입니다.",
+      "de": "[ 26 ] Hätten zum Beispiel Ernst? Haeckel oder Herbert Spencer diesen Versuch gemacht, so hätten sie sich nicht allein davon überzeugt, daß okkultes Wissen nicht widerspruchsvoll sei und unmöglich geglaubt werden könne, sondern daß sie in den innersten Tiefen ihrer Seelen von Furcht erfüllt seien. Und sie würden gewissermaßen bald allen Zweifel und Unglauben gegenüber dem, was sie als Phantasien der geistigen Lehren zu betrachten pflegten, vergessen haben, und hätten sich eingestanden, daß es von großer Bedeutung sei, diese Furcht zu überwinden. Und hätten sie sich einmal dieses Bekenntnis gemacht, so hätten sie bald ihren Widerstand gegen die Phantasien der geistigen Lehren aufgegeben. Sie würden sich gesagt haben: Ich muß versuchen, den moralischen Mut in mir zu stärken. — Und dann hätten sie vielleicht ihre Selbsterziehung in die Hand genommen. Und wäre es ihnen gelungen, diese Furcht zu überwinden, so hätten sie gesagt: Jetzt, da wir stärkere Seelen geworden sind, haben wir keine Zweifel mehr an der Wahrheit der Geisteswissenschaft. — Dieses Erlebnis durch die Verstärkung des moralischen Mutes in der Seele ist ein Sieg über Ahriman, dessen Einfluß in der Wissenschaft Ernst Haeckels und in der Philosophie Herbert Spencers gesehen werden kann. Ahriman ist derjenige, der die Seelen inspiriert hat, eine materialistische Richtung einzuschlagen.",
+      "en": "If, for example, Ernst Haeckel or Herbert Spencer had made this attempt they would have convinced themselves not only that occult knowledge is not contradictory or impossible of belief but that in the inmost depths of their souls they were full of fear; and they would soon have forgotten all doubt and disbelief in what they had been wont to consider fantastic spiritual teachings and would have admitted to themselves that to overcome this fear was of very great significance. Having made this confession they would soon have abandoned their opposition to the spiritual teachings. They would have said to themselves: ‘I must endeavour to strengthen moral courage within myself.’ Then, perhaps, they would have taken their own self-training in hand and if they had succeeded in overcoming this fear would have said: ‘Now that we have become stronger souls we no longer have any doubts as to the truth of spiritual science.’ This experience, arising from the strengthening of moral courage within the soul, is a victory over Ahriman, whose influence can be perceived in the science of Ernst Haeckel and the philosophy of Herbert Spencer. It is Ahriman who has inspired souls to take a materialistic direction."
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "인류의 극히 일부만이라도 참된 인식의 결과로 방금 암시한 방식으로 자신의 도덕적 용기를 강화하기 위해 노력한다면, 이 모든 유물론적 이론들은 점차 세계에서 사라지게 될 것입니다.",
+      "de": "[ 27 ] Wenn nur ein kleiner Teil der Menschheit — als Resultat ihrer wahren Erkenntnis — in der Weise arbeiten wird, die eben angedeutet worden ist, um ihren moralischen Mut zu kräftigen, so werden alle diese materialistischen Theorien allmählich aus der Welt verschwinden.",
+      "en": "If only a small portion of mankind, as a result of genuine knowledge, will work in the way above indicated to strengthen their moral courage, these materialistic theories will gradually disappear from the world."
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "우리가 살펴본 바와 같이, 오컬트 지식은 아카샤 물질 속에 새겨져야 하므로 진화의 전 과정을 위해 필요합니다. 이것이 우리에게 어떤 의미를 지니는지는 지상에서의 인류 진화를 간략히 살펴봄으로써 보여줄 수 있습니다.",
+      "de": "[ 28 ] Wie wir gesehen haben, ist okkultes Wissen nötig für den ganzen Werdegang der Evolution, weil es in die Akasha-Substanz eingeschrieben werden muß. Von welcher Bedeutung dies für uns sein mag, kann durch eine kurze Skizze der Entwickelung der Menschheit auf Erden gezeigt werden.",
+      "en": "Occult knowledge is necessary for the whole process of evolution, as it is inscribed in the Akasha-substance. The importance of this can be evident from a brief outline of the evolution of humanity on the earth."
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "지상에서 인간의 진화는 한 문화기에서 다음 문화기로 단계적으로 나아갑니다. 이 연속적인 시기들 동안 인간의 영혼들은 개체로서 그 연속적인 지상의 문화들에 속한 몸에 거주합니다. 오늘 저녁 이곳에 모인 모든 영혼들도 이전 문화들에 속했던 몸에 육화한 바 있습니다. 각각의 영혼은 자신이 스스로 쌓아 올린 카르마에 따라 나아갑니다.",
+      "de": "[ 29 ] Die Entwickelung des Menschen auf der Erde schreitet stufenweise von einer Kulturperiode zu der anderen fort. Während dieser aufeinanderfolgenden Perioden bewohnen die menschlichen Seelen als Individualitäten Körper, die diesen aufeinanderfolgenden Kulturen der Erde angehören. Alle die Seelen, die heute abend hier versammelt sind, waren in Körpern inkarniert, die früheren Kulturen angehörten. Jede einzelne Seele schreitet fort, je nach dem Karma, das sie für sich aufgebaut hat.",
+      "en": "Man's evolution on earth advances in stages from one civilisation-epoch to another; during these successive epochs the souls of men dwell, as individualities, in bodies belonging to the several civilisations. All the souls here this evening were incarnated in bodies that belonged to earlier periods of culture. Each individual soul advances in accordance with the karma it has built up for itself."
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "카르마에 좌우되는 이 개별 영혼들의 진화 외에도, 우리는 한 시대에서 다음 시대로 인간의 몸 속에서 진보해 나가는 전체로서의 인류 진화를 인정해야 합니다. 그리스인의 몸, 이집트인, 칼데아인, 고대 페르시아인, 또는 아틀란티스인의 몸은 그 구조의 미세한 부분에서 현시대의 인간 몸과 전혀 달랐습니다.",
+      "de": "[ 30 ] Außer dieser Entwickelung der individuellen Seelen, die von ihrem Karma abhängt, müssen wir die Entwickelung der Menschheit als ein Ganzes anerkennen, die in menschlichen Körpern von Epoche zu Epoche fortschreitet. Ein griechischer Körper, ein ägyptischer, chaldäischer, urpersischer oder atlantischer Körper war in den feineren Teilen seines Baues ganz verschieden von einem menschlichen Körper des gegenwärtigen Zeitalters.",
+      "en": "As well as this evolution of individual souls which depends upon their karma, we must recognise the evolution of mankind as a whole which advances from epoch to epoch. A Grecian body, an Egyptian, Chaldean, ancient Persian or ancient Indian body was, in the finer parts of its structure, quite different from one of the present age."
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "우리는 한 육화에서 다음 육화로 이어지는 자아(Ich)와 아스트랄체의 내적 진보와, 한 인종에서 다른 인종으로, 한 민족에서 다른 민족으로, 한 시대에서 다른 시대로 이어지는 육체와 에테르체의 외적 진보 및 변화를 구별해야 합니다.",
+      "de": "[ 31 ] Wir müssen unterscheiden zwischen dem inneren Fortschritt des Ich und des Astralkörpers von Inkarnation zu Inkarnation und dem äußerlichen Fortschritt und der Veränderung in den physischen und ätherischen Körpern von einer Rasse zu der anderen, von einer Nation zu der anderen, von einem Zeitalter zu dem anderen.",
+      "en": "Distinction must be made between the inner progress of the ‘I’ and the astral body from incarnation to incarnation, and the outer progress and change in the physical and etheric bodies from one race to another, from one nation to another, from one epoch to another."
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "한 시대에서 다음 시대로 이어지는 외적 신체들, 곧 육체와 에테르체의 이 진보는 해부학과 생리학을 연구하는 이들에게는 눈에 띄지 않겠지만, 그럼에도 분명히 존재하며 오컬트 과학을 통해 인식될 수 있습니다. 그리하여 인류의 정상적인 진화 과정 속에서, 우리의 현생 이후 우리 영혼들이 미래의 육화에서 다시 지상에 나타날 때에는 인간의 육체가 다시금 전혀 달라져 있을 것입니다.",
+      "de": "[ 32 ] Dieser Fortschritt der äußeren Körper, der physischen und ätherischen, von einem Zeitalter zum anderen, würde denen, die Anatomie und Physiologie studieren, nicht bemerkbar sein, aber er ist trotzdem vorhanden und kann durch die okkulte Wissenschaft erkannt werden. Und so wird der menschliche physische Körper wieder ganz verschieden sein im Laufe der normalen Entwickelung der Menschheit, wenn nach unserem jetzigen Leben unsere Seelen in einer zukünftigen Verkörperung wieder auf der Erde erscheinen werden.",
+      "en": "This progress of the physical and the etheric bodies from one epoch to another would not be perceptible to those who study anatomy and physiology, but it happens, nevertheless, and can be recognised through occult science. The human physical body will be quite different when, in the normal course of evolution, our souls appear again on the earth in future incarnations."
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "현재의 인류 시대에는 외적 해부학자나 생리학자에게는 눈에 띄지 않는 섬세한 기관 하나가 준비되고 있습니다. 그럼에도 그것은 해부학적으로 존재합니다. 이 기관은 인간의 뇌 속, 언어 기관 근처에 자리 잡고 있습니다.",
+      "de": "[ 33 ] In der jetzigen Menschheitsperiode wird ein zartes Organ vorbereitet, das für den äußeren Anatomen und Physiologen nicht bemerkbar ist. Und doch existiert es anatomisch. Dieses Organ liegt im menschlichen Gehirn, in der Nähe des Sprachorgans.",
+      "en": "In the present epoch of human life a delicate organ is being developed in man. It is not perceptible to anatomists and physiologists, yet it exists as an anatomical structure. This rudimentary organ is situated in the brain, near the organ of speech."
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "뇌의 주름 속에서 이루어지는 이 기관의 발달은 개별 영혼들의 카르마의 결과가 아니라, 지상에서 전체로서의 인류 진화의 결과입니다. 그리고 미래에는 이 몸에 육화할 영혼들의 발달 정도가 어떠하든, 또 그 영혼들과 결부된 카르마와 전혀 무관하게 모든 인간이 이 기관을 지니게 될 것입니다.",
+      "de": "[ 34 ] Die Entwickelung dieses Organs in den Gehirnwindungen ist nicht das Ergebnis des Karma individueller Seelen, sondern sie ist ein Ergebnis der menschlichen Evolution als eines Ganzen auf der Erde, und in der Zukunft werden alle Menschen dieses Organ besitzen, ganz gleich was die Entwickelung der Seelen sein mag, die sich in diesem Körper inkarnieren werden, und ganz unabhängig von dem Karma, das mit diesen Seelen verbunden ist. '",
+      "en": "The development of this organ in the convolutions of the brain is not the result of the karma of individual souls but of human evolution as a whole on the earth; and in the future all men will possess it, no matter what the development of the souls incarnating in the bodies may be, and irrespective of the karma connected with these souls."
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "이 기관은 미래의 육화에서 현재 인지학에 적대적인 사람들에게도, 지금 인지학에 호의적인 사람들에게와 마찬가지로 갖추어질 것입니다. 이 기관은 미래에 특정한 영혼의 힘들을 위한 물리적 도구가 될 것입니다. 이는 마치 제3뇌회전에 있는 브로카 영역이 인간의 언어 능력을 위한 기관인 것과 똑같습니다.",
+      "de": "[ 35 ] Dieses Organ wird in einer zukünftigen Inkarnation von Menschen besessen werden, die gegenwärtig vielleicht der Anthroposophie feindlich sind, wie von denjenigen, die ihr jetzt sympathisch gegenüberstehen. Dieses Organ wird in der Zukunft das physische Instrument für gewisse Seelenkräfte sein, genauso wie zum Beispiel Brocas Organ in der dritten Gehirnwindung das Organ für die menschliche Fähigkeit der Sprache ist.",
+      "en": "In a future incarnation this organ will be possessed by human beings who at the present time may be opposed to Anthroposophy as well as by those who are now in sympathy with it. This organ will in future time be the physical means, the physical instrument, for the application of certain powers of the soul; just as, for example, Broca's organ in the third convolution of the brain is the organ of the human faculty of speech."
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "이 기관이 발달했을 때, 인류는 그것을 올바르게 사용할 수도 있고 그렇지 못할 수도 있습니다. 다음 육화에 들어섰을 때 현재의 육화를 진실하게 기억할 수 있는 가능성을 지금 준비하고 있는 이들은 그것을 올바르게 사용할 수 있을 것입니다. 왜냐하면 이 물리적 기관은 지금은 오직 더 높은 정신적 발달을 통해서만 도달할 수 있는 전생의 기억을 위한 물리적 수단이 될 것이기 때문입니다.",
+      "de": "[ 36 ] Wenn dieses Organ entwickelt ist, kann es von der Menschheit entweder richtig angewendet werden oder auch nicht. Diejenigen werden es richtig anwenden können, die jetzt die Möglichkeit vorbereiten, die jetzige Inkarnation wahrheitsgemäß in der Erinnerung zu haben, wenn sie in der nächsten sein werden. Denn dieses physische Organ wird das physische Mittel für die Erinnerung an eine frühere Inkarnation sein, was jetzt nur erreicht werden kann durch eine höhere geistige Entwickelung.",
+      "en": "When this new organ has developed it may either be used rightly by mankind, or it may not. Those people will be able to use it rightly who are now preparing the possibility of having in their next incarnation a true remembrance of the present one. For this physical organ will be the physical means for remembering an earlier incarnation—which in the case of by far the greater majority of people is possible now only through higher development, through Initiation."
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "현재로서는 대다수의 사람들에게 전생의 기억은 오직 더 높은 정신적 발달, 곧 입문을 통해서만 얻을 수 있습니다. 그러나 현시대에 오직 입문을 통해서만 얻을 수 있는 것이 나중에는 말하자면 인류 전체의 공동 자산이 됩니다. 오늘날 우리가 지닌 지식도 예전에는 오직 아틀란티스 입문자들만의 특별한 지식이었지만, 이제는 누구나 소유할 수 있습니다. 똑같은 방식으로 전생의 기억도 현재로서는 입문자들에게만 가능하지만, 미래에는 모든 인간의 영혼이 그것을 소유하게 될 것입니다.",
+      "de": "[ 37 ] Gegenwärtig kann für die weitaus größte Zahl von Menschen die Erinnerung an frühere Inkarnationen nur erlangt werden durch höhere geistige Entwickelung, durch Initiation. Aber das, was in jetzigen Zeiten nur durch Initiation erlangt werden kann, wird später gewissermaßen Gemeingut der Menschheit. Unser heutiges Wissen war früher das besondere Wissen der atlantischen Eingeweihten allein, jetzt kann es jeder besitzen. In derselben Weise ist die Erinnerung an frühere Erdenleben gegenwärtig nur den Eingeweihten möglich, aber in der Zukunft wird jede menschliche Seele im Besitz derselben sein.",
+      "en": "But a faculty which in the present epoch it would be possible to acquire only through Initiation will later on become the common property of mankind. Our modern knowledge was formerly the special knowledge possessed by the Atlantean Initiates only; everyone can now possess it. In the same way, remembrance of former lives on earth is possible at present only for Initiates but in times to come it will be possible for every human soul."
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "입문자는 물리적 기관을 사용하지 않고도 특정한 인식을 얻을 수 있지만, 이 지식이 인류의 공동 자산이 되려면 인류 전체가 진화의 과정 속에서 그것을 얻을 수 있게 해 주는 외적인 물리적 기관을 발달시켜야 합니다. 그러나 재육화한 영혼들은 나중에 전생을 기억하는 데 도움이 될 이 기관을 올바르게 사용할 줄 알아야 합니다. 오직 현재의 육화에서 오컬트 사유와 이념을 아카샤 물질 속에 분명하게 새겨 넣은 이들만이 이 기관을 올바른 방식으로 사용할 수 있을 것입니다.",
+      "de": "[ 38 ] Dem Eingeweihten ist es möglich, gewisse Kenntnisse ohne den Gebrauch eines physischen Organes zu erlangen, aber dieses Wissen kann nur dann das Gemeingut der Menschheit werden, wenn die Menschheit als Ganzes im Laufe der Evolution ein äußeres physisches Organ entwickelt, wodurch es erlangt werden kann. Die reinkarnierten Seelen müssen jedoch dieses Organ richtig gebrauchen können, mit dessen Hilfe man sich später an seine früheren Inkarnationen erinnern wird. Nur diejenigen, die in der jetzigen Inkarnation okkulte Gedanken und Ideen deutlich in die Akasha-Substanz eingeschrieben haben, werden dieses Organ auf die richtige Weise gebrauchen können.",
+      "en": "The Initiate is able to attain certain knowledge without the use of a physical organ, but this knowledge can become the common property of mankind only when a physical organ through which it can be acquired is developed in mankind as a whole in the course of evolution. The reincarnated souls must, however, be able to use this organ in the right way and only those who in the present incarnation have inscribed occult thoughts and ideas in the Akasha-substance will be capable of this."
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "사람들은 종종 이렇게 말합니다. ‘인류가 일반적으로 전생에 대해 아무것도 기억하지 못하는데, 전생을 믿는 것이 무슨 소용이 있습니까?’ 오히려 삶에 대해 우리가 알고 있는 바에 비추어 볼 때, 인류가 이미 지금 전생을 기억할 수 있다면 그것이 얼마나 더 놀라운 일일지를 생각해 보아야 합니다. 우리가 무언가를 기억하기 위해 무엇이 필요한지 스스로에게 물어본다면, 우리는 ‘이전에 생각했던 것만을 기억할 수 있다’고 대답해야 할 것입니다.",
+      "de": "[ 39 ] Man hört oft sagen: Was nützt es, an frühere Leben zu glauben, wenn die Menschheit im allgemeinen sich an nichts davon erinnern kann? — Man sollte lieber denken, wie viel erstaunlicher es wäre, wenn nach dem, was man vom Leben weiß, die Menschheit im allgemeinen schon jetzt sich ihrer früheren Leben erinnern könnte. Wenn wir uns fragen, was nötig ist, damit wir uns überhaupt an etwas erinnern können, so müßten wir antworten: Wir können uns nur dessen erinnern, was wir vorher gedacht haben.",
+      "en": "One often hears it asked: What is the use of believing in former lives when mankind in general can remember nothing about them? But from what is known of life, how much more surprising it would be if men in general were even now able to remember their former lives. If we ask ourselves what is necessary to enable us to remember anything, we shall have to reply: We can remember only that about which we have previously thought ."
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "일상생활이 우리에게 이것을 가르쳐 줄 수 있습니다. 어떤 사람이 아침에 일어났을 때 자신의 커프스 단추를 찾지 못한다고 생각해 보십시오. 그는 사방을 뒤지지만 찾지 못합니다. 왜 찾지 못할까요? 단추를 내려놓을 때 자신이 무엇을 하고 있는지 생각하지 않았기 때문입니다. 그에게 반대의 실험을 해 보게 하십시오. 매일 저녁 커프스 단추를 내려놓으면서 ‘나는 내 커프스 단추를 이 자리에 둔다’고 분명히 의식하도록 노력하게 하면, 그는 결코 착각하지 않고 단추를 두었던 바로 그곳으로 곧장 갈 것입니다. 생각이 그 사건을 그의 기억 속으로 되불러 오는 것입니다.",
+      "de": "[ 40 ] Das alltägliche Leben kann uns dies lehren. Denken Sie sich, daß jemand seine Manschettenknöpfe nicht finden kann, wenn er des Morgens aufsteht. Er sucht sie überall, kann sie aber nicht finden. Warum kann er sie nicht finden? Weil er, während er sie weglegte, nicht an das gedacht hat, was er tat. Lassen Sie ihn das gegenteilige Experiment machen, lassen Sie ihn jeden Abend, während er seine Manschettenknöpfe weglegt, versuchen, sich klar bewußt zu sein: Ich lege meine Manschettenknöpfe an diesen Platz, — er wird sich dann nie irren, sondern wird gerade dahin gehen, wo er sie hingelegt hat. Der Gedanke ruft den Vorgang in seine Erinnerung zurück.",
+      "en": "Everyday life can teach us that this is so. Suppose someone on getting up in the morning cannot find his cuff-links, no matter where he looks. Why is he not able to find them? Because while he was putting them away he was not thinking of what he was doing. Let him, however, try every evening while putting his links away to think quite consciously: I am putting my cuff-links away in this place. Then he will never be uncertain but will go straight to the place where he has put them; the thought brings the process back into his memory."
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "우리가 미래의 육화에서 살아갈 때, 한 육화에서 다음 육화로 지속되는 영혼의 참된 본성을 기억할 수 있을 때에만 지나간 생을 기억하게 될 것입니다. 현생에서 오컬트 과학을 공부하지 않는 사람은 영혼의 성질과 본질에 대한 인식을 얻을 수 없으며, 그러한 인식이 없다면 다시 육화했을 때 이전 육화에서 한 번도 생각해 본 적 없는 것을 어떻게 기억할 수 있겠습니까?",
+      "de": "[ 41 ] Wenn wir in einer zukünftigen Inkarnation leben, so werden wir uns nur dann an die vergangenen erinnern, wenn wir uns an die wahre Natur der Seele erinnern können, die fortdauert von einer Inkarnation zu der anderen. Derjenige, der im jetzigen Leben nicht okkulte Wissenschaft studiert, kann keine Erkenntnisse von der Beschaffenheit und Wesenheit der Seele erlangen, und wenn er diese Kenntnisse nicht hat, wie sollte er, wenn er wieder inkarniert ist, sich an das erinnern, woran er nie gedacht hat in der früheren Inkarnation?",
+      "en": "When we are living in a future incarnation we shall only be able to remember those that are past if we can grasp the true nature of the soul which continues from one incarnation to another. A man who does not study occult science in the present life can acquire no knowledge of the constitution and nature of the soul, and if he has no such knowledge, how should he, when he is again incarnated, remember that to which he never gave a thought in the earlier incarnation?"
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "무엇보다 영혼의 본질에 대한 연구를 포함하는 정신과학의 공부를 통해, 우리는 미래의 육화에서 현생에 일어났던 일들을 기억할 수 있게 해 줄 바를 우리 내면에 준비합니다. 그러나 현재에는 아직 이 지식의 연구에 헌신하려 하지 않는 사람들이 많습니다. 이들은 아마도 다음 육화에서 앞서 언급한 전생 기억을 위한 기관이 물리적으로 형성된 채 다시 태어나겠지만, 과거를 기억할 수 있도록 스스로를 준비하지 못한 상태일 것입니다.",
+      "de": "[ 42 ] Durch das Studium der Geisteswissenschaft, welches unter anderen Dingen das Studium der Wesenheit der Seele einschließt, bereiten wir in unserem Inneren dasjenige vor, was uns ermöglichen wird, in einer künftigen Inkarnation uns an das zu erinnern, was in dieser jetzigen geschehen ist. Es gibt jedoch gegenwärtig viele Menschen, die sich noch nicht dem Studium dieses Wissens widmen wollen. Diese werden wiedergeboren, vielleicht in der nächsten Inkarnation mit dem vorher erwähnten Organ für die Erinnerung an frühere Leben physisch ausgebildet, aber sie haben sich nicht so vorbereitet, daß sie sich an die Vergangenheit erinnern könnten.",
+      "en": "Through the study of Spiritual Science, which includes, among other things, the study of the intrinsic nature of the soul, we prepare in ourselves that which will enable us in a future incarnation to remember what happened in the present one. There are, however, many people nowadays who are not willing to devote themselves to the study of this knowledge. These human beings will be reborn, perhaps in their next incarnation, with the above-mentioned organ for the remembrance of former lives physically developed; but they have not prepared themselves in such a way as to be able to remember the past."
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "그렇다면 이미 말씀드린 모든 것에 더하여, 정신과학은 오늘날의 삶에서 또 어떤 의미를 지닐까요? 정신과학을 통해 우리는 미래의 인간들에게 발달하게 될 기관, 곧 이전 지상 생애를 기억하는 기관을 올바른 방식으로 사용할 가능성을 얻게 됩니다. 우리는 원하든 원하지 않든 인간 안에서 발달하고 있는 그 과거 기억 기관을 다음 육화에서 올바르게 사용하기 위해, 현재의 육화에서 우리 영혼의 인식을 아카샤 물질 속에 새겨 넣어야 합니다. 따라서 미래에는 언급한 전생 기억 기관을 사용할 수 있는 사람들과 사용할 수 없는 사람들이 생겨날 것입니다. 후자의 사람들에게는 육체 안에 사용할 수 없는 기관을 지니고 있기 때문에 특정한 질병들이 나타날 것입니다. 어떤 기관을 지니고 있으면서도 그것을 사용할 수 없다는 것은 매우 특수한 종류의 신경 질환을 불러일으키며, 이 특별한 기관을 지니고도 사용하지 못함으로써 생겨나는 신경 질환들은 지금까지 인류가 겪어 온 그 어떤 것보다 훨씬 더 심각할 것입니다.",
+      "de": "[ 43 ] Was für eine Bedeutung hat dann die Geisteswissenschaft noch im heutigen Leben zu all dem hinzu, was wir bereits gesagt haben? Durch sie erlangen wir die Möglichkeit, in der richtigen Weise das Organ zu gebrauchen, welches in den Menschen der Zukunft entwickelt wird, nämlich das Organ für die Erinnerung an frühere Erdenleben. In unserer jetzigen Inkarnation müssen wir die Erkenntnisse unserer Seele in die Akasha-Substanz einschreiben, um in unserer nächsten Inkarnation das Organ für die Erinnerung an die Vergangenheit in der richtigen Weise gebrauchen zu können, das Organ, welches sich im Menschen entwickelt, ob er will oder nicht. Also in der Zukunft wird es Menschen geben, die das erwähnte Organ für die Erinnerung an frühere Erdenleben werden gebrauchen können, und andere, die es nicht werden gebrauchen können. In diesen letzteren werden gewisse Krankheiten sich zeigen, weil sie in ihrem physischen Leib ein Organ haben werden, welches sie nicht gebrauchen können. Ein Organ zu besitzen und unfähig sein, es zu gebrauchen, ruft nervöse Krankheiten von einer ganz bestimmten Art hervor, und diese Nervenerkrankungen, die dadurch entstehen werden, daß man dieses besondere Organ besitzt und es nicht gebrauchen kann, werden viel schlimmere sein als alle diejenigen, die der Mensch bis jetzt gekannt hat.",
+      "en": "What, then, is the significance of Spiritual Science or Anthroposophy in the life of the present day, in addition to all that has been said? Through Anthroposophy we become able to use in the right way the organ that will be developed in human beings of the future, the organ for the remembering of former lives on earth. In our present incarnation we must inscribe in the Akasha-substance the knowledge we acquire in order that in our next incarnation we may be able to use this organ—which is developing in man whether he wishes it or not. In the future there will be men who are able to use this organ for remembering past lives and others who are not able. Certain illnesses will appear in the latter, owing to the presence in their physical bodies of an organ which they are unable to use. To have an organ and be unable to use it gives rise to nervous diseases in a very definite form, and those that will be caused in cases of this kind will be far worse than any yet known to man."
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "이처럼 사실들의 연관성을 고찰할 때, 우리는 정신과학의 사명과 이 인식의 연구를 통해 삶과 인류를 이해하는 것의 참된 의미에 대한 관념을 얻기 시작합니다. 그러나 이 고찰이 여러분에게 준 인상이 오해를 불러일으킬 수도 있으므로, 그 인상 가운데 다소 무거웠던 부분을 완화해 줄 또 다른 사실을 언급하고자 합니다. 참된 오컬티스트는 미래의 인간이 기억 기관을 사용하고 신체적으로 건강한 상태를 유지하기 위해 정신과학이 우리 현시대의 정신적 삶 속으로 들어와야 함을 볼 수 있지만, 동시에 현시대에 정신과학을 받아들일 준비가 되어 있지 않은 사람이 다음 육화에서 앞서 서술한 방식으로 완전히 길을 잃게 된다고 단언할 수는 결코 없습니다. 설령 이 생에서 기억 기관의 사용법을 익히는 일을 소홀히 했다 하더라도, 앞으로 오랜 시간 동안 인간에게는 다음 생에서 그것을 만회할 가능성이 여전히 남아 있을 것입니다. 그에게는 건강을 회복하고 정신과학의 진리를 획득할 기회가 아직 몇 차례 더 주어질 것이기 때문입니다. 그러나 그 가능성이 끝나는 때가 올 것입니다.",
+      "de": "[ 44 ] Wenn man auf diese Weise den Zusammenhang der Tatsachen betrachtet, fängt man an, eine Idee zu bekommen von der Mission der Geisteswissenschaft und von der wahren Bedeutung eines Verständnisses des Lebens und der Menschheit durch das Studium dieser Erkenntnis. Aber für den Fall, daß der Eindruck, den diese Betrachtung auf Sie gemacht hat, zu Mißverständnissen führen sollte, will ich noch eine andere Tatsache erwähnen, welche das mildern kann, was peinlich an diesem Eindrucke war. Obgleich der wahre Okkultist sehen kann, daß die Geisteswissenschaft in das spirituelle Leben unserer gegenwärtigen Zeit eintreten muß, damit der Mensch der Zukunft das Organ für die Erinnerung gebrauchen könne und physisch in guter Gesundheit bleibe, so kann doch zu gleicher Zeit durchaus nicht behauptet werden, daß ein Mensch, der in der jetzigen Zeit nicht bereit ist, Geisteswissenschaft aufzunehmen, für seine folgende Inkarnation auf die vorher beschriebene Weise verloren sein wird. Es wird für lange Zeit in der Zukunft einem Menschen immer noch möglich sein, wenn er auch das Angedeutete vernachlässigt hat, nämlich in diesem Leben sich den Gebrauch des Organs für die Erinnerung anzueignen, dies im nächsten Leben gutzumachen, denn er wird noch einige Gelegenheiten haben, seine Gesundheit wiederherzustellen und geisteswissenschaftliche Wahrheiten zu erlangen. Aber die Zeit wird kommen, wo diese Möglichkeit aufhören wird.",
+      "en": "When we study the connection of facts in this way we begin to get an idea of the mission and purpose of Anthroposophy and of the importance of understanding life and mankind through this knowledge. But lest the impression made upon you by what has been said should lead to any misunderstanding, I will mention yet another fact which may mitigate anything that was painful in that impression. Although a genuine occultist realises that Anthroposophy must enter into the spiritual life of our present time in order that the man of the future may be able to use the organ for remembering past lives and remain physically in good health, nevertheless it cannot be said categorically that a man who in this epoch is not ready to accept Anthroposophy will suffer in his following incarnations in the sense referred to above. For a long time to come it will still be possible for a human being, even if he has neglected to use this organ in the present life, to put this right in the next, for there will be several more opportunities for him to regain health and acquire anthroposophical knowledge. The time will come, however, when this possibility will cease."
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "비록 우리가 아직 그 결정적인 순간에 도달하지는 않았더라도, 우리는 앞서 언급한 이유로 정신과학이 인류의 정신적 삶 속에 편입되어야만 하는 시대에 살고 있습니다. 그리하여 정신과학은 인류의 보편적 진보 속에서 필연적인 발전이지, 이 사람이나 저 사람의 사적인 의견에서 비롯된 것이 아닙니다.",
+      "de": "[ 45 ] Wenn wir auch noch nicht den bestimmten Augenblick erreicht haben, so leben wir doch in der Epoche der Menschheit, wo die Geisteswissenschaft aus dem schon erwähnten Grunde in das geistige Leben der Menschheit eingegliedert werden muß, so daß sie eine notwendige Entwickelung im allgemeinen Fortschritt der Menschheit ist und nicht von den privaten Meinungen der einen oder der anderen Individualität herstammt.",
+      "en": "For this reason, even if we have not yet reached the crucial moment, we are nevertheless living in the epoch when Anthroposophy must be membered into the spiritual life of mankind. Anthroposophy is an essential development in the general progress of mankind and does not stem from the personal opinions of individuals."
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "그리고 이러한 방식으로, 특히 우리 시대에는 인간 영혼의 주관적 발달, 곧 영혼을 정신계에 대한 개인적 직관과 오컬트 발달로 이끌어 줄 가능성이 주어집니다. 우리는 아리만적 영향에 방해받지 않고 자기 영혼 안의 본래적 힘을 사용하는 모든 인간이 영계로부터 우리에게 계시되는 모든 것을 이해할 수 있으며, 따라서 어떤 의미에서는 모든 인간이 오컬트 발달을 거침으로써 정신계로 자신을 끌어올리는 것이 가능하다고 말할 수 있습니다. 현재에는 초감각적 세계와의 오컬트적 결합이 이루어질 수 있도록 우리 영혼의 세 가지 힘이 특히 잘 발달될 수 있습니다.",
+      "de": "[ 46 ] Und auf diese Weise wird, besonders in unserer Zeit, die Möglichkeit für die subjektive Entwickelung der Menschenseele gegeben sein, die sie zu einem persönlichen Schauen der geistigen Welten, zu einer okkulten Entwickelung führen wird. Und wir können sagen, daß jeder Mensch, der die ursprünglichen Kräfte innerhalb seiner Seele anwenden wird, ungestört von ahrimanischen Einflüssen alles verstehen kann, was uns aus den spirituellen Welten geoffenbart wird, und es ist deshalb in einem gewissen Sinn jedem Menschen möglich, sich in die geistigen Welten hinaufzuheben dadurch, daß er eine okkulte Entwickelung durchmacht. In der Gegenwart können insbesondere drei Kräfte unserer Seele gut entwickelt werden, so daß eine okkulte Verbindung mit den übersinnlichen Welten stattfinden kann.",
+      "en": "And so especially in our own time, the possibility will be given for the subjective development of the human soul, leading to personal vision of the spiritual worlds, to genuine occult development. It may be said that every individual who will apply the original forces within his soul, undisturbed by Ahrimanic influences, can understand everything that is revealed from the spiritual worlds; hence in a certain sense it is possible for every human being to unfold consciousness of the spiritual worlds by undergoing occult development. At the present time, three particular powers of the soul may well be developed in order to establish an occult link with the super-sensible worlds."
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "인간 영혼 안에서 잘 발달될 수 있는 첫 번째 힘은 사고력입니다. 우리는 우리를 둘러싼 환경에 대해 생각을 형성함으로써 주변 세계와 연관되어 살아갑니다. 평범한 일상생활에서 인간은 감각 인상이나 뇌에 묶인 지성에 의해 야기된 생각들을 합니다. 저의 책 『어떻게 고차 세계의 인식을 얻을 것인가?』에서 여러분은 인간이 명상, 집중, 관조를 통해, 그리고 영혼의 삶을 강화함으로써 이 사고력을 외적 삶으로부터 어떻게 독립시킬 수 있는지를 보실 수 있습니다. 저는 바로 이 자리에서, 평상시에는 외적 세계에 대한 생각을 형성함으로써만 발달하는 우리 영혼 안의 사고력을 어떻게 몸에 속한 모든 것으로부터 본질적으로 자유롭고 독립적으로 만들 수 있는지에 대해 여러분의 주의를 환기하고 싶습니다. 즉, 그러한 발달을 통해 영혼은 몸을 사용하지 않고, 뇌를 도구로 쓰지 않으면서도 스스로 생각을 형성하고 사유할 수 있는 가능성을 얻게 됩니다. 감각을 통해 얻은 인상에 의존하는 평범한 일상적 사고의 주요 특징이 무엇인지를 살펴보면 우리는 이것을 잘 이해할 수 있습니다.",
+      "de": "[ 47 ] Die erste Kraft, die in der Menschenseele gut entwickelt werden kann, ist die Kraft des Denkens. Wir leben im Zusammenhang mit der Welt, die uns umgibt, dadurch, daß wir uns Gedanken über unsere Umweit bilden. Im gewöhnlichen alltäglichen Leben denkt der Mensch Gedanken, die durch Sinneseindrücke oder durch den Intellekt, der an das Gehirn gebunden ist, verursacht werden. In meinem Buch «Wie erlangt man Erkenntnisse der höheren Welten?» werden Sie finden, wie ein Mensch durch Meditation, Konzentration und Kontemplation, durch die Erkraftung seines seelischen Lebens diese Kraft des Gedankens unabhängig vom äußeren Leben machen kann. Ich möchte Sie gerade hier darauf aufmerksam machen, wie man das, was innerhalb unserer Seele die Kraft des Gsedankens ist, die sonst nur entwickelt wird dadurch, daß man sich Gedanken bildet über die äußere Welt, wie man das im wesentlichen frei und unabhängig machen kann von all dem, was dem Körper angehört. Das heißt, durch eine solche Entwickelung erlangt die Seele die Möglichkeit zu denken, Gedanken in sich selbst zu bilden, ohne vom Körper Gebrauch zu machen, ohne das Gehirn als Instrument zu benützen. Dies können wir gut verstehen, wenn wir betrachten, was das hauptsächlich Charakteristische des gewöhnlichen, alltäglichen Denkens ist, welches von den Eindrücken abhängig ist, die durch die Sinne gewonnen werden.",
+      "en": "The first of these powers is that of thinking . We live in relation with the world around us by forming thoughts about our surroundings. In ordinary, everyday life a man thinks thoughts which are caused through impressions made on the senses, or through the intellect that is bound up with the brain. In my book Knowledge of the Higher Worlds and its Attainment it is said that through meditation, concentration and contemplation, through strengthening his life of soul, a man can make this power of thinking independent of external life. I want to call your attention here to how the power of thinking within the soul, which otherwise is developed only through thought about the external world, can be made essentially free and independent of everything belonging to the body. That is to say, through such development it becomes possible for the soul to think, to form thoughts within itself, without using the brain as an instrument. This is easy to understand if we consider the chief characteristic of ordinary, everyday thinking which is dependent upon the impressions conveyed through the senses."
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "일상적 사고의 주요 특징은, 사유하는 행위 하나하나가 신경계, 특히 뇌에 손상을 입힌다는 점입니다. 그것은 뇌 속의 무언가를 파괴합니다. 모든 일상적인 생각은 뇌세포 속에서 일어나는 작은 파괴 과정을 의미합니다. 바로 이 때문에 이 파괴 과정을 회복할 수 있도록 우리에게 수면이 필요한 것입니다. 수면 중에 우리는 낮 동안 사고를 통해 신경계에서 파괴된 것을 보충합니다. 우리가 일상적인 생각 속에서 의식적으로 지각하는 것은 실은 우리 신경계에서 일어나고 있는 파괴 과정입니다.",
+      "de": "[ 48 ] Das hauptsächliche Charakteristikum des gewöhnlichen Denkens ist, daß jede einzelne Betätigung des Denkens das Nervensystem beeinträchtigt, besonders das Gehirn; es zerstört etwas im Gehirn. Jeder alltägliche Gedanke bedeutet einen Zerstörungsprozeß im kleinen, in den Zellen des Gehirns. Aus diesem Grunde ist der Schlaf nötig für uns, so daß dieser Zerstörungsprozeß wieder gutgemacht werden kann. Während des Schlafes ersetzen wir das, was in unserem Nervensystem während des Tages durch das Denken zerstört wurde. Das, was wir bewußt wahrnehmen in einem gewöhnlichen Gedanken, ist in Wirklichkeit der Zerstörungsprozeß, der in unserem Nervensystem stattfindet.",
+      "en": "The chief characteristic of ordinary thinking is that each single act of thinking injures the nervous system, and above all, the brain; it destroys something in the brain. Every thought means that a minute process of destruction takes place in the cells of the brain. For this reason sleep is necessary for us, in order that this process of destruction may be made good; during sleep we restore what during the day was destroyed in our nervous system by thinking. What we are consciously aware of in an ordinary thought is in reality the process of destruction that is taking place in our nervous system."
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "이제 우리는 예를 들어 다음과 같은 구절을 관조하는 데 몰두함으로써 명상을 발달시키고자 노력해 봅시다.",
+      "de": "[ 49 ] Nun bemühen wir uns, die Meditation dadurch zu entwickeln, daß wir uns zum Beispiel der Betrachtung des Folgenden hingeben:",
+      "en": "We now endeavour to practise meditation by devoting ourselves to contemplation, for instance, of the saying:"
+    },
+    {
+      "id": "b050",
+      "type": "quote",
+      "ko": "지혜는 빛 속에 살아 있다.",
+      "de": "Die Weisheit lebt im Licht.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "이 이념은 감각 인상에서 비롯될 수 없습니다. 외적 감각으로 볼 때 지혜가 빛 속에 살아 있는 것은 아니기 때문입니다. 이러한 경우 우리는 명상을 통해 생각을 뇌와 결합되지 않을 만큼 붙들어 둡니다. 이런 식으로 뇌와 결합되지 않은 내적 사고 활동을 발달시킬 때, 우리는 그러한 명상이 우리 영혼에 미치는 작용을 통해 우리가 올바른 길 위에 있음을 느끼게 됩니다. 명상적 사고를 할 때에는 신경계에 어떤 파괴 과정도 일으키지 않으므로, 이러한 명상적 사고는 아무리 오래 계속하더라도 결코 우리를 졸리게 만들지 않습니다. 반면 일상적 사고는 쉽게 우리를 졸리게 만듭니다.",
+      "de": "[ 50 ] Diese Idee kann nicht von Sinneseindrücken herrühren, weil es den äußeren Sinnen nach nicht der Fall ist, daß die Weisheit im Licht lebt. In einem solchen Fall halten wir durch die Meditation den Gedanken so weit zurück, daß er sich nicht mit dem Gehirn verbindet. Wenn wir auf diese Weise eine innere Denktätigkeit entwickeln, die nicht mit dem Gehirn verbunden ist, werden wir durch die Wirkungen einer solchen Meditation auf unsere Seele fühlen, daß wir auf dem rechten Wege sind. Da wir bei dem meditativen Denken keinen Zerstötungsprozeß in unserem Nervensystem hervorrufen, macht uns ein solches meditatives Denken nie schläfrig, wenn es auch noch so lange fortgesetzt wird, was unser gewöhnliches Denken leicht tun kann.",
+      "en": "This idea cannot originate from sense-impressions because according to the external senses it is not so. In this example, by means of meditation we hold the thought back so far that it does not connect itself with the brain. If in this way we unfold an inner activity of thinking that is not connected with the brain, through the effects of such meditation upon the soul we shall feel that we are on the right path. As in meditative thinking no process of destruction is evoked in our nervous system, this kind of thinking never causes sleepiness, however long it may be continued, as ordinary thinking may easily do."
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "물론 명상을 할 때 종종 정반대의 일이 일어나는 것도 사실입니다. 사람들은 명상에 몰두하면 곧장 잠들어 버린다고 자주 호소합니다. 그러나 그것은 명상이 아직 완전하지 않기 때문입니다. 우리가 명상할 때 처음에는 평소에 늘 익숙하던 방식의 사고를 사용하는 것은 지극히 자연스러운 일입니다. 우리는 오직 차츰차츰 외적 사고를 멈추는 데 익숙해집니다. 이 지점에 도달하면 명상적 사고는 더 이상 우리를 졸리게 하지 않을 것이며, 그리하여 우리는 자신이 올바른 길 위에 있음을 알게 됩니다.",
+      "de": "[ 51 ] Es ist wahr, daß oft gerade das Gegenteil eintritt, wenn man meditiert, denn die Menschen beklagen sich oft, daß sie, wenn sie sich der Meditation hingeben, sofort einschlafen. Aber das kommt daher, daß die Meditation noch nicht vollkommen ist. Es ist ganz natürlich, daß wir in der Meditation zunächst die Art des Denkens benutzen, an die wir sonst immer gewöhnt waren. Nur nach und nach gewöhnen wir uns daran, mit dem äußeren Denken aufzuhören. Wenn wir diesen Punkt erreicht haben, dann wird das meditative Denken uns nicht mehr schläfrig machen, und so werden wir wissen, daß wir auf dem rechten Wege sind.",
+      "en": "It is true that the opposite often occurs when someone is meditating, for people often complain that when they devote themselves to meditation they at once fall asleep. But that is because the meditation is not yet as it should be. It is quite natural that in meditation we should, to begin with, use the kind of thinking to which we have always been accustomed; it is only gradually that we can accustom ourselves to give up thinking about external things. When this point is reached meditative thinking will no longer make us sleepy, and we shall then know that we are on the right path."
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "내적인 사고력이 외적 신체를 사용하지 않고 이처럼 발달될 때, 우리는 내적 삶에 대한 인식을 얻게 되며, 우리의 참된 자아, 곧 우리의 더 높은 자아(Ich)를 인식하게 됩니다.",
+      "de": "[ 52 ] Wenn die innere Kraft des Denkens so entwickelt wird, ohne daß die Denkkraft den äußeren Körper benutzt, dann werden wir eine Kenntnis des inneren Lebens erlangen, werden unser wahres Selbst erkennen, unser höheres Ich.",
+      "en": "When the inner power of thinking can thus be developed without using the thinking faculty of the body, then and only then shall we acquire knowledge of the inner life and recognise our real self, our higher ‘I’."
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "인간 자아에 대한 참된 인식으로 나아가는 길은 내적 사고력의 해방으로 이끄는 방금 서술한 종류의 명상 속에서 발견됩니다. 오직 그러한 인식을 통해서만 이 인간 자아가 육체의 경계 안에 묶여 있지 않음을 보게 됩니다. 오히려 이 자아가 우리를 둘러싼 세계의 현상들과 결합되어 있음을 깨닫게 됩니다. 일상생활에서는 여기 태양을 보고 저기 달을 보며, 저쪽에 산과 언덕, 식물과 동물들을 보지만, 이제 우리는 보고 듣는 모든 것과 결합되어 있음을 느끼고 그 일부가 되며, 우리에게는 오직 하나의 외적 세계만이 존재하게 되는데, 그것이 바로 우리 자신의 몸입니다. 일상생활에서는 우리가 여기 안에 있고 외적 세계가 우리 주위에 둘러싸여 있지만, 독립된 사고력을 발달시킨 뒤에는 우리가 몸 밖으로 나와 평소에 보던 모든 것과 하나가 되며, 평소에 우리가 그 안에 들어 있던 우리의 몸이 우리 자신의 바깥에 있게 됩니다. 우리는 그것을 되돌아봅니다. 이제 우리의 몸이 우리가 바깥에서 바라볼 수 있는 유일한 세계가 된 것입니다.",
+      "de": "[ 53 ] Den Weg zu der wahren Kenntnis des menschlichen Selbst findet man in der Art von Meditation, die eben beschrieben worden ist, die zu der Befreiung der inneren Denkkraft führt. Nur durch solche Erkenntnis gelangt man dahin, zu sehen, daß dieses menschliche Selbst nicht innerhalb der Grenzen des physischen Körpers gebunden ist. Man lernt im Gegenteil einsehen, daß dieses Selbst mit den Erscheinungen der Welt um uns her verbunden ist. Während wir im gewöhnlichen Leben die Sonne hier sehen und dort den Mond, dort die Berge, Hügel, Pflanzen und Tiere, fühlen wir uns jetzt mit allem, was wir sehen und hören, verbunden, wir sind ein Teil davon, und für uns gibt es dann nur eine äußerliche Welt, und das ist unser eigener Körper. Während wir im gewöhnlichen Leben hier sind und die äußere Welt um uns herum, sind wir nach der Entwickelung der unabhängigen Denkkraft außerhalb unseres Körpers eins mit dem, was wir sonst sehen, und unser Körper, in dem wir sonst darinnen sind, ist außerhalb unser selbst. Wir schauen darauf zurück, er ist jetzt die einzige Welt geworden, auf die von außen wir blicken können.",
+      "en": "The path to true knowledge of the human self is to be found in the kind of meditation just described, which leads to the liberation of inner thought-power. Only through such knowledge do we realise that this human self is not confined within the limits of the physical body; on the contrary, we come to recognise that this self is connected with the phenomena of the world around us. Whereas in ordinary life we see the sun here, the moon there, the mountains, hills, plants and animals, we now feel ourselves united with everything we see or hear; we are a part of it all, and for us there is now only one external world—our own body. In ordinary life we are here and the external world is around us, but after the development of the independent power of thinking, we are outside our body, one with all that we otherwise see; our body in which we live is now outside us; we look back upon it as the only world upon which we can now gaze."
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "이처럼 사고력을 해방함으로써 인간은 진정으로 자신의 육체 밖으로 나와 육체를 어떤 외적인 것으로 바라볼 수 있습니다. 그보다 더 많은 일도 할 수 있습니다. 예를 들어 ‘우리는 왜 매일 아침 잠에서 깨어나는가?’라는 질문에 긍정적인 방식으로 대답할 수 있습니다. 수면 중에는 우리의 육체가 침대에 누워 있고, 우리는 명상적 사고를 할 때와 똑같이 실제로 육체 밖에 있습니다. 깨어날 때 우리가 육체로 돌아오는 것은 마치 자석에 이끌리듯 수백, 수천 가지의 힘에 의해 육체로 다시 끌려 들어가기 때문입니다. 인간은 평소 이것을 전혀 알지 못합니다. 그러나 명상을 통해 자신을 해방한 사람은, 잠에서 깨어날 때 무의식적으로 자신의 영혼을 육체로 되돌려 놓는 바로 그 힘에 의해 의식적으로 다시 이끌리게 됩니다.",
+      "de": "[ 54 ] Auf diese Weise kann man durch die Befreiung der Denkkraft wirklich aus seinem physischen Leibe herauskommen und denselben als etwas Äußerliches betrachten. Man kann sogar noch mehr tun. Man kann zum Beispiel auf eine positive Weise die Frage beantworten: Warum wachen wir jeden Morgen auf? Während des Schlafes liegt unser physischer Leib im Bette, und wir sind tatsächlich außerhalb desselben, genauso wie es der Fall ist während des meditativen Denkens. Beim Erwachen kehren wir zu unserem physischen Körper zurück, weil wir zu demselben durch Hunderte und Tausende von Kräften zurückgezogen werden wie von einem Magnet. Hiervon weiß der Mensch gewöhnlich nichts. Aber wenn er sich befreit hat durch die Meditation, dann wird er bewußt zurückgezogen durch dieselbe Kraft, die im vorigen Fall seine Seele beim Erwachen unbewußt in seinen physischen Körper zurückzieht.",
+      "en": "In this way, by liberating the power of thinking, we can actually emerge from the physical body and contemplate it as something external. Even more can be done: for example, we can give a positive answer to the question: Why do we wake up every morning? During sleep our physical body lies in the bed and we are actually outside it, just as is the case during meditative thinking. On waking we return to our physical body, being drawn back to it by countless forces, as by a magnet. A man usually knows nothing of this. But if through meditation he has made himself free, he is consciously drawn back by the same force which, on waking from sleep, draws his soul back into his physical body without consciousness on his part."
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "또한 우리는 이러한 명상을 통해 인간이 죽음과 새로운 탄생 사이에 살아가던 더 높은 세계로부터 어떻게 내려오는지, 그리고 부모와 조부모 등을 통해 주어지는 힘들과 물질들과 어떻게 결합하는지를 알게 됩니다. 요컨대 우리는 죽음과 새로운 탄생 사이에 있는 인간을 새로운 육화로 다시 이끌어 들이는 힘들을 알게 됩니다.",
+      "de": "[ 55 ] Wir lernen auch durch eine solche Meditation, wie der Mensch heruntersteigt aus den höheren Welten, worin er zwischen Tod und neuer Geburt gelebt hat, und wie er sich mit den Kräften und Substanzen verbindet, die ihm gegeben werden durch Eltern und Großeltern und so weiter. Kurz, wir lernen die Kräfte kennen, die die Menschen zwischen Tod und neuer Geburt in eine neue Inkarnation zurückziehen.",
+      "en": "We also learn through meditation how the human being comes down from the higher worlds in which he lived between death and a new birth, and how he unites with the forces and substances provided by parents, grandparents and so forth. In short, we learn to know the forces that draw human beings back from their life between death and a new birth to new incarnations."
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "이러한 명상의 결과로 인간은 탄생 이전, 수태 이전, 곧 죽음과 새로운 탄생 사이에 정신계에서 보낸 삶의 상당 부분을 되돌아볼 수 있습니다. 그러나 방금 서술한 명상을 통해서는 대체로 마지막 육화 이전의 어느 지점까지만 되돌아볼 수 있을 뿐, 더 거슬러 올라가 이전의 육화들까지 되돌아보지는 못합니다.",
+      "de": "[ 56 ] Als ein Ergebnis einer solchen Meditation kann man zurückschauen auf einen großen Teil des Lebens, welches vor der Geburt, vor der Empfängnis, zwischen Tod und neuer Geburt in der geistigen Welt zugebracht wurde. Aber durch die Meditation, die eben beschrieben worden ist, kann man meistens nur bis zu einem gewissen Punkt zurückschauen, der vor der letzten Inkarnation liegt; man könnte durch diese Meditation nicht weiter zurückschauen bis in frühere Inkarnationen.",
+      "en": "As a fruit of such meditation one may look back over a great part of the life spent in the spiritual world between death and a new birth, before conception took place. But through this kind of meditation one can, as a rule, look back only to a certain point that lies before the present incarnation."
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "앞서 언급한 기관이 아직 인간의 뇌 속에 형성되지 않은 현재 시대에 이전의 육화들을 되돌아보기 위해서는, 방금 서술한 사고의 명상과는 다른 종류의 명상이 필요합니다. 이 다른 명상은 명상의 대상 속에 감정을 불어넣을 때에만 이루어질 수 있습니다. 방금 명상으로서 서술한 모든 것은 명상하는 이의 감정으로도 충만해질 수 있습니다.",
+      "de": "[ 57 ] Um in der Gegenwart auf frühere Inkarnationen zurückzuschauen, solange das vorher erwähnte Organ noch nicht im menschlichen Gehirn gebildet worden ist, ist eine andere Art von Meditation nötig als die Meditation im Denken, die wir eben beschrieben haben. Diese andere Meditation kann nur zustandekommen, wenn das Gefühl in den Gegenstand der Meditation gebracht wird. Alles, was eben beschrieben worden ist als Meditation, kann von dem, der meditiert, auch mit dem Gefühl durchdrungen werden.",
+      "en": "It would not be possible to look further back into earlier incarnations themselves. To do this at the present time, as the organ referred to above has not yet developed in the human brain, another kind of meditation is necessary. This other kind can become effective only if feeling is brought into the meditation. All meditation as now described may also be permeated with feeling."
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "이제 명상 자체 속에서 감정과 느낌으로 충만해야 할 이 명상의 내용을 살펴봅시다. 예를 들어 다음과 같은 내용을 취해 봅시다.",
+      "de": "[ 58 ] Wir wollen jetzt diesen Inhalt der Meditation betrachten, der in der Meditation selbst von Gefühl und Empfindung durchdrungen werden muß. Wenn wir zum Beispiel als Inhalt nehmen:",
+      "en": "We will now consider the subject-matter which, in the process of meditation itself, must be permeated by feeling. If, for instance, we take:"
+    },
+    {
+      "id": "b060",
+      "type": "quote",
+      "ko": "지혜는 빛 속에서 찬란히 빛난다",
+      "de": "Die Weisheit erstrahlt in dem Licht",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "그리고 우리가 지혜의 찬란한 빛남에 의해 영감을 느끼고, 고양됨을 느끼며, 이 내용으로 내면이 뜨겁게 타오르고, 열정적인 감정으로 그 안에 살아 숨 쉬며 명상할 수 있다면, 그때 우리는 생각 속의 명상 이상의 것을 우리 영혼 앞에 지니게 됩니다. 그때 우리가 느낌의 힘으로서 영혼 안에서 사용하는 힘은, 평소 우리가 언어에서 사용하는 바로 그 힘입니다. 언어는 우리가 자신의 생각을 내적 감정, 내적 느낌으로 철저히 관통할 때 생겨납니다. 이것이 언어의 기원이며, 뇌 속의 브로카 영역도 이런 방식으로 만들어집니다. 내적 느낌으로 충만한 내면 삶의 생각들이 뇌 속에서 활동하여 언어의 물리적 도구인 그 기관을 형성하는 것입니다.",
+      "de": "[ 59 ] und wir fühlen uns inspiriert durch das Erstrahlen der Weisheit, wenn wit uns erhoben fühlen, wenn wir innerlich durchglüht sind von diesem Inhalt, wenn wir mit enthusiastischen Gefühlen darin leben und darüber meditieren können, dann haben wir etwas mehr vor unseren Seelen als Meditation in Gedanken. Die Kraft, die wir dann in der Seele benützen als Kraft der Empfindung, ist diejenige, die wir sonst in der Sprache benützen. Sprache wird hervorgebracht, wenn wir unsere Gedanken mit innerlichem Gefühl, mit innerlicher Empfindung gründlich durchdringen. Dies ist der Ursprung der Sprache, und Brocas Organ im Gehirn wird auf diese Weise hervorgebracht: die Gedanken des inneren Lebens, die von innerlicher Empfindung durchdrungen sind, werden tätig im Gehirn und bilden auf diese Weise das Organ, welches das physische Instrument der Sprache ist.",
+      "en": "and we feel inspired through the radiation of wisdom, if we feel uplifted, if we feel inwardly aglow, if we can live in and meditate upon the content of these words with inner zeal, then we have in our souls something more than meditation in thoughts. The power of feeling we then activate in the soul is the power we otherwise use in speech . Speech comes into being when thoughts are permeated with inner feeling. This is the origin of speech, and Broca's organ in the brain comes into existence in this way: the thoughts of the inner life that are permeated with feeling become active in the brain, and build the organ that is the physical instrument of speech."
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "우리가 이렇게 명상할 때, 곧 우리의 명상이 진정으로 그러한 감정들로 충만할 때, 우리는 일상생활에서 말할 때 사용하는 저 힘을 우리 영혼 안에 붙들어 둡니다. 언어는 감정으로 충만한 이 생각들을 표현하는 내적 영혼 힘의 육화라고 말할 수 있습니다. 이제 우리가 그 영혼의 힘이 언어로 터져 나오게 두는 대신, 감정으로 충만한 이 생각들로부터 명상을 발달시키고 이 명상을 계속해서 더 깊이 이어 나간다면, 우리는 점차—지금 당장 물리적 기관이 없더라도—입문을 통해 이전의 지상 생애들을 되돌아보고, 또한 지상 생애들 사이의 시간, 곧 언제나 죽음과 새로운 탄생 사이에 놓인 시간을 탐구할 수 있는 능력을 얻게 됩니다.",
+      "de": "[ 60 ] Wenn wir so meditieren, wenn unsere Meditation wirklich von solchen Gefühlen durchdrungen ist, dann halten wir in unseren Seelen jene Kraft zurück, die wir im täglichen Leben im Sprechen benützen. Wir können sagen, daß die Sprache die Verkörperung der inneren Seelenkraft ist, welche diese von Gefühl durchdrungenen Gedanken ausdrückt. Wenn wir nun, statt daß wir der Seelenkraft erlauben, in der Sprache hervorzutreten, Meditation aus diesen von Gefühl durchdrungenen Gedanken entwickeln, wenn wir immer weiter und weiter mit dieser Meditation fortfahren, dann gewinnen wir allmählich die Fähigkeit — sogar jetzt ohne das physische Organ —, durch Initiation zurückzuschauen in frühere Erdenleben und auch die Zeit zwischen den Erdenleben zu erforschen, die Zeit, welche immer zwischen Tod und neuer Geburt liegt.",
+      "en": "When our meditation is really permeated by such feelings we hold back in our souls the force that in everyday life we employ in speaking. Speech may be said to be the embodiment of the inner soul-force which gives expression to these thoughts If now, instead of allowing the soul-force to be applied in speaking, we develop meditation from these thoughts that are permeated with feeling, if we continue this meditation to further and further stages, we gradually gain the power—now actually without the physical organ but through Initiation—to look back into earlier lives on earth and also to investigate the period between earthly lives, the period which always lies between death and a new birth."
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "이처럼 영혼 안에 언어를 붙들어 두는 훈련을 통해, 혹은 오컬티스트가 말하듯 영혼 안에 ‘말씀’을 붙들어 둠으로써, 우리는 우리 지구의 태초까지, 성서가 엘로힘의 창조 행위라고 부르는 때로까지 거슬러 올라가 바라볼 수 있습니다. 우리는 인류에게 반복되는 지상 생애가 시작된 시점까지 되돌아볼 수 있습니다. 왜냐하면 말씀을 붙들어 두거나 언어를 붙들어 둠으로써 도달하는 오컬트 발달은 우리 지구, 곧 우리 지구 행성의 정신적 삶과 결부된 연속적인 시대들을 들여다볼 수 있게 해 주기 때문입니다. 우리는 지구의 정신적 삶과 결부된 한에서 더 높은 위계의 존재들을 바라볼 수 있게 됩니다.",
+      "de": "[ 61 ] Durch solche Ausbildung des Zurückhaltens der Sprache innerhalb der Seele, oder wie der Okkultist sagt, durch das Zurückhalten des «Wortes» innerhalb der Seele, können wir zurückschauen zum Urbeginn unserer Erde, zurück zu dem, was die Bibel den Schöpfungsakt der Elohim nennt. Wir können zurückschauen bis in die Zeit, wo die wiederholten Erdenleben für die Menschheit anfingen. Denn die okkulte Entwickelung, die wir dadurch erreichen, daß wir das Wort zurückhalten oder die Sprache zurückhalten, befähigt uns, in die sich folgenden Zeitperioden hineinzuschauen, insofern sie mit unserer Erde, mit dem spirituellen Leben unseres Erdenplaneten verbunden sind. Wir werden fähig, die Wesenheiten der höheren Hierarchien zu schauen, insofern sie mit dem spirituellen Leben der Erde verbunden sind.",
+      "en": "Through cultivating the withholding of speech within the soul or, as the occultist says, withholding the ‘word’ within the soul, we can eventually look back to the primeval beginning of our earth, back to what the Bible calls the creative act of the Elohim. We can look back to the time when repeated earth-lives actually began for human beings. For the occult development we attain through withholding the word, or withholding speech, enables us to look into the successive epochs, in so far as these are connected with our earth, with the spiritual life of our planet. We become able to behold the Beings of the higher Hierarchies, in so far as they are connected with the spiritual life of the earth."
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "그러나 사고와 감정으로 충만한 사고를 통한 명상에서 발달하는 이 두 가지 영시의 힘은, 현재의 지구 시대 이전에 놓인 체험들, 곧 우리 지구의 이전 행성적 육화들과 결부된 체험들로 우리를 이끌어 주지는 못합니다. 이를 위해서는 이제 우리가 간략히 말씀드리고자 하는 세 번째 명상의 힘이 필요합니다.",
+      "de": "[ 62 ] Aber diese beiden Kräfte des Hellsehens, die in der Meditation durch Gedanken und durch vom Gefühl durchdrungene Gedanken entwickelt werden, können uns nicht zu Erlebnissen führen, welche vor der Zeit der jetzigen Erde liegen, zu Erlebnissen, welche mit früheren planetarischen Inkarnationen unserer Erde verknüpft sind. Hierfür ist die dritte meditative Kraft nötig, von welcher wir jetzt kurz sprechen wollen.",
+      "en": "But these two clairvoyant faculties which are developed in meditation through thoughts and through thoughts permeated with feeling, cannot lead us to experiences lying before the epoch of the present earth, experiences connected with earlier planetary incarnations of our earth. This requires the development of the third meditative power, of which we will now speak briefly."
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "우리는 나아가 우리 명상의 내용을 의지의 임펄스로 충만하게 할 수 있습니다. 예를 들어 우리가 다음 구절에 대해 명상할 때,",
+      "de": "[ 63 ] Wir können weiterhin den Inhalt unserer Meditation mit den Impulsen des Willens auf eine solche Weise durchdringen, daß, wenn wir meditieren zum Beispiel über",
+      "en": "We can further permeate the content of our meditation with impulses of will in such a way that if we meditate, for instance, on"
+    },
+    {
+      "id": "b066",
+      "type": "quote",
+      "ko": "세계의 지혜는 빛 속에서 찬란히 빛나도다,",
+      "de": "Die Weisheit der Welt erstrahlet im Lichte,",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "외적으로 의도하지 않고도 우리 의지의 임펄스가 그 활동과 결합되어 있음을 이제 진정으로 느낄 수 있습니다. 우리는 우리 자신의 존재가 빛의 발산하는 힘과 결합되어 있음을 느낄 수 있고, 이 빛이 세계를 통해 빛나고 진동하게 할 수 있습니다. 우리는 우리 의지의 임펄스가 이 명상과 결합되어 있음을 느껴야 합니다.",
+      "de": "[ 64 ] wir jetzt wirklich fühlen können, ohne es äußerlich zu wollen, den Impuls unseres Willens verbunden mit jener Tätigkeit. Wir können unser eigenes Wesen mit der ausstrahlenden Kraft des Lichtes verbunden fühlen und können dieses Licht strahlen und vibrieren lassen durch die Welt. Wir müssen den Impuls unseres Willens mit dieser Meditation verbunden fühlen.",
+      "en": "we may now really feel the impulse of our will united with that activity; we can feel our own being united with the radiating power of the light, and let this light shine and vibrate through the world. We must feel the impulse of our will to be united with this meditation."
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "우리가 이처럼 명상이 의지의 임펄스로 충만해지도록 명상할 때, 우리는 평소라면 혈액의 박동으로 흘러 들어갔을 힘을 붙들어 두게 됩니다. 우리가 두려워할 때 창백해지고 부끄러워할 때 얼굴이 붉어지는 것을 떠올려 보시면, 우리 내면 자아의 삶이 혈액의 박동으로 흘러 들어갈 수 있음을 쉽게 관찰할 수 있습니다. 그것이 바로 영혼의 힘이 혈액의 박동으로 이행하는 것입니다. 혈액에 영향을 미치는 바로 이 힘이 물질적인 곳으로 내려가지 않고 오직 영혼 안에만 머물도록 활동할 때, 우리가 의지 임펄스로 영향을 미칠 수 있는 이 세 번째 명상이 시작됩니다.",
+      "de": "[ 65 ] Wenn wir auf eine solche Weise meditieren, daß unsere Meditation mit Impulsen des Willens erfüllt wird, so halten wir eine Kraft zurück, die sonst in die Pulsation des Blutes übergehen würde. Sie können leicht beobachten, daß das Leben unseres inneren Ich in das Pulsieren des Blutes übergehen kann, wenn Sie sich daran erinnern, daß wir blaß werden, wenn wir uns fürchten, und erröten, wenn wir uns schämen. Das ist der Übergang der Seelenkraft in das Pulsieren des Blutes. Wenn diese selbe Kraft, die das Blut beeinflußt, so in Tätigkeit tritt, daß sie nicht in das Physische hinuntersteigt, sondern nur in der Seele bleibt, dann fängt diese dritte Meditation an, die wir durch Willensimpulse beeinflussen können.",
+      "en": "When our meditation is filled with impulses of the will, we are holding back a force which otherwise would pass into the pulsation of the blood. It is easy to realise that the inner life of the ‘I’ can pass over into the pulsation of the blood when we remember that we grow pale when we are afraid and blush when we are ashamed; these are the signs that the soul-force is passing over into the pulsing of the blood. If the same force which influences the blood is activated in such a way that it does not descend into the physical but remains in the soul only, this is the beginning of the third form of meditation which we can influence through impulses of will."
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "이 세 가지 형태의 오컬트 발달을 거치는 사람은, 사고력만을 자유롭게 했을 때 마치 콧등 뿌리 부분에 하나의 기관이 있는 것처럼 느낍니다. 이 기관은 연꽃(로터스)으로 묘사되며, 이를 통해 그는 공간 속으로 넓게 펼쳐진 이 자아(Ich) 혹은 자기 자신을 감지할 수 있습니다.",
+      "de": "[ 66 ] Derjenige, der diese drei Formen der okkulten Entwickelung durchmacht, fühlt, wenn er nur Denkkraft freimacht, als ob er ein Organ an der Nasenwurzel hätte. Dieses Organ wird als Lotusblume beschrieben, durch welches er dieses Ich oder Selbst bemerken kann, das weit in den Raum ausgedehnt ist.",
+      "en": "He who achieves these three forms of occult development feels, when he liberates the power of thought, as though he had an organ at the root of the nose—these organs are described as ‘lotus-flowers’ by means of which he can become aware of his ‘I’ or Self that extends far into space."
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "명상을 통해 감정으로 충만한 사고를 발달시킨 사람은, 평소라면 언어가 되었을 이 발달된 힘을 통해 후두 부근에 있는 이른바 16엽 연꽃을 점차 의식하게 됩니다. 이 이른바 연꽃의 도움으로 그는 지구의 시작부터 끝까지 시간적인 것들과 결부된 바를 파악할 수 있습니다. 이 기관을 통해 인간은 또한 우리가 다음 강연에서 다루게 될 골고다의 신비의 오컬트적 의미를 진정으로 인식하게 됩니다.",
+      "de": "[ 67 ] Derjenige, welcher durch Meditation Gedanken, durchdrungen von Gefühlen, entwickelt hat, wird sich allmählich durch diese entwickelte Kraft, die sonst Sprache geworden wäre, der sogenannten sechzehnblättrigen Lotusblume in der Gegend des Kehlkopfes bewußt. Mit Hilfe dieser sogenannten Lotusblume kann er das begreifen, was mit zeitlichen Dingen vom Anfang der Erde bis ans Ende derselben verbunden ist. Durch dieses Organ lernt man auch in Wirklichkeit die okkulte Bedeutung des Mysteriums von Golgatha erkennen, von welcher wir in unserem nächsten Vortrag sprechen werden.",
+      "en": "A man who by meditation has cultivated thoughts permeated with feeling becomes gradually conscious, through this developed force which would otherwise have become speech, of the so-called sixteen-petalled lotus-flower in the region of the larynx. By means of this lotus-flower he can comprehend what is connected with temporal things, from the beginning of the earth's existence until its end. By means of this organ he also learns to recognise the occult significance of the Mystery of Golgotha, of which we shall speak in the next lecture."
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "평범한 일상생활에서는 혈액과 그 박동으로까지 뻗어 나갔을 영혼의 힘을 붙들어 둠으로써 심장 부근에 하나의 기관이 발달합니다. 이는 저의 책 『신지학 개론(비밀학 개론)』에 서술되어 있으며, 이를 통해 인간은 오컬티즘에서 토성, 태양, 달이라고 부르는 진화, 곧 우리 지구의 이전 육화들을 이해할 수 있습니다.",
+      "de": "[ 68 ] Durch die zurückgehaltene Seelenkraft, die im normalen alltäglichen Leben sich bis in das Blut und seine Pulsation ausdehnen würde, wird ein Organ in der Gegend des Herzens entwickelt, das in meinem Buch «Die Geheimwissenschaft im Umriß» beschrieben wird und durch welches man die Evolution verstehen kann, die man im Okkultismus als Saturn, Sonne und Mond bezeichnet, die früheren Inkarnationen unserer Erde.",
+      "en": "Through the soul-force which in normal everyday life would extend to the blood and its pulsation but is held back, an organ develops in the region of the heart. By means of this organ the nature of the earlier incarnations of the earth—known in occultism as the Saturn-, Sun- and Moon-evolutions—may be understood. Reference is made to this organ in my book Occult Science—an Outline (pp. 276–7)."
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "그러므로 여러분은 오컬트 발달이 불가능한 것이나 존재하지 않는 것을 통해 얻어지는 것이 아니라, 인간의 영혼 안에 실제로 존재하는 것을 통해 얻어진다는 점을 보실 수 있습니다.",
+      "de": "[ 69 ] Sie sehen also, daß nicht behauptet wird, okkulte Entwickelung werde gewonnen durch eine Unmöglichkeit oder durch das, was nicht existiert, sondern durch das, was wirklich vorhanden ist innerhalb der menschlichen Seele.",
+      "en": "As you will now realise, occult development is achieved by means of faculties and possibilities that are actually present in the life of the human soul."
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "언급된 첫 번째 오컬트 힘은 사고력의 더 높은 발달, 곧 평소에는 외적 세계와 결부된 생각에만 쓰이는 그 힘의 발달에서 비롯됩니다.",
+      "de": "[ 70 ] Die erste okkulte Kraft, die erwähnt worden ist, stammt aus einer höheren Entwickelung der Denkkraft, jener Kraft, die sonst nur angewendet wird für Gedanken, die mit der äußeren Welt verknüpft sind.",
+      "en": "The first occult power that has been mentioned stems from a higher development of the power of thinking, the power that is otherwise applied only for thoughts connected with the external world."
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "우리가 말씀드린 두 번째 힘은 일상생활에서 모든 인간이 언어라는 몸을 통해, 곧 말씀을 위한 기관의 발달 속에서 외적으로 사용하는 힘의 더 높은 발달일 뿐입니다.",
+      "de": "[ 71 ] Die zweite Kraft, von der wir gesprochen haben, ist nur eine höhere Entwickelung dessen, was im alltäglichen Leben von jedem menschlichen Wesen durch den Körper in der Sprache äußerlich angewandt wird in der Entwickelung des Organes für das Wort.",
+      "en": "The second power is only a higher development of the force which in everyday life is applied by every human being through the body, in speech, in the development of the organ for the word."
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "세 번째 힘은 평소 인간의 영혼 안에 존재하여 혈액이 더 빠르거나 더 느리게 박동하게 하고, 더 많거나 적은 혈액을 몸의 이 기관이나 저 기관으로—창백해질 때는 중심으로 더 많이, 얼굴이 붉어질 때는 표면으로 더 많이, 또 뇌로 더 많거나 적게 등—보내도록 만드는 힘의 더 높은 단련입니다.",
+      "de": "[ 72 ] Die dritte Kraft ist eine höhere Ausbildung dessen, was sonst in der menschlichen Seele vorhanden ist, um zu veranlassen, daß das Blut schneller oder langsamer pulsiert, um eine größere oder kleinere Blutmenge zum einen oder anderen Organ des Leibes hinzuleiten, mehr nach der Mitte, wenn wir blaß werden, mehr nach der Oberfläche, wenn wir erröten, mehr oder weniger nach dem Gehirn und so weiter.",
+      "en": "The third power is a higher cultivation of the force that exists in the human soul to cause the blood to pulsate faster or slower, to direct a greater or smaller amount of blood to one or another organ of the body; to direct it more to the centre when we grow pale, more to the surface when we blush, to direct it more or less strongly to the brain, and so on."
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "인간이 자기 안에 존재하지만 일상생활에서는 오직 외적인 신체적 생존만을 위해 쓰이는 이 힘들을 단련할 때, 오컬트 발달이 시작됩니다. 그리고 오컬트 발달을 통해 인식될 수 있는 것은, 이해의 장애물을 치우고자 하는 모든 인간이 오늘날 이해하고 파악할 수 있습니다. 오컬트 발달을 통해 배울 수 있는 것이 바로 오컬트 과학이며, 우리 현 인류 주기에서는 인간 영혼이 몸으로부터 독립된 자기 자신의 본질을 알 수 있도록 오컬트 과학이 인간 영혼 속으로 흘러 들어가야 합니다. 흙, 물, 공기 등 외적 세계에 있는 모든 물질의 형태는 사라지지만, 아카샤 물질의 형태는 지속됩니다. 우리 영혼은 자신의 내적 삶을 통해 아카샤 물질과 결합되어 있음을 느껴야 하며, 미래의 시대에는 현재 체험하는 바를 기억하고자 하는 소망을 품게 될 것입니다. 그러한 기억으로 이끌어 줄 이념과 개념을 얻을 가능성은 오컬트 과학의 연구에서 비롯되며, 이는 오컬트 발달을 통해 얻어진 인식이 널리 보급되고 받아들여질 때에만 가능합니다.",
+      "de": "[ 73 ] Wenn der Mensch diese Kräfte ausbildet, die in ihm vorhanden sind, die aber im gewöhnlichen Leben nur für sein äußerliches körperliches Dasein gebraucht werden, dann beginnt die okkulte Entwickelung. Und das, was durch okkulte Entwickelung erkannt werden kann, kann heute von jedem Menschen verstanden und erfaßt werden, der die Hindernisse zum Verständnis wegräumen will. Das, was durch okkulte Entwickelung gelernt werden kann, ist okkulte Wissenschaft, und in unserem jetzigen Menschheitszyklus muß okkulte Wissenschaft in die menschliche Seele hineinfließen, so daß diese menschliche Seele ihr eigenes Wesen kennenlernen möge, welches unabhängig ist von dem Körper. Die Formen all der Substanzen, die in der äußeren Welt sind, wie Erde, Wasser, Luft und so weiter, vergehen, die Formen der Akasha-Substanz dauern fort. Unsere Seele muß sich durch ihr inneres Leben mit der Akasha-Substanz verbunden fühlen, und in zukünftigen Zeiten wird sie den Wunsch haben, sich an das zu erinnern, was sie in der Gegenwart erlebt. Die Möglichkeit, Ideen und Begriffe zu erlangen, die zu solcher Erinnerung führen können, ergibt sich aus dem Studium der okkulten Wissenschaft, das nur möglich ist, wenn die Erkenntnis, die durch die okkulte Entwickelung erlangt wird, verbreitet und angenommen wird.",
+      "en": "When a man cultivates these forces that are present within him, but in ordinary life are used for his outer, bodily existence only, occult development begins. The findings of occult investigation can be understood today by every human being who is willing to clear away obstacles to comprehension. What can be learnt as the result of occult development is occult science, and in the present cycle of man's existence occult science must flow into the human soul in order that it may learn to know its own being—which is independent of the body. The forms of all the substances in the external world, such as earth, water, air, etc., pass away; the forms of the Akasha-substance endure. Through its inner life, our soul must feel itself connected with the Akasha-substance, and in future time it will have the wish to remember what it is experiencing in the present epoch. The possibility of acquiring ideas and concepts that can lead to this remembrance results from the study of occult science, which means that the knowledge gained through occult development must be spread abroad and accepted."
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "그러므로 저는 이 첫 번째 강연에서 오컬트 인식의 보급이 얼마나 절실히 필요한지를 여러분께 분명히 밝히고, 인류 진화의 밑바탕에 놓인 임펄스들에 덧붙여 오컬트 발달로 나아가는 길을 제시하고자 했습니다. 저는 평범한 인간적 고찰에 바탕을 둔 말로 정신과학의 사명을 밝히려 한 것이 아니라, 그 자체가 오컬트 연구의 결과인 사실들을 고찰함으로써 그것을 밝히려 했습니다. 이 사실들이 자신의 영혼에 작용하도록 하는 사람은, 이 사실들의 온전한 의미를 이해하는 이라면 현시대에 정신과학적 인식을 보급해야 할 필요성을 결코 부인할 수 없다는 점을 깨닫게 될 것입니다. 그에 걸맞은 수련의 필요성을 인정하기 위해 광신적이 될 필요는 전혀 없습니다. 인간의 오컬트적 삶의 밑바탕에 놓인 사실들을 이해하기만 하면 됩니다.",
+      "de": "[ 74 ] Deshalb habe ich in diesem ersten Vortrag versucht, Ihnen klarzumachen, wie durchaus nötig die Verbreitung der okkulten Erkenntnis ist, und den Hinweis auf den Weg zu der okkulten Entwickelung hinzugefügt den Impulsen, die der Entwickelung der Menschheit zugrunde liegen. Nicht durch Worte, gegründet auf gewöhnliche menschliche Betrachtungen, habe ich versucht, die Mission der Geisteswissenschaft klarzulegen, sondern durch die Betrachtung der Tatsachen, die selbst das Ergebnis okkulter Forschung sind. Wer diese Tatsachen auf seine Seele wirken läßt, wird begreifen, daß für denjenigen, der die volle Bedeutung dieser Tatsachen versteht, es unmöglich ist, die Notwendigkeit der Verbreitung der geisteswissenschaftlichen Erkenntnisse in der jetzigen Zeit zu leugnen. Man braucht durchaus nicht fanatisch zu werden, um die Notwendigkeit der entsprechenden Ausbildung anzuerkennen, man braucht nur die Tatsachen zu verstehen, die dem okkulten Leben des Menschen zugrunde liegen.",
+      "en": "I have therefore tried in this first lecture to bring home to you that in addition to the impulses underlying the development of humanity, the spreading of anthroposophical occult knowledge and the pointing of the way to occult development are vitally necessary. It is not by means of words based upon ordinary human considerations that I have tried to elucidate the mission of Spiritual Science, but through the study of facts which are the findings of occult research. Whoever will allow these facts to work upon his soul will realise that anyone who understands their full significance cannot possibly deny the need to spread the knowledge of Spiritual Science at the present time. There is certainly no need to become fanatical in order to recognise the necessity of anthroposophical development; what is needed is to understand the facts that lie at the foundation of man's occult life."
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "그리고 우리는 사실상 인류를 아직 인지학적 삶으로부터 멀어지게 하는 것은 오직 이 사실들에 대한 무지뿐이라고 말할 수 있습니다. 그러므로 우리 시대의 정신적 운동들 가운데 여기서 이해되는 정신과학은 가장 덜 광신적이며 가장 객관적인 고찰에서 출발하는 운동이 될 것입니다. 이 모든 이론과 이 모든 가르침은 결국 인지학적 모임 안에서 하나의 근본적이고 생생한 감정으로 합일되어야 한다는 점을 거듭 강조하는 것이 특히 필요합니다.",
+      "de": "[ 75 ] Und wir können sagen, daß es eigentlich nur Unkenntnis dieser Tatsachen sein kann, die die Menschheit noch von dem anthroposophischen Leben fernhält. Deshalb wird unter den geistigen Bewegungen unserer Zeit die Geisteswissenschaft, wie sie hier verstanden wird, die am wenigsten fanatische und diejenige sein, die am meisten von objektiven Betrachtungen ausgeht. Es ist besonders nötig, immer wieder zu erwähnen, daß alle solchen Theorien, alle solchen Lehren sich schließlich vereinigen müssen innerhalb der anthroposophischen Kreise in einem fundamentalen lebendigen Gefühl.",
+      "en": "Truth to tell, it can only be ignorance of these facts that still keeps mankind away from anthroposophical life. Among the spiritual movements of our time, Anthroposophy as it is here understood will be the least fanatical, and the one that proceeds most decisively from objective considerations. It is necessary to affirm repeatedly that all kindred theories and teachings must finally unite in anthroposophical circles in deeply-rooted, living feeling ."
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "우리를 둘러싼 삶은 마야의 세계 속에 비친 그림자일 뿐이며, 그 배후에는 객관적인 정신적 삶이 존재합니다. 오컬트 발달은 마야의 세계에서 벗어나 우리 자아(Ich)의 최선의 힘들을 가지고 정신적 실재의 세계로 들어가는 것입니다. 우리가 오컬트 인식과 오컬트 발달에서 내딛는 모든 걸음은 가현(假現)에서 실재로 나아가는 걸음입니다. 그리고 이 사실에 대한 진정한 이해는 실제로 이 걸음을 내딛으려는 임펄스 외의 다른 어떤 것으로도 이어질 수 없으므로, 세계정신에 대한 진리를 객관적으로 인식하고자 하는 영혼들이 점점 더 많아짐에 따라 정신과학의 운명은 확고히 보장될 것입니다.",
+      "de": "[ 76 ] Es gibt ein objektives geistiges Leben, dessen Spiegelung in der Welt der Maja das Leben ist, von welchem wir umgeben sind. Okkulte Entwickelung ist das Heraustreten aus der Welt der Maja und das Eintreten mit den besten Kräften unseres Ich in die Welt der geistigen Wirklichkeit. Jeder Schritt den wir in okkulter Erkenntnis und okkulter Entwickelung machen, ist ein Schritt vom Schein zu der Wirklichkeit. Und weil ein echtes Verständnis dieser Tatsache zu nichts anderem führen kann als zu dem Impulse, diese Schritte wirklich zu machen, wird das Schicksal der Geisteswissenschaft gesichert sein, weil immer mehr und mehr Seelen den Wunsch haben werden, die Wahrheit über den Weltengeist objektiv zu erkennen.",
+      "en": "There is an objective spiritual life, the reflection of which in the world of maya is the life by which we are surrounded. Occult development is a step from semblance towards reality. And because genuine understanding of these facts can lead to nothing else than the impulse to take the necessary steps, the future destiny of Anthroposophy or Spiritual Science will be secure, because more and more souls will have the wish to recognise the objective truth regarding the World-Spirit."
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "우리 안에서 타오를 수 있는 인지학의 불꽃은 태초부터 끝까지 영적으로 흘러나오는 보편적인 우주적 불꽃의 한 결과일 뿐입니다.",
+      "de": "[ 77 ] Das anthroposophische Feuer, welches in uns entfacht werden kann, ist nur ein Ergebnis des universellen kosmischen Feuers, welches geistig vom Anfang bis zum Ende ausströmt.",
+      "en": "The anthroposophical fire that can be kindled in us is only an outcome of the Cosmic Fire which streams forth spiritually from the beginning to the end of existence."
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "이것이 오늘날의 정신적 삶 속에서 인지학 운동이 지닌 사명에 대해 이 첫 번째 강연에서 여러분께 말씀드리고 싶었던 바입니다.",
+      "de": "[ 78 ] Dies ist es, was ich Ihnen gerne sagen wollte in diesem ersten Vortrage über die Mission der anthroposophischen Bewegung im geistigen Leben der Gegenwatt.",
+      "en": "It is this that I wanted to say to you in this first lecture concerning the mission of the Anthroposophical Movement in the spiritual life of the present day."
+    }
+  ]
+}

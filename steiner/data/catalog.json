@@ -793,6 +793,25 @@
       "cover": "data/volumes/GA151/cover.jpg"
     },
     {
+      "ga": "GA152",
+      "theme": "initiation",
+      "title": {
+        "ko": "골고다의 신비의 전단계",
+        "de": "Vorstufen zum Mysterium von Golgatha",
+        "en": "Approaching the Mystery of Golgotha"
+      },
+      "date_range": "1913–1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA152/cover.jpg"
+    },
+    {
       "ga": "GA153",
       "theme": "karma",
       "title": {
@@ -834,6 +853,44 @@
       "cover": "data/volumes/GA154/cover.jpg"
     },
     {
+      "ga": "GA155",
+      "theme": "initiation",
+      "title": {
+        "ko": "그리스도와 인간의 영혼",
+        "de": "Christus und die menschliche Seele",
+        "en": "Christ and the Human Soul"
+      },
+      "date_range": "1912–1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA155/cover.jpg"
+    },
+    {
+      "ga": "GA156",
+      "theme": "initiation",
+      "title": {
+        "ko": "비의적 읽기와 비의적 듣기",
+        "de": "Okkultes Lesen und okkultes Hören",
+        "en": "Occult Reading and Occult Hearing"
+      },
+      "date_range": "1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA156/cover.jpg"
+    },
+    {
       "ga": "GA157",
       "theme": "karma",
       "title": {
@@ -870,6 +927,25 @@
       "lecture_count": 7,
       "exports": {},
       "cover": "data/volumes/GA157a/cover.jpg"
+    },
+    {
+      "ga": "GA158",
+      "theme": "initiation",
+      "title": {
+        "ko": "인간과 원소 세계의 연관",
+        "de": "Der Zusammenhang des Menschen mit der elementarischen Welt",
+        "en": "The Connection Between Man and the Elemental World"
+      },
+      "date_range": "1912–1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA158/cover.jpg"
     },
     {
       "ga": "GA159",
