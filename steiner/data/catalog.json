@@ -521,6 +521,44 @@
       "cover": "data/volumes/GA135/cover.jpg"
     },
     {
+      "ga": "GA136",
+      "theme": "initiation",
+      "title": {
+        "ko": "천체와 자연계 속의 영적 존재들",
+        "de": "Die geistigen Wesenheiten in den Himmelskörpern und Naturreichen",
+        "en": "Spiritual Beings in the Heavenly Bodies and in the Kingdoms of Nature"
+      },
+      "date_range": "1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA136/cover.jpg"
+    },
+    {
+      "ga": "GA137",
+      "theme": "initiation",
+      "title": {
+        "ko": "오컬티즘, 신지학, 철학의 빛으로 본 인간",
+        "de": "Der Mensch im Lichte von Okkultismus, Theosophie und Philosophie",
+        "en": "Man in the Light of Occultism, Theosophy and Philosophy"
+      },
+      "date_range": "1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA137/cover.jpg"
+    },
+    {
       "ga": "GA140",
       "theme": "karma",
       "title": {

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 55,
+  "total_done": 57,
   "sections": [
     {
       "num": 1,
@@ -1179,14 +1179,14 @@
         {
           "ga": "GA136",
           "raw_id": "GA136",
-          "label": "천체와 자연 영역 속 정신 존재들",
-          "done": false
+          "label": "천체와 자연계 속의 영적 존재들",
+          "done": true
         },
         {
           "ga": "GA137",
           "raw_id": "GA137",
-          "label": "신비학, 신지학과 철학의 관점에서 본 인간",
-          "done": false
+          "label": "오컬티즘, 신지학, 철학의 빛으로 본 인간",
+          "done": true
         },
         {
           "ga": "GA138",
@@ -1316,7 +1316,7 @@
         }
       ],
       "total": 26,
-      "done_count": 5
+      "done_count": 7
     },
     {
       "num": 9,
