@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 47,
+  "total_done": 51,
   "sections": [
     {
       "num": 1,
@@ -1122,25 +1122,25 @@
           "ga": "GA168",
           "raw_id": "GA168",
           "label": "살아 있는 자들과 죽은 자들의 관계성",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA181",
           "raw_id": "GA181",
           "label": "지구와 살아 있는 세계에서의 죽어 감. 삶에 대한 인지학의 선물. 현재와 미래에 대한 의식의 필수성",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA182",
           "raw_id": "GA182",
           "label": "죽음, 이는 곧 삶의 변화이니!",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA218",
           "raw_id": "GA218",
           "label": "인간 유기체의 형태를 만드는 데 있어 정신적 연관성",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA246",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 15
+      "done_count": 19
     },
     {
       "num": 8,

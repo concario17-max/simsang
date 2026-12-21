@@ -644,6 +644,82 @@
       "cover": "data/volumes/GA161/cover.jpg"
     },
     {
+      "ga": "GA168",
+      "theme": "karma",
+      "title": {
+        "ko": "살아 있는 자들과 죽은 자들의 관계성",
+        "de": "Die Verbindung zwischen Lebenden und Toten",
+        "en": "The Connection Between the Living and the Dead"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA168/cover.jpg"
+    },
+    {
+      "ga": "GA181",
+      "theme": "karma",
+      "title": {
+        "ko": "지구와 살아 있는 세계에서의 죽어 감. 삶에 대한 인지학의 선물. 현재와 미래에 대한 의식의 필수성",
+        "de": "Erdensterben und Weltenleben",
+        "en": "Earth-Death and Universal-Life"
+      },
+      "date_range": "1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 21,
+      "exports": {},
+      "cover": "data/volumes/GA181/cover.jpg"
+    },
+    {
+      "ga": "GA182",
+      "theme": "karma",
+      "title": {
+        "ko": "죽음, 이는 곧 삶의 변화이니!",
+        "de": "Der Tod als Lebenswandlung",
+        "en": "Death as a Transformation of Life"
+      },
+      "date_range": "1917–1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA182/cover.jpg"
+    },
+    {
+      "ga": "GA218",
+      "theme": "karma",
+      "title": {
+        "ko": "인간 유기체의 형태를 만드는 데 있어 정신적 연관성",
+        "de": "Geistige Zusammenhänge in der Gestaltung des menschlichen Organismus",
+        "en": "Spiritual Connections in the Makeup of the Human Organism"
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA218/cover.jpg"
+    },
+    {
       "ga": "GA235",
       "theme": "karma",
       "title": {
