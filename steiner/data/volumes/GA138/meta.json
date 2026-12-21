@@ -1,0 +1,97 @@
+{
+  "ga": "GA138",
+  "title": {
+    "ko": "입문, 영원과 순간, 정신의 빛과 삶의 어둠에 대하여",
+    "de": "Von der Initiation, von Ewigkeit und Augenblick, von Geisteslicht und Lebensdunkel",
+    "en": "Initiation, Eternity and the Passing Moment"
+  },
+  "date_range": "1912",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1912-08-25",
+      "title": {
+        "ko": "제1강. (뮌헨, 1912년 8월 25일)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1912-08-26",
+      "title": {
+        "ko": "제2강. (뮌헨, 1912년 8월 26일)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1912-08-27",
+      "title": {
+        "ko": "제3강. (뮌헨, 1912년 8월 27일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1912-08-28",
+      "title": {
+        "ko": "제4강. (뮌헨, 1912년 8월 28일)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1912-08-29",
+      "title": {
+        "ko": "제5강. (뮌헨, 1912년 8월 29일)",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture V"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1912-08-30",
+      "title": {
+        "ko": "제6강. (뮌헨, 1912년 8월 30일)",
+        "de": "Sechster Vortrag",
+        "en": "Lecture VI"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1912-08-30",
+      "title": {
+        "ko": "제7강. 특별 강연 (뮌헨, 1912년 8월 30일)",
+        "de": "Sondervortrag",
+        "en": "Lecture VI"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1912-08-31",
+      "title": {
+        "ko": "제8강. (뮌헨, 1912년 8월 31일)",
+        "de": "Siebenter Vortrag",
+        "en": "Lecture VII"
+      }
+    }
+  ]
+}

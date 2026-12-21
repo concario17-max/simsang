@@ -1,0 +1,67 @@
+{
+  "ga": "GA144",
+  "title": {
+    "ko": "동방과 그리스도교의 신비",
+    "de": "Die Mysterien des Morgenlandes und des Christentums",
+    "en": "The Mysteries of the East and of Christianity"
+  },
+  "date_range": "1913",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1913-02-03",
+      "title": {
+        "ko": "제1강. (베를린, 1913년 2월 3일)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1913-02-04",
+      "title": {
+        "ko": "제2강. (베를린, 1913년 2월 4일)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1913-02-05",
+      "title": {
+        "ko": "제3강. (베를린, 1913년 2월 5일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1913-02-07",
+      "title": {
+        "ko": "제4강",
+        "de": "Vierter Vortrag",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "front_05",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "마리 슈타이너의 서문",
+        "de": "Vorwort von Marie Steiner",
+        "en": "Vorwort von Marie Steiner"
+      }
+    }
+  ]
+}

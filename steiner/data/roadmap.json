@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 57,
+  "total_done": 61,
   "sections": [
     {
       "num": 1,
@@ -1191,8 +1191,8 @@
         {
           "ga": "GA138",
           "raw_id": "GA138",
-          "label": "입문에 관하여. 영원성과 현재 순간에 관하여. 정신의 빛과 생명의 어둠에 관하여",
-          "done": false
+          "label": "입문, 영원과 순간, 정신의 빛과 삶의 어둠에 대하여",
+          "done": true
         },
         {
           "ga": "GA142",
@@ -1203,20 +1203,20 @@
         {
           "ga": "GA143",
           "raw_id": "GA143",
-          "label": "초감각적 경험들. 그리스도에 이르는 세 가지 영혼의 길",
-          "done": false
+          "label": "초감각의 체험. 그리스도께 이르는 영혼의 세 길",
+          "done": true
         },
         {
           "ga": "GA144",
           "raw_id": "GA144",
-          "label": "동방의 신비와 그리스도교 신비",
-          "done": false
+          "label": "동방과 그리스도교의 신비",
+          "done": true
         },
         {
           "ga": "GA145",
           "raw_id": "GA145",
-          "label": "인간의 신비학적 발달은 육체, 에테르체, 아스트랄체 그리고 자아라는 층위에 어떤 의미가 있는가?",
-          "done": false
+          "label": "인간의 영적 발달이 외피(육체·에테르체·아스트랄체)와 자아에 미치는 의미",
+          "done": true
         },
         {
           "ga": "GA146",
@@ -1316,7 +1316,7 @@
         }
       ],
       "total": 26,
-      "done_count": 7
+      "done_count": 11
     },
     {
       "num": 9,

@@ -559,6 +559,25 @@
       "cover": "data/volumes/GA137/cover.jpg"
     },
     {
+      "ga": "GA138",
+      "theme": "initiation",
+      "title": {
+        "ko": "입문, 영원과 순간, 정신의 빛과 삶의 어둠에 대하여",
+        "de": "Von der Initiation, von Ewigkeit und Augenblick, von Geisteslicht und Lebensdunkel",
+        "en": "Initiation, Eternity and the Passing Moment"
+      },
+      "date_range": "1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA138/cover.jpg"
+    },
+    {
       "ga": "GA140",
       "theme": "karma",
       "title": {
@@ -617,6 +636,63 @@
         "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA142.pdf"
       },
       "cover": "data/volumes/GA142/cover.jpg"
+    },
+    {
+      "ga": "GA143",
+      "theme": "initiation",
+      "title": {
+        "ko": "초감각의 체험. 그리스도께 이르는 영혼의 세 길",
+        "de": "Erfahrungen des Übersinnlichen. Die drei Wege der Seele zu Christus",
+        "en": "Experiences of the Supersensible: The Three Paths of the Soul to Christ"
+      },
+      "date_range": "1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 14,
+      "exports": {},
+      "cover": "data/volumes/GA143/cover.jpg"
+    },
+    {
+      "ga": "GA144",
+      "theme": "initiation",
+      "title": {
+        "ko": "동방과 그리스도교의 신비",
+        "de": "Die Mysterien des Morgenlandes und des Christentums",
+        "en": "The Mysteries of the East and of Christianity"
+      },
+      "date_range": "1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 4,
+      "exports": {},
+      "cover": "data/volumes/GA144/cover.jpg"
+    },
+    {
+      "ga": "GA145",
+      "theme": "initiation",
+      "title": {
+        "ko": "인간의 영적 발달이 외피(육체·에테르체·아스트랄체)와 자아에 미치는 의미",
+        "de": "Welche Bedeutung hat die okkulte Entwicklung des Menschen für seine Hüllen — physischen Leib, Ätherleib, Astralleib — und sein Selbst?",
+        "en": "The Effect of Esoteric Development"
+      },
+      "date_range": "1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA145/cover.jpg"
     },
     {
       "ga": "GA146",
