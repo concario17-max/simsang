@@ -502,6 +502,25 @@
       "cover": "data/volumes/GA140/cover.jpg"
     },
     {
+      "ga": "GA141",
+      "theme": "karma",
+      "title": {
+        "ko": "우주적 사실과 관련한 죽음과 새로운 출생 사이의 삶",
+        "de": "Das Leben zwischen dem Tode und der neuen Geburt im Verhältnis zu den kosmischen Tatsachen",
+        "en": "Life Between Death and Rebirth in Relation to Cosmic Realities"
+      },
+      "date_range": "1912–1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA141/cover.jpg"
+    },
+    {
       "ga": "GA142",
       "theme": "christology",
       "title": {

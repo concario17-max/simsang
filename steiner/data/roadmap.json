@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 43,
+  "total_done": 44,
   "sections": [
     {
       "num": 1,
@@ -1080,7 +1080,7 @@
           "ga": "GA141",
           "raw_id": "GA141",
           "label": "우주적 사실과 관련한 죽음과 새로운 출생 사이의 삶",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA153",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 11
+      "done_count": 12
     },
     {
       "num": 8,
