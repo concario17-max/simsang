@@ -1081,6 +1081,25 @@
       "cover": "data/volumes/GA166/cover.jpg"
     },
     {
+      "ga": "GA167",
+      "theme": "initiation",
+      "title": {
+        "ko": "인간 정신 속의 현재와 과거",
+        "de": "Gegenwärtiges und Vergangenes im Menschengeiste",
+        "en": "The Present and the Past in the Human Spirit"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA167/cover.jpg"
+    },
+    {
       "ga": "GA168",
       "theme": "karma",
       "title": {
@@ -1098,6 +1117,82 @@
       "lecture_count": 8,
       "exports": {},
       "cover": "data/volumes/GA168/cover.jpg"
+    },
+    {
+      "ga": "GA169",
+      "theme": "initiation",
+      "title": {
+        "ko": "세계 존재와 자아성",
+        "de": "Weltwesen und Ichheit",
+        "en": "World-Being and I-ness"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA169/cover.jpg"
+    },
+    {
+      "ga": "GA170",
+      "theme": "history",
+      "title": {
+        "ko": "인간의 수수께끼. 인류 역사의 정신적 배경",
+        "de": "Das Rätsel des Menschen. Die geistigen Hintergründe der menschlichen Geschichte",
+        "en": "The Riddle of Humanity"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA170/cover.jpg"
+    },
+    {
+      "ga": "GA171",
+      "theme": "history",
+      "title": {
+        "ko": "인류의 내적 발전 충동. 괴테와 19세기의 위기",
+        "de": "Innere Entwickelungsimpulse der Menschheit. Goethe und die Krisis des neunzehnten Jahrhunderts",
+        "en": "Inner Impulses of Evolution"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA171/cover.jpg"
+    },
+    {
+      "ga": "GA172",
+      "theme": "history",
+      "title": {
+        "ko": "괴테의 생애와 연관지어 본 인간 직업의 카르마",
+        "de": "Das Karma des Berufes des Menschen in Anknüpfung an Goethes Leben",
+        "en": "The Karma of Vocation"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA172/cover.jpg"
     },
     {
       "ga": "GA181",

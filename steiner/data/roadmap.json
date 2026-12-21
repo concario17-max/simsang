@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 74,
+  "total_done": 79,
   "sections": [
     {
       "num": 1,
@@ -1305,18 +1305,18 @@
         {
           "ga": "GA167",
           "raw_id": "GA167",
-          "label": "인간 정신 속 현재와 과거의 것",
-          "done": false
+          "label": "인간 정신 속의 현재와 과거",
+          "done": true
         },
         {
           "ga": "GA169",
           "raw_id": "GA169",
           "label": "세계 존재와 자아성",
-          "done": false
+          "done": true
         }
       ],
       "total": 26,
-      "done_count": 24
+      "done_count": 26
     },
     {
       "num": 9,
@@ -1327,20 +1327,20 @@
         {
           "ga": "GA170",
           "raw_id": "GA170",
-          "label": "인간의 수수께끼. 인간 역사의 정신적 배경. 우주적 역사와 인간적 역사 1권",
-          "done": false
+          "label": "인간의 수수께끼. 인류 역사의 정신적 배경",
+          "done": true
         },
         {
           "ga": "GA171",
           "raw_id": "GA171",
-          "label": "인류 발달에 있어 내적 자극: 괴테와 19세기의 위기. 우주적 역사와 인간적 역사 2권",
-          "done": false
+          "label": "인류의 내적 발전 충동. 괴테와 19세기의 위기",
+          "done": true
         },
         {
           "ga": "GA172",
           "raw_id": "GA172",
-          "label": "괴테의 생애와 관련한 인간의 카르마와 소명. 우주적 역사와 인간적 역사 3권",
-          "done": false
+          "label": "괴테의 생애와 연관지어 본 인간 직업의 카르마",
+          "done": true
         },
         {
           "ga": "GA173a",
@@ -1524,7 +1524,7 @@
         }
       ],
       "total": 33,
-      "done_count": 0
+      "done_count": 3
     },
     {
       "num": 10,
