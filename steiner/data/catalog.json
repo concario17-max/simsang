@@ -717,6 +717,82 @@
       "cover": "data/volumes/GA146/cover.jpg"
     },
     {
+      "ga": "GA147",
+      "theme": "initiation",
+      "title": {
+        "ko": "문턱의 비밀",
+        "de": "Die Geheimnisse der Schwelle",
+        "en": "The Secrets of the Threshold"
+      },
+      "date_range": "1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA147/cover.jpg"
+    },
+    {
+      "ga": "GA149",
+      "theme": "initiation",
+      "title": {
+        "ko": "그리스도와 정신세계. 성배를 찾아서",
+        "de": "Christus und die geistige Welt. Von der Suche nach dem Heiligen Gral",
+        "en": "Christ and the Spiritual World: The Search for the Holy Grail"
+      },
+      "date_range": "1913–1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 6,
+      "exports": {},
+      "cover": "data/volumes/GA149/cover.jpg"
+    },
+    {
+      "ga": "GA150",
+      "theme": "initiation",
+      "title": {
+        "ko": "정신의 세계와 물질적 존재 안으로의 침투",
+        "de": "Die Welt des Geistes und ihr Hereinragen in das physische Dasein",
+        "en": "The World of the Senses and the World of the Spirit"
+      },
+      "date_range": "1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA150/cover.jpg"
+    },
+    {
+      "ga": "GA151",
+      "theme": "initiation",
+      "title": {
+        "ko": "인간의 사유와 우주의 사유",
+        "de": "Der menschliche und der kosmische Gedanke",
+        "en": "Human and Cosmic Thought"
+      },
+      "date_range": "1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 4,
+      "exports": {},
+      "cover": "data/volumes/GA151/cover.jpg"
+    },
+    {
       "ga": "GA153",
       "theme": "karma",
       "title": {

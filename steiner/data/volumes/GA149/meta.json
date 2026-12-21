@@ -1,0 +1,77 @@
+{
+  "ga": "GA149",
+  "title": {
+    "ko": "그리스도와 정신세계. 성배를 찾아서",
+    "de": "Christus und die geistige Welt. Von der Suche nach dem Heiligen Gral",
+    "en": "Christ and the Spiritual World: The Search for the Holy Grail"
+  },
+  "date_range": "1913–1914",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1913-12-28",
+      "title": {
+        "ko": "제1강. (라이프치히, 1913년 12월 28일)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1913-12-29",
+      "title": {
+        "ko": "제2강. (라이프치히, 1913년 12월 29일)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1913-12-30",
+      "title": {
+        "ko": "제3강. (라이프치히, 1913년 12월 30일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1913-12-31",
+      "title": {
+        "ko": "제4강. (라이프치히, 1913년 12월 31일)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1914-01-01",
+      "title": {
+        "ko": "제5강. (라이프치히, 1914년 1월 1일)",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture V"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1914-01-02",
+      "title": {
+        "ko": "제6강. (라이프치히, 1914년 1월 2일)",
+        "de": "Sechster Vortrag",
+        "en": "Lecture VI"
+      }
+    }
+  ]
+}

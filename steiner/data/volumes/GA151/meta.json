@@ -1,0 +1,57 @@
+{
+  "ga": "GA151",
+  "title": {
+    "ko": "인간의 사유와 우주의 사유",
+    "de": "Der menschliche und der kosmische Gedanke",
+    "en": "Human and Cosmic Thought"
+  },
+  "date_range": "1914",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1914-01-20",
+      "title": {
+        "ko": "제1강. — 베를린, 1914년 1월 20일",
+        "de": "Erster Vortrag",
+        "en": "Lecture:"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1914-01-21",
+      "title": {
+        "ko": "제2강. — 베를린, 1914년 1월 21일",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture:"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1914-01-22",
+      "title": {
+        "ko": "제3강. (1914년 1월 22일, 베를린)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture:"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1914-01-23",
+      "title": {
+        "ko": "제4강. (1914년 1월 23일, 베를린)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture:"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 61,
+  "total_done": 65,
   "sections": [
     {
       "num": 1,
@@ -1227,26 +1227,26 @@
         {
           "ga": "GA147",
           "raw_id": "GA147",
-          "label": "문지방의 비밀",
-          "done": false
+          "label": "문턱의 비밀",
+          "done": true
         },
         {
           "ga": "GA149",
           "raw_id": "GA149",
-          "label": "그리스도와 정신세계. 성배 탐색과 관련하여",
-          "done": false
+          "label": "그리스도와 정신세계. 성배를 찾아서",
+          "done": true
         },
         {
           "ga": "GA150",
           "raw_id": "GA150",
-          "label": "정신의 세계와 물질적 존재성으로의 침입. 살아 있는 자들의 세계 속 죽은 자들의 영향",
-          "done": false
+          "label": "정신의 세계와 물질적 존재 안으로의 침투",
+          "done": true
         },
         {
           "ga": "GA151",
           "raw_id": "GA151",
-          "label": "인간적 사고와 우주적 사고",
-          "done": false
+          "label": "인간의 사유와 우주의 사유",
+          "done": true
         },
         {
           "ga": "GA152",
@@ -1316,7 +1316,7 @@
         }
       ],
       "total": 26,
-      "done_count": 11
+      "done_count": 15
     },
     {
       "num": 9,
