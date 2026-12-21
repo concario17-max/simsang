@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 44,
+  "total_done": 47,
   "sections": [
     {
       "num": 1,
@@ -1103,20 +1103,20 @@
         {
           "ga": "GA157a",
           "raw_id": "GA157a",
-          "label": "운명의 형성과 죽음 이후의 삶 (GA157a)",
-          "done": false
+          "label": "운명의 형성과 죽음 이후의 삶",
+          "done": true
         },
         {
           "ga": "GA159",
           "raw_id": "GA159",
           "label": "죽음의 비밀. 중부 유럽과 유럽 민족 정신의 본성과 의미",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA161",
           "raw_id": "GA161",
           "label": "정신적 앎의 길과 예술적 세계관의 갱신",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA168",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 12
+      "done_count": 15
     },
     {
       "num": 8,

@@ -587,6 +587,63 @@
       "cover": "data/volumes/GA153/cover.jpg"
     },
     {
+      "ga": "GA157a",
+      "theme": "karma",
+      "title": {
+        "ko": "운명의 형성과 죽음 이후의 삶",
+        "de": "Schicksalsbildung und Leben nach dem Tode",
+        "en": "The Shaping of Destiny and Life after Death"
+      },
+      "date_range": "1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA157a/cover.jpg"
+    },
+    {
+      "ga": "GA159",
+      "theme": "karma",
+      "title": {
+        "ko": "죽음의 비밀. 중부 유럽과 유럽 민족 정신의 본성과 의미",
+        "de": "Das Geheimnis des Todes",
+        "en": "The Mystery of Death"
+      },
+      "date_range": "1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA159/cover.jpg"
+    },
+    {
+      "ga": "GA161",
+      "theme": "karma",
+      "title": {
+        "ko": "정신적 앎의 길과 예술적 세계관의 갱신",
+        "de": "Wege der geistigen Erkenntnis und der Erneuerung künstlerischer Weltanschauung",
+        "en": "Paths to Spiritual Insight and the Renewal of an Artistic Worldview"
+      },
+      "date_range": "1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA161/cover.jpg"
+    },
+    {
       "ga": "GA235",
       "theme": "karma",
       "title": {
