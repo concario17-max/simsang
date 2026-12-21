@@ -587,6 +587,44 @@
       "cover": "data/volumes/GA153/cover.jpg"
     },
     {
+      "ga": "GA154",
+      "theme": "karma",
+      "title": {
+        "ko": "정신세계에 대한 이해를 어떻게 획득할 것인가? 죽은 자들의 세계에서 흘러나오는 정신적 힘",
+        "de": "Wie erwirbt man sich Verständnis für die geistige Welt?",
+        "en": "How Does One Gain an Understanding of the Spiritual World?"
+      },
+      "date_range": "1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA154/cover.jpg"
+    },
+    {
+      "ga": "GA157",
+      "theme": "karma",
+      "title": {
+        "ko": "인간의 운명과 민족의 운명",
+        "de": "Menschenschicksale und Völkerschicksale",
+        "en": "Human Destinies and the Destinies of Nations"
+      },
+      "date_range": "1914–1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 14,
+      "exports": {},
+      "cover": "data/volumes/GA157/cover.jpg"
+    },
+    {
       "ga": "GA157a",
       "theme": "karma",
       "title": {

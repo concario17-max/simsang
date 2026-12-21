@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 51,
+  "total_done": 53,
   "sections": [
     {
       "num": 1,
@@ -1092,13 +1092,13 @@
           "ga": "GA154",
           "raw_id": "GA154",
           "label": "정신세계에 대한 이해를 어떻게 획득할 것인가? 죽은 자들의 세계에서 흘러나오는 정신적 힘",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA157",
           "raw_id": "GA157",
-          "label": "운명의 형성과 죽음 이후의 삶",
-          "done": false
+          "label": "인간의 운명과 민족의 운명",
+          "done": true
         },
         {
           "ga": "GA157a",
@@ -1150,7 +1150,7 @@
         }
       ],
       "total": 23,
-      "done_count": 19
+      "done_count": 21
     },
     {
       "num": 8,
