@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 53,
+  "total_done": 55,
   "sections": [
     {
       "num": 1,
@@ -1162,13 +1162,13 @@
           "ga": "GA132",
           "raw_id": "GA132",
           "label": "진실의 관점에서 본 진화",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA133",
           "raw_id": "GA133",
-          "label": "지구적 인간과 우주적 인간",
-          "done": false
+          "label": "지상적 인간과 우주적 인간",
+          "done": true
         },
         {
           "ga": "GA134",
@@ -1316,7 +1316,7 @@
         }
       ],
       "total": 26,
-      "done_count": 3
+      "done_count": 5
     },
     {
       "num": 9,

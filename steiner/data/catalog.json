@@ -439,6 +439,44 @@
       "cover": "data/volumes/GA131/cover.jpg"
     },
     {
+      "ga": "GA132",
+      "theme": "initiation",
+      "title": {
+        "ko": "진실의 관점에서 본 진화",
+        "de": "Die Evolution vom Gesichtspunkte des Wahrhaftigen",
+        "en": "The Inner Realities of Evolution"
+      },
+      "date_range": "1911",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 5,
+      "exports": {},
+      "cover": "data/volumes/GA132/cover.jpg"
+    },
+    {
+      "ga": "GA133",
+      "theme": "initiation",
+      "title": {
+        "ko": "지상적 인간과 우주적 인간",
+        "de": "Der irdische und der kosmische Mensch",
+        "en": "Earthly and Cosmic Man"
+      },
+      "date_range": "1911–1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA133/cover.jpg"
+    },
+    {
       "ga": "GA134",
       "theme": "cosmology",
       "title": {
