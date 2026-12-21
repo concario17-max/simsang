@@ -986,6 +986,101 @@
       "cover": "data/volumes/GA161/cover.jpg"
     },
     {
+      "ga": "GA162",
+      "theme": "initiation",
+      "title": {
+        "ko": "정신과학의 빛으로 본 예술과 삶의 문제들",
+        "de": "Kunst- und Lebensfragen im Lichte der Geisteswissenschaft",
+        "en": "Art in the Light of Mystery Wisdom"
+      },
+      "date_range": "1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA162/cover.jpg"
+    },
+    {
+      "ga": "GA163",
+      "theme": "initiation",
+      "title": {
+        "ko": "우연, 필연, 그리고 섭리",
+        "de": "Zufall, Notwendigkeit und Vorsehung",
+        "en": "Chance, Necessity and Providence"
+      },
+      "date_range": "1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA163/cover.jpg"
+    },
+    {
+      "ga": "GA164",
+      "theme": "initiation",
+      "title": {
+        "ko": "인간을 만족시키는 인식을 위한 사유의 가치",
+        "de": "Der Wert des Denkens für eine den Menschen befriedigende Erkenntnis",
+        "en": "The Value of Thinking for a Cognition that Satisfies the Human Being"
+      },
+      "date_range": "1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA164/cover.jpg"
+    },
+    {
+      "ga": "GA165",
+      "theme": "initiation",
+      "title": {
+        "ko": "그리스도 임펄스를 통한 인류의 정신적 통일",
+        "de": "Die geistige Vereinigung der Menschheit durch den Christus-Impuls",
+        "en": "The Spiritual Unification of Humanity through the Christ Impulse"
+      },
+      "date_range": "1915–1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA165/cover.jpg"
+    },
+    {
+      "ga": "GA166",
+      "theme": "initiation",
+      "title": {
+        "ko": "세계의 사건과 인간의 행위 속 필연과 자유",
+        "de": "Notwendigkeit und Freiheit im Weltengeschehen und im menschlichen Handeln",
+        "en": "Necessity and Freedom in World Events and Human Action"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 5,
+      "exports": {},
+      "cover": "data/volumes/GA166/cover.jpg"
+    },
+    {
       "ga": "GA168",
       "theme": "karma",
       "title": {

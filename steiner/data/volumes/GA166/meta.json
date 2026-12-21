@@ -1,0 +1,67 @@
+{
+  "ga": "GA166",
+  "title": {
+    "ko": "세계의 사건과 인간의 행위 속 필연과 자유",
+    "de": "Notwendigkeit und Freiheit im Weltengeschehen und im menschlichen Handeln",
+    "en": "Necessity and Freedom in World Events and Human Action"
+  },
+  "date_range": "1916",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1916-01-25",
+      "title": {
+        "ko": "제1강. (베를린, 1916년 1월 25일)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1916-01-27",
+      "title": {
+        "ko": "제2강. (베를린, 1916년 1월 27일)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1916-01-30",
+      "title": {
+        "ko": "제3강. (베를린, 1916년 1월 30일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1916-02-01",
+      "title": {
+        "ko": "제4강. (베를린, 1916년 2월 1일)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1916-02-08",
+      "title": {
+        "ko": "제5강. (베를린, 1916년 2월 8일)",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture V"
+      }
+    }
+  ]
+}

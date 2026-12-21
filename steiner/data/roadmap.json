@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 69,
+  "total_done": 74,
   "sections": [
     {
       "num": 1,
@@ -1275,32 +1275,32 @@
         {
           "ga": "GA162",
           "raw_id": "GA162",
-          "label": "정신과학의 관점으로 본 예술과 삶의 문제",
-          "done": false
+          "label": "정신과학의 빛으로 본 예술과 삶의 문제들",
+          "done": true
         },
         {
           "ga": "GA163",
           "raw_id": "GA163",
-          "label": "우연성, 필연성, 섭리. 형상적 앎과 죽음 이후의 과정들",
-          "done": false
+          "label": "우연, 필연, 그리고 섭리",
+          "done": true
         },
         {
           "ga": "GA164",
           "raw_id": "GA164",
-          "label": "인간에게 만족을 주는 앎에 대한 사고 행위의 가치. 정신과학과 자연 과학의 관계",
-          "done": false
+          "label": "인간을 만족시키는 인식을 위한 사유의 가치",
+          "done": true
         },
         {
           "ga": "GA165",
           "raw_id": "GA165",
-          "label": "그리스도-힘을 통한 인류의 정신적 통합",
-          "done": false
+          "label": "그리스도 임펄스를 통한 인류의 정신적 통일",
+          "done": true
         },
         {
           "ga": "GA166",
           "raw_id": "GA166",
-          "label": "세계 사건과 인간 행동 속 필수적인 것과 자유",
-          "done": false
+          "label": "세계의 사건과 인간의 행위 속 필연과 자유",
+          "done": true
         },
         {
           "ga": "GA167",
@@ -1316,7 +1316,7 @@
         }
       ],
       "total": 26,
-      "done_count": 19
+      "done_count": 24
     },
     {
       "num": 9,

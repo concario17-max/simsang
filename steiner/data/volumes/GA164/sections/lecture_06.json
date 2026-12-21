@@ -1,0 +1,656 @@
+{
+  "ga": "GA164",
+  "section_id": "lecture_06",
+  "group": "lecture",
+  "date": "1915-09-26",
+  "location": "",
+  "title": {
+    "ko": "제6강. : 정신과학과 자연과학의 관계 I (도르나흐, 1915년 9월 26일)",
+    "de": "Das Verhältnis der Geisteswissenschaft zur Naturwissenschaft I",
+    "en": "The Relationship Between Spiritual Science and Natural Science I"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "정신과학과 자연과학의 관계 I",
+      "de": "Das Verhältnis der Geisteswissenschaft zur Naturwissenschaft I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "오늘 저는 강의나 강연이 아니라, 우리 지부들에 아직 부족하다고 생각되는 방식으로 몇 가지 이야기를 나누고자 합니다. 이를 위해 1914년 라이프치히의 막스 알트만(Max Altmann) 출판사에서 간행된 F. 폰 브랑겔(F. von Wrangell)의 소책자 《과학과 신지학(Wissenschaft und Theosophie)》과 연결지어 이야기하겠습니다. 이때 특히 그러한 저술에 어떻게 토론을 연결할 수 있는지 보여 드리고자 합니다. [주1: 이 강의와 다음 강의들에서 들여쓰기된 인용문은 브랑겔 소책자의 전체 본문을 그대로 옮긴 것이다.]",
+      "de": "[ 1 ] Heute werde ich weder einen Vortrag noch eine Vorlesung halten, sondern einiges besprechen in der Art, wie ich glaube, daß sie in unseren Zweigen noch fehlt. Ich werde dazu anknüpfen an die Broschüre «Wissenschaft und Theosophie» von F. vor Wrangell, erschienen in Leipzig im Verlage von Max Altmann im Jahre 1914.* Dabei möchte ich namentlich zeigen, wie man an eine solche Schrift Besprechungen anknüpfen kann. 1 Die in diesem und den nächsten Vorträgen eingerückten Zitate geben den gesamten Text der Wrangell-Broschüre wieder.",
+      "en": "Today I will not be giving a lecture or a presentation, but rather discussing a few topics in a way that I believe is still lacking in our branches. To this end, I will draw upon the pamphlet *Science and Theosophy* by F. von Wrangell, published in Leipzig by Max Altmann in 1914.* In doing so, I would like to show, in particular, how one can build upon such a work in a discussion. 1 The indented quotations in this and the following lectures reproduce the entire text of the Wrangell pamphlet."
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "《과학과 신지학》이라는 제목은 분명 우리가 깊이 생각해 보아야 할 중요한 문제를 건드리고 있습니다. 왜냐하면 우리는 매우 자주 우리 운동에 대해 비과학적이라거나 과학자가 그것으로 제대로 할 수 있는 일이 없다는 반론을 듣는 상황에 놓이게 될 것이기 때문입니다. 요컨대 과학과의 어떤 대결은 우리 가운데 이 사람 저 사람에게 분명 매우 자주 필요할 것이며, 그 반론에 맞서야 하고 어쩌면 여러 세부적인 점들을 지적받게 될 것입니다. 그러므로 자신이 현재의 과학 정신 속에 온전히 서 있다고 여기며, 그 소책자를 다 읽어 보면 과학과 신지학의 관계를 매우 예리한 방식으로 다루고 있다고 서슴없이 말할 수 있는 한 인물의 고찰과 연결지어 보는 것이 좋을 것입니다. 그는 바로 우리 시대의 과학 활동 한가운데 서 있는 많은 이들이 만들어 내고자 할 그러한 관계를 만들어 내고 있습니다. 그리고 과학과 신지학 사이의 관계를 만들어 내고자 하는 그러한 사람들과 함께, 우리는(적어도 우리 가운데 일정 수의 사람들은) 함께 사고할 수 있어야 합니다.",
+      "de": "[ 2 ] Mit dem Titel «Wissenschaft und Theosophie» wird hier offenbar eine Frage berührt, welche durchzudenken für uns wichtig ist, denn wir werden sehr häufig in die Lage kommen, gegen unsere Bewegung den Einwand zu hören, daß sie nicht wissenschaftlich sei oder daß der Wissenschafter nichts Rechtes mit ihr anzufangen wisse. Kurz, mit der Wissenschaft sich irgendwie auseinanderzusetzen, wird für den einen oder anderen unter uns gewiß sehr häufig notwendig sein, denn er wird diesem Einwand begegnen müssen und vielleicht auch dabei auf manches einzelne hingewiesen werden. Daher wird es gut sein, gerade einmal anzuknüpfen an die Betrachtungen eines Mannes, der von sich die Meinung hat, daß er ganz in dem wissenschaftlichen Geiste der Gegenwart darinnensteht, und von dem man, wenn man die Broschüre durchgelesen hat, ohne weiteres sagen kann, daß er sich mit der Beziehung von Wissenschaft und Theosophie in einer sehr scharfsinnigen Weise auseinandersetzt, und zwar so, daß er eine Beziehung schafft, die mancher zu schaffen versuchen wird, der gerade in dem wissenschaftlichen Betriebe unserer Zeit darinnensteht. Und mit solchen Leuten, die eine Beziehung zwischen Wissenschaft und Theosophie schaffen wollen, müssen wit, oder wenigstens eine gewisse Anzahl von uns, mitdenken können.",
+      "en": "The title “Science and Theosophy” apparently touches on an issue that is important for us to consider, for we will very often find ourselves facing the objection that our movement is not scientific, or that scientists do not know what to make of it. In short, engaging with science in some way will certainly be necessary very often for some of us, for we will have to confront this objection and may also be pointed to various specific details in the process. Therefore, it will be helpful to take up the reflections of a man who considers himself to be fully immersed in the scientific spirit of the present, and of whom, once one has read through the pamphlet, one can readily say that he deals with the relationship between science and theosophy in a very astute manner—namely, in such a way that he establishes a connection that many who are actively engaged in the scientific enterprise of our time will attempt to establish. And we—or at least a certain number of us—must be able to engage with such people who wish to establish a relationship between science and theosophy."
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "게다가 이 소책자는 신지학에 대해 호의적으로 쓰였기 때문에, 우리는 우선 논쟁이나 비판에 빠질 필요가 그리 크지 않으며, 저자의 생각에 우리의 고유한 영적 노력으로부터 나오는 몇 가지 내용을 덧붙여 나갈 수 있습니다. 물론 우리 가운데 많은 사람들은 그런 소책자를 직접 쓴다면, 그러한 대결 속에서 우리가 겪은 여러 경험에 비추어 어쩌면 '신지학(Theosophie)'이라는 제목 자체를 피했을 것입니다. 이는 소책자를 읽어 나가는 과정에서 저절로 더 자세히 밝혀질 수 있는 문제입니다.",
+      "de": "[ 3 ] Da die Broschüre außerdem für die Theosophie wohlwollend geschrieben ist, sind wir zunächst nicht so sehr in die Notwendigkeit versetzt, in Polemik, in Kritik zu verfallen, sondern können an die Gedanken des Verfassers einiges anknüpfen, was sich uns aus dem Spezifischen unseres geistigen Strebens ergibt. Selbstverständlich würde mancher von uns, wenn er eine solche Broschüre schreiben würde, vielleicht nach den verschiedenen Erfahrungen, die wir bei einer solchen Auseinandersetzung gemacht haben, den Titel «Theosophie» sogar vermeiden. Das ist eine Frage, die sich vielleicht im Verlaufe des Lesens der Broschüre selber noch näher beleuchten läßt.",
+      "en": "Since the brochure is also written in a spirit of goodwill toward Theosophy, we are not initially compelled to resort to polemics or criticism, but can build upon some of the author’s ideas, drawing on the specific nature of our spiritual striving. Of course, if some of us were to write such a brochure, we might even avoid the title “Theosophy” altogether, given the various experiences we have had in such debates. This is a question that can perhaps be examined more closely as we read through the brochure itself."
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이 소책자는 한눈에 보기 쉬운 개별 장들로 나뉘어 있으며, 다음과 같은 칸트의 말을 모토로 삼고 있습니다.",
+      "de": "[ 4 ] Die Broschüre ist in einzelne, leicht überschaubare Kapitel eingeteilt und trägt als Motto einen Ausspruch Kants, der da heißt:",
+      "en": "The brochure is divided into separate, easy-to-follow chapters and features a quote from Kant as its motto, which reads:"
+    },
+    {
+      "id": "b005",
+      "type": "quote",
+      "ko": "«지혜의 강당에서 형이상학적 의미로 오직 하나의 세계밖에 존재할 수 없다고 늘 말하는 것은 옳게 말하는 것이 아니다.» — 칸트",
+      "de": "«Es ist nicht richtig geredet, wenn man in den Hörsälen der Weisheit immer redet, es könne im metaphysischen Sinne nicht mehr als eine einzige Welt existieren.» Kant",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "이렇게 문맥에서 떼어 내어 놓으면 칸트의 이 말에서 특별히 많은 것을 이끌어 낼 수는 없습니다. 그러나 이 소책자의 저자는 칸트가 이 말로 외적 과학이 그려 내는 세계상을 유일하게 가능한 것으로 보아서는 안 된다고 말하려 했다고 여기며 칸트를 인용하고자 합니다. 여기서 이 소책자의 저자는 칸트의 의도를 완전히 정확하게 짚지는 못했을 수도 있습니다. 왜냐하면 칸트는 자신의 문맥에서 근본적으로 다른 것을 뜻하기 때문입니다. 칸트는 인간이 형이상학적으로 사유할 때 여러 가지 현실적 세계를 생각할 수 있으며, 그렇다면 이 생각할 수 있는 여러 가능한 세계들 가운데 어째서 우리에게는 바로 우리가 살고 있는 이 세계가 존재하는가 하는 문제를 말합니다. 반면 이 소책자의 저자에게 문제는 '유물론적 세계상 외에 또 다른 세계상들을 가질 가능성이 있는가?' 하는 것입니다. 물론 이때 그는 바로 다른 세계상, 곧 영적 세계상 역시 우리의 이 세계와 관련되어야 한다는 생각을 지니고 있습니다.",
+      "de": "[ 5 ] So aus dem Zusammenhang herausgerissen, kann man diesem Ausspruch Kants gewiß nicht besonders viel entnehmen. Der Verfasser dieser Schrift will jedoch sich auf Kant berufen in der Meinung, daß Kant mit diesem Ausspruch sagen wollte, daß das Weltbild, welches die äußere Wissenschaft entwirft, nicht als das einzig mögliche angesehen werden müsse. Hier ist vielleicht die Meinung Kants von dem Verfasser dieses Schriftchens nicht ganz genau getroffen, denn Kant meint in seinem Zusammenhange im Grunde doch etwas anderes. Kant meint: Wenn der Mensch nachdenkt, metaphysisch nachdenkt, so kann er sich verschiedene wirkliche Welten denken, und es ist dann die Frage, warum von diesen verschiedenen denkbaren möglichen Welten für uns gerade diejenige existiert, in der wit leben, während für den Verfasser des Schriftchens die Frage die ist: Gibt es die Möglichkeit, außer dem materialistischen Weltbilde noch andere Weltbilder zu haben? Natürlich hat er dabei die Meinung, daß sich gerade ein anderes, ein spirituelles Weltbild, auch auf diese unsere Welt beziehen müsse.",
+      "en": "Taken out of context like this, one certainly cannot glean much from this statement by Kant. However, the author of this essay wishes to invoke Kant in the belief that Kant intended to say with this statement that the worldview constructed by the empirical sciences need not be regarded as the only possible one. Here, perhaps, the author of this essay has not quite accurately grasped Kant’s view, for in the relevant context Kant essentially means something else. Kant means: When a person reflects—reflects metaphysically—he can conceive of various real worlds, and the question then arises as to why, of these various conceivable possible worlds, the one in which we live is the one that exists for us; whereas for the author of this little treatise, the question is: Is it possible to have worldviews other than the materialistic one? Of course, he holds the view that precisely such a different, spiritual worldview must also apply to this world of ours."
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이어서 이 글은 다음과 같은 제목을 단 첫 번째 장으로 시작합니다.",
+      "de": "[ 6 ] Dann beginnt die Schrift mit ihrem ersten Aufsatz, der den Titel trägt:",
+      "en": "The journal then begins with its first article, titled:"
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "서론 — 19세기 중엽에 정신적 지도층에서 지배적이었던 유물론적 사조에 맞서, 현재 강력한 영적 운동이 유럽 문화권을 사로잡고 있다.",
+      "de": "Einleitendes Eine mächtige spirituelle Bewegung hat gegenwärtig die europäische Kulturwelt ergriffen, im Gegensatz zu der materialistischen Geistesströmung, die um die Mitte des 19. Jahrhunderts in den geistig führenden Kreisen die herrschende war.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "그러니까 저자는 말하자면 자기 주변의 정신적 활동 양상을 바라보면서, 상황이 19세기 중엽과는 달라졌다는 사실을 발견합니다. 19세기 중엽에는 바로 유물론에서 과학적 구원을 찾았던 반면, 이제—이 소책자가 출판된 시기인 1914년에는—강력한 영적 운동이 유럽 문화를 사로잡고 있다는 것입니다.",
+      "de": "[ 7 ] Der Verfasser schaut also gewissermaßen das Getriebe der Geistesarbeit um sich herum an und findet, daß die Dinge anders geworden sind als sie um die Mitte des 19. Jahrhunderts waren; daß man um die Mitte des 19. Jahrhunderts das wissenschaftliche Heil gerade im Materialismus gefunden hat, während nun — in der Zeit, in der dieses Schriftchen veröffentlicht wurde, 1914 — eine mächtige spirituelle Bewegung die europäische Kultur ergriffen hat.",
+      "en": "The author thus observes, as it were, the workings of intellectual activity around him and finds that things have changed from what they were in the mid-19th century; that around the middle of the 19th century, people found the salvation of science precisely in materialism, whereas now—at the time this little book was published, in 1914—a powerful spiritual movement has taken hold of European culture."
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "이어서 그는 이렇게 말합니다.",
+      "de": "[ 8 ] Nun sagt er weiter:",
+      "en": "He goes on to say:"
+    },
+    {
+      "id": "b011",
+      "type": "quote",
+      "ko": "이 반대 조류의 내적 원인은 무엇인가? 내가 보기에 그것은 인간의 형이상학적 욕구에만 있는 것이 아니라, 적어도 부분적으로는 유물론적 세계관의 지배와 결부된 인류 도덕성에 대한 위험을 널리 자각하게 된 데에도 있다.",
+      "de": "Was sind die inneren Gründe dieser Gegenströmung? Mir scheinen sie nicht nur im metaphysischen Bedürfnis der Menschen zu liegen, sondern auch, zum Teil wenigstens, in dem vielfach erwachten Bewußtsein der Gefahr für die Gesittung der Menschheit, welche mit der Herrschaft einer materialistischen Weltanschauung verbunden ist.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "따라서 이 소책자의 저자는 20세기와 더불어 인류의 형이상학적 욕구가 깨어났다고 믿을 뿐만 아니라, 사람들의 심정이 유물론적 세계관에 사로잡히는 데에는 일정한 도덕적 위험이 있다고 믿는 이들에 속합니다.",
+      "de": "[ 9 ] Es gehört also der Verfasser dieses Schriftchens zu denen, welche nicht allein glauben, daß mit dem 20. Jahrhundert ein metaphysisches Bedürfnis der Menschheit erwacht ist, sondern auch glauben, daß eine gewiße sittliche Gefahr darinnen besteht, daß die Gemüter der Menschen von der materialistischen Weltanschauung ergriffen werden.",
+      "en": "The author of this little treatise, therefore, is among those who not only believe that a metaphysical need has awakened in humanity with the 20th century, but also believe that there is a certain moral danger in people’s minds being taken over by a materialistic worldview."
+    },
+    {
+      "id": "b013",
+      "type": "quote",
+      "ko": "점점 더 빨라지는 속도로 유물론적 사조가 수많은 경로를 통해 지적 고지대에서 인간 사회의 저지대로 흘러내리며, 그곳에서 대중의 도덕적 삶에 든든한 버팀목이 되어 주던 경외심에 기초한 종교적 신념을 몰아내고 있다. 유물론적 세계관의 승리가 피할 수 없는 귀결로서 유물론적 인생관으로 이어지고, 그에 상응하는 생활 방식을 불러온다는 사실이 많은 이들에게 점점 더 분명해지고 있다. 그러한 생활 방식은 짧은 생애를 가능한 한 많은 향락에 이용하는 것만을 삶의 유일한 이성적 척도로 여긴다. 과거에도 전통과 권위에 기초한 견고한 도덕 체계가 해체적인 오성 비판에 굴복했을 때, 거친 감각적 향락을 좇는 풍조가 인류를 사로잡아, 우리가 인류 본연의 사명으로 느끼는 바에서 멀어지게 하는 치명적인 길로 이끌었다. 무조건적인 진리애에 고취되어, 그것이 어떤 결과를 초래할지 아랑곳하지 않고 자신의 연구와 사유의 결과를 동료 인간들에게 알리는 사람들 가운데 많은 이, 아니 대다수가 높은 도덕적 위대함의 단계에 서 있으며, 그것으로 인류에게 봉사한다는 확고한 신념 아래 고귀하고 이타적인 동기에 이끌리고 있다는 사실은 이와 모순되지 않는다.",
+      "de": "Mit wachsender Geschwindigkeit ergießt sich durch zahlreiche Kanäle die materialistische Geistesströmung von den intellektuellen Höhen in die Niederungen der menschlichen Gesellschaft und verdrängt dort die auf Ehrfurcht begründeten religiösen Überzeugungen, welche dem sittlichen Leben der Menge den festen Halt boten. Immer deutlicher wird es vielen, daß der Sieg materialistischer Weltanschauung in unabwendbarer Konsequenz zu materialistischer Lebensauffassung führt und dementsprechende Lebensführung nach sich zieht, welche in der Ausnutzung der kurzen Lebensfrist zu möglichst vielem Genuß den einzigen vernünftigen Grad des Lebens erblickt. Auch in früheren Zeiten, wenn ein festes, auf Tradition und Autorität begründetes Sittengebäude zersetzender Verstandeskritik erlag, hat das Haschen nach rohem Sinnesgenuß die Menschheit ergriffen und auf verhängnisvolle Bahnen geführt, die sie von dem entfernten, was wir als ihre eigenste Bestimmung empfinden. Dem widerspricht nicht die Tatsache, daß unter den Männern, welche, von unbedingter Wahrheitsliebe beseelt, die Ergebnisse ihres Forschens und Denkens ihren Mitmenschen kundtun, ohne Rücksicht darauf, welche Folgen das etwa nach sich ziehen möge daß unter den Männern viele, wenn nicht die meisten, auf einer hohen Stufe sittlicher Größe stehen und von edlen, selbstlosen Beweggründen getrieben werden, in voller Überzeugung, damit der Menschheit zu dienen.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "여기서 저자는 인간의 도덕적 삶에 대한 일정한 위험이 유물론적 세계관의 귀결로 나타날 수밖에 없음을 지적하며, 이론적으로 유물론적 세계관을 자신의 것이자 옳은 것으로 인정하는 사람들 자신이 높은 수준의 도덕적 삶을 살고 있다는 반론만으로는 이 위험에 맞설 수 없다고 말합니다.",
+      "de": "[ 10 ] Also hier weist der Verfasser darauf hin, daß gewisse Gefahren für das sittliche Leben der Menschen sich als Konsequenz einer materialistischen Weltanschauung ergeben müssen, und er sagt: Dieser Gefahr kann nicht allein mit dem Einwande begegnet werden, daß diejenigen Menschen, welche theoretisch eine materialistische Weltanschauung als die ihrige und als die richtige anerkennen, selber auf einer hohen Stufe sittlicher Lebensführung stehen.",
+      "en": "Here, the author points out that certain dangers to people’s moral lives must inevitably arise as a consequence of a materialistic worldview, and he says: This danger cannot be countered solely by the objection that those people who theoretically accept a materialistic worldview as their own and as the correct one are themselves at a high level of moral conduct."
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "저자는 여기서 자신의 관찰을 통해, 제가 우리 정신과학에서 거듭—더 높은 관점에서라고 말씀드려도 좋겠습니다—지적해 온 한 지점을 건드리고 있습니다. 즉, 예를 들어 헤켈(Haeckel)처럼 지극히 이론적·유물론적으로 활동하는 정신이 높은 도덕적 삶의 이상 위에 서 있고 실제 삶에서도 높은 도덕적 인생관을 보여 주므로, 유물론적 세계관이 반드시 유물론적 생활 방식을 조건 짓지는 않는다고 말할 때, 사람들은 한 가지 사실을 잊고 있습니다. 저는 제가 행한 여러 강의에서 이 점을 지적했습니다. 곧 인류 진화에서 감정과 사고는 서로 다른 속도로 움직인다는 사실을 잊고 있는 것입니다.",
+      "de": "[ 11 ] Der Verfasser berührt da, aus seiner Beobachtung heraus, einen Punkt, auf welchen ich in unserer Geisteswissenschaft zu wiederholten Malen, ich darf wohl sagen, von einem höheren Gesichtspunkte aus, hingedeutet habe. Wenn man nämlich sagt, ein so eminent theoretisch-materialistisch wirkender Geist wie zum Beispiel Haeckel, stünde auf dem Boden hoher sittlicher Lebensideale und zeige auch in seinem Leben eine höhere sittliche Lebensauffassung, daher brauche die materialistische Weltanschauung keine materialistische Lebensführung zu bedingen, so vergißt man eines — und darauf habe ich in verschiedenen Vorträgen, die ich gehalten habe, hingewiesen —, man vergißt nämlich, daß sich in der Menschheitsentwickelung die Gefühle und die Gedanken mit verschiedener Geschwindigkeit bewegen.",
+      "en": "Based on his observations, the author touches on a point that I have alluded to repeatedly in our Spiritual Science—and I may well say, from a higher perspective. For when one says that a mind as eminently theoretical and materialistic as Haeckel’s, for example, is grounded in high moral ideals and also demonstrates a higher moral outlook in his life—and that therefore a materialistic worldview need not entail a materialistic way of life—one overlooks one thing—and I have pointed this out in various lectures I have given— namely, that in the development of humanity, feelings and thoughts evolve at different speeds."
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "인류 역사 발전의 짧은 한 토막만 둘러보아도, 사고는 비교적 빠르게 움직인다는 것을 알 수 있습니다. 15, 16세기 이래 유물론적 사고, 곧 유물론적 사고 속에서 인간의 이론화가 전개되는 과정은 빠르게 발전했고, 모든 과학이 차츰 이론적으로 유물론적 사고 형식에 침투되었습니다. 반면 감정 속에서 살아 숨 쉬는 도덕적 삶은 덜 빠르게 발전했습니다. 적어도 사람들은 여전히 옛 느낌과 감정 속에서, 감정이 그토록 빠르게 뒤따라오지 않았음을 보여 줍니다. 그렇기 때문에 사람들은 오늘날에도 여전히 이전의 세계관에서 비롯된 도덕적 감정의 의미 속에서 살고 있으며, 바로 그 때문에 오늘날 유물론적 사고와 아직 옛 의미의 비유물론적 삶 및 비유물론적 생활 방식 사이에 분열이 존재하는 것입니다. 그러나 유물론적·이론적 세계관으로부터 그 귀결이 도출되는 시기가 다가오고 있으며, 그리하여 도덕적 삶이 유물론적 세계관의 귀결에 휩쓸려 버리는 일이 문 앞에 와 있습니다. 따라서 감정과 사고가 지닌 서로 다른 속도에 대한 이해는, 그것을 정신과학적으로 바라볼 때 본질적으로 깊어질 수 있습니다.",
+      "de": "[ 12 ] Wenn man nur ein kurzes Stück geschichtlicher Entwickelung der Menschheit überblickt, dann findet man, daß sich die Gedanken verhältnismäßig rasch bewegen. Rasch hat sich vom 15., 16. Jahrhundert an das materialistische Denken, das Ausleben des menschlichen Theoretisierens im materialistischen Gedanken entwickelt und alle Wissenschaften sind nach und nach theoretisch von materialistischen Gedankenformen durchzogen worden. Das sittliche Leben, das sich in Gefühlen darlebt, hat sich weniger rasch entwickelt. Wenigstens zeigen die Menschen noch in ihren alten Empfindungen und Gefühlen, daß das Fühlen nicht so rasch nachgeschritten ist. Daher leben die Menschen heute noch im Sinne der moralischen Gefühle, die sich aus der vorhergehenden Weltanschauung ergeben haben, und darum ist heute ein Zwiespalt vorhanden zwischen dem materialistischen Denken und dem noch im alten Sinne nichtmaterialistischen Leben und einer nichtmaterialistischen Lebensführung. Aber die Zeit rückt heran, wo aus der materialistisch-theoretischen Weltanschauung die Konsequenzen gezogen werden, so daß vor der Türe steht, was man nennen kann: das sittliche Leben wird überflutet durch die Konsequenz der materialistischen Weltanschauung. Man kann also das Verständnis für die verschiedenen Geschwindigkeiten, die die Gefühle und Gedanken haben, wesentlich vertiefen, wenn man sie geisteswissenschaftlich ansieht.",
+      "en": "If one surveys even a brief period of human history, one finds that ideas evolve relatively quickly. Starting in the 15th and 16th centuries, materialistic thinking—the full expression of human theorizing in materialistic thought—developed rapidly, and all sciences have gradually become permeated, theoretically, by materialistic modes of thought. Moral life, which is lived out in feelings, has developed less rapidly. At least, people still show in their old sensibilities and feelings that the capacity for feeling has not advanced as rapidly. Therefore, people today still live in accordance with the moral sentiments that arose from the previous worldview, and that is why there is currently a conflict between materialistic thinking and the still-traditional, non-materialistic way of life and lifestyle. But the time is approaching when the consequences of the materialistic-theoretical worldview will be drawn, so that what one might call the moral life is about to be overwhelmed by the consequences of the materialistic worldview. One can thus significantly deepen one’s understanding of the different rates at which feelings and thoughts develop by viewing them from the perspective of Spiritual Science."
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "이어서 이렇게 계속됩니다.",
+      "de": "[ 13 ] Nun heißt es weiter:",
+      "en": "It goes on to say:"
+    },
+    {
+      "id": "b018",
+      "type": "quote",
+      "ko": "그러나 이 정신 작업의 최종 결과가 인간의 사명과 모순되는 것처럼 보인다면, 겉보기에 그토록 견고해 보이는 비판적 사고 과정의 구조 속에 근본적인 오류가 숨어 있지 않은가 하고 묻는 것은 정당하다.",
+      "de": "Wenn aber das Endergebnis dieser Geistesarbeit ein solches ist, das uns als im Widerspruch mit der Bestimmung des Menschen zu stehen scheint, so ist die Frage berechtigt, ob nicht doch im scheinbar so festen Gefüge des kritischen Gedankenganges ein grundsätzlicher Fehler liege?",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "그러니까 저자는 이론적 유물론으로부터 비도덕적인 것이 따라 나올 수밖에 없으며, 인류의 구원은 오직 도덕성에서만 기대할 수 있다고 확신합니다. 그래서 그는 필연적으로 비도덕으로 이어질 수밖에 없는 유물론적 세계관이 결과에서만 오류를 보일 뿐만 아니라, 비판적으로 고찰해 볼 때 그 자체 안에 이미 오류를 지니고 있지 않은지 자문합니다. 그리하여 그는 계속해서 이렇게 씁니다.",
+      "de": "[ 14 ] Der Verfasser ist also überzeugt davon, daß aus dem theoretischen Materialismus Unsittliches folgen müsse, und daß er das Heil für die Menschheit nur erwarten kann von der Sittlichkeit. Und so frägt er sich, ob nicht eine materialistische Weltanschauung, die notwendigerweise zur Unsittlichkeit führen muß, nicht nur Fehler zeigt, sondern in sich selber schon Fehler hat, wenn man sie kritisch betrachtet. Und so schreibt er weiter:",
+      "en": "The author is therefore convinced that immorality must necessarily follow from theoretical materialism, and that he can only expect salvation for humanity from morality. And so he wonders whether a materialist worldview—which must necessarily lead to immorality—not only exhibits flaws but is inherently flawed when viewed critically. And so he continues:"
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "이 오류는 오직 감정을 통해서만 드러나는가, 아니면 오성으로도 발견될 수 있는가? 나 역시 이 문제에 몰두해 왔으며, 이하에서 나 스스로 이에 대한 명료함을 얻고자 한다. 나의 사고 과정이, 나와 마찬가지로 오성의 오류에 맞서 감정만을 내세우기보다는 오성 자신의 무기로 그 오류와 싸우는 것이 더 효과적이라고 확신하는 많은 독자들의 관심을 끌기를 바란다. 나의 과학적 입장을 밝히기 위해 덧붙이자면, 나는 전공상 천문학자이며, 나의 독자적인 연구는 이론 기상학과 자연지리학 분야에 놓여 있고, 어릴 적부터 거의 전적으로 학계에서 활동해 왔기에 비판적 사고에 기초한 엄밀한 과학에 대한 존중이 말하자면 나의 피와 살이 되어 있다.",
+      "de": "Bekundet sich dieser Fehler nur durch das Gefühl, oder kann er auch verstandesmäßig entdeckt werden? Auch mich hat diese Frage beschäftigt, und ich will im Nachfolgenden versuchen, mir selbst Klarheit darüber zu verschaffen. Ich hoffe, daß mein Gedankengang auch manchen Leser interessieren wird, der, gleich mir, die Überzeugung hat, daß es wirksamer ist, einen Irrtum des Verstandes mit seinen eigenen Waffen zu bekämpfen, als gegen denselben nur das Gefühl in die Schranken zu rufen. Um meinen wissenschaftlichen Standpunkt zu bezeichnen, erwähne ich, daß ich meinem Studium nach Astronom bin, daß meine selbständigen Arbeiten auf dem Gebiete der theoretischen Meteorologie und physikalischen Geographie liegen, und daß ich von früher Jugend an fast ausschließlich mich in akademischen Kreisen bewegt habe, und die Achtung vor strenger, auf kritischem Denken begründeter Wissenschaft mir sozusagen in Fleisch und Blut übergegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "이로써 저자는 자신이 과학과 신지학의 관계에 대해 무언가를 말할 자격이 있음을 충분히 정당화하고 있습니다. 왜냐하면 그는 자신이 일정한 지점에서 과학을 알고 있음을 보여 주며, 따라서 그의 판단은 예를 들어 칸트를 읽고는 '저건 다 난센스야, 우리 신지학자들은 칸트를 읽을 필요가 없어'라고 말하면서 정작 자기 자신은 칸트를 다섯 줄도 진지하게 읽고 숙고해 보지 않았음을 드러낼 뿐인 사람의 판단보다 한없이 더 가치가 있기 때문입니다. 계속해서 이렇게 이어집니다.",
+      "de": "[ 15 ] Damit kann der Verfasser allerdings rechtfertigen, daß er etwas über die Beziehungen zwischen Wissenschaft und Theosophie zu sagen hat, weil er zeigt, daß er die Wissenschaft in einem gewissen Punkte kennt und sein Urteil daher unendlich mehr wert sein muß, als das Urteil von jemandem, der zum Beispiel Kant liest und sagt, das ist ja alles Unsinn, wir Theosophen brauchen Kant nicht zu lesen, und der damit nur verrät, daß er selbst vielleicht nicht fünf Zeilen von Kant ernstlich gelesen und durchdacht hat. Weiter heißt es:",
+      "en": "This, however, allows the author to justify having something to say about the relationship between science and theosophy, because he demonstrates that he is familiar with science to a certain extent, and his judgment must therefore be infinitely more valuable than that of someone who, for example, reads Kant and says, “This is all nonsense,” “we Theosophists don’t need to read Kant,” thereby revealing that he himself has probably not seriously read and reflected on even five lines of Kant. It goes on to say:"
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "나는 엄밀한 오성 비판 앞에서 버텨 내지 못하는 세계관은 감정에 아무리 잘 들어맞더라도 지속적인 존립을 누릴 수 없다는 확고한 신념을 지니고 있다. 이 서론의 말은 내가 이 글에서 스스로에게 부과한 과제가 무엇이며 어떤 관점에서 그것을 다루고자 했는지 독자에게 알리기 위한 것이다.",
+      "de": "Ich habe die feste Überzeugung, daß eine Weltanschauung, welche vor strenger Verstandeskritik nicht bestehen kann, nicht von dauerndem Bestande ist, mag sie dem Gefühle noch so sehr zusagen. Diese einleitenden Worte sollten den Leser darüber unterrichten, welche Aufgabe ich mir in dieser Schrift gestellt habe und von welchem Gesichtspunkte aus ich sie zu behandeln gedachte.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "다음 장에서는 이제 몇 문장으로 유물론적·기계론적 세계관이 무엇인지를 간략히 서술합니다. 19세기 후반에 걸쳐 형성되어, 여기서 저자가 몇 문장으로 요약한 바를 과학적으로 유일하게 가능한 세계관으로 여기는 사람들이 매우 많았고 오늘날에도 여전히 많은 바로 그 세계관입니다. 저자가 쓴 내용을 살펴봅시다.",
+      "de": "[ 16 ] Im nächsten Aufsatz wird nun mit wenig Sätzen umschrieben, was materialistisch-mechanische Weltanschauung ist, jene Weltanschauung, die sich im Laufe der letzten Hälfte des 19. Jahrhunderts so herausgebildet hat, daß es viele, viele gegeben hat und auch heute noch gibt, die das, was hier der Verfasser mit einigen Sätzen umschreibt, für die wissenschaftlich allein mögliche Weltanschauung halten. Fassen wir ins Auge, was der Verfasser schreibt:",
+      "en": "The following essay will briefly describe what the materialistic-mechanistic worldview is—that worldview which took shape over the course of the latter half of the 19th century in such a way that there were, and still are today, many, many people who consider what the author describes here in a few sentences to be the only scientifically possible worldview. Let us consider what the author writes:"
+    },
+    {
+      "id": "b024",
+      "type": "quote",
+      "ko": "유물론적·기계론적 세계관의 기본 가정들 — 먼저 유물론적·기계론적 세계관의 가장 본질적인 기본 가정들을 떠올려 보자. 그것은 다음과 같은 명제들로 요약할 수 있다. 1. 우리가 감각으로 관찰하고 사고로 지각하는 모든 사건은 법칙적으로 진행된다. 즉, 우주의 모든 상태는 시간적으로 그에 선행하는 상태에 의해 필연적으로 조건 지어지며, 마찬가지로 필연적으로 그에 뒤따르는 상태들을 결과로 낳는다. 모든 변화, 곧 모든 사건은 우주 안에 존재하는 힘들의 피할 수 없는 결과이다.",
+      "de": "Die Grundannahmen materialistisch-mechanischer Weltanschauung Vergegenwärtigen wir uns zuerst die wesentlichsten Grundannahmen einer materialistisch-mechanischen Weltanschauung. Man kann sie in folgende Lehren zusammenfassen: 1. Alles Geschehen, welches wir durch unsere Sinne beobachten und gedanklich wahrnehmen, verläuft gesetzmäßig, d.h. jeder Zustand des Kosmos wird notwendigerweise durch den ihm zeitlich vorhergehenden bedingt und hat ebenso notwendig die ihm nachfolgenden Zustände zur Folge. Alle Veränderungen, d.h. alles Geschehen, sind unabwendbare Folgen der im Kosmos vorhandenen Kräfte.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "자, 여기서 저자가 유물론적·기계론적 세계관의 기본 가정으로 분석하고자 하는 바는 우리 강의들의 흐름 속에서도 자주 말씀드린 내용입니다. 그러나 저자가 여기서 말하는 방식을 우리 강의들에서 말하는 방식과 비교해 보시면 그 차이를 알아차리실 것입니다. 그리고 우리의 정신과학적 의식 속으로 살아 들어가고자 하는 분들에게는 이 차이를 한번 의식해 보는 것이 좋습니다.",
+      "de": "[ 17 ] Nun, das was hier der Verfasser als Grundannahme der materialistisch-mechanischen Weltanschauung zu analysieren versucht, das ist auch im Verlaufe unserer Vorträge oft gesagt worden. Aber wenn Sie das, was der Verfasser hier sagt, vergleichen mit der Art, wie es in unseren Vorträgen gesagt wird, dann werden Sie den Unterschied merken. Und für diejenigen, welche sich in unser geisteswissenschaftliches Bewußtsein einleben wollen, ist es gut, wenn sie sich diesen Unterschied einmal zum Bewußtsein bringen.",
+      "en": "Well, what the author here attempts to analyze as the basic assumption of the materialistic-mechanistic worldview has also been mentioned frequently in the course of our lectures. But if you compare what the author says here with the way it is presented in our lectures, you will notice the difference. And for those who wish to familiarize themselves with our consciousness of Spiritual Science, it is helpful to bring this difference to their attention."
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "유물론적·기계론적 세계관을 훌륭하고 예리하며 과학에 정통한 방식으로 특징짓는 이 첫 번째 항목을 읽어 보는 사람은 누구나 '이것은 매우 훌륭하다, 유물론적·기계론적 세계관을 정확히 짚었다'고 볼 것입니다. 그러나 우리 운동의 목적을 위해 행해지는 강의들에서 그러한 특징을 제시하고자 할 때는 바로 다른 방식으로 시도하며, 우리가 이런 일들에서 얼마나 다르게 나아가는지 숙고해 보는 것이 좋을 것입니다.",
+      "de": "[ 18 ] Wer diesen ersten Punkt, mit dem in schöner, scharfsinniger und wissenschaftskundiger Weise die materialistisch-mechanische Weltanschauung charakterisiert wird, durchliest, der wird sehen: das ist sehr gut; das trifft die materialistisch-mechanische Weltanschauung. Aber wenn wir in den Vorträgen, die zum Zwecke unserer Bewegung gehalten werden, eine solche Charakteristik zu geben versuchen, so wird dies gerade in anderer Weise versucht, und es wäre gut, wenn man darüber nachdenken würde, wie anders bei uns in solchen Dingen verfahren wird.",
+      "en": "Anyone who reads through this first point—which characterizes the materialistic-mechanistic worldview in a beautiful, insightful, and scientifically informed manner—will see: this is very good; it accurately captures the materialistic-mechanistic worldview. But when we attempt to provide such a characterization in the lectures held for the purposes of our movement, we approach it in a different way, and it would be good to reflect on how differently we handle such matters."
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "그렇지 않습니까? 폰 브랑겔 씨는 유물론적·기계론적 세계관이라고 부를 수 있는 것을 서술합니다. 그는 자기 자신으로부터 몇몇 문장을 말하며, 그 사안으로부터 자신이 받은 인상들을 요약합니다. 여러분도—그런 점을 알아차리려 마음먹으신다면—알아차리셨겠지만, 저는 대개 그렇게 하지 않고 전혀 다르게 합니다. 저는 대개 이미 거기에 존재하는 것, 역사적 과정 속에서 결과로 실제로 존재하는 것에서 출발합니다. 그래서 이 지점을 특징짓고자 할 때, 저는 단순히 제 자신의 말로 그런 문장들을 말하지 않고, 핵심적이고도 훌륭한 저자들 가운데 한 사람을 선택하여 그 저자의 말과 방식으로 해당 사안이 무엇인지 말하게 했습니다.",
+      "de": "[ 19 ] Nicht wahr, Herr von Wrangell gibt wieder, was man die materialistisch-mechanische Weltanschauung nennen kann. Er spricht da von sich aus einige Sätze, in denen er zusammenfaßt, was er an Eindrücken von der Sache erhalten hat. Sie werden bemerkt haben wenn Sie überhaupt darauf ausgehen, solches zu bemerken —, daß ich es in der Regel nicht so, sondern ganz anders mache. Ich gehe in der Regel aus von etwas, was da ist, was in einem geschichtlichen Verlaufe als Ergebnis wirklich da ist. Und so habe ich, wenn ich diesen Punkt charakterisieren wollte, nicht einfach solche Sätze von mir selbst aus gesagt, sondern ich habe irgendeinen der wesentlichen, und zwar der guten Autoren gewählt, um mit den Worten und in der Art eines solchen Autors auszusprechen, was die betreffende Sache ist.",
+      "en": "Isn't it true that Mr. von Wrangell is expressing what might be called a materialistic-mechanistic worldview? He speaks of his own accord, offering a few sentences in which he summarizes the impressions he has gained from the matter. You will have noticed—if you are at all inclined to notice such things—that I generally do not proceed in this way, but quite differently. I generally start from something that is there, something that truly exists as a result of a historical process. And so, if I wanted to characterize this point, I would not simply have spoken such sentences on my own, but I would have chosen one of the essential—and indeed, the good—authors in order to express, in the words and manner of such an author, what the matter in question is."
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "그래서 저는 제 강의의 토대로 삼을 수 있는 것을 자주 뒤부아레몽(Du Bois-Reymond)이라는 이름과 연결지었습니다. 그 때문에 여러분은 전체를 연관 속에서 보지 않을 경우 제가 뒤부아레몽을 비판하려 한다고 생각하셨을지도 모릅니다. 그러나 저는 결코 비판하려는 것이 아니라, 제가 말할 필요 없이 그가 말하도록 한 명의 특징적인 대표자를 골라내려는 것입니다. 이것이 바로 우리에게 필요한 사실 감각(Tatsachensinn), 곧 주장을 내세우지 않고 사실들이 말하게 하는 감각이라고 부를 수 있는 것입니다. 그래서 저는 뒤부아레몽이 1872년 라이프치히 자연과학자 대회에서 자연 인식에 관한 연설을 했다는 이야기를 자주 했습니다. 그는 당시 자신의 과학적 연구로부터 어떻게 자신의 세계관에 도달했는지에 대해서도 이야기했습니다.",
+      "de": "[ 20 ] So habe ich oftmals an den Namen Du» Bors-Reymond angeknüpft dasjenige, was bei meinen Vorträgen als Unterlage dienen konnte. Dadurch werden Sie vielleicht oftmals, wenn Sie nicht das Ganze im Zusammenhang sehen, die Meinung gewonnen haben, daß ich Du Bois-Reymond kritisieren wollte. Ich will aber nie kritisieren, sondern nur einen charakteristischen Vertreter herausgreifen, so daß nicht ich zu sprechen habe, sondern daß er spricht. Das ist das, was man den bei uns notwendigen Tatsachensinn nennen kann, den Sinn dafür, daß wir nicht Behauptungen hinstellen, sondern die Tatsachen sprechen lassen. So habe ich öfter erzählt, daß Du BoisReymond im Jahre 1872 auf der Leipziger Naturforscherversammlung eine Rede über das Naturerkennen gehalten hat. Er sprach damals auch über die Art und Weise, wie er aus seinen wissenschaftlichen Forschungen heraus zu seiner Auffassung von der Welt gekommen sei.",
+      "en": "I have often used the name Du Bois-Reymond as a starting point for material that could serve as a basis for my lectures. As a result, if you do not see the whole picture in context, you may often have come to believe that I intended to criticize Du Bois-Reymond. But I never intend to criticize; rather, I simply wish to highlight a characteristic representative so that it is not I who speak, but he. This is what we might call the “sense of fact” that is necessary for us—the sense that we do not make assertions, but let the facts speak for themselves. Thus, I have often recounted that Du Bois-Reymond delivered a speech on the understanding of nature at the Leipzig Congress of Natural Scientists in 1872. At that time, he also spoke about the way in which he had arrived at his conception of the world through his scientific research."
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "뒤부아레몽은 전문 연구 분야로 보아 생리학자입니다. 그의 주된 업적은 신경생리학 분야에 있습니다. 그는 유려한 연설로 자연과학자들의 세계관에 대해 자주 발언했습니다. 그래서 1872년 라이프치히 자연과학자 대회에서도 자연과학적 세계관의 한계, 곧 자연 인식의 한계에 대해 연설했으며, 그때 라플라스적 두뇌(Laplacescher Kopf)에 대해서도 이야기했습니다. 그것이 무엇입니까? 뒤부아레몽이 당시 그것을 특징지었습니다. 이 라플라스적 두뇌는 현재의 수학, 물리학, 생물학, 화학 등에 정통하여 이 과학들로부터 하나의 세계상을 형성하는 두뇌입니다. 따라서 그러한 라플라스적 두뇌는 이른바 현실에 대한 천문학적 인식에서 출발하는 세계상을 형성하게 됩니다.",
+      "de": "[ 21 ] Du Bois-Reymond ist seinem speziellen Forschungsgebiete nach Physiologe. Seine Hauptarbeit liegt auf dem Gebiete der Nervenphysiologie. Er hat oftmals in formgewandter Rede sich über die Weltauffassung der Naturforscher ausgesprochen. So hat er sich auch in dieser Leipziger Naturfotscherversammlung vom Jahre 1872 über die Grenzen der naturwissenschaftlichen Weltanschauung, über die Grenzen des Naturerkennens ausgesprochen, und dabei hat er auch gesprochen von dem Laplaceschen Kopfe. Was ist das? Du Bois-Reymond hat ihn damals charakterisiert. Dieser Laplacesche Kopf ist derjenige, der in Mathematik, Physik, Biologie, Chemie und so weiter der Gegenwart bewandert ist und sich aus diesen Wissenschaften heraus ein Weltbild formt. Ein solcher Laplacescher Kopf kommt also dazu, sich ein Weltbild zu bilden, welches ausgeht von sogenannten astronomischen Erkenntnissen der Wirklichkeit.",
+      "en": "Du Bois-Reymond is a physiologist by specialty. His main work lies in the field of neurophysiology. He has often spoken, in eloquent terms, about the worldview of natural scientists. For example, at the Leipzig Natural Scientists’ Conference in 1872, he spoke about the limits of the scientific worldview and the limits of our understanding of nature, and in doing so, he also spoke of the “Laplacean mind.” What is that? Du Bois-Reymond characterized it at the time. This “Laplacean mind” is one that is well-versed in contemporary mathematics, physics, biology, chemistry, and so on, and forms a worldview based on these sciences. Such a “Laplacean mind,” therefore, ends up forming a worldview that is based on so-called astronomical insights into reality."
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "그렇다면 현실에 대한 천문학적 인식이란 무엇인가 하고 물을 수 있습니다. 천문학적 인식이란 무엇입니까? 몇 마디로 분명히 할 수 있습니다.",
+      "de": "[ 22 ] Was ist astronomische Erkenntnis der Wirklichkeit, könnten wir nun fragen; was ist astronomische Erkenntnis? Wir können es uns mit ein paar Worten klarmachen.",
+      "en": "What, we might now ask, is the astronomical understanding of reality; what is astronomical knowledge? We can clarify this in a few words."
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "천문학자는 태양, 행성들, 달, 지구를 표상합니다. 행성들이 태양 주위를 돌거나 타원을 그리며 움직이는 것을 표상하고, 행성들에 작용하는 인력 곧 중력을 표상하며, 원심력(추진력)을 표상하고, 이 추진력으로부터 행성들이 태양 주위를 공전한다고 표상합니다.",
+      "de": "[ 23 ] Der Astronom stellt sich vor: die Sonne, die Planeten, den Mond, die Erde; er stellt sich vor die Planeten um die Sonne kreisend oder sich in Ellipsen um sie bewegend, stellt sich vor die Anziehungskraft, die Gravitation, auf die Planeten wirkend, stellt sich vor eine Schwungkraft, und aus dieser Schwungkraft heraus stellt er sich vor, daß die Planeten um die Sonne kreisen.",
+      "en": "The astronomer creates a mental image: the Sun, the planets, the Moon, the Earth; he creates a mental image of the planets orbiting the Sun or moving in ellipses around it; he creates a mental image of the force of attraction—gravity—acting on the planets; he creates a mental image of a centripetal force; and based on this centripetal force, he creates a mental image of the planets orbiting the Sun."
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "이처럼 천문학자는 자기 주변 우주 공간에서 일어나는 거대한 사건들을 추적할 수 있음을 염두에 둡니다. 공간 속에서 볼 수 있는 물질적 존재들과 그것들이 공간 속에서 서로에게 행사하는 힘들을 통해 그 사건들을 추적할 수 있다는 것입니다. 존재들이 서로에게 물질적 힘을 행사함으로써 사물들이 움직이게 됩니다. 즉, 태양계를 그렇게 표상하고 바라볼 때 사물들이 움직이게 되는 것입니다. 이로써 공간 속에 펼쳐진 사물들과 시간의 흐름 속에서 진행되는 사건들에 대한 하나의 상을 얻게 됩니다.",
+      "de": "[ 24 ] So hat der Astronom im Auge, daß er verfolgen könne, was um ihn herum im Weltenraum als die großen Geschehnisse vor sich geht; daß er sie verfolgen könne aus den materiellen Wesenheiten heraus, die im Raume zu sehen sind, und aus den Kräften, die sie im Raume aufeinander ausüben. Dadurch, daß die Wesenheiten materielle Kräfte aufeinander ausüben, kommen die Dinge in Bewegung; das heißt, die Dinge kommen in Bewegung, wenn man sich das Sonnensystem so vorstellt und es so anschaut. Man hat ein Bild von den Dingen, die im Raume ausgebreitet sind, und von den Geschehnissen, die im Laufe der Zeit verlaufen.",
+      "en": "Thus, the astronomer keeps in mind that he can observe the major events unfolding around him in outer space; that he can observe them through the material entities visible in space and through the forces they exert upon one another in space. Because these entities exert material forces upon one another, things are set in motion; that is to say, things are set in motion when one has a mental image of the solar system in this way and views it accordingly. One has a picture of the things spread out in space and of the events that unfold over the course of time."
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "이제 뒤부아레몽의 의미에서 현대의 수준에 걸맞은 세계상을 형성하고자 하는 사람은 다음과 같이 말합니다. 우리는 모든 물질이 가장 작은 입자들, 곧 원자들로 이루어져 있다고 가정해야 한다. 태양계가 태양과 달과 행성들로 이루어져 있듯이, 가장 작은 물질 조각 역시 태양과 행성들과 유사한 것으로 이루어져 있다. 그리고 태양이 힘을 행사하고 행성들이 서로 힘을 내보내며 작용하듯이, 개별 원자들 사이에서도 힘들이 작용한다. 그로 인해 원자들이 움직이게 된다. 그리하여 모든 물질 입자 내부에 하나의 운동이 있다. 원자들은 태양과 행성들처럼 움직이고 있다. 그 움직임은 비록 작은 움직임이지만, 저 밖 공간에서 천체들이 수행하는 거대한 움직임과 비교할 수 있을 정도이므로, 우리가 볼 수 있는 가장 작은 물질 조각을 취하더라도 그 안에서는 천문학자가 저 밖 우주에서 표상하는 것과 같은 일이 벌어지고 있다. 그리하여 자연과학은 실제로 무언가가 움직이는 곳이면 어디서나 그것이 원자들이 자기 힘들에 이끌려 움직이기 때문이라고 표상하게 되었습니다.",
+      "de": "[ 25 ] Nun sagt derjenige, der im Sinne Du Bois-Reymonds sich ein Weltbild, das auf der Höhe der Gegenwart steht, bilden will, das Folgende. Wir müssen annehmen, daß alle Materie aus kleinsten Teilen, aus Atomen, besteht. So, wie ein Sonnensystem aus der Sonne, aus dem Monde und aus den Planeten besteht, so besteht auch das kleinste Stückchen Materie aus etwas Ähnlichem, wie die Sonne mit den Planeten. Und wie die Sonne Kräfte ausübt, und wie die Planeten untereinander Kräfte aussenden und aufeinander wirken, so wirken auch die Kräfte unter den einzelnen Atomen. Dadurch kommen die Atome in Bewegung. Da haben wir im Inneren eines jeden materiellen Teilchens eine Bewegung. Die Atome sind, wie die Sonne und die Planeten, in Bewegung. Die Bewegungen sind zwar kleine Bewegungen, aber doch so, daß wir sie vergleichen können mit den großen Bewegungen, die draußen im Raume von den Himmelskörpern ausgeübt werden, also daß, wenn wir das kleinste Stückchen der Materie nehmen, das wir sehen können, da drinnen etwas vor sich geht, wie dasjenige, was der Astronom draußen im Weltall sich vorstellt. Und nun kam die Naturforschung dazu, sich alles das so vorzustellen, daß, wo immer etwas wirklich in Bewegung ist, dies daher rührt, daß die Atome von ihren Kräften geleitet sind.",
+      "en": "Now, anyone who, in the spirit of Du Bois-Reymond, wishes to form a worldview that is in step with the present says the following. We must assume that all matter consists of the smallest particles, of atoms. Just as a solar system consists of the sun, the moon, and the planets, so too does the smallest piece of matter consist of something similar to the sun and the planets. And just as the sun exerts forces, and just as the planets emit forces among themselves and interact with one another, so too do forces act among the individual atoms. This sets the atoms in motion. Thus, we have motion within every material particle. The atoms, like the sun and the planets, are in motion. Although these movements are small, they are such that we can compare them to the large movements exerted by the celestial bodies out there in space—that is, when we take the smallest piece of matter that we can see, something is happening inside it just as the astronomer has a mental image of it out there in the universe. And now natural science has come to create a mental image of all this in such a way that, wherever something is truly in motion, this stems from the fact that the atoms are guided by their own forces."
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "19세기 후반에는 특히 율리우스 로베르트 마이어(Julius Robert Mayer), 줄(Joule), 틴들(Tyndall), 헬름홀츠(Helmholtz)에 의해 정초되고 클라우지우스(Clausius) 등에 의해 발전된 열이론이 이 세계상을 형성하는 데 크게 기여했습니다. 그래서 어떤 물체를 만져 따뜻함을 느낄 때 이렇게 말합니다. '거기서 따뜻하다는 감각으로 느끼는 것은 단지 가상에 불과하다. 실제로 밖에 존재하는 것은 해당 물질의 가장 작은 입자들인 원자들이 움직이고 있다는 사실이며, 원자들이 어떻게 움직이고 있는지를 알 때, 곧 뒤부아레몽의 말대로 그것에 대한 천문학적 지식을 가질 때 비로소 열 상태를 아는 것이다.' 라플라스적 두뇌의 이상은 '열이 나와 무슨 상관인가? 나의 세계상은 그 운동을 통해 우리가 지닌 열, 빛 등 모든 것을 일으키는 원자들의 운동을 밝혀내는 데 달려 있다'고 말할 수 있는 데 도달하는 것입니다. 그러니까 이 라플라스적 두뇌는 공간, 작용하는 힘들을 지닌 물질, 그리고 운동으로 이루어진 세계상을 형성합니다. 뒤부아레몽은 라이프치히 자연과학자 대회에서 자연 인식의 한계에 대해 행한 바로 그 강연에서 이 라플라스적 두뇌의 이상을 제시하고 묻습니다. '그러한 라플라스적 두뇌는 무엇을 할 수 있겠는가?'",
+      "de": "[ 26 ] Es hat in der zweiten Hälfte des 19. Jahrhunderts besonders die Wärmelehre, wie sie begründet worden ist durch Julius Robert Mayer, Joule, Tyndall und Helmholtz, weiter ausgebildet durch Clausius und andere, dazu beigetragen, dieses Weltbild auszubilden. So sagt man, wenn man einen Körper berührt und Wärme empfindet: Das, was man da als die Empfindung «warm» hat, ist nur Schein. Was wirklich draußen existiert, das ist, daß die kleinsten Teile, die Atome der betreffenden Substanz, in Bewegung sind; und man kennt einen Wärmezustand, wenn man weiß, wie die Atome in Bewegung sind, wenn man, um es mit den Worten Du Bois-Reymonds zu sagen, eine astronomische Kenntnis davon hat. Das Ideal des Laplaceschen Kopfes ist es, wenn man erreicht hätte zu sagen: Was geht mich die Wärme an? Mein Weltbild hängt davon ab, daß ich herausfinde die Bewegung der Atome, die durch ihre Bewegung alles, was wir an Wärme, Licht und so weiter haben, bewirken. Dieser Laplacesche Kopf also bildet sich ein Weltbild, das besteht aus Raum, Materie mit ihren wirksamen Kräften, und aus Bewegung. Du Bois-Reymond stellt also in jenem Vortrag, den er über die Grenzen des Naturerkennens in der Leipziger Naturforscherversammlung gehalten hat, dieses Ideal des Laplaceschen Kopfes auf und er fragt: Was würde solch ein Laplacescher Kopf können?",
+      "en": "In the second half of the 19th century, thermodynamics in particular—as established by Julius Robert Mayer, Joule, Tyndall, and Helmholtz, and further developed by Clausius and others—contributed to the formation of this worldview. Thus, when one touches a body and feels heat, one says: What one experiences as the sensation of “warmth” is merely an illusion. What truly exists out there is that the smallest particles—the atoms of the substance in question—are in motion; and one understands a state of heat when one knows how the atoms are moving—when, to use Du Bois-Reymond’s words, one has an “astronomical” understanding of it. The ideal of the Laplacian mind is to reach the point where one can say: What does heat have to do with me? My worldview depends on my discovering the motion of the atoms, which, through their motion, bring about everything we experience as heat, light, and so on. This Laplacian mind, then, forms a worldview consisting of space, matter with its active forces, and motion. In that lecture he gave on the limits of scientific knowledge at the Leipzig Naturalists’ Society, Du Bois-Reymond thus sets forth this ideal of the Laplacian mind and asks: What would such a Laplacian mind be capable of?"
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "보십시오, 그의 이상은 세계에 대한 천문학적 인식입니다. 수학자가 어느 한 시점의 우리 태양계 모습을 취하면, 자신의 공식에 특정 숫자들만 대입하여 1시간 전, 3시간 전, 10년 전, 수세기 전의 모습을 얻어 냅니다. 우리 기원 첫 10년 동안 특정 시점에 일식이나 월식이 일어났는지 계산하고자 할 때 어떻게 합니까? 현재 과학 수준에 따라 완성된 공식이 있습니다. 해당 숫자들을 공식에 대입하기만 하면 모든 개별 상태를 계산할 수 있습니다. 예를 들어 1970년이나 2728년에 언제 일식이 일어날지도 계산할 수 있습니다. 요컨대 시간적으로 선행하거나 뒤따르는 모든 상태를 계산할 수 있습니다. 이제 라플라스적 두뇌는 이 전체 태양계를 포괄하는 공식을 가지고 있어야 합니다. 따라서 공간 속의 원자들과 모든 운동 상태를 포괄하는 이 라플라스적 두뇌를 가진 자라면—뒤부아레몽도 그렇게 말합니다—오늘날 원자들과 그 현재 운동 상태에 관한 세계 공식으로부터 예를 들어 카이사르가 언제 루비콘강을 건넜는지를 계산해 낼 수 있을 것입니다. 공식에 필요한 값만 대입하면 됩니다. 당시 원자들이 어떻게 배치되어 있었는지만 알면, 그로부터 '카이사르가 루비콘강을 건넌다'는 사실이 도출되어야 합니다. 공식에 특정 값을 대입하면 원자들의 현재 상태에 관한 특정 상이 나올 것이고, 그러면 예를 들어 살라미스 해전도 알아낼 수 있을 것입니다. 미분에서 미분으로 계속 나아가기만 하면 살라미스 해전 전체를 재구성할 수 있을 것입니다. 이것이 라플라스적 두뇌의 이상, 곧 천문학적이라고 불리는 세계 인식입니다. 이에 대해서는 기회에 따라 덧붙일 말이 더 있습니다. 지금은 주의를 기울이는 분들을 위해 작은 경험 하나만 언급하고자 합니다. 소년 시절에 저는 학교 학사보고서(Schulprogramm)를 하나 손에 넣은 적이 있습니다. 그런 학교 학사보고서가 인쇄되곤 하지요. 그 안에는 보통 교사 중 한 사람이 쓴 논문이 실려 있습니다. 그 논문은 당시 저에게 이해하기가 그리 쉽지 않았는데, 제목이 《운동의 작용으로 고찰한 인력》이었습니다. 저는 이미 그때부터 말하자면 라플라스적 두뇌의 이상을 내세운 저자를 만났던 것이고, 그는 같은 방향으로 여러 다른 내용도 전개하고 있었습니다.",
+      "de": "[ 27 ] Sehen Sie, sein Ideal ist die astronomische Erkenntnis der Welt. Wenn ein Mathematiker das Bild unseres Sonnensystems nimmt, wie es zu irgendeinem Zeitpunkte ist, so braucht er in seine Formel nur gewisse Zahlen einzusetzen und er bekommt ein Bild davon, wie es vor einer Stunde, vor drei Stunden, vor zehn Jahren, vor Jahrhunderten war. Wie macht man denn das, wenn man errechnen will, ob im ersten Jahrzehnt unserer Zeittechnung eine Sonnen- oder Mondfinsternis zu einer bestimmten Zeit stattgefunden hat? Da hat man nach dem gegenwärtigen Stand der Wissenschaft ausgebildete Formeln. Man braucht nur die entsprechenden Zahlen in die Formel einzusetzen, so kann man jeden einzelnen Zustand berechnen. Man kann berechnen, wann eine Sonnenfinsternis, sagen wir im Jahre 1970 oder im Jahre 2728 stattfinden wird. Kurz, man kann jeden in der Zeit vorhergehenden oder nachfolgenden Zustand berechnen. Und nun müßte der Laplacesche Kopf die Formel haben, die dieses ganze Sonnensystem umfaßt. Wer also diesen Laplaceschen Kopf hätte, der die Atome, die im Raume sind, und alle Bewegungszustände umfaßte, der könnte — und das sagt auch Du BoisReymond — heute aus der Weltformel, die er von den Atomen und ihren gegenwärtigen Bewegungszuständen hat, zum Beispiel berechnen, wann Cäsar den Rubikon überschritten hat. Er brauchte nur in die Formel das Nötige einzusetzen. Es käme nur darauf an, wie die Atome dazumal standen, und es müßte daraus folgen die Tatsache: Cäsar überschreitet den Rubikon. — Wenn man gewisse Werte in die Formel einsetzt, so müßte sich ein gewisses Bild von dem gegenwärtigen Stande der Atome ergeben, und dann würde man zum Beispiel erkennen können die Schlacht von Salamis. Man brauchte nur weiterzugehen von Differential zu Differential, und man würde die ganze Schlacht von Salamis rekonstruieren können. Das ist das Ideal des Laplaceschen Kopfes: eine Welterkenntnis, die astronomisch genannt wird. Es kann gelegentlich noch etwas hinzugefügt werden über diese Dinge. Jetzt will ich nur noch für diejenigen, die aufmerksam darauf sind, ein kleines Erlebnis erwähnen. Als Junge bekam ich einmal ein Schulprogramm in die Hand. Es werden ja solche Schulprogramme gedruckt. Darinnen steht gewöhnlich ein Aufsatz, von einem der Lehrer verfaßt. Dieser Aufsatz war für mich dazumal nicht ganz leicht zu verstehen, denn er hatte den Titel «Die Anziehungskraft betrachtet als Wirkung der Bewegung». Da hatte ich es schon dazumal mit einem Verfasser zu tun, der sozusagen auch das Ideal des Laplaceschen Kopfes sich vorgesetzt hatte; und noch manches andere hatte er ausgeführt in derselben Richtung.",
+      "en": "You see, his ideal is the astronomical understanding of the world. When a mathematician takes the image of our solar system as it is at any given moment, he need only plug certain numbers into his formula to obtain a picture of what it was like an hour ago, three hours ago, ten years ago, or centuries ago. How does one go about this if one wants to calculate whether a solar or lunar eclipse took place at a specific time during the first decade of our calendar? There are formulas developed based on the current state of science. One need only plug the corresponding numbers into the formula to calculate every single state. One can calculate when a solar eclipse will occur—say, in the year 1970 or in the year 2728. In short, one can calculate every state preceding or following that point in time. And now, a mind like Laplace’s would need to have the formula that encompasses this entire solar system. So anyone who possessed this “Laplacean mind”—one that encompassed the atoms in space and all their states of motion—could—as Du Bois-Reymond also says—use the “world formula” derived from the atoms and their current states of motion to calculate, for example, when Caesar crossed the Rubicon. He would only need to plug the necessary values into the formula. It would depend solely on how the atoms were arranged at that time, and the fact that “Caesar crossed the Rubicon” would follow from that. — If one substitutes certain values into the formula, a certain picture of the current state of the atoms would emerge, and then one could, for example, discern the Battle of Salamis. One would only need to proceed from differential to differential, and one would be able to reconstruct the entire Battle of Salamis. That is the ideal of the Laplacian mind: a knowledge of the world that is called astronomical. There may be more to add on these matters from time to time. For now, I’d just like to mention a small experience for those who are paying close attention. As a boy, I once came across a school yearbook. Such yearbooks are, of course, printed. They usually contain an essay written by one of the teachers. At the time, this essay was not entirely easy for me to understand, for it was titled “The Force of Attraction Considered as the Effect of Motion.” Even back then, I was dealing with an author who, so to speak, had also set himself the ideal of the Laplacian mind; and he had elaborated on many other points along the same lines."
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "이 모든 것을 종합해 보시면, 제가 천문학적·유물론적 세계관이라는 단순한 관념에 따라 말하려 한 것이 아니라, 사실들과 인물들 자신이 말하게 하려 했음을 아실 것입니다. 그리하여 어떤 의미에서는 개인적인 요소를 배제하는 서술 방식을 가꾸고자 실제로 노력했던 것입니다. 왜냐하면 제가 뒤부아레몽이 어떤 특별한 기회에 무엇을 말했는지 여러분께 들려드린다면, 저는 제가 아니라 그가 말하도록 하는 것이기 때문입니다. 저의 과제는 오직 그 인물들이 말한 바를 따라가는 것뿐이며, 저는 세계가 말하도록 노력합니다. 이것은 자기 자신을 배제하고 자신의 견해가 아니라 사실들을 이야기하려는 시도입니다. 브랑겔의 이 항목을 읽을 때 바로 우리 정신과학에서는 서술 방식에서부터 이미 사실 감각, 곧 객관적인 것의 겉만 핥고 다니는 것이 아니라 사실들 속으로 깊이 들어가 진정으로 그 안에 침잠하는 감각을 추구하고 있음을 의식해야 합니다.",
+      "de": "[ 28 ] Wenn Sie das alles zusammennehmen, werden Sie sehen, daß ich nicht nach einer bloßen Idee von astronomisch-materialistischer Weltauffassung zu sprechen versuchte, sondern die Tatsachen, die Persönlichkeiten selbst sprechen zu lassen, so daß wirklich in einem gewissen Sinne von mir erstrebt wurde, einen Darstellungsstil zu pflegen, der das Persönliche ausschaltet. Denn wenn ich Ihnen erzählte, was Du Bois-Reymond bei einer besonderen Gelegenheit gesprochen hat, so lasse ich ihn sprechen und nicht mich. Meine Aufgabe ist es nur, dem, was die Persönlichkeiten gesprochen haben, nachzugehen; ich versuche, die Welt sprechen zu lassen. Das ist der Versuch, sich selbst auszuschalten, nicht seine eigenen Ansichten zu erzählen, sondern Tatsachen. Man sollte sich beim Lesen dieses Wrangellschen Punktes gerade bewußt werden, daß von unserer Geisteswissenschaft schon in der Art der Darstellung der Tatsachensinn angestrebt wird, der Sinn, nicht bloß am Objektiven herumzulutschen, sondern der Sinn, sich in die Tatsachen zu vertiefen, sich in sie wirklich zu versenken.",
+      "en": "If you take all of this together, you will see that I did not attempt to speak merely of an abstract idea of an astronomical-materialist worldview, but rather let the facts and the personalities themselves speak, so that, in a certain sense, I truly strove to cultivate a style of presentation that eliminates the personal. For when I tell you what Du Bois-Reymond said on a particular occasion, I let him speak and not myself. My task is simply to follow up on what these figures have said; I try to let the world speak. This is an attempt to set myself aside, not to recount my own views, but to present facts. When reading this passage by Wrangell, one should be particularly aware that our Spiritual Science already strives, in the very manner of its presentation, for a sense of the facts—not merely to skim over the objective, but to delve deeply into the facts, to truly immerse oneself in them."
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "이제 소책자의 다음 구절을 다시 한번 음미해 보시면, 제가 사실들로부터 벗겨 내어 보여 드린 바를 다시 알아보실 것입니다. «우리가 감각으로 관찰하고 사고로 지각하는 모든 사건은 법칙적으로 진행된다. 즉, 우주의 모든 상태는 시간적으로 그에 선행하는 상태에 의해 필연적으로 조건 지어지며, 마찬가지로 필연적으로 그에 뒤따르는 상태들을 결과로 낳는다. 모든 변화, 곧 모든 사건은 우주 안에 존재하는 힘들의 피할 수 없는 결과이다.»",
+      "de": "[ 29 ] Jetzt werden Sie das, was von mir aus den Tatsachen herausgeschält worden ist, wiedererkennen, wenn Sie die folgenden Zeilen des Schriftchens nochmals auf sich wirken lassen: «Alles Geschehen, welches wir durch unsere Sinne beobachten und gedanklich wahrnehmen, verläuft geserzmäßig, d.h. jeder Zustand des Kosmos wird notwendigerweise dutch den ihm zeitlich vorhergehenden bedingt und hat ebenso notwendig die ihm nachfolgenden Zustände zur Folge. Alle Veränderungen, d.h. alles Geschehen, sind unabwendbare Folgen der im Kosmos vorhandenen Kräfte.»",
+      "en": "Now you will recognize what I have distilled from the facts when you let the following lines from the pamphlet sink in once more: “All events that we observe through our senses and perceive mentally proceed according to laws; that is, every state of the cosmos is necessarily conditioned by the state that precedes it in time and just as necessarily gives rise to the states that follow it. All changes—that is, all events—are inevitable consequences of the forces present in the cosmos.”"
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "그리고 이제 다음과 같이 이어집니다.",
+      "de": "[ 30 ] Und nun heißt es weiter:",
+      "en": "And now it continues:"
+    },
+    {
+      "id": "b039",
+      "type": "quote",
+      "ko": "더 나은 직관성을 위해 힘의 담지자를 '물질'이라고 부르든, 아니면 일원론자들의 선례를 따라 인간의 감각에는 비록 다양한 현상 형태로 나타나지만 근본적으로는 잠재적 또는 현재적 운동 가능성들의 불변하는 총합을 나타내는 '에너지'라는 개념을 유일하게 작용하는 것으로 표상하든, 그것은 문제의 본질에 영향을 미치지 않는다.",
+      "de": "Es berührt das Wesen der Frage nicht, ob man — der besseren Anschaulichkeit wegen — den Träger der Kräfte «Stoff» nennt oder, nach Vorgang der Monisten, den Begriff «Energie» als einziges Wirksames sich vorstellt, welches den menschlichen Sinnen zwar verschiedene Erscheinungsformen darbietet, aber im Grunde eine unabänderliche Summe von latenten oder aktuellen Bewegungsmöglichkeiten darstellt.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "이런 문장 역시 저는 극히 드문 경우, 이미 다른 내용들이 종합된 뒤에야 그렇게 표현할 것입니다. 이 문장에 표현된 바에 대해 제가 언젠가 말씀드린 적이 있음을 기억하실 것입니다. 거기에는 이렇게 적혀 있습니다. «더 나은 직관성을 위해 힘의 담지자를 '물질'이라고 부르든, 아니면 일원론자들의 선례를 따라 '에너지'라는 개념을 유일하게 작용하는 것으로 표상하든, 그것은 문제의 본질에 영향을 미치지 않는다...» 저는 그렇게 말하지 않고, 무엇보다도 공간 속에 펼쳐진 물질을 바라보는 헤켈과 뷔히너(Büchner)의 제자들을 실제로 가리킬 것입니다. 슈바벤 출신의 피셔(Vischer)의 표현을 빌리자면 그들이 바로 '물질 숭배자(Stoffhuber)'들이었습니다.",
+      "de": "[ 31 ] Auch einen solchen Satz würde ich in den seltensten Fällen, und nur dann, wenn schon anderes zusammengefaßt ist, so prägen. Erinnern Sie sich, daß ich auch einmal von dem gesprochen habe, was in diesem Satz zum Ausdruck kommt. Da steht: «Es berührt das Wesen der Frage nicht, ob man — der besseren Anschaulichkeit wegen — den Träger der Kräfte «Stofb nennt oder, nach Vorgang der Monisten, den Begriff «Energie als einziges Wirksames sich vorstellt...». Ich würde nicht so sagen, sondern ich würde wirklich hinzeigen auf die Schüler Haeckels und Büchners, die vor allen Dingen auf den Stoff sehen, der im Raume ausgebreitet ist. Das waren, nach dem Ausdrucke des Schwaben-Vischers, die «Stoffhuber».",
+      "en": "I, too, would rarely phrase a sentence like that—and only if other ideas have already been summarized. Do you recall that I once spoke about what is expressed in this sentence? It reads: “It does not affect the essence of the question whether one—for the sake of greater clarity—calls the bearer of forces ‘matter’ or, following the monists, forms a mental image of the concept of ‘energy’ as the sole active force...” I would not put it that way, but I would indeed point to the students of Haeckel and Büchner, who focus above all on the matter spread out in space. These were, in the words of the Swabian Vischer, the “Stoffhuber.”"
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "그러고 나서 지금 일원론자 연맹의 의장인 오스트발트(Ostwald)가 나타났습니다. 그는 어느 자연과학자 대회—아마 킬(Kiel) 대회였을 것입니다, 이에 대해서도 제가 이미 말씀드린 바 있습니다—에서 에너지론(Energetik), 곧 에너지주의를 통한 유물론의 극복에 관한 강연을 했습니다. 거기서 그는 중요한 것은 물질이 아니라 힘이라고 지적했습니다. 그리하여 그는 물질을 힘으로 대체했습니다. 제가 그때 그가 사용한 자신의 말을 인용했던 것을 기억하실 것입니다. 그는 이런 취지로 말했습니다. '누군가가 다른 사람에게 뺨을 한 대 맞으면, 뺨을 맞은 사람에게 중요한 것은 물질이 아니라 뺨을 때린 그 힘이다.' 우리는 어디서도 물질을 지각하지 않고 힘을 지각합니다. 그리하여 물질의 자리에 힘이, 혹은 단순한 바꿔 부르기가 아니라 일정한 변형을 거쳐 에너지가 놓이게 되었습니다. 그러나 지금 스스로를 일원론이라 부르는 이 에너지주의는 가면을 쓴 유물론에 지나지 않습니다. 여기서도 저는 하나의 예를 통해 '물질 숭배자'의 자리에 '에너지 숭배자(Energiehuber)'가 들어선 시기가 실제로 한때 있었음을 여러분께 보여 드리고자 했습니다. 이론적인 문장을 세우려 한 것이 아니라, 현실적인 것로부터 특징지으려 했습니다. 그리고 이것이 전반적으로 우리의 노력이 되어야 합니다. 왜냐하면 물질계에서 현실적인 것에 대한 감각을 지니고 우리 자신의 주장만 핥고 다니지 않을 때에만, 비로소 영적인 것에서 현실적인 것에 대한 감각을 계발할 수 있기 때문입니다.",
+      "de": "[ 32 ] Dann kam derjenige, der der Vorsitzende des Monistenbundes jetzt ist: Ostwald. Der hielt auf einer Naturforscherversammlung, ich glaube, es war diejenige in Kiel — ich habe davon auch schon gesprochen — einen Vortrag über die Überwindung des Materialismus durch die Energetik, durch den Energismus. Da hat er aufmerksam darauf gemacht, daß es nicht auf den Stoff ankäme, sondern auf die Kraft. Er ersetzte also den Stoff durch die Kraft. Erinnern Sie sich, wie ich seine eigenen Worte anführte, die er damals gebrauchte. Er sagte dem Sinne nach: Wenn einer von einem anderen eine Ohrfeige bekommt, so handelt es sich für den, der die Ohrfeige bekommt, nicht um den Stoff, sondern um die Kraft, mit der er die Ohrfeige bekommt. Nirgends nehmen wir den Stoff wahr, sondern die Kraft. Und daher wurde an die Stelle des Stoffes die Kraft gesetzt, oder mit einer gewissen nicht nur Umschreibung, sondern Umformung: die Energie. Aber dieser Energismus, der jetzt sich Monismus nennt, ist nichts anderes als ein maskierter Materialismus. Wiederum versuchte ich mit einem Beispiel Ihnen zu zeigen, wie es wirklich einmal eine Zeit gegeben hat, wo an die Stelle der «Stoffhuber» die «Energiehuber» traten. Nicht einen theoretischen Satz versuchte ich hinzustellen, sondern aus dem Realen heraus versuchte ich zu charakterisieren. Und das muß überhaupt unser Bestreben sein. Denn nur dadurch kommen wir dazu, Sinn für das Reale im Geistigen zu entwickeln, daß wir im Physischen Sinn für das Reale haben und nicht an unseren eigenen Behauptungen herumlutschen.",
+      "en": "Then came the man who is now the chairman of the Monist League: Ostwald. At a meeting of natural scientists—I believe it was the one in Kiel, which I have already mentioned—he gave a lecture on overcoming materialism through energetics, through “energism.” There he pointed out that what matters is not matter, but force. So he replaced matter with force. Do you remember how I quoted his own words from back then? He said, in essence: When one person slaps another, what matters to the person receiving the slap is not the matter but the force with which the slap is delivered. Nowhere do we perceive matter, but rather force. And so force was substituted for matter—or, to use not merely a rephrasing but a transformation: energy. But this “energism,” which now calls itself monism, is nothing other than masked materialism. Once again, I tried to show you with an example how there really was a time when the “matter-worshippers” were replaced by the “energy-worshippers.” I did not attempt to present a theoretical proposition, but rather sought to characterize the reality as it is. And that must be our aim in general. For it is only by having a sense of reality in the physical realm that we can develop a sense of reality in the spiritual realm—rather than merely dabbling in our own assertions."
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "이처럼 소책자의 저자는 말합니다. «더 나은 직관성을 위해 힘의 담지자를 '물질'이라고 부르든, 아니면 일원론자들의 선례를 따라 '에너지'라는 개념을 유일하게 작용하는 것으로 표상하든, 그것은 문제의 본질에 영향을 미치지 않는다...» 열은 말하자면 뺨을 맞는 한 가지 방식, 도구이고, 빛은 다른 방식입니다. 그리고 여러 감각 기관들을 살펴보면 거기서는 그 뺨 맞음이 각각 다르게 작용한다고 말해야 합니다. 예를 들어 눈에 닿으면 똑같은 뺨 맞음이 빛 현상으로 작용합니다. 이론도 마찬가지입니다. 그 말을 다시 한번 보십시오. «더 나은 직관성을 위해 힘의 담지자를 '물질'이라고 부르든, 아니면 일원론자들의 선례를 따라 인간의 감각에는 비록 다양한 현상 형태로 나타나지만 근본적으로는 잠재적 또는 현재적 운동 가능성들의 불변하는 총합을 나타내는 '에너지'라는 개념을 유일하게 작용하는 것으로 표상하든, 그것은 문제의 본질에 영향을 미치지 않는다.»",
+      "de": "[ 33 ] So sagt also der Verfasser des Schriftchens: «Es berührt das Wesen der Frage nicht, ob man — der besseren Anschaulichkeit wegen — den Träger der Kräfte «Stoff» nennt oder, nach Vorgang der Monisten, den Begriff Energie» als einziges Wirksames sich vorstellt...» Die Wärme ist die eine Art, gleichsam das Werkzeug, Ohrfeigen zu bekommen, das Licht ist die andere Art. Und wenn man eingeht auf die verschiedenen Sinnesorgane, so muß man sagen, da wirken die Ohrfeigen jeweils anders. Wenn sie zum Beispiel auf die Augen kommen, so wirken die gleichen Ohrfeigen als Lichterscheinungen. So ist auch die Theorie. Sehen Sie sich nur noch einmal die Worte an: «Es berührt das Wesen der Frage nicht, ob man — der besseren Anschaulichkeit wegen — den Träger der Kräfte «Stoff» nennt oder, nach Vorgang der Monisten, den Begriff «Energie als einziges Wirksames sich vorstellt, welches den menschlichen Sinnen zwar verschiedene Erscheinungsformen darbietet, aber im Grunde eine unabänderliche Summe von latenten oder aktuellen Bewegungsmöglichkeiten darstellt.»",
+      "en": "Thus, the author of the pamphlet states: “It does not affect the essence of the question whether—for the sake of greater clarity—one calls the carrier of forces ‘matter’ or, following the example of the monists, forms a mental image of the concept of ‘energy’ as the sole active force...” Heat is one way—as it were, the tool—of receiving slaps; light is the other way. And when one considers the various sense organs, one must say that the slaps have a different effect in each case. When they strike the eyes, for example, the same slaps appear as light phenomena. That is also the theory. Just look at the words once more: “It does not affect the essence of the question whether—for the sake of greater clarity—one calls the bearer of the forces ‘matter’ or, following the monists, forms a mental image of ‘energy’ as the sole active force, which, while presenting various forms of appearance to the human senses, fundamentally represents an unchanging sum of latent or actual possibilities of movement.”"
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "저자가 여기서 '잠재적 또는 현재적 운동 가능성'이라는 표현으로 무엇을 뜻하는지는 이렇게 이해하시면 됩니다. 여기 어떤 받침대가 있고 그 위에 유리관 하나가 있으며 그 안에 물이 들어 있다고 생각해 보십시오. 이 물은 여기 바닥을 누르고 있습니다. 제가 받침대를 빼내는 순간 물이 아래로 흘러내립니다. 후자의 경우 우리는 현재적 운동을 다루고 있습니다. 제가 받침대를 빼내기 전에도 똑같은 힘이 거기에 있었지만, 현재적이지 않고 정지해 있었을 뿐입니다. 나중에 물이 아래로 흘러내리며 현재적이 된 모든 것은 그 전에는 잠재적, 곧 비현재적이었던 것입니다.",
+      "de": "[ 34 ] Was der Verfasser hier mit den Ausdruck «latente oder aktuelle Bewegungsmöglichkeiten» meint, können Sie sich so klarmachen: Denken Sie sich einmal hier irgendeine Widerlage, und darauf eine Röhre, eine Glasröhre, darinnen Wasser. Dieses Wasser drückt hier auf den Boden. In dem Augenblicke, wo ich die Widerlage wegziehe, rinnt das Wasser herunter. In dem letzteren Falle haben wir es zu tun mit einer aktuellen Bewegung; bevor ich die Widerlage weggezogen habe, war dieselbe Kraft da, nur war sie nicht aktuell, sondern ruhte. Alles, was vom Wasser dann herunterströmte und aktuell wurde, das war vorher latent, nicht aktuell.",
+      "en": "You can understand what the author means here by the phrase “latent or actual possibilities of motion” as follows: Imagine a support here, and on top of it a tube—a glass tube—containing water. This water exerts pressure on the bottom of the tube. The moment I remove the support, the water flows down. In the latter case, we are dealing with an actual movement; before I removed the support, the same force was present, but it was not active—it was at rest. Everything that then flowed down from the water and became active was previously latent, not active."
+    },
+    {
+      "id": "b044",
+      "type": "quote",
+      "ko": "모든 사건의 진행은 변경 불가능하게 주어져 있으며, 인간 역시 자신의 사고, 감정, 의지에서 예를 들어 떨어지는 돌만큼이나 부자유하다.",
+      "de": "Der Verlauf alles Geschehens ist unabänderlich gegeben, und auch der Mensch ist in seinem Denken, Fühlen, Wollen ebenso unfrei, wie zum Beispiel der Stein in seinem Fallen.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "이것은 라플라스적 두뇌의 세계관이 낳는 필연적 귀결입니다. 곧 제가 여기 손을 올려놓는 것도 움직이는 원자들의 상이며, 제가 암시했듯이 라플라스적 두뇌가 그 상을 계산해 낼 수 있다면, 그것은 인간의 자유를 배제합니다. 즉, 라플라스적 두뇌는 인간의 자유를 배제합니다.",
+      "de": "[ 35 ] Das ist die notwendige Folge der Weltanschauung des Laplaceschen. Kopfes, daß, wenn ich da die Hand hinlege, das ein Bild der sich bewegenden Atome ist, und wenn der Laplacesche Kopf das Bild noch berechnen kann, wie ich das angedeutet habe, so schließt das die Freiheit des Menschen aus, das heißt, der Laplacesche Kopf schließt die Freiheit des Menschen aus.",
+      "en": "This is the necessary consequence of Laplace’s worldview. That is, if I place my hand there—which is an image of the moving atoms—and if the Laplacian mind can still calculate that image, as I have indicated, then this rules out human freedom; that is, the Laplacian mind rules out human freedom."
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "이것이 폰 브랑겔 씨가 유물론적·기계론적 세계관에서 이끌어 낸 첫 번째 항목입니다. 두 번째 항목은 다음과 같습니다.",
+      "de": "[ 36 ] Das ist der erste Punkt, den Herr von Wrangell anführt aus der materialistisch-mechanischen Weltanschauung heraus. Der zweite Punkt ist der folgende:",
+      "en": "This is the first point that Mr. von Wrangell raises from the perspective of a materialistic-mechanistic worldview. The second point is as follows:"
+    },
+    {
+      "id": "b047",
+      "type": "quote",
+      "ko": "2. 인간의 의식 속에서 일어나는 내적 체험들(그의 감정, 사고, 의지 충동)은 인간이 자신의 감각을 통해 관찰하는 자연의 여타 과정들과 본질적으로 다르지 않다. 이러한 내적 체험들은 인간의 뇌와 신경계 내부에서 일어나는 물질적 과정들의 부수 현상일 뿐이다.",
+      "de": "2. Die inneren Erlebnisse, welche sich im Bewußtsein des Menschen abspielen (seine Gefühle, Gedanken, Willensimpulse), sind nicht wesentlich verschieden von sonstigen Vorgängen in der Natur, die der Mensch durch seine Sinne beobachtet. Diese inneren Erlebnisse sind nur Begleiterscheinungen von stofflichen Vorgängen innerhalb des menschlichen Gehirns und Nervensystems.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "그러니까 이 두 번째 항목에는, 제가 생각하고 느끼고 의지하는 것이 라플라스적 두뇌가 골라내는 내적 과정들의 부수 현상에 불과하다는 뜻이 담겨 있습니다. 따라서 우리는 독립적인 사고, 감정, 의지 충동을 다루는 것이 아니라 오직 부수 현상만을 다루고 있다는 것입니다. 제가 예를 들어 《19세기의 유산》이라는 강의나 그와 유사한 다른 강의들에서 말씀드린 바를 따라가 보시고 《철학의 수수께끼》에 담긴 여러 내용들을 연구해 보시면, 19세기 후반의 얼마나 많은 정신들이 인간이란 사실상 물질적 과정들과 그 에너지들의 구조에 지나지 않으며 사고, 감정, 의지 충동은 단지 부수 현상일 뿐이라는 이 견해를 당연한 사실처럼 형성했는지 아실 것입니다.",
+      "de": "[ 37 ] In diesem zweiten Punkte ist also ausgedrückt, daß wenn ich denke, fühle und will, das nur eine Begleiterscheinung der inneren Vorgänge ist, die der Laplacesche Kopf sich auswählt. Wir haben es also nicht mit selbständigen Gedanken, Gefühlen und Willensimpulsen zu tun, sondern nur mit Begleiterscheinungen. Wenn Sie verfolgen, was ich zum Beispiel in dem Vortrage «Das Erbe des 19. Jahrhunderts» und in ähnlichen anderen Vorträgen gesagt habe, wenn Sie manches durchstudieren, was in den «Rätseln der Philosophie» enthalten ist, dann werden Sie sehen, wie viele Geister in der zweiten Hälfte des 19. Jahrhunderts sich diese Anschauung wie eine Selbstverständlichkeit gebildet haben, daß der Mensch eigentlich nichts anderes ist als das Gefüge der materiellen Vorgänge und ihrer Energien, und daß die Gedanken, Gefühle und Willensimpulse nur Begleiterscheinungen sind.",
+      "en": "This second point thus expresses the idea that when I think, feel, and will, these are merely accompanying phenomena of the internal processes that Laplace’s head selects for itself. We are therefore not dealing with independent thoughts, feelings, and impulses of the will, but only with accompanying phenomena. If you follow what I have said, for example, in the lecture “The Legacy of the 19th Century” and in other similar lectures, if you study some of what is contained in *The Riddles of Philosophy*, then you will see how many thinkers in the second half of the 19th century came to regard as self-evident the view that human beings are in fact nothing other than the structure of material processes and their energies, and that thoughts, feelings, and impulses of will are merely accompanying phenomena."
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "유물론적·기계론적 세계관의 세 번째 항목으로 폰 브랑겔 씨는 다음을 제시합니다.",
+      "de": "[ 38 ] Als dritten Punkt der materialistisch-mechanischen Weltanschauung gibt Herr von Wrangell das Folgende an:",
+      "en": "As the third point of the materialistic-mechanistic worldview, Mr. von Wrangell states the following:"
+    },
+    {
+      "id": "b050",
+      "type": "quote",
+      "ko": "3. 인간의 육체적 죽음 이후에는 인간 개별 존재의 존립이 최종적으로 끝나는데, 이른바 인간의 정신적 삶은 그의 신체성에 묶여 있어 그것 없이는 존속할 수 없기 때문이다.",
+      "de": "3. Nach dem leiblichen Tode des Menschen hört die Existenz des menschlichen Einzelwesens endgültig auf, da das sogenannte geistige Leben des Menschen an seine Körperlichkeit gebunden ist und ohne sie nicht bestehen kann.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "이 항목은 누구나 첫 번째 항목의 귀결임을 통찰할 수 있습니다. 핵심은 첫 번째 항목입니다. 두 번째와 세 번째 항목은 필연적인 귀결들입니다.",
+      "de": "[ 39 ] Diesen Punkt kann jeder als Konsequenz des ersten Punktes einsehen. Der erste Punkt ist das, worauf es ankommt. Der zweite und dritte sind notwendige Konsequenzen.",
+      "en": "Anyone can see this point as a consequence of the first point. The first point is what matters. The second and third are necessary consequences."
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "다음 작은 장에서 폰 브랑겔 씨는 자신이 다음과 같이 부르는 주제에 대해 이야기합니다.",
+      "de": "[ 40 ] In dem nächsten Aufsätzchen spricht Herr von Wrangell über dasjenige, was er nennt:",
+      "en": "In the next short essay, Mr. von Wrangell discusses what he calls:"
+    },
+    {
+      "id": "b053",
+      "type": "quote",
+      "ko": "이 기본 가정들에 대한 검토 — 유물론적 세계관의 이 기본 가정들은 무엇에 근거하는가? 그것은 의심의 여지 없이 증명된 사실인가, 아니면 그저 다소 개연성 있는 가설일 뿐인가? 앞서 언급한 세 가지 가정 가운데 가장 중요하고 가장 중대한 결과를 낳는 것은 모든 사건의 필연적 진행에 관한 첫 번째 가정이다. 그것은 유물론자들뿐만 아니라, 비록 영적 존재들의 독립적 실존을 인정하고 육체적 죽음 이후에도 인간의 영적 본질, 곧 '영혼'이 계속 존속한다고 믿지만 감각 세계 안에서와 마찬가지로 영적 세계 안에서도 변경 불가능한 법칙성을 가정하는 많은 유심론자들에 의해서도 어떠한 의심도 넘어선 것으로 여겨진다. 그러므로 우선 확인해 두어야 할 것은, 영적 영역에서조차 모든 사건이 무조건적이고 예외 없는 법칙성, 곧 필연성을 따른다는 이 표상은 도덕성, 선과 악의 개념을 배제한다는 점이다. 왜냐하면 도덕적으로 행위한다는 것은 악을 선택할 수 있을 때 선을 선택하는 것을 뜻하기 때문이다.",
+      "de": "Prüfung dieser Grundannahmen Worauf gründen sich diese Grundannahmen der materialistischen Weltanschauung? Sind es unzweifelhaft erwiesene Tatsachen oder nur mehr oder weniger wahrscheinliche Hypothesen? Die wichtigste und folgenschwerste der drei vorerwähnten Annahmen ist die erste vom notwendigen Verlauf alles Geschehens. Ste wird nicht nur von Materialisten als über jeden Zweifel erhaben angesehen, sondern auch von vielen Spiritualisten, die zwar die selbständige Existenz geistiger Wesenheiten annehmen und an das Fortbestehen des geistigen Wesens des Menschen, ihrer «Seele», nach dem leiblichen Tode glauben, die aber das unabänderlich Gesetzmäßige innerhalb der Geisteswelt wie innerhalb der Sinneswelt annehmen. Zunächst sei also festgestellt, daß diese Vorstellung der unbedingten, ausnahmslosen Gesetzmäßigkeit, d.h. Notwendigkeit alles Geschehens, auch auf geistigem Gebiet, den Begriff der Sittlichkeit, des Guten und Bösen ausschließt, denn sittlich handeln heißt, das Gute wählen, wenn das Böse gewählt werden könnte.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "이 작은 장에서 폰 브랑겔 씨는 유물론적·기계론적 세계관이 유일하게 옳은 것이라면 도덕적인 것이란 존재할 수 없음을 분명히 하고자 합니다. 왜냐하면 제가 제 삶의 매 순간 오직 원자들의 부수 현상에 불과한 것만을 행해야 한다면, 자유는 말할 수 없고 도덕적인 것도 말할 수 없기 때문입니다. 모든 것이 필연적으로 행해지기 때문입니다. 땅으로 떨어지는 돌을 두고 선하다거나 땅으로 떨어지지 않는 돌을 두고 선하지 않다고 말할 수 없듯이, 인간의 행위에 대해서도 선하다거나 선하지 않다고 말할 수 없습니다. 범죄자에게서도 모든 것이 필연적으로 일어나고, 선한 사람에게서도 모든 것이 필연적으로 일어납니다. 따라서 «그러므로 우선 확인해 두어야 할 것은, 영적 영역에서조차 모든 사건이 무조건적이고 예외 없는 법칙성, 곧 필연성을 따른다는 이 표상은 도덕성, 선과 악의 개념을 배제한다는 점이다. 왜냐하면 도덕적으로 행위한다는 것은 악을 선택할 수 있을 때 선을 선택하는 것을 뜻하기 때문이다»라는 문장에는 옳은 점이 있습니다. 모든 것이 유물론적 필연성 속에 꽁꽁 묶여 있다면 선택할 수 없기 때문입니다.",
+      "de": "[ 41 ] In diesem Kapitelchen sucht sich Herr von Wrangell klarzumachen, daß es ein Sittliches nicht geben könne, wenn die materialistisch-mechanische Weltanschauung die einzig richtige ist. Denn wenn ich jeden Augenblick meines Lebens das tun muß, was nur eine Begleiterscheinung der Atome ist, dann kann von einer Freiheit nicht die Rede sein, auch von einem Sittlichen kann nicht die Rede sein, denn es wird alles mit Notwendigkeit getan. So wie man nicht sagen kann, der Stein, der zur Erde fällt, ist gut, und der, welcher nicht zur Erde fällt, ist nicht gut, so kann man auch nicht von den Handlungen der Menschen sprechen, daß sie gut oder nicht gut sind. Beim Verbrecher erfolgt alles mit Notwendigkeit; beim guten Menschen erfolgt alles mit Notwendigkeit. Daher liegt also etwas Richtiges in dem Satze: «Zunächst sei also festgestellt, daß diese Vorstellung der unbedingten, ausnahmslosen Gesetzmäßigkeit, d.h. Notwendigkeit alles Geschehens, auch auf geistigem Gebiet, den Begriff der Sittlichkeit, des Guten und Bösen ausschließt; denn sittlich handeln heißt, das Gute wählen, wenn das Böse gewählt werden könnte.» Wählen kann man aber nicht, wenn alles in die materialistische Notwendigkeit eingeschnürt ist.",
+      "en": "In this short chapter, Mr. von Wrangell attempts to make clear that morality cannot exist if the materialistic-mechanistic worldview is the only correct one. For if I must do, at every moment of my life, what is merely a byproduct of the atoms, then there can be no question of freedom, nor can there be any question of morality, since everything is done out of necessity. Just as one cannot say that a stone falling to the ground is good, and one that does not fall to the ground is not good, so too one cannot say of human actions that they are good or not good. In the case of a criminal, everything happens out of necessity; in the case of a good person, everything happens out of necessity. Therefore, there is some truth in the statement: “ First, let it be established that this mental image of unconditional, exceptionless lawfulness—that is, the necessity of all events, including those in the spiritual realm—excludes the concept of morality, of good and evil; for to act morally means to choose the good when the evil could be chosen.” But one cannot choose if everything is bound by materialistic necessity."
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "다음 장의 제목은 이렇습니다.",
+      "de": "[ 42 ] Das nächste Kapitel ist überschrieben:",
+      "en": "The next chapter is titled:"
+    },
+    {
+      "id": "b056",
+      "type": "quote",
+      "ko": "자유와 도덕성 — 결단의 자유가 존재하지 않는다면, 이 개념이 사람들에 의해 이해되고 우리의 내적 느낌에 부합하는 의미에서의 도덕성은 말할 수 없다. 우리는 다소 유용한 부자유한 행위와 충동에 대해서는 말할 수 있겠지만, 부자유한 행위나 감정에 대한 도덕적 평가는 정당성도 의미도 없다. 자유가 제거되면 책임도 사라진다. 자유와 도덕성 사이의 이 의심할 여지 없는 연관성은 법칙성 개념에 대한 반증으로 통할 수는 없다. 그것은 단지 무조건적 필연성의 가정과 결부된 논리적 귀결이 무엇인지를 상기시키려는 것일 뿐이다.",
+      "de": "Freiheit und Sittlichkeit Sobald keine Freiheit des Entschlusses vorliegt, kann von Sittlichkeit nicht die Rede sein in dem Sinne, wie dieser Begriff von den Menschen aufgefaßt wird und wie er unserem inneren Empfinden entspricht. Wir können wohl von mehr oder weniger nützlichen, unfreien Handlungen und Impulsen reden, aber eine sittliche Beurteilung unfreier Handlungen oder Gefühle hat keine Berechtigung, keinen Sinn. Mit Beseitigung der Freiheit fällt auch die Verantwortlichkeit weg. Dieser zweifellose Zusammenhang zwischen Freiheit und Sittlichkeit kann nicht als Argument gegen den Begriff der Gesetzmäßigkeit gelten; es soll damit bloß in Erinnerung gebracht werden, welche logische Folgen mit der Annahme unbedingter Notwendigkeit verbunden ist.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "그러니까 폰 브랑겔 씨는 여기서 유물론적·기계론적 세계관으로부터는 사실상 자유와 도덕성을 말할 수 없다는 결론이 무조건 도출된다는 점을 분명히 하고자 합니다.",
+      "de": "[ 43 ] Also Herr von Wrangell sucht hier klarzumachen, daß aus der materialistisch-mechanischen Weltanschauung unbedingt folgt, daß von Freiheit und Sittlichkeit eigentlich nicht gesprochen werden kann.",
+      "en": "Thus, Mr. von Wrangell seeks to make it clear here that it necessarily follows from the materialistic-mechanistic worldview that one cannot really speak of freedom and morality."
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "그런데 그는 과학적 두뇌를 지닌 사람이며, 과학적 두뇌는 전제들로부터 진정으로 정직하게 귀결을 이끌어 내는 데 익숙합니다. 우리 시대는 만약 정말로 과학적 양심을 받아들였더라면, 그리고 과학적 양심 없이 온갖 것을 뒤섞어 버리지 않았더라면 즉시 터무니없게 보였을 많은 것들을 놓치고 있습니다. 폰 브랑겔 씨는 그렇게 하지 않고 말합니다. '유물론적 세계관을 받아들인다면 우리는 더 이상 자유와 도덕성에 대해 말해서는 안 된다. 유물론적 세계관이 옳다면 자유와 도덕성을 말하는 것은 난센스이고, 반대로 자유와 도덕성을 말한다면 유물론적·기계론적 세계관을 말하는 것은 의미가 없기 때문이다.'",
+      "de": "[ 44 ] Nun ist er ein wissenschaftlicher Kopf, und ein wissenschaftlicher Kopf ist gewohnt, wirklich, in ehrlicher Weise, die Konsequenzen von Voraussetzungen zu ziehen. Unserer Zeit entgeht vieles, was auf sie sogleich absurd wirken würde, wenn sie wirklich schon das wissenschaftliche Gewissen aufgenommen hätte, wenn sie nicht ohne wissenschaftliches Gewissen alles mögliche zusammenrühren und zusammenwerfen würde. Das tut Herr von Wrangell nicht, sondern er sagt: Nehmen wir die materialistische Weltauffassung an, so dürfen wir nicht mehr von Freiheit und Sittlichkeit sprechen; denn entweder ist die materialistische Weltanschauung richtig, und dann ist es ein Unsinn, von Freiheit und Sittlichkeit zu sprechen, oder man spricht von Freiheit und Sittlichkeit, und dann hat es keinen Sinn, von der materialistisch-mechanischen Weltanschauung zu sprechen.",
+      "en": "Now, he is a scientific mind, and a scientific mind is accustomed to drawing the consequences of premises in a genuine, honest manner. Our age misses much that would immediately strike it as absurd if it had truly already adopted a scientific conscience—if it did not, lacking such a conscience, mix and jumble together all sorts of things. Mr. von Wrangell does not do this; rather, he says: If we accept the materialist worldview, we can no longer speak of freedom and morality; for either the materialist worldview is correct—in which case it is nonsense to speak of freedom and morality—or we speak of freedom and morality—in which case it makes no sense to speak of the materialist-mechanical worldview."
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "그런데 폰 브랑겔 씨는 이미 자신의 전제로부터 귀결을 이끌어 내는 데 익숙한 과학자이기 때문에—이것은 중요한 사실입니다—자신의 사고 속에서 사물들을 그렇게 엉성하게 다루는 데 익숙하지 않습니다. 누군가가 '나는 유물론자다'라고 말하면서 동시에 도덕성을 부정하지 않는다면 그것은 사고의 엉성함이기 때문입니다. 그는 이러한 사고의 엉성함을 범하려 하지 않습니다. 다른 한편으로 그는 과학자가 되었을 때 지니게 되는 습관 역시 가지고 있습니다. 곧 '세상이 폐허가 되더라도 내가 과학적으로 인식한 바는 참이어야 한다!'고 말하는 것입니다. 그러므로 유물론적 견해를 단순히 내팽개쳐 버린다고 말할 수는 없으며, 만약 유물론적 세계관이 참이라면 그것을 받아들여야 하고, 그러면 도덕성을 배 밖으로 내던져 버려야 하는 슬픈 필연성 앞에 서게 됩니다. 따라서 여기서 문제는 단순히 '그러면 도덕성은 어떻게 되는가?'라고 묻는 것이 아니라—그는 그것으로는 충분하지 않다고 말합니다—그것이 도덕성에 어떤 결과를 가져오는지와는 전혀 무관하게 유물론적 세계관 자체를 검토해야 한다는 것입니다. 요컨대 다른 방식으로 유물론적 세계관에 맞서야 하는 것입니다.",
+      "de": "[ 45 ] Da aber Herr von Wrangell ein Wissenschafter ist, der schon gewohnt ist, die Konsequenzen seiner Voraussetzungen zu ziehen das ist eine wichtige Tatsache —, so ist er nicht gewohnt, die Dinge in seinem Denken so schlampig zu haben; denn es ist eine Schlamperei des Denkens, wenn einer sagt, ich bin Materialist und nicht zugleich die Sittlichkeit leugnet. Dieser Schlamperei des Denkens will et sich nicht schuldig machen. Auf der anderen Seite hat er auch die Gewohnheit, die man eben hat, wenn man Wissenschafter geworden ist, nämlich zu sagen: Möge die Welt in Trümmer gehen, das, was ich wissenschaftlich erkannt habe, muß wahr sein! Daher kann man nicht sagen, man werfe die materialistische Anschauung einfach weg, sondern wenn die materialistische Weltanschauung wahr ist, so muß sie angenommen werden und dann steht man vor der traurigen Notwendigkeit, die Sittlichkeit über Bord werfen zu müssen. Da handelt es sich also nicht bloß darum, zu fragen: Wohin kommen wir mit der Sittlichkeit? — er sagt, das genügt nicht —, sondern es muß die materialistische Weltanschauung untersucht werden, ganz abgesehen davon, was für Folgen dies für die Sittlichkeit hat. Also es muß auf eine andere Art der materialistischen Weltanschauung zu Leibe gegangen werden.",
+      "en": "But since Mr. von Wrangell is a scientist who is already accustomed to drawing the consequences of his premises—and that is an important fact—he is not accustomed to being so sloppy in his thinking; for it is a sloppiness of thought when someone says, “I am a materialist,” without at the same time denying morality. He does not wish to be guilty of this sloppiness of thought. On the other hand, he also has the habit that one tends to develop when one becomes a scientist, namely to say: “Let the world fall to pieces—what I have scientifically discovered must be true!” Therefore, one cannot simply say, “Let’s discard the materialist worldview”; rather, if the materialist worldview is true, it must be accepted—and then one is faced with the sad necessity of having to cast morality overboard. So it is not merely a matter of asking, “Where does morality lead us?”—he says that is not enough—but rather the materialist worldview must be examined, quite apart from whatever consequences this may have for morality. Thus, a different approach to the materialist worldview must be taken."
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "다음 장의 제목은 이렇습니다.",
+      "de": "[ 46 ] Das nächste Kapitel heißt:",
+      "en": "The next chapter is titled:"
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "세계의 수수께끼 — 그렇다, 인간이 자신의 행위에 대해 책임을 지는가, 즉 인간이 자신의 신체 조직에 의해 일의적으로 규정되지 않는 동기에 따라 자신의 의지 충동을 규율할 가능성을 지니는가 하는 문제, 곧 의지의 자유 또는 부자유에 관한 이 문제가 우리 인간들에게는 전체 세계의 수수께끼를 그 안에 담고 있다고 말할 수 있다. 왜냐하면 이 문제가 온 우주에 무조건적이고 예외 없이 타당한 모든 사건의 필연성이라는 의미로 답해져야 한다면, 유물론이 유일하게 옳은 견해가 되며, 온갖 고통과 시련을 지닌 세계는 인식할 수 있는 시작은 없으되 전체의 영원한 죽음을 최종 목표로 삼아 목적 없이 돌아가는 기계 장치가 되고 말기 때문이다.",
+      "de": "Das Welträtsel Ja, man kann sagen, daß die Frage, ob der Mensch für sein Tun verantwortlich ist, d.h. ob er die Möglichkeit hat, seine Willensimpulse nach Motiven zu regeln, die »1cAht durch seine leibliche Organisation eindeutig bestimmt sind, — daß diese Frage über Freiheit oder Unfreiheit des Willens für uns Menschen das ganze Welträtsel in sich schließt. Denn wenn diese Frage im Sinne der im ganzen Weltall unbedingt und ausnahmslos geltenden Notwendigkeit alles Geschehens beantwortet werden 722ß, dann ist der Materialismus die einzig richtige Anschauung und die Welt mit all ihrer Qual und Leiden ein zwecklos ablaufender Mecha nismus, ohne erkennbaren Anfang zwar, aber mit dem ewigen Tode des Ganzen als Endziel.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "우리가 정신과학 운동을 시작했을 때, 저는 시인 마리 오이게니 델레 그라치에(Marie Eugenie delle Grazie)의 시 몇 편을 낭독할 기회가 있었습니다. 그녀는 말하자면 유물론적·기계론적 세계관에 도달하기까지 고투했고, 시인으로서도 거기서 실제로 귀결을 이끌어 냈습니다. 그래서 그녀는 《존재는 더러운 소용돌이》와 같은 시를 지었습니다. 사고가 엉성하지 않고 자신의 사고가 자신의 감정에 작용하도록 둔다면 바로 거기에 도달할 수밖에 없습니다. 그리고 사람들이 사고에서 너무나 엉성하고 비겁하기 때문에야 비로소 '유물론적·기계론적 세계관의 인상 아래서 삶은 어떻게 되는가?'라는 질문을 스스로에게 던지지 않는 것입니다. 그러나 그것이 그 자체로 옳지 않다는 것을 보여 주어야만 합니다. 그렇지 않으면 델레 그라치에의 귀결을 그대로 받아들일 수밖에 없기 때문입니다.",
+      "de": "[ 47 ] Als wir mit unserer geisteswissenschaftlichen Bewegung begannen, hatte ich Veranlassung, einige Gedichte der Dichterin Marie Eugenie delle Grazie vorzulesen, die sich, man könnte sagen, durchgerungen hat zu einer materialistisch-mechanischen Weltauffassung und sogar als Dichterin wirklich die Konsequenzen daraus zieht. Daher hat sie Gedichte geformt wie «Ein schmutziger Wirbel ist das Dasein». — Darauf muß man ja kommen, wenn man in seinem Denken nicht schlampig ist, wenn man sein Denken auf seine Gefühle wirken läßt. Und nur weil die Menschen in ihrem Denken so schlampig sind und so feige, stellen sie sich nicht die Frage: Was wird aus dem Leben unter dem Eindrucke der materialistisch-mechanischen Weltanschauung? — Aber man muß doch zeigen, daß sie in sich unrichtig ist, sonst hätte man einfach die Konsequenz der delle Grazie aufgenommen.",
+      "en": "When we began our Spiritual Science movement, I had occasion to read aloud some poems by the poet Marie Eugenie delle Grazie, who, one might say, has come to embrace a materialistic-mechanistic worldview and, even as a poet, truly draws the logical conclusions from it. That is why she has written poems such as “Existence is a filthy whirlwind.” — One must surely arrive at this conclusion if one is not sloppy in one’s thinking, if one allows one’s thoughts to influence one’s feelings. And it is only because people are so careless and so cowardly in their thinking that they do not ask themselves the question: What becomes of life under the influence of a materialistic-mechanistic worldview? — But one must show that it is inherently flawed; otherwise, one would simply have accepted the consequences of delle Grazie’s view."
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "이어서 폰 브랑겔 씨는 이렇게 말합니다.",
+      "de": "[ 48 ] Weiter sagt Herr von Wrangell:",
+      "en": "Mr. von Wrangell goes on to say:"
+    },
+    {
+      "id": "b064",
+      "type": "quote",
+      "ko": "가장 위대한 정신들, 가장 깊은 사상가들이 이 모든 문제 가운데 가장 중요한 문제의 해결을 위해 애써 왔으며, 거기에 무언가 새로운 말을 하려는 것은 주제넘은 일로 보인다. 그러나 여기서 문제되는 것은 보편타당한 해답이 아니라, 기껏해야 이 수수께끼의 주관적 해결로 이끈 사고 과정에 대한 하나의 암시일 뿐이다. 그러한 암시는 때로 비슷한 심정을 지닌 영혼에게 도움이 될 수 있다.",
+      "de": "Die größen Geister, die tiefsten Denker haben sich um Lösung dieser wichtigsten aller Fragen bemüht, und es scheint vermessen, da etwas Neues sagen zu wollen. Es kann sich hier aber nicht um eine allgemein gültige Antwort handeln, sondern höchstens um einen Hinweis auf den Gedankengang, der zu einer subjektiven Lösung des Rätsels geführt hat. Ein solcher Hinweis kann manchmal einer ähnlich gestimmten Seele eine Hilfe sein.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "그러니까 폰 브랑겔 씨는 가장 위대한 정신들, 시인들과 사상가들이 이 문제의 해결을 위해 애써 왔으며, 거기에 무언가 새로운 말을 하려는 것은 불필요하다는 점을 지적합니다. 그것은 기껏해야 이 수수께끼의 주관적 해결로 이끈 사고 과정, 곧 자기 자신의 사고 과정에 대한 하나의 암시일 뿐이라는 것입니다.",
+      "de": "[ 49 ] Herr von Wrangell macht also darauf aufmerksam, daß die größten Geister, Dichter und Denker sich um die Lösung dieser Frage bemüht haben, und daß es unnötig sei, da noch etwas Neues sagen zu wollen. Es könne sich höchstens um einen Hinweis handeln auf den Gedankengang, der zu einer subjektiven Lösung dieses Rätsels geführt hat; also um einen Hinweis auf seinen eigenen Gedankengang.",
+      "en": "Mr. von Wrangell thus points out that the greatest minds—poets and thinkers—have sought to resolve this question, and that it is unnecessary to attempt to say anything new on the matter. At most, it could be a reference to the train of thought that led to a subjective solution to this riddle—that is, a reference to his own train of thought."
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "다음 장에서 그는 선행하는 것이 언제나 뒤따르는 것을 법칙적으로 이끌어 낸다는 표상을 우리가 어디서 얻었는지를 탐구합니다. 거기에는 이렇게 적혀 있습니다.",
+      "de": "[ 50 ] Im nächsten Kapitel untersucht er, woher es kommt, daß wir die Vorstellung haben: das Vorhergehende hat immer das Folgende gesetzmäßig nach sich ziehend. Es heißt:",
+      "en": "In the next chapter, he examines the origin of our mental image that what precedes always logically entails what follows. It states:"
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "법칙성의 기원 — 이 관점에서 볼 때 다음과 같은 질문을 던지는 것이 정당해 보인다. 우리는 모든 사건의 무조건적 법칙성이라는 표상을 어디서 취하는가? 그것은 혹시 모든 사고의 바탕에 놓여 있는 직접적이고 직관적인 진리인가, 아니면 인류가 오랜 노고의 정신 작업을 통해 비로소 점차 도달한 표상—과거의 문화 유산을 먹고 사는 오늘날의 유럽인에게는 이제 당연한 진리로 보이는 표상—인가?",
+      "de": "Ursprung der Gesetzmäßigkeit Von diesem Gesichtspunkte aus scheint es berechtigt, die Frage aufzuwerfen: Von wo entnehmen wir die Vorstellung der unbedingten Gesetzmäßigkeit alles Geschehens? Ist es etwa eine unmittelbare, allem Denken zu Grunde liegende intuitive Wahrheit, oder hat sich die Menschheit erst allmählich, durch lange mühevolle Geistesarbeit zu dieser Vorstellung durchgerungen; eine Vorstellung, die jetzt dem am Kulturwerk der Vergangenheit zehrenden Europäer als selbstverständliche Wahrheit erscheint?",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "폰 브랑겔 씨는 여기서 이렇게 묻고 있습니다. 인간이 언제나 이 무조건적 법칙성을 믿어 왔는가, 아니면 사람들이 시간의 흐름 속에서 비로소 거기에 도달했는가? 그래야만 비로소 이 표상이 어떤 설득력을 지니는지 알 수 있습니다. 왜냐하면 인간이 언제나 그것을 믿어 왔다면 거기에는 당연한 진리가 담겨 있어야 하지만, 사람들이 비로소 거기에 도달한 것이라면 어떻게 이 표상에 도달했는지 검증해 볼 수 있기 때문입니다. 그렇게 해서 그 타당성에 대한 표상을 얻을 수 있습니다. 그는 이에 대해 계속 말합니다.",
+      "de": "[ 51 ] Herr von Wrangell frägt hier also: Ist die Sache so, daß der Mensch immer an diese unbedingte Gesetzmäßigkeit geglaubt hat, oder sind die Menschen erst im Laufe der Zeit dazu gekommen? Dann erst kann man erkennen, welche Tragkraft diese Vorstellung hat; denn wenn der Mensch immer daran geglaubt hat, so muß sie etwas selbstverständlich Wahres haben; wenn die Menschen sich aber erst zu ihr durchgerungen haben, so kann man nachprüfen, wie sie zu dieser Vorstellung gekommen sind. So kann man sich über die Gültigkeit eine Vorstellung machen. Er sagt dazu weiter:",
+      "en": "Mr. von Wrangell asks here: Is it the case that humans have always believed in this unconditional lawfulness, or have they only come to believe in it over the course of time? Only then can one recognize the validity of this mental image; for if people have always believed in it, it must contain something that is self-evidently true; but if people have only gradually come to accept it, one can examine how they arrived at this mental image. In this way, one can form an opinion about its validity. He goes on to say:"
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "후자가 사실이다. 이것은 획득된 인식이지 근원적인 인식이 아니다. 오히려 인간의 근원적이고 직접적인 의식은 그에게 외적 상황에 의해 제한된 내적 자유, 곧 자신의 의지 결단에서의 자의(임의성)라는 관념을 준다. 법칙성이라는 표상은 비로소 점차 경험으로부터 이끌어 내어진 것이다.",
+      "de": "Das letztere ist der Fall. Es ist dies eine erworbene, keine ursprüngliche Erkenntnis. Das ursprüngliche, unmittelbare Bewußtsein des Menschen gibt ihm im Gegenteil die Idee der durch äußere Verhältnisse begrenzten inneren Freiheit, der Willkür in seinen Willensentschlüssen. Die Vorstellung der Gesetzmäßigkeit ist erst allmählich aus der Erfahrung entnommen.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "자, 여러분은 제 무수한 강의들에서 사람들이 옛 투시로부터 법칙성이라는 표상이 도래한 시기에 이르기까지 얼마나 천천히 이 법칙성 표상에 도달했는지를 보실 수 있습니다. 사실상 법칙성이라는 표상은 겨우 4세기밖에 되지 않았는데, 근본적으로 갈릴레이에게서 비롯되었기 때문입니다. 저는 이 점을 자주 설명했습니다. 갈릴레이 이전으로 거슬러 올라가면 모든 것이 그러한 법칙성에 관통되어 있다는 생각의 흔적조차 없습니다.",
+      "de": "[ 52 ] Nun, das können Sie aus unzähligen meiner Vorträge ersehen, wie langsam die Menschen zu dieser Vorstellung der Gesetzmäßigkeit gekommen sind, vom alten Hellsehen bis in die Zeit, wo die Vorstellung der Gesetzmäßigkeit gekommen ist. In Wahrheit ist die Vorstellung der Gesetzmäßigkeit erst vier Jahrhunderte alt, denn sie rührt im Grunde genommen von Galilei her. Das habe ich öfter auseinandergesetzt. Wenn man vor Galilei zurückgeht, so ist gar keine Ahnung davon da, daß alles von einer solchen Gesetzmäßigkeit durchzogen ist.",
+      "en": "Well, as you can see from countless lectures of mine, it took a long time for people to arrive at this mental image of regularity—from ancient clairvoyance all the way to the time when the mental image of regularity emerged. In truth, the mental image of regularity is only four centuries old, for it essentially stems from Galileo. I have discussed this on several occasions. If one goes back to the time before Galileo, there is absolutely no notion that everything is permeated by such regularity."
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "폰 브랑겔 씨는 «이것은 획득된 인식이지 근원적인 인식이 아니다... 법칙성이라는 표상은 비로소 점차 경험으로부터 이끌어 내어진 것이다»라고 말합니다. 글쎄요, 저는 어린아이가 자신의 내적 아스트랄 상태 때문에 설탕을 집어 들도록 강요받는지, 즉 그것이 아이에게 자연스러운 일인지, 아니면 아이가 이미 선택권을 가지고 있다고 여기는지 알고 싶습니다. 저는 예전에 일종의 일화를 이야기한 적이 있는데, 여기서도 언급하고자 합니다. 제 대학 시절이었습니다. 저는 빈 남부역 대합실에서 한 대학 동료와 계속 왔다 갔다 하며 걷고 있었습니다. 그는 골수 유물론자였고, 모든 사고는 시계 바늘이 나아가는 것과 마찬가지로 뇌 속의 과정일 뿐이라는 입장을 단호히 대변했습니다. 시계 바늘이 나아가는 것이 특별한 무언가가 아니라 그 안에 있는 기계적 물질과 힘에 달려 있다고 말하듯, 뇌 역시 이러한 천문학적 운동을 하는 것이라고 그는 생각했습니다. 바로 라플라스적 두뇌였는데, 당시 우리는 열여덟에서 열아홉 살이었습니다. 그때 제가 그에게 한 번 말했습니다. '그런데 너는 결코 \"내 뇌가 생각한다\"고 말하지 않고 \"내가 생각한다\"고 말하잖아. 왜 거기서 끊임없이 거짓말을 하니? 왜 늘 \"내 뇌가 생각한다\"고 하지 않고 \"내가 생각한다\"고 말하니?'—자, 이 대학 동료는 경험에서가 아니라 뒤틀린 이론들로부터 자신의 지식, 곧 의지 결단과 법칙성의 관념들을 취했던 것입니다. 그는 내적 자의를 믿지 않았지만, '내 뇌가 생각한다'가 아니라 '내가 생각한다'고 말했습니다. 따라서 그는 끊임없이 자기 자신과 모순 속에 서 있었던 것입니다.",
+      "de": "[ 53 ] Herr von Wrangell sagt: «Es ist dies eine erworbene, keine ursprüngliche Erkenntnis... Die Vorstellung der Gesetzmäßigkeit ist erst allmählich aus der Erfahrung entnommen.» — Nun, ich möchte wissen, ob das Kind durch seine inneren astralischen Verhältnisse genötigt ist, nach dem Zucker zu greifen, das heißt, ob es ihm natürlich ist, oder ob das Kind meint, schon eine Wahl zu haben. Ich habe früher schon einmal etwas wie eine Anekdote erzählt, die ich hier auch anführen möchte. Es war in meiner Studienzeit; da ging ich in der Vorhalle des Wiener Südbahnhofs mit einem Studienkollegen immer auf und ab. Der war ein hartgesottener Materialist und vertrat entschieden den Standpunkt, daß alles Denken nur so Vorgänge im Gehirn sind, so wie das Vorrücken der Zeiger an der Uhr. Und wie man nicht davon sprechen könne, daß das etwas Besonderes ist, sondern mit den mechanischen Stoffen und Kräften, die darinnen vorhanden sind, zusammenhängt, so meinte er, daß auch das Gehirn diese astronomischen Bewegungen mache. Das war ein Laplacescher Kopf; wir waren dazumal achtzehn bis neunzehn Jahre alt. Da sagte ich ihm einmal: Aber du sagst ja niemals «mein Gehirn denkt», sondern du sagst «ich denke». Warum lügst du denn da fortwährend? Warum sagst du immer «ich denke» und nicht «mein Gehirn denkt?» — Nun, dieser Studienkollege hatte nicht aus der Erfahrung, sondern aus vertrackten Theorien heraus seine Kenntnisse, die Ideen der Willensentschließung und der Gesetzmäßigkeit genommen. Er glaubte nicht an innere Willkür, er sagte aber «ich denke» und nicht «mein Gehirn denkt». Er stand also in fortwährendem Widerspruch mit sich selber.",
+      "en": "Mr. von Wrangell says: “This is an acquired, not an innate, understanding... The mental image of regularity is only gradually derived from experience.” — Well, I would like to know whether the child is compelled by its inner astral conditions to reach for the sugar—that is, whether it comes naturally to the child, or whether the child feels it already has a choice. I have told something like an anecdote before, which I would like to recount here as well. It was during my student days; I used to walk back and forth with a fellow student in the lobby of Vienna’s Südbahnhof. He was a die-hard materialist and firmly held the view that all thinking is merely a process in the brain, just like the hands of a clock moving forward. And just as one cannot speak of it as something special—but rather as something connected to the mechanical substances and forces present within it—so he believed that the brain, too, performs these astronomical movements. He had a Laplacian mind; we were eighteen or nineteen years old at the time. So I said to him once: “But you never say ‘my brain thinks’; instead, you say ‘I think.’ Why are you lying about that all the time? Why do you always say ‘I think’ and not ‘my brain thinks’?” — Well, this fellow student had derived his knowledge—the ideas of volitional decision and regularity—not from experience, but from convoluted theories. He did not believe in inner arbitrariness, yet he said “I think” and not “my brain thinks.” He was thus in constant contradiction with himself."
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "다음 장의 제목은 이렇습니다.",
+      "de": "[ 54 ] Das nächste Kapitel heißt:",
+      "en": "The next chapter is titled:"
+    },
+    {
+      "id": "b073",
+      "type": "quote",
+      "ko": "의지의 자유는 경험적으로 증명될 수 없다 — 이 대립은 오성으로 해결될 수 있는가? 인간이나 다른 존재의 의지 자유에 대한 경험에 기초한 증명은 제시될 수 없음이 명백하다. 이를 위해서는 실제 사례에서 동일한 존재가 동일한 조건 아래 두 가지 서로 다른 결단을 내렸다는 점이 증명되어야 할 것이다.",
+      "de": "Freiheit des Willens kann nicht erfahrungsmäßig erwiesen werden Kann dieser Gegensatz verstandesmäßig gelöst werden? Es ist einleuchtend, daß ein auf Erfahrung begründeter Beweis für die Freiheit des Willens der Menschen oder anderer Wesen nicht erbracht werden £&a»». Dazu müßte nachgewiesen werden, daß in einem tatsächlichen Fall dasselbe Wesen unter gleichen Verhältnissen zwei verschiedene Entschlüsse gefaßt hat.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "그러니까 폰 브랑겔 씨는 인간 의지 자유의 진리를 외적 경험으로는 증명할 수 없다고 말합니다. 왜냐하면 오직 하나의 결단만 내릴 수 있기 때문입니다. 그것을 증명하려면 두 가지 결단을 내릴 수 있어야 할 것입니다. 자, 저는 이 문제에서 사람들이 경험에 호소하지 않고 오히려 하나의 경험을 지어낸다는 이야기도 이미 한 적이 있습니다. 예를 들어 왼쪽과 오른쪽에 똑같이 맛있고 똑같이 큰 건초 더미를 둔 당나귀를 상상한 적이 있습니다. 점점 더 배가 고파지는 당나귀는 이쪽 건초 더미를 먹을지 저쪽 건초 더미를 먹을지 결단해야 하는데, 이쪽이나 저쪽이나 똑같이 맛있고 똑같이 큽니다. 그래서 이쪽으로 가야 할지 저쪽으로 가야 할지 알지 못합니다. 요컨대 당나귀는 적절한 결단을 내리지 못하고 두 건초 더미 사이에서 굶어 죽고 말았다는 것입니다. 경험적으로는 도무지 자유를 관찰하는 데 이를 수 없다는 느낌 때문에 이런 이야기를 지어낸 것입니다. 폰 브랑겔 씨는 이 점을 지적하고 나서 다음과 같은 질문을 던집니다.",
+      "de": "[ 55 ] Herr von Wrangell sagt also, daß man die Wahrheit der Freiheit des Willens der Menschen durch äußere Erfahrung nicht beweisen könne, weil man nämlich nur einer Entschluß fassen könne. Wollte man sie beweisen, dann müßte man zwei Entschlüsse fassen können. Nun, ich habe auch schon erzählt, daß man sich in dieser Frage gar nicht auf Erfahrung beruft, sondern eine Erfahrung konstruiert. Zum Beispiel hat man sich einmal einen Esel gedacht, der links und rechts ein Bündel Heu hat, dasselbe schmackhafte, gleich große Bündel Heu. Der Esel, der immer hungriger und hungriger wird, soll sich jetzt entschließen, ob er von dem einen oder anderen Heubündel fressen soll, denn das eine ist so schmackhaft wie das andere und so groß wie das andere. Und so weiß er nicht, ob er sich dahin oder dorthin wenden soll. Kurz, der Esel kam zu keinem entsprechenden Entschluß und mußte zwischen den zwei Bündeln Heu verhungern. — Solche Dinge hat man konstruiert, weil man fühlte, daß man erfahrungsmäßig gar nicht dahin kommen kann, die Freiheit zu beobachten. Darauf macht Herr von Wrangell aufmerksam und stellt dann die Frage:",
+      "en": "Mr. von Wrangell thus says that the truth of human free will cannot be proven through external experience, because one can make only one decision. If one wanted to prove it, one would have to be able to make two decisions. Well, I have already explained that in this matter one does not rely on experience at all, but rather constructs an experience. For example, imagine a donkey with a bundle of hay on its left and another on its right—both equally tasty and of the same size. The donkey, growing hungrier and hungrier, must now decide whether to eat from one bundle of hay or the other, since one is just as tasty as the other and just as large as the other. And so it does not know whether to turn this way or that. In short, the donkey could not reach a decision and had to starve to death between the two bundles of hay. — Such concepts were devised because people felt that, based on experience, it is impossible to observe freedom. Mr. von Wrangell draws attention to this and then asks the question:"
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "그렇다면 의지의 자유는 경험적으로 반박될 수 있는가? 이 질문에 답하기 위해 먼저 몇 가지 인식론적 진리들을 기억 속에 떠올려 보자!",
+      "de": "[ 56 ] Kann aber die Freiheit des Willens erfahrungsmäßig widerlegt werden? Zur Beantwortung dieser Frage rufen wir uns zunächst einige erkenntnistheoretische Wahrheiten ins Gedächtnis!",
+      "en": "But can free will be empirically refuted? To answer this question, let us first recall a few epistemological truths!"
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "이 질문에 답하기 위해 폰 브랑겔 씨는 이제 다음 작은 장에서 몇 가지 인식론적 진리들에 대해 이야기합니다. 이 장의 제목은 다음과 같습니다.",
+      "de": "[ 57 ] Um diese Frage zu beantworten, spricht nun Herr von Wrangell im nächsten Kapitelchen von einigen erkenntnistheoretischen Wahrheiten. Dieses Kapitel heißt:",
+      "en": "To answer this question, Mr. von Wrangell discusses several epistemological truths in the next short chapter. This chapter is titled:"
+    },
+    {
+      "id": "b077",
+      "type": "quote",
+      "ko": "인식론적 회고 — 인간은 오직 자기 자신에 대해서만 직접적인 의식을 지닌다. 그는 충족시키고자 하는 욕구들을 느끼며, 그 욕구들은 그 안에서 의지 충동을 불러일으킨다. 그는 여러 인상을 받아들이는데, 곧 그 인상들이 자기 몸의 특정 감각 기관들에 의존하고 있음을 확신하게 된다. 눈을 감으면 빛과 색채의 인상을 받지 못하고, 귀를 막으면 소리 감각이 약해지거나 완전히 사라진다. 마찬가지로 경험은 코가 후각을, 점막으로 덮인 입의 부위들이 미각을 매개함을 보여 준다. 오직 촉각만은 특별한 신체 부위에 묶여 있지 않은 듯하며, 피부 전체를 통해 발휘될 수 있다. 정상적이고 건강한 인간은 깨어 있는 상태에서 자신에게 인상을 매개하는 다섯 가지 서로 다른 감각을 지니며, 각 감각은 고유한 종류의 인상을 전달한다.",
+      "de": "Erkenntnistheoretischer Rückblick Der Mensch hat unmittelbares Bewußtsein nur von sich selbst. Er fühlt Begierden, die er zu befriedigen sucht und die in ihm Willensimpulse auslösen; er empfängt Eindrücke, von denen er sich bald überzeugt, daß sie in Abhängigkeit von bestimmten Sinnesorganen seines Körpers stehen. Wenn er die Augen schließt, empfängt er keine Licht- und Farbeneindrücke, wenn er die Ohren verstopft, so schwächt er seine Schallempfindungen oder verliert sie ganz. Ebenso zeigt ihm die Erfahrung, daß die Nase den Geruchssinn, der Mund in seinen mit Schleimhäuten bedeckten Teilen den Geschmack vermitteln. Nur der Tastsinn scheint an keinen besonderen Körperteil gebunden, kann durch die gesamte Haut ausgeübt werden. Der normale gesunde Mensch hat in wachem Zustande fünf verschiedene Sinne, die ihm Eindrücke vermitteln, und zwar jeder Sinn seine spezifische Art von Eindrücken.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "여기서 폰 브랑겔 씨는 감각에 관한 통속적 인식의 영향 아래 서 있습니다. 제가 예전에 《인지학(Anthroposophie)》이라는 제목을 붙였던 작은 강의 연작을 들으신 분들은 다섯 감각으로는 도무지 충분하지 않으며 오히려 열두 감각을 가정해야 함을 보셨을 것입니다. 이 열두 감각 가운데에는 타인의 사고에 대한 감각, 타인의 자아에 대한 감각도 포함되어 있으므로, 우리 정신과학 운동을 올바르게 따라온 사람은 브랑겔 주장의 불충분함을 알아볼 수 있습니다. 그의 주장이 틀린 것은 아니지만, 조건부로만 옳습니다. 우리는 «인간은 오직 자기 자신에 대해서만 직접적인 의식을 지닌다»라고 말할 수 없습니다. 그것은 옳지 않습니다. 그렇다면 우리는 결코 타인의 자아를 지각할 수 없을 것이기 때문입니다.",
+      "de": "[ 58 ] Hier steht Herr von Wrangell unter dem Einfluß der populären Erkenntnis der Sinne. Diejenigen, die einmal zugehört haben bei einem kleinen Vortragszyklus, den ich dazumal «Anthroposophie» betitelt habe, werden gesehen haben, daß man mit fünf Sinnen gar nicht auskommt, daß man vielmehr zwölf Sinne anzunehmen hat. Unter diesen zwölf Sinnen ist auch der Sinn für das fremde Denken, für das fremde Ich, und daher kann derjenige, der unsere geisteswissenschaftliche Bewegung richtig verfolgt hat, das Mangelhafte der Wrangellschen Behauptungen erkennen. Sie sind zwar nicht unrichtig, aber sie sind auch nur bedingt richtig. Wir können nicht sagen: «Der Mensch hat unmittelbares Bewußtsein nur von sich selbst.» Das ist unrichtig. Denn da könnten wir niemals fremde Iche wahrnehmen.",
+      "en": "Here, Mr. von Wrangell is influenced by the popular understanding of the senses. Those who once attended a short series of lectures that I titled “Anthroposophy” at the time will have seen that five senses are not enough; rather, one must assume there are twelve senses. Among these twelve senses is also the sense for another’s thinking, for another’s “I”; and therefore, anyone who has properly followed our Spiritual Science movement can recognize the shortcomings of Wrangell’s assertions. They are not incorrect, to be sure, but they are only partially correct. We cannot say: “Human beings have direct consciousness only of themselves.” That is incorrect. For then we could never perceive other selves."
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "물론 근대에는 온갖 사람들이 대변하는 매우 뒤틀린 견해가 있습니다. 그것을 대변하는 인물들 가운데 특징적인 인물로 철학자이자 심리학자인 립스(Lipps)를 들 수 있을 것입니다. 그들은 자기 앞에 한 사람이 마주 설 때 그의 자아에 대한 직접적인 인상을 받는다는 사실을 의식하지 못하고 이렇게 말합니다. '내가 한 사람 앞에 마주 설 때, 그에게는 얼굴이 있고 그 얼굴이 특정한 움직임을 하며 그가 특정한 말을 하는데, 그가 말하고 행동하는 것으로부터 그 뒤에 자아가 있다고 추론할 수 있다.' 요컨대 자아는 직접 지각되는 것이 아니라 추론된 것이라는 말입니다. 반면 막스 셸러(Max Scheler)라는 훌륭한 해석자를 둔 새로운 철학 학파는 다른 견해를 지닙니다. 그들은 이미 타인의 자아에 대해 직접적인 인상을 받을 수 있다는 지각을 해냈습니다. 그리고 철학자 후설(Husserl)이 더 엄밀하게 학문적으로, 그리고 셸러가 특히 최근 논문들에서 좀 더 대중적으로 자아에 관해 쓴 글들은, 근대 철학이 직접적인 의식이 다른 의식에 대해서도 무언가를 알 수 있다는 점을 인정하는 길 위에 있음을 보여 줍니다. 따라서 폰 브랑겔 씨가 «인간은 오직 자기 자신에 대해서만 직접적인 의식을 지닌다»고 말하고, 이어서 «그는 충족시키고자 하는 욕구들을 느끼며, 그 욕구들은 그 안에서 의지 충동을 불러일으킨다»고 말하며 인간이 감각을 통해 세계를 지각하는 방식을 묘사할 때, 그는 통속적 인식론에 감염되어 있다고 말할 수 있습니다.",
+      "de": "[ 59 ] Es gibt zwar in der neueren Zeit eine ganz vertrackte Anschauung, die von allerlei Leuten vertreten wird. Vielleicht könnte man als charakteristische Persönlichkeit unter den sie Vertretenden den Philosophen und Psychologen Lipps anführen. Die sind sich nicht bewußt, wenn ihnen ein Mensch gegenübertritt, daß sie einen unmittelbaren Eindruck von seinem Ich haben, sondern sie sagen: Wenn ich einem Menschen gegenüberttete, so hat der ein Gesicht; das macht bestimmte Bewegungen, und er redet bestimmte Dinge, und da soll man nun aus dem, was er redet und tut, schließen können, daß ein Ich dahinter ist. Also das Ich ist etwas Erschlossenes, nicht etwas unmittelbar Wahrgenommenes. Dagegen ist eine neue Philosophenschule, die ihren guten Interpreten in Max Scheler hat, anderer Ansicht. Die hat schon die Wahrnehmung gemacht, daß man einen unmittelbaren Eindruck von dem Ich des anderen Menschen haben kann. Und was von dem Ich, mehr streng wissenschaftlich, Husserl, der Philosoph, und dann etwas populärer, namentlich in seinen neueren Aufsätzen, Scheler geschrieben hat, zeigt, daß die neuere Philosophie auf dem Wege ist, anzuerkennen, daß ein unmittelbares Bewußtsein auch etwas wissen kann von einem anderen Bewußtsein. — Man kann also sagen, Herr von Wrangell ist angesteckt von der populären Erkenntnistheorie, wenn er sagt: «Der Mensch hat unmittelbares Bewußtsein nur von sich selbst.» Und weiter: «Er fühlt Begierden, die er zu befriedigen sucht und die in ihm Willensimpulse auslösen.» Und dann beschreibt er, wie der Mensch durch seine Sinne die Welt wahrnimmt.",
+      "en": "In recent times, there has indeed been a rather convoluted view held by all sorts of people. Perhaps the philosopher and psychologist Lipps could be cited as a representative figure among those who hold this view. They are not aware that when they encounter a person, they have an immediate impression of that person’s “I”; rather, they say: When I encounter a person, that person has a face; it makes certain movements, and the person says certain things, and from what the person says and does, one is supposed to be able to conclude that there is an “I” behind it all. Thus, the “I” is something inferred, not something perceived directly. In contrast, a new school of philosophy, well represented by Max Scheler, holds a different view. It has already recognized that one can have a direct impression of another person’s “I.” And what Husserl, the philosopher, wrote about the “I”—in a more strictly scientific vein—and what Scheler wrote, in a somewhat more popular style, particularly in his more recent essays, shows that modern philosophy is on the path to recognizing that direct consciousness can also know something about another consciousness. — One could therefore say that Mr. von Wrangell has been influenced by popular epistemology when he states: “Human beings have direct consciousness only of themselves.” And further: “They feel desires that they seek to satisfy and that trigger impulses of the will within them.” He then describes how human beings perceive the world through their senses."
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "저는 이 감각생리학에 대해서도 이미 글을 쓴 바 있습니다. 《루치퍼-그노시스(Luzifer-Gnosis)》를 찾아 읽어 보시면 제가 단순한 인장(도장) 비유로 이 감각생리학의 불가능성을 밝히려 했음을 보실 것입니다. 저는 그때 이렇게 말했습니다. 이 감각생리학은 이미 출발부터 유물론적이다. 그것은 바깥을 은밀히 유물론적으로 표상하기 때문에 바깥에서 우리 안으로 아무것도 들어올 수 없다는 가정에서 출발한다. 그러나 그것은 도장과 봉납(밀랍)의 경우와 같다. 도장은 언제나 봉납 바깥에 머무르며, 도장의 물질적인 것은 아무것도 봉납으로 넘어가지 않는다. 그러나 그 안에 새겨진 '뮐러(Müller)'라는 이름은 도장에서 봉납으로 온전히 넘어간다. 이제 아무것도 넘어가지 않는 물질적인 것이 아니라 '뮐러'라는 이름 속에 영적으로 표현되는 것에 주된 가치를 둔다면, 감각생리학 측에서 내세우는 주장이 아무것도 말하지 못함을 알 수 있습니다. 그러나 그것은 뇌 속에 너무나 끔찍하게 박혀 버린 교리들이어서, 유심론자가 되려는 사람들조차 대개는 그것을 따져 보지 않습니다. 이에 대해서는 제 저서 《철학의 수수께끼》의 〈환상으로서의 세계〉 장에서 더 자세히 읽으실 수 있습니다.",
+      "de": "[ 60 ] Ich habe auch schon über diese Sinnesphysiologie geschrieben. Lesen Sie nach in «Luzifer-Gnosis» und Sie werden sehen, daß ich das Unmögliche dieser Sinnesphysiologie mit dem einfachen Siegelvergleich klarzulegen versuchte. Ich sagte damals: Diese Sinnesphysiologie ist schon im Beginn materialistisch. Sie geht davon aus, daß von außen nichts in uns hineinkommen kann, weil sie sich das Draußen im Geheimen materialistisch vorstellt. Es ist aber so wie beim Petschaft und dem Siegellack: Das Petschaft bleibt immer außerhalb des Siegellacks; von dem Materiellen des Petschafts geht nichts über in den Siegellack. Aber der Name «Müller», der darin eingraviert ist, der geht doch von dem Petschaft in den Siegellack ganz über. Legt man nun den Hauptwert auf dasjenige, was sich in dem Namen Müller geistig ausdrückt, und nicht auf das Materielle, von dem nichts übergeht, so kann man sehen, daß das, was von seiten der Sinnesphysiologie vorgebracht wird, gar nichts besagt. Aber es sind so greulich in die Gehirne hineingeschlagene Lehren, denen nur die meisten nicht nachgehen, auch wenn sie Spiritualisten werden wollen. Das können Sie ausführlicher lesen in meinem Buche «Die Rätsel der Philosophie», in dem Kapitel: «Die Welt als Illusion.»",
+      "en": "I have also written about this physiology of the senses. Look it up in *Luzifer-Gnosis* and you will see that I tried to clarify the impossibility of this physiology of the senses using the simple analogy of a seal. I said at the time: This physiology of the senses is materialistic from the very outset. It assumes that nothing from the outside can enter us, because it secretly creates a materialistic mental image of the outside world. But it is just like the seal and the sealing wax: The seal always remains outside the sealing wax; nothing of the seal’s material substance passes into the sealing wax. But the name “Müller,” which is engraved on it, does indeed pass entirely from the seal into the sealing wax. If one now places the primary value on what is spiritually expressed in the name “Müller”—and not on the material aspect, from which nothing passes over—then one can see that what is put forward by sensory physiology means absolutely nothing. But these are teachings so deeply ingrained in people’s minds that most simply do not question them, even if they wish to become spiritualists. You can read more about this in my book *The Riddles of Philosophy*, in the chapter titled “The World as Illusion.”"
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "이어서 폰 브랑겔 씨는 계속 나아갑니다.",
+      "de": "[ 61 ] Dann fährt Herr von Wrangell weiter fort:",
+      "en": "Mr. von Wrangell then continues:"
+    },
+    {
+      "id": "b082",
+      "type": "quote",
+      "ko": "인간은 존재하는 상태가 원인 없이 변할 수 있다고 생각할 수 없으므로, 자신이 느끼는 감각 인상들이 자신이 직접 느끼는 자기 자신 바깥에 놓인 원인들에 의해 불러일으켜진다고 가정한다. 자신의 내적 감각 인상들을 일으키는 이 외적 원인들을 그는 '사물들'이라 부르며, 그 총체를 '세계'라고 부르거나—인식론적으로는—직접 느껴지는 '자아(Ich)'에 대립시켜 '비자아(Nicht-Ich)'라고 부른다.",
+      "de": "Da der Mensch sich nicht denken kann, daß ein bestehender Zustand sich ohne eine Ursache ändern könne, nimmt er an, daß die von ihm empfundenen Sinneseindrücke durch Ursachen hervorgerufen werden, die er außerhalb seines eigenen unmittelbar empfundenen Selbstes verlegt. Diese äußeren Ursachen seiner inneren Sinneseindrücke nennt er «Dinge» und in ihrer Gesamtheit «Die Welt» oder — erkenntnistheotetisch — das «Nicht-Ich», im Gegensatz zu dem unmittelbar empfundenen «Ich».",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "그것은 분명합니다. 다만 거기서 약간 인식론적으로 말하고 있다는 점에 익숙해지기만 하면 됩니다.",
+      "de": "[ 62 ] Das ist klar, man muß sich nur daran gewöhnen, daß da ein bißchen erkenntnistheoretisch gesprochen wird.",
+      "en": "That's clear; you just have to get used to the fact that the discussion touches a bit on epistemology."
+    },
+    {
+      "id": "b084",
+      "type": "quote",
+      "ko": "수천 번의 경험과, 자신과 동류로 인식하는 존재들 곧 동료 인간들과의 이에 관한 일치는 그에게 이 '사물들', 곧 '비자아'가 자신의 의식과 무관하게도 존립할 수 있음을 가르쳐 준다.",
+      "de": "Tausendfältige Erfahrung und die diesbezügliche Übereinstimmung mit Wesen, die er als gleichartig mit sich selbst erkennt seine Mitmenschen —, belehren ihn, daß diese «Dinge», das «Nicht-Ich», bestehen kann, auch unabhängig von seinem Bewußtsein.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "그렇지 않다면 인간은 자신이 살아 있는 사물뿐만 아니라 무생물로부터 눈을 돌릴 때 그 사물들이 존재하기를 멈춘다고 믿어야 할 것입니다.",
+      "de": "[ 63 ] Sonst müßte der Mensch glauben, daß, wenn er sein Auge nicht nur von lebenden, sondern auch von leblosen Dingen abwendet, die Dinge zu existieren aufhören.",
+      "en": "Otherwise, a person would have to believe that when he turns his gaze away not only from living things but also from inanimate objects, those objects cease to exist."
+    },
+    {
+      "id": "b086",
+      "type": "quote",
+      "ko": "예를 들어 그가 잠 속에서 의식을 잃더라도, 깨어났을 때 사물들이 그 '현실성' 속에서, 즉 자신 안에 감각 인상을 불러일으킬 능력 속에서 계속 존립하고 있음을 발견한다. 인간은 자기 자신의 몸 역시 어떤 면에서는 '자신 바깥의' 세계에 속하는 것으로 인식한다.",
+      "de": "Wenn er zum Beispiel das Bewußtsein im Schlafe verliert, so findet er beim Erwachen, daß die Dinge fortbestehen in ihrer «Wirklichkeiw, d.h. in ihrer Fähigkeit, in ihm Sinneseindrücke hervorzurufen. Auch seinen eigenen Körper erkennt der Mensch als in gewisser Hinsicht zur Welt «außer ihm» gehörig.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "이 점이 강조되는 것은 좋습니다. 왜냐하면 우리에게는 안에 있는 사물들뿐만 아니라 밖에 있는 사물들도 있기 때문입니다.",
+      "de": "[ 64 ] Das ist gut, wenn es betont wird, denn wir haben nicht nur Dinge, die innerhalb, sondern auch Dinge, die außerhalb sind.",
+      "en": "It's good to emphasize this, because we have not only things that are inside, but also things that are outside."
+    },
+    {
+      "id": "b088",
+      "type": "quote",
+      "ko": "그는 다른 사물들로부터와 마찬가지로 자신의 팔다리로부터도 감각 인상을 받을 수 있으며, 예를 들어 자신의 손을 보고 만질 수 있다. 그리고 여기서도 자신의 감각 인상이라는 내적 과정과 그 외적 원인을 구분하며, 이 경우 그 외적 원인을 자기 신체 부위 중 하나로 인식한다. 그것이 자신의 몸이라는 사실, 즉 이 사물이 자신의 '자아(Ich)', 곧 느끼고 생각하는 것과 아주 특별한 결합 속에 있다는 사실은 그가 곧 확신하게 되는데, 무엇보다도 촉각을 통해서이다. 촉각은 그에게 자신이 자기 신체 부위를 다른 사물들과 접촉시킬 때는 그 접촉을 직접 느끼지만, 다른 대상들이 서로 접촉할 때는 그것을 직접 느끼지 못한다는 점을 보여 준다. [주2: 소책자 자체에는 여기에 다음과 같은 각주가 이어진다. «드 로샤(de Rochas)가 관찰한 '민감한 사람들에게서의 감각 능력 외화(外化)'는 면밀한 연구를 요하는 특수한 비정상 현상이다.»]",
+      "de": "Er kann von seinen Gliedmaßen, wie von anderen Dingen, Sinneseindrücke empfangen, er kann zum Beispiel seine Hände sehen, tasten usw., und unterscheidet auch hier zwischen dem inneren Vorgang seiner Sinneseindrücke und ihrer äußeren Ursache, als welche er in diesem Fall einen seiner Körperteile erkennt. Daß es sein Körper ist, d.h. daß dieses Ding in ganz besonderer Verbindung mit seinem «Ich» steht, d.h. mit dem, was da fühlt und denkt, davon überzeugt er sich bald, vor allem durch den Tastsinn, der ihm zeigt, daß, wenn er seine eigenen Körperteile in Berührung mit anderen Dingen bringt, er die Berührung unmittelbar fühlt, er es dagegen nicht unmittelbar empfindet, wenn andere Gegenstände miteinander in Berührung gebracht werden.” 2 In der Broschüre selbst folgt hier noch als Fußnote: «Die von de Rochas beobachtete «Ausscheidung des Empfindungsvermögens bei Sensitiven» ist eine besondere abnorme Erscheinung, welche eingehendes Studium verdient.»",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "이런 점에 주의를 환기받는 것은 매우 좋습니다. 그러니까 폰 브랑겔 씨는 인간이 바깥 공간에 있는 사물들 가운데 특정한 한 사물을 자기 자신의 몸으로 인식하게 되는 까닭이 무엇인가 하는 질문에 이렇게 답합니다. 엉성하게 생각하는 사람은 그저 '그런 걸 생각하다니 참 난센스군, 그런 걸 생각하는 사람들이 과학자라니'라고 말합니다. 그러나 브랑겔은 말합니다. '이 두 분필이 서로 부딪히면 아프지 않지만, 내가 내 몸으로 부딪히면 아프다. 그것이 차이다. 그리고 하나는 아프고 다른 하나는 아프지 않기 때문에, 나는 하나를 나에게 속한 것으로, 다른 하나를 나에게 속하지 않은 것으로 지칭한다.'—우리에게는 이 의식의 결과 외에는 다른 아무것도 없다는 사실을 아는 것은 좋습니다.",
+      "de": "[ 65 ] Es ist sehr gut, auf so etwas aufmerksam gemacht zu werden. So also beantwortet Herr von Wrangell die Frage, wodurch der Mensch dazu kommt, unter den Dingen, die im Raume draußen sind, in einem gewissen Ding seinen eigenen Leib zu erkennen. Wer schlampig denkt, der sagt sich einfach: Über so etwas nachzudenken ist doch Unsinn; das wollen Wissenschafter sein, die über so etwas nachdenken. — Aber Wrangell sagt: Wenn diese zwei Kreiden zusammenstoßen, tut es nicht weh, aber wenn ich mit dem Körper anstoße, dann tut es weh. Das ist der Unterschied. Und weil das eine weh, das andere nicht weh tut, so bezeichne ich das eine als zu mir gehörig, und das andere als nicht zu mir gehörig. — Es ist gut, zu wissen, daß wir nichts anderes haben als die Folge dieses Bewußtseins.",
+      "en": "It is very good to have one’s attention drawn to something like this. This, then, is how Mr. von Wrangell answers the question of how a person comes to recognize his own body among the things that exist in the space outside. Those who think carelessly simply say to themselves: Thinking about something like this is nonsense; only so-called scientists would think about such things. — But Wrangell says: When these two pieces of chalk collide, it doesn’t hurt, but when I bump into something with my body, it hurts. That is the difference. And because one hurts and the other does not, I designate the one as belonging to me, and the other as not belonging to me. — It is good to know that we have nothing other than the consequence of this consciousness."
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "자, 보십시오, 사랑하는 벗 여러분, 저는 오늘 이 소책자에 대한 토론을 마치려고 생각했습니다. 그런데 겨우 10쪽까지밖에 오지 못했습니다. 세상에서 쓰이는 글과 더 엄밀한 의미에서 우리 정신과학에 속하는 것 사이의 연관성을 어떻게 찾을 수 있는지 한번 시도해 보려 한 것입니다. 하지만 다음 장들이 여전히 너무나 흥미롭습니다. 개념의 형성, 공간과 시간의 표상, 인과율, 주위 세계에 대한 자의(임의성) 표상의 적용, 균일하게 진행되는 현상들의 관찰, 모든 과학의 본질, 가장 오래된 과학인 천문학, 등속 운동, 측정, 시계의 바탕에 놓인 원리 등입니다. 너무나 흥미로우니 어쩌면 내일 7시에 토론을 계속하는 것이 좋겠습니다.",
+      "de": "[ 66 ] Nun, sehen Sie, meine lieben Freunde, ich gedachte heute mit der Besprechung dieser Broschüre zu schließen. Wir sind aber nur bis Seite 10 gekommen. Es sollte einmal ein Versuch gemacht werden, wie man den Zusammenhang finden kann zwischen dem, was in der Welt geschrieben wird, und dem, was in strengerem Sinne unserer Geisteswissenschaft angehört. Aber die nächsten Kapitel sind doch noch zu interessant: Bildung der Begriffe, Vorstellungen von Raum und Zeit; das Kausalitätsprinzip; Anwendung der Vorstellung der Willkür auf die Umwelt; Beobachtung gleichmäßig verlaufender Erscheinungen; Wesen aller Wissenschaft; Sternenkunde, die älteste Wissenschaft; Gleichmäßige Bewegung; Das Messen; Das den Uhren zugrunde liegende Prinzip. — Es ist so interessant, daß wir doch vielleicht morgen um sieben Uhr die Besprechung fortsetzen.",
+      "en": "Well, you see, my dear friends, I had intended to conclude today’s discussion with this pamphlet. But we have only gotten as far as page 10. We should at least attempt to find the connection between what is written in the world and what, in the strictest sense, belongs to our Spiritual Science. But the next chapters are still too interesting: the formation of concepts; mental images of space and time; the principle of causality; the application of the concept of arbitrariness to the environment; the observation of uniform phenomena; the nature of all science; astronomy, the oldest science; uniform motion; measurement; and the principle underlying clocks. — It’s so interesting that perhaps we should continue our discussion tomorrow at seven o’clock."
+    }
+  ]
+}
