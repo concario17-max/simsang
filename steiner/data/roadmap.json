@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 79,
+  "total_done": 84,
   "sections": [
     {
       "num": 1,
@@ -1345,32 +1345,32 @@
         {
           "ga": "GA173a",
           "raw_id": "GA173a",
-          "label": "동시대 역사적 고찰: 진실하지 않음의 카르마 1부. 우주적 역사와 인간적 역사 4권 (GA173a)",
-          "done": false
+          "label": "현대사 고찰 I: 객관적 판단 형성의 길",
+          "done": true
         },
         {
           "ga": "GA173b",
           "raw_id": "GA173b",
-          "label": "동시대 역사적 고찰: 진실하지 않음의 카르마 1부. 우주적 역사와 인간적 역사 4권 (GA173b)",
-          "done": false
+          "label": "현대사 고찰 II: 거짓의 카르마",
+          "done": true
         },
         {
           "ga": "GA173c",
           "raw_id": "GA173c",
-          "label": "동시대 역사적 고찰: 진실하지 않음의 카르마 1부. 우주적 역사와 인간적 역사 4권 (GA173c)",
-          "done": false
+          "label": "현대사 고찰 III: 비의적 임펄스의 현실성",
+          "done": true
         },
         {
           "ga": "GA174a",
           "raw_id": "GA174a",
-          "label": "1차 세계 대전의 정신적 배경. 우주적 역사와 인간적 역사 7권 (GA174a)",
-          "done": false
+          "label": "동방과 서방 사이의 중부유럽",
+          "done": true
         },
         {
           "ga": "GA174b",
           "raw_id": "GA174b",
-          "label": "1차 세계 대전의 정신적 배경. 우주적 역사와 인간적 역사 7권 (GA174b)",
-          "done": false
+          "label": "제1차 세계대전의 정신적 배경",
+          "done": true
         },
         {
           "ga": "GA175",
@@ -1524,7 +1524,7 @@
         }
       ],
       "total": 33,
-      "done_count": 3
+      "done_count": 8
     },
     {
       "num": 10,

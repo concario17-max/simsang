@@ -1195,6 +1195,101 @@
       "cover": "data/volumes/GA172/cover.jpg"
     },
     {
+      "ga": "GA173a",
+      "theme": "history",
+      "title": {
+        "ko": "현대사 고찰 I: 객관적 판단 형성의 길",
+        "de": "Zeitgeschichtliche Betrachtungen I: Wege zur Urteilsbildung",
+        "en": "Reflections on Contemporary History I"
+      },
+      "date_range": "1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA173a/cover.jpg"
+    },
+    {
+      "ga": "GA173b",
+      "theme": "history",
+      "title": {
+        "ko": "현대사 고찰 II: 거짓의 카르마",
+        "de": "Zeitgeschichtliche Betrachtungen II: Das Karma der Unwahrhaftigkeit",
+        "en": "Reflections on Contemporary History II"
+      },
+      "date_range": "1916–1917",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA173b/cover.jpg"
+    },
+    {
+      "ga": "GA173c",
+      "theme": "history",
+      "title": {
+        "ko": "현대사 고찰 III: 비의적 임펄스의 현실성",
+        "de": "Zeitgeschichtliche Betrachtungen III: Die Realität der okkulten Impulse",
+        "en": "Reflections on Contemporary History III"
+      },
+      "date_range": "1917",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA173c/cover.jpg"
+    },
+    {
+      "ga": "GA174a",
+      "theme": "history",
+      "title": {
+        "ko": "동방과 서방 사이의 중부유럽",
+        "de": "Mitteleuropa zwischen Ost und West",
+        "en": "Central Europe Between East and West"
+      },
+      "date_range": "1914–1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA174a/cover.jpg"
+    },
+    {
+      "ga": "GA174b",
+      "theme": "history",
+      "title": {
+        "ko": "제1차 세계대전의 정신적 배경",
+        "de": "Die geistigen Hintergründe des Ersten Weltkrieges",
+        "en": "The Spiritual Background of World War I"
+      },
+      "date_range": "1914–1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA174b/cover.jpg"
+    },
+    {
       "ga": "GA181",
       "theme": "karma",
       "title": {

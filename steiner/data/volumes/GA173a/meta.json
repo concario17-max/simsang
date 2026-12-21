@@ -1,0 +1,87 @@
+{
+  "ga": "GA173a",
+  "title": {
+    "ko": "현대사 고찰 I: 객관적 판단 형성의 길",
+    "de": "Zeitgeschichtliche Betrachtungen I: Wege zur Urteilsbildung",
+    "en": "Reflections on Contemporary History I"
+  },
+  "date_range": "1916",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1916-12-04",
+      "title": {
+        "ko": "제1강. — 도르나흐, 1916년 12월 4일",
+        "de": "Erster Vortrag",
+        "en": "First Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1916-12-09",
+      "title": {
+        "ko": "제2강. — 도르나흐, 1916년 12월 9일",
+        "de": "Zweiter Vortrag",
+        "en": "Second Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1916-12-10",
+      "title": {
+        "ko": "제3강. (도르나흐, 1916년 12월 10일)",
+        "de": "Dritter Vortrag",
+        "en": "Third Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1916-12-11",
+      "title": {
+        "ko": "제4강. (도르나흐, 1916년 12월 11일)",
+        "de": "Vierter Vortrag",
+        "en": "Fourth Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1916-12-16",
+      "title": {
+        "ko": "제5강. (도르나흐, 1916년 12월 16일)",
+        "de": "Fünfter Vortrag",
+        "en": "Fifth Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1916-12-17",
+      "title": {
+        "ko": "제6강. — 도르나흐, 1916년 12월 17일",
+        "de": "Sechster Vortrag",
+        "en": "Sixth Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1916-12-18",
+      "title": {
+        "ko": "제7강. — 도르나흐, 1916년 12월 18일",
+        "de": "Siebenter Vortrag",
+        "en": "Seventh Lecture"
+      }
+    }
+  ]
+}
