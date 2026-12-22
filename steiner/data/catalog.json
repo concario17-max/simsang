@@ -1499,6 +1499,82 @@
       "cover": "data/volumes/GA186/cover.jpg"
     },
     {
+      "ga": "GA187",
+      "theme": "history",
+      "title": {
+        "ko": "인류는 어떻게 그리스도를 다시 발견할 수 있는가",
+        "de": "Wie kann die Menschheit den Christus wiederfinden?",
+        "en": "How Can Humanity Rediscover the Christ?"
+      },
+      "date_range": "1918-1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA187/cover.jpg"
+    },
+    {
+      "ga": "GA188",
+      "theme": "history",
+      "title": {
+        "ko": "괴테주의, 변형의 충동과 부활의 사상",
+        "de": "Goetheanismus, ein Umwandlungsimpuls und Auferstehungsgedanke",
+        "en": "Goetheanism: An Impulse for Transformation and a Concept of Resurrection"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA188/cover.jpg"
+    },
+    {
+      "ga": "GA189",
+      "theme": "history",
+      "title": {
+        "ko": "의식의 문제로서의 사회 문제 (GA189)",
+        "de": "Die soziale Frage als Bewußtseinsfrage",
+        "en": "The Social Question as a Question of Consciousness"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA189/cover.jpg"
+    },
+    {
+      "ga": "GA190",
+      "theme": "history",
+      "title": {
+        "ko": "과거와 미래의 사회적 사건에 대한 영향",
+        "de": "Vergangenheits- und Zukunftsimpulse im sozialen Geschehen",
+        "en": "Past and Future Influences on Social Events"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA190/cover.jpg"
+    },
+    {
       "ga": "GA191",
       "theme": "history",
       "title": {
@@ -1516,6 +1592,25 @@
       "lecture_count": 15,
       "exports": {},
       "cover": "data/volumes/GA191/cover.jpg"
+    },
+    {
+      "ga": "GA192",
+      "theme": "history",
+      "title": {
+        "ko": "사회적·교육적 문제에 대한 정신과학적 고찰",
+        "de": "Geisteswissenschaftliche Behandlung sozialer und pädagogischer Fragen",
+        "en": "Spiritual-Scientific Consideration of Social and Pedagogic Questions"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA192/cover.jpg"
     },
     {
       "ga": "GA218",

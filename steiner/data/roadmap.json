@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 94,
+  "total_done": 99,
   "sections": [
     {
       "num": 1,
@@ -1447,32 +1447,32 @@
         {
           "ga": "GA187",
           "raw_id": "GA187",
-          "label": "인류는 어떻게 그리스도를 다시 발견할 수 있는가? 우리 시대의 삼중적 그림자-존재와 새로운 그리스도-빛",
-          "done": false
+          "label": "인류는 어떻게 그리스도를 다시 발견할 수 있는가",
+          "done": true
         },
         {
           "ga": "GA188",
           "raw_id": "GA188",
-          "label": "괴테주의, 변형의 힘과 부활의 사고. 개별성의 과학과 사회성의 과학",
-          "done": false
+          "label": "괴테주의, 변형의 충동과 부활의 사상",
+          "done": true
         },
         {
           "ga": "GA189",
           "raw_id": "GA189",
-          "label": "의식의 문제로서 사회 문제. 사회 문제의 정신적 배경 1권",
-          "done": false
+          "label": "의식의 문제로서의 사회 문제 (GA189)",
+          "done": true
         },
         {
           "ga": "GA190",
           "raw_id": "GA190",
-          "label": "사회적 사건 속 과거와 미래의 동력. 사회 문제의 정신적 배경 2권",
-          "done": false
+          "label": "과거와 미래의 사회적 사건에 대한 영향",
+          "done": true
         },
         {
           "ga": "GA192",
           "raw_id": "GA192",
-          "label": "사회 문제와 교육 문제에 대한 정신과학적 대처 방법",
-          "done": false
+          "label": "사회적·교육적 문제에 대한 정신과학적 고찰",
+          "done": true
         },
         {
           "ga": "GA199",
@@ -1524,7 +1524,7 @@
         }
       ],
       "total": 33,
-      "done_count": 18
+      "done_count": 23
     },
     {
       "num": 10,
