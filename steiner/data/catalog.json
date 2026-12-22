@@ -1423,6 +1423,101 @@
       "cover": "data/volumes/GA183/cover.jpg"
     },
     {
+      "ga": "GA184",
+      "theme": "history",
+      "title": {
+        "ko": "인간 삶에서 지속과 발달의 극성. 인류의 우주적 선사 시대",
+        "de": "Die Polarität von Dauer und Entwickelung im Menschenleben. Die kosmische Vorgeschichte der Menschheit",
+        "en": "The Polarity of Duration and Development in Human Life"
+      },
+      "date_range": "1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA184/cover.jpg"
+    },
+    {
+      "ga": "GA185",
+      "theme": "history",
+      "title": {
+        "ko": "역사적 징후학",
+        "de": "Geschichtliche Symptomatologie",
+        "en": "Historical Symptomatology"
+      },
+      "date_range": "1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA185/cover.jpg"
+    },
+    {
+      "ga": "GA185a",
+      "theme": "history",
+      "title": {
+        "ko": "사회적 판단의 발달사적 기초",
+        "de": "Entwicklungsgeschichtliche Unterlagen zur Bildung eines sozialen Urteils",
+        "en": "The Developmental-Historical Basis of Social Judgment"
+      },
+      "date_range": "1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA185a/cover.jpg"
+    },
+    {
+      "ga": "GA186",
+      "theme": "history",
+      "title": {
+        "ko": "우리 시대의 근본적 사회적 요구",
+        "de": "Die soziale Grundforderung unserer Zeit",
+        "en": "The Fundamental Social Demand of Our Time"
+      },
+      "date_range": "1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA186/cover.jpg"
+    },
+    {
+      "ga": "GA191",
+      "theme": "history",
+      "title": {
+        "ko": "의식의 문제로서의 사회 문제",
+        "de": "Soziales Verständnis aus geisteswissenschaftlicher Erkenntnis",
+        "en": "The Social Question as a Question of Consciousness"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA191/cover.jpg"
+    },
+    {
       "ga": "GA218",
       "theme": "karma",
       "title": {

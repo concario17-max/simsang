@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 89,
+  "total_done": 94,
   "sections": [
     {
       "num": 1,
@@ -1417,32 +1417,32 @@
         {
           "ga": "GA185a",
           "raw_id": "GA185a",
-          "label": "사회적 판단 형성을 위한 역사적-발달적 토대 (GA185a)",
-          "done": false
+          "label": "사회적 판단의 발달사적 기초",
+          "done": true
         },
         {
           "ga": "GA184",
           "raw_id": "GA184",
-          "label": "유지 기간duration의 양극성과 인간 삶 속의 발달. 인류의 우주적 역사 이전 시기",
-          "done": false
+          "label": "인간 삶에서 지속과 발달의 극성. 인류의 우주적 선사 시대",
+          "done": true
         },
         {
           "ga": "GA185",
           "raw_id": "GA185",
-          "label": "사회적 판단 형성을 위한 역사적-발달적 토대",
-          "done": false
+          "label": "역사적 징후학",
+          "done": true
         },
         {
           "ga": "GA186",
           "raw_id": "GA186",
-          "label": "우리 시대의 근본적인 사회적 요구 - 변화된 상황 속에서",
-          "done": false
+          "label": "우리 시대의 근본적 사회적 요구",
+          "done": true
         },
         {
           "ga": "GA191",
           "raw_id": "GA191",
-          "label": "정신과학적 인식에서 나온 사회적 이해. 사회 문제의 정신적 배경 3권",
-          "done": false
+          "label": "의식의 문제로서의 사회 문제",
+          "done": true
         },
         {
           "ga": "GA187",
@@ -1524,7 +1524,7 @@
         }
       ],
       "total": 33,
-      "done_count": 13
+      "done_count": 18
     },
     {
       "num": 10,
