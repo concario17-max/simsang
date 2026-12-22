@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 114,
+  "total_done": 119,
   "sections": [
     {
       "num": 1,
@@ -1583,32 +1583,32 @@
         {
           "ga": "GA208",
           "raw_id": "GA208",
-          "label": "우주와의 관계 속 인간 8: 우주 발생론으로서의 인지학 2부: 우주적 영향의 결과인 인간의 형성",
-          "done": false
+          "label": "우주지학으로서의 인지학 II",
+          "done": true
         },
         {
           "ga": "GA209",
           "raw_id": "GA209",
-          "label": "우주와의 관계 속 인간 9: 북유럽과 중부 유럽의 정신적 동력. 그리스도 출현의 축제",
-          "done": false
+          "label": "북유럽과 중부 유럽의 영적 충동 — 그리스도 현현 축일",
+          "done": true
         },
         {
           "ga": "GA210",
           "raw_id": "GA210",
-          "label": "입문을 위한 고대와 현대의 방법. 현대 의식의 변화 속 희곡과 시 문학",
-          "done": false
+          "label": "옛 입문 방법과 새로운 입문 방법",
+          "done": true
         },
         {
           "ga": "GA211",
           "raw_id": "GA211",
-          "label": "태양-신비, 죽음과 부활의 신비. 대중적 그리스도교와 신비 그리스도교",
-          "done": false
+          "label": "태양의 신비와 죽음 및 부활의 신비 — 외전적·비전적 그리스도교",
+          "done": true
         },
         {
           "ga": "GA212",
           "raw_id": "GA212",
-          "label": "세계 및 지구 발달과의 관계 속 인간 영혼생활과 정신적 추구",
-          "done": false
+          "label": "세계와 지구 발전과 연관된 인간의 영혼 생활과 정신적 분투",
+          "done": true
         },
         {
           "ga": "GA213",
@@ -1744,7 +1744,7 @@
         }
       ],
       "total": 35,
-      "done_count": 7
+      "done_count": 12
     },
     {
       "num": 11,
