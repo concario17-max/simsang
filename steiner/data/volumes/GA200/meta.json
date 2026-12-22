@@ -1,0 +1,87 @@
+{
+  "ga": "GA200",
+  "title": {
+    "ko": "새로운 영성과 20세기의 그리스도 체험",
+    "de": "Die neue Geistigkeit und das Christus-Erlebnis des zwanzigsten Jahrhunderts",
+    "en": "The New Spirituality and the Christ Experience of the Twentieth Century"
+  },
+  "date_range": "1920",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1920-10-17",
+      "title": {
+        "ko": "제1강. 동양·중부·서양 문화와 인류사의 추진력 (도르나흐, 1920년 10월 17일)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1920-10-22",
+      "title": {
+        "ko": "제2강. 서양과 동양의 영적 배경과 삼원화에 저항하는 세력들 (도르나흐, 1920년 10월 22일)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture 2"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1920-10-23",
+      "title": {
+        "ko": "제3강. 서양·중부·동양의 문화 분화와 유럽 중부의 이중성 (도르나흐, 1920년 10월 23일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture 3"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1920-10-24",
+      "title": {
+        "ko": "제4강. 실러와 괴테의 영혼 상태, 그리고 삼원화의 필연성 (도르나흐, 1920년 10월 24일)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture 4"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1920-10-29",
+      "title": {
+        "ko": "제5강. 지성의 발달, 기계 기술과 경제생활의 악마적 요소, 그리고 새로운 정신생활 (도르나흐, 1920년 10월 29일)",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture 5"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1920-10-30",
+      "title": {
+        "ko": "제6강. 그리스도 관념의 역사적 변천, 권위 원리와 복음서 금지, 그리고 새로운 직관 (도르나흐, 1920년 10월 30일)",
+        "de": "Sechster Vortrag",
+        "en": "Lecture 6"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1920-10-31",
+      "title": {
+        "ko": "제7강. 자연과학적 유물론, 우주적 존재로서의 인간, 그리고 20세기의 그리스도 체험 (도르나흐, 1920년 10월 31일)",
+        "de": "Siebenter Vortrag",
+        "en": "Lecture 7"
+      }
+    }
+  ]
+}

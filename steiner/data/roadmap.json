@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 104,
+  "total_done": 109,
   "sections": [
     {
       "num": 1,
@@ -1477,8 +1477,8 @@
         {
           "ga": "GA199",
           "raw_id": "GA199",
-          "label": "사회적 형성의 근본적 동력에 대한 앎으로서의 정신과학",
-          "done": false
+          "label": "사회 형성의 근본 충동에 대한 정신과학적 인식",
+          "done": true
         },
         {
           "ga": "GA193",
@@ -1513,18 +1513,18 @@
         {
           "ga": "GA198",
           "raw_id": "GA198",
-          "label": "사회적 유기체를 위한 치유 요소",
-          "done": false
+          "label": "사회 유기체를 위한 치유 요인들",
+          "done": true
         },
         {
           "ga": "GA200",
           "raw_id": "GA200",
-          "label": "20세기 새로운 정신성과 그리스도 체험",
-          "done": false
+          "label": "새로운 영성과 20세기의 그리스도 체험",
+          "done": true
         }
       ],
       "total": 33,
-      "done_count": 28
+      "done_count": 31
     },
     {
       "num": 10,
@@ -1535,8 +1535,8 @@
         {
           "ga": "GA201",
           "raw_id": "GA201",
-          "label": "우주와의 관계 속 인간 1: 인간 안에 있는 대우주와 소우주의 상응",
-          "done": false
+          "label": "소우주와 대우주의 상응 — 우주의 상형문자로서의 인간",
+          "done": true
         },
         {
           "ga": "GA217a",
@@ -1547,8 +1547,8 @@
         {
           "ga": "GA202",
           "raw_id": "GA202",
-          "label": "우주와의 관계 속 인간 2: 인간의 세계-정신성과 물질적 측면을 연결하는 다리. 새로운 이시스, 신성한 소피아를 위한 추구",
-          "done": false
+          "label": "인간의 정신적 영역과 물질적 영역 사이의 다리",
+          "done": true
         },
         {
           "ga": "GA203",
@@ -1744,7 +1744,7 @@
         }
       ],
       "total": 35,
-      "done_count": 0
+      "done_count": 2
     },
     {
       "num": 11,
