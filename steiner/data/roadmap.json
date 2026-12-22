@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 119,
+  "total_done": 124,
   "sections": [
     {
       "num": 1,
@@ -1613,32 +1613,32 @@
         {
           "ga": "GA213",
           "raw_id": "GA213",
-          "label": "인간의 질문과 세계의 대답",
-          "done": false
+          "label": "인간의 질문과 우주의 대답",
+          "done": true
         },
         {
           "ga": "GA214",
           "raw_id": "GA214",
-          "label": "삼위일체의 비밀: 인간과 시간의 흐름 속 정신세계와의 관계",
-          "done": false
+          "label": "삼위일체의 비밀",
+          "done": true
         },
         {
           "ga": "GA215",
           "raw_id": "GA215",
-          "label": "인지학 속 철학, 우주론 그리고 종교",
-          "done": false
+          "label": "인지학에서의 철학, 우주론, 종교",
+          "done": true
         },
         {
           "ga": "GA216",
           "raw_id": "GA216",
-          "label": "인류의 세계-역사적 발달의 근본 동력",
-          "done": false
+          "label": "세계사 속 인류 발전의 근본 충동",
+          "done": true
         },
         {
           "ga": "GA217",
           "raw_id": "GA217",
-          "label": "젊은이들의 인식의 과제",
-          "done": false
+          "label": "기성 세대와 젊은 세대의 공존 속에 작용하는 정신적 힘 — 교육학적 청년 강좌",
+          "done": true
         },
         {
           "ga": "GA219",
@@ -1744,7 +1744,7 @@
         }
       ],
       "total": 35,
-      "done_count": 12
+      "done_count": 17
     },
     {
       "num": 11,

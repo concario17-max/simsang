@@ -1993,6 +1993,101 @@
       "cover": "data/volumes/GA212/cover.jpg"
     },
     {
+      "ga": "GA213",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "인간의 질문과 우주의 대답",
+        "de": "Menschenfragen und Weltenantworten",
+        "en": "Human Questions and Cosmic Answers"
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA213/cover.jpg"
+    },
+    {
+      "ga": "GA214",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "삼위일체의 비밀",
+        "de": "Das Geheimnis der Trinität",
+        "en": "The Secret of the Trinity"
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA214/cover.jpg"
+    },
+    {
+      "ga": "GA215",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "인지학에서의 철학, 우주론, 종교",
+        "de": "Philosophie, Kosmologie und Religion in der Anthroposophie",
+        "en": "Philosophy, Cosmology, and Religion in Anthroposophy"
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA215/cover.jpg"
+    },
+    {
+      "ga": "GA216",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "세계사 속 인류 발전의 근본 충동",
+        "de": "Die Grundimpulse des weltgeschichtlichen Werdens der Menschheit",
+        "en": "Fundamental Impulses of Humanity's Development Throughout World History"
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA216/cover.jpg"
+    },
+    {
+      "ga": "GA217",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "기성 세대와 젊은 세대의 공존 속에 작용하는 정신적 힘 — 교육학적 청년 강좌",
+        "de": "Geistige Wirkenskräfte im Zusammenleben von alter und junger Generation. Pädagogischer Jugendkurs",
+        "en": "Spiritual Forces at Work in the Coexistence of Older and Younger Generations"
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA217/cover.jpg"
+    },
+    {
       "ga": "GA218",
       "theme": "karma",
       "title": {

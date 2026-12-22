@@ -1,0 +1,97 @@
+{
+  "ga": "GA216",
+  "title": {
+    "ko": "세계사 속 인류 발전의 근본 충동",
+    "de": "Die Grundimpulse des weltgeschichtlichen Werdens der Menschheit",
+    "en": "Fundamental Impulses of Humanity's Development Throughout World History"
+  },
+  "date_range": "1922",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1922-09-16",
+      "title": {
+        "ko": "제1강. 죽음과 새로운 탄생 사이의 우주적 체험 (도르나흐, 1922년 9월 16일)",
+        "de": "Erster Vortrag",
+        "en": "Erster Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1922-09-17",
+      "title": {
+        "ko": "제2강. 인간 삼분절 조직과 세 위계의 작용 (도르나흐, 1922년 9월 17일)",
+        "de": "Zweiter Vortrag",
+        "en": "Zweiter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1922-09-22",
+      "title": {
+        "ko": "제3강. 역사적 삶과 정신세계의 연관 (도르나흐, 1922년 9월 22일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1922-09-23",
+      "title": {
+        "ko": "제4강. 지성주의의 타락과 대지의 원소존재들 (도르나흐, 1922년 9월 23일)",
+        "de": "Vierter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1922-09-24",
+      "title": {
+        "ko": "제5강. 이집트의 미라 문화와 현대의 미라화된 제의 (도르나흐, 1922년 9월 24일)",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1922-09-29",
+      "title": {
+        "ko": "제6강. 미라의 비밀과 제의의 비밀 — 호흡, 에테르 미라, 그리고 미래의 지구 (도르나흐, 1922년 9월 29일)",
+        "de": "Sechster Vortrag",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1922-09-30",
+      "title": {
+        "ko": "제7강. 죽은 사유와 살아 있는 사유 — 괴테의 변태 사상과 영혼 미라의 해체 (도르나흐, 1922년 9월 30일)",
+        "de": "Siebenter Vortrag",
+        "en": "Lecture V"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1922-10-01",
+      "title": {
+        "ko": "제8강. 십자군과 교황 니콜라오 1세 — 중세 유럽의 세 영적 흐름 (도르나흐, 1922년 10월 1일)",
+        "de": "Achter Vortrag",
+        "en": "Lecture VI"
+      }
+    }
+  ]
+}
