@@ -1803,6 +1803,101 @@
       "cover": "data/volumes/GA202/cover.jpg"
     },
     {
+      "ga": "GA203",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "지구와 천상 영역과의 영적 연결을 통한 세계 발전에 대한 인간의 책임",
+        "de": "Die Verantwortung des Menschen für die Weltentwickelung durch seinen geistigen Zusammenhang mit dem Erdendasein und der Sternenwelt",
+        "en": "Human Responsibility for Global Development"
+      },
+      "date_range": "1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {},
+      "cover": "data/volumes/GA203/cover.jpg"
+    },
+    {
+      "ga": "GA204",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "인류 진화의 전망",
+        "de": "Perspektiven der Menschheitsentwickelung",
+        "en": "Perspectives on Human Evolution"
+      },
+      "date_range": "1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA204/cover.jpg"
+    },
+    {
+      "ga": "GA205",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "인간 생성, 세계 영혼과 세계 정신 I",
+        "de": "Menschenwerden, Weltenseele und Weltengeist. Erster Teil",
+        "en": "Human-Becoming, World-Soul and World-Spirit I"
+      },
+      "date_range": "1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA205/cover.jpg"
+    },
+    {
+      "ga": "GA206",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "인간 생성, 세계 영혼과 세계 정신 II",
+        "de": "Menschenwerden, Weltenseele und Weltengeist. Zweiter Teil",
+        "en": "Human-Becoming, World-Soul and World-Spirit II"
+      },
+      "date_range": "1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA206/cover.jpg"
+    },
+    {
+      "ga": "GA207",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "우주지학으로서의 인지학 I",
+        "de": "Anthroposophie als Kosmosophie. Erster Teil",
+        "en": "Anthroposophy as Cosmosophy I"
+      },
+      "date_range": "1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA207/cover.jpg"
+    },
+    {
       "ga": "GA218",
       "theme": "karma",
       "title": {
