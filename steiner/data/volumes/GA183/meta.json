@@ -1,0 +1,107 @@
+{
+  "ga": "GA183",
+  "title": {
+    "ko": "인간 발달의 과학",
+    "de": "Die Wissenschaft vom Werden des Menschen",
+    "en": "The Science of Human Development"
+  },
+  "date_range": "1918",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1918-08-17",
+      "title": {
+        "ko": "제1강. 인류의 미래 과제와 괴테아눔 건축, 그리고 현대 문화의 세 가지 근본 병폐 (도르나흐, 1918년 8월 17일)",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1918-08-18",
+      "title": {
+        "ko": "제2강. 인간 영혼의 측면 스케치: 기억의 경계와 사랑의 경계, 루치퍼와 아리만 (도르나흐, 1918년 8월 18일)",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1918-08-19",
+      "title": {
+        "ko": "제3강. 동방의 영성과 서방의 미국주의, 예수회주의, 그리고 정신과학 이해의 두 가지 황금률 (도르나흐, 1918년 8월 19일)",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1918-08-24",
+      "title": {
+        "ko": "제4강. 그리스도-태양 신비와 삼중 인간 (도르나흐, 1918년 8월 24일)",
+        "de": "Vierter Vortrag",
+        "en": "Vierter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1918-08-25",
+      "title": {
+        "ko": "제5강. 삼중 인간, 열두 감각과 우주적 연관성 (도르나흐, 1918년 8월 25일)",
+        "de": "Fünfter Vortrag",
+        "en": "Fünfter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1918-08-26",
+      "title": {
+        "ko": "제6강. 태양의 음적 물질성, 인간의 변형과 위계들 (도르나흐, 1918년 8월 26일)",
+        "de": "Sechster Vortrag",
+        "en": "Sechster Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1918-08-31",
+      "title": {
+        "ko": "제7강. 자연과학적 사유와 도덕적 이상주의 사이의 간극, 그리고 언어 속의 우주적 이성 (도르나흐, 1918년 8월 31일)",
+        "de": "Siebenter Vortrag",
+        "en": "Siebenter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1918-09-01",
+      "title": {
+        "ko": "제8강. 죽음 이후 인간의 네 구성체와 피타고라스 시대의 진화·퇴화 (도르나흐, 1918년 9월 1일)",
+        "de": "Achter Vortrag",
+        "en": "Achter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1918-09-02",
+      "title": {
+        "ko": "제9강. 시간의 원근법, 아리만과 루치퍼의 작용, 그리고 이상주의와 실재론 사이의 다리 (도르나흐, 1918년 9월 2일)",
+        "de": "Neunter Vortrag",
+        "en": "Neunter Vortrag"
+      }
+    }
+  ]
+}

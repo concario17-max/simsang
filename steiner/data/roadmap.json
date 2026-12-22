@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 84,
+  "total_done": 89,
   "sections": [
     {
       "num": 1,
@@ -1381,8 +1381,8 @@
         {
           "ga": "GA180",
           "raw_id": "GA180",
-          "label": "신비의 진실과 크리스마스 자국. 고대 신화와 그 의미. 정신 존재와 그들의 영향 4권",
-          "done": false
+          "label": "신비 진리와 성탄절 임펄스",
+          "done": true
         },
         {
           "ga": "GA176",
@@ -1393,26 +1393,26 @@
         {
           "ga": "GA177",
           "raw_id": "GA177",
-          "label": "외부 세계의 정신적 배경. 어둠의 정신의 추락. 정신 존재와 그들의 영향 1권",
-          "done": false
+          "label": "외부 세계의 영적 배경. 어둠의 영들의 추락",
+          "done": true
         },
         {
           "ga": "GA178",
           "raw_id": "GA178",
-          "label": "개별적 정신 존재와 인간 영혼에 미치는 그들의 영향. 정신 존재와 그들의 영향 2권",
-          "done": false
+          "label": "개별 영적 존재들과 인간 영혼 속에서의 그 작용",
+          "done": true
         },
         {
           "ga": "GA179",
           "raw_id": "GA179",
-          "label": "정신 존재와 그들의 영향. 역사적 필연성과 자유. 죽은 자들의 세계에서 오는 운명의 작용. 정신 존재와 그들의 영향 3권",
-          "done": false
+          "label": "역사적 필연성과 자유",
+          "done": true
         },
         {
           "ga": "GA183",
           "raw_id": "GA183",
-          "label": "인류 발달의 과학",
-          "done": false
+          "label": "인간 발달의 과학",
+          "done": true
         },
         {
           "ga": "GA185a",
@@ -1524,7 +1524,7 @@
         }
       ],
       "total": 33,
-      "done_count": 8
+      "done_count": 13
     },
     {
       "num": 10,
