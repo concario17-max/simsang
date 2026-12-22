@@ -1613,6 +1613,101 @@
       "cover": "data/volumes/GA192/cover.jpg"
     },
     {
+      "ga": "GA193",
+      "theme": "history",
+      "title": {
+        "ko": "사회적 수수께끼의 내면적 측면",
+        "de": "Der innere Aspekt des sozialen Rätsels",
+        "en": "The Inner Aspect of the Social Riddle"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA193/cover.jpg"
+    },
+    {
+      "ga": "GA194",
+      "theme": "history",
+      "title": {
+        "ko": "미카엘의 사명",
+        "de": "Die Sendung Michaels",
+        "en": "Michael's Message"
+      },
+      "date_range": "1919",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA194/cover.jpg"
+    },
+    {
+      "ga": "GA195",
+      "theme": "history",
+      "title": {
+        "ko": "세계의 섣달그믐과 새해의 성찰",
+        "de": "Die Neuorientierung der Menschheit. Weltsilvester und Neujahrsgedanken",
+        "en": "World New Year's Eve and New Year's Reflections"
+      },
+      "date_range": "1919-1920",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 5,
+      "exports": {},
+      "cover": "data/volumes/GA195/cover.jpg"
+    },
+    {
+      "ga": "GA196",
+      "theme": "history",
+      "title": {
+        "ko": "인류 진화의 영적·사회적 변혁",
+        "de": "Geistige und soziale Wandlungen in der Menschheitsentwickelung",
+        "en": "Spiritual and Social Transformations in Human Evolution"
+      },
+      "date_range": "1920",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {},
+      "cover": "data/volumes/GA196/cover.jpg"
+    },
+    {
+      "ga": "GA197",
+      "theme": "history",
+      "title": {
+        "ko": "인류 발전의 대립",
+        "de": "Gegensätze in der Menschheitsentwickelung",
+        "en": "Contrasts in Human Development"
+      },
+      "date_range": "1920",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA197/cover.jpg"
+    },
+    {
       "ga": "GA218",
       "theme": "karma",
       "title": {

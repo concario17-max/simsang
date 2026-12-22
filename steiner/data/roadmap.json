@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 99,
+  "total_done": 104,
   "sections": [
     {
       "num": 1,
@@ -1483,32 +1483,32 @@
         {
           "ga": "GA193",
           "raw_id": "GA193",
-          "label": "사회적 수수께끼의 내적 측면. 루시퍼적 과거와 아리만적 미래",
-          "done": false
+          "label": "사회적 수수께끼의 내면적 측면",
+          "done": true
         },
         {
           "ga": "GA194",
           "raw_id": "GA194",
-          "label": "미하엘의 사명: 인간이라는 실제적 신비의 구현",
-          "done": false
+          "label": "미카엘의 사명",
+          "done": true
         },
         {
           "ga": "GA195",
           "raw_id": "GA195",
-          "label": "세계의 신년을 위한 생각",
-          "done": false
+          "label": "세계의 섣달그믐과 새해의 성찰",
+          "done": true
         },
         {
           "ga": "GA196",
           "raw_id": "GA196",
-          "label": "인류 발달 속 정신적, 사회적 변형",
-          "done": false
+          "label": "인류 진화의 영적·사회적 변혁",
+          "done": true
         },
         {
           "ga": "GA197",
           "raw_id": "GA197",
-          "label": "인류 발달의 양극성: 서방과 동방: 물질주의와 신비주의: 앎과 믿음",
-          "done": false
+          "label": "인류 발전의 대립",
+          "done": true
         },
         {
           "ga": "GA198",
@@ -1524,7 +1524,7 @@
         }
       ],
       "total": 33,
-      "done_count": 23
+      "done_count": 28
     },
     {
       "num": 10,

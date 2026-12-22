@@ -1,0 +1,67 @@
+{
+  "ga": "GA195",
+  "title": {
+    "ko": "세계의 섣달그믐과 새해의 성찰",
+    "de": "Die Neuorientierung der Menschheit. Weltsilvester und Neujahrsgedanken",
+    "en": "World New Year's Eve and New Year's Reflections"
+  },
+  "date_range": "1919-1920",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1919-12-21",
+      "title": {
+        "ko": "제1강. 문화생활의 세 흐름 (슈투트가르트, 1919년 12월 21일)",
+        "de": "Erster Vortrag",
+        "en": "The Three Streams in the Life of Civilization."
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1919-12-25",
+      "title": {
+        "ko": "제2강. 그리스도로 향하는 미카엘의 길: 성탄절 강연 (슈투트가르트, 1919년 12월 25일)",
+        "de": "Zweiter Vortrag",
+        "en": "The Michael Path to Christ: A Christmas Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1919-12-28",
+      "title": {
+        "ko": "제3강. 인간 의지의 비밀 (슈투트가르트, 1919년 12월 28일)",
+        "de": "Dritter Vortrag",
+        "en": "The Mystery of the Human Will"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1919-12-31",
+      "title": {
+        "ko": "제4강. 19세기 마지막 3분의 1 이래 정신적 계시의 도래 (슈투트가르트, 1919년 12월 31일)",
+        "de": "Vierter Vortrag",
+        "en": "The Breaking-in of Spiritual Revelations Since the Last Third of the Nineteenth Century"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1920-01-01",
+      "title": {
+        "ko": "제5강. 계시의 도그마와 경험의 도그마 (슈투트가르트, 1920년 1월 1일)",
+        "de": "Fünfter Vortrag",
+        "en": "The Dogma of Revelation and the Dogma of Experience"
+      }
+    }
+  ]
+}
