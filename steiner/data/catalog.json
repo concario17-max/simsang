@@ -2088,6 +2088,25 @@
       "cover": "data/volumes/GA217/cover.jpg"
     },
     {
+      "ga": "GA217a",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "청년의 인식 과제 — 교육학적 청년 강좌 보충편",
+        "de": "Erkenntnisaufgaben der Jugend",
+        "en": ""
+      },
+      "date_range": "1920-1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA217a/cover.jpg"
+    },
+    {
       "ga": "GA218",
       "theme": "karma",
       "title": {
@@ -2105,6 +2124,82 @@
       "lecture_count": 16,
       "exports": {},
       "cover": "data/volumes/GA218/cover.jpg"
+    },
+    {
+      "ga": "GA219",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "별의 세계와 인간의 관계",
+        "de": "Das Verhältnis der Sternenwelt zum Menschen und des Menschen zur Sternenwelt",
+        "en": ""
+      },
+      "date_range": "1922",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA219/cover.jpg"
+    },
+    {
+      "ga": "GA220",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "살아 있는 자연 인식 — 지성적 타락과 영적 고양",
+        "de": "Lebendiges Naturerkennen. Intellektueller Sündenfall und spirituelle Sündenerhebung",
+        "en": ""
+      },
+      "date_range": "1923",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA220/cover.jpg"
+    },
+    {
+      "ga": "GA221",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "지상적 지식과 천상적 인식",
+        "de": "Erdenwissen und Himmelserkenntnis",
+        "en": ""
+      },
+      "date_range": "1923",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA221/cover.jpg"
+    },
+    {
+      "ga": "GA222",
+      "theme": "cosmos_festivals",
+      "title": {
+        "ko": "영적 힘들에 의한 세계사적 사건의 추동",
+        "de": "Die Impulsierung des weltgeschichtlichen Geschehens durch geistige Mächte",
+        "en": "The Stimulation of World-historical Events by Spiritual Powers"
+      },
+      "date_range": "1923",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA222/cover.jpg"
     },
     {
       "ga": "GA235",

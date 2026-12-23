@@ -1,0 +1,325 @@
+{
+  "ga": "GA220",
+  "section_id": "lecture_05",
+  "group": "lecture",
+  "date": "1923-01-13",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제5강. : 소금, 수은, 황",
+    "de": "Fünfter Vortrag",
+    "en": "Salt, Mercury, Sulphur"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제5강",
+      "de": "Fünfter Vortrag",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "어제의 고찰을 이어 가면서, 16세기에서 17세기로 넘어가는 전환기에서 오늘날까지 그 의의가 전해지고 있으며 제가 어제 특징을 설명하고자 했던 세 인물, 곧 조르다노 브루노, 베룰람의 베이컨, 야코프 뵈메가 우리에게 무엇을 가리키고 있는지 먼저 상기하고자 합니다. 그들 안에는 인간을 이해하고 인간 자체의 본질에 관해 무언가를 알고자 하는 분투가 살아 있었으며, 동시에 이 세 인물 안에는 그러한 인간 인식에 도달하지 못하는 일종의 무능력이 살아 있었습니다. 제가 지적한 이 시대의 특징은 바로 옛 인간 인식이 상실되었으며, 가장 탁월한 정신들의 가장 정직하고 진지한 분투조차 새로운 인간 인식으로 이끌지 못한다는 점이 뚜렷이 드러난다는 데 있습니다.",
+      "de": "[ 1 ] Indem ich die gestrigen Betrachtungen fortsetzen will, möchte ich nur daran erinnern, daß die drei Gestalten, deren Bedeutung zu uns herüberragt aus der Wende des 16. zum 17. Jahrhundert, und die ich zu charakterisieren versuchte, Giordano Bruno, Baco von Verulam und Jakob Böhme, uns alle darauf hinweisen, wie in ihnen ein Ringen lebte, den Menschen zu verstehen, etwas zu wissen über das Wesen des Menschen selbst, und wie zu gleicher Zeit in diesen drei Gestalten eine gewisse Unfähigkeit lebte, zu einem solchen Erkennen des Menschen zu kommen. Das ist das Charakteristische, daß man deutlich sieht in dieser Zeitepoche, auf die ich hinwies, wie eine alte Menschenerkenntnis verlorengegangen ist und wie das ehrlichste, aufrichtigste Ringen der hervorragendsten Geister zu einer neuen Menschenerkenntnis nicht führt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "우리는 야코프 뵈메의 특유한 더듬거리는 언어 속에서 인간 안의 세계와 세계 안의 인간을 인식하려는 갈망 같은 것이 울려 나오지만, 그럼에도 야코프 뵈메가 그러한 세계 인식과 인간 인식을 위해 끌어모은 모든 것 속에서 오늘날의 인지학적 관조 앞에 드러나는 것은 지상에 내려오기 이전의 인간, 곧 전지상적 인간의 본질에 대한 암시 같은 것일 뿐이며, 정작 야코프 뵈메에게서 이 본질에 대한 명확한 서술은 찾을 수 없다는 점을 지적해야 했습니다. 저는 그것을 대략 다음과 같은 말로 표현했습니다. 야코프 뵈메는 더듬거리는 말로 전지상적 인간의 본질을 묘사하지만, 그가 묘사하는 인간은 지상으로 내려오기 전에 영적 세계에서 영적·영혼적 존재로서 사실상 죽어야만 했던 그런 인간입니다. 야코프 뵈메는 말하자면 전지상적 인간의 잔재만을 묘사합니다. 따라서 그에게는 인간 안의 세계와 세계 안의 인간을 진정으로 이해할 능력이 결여되어 있습니다.",
+      "de": "[ 2 ] Wir mußten ja darauf hinweisen, daß aus der eigentümlich stammelnden Sprache des Jakob Böhme heraus etwas tönt wie die Sehnsucht, die Welt im Menschen, den Menschen in der Welt zu erkennen, wie aber aus allem, was Jakob Böhme zu einer solchen Welt- und Menschenerkenntnis zusammenbringt, etwas herausleuchtet, was sich vor der gegenwärtigen anthroposophischen Anschauung wie ein Hinweis auf das Wesen des vorirdischen Menschen darstellt, des Menschen, bevor er zum irdischen Dasein heruntergestiegen ist, und daß doch wiederum bei Jakob Böhme eine klare Darstellung dieses Wesens nicht zu finden ist. Ich sprach das etwa mit diesen Worten aus: Jakob Böhme schildert in stammelnden Worten das Wesen des vorirdischen Menschen, aber so, daß der Mensch, den er da schildert, eigentlich als geistig-seelisches Wesen in der geistigen Welt sterben mußte, bevor er auf die Erde heruntersteigen konnte. Ein Rudiment gewissermaßen des vorirdischen Menschen schildert Jakob Böhme. Also es ist bei ihm das Unvermögen vorhanden, die Welt im Menschen, den Menschen in der Welt wirklich zu verstehen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "그런 다음 시적으로 표현하는 조르다노 브루노를 살펴보면, 우리는 형상들로 서술된 웅장한 종류의 세계 인식을 발견합니다. 또한 인간을 이 웅장한 세계상 안에 세우려는 시도, 곧 다시금 인간 안의 세계와 세계 안의 인간을 인식하려는 시도를 발견합니다. 그러나 그러한 인식에는 이르지 못합니다. 조르다노 브루노의 장대한 형상들은 아름답고 웅장하며, 한편으로는 무한한 공간 속으로, 다른 한편으로는 인간 영혼의 깊은 곳으로 뻗어 나갑니다. 그러나 그것들은 불명확한 채로 남고 심지어 흐릿하기까지 합니다. 조르다노 브루노가 말하는 모든 것을 보면, 우리는 그에게서 공간적 우주 속의 현재적 인간과 공간적 우주 자체를 서술하려는 노력을 발견합니다.",
+      "de": "[ 3 ] Sehen wir dann auf den poetisierenden Giordano Bruno, so finden wir eine in Bildern dargestellte Welterkenntnis grandioser Art. Wir finden auch den Versuch, den Menschen hineinzustellen in dieses grandiose Weltenbild, also wiederum den Versuch, die Welt im Menschen, den Menschen in der Welt zu erkennen. Aber es kommt nicht zu einer solchen Erkenntnis. Giordano Brunos mächtige Bilder sind schön und grandios, sie schweifen in Unendlichkeiten auf der einen Seite, und in Tiefen der menschlichen Seele auf der andern Seite. Aber sie bleiben unbestimmt, sie bleiben sogar verschwommen. Nach allem, was Giordano Bruno spricht, finden wir bei ihm ein Streben, den gegenwärtigen Menschen im räumlichen Weltenall und das räumliche Weltenall selbst darzustellen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "따라서 야코프 뵈메가 전지상적 인간을 불충분한 방식으로 가리키는 반면, 조르다노 브루노에게서는 지상에서 살아가는 인간이 공간적 우주, 곧 지상적 인간을 위해서도 존재하는 우주와 맺고 있는 관계에 대한 흐릿한 서술을 보게 되지만, 이 역시 불충분합니다. 왜냐하면 현재를 위해 인간과 우주의 관계를 진정으로 충분히 관통하는 관조는, 제가 얼마 전 이곳 괴테아눔에서 이른바 프랑스 강좌에서 서술했듯이, 전지상적 인간에 대한 조망과 후지상적 인간에 대한 조망을 함께 열어 주기 때문입니다.",
+      "de": "[ 4 ] Während also Jakob Böhme auf den vorirdischen Menschen in ungenügender Art hinweist, sehen wir bei Giordano Bruno eine verschwommene Darstellung des Menschen, wie er auf Erden lebt, im Zusammenhange mit dem räumlichen, also auch für den irdischen Menschen bestehenden Kosmos, aber eben ungenügend. Denn eine wirklich genügend durchgreifende Anschauung des Verhältnisses des Menschen zum Kosmos für die Gegenwart gibt einen Ausblick auf den vorirdischen Menschen und einen Ausblick auf den nachirdischen Menschen, wie ich das vor einer kurzen Zeit hier am Goetheanum in dem sogenannten Französischen Kurs dargestellt habe.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그리고 다시 베룰람의 베이컨, 곧 베이컨 경을 살펴보면, 그에게는 사실상 인간에 관한 전통적인 표상이 더 이상 남아 있지 않음을 발견합니다. 옛 투시적 관조에서 전해 내려온 인간 본성에 대한 옛 통찰이나 옛 밀의의 진리들은 베룰람의 베이컨에게서 전혀 찾아볼 수 없습니다. 그러나 베룰람의 베이컨은 시선을 감각으로 지각할 수 있는 바깥 세계로 돌리고, 인간의 오성에게 이 감각 존재 세계의 현상들과 사물들을 결합하고 법칙을 발견하는 등의 사명을 부여합니다. 그리하여 그는 인간 영혼의 관조를 인간이 잠든 순간부터 깨어날 때까지 영혼으로서 머무는 세계 안으로 옮겨 놓지만, 거기서 그는 오직 비인간적 자연의 형상들에만 도달합니다. 이 형상들이 베이컨 경이 취하는 것처럼 단지 논리적이고 추상적으로만 받아들여진다면, 그것들은 오직 외적인 자연만을 나타낼 뿐입니다. 그러나 그것들이 체험된다면, 그것들은 점차 사후 인간의 존재에 대한 조망을 열어 주는 무언가가 됩니다. 왜냐하면 바로 진정한 자연 인식으로부터 사후 인간의 본질에 관한 엄밀히 투시적인 관조를 얻을 수 있기 때문입니다. 그러므로 베이컨 역시 16세기에서 17세기로 넘어가는 전환기에 세계 안의 인간, 인간 안의 세계에 대한 저 인식을 향해 분투한 인물입니다. 그러나 그의 힘 역시 불충분한 채로 남습니다. 영혼적 체험 속에 옛 실재성이 더 이상 존재하지 않기 때문에 단순한 형상으로 나타나는 그것을 그는 새로운 체험으로 심화시키지 못했기 때문입니다. 그는 말하자면 사후의 삶에 대한 인식으로 들어가는 문 앞에 서 있지만, 이 인식에 도달하지는 못합니다.",
+      "de": "[ 5 ] Und sehen wir wiederum auf Baco von Verulam, Lord Bacon, dann finden wir, daß er eigentlich keine traditionellen Vorstellungen vom Menschen mehr hat. Von den alten Einblicken in die menschliche Natur, welche herübergekommen waren aus alten hellseherischen Anschauungen, und von den alten Mysterienwahrheiten, findet sich ja nichts bei Baco von Verulam. Aber Baco von Verulam wendet den Blick hinaus in die Welt, die für die Sinne wahrnehmbar ist, und teilt dem menschlichen Verstande die Mission zu, die Erscheinungen und die Dinge dieser Welt des Sinnendaseins zu kombinieren, Gesetze zu finden und so weiter. Er versetzt also die Anschauung der menschlichen Seele in diejenige Welt, in welcher der Mensch als Seele ist vom Einschlafen bis zum Aufwachen, aber er gelangt da nur zu Bildern von der nichtmenschlichen Natur. Diese Bilder, wenn sie bloß, wie sie Lord Bacon nimmt, logisch und abstrakt genommen werden, stellen nur die äußere menschliche Natur dar. Wenn sie erlebt werden, dann werden sie allmählich zu etwas, was den Ausblick gibt auf des Menschen Dasein nach dem Tode. Denn gerade aus einer wirklichen Naturerkenntnis heraus kann eine exakt clairvoyante Anschauung über das Wesen des Menschen nach dem Tode gewonnen werden. So ist auch Bacon einer, der ringt nach jener Erkenntnis des Menschen in der Welt, der Welt im Menschen, um die Wende des 16. zum 17. Jahrhundert. Aber auch seine Kräfte bleiben ungenügend, denn dasjenige, was im bloßen Bilde auftritt, weil eine alte Realität im seelischen Erleben nicht mehr vorhanden ist, das intensivierte er nicht zu einem neuen Erleben. Er steht gewissermaßen vor der Pforte zur Erkenntnis des Lebens nach dem Tode, gelangt aber nicht an diese Erkenntnis heran.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "그리하여 우리는 이렇게 말할 수 있습니다. 야코프 뵈메는 여전히 옛 전통 속에서 전지상적 인간에 관한 인식을 제시하지만, 그것은 불충분합니다. 조르다노 브루노는 한편으로는 영혼적 요소를 지닌 지상적 인간, 다른 한편으로는 우주를 배경으로 둔 현재적 인간을 그에게 줄 수 있는 세계 묘사 앞에 서 있습니다. 그러나 조르다노 브루노는 우주에 대한 불충분한 묘사에 머물고, 마찬가지로 영혼적 삶에 대한 불충분한 묘사에 머물러, 그에게서 영혼적 삶은 단지 생명을 지닌 모나드로 쪼그라들고 맙니다.",
+      "de": "[ 6 ] So daß wir sagen können: Jakob Böhme gibt noch eine Erkenntnis in alten Traditionen über den vorirdischen Menschen, die aber ungenügend ist. Giordano Bruno steht vor einer Weltenschilderung, die ihm den gegenwärtigen Menschen geben könnte, den irdischen Menschen mit seinem Seelischen auf der einen Seite, mit seinem Hintergrunde des Kosmos auf der andern Seite. Allein, Giordano Bruno bleibt bei einer ungenügenden Schilderung des Kosmos und bei einer ebenso ungenügenden Schilderung des seelischen Lebens, das bei ihm zu einer bloßen belebten Monade zusammenschrumpft.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "베이컨 경은 자연과학이 어떻게 발전해야 하는지, 곧 자연과학이 단순한 물질로부터 자유로운 인간 인식 속에서 정신적인 것의 불꽃을 어떻게 찾아야 하는지를 이미 보여 줍니다. 그는 이 자유로운 인간 인식을 가리키지만, 그것은 내용을 얻지 못합니다. 만약 그것이 내용을 얻었다면, 그는 후지상적 인간을 가리켜야 했을 것입니다. 그는 그렇게 할 수 없습니다. 그의 인식 능력 역시 무능한 채로 남습니다.",
+      "de": "[ 7 ] Lord Bacon zeigt bereits, wie Naturwissenschaft sich entwickeln muß, wie Naturwissenschaft aus der bloßen Materie heraus den Funken des Geistigen in freier menschlicher Erkenntnis suchen muß. Er deutet hin auf diese freie menschliche Erkenntnis, aber sie bekommt keinen Inhalt. Würde sie Inhalt bekommen, so müßte er hindeuten auf den nachirdischen Menschen. Das kann er nicht. Auch seine Erkenntnisfähigkeit bleibt unvermögend.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "지상적 인류 발전의 이전 시대들에 내면으로부터 길어 올릴 수 있었던 살아 있는 인식은 그 시대에 이르러 모두 사라졌습니다. 인간은 말하자면 자신의 내면을 들여다보고 내면으로부터 세계에 관한 인식을 얻으려 할 때 공허하게 남는 지경에 이르렀습니다. 인간은 어떤 면에서 자기 자신을 상실했다고, 내면적 인식의 삶과 함께 자신을 잃어버렸다고 말해도 좋을 것입니다. 그리고 그에게 남은 것은 바깥 세계, 곧 외적 자연, 인간이 아닌 것에 대한 조망뿐이었습니다.",
+      "de": "[ 8 ] All das, was in früheren Epochen der irdischen Menschheitsentwickelung an lebendiger Erkenntnis aus dem Innern hat geschöpft werden können, das war in jener Zeit vergangen. Der Mensch war gewissermaßen dazu gelangt, leer zu bleiben, wenn er in sein Inneres blickte und aus seinem Inneren Erkenntnis über die Welt gewinnen wollte. Der Mensch hatte, man darf schon sagen, in einer gewissen Weise sich selbst verloren, sich verloren mit dem inneren Erkenntnisleben. Und geblieben war ihm der Ausblick auf die äußere Welt, auf die äußere Natur, auf das, was nicht Mensch ist.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "어제 제가 이미 암시했듯이, 야코프 뵈메는 민간 지혜로부터 아직 다음과 같은 것을 받아들이고 있었습니다. 곧 인간의 본질 안에는 그가 소금, 수은, 황이라 부른 세 원리가 살아 있다는 것입니다. 이 말들은 그의 언어에서 오늘날의 화학 언어와는 전혀 다른 것을 의미했습니다. 왜냐하면 오늘날 화학에서 통용되는 개념들을 야코프 뵈메가 장대하게 더듬거리는 말에 결부시킨다면, 이 야코프 뵈메의 더듬거림은 아예 아무런 의미도 갖지 못하게 되기 때문입니다. 그 말들은 다른 것을 위해 사용되었습니다. 그렇다면 무엇을 위해 사용되었을까요? 야코프 뵈메가 길어 올린 민간 지혜에서조차 그 말들의 쓰임새는 무엇을 가리키고 있었을까요? 야코프 뵈메가 인간 안에서 소금적인 것, 수은적인 것, 황적인 것의 작용을 말했을 때, 그는 구체적인 것, 실재적인 것을 말하고 있었습니다.",
+      "de": "[ 9 ] Jakob Böhme hatte, wie ich gestern schon andeutete, aus der Volksweisheit heraus noch so etwas genommen wie dieses: In der menschlichen Wesenheit leben drei Prinzipien, die er Salz, Merkur, Sulfur nannte. Diese Worte bedeuten noch in seiner Sprache etwas ganz anderes als in unserer heutigen chemischen Sprache. Denn verbindet man die Begriffe, die heute in der Chemie üblich sind, mit dem, was Jakob Böhme in großartiger Weise stammelt, so hat dieses Jakob Böhmesche Stammeln überhaupt keinen Sinn mehr. Die Worte wurden für anderes gebraucht. Und wofür wurden sie gebraucht? Worauf deutete selbst noch ihr Gebrauch in der Volksweisheit hin, aus der Jakob Böhme geschöpft hat? Ja, indem Jakob Böhme von einem Wirken des Salzigen, des Merkurischen, des Sulfurigen im Menschen sprach, sprach er von etwas Konkretem, von Realem.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "오늘날 인간이 자기 자신에 관해 말할 때, 그는 영혼적인 것을 전적으로 추상 속에서 말하며, 거기에 더 이상 어떤 내용도 채우지 못합니다. 실재성, 곧 현실이 인간의 개념에서 떠나 버렸기 때문입니다. 야코프 뵈메는 말하자면 그 마지막 조각들을 여전히 주워 모으고 있습니다. 감각으로 지각하고 오성으로 결합할 수 있는 외적 자연이 인간 앞에 펼쳐져 있었습니다. 그러나 인간은 이 외적 자연 속에서 과정들과 사물들을 알게 되었고, 이어지는 수 세기 동안 오늘날에 이르기까지 자연 속에서 인식할 수 있었던 것들로부터 인간 자체도 구성했습니다. 인간은 말하자면 인간 바깥의 것을 통해 인간을 파악해야만 했습니다. 그리고 이 인간 바깥의 것을 통해 인간을 파악하고자 하면서, 그것이 인간 본질과 진정으로 일치하는지도 알지 못한 채 인간의 신체를 구성해 나갔습니다.",
+      "de": "[ 10 ] Wenn der Mensch heute von sich selber spricht, spricht er von dem Seelischen ganz in Abstraktionen, für die er keinen Inhalt mehr bekommt; die Realität, die Wirklichkeit war aus dem menschlichen Begriff hinweggegangen. Die letzten Brocken sozusagen sammelt Jakob Böhme noch auf. Die äußere Natur lag, für die Sinne wahrnehmbar, für den Verstand zu kombinieren, vor dem Menschen ausgebreitet. Aber in dieser äußeren Natur lernte man Vorgänge, lernte man Dinge kennen, und dann baute man in den folgenden Jahrhunderten bis heute auch den Menschen auf aus demjenigen, was man in der Natur hat erkennen können. Man mußte sozusagen den Menschen durch das Aufßermenschliche begreifen. Und indem man den Menschen durch dieses Außermenschliche zu begreifen suchte, baute man, ohne daß) man es wußte, ob das auch mit der menschlichen Wesenheit wirklich stimmt, seinen Körper auf.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "인간의 피부 안에서 일어나는 과정들을 바깥의 감각적 자연에서 관찰하는 과정들로 결합함으로써, 어떤 면에서 일종의 인간 유령을 구성하게 됩니다. 그러나 이런 방식으로는 더 이상 인간에게 다가갈 수 없습니다. 그리하여 인간에 관해 말할 때 사유, 감정, 의지를 말하기는 하지만, 그것들은 추상으로 남고, 이른바 내적 체험으로 채워진 그림자 같은 사유 형상으로 남습니다. 왜냐하면 이 내적 체험들은 오직 외적 자연의 반영일 뿐이기 때문입니다. 영적·영혼적인 것이 인간의 신체적 본질에 어떻게 개입하는지에 대해서는 사실상 더 이상 아무런 짐작도 못 하게 되었습니다. 그리고 옛 투시적 인식에서 전통적으로 전해 내려온 것은 더 이상 이해하지 못하게 되었습니다.",
+      "de": "[ 11 ] Man bekommt in einer gewissen Weise eine Art Aufbau eines Menschengespenstes dadurch, daß man für die Vorgänge innerhalb der menschlichen Haut jene Vorgänge kombiniert, die man draußen in der sinnlichen Natur beobachtet. Aber auf diese Weise kommt man nicht mehr an den Menschen heran. Spricht man dann über den Menschen, so redet man wohl von Denken, Fühlen, Wollen, aber das bleiben Abstraktionen, das bleiben schattenhafte Gedankenbilder, von sogenannten inneren Erlebnissen ausgefüllt. Denn diese inneren Erlebnisse sind ja nur die Spiegelungen der äußeren Natur. Wie das Geistig-Seelische eingreift in die menschliche körperliche Wesenheit, davon hatte man eigentlich keine Ahnung mehr. Und was traditionell überliefert war aus alter hellseherischer Erkenntnis, das verstand man nicht mehr.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "이에 대해 오늘날 우리의 인지학적 정신과학은 무엇을 말해야 할까요? 이에 관해 이미 말씀드린 여러 내용을 떠올려 보십시오. 우리가 먼저 인간의 신체적인 면을 바라볼 때, 인간 안에서 감각에 기대어 펼쳐지는 과정들과 마주하게 됩니다. 또한 인간의 영양 섭취에 기대어 펼쳐지는 과정들과도 마주합니다. 그리고 말하자면 영양 섭취가 감각 지각과 일치하는 과정들도 보게 됩니다. 인간이 음식을 먹을 때, 그는 영양물을 자기 안으로 받아들입니다. 곧 자연의 외적 물질들을 자기 안으로 받아들이는 것입니다. 그러나 그는 동시에 그것을 맛봅니다. 따라서 감각 지각이 외적 자연으로부터 인간 안으로 일어나는 과정과 뒤섞입니다.",
+      "de": "[ 12 ] Was hat dazu unsere heutige anthroposophische Geisteswissenschaft zu sagen? Erinnern Sie sich an manches, was darüber gesagt worden ist. Wir haben es zu tun im Menschen, wenn wir zunächst auf sein Körperliches hinschauen, mit solchen Vorgängen, die sich abspielen in Anlehnung an die Sinne. Wir haben es zu tun mit Vorgängen, die sich abspielen in Anlehnung an die Ernährung des Menschen. Und wir sehen auch solche Vorgänge, wo gewissermaßen die Ernährung mit der Sinneswahrnehmung zusammenfällt. Wenn der Mensch ißt, so nimmt er die Nahrungsmittel in sich auf. Die äußeren Stoffe der Natur also nimmt er in sich auf. Aber er schmeckt sie zugleich. Also eine Sinneswahrnehmung vermischt sich mit einem Vorgang, der von der äußeren Natur in den Menschen herein geschieht.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "바로 이 과정, 곧 미각 지각을 동반하며 영양 섭취가 진행되는 과정을 한 번 떼어 내어 살펴봅시다. 그러면 우리는 먼저, 미각 지각이 펼쳐지고 영양 섭취 과정이 시작되는 동안 외적 물질들이 인간 유기체 안에 들어 있는 체액 속에서 용해된다는 것을 발견합니다. 식물이 생명 없는 자연으로부터 받아들이는 외적 물질들은 본래 그 원리상 모두 형태를 지니고 있습니다. 생명 없는 자연에서 지상 위에 형태를 지니지 않은 것은 사실상 부서져 갈라진 것입니다. 우리는 사실상 모든 물질에 대해 결정을 찾아야 합니다. 그리고 우리가 결정된 형태가 아니라 형태 없는 상태나 먼지 같은 것으로 발견하는 물질들은 사실상 파괴된 결정체들입니다. 식물은 결정된 생명 없는 자연으로부터 자신의 물질들을 취하여 식물이 가질 수 있는 형태로 그것을 구축합니다. 동물은 다시 거기에서 물질을 취하는 식입니다. 따라서 우리는 이렇게 말할 수 있습니다. 바깥 자연에서는 모든 것이 자신의 형식을, 자신의 형태를 지닙니다. 인간은 이 형태들을 받아들이면서 그것들을 용해합니다. 바로 여기에 인간 안에서 일어나는 과정의 한 형태, 곧 형태를 지닌 외적 자연을 용해하는 과정이 있습니다. 이 모든 것은 말하자면 물 같은 상태, 액체 상태로 넘어갑니다.",
+      "de": "[ 13 ] Greifen wir einmal gerade diesen Vorgang heraus, daß in Begleitung der Geschmackswahrnehmungen sich die Ernährung vollzieht. Da finden wir zunächst, daß, während sich die Geschmackswahrnehmung abspielt und der Ernährungsvorgang eingeleitet wird, die äußeren Stoffe aufgelöst werden in den Säften, die im menschlichen Organismus enthalten sind. Die außeren Stoffe, welche die Pflanze aufnimmt aus der leblosen Natur, sind eigentlich, zunächst in ihren Prinzipien, alle gestaltet. Dasjenige auf der Erde, was nicht gestaltet ist in der leblosen Natur, ist eigentlich zerklüftet. Wir müssen eigentlich für alle Stoffe Kristalle suchen. Und diejenigen Stoffe, die wir nicht in kristallisierter Form, die wir gestaltenlos oder als Staub und dergleichen finden, die sind eigentlich zerstörte Kristallisationen. Und aus der kristallisierten leblosen Natur entnimmt die Pflanze ihre Stoffe und baut sie eben in der Form auf, welche die Pflanze haben kann. Daraus wiederum nimmt das Tier die Stoffe und so weiter. So daß wir sagen können: Draußen in der Natur hat alles seine Form, hat alles seine Gestaltungen. Indem der Mensch diese Gestaltungen aufnimmt, löst er sie auf. — Darin besteht die eine Form der Vorgänge, welche sich im Menschen vollzieht: im Auflösen der gestalteten äußeren Natur. Das alles geht gewissermaßen in das Wässerige, in das Flüssige über.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "그런데 인간이 그것을 받아들여 물 같은 상태, 액체 상태로 넘길 때, 인간은 먼저 용해한 것으로부터 내면에서 이 형태들을 다시 형성합니다. 인간은 이 형태들을 창조합니다. 우리가 소금을 섭취하면, 우리 유기체의 액체를 통해 그것을 용해하지만, 우리 안에서 소금이었던 것을 다시 형성합니다. 우리가 식물을 섭취하면, 식물의 물질들을 용해하지만, 내면에서 다시 형성합니다. 그러나 우리는 이제 그것을 액체 속에서 형성하는 것이 아니라, 인간의 에테르체 속에서 형성합니다.",
+      "de": "[ 14 ] Aber indem das nun in das Wässerige, in das Flüssige übergeht, wenn der Mensch es aufnimmt, bildet er innerlich diese Gestalten wiederum aus dem, was er erst aufgelöst hat. Er schafft diese Gestalten. Wenn wir Salz zu uns nehmen, lösen wir es auf durch das Flüssige unseres Organismus, aber wir gestalten in uns dasjenige, was das Salz war. Wenn wir eine Pflanze aufnehmen, so lösen wir die Stoffe der Pflanze auf, aber wir gestalten innerlich wiederum. Aber wir gestalten das jetzt nicht im Flüssigen, wir gestalten es im Ätherleib des Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "이제 다음과 같은 일이 일어납니다. 여러분이 인류 발전의 옛 시대로 되돌아가 보신다면, 그때 인간은 예를 들어 소금을 섭취했습니다. 인간은 그것을 용해했고, 용해된 것을 자신의 에테르체 속에서 다시 형성했습니다. 그런데 인간은 이 전체 과정을 내면적으로 지각할 수 있었습니다. 곧 자기 자신으로부터 소금 형태에 대한 사유를 체험할 수 있었습니다. 인간은 소금을 먹었고, 소금을 용해했으며, 그의 에테르체 안에는 소금 정육면체가 있었고, 그는 거기에서 소금이 정육면체 형태를 지닌다는 것을 알았습니다. 그리하여 인간은 내면적으로 자신을 체험함으로써 바로 자연도 내면적으로 체험했습니다. 세계 사유들이 그의 사유가 되었습니다. 그가 이마기나치온으로, 곧 꿈같은 이마기나치온으로 체험한 것은 인간 안에서 드러나며 에테르적으로 형성되는 형태들이었고, 그것은 곧 세계의 형태들이었습니다.",
+      "de": "[ 15 ] Nun ist das Folgende der Fall: Wenn Sie sich zurückversetzen in alte Zeiten der Menschheitsentwickelung, da nahm der Mensch zum Beispiel Salz zu sich. Er löste es auf, das Aufgelöste gestaltete er in seinem Ätherleib wiederum. Er konnte aber innerlich diesen ganzen Prozeß wahrnehmen, das heißt, er konnte aus sich heraus den Gedanken an die Salzgestalt erleben. Der Mensch aß Salz, er löste das Salz auf, in seinem Ätherleib war der Salzwürfel, und er wußte daraus: das Salz hat die Gestalt des Würfels. Und so erlebte der Mensch, indem er innerlich sich erlebte, eben auch die Natur innerlich. Die Weltengedanken wurden seine Gedanken. Das, was er als Imagination erlebte, als traumhafte Imagination, waren im Menschen sich darstellende, ätherisch sich bildende Gestaltungen, die aber die Gestaltungen der Welt waren.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "이제 인간에게서 에테르적 영역의 자신의 용해 과정과 재형성 과정을 내면적으로 체험하는 이 능력이 사라진 시대가 도래했고, 인간은 점점 더 외적 자연에 질문을 던지도록 내몰렸습니다. 인간은 더 이상 내면의 관조를 통해 소금이 정육면체 형태로 형성되어 있음을 체험할 수 없었습니다. 소금의 형태가 무엇인지 외적 자연에서 탐구해야만 했습니다. 이렇게 인간은 내면에서 벗어나 바깥으로 향하게 되었습니다. 인간이 자신의 에테르체를 자기 지각함으로써 내면에서 세계 사유들을 더 이상 체험하지 못하게 된 이 상태로 향하는 급격한 전환은 바로 15세기 초부터 시작되었고, 예를 들어 조르다노 브루노, 야코프 뵈메, 베룰람의 베이컨이 살았던 시대에 어느 정도 절정에 이르렀습니다.",
+      "de": "[ 16 ] Jetzt war die Zeit heraufgezogen, durch welche dem Menschen diese Fähigkeit abhanden gekommen war, innerlich seinen Auflösungsprozeß und Wiedergestaltungsprozeß im Ätherischen zu erleben, und er wurde immer mehr und mehr angewiesen, die Frage an die äußere Natur zu stellen. Er konnte nicht mehr innerlich durch Anschauen erleben, daß das Salz in Würfelform gestaltet ist. Er mußte in der äußeren Natur nachforschen, welches die Gestalt des Salzes ist. So wurde der Mensch von innen abgelenkt und auf das Äußere gelenkt. Der radikale Umschwung zu diesem Zustande, daß der Mensch innerlich die Weltengedanken nicht mehr in Selbstwahrnehmung seines Ätherleibes erlebte, der vollzog sich eben seit dem Beginn des 15. Jahrhunderts, und war zum Beispiel bis zu einer gewissen Höhe gestiegen in der Zeit, in der Giordano Bruno, Jakob Böhme und Baco von Verulam lebten.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "그러나 야코프 뵈메는 여전히 그에게 사실상 다음과 같이 말해 주던 민간 지혜의 조각들을 받아들였습니다. 인간은 자신이 받아들이는 모든 외적 물질을 용해합니다. 그것은 마치 소금을 물에 녹이는 것과 같은 과정입니다. 인간은 자신의 생명액 속에 이 물을 지니고 있습니다. 모든 물질은 영양 물질인 한에서 소금입니다. 그것은 용해됩니다. 소금 안에, 염류 안에 지상의 세계 사유들이 표현되어 있습니다. 그리고 인간은 자신의 에테르체 속에서 이 세계 사유들을 다시 형성합니다. 이것이 바로 소금 과정입니다. 이렇게 야코프 뵈메는 옛 시대에 내면적 체험을 통해 아직 인식되었던 것을 더듬거리며 말로 표현했습니다. 그러나 인지학의 수단으로 야코프 뵈메가 말하는 것 안을 비추어 보지 않는다면, 그 더듬거리는 문장들을 올바른 방식으로 해독할 수 없고 온갖 신비적이고 모호한 것들을 끼워 넣어 해석하게 될 것입니다. 따라서 이렇게 말하는 편이 더 낫습니다. 야코프 뵈메는 사유 과정, 곧 세계를 형상으로 표상하는 과정을 소금 과정, 곧 용해 과정과 용해된 것의 재형성 과정과 결부시켰습니다. 그것이 그의 소금 과정이었습니다.",
+      "de": "[ 17 ] Jakob Böhme hatte aber noch eben die Brocken der Volksweisheit aufgenommen, die eigentlich so zu ihm gesprochen hat: Der Mensch löst alles, was er an äußeren Stoffen einnimmt, auf. Es ist ein Prozeß, so wie wenn man Salz in Wasser auflöst. Der Mensch tragt dieses Wasser in seiner Lebensflüssigkeit in sich. Alle Stoffe sind, insofern sie Nährstoffe sind, Salz. Das löst sich auf. Im Salz, in den Salzen sind die Weltengedanken auf der Erde ausgedrückt. Und der Mensch gestaltet wiederum diese Weltengedanken in seinem ätherischen Leibe. Das ist der Salzprozeß. So sprach Jakob Böhme stammelnd dasjenige aus, was in alten Zeiten eben durch innerliches Erleben noch erkannt worden war. Aber wenn man nicht mit den Mitteln der Anthroposophie hineinleuchtet in das, was Jakob Böhme sagt, so wird man die stammelnden Sätze doch nicht in der richtigen Weise entziffern können und allerlei mystisch-nebuloses Zeug hinein interpretieren. So daß man also besser sagen kann: Jakob Böhme brachte den Denkprozeß, den Vorgang, durch den man die Welt vorstellt in Bildern, mit dem Salzprozeß, mit dem Auflösungsprozesse und dem Wiedergestaltungsprozesse des Aufgelösten zusammen. Das war sein Salzprozeß.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "동시에 많은 사람들의 오만함을 드러내는 것이 아니라면, 사람들이 야코프 뵈메를 읽고 그의 글에 소금이라는 말이 나오는 곳에서 아무것도 이해하지 못하면서 무언가를 이해했다고 믿는 모습을 보는 것은 때때로 애처롭기까지 합니다. 그러고는 고개를 쳐들고 코를 하늘로 향한 채 자신들이 야코프 뵈메를 읽었으며 거기에 엄청나게 깊은 지혜가 있다고 말합니다. 그러나 이 지혜는 그런 주장을 펼치는 해석자들 안에 살아 있지 않습니다. 오만하지 않다면, 야코프 뵈메 자신조차 민간 지혜를 받아들여 더듬거리는 문장으로 옮기면서 겨우 어렴풋이 이해했을 뿐인 것에 관해 사람들이 떠드는 모습은 실로 애처로울 정도입니다.",
+      "de": "[ 18 ] Es ist manchmal, wenn es nicht zu gleicher Zeit eben den Hochmut vieler Leute verriete, rührend zu sehen, wie sie Jakob Böhme lesen und da, wo bei ihm das Wort Salz steht, irgend etwas zu verstehen glauben, während sie gar nichts verstehen. Dann kommen sie, halten den Kopf hoch, die Nase in die Lüfte und sagen, sie haben Jakob Böhme gelesen und das ist ungeheuer tiefe Weisheit. Aber diese Weisheit lebt nicht in den Interpreten, in denen, die solche Behauptungen aufstellen. Wenn es nicht hochmütig wäre, wäre es sogar rührend, wie die Leute über dasjenige sprechen, was Jakob Böhme selber nur noch annähernd verstanden hat, indem er die Volksweisheit aufgenommen und in stammelnde Sätze gebracht hat.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "그러나 이로써 우리에게는 옛 시대의 전혀 다른 종류의 지혜와 학문이 가리켜집니다. 그것은 인간이 자신의 에테르체 안에서 일어나는 과정들을 자기 지각함으로써 체험했던 지혜이며, 그 과정들은 인간 안에서 되풀이되는 세계 사유들로 그에게 나타났습니다. 지상의 결정체들 속에 육화되어 있는 것을 우리가 보는 사유들에 따라 구축된 세계, 인간이 그것을 자신의 에테르체 안에서 다시 형성하고 인식하며 함께 체험하는 것, 그것이 바로 어느 시대에 사라져 버린 저 옛 인식이었습니다.",
+      "de": "[ 19 ] Aber damit ist uns ja hingedeutet auf eine ganz andersgeartete Weisheit und Wissenschaft der alten Zeiten, auf eine Weisheit, die erlebt wurde, indem der Mensch die Selbstwahrnehmung der Vorgänge in seinem Ätherleib hatte, die sich ihm darstellten als die in ihm sich wiederholenden' Weltengedanken. Die Welt, aufgebaut nach den Gedanken, die wir verkörpert sehen in den Kristallisationen der Erde, die der Mensch wiederum gestaltet in seinem Ätherleib und erkennend miterlebt: das war jenes alte Erkennen, das verschwunden war in einer gewissen Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "만약 우리가 옛 밀의 안으로 자신을 옮겨 놓고, 그러한 밀의 입문자가 우주에 관해 들려주는 묘사에 귀 기울인다면, 제가 방금 말한 다음과 같은 말씀들이 영적·영혼적으로 들려올 것입니다. 우주 곳곳에서 세계 사유들이 작용하고, 로고스가 작용합니다. 지상의 결정체들을 바라보십시오! 그 안에는 보편적 로고스의 낱낱의 말씀들이 육화되어 있습니다.",
+      "de": "[ 20 ] Versetzt man sich in ein altes Mysterium und lauscht der Schilderung, die ein solcher Mysterieneingeweihter vom Weltenall gegeben hat, dann wird einem so etwas geistig-seelisch hörbar — wie die Worte, die ich eben ausgesprochen habe: Überall im Weltenall wirken die Weltengedanken, wirkt der Logos. Schauet auf die Kristallisationen der Erde! In ihnen sind Verkörperungen der einzelnen Worte des universellen Logos.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "미각은 수많은 감각 가운데 하나일 뿐입니다. 인간이 듣고 보는 것도, 비록 거기서는 소금이 이미 외적으로도 더 에테르적인 형태로 파악되어야 하겠지만, 유사한 방식으로 다루어야 합니다. 그러나 인간은 자신의 감각을 통해 염류 속에 육화되어 있는 것을 받아들여 자신의 에테르체 안에서 다시 형성하고, 자기 안에서 그것을 체험합니다. 세계 사유들이 인류의 사유 속에서 되풀이되며, 인간 안의 세계와 세계 안의 인간을 인식합니다. 엄청난 직관성과 구체적 강렬함을 지니고 옛 입문자들은 자신들의 꿈같고 환시적인 세계 인식과 인간 인식으로부터 이를 묘사했습니다.",
+      "de": "[ 21 ] Der Geschmackssinn ist nur einer von den vielen Sinnen. Dasjenige, was der Mensch hört und was der Mensch sieht, ist in einer ähnlichen Weise zu behandeln, wenn auch da das Salz in einer mehr ätherischen Form schon äußerlich aufgefaßt werden muß. Aber der Mensch nimmt durch seine Sinne das, was in den Salzen verkörpert ist, auf und gestaltet es wieder in seinem Ätherleib, erlebt es in sich. Die Weltengedanken wiederholen sich in den Menschheitsgedanken, man erkennt die Welt im Menschen, den Menschen in der Welt. Mit einer ungeheuren Anschaulichkeit, mit einer konkreten Intensivität schilderten das aus ihren traumhaft-visionären Weltenerkenntnissen und Menschenerkenntnissen heraus die alten Eingeweihten.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "그것은 중세가 흐르는 동안 점차 단순한 논리적 지혜 — 비록 매우 중요하기는 했지만 단지 스콜라적 지혜에 불과한 것 — 뒤로 사라져 버렸고, 아래로 스며들어 민간 지혜가 되었습니다. 한때 숭고한 우주적·인문적 지혜였던 것이, 이제는 그것을 거의 이해하지 못하면서도 여전히 자신들에게 엄청난 보배가 보존되어 있다고 느끼던 사람들의 민간 속담으로 넘어갔다고 말할 수 있습니다. 바로 그런 사람들 가운데 야코프 뵈메가 살면서 그 내용들을 받아들였고, 그 자신의 재능을 통해 그것들이 그 안에서 생기를 얻어 그는 민중보다 더 많은 것을 말할 수 있었습니다. 그러나 그 역시 오직 더듬거림에 이를 수밖에 없었습니다.",
+      "de": "[ 22 ] Das war im Verlaufe des Mittelalters allmählich verschwunden hinter einer bloß logischen Weisheit, die allerdings sehr bedeutend, aber eben eine bloß scholastische Weisheit gewesen ist, und es war hinuntergesickert und Volksweisheit geworden. Man möchte sagen, was einstmals eine hohe kosmische und humanistische Weisheit war, war übergegangen in die Volksaussprüche, die von Leuten getan wurden, die wenig mehr davon verstanden, die aber noch fühlten, daß ihnen da ein ungeheures Gut erhalten geblieben war. Und unter solchen Leuten lebte Jakob Böhme, nahm die Dinge auf, und durch sein eigenes Talent belebten sie sich in ihm, und er konnte mehr sagen als das Volk. Aber er konnte eben auch nur zum Stammeln kommen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "조르다노 브루노 안에는 우주를 인식해야 하고 인간을 인식해야 한다는 일반적인 감정 외에는 더 이상 아무것도 살아 있지 않았습니다. 그의 인식 능력은 다음과 같은 구체적인 말을 하기에는 미치지 못했습니다. 곧 바깥에는 세계 사유들이, 결정체들 속에 육화되는 세계 로고스가 있다는 것입니다. 인간은 지각하고 예감하면서 소금적인 것을 용해하고 그것을 자신의 에테르체 안에 다시 소생시킴으로써 세계 사유들을 받아들이며, 거기서 다채로운 세계에 대한 구체적 사유와, 바깥 세계만큼이나 에테르적으로 풍요롭게 형성되는 세계가 싹터 나오는 인간 내면에 대한 저 구체적 사유를 체험합니다. 이 무한히 풍요로운 사유들을 생각해 보십시오! 우주적 사유와 인간적 사유는 조르다노 브루노에게서 말하자면 우주에 대한 일반적인 묘사로 녹아 합쳐졌는데, 제가 말했듯이 그것은 무한 속으로 뻗어 나가기는 했지만 추상적이었습니다. 그리고 재형성된 세계로서 인간 안에 살아 있는 것은 살아 있는 모나드에 대한 묘사, 곧 근본적으로 하나의 확장된 점 그 이상도 이하도 아닌 것으로 녹아 줄어들고 말았습니다.",
+      "de": "[ 23 ] In Giordano Bruno lebte nichts mehr als das allgemeine Gefühl: Man muß den Kosmos erkennen, man muß den Menschen erkennen. Aber es reichte seine Erkenntnisfähigkeit nicht aus, so etwas Konkretes zu sagen wie: Weltengedanken sind draußen, ein Weltenlogos, der sich in den Kristallen verkörpert. Der Mensch nimmt die Weltengedanken auf, indem er wahrnehmend und sich erahnend auflöst das Salzige und es wiedererstehen läßt in seinem Ätherleib, wo er ihn erlebt, den konkreten Gedanken von der vielgestaltigen Welt, und jenen konkreten Gedanken von dem menschlichen Innern, aus dem aufsprießt, ätherisch ebenso reich sich gestaltend eine Welt — wie es die Welt draußen ist. Denken Sie sich diese unendlich reichen Gedanken! Der kosmische Gedanke und der menschliche Gedanke, sie schmolzen sozusagen zusammen bei Giordano Bruno zu einer allgemeinen Schilderung des Kosmos, die allerdings, wie ich sagte, in Unendlichkeiten schweifte, aber abstrakt war. Und was im Menschen lebt als die wiedergestaltete Welt, das schmolz zusammen zu der Schilderung der lebendigen Monade: im Grunde genommen ein ausgedehnter Punkt, weiter nichts.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "제가 여러분께 묘사한 이것은 어떤 의미에서 옛 밀의 현자들의 통찰이었습니다. 그것은 그들의 학문이었습니다. 그러나 옛 밀의 현자들은 꿈에 싸인 자신들의 특수한 방법을 통해 그러한 학문을 획득할 수 있었을 뿐만 아니라, 우주의 영적 존재들과 실제적인 결합을 맺을 가능성도 지니고 있었습니다. 여기 지상에서 한 인간이 다른 인간과 의식적인 결합을 맺듯이, 이 옛 현자들은 우주의 영적 존재들과 결합을 맺었습니다. 그리고 그들은 이 영적 존재들로부터 그들에게서 발견되는 다른 한 부분을 배웠습니다. 그들은 이 영적 존재들로부터, 인간이 그렇게 에테르체 안에 형성함으로써 사실상 내면적으로 우주의 반복 — 작은 우주, 곧 소우주이며 큰 우주인 대우주의 에테르적 재탄생 — 이 되는 그것을, 바로 인간이 호흡 과정을 통해 공기 원소 속에서 다시금 사그라들게 하고 희미해지게 한다는 것을 배웠습니다.",
+      "de": "[ 24 ] Dieses, was ich Ihnen geschildert habe, war in einem gewissen Sinne Einsicht der alten Mysterienweisen. Es war ihre Wissenschaft. Aber außer dem, daß die alten Mysterienweisen durch ihre besondere, in Traum gehüllte Methode eine solche Wissenschaft erringen konnten, hatten sie ja auch noch die Möglichkeit, mit geistigen Wesenheiten des Kosmos in wirkliche Verbindung zu treten. So wie hier auf Erden ein Mensch mit dem andern in bewußte Verbindung tritt, so traten diese alten Weisen in Verbindung mit geistigen Wesenheiten des Kosmos. Und von diesen geistigen Wesenheiten lernten sie nun den andern Teil, den man bei ihnen findet: Sie lernten von diesen geistigen Wesenheiten, daß nur der Mensch dasjenige, was er so im Ätherleibe gestaltet, wodurch er eigentlich innerlich eine Wiederholung des Kosmos ist — ein kleiner Kosmos, ein Mikrokosmos, eine ätherische Wiedergeburt des großen, des Makrokosmos —, daß er, was er auf diese Weise als innerlichen Kosmos hat, in dem Elemente der Luft durch den Atmungsprozeß wiederum verglimmen macht, abdämmern macht.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "따라서 인간은 세계가 수많은 형태로 자기 안에서 어떻게 다시 태어나는지를 배울 수 있었으며, 그리하여 내면적으로 형성된 세계를 체험했습니다. 그의 내면적 생명수로부터 온 세계가 에테르적으로 내면에서 떠올랐습니다(그림의 선들 참조). 그것이 옛 투시였습니다. 그러나 그것은 실제적인 과정이며, 실제적인 사건입니다. 현대 인간 안에도 그 과정은 존재하지만, 다만 그것을 내면적으로 체험할 수 없을 뿐입니다.",
+      "de": "[ 25 ] Also der Mensch konnte lernen, wie die Welt in ihm wiedergeboren wird in vielen Gestalten, so daß er eine innerlich gestaltete Welt erlebte. Aus seinem innerlichen Lebenswasser tauchte ätherisch die ganze Welt innerlich auf (siehe Zeichnung, Linien). Das war altes Hellsehen. Das ist aber ein wirklicher Prozeß, ein wirklicher Vorgang. Und im neueren Menschen ist der Vorgang auch vorhanden, nur kann er ihn nicht innerlich erleben.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "image",
+      "src": "data/volumes/GA220/images/220-T05.webp",
+      "alt": "220-T05.webp"
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "이제 옛 현자가 실제적인 관계를 맺을 수 있었던 저 존재들은 그에게 이 소우주가 탄생하는 생명수뿐만 아니라 그의 생명 공기, 곧 인간이 호흡과 함께 공기로 받아들여 자신의 온 유기체에 퍼뜨리는 것도 가리켜 주었습니다. 거기에 퍼지는 것은 말하자면 다시금 이 온 소우주 위로 쏟아져 내리며, 그 안에 있는 형태들을 흐릿하게 만듭니다(그림의 붉은 빗금). 경이롭게 에테르적으로 형성된 작은 세계는 호흡이 그 위로 덮쳐 오면서 여기저기에서 말하자면 희미해지고 흐릿해지기 시작합니다. 다채로운 형태를 지녔던 것이 하나가 되는데, 그것은 물 같은 것 속에 에테르적 인간이 살듯이 공기 같은 것 속에 아스트랄적 인간이 살기 때문입니다. 아스트랄적 인간이 그 안에 살아 있으며, 에테르적 사유들의 붕괴를 통해, 에테르적 사유들이 힘으로 전환됨을 통해, 공기 인간 속의 아스트랄적인 것을 통해 의지가 탄생하고, 의지와 함께 의지와 친연성을 지닌 성장력들이 탄생합니다.",
+      "de": "[ 26 ] Jene Wesenheiten nun, mit denen der alte Weise wirkliche Verhältnisse eingehen konnte, die wiesen ihn nicht bloß auf sein Lebenswasser hin, aus dem heraus geboren wurde dieser Mikrokosmos, sondern auf seine Lebensluft, auf das, was der Mensch als Luft mit dem Atem aufnimmt und in seinem ganzen Organismus ausbreitet. Was da ausgebreitet wird, das ergießt sich gewissermaßen wiederum über diesen ganzen Mikrokosmos, macht die Gestalten, die drinnen sind, undeutlich (rote Schraffur auf der Zeichnung). Die wunderbar ätherisch gestaltete kleine Welt beginnt, indem der Atem über sie kommt, da und dort, man möchte sagen, abzudämmern, undeutlich zu werden. Das, was vielgestaltet war, wird eines, deshalb, weil in dem Luftförmigen der astralische Mensch lebt, so wie in dem Wässerigen der ätherische Mensch lebt. Der astralische Mensch lebt darinnen, und durch den Zusammenbruch der ätherischen Gedanken, durch die Umwandlung der ätherischen Gedanken in Kraft, durch das Astralische im Luftmenschen wird der Wille geboren, und mit dem Willen die Wachstumskräfte, die verwandt sind mit dem Willen.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "여기서도 우리는 추상적인 ‘의지’라는 단어가 아니라 구체적인 과정을 지닙니다. 아스트랄적인 것이 공기 같은 것을 붙잡아 에테르적·물 같은 것 위로 퍼져 나가는 구체적인 과정을 지니는 것입니다. 그리고 이를 통해 바깥 자연에서는 형태를 지닌 것이 불탈 때 다른 단계에서 나타나는 것과 같은 과정이 실제로 일어납니다. 옛 시대에는 바로 이 과정을 황 과정으로 파악했습니다. 그리고 이 황 과정으로부터 나중에 영혼적으로 인간의 의지로서 체험되는 것이 발전해 나왔습니다.",
+      "de": "[ 27 ] Wiederum haben wir nicht das abstrakte Wort Wille, sondern einen konkreten Vorgang. Wir haben den konkreten Vorgang, daß das Astralische das Luftförmige ergreift und sich über dasjenige, was ätherisch-wässerig ist, ausbreitet. Und dadurch geschieht wirklich ein Prozeß, wie er äußerlich in der Natur sich darstellt auf einer andern Stufe, wenn das Gestaltete verbrannt wird. Diesen Prozeß aber faßte man in alten Zeiten als den Sulfurprozeß auf. Und aus dem Sulfurprozeß heraus entwickelte sich dasjenige, was dann seelisch erlebt wird als der menschliche Wille.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "옛 시대에는 단지 형상적인 것에 불과한 무언가를 가리켜 추상적인 ‘사유’라는 말을 쓰지 않았고, 사유에 관해 말할 때 진정으로 인식하는 자라면 방금 여러분께 묘사한 소금 과정을 말했습니다. 추상적인 방식으로 의지에 관해 말하지 않았고, 인식하는 자라면 아스트랄적인 것이 스며든 공기 같은 것을 붙잡는 것, 곧 의지가, 직관된 의지가 근원적으로 서 있는 황 과정을 말했습니다. 그리고 이 둘은 서로 상반되는 과정이므로, 양자 사이의 균형은 수은 과정을 통해, 곧 형태를 지니면서도 유동적이며 말하자면 에테르적인 것에서 아스트랄적인 것으로, 물 같은 것에서 공기 같은 것으로 이리저리 오가는 것을 통해 성립한다고 말했습니다.",
+      "de": "[ 28 ] Man sagte in alten Zeiten nicht das abstrakte Wort Denken für etwas bloß Bildhaftes, sondern wenn man vom Denken sprach und ein wirklich Erkennender war, so sprach man von dem Ihnen eben geschilderten Salzprozeß. Man sprach nicht in abstrakter Weise von dem Willen, sondern man sprach, wenn man ein Erkennender war, von dem Erfassen des vom Astralischen durchsetzten Luftförmigen, von dem Sulfurprozeß, in dem der Wille urständet, der angeschaute Wille. Und man sagte, daß der Ausgleich zwischen beiden — denn es sind ja entgegengesetzte Vorgänge — durch den Merkurprozeß vollzogen wird, durch dasjenige, was gestaltet und flüssig ist, was hin- und herpendelt gewissermaßen von dem Ätherischen zu dem Astralischen, von dem Wässerigen zu dem Luftförmigen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "스콜라 철학이 점차 형성했고 현대 자연과학이 물려받은 그러한 추상적 이념들은 옛 사상가들에게는 전혀 존재하지 않았습니다. 만약 그런 옛 사상가들에게 우리의 사유, 감정, 의지 개념을 주었다면, 그들은 마치 공기를 빼낸 진공 펌프의 유리종 아래, 공기 없는 공간에 놓인 청개구리처럼 느꼈을 것입니다. 우리의 추상적 개념을 대했다면 옛 사상가들은 그렇게 느꼈을 것입니다. 그들은 “이것으로는 영혼적으로 살 수가 없지 않은가, 여기서는 영혼적으로 숨을 쉴 수가 없지 않은가”라고 생각했을 것입니다. 그것은 그들에게 전혀 아무것도 아니었을 것입니다. 그들은 단순한 추상적 의지 과정이나 단순한 추상적 사유 과정을 말하지 않고, 소금 과정, 황 과정을 말했으며, 이로써 한편으로는 영적·영혼적이면서 다른 한편으로는 물질적·에테르적인 무언가를 뜻했습니다. 그것은 그들에게 하나의 통일체였고, 그들은 영혼이 신체적인 것 도처에서 작용하고 신체적인 것이 도처에서 영혼적인 것에 붙잡혀 있는 가운데 세계의 작용을 꿰뚫어 보았습니다.",
+      "de": "[ 29 ] Solche abstrakten Ideen, wie sie die Scholastik allmählich ausgebildet hat und wie sie die moderne Naturwissenschaft übernommen hat, gab es ja für die alten Denker gar nicht. Solche alten Denker wären sich vorgekommen, wenn man ihnen unsere Begriffe von Denken, Fühlen und Wollen gegeben hätte, wie ein Laubfrosch, den man unter den ausgepumpten Rezipienten einer Luftpumpe, in einen luftleeren Raum setzt. So wären sich die alten Denker vorgekommen mit unseren abstrakten Begriffen. Sie hätten gedacht: Damit laßt sich ja nicht seelisch leben, da kann man ja nicht seelisch Luft schnappen. Es wäre für sie überhaupt gar nichts gewesen. Sie sprachen nicht von einem bloßen abstrakten Willensprozeß, von einem bloßen abstrakten Denkprozeß, sondern von einem Salzprozeß, von einem Sulfurprozeß, und meinten damit etwas, was auf der einen Seite geistig-seelisch, aber auf der andern Seite materiellätherisch war. Das war für sie eine Einheit, und sie durchschauten das Weltwirken, indem die Seele überall im Körperlichen wirkte, das Körperliche überall vom Seelischen ergriffen war.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "13, 14, 15세기에까지 이르는 중세의 저술들 속에는 내용으로 가득 차 있으면서도 내면적으로 체험된 인식을 지녔던 이 옛 관조가 여전히 유령처럼 남아 있습니다. 그것은 조르다노 브루노, 야코프 뵈메, 베룰람의 베이컨이 살았던 시대에 사멸했습니다. 이념들은 추상적이 되었습니다. 인간은 더 이상 자신의 내면을 들여다보는 것이 아니라 바깥 자연을 바라보도록 내몰렸습니다. 저는 여러분께 옛 사상가들이 우리의 이념을 대했다면 진공 펌프 유리종 아래의 청개구리처럼 느꼈을 것이라고 말씀드렸습니다. 그러나 우리는 그럼에도 이 이념들을 가질 수 있습니다. 물론 대부분의 사람들은 사유, 감정, 의지를 말할 때 기껏해야 인간 안에 나타나는 외적 자연의 반영 외에는 아무것도 생각하지 못합니다. 그러나 바로 현대에는 옛 시대에 할 수 없었던 무언가를 스스로 쟁취할 수 있습니다. 인간은 말하자면 내면으로부터 인식에 이르는 자기 활동성으로부터 버림받았습니다. 15세기 이래로 형성된 이 중간 시대에 인간은 단지 자신의 내면만 들여다보아서는 더 이상 아무것도 발견하지 못합니다. 그는 바깥 자연을 바라보며 거기서 추상적 개념들을 만듭니다. 그러나 이제 이 추상적 개념들은 바깥으로부터 다시금 심화될 수 있으며, 체험될 수 있기 때문에 다시금 내용이 될 수 있습니다. 물론 우리는 지금 이 일의 시작 단계에 있을 뿐이지만, 인지학적 정신 인식은 바로 이 시작을 이루고자 합니다.",
+      "de": "[ 30 ] In den Schriften des Mittelalters, die hinaufreichen bis zum 13., 14., 15. Jahrhundert, da spukt noch nach diese alte Anschauung, die von Inhalt erfüllte, aber innerlich erlebte Erkenntnisse hatte. Die waren erstorben in der Zeit, in der Giordano Bruno, Jakob Böhme, Baco von Verulam lebten. Die Ideen waren abstrakt geworden. Der Mensch war angewiesen darauf, nicht mehr in sich hinein, sondern hinaus in die Natur zu schauen. Ich sagte Ihnen, die alten Denker wären sich mit unseren Ideen vorgekommen wie ein Laubfrosch unter dem Rezipienten der Luftpumpe. Aber wir können diese Ideen doch haben. Die meisten Menschen denken sich allerdings nichts, wenn sie von Denken, Fühlen und Wollen reden, als höchstens die Spiegelbilder der äußeren Natur, die im Menschen vorkommen. Aber man kann sich gerade in der neueren Zeit etwas erringen, was man in der alten Zeit nicht konnte. Man ist gewissermaßen von der Selbsttätigkeit, die von innen heraus zum Erkennen kommt, verlassen worden. In der Zwischenzeit, die sich da gebildet hat seit dem 15. Jahrhundert, findet der Mensch nichts mehr, wenn er bloß in sein Inneres schaut. Er schaut hinaus in die Natur, da macht er sich abstrakte Begriffe. Aber nun können diese abstrakten Begriffe eben äußerlich wiederum intensiviert werden, können wiederum zum Inhalt werden, weil sie erlebt werden können. Damit ist man ja allerdings jetzt erst im Anfange, aber diesen Anfang möchte anthroposophische Geisteserkenntnis machen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "그러나 제가 여러분께 가리켜 드린 이 모든 과정, 곧 이 소금 과정, 이 황 과정은 외적 자연에서는 전혀 일어나지 않는 과정들입니다. 그것들은 인간이 오직 자신의 내면에서만 인식할 수 있었던 과정들입니다. 외적 자연에서는 일어나지 않습니다. 외적 자연에서 일어나는 것은 이 과정들에 대해 마치 시체 안에서 일어나는 과정들이 살아 있는 인간 안에서 일어나는 과정들에 대해 갖는 관계와 같습니다.",
+      "de": "[ 31 ] All die Prozesse aber, auf die ich Ihnen da hingedeutet habe, dieser Salzprozeß, dieser Sulfurprozeß, sind ja Prozesse, die sich in der außerlichen Natur gar nicht vollziehen. Es sind Prozesse, die der Mensch nur erkennen konnte in seinem Innern. In der äußeren Natur vollziehen sie sich nicht. In der äußeren Natur vollzieht sich etwas, was zu diesen Prozessen sich so verhält wie die Prozesse in einem Leichnam zu den Prozessen in dem lebenden Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "오늘날의 화학이 황 과정이나 소금 과정을 말할 때, 이 황 과정과 소금 과정은 야코프 뵈메가 여전히 민간 지혜에서 받아들인 것에 대해 마치 시체 속의 과정들이 살아 있는 인간 속의 과정들에 대해 갖는 관계와 같습니다. 옛 관조들이 내면적 생명을 지녔던 반면, 그것은 모두 죽어 있습니다. 그러므로 인간은 지상 인간 주위에는 없는 새로운 세계 안을 들여다보았습니다. 그러나 이를 통해 인간은 스스로 체험한 인식의 도움으로 지상 인간 주위에 있는 것이 아니라 다른 세계에 속하는 것을 볼 수 있는 재능을 지녔습니다. 이 소금 과정과 황 과정에 관해 진지하게 무언가를 아는 순간, 인간은 바로 전지상적 인간 삶 안을 들여다보게 됩니다. 왜냐하면 지상적 삶은 살아 있는 황 과정과 소금 과정이 여기 외적 감각 세계에서는 죽어 버린 것으로 나타난다는 점에서 전지상적 인간 삶과 구별되기 때문입니다. 탄생과 죽음 사이에 우리가 주위에서 우리의 감각을 통해 죽어 버린 상태로 지각하는 것은 저 황 과정과 소금 과정 속에서는 살아 있으며, 우리는 그것을 전지상적 존재 속에서 체험합니다. 곧 야코프 뵈메가 여전히 더듬거리며 말하는 이 과정들을 진정으로 이해한다는 것은 전지상적 존재 안을 들여다보는 것과 같습니다.",
+      "de": "[ 32 ] Wenn die heutige Chemie von Sulfurprozessen, von Salzprozessen redet, so verhalten sich diese Sulfur-, diese Salzprozesse zu dem, was Jakob Böhme noch aus der Volksweisheit aufnahm, wie sich die Vorgänge in einem Leichnam zu den Vorgängen im lebendigen Menschen verhalten. Es ist alles tot, wahrend diese alten Anschauungen innerliches Leben hatten. Man sah also hinein in eine neue Welt, die um den Erdenmenschen herum nicht ist. Dadurch aber hatte man die Gabe, mit Hilfe der selbsterlebten Erkenntnis dasjenige zu sehen, was nicht um den Erdenmenschen herum ist, sondern was einer andern Welt angehörte. In dem Augenblicke, wo man ernsthaftig etwas weiß über diese Salz- und Sulfurprozesse, sieht man eben hinein in das vorirdische Menschenleben. Denn das irdische Leben unterscheidet sich von dem vorirdischen Menschenleben dadurch, daß die lebendigen Sulfur- und Salzprozesse hier in der äußeren Sinneswelt als erstorben erscheinen. Was wir zwischen Geburt und Tod um uns herum durch unsere Sinne ertötet wahrnehmen, das ist in jenen Sulfur- und Salzprozessen lebendig, aber wir erleben es im vorirdischen Dasein. Das heißt, diese Prozesse, von denen Jakob Böhme noch stammelt, wirklich verstehen, gilt gleich mit dem Hineinschauen ins vorirdische Dasein.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "야코프 뵈메가 이 전지상적 존재에 관해 말하지 않는 것은 바로 그가 그것을 실제로 지닌 것이 아니라 단지 더듬거리며 지녔을 뿐이기 때문입니다. 전지상적 존재 안을 들여다보는 인간의 이 능력은 상실되었고, 그와 함께 황 과정으로부터 후지상적 존재를 가리켜 주던 세계의 영적 존재들과의 저 결합도 사라졌습니다. 인간의 전체 영혼 상태가 완전히 달라졌습니다. 그리고 바로 이 영혼 상태의 전환 속에 조르다노 브루노, 야코프 뵈메, 베룰람의 베이컨이 놓여 있었습니다.",
+      "de": "[ 33 ] Daß Jakob Böhme von diesem vorirdischen Dasein nicht spricht, das kommt eben davon her, weil er es nicht wirklich, sondern eben nur stammelnd hatte. Diese Fähigkeit des Menschen, hineinzublikken in das vorirdische Dasein, ist verlorengegangen, vergangen damit auch jene Verbindung mit den geistigen Wesenheiten der Welt, die auf das nachirdische Dasein hinweisen aus dem Sulfurprozeß. Die ganze Seelenverfassung des Menschen ist eben eine andere geworden. Und in diese Umwandlung der Seelenverfassung waren Giordano Bruno, Jakob Böhme und Baco von Verulam hineingestellt.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "저는 이미 어제, 옛 시대에 인간이 세계 속에 어떻게 놓여 있었는지에 관해 오늘날 사람들은 전혀 짐작조차 하지 못한다는 점에 주의를 환기했습니다. 그러므로 사람들은 그리 오래되지 않은 과거에서 전해 오는 소식들을 크게 평가하지 않습니다. 저는 멀린의 탄생에 관한 웅장한 이념을 지적했습니다. 우리는 다른 것도 지적할 수 있습니다. 보십시오, 우리는 지금 동방박사 극을 공연하고 있으며 거듭 공연해 왔습니다. 그런데 동방박사 세 왕이 아기 예수를 방문한 이 이야기는 고대 게르만 서사시 『헬리안트(Heliand)』에도 나옵니다. 아시다시피 그것은 비교적 이른 중세 시대로 거슬러 올라가며 중앙유럽에서 생겨났습니다. 그런데 거기에 매우 기이한 점이 있습니다. 우리는 동방에서 온 세 왕의 이 방문에 또 다른 무언가가 결부되어 있음을 듣게 됩니다. 곧 세 왕은 『헬리안트』에서 자신들이 지금, 즉 우리 기원이 시작되던 시대와는 한때 전혀 달랐던 지역에서 왔다고 이야기합니다. 자신들은 그들의 시대에 그들이 될 수 있는 것보다 무한히 더 지혜로웠던 조상들의 후손이기 때문이라는 것입니다. 그리고 특히 한 조상이 있었는데, 이 세 왕의 이야기에 따르면 아주 먼 옛날의 인물이지만, 이 조상은 아직 자신의 신과 대화를 나눌 수 있었던 사람이었습니다. 그리고 그가 죽음을 맞이하게 되었을 때, 이 조상은 자신의 넓은 가문의 모든 구성원을 불러 모아 자신의 신이 자기에게 계시하시기를, 언젠가 한 별이 예고할 세계의 왕이 나타나리라고 하셨다는 말을 들려주었습니다.",
+      "de": "[ 34 ] Ich habe schon gestern darauf aufmerksam gemacht, daß ja von der Art und Weise, wie der Mensch in älteren Epochen in die Welt hineingestellt war, heute die Menschen keinen blauen Dunst mehr haben. Daher würdigen sie Nachrichten, die aus verhältnismäßig gar nicht langer Vergangenheit herrühren, nicht stark. Ich habe hingewiesen auf die grandiose Idee von der Entstehung des Merlin. Wir können auch auf anderes hinweisen. Sehen Sie, wir führen jetzt das Dreikönigsspiel auf, haben es wiederholt aufgeführt. Aber diese Erzählung von dem Besuch der drei Könige bei dem Jesuskinde wird auch in dem altgermanischen Liede von dem «Heliand» gegeben. Sie wissen, das führt in verhältnismäßig frühe Zeiten des Mittelalters zurück, entsteht in Mitteleuropa. Aber da ist etwas sehr Merk würdiges. Da vernehmen wir, daß noch etwas anderes geknüpft wird an diesen Besuch der drei Könige aus dem Morgenlande. Die drei Könige erzählen nämlich im «Heliand», daß sie herkommen aus Gegenden, in denen es einmal ganz anders war als jetzt, das heißt, als in der Zeit zu Beginn unserer Zeitrechnung; denn sie seien die Nachkommen von Vorfahren, die noch unendlich viel weiser waren, als sie zu ihrer Zeit sein können. Und besonders einen Vorfahren haben sie, so erzählen diese drei Könige, der weit zurückliegt in der Zeit, aber dieser Vorfahr war noch ein solcher, der mit seinem Gotte Zwiesprache halten konnte. Und als er zu Tode kam, da versammelte dieser Vorfahr alle Glieder seiner weiten Familie und sagte ihnen, daß sein Gott ihm geoffenbart habe, es werde einstmals ein König der Welt erscheinen, den ein Stern ankündigen werde.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "그리고 이 조상의 외적인 흔적이 어디에 있는지 탐구해 보면 — 문헌조차 우리에게 그것을 가리켜 주며 외적으로도 입증할 수 있습니다 — 그것은 구약성서 민수기에 나오는 발람(Bileam)입니다. 곧 이 동방박사 세 왕, 동방에서 온 왕들은 민수기에서 자신의 신과 대화를 나누고 그 신과의 대화의 뜻에 따라 자신의 온 지상 삶을 꾸려 나갔다고 전해지는 브올의 아들 발람을 뜻하는 것입니다. 이 전체 사실을 받아들여 보면, 중앙유럽에서 『헬리안트』가 생겨났던 시대에는 아직도 한때 인간들이 신들과 교류했다는 의식이 살아 있었음을 단순히 발견하게 됩니다. 이 사건에 대한 실재적인 표상이 사람들 안에 살아 있었습니다.",
+      "de": "[ 35 ] Und wenn man nachforscht, wo ein äußeres Zeichen dieses Vorfahren ist, so findet man — sogar die Literatur weist uns darauf hin, man kann das auch äußerlich belegen —, daß es aus dem Alten Testament im vierten Buch Mose Bileam ist; daß also diese Heiligen Drei Könige, die Könige aus dem Morgenlande, den Bileam meinen, der ein Sohn Beors ist, von dem da im vierten Buch Mose erzählt wird, wie er mit seinem Gotte Zwiesprache hält, und wie er sein ganzes irdisches Leben einrichtet im Sinne der Zwiesprache mit seinem Gotte. Wenn wir die ganze Tatsache nehmen, so finden wir einfach, daß zu der Zeit, als der Heliand in Mitteleuropa entstanden ist, noch ein Bewußtsein davon lebte, daß einstmals die Menschen mit den Göttern verkehrt haben. Eine reale Vorstellung von diesem Vorgang lebte in den Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "여기에 우리는 이 사람들의 역사관 안에 들어 있던 또 하나의 사실을 보게 되며, 그것은 어제 제가 암시했듯이 우리가 인간이 아직 살아 있는 세계 속에서 살던 옛 시대들로부터 속물주의의 시대로 넘어왔음을 증명해 줍니다. 왜냐하면 우리의 문명은 근본적으로 보편적 속물 문명이기 때문입니다. 이 속물 문명에서 벗어났다고 생각하는 사람들조차, 멀린에 관한 이념이나 동방박사 세 왕의 시조인 발람의 전통처럼 그렇게 웅장한 세계 연관 속에서 여전히 살 수 있다는 의미에서 속물의 반대편에 있는 것은 결코 아닙니다. 아, 그렇지 않습니다. 그들은 비속물이 아니라 기껏해야 보헤미안일 뿐입니다.",
+      "de": "[ 36 ] Da haben wir wiederum etwas, was für diese Menschen in der Anschauung von der Geschichte darinnen stand und was uns eben beweist, daß wir übergegangen sind aus älteren Zeitaltern, wo die Menschen noch in einer lebendigen Welt lebten, wie ich gestern andeutete, in das Zeitalter des Philisteriums. Denn unsere Zivilisation ist im Grunde genommen die allgemeine Philisterzivilisation. Auch diejenigen, die meinen, daß sie aus dieser Philisterzivilisation herauswachsen, sind keineswegs das Gegenteil des Philisters in dem Sinne, daß sie noch in Weltenzusammenhängen leben könnten, die so grandios sind, wie etwa die Idee von Merlin oder die Tradition von Bileam als dem Urahnen der Heiligen Drei Könige. O nein, Nichtphilister sind diese Menschen nicht, höchstens Bohemiens.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "자, 보십시오. 이런 이야기들을 하면, 오늘날 사람들이 주의를 기울이지 않는 것들과 관련하여 인류의 영혼 상태에 얼마나 거대한 전환이 일어났는지를 비로소 깨닫게 됩니다. 그러나 어떤 의미에서는 이런 일들이 예견되었습니다. 이미 수 세기 전에 무엇이 있었습니까? 사람들은 한때 비록 꿈같을지라도 투시가 존재했다는 것을 알고 있었습니다. 그때 인간들은 황 과정이나 소금 과정 같은 과정들 안을 들여다보았습니다. 이를 통해 그들은 선재(先在)하는 존재 안을 들여다볼 가능성을 얻었습니다.",
+      "de": "[ 37 ] Nun sehen Sie, wenn man diese Dinge sagt, dann merkt man erst, welch gewaltiger Umschwung sich in bezug auf Dinge, auf die man heute nicht die Aufmerksamkeit richtet, mit der Seelenverfassung der Menschheit vollzogen hat. Aber in gewissem Sinne hat man diese Dinge vorausgesehen. Was hat man denn schon vor Jahrhunderten gehabt? Man wußte, einstmals gab es ein, wenn auch traumhaftes Hellsehen. Da haben die Menschen hineingeschaut in solche Prozesse, wie den Sulfur-, wie den Salzprozeß. Dadurch haben sie sich die Möglichkeit erworben, in das präexistente Dasein hineinzuschauen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "인류를 위로 이끌려는 것이 아니라 아래로 끌어내리려 했지만, 어떤 의미에서는 역시 입문되어 있던 어떤 사람들은 다음과 같이 예견했습니다. 곧 이 능력은 인간들에게서 사라질 것이며, 인간들이 자기 자신으로부터 선재하는 삶에 관해 아무것도 말할 수 없는 시대가 올 것이라는 점입니다. 그리하여 그들은 교리적으로 이렇게 못 박았습니다. 선재하는 삶 따위는 전혀 없으며, 인간의 영혼은 그의 육체적 잉태와 동시에 창조된다는 것입니다. 그리하여 선재라는 사실은 교리적으로 어둠 속에 감추어졌습니다. 그것이 세계 안의 인간 인식으로부터 인간에 대한 무지로 나아가는 첫걸음, 첫 단계였습니다. 왜냐하면 인간에게서 한 조각, 그것도 선재하는 삶처럼 그토록 중요한 조각을 떼어 내 버리면 더 이상 인간을 인식할 수 없기 때문입니다.",
+      "de": "[ 38 ] Gewisse Leute, welche die Menschheit nicht aufwärts-, sondern abwärtsbringen wollten, die aber auch in einem gewissen Sinne eingeweiht waren, die sahen voraus: Diese Fähigkeit wird den Menschen verlorengehen, es wird eine Zeit kommen, wo die Menschen aus sich heraus nichts sagen können über das präexistente Leben. Und so haben sie dogmatisch festgesetzt: Es gibt überhaupt kein präexistentes Leben, des Menschen Seele wird geschaffen zugleich mit seiner physischen Erzeugung. Und die Tatsache der Präexistenz wurde dogmatisch in Dunkel gehüllt. Das war der erste Schritt, die erste Etappe, von der Erkenntnis des Menschen in der Welt zu der Unkenntnis des Menschen zu gehen. Denn man erkennt den Menschen nicht mehr, wenn man ein Stück von ihm wegnimmt, und noch dazu ein so wichtiges wie das präexistente Leben.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "이제 야코프 뵈메와 조르다노 브루노와 베이컨 경은 선재하는 삶에 대한 이 조망이 덮여 버린 시대에 살았습니다. 그리고 그들은 이제 새롭게 드러나야 할 것이 아직 존재하지 않던 시대에 살았습니다. 곧 더 이상 내면적 체험이 아니라, 자신의 내면에서는 더 이상 자신을 찾을 수 없는 인간을 바깥 세계에서 다시 발견하게 하는 외적 세계에 대한 정신적 관조가 아직 존재하지 않던 시대였습니다.",
+      "de": "[ 39 ] Nun, Jakob Böhme und Giordano Bruno und Lord Bacon lebten in der Zeit, wo man diesen Ausblick auf das präexistente Leben zugedeckt hatte. Und sie lebten in einer Zeit, in der dasjenige noch nicht vorhanden war, was nun sich aufdecken sollte: nicht mehr das innerliche Erleben, sondern das geistige Anschauen der Außenwelt, so daß man in der Außenwelt den Menschen wiederfindet, der sich nicht mehr in seinem Inneren finden kann.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "다시금 아주 오래전부터 인간을 위로가 아니라 아래로 이끌려 하고, 옛 투시를 뒤집은 이 새로운 통찰이 떠오르지 못하게 하려 했던 입문자들이 있었으며, 그리하여 그들은 새로운 인식의 자리에 후지상적 삶에 대한 단순한 신앙, 오직 단순한 신앙만을 놓으려는 교리적 수단을 찾았습니다. 그리하여 조르다노 브루노가 활동하던 시대에는 인간의 규정을 통해 전지상적 인간을 인식할 가능성과 후지상적 인간을 인식할 가능성이 모두 지워져 있었습니다. 그리고 조르다노 브루노는 분투하는 자처럼 거기에 서 있었습니다. 그는 야코프 뵈메보다, 물론 베이컨 경보다 더 분투하는 자였으며, 현재의 인간과 함께 거기에 서서 자신에게 도미니코회 지혜로 남아 있던 것을 진정한 세계관으로 변형시킬 수 없었습니다. 그는 불명확한 방식으로 자신에게 그러한 세계관으로 주어진 것을 시적으로 표현했습니다.",
+      "de": "[ 40 ] Wiederum gab es schon vor langer Zeit Eingeweihte, die aber den Menschen abwärts-, nicht aufwärtsführen wollten, und die nicht aufkommen lassen wollten diese neue Einsicht, welche die umgekehrte alte Clairvoyance ist, und die daher dogmatische Mittel suchten, um an die Stelle der neuen Erkenntnis den bloßen Glauben an das nachirdische Leben zu setzen, den bloßen Glauben. Und so hatte man in der Zeit, in der Giordano Bruno wirkte, durch Menschensatzungen getilgt die Möglichkeit einer Erkenntnis des vorirdischen Menschen, die Möglichkeit einer Erkenntnis des nachirdischen Menschen. Und Giordano Bruno stand da wie ein Ringender; denn er war ein Ringender, mehr als Jakob Böhme, mehr natürlich als Lord Bacon, und er stand da mit dem Menschen der Gegenwart und konnte nicht umformen das, was ihm als Dominikanerweisheit geblieben war, in eine wirkliche Weltenansicht. Er poetisierte dasjenige, was sich ihm in einer unbestimmten Weise als eine solche Weltenansicht ergab.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "그러나 조르다노 브루노가 단지 모호하게만 눈앞에 두고 있던 것으로부터, 바로 인간 안의 세계와 세계 안의 인간에 관한 명확한 인식이 솟아나야 합니다. 내면으로부터 다시 태어난 투시 속에서가 아니라, 자유롭게 쟁취한 투시로부터 온전한 인간이 다시금 인식되어야 합니다.",
+      "de": "[ 41 ] Aber aus dem, was Giordano Bruno nur nebulos vor sich hatte, muß eben erstehen eine bestimmte Erkenntnis über die Welt im Menschen, über den Menschen in der Welt. Nicht in dem aus dem Inneren heraus wiedergeborenen Hellsehen, sondern aus dem frei errungenen Hellsehen heraus muß der ganze Mensch wiederum erkannt werden.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "이로써 저는 여러분께 인류 발전 속에서 떠올라야 할 것을 특징지어 말씀드렸습니다. 그리고 오늘날 우리는 그러한 인식이 떠오르게 하려는 의지를 엄청나게 많은 사람들이 증오하고, 깊이 증오하며, 이 떠오름의 적대자가 된다는 사실 앞에 서 있습니다. 이 역시 역사적으로 파악할 수 있습니다. 그러면 인지학적 세계관에 대한 적대적 반대들이 어떻게 내면으로부터 나오는지 파악하게 될 것입니다.",
+      "de": "[ 42 ] Damit habe ich Ihnen charakterisiert, was heraufziehen muß in der Menschheitsentwickelung. Und heute steht man vor der Tatsache, daß den Willen zum Heraufziehenlassen einer solchen Erkenntnis ungeheuer viele Menschen hassen, tief hassen, Feinde dieses Heraufziehens sind. Das kann auch historisch begriffen werden. Dann wird man begreifen, wie aus dem Innern heraus die feindseligen Gegnerschaften gegen anthroposophische Weltanschauung kommen.",
+      "en": ""
+    }
+  ]
+}

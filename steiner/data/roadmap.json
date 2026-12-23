@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 124,
+  "total_done": 129,
   "sections": [
     {
       "num": 1,
@@ -1541,8 +1541,8 @@
         {
           "ga": "GA217a",
           "raw_id": "GA217a",
-          "label": "젊은이들의 인식의 과제 (GA217a)",
-          "done": false
+          "label": "청년의 인식 과제 — 교육학적 청년 강좌 보충편",
+          "done": true
         },
         {
           "ga": "GA202",
@@ -1643,8 +1643,8 @@
         {
           "ga": "GA219",
           "raw_id": "GA219",
-          "label": "별들의 세계가 인간과, 그리고 인간이 별들의 세계와 갖는 관계. 인류의 정신적 성찬식",
-          "done": false
+          "label": "별의 세계와 인간의 관계",
+          "done": true
         },
         {
           "ga": "GA234",
@@ -1655,20 +1655,20 @@
         {
           "ga": "GA220",
           "raw_id": "GA220",
-          "label": "자연에 대한 살아 있는 앎. 지성적 원죄와 정신적 구원",
-          "done": false
+          "label": "살아 있는 자연 인식 — 지성적 타락과 영적 고양",
+          "done": true
         },
         {
           "ga": "GA221",
           "raw_id": "GA221",
-          "label": "지상의 지식과 하늘의 앎",
-          "done": false
+          "label": "지상적 지식과 천상적 인식",
+          "done": true
         },
         {
           "ga": "GA222",
           "raw_id": "GA222",
-          "label": "어떻게 정신적 힘이 세계-역사적 사건에 동력을 제공하는가",
-          "done": false
+          "label": "영적 힘들에 의한 세계사적 사건의 추동",
+          "done": true
         },
         {
           "ga": "GA223",
@@ -1744,7 +1744,7 @@
         }
       ],
       "total": 35,
-      "done_count": 17
+      "done_count": 22
     },
     {
       "num": 11,
