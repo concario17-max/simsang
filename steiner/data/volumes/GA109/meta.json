@@ -12,8 +12,8 @@
     "en"
   ],
   "exports": {
-    "docx": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA109_Part2.docx",
-    "pdf": "https://github.com/concario17-max/simsang/releases/download/steiner-exports/GA109_Part2.pdf"
+    "docx": "data/volumes/GA109/exports/GA109_제2부_장미십자회의_비의_완역본.docx",
+    "pdf": "data/volumes/GA109/exports/GA109_제2부_장미십자회의_비의_완역본.pdf"
   },
   "sections": [
     {
@@ -27,6 +27,116 @@
       }
     },
     {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1909-01-21",
+      "title": {
+        "ko": "제1강. 환생 문제와 관련된 정신적 경제의 원리: 인류의 정신적 인도의 한 측면",
+        "de": "",
+        "en": "The Principle of Spiritual Economy in Connection with Questions of Reincarnation: An Aspect of the Spiritual Guidance of Mankind"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1909-02-15",
+      "title": {
+        "ko": "제2강. 인류 진화 속의 그리스도교: 지도적 개체들과 아바타 존재들",
+        "de": "",
+        "en": "Christianity in Human Evolution, Leading Individualities and Avatar Beings"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1909-03-07",
+      "title": {
+        "ko": "제3강. 환생의 더욱 내밀한 측면들",
+        "de": "",
+        "en": "More Intimate Aspects of Reincarnation"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1909-03-28",
+      "title": {
+        "ko": "제4강. 인류 진화에 관한 정신과학적 탐구의 성과 I",
+        "de": "",
+        "en": "Results of Spiritual Scientific Investigations of the Evolution of Humanity I"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1909-03-31",
+      "title": {
+        "ko": "제5강. 인류 진화에 관한 정신과학적 탐구의 성과 II",
+        "de": "",
+        "en": "Results of Spiritual Scientific Investigations of the Evolution of Humanity II"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1909-04-06",
+      "title": {
+        "ko": "제6강. 아시시의 프란치스코 지부 헌당식에 부쳐",
+        "de": "",
+        "en": "On the Occasion of the Dedication of the Francis of Assisi Branch"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1909-04-10",
+      "title": {
+        "ko": "제7강. 대우주적 불과 소우주적 불. 호흡과 피의 정신화",
+        "de": "",
+        "en": "The Macrocosmic and Microcosmic Fire. The Spiritualization of Breath and Blood"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1909-04-11",
+      "title": {
+        "ko": "제8강. 골고다의 사건. 성배 형제단. 영성화된 불",
+        "de": "",
+        "en": "The Event of Golgotha. The Brotherhood of the Holy Grail. The Spiritualized Fire"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1909-05-16",
+      "title": {
+        "ko": "제9강. 고대의 계시와 현대적 질문의 배움",
+        "de": "",
+        "en": "Ancient Revelations and Learning: How to Ask Modern Questions"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1909-05-25",
+      "title": {
+        "ko": "제10강. 알파의 신과 오메가의 신",
+        "de": "",
+        "en": "The God of the Alpha and the God of the Omega"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1909-05-31",
+      "title": {
+        "ko": "제11강. 붓다에서 그리스도로",
+        "de": "",
+        "en": "From Buddha to Christ"
+      }
+    },
+    {
       "section_id": "front_13",
       "group": "front",
       "date": "",
@@ -37,211 +147,101 @@
       }
     },
     {
-      "section_id": "lecture_01",
-      "group": "lecture",
-      "date": "1909-01-21",
-      "title": {
-        "ko": "환생 문제와 관련된 정신적 경제의 원리: 인류의 정신적 인도의 한 측면",
-        "de": "",
-        "en": "The Principle of Spiritual Economy in Connection with Questions of Reincarnation: An Aspect of the Spiritual Guidance of Mankind"
-      }
-    },
-    {
-      "section_id": "lecture_02",
-      "group": "lecture",
-      "date": "1909-02-15",
-      "title": {
-        "ko": "인류 진화 속의 그리스도교: 지도적 개체들과 아바타 존재들",
-        "de": "",
-        "en": "Christianity in Human Evolution, Leading Individualities and Avatar Beings"
-      }
-    },
-    {
-      "section_id": "lecture_03",
-      "group": "lecture",
-      "date": "1909-03-07",
-      "title": {
-        "ko": "환생의 더욱 내밀한 측면들",
-        "de": "",
-        "en": "More Intimate Aspects of Reincarnation"
-      }
-    },
-    {
-      "section_id": "lecture_04",
-      "group": "lecture",
-      "date": "1909-03-28",
-      "title": {
-        "ko": "인류 진화에 관한 정신과학적 탐구의 성과 I",
-        "de": "",
-        "en": "Results of Spiritual Scientific Investigations of the Evolution of Humanity I"
-      }
-    },
-    {
-      "section_id": "lecture_05",
-      "group": "lecture",
-      "date": "1909-03-31",
-      "title": {
-        "ko": "인류 진화에 관한 정신과학적 탐구의 성과 II",
-        "de": "",
-        "en": "Results of Spiritual Scientific Investigations of the Evolution of Humanity II"
-      }
-    },
-    {
-      "section_id": "lecture_06",
-      "group": "lecture",
-      "date": "1909-04-06",
-      "title": {
-        "ko": "아시시의 프란치스코 지부 헌당식에 부쳐",
-        "de": "",
-        "en": "On the Occasion of the Dedication of the Francis of Assisi Branch"
-      }
-    },
-    {
-      "section_id": "lecture_07",
-      "group": "lecture",
-      "date": "1909-04-10",
-      "title": {
-        "ko": "대우주적 불과 소우주적 불. 호흡과 피의 정신화",
-        "de": "",
-        "en": "The Macrocosmic and Microcosmic Fire. The Spiritualization of Breath and Blood"
-      }
-    },
-    {
-      "section_id": "lecture_08",
-      "group": "lecture",
-      "date": "1909-04-11",
-      "title": {
-        "ko": "골고다의 사건. 성배 형제단. 영성화된 불",
-        "de": "",
-        "en": "The Event of Golgotha. The Brotherhood of the Holy Grail. The Spiritualized Fire"
-      }
-    },
-    {
-      "section_id": "lecture_09",
-      "group": "lecture",
-      "date": "1909-05-16",
-      "title": {
-        "ko": "고대의 계시와 현대적 질문의 배움",
-        "de": "",
-        "en": "Ancient Revelations and Learning: How to Ask Modern Questions"
-      }
-    },
-    {
-      "section_id": "lecture_10",
-      "group": "lecture",
-      "date": "1909-05-25",
-      "title": {
-        "ko": "알파의 신과 오메가의 신",
-        "de": "",
-        "en": "The God of the Alpha and the God of the Omega"
-      }
-    },
-    {
-      "section_id": "lecture_11",
-      "group": "lecture",
-      "date": "1909-05-31",
-      "title": {
-        "ko": "붓다에서 그리스도로",
-        "de": "",
-        "en": "From Buddha to Christ"
-      }
-    },
-    {
-      "section_id": "lecture_14",
+      "section_id": "lecture_12",
       "group": "lecture",
       "date": "1909-06-03",
       "title": {
-        "ko": "장미십자회 밀교",
+        "ko": "제12강. 장미십자회 밀교",
         "de": "",
         "en": "Rosicrucian Esotericism"
       }
     },
     {
-      "section_id": "lecture_15",
+      "section_id": "lecture_13",
       "group": "lecture",
       "date": "1909-06-04",
       "title": {
-        "ko": "우리를 둘러싼 세계 속의 영혼",
+        "ko": "제13강. 우리를 둘러싼 세계 속의 영혼",
         "de": "",
         "en": "Soul in the World around Us"
       }
     },
     {
-      "section_id": "lecture_16",
+      "section_id": "lecture_14",
       "group": "lecture",
       "date": "1909-06-05",
       "title": {
-        "ko": "인간의 본질",
+        "ko": "제14강. 인간의 본질",
         "de": "",
         "en": "The Nature and Being of Man"
       }
     },
     {
-      "section_id": "lecture_17",
+      "section_id": "lecture_15",
       "group": "lecture",
       "date": "1909-06-06",
       "title": {
-        "ko": "죽음과 재생 사이의 인간",
+        "ko": "제15강. 죽음과 재생 사이의 인간",
         "de": "",
         "en": "Man Between Death and Rebirth"
       }
     },
     {
-      "section_id": "lecture_18",
+      "section_id": "lecture_16",
       "group": "lecture",
       "date": "1909-06-07",
       "title": {
-        "ko": "정신적 힘들과 존재들의 표현으로서의 물질계",
+        "ko": "제16강. 정신적 힘들과 존재들의 표현으로서의 물질계",
         "de": "",
         "en": "The Physical World as an Expression of Spiritual Forces and Beings"
       }
     },
     {
-      "section_id": "lecture_19",
+      "section_id": "lecture_17",
       "group": "lecture",
       "date": "1909-06-08",
       "title": {
-        "ko": "인간 육체의 형성과 변태",
+        "ko": "제17강. 인간 육체의 형성과 변태",
         "de": "",
         "en": "The Configuration and Metamorphoses of Man's Physical Body"
       }
     },
     {
-      "section_id": "lecture_20",
+      "section_id": "lecture_18",
       "group": "lecture",
       "date": "1909-06-09",
       "title": {
-        "ko": "레무리아 시대 이전 지구의 진화 단계",
+        "ko": "제18강. 레무리아 시대 이전 지구의 진화 단계",
         "de": "",
         "en": "Evolutionary Stages of our Earth before the Lemurian Epoch"
       }
     },
     {
-      "section_id": "lecture_21",
+      "section_id": "lecture_19",
       "group": "lecture",
       "date": "1909-06-10",
       "title": {
-        "ko": "지구의 진화 단계: 레무리아, 아틀란티스, 후아틀란티스 시대",
+        "ko": "제19강. 지구의 진화 단계: 레무리아, 아틀란티스, 후아틀란티스 시대",
         "de": "",
         "en": "Stages in the Evolution of our Earth. Lemurian, Atlantean, Post-Atlantean Epochs."
       }
     },
     {
-      "section_id": "lecture_22",
+      "section_id": "lecture_20",
       "group": "lecture",
       "date": "1909-06-11",
       "title": {
-        "ko": "사후의 인간 체험",
+        "ko": "제20강. 사후의 인간 체험",
         "de": "",
         "en": "Man's Experience after Death"
       }
     },
     {
-      "section_id": "lecture_23",
+      "section_id": "lecture_21",
       "group": "lecture",
       "date": "1909-06-12",
       "title": {
-        "ko": "카르마, 환생, 그리고 입문에 관하여",
+        "ko": "제21강. 카르마, 환생, 그리고 입문에 관하여",
         "de": "",
         "en": "On Karma, Reincarnation and Initiation"
       }
