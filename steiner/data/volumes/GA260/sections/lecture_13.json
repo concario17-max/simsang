@@ -1,0 +1,249 @@
+{
+  "ga": "GA260",
+  "section_id": "lecture_13",
+  "group": "lecture",
+  "date": "1923-12-31",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제13강. 창립 총회 속개",
+    "de": "13. Fortsetzung der Gründungsversammlung",
+    "en": "The Envy of the Gods — the Envy of Human Beings"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "13. 창립 총회 속개",
+      "de": "13. Fortsetzung der Gründungsversammlung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "발표와 토론, 의학, 연구 등",
+      "de": "Referate und Diskussionen, Medizin, Forschung usw.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "슈타이너 박사:",
+      "de": "Dr. Steiner:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "사랑하는 친구 여러분!",
+      "de": "Meine lieben Freunde!",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 1 ] 평소와 마찬가지로 우리가 받아들인 구절로 시작하겠습니다.",
+      "de": "[ 1 ] Wiederum wie sonst beginnen wir mit dem von uns aufgenommenen Spruch:",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "quote",
+      "ko": "인간의 영혼이여! 그대는 사지 속에 살고 있노니, 그 사지는 그대를 공간의 세계를 지나 정신의 바다 존재 속으로 나르도다. 영혼의 깊은 곳에서 정신-기억을 수련하라. 거기 다스리는 세계 창조자 존재 속에서 자신의 자아가 신의 자아 안에 본질로 서나니, 그대는 참으로 살게 되리라, 인간-세계-존재 속에서.",
+      "de": "Menschenseele! Du lebest in den Gliedern, Die dich durch die Raumeswelt Im Geistesmeereswesen tragen: Übe Geist-Erinnern In Seelentiefen, Wo in waltendem Weltenschöpfer-Sein Das eigne Ich Im Gottes-Ich Erweset; Und du wirst wahrhaft leben Im Menschen-Welten-Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "quote",
+      "ko": "인간의 영혼이여! 그대는 심장과 폐의 고동 속에 살고 있노니, 그 고동은 그대를 시간의 리듬을 지나 고유한 영혼 본질의 느낌으로 이끄도다. 영혼의 균형 속에서 정신-성찰을 수련하라. 거기 굽이치는 세계 생성의 행위들이 자신의 자아를 세계-자아와 하나로 맺나니, 그대는 참으로 느끼게 되리라, 인간-영혼-작용 속에서.",
+      "de": "Menschenseele! Du lebest in dem Herzens-Lungen-Schlage, Der dich durch den Zeitenrhythmus Ins eigne Seelenwesensfühlen leitet: Übe Geist-Besinnen Im Seelengleichgewichte, Wo die wogenden Welten-Werde-Taten Das eigne Ich Dem Welten-Ich Vereinen; Und du wirst wahrhaft fühlen Im Menschen-Seelen-Wirken.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "quote",
+      "ko": "인간의 영혼이여! 그대는 고요히 쉬는 머릿속에 살고 있노니, 그 머리는 영원의 바탕으로부터 그대에게 세계 사상을 열어 보이도다. 사고의 고요 속에서 정신-관조를 수련하라. 거기 영원한 신들의 목표가 자신의 자아에게 자유로운 의지를 위한 세계-본질-빛을 선사하나니, 그대는 참으로 사고하게 되리라, 인간-정신-바탕 속에서.",
+      "de": "Menschenseele! Du lebest im ruhenden Haupte, Das dir aus Ewigkeitsgründen Die Weltgedanken erschließet: Übe Geist-Erschauen In Gedanken-Ruhe, Wo die ew’gen Götterziele Welten-Wesens-Licht Dem eignen Ich Zu freiem Wollen Schenken; Und du wirst wahrhaft denken In Menschen-Geistes-Gründen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 2 ] 그리고 지구 진화 전체에 그 의미를 부여하는 골고다의 사건을 기억하며 이 전체를 하나로 요약해 봅시다.",
+      "de": "[ 2 ] Und das Ganze zusammenfassend in der Erinnerung an das Ereignis von Golgatha, das der ganzen Erdenentwickelung ihren Sinn gibt:",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "quote",
+      "ko": "시대의 전환점에 세계-정신-빛이 지상의 존재 흐름 속으로 들어왔도다. 밤의 어둠은 그 다스림을 마쳤고, 대낮같이 밝은 빛이 인간의 영혼들 속에 빛났도다. 가난한 목자들의 마음을 따뜻하게 데우는 빛, 지혜로운 왕들의 머리를 밝게 비추는 빛이여.",
+      "de": "In der Zeiten Wende Trat das Welten-Geistes-Licht In den irdischen Wesensstrom; Nacht-Dunkel Hatte ausgewaltet; Taghelles Licht Erstrahlte in Menschenseelen; Licht, Das erwärmet Die armen Hirtenherzen; Licht, Das erleuchtet Die weisen Königshäupter.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "신성한 빛, 그리스도-태양이여, 우리의 마음을 따뜻하게 하소서. 우리의 머리를 밝게 비추소서. 우리가 마음으로부터 세우고 머리로부터 빛으로 가득히 이끌고자 하는 바가 선하게 되게 하소서.",
+      "de": "Göttliches Licht, Christus-Sonne, Erwärme Unsere Herzen; Erleuchte Unsere Häupter; Daß gut werde, Was wir aus Herzen Gründen, Aus Häuptern Lichtvoll führen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그리고 우리는 이 구절을 마음에 새깁니다.",
+      "de": "[ 3 ] Und wir prägen uns dieses:",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[말하면서 칠판에 적음. 필사본은 부록 4, 도판 VI 참조]",
+      "de": "[Es wird gesprochen und an die Tafel geschrieben. Faksimile siehe Beilage 4, Tafel VI]",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "quote",
+      "ko": "신성한 빛, 그리스도-태양이여",
+      "de": "Göttliches Licht, Christus-Sonne",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 4 ] 내일 다시 세 부분으로 나뉘어 낭송될 맺음말을 특히 이 구절과 결부하여 마음에 새겨 봅시다. 이 신성한 빛, 이 그리스도-태양이 빛나서, 마치 빛나는 태양처럼 동쪽, 서쪽, 남쪽, 북쪽에서 들릴 수 있게 되는 것입니다. 우리는 첫날에 낭송했던 맺음말을 특히 이 신성한 빛, 이 그리스도-태양과 결부합니다.",
+      "de": "[ 4 ] so ein, daß wir insbesondere die Schlußworte, die morgen wiederum dreigliedrig gesprochen werden sollen, darauf beziehen: wie dieses Göttliche Licht, diese Christus-Sonne leuchten, so daß sie wie die leuchtenden Sonnen gehört werden können von Osten, Westen, Norden, Süden. Wir beziehen insbesondere auf dieses Göttliche Licht, auf diese Christus-Sonne die Schlußworte, die am ersten Tage gesprochen worden sind:",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "quote",
+      "ko": "동쪽, 서쪽, 북쪽, 남쪽의 원소 영들이 그것을 듣나니, 인간들이여 그것을 들으라.",
+      "de": "Das hören die Elementar-Geister Von Osten, Westen, Norden, Süden: Menschen mögen es hören.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "신성한 빛 / 그리스도-태양 / 동·서·북·남의 원소 영들이 그것을 듣나니 / 인간들이여 그것을 들으라!",
+      "de": "Göttliches Licht Chr.-Sonne Das hören die Elementargeister von O.W. N. S. Menschen mögen es hören!",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 5 ] 슈타이너 박사: 사랑하는 친구 여러분, 이제 예고된 발표 순서로 넘어가겠습니다. 먼저 마이어 박사께 발표를 부탁드립니다.",
+      "de": "[ 5 ] Dr. Steiner: Wir kommen nun, meine lieben Freunde, zu den angekündigten Referaten. Ich darf Herrn Dr. Maier bitten, zuerst sein Referat uns zu geben.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "슈투트가르트의 루돌프 마이어 박사가 「자기와 빛의 연관성」에 관해 강연한다.",
+      "de": "Dr. Rudolf Maier, Stuttgart, spricht über «Der Zusammenhang des Magnetismus mit dem Lichte».",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 6 ] 슈타이너 박사: 사랑하는 친구 여러분, 우리 인지학 진영 안에서 소명을 받은 인사들을 통해 학문적 삶의 개별 분야들에 진정한 인지학적 방법론이 자리 잡는 것은 매우 특별한 의미를 지닙니다. 이는 특정한 관점에서 볼 때 지극히 중요합니다. 왜냐하면 어떤 종류의 정신과학적 관점에 대해서든 이미 수십 년 전부터 우리 시대가 보여 온 거대한 저항이 도대체 어디에서 비롯되었는지 추적해 보시면, 이 저항이 개별 자연과학 분야들에서 나오고 있음을 알게 되실 것이기 때문입니다. 이러한 개별 자연과학 분야들은 전반적으로 세계에 대한 어떤 전체적 관점도 없이 발전해 왔습니다.",
+      "de": "[ 6 ] Dr. Steiner: Meine lieben Freunde, es wird ja von ganz besonderer Bedeutung sein, daß in die einzelnen Zweige des wissenschaftlichen Lebens durch die Persönlichkeiten, die innerhalb unserer anthroposophischen Reihen berufen sind, eine wirkliche anthroposophische Methodik sich einbürgert. Das ist ganz gewiß von einem gewissen Gesichtspunkte aus von der allergrößten Bedeutung. Denn, wenn Sie nachforschen, woher eigentlich der große Widerstand der Zeit schon seit Jahrzehnten gegen jegliche Art geisteswissenschaftlichen Anschauens kommt, dann werden Sie sehen: dieser Widerstand kommt aus den einzelnen naturwissenschaftlichen Gebieten. Diese einzelnen naturwissenschaftlichen Gebiete haben sich im ganzen entwickelt, ohne irgendeine Anschauung von der Welt im allgemeinen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 7 ] 19세기 중엽 무렵 세계에 대한 전체적 관점을 향한 전반적인 절망감이 나타났습니다. 사람들은 이렇게 말했습니다. 이전의 모든 전체적 관점은 서로 모순되며 아무런 성과도 내지 못했으니, 이제는 어떤 세계관과도 무관하게 순수히 엄밀한 토대 위에서 학문들을 세워야 한다고 말입니다.",
+      "de": "[ 7 ] So um die Mitte des 19. Jahrhunderts trat eine allgemeine Verzweiflung ein gegenüber einer Gesamtanschauung der Welt. Man sagte: Alle früheren Gesamtanschauungen widersprechen einander, haben doch zu nichts geführt. Man müsse jetzt einmal, abgesehen von jeglicher Weltanschauung, die Wissenschaften rein auf exakten Grundlagen bilden.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 8 ] 그로부터 또다시 반세기 이상이 흘렀고, 이제 인간의 머릿속에서는 세계관과 학문을 서로 연결할 소질 자체가 아예 사라져 버렸다고 해도 과언이 아닙니다. 오늘날 학문 연구 자체의 압박 아래 이를 시도해 보더라도, 정신과학 분야로 충분히 깊이 들어갈 수 없기 때문에 완전히 무력하다는 사실이 드러날 뿐입니다.",
+      "de": "[ 8 ] Und damit ist wiederum ein halbes Jahrhundert und mehr vergangen, und man möchte sagen: Aus dem Menschenkopf ist überhaupt jede Anlage verschwunden, Weltanschauung und Wissenschaft miteinander zu verbinden. Und wo man es heute unter dem Drängen der wissenschaftlichen Forschung selbst versucht, da zeigt sich eben, daß eine völlige Unfähigkeit vorliegt, weil man auf geisteswissenschaftlichem Gebiete nicht genügend tief gehen kann.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이제 인지학의 개별 분야들에서 특정한 연구 성과를 통해 이를 입증하는 방법론적 충동이 일어난다면, 오늘날 세상에서 정신 연구 자체를 가로막고 있는 주요 장애물 중 하나가 제거될 것입니다. 그렇기 때문에 개별 분야들에서 참으로 올바른 인지학적 의미로 연구가 수행되는 것이 이토록 중요합니다.",
+      "de": "[ 9 ] Wird es nun möglich, daß es auf den einzelnen Gebieten der Anthroposophie methodische Impulse gibt, die das in bestimmten Forschungsergebnissen aufzeigen, dann wird eines der Haupthindernisse hinweggeräumt, die gegen die geistige Forschung selbst heute in der Welt vorhanden sind. Deshalb ist es so wichtig, daß auf einzelnen Gebieten wirklich im rechten anthroposophischen Sinne gearbeitet wird.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 10 ] 오늘날 예술과 학문 사이에는 심연이 놓여 있고, 학문 자체 안에서도 예를 들어 생리학과 물리학 사이에 또 하나의 심연이 놓여 있습니다. 우리 진영에서 올바른 의미로 학문 연구가 수행된다면 이러한 모든 심연에 다리가 놓일 것입니다. 그러므로 우리도 보편적인 인지학적 관점에서 우리의 인식과 능력이 닿는 한 이러한 개별 사안들에 관심을 기울여야 합니다. 인지학회로부터 하나의 학문적 충동이 뻗어 나가야 합니다. 인지학회를 말하자면 완전히 새로운 항로로 이끌고자 하는 바로 이 순간에 그 점이 분명히 드러나야 합니다.",
+      "de": "[ 10 ] Es besteht heute ein Abgrund zwischen der Kunst und der Wissenschaft, aber in der Wissenschaft selber wieder ein Abgrund zum Beispiel zwischen der Physiologie und der Physik. Alle diese Abgründe werden überbrückt werden, wenn im rechten Sinne die wissenschaftlichen Arbeiten in unseren Reihen getan werden. Daher müssen wir uns schon von dem allgemeinen anthroposophischen Standpunkte aus für diese einzelnen Dinge, soweit es in unserer Erkenntnis und in unseren Fähigkeiten liegt, interessieren. Es wird von der Anthroposophischen Gesellschaft aus ein wissenschaftlicher Impuls ausgehen müssen. Das muß eben zur Geltung kommen in dem Augenblicke, wo wir die Anthroposophische Gesellschaft sozusagen in ein ganz neues Fahrwasser bringen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 11 ] 자, 사랑하는 친구 여러분, 정신적·영혼적 식사의 요리 사이에도 위장을 위해 아주 짧은 휴식 시간이 필요하듯, 2~3분 뒤에 콜리스코 박사 부인께 발표를 부탁드리겠습니다.",
+      "de": "[ 11 ] Nun, meine lieben Freunde, da auch zwischen den Gängen des geistig-seelischen Essens für den Magen eine ganz kleine Zwischenzeit nötig sein wird, werde ich nach zwei bis drei Minuten Frau Dr. Kolisko bitten, dann ihr Referat uns zu erteilen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 12 ] 슈타이너 박사: 이제 콜리스코 박사 부인께 전문 분야에 관한 발표를 부탁드립니다.",
+      "de": "[ 12 ] Dr. Steiner: Darf ich nun Frau Dr. Kolisko bitten, das Referat über ihr Spezialgebiet zu halten.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "콜리스코 박사 부인이 슈투트가르트 연구소의 생물학 연구, 곧 「극미량 실체의 작용에 관하여」를 발표한다.",
+      "de": "Frau Dr. Kolisko spricht über die biologischen Arbeiten des Forschungsinstitutes in Stuttgart: «Über die Wirksamkeit kleinster Entitäten».",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 13 ] 슈타이너 박사: 자, 사랑하는 친구 여러분, 여러분께서 보신 바와 같이 우리 안에서는 조용히 학문적 문제들이 연구되고 있으며, 오늘날 학문이 참으로 필요로 하는 의미에서 인지학 연구로부터 학문에 자극을 주는 일이 이미 가능합니다. 그러나 현재, 곧 인지학 운동의 현재 상황에서 이러한 일은 예를 들어 콜리스코 박사 부인처럼 그토록 헌신적이고 사심 없이 사안에 몰두하는 협력자들이 있기 때문에야 비로소 가능합니다. 시간이 지나 이 문제를 곰곰이 생각해 보시면, 우리가 필요로 하는 결과를 보여 주는 한눈에 들어오는 곡선 속에 담기는 이 모든 연속적인 개별 자료들을 확인하기 위해 얼마나 엄청난 노고가 필요한지 짐작하실 수 있을 것입니다.",
+      "de": "[ 13 ] Dr. Steiner: Nun, meine lieben Freunde, Sie haben gesehen, daß im stillen an den wissenschaftlichen Problemen bei uns gearbeitet wird, und daß es schon möglich ist, aus der anthroposophischen Forschung heraus die Wissenschaft anzuregen in dem Sinne, in dem sie wirklich heute eine Anregung braucht. Allein, solche Dinge sind ja in der Gegenwart, ich meine in der Gegenwart der anthroposophischen Bewegung, wirklich nur möglich dadurch, daß so hingebungsvolle, auf die Sache in einer so selbstlosen Weise eingehende Mitarbeiter da sind, wie es zum Beispiel Frau Dr. Kolisko ist. Denn Sie werden sich vielleicht im Laufe der Zeit, wenn Sie nachdenken über die Sache, eine Vorstellung machen können, welche ungeheure Arbeit notwendig ist, um alle diese aufeinanderfolgenden einzelnen Daten festzustellen, die dann sich in der überschaulichen Kurve finden, die das Resultat, das man braucht, geben.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 14 ] 그러나 이러한 모든 실험은 근본적으로 인지학적 시각에서 볼 때 하나의 전체를 이루는 세부 사항들이며, 오늘날 학문적으로 지극히 절실히 요구되는 전체를 향한 것입니다. 우리 연구소에서 지금까지 해 온 방식으로 연구가 계속 진행된다면, 아마 50년이나 75년 뒤에는 우리가 반드시 도달해야 할 지점, 곧 수많은 세부 사항들이 하나의 전체로 결합하는 지점에 이르게 될 것입니다. 이 전체는 인식의 삶뿐만 아니라 실천적 삶 전체에도 지대한 파급력을 지닐 것입니다.",
+      "de": "[ 14 ] Aber diese Versuche alle, sie sind im Grunde genommen gerade vor dem anthroposophischen Blicke Einzelheiten zu einer Gesamtheit, zu einer Gesamtheit, die eigentlich heute wissenschaftlich so dringend wie möglich gebraucht wird. Und wenn unsere Arbeit so fortgeht, wie sie bisher geleistet worden ist in unserem Forschungsinstitut, dann werden wir vielleicht in fünfzig, fünfundsiebzig Jahren zu demjenigen kommen, zu dem eigentlich gekommen werden muß: daß sich viele Einzelheiten zu einer Gesamtheit verbinden. Diese Gesamtheit wird dann von einer großen Tragweite sein nicht nur für das Erkenntnisleben, sondern für das gesamte praktische Leben.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 15 ] 오늘날 사람들은 이러한 것들이 모든 실천적 삶 속에 얼마나 깊이 개입할 수 있는지, 곧 인간에게 필요한 산물의 생산에, 그리고 특히 치료법 등에 얼마나 깊이 개입할 수 있는지 전혀 상상조차 하지 못합니다.",
+      "de": "[ 15 ] Man hat gar keine Vorstellung heute, wie tief in alles praktische Leben diese Dinge eingreifen können, eingreifen können in die Erzeugung von den Menschen notwendigen Produkten, eingreifen können aber namentlich in die Heilmethode und ähnliches.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이제 여러분은 이렇게 말씀하실 수도 있습니다. 인류의 진보는 언제나 천천히 진행되어 왔으니 이 분야라고 다르지 않으리라고 말입니다. 그러나 현재 문명이 지닌 부서지기 쉬운 성격과 파괴 가능성을 볼 때, 50년이나 75년을 기다려서는 반드시 해내야 할 일을 완수할 시기를 놓칠 수도 있습니다. 그래서 저는 소망도 아니고 가능성조차 아니며, 말하자면 하나의 환상으로서 이렇게 말씀드려 보고 싶습니다. 우리가 일할 수밖에 없는 이 속도, 곧 콜리스코 박사 부인처럼 헌신적인 협력자들 덕분에 겨우 유지할 수 있는 이 속도로 가면 50년이나 75년 뒤에나 도달할 성과를 5년이나 10년 안에도 달성할 수 있으리라는 것입니다. 저는 확신합니다. 우리가 필요한 장비와 연구소를 마련하고, 이 정신으로 일할 더 많은 협력자들을 확보할 수 있다면(이는 얼마든지 가능한 일입니다), 그렇지 않으면 50년이나 75년이 걸릴 일을 5년이나 10년 만에 해낼 수 있을 것입니다. 이 일을 위해 우리에게 필요한 것은 약 5천만에서 7천5백만 프랑뿐입니다. 그러면 실제로 시간을 10분의 1로 단축하여 이 일을 해낼 수 있을 것입니다. 말씀드렸듯 저는 이것을 소망이나 가능성으로 제시하는 것이 아니라 단지 하나의 환상으로, 그러나 매우 현실적인 환상으로 제시합니다. 우리에게 7천5백만 프랑이 있다면, 반드시 해내야 할 일을 실제로 완수할 수 있을 것입니다. 이는 적어도 한 번쯤 생각해 볼 만한 일입니다.",
+      "de": "[ 16 ] Nun können Sie ja sagen: Die Fortschritte der Menschheit sind immer langsam vonstatten gegangen, und es wird ja auch auf diesem Gebiete nicht anders sein. — Es könnte aber sehr gut sein, daß bei der gegenwärtigen Bröckligkeit, Zerstörbarkeit der gegenwärtigen Zivilisation mit den fünfzig und fünfundsiebzig Jahren nicht der Anschluß gefunden würde, um noch dasjenige zu leisten, was unbedingt geleistet werden muß. Und da darf ich es vielleicht aussprechen, nicht als einen Wunsch, nicht einmal als eine Möglichkeit, sondern nur als, ich möchte sagen, eine Illusion möchte ich es aussprechen: daß es schon möglich wäre, dasjenige, was sich, wenn es in diesem Tempo weitergeht, in dem wir arbeiten müssen, in dem wir auch nur arbeiten können durch so hingebungsvolle Mitarbeiter, wie zum Beispiel Frau Dr. Kolisko ist, es wäre schon möglich, daß dasjenige, was unter diesem Tempo in fünfzig oder fünfundsiebzig Jahren erreicht wird, auch in fünf oder zehn Jahren sogar erreicht werden könnte. Und ich bin überzeugt: Wenn wir imstande wären, die nötigen Apparaturen, die nötigen Institute zu schaffen, Mitarbeiter zu haben, was immer möglich wäre, die aus diesem Geiste in größerer Zahl arbeiten würden, wir würden das leisten können, was sonst in fünfzig oder fünfundsiebzig Jahren vielleicht geleistet werden kann, in fünf oder zehn Jahren. Wir würden gar nichts anderes brauchen zu dieser Arbeit, als etwa 50 bis 75 Millionen Franken. Wir würden dann tatsächlich die Arbeit in einem Zehntel der Zeit vielleicht leisten können. Wie gesagt, ich stelle das nicht als einen Wunsch, nicht als eine Möglichkeit hin, sondern nur als eine Illusion, aber eine sehr reale Illusion. Hätten wir die 75 Millionen Franken, wir würden tatsächlich das leisten können, was unbedingt zu leisten notwendig ist. Das ist etwas, was vielleicht wenigstens bedacht werden kann.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 17 ] 이제 몇 분 뒤에 다시 이어서, 오늘 도르나흐의 장래 건축 구상에 관해 몇 가지 암시를 드리기 시작하고 내일 이를 계속 말씀드리겠습니다.",
+      "de": "[ 17 ] Ich werde nun nach ein paar Minuten wieder fortsetzen und werde heute damit beginnen, ein paar Andeutungen zu geben über der künftigen Baugedanken von Dornach, welche Andeutungen ich dann morgen fortsetzen werde.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "슈타이너 박사의 다음 강연에 앞서 짧은 휴식이 이어진다.",
+      "de": "Es folgt eine kurze Pause vor dem nachstehenden Vortrag von Dr. Steiner.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "ga": "GA225",
+  "section_id": "lecture_12",
+  "group": "lecture",
+  "date": "1923-09-23",
+  "location": "",
+  "title": {
+    "ko": "제12강. 야코프 뵈메, 파라켈수스, 스베덴보리",
+    "de": "12. Jakob Böhme, Paracelsus, Swedenborg",
+    "en": "12. Jakob Böhme, Paracelsus, Swedenborg"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "12. 야코프 뵈메, 파라켈수스, 스베덴보리",
+      "de": "12. Jakob Böhme, Paracelsus, Swedenborg",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 어제 우리가 수행한 꿈의 세계에 대한 고찰은, 자연법칙의 세계로서 우리 감각 앞에 펼쳐져 있는 세계에서 다른 세계로 들어서는 순간 실제로 자연법칙이 끝난다는 사실에 우리의 주의를 기울이게 해 주었습니다. 자연법칙은 단계적으로 끝나고 점차 끝난다고 말씀드리고 싶습니다. 꿈에서는 한편으로 그것이 여전히 자연법칙적인 것을 어느 정도 따르고 있지만, 다른 한편으로는 꿈속으로 도덕적·윤리적 연관성들이 작용해 들어오며, 이 둘이 서로 연결되어 그 연관성 속에서 예를 들어 꿈꾸는 이의 도덕적 가치 같은 것이 표현된다는 점을 여전히 분명히 알아차릴 수 있습니다. 꿈은 바로 육체적·감각적 세계에서 완전히 다른 세계들, 즉 단순한 자연법칙적 연관성과는 더 이상 아무런 상관도 없는 세계들로 넘어가는 부드러운 이행입니다.",
+      "de": "[ 1 ] Die Betrachtung der Traumeswelt, wie wir sie gestern angestellt haben, hat uns darauf aufmerksam machen können, wie in dem Augenblicke, in dem man eintritt von der Welt, die vor unseren Sinnen ausgebreitet ist als die Welt der Naturgesetze, in eine andere Welt, tatsächlich die Naturgesetze aufhören. Ich möchte sagen, sie hören gradweise auf, sie hören nach und nach auf. Am Traume kann man noch deutlich bemerken, wie er sich auf der einen Seite immerhin noch richtet nach dem, was auch naturgesetzmäßig ist, wie aber auf der anderen Seite in den Traum moralische, ethische Zusammenhänge hereinspielen, wie das eine mit dem andern so zusammenhängt, daß in dem Zusammenhang sich etwas ausdrückt, wie, sagen wir, der moralische Wert des Träumenden oder dergleichen. Der Traum ist eben ein sanfter Übergang von der physisch-sinnlichen Welt in ganz andere Welten, in Welten, die dann gar nichts mehr zu tun haben mit den bloß naturgesetzmäßigen Zusammenhängen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 그런데 꿈속에 주어져 있는 그러한 이행들에 자신의 영혼을 향하게 함으로써 불러일으킬 수 있는 그러한 표상과 감각을 통해, 그렇지 않으면 그저 열리지 않은 비밀처럼 인간 영혼 앞에 서 있기만 할 세계 연관성들에 대한, 말하자면 인간적인 이해가 이끌어져야 합니다. 제가 정작 무엇을 뜻하는지 여러분은 곧 느끼실 것입니다. 어차피 이러한 일들을 지성적으로 개념화하는 것은 지극히 중요하지 않습니다. 중요한 것은 전인간적인 이해를 얻는 것, 인간이 이미 자신의 삶 전체에서 그리고 인류에 속해 있다는 사실로 인해 연관되어 있는 사물들과 인간적인 관계를 맺는 것입니다. 그리고 어제 꿈에 대해 논의된 것과 같은 바에 자신의 감각과 감정이 접촉하도록 하지 않고서는 삶의 어떤 일들에 대해 무언가를 말하거나 표상하는 것이 불가능합니다. 사물들은 바로 그로 인해 감정이 얻게 되는 이 색채에 달려 있습니다. 그렇기 때문에 오늘 저는 어제 꿈과 실험적 마술사의 기이한 진술들에 대해 말씀드린 것 위에 더 구체적인 무언가를, 곧 통상적으로 느껴지는 것보다 사실상 훨씬 더 큰 비밀로 느껴져야 할 삶의 현상들과 결부된 무언가를 올려놓고자 합니다. 어제의 고찰과 연관하여 어떤 관점에서 첫째로 '몽유병자(Somnambule)'라는 총칭으로 불리는 사람들, 즉 자신의 삶에서 온갖 이탈을 보이며 밤에 침대에서 일어나 떨어지지 않고 지붕 위를 기어다니는 등의 일에까지 이르는 사람들, 곧 몽유병자인 사람들을 고찰하고자 합니다.",
+      "de": "[ 2 ] Nun muß sich aber durch solche Vorstellungen und Empfindungen, wie sie dadurch erregt werden können, daß man seine Seele hinrichtet auf solche Übergänge, wie sie im Traume gegeben sind, ein, ich möchte sagen, menschliches Verständnis für Weltenzusammenhänge herbeiführen, die sonst einfach wie uneröffnete Geheimnisse vor der Menschenseele stehen sollen. Sie werden gleich verspüren, was ich eigentlich meine. Auf das intellektuelle In-BegriffeFassen dieser Dinge kommt es ja ohnedies furchtbar wenig an. Worauf es ankommt, das ist, ein total menschliches Verständnis zu gewinnen, eine Beziehung menschlicher Art zu den Dingen zu gewinnen, mit denen der Mensch nun schon einmal zusammenhängt, zusammenhängt in seinem ganzen Leben und dadurch, daß er der Menschheit angehört. Und es ist unmöglich, über gewisse Dinge des Lebens etwas zu sagen, etwas vorzustellen, wenn man nicht seine Empfindungen, sein Gefühl hat berührt sein lassen von so etwas, wie es schon gestern über den Traum besprochen worden ist. Von dieser Färbung, die das Gefühl dadurch bekommt, hängen eben die Dinge ab. Und deshalb will ich heute wie etwas Bestimmteres auf dasjenige, was gestern über den Traum und die merkwürdigen Äußerungen des experimentellen Magiers gesagt worden ist, etwas setzen, was sich an Erscheinungen des Lebens knüpft, die eigentlich als viel größere Geheimnisse empfunden werden müßten, als das gewöhnlich der Fall ist. Es sollen im Zusammenhang mit den gestrigen Betrachtungen von einem gewissen Gesichtspunkte aus erstens solche Menschen betrachtet werden, die so den Sammelnamen «Somnambule» führen, Menschen, die allerlei Abweichungen in ihrem Leben zeigen, die also meinetwillen sogar bis dahin kommen, daß sie des Nachts aus ihrem Bette aufstehen, auf Dächern herumklettern, ohne daß sie herunterfallen und so weiter, also diejenigen Menschen, die somnambul sind.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그리고 둘째로 오늘 어떤 관점에서, 우리가 이미 다른 관점들에서 여러 번 논의한 바 있는 현상, 곧 야코프 뵈메(Jakob Böhme)나 파라켈수스(Paracelsus) 같은 현상을 논의하고자 합니다. 그리고 이와 연관하여 셋째로 스베덴보리(Swedenborg)의 현상을 논의하고자 합니다. 사실 오늘날의 인류에게는 제가 '신문 칼럼식 관심'이라 부르고 싶은 관심 방식이 너무나 엄청나게 퍼져 있어서 모든 것이 무관심의 대상이 되어 버렸다고 말할 수 있습니다. 사실상 몽유병자나 야코프 뵈메나 스베덴보리 같은 현상들은 사람들의 영혼을 파고들어 흔들어 놓아야 마땅합니다. 왜냐하면 그들은 평범한 시민과는 완전히 다른 인간적 현상으로서 인간 삶 속에 놓여 있기 때문입니다.",
+      "de": "[ 3 ] Und zweitens möchte ich von einem gewissen Gesichtspunkte aus heute eine Erscheinung besprechen, die wir ja schon öfter von anderen Gesichtspunkten aus besprochen haben, eine Erscheinung wie die Jakob Böhmes oder meinetwillen Paracelsus’. Und als drittes im Zusammenhange damit möchte ich die Erscheinung Swedenborgs besprechen. Man kann schon sagen: Eigentlich ist der heutigen Menschheit alles gleichgültig geworden, weil die Art des Interesses, die ich ein feuilletonistisches nennen möchte, so ungeheuer um sich gegriffen hat. Im Grunde genommen müßten Erscheinungen, wie die Somnambulen, wie Jakob Böhme oder wie Swedenborg, den Menschen an den Seelen fressen, denn es sind doch ja ganz andere menschliche Erscheinungen, die da ins menschliche Leben hereingestellt werden, als die normalen Bürger sind.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이제 이러한 현상들을 한 번 이해해 봅시다. 통상적인 몽유병자들을 살펴봅시다. 여러분은 그들이 나타내는 바가 어떤 방식으로 달의 현현들과 연관되어 있음을 알고 있습니다. 바로 최근에 우리는 — 그래서 이것이 이 문맥에 속합니다 — 우주에서 달이 지니는 의미에 대해 말씀드렸습니다. 저는 여러분께, 한때 지구 위에 있으면서 인간에게 점차 희미해졌으되 우리가 역사를 거슬러 올라가면 발견하게 되는 원초적 지혜를 가져다주었던 존재들이, 말하자면 달 속의 일종의 우주 식민지 안으로 물러나 달의 내부에 거주하고 있다고 말씀드렸습니다. 실제로 거기서는 이 존재들에게 고유한 것의 마지막 잔재만이 조악해진 형태로 지구에 남아 있습니다. 오늘날의 이 달 존재들이 아직 지상 인류의 위대한 스승이나 인도자로서 지구에 있던 당시에는 인간들이 지금과 완전히 달랐습니다.",
+      "de": "[ 4 ] Versuchen wir nun einmal, solche Erscheinungen zu begreifen. Nehmen wir die gewöhnlichen Somnambulen. Sie wissen ja, daß in einer gewissen Weise dasjenige, was sie darstellen, mit den Manifestationen des Mondes zusammenhängt. Wir haben gerade in der letzten Zeit — und deshalb gehört ja dieses in den Zusammenhang herein über die Bedeutung des Mondes im Weltenall gesprochen. Ich habe Ihnen gesagt, daß diejenigen Wesen, die einmal auf der Erde waren und dem Menschen die Urweisheit gebracht haben, die nach und nach verglommen ist, die wir aber finden, wenn wir in der Geschichte zurückschreiten, daß diese Wesenheiten sich eben zurückgezogen haben wie in einer Art von Weltenkolonie im Mond, daß sie den Mond innerlich bevölkern. Da ist es wirklich so, daß nur die letzten Reste von dem, was diesen Wesenheiten eigen ist, in einer vergröberten Gestalt auf Erden zurückgeblieben sind. Die Menschen waren ja ganz anders damals, als diese heutigen Mondenwesenheiten noch als die großen Lehrer oder Führer der Erdenmenschheit auf Erden waren.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 이 존재들이 지구에 남겨 둔 것은 육체적 현상들, 곧 생식 생활의 사실들입니다. 오늘날의 형태를 띤 이 생식 생활의 사실들은, 이 존재들이 지구에서 인간들에게 원초적 지혜를 주던 시대에는 지구에 존재하지 않았습니다. 마치 어떤 물질을 액체에 녹였을 때 그 액체가 아주 맑고 균일하게 보이지만, 그 물질이 침전물로 가라앉으면 그 물질은 조악해지고 액체는 예전보다 더 맑아지는 것과 비슷합니다. 제가 여기서 뜻하는 바도 대략 그러합니다. 오늘날 지구에서 생식 생활로 살아 있는 것은 그것이 옛날에 지녔던 모습에 비해 조악합니다. 그리고 이 존재들이 달 영역으로 가져간 것은 무한히 세련되고 무한히 더 정신적이 되었습니다. 그러나 둘은 여전히 서로 속해 있으며, 서로 분화되어 나온 것입니다. 그리고 달이 실제로 하나의 힘으로서 지구에 행사하는 것, 오늘날에도 여전히 달의 힘으로 지구에 작용하는 것은, 제가 지난번 우주에서 달의 위치를 논의할 때 여러분께 말씀드렸듯이, 달이 사실상 태양의 빛뿐만 아니라 우주에 있는 모든 것을 되비추어 보낸다는 사실에 있습니다. 그리하여 우리는 달 안에서 두 가지를 지니게 됩니다. 현재는 전혀 바깥으로 드러나지 않고 스스로를 닫아 다른 세계 과제를 부여받은 달의 내부와, 거기서 되비추어지는 것입니다.",
+      "de": "[ 5 ] Was diese Wesenheiten auf Erden zurückgelassen haben, das sind physische Erscheinungen, das sind die Tatsachen des Fortpflanzungslebens. Diese Tatsachen des Fortpflanzungslebens in der heutigen Gestalt waren auf der Erde in der Zeit, in der diese Wesenheiten auf der Erde den Menschen die Urweisheit gegeben haben, nicht vorhanden. So, wie wenn Sie irgendeine Substanz aufgelöst haben in einer Flüssigkeit, die Flüssigkeit ganz reinlich, gleichmäßig ausschauen kann, wenn aber die Substanz sich als Bodensatz ergibt, dann ist die Substanz grob und die Flüssigkeit ist noch feiner, als sie früher war — so ist es ungefähr mit dem, was ich hier meine. Das, was heute als Fortpflanzungsleben auf Erden lebt, ist grob im Verhältnis zu dem, was es einstmals war. Und das, was diese Wesenheiten in die Mondensphäre mitgenommen haben, das ist unendlich verfeinert, ist unendlich viel geistiger geworden. Aber beide gehören doch zusammen, beide sind auseinander differenziert. Und das, was der Mond wirklich als eine Kraft auf die Erde ausübt, was heute noch als Mondenkraft auf die Erde wirkt, das ist ja so, wie ich Ihnen damals, als ich die Stellung des Mondes im Kosmos besprach, sagte, daß der Mond eigentlich alles zurückstrahlt, was im Kosmos ist, nicht bloß das Licht der Sonne, sondern eigentlich alles zurückstrahlt. So daß wir im Monde ein Zweifaches haben: das Innere des Mondes, das gegenwärtig gar nicht nach außen hervortritt, sondern sich abgeschlossen hat, eine andere Weltenaufgabe bekommen hat, und dasjenige, was da zurückgestrahlt wird.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이제 인간은 자신의 육체와 관련하여 가장 대표적인 지상 힘인 중력에 노출되어 있습니다. 그가 움직이는 방식뿐만 아니라 앉아 있는 방식도 마찬가지입니다. 그가 의지하는 것은 언제나 중력입니다. 만일 그가 자신의 육체를 가지고 중력에 종속되지 않는다면, 걷고 앉고 서는 등의 이러한 다양한 균형 상태를 지니지 못할 것입니다.",
+      "de": "[ 6 ] Nun ist der Mensch in bezug auf seinen physischen Leib der vorzüglichsten irdischen Kraft, der Schwerkraft, ausgesetzt, so, wie er sich bewegt, so, übrigens auch, wie er sitzt. Es ist ja immer die Schwerkraft, an die er appelliert. Wenn er nicht mit seinem physischen Leib der Schwerkraft unterliegen würde, so würde er eben nicht diese verschiedenen Gleichgewichtslagen im Gehen, im Sitzen, im Stehen und so weiter haben.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그러나 인간은 자신의 에테르체를 가지고는 지구의 힘에 그렇게 노출되어 있는 것이 아니라 달의 힘에 노출되어 있습니다. 우주로부터 되비추어지는 이 힘에 그는 노출되어 있으며, 이 힘은 그를 바깥으로 끌어당깁니다. 지구의 중력이 그를 아래로 끌어내리는 동안, 이 달의 힘은 그를 우주 밖으로 끌어당깁니다. 그리고 이 달의 힘이 몽유병적 인물들 안에서 일시적으로 우세하게 활동합니다. 순간적으로 달의 힘이 지구의 힘을 이겨 내고, 이 인물들은 마치 거기서 자신이 달의 힘을 자유로이 따를 수 있는 에테르체만을 지닌 것처럼 행동합니다. 그들은 자신의 육체를 함께 끌고 다니며, 말씀드렸듯이 오직 에테르체만 할 수 있고 육체는 전혀 할 수 없는 가장 아슬아슬한 방식으로 여기저기 기어다니지만, 그러한 순간에는 육체가 함께 끌려가는 것입니다. 따라서 그것은 본질적으로 이 몽유병적 인물들 안에서 나타나는 특별한 달 작용의 침입이라고 말씀드리고 싶습니다.",
+      "de": "[ 7 ] Aber mit seinem Ätherleib ist der Mensch nicht so der Erdenkraft ausgesetzt, sondern der Mondenkraft. Dieser aus dem Weltenall zurückgestrahlten Kraft ist er ausgesetzt, und die zieht ihn hinaus. Während die Erdenschwere ihn hinunterzieht, zieht ihn diese Mondenkraft in den Kosmos hinaus. Und diese Mondenkraft wird vorübergehend überwiegend tätig in den somnambulen Persönlichkeiten. Für Augenblicke überwindet die Mondenkraft die Erdenkraft, und diese Persönlichkeiten benehmen sich so, wie wenn sie da nur einen Ätherleib hätten, mit dem sie der Mondenkraft frei folgen können. Sie ziehen ihren physischen Leib mit, klettern, wie gesagt, in der waghalsigsten Weise herum, wie nur der Ätherleib es kann, wie der physische Leib es gar nicht kann, aber der wird mitgerissen in solchen Momenten. Es ist also im wesentlichen, ich möchte sagen, ein Hereinbrechen besonderer Mondenwirkungen, die in diesen somnambulen Persönlichkeiten auftreten.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 그러나 우리는 더 나아가 물어보아야 합니다. 왜냐하면 모든 것은 결국 온통 존재들로 귀결되는 거대한 세계 연관성 안에 서 있기 때문입니다. 존재들 바깥의 현상들은 그저 가상에 불과하며, 진정으로 실재하는 것은 우주 안의 존재들뿐입니다. 따라서 광물계, 식물계, 동물계의 존재들이 진정으로 실재하며, 인간이 진정으로 실재하고, 천사(Angeloi), 대천사(Archangeloi) 등이 진정으로 실재합니다. 그것들이 실재입니다. 개별화된 존재들, 그것들이 실재입니다. 그 밖의 것은 존재들 사이에서 벌어지는 일이며, 그것은 가상이지 실재가 아닙니다. 그러므로 우리가 실재에 대해 말할 때 우리는 바로 존재들을 다루고 있는 것입니다.",
+      "de": "[ 8 ] Nun müssen wir aber doch weiter fragen, denn alles steht doch drinnen in dem großen Weltenzusammenhange, der ja schließlich auf lauter Wesen zurückführt. Denn die Erscheinungen außerhalb der Wesen sind ja nur Schein, wahrhaft wirklich sind nur die Wesen im Weltenall. Also wahrhaft wirklich sind die Wesen im Mineralreich, im pflanzlichen Reich, im tierischen Reich, wahrhaft wirklich sind die Menschen, sind die Angeloi, sind die Archangeloi und so weiter. Das sind die Wirklichkeiten; individualisierte Wesen, das sind die Wirklichkeiten. Das andere ist etwas, was sich zwischen den Wesen abspielt, das andere ist ja ein Schein, ist keine Wirklichkeit. Also wenn wir von Wirklichkeiten sprechen, haben wir es eben mit Wesen zu tun.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이제 문제는, 그러한 존재들, 곧 개별화된 인간들인 몽유병자들이 나타날 때, 이러한 몽유병자들의 현상이 전체 우주 안에서 어떻게 자리매김하는가 하는 것입니다. 우주의 연관성 속에서 도대체 어떻게 해서 몽유병자들이 존재하게 됩니까?",
+      "de": "[ 9 ] Nun handelt es sich darum, daß, wenn solche Wesen auftreten, individualisierte Menschen also, Somnambule, wie stellt sich denn die Erscheinung solcher Soemnambulen in das ganze Weltenall hinein? Wie kommt es denn überhaupt im Zusammenhang des Weltenalls dazu, daß es Somnambule gibt?",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 이제 여러분은 제가 지금 말씀드리는 바를 논리적·지성주의적 연관성이 아니라 바로 감정적 연관성 속에서 파악하셔야 합니다. 왜냐하면 이 분야에서는 그것이 올바른 논리이기 때문입니다. 자연법칙성의 세계에서 꿈적인 것의 흐름들을 넘어 자연법칙이 더 이상 통하지 않고 다른 연관성들이 지배하는 완전히 다른 세계들로 나아가야 한다는 생각으로 여러분의 감정을 관통시켜 보십시오. 거기 안으로 깊이 느껴 들어가 보십시오. 그러면 여러분은 다음과 같이 말할 수 있음을 느끼게 될 것입니다. 어떤 지상 삶에서 몽유병자로 나타나는 그러한 사람들의 경우, 지상 삶이 아닌 것, 예를 들어 지상 이전의 존재(vorirdisches Dasein)나 지상 이후의 존재에서는 어떠한가?",
+      "de": "[ 10 ] Nun müssen Sie wirklich das, was ich jetzt sage, nicht im logischen, intellektualistischen Zusammenhang, sondern eben im Gefühlszusammenhang erfassen, denn der ist auf diesem Felde die richtige Logik. Durchdringen Sie Ihr Gefühl damit, daß man, ich möchte sagen, aus der Welt der Naturgesetzmäßigkeit, über die Strömungen des Traumhaften hinaus muß in ganz andere Welten, wo Naturgesetze nicht mehr gelten, sondern wo andere Zusammenhänge herrschen, versuchen Sie sich da recht hineinzufühlen, dann werden Sie auch fühlen, daß man davon sprechen kann: Wie ist es denn jetzt bei solchen Menschen, die in irgendeinem Erdenleben als Somnambule auftreten, mit dem, was nicht Erdenleben ist, sagen wir, im vorirdischen Dasein oder im nachirdischen Dasein?",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 그렇지 않습니까, 이러한 몽유병자들은 — 물론 우리는 몽유병적 존재의 모든 결함과 어두운 측면에 주의를 환기할 수 있고 영매 현상까지도 여기 포함시킬 수 있지만, 그것은 여러분이 이미 다 알고 있거나 적어도 알 수 있습니다 — 어쨌든 평범한 시민과는 다릅니다. 그들은 삶에서 다르게 행동하고 다르게 나타나며, 어쨌든 다릅니다. 자, 그들이 지상 삶에서 다르다면, 우리가 자신의 감각을 가지고 꿈을 넘어 정신 세계로 말하자면 손에 잡힐 듯이 나아갈 수 있을 때 이렇게도 물어야 할 것입니다. 그렇다면 그들은 인접한 초지상적 삶, 곧 지상 이전의 존재에서도 어쩌면 달랐던 것일까? 그들은 거기서 어떠했는가?",
+      "de": "[ 11 ] Nicht wahr, solche Somnambule — wir könnten natürlich auf alle Mängel und Schattenseiten des somnambulen Wesens aufmerksam machen, auch noch das Mediumwesen da hineinbeziehen, aber das wissen Sie ja alles oder können Sie wenigstens wissen —, solche Somnambule unterscheiden sich doch eben von dem normalen Bürger. Sie benehmen sich anders im Leben, sie treten anders auf, sie sind doch anders. Nun, wenn sie im Erdenleben anders sind, so müßte man doch, wenn man überhaupt nun so, ich möchte sagen, handgreiflich über den Traum in die geistige Welt mit seinen Empfindungen hinauskommt, auch fragen: Sind die nun vielleicht auch anders in dem angrenzenden außerirdischen Leben, im vorirdischen Dasein? Wie sind sie denn da?",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 보십시오, 지상 육화에서 몽유병자인 그러한 존재들에게서는, 그들이 자신의 지상 이전의 존재에서 사실상 지극히 강한 방식으로 적대적으로, 정신 세계 안에서 모든 정신적인 것에 적대적으로 행동했음이 드러납니다.",
+      "de": "[ 12 ] Sehen Sie, da zeigt sich an solchen Wesenheiten, die in der Erdeninkarnation Somnambule sind, daß die in ihrem vorirdischen Dasein eigentlich in einer außerordentlich starken Weise feindlich, in der Geisteswelt feindlich gegen alles Geistige auftreten.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 이미 존재하며 제가 여러분께도 여러 번 말씀드린 수단들을 가지고 몽유병자의 지상 이전의 존재가 어떠했는지를 탐구해 보면 — 프랑스어 강좌 이래로 우리는 이 지상 이전의 존재에 대해서도 그 구체적인 세부 사항까지 자주 이야기하고 있습니다 — 즉 이러한 몽유병자들이 지상 존재로 내려오기 전에 어떠했는지를 탐구해 보면, 아무리 기괴하게 들리더라도 이렇게 말하지 않을 수 없습니다. 그들은 자신의 지상 이전의 존재에서 — 완전히 어울리지 않는 자리이지만 — 정신 세계 안에서 유물론자였습니다.",
+      "de": "[ 13 ] Wenn man mit den Mitteln, die es schon einmal gibt und von denen ich Ihnen ja auch öfters gesprochen habe, erforscht bei einem Somnambulen, wie es im vorirdischen Dasein war — seit dem Französischen Kurs sprechen wir ja öfters von diesem vorirdischen Dasein auch in seinen konkreten Einzelheiten —, wenn man also nun erforscht: Wie waren solche Somnambulen, bevor sie heruntergestiegen sind zu ihrem irdischen Dasein? — So grotesk es sich ausnimmt, es muß doch gesagt werden: Sie waren in ihrem vorirdischen Dasein ganz deplaziert ist das —, aber sie waren in ihrem vorirdischen Dasein in der geistigen Welt Materialisten.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 물론 거기서는 유물론에 관한 이론적 견해를 세우는 방식으로 유물론자가 되는 것이 아닙니다. 거기서는 우선 개념과 판단의 세계가 아니라 호감과 반감의 세계에서 움직입니다. 이 몽유병자들은 정신 세계에 살았지만, 정신 세계에서 체험한 것의 대부분이 그들에게 반감을 불러일으켰습니다. 정신적인 영역에서 자신에게 다가오는 모든 것이 어디서나 그들에게는 어떤 의미에서 사실상 증오스러운 것으로 다가왔습니다. 그리고 그로 인해 그들은 지상 존재로 내려올 때 자신의 아스트랄체를 자기 안에 올바른 방식으로 단단히 고정할 수 없었습니다. 지상 삶으로 내려올 때는 아스트랄체를 공고히 다져야 합니다. 이 공고화는 이 존재들이 정신적인 것에 대해 끊임없이 반감의 힘들을 받아들였기 때문에 손상을 입습니다. 그리하여 거기서 말하자면 우주적으로 방향 지어진 카르마가 생겨나는데, 이 존재들은 자신의 지상 삶에서 육체를 지님으로써, 완전히 공고화되지 않은 아스트랄체가 육체와 결합할 수밖에 없는 바로 그 방식으로 이 육체와 결합해야만 하는 것입니다.",
+      "de": "[ 14 ] Man ist dort natürlich nicht so Materialist, daß man theoretische Anschauungen aufstellt über den Materialismus. Man bewegt sich ja zunächst in der Welt der Sympathien und Antipathien; nicht in der Welt der Begriffe und Urteile, sondern in der Welt der Sympathien und Antipathien. Diese Somnambulen lebten in der geistigen Welt, aber der größte Teil dessen, was sie erlebten in der geistigen Welt, war ihnen unsympathisch. Überall kam ihnen das, was an sie im Geistigen herantrat, so vor, daß sie es eigentlich in einem gewissen Sinne haßten. Und dadurch konnten sie, als sie zum irdischen Dasein herunterstiegen, ihren astralischen Leib nicht in der richtigen Weise in sich befestigen. Man muß ja den astralischen Leib konsolidieren, wenn man heruntersteigt ins Erdenleben. Diese Konsolidierung leidet darunter, daß diese Wesen immerfort diese Antipathiekräfte gegenüber dem Geistigen aufgenommen haben. Und da ergibt sich dann das, ich möchte sagen, kosmisch gerichtete Karma, daß diese Wesenheiten dann in ihrem Erdenleben dadurch, daß sie einen physischen Körper haben, mit diesem physischen Körper so verbunden sein müssen, wie eben nur ein nicht ganz konsolidierter Astralleib mit dem physischen Leib verbunden sein muß.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 이제 저는 여러분께 지구로 다시 내려올 때 달 영역을 통과하며 달의 힘들을 자기 안에 받아들인다는 점도 서술한 바 있습니다. 이러한 존재들은 달의 힘들에 대해 자립성이 너무 부족합니다. 그들은 자기 안에서 너무 덜 공고화되어 있기 때문에, 육체에 들어설 때 달의 힘들과의 친연성이 그들 안에 남아 있게 됩니다. 그 결과 이러한 존재들은 평범한 시민이 자신의 육체를 배려하는 것보다 실제로 자신의 육체를 덜 배려하게 됩니다. 그리고 그들이 달 영역에 종속된 채로 남아 있다는 바로 이 점이, 전체 세계 계획 속에서 이 사람들에게 정신적인 것에 대한 적대적 태도를 고쳐 주기 위한 교육 수단입니다. 그리하여 몽유병자들 앞에서는, 바로 몽유병자임으로써 이 지상 삶에서 정신적인 것에 대한 적대감을 고치도록 교육받는 사람들을 마주하게 됩니다. 육체를 온전히 장악하지 못함으로써 그들은 정신 세계 자체에서는 충분히 체험하지 못했던 정신적인 것을 지구 위에서 체험하는 것입니다.",
+      "de": "[ 15 ] Nun habe ich Ihnen auch dargestellt, wie man beim Wiederheruntersteigen auf die Erde die Mondensphäre passiert, wie man die Mondenkräfte in sich aufnimmt. Es haben solche Wesenheiten zu wenig Selbständigkeit gegenüber den Mondenkräften. Sie sind eben zu wenig in sich konsolidiert, daher bleibt eine Verwandtschaft mit den Mondenkräften in ihnen übrig, wenn sie ihren physischen Leib beziehen. Die Folge davon ist, daß solche Wesen eigentlich weniger Rücksicht nehmen auf ihren physischen Leib, als der normale Bürger auf seinen physischen Leib Rücksicht nimmt. Und es ist dieses, daß sie der Mondensphäre unterworfen bleiben, das Erziehungsmittel im gesamten Weltenplane, um diesen Menschen ihre feindselige Gesinnung gegen das Geistige abzugewöhnen. So daß man bei den Mondsüchtigen vor Menschen steht, die in diesem Erdenleben, indem sie eben Mondsüchtige sind, erzogen werden sollen, ihre Feindseligkeit gegen das Geistige sich abzugewöhnen. Durch dieses Nicht-voll-Ergreifen des physischen Leibes erleben sie das Geistige auf der Erde, während sie in der geistigen Welt selber das Geistige nicht genügend erlebt haben.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 16 ] 평범한 시민은 이제 자신의 육체 안에 단단히 들어앉아 있습니다. 오늘날에는 인류의 복지를 위해 바람직한 것보다 훨씬 더 단단히, 끔찍할 정도로 그 안에 들어앉아 있습니다. 그러나 몽유병자들은 이 육체를 아주 적게 고려합니다. 그렇기 때문에 특별한 천체 배치 아래에서 그들이 지구의 힘보다 달의 힘에 더 많이 내맡겨지는 순간들이 찾아올 수 있습니다.",
+      "de": "[ 16 ] Der normale Bürger, der sitzt nun fest in seinem physischen Leib drinnen, heute viel fester als es irgendwie zum Heile der Menschheit wünschenswert ist; er sitzt furchtbar drinnen. Aber dieSomnambulen, die berücksichtigen diesen physischen Leib ganz wenig. Daher können die Augenblicke eintreten unter besonderen Konstellationen, daß sie mehr den Mondenkräften hingegeben sind als den Erdenkräften.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 17 ] 이제 이러한 인물들에서 야코프 뵈메나 파라켈수스 안에서 말하자면 어떤 위대함을 지니고 서 있었던 그러한 인물로 넘어가 봅시다. 덜 장대한 방식으로는 역사 속에 그러한 인물들이 또 등장하기도 합니다. 지금 현재 시대는 아니지만 그러한 인물들이 존재했던 것이 그리 오래전 일도 아닙니다. 말하자면 작은 야코프 뵈메들은 언제나 어느 정도 존재해 왔습니다. 불과 수십 년 전까지만 해도 그러한 작은 야코프 뵈메들을 여전히 찾을 수 있었는데, 일상생활에서 겉으로 보기에 이 인물들은 평범한 시민의 경우와는 다른 방식으로 자연 안을 들여다본다는 점에서 특히 두드러집니다.",
+      "de": "[ 17 ] Gehen wir jetzt von diesen Persönlichkeiten über zu einer solchen, wie sie, ich möchte sagen, in einer gewissen Größe dagestanden hat in Jakob Böhme oder in Paracelsus. In weniger grandioser Art treten ja aber auch solche Persönlichkeiten in der Geschichte auf, nicht jetzt in der gegenwärtigen Zeit, aber es ist gar nicht so lange her, daß solche Persönlichkeiten da waren, ich möchte sagen, kleine Jakob Böhmes hat es immer mehr oder weniger gegeben. Bis noch vor Jahrzehnten konnte man solche kleine Jakob Böhmes immerhin finden, diese Persönlichkeiten, die, wenn man sie so äußerlich anschaut im gewöhnlichen Leben, sich dadurch besonders auszeichnen, daß sie in anderer Weise in die Natur hineinschauen, als das wiederum beim Normalbürger der Fall ist.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 18 ] 야코프 뵈메의 특징적인 현상을 하나 들어 보겠습니다. 그의 전체 인간적 성격 속에 들어 있던 바는 이미 그의 어린 시절에 예고되었습니다. 그 특징적인 현상을 보십시오. 그가 다른 아이들처럼 가축을 치고 있는데, 갑자기 가축과 무리와 거기 있던 다른 사람들로부터 떠나 산 위 어느 곳으로 가고 싶은 충동이 일어납니다. 본능에 이끌려 그는 어떤 한 장소를 유심히 바라봅니다. 거기서 그는 땅에 난 구멍을 발견합니다. 땅이 열려 있는 것입니다. 그는 아래를 들여다보고 거기 아래에서 보물을 발견합니다. 보물이 그를 향해 반짝입니다. 그는 이 광경에 충격을 받지만 경건한 마음으로 그곳을 떠납니다. 거기서 무언가를 가져갈 생각은 전혀 들지 않습니다. 그는 그 뒤로도 여러 번 거기에 가서 살펴보았습니다. 구멍은 더 이상 없었고, 보물은 적어도 덮여 있었을 것입니다. 그는 거기서 본 모든 것이 육체적 세계에는 존재하지 않는다는 사실을 철저히 확신해야 했을 테지만, 물론 그의 전체 정신 체질로 인해 자신이 아무것도 보지 않았다고 믿는 데에는 결코 이르지 않았습니다.",
+      "de": "[ 18 ] Nehmen Sie eine charakteristische Erscheinung bei Jakob Böhme. Es kündigte sich ja dasjenige, was in seinem ganzen menschheitlichen Charakter war, schon in seiner Jugend an. Nehmen Sie die charakteristische Erscheinung: Er hütet Tiere wie andere, da hat er plötzlich den Drang, wegzugehen von den Tieren, von der Herde und von den anderen, die da sind, hinzugehen zu einem Orte im Gebirge oben. Er schaut, durch einen Instinkt getrieben, sich eine Stelle besonders an. Da findet er ein Loch in der Erde, da ist die Erde offen. Er schaut hinunter und findet da unten einen Schatz. Der glänzt ihm herauf. Er ist betroffen von dieser Erscheinung, aber er geht in Andacht hinweg. Es kommt ihm gar nicht in den Sinn, irgend etwas davon zu nehmen. Er ist oftmals noch nachher hingegangen, hat nachgeschaut. Das Loch war nicht mehr da, der Schatz mußte mindestens bedeckt gewesen sein und so weiter. Er hätte sich gründlich davon überzeugen müssen, daß das Ganze, was er da gesehen hat, in der physischen Welt nicht vorhanden ist, aber er kam auch natürlich durch seine ganze Geisteskonstitution niemals dazu, zu glauben, daß er nicht doch etwas gesehen hat.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 19 ] 이처럼 그 안에서는 나중에 그의 특별한 정신 방식으로 드러난 바, 곧 어디서나 사물들의 경계 과정과 사물들의 본질 안을 들여다보는 능력이 준비되고 있었습니다. 야코프 뵈메의 저술을 조금이라도 이해심을 가지고 읽는 사람은 곧 알아차릴 것입니다. 이 사람은 당시의 평범한 화학자와도 당연히 다르게 소금을 보았고 다르게 유황을 보았습니다. 그는 완전히 다른 통찰로부터 말합니다. 그는 심지어 자신이 보는 바를 언어가 어디서나 정확히 맞출 수 있을 만큼 자기 자신에게도 완전히 익숙하지 않은 통찰로부터 말합니다. 왜냐하면 그의 언어는 실제로 때때로 혼란스럽고 무질서하며, 이 야코프 뵈메가 실제로 무엇을 보았는지 알아내려면 그 안으로 깊이 들어가 살아 보아야 하기 때문입니다.",
+      "de": "[ 19 ] So bereitete sich bei ihm das vor, was dann später als seine besondere Geistesart zum Vorschein kam: überall in die Grenzvorgänge der Dinge, das Wesen der Dinge, hineinzusehen. Wer Jakob Böhmes Schriften nur ein wenig verständnisvoll liest, wird ja merken: Der Mann hat anders gesehen das Salz, anders gesehen den Schwefel als ein normaler Chemiker auch schon der damaligen Zeit natürlich. Der redet aus ganz anderen Einsichten heraus. Er redet sogar aus Einsichten, die ihm selber nicht ganz so weit geläufig werden, daß die Sprache überall das trifft, was er schaut, denn die Sprache ist wirklich manchmal verworren und chaotisch, und man muß sich hineinleben, wenn man darauf kommen will, was eigentlich dieser Jakob Böhme geschaut hat.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이제 야코프 뵈메의 현상 전체를 여러분 눈앞에 제시하기 위해, 제가 드루이드(Druiden)들에 대해 여러분께 말씀드린 바를 상기시켜 드립니다. 그들은 자신들의 거석 원(크롬레크, Kromlechs)을 통해 육체적 태양빛을 약화시켜 그림자 속을 들여다보았고, 그림자 속에서 태양으로부터 방사되는 정신적인 것을 보았습니다. 다른 사람들에게 그림자는 그저 그림자일 뿐, 빛이 아니며 부정적인 것입니다. 드루이드들에게 그것은 매우 실재적인 것이었습니다. 그리고 그들에게 그림자는 3월에 나타나는지 10월에 나타나는지에 따라 그 방향만 다른 것이 아니라, 그 내면적 태도, 그 색채, 그 빛깔에 의해서도 달랐으며, 무엇보다도 그것이 담고 있는 정신적인 것에 의해 달랐습니다. 육체적 태양 광선을 말하자면 뒤로 밀어내면, 바로 그림자 속에서 태양이 방사하는 정신적인 것이 나타납니다. 그런데 야코프 뵈메의 경우에는 그것이 그의 전체 인간 본질로부터 비롯된 바였습니다. 그는 자신이 내면적으로 말하자면 어떤 방향으로 한 번 도약(Ruck)을 하면 — 거칠게 표현한 것이지만 실제로 그렇습니다 — 내면적으로 한 번 도약을 하면 육체적 태양빛을 꺼 버릴 수 있었고, 사실상 어둠 속을 들여다보았습니다.",
+      "de": "[ 20 ] Nun erinnere ich Sie, um Ihnen das ganze Phänomen Jakob Böhmes vor Augen zu führen, an das, was ich Ihnen über die Druiden gesagt habe. Die dämpften ab durch ihre Kromlechs das physische Sonnenlicht, sahen in den Schatten hinein, und im Schatten sahen sie das Geistige, was von der Sonne ausstrahlt. Für andere Menschen ist halt der Schatten Schatten, ist kein Licht, ist etwas Negatives. Für die Druiden war das etwas sehr Reales. Und der Schatten war ihnen nicht nur nach seiner Richtung verschieden, je nachdem er im März oder Oktober erschien, sondern auch durch seine innere Haltung, durch seine Färbung, durch sein Kolorit, aber auch namentlich durch das Geistige, was er enthielt. Wenn man die physischen Sonnenstrahlen gewissermaßen zurückschiebt, dann erscheint gerade im Schatten das Geistige, was die Sonne ausstrahlt. Das war aber bei Jakob Böhme das, was aus seiner ganzen menschlichen Wesenheit folgte. Er konnte, wenn er sich innerlich, ich möchte sagen, nach einer gewissen Richtung hin einen Ruck gab — es ist eben grob gesprochen, aber es ist so —, wenn er sich innerlich einen Ruck gab, dann konnte er das physische Sonnenlicht auslöschen, und er sah eigentlich in die Finsternis hinein.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 21 ] 그런데 빛을 따르지 않고 눈앞에 일종의 경계를 두고 어딘가를 꿰뚫어 볼 때 어떤 일이 일어납니까? 거기에는 거울 같은 것이 생겨납니다. 예를 들어 이렇게 바라볼 때 — 제가 육체적 눈을 그리지만 육체적 눈이 그리 중요한 것은 아닙니다 — 사방에 빛이 있습니다. 그러면 물론 육체적 사물들을 보게 됩니다. 그러나 자신의 힘으로 이 육체적 태양빛을 꺼 버릴 수 있다면, 저 뒤쪽에서 사실상 어둠 속을 들여다보는 일이 일어납니다. 그림자조차 필요 없이 어둠 속을 들여다보는 일이 일어납니다. 그런데 이 어둠 속을 들여다보는 일이 일어나면, 그것은 거울처럼 작용합니다. 그리고 야코프 뵈메가 그렇게 볼 수 있었기 때문에, 그는 사물들이 마치 어둠 속에 비치는 것을 보았고, 사물들은 그의 영혼의 눈에 자신들이 내면적으로 정신적으로 지닌 바를 되돌려 주었습니다. 그러므로 그는 자신이 거기에 집중할 때 가장 평범한 사물들, 바로 그가 말하는 특징적인 사물들인 소금, 유황, 수은 등을 통상적인 조건에서 바라볼 때처럼 본 것이 아니라, 그것들의 본질, 곧 그것들의 근저에 정신적으로 놓여 있는 바가 어둠에 비친 모습을 보았습니다.",
+      "de": "[ 21 ] Und wie geht es denn, wenn man irgendwo hindurchschaut, wo man nicht gewissermaßen dem Licht folgt, sondern wo man etwas wie eine Grenze vor sich hat? Da entsteht etwas wie ein Spiegel. Aber wenn man, sagen wir, so hinschaut — ich zeichne das physische Auge, aber es kommt nicht so sehr auf das physische Auge an —,, da ist überall das Licht. Nun ja, dann sieht man halt die physischen Dinge. Aber wenn man durch die eigene Macht dieses physische Sonnenlicht auslöschen kann, dann tritt da hinten eigentlich das Hineinschauen in die Finsternis auf. Man braucht gar nicht einmal den Schatten, es tritt das Hineinschauen in die Finsternis auf. Aber wenn dieses Hineinschauen in die Finsternis auftritt, dann wirkt das wie ein Spiegel. Und indem Jakob Böhme so schauen konnte, sah er die Dinge wie in der Finsternis sich spiegeln, und sie gaben seinem Seelenauge dasjenige zurück, was sie innerlich geistig hatten. Er sah also die gewöhnlichsten Gegenstände, wenn er sich darauf einstellte, gerade die charakteristischen Gegenstände, von denen er spricht, Salz, Schwefel, Quecksilber und so weiter, nicht so, wie man sie sieht, wenn man sie unter den gewöhnlichen Verhältnissen anschaut, sondern er sah ihre Wesenheit, das, was ihnen geistig zugrunde liegt, an der Finsternis gespiegelt.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 22 ] 그것이 그의 특별한 보는 방식이었습니다. 그는 사물들의 근저에 정신적으로 놓여 있는 바가 어둠에 비친 모습을 보았습니다. 그는 그것들을 태양 작용의 빛 속에서 보았으되, 육체적 빛 작용과 육체적 열 작용은 배제되어 있었습니다. 몽유병자들이 자신의 의지를 달 작용 안으로 들여보내어 순간적으로 지구 중력에 덜 종속됨으로써 달 작용에 더 많이 노출되는 반면 — 즉 통상적인 몽유병자들이 자신의 의지 기관으로 달 작용을 더 많이 따르는 반면 — 뵈메는 자신의 인식 기관으로 태양 작용을 따를 수 있었으므로 태양 인간(Sonnenmensch), 말하자면 달에 이끌리는 몽유병자(Mondsüchtige)와 대비되는 태양에 이끌리는 자(Sonnensüchtiger)였습니다. 그리고 아주 특징적인 위대함을 지닌 야코프 뵈메 같은 이러한 사람들 안에서 우리는 다시금 정신적인 것과의 특별한 관계를 통해 평범한 인류로부터 두드러지는 인간 개체들, 곧 태양 인간들을 보게 됩니다.",
+      "de": "[ 22 ] Das war die besondere Art seines Schauens: Er sah das, was den Dingen geistig zugrunde liegt, an der Finsternis gespiegelt. Er sah sie im Scheine der Sonnenwirkungen, wobei aber die physische Lichtwirkung und auch die physische Wärmewirkung ausgeschlossen war. Während die Somnambulen ihren Willen hineinbringen in die Mondenwirkungen und dadurch, daß sie nun für Augenblicke weniger der Erdenschwere unterworfen sind, mehr den Mondenwirkungen ausgesetzt sind, während also die gewöhnlichen Somnambulen mit ihren Willensorganen mehr den Mondenwirkungen folgen, konnte Böhme mit seinem Erkenntnisorgan den Sonnenwirkungen folgen, war also ein Sonnenmensch, gewissermaßen ein Sonnensüchtiger im Gegensatz zu den Mondsüchtigen. Und wir haben in solchen Menschen, wie es in ganz besonders charakteristischer Größe Jakob Böhme war, wiederum menschliche Individualitäten, die durch eine besondere Beziehung zum Geistigen herausragen aus der gewöhnlichen Menschheit: Sonnenmenschen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 23 ] 우리는 다시 이 태양 인간들에 대해서도 물어야 합니다. 그들은 지상 이전의 존재에서 어떠했습니까? 그렇습니다. 보십시오, 이러한 사람들의 지상 이전의 존재는 사실상 지극히 흥미롭습니다. 저는 인류 진화의 옛 시대에 사람들이 사실상 언제나 자신의 지상 이전의 존재를 되돌아보았음을 여러분께 자주 상기시켜 드렸습니다. 그들의 의식 속에는 지상 이전의 존재에 대한 일종의 기억 같은 것을 지니게 하는 무언가가 나타났습니다. 그들은 '나는 정신 세계들로부터 지상 세계로 내려왔다'는 사실을 알고 있었습니다.",
+      "de": "[ 23 ] Wiederum müssen wir bei diesen Sonnenmenschen fragen: Wie waren sie denn im vorirdischen Dasein? Ja, sehen Sie, das vorirdische Dasein solcher Menschen ist eigentlich außerordentlich interessant. Ich habe Sie oftmals daran erinnert, wie in alten Zeiten der Menschheitsentwickelung die Menschen eigentlich immer zurückschauten in ihr vorirdisches Dasein. Es trat in ihrem Bewußtsein etwas auf, wodurch sie so etwas wie eine Art Erinnerung an ihr vorirdisches Dasein hatten. Sie wußten: Ich bin von geistigen Welten in die irdische Welt herabgestiegen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 24 ] 개인적인 회상 같은 것은 아니지만, 지상 존재 이전에 정신 세계에서 직관하던 방식을 되돌아보는 그러한 일이 야코프 뵈메와 파라켈수스에게서 격세유전적으로(atavistisch) 나타났습니다. 그로 인해 이러한 사람들은 자연 사물들이 겉면에서 외적으로 드러내는 것보다 자연의 정령들(Elementargeister)과 더 많은 관계를 맺습니다. 그들은 자연 안쪽에 있는 정신 존재들을 더 많이 봅니다. 왜냐하면 예를 들어 지구에서 유황이라 부르는 것에 대해서는 지상 이전의 존재에 아무런 직관도 없지만, 제가 이렇게 표현해도 된다면, 유황의 근저에 놓여 있는 자연령에 대해서는 지상 이전의 존재에서 직관을 지니기 때문입니다.",
+      "de": "[ 24 ] So etwas, nicht wie ein persönliches Zurückschauen, aber ein Zurückschauen auf die Art, wie man in der geistigen Welt vor dem irdischen Dasein angeschaut hat, das trat atavistisch bei Jakob Böhme und bei Paracelsus hervor. Dadurch haben solche Menschen mehr Beziehung zu den Elementargeistern der Natur als zu dem, was die Naturdinge äußerlich an ihrer Oberfläche darstellen. Sie sehen mehr die geistigen Wesenheiten, die in der Natur drinnen sind. Denn von dem, was man auf der Erde zum Beispiel Schwefel nennt, davon gibt es keine Anschauung im vorirdischen Dasein, wohl aber, wenn ich mich so ausdrücken darf, von dem Elementargeist, der dem Schwefel zugrunde liegt. Von ihm hat man die Anschauung im vorirdischen Dasein.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 25 ] 노란 유황이나 다른 색깔의 유황이라는 표상은 지상 이전의 존재에는 존재하지 않습니다. 지상 이전의 존재에는 사람들이 지구에서 말하는 저 '유황'에 대한 표상조차 존재하지 않습니다. 육체적 유황에 대해서는 아무것도 존재하지 않지만, 완전히 다른 성격을 띤 정신적인 것, 곧 유황의 근저에 놓여 있는 정신적 본질들에 대해서는 지상 이전의 존재에 분명히 표상이 있습니다. 야코프 뵈메나 파라켈수스 같은 사람들은 바로 그것을 자신과 함께 가져오는 것입니다.",
+      "de": "[ 25 ] Der gelbe Schwefel oder der anders gefärbte Schwefel — diese Vorstellung ist für das vorirdische Dasein nicht vorhanden. Für das vorirdische Dasein ist nicht einmal die Vorstellung desjenigen «Schwefels» vorhanden, über den die Menschen auf der Erde reden. Es ist eben gar nichts vorhanden von dem physischen Schwefel, aber von dem ganz anders gearteten Geistigen, von den geistigen Essenzen, die dem Schwefel zugrunde liegen, ist im vorirdischen Dasein wohl eine Vorstellung. Die bringen sich solche Menschen wie Jakob Böhme und Paracelsus eben mit.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 26 ] 바로 그 덕분에 그들은 육체적 태양빛을 배제하고 육체적 어둠 속에서 — 이제 정신적 태양 작용을 본다고는 말할 수 없습니다. 빛도 색깔도 보이지 않는 것처럼 정신적 태양 작용도 보이지 않기 때문입니다 — 직관을 가지고 말하자면 이 육체적 어둠에 부딪히되 정신적 고양 속에서 부딪히며, 그러면 그것이 바로 자연 존재들과 자연력들 안에 존재하는 정신적인 것을 비추어 주는 힘을 지니게 됩니다.",
+      "de": "[ 26 ] Dadurch haben sie gerade die Kraft, das physische Sonnenlicht auszuschließen und in der physischen Finsternis — ich kann nun nicht sagen, die geistigen Sonnenwirkungen zu sehen, man sieht ja auch das Licht nicht, die Farbe nicht, und so sieht man auch die geistigen Sonnenwirkungen nicht — mit der Anschauung, möchte ich sagen, aufzustoßen auf diese physische Finsternis, aber in geistiger Erhebung, die dann gerade das Geistige spiegelt, das in den Naturwesen und Naturkräften vorhanden ist. |",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그리고 사실상 실상은 이렇습니다. 만일 때때로 그러한 자극을 주는 이런 사람들이 없다면 — 그러한 자극이 인류 안으로 들어오는 통로들은 보통 고려되지 않습니다 — 사람들은 자연에 대해 아예 별로 알지 못할 것입니다. 왜냐하면 이러한 자극은 가장 추상적인 자연 지식에도 반드시 필요하기 때문입니다. 모든 것을 오성으로 포장하는 일은 그다음에 다른 사람들이 합니다. 그러나 자연의 살아 있는 것 안을 들여다보는 이 일은 바로 이러한 태양 인간들로부터 나옵니다.",
+      "de": "[ 27 ] Und im Grunde genommen ist es ja eigentlich so: Wenn nicht zuweilen solche Menschen da wären, die solche Anregungen geben — die Kanäle, durch die solche Anregungen in die Menschheit hineinkommen, werden gewöhnlich nicht berücksichtigt —, die Menschen würden von der Natur überhaupt nicht viel wissen, denn diese Anregungen sind schon notwendig auch zu dem abstraktesten Naturwissen. Alles in den Verstand zu kleiden, das machen dann die andern. Aber dieses Hineinschauen in das Lebendige der Natur, das geht eben von solchen Sonnenmenschen aus.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 28 ] 보십시오, 19세기가 다가올수록 이러한 일들을 세상에서 표현하는 것 자체가 점점 더 어려워졌습니다. 여러분 대부분은 야코프 뵈메의 전기를 알고 계십니다. 그가 어떻게 박해받았는지 알고 계십니다. 만일 그가 19세기 마지막 3분의 1 시기에 나타났더라면, 혹은 바로 야코프 뵈메가 말했던 그 특별한 방식으로 말하는 그러한 야코프 뵈메가 19세기 마지막 3분의 1 시기에 나타났더라면, 그는 아마 정신병원에 갇혔을 것입니다. 당시 자신의 주위 환경에서 겪었던 것보다 훨씬 더 험한 꼴을 당했을 것입니다. 물론 당시에도 세상에 나서기는 이미 어려웠습니다. 그럼에도 야코프 뵈메는 어떤 의미에서 아직 그 시대의 혜택을 느낄 수 있었으며, 이 혜택은 예를 들어 오늘날 우리가 이미 학교에서 배워야 하는 것들로 그를 괴롭히지 않았다는 데 있었습니다. 당시에는 학교 교육, 국민학교 교육이 그다지 발달해 있지 않았습니다. 제가 지금 국민학교 교육에 반대하여 말하려는 것이라고는 믿지 마시기 바랍니다. 다만 한 번은 말해야 하며, 사물들은 다른 관점에서도 판단되어야 합니다. 아마 여러분 중에는 은퇴한 구두 수선공이 교사였던 그런 마을에서 살아 본 분들이 많지 않을 것입니다. 그런 마을에서는 지금 사람들이 여전히 자신의 어린 시절에 겪을 수 있었던 시대에도 아이들이 지금 배우는 것과 같은 그렇게 지혜로운 것들을 지나치게 많이 배우지 않았고, 훨씬 더 손대지 않은 채로 남아 있었습니다. 그러나 오늘날의 정상적인 학교에서 접하게 되는 것은 무언가를 계발할 뿐만 아니라 무언가를 죽이기도 합니다. 야코프 뵈메는 아직 그러한 학교 교육에 종속되지 않은 혜택을 누렸고, 그렇기 때문에 태양 인간으로서 그 안에 있던 것이 표면으로 밀고 나올 수 있었습니다.",
+      "de": "[ 28 ] Sehen Sie, es ist immer schwieriger geworden, je mehr das 19. Jahrhundert heraufrückte, solche Dinge überhaupt in der Welt zum Ausdruck zu bringen. Die meisten von Ihnen kennen ja die Biographie von Jakob Böhme. Sie wissen, wie er verfolgt worden ist. Wäre er im letzten Drittel des 19. Jahrhunderts aufgetreten, oder wäre ein solcher Jakob Böhme, gerade mit der besonderen Art, wie Jakob Böhme gesprochen hat, im letzten Drittel des 19. Jahrhunderts aufgetreten, er wäre wahrscheinlich ins Irrenhaus gesperrt worden. Es wäre ihm noch viel schlechter gegangen, als es ihm in seiner Umgebung dazumal ging, aber es war auch schon damals schwer aufzutreten. Denn immerhin hatte Jakob Böhme ja in einem gewissen Sinne noch die Wohltat dieser Zeit empfinden können, und diese Wohltat bestand zum Beispiel darinnen, daß man ihn nicht malträtiert hat mit dem, was wir heute schon in den Schulen lernen müssen. Es war ja die Schulbildung, die Volksschulbildung nicht so vorgeschritten. Bitte, glauben Sie nicht, daß ich jetzt gegen die Volksschulbildung etwas sprechen will, aber es muß schon einmal gesagt werden, die Dinge müssen schon auch von einem andern Gesichtspunkte aus beurteilt werden. Vielleicht haben nicht viele von Ihnen in solchen Orten gelebt, wo irgendein pensionierter Schuhmacher eben Lehrer war. In solchen Orten haben die Kinder auch in der Zeit, die die gegenwärtigen Menschen noch in ihrer Jugend durchleben konnten, nicht allzuviel solch Weisheitsvolles gelernt, was sie jetzt lernen; sie blieben noch viel unberührter. Aber das, wovon man berührt wird in der heutigen normalen Schule, das bildet nicht nur etwas aus, sondern ertötet auch etwas. Jakob Böhme hatte eben die Wohltat, einer solchen Schulbildung noch nicht unterworfen worden zu sein, und daher konnte das, was in ihm als Sonnenmensch war, sich herausdrängen an die Oberfläche.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 29 ] 그렇습니다. 그것은 이미 인간 안에 있습니다. 그러나 때로는 완전히 다른 방식으로 나와야 합니다. 저는 19세기 마지막 3분의 1 시기의 여러 음악 작품들을 예로 들 수 있는데, 그 작품들 속에서 사람들이 19세기 말의 학교 교육을 거쳤기 때문에 물론 야코프 뵈메처럼 말할 수는 없었지만, 여러 음악 작품들 속에서 그것이 결국 터져 나오는 모습을 보여 드릴 수 있습니다. 거기에도 야코프 뵈메의 저술에서와 같은 근본 어조와 근본 분위기가 있습니다. 어딘가에서, 특히 음악 속에서 그것이 돌파해 나오지만, 특별히 유명해진 작품들 속에서는 아닙니다. 제가 이런 말씀을 드릴 때 바그너의 작품이나 물론 《헨젤과 그레텔》에 대해 말해야 한다고 생각하지 마십시오. 저는 완전히 다른 작품들을 들어야 할 것입니다. 그러나 그런 것이 돌파해 나오는 음악적 성취들이 있습니다. 어쨌든 말씀드렸듯이, 그렇게 전환되는 바로 이러한 충동들이 지상 삶에 어떤 의미를 지닙니다.",
+      "de": "[ 29 ] Ja, da ist es schon in dem Menschen; aber manchmal muß es dann auf eine ganz andere Weise heraus. Ich könnte Ihnen manche Kompositionen aus dem letzten Drittel des 19. Jahrhunderts anführen, in denen ich Ihnen zeigen könnte, wie die Menschen, weil sie durch die Schulbildung vom Ende des 19. Jahrhunderts durchgegangen sind, natürlich nicht so reden konnten wie Jakob Böhme — aber in manchen musikalischen Kompositionen kommt es dann doch heraus. Da ist auch so ein Grundton und eine Grundstimmung wie in den Schriften von Jakob Böhme. Irgendwo bricht es durch, besonders in der Musik, aber nicht in dem, was besonders an die Höhe gekommen ist. Glauben Sie nicht, daß ich Ihnen von einer Wagnerschen Komposition reden müßte, auch nicht von «Hänsel und Gretel» natürlich, wenn ich Ihnen diese Dinge sage. Ich müßte ganz andere Kompositionen nennen. Aber es gibt solche musikalische Leistungen, wo so etwas durchbricht. Nun, wie gesagt, gerade solche Impulse, die sich dann umsetzen, die haben für das irdische Leben eine gewisse Bedeutung.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이제 우리는 스베덴보리에게서 아주 특징적으로 드러난 세 번째 유형을 고찰할 수 있습니다. 외면적인 면만 보면 스베덴보리는 아주 특이해 보입니다. 스베덴보리는 이미 지상 삶의 40대에 이르기까지 당대에 인정받는 위대한 학자였으며, 당대의 학문을 인간이 포괄할 수 있는 최대한으로 당대의 전체 학문을 포괄했습니다. 그에게는 출간된 저서들도 있습니다. 그러나 당대의 학문으로부터 완전히 쓰였으되 — 원고로 남았습니다 — 너무나 강하게 당대의 학문으로부터 쓰인 엄청나게 많은 원고들이 있어서, 얼마 전 스웨덴의 가장 위대한 학자들로 구성된 스웨덴 학회가 결성되어 스베덴보리가 40대까지 정상적인 학문의 의미에서 쓴 이 저작들을 출간하기로 했습니다.",
+      "de": "[ 30 ] Nun können wir den dritten Typus betrachten, der in so charakteristischer Weise in Swedenborg hervorgetreten ist. Swedenborg sieht sich ja ganz eigentümlich an, wenn man so die Äußerlichkeiten betrachtet. Swedenborg war schon bis in die Vierzigerjahre seines Erdenlebens aufgestiegen; da war er ein anerkannter großer Gelehrter seiner Zeit, hat die gesamte Wissenschaft seiner Zeit umfaßt, so wie man nur irgendwie diese Wissenschaft seiner Zeit umfassen konnte. Es gibt Werke von ihm, die veröffentlicht worden sind. Aber es gibt ungeheuer viel Manuskripte, die ganz aus der damaligen Wissenschaft heraus geschrieben worden sind, die so stark aus der damaligen Wissenschaft heraus geschrieben worden sind — sie sind dann Manuskripte geblieben —, daß sich ja jetzt vor einiger Zeit eine schwedische Gesellschaft der größten schwedischen Gelehrten gefunden hat, die diese Werke von Swedenborg herausgeben wird, welche er so bis in die Vierzigerjahre hinein im Sinne der normalen Wissenschaft geschrieben hat.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 31 ] 그런데 그다음에 스베덴보리에게서 사람들이 '거기서 그가 미쳤다, 그저 미쳐 버렸다!'라고 말하는 일이 시작됩니다. 사람들은 그의 저작들을 당대 가장 위대한 인물 중 한 사람의 저작으로 출간하면서, 그것을 출간하는 데에는 한 사람으로는 부족하고 44세 무렵까지의 스베덴보리를 세상에 공개하기 위해서는 오늘날 전체 학술원이 필요하다고 선언합니다. 그 이후의 것에는 신경 쓰지 않습니다! 그러나 스베덴보리가 일정한 나이까지 당대에도 이미 지성주의적이었던 당대의 전체 학자 교육 속에서 살다가, 그다음에 마치 어떤 정신적 직관이 그에게 들이닥치듯 찾아왔다는 사실은 매우 중대한 의미가 있습니다.",
+      "de": "[ 31 ] Aber dann fängt so etwas an bei Swedenborg, wo die Leute sagen: Da ist er verrückt geworden. Er ist halt verrückt geworden! — Man gibt seine Werke heraus als die eines der größten Männer seiner Zeit und erklärt, dazu taugt nicht einer, um das herauszugeben, sondern heute sind ganze Akademien notwendig, um den Swedenborg bis zu seinem vierundvierzigsten Jahre oder so etwas der Welt zugänglich zu machen. Um das Nachherige kümmert man sich nicht! Aber es ist schon von Bedeutung, daß Swedenborg in der ganzen, ja auch dazumal schon intellektualistischen Gelehrtenbildung seiner Zeit gelebt hat bis in ein gewisses Alter und daß ihm dann wie hereingebrochen ist eine gewisse geistige Anschauung.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 32 ] 바로 스베덴보리에게서 특유하게 나타난 이러한 정신적 직관에는 아주 특별한 특징이 있습니다. 그것은 이렇습니다. 여러분이 인간과 인간이 뇌로서 지닌 것을 표상해 보면, 평범한 인간의 경우 에테르체가 어떤 방식으로 뇌를 채우고 있습니다. 제가 여기 붉은색으로 표시한 것이 육체적 뇌일 것입니다. 에테르체는 육체적 뇌를 채우고 그 바깥으로 조금 더 뻗어 나옵니다.",
+      "de": "[ 32 ] Eine solche geistige Anschauung, wie sie gerade spezifisch bei Swedenborg auftrat, die hat ganz besondere Kennzeichen. Die ist so: Wenn Sie sich den Menschen vorstellen und das, was der Mensch als Gehirn hat, so füllt ja in einer gewissen Weise für den normalen Menschen der Ätherleib das Gehirn aus. Das, was ich hier rot angedeutet habe, wäre physisches Gehirn. Der Ätherleib füllt das physische Gehirn aus und ragt noch etwas darüber hinaus.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 33 ] 자, 스베덴보리는 40대에 이르기까지 자신의 에테르체를 그렇게 정상적으로 올바르게, 제가 속물적인 방식이라고도 말할 수 있는 방식으로 발달시켰고, 자신의 뇌와 머리 체질을 그렇게 정상적으로 발달시켰습니다. 그러다 어떤 힘이 그를 사로잡아 이 에테르체를 조금 수축시켰습니다. 물론 피부 뒤로 들어가게 한 것은 아니지만, 조금 수축시켜 자기 안으로 응축시킴으로써 에테르체가 더 치밀해지고 그로 인해 뇌로부터 더 독립적이 되면서도, 모든 영리함은 그대로 유지하게 되었습니다. 왜냐하면 그가 그 뒤에 어리석어졌다는 말은 사실이 아니며, 그는 예전과 똑같이 영리했기 때문입니다.",
+      "de": "[ 33 ] Nun, seinen Ätherleib so normal in richtiger, ich könnte auch sagen, spießiger Weise ausgebildet, sein Gehirn, seine Kopfkonstitution so normal ausgebildet hatte Swedenborg bis in die Vierzigerjahre hinein. Dann überkam ihn eine Kraft, die diesen Ätherleib etwas zusammenzog, natürlich nicht hinter die Haut, aber etwas zusammenzog, in sich zusammenzog, so daß er dichter wurde, dadurch auch unabhängiger wurde vom Gehirn, aber doch all die Gescheitheit behielt. Denn es ist nicht wahr, daß er dann törichter geworden ist, er war ebenso gescheit wie vorher.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 34 ] 몽유병자로 돌아다닐 때는 자신의 아스트랄체가 달의 힘에 매우 강하게 종속되어 있습니다. 그때 의지 기관들이 종종 달의 힘에 맞추어집니다. 야코프 뵈메와 같을 때는 인식 능력이 태양의 힘을 따르며 육체적 태양 작용을 물리칩니다. 스베덴보리와 같이 되어 에테르체의 그러한 수축이 일어날 때, 그것을 일으키는 힘은 토성의 힘(Saturnkraft)입니다. 제가 얼마 전 우주적으로 여러분께 묘사한 바 있는 저 토성의 힘 안에는 사실상 우리 태양계 전체의 일종의 내면성 같은 것이 들어 있으며, 토성은 우리 태양계의 기억의 힘들을 담고 있다고도 말할 수 있습니다. 스베덴보리에게로 넘어온 것은 바로 이 토성의 힘, 곧 전체 태양계의 이 내면성이었습니다. 그 덕분에 그는 자신이 묘사한 바로 그러한 환상들 속에서 사물들을 볼 수 있게 되었습니다. 그는 천사들, 대천사들, 천사들과 대천사들 사이의 사건들을 자신이 묘사한 그대로 보았습니다. 그러나 그것은 실제로 무엇이었습니까? 자신의 머리의 에테르체가 이처럼 수축됨으로써 그는 무엇 안으로 들어간 것입니까? 그는 위계들 안에서 일어나는 실제 사건들을 보는 데까지는 이르지 못했습니다. 그가 본 바를 여러분은 이렇게 표상하셔야 합니다. 여기 지구가 있다면, 우리는 지구의 에테르 영역을 그립니다. 이것은 이제 어제 제가 여러분께 거기서 오리온 성운 등을 만나게 되며 거기에는 자연법칙성이 아니라 꿈속에 있는 것과 같은 법칙성이 있다고 말씀드린 저 광활한 우주 공간으로 뻗어 나갑니다. 공간이 끝나는 곳에 이르러서야 우리는 비로소 위계들 안의 사건들을 만나게 될 것입니다. 스베덴보리는 자신의 보는 능력으로 거기 안을 들여다본 것이 아니라, 에테르 영역 바깥에서 실제로 일어나는 그 모든 사건들이 단순히 에테르에 비치는 데 그치지 않고 에테르 안에 말하자면 실재적 이미지 과정(reale Bildvorgänge)을 불러일으키는 것을 보았습니다. 그리하여 저 위 위계들 안에서 완전히 다르게 묘사해야 할 어떤 일이 일어나는데, 그것이 지구의 에테르 영역 안으로 작용해 들어와 거기 지구 에테르 안에서 에테르 형상들이 활동하게 됩니다. 우리 주위에서 형상들이 활동하는데, 그것들은 실제 천사들이 아니라 에테르로부터 형성된 에테르 형상들이며, 이제는 자신들의 행위 또한 인간에게 이해될 수 있는 방식으로 전환하여 나타냅니다.",
+      "de": "[ 34 ] Wenn man als Somnambule herumgeht, dann hat man seinen Astralleib so, daß er der Mondenkraft sehr stark unterliegt. Die Willensorgane stellen sich dann oftmals auf die Mondenkraft ein. Wenn man so ist, wie Jakob Böhme, dann richtet sich das Erkenntnisvermögen nach den Sonnenkräften, schlägt zurück die physischen Sonnenwirkungen. Wenn man so wird wie Swedenborg, wenn da so ein Zusammenziehen des Ätherleibes stattfindet, da ist die Kraft, die das bewirkt, die Saturnkraft, jene Kraft des Saturns — kosmisch habe ich es Ihnen vor kurzem einmal geschildert —, in der eigentlich etwas liegt wie eine Art Innerlichkeit unseres ganzen Planetensystems, wie man auch sagen kann, der Saturn enthält die Kräfte des Gedächtnisses unseres Planetensystems. Das, was auf Swedenborg übergegangen war, das war eben diese Saturnkraft, diese Innerlichkeit des ganzen Planetensystems. Dadurch kam er in die Lage, die Dinge in solchen Visionen zu schauen, wie er sie eben beschrieb. Er sah Engel, Erzengel, Vorgänge zwischen Engeln, Erzengeln, wie er sie eben beschreibt. Aber was war das eigentlich? In was kam er da hinein durch dieses Zusammenziehen des Ätherleibes seines Hauptes? Er kam nicht dahin, etwa die wirklichen Vorgänge in den Hierarchien zu schauen. Sie müssen sich das, was er schaute, so vorstellen: Wenn hier die Erde ist, dann zeichnen wir die Äthersphäre der Erde. Die geht nun hinaus in die kosmischen Weiten, von denen ich Ihnen gestern gesagt habe, daß wir da den Orionnebel und so weiter antreffen würden, daß da eine Gesetzmäßigkeit ist, nicht eine Naturgesetzmäßigkeit, sondern eine Gesetzmäßigkeit, wie sie im Traume eben da ist. Da, wo der Raum aufhören würde, würden wir erst auf die Vorgänge in den Hierarchien treffen. Da hinein sah nun Swedenborg nicht mit seinem Schauvermögen, aber all die Vorgänge, die da wirklich außerhalb der Äthersphäre vor sich gehen, die spiegeln sich nicht bloß im Äther, sondern die rufen, ich möchte sagen, reale Bildvorgänge im Äther hervor. So daß da oben in den Hierarchien irgend etwas vorgeht, was man ganz anders beschreiben müßte, was aber hereinwirkt in die Äthersphäre der Erde, so daß da die Äthergestalten agieren im Erdenäther. Gestalten agieren um uns herum, das sind nicht die wirklichen Engel, das sind die Äthergestalten, die aus dem Äther heraus gebildeten Gestalten, die nun aber auch ihre Taten so umsetzen, daß sie dem Menschen verständlich sind.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 35 ] 지구 에테르 속에 나타난 높은 위계들의 이러한 — 단순한 반사라고 부를 수는 없고 어쩌면 실재적 반사(Realspiegelungen)라고 부를 수 있는 — 실재적 반사들을 스베덴보리가 본 것입니다. 따라서 그는 천사들이 행한 바를 본 것이 아니라, 저 위에 천사들의 행위가 있을 때 그것을 그 자체로 보지 않고 저 아래 지구 에테르, 곧 인간의 영역에서 일어나는 바를 볼 때 볼 수 있는 것을 보았습니다. 저 위에서 천사들이 행하는 것은 지상 인간에게 직접 작용할 수 없습니다. 바로 이 실재적 반사들이 인간들 사이에서 작용하는 것입니다. 에테르 속의 반사들이 인간들 사이에서 작용하며 우리 사이를 거닙니다. 스베덴보리는 그것들을 보았고 그것들에 주의를 기울이게 되었습니다.",
+      "de": "[ 35 ] Diese — Spiegelungen kann man es nicht nennen, aber vielleicht Realspiegelungen —, diese Realspiegelungen der höheren Hierarchien im Erdenäther sah Swedenborg. Er sah also nicht, was Engel taten, aber er sah, was man dann sehen kann, wenn man da oben die Engeltaten hat, diese nicht als solche sieht, sondern das, was da unten im Erdenäther in der Sphäre der Menschen vor sich geht. Das, was da oben die Engel tun, das kann ja unmittelbar nicht auf die Erdenmenschen wirken; gerade diese Realspiegelungen, die wirken dann unter den Menschen. Die Spiegelungen im Äther, die wirken unter den Menschen, die gehen unter uns herum. Die sah Swedenborg, auf die wurde er aufmerksam.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 36 ] 그러므로 우리가 몽유병자라 부르는 사람들이 무엇보다도 우리로 하여금 그들의 지상 이전의 존재를 바라보게 만들고, 야코프 뵈메나 파라켈수스 같은 사람들에서는 그들의 현재 지상 존재를 바라보게 만든다면, 스베덴보리 같은 사람들에서는 지상 이후의 존재를 바라보아야 할 충분한 이유가 있습니다. 지상 존재는 사실상 우리가 지상 이후의 존재를 바라볼 때 비로소 의미를 얻습니다. 왜냐하면 바로 이러한 사람들이 죽음 이후에도 죽음의 문을 통과한 다른 이들에게 가르침을 주며 작용할 수 있고, 지상 세계에서 이미 고차 세계에 대해 무언가를 알아 두지 않으면 고차 세계에서 이해할 수 없는 채로 남을 수밖에 없는 많은 것들을 그들에게 말해 줄 수 있기 때문입니다.",
+      "de": "[ 36 ] Wenn also diejenigen Leute, die wir mondsüchtig nennen, uns vor allen Dingen veranlassen, hinzuschauen auf ihr vorirdisches Dasein, wenn wir bei Menschen, wie bei Jakob Böhme oder Paracelsus, hinschauen auf ihr gegenwärtiges Erdendasein, dann haben wir alle Veranlassung, bei solchen Menschen wie Swedenborg hinzuschauen auf das nachirdische Dasein. Das irdische Dasein gewinnt eigentlich erst einen Sinn, wenn wir auf das nachirdische Dasein hinblicken. Denn diese Menschen sind es vorzugsweise, welche dann noch nach dem Tode in der Lage sind, auf andere, die durch die Pforte des Todes gegangen sind, belehrend einzuwirken, ihnen vieles von dem zu sagen, was unverständlich bleiben muß in den höheren Welten, wenn man nicht etwas von den höheren Welten in der irdischen Welt schon kennengelernt hat.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 37 ] 그리하여 이렇게 말할 수 있습니다. 스베덴보리 같은 유형의 인간 인물들이 여기 지구에서 높은 위계들 안의 사건들의 실재적 그림자, 실재적 반사상 안으로 인도되는 것은, 그들이 바로 지상 이후의 존재에서 그것을 필요로 할 것이므로 잘 준비되어 저 위로 올라가도록 하기 위한 일반적 정신 세계 계획 속에 놓여 있습니다. 몽유병자들의 경우 바로 몽유병자임으로써 그들의 지상 존재가 정신 세계에 대한 일종의 교정 시설 같은 성격을 띠는 반면, 스베덴보리 같은 인물들의 삶은 그들이 죽음 이후에 수행해야 할 과업을 위한 준비적 성격을 띱니다. 이처럼 우리는 이렇게 말할 수 있습니다. 인간들은 각자의 개체성에서 서로 다르며, 바로 다른 이들과 매우 다른 사람들을 통해서, 우리가 인간의 지구 환경과의 관계만을 살펴볼 것이 아니라 인간이 자신의 삶의 매 순간 정신 세계들과도 관계를 맺고 있으며 여기 지상 존재에서도 정신 세계들과 관계를 맺고 있음을 알 때에만 비로소 인간을 이해할 수 있다는 사실이 드러납니다. 여기 지상 존재에서 뵈메나 다른 이들에게서 그토록 뚜렷하게 드러나는 모든 일은 지상 이전의 존재와, 혹은 지상 존재 안에도 살아 있는 정신과, 혹은 지상 이후의 존재와 관계를 맺고 있습니다. 다만 몽유병자 유형, 야코프 뵈메 유형, 스베덴보리 유형이라는 이 특별한 유형들에서 우리는 모든 인간에게 조금씩 존재하는 바, 곧 지상 존재가 지상 이전의 존재나 동시적인 지상 정신 존재나 지상 이후의 정신 존재를 향해 정향되어 있음을 강하게 알아차릴 뿐입니다. 특히 제가 지난번 여러분께 묘사한 방식으로 우주에서 행동하는 저 존재들, 곧 달 존재들, 태양 존재들, 토성 존재들은 자신들의 과업을 수행하기 위해 특별한 사람들 안에서 작동하는 힘들을 필요로 합니다.",
+      "de": "[ 37 ] Und man möchte sagen: Es liegt so im allgemeinen geistigen Weltenplan, daß menschliche Persönlichkeiten von der Art des Swedenborg hier auf der Erde eingeführt werden in die Realschatten, Realspiegelbilder der Vorgänge in den höheren Hierarchien, damit sie dann gut vorbereitet dort hinaufkommen, weil sie es brauchen werden gerade im nachirdischen Dasein. Während bei den Soemnambulen ihr Erdendasein, indem sie eben Somnambulen sind, etwas von dem Charakter einer Besserungsanstalt hat gegenüber den geistigen Welten, hat das Leben solcher Persönlichkeiten, wie Swedenborg, etwas Vorbereitendes für die Leistungen, die sie nach dem Tode zu vollbringen haben. Und so können wir schon sagen: Die Menschen sind verschieden in ihren Individualitäten, und gerade an denjenigen, die sehr verschieden sind von den anderen, kann sich darstellen, wie der Mensch überhaupt nur begriffen werden kann, wenn wir nicht nur seine Beziehung zu der Erdenumgebung ins Auge fassen, sondern wenn wir wissen, daß er ja in jedem Augenblicke seines Lebens auch eine Beziehung zu den geistigen Welten hat, auch hier im irdischen Dasein eine Beziehung zu den geistigen Welten hat. Alles, was hier im irdischen Dasein nun auch bei den Menschen geschieht, bei denen ‘es dann in so eklatanter Weise hervortritt wie bei Böhme und den anderen, hat eine Beziehung zum vorirdischen Dasein, zum Geiste, der auch im irdischen Dasein lebt, oder zum nachirdischen Dasein. Nur an diesen besonderen Typen, Somnambulen-Typen, dem JakobBöhme-Typus, Swedenborg-Typus, merken wir dasjenige stark, was bei jedem Menschen ein wenig vorhanden ist: ein Hingeordnetsein, ein Ortentiertsein des irdischen Daseins nach dem vorirdischen Dasein oder nach dem gleichzeitigen irdischen geistigen Dasein oder nach dem nachirdischen geistigen Dasein. Insonderheit brauchen ja diejenigen Wesenheiten, die, ich möchte sagen, so sich im Kosmos verhalten, wie ich es Ihnen damals dargestellt habe, also die Mondenwesen, Sonnenwesen, Saturnwesen, sie brauchen zur Verrichtung ihrer Aufgaben die Kräfte, die in besonderen Menschen spielen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 38 ] 그리고 여기서 우리에게는 — 이 고찰의 끝에서 잠시만 언급하겠습니다 — 하나의 관점이 열릴 수 있습니다. 이 관점 속에서 열리는 바에 대해서는 제가 여기서 다음 강연을 할 때 말씀드리겠습니다. 여기서 우리에게 아주 특정한 하나의 관점이 열릴 수 있습니다. 우리는 인간의 내면, 심지어 육체적인 인간 내면, 인간의 피부 안쪽에 놓여 있는 통상적인 육체적 인간 내면조차도 우리가 보통 우주(Kosmos)라 부르는 것에서 사실상 떨어져 나온다는 점을 진정으로 고려해야 합니다.",
+      "de": "[ 38 ] Und da kann uns aufgehen — das sei nur am Schlusse dieser Betrachtungen erwähnt — eine Perspektive. Was in dieser Perspektive sich eröffnet, davon will ich dann sprechen, wenn ich den nächsten Vortrag hier halte. Da kann uns aber eine ganz bestimmte Perspektive aufgehen. Wir müssen wirklich in Betracht ziehen, daß das menschliche Innere, sogar das physische menschliche Innere, das gewöhnliche physische menschliche Innere, das innerhalb der menschlichen Haut liegt, eigentlich herausfällt aus dem, was wir gewöhnlich den Kosmos nennen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 39 ] 거칠게 표현하자면 우리는 대략 다음과 같이 말할 수 있습니다. 여기 지구가 있다면, 그 위에서 광물적·식물적·동물적·육체적-인간적 작용 등이 일어나며, 감각으로 관찰하고 오성으로 조합할 수 있는 일이 일어납니다. 거기 이 지구 위에 사람들이 있습니다. 그러나 사람들의 내면에도 하나의 세계가 있는데, 그것은 바깥과 같은 세계가 아닙니다. 저는 그것을 이렇게 그려 볼 수 있을 것입니다. 도식적으로 많은 사람들을 그리고 늘 사람들의 내면을 그립니다. 거기 사람들의 내면에서 일어나는 것을 붉은색이라 하고, 그 주위의 흰색을 감각으로 볼 수 있는 자연 작용 등이라고 합시다. 이제 하나의 추상을 해 볼 수 있습니다. 생각해 보십시오. 제가 지금 거기 있는 모든 자연 작용을 지워 버리고 붉은색만 남겨 두고 모든 것을 지워 버려 오직 사람들의 내면만 남고 다른 모든 것은 사라지게 한다고 합시다. 즉 제가 여기 지구에서 먼저 모든 광물을 치워 버리고, 모든 식물을 치워 버리고, 모든 동물을 치워 버리고, 그 밖에 자연 작용으로 존재하는 모든 것을 치워 버린다고 생각해 보십시오 — 세 자연계를 치워 버리면 이미 모든 것이 사라집니다 — 그리고 피부까지 치워 버려 육체적 피부를 없앨 뿐만 아니라 여러분 안에 있는 육체적 물질도 모두 없애 버린다고 합시다. 제가 그 모든 것을 치워 버리면, 이 지구 전체에서 무언가가 남게 됩니다. 그것은 신적인 작용들입니다. 거기에는 여전히 위계들, 곧 천사(Angeloi), 대천사(Archangeloi) 등이 들어 있을 것입니다. 우리는 비로소 실제로 지구를 치워 버리고 하늘을 보존한 셈이 됩니다.",
+      "de": "[ 39 ] Wir können ja, grob bezeichnet, etwa folgendes sagen: Wenn wir hier die Erde haben, so geschehen darauf die mineralischen, die pflanzlichen, die tierischen, die physisch-menschlichen Wirkungen und so weiter, und darauf geschieht also das, was man mit Sinnen beobachten, mit dem Verstande kombinieren kann. Da sind dann die Menschen auf dieser Erde darauf. Aber im Innern der Menschen ist auch eine Welt, das ist nicht dieselbe Welt wie außen. Ich könnte das dann so machen, ich könnte schematisch viele Menschen zeichnen und immer das Innere der Menschen. Das, was da im Innern der Menschen vorgeht, das sei das Rote, und das Weiße darum herum seien dann die Naturwirkungen, die mit den Sinnen gesehen werden können und so weiter. Jetzt kann man ja eine Abstraktion machen. Denken Sie,.ich lösche jetzt alles aus, was an Naturwirkungen da ist, ich lasse nur das Rote stehen, ich lösche alles aus, so daß nur das Innere der Menschen bleibt, daß alles andere weg ist. Also denken Sie sich, ich würde hier auf der Erde zunächst alle Mineralien wegschaffen, alle Pflanzen wegschaffen und alle Tiere wegschaffen, alles, was sonst noch an Naturwirkungen da wäre — aber wenn man die drei Naturreiche wegschafft, so ist ja schon alles weg —, und dann noch die Häute, so daß Sie dann die physische Haut weghaben, aber nicht nur die Häute, sondern auch alles das, was Sie an physischer Materie in sich haben. Ich würde das alles wegnehmen, dann bliebe etwas zurück von der ganzen Erdenkugel: Das sind göttliche Wirkungen. Da würden wir noch immer die Hierarchien drinnen haben, Angeloi, Archangeloi und so weiter. Wir hätten eigentlich erst dann in Wirklichkeit die Erde weggenommen und den Himmel bewahrt.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 40 ] 그리고 여러분이 이 느낌을 따라가면, 인간의 내면을 본래적·정신적·초감각적 세계에 대해 올바르게 자리매김하고, 하늘이라 부를 수 있는 것이 어디에 있는지를 포괄적으로 표상하게 됩니다. 하늘은 사실상 인간 안에, 곧 제가 묘사한 모든 것이 사라졌을 때 거기 남는 것 안에 있습니다.",
+      "de": "[ 40 ] Und wenn Sie diese Empfindung verfolgen, dann kommen Sie darauf, das menschliche Innere in richtiger Weise einzustellen zu der eigentlich geistig übersinnlichen Welt und sich in umfassender Art vorzustellen, wo das ist, was man den Himmel nennen könnte. Er ist eigentlich in dem Menschen, in dem, was da übrigbleibt, wenn all das weg ist, was ich beschrieben habe.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 41 ] 오늘 제가 묘사한 것처럼 몽유병자, 야코프 뵈메, 스베덴보리를 묘사할 때, 우리는 사실상 누구에 대해 말하고 있는 것입니까? 그때 우리는 지구 위에 서 있는 것이 아니라 우주 안에 서 있는 것입니다. 우리 시대에 필요한 것은, 지난 수세기 동안 해 왔듯이 인간을 마치 바깥에 있는 자연법칙들과 자연 작용들의 연관성인 것처럼 계속 떠들어 대는 것이 아니라, 방금 제가 치워 버린다고 말한 그 모든 것을 치워 버리고 — 그 끔찍한 이미지를 다시 반복하고 싶지는 않습니다 — 오직 인간의 내면만 남겨 두었을 때 거기에 있을 바에 오늘날 주의를 기울이는 것입니다. 그러면 우리는 일반적이고 모호하며 추상적-범신론적인 의미에서의 정신 세계가 아니라, 초감각적 존재들의 구체적인 정신 세계에 도달하게 될 것입니다. 그들은 인간 안에 자신들의 거처를 두고 있습니다. 그리고 인간의 신체가 바로 신들의 거처라는 사실을 인류는 점차 다시 의식해야만 합니다.",
+      "de": "[ 41 ] Wenn man so, wie ich heute beschrieben habe, Somnambule, Jakob Böhme, Swedenborg beschreibt, von wem redet man eigentlich? Dann steht man eben nicht auf der Erde, sondern steht im Kosmos drinnen. Das ist unserer Zeit notwendig, daß man nicht weiter, wie es die letzten Jahrhunderte getan haben, von dem Menschen nur so herumredet, als ob er ein Zusammenhang wäre der Naturgesetze und Naturwirkungen, die draußen sind, sondern man muß heute auf dasjenige aufmerksam werden, was dann da wäre, wenn man all das wegnehmen würde — ich will das gräßliche Bild nicht noch einmal wiederholen —, wenn man all das wegnehmen würde, wovon ich eben gesagt habe, daß man es wegnimmt, und nur das Innere des Menschen übriglassen würde, dann würde man eben nicht nur im allgemeinen, im verschwommenen, abstrakt-pantheistischen Sinn auf die geistige Welt kommen, sondern man würde auf die konkrete geistige Welt der übersinnlichen Wesenheiten kommen. Die haben in den Menschen ihre Wohnungen. Und dessen muß sich die Menschheit allmählich wieder bewußt werden, daß der menschliche Körper eben durchaus Wohnung der Götter ist.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 42 ] 그것이 우리 시대 의식 속에 수용될 때 비로소, 문화가 아래로 내려가는 대신 위로 올라갈 수 있게 하는 올바른 요소가 이 시대 의식 안에 들어 있게 됩니다. 이것은 아주 다양한 관점에서 표현될 수 있는 진리입니다. 오늘 저는 어제 꿈에 대해 말씀드린 것과 오늘 이른바 비정상적 영혼 상태들에 대해 말씀드린 것에 이어서 이 진리를 여러분께 제시하고자 했습니다.",
+      "de": "[ 42 ] Erst dann, wenn das aufgenommen wird in unser Zeitbewußstsein, ist das richtige Ingredienz in diesem Zeitbewußtsein drinnen, wodurch die Kultur, statt hinunterzugehen, hinaufgehen kann. Das ist eine Wahrheit, die man eben von den verschiedensten Gesichtspunkten ausdrücken kann. Heute habe ich sie Ihnen als Anknüpfung an das darstellen wollen, was ich gestern über den Traum und heute über diese sogenannten abnormen Seelenzustände gesagt habe.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "image",
+      "src": "data/volumes/GA225/images/225-T11.webp",
+      "alt": "225-T11.webp"
+    },
+    {
+      "id": "b044",
+      "type": "image",
+      "src": "data/volumes/GA225/images/225-T12.webp",
+      "alt": "225-T12.webp"
+    }
+  ]
+}

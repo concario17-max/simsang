@@ -1,0 +1,795 @@
+{
+  "ga": "GA265",
+  "section_id": "lecture_22",
+  "group": "lecture",
+  "date": "21--",
+  "location": "",
+  "title": {
+    "ko": "제22강. 롯지 폐회 의식 텍스트",
+    "de": "Ritualtext für die Logenschließung",
+    "en": "Ritualtext für die Logenschließung"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "롯지 폐회 의식 텍스트",
+      "de": "Ritualtext für die Logenschließung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "롯지는 세 번에 걸쳐 폐회됩니다.",
+      "de": "Die Loge wird dreifach geschlossen:",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "스승: 망치 타격(세 번): 지혜가 우리의 건축을 인도하게 하소서. (불을 끔)",
+      "de": "Meister: Hammerschlag (dreimal): Weisheit leite unsern Bau (Licht löschend)",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "제2감독관(남쪽): 망치 타격(세 번): 아름다움이 그것을 꾸미게 하소서. (불을 끔)",
+      "de": "2. Aufseher (Süden): Hammerschlag (dreimal): Schönheit ziere ihn (Licht löschend)",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "제1감독관(서쪽): 망치 타격(세 번): 힘이 그것을 완성하게 하소서. (불을 끔)",
+      "de": "1. Aufseher (Westen): Hammerschlag (dreimal): Stärke führe ihn aus (Licht löschend)",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "스승: 제2감독관 형제(자매)여, 롯지에서 그대의 상시 자리는 어디입니까?",
+      "de": "Meister: Bruder (Schwester) 2. Aufseher, dein ständiger Platz in der Loge?",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "대답: 남쪽입니다.",
+      "de": "Antwort: Im Süden.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "스승: 왜 그곳에 배치되어 있습니까?",
+      "de": "Meister: Warum bist du dort untergebracht?",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "대답: 정오의 태양이 되어, 성전이 세워지도록 자매와 형제들을 작업으로 부르기 위함입니다.",
+      "de": "Antwort: Um die Sonne im Meridian zu sein und die Schwestern und Brüder zur Arbeit zu rufen, auf daß der Tempel gebaut werde.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "스승: 제1감독관 형제(자매)여, 롯지에서 그대의 상시 자리는 어디입니까?",
+      "de": "Meister: Bruder (Schwester) 1. Aufseher, dein ständiger Platz in der Loge?",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "대답: 서쪽입니다.",
+      "de": "Antwort: Im Westen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "스승: 왜 그곳에 배치되어 있습니까?",
+      "de": "Meister: Warum bist du dort untergebracht?",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "대답: 지는 태양이 되어, 자매와 형제들이 롯지에서 외적 작업을 위한 힘과 강건함을 얻고 작업을 마친 뒤 세속의 삶으로 다시 돌려보내기 위함입니다.",
+      "de": "Antwort: Um die Sonne im Untergang zu sein und die Schwestern und Brüder nach getaner Arbeit dem profanen Leben wieder zu geben, nachdem sie in der Loge Kraft und Stärke für die äußere Arbeit erhalten haben.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "스승: 롯지에서 스승의 자리는 어디입니까?",
+      "de": "Meister: Wo ist des Meisters Platz in der Loge?",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "집전자: 동쪽입니다.",
+      "de": "Administrant: Im Osten.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "스승: 왜 스승은 그곳에 배치되어 있습니까?",
+      "de": "Meister: Warum ist der Meister dort untergebracht?",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "집전자: 태양이 동쪽에서 떠올라 낮을 밝히고 생명을 주듯, 존경하는 스승께서는 롯지 내부의 작업을 빛과 생명으로 채우셔야 하기 때문입니다.",
+      "de": "Administrant: Wie die Sonne im Osten aufgeht, um den Tag zu erhellen und zu beleben, so hat der verehrungswürdige Meister die Arbeit im Innern der Loge mit Licht und Leben zu erfüllen.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "다른 이들을 향해 말하며:",
+      "de": "Zu den andern sprechend:",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "존경하는 스승께서 형제단의 의미를 여러분의 마음에 새겨 주는 기도를 올리실 것입니다. 일어나서 제...계급의 표징을 취하고 들으십시오.",
+      "de": "Der verehrungswürdige Meister wird das Gebet sprechen, das den Sinn der Brüderschaft euch ans Herz legt, erhebet euch und höret es an im Zeichen ... Grades:",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "스승: 선대의 형제들이여, 여러분의 창조가 우리의 지혜가 되게 하소서. 우리는 여러분의 손으로부터 컴퍼스와 척도를 받습니다. 여러분이 이룬 노동이 우리 영혼의 힘이 되고 우리 손의 힘이 되게 하소서.",
+      "de": "Meister: Brüder der Vorzeit, euer Schaffen werde unsere Weisheit; wir nehmen Zirkel und Richtmaß aus euren Händen. Eure getane Arbeit sei Kraft unserer Seele, sei Kraft unserer Hände.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "현재의 형제들이여, 여러분이 우리보다 더 지혜롭다면 여러분의 지혜를 우리 영혼 속에 비추어 우리가 여러분의 신적 사유를 드러내는 자가 되게 하소서.",
+      "de": "Brüder der Gegenwart, so ihr weiser seid als wir, lasset leuchten eure Weisheit in unsere Seelen, auf daß wir Offenbarer werden eurer Gottesgedanken.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "미래의 형제들이여, 여러분이 건축의 계획을 의지 속에 품고 있다면 여러분의 힘이 우리 지체 속으로 흘러들어 우리가 위대한 영혼들의 몸이 되게 하소서.",
+      "de": "Brüder der Zukunft, so ihr des Baues Plan in eurem Willen traget, ströme eure Stärke in unsere Glieder, auf daß wir Leib werden den großen Seelen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "스승: 망치 타격",
+      "de": "Meister: Hammerschlag",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "왼쪽의 이(집전자): 미스라임 봉사의 질서 안에서, 나의 자매와 형제 여러분께 거룩한 T(타우) 표징의 타격에 주의를 기울이도록 일깨우는 것이 나의 과제입니다. 의미 깊은 시간에 여러분은 눈가리개를 쓴 채 그 거룩한 의미를 받았습니다. 그로부터 여러분은 그것이 여러분 존재의 가장 깊은 곳에서 숭고한 신의 이름이 어떻게 울리는지를 말해 줌을 압니다. T의 울림은 세계의 숭고한 밀의를 담고 있습니다. 동쪽으로부터 가르침으로 스승: 여러분에게 주어질 바는 여러분 내면에 T의 힘을 굳건히 할 것입니다. T 안에서 정신의 말씀으로 여러분에게 주어지는 바는 여러분 자신의 본질의 본질이 되어야 합니다.",
+      "de": "Der zur Linken (Administrant): Aufgabe ist es mir in Ordnung des Misraim-Dienstes, euch meine Schwestern und Brüder, zur Aufmerksamkeit zu mahnen auf den Schlag des heiligen T (Tau)-Zeichens. In bedeutungsvoller Stunde erhieltet ihr, mit der Binde vor den Augen, seinen heiligen Sinn. Daraus wißt ihr, daß es euch sagt, wie in eueres Wesens Innerstem der erhabene Gottesname klingt. Der Welten hehre Mysterien schließt des T’s Ton ein. Was euch vom Osten als Lehre Meister: werden soll, wird die Kraft des T’s in Eurem Innern befestigen. Was als Geisteswort im T euch gegeben wird, soll Wesen werden eures eigenen Wesens.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "거룩한 T의 길이 동쪽 제단으로부터 여러분의 마음에 놓였습니다. 여러분에게 들려진 말씀을 마음에 새기십시오.",
+      "de": "Ans Herz ist euch der Weg des heiligen T vom Altar des Ostens aus gelegt worden: schreibt euch ein das Wort, das zu euch gesprochen worden ist.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "스승: T 타격",
+      "de": "Meister: T-schlag",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "제2감독관(남쪽): 미스라임 봉사의 질서 안에서, 나의 자매와 형제 여러분을 작업으로 부르는 것이 나의 과제입니다. 인류 성전 건축의 일꾼이 «아름다움»이라 부르는 것이 나의 사명에 영감을 주게 하소서. 여러분은 마음들을 돌로 삼고, 잘 가늠된 사고들을 연결 고리로 삼으며, 의지의 힘을 회반죽으로 삼는 건축을 위해 일해야 합니다. 여러분의 마음을 살리고, 그 지혜가 여러분의 사고를 훈련하며, 그 씨앗의 힘들이 여러분의 의지를 기르는 세계를 바라보십시오. 이 모든 것은 숨겨진 정신 존재들의 아름다운 표현입니다. 이 존재들의 힘들을 여러분 내면에 받아들이십시오. 그러면 여러분 내면에 살아 있는 것이 «아름다움»이 되어 밖으로 흘러나갈 것입니다.",
+      "de": "2. Aufseher (Süden): Aufgabe ist es mir in Ordnung des Misraim-Dienstes, euch meine Schwestern und Brüder, zur Arbeit zu rufen. Was der Arbeiter am Tempelbau der Menschheit die «Schönheit» nennt, möge inspirieren meinen Auftrag. Arbeit leisten sollt ihr an dem Bau, der in Herzen seine Steine, in wohlabgemessenen Gedanken seine Verbindungsglieder und in der Kraft des Willens seinen Kitt erblickt. Schauet in die Welt, die euere Herzen belebt; deren Weisheit eure Gedanken schult; deren Samenkräfte euren Willen nähren. Ein schöner Ausdruck verborgener Geisteswesen ist alles das. Nehmet auf in euer Inneres die Kräfte dieser Wesen und es wird als «Schönheit» nach außen fließen, was euch im Innern lebt.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "이 아름다움으로 가는 길이 동쪽 제단으로부터 여러분의 마음에 놓였습니다. 여러분에게 들려진 말씀을 마음에 새기십시오.",
+      "de": "Ans Herz wurde euch der Weg zu dieser Schönheit vom Altar des Ostens aus gelegt: schreibt euch ein das Wort, das zu euch gesprochen worden ist.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "스승: T 타격",
+      "de": "Meister: T-schlag",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "제1감독관(서쪽): 미스라임 봉사의 질서 안에서, 나의 자매와 형제 여러분을 작업에서 떠나보내는 것이 나의 과제입니다. 인류 성전 건축의 일꾼이 «힘»이라 부르는 것이 나의 사명에 영감을 주게 하소서. 여러분이 외적 삶을 향해 이 신전의 문을 나설 때 배운 작업이 작용하게 하십시오. 여러분의 마음으로부터 다른 인류 속으로, 마음들을 위대한 성전의 주춧돌로 빚을 수 있는 것이 흘러나가게 하십시오. 여러분의 사고로부터 이 건축의 연결 고리를 만들 수 있는 것이 작용하게 하십시오. 여러분의 의지로부터 이 성전의 돌들을 위한 회반죽이 될 수 있는 것이 쏟아져 나오게 하십시오. 오직 여러분 마음의 진실함에서 나오고, 여러분 사고의 신중함이 이끌며, 여러분 의지의 힘을 단련해 이른 것만을 행하십시오. 그로써 여러분 자신이 여러분 원형의 모상이 되며, 세계를 형성하는 힘이 여러분으로부터 나올 것입니다.",
+      "de": "1. Aufseher (Westen): Aufgabe ist es mir in Ordnung des Misraim-Dienstes, euch meine Schwestern und Brüder, von der Arbeit zu entlassen. Was der Arbeiter am Tempelbau der Menschheit die «Stärke» nennt, möge inspirieren meinen Auftrag. Die gelernte Arbeit sollt ihr wirken lassen, wenn ihr zum Außenleben verläßt die Pforte dieses Tempels; aus euren Herzen soll fließen in die andere Menschheit, was Herzen formen kann zu Bausteinen des großen Tempels; aus euren Gedanken soll wirken, was Bindeglieder schaffen kann diesem Bau; aus eurem Willen soll sich ergießen, was Kitt sein kann für die Steine dieses Tempels. Tuet nur, was aus Echtheit eures Herzens kommt, wozu die Sorgfalt eurer Gedanken euch führt, wozu die Kraft eueres Willens ihr gestählt habt. Ihr selbst werdet Abbild eures Urbildes dadurch; und die Stärke wird von euch kommen, welche die Welt gestaltet.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "이 힘으로 가는 길이 동쪽 제단으로부터 여러분의 마음에 놓였습니다. 여러분에게 들려진 말씀을 마음에 새기십시오.",
+      "de": "Ans Herz ist euch der Weg zu dieser Stärke vom Altar des Ostens aus gelegt worden. Schreibt euch ein das Wort, das zu euch gesprochen worden ist.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "집전자(동쪽): 침묵하는 법을 배우십시오. 그러면 그대에게 권능이 주어질 것입니다.",
+      "de": "Administrant (Osten): Lerne schweigen und dir wird die Macht.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "제2감독관(남쪽): 권능을 내려놓으십시오. 그러면 그대에게 의지가 주어질 것입니다.",
+      "de": "2. Aufseher (Süden): Begib dich der Macht und dir wird das Wollen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "제1감독관(서쪽): 의지를 내려놓으십시오. 그러면 그대에게 감정이 주어질 것입니다.",
+      "de": "1. Aufseher (Westen): Begib dich des Wollens und dir wird das Fühlen.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "스승: 감정을 내려놓으십시오. 그러면 그대에게 인식이 주어질 것입니다.",
+      "de": "Meister: Begib dich des Fühlens und dir wird Erkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "마술적 결말",
+      "de": "Der magische Schluß",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너의 자필 원본에 따름. 괄호 안의 표기는 참석자 기록에 따라 보충함.",
+      "de": "Nach Originalhandschrift Rudolf Steiners. Die in runden Klammern stehenden Bezeichnungen wurden gemäß Teilnehmeraufzeichnungen hinzugefügt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "(소금)",
+      "de": "(Salz)",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "In isto sale sit sapientia et ab omni corruptione servet mentes nostras et corpora nostra, per Hochmael et in virtute Ruach-Hochmael, recedant ab isto fantasmata hylae, ut sit sal coelestis, sal terrae et terra salis, ut nutrietur bos triturans et addat spei nostrae cornua tauri volantis. Amen. (이 소금 안에 지혜가 있게 하시고, 호크마엘과 루아흐-호크마엘의 힘으로 모든 부패로부터 우리의 정신과 육체를 지켜 주소서. 물질의 환영들이 이로부터 물러나게 하시어, 하늘의 소금, 땅의 소금, 소금의 땅이 되게 하시고, 타작하는 소가 양육되며 우리의 희망에 날아오르는 황소의 뿔이 더해지게 하소서. 아멘.)",
+      "de": "In isto sale sit sapientia et ab omni corruptione servet mentes nostras et corpora nostra, per Hochmael et in virtute Ruach-Hochmael, recedant ab isto fantasmata hylae, ut sit sal coelestis, sal terrae et terra salis, ut nutrietur bos triturans et addat spei nostrae cornua tauri volantis. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "(재)",
+      "de": "(Asche)",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "Revertatur cinis ad fontem aquarum viventium et fiat terra fructificans, et germinet arborem vitae per tria nomine, quae sunt Nezah, Hod et Jesod in principio et in fine per Alpha et Omega, qui sunt in spiritu Azoth! Amen. (재가 생수의 샘으로 돌아가 열매 맺는 땅이 되게 하시고, 아조트의 영 안에 있는 알파와 오메가를 통해 처음과 끝에서 세 이름 네차흐, 호드, 예소드로 말미암아 생명나무가 싹트게 하소서! 아멘.)",
+      "de": "Revertatur cinis ad fontem aquarum viventium et fiat terra fructificans, et germinet arborem vitae per tria nomine, quae sunt Nezah, Hod et Jesod in principio et in fine per Alpha et Omega, qui sunt in spiritu Azoth! Amen.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "(물, 소금, 재를 섞으며)",
+      "de": "(Wasser, Salz und Asche mischend)",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "In sale sapientiae aeternae et in aqua regenerationis et in cinere germinante terram novam, omnia fiant per Elohim Gabriel, Raphael et Uriel in saecula et aeones. Amen. (영원한 지혜의 소금과 재생의 물과 새 땅을 싹틔우는 재 안에서, 엘로힘 가브리엘, 라파엘, 우리엘을 통해 모든 것이 세세 영원토록 이루어지게 하소서. 아멘.)",
+      "de": "In sale sapientiae aeternae et in aqua regenerationis et in cinere germinante terram novam, omnia fiant per Elohim Gabriel, Raphael et Uriel in saecula et aeones. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "(Ex Deo nascimur. In Christo morimur. Per Spiritum sanctum reviviscimus — 신으로부터 우리는 태어나고, 그리스도 안에서 우리는 죽으며, 성령을 통해 우리는 다시 살아납니다.)",
+      "de": "(Ex Deo nascimur. In Christo morimur. Per Spiritum sanctum reviviscimus)",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "(물의 구마 기도)",
+      "de": "(Exorcismus des Wassers)",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "Fiat firmamentum in medio aquarum et separet aquas ab aquis, quae superius sicut quae inferius, et quae inferius sicut quae superius ad perpetranda miraculum unius. Sol ejus pater est, luna mater, et ventus hanc gestavit in utero suo, ascendit a terra ad coelum et rursus a coelo in terram descendit. Exorciso te, creatura aquae, ut sis mihi speculum Dei et vivi in operibus ejus et fons vitae et ablutio peccatorum. Amen. (물 한가운데에 궁창이 생겨 물과 물을 나누게 하소서. 위의 것은 아래의 것과 같고 아래의 것은 위의 것과 같아, 하나의 기적을 이루게 하소서. 태양은 그 아버지이고 달은 그 어머니이며 바람이 그것을 자기 태중에 품었나니, 땅에서 하늘로 올라갔다가 다시 하늘에서 땅으로 내려오느니라. 물의 피조물이여, 나는 너를 명하노니, 나에게 살아 계신 신의 업적 속의 거울이 되고 생명의 샘과 죄의 씻음이 되라. 아멘.)",
+      "de": "Fiat firmamentum in medio aquarum et separet aquas ab aquis, quae superius sicut quae inferius, et quae inferius sicut quae superius ad perpetranda miraculum unius. Sol ejus pater est, luna mater, et ventus hanc gestavit in utero suo, ascendit a terra ad coelum et rursus a coelo in terram descendit. Exorciso te, creatura aquae, ut sis mihi speculum Dei et vivi in operibus ejus et fons vitae et ablutio peccatorum. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "마술적 결말, 독일어 전문 2 독일어 전문도 함께 낭송되었는지는 전해지지 않는다. 루아흐(Ruach) = 영(Geist).",
+      "de": "Der magische Schluß, deutscher Wortlaut 2 Ob auch der deutsche Wortlaut gesprochen worden ist, ist nicht überliefert. Ruach = Geist.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "전해지는 여러 독일어 번역 가운데 여기서는 루돌프 슈타이너에게서 유래한 것으로 추정되는 마리 슈타이너의 필사본을 수록합니다.",
+      "de": "Von den verschiedenen vorliegenden deutschen Übersetzungen wird hier die in der Handschrift Marie Steiners wiedergegeben, da anzunehmen ist, daß sie auf Rudolf Steiner zurückgeht :",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "소금",
+      "de": "Salz",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "이 소금 안에 지혜가 있게 하시고, 호크마엘과 루아흐-호크마엘의 힘으로 모든 부패로부터 우리의 영과 육체를 지켜 주소서. 물질의 모든 환상이 사라지게 하시고, 하늘의 소금, 땅의 소금, 소금의 땅이 거기 있게 하시어, 일하는 소가 형성되고 거기에 의욕하는 숫양의 뿔이 더해지게 하소서. 아멘.",
+      "de": "Weisheit sei in diesem Salz, und es bewahre vor aller Verderbnis unsere Geister und unsere Leiber durch Hochmael und durch die Kraft Ruach-Hochmael; verschwinden mögen die sämtlichen Illusionen des Stoffes und da sei das Salz des Himmels, das Salz der Erde und die Erde des Salzes, damit sich bilden könne der Arbeitsstier und zu ihm treten die Hörner des wollenden Widders. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "재",
+      "de": "Asche",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "재가 생명의 물의 샘으로 돌아와 열매 맺는 땅이 생겨나게 하시고, 아조트의 영 안에 있는 알파와 오메가를 통해 처음과 끝에서 세 이름 네차흐, 호드, 예소드로 말미암아 생명의 나무들이 싹트게 하소서. 아멘.",
+      "de": "Es komme zurück die Asche zur Quelle der Lebenswasser, und die fruchttragende Erde entstehe und die Bäume des Lebens sollen keimen durch die drei Namen Nezah, Hod und Jesod, im Anfange und am Ende, durch Alpha und Omega, die im Geiste sind des Azoth. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "섞음",
+      "de": "Mischen",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "영원한 지혜의 소금과 재탄생의 물과 다시 일어선 새 땅의 재 안에서, 엘로힘 가브리엘, 라파엘, 우리엘을 통해 수백 년과 수천 년에 걸쳐 «모든 것»이 형성되게 하소서. 아멘.",
+      "de": "Im Salz der ewigen Weisheit und im Wasser der Wiedergeburten und in der Asche der wiedererstandenen neuen Erde bilde sich «Alles» durch Elohim Gabriel, Raphael und Uriel, in Jahrhunderten und Jahrtausenden. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "물의 구마 기도",
+      "de": "Exorcismus des Wassers",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "물 한가운데에 단단한 것이 형성되어 물과 물을 나누게 하소서. 위의 것은 아래의 것과 같고, 아래의 것은 위의 것과 같게 하시어, 하나의 기적이 생겨나게 하소서. 태양은 그 아버지이고 달은 그 어머니로서 그것을 자기 태중에 품나니, 땅에서 하늘로 올라가고 다시 하늘에서 땅으로 내려오게 하소서. 물의 피조물이여, 나는 너를 명하노니, 나에게 살아 계신 신의 업적 속의 거울이 되고 생명의 샘과 모든 장애의 정화자가 되라. 아멘.",
+      "de": "Es bilde sich das Feste inmitten der Wasser und trenne Wasser von Wasser, das Obere sei wie das Untere; und das Untere sei wie das Obere; und entstehen mögen die Wunder des Einen. Die Sonne ist dessen Vater, der Mond dessen Mutter, der es in seinem Schoße trägt und es steige auf von der Erde zum Himmel, und wieder nieder steige es vom Himmel zur Erde. Ich beschwöre dich, Geschöpf des Wassers, sei mir der Spiegel des lebendigen Gottes in dessen Werken und die Quelle des Lebens und der Läuterer in allen Hindernissen. Amen.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "장미십자적 결말 3 469쪽의 1923년 자필 원고도 참조.",
+      "de": "Der rosenkreuzerische Schluß 3 Siehe auch die Handschrift aus dem Jahre 1923 auf S. 4691.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너의 자필 원본(메모지 문서보관소 번호 6978)에 따른 텍스트",
+      "de": "Text nach der Originalhandschrift Rudolf Steiners Notizblatt Archivnummer 6978",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "돌들은 말없이 침묵합니다. 나는 영원한 창조의 말씀을 그들 안에 두고 감추어 두었습니다. 순결하고 수줍게 그들은 그것을 깊은 곳에 간직합니다.",
+      "de": "Die Steine sind stumm; Ich habe das ewige Schöpferwort in sie gelegt und verborgen; keusch und schamvoll halten sie es in den Tiefen.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "M.Pr. [제1질료, Materia prima]",
+      "de": "M.Pr. [Materia prima]",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "식물들은 살고 자랍니다. 나는 태양력의 영원한 창조의 말씀이 그들 안으로 흘러들게 했습니다. 그들은 그것을 깊은 곳으로 내려 나릅니다.",
+      "de": "Die Pflanzen leben und wachsen; Ich habe das ewige Schöpferwort der Sonnenkraft in sie strömen lassen, sie tragen es hinunter in die Tiefen.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "M.S. [제2질료, Materia secunda]",
+      "de": "M.S. [Materia secunda]",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "동물들은 느끼고 의욕합니다. 나는 영원한 창조의 말씀을 그들 안에서 살아 있게 형상화했습니다. 그들은 그것을 깊은 곳에서 빚어냅니다.",
+      "de": "Die Tiere empfinden und wollen; Ich habe das ewige Schöpferwort in ihnen lebend gestaltet; sie formen es in den Tiefen.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "M.T. [제3질료, Materia tertia]",
+      "de": "M.T. [Materia tertia]",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "인간은 생각하고 행동합니다. 나는 영원한 창조의 말씀이 그 안에서 고통받고 기뻐하게 합니다. 그는 그것을 높은 곳으로 날라야 합니다. 5 이 순간 검은 휘장이 붉은 휘장으로 바뀌었다.",
+      "de": "Der Mensch denkt und handelt; Ich lasse das ewige Schöpferwort in ihm leiden und sich freuen; er soll es tragen in die Höhen. 5 In diesem Moment wurden die schwarzen Vorhänge in rote verwandelt.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "S.T. [제3정신, Spiritus tertius]",
+      "de": "S.T. [Spiritus tertius]",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "영혼은 인식하고 자신을 바칩니다. 나는 태양력의 영원한 창조의 말씀이 그 안에서 흘러 솟아오르게 합니다. 영혼은 지혜와 경건의 높은 곳으로 자신의 날갯짓을 향합니다.",
+      "de": "Die Seele erkennt und gibt sich hin; Ich lasse das ewige Schöpferwort der Sonnenkraft in ihr strömend sich erheben; sie lenkt ihren Flug in die Höhen der Weisheit und Frömmigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "S.S. [제2정신, Spiritus secundus]",
+      "de": "S.S. [Spiritus secundus]",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "정신은 스스로를 풀어헤치며 우주를 사랑합니다. 나는 정신 안에서 나의 영원한 창조의 말씀을 말하며, 순수함 속에서 세계를 깨우고 구원합니다. 그것은 영원한 빛의 높은 곳에서 고요히 흐릅니다.",
+      "de": "Der Geist liebt sich lösend das All; Ich spreche im Geiste mein ewiges Schöpferwort, weckend und erlösend in Reinheit die Welt; ruhig strömt es in den Höhen des ewigen Lichtes.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "S.P. [제1정신, Spiritus primus]",
+      "de": "S.P. [Spiritus primus]",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "K.A.P. [콘크스 아움 팍스, Konx Aum Pax] 4 한 참석자의 기록에 따름.",
+      "de": "K.A.P.[Konx Aum Pax] 4 Gemäß einer Teilnehmeraufzeichnung.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "장미십자적 결말, 구판",
+      "de": "Der rosenkreuzerische Schluß, alte Fassung",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "메모지 문서보관소 번호 6977",
+      "de": "Notizblatt Archivnummer 6977",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "돌들은 말없이 침묵합니다. 나는 영원한 창조의 말씀을 그들 안에 두고 감추어 두었습니다. 순결하고 수줍게 그들은 그것을 감춥니다.",
+      "de": "Die Steine sind stumm - Ich habe das ewige Schöpferwort in sie gelegt und verborgen; keusch und schamvoll verbergen sie es.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "아나라마야(anaramaya)",
+      "de": "anaramaya",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "식물들은 살아 있습니다. 나는 태양력의 영원한 창조의 말씀이 그들 안에서 흐르게 했습니다. 그들은 그것을 아래로 나릅니다.",
+      "de": "Die Pflanzen leben - Ich habe das ewige Schöpferwort der Sonnenkraft in ihnen strömen lassen; sie tragen es hinunter.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "프라나마야(pranamaya)",
+      "de": "pranamaya",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "동물들은 느끼고 의욕합니다. 나는 영원한 창조의 말씀을 그들 안에서 살아 있게 형상화했습니다. 그들은 그것을 깊은 곳에서 빚어냅니다.",
+      "de": "Die Tiere empfinden - und wollen - Ich habe das ewige Schöpferwort in ihnen lebend gestaltet; sie formen es in den Tiefen.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "인간은 생각하고 행동합니다. 나는 영원한 창조의 말씀이 그 안에서 싹트며 기뻐하고 고통받게 합니다. 그는 그것을 깊은 곳에서 살립니다.",
+      "de": "Der Mensch denkt und handelt - Ich lasse das ewige Schöpferwort in ihm sprießend sich freuen und leiden; er belebt es in den Tiefen.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "마노마야(manomaya)",
+      "de": "manomaya",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "영혼은 인식하고 자신을 바칩니다. 나는 영원한 창조의 말씀이 그 안에서 흘러 솟아오르게 합니다. 영혼은 지혜와 경건의 높은 곳으로 자신의 날갯짓을 향합니다.",
+      "de": "Die Seele erkennt und gibt sich hin - Ich lasse das ewige Schöpferwort in ihr sich strömend erheben; sie lenkt ihren Flug in die Höhen der Weisheit und Frömmigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "비즈냐나마야(vijnanamaya)",
+      "de": "vijnanamaya",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "정신은 자신으로부터 풀려나 모든 것을 사랑합니다. 나는 정신 안에서 나의 영원한 창조의 말씀을 말하며, 순수함 속에서 세계를 깨우고 구원합니다. 그것은 영원한 빛의 높은 곳에서 고요히 흐릅니다.",
+      "de": "Der Geist liebt, sich lösend von sich, alles - Ich spreche im Geiste mein ewiges Schöpferwort, weckend und erlösend in Reinheit die Welt; er strömt ruhig in den Höhen des ewigen Lichtes.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "아난다마야(anandamaya)",
+      "de": "anandamaya",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "아트만(Atman)",
+      "de": "Atman",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "산스크리트어 명칭에 대하여: 아나라마야[아마도 안나라사마야(annarasamaya)] 문자 그대로 고체와 액체 양식으로 이루어진 것 / 프라나마야 문자 그대로 생명력으로 이루어진 것 / 마노마야 문자 그대로 정신으로 이루어진 것 / 비즈냐나마야 문자 그대로 의식으로 이루어진 것 / 아난다마야 문자 그대로 지복으로 이루어진 것",
+      "de": "Zu den Sanskritbezeichnungen: anaramaya [wohl annarasamaya] wörtlich: ausfester und flüssiger Nahrunggemacht pranamaya wörtlich aus Lebenskraft gemacht manomaya wörtlich aus Geist gemacht vijnanamaya wörtlich aus Bewußtsein gemacht anandamaya wörtlich aus Wonne gemacht",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "장미십자적 결말, 초안",
+      "de": "Der rosenkreuzerische Schluß, Entwurf",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "메모지 문서보관소 번호 6976",
+      "de": "Notizblatt Archivnummer 6976",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "침묵이 말하게 됩니다. 나는 나의 영원한 창조의 말씀이 침묵 속에서 속삭이게 합니다. 나는 그것을 받아 순결하고 수줍게 내 마음속에 간직합니다.",
+      "de": "Stummheit wird sprechend - Ich lasse mein ewiges Schöpferwort im Schweigen raunen - ich nehme es, bewahrend es keusch und schamvoll in meinem Herzen.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "생명과 성장이 침묵합니다. 나는 나의 영원한 창조의 말씀이 소리 없이 그들을 관통해 흐르게 합니다. 순결하게 그들은 그것을 위로 나릅니다.",
+      "de": "Leben und Wachsen verstummen - Ich lasse mein ewiges Schöpferwort tonlos durch sie strömen; jungfräulich tragen sie es aufwärts.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "느낌과 의욕이 욕심 없이 자랍니다. 나는 나의 영원한 창조의 말씀이 그들 안에 거하게 합니다. 그것은 그들의 투명한 껍질을 통해 빛나야 합니다.",
+      "de": "Empfinden und Wollen wachsen wunschlos - Ich lasse mein ewiges Schöpferwort in ihnen wohnen; es soll leuchten durch ihre durchsichtige Hülle.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "생각과 행동이 느끼고 의욕합니다. 나는 나의 영원한 창조의 말씀이 그들 안에서 비추게 합니다. 그들은 그것을 정신적 질료로 형상화해야 합니다.",
+      "de": "Denken und Handeln empfinden und Wollen - Ich lasse mein ewiges Schöpferwort in ihnen scheinen; sie sollen es in Geistesstoff gestalten.",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "인식과 헌신이 생각하고 행동합니다. 나는 나의 영원한 창조의 말씀이 그들 안에서 신성화되게 합니다. 그들은 나를 생명으로 이끌어야 합니다.",
+      "de": "Erkennen und Hingabe denken und handeln - Ich lasse mein ewiges Schöpferwort in ihnen sich vergotten - sie sollen mich führen ins Leben.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "나는 나입니다. 창조의 말씀이 내 안에 안식합니다.",
+      "de": "Ich bin - ich - Das Schöpferwort ruht in mir;",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "본질 없음이 그것을 스스로의 경계로 창조합니다.",
+      "de": "die Wesenlosigkeit schafft es sich als Grenze.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "아움(Aum)",
+      "de": "Aum",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "1913년부터 유효해진 세 제단에서 낭송된 말씀의 판본",
+      "de": "Die von 1913 an gültige Fassung der an den drei Altären gesprochenen Worte",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "한 참석자의 기록에 따름",
+      "de": "Nach der Niederschrift eines Teilnehmers",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "동쪽",
+      "de": "Osten",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "미카엘의 봉사 안에서, 나의 자매와 형제 여러분께 그의 거룩한 표징에 주의를 기울이도록 일깨우는 것이 나의 과제입니다. 의미 깊은 지상 시대에 여러분은 그 거룩한 의미를 받았습니다. 그로부터 여러분은 그것이 여러분 존재의 가장 깊은 곳에서 숭고한 신의 이름이 어떻게 울리는지를 말해 줌을 압니다. 거룩한 표징의 울림은 세계의 숭고한 밀의를 담고 있습니다.",
+      "de": "Im Dienste Michaels obliegt es mir, Euch, meine Schwestern und Brüder, zur Aufmerksamkeit zu mahnen auf sein heiliges Zeichen. In bedeutungsvoller Erdenzeit erhieltet Ihr seinen heiligen Sinn. Daraus wißt Ihr, daß es Euch sagt, wie in Eueres Wesens Innerstem der erhabene Gottesname klingt. Der Welten erhabene Mysterien schließt der Ton des heiligen Zeichens ein.",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "동쪽으로부터 가르침으로 여러분에게 주어진 바는 여러분 내면에 미카엘의 힘을 굳건히 할 것입니다.",
+      "de": "Was Euch vom Osten als Lehre geworden ist, wird Michaels Kraft in Eurem Innern festigen.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "거룩한 표징 안에서 정신의 말씀으로 여러분에게 주어진 바는 여러분 자신의 본질의 본질이 되어야 합니다.",
+      "de": "Was als Geisteswort im heiligen Zeichen Euch gegeben wurde, soll Wesen werden Eueres eigenen Wesens.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "거룩한 표징의 길이 동쪽 제단으로부터 여러분의 마음에 놓였습니다. 그때 여러분에게 들려질 말씀을 마음에 새기십시오 ...",
+      "de": "Ans Herz wurde Euch der Weg des heiligen Zeichens vom Altar des Ostens aus gelegt; schreibt Euch ein das Wort, das dann zu Euch gesprochen werden wird ...",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "남쪽",
+      "de": "Süden",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "미카엘의 봉사 안에서, 나의 자매와 형제 여러분을 작업으로 부르는 것이 나의 과제입니다. 인류 성전 건축의 일꾼이 아름다움이라 부르는 것이 나의 사명에 영감을 주게 하소서. 여러분은 여러분의 마음들을 주춧돌로 삼고, 잘 가늠된 사고들을 연결 고리로 삼으며, 의지의 힘을 회반죽으로 삼는 건축을 위해 일해야 합니다. 여러분 주위에 있으며, 그 생명이 여러분의 마음을 움직이고, 그 지혜가 여러분의 사고를 훈련하며, 그 태양력들이 여러분의 의지를 기르는 세계를 바라보십시오. 이 모든 것은 숨겨진 정신 존재들의 아름다운 표현입니다. 이 존재들의 힘들을 여러분 안에 받아들이십시오. 그러면 여러분 내면에 살아 있는 것이 아름다움이 되어 밖으로 흘러나갈 것입니다.",
+      "de": "Im Dienste Michaels obliegt es mir, Euch, meine Schwestern und Brüder, zur Arbeit zu rufen. Was der Arbeiter am Tempelbau der Menschheit die Schönheit nennt, möge inspirieren meinen Auftrag. Arbeit leisten sollt Ihr an dem Bau, der in Eueren Herzen seine Bausteine, in wohlabgemessenen Gedanken seine Bindeglieder, und in der Kraft des Willens seinen Kitt erblickt. Schauet in die Welt, die um Euch ist, deren Leben Euere Herzen bewegt, deren Weisheit Euere Gedanken schult, deren Sonnenkräfte Eueren Willen nähren. Ein schöner Ausdruck verborgener Geistwesen ist alles dies. Nehmet auf in Euch die Kräfte dieser Wesen und es wird als Schönheit nach außen fließen, was Euch im Innern lebt.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "우리의 위대한 스승을 통해 동쪽 제단으로부터 이 아름다움으로 가는 길이 여러분의 마음에 놓였습니다. 그때 여러분에게 들려질 말씀을 마음에 새기십시오 ...",
+      "de": "Ans Herz wurde Euch durch unseren großen Meister vom Altar des Ostens aus der Weg zu dieser Schönheit gelegt; schreibt Euch ein das Wort, das dann zu Euch gesprochen werden wird ...",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "서쪽",
+      "de": "Westen",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "미카엘의 봉사 안에서, 나의 자매와 형제 여러분을 작업에서 떠나보내는 것이 나의 과제입니다. 인류 성전 건축의 일꾼이 힘이라 부르는 것이 나의 사명에 영감을 주게 하소서. 여러분이 외적 삶을 향해 이 신전의 문을 나설 때 배운 작업이 작용하게 하십시오.",
+      "de": "Im Dienste Michaels obliegt es mir, Euch, meine Schwestern und Brüder, von der Arbeit zu entlassen. Was der Arbeiter am Tempelbau der Menschheit die Stärke nennt, möge inspirieren meinen Auftrag. Die gelernte Arbeit sollt Ihr wirken lassen, wenn Ihr zum Außenleben verläßt die Pforte dieses Tempels.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "여러분의 마음으로부터 인류 속으로, 마음들을 위대한 성전의 주춧돌로 빚을 수 있는 것이 흘러나가게 하십시오. 여러분의 사고로부터 이 건축의 연결 고리를 만들 수 있는 것이 작용하게 하십시오. 여러분의 의지로부터 이 건축의 돌들을 위한 회반죽이 될 수 있는 것이 쏟아져 나오게 하십시오. 오직 여러분 마음의 진실함에서 나오고, 여러분 사고의 신중함이 이끌며, 여러분 의지의 힘을 단련해 이른 것만을 행하십시오.",
+      "de": "Aus Eueren Herzen soll fließen in die Menschheit, was Herzen formen kann zu Bausteinen des großen Tempels. Aus Eueren Gedanken soll wirken, was Bindeglieder schaffen kann diesem Bau. Aus Euerem Willen soll sich ergießen, was Kitt sein kann für die Steine dieses Baues. Tut nur, was aus Echtheit Eueres Herzens kommt, wozu die Sorgfalt Euerer Gedanken Euch führt, wozu die Kraft Eueres Willens Ihr gestählt habt.",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "그로써 여러분 자신이 여러분 원형의 모상이 되며, 세계를 형성하는 힘이 여러분으로부터 나올 것입니다.",
+      "de": "Ihr selbst werdet Abbild Eueres Urbildes dadurch und die Stärke wird von Euch kommen, die die Welt gestaltet.",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "우리의 위대한 스승을 통해 동쪽 제단으로부터 이 힘으로 가는 길이 여러분의 마음에 놓였습니다. 그때 여러분에게 들려질 말씀을 마음에 새기십시오 ...",
+      "de": "Ans Herz wurde Euch der Weg zu dieser Stärke durch unseren großen Meister vom Altar des Ostens aus gelegt; schreibt Euch ein das Wort, das dann zu Euch gesprochen werden wird ...",
+      "en": ""
+    }
+  ]
+}

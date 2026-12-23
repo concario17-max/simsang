@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_19",
+  "group": "lecture",
+  "date": "1904-99-99",
+  "location": "",
+  "title": {
+    "ko": "제19강. 수첩의 기록",
+    "de": "19049999",
+    "en": "19. Entry in a notebook"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "1904년 수첩의 기록(문서고 번호 B422)",
+      "de": "Eintragung in einem Notizbuch aus dem Jahre 1904 Archiv-Nr. B422",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-06.webp",
+      "alt": "Entry in a notebook"
+    }
+  ]
+}

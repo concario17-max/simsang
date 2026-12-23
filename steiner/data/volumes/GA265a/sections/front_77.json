@@ -1,0 +1,71 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_77",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "오이게니 폰 브레도의 프리메이슨리 메모 II",
+    "de": "Freemasonry Note by Eugenie von Bredow II",
+    "en": "Freemasonry Note by Eugenie von Bredow II"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "오이게니 폰 브레도의 프리메이슨리 메모 II",
+      "de": "Freemasonry Note by Eugenie von Bredow II",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "메모지 7599",
+      "de": "Notizzettel 7599",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-60.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "사제 조류와 에세네파 조류의 발전에 관한 루돌프 슈타이너의 스케치 (연대 미상; 오이게니 폰 브레도의 작업지(약 DIN A3) 뒷면에 그려짐). 이에 대해서는 본서 392쪽과 397쪽의 설명도 참조하십시오.",
+      "de": "Skizze Rudolf Steiners zur Entwicklung der Priester- und Essäer-Strömung (undatiert; auf der Rückseite eines Arbeitspapieres (ca. DIN A3) von Eugenie von Bredow). Vgl. hierzu auch die Ausführungen auf S. 392 und 397 im vorliegenden Band.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-61.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "메모지 7599의 부분 확대",
+      "de": "Ausschnittvergrößerung von Notizzettel 7599",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "왼쪽에서 오른쪽으로, 그리고 위에서 아래로 선을 따라가면:",
+      "de": "Von links nach rechts und von oben nach unten den Linien folgend:",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-62.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

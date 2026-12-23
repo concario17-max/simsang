@@ -1,0 +1,52 @@
+{
+  "ga": "GA265a",
+  "section_id": "lecture_17",
+  "group": "lecture",
+  "date": "1910-10-02",
+  "location": "",
+  "title": {
+    "ko": "제17강. 수업: 눈",
+    "de": "Lehrstunde: Das Auge",
+    "en": "Lesson: The Eye"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "수업: 눈",
+      "de": "Lehrstunde: Das Auge",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "카밀라 반드라이의 메모",
+      "de": "Notizen von Camilla Wandrey",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "우주에는 힘이 없는 지점이 하나도 없습니다. 인간의 눈 속에는 아트마-붓디-마나스(영인-생명영-영아)의 작용이 조형되어 있습니다.",
+      "de": "Es gibt keinen Punkt im Weltall, in dem nicht Kraft wäre. Im menschlichen Auge ist die Wirksamkeit von Atma-BuddhiManas ausgestaltet:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-08.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이 상징은 밤에도 우리에게 작용합니다. 그것은 밤에 낮 동안의 혼돈스러운 인상들을 멀리 막아 줍니다.",
+      "de": "Dies Symbol wirkt auch nachts auf uns ein. Es hält dort die chaotischen Eindrücke des Tages fern.",
+      "en": ""
+    }
+  ]
+}

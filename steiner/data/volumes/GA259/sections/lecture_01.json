@@ -1,0 +1,102 @@
+{
+  "ga": "GA259",
+  "section_id": "lecture_01",
+  "group": "lecture",
+  "date": "1923-01-01",
+  "location": "",
+  "title": {
+    "ko": "제1강. 화재에 관한 바젤 신문 특파원과의 인터뷰",
+    "de": "Interview Mit Basler Zeitungskorrespondenten über Den Brand",
+    "en": "Words Spoken Prior to Lecture VI on “The Origins of Natural Science”"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "화재에 관한 바젤 신문 특파원과의 인터뷰",
+      "de": "Interview Mit Basler Zeitungskorrespondenten über Den Brand",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "1923년 1월 2일 화요일 바젤 《나치오날-차이퉁》 조간신문 화재 보도 중 〈슈타이너 박사와의 인터뷰〉",
+      "de": "«Ein Interview bei Dr. Steiner» aus dem Bericht über den Brand im Morgenblatt der Basler «National-Zeitung» vom Dienstag, 2. Januar 1923",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "우리는 전 세계의 인지학자들과 연락을 주고받는 빌라 프리트바르트(Villa Friedwart) 사무국에 앉아 있습니다. 그때 스위스 시인 알베르트 슈테펜(Albert Steffen)이 방으로 들어왔고, 우리가 슈타이너 박사와 직접 이야기를 나누고 싶다는 뜻을 전하자마자 그는 곧바로 수화기를 들었습니다. 수락하는 대답이 들려왔고, 그의 안내를 받아 우리는 몇 분 뒤 많은 논란의 중심에 선 그 인물의 집에 들어섰습니다. 10년간의 지칠 줄 모르는 노력을 바친 그의 작품, 적어도 눈에 보이는 그 작품은 하룻밤 사이에 파괴되었습니다. 그는 그림 하나 없는 벽면이 깊은 보랏빛 푸른색으로 칠해진 자신의 작은 방에서 우리를 맞이합니다. 우리는 오래된 호두나무로 만든 둥근 탁자에 둘러앉습니다. 예순 살쯤 되어 보이는 그의 주름진 얼굴에는 힘과 자제력이 깃들어 있습니다. 우리의 질문에 그는 “저는 여러분께 사실만을 말씀드리고자 합니다”라고 답했습니다.",
+      "de": "Wir sitzen im Sekretariat der Villa Friedwart, von der aus die Verbindung mit den Anthroposophen der ganzen Welt hergestellt wird. Da tritt unser Schweizer Dichter Albert Steffen ins Zimmer, und wie wir den Wunsch, mit Dr. Steiner selbst zu sprechen, geäußert hatten, hat er auch schon das Telephon ergriffen. Die zustimmende Antwort klingt herüber, und unter seiner Führung betreten wir wenige Minuten später das Haus des viel umstrittenen Mannes, dessen Werk, das sichtbare wenigstens, auf das er 10 Jahre unermüdlicher Arbeit verwandt, in einer Nacht zerstört wurde. Er empfängt uns in seinem kleinen Zimmer, dessen bildlose Wände ein tiefes violettes Blau überspannt. Wir setzen uns an den Rundtisch aus altem Nußbaumholz. Das durchfurchte Gesicht des wohl Sechzigjährigen zeigt Energie und Selbstbeherrschung. «Ich will Ihnen nur Tatsachen berichten», antwortete er auf unsere Fragen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "화재의 원인.",
+      "de": "Die Brandursache.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "온갖 협박이 섞인 소문들에 대해서는 침묵하겠습니다. 중요한 것은 내부 구조물 벽 뒤편에서 이미 두 시간 전부터 진행되었을 이 화재가 누전이나 어떤 부주의로 인해 발생한 것이 아니라는 점입니다. 퓨즈는 모두 온전했습니다. 전등도 변함없이 계속 켜져 있었습니다. 전선은 내화성 강철 장갑관 안에 들어 있었습니다. 바로 불이 난 지점에는 전선이 전혀 없었습니다. 그러나 우리는 이미 저녁 7시에 그 인접한 방을 사용하던 부인이 나중에 발화 지점이 된 곳 바로 근처에 걸려 있던 거울이 바닥에 떨어져 깨져 있는 것을 발견했다는 사실을 확인했습니다. 그 방은 감시 없이 쉽게 드나들 수 있었고, 벽에 설치된 보조 비계 덕분에 땅바닥에서도 어렵지 않게 기어 올라갈 수 있었으므로 더욱 그러했습니다. 이 사실들은 외부에서의 방화를 가리킵니다. (주 1: 1924년 5월 25일 루돌프 슈타이너는 파리에서 다음과 같이 말했습니다. “괴테아눔이 반대자들에 의해 방화되었다는 것은 당국에서도 인정한 사실입니다.” GA 260a 《헌장...》 참조. 이러한 의혹은 도르나흐와 아를레스하임의 괴테아눔 인근에 사는 많은 사람들도 제기했습니다.)",
+      "de": "Von all den Gerüchten mit ihren Drohungen schweige ich. Wichtig ist, daß das Feuer, das wohl schon zwei Stunden hinter der Wand in der Konstruktion des Innern sich entwickelte, nicht durch Kurzschluß oder irgendwelche Unvorsichtigkeit verursacht war. Die Sicherungen waren durchweg intakt. Die Lichter brannten unverändert weiter. Die Leitungen lagen in feuersichern Stahlpanzerrohren. Gerade an jener Stelle, an der es brannte, fanden sich keine Leitungen. Wohl aber stellten wir fest, daß schon um 7 Uhr die Dame, die jenes anstoßende Zimmer benützte, den Spiegel .heruntergeworfen und zerschlagen fand, der ganz in der Nähe der späteren Feuerstelle hing. Jenes Zimmer konnte unkontrolliert leicht betreten werden, um so leichter, als ein Hilfsgerüst an der Mauer das Einsteigen auch vom Erdboden aus bequem ermöglichte. Die angeführten Tatsachen weisen auf Brandlegung von außen hin. 1 Am 25. Mai 1924 sagte Rudolf Steiner in Paris: «Es ist aber eine behördlich anerkannte Tatsache, daß das Goetheanum von den Gegnern in Brand gesetzt worden ist.» (Vgl. GA 260a «Die Konstitution... .») Dieser Verdacht wurde von vielen Menschen aus der Umgebung des Goetheanums in Dornach und Arlesheim ausgesprochen.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "우리의 질문에 대해:",
+      "de": "Auf unsere Frage:",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "“앞으로의 작업은 어떻게 생각하고 계십니까?”",
+      "de": "«Wie denken Sie sich die Weiterarbeit!?»",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "슈타이너 박사는 다음과 같이 답했습니다. 인지학회 안팎의 동료들과 함께 10년 동안 이루 말할 수 없는 희생을 치르며 이루어 낸 작품이 파괴된 것은 사실입니다. 그러나 작업은 흔들림 없이 계속됩니다. 오늘 저녁 5시 목공소 강연장에서 [동방박사] 세 왕 연극이 상연되고, 이어서 강좌 참가자들을 위한 다음 강연이 열립니다. 건축물에 관해 말씀드리자면, 우리는 이제 10년 전과 같은 출발점에 서 있지만, 다만 경험이 더욱 풍부해졌을 뿐입니다.",
+      "de": "antwortete Dr. Steiner: Wohl ist das unter unerhörten Opfern in 10 Jahren gemeinsam mit meinen Mitarbeitern in und außerhalb der Anthroposophischen Gesellschaft geschaffene Werk vernichtet. Aber die Arbeit geht unentwegt weiter. Heute abend um 5 Uhr findet im Vortragssaale der Schreinerei das [Drei-]Königsspiel und anschließend daran ein weiterer Vortrag für die Kursteilnehmer statt. Was den Bau anbetrifft, so sind wir nun so weit wie vor 10 Jahren, nur an Erfahrungen reicher.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "“다시 건축할 생각이십니까?”",
+      "de": "«Gedenken Sie, wieder zu bauen?»",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "물론입니다. 제가 기억하기로는 건물은 졸로투른주 화재보험공사에 350만 프랑으로 보험이 들어 있습니다. 그중 260만 프랑은 목조 상부 구조에, 90만 프랑은 콘크리트 하부 구조에 해당합니다. 여기에 값비싼 가구, 오르간, 하모니움, 피아노 및 매우 귀중한 페르시아 카펫에 대한 ‘헬베티아(Helvetia)’ 보험이 더해집니다. 물론 이 금액은 들어간 비용의 4분의 1에 불과하며, 특히 우리 공동체의 회원으로서 수많은 이들이 여러 해에 걸쳐 바친 예술적 노고를 감안하면 더욱 그렇습니다. 따라서 저는 이전과는 다르게, 더 소박하게 지어야 할 것이며, 더 이상 나무로 짓지는 않을 것입니다. 그러나 예술적 근본 지향은 그대로 유지됩니다.",
+      "de": "Unbedingt. Das Gebäude ist, soweit ich mich erinnern kann, um 3,5 Millionen bei der Brandassekuranz des Kantons Solothurn versichert. Davon entfallen 2 600 000 auf den hölzernen Oberbau und 900 000 Fr. auf den Betonunterbau. Dazu kommt die Versicherung bei der «Helvetia» für das wertvolle Mobiliar, Orgel, Harmonium, Klaviere und sehr kostbare Perserteppiche. Die Summe ist freilich nur der vierte Teil des Aufwandes, zumal wenn man die künstlerische Arbeit der vielen einrechnet, die sie als Mitglieder unserer Gemeinde jahrelang geleistet hatten. Ich werde also anders und bescheidener bauen müssen, auch nicht mehr aus Holz. Aber die künstlerische Grundtendenz bleibt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "“자원봉사 동료들도 다시 모이게 될까요?”",
+      "de": "«Werden Sie auch die freiwilligen Mitarbeiter wieder erhalten?»",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "여기서 무슨 일이 일어났는지, 그리고 우리가 다시 건축한다는 소식이 알려지면, 전 세계에서 사람들이 다시 자발적으로 찾아와 저의 곁을 지켜 줄 것입니다.",
+      "de": "Wenn es bekannt wird, was hier geschah und daß wir wieder bauen, so kommen die Leute aus der ganzen Welt wieder von selbst und werden mir zur Seite stehen.",
+      "en": ""
+    }
+  ]
+}

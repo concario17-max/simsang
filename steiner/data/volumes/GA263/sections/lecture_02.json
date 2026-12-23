@@ -1,0 +1,80 @@
+{
+  "ga": "GA263",
+  "section_id": "lecture_02",
+  "group": "lecture",
+  "date": "1912-11-15",
+  "location": "",
+  "title": {
+    "ko": "제2강. 에디트 마리온의 편지 (1912년 11월 15일)",
+    "de": "19121115",
+    "en": "Letter from Edith Maryon"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "에디트 마리온이 루돌프 슈타이너에게 [번역]",
+      "de": "Edith Maryon an Rudolf Steiner [Übersetzung]",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "58, Grove Park Terrace Chiswick London 1912년 11월 15일",
+      "de": "58, Grove Park Terrace Chiswick London 15.11.12",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "친애하는 슈타이너 박사님께,",
+      "de": "Dear Dr. Steiner,",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "한 달 전에 드린 편지에 답장을 받지 못하여 다시 펜을 들게 되었습니다. 펠킨 박사(F.R.)의 부탁으로 제 작품 「신적 지혜를 찾는 이(The Seeker of Divine Wisdom)」의 사진을 보내 드렸습니다. 아울러 박사님께서 쾰른에 계실 때 면담을 청한 바 있습니다. 저를 만나 주실 수 있으신지, 그리고 언제 그곳에 계실 예정인지 알려 주실 수 있으십니까? 저는 오직 박사님을 뵙기 위해 독일로 가는 것이며, 떠나기 전에 이곳에서 정리해야 할 일이 많기에 빠른 회신을 주시면 감사하겠습니다. 펠킨 박사님은 박사님께서 제게 일종의 위계(Grad)를 수여하실 가능성이 크다고도 말씀하셨습니다. 그것이 가능하기를 바랍니다.",
+      "de": "ich erlaube mir, wieder an Sie zu schreiben, da ich auf meinen Brief von vor einem Monat keine Antwort erhalten habe. Auf Dr. Felkins (F.R.) Bitte sandte ich Ihnen eine Photographie meines Werks «The Seeker of Divine Wisdom». Ich bat auch um eine Unterredung, wenn Sie in Köln sind. Wäre es möglich, mich zu empfangen, und könnten Sie mich wissen lassen, wann Sie dort sein werden? Ich komme eigens, um Sie zu sehen, nach Deutschland und muß vorher hier vieles regeln, so daß ich dankbar wäre für eine baldige Nachricht. Dr. Felkin sagte auch, daß Sie mir wahrscheinlich eine Art Grad erteilen würden. Ich hoffe, daß das möglich sein wird.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "번거롭게 해 드려 죄송합니다.",
+      "de": "Bitte entschuldigen Sie die Bemühung.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이만 줄입니다.",
+      "de": "Ich verbleibe",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "충심으로",
+      "de": "Ihre ergebene",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "(미스) L. 에디트 C. 마리온 올림",
+      "de": "(Miss) L. Edith C. Maryon",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "image",
+      "src": "data/volumes/GA263/images/263-01.webp",
+      "alt": "Edith Maryon"
+    }
+  ]
+}

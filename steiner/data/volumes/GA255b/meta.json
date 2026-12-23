@@ -1,0 +1,257 @@
+{
+  "ga": "GA255b",
+  "title": {
+    "ko": "인지학과 그 반대자들",
+    "de": "Anthroposophie und ihre Gegner",
+    "en": ""
+  },
+  "date_range": "1919-1923",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1919-11-16",
+      "title": {
+        "ko": "제1강. 옛 적대세력과 새 적대세력 I",
+        "de": "1. Alte und neue Gegnerschaften I",
+        "en": "Old and New Opponents I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1919-11-28",
+      "title": {
+        "ko": "제2강. 옛 적대세력과 새 적대세력 II",
+        "de": "2. Alte und neue Gegnerschaften II",
+        "en": "Old and New Opponents II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1919-12-03",
+      "title": {
+        "ko": "제3강. 옛 적대세력과 새 적대세력 III",
+        "de": "3. Alte und neue Gegnerschaften III",
+        "en": "Old and New Opponents III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1919-12-07",
+      "title": {
+        "ko": "제4강. 옛 적대세력과 새 적대세력 IV",
+        "de": "4. Alte und neue Gegnerschaften IV",
+        "en": "Old and New Opponents IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1920-01-06",
+      "title": {
+        "ko": "제5강. 주간지 《사회 유기체의 삼원화》에 실린 정정문",
+        "de": "15. Richtigstellung in der Wochenschrift «Dreigliederung des sozialen Organismus»",
+        "en": "Correction in the weekly journal “The Threefold Social Order”"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1920-04-24",
+      "title": {
+        "ko": "제6강. 종교적 적대세력: 회원 강연 후 맺음말",
+        "de": "5. Religiöse Gegnerschaften: Schlusswort nach dem Mitgliedervortrag",
+        "en": "Religious Opponents: Closing Remarks Following the Member's Presentation"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1920-05-01",
+      "title": {
+        "ko": "제7강. 종교적 적대세력: 회원 강연 후 맺음말",
+        "de": "6. Religiöse Gegnerschaften: Schlusswort nach dem Mitgliedervortrag",
+        "en": "Religious Opponents: Closing Remarks Following the Member's Presentation"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1920-06-05",
+      "title": {
+        "ko": "제8강. 인지학에 관한 진실과 거짓에 맞선 그 변호",
+        "de": "7. Die Wahrheit über die Anthroposophie und deren Verteidigung wider die Unwahrheit",
+        "en": "The Truth About Anthroposophy and Its Defense Against Falsehood"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1920-06-08",
+      "title": {
+        "ko": "제9강. 종교적 반대 세력들: 공개 강연 후 맺음말",
+        "de": "16. Religiöse Gegnerschaften: Schlusswort nach dem öffentlichen Vortrag",
+        "en": "Academic and Nationalistic Opponents II"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1920-08-03",
+      "title": {
+        "ko": "제10강. 주간지 《사회 유기체의 삼원화》에 실린 정정문",
+        "de": "17. Richtigstellung in der Wochenschrift «Dreigliederung des sozialen Organismus»",
+        "en": "Academic and Nationalistic Opponents III"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1920-08-28",
+      "title": {
+        "ko": "제11강. 종교적 반대 세력들: 공개 강연 후 맺음말",
+        "de": "8. Religiöse Gegnerschaften: Schlusswort nach dem öffentlichen Vortrag",
+        "en": "Religious Opponents: Closing Remarks Following the Public Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1920-09-05",
+      "title": {
+        "ko": "제12강. 종교적 반대 세력들: 회원 강연 후 맺음말",
+        "de": "9. Religiöse Gegnerschaften: Schlusswort nach dem Mitgliedervortrag",
+        "en": "Religious Opponents: Closing Remarks Following the Member Lecture"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1920-11-16",
+      "title": {
+        "ko": "제13강. 공개 강연",
+        "de": "18. Öffentlicher Vortrag",
+        "en": "Academic and Nationalistic Opponents IV"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1920-12-02",
+      "title": {
+        "ko": "제14강. 인지학적 정신과학, 그 성과와 과학적 정초",
+        "de": "10. Anthroposophische Geisteswissenschaft, ihre Ergebnisse und ihre wissenschaftliche Begründung",
+        "en": "Anthroposophical Spiritual Science, Its Findings, and Its Scientific Basis"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1920-12-03",
+      "title": {
+        "ko": "제15강. 인지학적 정신과학, 인간을 위한 그 가치와 예술 및 종교와의 관계",
+        "de": "11. Anthroposophische Geisteswissenschaft, ihr Wert für den Menschen und ihr Verhältnis zu Kunst und Religion",
+        "en": "Anthroposophical Spiritual Science, Its Value for Humanity, and Its Relationship to Art and Religion"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1921-01-04",
+      "title": {
+        "ko": "제16강. 공개 강연",
+        "de": "19. Öffentlicher Vortrag",
+        "en": "Academic and Nationalistic Opponents V"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1921-03-18",
+      "title": {
+        "ko": "제17강. 강연 전 공지",
+        "de": "20. Mitteilung vor dem Vortrag",
+        "en": "Academic and Nationalistic Opponents VI"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1921-05-06",
+      "title": {
+        "ko": "제18강. 종교적 반대파들: 회원 강연 후 맺음말",
+        "de": "12. Religiöse Gegnerschaften: Schlusswort nach dem Mitgliedervortrag",
+        "en": "Religious Opponents: Closing Remarks Following the Member Presentation"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1921-05-25",
+      "title": {
+        "ko": "제19강. 공개 강연",
+        "de": "21. Öffentlicher Vortrag",
+        "en": "Academic and Nationalistic Opponents VII"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1921-10-02",
+      "title": {
+        "ko": "제20강. 회원 강연 후 맺음말",
+        "de": "22. Schlusswort nach dem Mitgliedervortrag",
+        "en": "Academic and Nationalistic Opponents VIII"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1922-02-11",
+      "title": {
+        "ko": "제21강. 종교적 반대파들: 회원 강연 전 공지",
+        "de": "13. Religiöse Gegnerschaften: Mitteilung vor dem Mitgliedervortrag",
+        "en": "Religious Opponents: Announcement Prior to the Member Presentation"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1922-05-23",
+      "title": {
+        "ko": "제22강. 회원 강연",
+        "de": "24. Mitgliedervortrag",
+        "en": "Spiritual Dimensions of Generic Behavior"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1922-09-27",
+      "title": {
+        "ko": "제23강. 주간지 「괴테아눔」에 실린 정정문",
+        "de": "Richtigstellung in der Wochenschrift «Das Goetheanum»",
+        "en": "Academic and Nationalistic Opponents IX"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1923-01-05",
+      "title": {
+        "ko": "제24강. 괴테아눔 건축 현장 노동자들을 위한 강연 후 맺음말",
+        "de": "14. Schlusswort nach dem Vortrag für die Arbeiter am Goetheanum-Bau",
+        "en": "Closing Remarks following the lecture for the workers at the Goetheanum construction site"
+      }
+    }
+  ]
+}

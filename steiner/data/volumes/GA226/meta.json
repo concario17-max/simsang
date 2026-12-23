@@ -1,0 +1,87 @@
+{
+  "ga": "GA226",
+  "title": {
+    "ko": "인간 본질, 인간 운명과 세계 발전",
+    "de": "Menschenwesen, Menschenschicksal und Welt-Entwickelung",
+    "en": ""
+  },
+  "date_range": "1923",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1923-05-16",
+      "title": {
+        "ko": "제1강. : 인간과 세계의 본질 및 운명에 관하여",
+        "de": "Erster Vortrag",
+        "en": "On the Nature and Destiny of Man and World"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1923-05-17",
+      "title": {
+        "ko": "제2강. : 죽음과 새로운 육화 사이의 삶",
+        "de": "Zweiter Vortrag",
+        "en": "Life between Death and a New Incarnation"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1923-05-17",
+      "title": {
+        "ko": "제3강. 세계 성령강림절, 인지학의 메시지",
+        "de": "Welten-Pfingsten, die Botschaft der Anthroposophie",
+        "en": "Life between Death and a New Incarnation"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1923-05-18",
+      "title": {
+        "ko": "제4강. : 밤의 체험과 사후의 삶",
+        "de": "Dritter Vortrag",
+        "en": "Our Experiences at Night, Life after Death"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1923-05-19",
+      "title": {
+        "ko": "제5강",
+        "de": "Vierter Vortrag",
+        "en": "Man's Being, His Destiny and World Evolution, Part I"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1923-05-20",
+      "title": {
+        "ko": "제6강",
+        "de": "Fünfter Vortrag",
+        "en": "Man's Being, His Destiny and World Evolution, Part II"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1923-05-21",
+      "title": {
+        "ko": "제7강",
+        "de": "Sechster Vortrag",
+        "en": "Man's Being, His Destiny and World Evolution, Part III"
+      }
+    }
+  ]
+}

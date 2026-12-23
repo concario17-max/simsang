@@ -1,0 +1,38 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "1902-99-99",
+  "location": "",
+  "title": {
+    "ko": "제4강. 《울란트 전집》에 적은 마리를 위한 헌사",
+    "de": "19029999",
+    "en": "4. Dedication for Marie in “Uhland's Works”"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "《울란트 전집》 서문에 적은 마리 폰 지버스를 위한 헌사.",
+      "de": "Widmung für Marie von Sivers in: Einleitung zu «Uhlands Werke».",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너는 1902년 《울란트 전집》을 편집·출간하면서 전기적 서문을 붙였는데, 이 서문은 별쇄본으로도 발행되었다. 선집 《전기와 전기적 스케치 1894–1905》(GA 33)를 참조할 것.",
+      "de": "Rudolf Steiner gab 1902 Uhlands Werke heraus, mit einer biographischen Einleitung, die auch als Separatdruck erschien. - Vgl. den Sammelband «Biographien und biographische Skizzen 1894-1905», GA 33.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-01.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

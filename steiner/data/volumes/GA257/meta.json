@@ -1,0 +1,117 @@
+{
+  "ga": "GA257",
+  "title": {
+    "ko": "인지학적 공동체 형성",
+    "de": "Anthroposophische Gemeinschaftsbildung",
+    "en": ""
+  },
+  "date_range": "1923",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1923-01-23",
+      "title": {
+        "ko": "제1강",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1923-01-30",
+      "title": {
+        "ko": "제2강",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1923-02-06",
+      "title": {
+        "ko": "제3강",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1923-02-13",
+      "title": {
+        "ko": "제4강",
+        "de": "Vierter Vortrag",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1923-02-22",
+      "title": {
+        "ko": "제5강",
+        "de": "Fünfter Vortrag",
+        "en": "Lecture V"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1923-02-27",
+      "title": {
+        "ko": "제6강",
+        "de": "Sechster Vortrag",
+        "en": "Lecture VI"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1923-02-28",
+      "title": {
+        "ko": "제7강",
+        "de": "Siebenter Vortrag",
+        "en": "Lecture VII"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1923-03-02",
+      "title": {
+        "ko": "제8강",
+        "de": "Achter Vortrag",
+        "en": "Lecture VIII"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1923-03-03",
+      "title": {
+        "ko": "제9강",
+        "de": "Neunter Vortrag",
+        "en": "Lecture IX"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1923-03-04",
+      "title": {
+        "ko": "제10강",
+        "de": "Zehnter Vortrag",
+        "en": "Lecture X"
+      }
+    }
+  ]
+}

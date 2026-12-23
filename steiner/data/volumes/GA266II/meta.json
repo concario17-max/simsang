@@ -1,0 +1,707 @@
+{
+  "ga": "GA266II",
+  "title": {
+    "ko": "GA266II",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1910-02-06",
+      "title": {
+        "ko": "제1강. 밀교 수업",
+        "de": "1. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1910-02-27",
+      "title": {
+        "ko": "제2강. 밀교 수업",
+        "de": "2. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1910-03-13",
+      "title": {
+        "ko": "제3강. 밀교 수업",
+        "de": "3. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1910-03-15",
+      "title": {
+        "ko": "제4강. 밀교 수업",
+        "de": "4. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1910-05-16",
+      "title": {
+        "ko": "제5강. 밀교 수업",
+        "de": "5. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1910-05-19",
+      "title": {
+        "ko": "제6강. 밀교 수업",
+        "de": "6. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1910-05-25",
+      "title": {
+        "ko": "제7강. 밀교 수업",
+        "de": "7. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1910-06-16",
+      "title": {
+        "ko": "제8강. 밀교 수업",
+        "de": "8. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1910-06-18",
+      "title": {
+        "ko": "제9강. 밀교 수업",
+        "de": "9. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1910-06-20",
+      "title": {
+        "ko": "제10강. 밀교 수업",
+        "de": "10. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1910-08-24",
+      "title": {
+        "ko": "제11강. 밀교 수업",
+        "de": "11. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1910-08-26",
+      "title": {
+        "ko": "제12강. 밀교 수업",
+        "de": "12. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1910-11-04",
+      "title": {
+        "ko": "제13강. 밀교 수업",
+        "de": "13. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1910-11-05",
+      "title": {
+        "ko": "제14강. 밀교 수업",
+        "de": "14. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1910-12-03",
+      "title": {
+        "ko": "제15강. 밀교 수업",
+        "de": "15. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1910-12-11",
+      "title": {
+        "ko": "제16강. 밀교 수업",
+        "de": "16. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1910-12-17",
+      "title": {
+        "ko": "제17강. 밀교 수업",
+        "de": "17. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1910-12-20",
+      "title": {
+        "ko": "제18강. 밀교 수업",
+        "de": "18. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1910-12-24",
+      "title": {
+        "ko": "제19강. 밀교 수업",
+        "de": "19. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1910-12-31",
+      "title": {
+        "ko": "제20강. 밀교 수업",
+        "de": "20. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1911-01-01",
+      "title": {
+        "ko": "제21강. 밀교 수업",
+        "de": "21. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1911-01-02",
+      "title": {
+        "ko": "제22강. 밀교 수업",
+        "de": "22. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1911-01-17",
+      "title": {
+        "ko": "제23강. 밀교 수업",
+        "de": "23. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1911-01-31",
+      "title": {
+        "ko": "제24강. 비의 강연",
+        "de": "24. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1911-02-12",
+      "title": {
+        "ko": "제25강. 비의 강연",
+        "de": "25. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1911-02-19",
+      "title": {
+        "ko": "제26강. 비의 강연",
+        "de": "26. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1911-03-05",
+      "title": {
+        "ko": "제27강. 비의 강연",
+        "de": "27. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1911-03-10",
+      "title": {
+        "ko": "제28강. 비의 강연",
+        "de": "28. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1911-03-15",
+      "title": {
+        "ko": "제29강. 비의 강연",
+        "de": "29. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1911-03-29",
+      "title": {
+        "ko": "제30강. 비의 강연",
+        "de": "30. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1911-06-12",
+      "title": {
+        "ko": "제31강. 비의 강연",
+        "de": "31. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1911-08-23",
+      "title": {
+        "ko": "제32강. 비의 강연",
+        "de": "32. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1911-08-26",
+      "title": {
+        "ko": "제33강. 비의 강연",
+        "de": "33. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1911-10-10",
+      "title": {
+        "ko": "제34강. 비의 강연",
+        "de": "34. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1911-10-14",
+      "title": {
+        "ko": "제35강. 비의 강연",
+        "de": "35. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1911-10-27",
+      "title": {
+        "ko": "제36강. 비의 강연",
+        "de": "36. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1911-10-30",
+      "title": {
+        "ko": "제37강. 비의 강연",
+        "de": "37. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1911-11-19",
+      "title": {
+        "ko": "제38강. 비의 강연",
+        "de": "38. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1911-12-16",
+      "title": {
+        "ko": "제39강. 비의 강연",
+        "de": "39. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1911-12-31",
+      "title": {
+        "ko": "제40강. 비의 강연",
+        "de": "40. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1912-01-01",
+      "title": {
+        "ko": "제41강. 비의 강연",
+        "de": "41. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1912-01-06",
+      "title": {
+        "ko": "제42강. 비의 강연",
+        "de": "42. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1912-01-07",
+      "title": {
+        "ko": "제43강. 비의 강연",
+        "de": "43. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "1912-01-10",
+      "title": {
+        "ko": "제44강. 비의 강연",
+        "de": "44. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "1912-01-16",
+      "title": {
+        "ko": "제45강. 비의 강연",
+        "de": "45. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "1912-01-26",
+      "title": {
+        "ko": "제46강. 비의 강연",
+        "de": "46. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "1912-02-20",
+      "title": {
+        "ko": "제47강. 비전 수업",
+        "de": "47. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "1912-02-22",
+      "title": {
+        "ko": "제48강. 비전 수업",
+        "de": "48. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "1912-02-23",
+      "title": {
+        "ko": "제49강. 비전 수업",
+        "de": "49. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "1912-02-26",
+      "title": {
+        "ko": "제50강. 비전 수업",
+        "de": "50. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "1912-03-10",
+      "title": {
+        "ko": "제51강. 비전 수업",
+        "de": "51. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "1912-03-10",
+      "title": {
+        "ko": "제52강. 비전 수업",
+        "de": "52. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "1912-03-22",
+      "title": {
+        "ko": "제53강. 비전 수업",
+        "de": "53. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "1912-04-05",
+      "title": {
+        "ko": "제54강. 비전 수업",
+        "de": "54. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "1912-04-14",
+      "title": {
+        "ko": "제55강. 비전 수업",
+        "de": "55. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "1912-04-24",
+      "title": {
+        "ko": "제56강. 비전 수업",
+        "de": "56. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_57",
+      "group": "lecture",
+      "date": "1912-05-09",
+      "title": {
+        "ko": "제57강. 비전 수업",
+        "de": "57. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_58",
+      "group": "lecture",
+      "date": "1912-05-30",
+      "title": {
+        "ko": "제58강. 비전 수업",
+        "de": "58. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_59",
+      "group": "lecture",
+      "date": "1912-06-07",
+      "title": {
+        "ko": "제59강. 비전 수업",
+        "de": "59. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_60",
+      "group": "lecture",
+      "date": "1912-06-09",
+      "title": {
+        "ko": "제60강. 비전 수업",
+        "de": "60. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_61",
+      "group": "lecture",
+      "date": "1912-06-11",
+      "title": {
+        "ko": "제61강. 비전 수업",
+        "de": "61. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_62",
+      "group": "lecture",
+      "date": "1912-09-01",
+      "title": {
+        "ko": "제62강. 비전 수업",
+        "de": "62. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_63",
+      "group": "lecture",
+      "date": "1912-09-20",
+      "title": {
+        "ko": "제63강. 비전 수업",
+        "de": "63. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_64",
+      "group": "lecture",
+      "date": "1912-09-22",
+      "title": {
+        "ko": "제64강. 비전 수업",
+        "de": "64. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_65",
+      "group": "lecture",
+      "date": "1912-11-08",
+      "title": {
+        "ko": "제65강. 비전 수업",
+        "de": "65. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_66",
+      "group": "lecture",
+      "date": "1912-11-19",
+      "title": {
+        "ko": "제66강. 비전 수업",
+        "de": "66. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_67",
+      "group": "lecture",
+      "date": "1912-11-28",
+      "title": {
+        "ko": "제67강. 비전 수업",
+        "de": "67. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_68",
+      "group": "lecture",
+      "date": "1912-12-16",
+      "title": {
+        "ko": "제68강. 비전 수업",
+        "de": "68. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    },
+    {
+      "section_id": "lecture_69",
+      "group": "lecture",
+      "date": "1912-12-17",
+      "title": {
+        "ko": "제69강. 비전 수업",
+        "de": "69. Esoterische Stunde",
+        "en": "Esoteric Lesson"
+      }
+    }
+  ]
+}

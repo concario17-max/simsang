@@ -1,0 +1,45 @@
+{
+  "ga": "GA265a",
+  "section_id": "lecture_43",
+  "group": "lecture",
+  "date": "1912-11-30",
+  "location": "",
+  "title": {
+    "ko": "제43강. 열세 낮과 밤을 위한 명상 그림",
+    "de": "Meditationsbild Für Die Dreizehn Tage Und Nächte",
+    "en": "Meditation Image for the Holy Days and Nights"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "열세 낮과 밤을 위한 명상 그림",
+      "de": "Meditationsbild Für Die Dreizehn Tage Und Nächte",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "작자 미상의 도판",
+      "de": "Zeichnung von Unbekannt",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-37.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "삼각형 = 황(Schwefel), 오각별 [=] 소금(Salz), 십자가 [=] 재(Asche), [회색 바탕 =] 수은(Quecksilber)",
+      "de": "Dreieck = Schwefel Pentagramm [=] Salz. Kreuz [=] Asche [grau unterlegt =] Quecksilber",
+      "en": ""
+    }
+  ]
+}

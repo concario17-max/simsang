@@ -1,0 +1,66 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_72",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "마틸데 숄의 프리메이슨리 메모 II",
+    "de": "Freemasonry Note by Mathilde Scholl II",
+    "en": "Freemasonry Note by Mathilde Scholl II"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "마틸데 숄의 프리메이슨리 메모 II",
+      "de": "Freemasonry Note by Mathilde Scholl II",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "마틸데 숄의 유고에서 나온 프리메이슨리(FM) 상징이 담긴 연대 미상의 메모지",
+      "de": "Undatiertes Notizblatt mit FM-Symbolik aus dem Nachlass von Mathilde Scholl",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "괴테아눔 기록 보관소 소장 (GoeA D.02 Scholl, Mathilde 005, Nr. 37, 뒷면; 마틸데 숄의 필체).",
+      "de": "im Archiv der Dokumentation am Goetheanum (GoeA D.02 Scholl, Mathilde 005, Nr. 37, Rückseite; Handschrift von Mathilde Scholl).",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "당마(Dangma)의 눈. 1 당마: 티베트어로 '정화된 영혼, 선견자, 입문자'라는 뜻. A: 세 가지 고차 원리 / 자아(Ich)의 빛줄기. 밝은 구름: 아스트랄체 / 어두운 구름: 에테르체, 그 주위에 육체적 요소.",
+      "de": "Auge des Dangma. 1 Dangma: Tibetisch, so viel wie «Gereinigte Seele, Seher, Initiierter, Eingeweihter». A die 3 höheren Prinzipien / Strahlen des Ich. helle Wolken: Astralkörper / dunkle: Aetherkörper, daherum das Physische.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "아카샤 카오스",
+      "de": "Akasha Chaos",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "두 개의 삼각형은 인류가 남성과 여성으로 분화되었을 때를 가리키며, 그 주위의 원은 아직 양성(남성-여성)이었던 상태, 곧 부드러운 덩어리였던 상태를 가리킵니다.",
+      "de": "Die 2 Dreiecke bezeichnen die Menschheit als sie männlich / und weiblich geworden, der Kreis daherum den Zustand als sie noch / männlichweiblich waren, eine weiche Masse",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-55.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

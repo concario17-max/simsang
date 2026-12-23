@@ -1,0 +1,66 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_75",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "마틸데 숄의 프리메이슨리 메모 V",
+    "de": "Freemasonry Note by Mathilde Scholl V",
+    "en": "Freemasonry Note by Mathilde Scholl V"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "마틸데 숄의 프리메이슨리 메모 V",
+      "de": "Freemasonry Note by Mathilde Scholl V",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "마틸데 숄의 유고에서 나온 프리메이슨리(FM) 상징이 담긴 연대 미상의 메모지",
+      "de": "Undatiertes Notizblatt mit FM-Symbolik aus dem Nachlass von Mathilde Scholl",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "괴테아눔 기록 보관소 소장 (GoeA D.02 Scholl, Mathilde 005, Nr. 40; 필체 미상).",
+      "de": "im Archiv der Dokumentation am Goetheanum (GoeA D.02 Scholl, Mathilde 005, Nr. 40; Handschrift unbekannt).",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "왼쪽: 감정 / 자기 자신 안으로 되돌아 흐르는 욕구 / 감정",
+      "de": "Linke Seite: Gefühl Begehren in sich zurückfließend Gefühl",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "오른쪽: 표상 / 욕구 / 판단",
+      "de": "Rechte Seite: Vorstellung Begehren Urteil",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "욕구는 획득된 표상과 함께 자기 자신 안으로 되돌아 흐릅니다. 그리하여 미적 감정이 생겨납니다.",
+      "de": "Das Begehren fließt mit der / gewonnenen Vorstellung in sich / selbst zurück. / Es entsteht das ästhetische Gefühl.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-58.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

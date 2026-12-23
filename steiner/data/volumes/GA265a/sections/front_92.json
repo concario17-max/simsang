@@ -1,0 +1,112 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_92",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "영원한 신비(Mystica Aeternis)",
+    "de": "Mystica Aeternis",
+    "en": "Mystica Aeternis"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "영원한 신비(Mystica Aeternis)",
+      "de": "Mystica Aeternis",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-51.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "지혜의 반영은 느낌입니다. 사랑의 반영은 의지이며, 자아(Ich)의 반영은 사고입니다.",
+      "de": "Die Spiegelung der Weisheit ist das Gefühl Die Spiegelung von Liebe ist Wollen, und vom Ich ist die Spiegelung das Denken.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-52.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-53.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "다혈질의 반영은 공기입니다. 점액질의 반영은 물입니다. 우울질의 반영은 흙입니다. 담즙질의 반영은 불입니다.",
+      "de": "Die Spiegelung von sanguinisch ist Luft. Die Spiegelung von phlegmatisch ist Wasser. Die Spiegelung von melancholisch ist Erde. Die Spiegelung von cholerisch ist Feuer.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "사고는 그리스도교 이전 시대에 피타고라스와 다른 현자 및 철학자들을 통해 인류 안에서 훈련되었습니다.",
+      "de": "Das Denken wurde in vorchristlichen Zeiten geschult in der Menschheit durch Pythagoras und andere Weise und Philosophen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "느낌은 그리스도교 시대에 신비가들을 통해 가꾸어졌습니다.",
+      "de": "Das Gefühl wurde in der christlichen Zeit gepflegt durch die Mystiker.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "의지는 장미십자 시대, 곧 신지학이 발전시켜야 합니다.",
+      "de": "Das Wollen sollen ausbilden die rosenkreuzerischen Zeiten — Theosophie.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "거룩한 표식이 우리에게 해석됩니다.",
+      "de": "Das heilige Zeichen wird uns ausgelegt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "이마기나치온은 다음과 같이 표상해야 합니다. 푸른 바다, 황금빛 광선, 그리고 빛을 받아 밝아진 구름의 윗부분.",
+      "de": "Die Imagination wäre so vorzustellen: blaues Meer, die Strahlen in Gold, und der obere Teil der Wolken beleuchtet.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-06.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "제5 위계를 우리는 장미십자의 높은 위계라 부르고, 제4 위계를 [로열 아치(Royal Arch)] 기사단(시볼렛?)의 위계라 부릅니다.",
+      "de": "Den fünften Grad nennen wir den hohen Grad vom rosigen Kreuz, den vierten Grad den des Ordens [Royal Arch] (Schibboleth?).",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "명상으로 우리에게 다음이 추가로 주어집니다. 효과적인 형상: 바다 속 여러 종류의 암석으로 이루어진 산과 바위, 그 위의 공기, 온갖 종류의 흙과 식물, 한 곳에 타오르는 불, 해골 하나, 그리고 두 눈을 장미십자에 고정하고 있는 검은 까마귀 한 마리를 떠올려 보십시오.",
+      "de": "Als Meditation wird uns noch Folgendes gegeben. Ein wirksames Bild: Man denke sich einen Berg und Felsen aus verschiedenem Gestein im Meer, Luft darüber, Erde und Pflanzen aller Art, ein Feuer an einer Stelle, einen Totenkopf - einen schwarzen Raben, dessen Augen gerichtet auf das Rosenkreuz.",
+      "en": ""
+    }
+  ]
+}

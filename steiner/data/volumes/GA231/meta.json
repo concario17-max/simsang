@@ -1,0 +1,87 @@
+{
+  "ga": "GA231",
+  "title": {
+    "ko": "인지학적으로 파악한 초감각적 인간",
+    "de": "Der übersinnliche Mensch, anthroposophisch erfaßt",
+    "en": ""
+  },
+  "date_range": "1923",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1923-11-13",
+      "title": {
+        "ko": "제1강",
+        "de": "Erster Vortrag",
+        "en": "Erster Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1923-11-14",
+      "title": {
+        "ko": "제2강",
+        "de": "Zweiter Vortrag",
+        "en": "Zweiter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1923-11-15",
+      "title": {
+        "ko": "제3강. 시대의 요청으로서의 인지학",
+        "de": "Anthroposophie als Zeitforderung",
+        "en": "Anthroposophy as a Demand of the Times"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1923-11-16",
+      "title": {
+        "ko": "제4강. 인간적·개인적 삶의 길로서의 인지학",
+        "de": "Anthroposophie als menschlich-persönlicher Lebensweg",
+        "en": "Anthroposophie als menschlich-persönlicher Lebensweg"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1923-11-17",
+      "title": {
+        "ko": "제5강",
+        "de": "Dritter Vortrag",
+        "en": "Dritter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1923-11-17",
+      "title": {
+        "ko": "제6강",
+        "de": "Vierter Vortrag",
+        "en": "Vierter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1923-11-18",
+      "title": {
+        "ko": "제7강",
+        "de": "Fünfter Vortrag",
+        "en": "Fünfter Vortrag"
+      }
+    }
+  ]
+}

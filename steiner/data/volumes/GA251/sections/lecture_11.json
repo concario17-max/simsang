@@ -1,0 +1,320 @@
+{
+  "ga": "GA251",
+  "section_id": "lecture_11",
+  "group": "lecture",
+  "date": "1914-01-21",
+  "location": "도르나흐·베를린 외",
+  "title": {
+    "ko": "제11강. 넷째 날",
+    "de": "11. Vierter Tag",
+    "en": "Second General Assembly of the Anthroposophical Society — Day Four"
+  },
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "11. 넷째 날",
+      "de": "11. Vierter Tag",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "바우어 씨: 지난 회의에서 결의한 결의안이 철회되었고 새로운 결의안이 상정되었음을 말씀드립니다. 이 안건으로 넘어가기에 앞서, 이사회에 제출된 한 통의 편지를 낭독할 필요가 있습니다.",
+      "de": "[ 1 ] Herr Bauer: Ich habe zu erklären, dass die Resolution, die unsere letzte Versammlung beschloss, zurückgezogen ist, und dass eine neue Resolution eingebracht wird. Bevor wir hierzu gehen, wird es notwendig sein, einen Brief zu verlesen, der für die Vorstandschaft abgegeben wurde:",
+      "en": "Mr. Bauer: I have to declare that the resolution that our last meeting decided on has been withdrawn and that a new resolution is being introduced. Before we move on to this, it will be necessary to read out a letter that was submitted to the board:"
+    },
+    {
+      "id": "b002",
+      "type": "quote",
+      "ko": "바우어 씨가 마지막으로 [낭독한 결의안 수정 동의는, 앞서 제출된 신임 투표에 그 대칭을 이루는 보완이 필요하다는 아주 옳은 느낌에서 비롯되었습니다. 그러나 ‘분개(Entrüstung)’라는 표현은, 슈타이너 박사님의 최근 말씀에 따라 우리가 이 사안을 바라보기로 결심한 관점에는 더 이상 적합하지 않은 듯합니다. 분개는 지나치게 개인적이고 감정적 색채를 띤 심정의 표현이지만, 우리는 개인적인 것과 사안 자체를 분리하고자 했습니다.",
+      "de": "Der zuletzt von Herrn Bauer [zur Vorlesung gebrachte Antrag zu seiner Resolution ist aus dem ganz richtigen Empfinden hervorgegangen, dass das vorgebrachte Vertrauensvotum seines Gegenbildes als Ergänzung bedürte. Doch scheint mir der Ausdruck «Entrüstung» der Optik nicht mehr angemessen, aus welcher wir entsprechend den letzten Ausführungen Herrn Dr. Steiners die Angelegenheit zu betrachten gewillt worden sind. Entrüstung ist zu sehr der Ausdruck persönlicher affektgefärbter Gefühle, wir aber wollten doch das Persönliche von dem Sachlichen trennen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "다음의 글은 회람 서한에 관한 동의를 미리 예단하지 않으면서도, 이번 논의의 결과로서 볼트 씨에게 전달할 내용을 정식화해 보려는 시도입니다. 인지학회 제1차 정기 총회는 에른스트 볼트 씨가 소책자 『신지학인가 반지학(Antisophie)인가?』 및 이와 관련된 서신들을 통해 보여 준 행동 방식과 태도에 대해 가장 엄중한 유감을 표명하는 것을 의무로 삼습니다. 총회는 그 안에서 자신이 가꾸고 생생하게 표현해야 할 책임 있는 과제로 여기는 바로 그 정신에 대한 깊은 오해와 부정을 보기 때문입니다. 그럼에도 총회가 이러한 항의로 그치고 볼트 씨를 회원에서 제명하지 않기로 한 것은, 그의 정직하고 선한 의도를 확신하며, 그가 본 학회가 불순하고 사이비 과학적인 것으로 배격하는 한 시대 조류의 불행한 영향 아래 놓여 있음을 인식하기 때문이고, 그가 스스로 원하고 있는 한 본 학회에 주어진 정신적 유산을 자신의 것으로 삼을 수 있는 향후 발전의 가능성을 빼앗고 싶지 않기 때문입니다. 그러나 총회는 그가 진정한 자기 결정 안에서 학회에 남을 것인지의 문제에 대해 스스로 입장을 정하도록 그에게 맡깁니다. 학회는 회원들이 진지한 노력 속에서 거룩한 진실성과 순수함의 정신으로 자신의 사고와 감정과 의지를 풍요롭게 할 뜻을 지니기를 기대해야 하며, 그 정신은 앞서 언급한 소책자와 그에 선행한 저서(『자연과학과 정신과학의 빛에서 본 성 문제』)에서 지금까지] 표현되지 않았기 때문입니다.",
+      "de": "Das Folgende soll einen Versuch darstellen, das zu formulieren, was etwaals das Resultat der Verhandlungen Herrn Boldt mitzuteilen wäre, ohne dass indessen damit dem Antrag betreff Rundschreiben vorgegriffen sein will. Die erste ordentliche Generalversammlung der Anthroposophischen Gesellschaft hält es für ihre Pflicht, Herrn Ernst Boldt ihre schärfste Missbilligung auszusprechen für die Art seines Vorgehens und Verhaltens, wie es sich durch die Broschüre «Theosophie oder Antisophie?» und die damit zusammenhängenden Korrespondenzen dokumentiert, denn sie sieht darin eine tiefgehende Verkennung und Verleugnung desjenigen Geistes, den zu pflegen und zu lebendigem Ausdruck zu bringen sie als ihremit Verantwortung empfundene Aufgabe betrachtet. Wenn sie sich mit diesem Protest begnügt und darauf verzichtet, Herrn Boldt aus ihren Reihen auszuschließen, so geschicht das, weil sie von seinem chrlichen und guten Meinen überzeugt, ihn als unter der verhängnisvollen Beeinflussung einer von ihr als unlauter und pseudowissenschaftlich zurückgewiesenen Zeitströmung stehend erkennt und ihm zu seiner weiteren Entwicklung nicht die Möglichkeit nehmen will, das ihr geschenkte Geistesgut sich zu eigen zu machen, solange er selber noch danach begehrt. Sie gibt es ihm aber anheim, in wirklicher Selbstbestimmung Stellung zu der Frage seines Verbleibens in der Gesellschaft zu nehmen, als diese von ihren Mitgliedern erwarten muss, dass siein aufrichtigem Streben gewillt sind, ihr Denken, Fühlen und Wollen von dem Geiste heiliger Wahrhaftigkeit und Reinheit befruchten zu lassen, welcher sich in der genannten Broschüre sowohl als in dem ihr vorangehenden Buch (Sexualprobleme im Lichte der Natur- und Geisteswissenschaft) bisher] nicht zum Ausdruck gebracht hat.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "quote",
+      "ko": "서명: 마틸데 레덴바허",
+      "de": "gezeichnet Mathilde Redenbacher",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "새로 상정된 결의안은 아마도 이 편지와 함께 바로 낭독하는 것이 가장 좋을 것입니다. 그 내용은 다음과 같습니다.",
+      "de": "[ 2 ] Die neue Resolution, die eingebracht wurde, ist vielleicht am besten diesem Briefe gleich mitzulesen. Sie lauter:",
+      "en": "The new resolution that has been tabled is perhaps best read at the same time as this letter. It reads:"
+    },
+    {
+      "id": "b006",
+      "type": "quote",
+      "ko": "인지학회 제2차 총회는 나아가 [속기록 누락]을 선언한다.",
+      "de": "Die zweite Generalversammlung der Anthroposophischen Gesellschaft erklärt ferner [Lücke in der Mitschrift]",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이 ‘나아가’라는 말은 신임 표명에 곧바로 이어지도록 의도한 것입니다.",
+      "de": "[ 3 ] Mit diesem «ferner» ist gedacht, die Vertrauenskundgebung gleich anzuschließen",
+      "en": "This “further” is intended to immediately follow the expression of confidence"
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "[속기록 누락] 슈타이너 박사님의 지도.",
+      "de": "[Lücke in der Mitschrift] der Führung von Herrn Dr. Steiner.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "슈타이너 박사: 이에 대해 한 말씀 드려도 된다면 이렇게 말씀드리고 싶습니다. 우리의 『회보(Mitteilungen)』가 여기저기 외부에서 읽히지 않는다고 단언할 수 없는 만큼, 이 결의안의 결말 부분을 여기서 채택하는 것은 우려스럽습니다. ‘지도(Führung)’와 ‘인도(Leitung)’ 같은 말을 결의안에 그대로 넣으면 너무나 쉽게 오해될 수 있으므로, 그런 표현을 쓰지 않는 편이 정말로 더 나을 것이기 때문입니다. ‘뜻을 같이함’을 고려하고, 이러한 사안들을 대변하는 데 정당성이 있다는 확신에 도달했음을 고려하는 방식으로 표현할 수는 없겠습니까? 오늘날의 이 세상에서 걸핏하면 오해될 수 있는 말들을 굳이 학회가 선택할 필요는 없습니다. 물론 그 말들 자체가 나쁜 말은 아닙니다. 그러나 모든 사람이 자신이 온갖 권위로부터 절대적으로 자유롭다고 크고 소리 높여 강조함으로써, 실은 가장 가까운 권위를 좇고 있다는 사실을 어느 정도 감추려 하는 우리 시대에, 사방에 거듭 공격의 빌미를 주는 것은 현명하지 않습니다.",
+      "de": "[ 4 ] Herr Dr. Steiner: Wenn ich dazu etwas sagen darf, so möchte ich sagen: Da ja doch nicht strikte gesagt werden kann, dass unsere «Mitteilungen» nicht da oder dort auswärts gelesen werden, so erscheint es mir bedenklich, den Schluss dieser Resolution hier anzunehmen - aus dem Grunde, weil es wirklich besser wäre, wenn sie nicht zum Ausdruck brächte, was so leicht missverstanden werden kann, wenn man «Führung» und «Leitung» geradezu als Worte in eine Resolution hineinfasst. Warum kann man es nicht so ausdrücken, dass man Rücksicht nimmt auf das «Einverstandensein» und Rücksicht nimmt darauf, dass man zu der Überzeugung gekommen ist, dass Recht bei der Vertretung dieser Dinge ist? Es ist ja nicht nötig, dass eine Gesellschaft gerade Worte wählt, die eben wirklich auf Schritt und Tritt in unserer heutigen Welt, wie diese schon einmal ist, missverstanden werden können. Selbstverständlich sind sie als solche nicht üble Worte. Aber in unserer Zeit, wo jeder seine absolute Freiheit von jeder Autorität tief und laut betont, damit es etwas kaschiert werde, dass er der allernächsten Autorität nachläuft, ist es nicht klug, nach allen Seiten hin immer wieder Angriffspunkte zu geben.",
+      "en": "Dr. Steiner: If I may say something about this, I would like to say: Since it cannot be strictly said that our “announcements” are not read here or there, it seems to me to be questionable to resolution here – for the reason that it would really be better if it did not express what can so easily be misunderstood when the words 'leadership' and 'management' are used in a resolution. Why can't it be expressed in a way that takes into account the “agreement” and the conviction that one is in the right in representing these things? It is not necessary for a society to choose words that can be misunderstood at every turn in today's world, as it is. Of course, they are not bad words as such. But in our time, when everyone emphasizes their absolute freedom from all authority, loudly and with great emphasis, in order to conceal the fact that they are in fact pursuing the very opposite, it is not wise to repeatedly provide points of attack on all sides."
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "폰 라이너 씨: 제가 그저께 말씀드린 내용에서 자연스럽게 이어질 수 있는 짧은 말씀을 한 마디 더 드려도 되겠습니까? 먼저 다른 이야기를 하나 덧붙이고 싶습니다. 온갖 일이 벌어지는 바깥세상에서도 사람들이 결의안이라는 것이 그리 효력이 크지 않다는 결론에 이르렀다고 들었습니다. 그래서 어딘가에서는 더 이상 결의안을 채택하지 않겠다는 결의안을 채택했다고 합니다. 평소에는 바깥에서 일어나는 일을 본보기로 삼아서는 안 되겠지만, 어쩌면 이 일만큼은 본보기로 삼아 볼 수도 있겠습니다. 그리고 한 걸음 더 나아가 봅시다. 결의안을 채택하는 대신, 어쩌면 이런 결심을 하는 편이 낫지 않겠습니까? 어제 슈타이너 박사님께서 하신 말씀을 우리 마음속에 깊이 새기고, 그분을 이해하고자 노력하자는 결심 말입니다!",
+      "de": "[ 5 ] Herr von Rainer: Darf ich kurz ein Wort noch sagen, das sich vielleicht doch aus dem ergeben dürfte, was ich vorgestern sagen durfte. Ich möchte nur etwas anderes vorausschicken. Ich hörte nämlich, dass man draußen in der Welt, wo so manches umgeht, auch darauf gekommen ist, dass Resolutionen nicht:gar.so wirksam sind: Man hat daher irgendwo eine Resolution gefasst, dass man keine Resolutionen mehr fassen will. Vielleicht nehmen wir, obwohl wir uns sonst das, was draußen geschieht, nicht als Muster nehmen sollten, doch dieses als Muster. Und gehen wir noch einen Schritt weiter: Statt dass wir eine Resolution fassen, fassen wir vielleicht doch den Entschluss: Schreiben wir dasjenige, was Doktor Steiner gestern gesagt hat, uns ins Herz hinein, dass wir ihn verstehen wollen!",
+      "en": "Mr. von Rainer: May I just say a word that may follow from what I said the day before yesterday. I would just like to preface it with something else. I heard that out in the world, where many things are going on, people have also come to the conclusion that resolutions are not that effective. So they passed a resolution somewhere that they no longer want to pass resolutions. Perhaps we should take this as a model, although we should not otherwise take what happens outside as a model. And let's go one step further: instead of passing a resolution, maybe we should make the decision: let us write what Dr. Steiner said yesterday into our hearts, that we want to understand him!"
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "웅거 박사: 폰 라이너 씨의 말씀에 몇 마디로만 답변을 드리자면, 아예 결의안을 채택하지 않으려 한다면 이미 결의된 결의안마저 영향을 받게 될 것입니다. 다른 한편으로는, 이번 총회의 뜻을 회의록으로 확정하는 방식으로 기록해 둘 필요가 있다는 점도 고려해야 합니다. 그래야 『회보』에 실릴 회의록을 통해 훗날에도 이 총회가 결정적인 순간에 자신이 무엇을 원했는지 분명히 알고 있었다는 사실을 가리킬 수 있기 때문입니다.",
+      "de": "[ 6 ] Herr Dr. Unger: Gestatten Sie nur in wenigen Worten darauf zu erwidern, dass mit dem, was Herr von Rainer sagte, auch die schon beschlossene Resolution getroffen würde, wenn man gar keine Resolution fassen wollte. Andererseits ist vielleicht zu bedenken, dass es notwendig ist in protokollarisch festlegender Weise die Gesinnung der jetzigen Generalversammlung festzuhalten; sodass mit dem, was als Protokoll in den «Mitteilungen» enthalten sein wird, auch noch in späteren Jahren darauf hingewiesen werden kann, dass die Generalversammlung in einem entscheidenden Augenblicke gewusst hat, was sie wollte.",
+      "en": "Dr. Unger: Allow me to respond in just a few words by saying that what Mr. von Rainer said would also affect the already adopted resolution if one did not want to adopt a resolution at all. On the other hand, it should perhaps be borne in mind that it is necessary to record the sentiments of the present General Assembly in a protocol-like manner, so that the minutes in the “Mitteilungen” can be used to show even in later years that the General Assembly knew what it wanted at a crucial moment."
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "폰 지페르스 양은 이렇게 갑작스럽게 표결할 수는 없으며 결의안의 문안을 숙고할 시간이 필요하다는 이유로 이 결의안에 대한 의결을 연기하자고 동의합니다.",
+      "de": "[ 7 ] Fräulein von Sivers stellt den Antrag, die Beschlussfassung über diese Resolution zu vertagen, da man nicht so plötzlich darüber abstimmen kann, sondern Zeit haben muss, um über die Fassung der Resolution nachzudenken.",
+      "en": "Miss von Sivers proposes that the decision on this resolution be postponed, because it is not possible to vote on it so suddenly; instead, time must be allowed to consider the wording of the resolution."
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "결의안 연기 동의가 가결됩니다.",
+      "de": "[ 8 ] Der Antrag auf Vertagung der Resolution wird angenommen.",
+      "en": "The proposal to postpone the resolution is adopted."
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "슈타이너 박사: 에밀 그로스하인츠 박사[와 요제프 엥글레르트]가 서명한 동의안이 제출되었습니다.",
+      "de": "[ 9 ] Herr Dr. Steiner: Ein Antrag von Doktor Emil Grosheintz [und von Joseph Englert] unterschrieben, liegt vor:",
+      "en": "Dr. Steiner: A proposal signed by Dr. Emil Grosheintz [and Joseph Englert] has been submitted:"
+    },
+    {
+      "id": "b015",
+      "type": "quote",
+      "ko": "도르나흐, 1913년 성탄절",
+      "de": "Dornach Weihnachten 1913",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "인지학회 제2차 총회 귀중. 아래 서명인들은 ‘요하네스바우(Johannesbau)’의 완공이 우려스러울 정도로 지연되고 시공에 손상을 입어 우리 운동의 가장 중대한 이익이 위태로워지는 일이 없으려면, 앞으로 당분간 슈타이너 박사님께서 거의 상시적으로 도르나흐에 계시는 것이 절대적으로 필요하다고 굳게 확신하며, 이에 다음과 같이 동의합니다. 인지학회 이사회는 슈타이너 박사님의 강연이 약속된 모든 지부에 가능한 한 그에 관한 요청을 철회해 줄 것을 청원해 주십시오.",
+      "de": "An die zweite Generalversammlungder Anthroposophischen Gesellschaft. Die Unterzeichneten, fest überzeugt, dass in der nächsten Zeit die fast ständige Anwesenheit Herrn Dr. Steiners in Dornach durchaus notwendig ist, wenn der «Johannesbau» nicht in bedenklicher Weise in der Fertigstellung verzögert und in der Ausführung geschädigt, und dadurch die vitalsten Interessen unserer Bewegung aufs Spiel gesetzt werden sollen, stellen hiermit folgenden Antrag: Der Vorstand der Anthroposophischen Gesellschaft möge tunlichst alle Zweige, denen Vorträge des Herrn Dr. Steiner zugesagt sind, ersuchen, ihre diesbezüglichen Ansprüche fallen zu lassen.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "quote",
+      "ko": "에밀 그로스하인츠 박사(요하네스바우 협회 회장 겸 도르나흐 건축 회의 책임자), 요제프 엥글레르트(요하네스바우 건축 공사 기사)",
+      "de": "Dr. Emil Grosheintz Vorsitzender des Johannesbauvereins und Leiter der Baukonferenzen in Dornach Joseph Englert Ingenieur für die Bauarbeiten des Johannesbaus",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "폰 폴처-호디츠 씨: 저는 우리가 슈타이너 박사님의 강연에 대해 어떤 직접적인 ‘권리(Ansprüche)’를 주장할 수는 없다고 생각하며, 다른 한편으로는 참석할지 알 수 없는 사람들을 대신해서",
+      "de": "[ 10 ] Herr von Polzer-Hoditz: Ich glaube, dass wir eigentlich keine direkten «Ansprüche» erheben können auf Vorträge des Herrn Doktor Steiner, und dass wir aber auch andererseits nicht verzichten können für Leute,",
+      "en": "Mr. von Polzer-Hoditz: I believe that we cannot actually make any direct “demands” regarding lectures by Dr. Steiner, and that on the other hand we cannot do without them for people"
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "포기할 수도 없다고 생각합니다. 요하네스바우 공사의 어려움에도 불구하고 슈타이너 박사님께서 어느 도시에 오셔서 강연을 하신다면 모두가 진심으로 기뻐할 것이며, 그때는 그것이 옳은 일이라고 생각할 것입니다. 반면에 슈타이너 박사님께서 늘 가시던 곳에서 초청을 받으셨는데도 가지 않으신다면, 그곳의 인지학도들 역시 그것이 옳은 일일 것이므로 기꺼이 받아들이고 기뻐할 것이라고 믿습니다. 그러므로 박사님께서 어디에 가실지 말지는 슈타이너 박사님께 맡겨 두면 될 것이며, 따라서 이 동의안에 대한 토론을 종결하고 다음 의제로 넘어갈 것을 동의합니다.",
+      "de": "[ 11 ] von denen wir nicht wissen, ob sie kommen. Ich meine, dass alle sich herzlich freuen werden, wenn Herr Doktor Steiner in eine Stadt kommt und Vorträge hält - trotz der Schwierigkeiten der Arbeiten am Johannesbau. Und ich denke, dass wir es dann auch als richtig finden werden. Andererseits aber, wenn Herr Doktor Steiner irgendwo gewünscht wird, wo er hinzukommen pflegt, und er es dann unterlässt, so glaube ich, werden sich dort die Anthroposophen auch freuen, wenn er es unterlässt, weil es dann auch das Richtige sein wird. Daher werden wir es Herrn Doktor Steiner überlassen können, ob er irgendwo hinkommen will oder nicht, und stelle daher den Antrag, die Debatte über diesen Antrag zu schließen und zum nächsten Punkt der Tagesordnung überzugehen.",
+      "en": "we do not know whether they will come. I think that everyone will be very happy when Dr. Steiner comes to a city and gives lectures - despite the difficulties of the work on the Johannesbau. And I think that we will then also find it right. On the other hand, if Dr. Steiner is wanted somewhere where he is accustomed to going and then refrains from going, I believe that the Anthroposophists there will also be glad if he refrains, because then it will also be the right thing to do. Therefore, we can leave it to Dr. Steiner to decide whether he wants to go somewhere or not, and therefore I propose that we close the debate on this proposal and move on to the next item on the agenda."
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "슈타이너 박사: 이 문제에 대해 몇 말씀 드리겠습니다. 이번 겨울, 혹은 늦어도 1914년 상반기 말까지는 어떻게든 요하네스바우를 완공해야 한다는 점을 고려할 때, 우리는 현재 두 가지 어려움 앞에 서 있음을 늘 염두에 두어야 합니다. 하나는 요하네스바우를 가능한 한 빨리 진척시키는 것입니다. 이는 이미 여러 차례 강조된 어려움입니다. 다른 한편으로 우리는 우리의 정신적 운동이 앞으로 나아갈수록 온갖 구석에서 반대하는 목소리들이 더욱 많이 쏟아져 나온다는 어려움에 직면해 있습니다. 그러므로 특히 앞으로의 시기에 대중을 향해 침묵을 지키는 것은 대단히 어렵습니다. 지금 대중 앞에서 침묵하는 것이 좋지 않으리라는 점은 여러분 모두 느끼고 계시리라 믿습니다. 따라서 대중을 위해 이미 예정된 강연들과 각 지역에서 그에 이어지는 일들을 포기하는 것은 피해야 한다고 말씀드려야 합니다. 대중을 위해 예정된 일들은 이번 겨울에 반드시 수행해야 합니다. 현재의 시대 상황에서 그것을 포기할 수는 전혀 없습니다. 당분간 새로운 강연 약속을 맡을 수 없다는 점은 여러분도 이해하실 것입니다. 특히 오랜 기간에 걸쳐 특정 일정을 미리 확정할 수 없다는 점을 이해하실 것입니다. 오늘날 누군가가 강연 등의 문제로 찾아오면, 안타깝게도 이렇게 말할 수밖에 없습니다. 여기저기 갈 수 있을지도 모르지만, 도르나흐에서 가장 시급한 작업이 언제 생겨 그곳에 있어야 할지 미리 예측할 수 없으므로 일정은 확정할 수 없다고 말입니다. 그러니 회원들이 이런저런 불편함을 감수하고 신속하게 일정을 조율해 줄 수 있다면, 앞으로도 여전히 어떤 성과가 나올 수는 있을 것입니다. 우리는 주어진 조건을 계산에 넣어야 합니다. 그러나 정말로 크게 개선될 수 있는 부분이 하나 있습니다. 그것은 앞으로 몇 달 동안 제가 가는 곳마다 개인 면담에 관해 어느 정도 이해를 베풀어 주는 일입니다. 요하네스바우는 참으로 이 구석 저 구석에 서 있기만 하면 끝나는 일이 아닙니다. 모든 것이 생성되어야 합니다. 그리고 그것이 생성되려면 많은 시간이 필요합니다. 이 점에 대해서는 서로 뜻을 맞추기가 정말로 꽤 어렵습니다. 왜냐하면 누군가에게 “오늘 오후에는 아무도 만날 수 없습니다”라고 말했을 때, 상대방이 “딱 2분만 시간을 내어 주시면 됩니다”라고 말하는 심정은 물론 이해할 수 있지만, 그 사람은 그 2분이 진행 중인 작업에서 사람을 완전히 끌어내기 때문에 경우에 따라서는 한 시간과 똑같은 부담이 될 수 있다는 사실을 생각하지 못하기 때문입니다.",
+      "de": "[ 12 ] Herr Dr. Steiner: Gestatten Sie mir dazu ein paar Worte. Mit Rücksicht darauf, dass in diesem Winter - oder bis zu Ende der ersten Hälfte des Jahres 1914 der Johannesbau, wenn es irgendwie geht, zu Ende gebracht werden soll, muss ja immer damit gerechnet werden, dass wir vor zwei Schwierigkeiten in der Gegenwart stehen. Die eine ist die, den Johannesbau so schnell als möglich zu fördern. Das sind die Schwierigkeiten, die schon öfter betont worden sind. Auf der anderen Seite stehen wir vor der Schwierigkeit, dass eben, je weiter unsere spirituelle Bewegung vorschreitet, umso mehr sich die gegnerischen Stimmen aus den verschiedensten Winkeln heraus einfinden. Daher ist es außerordentlich schwierig, gerade in der nächsten Zeit der Öffentlichkeit gegenüber schweigsam zu werden. Ich glaube, dass werden Sie alle verspüren, dass es nicht gut wäre, jetzt der Öffentlichkeit gegenüber schweigsam zu werden. So muss gesagt werden, dass von einem Aufgeben der schon für die Öffentlichkeit in Aussicht genommenen Vorträge und des sich an den einzelnen Orten daran Anknüpfenden schon abgesehen werden muss. Was für die Öffentlichkeit in Aussicht genommen ist, muss in diesem Winter schon geleister werden. Davon können wir bei den gegenwärtigen Zeitverhältnissen gar nicht absehen. Dass Neu-Engagements für Vorträge zunächst nicht übernommen werden können, das werden Sie auch einsehen; namentlich werden Sie einsehen, dass nicht bestimmte Zeitpunkte festgelegt werden können auf lange Zeiten hin. Wenn heute jemand kommt wegen Vorträgen und dergleichen, so muss man ihm ja leider sagen: Vielleicht ist es möglich da oder dort hinzukommen, aber festlegen lassen sich die Zeitverhältnisse nicht, weil es sich nicht vorherbestimmen lässt, wann in Dornach gerade die notwendigsten Arbeiten vorliegen und man da sein muss. Es könnte also sein, wenn die Mitglieder in Bezug auf diese oder jene Unbequemlichkeiten hin schnelle Arrangements übernehmen könnten, dass dennoch etwas für die Zukunft herauskommen könnte. Wir müssen also mit den gegebenen Bedingungen rechnen. Was aber wirklich bis zu einem hohen Grade besser werden könnte, das ist, dass schon für die Zeit der nächsten Monate ein Einsehen geübt werden könnte überall dort, wo ich hinkomme, in Bezug auf die privaten Besprechungen. Der Johannesbau ist wahrhaftig nicht etwas, was einen nur in Anspruch nimmt, wenn man da oder dort an dieser oder jener Ecke steht. Die Dinge müssen werden. Und es gehört viel Zeit dazu, dass sie werden. In dieser Beziehung ist eine Verständigung wirklich recht schwierig. Denn gewiss: Man kann verstehen, wenn man jemandem sagt: «Ich habe heute Nachmittag nicht die Möglichkeit, jemanden zu empfangen», und wenn der Betreffende dann sagt: «Ich habe Sie aber nur zwei Minuten in Anspruch zu nehmen.», wobei er nicht daran denkt, dass diese zwei Minuten unter Umständen ebenso viel bedeuten können als eine Stunde, weil man aus einer fortlaufenden Arbeit ganz herausgerissen wird.",
+      "en": "Dr. Steiner: Allow me to say a few words about this. In view of the fact that the Johannesbau is to be completed this winter, or by the end of the first half of 1914, if at all possible, we must always expect to face two difficulties at present. One is to advance the Johannesbau as quickly as possible. These are difficulties that have been emphasized often enough. On the other hand, we are faced with the difficulty that the further our spiritual movement progresses, the more the opposing voices emerge from the most diverse angles. Therefore, it is extremely difficult to remain silent in public, especially in the near future. I believe that you will all feel that it would not be good to remain silent in public now. It must be said that we must refrain from giving up the lectures already planned for the public and the follow-up events in the individual locations. What is planned for the public must be accomplished this winter. We cannot foresee this under the current conditions. You will also understand that new engagements for lectures cannot be taken on for the time being; in particular, you will understand that specific dates cannot be set for a long time. If someone comes to us today with requests for lectures or the like, we unfortunately have to say: perhaps it will be possible to attend here or there, but the timing cannot be fixed because it cannot be predicted when the most urgent work will be in Dornach and we will have to be there. It could be, therefore, if the members could quickly make arrangements with regard to these or those inconveniences, that something could still come of it for the future. We must therefore take the given conditions into account. But what could really be improved to a high degree is that, for the next few months, understanding could be shown wherever I go with regard to private meetings. The Johannesbau is truly not something that can be dealt with just by standing here or there on this or that corner. Things have to be done. And it takes a lot of time to get them done. In this respect, it is really quite difficult to reach an understanding. Because of course you can understand when someone says to you, “I don't have the opportunity to see anyone this afternoon,” and when the person in question then says, “But I only have to take two minutes of your time,” not considering that these two minutes could be just as much of a burden as an hour because you are completely torn away from an ongoing task."
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "꼭 필요한 일이 있다면 저는 물론 기꺼이 응할 것입니다. 하지만 이 점에 대해서는 조금 이해를 베풀어 주실 수 있을 것입니다. 이는 결의안이나 동의안으로 달성할 수 있는 일이 아니라, 회원들이 이 사안에 이해를 보이고 그 이해가 조금씩 퍼져 나갈 때에만 달성할 수 있습니다. 특히 한 방향으로는 정말 많은 일을 할 수 있습니다. 예컨대 많은 일을 할 수 있는 우리 회원들이 누군가 인간적인 도움을 필요로 할 때 스스로 돕는 손길로 다가가는 것입니다. 그리고 이해를 넓히는 다른 여러 일들이 함께 행해진다면, 이 방향에서도 상당한 진전이 있을 것입니다. 개인적인 대화와 개인 면담의 부담을 덜어 주는 일, 그리고 이에 대한 이해가 바람직합니다. 이는 동의안을 제출한다고 해서 얻을 수 있는 것이 아닐지 모르나, 이해와 배려를 통해서는 매우 멀리까지 나아갈 수 있습니다.",
+      "de": "[ 13 ] Ich werde, wenn etwas Notwendiges vorliegt, schon zur Verfügung stehen; aber es könnte ein wenig Einsehen in dieser Beziehung geübt werden. Das kann nicht durch eine Resolution, nicht durch einen Antrag erreicht werden, sondern nur, wenn die Mitglieder der Sache Verständnis entgegenbringen, und dieses Verständnis sich ein wenig ausbreitet. Man kann ja recht viel tun, namentlich nach einer Richtung hin, so zum Beispiel, wenn unsere Mitglieder, die sehr viel tun können, wenn jemand eine menschliche Hilfe braucht, selber helfend dem oder jenem gegenübertreten. Und wenn manches andere noch geschieht an Verbreitung von Einsicht, so wird schon einiges nach dieser Richtung hin geleistet werden. Die Entlastung von Privatgesprächen, privaten Besprechungen und die Einsicht in dieser Beziehung ist das Wünschenswerte. Das kann man vielleicht gar nicht durch ein Antragstellen erreichen; aber durch Verständnis und Entgegenkommen kann man sehr weit kommen.",
+      "en": "I will be available if something is necessary, but a little understanding could be shown in this regard. This cannot be achieved by a resolution, not by a motion, but only if the members show understanding for the matter, and this understanding spreads a little. A great deal can be done, especially in one direction, for example when our members, who can do a great deal, approach others with helpfulness when someone needs human help. And if many others also develop understanding, a great deal will be achieved in this direction. The relief of private conversations, private discussions and the insight in this regard is desirable. Perhaps this cannot be achieved by submitting an application; but a great deal can be achieved through understanding and cooperation."
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "요하네스바우에 대해서는 우리 모두가 일정한 책임을 지고 있습니다. 우리 회원들이 크나큰 사랑과 헌신으로 건축 자금을 마련해 주었다는 사실을 생각해 보십시오. 이 건물은 결코 소홀하게 지어져서는 안 됩니다. 우리가 기대하는 바로 그런 건물이 되어야 합니다. 그러나 그것은 이 일에서 너무 많은 인력을 빼내지 않을 때에만 가능합니다.",
+      "de": "[ 14 ] Gegenüber dem Johannesbau haben wir alle eine gewisse Verantwortung. Denken Sie, dass unsere Mitglieder mit großer Liebe und Hingebung die Mittel zum Bau zur Verfügung gestellt haben. Er darf ja nicht nachlässig gebaut werden. Er muss wirklich das werden, was wir uns versprechen. Das geht aber nur, wenn wir nicht zu viel Arbeitskräfte der Sache entziehen.",
+      "en": "We all have a certain responsibility towards the Johannesbau. Please bear in mind that our members have provided the funds for the construction with great love and devotion. It must not be built carelessly. It must truly become what we envision. But this is only possible if we do not divert too much manpower from the cause."
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "우리가 이 사안에 대해 무엇이든 결정하기 전에 이 말씀을 덧붙일 필요가 있다고 생각했습니다.",
+      "de": "[ 15 ] Ich denke, dass dies notwendig war hinzuzufügen, bevor wir über die Sache irgendetwas entschließen.",
+      "en": "I think it was necessary to add this before we decide on anything."
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "이에 ‘다음 의제로 넘어가는’ 동의안이 반대 없이 가결됩니다.",
+      "de": "[ 16 ] Der Antrag «Übergang zur Tagesordnung» wird darauf ohne Gegenstimmen angenommen.",
+      "en": "The motion “Adjournment” is adopted without any opposing votes."
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "숄 양: 어제 채택된 결의안을 『회보』의 특별한 자리에 절취선이 있는 용지로 인쇄하여, 여기 참석하지 못한 회원들에게도 동의 여부를 별도로 회신해 달라고 요청하기로 한 어제의 결의에 대해 오늘 한 가지 동의를 하고자 합니다. 뮌헨 지부의 두 여성분께 우리가 그분들을 신뢰한다는 점을 확신시키기 위해 굳이 이 일을 실행할 필요는 정말 없다고 생각합니다. 그렇게 되면 수많은 서신 왕래가 뒤따를 것이며, 지금까지의 경험으로 미루어 볼 때 아무런 결실도 없는 불쾌한 서신들이 많이 오갈 것이 분명합니다. 게다가 이 일 전체가 볼트 씨의 소책자를 또 한 번 선전해 주는 꼴이 될 것이라는 점도 고려해야 합니다. 그러므로 이 결의를 실행하지 않는 편이 더 옳다고 생각하며, 이를 철회할 것을 동의합니다.",
+      "de": "[ 17 ] Fräulein Scholl: Ich möchte heute folgenden Antrag stellen mit Bezug auf den gestern gefassten Beschluss, dass die angenommene Resolution auch in den «Mitteilungen» noch an besonderer Stelle gedruckt wird auf einem perforierten Zettel mit der Bitte, dass die hier nicht anwesenden Mitglieder noch ihre besondere Zustimmung geben, ob sie damit einverstanden sind. Ich glaube, es ist wirklich nicht notwendig, damit die beiden Damen der Münchener Loge von dem Vertrauen zu ihnen überzeugt sind, dieses noch durchzuführen. Es würden sich viele Korrespondenzen daran noch anschließen, und man kann nach den bisherigen Erfahrungen wohl schließen, dass es manche unerquickliche Korrespondenzen noch geben würde, die aber zu nichts führen. Dann ist auch noch in Betracht zu ziehen, dass die ganze Sache noch eine weitere Reklame für die Broschüre des Herrn Boldt sein würde. Daher glaube ich, dass es richtiger wäre, diesen Beschluss nicht durchzuführen, und beantrage, ihn umzustoßen.",
+      "en": "Fräulein Scholl: I would like to make the following request today with regard to the decision made yesterday that the adopted resolution should also be printed in a special place in the “Mitteilungen” on a perforated slip of paper with the request that members not present here should still give their special consent as to whether they agree with it. I believe that it is really not necessary to carry this out in order to convince the two ladies of the Munich Lodge of the trust they have in you. There would be a lot of correspondence attached to it, and based on past experience, one can conclude that there would be a lot of unpleasant correspondence, but it would lead nowhere. Then there is also the fact that the whole thing would be yet another advertisement for Mr. Boldt's brochure. Therefore, I believe that it would be more correct not to implement this decision and I propose that it be rescinded."
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "이 동의안의 채택에 찬성하여 젤린 교장, 간텐바인 씨, 발렌 남작, 폰 지페르스 양, 칼크로이트 백작부인이 발언합니다. 동의안은 가결되었으며, 이로써 발러 양의 동의로 채택되었던 결의는 무효가 됩니다.",
+      "de": "[ 18 ] Es sprechen für Annahme dieses Antrages Herr Direktor Sellin, Herr Gantenbein, Herr Baron Walleen, Fräulein von Sivers und Gräfin Kalckreuth. Der Antrag wird angenommen; damit ist der Beschluss, der auf Antrag von Fräulein Waller gefasst wurde, annulliert.",
+      "en": "Speaking in favor of the adoption of this proposal: Director Sellin, Mr. Gantenbein, Baron Walleen, Ms. von Sivers and Countess Kalckreuth. The proposal is adopted; thus the decision that was taken at the request of Ms. Waller is annulled."
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "볼프람 부인: 저는 한 가지 동의를 하고자 합니다. 우리 모두는 지난 며칠 동안 미숙한 한 젊은이의 횡포 아래 얼마나 크게 시달렸는지 충분히 느꼈습니다. 이제 저는 다음 총회에서는 이런 일이 되풀이되지 않도록 막아 줄 보호 장치를 결의해야 한다고 생각합니다. 제가 지금 동의하려는 내용에 대해서는 이미 모든 이사회 위원들과 상의할 기회를 가졌습니다.",
+      "de": "[ 19 ] Frau Wolfram: Ich möchte einen Antrag stellen. Wir haben ja alle genugsam gefühlt, wie schr wir alle diese Tage unter der Tyrannis eines jungen unreifen Menschen gestanden haben. Nun meine ich, sollte doch etwas beschlossen werden, was eine Schutzwehr dagegen bilden kann, dass solche Dinge sich bei der nächsten Generalversammlung nicht wiederholen: Ich habe Gelegenheit gehabt, mit allen Vorstandsmitgliedern darüber zu sprechen, was ich jetzt beantragen werde.",
+      "en": "Ms. Wolfram: I would like to make a motion. We have all felt to a sufficient extent how we have all been under the tyranny of a young, immature person for the past few days. Now, I think that something should be decided that can serve as a protective barrier to prevent such things from happening again at the next general assembly: I have had the opportunity to talk to all the members of the board about this, which I will now propose."
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "우리 회원 가운데 누군가 총회에 동의안을 제출하고자 한다면, 그 회원은 먼저 총회 4주 전에 그 동의안을 제출해야 합니다. 총회가 대략 언제 열릴지는 모두가 알고 있으므로, 그 동의안에 대해 어떤 입장을 취할지 숙고할 시간이 남게 됩니다. 만약 이 볼트 동의안이 총회 4주 전에 제출되었더라면, 여러분도 직접 들으셨듯이 슈타이너 박사님께서는 다른 강연 주제를 선택하셨을 것입니다.",
+      "de": "[ 20 ] Wenn jemand aus dem Kreise unserer Mitglieder den Wunsch hat, an die Generalversammlung einen Antrag zu stellen, so müsste dieses Mitglied zuerst diesen Antrag vier Wochen vor der Generalversammlung einbringen, man weiß ja ungefähr, wann die Generalversammlung stattfinden wird, damit Zeit bleibt, um sich überlegen zu können, wie man sich zu diesem Antrage stellt. Würde dieser Antrag Boldt vielleicht vier Wochen vor der Generalversammlung eingebracht worden sein, so würde Herr Doktor Steiner ein anderes Vortragsthema gewählt haben, wie Sie selbst haben hören können.",
+      "en": "If any of our members wishes to make a proposal to the General Assembly, that member would first have to submit this proposal four weeks before the General Assembly, since we know approximately when the General Assembly will take place, so that there is time to consider how to respond to this proposal. If this motion had perhaps been submitted to Boldt four weeks before the General Assembly, Dr. Steiner would have chosen a different topic for his lecture, as you yourselves have heard."
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "다음으로 저는 동의안을 제출하려는 모든 회원이 그 동의안에 연대할 회원 7명과 이사회 위원 3명을 모으도록 할 것을 동의합니다. 그렇게 되면 더 이상 그것이 스쳐 지나가는 개인의 의견이라고 말할 수 없게 되며, 그러한 동의안에 대한 책임감을 지는 아주 분명한 집단이 존재하게 됩니다. 이것이 너무 까다로운 조치라고 반박하지 마십시오.",
+      "de": "[ 21 ] Sodann beantrage ich, dass jedes Mitglied, das einen Antrag einbringen will, dafür sorgen muss, sieben Mitglieder und drei Vorstandsmitglieder zu finden, welche sich mit diesem Antrage solidarisch erklären. Man könnte dann nicht mehr sagen, dass es sich um eine flüchtige Meinung handele, sondern es wäre damit eine ganz bestimmte Gruppe als Träger des Verantwortlichkeitsgefühles für einen solchen Antrag vorhanden. Man wende nicht ein, dass es eine schwierige Maßnahme wäre, die man da verlangt.",
+      "en": "I then request that any member who wishes to submit a motion must ensure that they find seven members and three members of the board who declare their solidarity with this motion. In this way, it could no longer be said that it was a passing opinion, but rather that a very specific group was behind the responsibility for such a proposal. One should not object that it would be a difficult measure to demand."
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "동의안이 정말로 우리 총회의 장에 올릴 만한 가치가 있다면, 이를 지지해 줄 회원 7명과 이사회 위원 3명을 찾는 데 큰 어려움이 없을 것입니다. 인지학회의 3,600명 회원 가운데 열심히 노력하고도 동료 7명과 이사회 위원 3명을 찾지 못한다면, 그 사안은 우리 총회의 장에 올릴 가치가 없는 것입니다. 외떨어져 사는 사람은 회원을 충분히 알지 못한다는 반박도 하지 마십시오. 우리에게는 제국 우편(Reichspost)이 있습니다. 여기서 논의할 동의안은 머릿속을 스쳐 지나간 생각이 아니라, 양심적이고 철저한 숙고의 결과물이어야 합니다. 그리고 동의안이 충분히 가치 있다면, 누구나 우표 몇 장과 종이 몇 장의 도움을 받아 뜻을 같이하는 회원들을 찾을 수 있을 것입니다. 10명의 발의자 집단이 동의안을 지지하도록 요구하는 이 제도는 지나치게 경솔한 동의안 제출을 막아 주는 일종의 보호 장치가 될 것입니다. 총회에 올리기에는 별로 바람직하지 않은 동의안이라도 회원 7명쯤은 손쉽게 모을 수 있을지도 모릅니다. 예컨대 운동에 들어온 지 얼마 되지 않아 운동의 의미를 아직 잘 파악하지 못한 젊은 회원 7명일 수도 있습니다. 그러므로 오랜 회원으로서 운동의 목표를 분명히 파악할 기회를 가졌던 이사회 위원 3명이 함께 참여하는 것이 좋습니다.",
+      "de": "[ 22 ] Ist der Antrag wirklich wert vor unser Forum gebracht zu werden, so werden sich ohne große Schwierigkeiten sieben Mitglieder und drei Vorstandsmitglieder finden lassen, die geneigt sind, ihn zu unterstützen. Ist es nicht möglich unter den 3600 Mitgliedern der Anthroposophischen Gesellschaft sieben Kollegen und drei Vorstandsmitglieder zu finden trotz eifrigen Bemühens, so wird die Sache nicht wert sein, vor unser Forum gebracht zu werden. Man wende auch nicht ein, dass jemand, der isoliert lebt, nicht genügend Mitglieder kenne. Wir haben ja die Reichspost. Ein Antrag, der hier besprochen werden soll, muss einer sein, der nicht flüchtig durch ein Hirn schießt, sondern der Ergebnis gewissenhafter und gründlicher Überlegung ist. Und ist der Antrag wertvoll genug, so wird jeder mithilfe einiger Briefmarken und etwas Papier die Möglichkeit haben, gleichgesinnte Mitglieder zu finden. Es wird diese Einrichtung, welcher die Unterstützung eines Antrages durch eine Gruppe von zehn Antragstellern fordert, eine Art Schutzwehr sein gegen ein allzu leichtfertiges Antragstellen. Man findet vielleicht noch mit Bequemlichkeit sieben Mitglieder für einen recht wenig empfehlenswerten Antrag an die Generalversammlung; es könnten zum Beispiel sieben Mitglieder sein, die ganz jung hineingekommen sind in die Bewegung und daher noch wenig über die Bedeutung der Bewegung orientiert sind. Daher ist es gut, wenn noch drei Vorstandsmitglieder sich dazu finden, die als ältere Mitglieder Gelegenheit hatten, sich über die Ziele der Bewegung klar zu werden.",
+      "en": "If the proposal is really worth bringing before our forum, then seven members and three board members will be found without much difficulty who are inclined to support it. If it is not possible to find seven colleagues and three board members among the 3600 members of the Anthroposophical Society despite diligent efforts, then the matter is not worth bringing before our forum. And one should not object that someone who lives in isolation does not know enough members. We have the Reichspost, after all. A proposal to be discussed here must be one that does not just flash through someone's mind, but is the result of conscientious and thorough consideration. And if the proposal is valuable enough, everyone will have the opportunity to find like-minded members with the help of a few stamps and some paper. This requirement for a group of ten members to support a motion will serve as a kind of safeguard against frivolous motions. It might be easy to find seven members to support a less than recommendable proposal to the General Assembly; for example, there could be seven members who have only recently joined the movement and are therefore not yet well informed about the significance of the movement. Therefore, it is good if three members of the board can be found who, as older members, have had the opportunity to become clear about the goals of the movement."
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "이 모든 점을 고려하신다면 지나친 요구라고는 쉽게 말씀하지 못하실 것입니다. 이곳에서 동의안을 심의하기 위해 바치는 노고와 힘에 상응하는 대가가 있어야 합니다. 그 대가는 동의안이 우리가 들이는 시간과 힘의 가치가 있다는 점에 있어야 합니다. 따라서 동의안의 문안은 다음과 같습니다.",
+      "de": "[ 23 ] Wenn Sie das alles in Erwägung ziehen, werden Sie nicht gut sagen können, man verlange zu viel. Es muss ein Äquivalent dafür geschaffen werden, dass hier Arbeit und Kraft hingegeben werden zur Prüfung eines Antrages; dieses Äquivalent muss darin bestehen, dass der Antrag wert ist der Zeit und der Kraft, welche wir dafür aufwenden. Es soll also der Antrag lauten:",
+      "en": "If you consider all this, you will not be able to say that too much is being asked. An equivalent must be created for the work and energy expended in examining a proposal; this equivalent must be that the proposal is worth the time and energy we spend on it. So the proposal should read:"
+    },
+    {
+      "id": "b032",
+      "type": "quote",
+      "ko": "총회에 어떤 안건을 제출하고자 하는 사람은 누구나 자신의 동의안에 회원 7명과 이사회 위원 3명의 서명을 첨부해야 하며, 이 3명의 이사회 위원이 같은 지부에 속하든 다른 지부에 속하든 무방하다. 또한 동의안은 제때에, 곧 총회 4주 전, 늦어도 3주 전까지는 제출해야 한다.",
+      "de": "Jeder, welcher der Generalversammlung etwas zu unterbreiten wünscht, muss seinem Antrage zugefügt haben die Unterschrift von sieben Mitgliedern und drei Vorstandsmitgliedern, gleichgültig, ob diese drei Vorstandsmitglieder einer oder verschiedenen Logen angehören. Außerdem muss der Antrag rechtzeitig vier Wochen - oder wenigstens drei Wochen vor der Generalversammlung abgeliefert werden.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "그리고 한 가지 더 말씀드리고 싶습니다. 우리가 겪은 그 모든 고통스러운 시간의 결실로서 이미 그 필요성을 깨닫고 있는 일을 굳이 또 ‘동의’해야 할까요? 굳이 동의안으로 정식화해야 한다면 다음과 같습니다. 저는 인지학회 전체 이사회가 총회에 앞선 이사회 회의에서 부적절한 동의안들을 휴지통에 버릴 수 있는 권한을 기꺼이 인정해 주시기를 동의합니다. 아무것도 숨기지 않을 것입니다. 여러분이 우리에게 휴지통을 사용할 권한을 주신다면, 총회 당일에 — 여러분께서 믿어 주시기를 바라건대 — 가장 공정한 방식으로 작성된 요약 보고서를 제출할 것입니다. 이를 통해 여러분은 그 동의안의 핵심 내용이 무엇이었으며 우리가 왜 그것을 휴지통에 버렸는지를 질서 있게 보고받게 될 것이고, 아주 사소한 것도 숨겨지지 않을 것입니다. 스스로 선출한 이사회에 이 정도 권한은 기꺼이 인정해 주어야 한다고 생각합니다.",
+      "de": "[ 24 ] Und dann möchte ich noch etwas anderes. Muss man es noch «beantragen», oder sind wir uns seiner Notwendigkeit nicht als Frucht all der peinlichen Stunden, die wir durchgemacht haben, schon bewusst? Muss ich es als Antrag formulieren, so würde er lauten: Ich beantrage, dass man dem Gesamtvorstande der Anthroposophischen Gesellschaft freudig das Recht zugestehe, auf der der Generalversammlung vorangehenden Vorstandssitzung Anträge, die ungeeignet sind, in den Papierkorb zu werfen. Es soll nichts verheimlicht werden. Sondern wenn Sie uns das Recht auf den Papierkorb geben, so würde Ihnen am Tage der Generalversammlung ein Resümee unterbreitet werden, das - ich hoffe, dass Sie es voraussetzen - in der rechtmäßigsten Weise verfasst worden ist. Dadurch würden Sie ordnungsgemäß unterrichtet werden über das, was in der Quintessenz der Antrag war, und warum wir ihn in den Papierkorb geworfen haben, und es würde nicht das Geringste verheimlicht werden. - Das, meine ich, müsste man gern zugestehen einem Vorstande, den man freiwillig gewählt hat.",
+      "en": "And then I would like to propose something else. Do we still have to “propose” it, or are we not already aware of its necessity as a result of all the painful hours we have been through? If I have to formulate it as a proposal, it would read: I propose that the General Council of the Anthroposophical Society be joyfully granted the right to throw motions that are unsuitable into the wastepaper basket at the council meeting preceding the general meeting. Nothing should be kept secret. Rather, if you give us the right to the wastepaper basket, a summary would be presented to you on the day of the General Assembly that – I hope you will assume – has been prepared in the most lawful manner. This would properly inform you of the quintessence of the proposal and why we threw it in the wastepaper basket, and not the slightest thing would be kept secret. I think one would have to concede that to an executive committee that one has voluntarily elected."
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "폰 울리히 부인: 제 생각에는 첫 번째 동의안이 다음과 같은 점에서 어렵습니다. 어떤 동의안이 아직 알려지지 않은 매우 중요한 내용을 담고 있을 수 있는데, 발의자가 그 사안에 서명해 줄 많은 사람을 모을 형편이 안 될 수도 있기 때문입니다. 4주 기한은 참으로 꼭 필요한 조치입니다. 깊이 생각하지 않은 동의안에는 숙성할 시간이 필요하기 때문입니다. 저는 두 번째 동의안이 첫 번째 동의안을 무의미하게 만들 것이라고 생각하면서도 이 동의안들에 찬성합니다.",
+      "de": "[ 25 ] Frau von Ulrich: Ich bin der Meinung: Der erste Antrag ist insofern schwierig, als ein Antrag etwas sehr Wichtiges enthalten kann, was noch nicht bekannt ist, und dann kann der Antragsteller eine Persönlichkeit sein, die nicht die Möglichkeit hat, so viele Leute aufzutreiben, welche die Sache unterschreiben. - Die vier Wochen Frist sind wohl etwas durchaus Notwendiges, denn unüberdachte Anträge brauchen eine Zeit zum Reifen. Ich bin für diese Anträge, obgleich ich glaube, dass der zweite Antrag den ersten aufheben würde.",
+      "en": "Mrs. von Ulrich: I am of the opinion that the first motion is difficult in that a motion can contain something very important that is not yet known, and then the person making the motion can be a person who does not have the opportunity to find so many people to sign the matter. The four-week deadline is probably necessary, because ill-considered proposals need time to mature. I am in favor of these proposals, although I believe that the second proposal would cancel the first."
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "볼프람 부인: 마지막 말씀은 그렇지 않은 듯합니다. 제1 동의안이 채택되면 많은 수고를 덜 수 있기 때문입니다. 어쩌면 문안에 다음 내용을 덧붙일 수도 있을 것입니다. 만일 누군가 자신을 지지해 줄 10명을 찾을 수 없다면, 전체 이사회에 연락하여 이사회가 그 동의안을 맡아 주도록 요청하라는 것입니다. 예컨대 저라면 매우 기꺼이 그렇게 하겠습니다.",
+      "de": "[ 26 ] Frau Wolfram: Das letzte scheint mir nicht der Fall zu sein, denn es würde viel Arbeit erspart werden, wenn der Antrag I angenommen wird. Vielleicht ließe sich noch bei der Formulierung hinzufügen: Wenn jemand nicht die Möglichkeit hat, zehn Menschen für sich zu finden, so wende er sich an den Gesamtvorstand, dass er sich des Antrages annehme. Ich tue es dann zum Beispiel sehr gern.",
+      "en": "Ms. Wolfram: It seems to me that the latter is not the case, because a lot of work would be saved if motion I is adopted. Perhaps the following could be added to the wording: If someone does not have the option of finding ten people to support them, they should contact the board as a whole so that they can take on the motion. I am very happy to do this, for example."
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "노바크 씨: 이 광범위한 동의안에는 여러 문제가 걸려 있습니다. 우선 다음과 같은 점입니다. 그렇게 되면 오직 3주 전에 서면으로만 동의안을 제출할 수 있게 되는 것입니까? 아니면 총회 진행 도중에 논의에서 비로소 생겨나는 동의안을 제출하는 것은 여전히 가능합니까? — 그러나 저는 다른 점도 하나 언급하고 싶습니다. 제 느낌으로는 우리가 이 첫 번째 안건을 다루느라 보낸 시간이 결코 헛되이 빼앗긴 것이 아니었습니다. 여러 인사들의 한없이 가치 있는 발언을 통해 우리 전체 작업에 큰 가치가 있는 일들이 명료해졌습니다. 심지어 우리는 이로써 선물을 받았다고까지 말할 수 있습니다!",
+      "de": "[ 27 ] Herr No[vJak: Es handelt sich bei diesem weitgehenden Antrag um Verschiedenes, zunächst um Folgendes: Würde es dann überhaupt nur möglich sein, einen Antrag drei Wochen vorher schriftlich zu stellen? Oder würde es dann noch möglich sein, während der Generalversammlung erst aus der Verhandlung sich ergebende Anträge zu stellen? - Aber etwas anderes möchte ich noch erwähnen. Meiner Empfindung nach ist wirklich die Zeit, die wir mit der Behandlung dieses ersten Stoffes zugebracht haben, nicht ganz gestohlen gewesen. Es sind durch so unendlich wertvolle Ausführungen verschiedener Persönlichkeiten solche Dinge geklärt worden, welche für unsere ganze Arbeit von einem großen Werte sind. Wir können sogar sagen: Es ist uns damit ein Geschenk gegeben worden!",
+      "en": "Mr. No[vJak: This extensive motion concerns various matters, first of all the following: Would it then even be possible to submit a written motion three weeks in advance? Or would it still be possible to submit motions arising from the proceedings during the General Assembly? But there is something else I would like to mention. I feel that the time we spent dealing with this first topic was not entirely wasted. The infinitely valuable comments of various personalities have clarified things that are of great value for our work as a whole. We can even say that a gift has been given to us!"
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "큰 집단들이 일하는 방식만으로 작업을 판단한다면 많은 질문이 사라집니다. 그러나 집단이 막 형성되는 곳에서는 늘 어떤 홍역 같은 초기 어려움이 거듭 나타납니다. 오늘날의 시대에 부합하는 온갖 것들이 오늘날 무서운 방식으로 고개를 들고 있습니다. 스스로를 ‘과학적’이라 부르는 쪽에서뿐만 아니라, 스스로를 ‘예술적’이라 부르는 쪽에서도 우리가 방금 다루고 배격한 바로 그런 것들을 우리 작업 안으로 끌어들이려 합니다. 그리하여 충실하게 버티며 우리가 추구하는 견해를 대변하는 이들은 믿기 어려울 만큼 큰 어려움을 겪고 있습니다.",
+      "de": "[ 28 ] Wenn man nur die Arbeit beurteilt nach dem, was große Gruppen arbeiten, dann fallen viele Fragen weg. Wo sich aber Gruppen erst bilden, da tauchen so gewisse Kinderkrankheiten immer wieder auf. Alles, was der heutigen Zeit gewiss entspricht, taucht in erschrecklicher Weise heute auf. Nicht nur von einer Seite, die sich «wissenschaftlich» nennt, sondern auch von einer Seite, die sich «künstlerisch» nennt, will das in unsere Arbeit hereingebracht werden, was ganz unter das gehört, was wir nun behandelt und abgewiesen haben; sodass diejenigen, welche in treuer Weise standhalten und die Anschauungen vertreten, die wir wollen, die unglaublichsten Schwierigkeiten haben.",
+      "en": "If we judge the work only by what large groups do, then many questions fall away. But where groups are just forming, certain teething troubles keep cropping up. Everything that is certain to correspond to the present time is emerging today in an alarming way. Not only from a side that calls itself “scientific”, but also from a side that calls itself “artistic”, what we have just discussed and rejected is being brought into our work; so that those who faithfully stand by and represent the views we want have the most incredible difficulties."
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "여기서 논의된 내용이 『회보』에 실린다면 — 이는 작업을 시작하는 데 무한한 가치를 지니며 또 지녀야 합니다 — 학회는 이로써 우리가 무엇을 일하고 있으며 무엇을 일해야 하는지를 문서로 남긴 셈이 됩니다. 그러면 우리는 어쩌면 최선의 선의로 우리에게 밀려오는 것이라도 쉽게 물리칠 수 있을 것입니다. 그러므로 우리가 해낸 일과 거기에 들인 시간은 참으로 잘 쓰였습니다. 그리고 앞으로도 이와 같이 큰 의미를 지닌 동의안이 나오고, 이렇게 논의함으로써 그만큼 풍성한 선물이 우리에게 주어진다면, 그것은 다시 우리 작업 안에 긍정적으로 자리 잡을 것입니다. 작고 하찮은 동의안들이 올라온다면 총회가 아주 짧은 시간 안에 처리해 버릴 것입니다. — 저는 확대 이사회가 자신의 활동 영역 안에서 특정 동의안들을 처리하고 그 결과를 요약 보고로 제출할 권한을 갖는 것에 원칙적으로 반대하지 않습니다. 오히려 그것은 하나의 해결책이 될 것입니다. 그러나 제기된 그런 동의안들에서 오직 부정적이고 우리를 방해하는 것만 보려는 태도에는 동의할 수 없습니다. 겉보기에 부정적인 모든 것도 우리 작업의 의미와, 우리 스승께서 이 작업을 이끌어 가시는 방식을 통해 언제나 긍정적인 것으로 전환되기 때문입니다.",
+      "de": "[ 29 ] Wenn das, was hier verhandelt wird, in den «Mitteilungen» erscheint — was einen unendlichen Wert für den Beginn von Arbeiten hat und haben muss -, so hat die Gesellschaft damit dokumentiert, was wir arbeiten und arbeiten müssen; und wir werden es dann leicht haben etwas abzuweisen, was vielleicht aus bestem Wollen sich an uns herandrängt. So ist das, was wir geleistet haben und an Zeit aufgewender haben, wirklich gut angewendet worden. Und wenn irgendein Antrag in der Zukunft eine so große Bedeutung haben wird wie dieser hier, und es wird uns ein ebenso reiches Geschenk zukommen, indem so verhandelt wird, dann wird sich das wieder positiv in unsere Arbeit hineinstellen. Wenn kleine, nichtige Anträge vorliegen, so wird diese ja auch die Generalversammlung in kürzester Zeit abfertigen. - Ich bin nicht im Prinzip dagegen, dass dem weiteren Vorstande das Recht eingeräumt werde, gewisse Anträge im eigenen Wirkungskreise zu erledigen und dann im Resümee mit der Erledigung zu unterbreiten. Im Gegenteil, das wäre eine Art der Lösung. Aber in solchen Anträgen, wie sie gestellt wurden, nur etwas Negatives und uns Aufhaltendes zu sehen, dem kann ich mich nicht anschließen; denn alles scheinbar Negative wird durch den Sinn unserer Arbeit und durch die Art und Weise, wie diese Arbeit von unserm Lehrer geleitet wird, zu etwas Positivem immer umgewandelt.",
+      "en": "When what is discussed here appears in the “Mitteilungen” – which has and must have an infinite value for the beginning of work – the Society has documented what we are working on and need to work on; and we will then easily be able to reject something that may come to us with the best of intentions. So what we have achieved and spent time on has really been well spent. And if any motion in the future is as important as this one, and we receive an equally generous gift in return for negotiating in this way, then this will also have a positive impact on our work. If there are any small, trivial motions, the general assembly will deal with them in no time. I am not opposed in principle to the extended board being granted the right to deal with certain proposals within its own sphere of influence and then to submit them in the summary with the resolution. On the contrary, that would be one way of solving it. But I cannot agree with only seeing something negative and obstructive in such proposals as they have been put forward; because everything that appears to be negative is always transformed into something positive by the purpose of our work and by the way in which this work is guided by our teacher."
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "퀴네 씨: 앞선 발언자의 말씀으로 돌아가 한 가지 지적하고자 합니다. 볼프람 부인의 동의안이 이대로 채택된다면, 총회 자체에서 나오는 동의안들이 배제될 것입니다. 그러나 총회 자체에서 나오는 동의안은 허용되어야 합니다. 그렇지 않으면 회의 진행 중에 더 이상 아무런 동의도 할 수 없게 되기 때문입니다.",
+      "de": "[ 30 ] Herr Kühne: Ich möchte auf das zurückgehen, was der Herr Vorredner gesagt hat, und bemerken: Wenn der Antrag von Frau Wolfram in dieser Weise angenommen wird, so würden damit Anträge aus der Generalversammlung heraus selber ausgeschlossen werden. Es müsste aber doch möglich sein, dass Anträge aus der Generalversammlung heraus selber zulässig sind; sonst könnte man aus der Verhandlung heraus keine Anträge mehr stellen.",
+      "en": "Mr. Kühne: I would like to go back to what the previous speaker said and note: If Mrs. Wolfram's motion is adopted in this way, then motions from the General Assembly itself would be excluded. But it should be possible for motions from the General Assembly itself to be admissible; otherwise, no more motions could be made during the proceedings."
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "폰 지페르스 양: 우리가 많은 새로운 것을 배울 기회를 가졌던 것은 분명하지만, 우리 기억 속에는 아직도 그 지긋지긋한 폴라트(Vollrath) 사건이 남아 있습니다. 이 일 전체는 제안된 것만큼 그렇게 엄격하지는 않을지도 모릅니다. 왜냐하면 누군가 회원 7명조차 알지 못하고 자신의 동의안을 위해 모으지 못한다면, 그 동의안은 정말로 그리 대단한 것이 아닐 것이기 때문입니다. 올해의 동의안은 우리에게 참으로 새로운 지혜의 원천이었지만, 우리는 단지 우리 학회에 쐐기를 박으려는 욕망만 있었던 다른 동의안들도 겪어 왔습니다. 우리는 알고 있습니다. 우리가 처음으로 독자적으로 나섰던 1907년 뮌헨 대회 이래로, 우리 작업에 쐐기를 박겠다는 결정이 내려졌습니다! 그리고 그 이래로 병적인 허영심과 이기심에서 자신을 드러내려 하는 모든 이들이 지원을 받았습니다. 우리는 이제 독자적으로 일한 지 7년째에 접어들고 있습니다. 어쩌면 지금 나타나는 것은 빠져나가는 파도일지도 모릅니다. 그러나 우리는 우리 작업을 방해하려는 직접적인 의도가 존재했고, 그 의도에서 비롯된 동의안들이 제출되었던 일을 겪어야 했습니다. 그러니 [볼프람 부인의] 동의안이 채택된다면, 지난 7년에 대한 보호이자 앞으로의 작업을 위한 보호가 될 수 있을 것입니다.",
+      "de": "[ 31 ] Fräulein von Sivers: Wir haben gewiss die Möglichkeit gehabt, viel Neues hinzuzulernen, aber es ist in unserer Erinnerung noch die leidige Vollrath-Affäre. Die ganze Sache ist vielleicht nicht ganz so streng, wie sie vorgeschlagen worden ist. Denn wenn jemand nicht sieben Mitglieder kennen wird und für seinen Antrag zusammenbringen wird, so wird der Antrag wirklich nicht so ganz bedeutend sein. Der diesjährige Antrag war ja wirklich eine Quelle neuer Weisheit für uns; aber wir haben andere Anträge hinter uns, bei denen nur die Sucht vorgelegen hat, den Keil in unsere Gesellschaft zu treiben. Wir wissen: Seit dem Münchener Kongresse im Jahre 1907, wo wir zum ersten Mal selbstständig auftraten, wurde beschlossen, den Keil in unsere Arbeit zu treiben! Und seitdem wurden alle unterstützt, die aus krankhafter Eitelkeit und Eigenliebe zur Geltung kommen wollten. Wir stehen jetzt im siebenten Jahre unseres selbstständigen Arbeitens; vielleicht sind es jetzt die abflutenden Wogen, die sich bemerkbar machen. Aber wir haben es erleben müssen, dass die direkte Absicht vorlag, die Arbeit bei uns zu stören, und dass Anträge vorlagen, die aus dieser Absicht entsprungen waren. Da könnte es ein Schutz sein für die vergangenen sieben Jahre und auch ein Schutz für die künftige Arbeit, wenn die Anträge [von Frau Wolfram] angenommen werden.",
+      "en": "Fräulein von Sivers: We have certainly had the opportunity to learn many new things, but the tiresome Vollrath affair is still fresh in our minds. Perhaps the whole thing is not quite as strict as it has been proposed. Because if someone cannot name seven members and get them to support their proposal, then the proposal really will not be that important. This year's proposal was truly a source of new wisdom for us; but we have seen other proposals that were just an attempt to drive a wedge into our society. We know that since the Munich Congress in 1907, where we appeared independently for the first time, it was decided to drive a wedge into our work! And since then, everyone who wanted to assert themselves out of morbid vanity and self-love has been supported. We are now in the seventh year of our independent work; perhaps it is the receding waves that are making themselves felt. But we have had to experience the direct intention to disrupt our work and the existence of proposals that arose from this intention. It could be a protection for the past seven years and also for future work if the proposals are accepted."
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "어쩌면 이사회 위원 3명 대신 1명이면 충분할 수도 있고, 혹은 다른 방식을 찾을 수도 있겠지만, 어쨌든 지난 몇 년 동안 특정 동의안들 때문에 시간만 빼앗겼으므로 동의안을 다루는 어떤 방식은 마련해야 합니다.",
+      "de": "[ 32 ] Vielleicht genügt ein Vorstandsmitglied statt drei, oder vielleicht findet man auch einen anderen Modus noch, aber doch eine Art auf die Anträge einzugehen, weil uns durch gewisse Anträge in den verflossenen Jahren nur Zeit geraubt wurde.",
+      "en": "Perhaps one board member is enough instead of three, or perhaps another mode can be found to address the proposals, because certain proposals in the past years only wasted time."
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "오후 2시에 회의가 중단되었으며, 속개는 1월 22일 목요일 오전 10시로 정해집니다.",
+      "de": "[ 33 ] Um zwei Uhr werden die Verhandlungen unterbrochen; ihre Fortsetzung wird auf Donnerstag, den 22. Januar, zehn Uhr vormittags festgesetzt.",
+      "en": "The negotiations will be suspended at two o'clock; they will be continued on Thursday, January 22, at ten o'clock in the morning."
+    }
+  ]
+}

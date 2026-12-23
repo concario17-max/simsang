@@ -1,0 +1,107 @@
+{
+  "ga": "GA223",
+  "title": {
+    "ko": "지구의 호흡 과정으로서의 1년 주기와 4대 우주 축제",
+    "de": "Der Jahreskreislauf als Atmungsvorgang der Erde und die vier großen Festeszeiten",
+    "en": ""
+  },
+  "date_range": "1923",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1923-03-31",
+      "title": {
+        "ko": "제1강",
+        "de": "Erster Vortrag",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1923-04-01",
+      "title": {
+        "ko": "제2강",
+        "de": "Zweiter Vortrag",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1923-04-02",
+      "title": {
+        "ko": "제3강",
+        "de": "Dritter Vortrag",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1923-04-07",
+      "title": {
+        "ko": "제4강",
+        "de": "Vierter Vortrag",
+        "en": "Vierter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1923-04-08",
+      "title": {
+        "ko": "제5강",
+        "de": "Fünfter Vortrag",
+        "en": "Fünfter Vortrag"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1923-09-27",
+      "title": {
+        "ko": "제6강. 인지학과 인간의 심정 I",
+        "de": "Die Anthroposophie und das menschliche Gemüt I",
+        "en": "Die Anthroposophie und das menschliche Gemüt I"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1923-09-28",
+      "title": {
+        "ko": "제7강. 인지학과 인간의 심성 II",
+        "de": "Die Anthroposophie und das menschliche Gemüt II",
+        "en": "Die Anthroposophie und das menschliche Gemüt II"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1923-09-30",
+      "title": {
+        "ko": "제8강. 인지학과 인간의 심성 III",
+        "de": "Die Anthroposophie und das menschliche Gemüt III",
+        "en": "Die Anthroposophie und das menschliche Gemüt III"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1923-10-01",
+      "title": {
+        "ko": "제9강. 인지학과 인간의 심성 IV",
+        "de": "Die Anthroposophie und das menschliche Gemüt IV",
+        "en": "Die Anthroposophie und das menschliche Gemüt IV"
+      }
+    }
+  ]
+}

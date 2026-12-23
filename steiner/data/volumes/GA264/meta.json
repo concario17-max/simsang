@@ -1,0 +1,857 @@
+{
+  "ga": "GA264",
+  "title": {
+    "ko": "GA264",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "01--",
+      "title": {
+        "ko": "제1강. 아이제나흐의 마르타 랑겐에게",
+        "de": "An Martha Langen in Eisenach",
+        "en": "An Martha Langen in Eisenach"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "02--",
+      "title": {
+        "ko": "제2강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "03--",
+      "title": {
+        "ko": "제3강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "04--",
+      "title": {
+        "ko": "제4강. 쾰른의 마틸데 숄에게 [엽서]",
+        "de": "An Mathilde Scholl in Köln [Postkarte]",
+        "en": "An Mathilde Scholl in Köln [Postkarte]"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "05--",
+      "title": {
+        "ko": "제5강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "06--",
+      "title": {
+        "ko": "제6강. 뒤셀도르프의 클라라 스미츠에게",
+        "de": "An Clara Smits in Düsseldorf",
+        "en": "An Clara Smits in Düsseldorf"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "07--",
+      "title": {
+        "ko": "제7강. 뒤셀도르프의 클라라 스미츠에게",
+        "de": "An Clara Smits in Düsseldorf",
+        "en": "An Clara Smits in Düsseldorf"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "08--",
+      "title": {
+        "ko": "제8강. 슈투트가르트의 도리스 파울루스와 프란츠 파울루스에게",
+        "de": "An Doris und Franz Paulus in Stuttgart",
+        "en": "An Doris und Franz Paulus in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "09--",
+      "title": {
+        "ko": "제9강. 슈투트가르트의 도리스 파울루스와 프란츠 파울루스에게",
+        "de": "An Doris und Franz Paulus in Stuttgart",
+        "en": "An Doris und Franz Paulus in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "10--",
+      "title": {
+        "ko": "제10강. 런던에서 바트 칸슈타트의 아돌프 아렌존에게, 1904년 5월 14일",
+        "de": "An Adolf Arenson in Bad Cannstatt aus London, 14. Mai 1904",
+        "en": "An Adolf Arenson in Bad Cannstatt aus London, 14. Mai 1904"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "11--",
+      "title": {
+        "ko": "제11강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "12--",
+      "title": {
+        "ko": "제12강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "13--",
+      "title": {
+        "ko": "제13강. 함부르크의 아말리에 바그너에게",
+        "de": "An Amalie Wagner in Hamburg",
+        "en": "An Amalie Wagner in Hamburg"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "14--",
+      "title": {
+        "ko": "제14강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "15--",
+      "title": {
+        "ko": "제15강. 슈투트가르트의 도리스 파울루스와 프란츠 파울루스에게",
+        "de": "An Doris und Franz Paulus in Stuttgart",
+        "en": "An Doris und Franz Paulus in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "16--",
+      "title": {
+        "ko": "제16강. 바이마르의 호르스트 폰 헤닝에게",
+        "de": "An Horst von Henning in Weimar",
+        "en": "An Horst von Henning in Weimar"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "17--",
+      "title": {
+        "ko": "제17강. 오버슐레지엔 반카우의 엘리자 폰 몰트케에게",
+        "de": "An Eliza von Moltke in Bankau/Oberschlesien",
+        "en": "An Eliza von Moltke in Bankau/Oberschlesien"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "18--",
+      "title": {
+        "ko": "제18강. 뉘른베르크의 미하엘 바우어에게",
+        "de": "An Michael Bauer in Nürnberg",
+        "en": "An Michael Bauer in Nürnberg"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "19--",
+      "title": {
+        "ko": "제19강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "20--",
+      "title": {
+        "ko": "제20강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "21--",
+      "title": {
+        "ko": "제21강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "22--",
+      "title": {
+        "ko": "제22강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "23--",
+      "title": {
+        "ko": "제23강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "24--",
+      "title": {
+        "ko": "제24강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "25--",
+      "title": {
+        "ko": "제25강. 루가노의 안나 바그너 부인에게",
+        "de": "An Frau Anna Wagner in Lugano",
+        "en": "An Frau Anna Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "26--",
+      "title": {
+        "ko": "제26강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "27--",
+      "title": {
+        "ko": "제27강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "28--",
+      "title": {
+        "ko": "제28강. 하노버의 파울라 슈트리체크에게",
+        "de": "An Paula Stryczek in Hannover",
+        "en": "An Paula Stryczek in Hannover"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "29--",
+      "title": {
+        "ko": "제29강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "30--",
+      "title": {
+        "ko": "제30강. 함부르크의 아돌프 콜베에게",
+        "de": "An Adolf Kolbe in Hamburg",
+        "en": "An Adolf Kolbe in Hamburg"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "31--",
+      "title": {
+        "ko": "제31강. 하노버의 파울라 슈트리체크에게",
+        "de": "An Paula Stryczek in Hannover",
+        "en": "An Paula Stryczek in Hannover"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "32--",
+      "title": {
+        "ko": "제32강. 바젤 근교 비닝겐의 얀 라구트에게",
+        "de": "An Jan Lagutt in Binningen bei Basel",
+        "en": "An Jan Lagutt in Binningen bei Basel"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "33--",
+      "title": {
+        "ko": "제33강. 러시아의 안나 R. 민슬로프에게",
+        "de": "An Anna R. Minsloff in Rußland",
+        "en": "An Anna R. Minsloff in Rußland"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "34--",
+      "title": {
+        "ko": "제34강. 뉘른베르크의 미하엘 바우어에게",
+        "de": "An Michael Bauer in Nürnberg",
+        "en": "An Michael Bauer in Nürnberg"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "35--",
+      "title": {
+        "ko": "제35강. 란딘/베스트하펠란트의 오이게니 폰 브레도프에게",
+        "de": "An Eugenie von Bredow in Landin/Westhavelland",
+        "en": "An Eugenie von Bredow in Landin/Westhavelland"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "36--",
+      "title": {
+        "ko": "제36강. 함부르크의 A. W. 젤린에게",
+        "de": "An A.W. Sellin in Hamburg",
+        "en": "An A.W. Sellin in Hamburg"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "37--",
+      "title": {
+        "ko": "제37강. 루가노의 귄터 바그너에게",
+        "de": "An Günther Wagner in Lugano",
+        "en": "An Günther Wagner in Lugano"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "38--",
+      "title": {
+        "ko": "제38강. 바르/알자스의 에두아르 쉬레에게",
+        "de": "An Edouard Schurèe in Barr/Elsaß",
+        "en": "An Edouard Schurèe in Barr/Elsaß"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "39--",
+      "title": {
+        "ko": "제39강. 하이덴하임 안 데어 브렌츠의 알프레트 메볼트에게",
+        "de": "An Alfred Meebold in Heidenheim a.d.Brenz",
+        "en": "An Alfred Meebold in Heidenheim a.d.Brenz"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "40--",
+      "title": {
+        "ko": "제40강. 뉘른베르크의 미하엘 바우어에게",
+        "de": "An Michael Bauer in Nürnberg",
+        "en": "An Michael Bauer in Nürnberg"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "41--",
+      "title": {
+        "ko": "제41강. 란딘/베스트하펠란트의 오이게니 폰 브레도프에게",
+        "de": "An Eugenie von Bredow in Landin/Westhavelland",
+        "en": "An Eugenie von Bredow in Landin/Westhavelland"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "42--",
+      "title": {
+        "ko": "제42강. 쾰른의 마틸데 숄에게",
+        "de": "An Mathilde Scholl in Köln",
+        "en": "An Mathilde Scholl in Köln"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "43--",
+      "title": {
+        "ko": "제43강. 러시아의 안나 R. 민슬로프에게",
+        "de": "An Anna R. Minsloff in Rußland",
+        "en": "An Anna R. Minsloff in Rußland"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "44--",
+      "title": {
+        "ko": "제44강. 뮌헨의 조피 슈틴데에게",
+        "de": "An Sophie Stinde in München",
+        "en": "An Sophie Stinde in München"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "45--",
+      "title": {
+        "ko": "제45강. 슈트라스부르크의 마리아 킬리에게",
+        "de": "An Maria Kili in Straßburg",
+        "en": "An Maria Kili in Straßburg"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "46--",
+      "title": {
+        "ko": "제46강. 하노버의 빌헬름 휘베-슐라이덴에게",
+        "de": "An Wilhelm Hübbe-Schleiden in Hannover",
+        "en": "An Wilhelm Hübbe-Schleiden in Hannover"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "47--",
+      "title": {
+        "ko": "제47강. 러시아의 안나 R. 민슬로프에게",
+        "de": "An Anna R. Minsloff in Rußland",
+        "en": "An Anna R. Minsloff in Rußland"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "48--",
+      "title": {
+        "ko": "제48강. ... [수신인 미상]에게",
+        "de": "An ... [Empfänger unbekannt]",
+        "en": "An ... [Empfänger unbekannt]"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "49--",
+      "title": {
+        "ko": "제49강. 학교의 일반 규칙",
+        "de": "Allgemeine Regeln der Schule",
+        "en": "Allgemeine Regeln der Schule"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "50--",
+      "title": {
+        "ko": "제50강. 개별적으로 주어진 수행의 몇 가지 예",
+        "de": "Einige Beispiele von individuell gegebenen Übungen",
+        "en": "Einige Beispiele von individuell gegebenen Übungen"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "51--",
+      "title": {
+        "ko": "제51강. 스승들의 열두 지체로 이루어진 존재",
+        "de": "Die Zwölfgliedrige Wesenheit der Meister",
+        "en": "Die Zwölfgliedrige Wesenheit der Meister"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "52--",
+      "title": {
+        "ko": "제52강. 스승들의 문화사적 활동 도식",
+        "de": "Schema des kulturgeschichtlichen Wirkens der Meister",
+        "en": "Schema des kulturgeschichtlichen Wirkens der Meister"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "53--",
+      "title": {
+        "ko": "제53강. 비전적 모임에서 행한 스승들의 본질과 활동에 관한 서술 I",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden I",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden I"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "54--",
+      "title": {
+        "ko": "제54강. 비전적 모임에서 행한 스승들의 본질과 활동에 관한 서술 II",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden II",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden II"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "55--",
+      "title": {
+        "ko": "제55강. 비전적 모임에서 행한 스승들의 본질과 활동에 관한 서술 III",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden III",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden III"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "56--",
+      "title": {
+        "ko": "제56강. 비전적 모임에서 행한 스승들의 본질과 활동에 관한 서술 IV",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden IV",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden IV"
+      }
+    },
+    {
+      "section_id": "lecture_57",
+      "group": "lecture",
+      "date": "57--",
+      "title": {
+        "ko": "제57강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden"
+      }
+    },
+    {
+      "section_id": "lecture_58",
+      "group": "lecture",
+      "date": "58--",
+      "title": {
+        "ko": "제58강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술 VI",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden VI",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden VI"
+      }
+    },
+    {
+      "section_id": "lecture_59",
+      "group": "lecture",
+      "date": "59--",
+      "title": {
+        "ko": "제59강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술 VII",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden VII",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden VII"
+      }
+    },
+    {
+      "section_id": "lecture_60",
+      "group": "lecture",
+      "date": "60--",
+      "title": {
+        "ko": "제60강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술 VIII",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden VIII",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden VIII"
+      }
+    },
+    {
+      "section_id": "lecture_61",
+      "group": "lecture",
+      "date": "61--",
+      "title": {
+        "ko": "제61강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술 IX",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden IX",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden IX"
+      }
+    },
+    {
+      "section_id": "lecture_62",
+      "group": "lecture",
+      "date": "62--",
+      "title": {
+        "ko": "제62강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술 XI",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden XI",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden XI"
+      }
+    },
+    {
+      "section_id": "lecture_63",
+      "group": "lecture",
+      "date": "63--",
+      "title": {
+        "ko": "제63강. 비의적 강좌에서 마이스터의 본질과 작용에 관한 서술 XI",
+        "de": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden XI",
+        "en": "Ausführungen über Wesen und Wirken der Meister in esoterischen Stunden XI"
+      }
+    },
+    {
+      "section_id": "lecture_64",
+      "group": "lecture",
+      "date": "64--",
+      "title": {
+        "ko": "제64강. 복음서의 부활(소생) 사건과 연관된 마이스터 인격들에 관하여",
+        "de": "Über Meisterpersönlichkeiten im Zusammenhang mit den Auferweckungen in den Evangelien",
+        "en": "Über Meisterpersönlichkeiten im Zusammenhang mit den Auferweckungen in den Evangelien"
+      }
+    },
+    {
+      "section_id": "lecture_65",
+      "group": "lecture",
+      "date": "65--",
+      "title": {
+        "ko": "제65강. 루돌프 슈타이너와의 개인적 대화에서 전해진 내용",
+        "de": "Überliefertes aus persönlichen Gesprächen mit Rudolf Steiner",
+        "en": "Überliefertes aus persönlichen Gesprächen mit Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_66",
+      "group": "lecture",
+      "date": "66--",
+      "title": {
+        "ko": "제66강. 부록",
+        "de": "Anhang",
+        "en": "Anhang"
+      }
+    },
+    {
+      "section_id": "lecture_67",
+      "group": "lecture",
+      "date": "67--",
+      "title": {
+        "ko": "제67강. 이른바 「레드비터 사건」과 관련된 편지들 I",
+        "de": "Briefe im Zusammenhang mit dem sogenannten «Fall Leadbeater» I",
+        "en": "Briefe im Zusammenhang mit dem sogenannten «Fall Leadbeater» I"
+      }
+    },
+    {
+      "section_id": "lecture_68",
+      "group": "lecture",
+      "date": "68--",
+      "title": {
+        "ko": "제68강. 이른바 「레드비터 사건」과 관련된 편지들 II",
+        "de": "Briefe im Zusammenhang mit dem sogenannten «Fall Leadbeater» II",
+        "en": "Briefe im Zusammenhang mit dem sogenannten «Fall Leadbeater» II"
+      }
+    },
+    {
+      "section_id": "lecture_69",
+      "group": "lecture",
+      "date": "69--",
+      "title": {
+        "ko": "제69강. 이른바 「레드비터 사건」과 관련된 편지들 III",
+        "de": "Briefe im Zusammenhang mit dem sogenannten «Fall Leadbeater» III",
+        "en": "Briefe im Zusammenhang mit dem sogenannten «Fall Leadbeater» III"
+      }
+    },
+    {
+      "section_id": "lecture_70",
+      "group": "lecture",
+      "date": "70--",
+      "title": {
+        "ko": "제70강. 아디아르의 신지학협회 창립 회장 H. S. 올콧에게",
+        "de": "An Den Präsidenten-Gründer Der Theosophischen Gesellschaft H.S.Olcott In Adyar",
+        "en": "An Den Präsidenten-Gründer Der Theosophischen Gesellschaft H.S.Olcott In Adyar"
+      }
+    },
+    {
+      "section_id": "lecture_71",
+      "group": "lecture",
+      "date": "71--",
+      "title": {
+        "ko": "제71강. 애니 베전트 선출과 관련된 편지들 II",
+        "de": "71_19070225",
+        "en": "71_19070225"
+      }
+    },
+    {
+      "section_id": "lecture_72",
+      "group": "lecture",
+      "date": "72--",
+      "title": {
+        "ko": "제72강. 애니 베전트 선출과 관련된 편지들 III",
+        "de": "72_19070228",
+        "en": "72_19070228"
+      }
+    },
+    {
+      "section_id": "lecture_73",
+      "group": "lecture",
+      "date": "73--",
+      "title": {
+        "ko": "제73강. 애니 베전트 선출과 관련된 편지들 IV",
+        "de": "73_19070306",
+        "en": "73_19070306"
+      }
+    },
+    {
+      "section_id": "lecture_74",
+      "group": "lecture",
+      "date": "74--",
+      "title": {
+        "ko": "제74강. 애니 베전트 선출과 관련된 편지들 V",
+        "de": "74_19070312",
+        "en": "74_19070312"
+      }
+    },
+    {
+      "section_id": "lecture_75",
+      "group": "lecture",
+      "date": "75--",
+      "title": {
+        "ko": "제75강. 애니 베전트 선출과 관련된 편지들 VI",
+        "de": "75_19070326",
+        "en": "75_19070326"
+      }
+    },
+    {
+      "section_id": "lecture_76",
+      "group": "lecture",
+      "date": "76--",
+      "title": {
+        "ko": "제76강. 신지학협회 독일 지부 이사회 회원들에게",
+        "de": "An Die Mitglieder Des Vorstandes Der Deutschen Sektion Der Theosofhischen Gesellschaft",
+        "en": "An Die Mitglieder Des Vorstandes Der Deutschen Sektion Der Theosofhischen Gesellschaft"
+      }
+    },
+    {
+      "section_id": "lecture_77",
+      "group": "lecture",
+      "date": "77--",
+      "title": {
+        "ko": "제77강. 베를린의 빌헬름 젤링에게",
+        "de": "An Wilhelm Selling in Berlin",
+        "en": "An Wilhelm Selling in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_78",
+      "group": "lecture",
+      "date": "78--",
+      "title": {
+        "ko": "제78강. 베를린의 빌헬름 젤링에게",
+        "de": "An Wilhelm Selling in Berlin",
+        "en": "An Wilhelm Selling in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_79",
+      "group": "lecture",
+      "date": "79--",
+      "title": {
+        "ko": "제79강. 베를린의 빌헬름 젤링에게 (1907년 5월 5일)",
+        "de": "79_19070505",
+        "en": "79_19070505"
+      }
+    },
+    {
+      "section_id": "lecture_80",
+      "group": "lecture",
+      "date": "80--",
+      "title": {
+        "ko": "제80강. 모든 비의학 제자들에게 보내는 회람",
+        "de": "80_19070504",
+        "en": "80_19070504"
+      }
+    },
+    {
+      "section_id": "front_81",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "오컬트 운동의 역사 속에서 루돌프 슈타이너의 위치",
+        "de": "Rudolf Steiners Stellung in der Geschichte der Okkulten Bewegung",
+        "en": "Rudolf Steiners Stellung in der Geschichte der Okkulten Bewegung"
+      }
+    },
+    {
+      "section_id": "front_82",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "편집자 서문",
+        "de": "Vorbemerkungen des Herausgebers",
+        "en": "Vorbemerkungen des Herausgebers"
+      }
+    },
+    {
+      "section_id": "front_83",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "편집자 서문",
+        "de": "Vorbemerkungen des Herausgebers",
+        "en": "Vorbemerkungen des Herausgebers"
+      }
+    },
+    {
+      "section_id": "front_84",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "편집자 서문",
+        "de": "Vorbemerkungen des Herausgebers",
+        "en": "Vorbemerkungen des Herausgebers"
+      }
+    }
+  ]
+}

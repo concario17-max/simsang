@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_167",
+  "group": "lecture",
+  "date": "1922-02-27",
+  "location": "",
+  "title": {
+    "ko": "제167강. 루돌프 슈타이너에게 보낸 편지",
+    "de": "19220227",
+    "en": "150. Letter to Rudolf Steiner"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "1922년 2월 27일을 맞아 도르나흐에 있는 루돌프 슈타이너에게, 1922년 2월 26일 슈투트가르트에서 작성.",
+      "de": "An Rudolf Steiner in Dornach zum 27. Februar 1922, geschrieben Stuttgart, 26. Februar 1922.",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-22.webp",
+      "alt": "Note"
+    }
+  ]
+}

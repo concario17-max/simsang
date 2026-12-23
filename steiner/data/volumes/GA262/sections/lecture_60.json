@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_60",
+  "group": "lecture",
+  "date": "1907-02-19",
+  "location": "",
+  "title": {
+    "ko": "제60강. 루돌프 슈타이너의 첫 번째 유언장",
+    "de": "19070219",
+    "en": "55. First Will of Rudolf Steiner"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "첫 번째 유언장, 1907년 2월 19일, 빈 여행을 앞두고 작성. (마지막 유언장은 1915년 3월 18일에 작성되었다.)",
+      "de": "Erstes Testament, vom 19. Februar 1907, vor der Reise nach Wien. (Das letzte Testament wurde am 18. März 1915 erstellt.)",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-17.webp",
+      "alt": "Testament"
+    }
+  ]
+}

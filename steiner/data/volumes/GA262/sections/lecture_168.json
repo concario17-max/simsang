@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_168",
+  "group": "lecture",
+  "date": "1922-02-99",
+  "location": "",
+  "title": {
+    "ko": "제168강. 마리 슈타이너의 자필이 담긴 종이",
+    "de": "19220299",
+    "en": "151. Page with Marie Steiner's Handwriting"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "편지들 사이에 들어 있던 마리 슈타이너의 자필이 적힌 종이",
+      "de": "Bei den Briefen fefindliches Blatt mit der Handschrift Marie Steiners",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-23.webp",
+      "alt": "Note"
+    }
+  ]
+}

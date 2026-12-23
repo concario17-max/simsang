@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_18",
+  "group": "lecture",
+  "date": "1904-99-98",
+  "location": "",
+  "title": {
+    "ko": "제18강. 마리의 『길 위의 빛』 소장본에 적은 헌사",
+    "de": "19049998",
+    "en": "18. Dedication in Marie's copy of “Light on the Path”"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "마리 폰 지버스가 소장한 메이블 콜린스의 『길 위의 빛』에 적은 헌사(1904년판으로 추정)",
+      "de": "Widmung in Marie von Sivers’ Exemplar von Mabel Collins «Licht auf den Weg», wahrscheinlich Ausgabe 1904",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-05.webp",
+      "alt": "from Light on the Path"
+    }
+  ]
+}

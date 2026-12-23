@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_207",
+  "group": "lecture",
+  "date": "1924-03-15",
+  "location": "",
+  "title": {
+    "ko": "제207강. 마리 슈타이너의 생일을 위한 시구",
+    "de": "19240315",
+    "en": "190. Verses for Marie Steiner's Birthday"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "마리 슈타이너에게, 1924년 3월 15일",
+      "de": "Für Marie Steiner, 15. März 1924",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-29.webp",
+      "alt": "Verses"
+    }
+  ]
+}

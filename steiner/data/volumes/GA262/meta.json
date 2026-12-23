@@ -1,0 +1,2597 @@
+{
+  "ga": "GA262",
+  "title": {
+    "ko": "GA262",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1901-04-13",
+      "title": {
+        "ko": "제1강. 마리 폰 지버스에게 보낸 편지",
+        "de": "19010413",
+        "en": "1. Letter to Marie von Sivers"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1902-06-18",
+      "title": {
+        "ko": "제2강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19020618",
+        "en": "2. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1902-08-20",
+      "title": {
+        "ko": "제3강. 러시아에 있는 마리 폰 지버스에게 보낸 편지",
+        "de": "19020820",
+        "en": "3. Letter to Marie von Sivers in Russia"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1902-99-99",
+      "title": {
+        "ko": "제4강. 《울란트 전집》에 적은 마리를 위한 헌사",
+        "de": "19029999",
+        "en": "4. Dedication for Marie in “Uhland's Works”"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1903-04-16",
+      "title": {
+        "ko": "제5강. 베를린 근교의 마리 폰 지버스에게 보낸 편지",
+        "de": "19030416v1",
+        "en": "6. Letter to Marie von Sivers near Berlin (2nd version)"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1903-04-16",
+      "title": {
+        "ko": "제6강. 베를린 근교의 마리 폰 지버스에게 보낸 편지 (제2판본)",
+        "de": "19030416v2",
+        "en": "6. Letter to Marie von Sivers near Berlin (2nd version)"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1903-04-18",
+      "title": {
+        "ko": "제7강. 베를린 근교의 마리 폰 지버스에게 보낸 편지",
+        "de": "19030418m",
+        "en": "8. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1903-04-18",
+      "title": {
+        "ko": "제8강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19030418r",
+        "en": "8. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1903-04-19",
+      "title": {
+        "ko": "제9강. 베를린 근교의 마리 폰 지버스에게 보낸 편지",
+        "de": "19030419",
+        "en": "9. Letter to Marie von Sivers near Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1903-11-21",
+      "title": {
+        "ko": "제10강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19031121",
+        "en": "10. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1904-04-08",
+      "title": {
+        "ko": "제11강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19040408m",
+        "en": "12. Letter to Rudolf Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1904-04-08",
+      "title": {
+        "ko": "제12강. 슈투트가르트의 루돌프 슈타이너에게 보낸 편지",
+        "de": "19040408r",
+        "en": "12. Letter to Rudolf Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1904-04-11",
+      "title": {
+        "ko": "제13강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19040411",
+        "en": "13. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1904-08-25",
+      "title": {
+        "ko": "제14강. 그랄의 마리 폰 지버스에게 보낸 편지",
+        "de": "19040825",
+        "en": "14. Letter to Marie von Sivers in Graal"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1904-08-27",
+      "title": {
+        "ko": "제15강. 그랄의 마리 폰 지버스에게 보낸 편지",
+        "de": "19040827",
+        "en": "15. Letter to Marie von Sivers in Graal"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1904-11-24",
+      "title": {
+        "ko": "제16강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19041124",
+        "en": "16. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1904-11-27",
+      "title": {
+        "ko": "제17강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19041127",
+        "en": "17. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1904-99-98",
+      "title": {
+        "ko": "제18강. 마리의 『길 위의 빛』 소장본에 적은 헌사",
+        "de": "19049998",
+        "en": "18. Dedication in Marie's copy of “Light on the Path”"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1904-99-99",
+      "title": {
+        "ko": "제19강. 수첩의 기록",
+        "de": "19049999",
+        "en": "19. Entry in a notebook"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1905-01-09",
+      "title": {
+        "ko": "제20강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050109",
+        "en": "20. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1905-01-12",
+      "title": {
+        "ko": "제21강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050112",
+        "en": "21. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1905-01-19",
+      "title": {
+        "ko": "제22강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050119",
+        "en": "22. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1905-03-14",
+      "title": {
+        "ko": "제23강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050314",
+        "en": "23. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1905-03-19",
+      "title": {
+        "ko": "제24강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050319",
+        "en": "24. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1905-04-07",
+      "title": {
+        "ko": "제25강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050407",
+        "en": "25. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1905-04-11",
+      "title": {
+        "ko": "제26강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050411",
+        "en": "26. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1905-04-13",
+      "title": {
+        "ko": "제27강. 카를스루에의 루돌프 슈타이너에게 보낸 편지",
+        "de": "19050413",
+        "en": "27. Letter to Rudolf Steiner in Karlsruhe"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1905-04-16",
+      "title": {
+        "ko": "제28강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050416",
+        "en": "28. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1905-04-17",
+      "title": {
+        "ko": "제29강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050417",
+        "en": "29. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1905-04-26",
+      "title": {
+        "ko": "제30강. 뒤셀도르프의 루돌프 슈타이너에게 보낸 편지",
+        "de": "19050426",
+        "en": "30. Letter to Rudolf Steiner in Düsseldorf"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1905-04-28",
+      "title": {
+        "ko": "제31강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050428",
+        "en": "31. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1905-04-29",
+      "title": {
+        "ko": "제32강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050429",
+        "en": "32. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1905-05-07",
+      "title": {
+        "ko": "제33강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19050507",
+        "en": "33. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1905-05-99",
+      "title": {
+        "ko": "제34강. 33a. 마리에게 보낸 편지의 동봉 글",
+        "de": "19050599",
+        "en": "33a. Enclosure to Letter to Marie"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1905-10-07",
+      "title": {
+        "ko": "제35강. 33b. 마리 폰 지버스가 에두아르 슈레에게 보낸 편지",
+        "de": "19051007",
+        "en": "33b. Letter from Marie von Sivers to Edouard Schuré"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1905-10-99",
+      "title": {
+        "ko": "제36강. 취리히의 루돌프 슈타이너에게 보낸 엽서",
+        "de": "19051099",
+        "en": "34. Postcard to Rudolf Steiner in Zurich"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1905-11-12",
+      "title": {
+        "ko": "제37강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19051112",
+        "en": "35. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1905-11-14",
+      "title": {
+        "ko": "제38강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19051114",
+        "en": "36. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1905-11-18",
+      "title": {
+        "ko": "제39강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19051118",
+        "en": "37. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1905-11-19",
+      "title": {
+        "ko": "제40강. 콜마르의 루돌프 슈타이너에게 보낸 편지",
+        "de": "19051119m",
+        "en": "39. Letter to Rudolf Steiner in Colmar"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1905-11-19",
+      "title": {
+        "ko": "제41강. 콜마르의 루돌프 슈타이너에게 보낸 편지",
+        "de": "19051119r",
+        "en": "39. Letter to Rudolf Steiner in Colmar"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1905-11-20",
+      "title": {
+        "ko": "제42강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19051120",
+        "en": "40. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1905-11-25",
+      "title": {
+        "ko": "제43강. 41a. 마리에게 보낸 편지의 부록",
+        "de": "19051125",
+        "en": "41a. Supplement to Letter to Marie"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "1905-11-25",
+      "title": {
+        "ko": "제44강. 41a. 마리에게 보낸 편지의 부록 — 요일의 이름과 인간의 진화",
+        "de": "19051125s",
+        "en": "41a. Supplement to Letter to Marie"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "1905-11-30",
+      "title": {
+        "ko": "제45강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19051130",
+        "en": "42. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "1906-01-05",
+      "title": {
+        "ko": "제46강. 마리에게 보낸 (현존하지 않는) 편지의 동봉 원고",
+        "de": "19060105",
+        "en": "43. Enclosure to a (non-existant) Letter to Marie"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "1906-01-07",
+      "title": {
+        "ko": "제47강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19060107",
+        "en": "44. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "1906-01-09",
+      "title": {
+        "ko": "제48강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19060109",
+        "en": "45. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "1906-01-13",
+      "title": {
+        "ko": "제49강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19060113",
+        "en": "46. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "1906-01-25",
+      "title": {
+        "ko": "제50강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19060125",
+        "en": "47. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "1906-02-13",
+      "title": {
+        "ko": "제51강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19060213",
+        "en": "48. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "1906-08-14",
+      "title": {
+        "ko": "제52강. 돈도르프의 마리 폰 지버스에게 보낸 편지",
+        "de": "19060814",
+        "en": "49. Letter to Marie von Sivers in Donndorf"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "1906-11-10",
+      "title": {
+        "ko": "제53강. 49a. 마리 폰 지버스가 에두아르 쉬레에게 보낸 편지",
+        "de": "19061110",
+        "en": "49a. Letter from Marie von Sivers to Edouard Schuré"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "1906-11-19",
+      "title": {
+        "ko": "제54강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19061119",
+        "en": "50. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "1906-12-04",
+      "title": {
+        "ko": "제55강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19061204",
+        "en": "51. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "1906-12-08",
+      "title": {
+        "ko": "제56강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19061208",
+        "en": "52. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_57",
+      "group": "lecture",
+      "date": "1906-12-20",
+      "title": {
+        "ko": "제57강. 52a. 루돌프 슈타이너가 에두아르 쉬레에게 보낸 편지",
+        "de": "19061220",
+        "en": "52a. Letter from Rudolf Steiner to Edouard Schuré"
+      }
+    },
+    {
+      "section_id": "lecture_58",
+      "group": "lecture",
+      "date": "1907-01-21",
+      "title": {
+        "ko": "제58강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19070121",
+        "en": "53. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_59",
+      "group": "lecture",
+      "date": "1907-02-09",
+      "title": {
+        "ko": "제59강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19070209",
+        "en": "54. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_60",
+      "group": "lecture",
+      "date": "1907-02-19",
+      "title": {
+        "ko": "제60강. 루돌프 슈타이너의 첫 번째 유언장",
+        "de": "19070219",
+        "en": "55. First Will of Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_61",
+      "group": "lecture",
+      "date": "1907-02-25",
+      "title": {
+        "ko": "제61강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19070225",
+        "en": "56. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_62",
+      "group": "lecture",
+      "date": "1907-03-10",
+      "title": {
+        "ko": "제62강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19070310",
+        "en": "57. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_63",
+      "group": "lecture",
+      "date": "1907-04-28",
+      "title": {
+        "ko": "제63강. 뮌헨의 마리 폰 지버스에게 보낸 편지",
+        "de": "19070428",
+        "en": "58. Letter to Marie von Sivers in Munich"
+      }
+    },
+    {
+      "section_id": "lecture_64",
+      "group": "lecture",
+      "date": "1907-05-26",
+      "title": {
+        "ko": "제64강. 58a. 마리 폰 지버스가 에두아르 쉬레에게 보낸 편지",
+        "de": "19070526",
+        "en": "58a. Letter from Marie von Sivers to Edouard Schuré"
+      }
+    },
+    {
+      "section_id": "lecture_65",
+      "group": "lecture",
+      "date": "1907-08-05",
+      "title": {
+        "ko": "제65강. 루돌프 슈타이너의 두 번째 유언장 (이탈리아로 떠나기 전)",
+        "de": "19070805",
+        "en": "59. Second Will of Rudolf Steiner( before departing for Italy)"
+      }
+    },
+    {
+      "section_id": "lecture_66",
+      "group": "lecture",
+      "date": "1907-08-18",
+      "title": {
+        "ko": "제66강. 59a. 마리 폰 지버스가 에두아르 쉬레에게 보낸 편지",
+        "de": "19070818",
+        "en": "59a. Letter from Marie von Sivers to Edouard Schuré"
+      }
+    },
+    {
+      "section_id": "lecture_67",
+      "group": "lecture",
+      "date": "1907-11-06",
+      "title": {
+        "ko": "제67강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19071106",
+        "en": "60. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_68",
+      "group": "lecture",
+      "date": "1907-11-10",
+      "title": {
+        "ko": "제68강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19071110",
+        "en": "61. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_69",
+      "group": "lecture",
+      "date": "1907-12-06",
+      "title": {
+        "ko": "제69강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19071206",
+        "en": "62. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_70",
+      "group": "lecture",
+      "date": "1908-01-17",
+      "title": {
+        "ko": "제70강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19080117",
+        "en": "63. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_71",
+      "group": "lecture",
+      "date": "1908-02-23",
+      "title": {
+        "ko": "제71강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19080223",
+        "en": "64. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_72",
+      "group": "lecture",
+      "date": "1908-03-26",
+      "title": {
+        "ko": "제72강. 64a. 루돌프 슈타이너가 에두아르 쉬레에게 보낸 편지",
+        "de": "19080326",
+        "en": "64a. Letter from Rudolf Steiner to Edouard Schuré"
+      }
+    },
+    {
+      "section_id": "lecture_73",
+      "group": "lecture",
+      "date": "1909-02-07",
+      "title": {
+        "ko": "제73강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19090207",
+        "en": "65. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_74",
+      "group": "lecture",
+      "date": "1909-02-24",
+      "title": {
+        "ko": "제74강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19090224",
+        "en": "66. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_75",
+      "group": "lecture",
+      "date": "1909-11-28",
+      "title": {
+        "ko": "제75강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19091128",
+        "en": "67. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_76",
+      "group": "lecture",
+      "date": "1909-12-00",
+      "title": {
+        "ko": "제76강. 67a. 마리 폰 지버스가 조피 슈틴데에게 보낸 편지",
+        "de": "19091200",
+        "en": "67a. Letter from Marie von Sivers to Sophie Stinde"
+      }
+    },
+    {
+      "section_id": "lecture_77",
+      "group": "lecture",
+      "date": "1909-12-27",
+      "title": {
+        "ko": "제77강. 67b. 마리 폰 지버스가 조피 슈틴데에게 보낸 편지",
+        "de": "19091227",
+        "en": "67b. Letter from Marie von Sivers to Sophie Stinde"
+      }
+    },
+    {
+      "section_id": "lecture_78",
+      "group": "lecture",
+      "date": "1910-01-26",
+      "title": {
+        "ko": "제78강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19100126",
+        "en": "68. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_79",
+      "group": "lecture",
+      "date": "1910-01-30",
+      "title": {
+        "ko": "제79강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19100130",
+        "en": "69. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_80",
+      "group": "lecture",
+      "date": "1910-02-13",
+      "title": {
+        "ko": "제80강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19100213",
+        "en": "70. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_81",
+      "group": "lecture",
+      "date": "1910-02-22",
+      "title": {
+        "ko": "제81강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19100222",
+        "en": "71. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_82",
+      "group": "lecture",
+      "date": "1910-02-25",
+      "title": {
+        "ko": "제82강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19100225",
+        "en": "72. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_83",
+      "group": "lecture",
+      "date": "1910-06-04",
+      "title": {
+        "ko": "제83강. 루돌프 슈타이너의 세 번째 유언장",
+        "de": "19100604",
+        "en": "73. Third Will of Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_84",
+      "group": "lecture",
+      "date": "1910-11-21",
+      "title": {
+        "ko": "제84강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19101121",
+        "en": "74. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_85",
+      "group": "lecture",
+      "date": "1911-01-21",
+      "title": {
+        "ko": "제85강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110121",
+        "en": "75. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_86",
+      "group": "lecture",
+      "date": "1911-01-22",
+      "title": {
+        "ko": "제86강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110122",
+        "en": "76. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_87",
+      "group": "lecture",
+      "date": "1911-01-28",
+      "title": {
+        "ko": "제87강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110128",
+        "en": "77. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_88",
+      "group": "lecture",
+      "date": "1911-01-29",
+      "title": {
+        "ko": "제88강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110129",
+        "en": "78. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_89",
+      "group": "lecture",
+      "date": "1911-01-31",
+      "title": {
+        "ko": "제89강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110131",
+        "en": "79. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_90",
+      "group": "lecture",
+      "date": "1911-02-01",
+      "title": {
+        "ko": "제90강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110201",
+        "en": "80. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_91",
+      "group": "lecture",
+      "date": "1911-02-02",
+      "title": {
+        "ko": "제91강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110202",
+        "en": "81. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_92",
+      "group": "lecture",
+      "date": "1911-02-03",
+      "title": {
+        "ko": "제92강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110203m",
+        "en": "82a. Letter from Marie von Sivers to Edouard Selander"
+      }
+    },
+    {
+      "section_id": "lecture_93",
+      "group": "lecture",
+      "date": "1911-02-03",
+      "title": {
+        "ko": "제93강. 82a. 마리 폰 지버스가 에두아르트 젤란더에게 보낸 편지",
+        "de": "19110203r",
+        "en": "82a. Letter from Marie von Sivers to Edouard Selander"
+      }
+    },
+    {
+      "section_id": "lecture_94",
+      "group": "lecture",
+      "date": "1911-02-04",
+      "title": {
+        "ko": "제94강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110204",
+        "en": "83. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_95",
+      "group": "lecture",
+      "date": "1911-02-05",
+      "title": {
+        "ko": "제95강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110205",
+        "en": "84. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_96",
+      "group": "lecture",
+      "date": "1911-02-12",
+      "title": {
+        "ko": "제96강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110212",
+        "en": "85. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_97",
+      "group": "lecture",
+      "date": "1911-02-18",
+      "title": {
+        "ko": "제97강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110218",
+        "en": "86. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_98",
+      "group": "lecture",
+      "date": "1911-02-19",
+      "title": {
+        "ko": "제98강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110219",
+        "en": "87. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_99",
+      "group": "lecture",
+      "date": "1911-02-22",
+      "title": {
+        "ko": "제99강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110222",
+        "en": "88. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_100",
+      "group": "lecture",
+      "date": "1911-02-23",
+      "title": {
+        "ko": "제100강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110223",
+        "en": "89. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_101",
+      "group": "lecture",
+      "date": "1911-02-24",
+      "title": {
+        "ko": "제101강. 베를린의 마리 폰 지버스에게 보낸 편지",
+        "de": "19110224",
+        "en": "90. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_102",
+      "group": "lecture",
+      "date": "1911-03-00",
+      "title": {
+        "ko": "제102강. 1911년 3월 초 — 헬싱키의 에두아르트 젤란더에게",
+        "de": "19110300",
+        "en": "90a. Letter from Rudolf Steiner to Edouard Selander"
+      }
+    },
+    {
+      "section_id": "lecture_103",
+      "group": "lecture",
+      "date": "1911-03-05",
+      "title": {
+        "ko": "제103강. 1911년 3월 5일 — 베를린의 마리 폰 지베르스에게",
+        "de": "19110305",
+        "en": "91. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_104",
+      "group": "lecture",
+      "date": "1911-03-15",
+      "title": {
+        "ko": "제104강. 1911년 3월 15일 — 마리 폰 지베르스의 생일을 맞이하여",
+        "de": "19110315",
+        "en": "92. Verses by Rudolf Steiner for Marie's Birthday"
+      }
+    },
+    {
+      "section_id": "lecture_105",
+      "group": "lecture",
+      "date": "1911-04-20",
+      "title": {
+        "ko": "제105강. 1911년 4월 20일 — 유언 규정",
+        "de": "19110420",
+        "en": "93. Updated Will (folowing the death of Anna Steiner)"
+      }
+    },
+    {
+      "section_id": "lecture_106",
+      "group": "lecture",
+      "date": "1911-06-00",
+      "title": {
+        "ko": "제106강. 1911년 6월(추정) — 포르토로제의 마리 폰 지베르스에게",
+        "de": "19110600",
+        "en": "94. Letter to Marie von Sivers in Portorož"
+      }
+    },
+    {
+      "section_id": "lecture_107",
+      "group": "lecture",
+      "date": "1911-06-03",
+      "title": {
+        "ko": "제107강. 1911년 6월 3일 — 포르토로제의 마리 폰 지베르스에게",
+        "de": "19110603m",
+        "en": "96. Letter to Rudolf Steiner in Copenhagen"
+      }
+    },
+    {
+      "section_id": "lecture_108",
+      "group": "lecture",
+      "date": "1911-06-03",
+      "title": {
+        "ko": "제108강. 1911년 6월 3일경 — 코펜하겐의 루돌프 슈타이너에게",
+        "de": "19110603r",
+        "en": "96. Letter to Rudolf Steiner in Copenhagen"
+      }
+    },
+    {
+      "section_id": "lecture_109",
+      "group": "lecture",
+      "date": "1911-06-05",
+      "title": {
+        "ko": "제109강. 1911년 6월 5일 — 포르토로제의 마리 폰 지베르스에게",
+        "de": "19110605",
+        "en": "97. Letter to Marie von Sivers in Portorož"
+      }
+    },
+    {
+      "section_id": "lecture_110",
+      "group": "lecture",
+      "date": "1911-09-07",
+      "title": {
+        "ko": "제110강. 1911년 9월 7일 — 유언 보충서",
+        "de": "19110907",
+        "en": "99. Addendum to the will dated September 7, 1911"
+      }
+    },
+    {
+      "section_id": "lecture_111",
+      "group": "lecture",
+      "date": "1911-11-05",
+      "title": {
+        "ko": "제111강. 1911년 11월 5일 — 베를린의 마리 폰 지베르스에게",
+        "de": "19111105",
+        "en": "100. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_112",
+      "group": "lecture",
+      "date": "1911-11-10",
+      "title": {
+        "ko": "제112강. 1911년 11월 10일 — 함부르크의 루돌프 슈타이너에게",
+        "de": "19111110",
+        "en": "101. Letter to Rudolf Steiner in Hamburg"
+      }
+    },
+    {
+      "section_id": "lecture_113",
+      "group": "lecture",
+      "date": "1911-11-12",
+      "title": {
+        "ko": "제113강. 1911년 11월 12일 — 베를린의 마리 폰 지베르스에게",
+        "de": "19111112",
+        "en": "102. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_114",
+      "group": "lecture",
+      "date": "1912-01-10",
+      "title": {
+        "ko": "제114강. 1912년 1월 10일 — 베를린의 마리 폰 지베르스에게",
+        "de": "19120110",
+        "en": "103. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_115",
+      "group": "lecture",
+      "date": "1912-02-11",
+      "title": {
+        "ko": "제115강. 1912년 2월 11일 — 베를린의 마리 폰 지베르스에게",
+        "de": "19120211",
+        "en": "104. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_116",
+      "group": "lecture",
+      "date": "1912-02-28",
+      "title": {
+        "ko": "제116강. 1912년 2월 28일(또는 29일) — 뮌헨의 마리 폰 지베르스에게",
+        "de": "19120228",
+        "en": "104a. Letter to Marie von Sivers in Berlin (formerly 98)"
+      }
+    },
+    {
+      "section_id": "lecture_117",
+      "group": "lecture",
+      "date": "1912-03-04",
+      "title": {
+        "ko": "제117강. 1912년 3월 4일",
+        "de": "19120304",
+        "en": "105. Letter to Rudolf Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_118",
+      "group": "lecture",
+      "date": "1912-03-07",
+      "title": {
+        "ko": "제118강. 1912년 3월 7일",
+        "de": "19120307",
+        "en": "106. Letter to Marie von Sivers in Munich"
+      }
+    },
+    {
+      "section_id": "lecture_119",
+      "group": "lecture",
+      "date": "1912-07-10",
+      "title": {
+        "ko": "제119강. 1912년 7월 10일",
+        "de": "19120710",
+        "en": "107. Will of Marie Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_120",
+      "group": "lecture",
+      "date": "1912-11-26",
+      "title": {
+        "ko": "제120강. 1912년 11월 26일",
+        "de": "19121126",
+        "en": "108. Letter to Rudolf Steiner in Munich"
+      }
+    },
+    {
+      "section_id": "lecture_121",
+      "group": "lecture",
+      "date": "1912-11-28",
+      "title": {
+        "ko": "제121강. 1912년 11월 28일",
+        "de": "19121128",
+        "en": "109. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_122",
+      "group": "lecture",
+      "date": "1912-12-09",
+      "title": {
+        "ko": "제122강. 1912년 12월 9일",
+        "de": "19121209",
+        "en": "109a. Letter from Marie von Sivers to Anna Wager Gunnarsson"
+      }
+    },
+    {
+      "section_id": "lecture_123",
+      "group": "lecture",
+      "date": "1912-12-14",
+      "title": {
+        "ko": "제123강. 1912년 12월 14일",
+        "de": "19121214",
+        "en": "110. Letter to Rudolf Steiner in Bern"
+      }
+    },
+    {
+      "section_id": "lecture_124",
+      "group": "lecture",
+      "date": "1912-12-16",
+      "title": {
+        "ko": "제124강. 1912년 12월 16일",
+        "de": "19121216",
+        "en": "111. Letter to Rudolf Steiner in Zurich"
+      }
+    },
+    {
+      "section_id": "lecture_125",
+      "group": "lecture",
+      "date": "1913-01-19",
+      "title": {
+        "ko": "제125강. 빈에 있는 루돌프 슈타이너에게 보낸 편지",
+        "de": "19130119",
+        "en": "112. Letter to Rudolf Steiner in Vienna"
+      }
+    },
+    {
+      "section_id": "lecture_126",
+      "group": "lecture",
+      "date": "1913-01-26",
+      "title": {
+        "ko": "제126강. 베를린에 있는 마리 폰 지버스에게 보낸 편지",
+        "de": "19130126",
+        "en": "113. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_127",
+      "group": "lecture",
+      "date": "1913-02-24",
+      "title": {
+        "ko": "제127강. 113a. 마리 폰 지버스가 미타 발러에게 보낸 편지",
+        "de": "19130224",
+        "en": "113a. Letter from Marie von Sivers to Mieta Waller"
+      }
+    },
+    {
+      "section_id": "lecture_128",
+      "group": "lecture",
+      "date": "1913-04-09",
+      "title": {
+        "ko": "제128강. 베를린에 있는 루돌프 슈타이너에게 보낸 편지",
+        "de": "19130409",
+        "en": "114. Letter to Rudolf Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_129",
+      "group": "lecture",
+      "date": "1913-04-20",
+      "title": {
+        "ko": "제129강. 베를린에 있는 루돌프 슈타이너에게 보낸 편지",
+        "de": "19130420",
+        "en": "115. Letter to Rudolf Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_130",
+      "group": "lecture",
+      "date": "1914-02-02",
+      "title": {
+        "ko": "제130강. 115a. 마리 폰 지버스가 미타 발러에게 보낸 편지",
+        "de": "19140202",
+        "en": "115a. Letter from Marie von Sivers to Mieta Waller"
+      }
+    },
+    {
+      "section_id": "lecture_131",
+      "group": "lecture",
+      "date": "1914-08-03",
+      "title": {
+        "ko": "제131강. 115b. 마리 폰 지버스가 요한나 뮈케에게 보낸 편지",
+        "de": "19140803",
+        "en": "115b. Letter from Marie von Sivers to Johanna Mücke"
+      }
+    },
+    {
+      "section_id": "lecture_132",
+      "group": "lecture",
+      "date": "1914-08-22",
+      "title": {
+        "ko": "제132강. 네 번째 유언장 (1914년 8월 22일)",
+        "de": "19140822_1",
+        "en": "118. Last will and testament of Marie von Sivers (template)"
+      }
+    },
+    {
+      "section_id": "lecture_133",
+      "group": "lecture",
+      "date": "1914-08-22",
+      "title": {
+        "ko": "제133강. 유언 처분 (1914년 8월 22일)",
+        "de": "19140822_2",
+        "en": "118. Last will and testament of Marie von Sivers (template)"
+      }
+    },
+    {
+      "section_id": "lecture_134",
+      "group": "lecture",
+      "date": "1914-08-22",
+      "title": {
+        "ko": "제134강. 마리 폰 지버스의 유언장 초안 (1914년 8월 22일)",
+        "de": "19140822_3",
+        "en": "118. Last will and testament of Marie von Sivers (template)"
+      }
+    },
+    {
+      "section_id": "lecture_135",
+      "group": "lecture",
+      "date": "1914-08-24",
+      "title": {
+        "ko": "제135강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 8월 24일, 슈투트가르트)",
+        "de": "19140824",
+        "en": "119.Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_136",
+      "group": "lecture",
+      "date": "1914-08-25",
+      "title": {
+        "ko": "제136강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 8월 25일, 만하임)",
+        "de": "19140825",
+        "en": "120. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_137",
+      "group": "lecture",
+      "date": "1914-08-26",
+      "title": {
+        "ko": "제137강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 8월 26일, 니더란슈타인)",
+        "de": "19140826",
+        "en": "121. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_138",
+      "group": "lecture",
+      "date": "1914-08-28",
+      "title": {
+        "ko": "제138강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 8월 28일, 베를린)",
+        "de": "19140828",
+        "en": "122. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_139",
+      "group": "lecture",
+      "date": "1914-08-29",
+      "title": {
+        "ko": "제139강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 8월 29일, 베를린)",
+        "de": "19140829",
+        "en": "123. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_140",
+      "group": "lecture",
+      "date": "1914-08-31",
+      "title": {
+        "ko": "제140강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 8월 31일, 베를린)",
+        "de": "19140831",
+        "en": "124. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_141",
+      "group": "lecture",
+      "date": "1914-09-02",
+      "title": {
+        "ko": "제141강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 2일, 베를린)",
+        "de": "19140902",
+        "en": "125. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_142",
+      "group": "lecture",
+      "date": "1914-09-03",
+      "title": {
+        "ko": "제142강. 도르나흐의 마리 폰 지버스에게 보낸 편지 (1914년 9월 3일, 베를린)",
+        "de": "19140903",
+        "en": "126. Letter to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_143",
+      "group": "lecture",
+      "date": "1914-09-04",
+      "title": {
+        "ko": "제143강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 4일, 베를린)",
+        "de": "19140904",
+        "en": "127. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_144",
+      "group": "lecture",
+      "date": "1914-09-06",
+      "title": {
+        "ko": "제144강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 6일, 베를린)",
+        "de": "19140906",
+        "en": "128. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_145",
+      "group": "lecture",
+      "date": "1914-09-08",
+      "title": {
+        "ko": "제145강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 8일, 베를린)",
+        "de": "19140908",
+        "en": "129. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_146",
+      "group": "lecture",
+      "date": "1914-09-09",
+      "title": {
+        "ko": "제146강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 9일, 호른)",
+        "de": "19140909",
+        "en": "130. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_147",
+      "group": "lecture",
+      "date": "1914-09-11",
+      "title": {
+        "ko": "제147강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 11일, 빈)",
+        "de": "19140911",
+        "en": "131. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_148",
+      "group": "lecture",
+      "date": "1914-09-14",
+      "title": {
+        "ko": "제148강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 14일, 뮌헨)",
+        "de": "19140914",
+        "en": "132. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_149",
+      "group": "lecture",
+      "date": "1914-09-26",
+      "title": {
+        "ko": "제149강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 26일, 만하임)",
+        "de": "19140926",
+        "en": "133. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_150",
+      "group": "lecture",
+      "date": "1914-09-28",
+      "title": {
+        "ko": "제150강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 28일, 니더란슈타인)",
+        "de": "19140928",
+        "en": "134. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_151",
+      "group": "lecture",
+      "date": "1914-09-30",
+      "title": {
+        "ko": "제151강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 30일, 만하임)",
+        "de": "19140930_1",
+        "en": "136. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_152",
+      "group": "lecture",
+      "date": "1914-09-30",
+      "title": {
+        "ko": "제152강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 9월 30일, 슈투트가르트)",
+        "de": "19140930_2",
+        "en": "136. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_153",
+      "group": "lecture",
+      "date": "1914-10-17",
+      "title": {
+        "ko": "제153강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 10월 17일, 슈투트가르트)",
+        "de": "19141017",
+        "en": "137. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_154",
+      "group": "lecture",
+      "date": "1914-10-29",
+      "title": {
+        "ko": "제154강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 10월 29일, 베를린)",
+        "de": "19141029",
+        "en": "138. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_155",
+      "group": "lecture",
+      "date": "1914-11-01",
+      "title": {
+        "ko": "제155강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 11월 1일, 베를린)",
+        "de": "19141101",
+        "en": "139. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_156",
+      "group": "lecture",
+      "date": "1914-11-05",
+      "title": {
+        "ko": "제156강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 11월 5일, 베를린)",
+        "de": "19141105",
+        "en": "140. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_157",
+      "group": "lecture",
+      "date": "1914-11-06",
+      "title": {
+        "ko": "제157강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 11월 6일, 베를린)",
+        "de": "19141106",
+        "en": "141. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_158",
+      "group": "lecture",
+      "date": "1914-11-07",
+      "title": {
+        "ko": "제158강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 11월 7일, 프랑크푸르트암마인)",
+        "de": "19141107",
+        "en": "142. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_159",
+      "group": "lecture",
+      "date": "1914-12-03",
+      "title": {
+        "ko": "제159강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 12월 3일, 뮌헨)",
+        "de": "19141203",
+        "en": "143. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_160",
+      "group": "lecture",
+      "date": "1914-12-09",
+      "title": {
+        "ko": "제160강. 도르나흐의 마리 폰 지버스에게 보낸 전보 (1914년 12월 9일, 뮌헨)",
+        "de": "19141209",
+        "en": "144. Telegram to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_161",
+      "group": "lecture",
+      "date": "1915-03-18",
+      "title": {
+        "ko": "제161강. 다섯 번째 유언장 (1915년 3월 18일)",
+        "de": "19150318",
+        "en": "145. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_162",
+      "group": "lecture",
+      "date": "1915-03-99",
+      "title": {
+        "ko": "제162강. 145a. 루돌프 슈타이너의 다섯 번째 유언장",
+        "de": "19150399",
+        "en": "145a. Fifth Will of Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_163",
+      "group": "lecture",
+      "date": "1916-03-15",
+      "title": {
+        "ko": "제163강. 마리 슈타이너의 생일을 위한 시구",
+        "de": "19160315",
+        "en": "146. Verses for Marie Steiner's Birthday"
+      }
+    },
+    {
+      "section_id": "lecture_164",
+      "group": "lecture",
+      "date": "1921-03-07",
+      "title": {
+        "ko": "제164강. 오이리트미 순회공연 중인 마리 폰 지버스에게 보낸 편지",
+        "de": "19210307",
+        "en": "147. Letter to Marie von Siverson a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_165",
+      "group": "lecture",
+      "date": "1921-09-24",
+      "title": {
+        "ko": "제165강. 베를린에 있는 마리 폰 지버스에게 보낸 편지",
+        "de": "19210924",
+        "en": "148. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_166",
+      "group": "lecture",
+      "date": "1922-02-25",
+      "title": {
+        "ko": "제166강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19220225",
+        "en": "149. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_167",
+      "group": "lecture",
+      "date": "1922-02-27",
+      "title": {
+        "ko": "제167강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19220227",
+        "en": "150. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_168",
+      "group": "lecture",
+      "date": "1922-02-99",
+      "title": {
+        "ko": "제168강. 마리 슈타이너의 자필이 담긴 종이",
+        "de": "19220299",
+        "en": "151. Page with Marie Steiner's Handwriting"
+      }
+    },
+    {
+      "section_id": "lecture_169",
+      "group": "lecture",
+      "date": "1922-03-15",
+      "title": {
+        "ko": "제169강. 마리 슈타이너의 생일을 위한 시구",
+        "de": "19220315",
+        "en": "152. Verses for Marie Steiner's Birthday"
+      }
+    },
+    {
+      "section_id": "lecture_170",
+      "group": "lecture",
+      "date": "1922-05-19",
+      "title": {
+        "ko": "제170강. 도르나흐에 있는 마리 폰 지버스에게 보낸 편지",
+        "de": "19220519",
+        "en": "153. Letter to Marie von Sivers in Dornach"
+      }
+    },
+    {
+      "section_id": "lecture_171",
+      "group": "lecture",
+      "date": "1922-05-22",
+      "title": {
+        "ko": "제171강. 강연 여행 중인 루돌프 슈타이너에게 보낸 편지",
+        "de": "19220522",
+        "en": "154. Letter to Rudolf Steiner on a lecture Tour"
+      }
+    },
+    {
+      "section_id": "lecture_172",
+      "group": "lecture",
+      "date": "1922-10-19",
+      "title": {
+        "ko": "제172강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19221019",
+        "en": "155. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_173",
+      "group": "lecture",
+      "date": "1922-11-25",
+      "title": {
+        "ko": "제173강. 오이리트미 순회공연 중인 마리 슈타이너에게 보내는 편지",
+        "de": "19221125",
+        "en": "156. Letter to Marie von Siverson a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_174",
+      "group": "lecture",
+      "date": "1922-12-04",
+      "title": {
+        "ko": "제174강. 오이리트미 순회공연 중인 마리 슈타이너에게 보내는 전보",
+        "de": "19221204",
+        "en": "157. Telegram to Marie Steiner on eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_175",
+      "group": "lecture",
+      "date": "1922-12-11",
+      "title": {
+        "ko": "제175강. 베를린에 있는 마리 슈타이너에게 보내는 편지",
+        "de": "19221211",
+        "en": "158. Letter to Marie von Sivers in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_176",
+      "group": "lecture",
+      "date": "1922-12-25",
+      "title": {
+        "ko": "제176강. 성탄절에 마리 슈타이너에게 바치는 시",
+        "de": "19221225",
+        "en": "159. Verses for Marie Steiner at Christmas"
+      }
+    },
+    {
+      "section_id": "lecture_177",
+      "group": "lecture",
+      "date": "1923-03-12",
+      "title": {
+        "ko": "제177강. 루돌프 슈타이너에게 보내는 편지",
+        "de": "19230312",
+        "en": "160. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_178",
+      "group": "lecture",
+      "date": "1923-03-14",
+      "title": {
+        "ko": "제178강. 베를린에 있는 마리 슈타이너에게 보내는 전보",
+        "de": "19230314",
+        "en": "161. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_179",
+      "group": "lecture",
+      "date": "1923-03-15",
+      "title": {
+        "ko": "제179강. 베를린에 있는 마리 슈타이너에게 보내는 편지",
+        "de": "19230315",
+        "en": "162. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_180",
+      "group": "lecture",
+      "date": "1923-10-07",
+      "title": {
+        "ko": "제180강. 루돌프 슈타이너에게 보내는 편지",
+        "de": "19231007",
+        "en": "163. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_181",
+      "group": "lecture",
+      "date": "1923-11-21",
+      "title": {
+        "ko": "제181강. 루돌프 슈타이너에게 보내는 편지",
+        "de": "19231121",
+        "en": "164. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_182",
+      "group": "lecture",
+      "date": "1923-11-23",
+      "title": {
+        "ko": "제182강. 루돌프 슈타이너에게 보내는 편지",
+        "de": "19231123m",
+        "en": "168. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_183",
+      "group": "lecture",
+      "date": "1923-11-23",
+      "title": {
+        "ko": "제183강. 베를린에 있는 마리 슈타이너에게 보내는 편지",
+        "de": "19231123r",
+        "en": "168. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_184",
+      "group": "lecture",
+      "date": "1923-11-24",
+      "title": {
+        "ko": "제184강. 루돌프 슈타이너에게 보내는 편지",
+        "de": "19231124m",
+        "en": "169. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_185",
+      "group": "lecture",
+      "date": "1923-11-24",
+      "title": {
+        "ko": "제185강. 베를린에 있는 마리 슈타이너에게 보내는 편지",
+        "de": "19231124r",
+        "en": "169. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_186",
+      "group": "lecture",
+      "date": "1923-11-25",
+      "title": {
+        "ko": "제186강. 베를린에 있는 마리 슈타이너에게 보낸 편지",
+        "de": "19231125",
+        "en": "170. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_187",
+      "group": "lecture",
+      "date": "1923-11-26",
+      "title": {
+        "ko": "제187강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19231126",
+        "en": "171. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_188",
+      "group": "lecture",
+      "date": "1923-12-01",
+      "title": {
+        "ko": "제188강. 베를린에 있는 마리 슈타이너에게 보낸 편지",
+        "de": "19231201",
+        "en": "174. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_189",
+      "group": "lecture",
+      "date": "1923-12-03",
+      "title": {
+        "ko": "제189강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19231203",
+        "en": "175. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_190",
+      "group": "lecture",
+      "date": "1923-12-04",
+      "title": {
+        "ko": "제190강. 베를린의 마리 슈타이너에게 보낸 전보",
+        "de": "19231204",
+        "en": "176. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_191",
+      "group": "lecture",
+      "date": "1923-12-06",
+      "title": {
+        "ko": "제191강. 베를린의 마리 슈타이너에게 보낸 편지",
+        "de": "19231206m",
+        "en": "178. Letter from Johanna Mücke to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_192",
+      "group": "lecture",
+      "date": "1923-12-06",
+      "title": {
+        "ko": "제192강. 요한나 뮈케가 루돌프 슈타이너에게 보낸 편지",
+        "de": "19231206r",
+        "en": "178. Letter from Johanna Mücke to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_193",
+      "group": "lecture",
+      "date": "1923-12-07",
+      "title": {
+        "ko": "제193강. 베를린의 요한나 뮈케에게 보낸 전보",
+        "de": "19231207",
+        "en": "179. Telegram to Johanna Mücke in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_194",
+      "group": "lecture",
+      "date": "1923-12-08",
+      "title": {
+        "ko": "제194강. 도르나흐의 루돌프 슈타이너에게 보낸 편지 (1923년 12월 7일 또는 8일, 베를린)",
+        "de": "19231208",
+        "en": "182. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_195",
+      "group": "lecture",
+      "date": "1923-12-08",
+      "title": {
+        "ko": "제195강. 베를린의 마리 슈타이너에게 보낸 전보",
+        "de": "19231208x",
+        "en": "182. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_196",
+      "group": "lecture",
+      "date": "1923-12-10",
+      "title": {
+        "ko": "제196강. 도르나흐의 루돌프 슈타이너에게 보낸 편지 (1923년 12월 10일, 베를린)",
+        "de": "19231210",
+        "en": "184. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_197",
+      "group": "lecture",
+      "date": "1923-12-10",
+      "title": {
+        "ko": "제197강. 도르나흐의 루돌프 슈타이너에게 보낸 편지 속지 (1923년 12월 10일)",
+        "de": "19231210a",
+        "en": "184. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_198",
+      "group": "lecture",
+      "date": "1923-12-10",
+      "title": {
+        "ko": "제198강. 루돌프 슈타이너에게 보낸 편지 동봉 메모 (타티아나 키셀레프 앞)",
+        "de": "19231210b",
+        "en": "184. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_199",
+      "group": "lecture",
+      "date": "1923-12-10",
+      "title": {
+        "ko": "제199강. 베를린의 마리 슈타이너에게 보낸 전보",
+        "de": "19231210c",
+        "en": "184. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_200",
+      "group": "lecture",
+      "date": "1923-12-11",
+      "title": {
+        "ko": "제200강. 도르나흐의 루돌프 슈타이너에게 보낸 메모 (1923년 12월 11일경, 베를린)",
+        "de": "19231211",
+        "en": "185a. Reverse Side of Previous Letter (formerly 173)"
+      }
+    },
+    {
+      "section_id": "lecture_201",
+      "group": "lecture",
+      "date": "1923-12-11",
+      "title": {
+        "ko": "제201강. 185a. 앞선 편지의 뒷면 (구 제173호)",
+        "de": "19231211a",
+        "en": "185a. Reverse Side of Previous Letter (formerly 173)"
+      }
+    },
+    {
+      "section_id": "lecture_202",
+      "group": "lecture",
+      "date": "1923-12-12",
+      "title": {
+        "ko": "제202강. 185b. 루돌프 슈타이너에게 보낸 편지 (구 제167호)",
+        "de": "19231212",
+        "en": "185b. Letter to Rudolf Steiner (formerly 167)"
+      }
+    },
+    {
+      "section_id": "lecture_203",
+      "group": "lecture",
+      "date": "1923-12-13",
+      "title": {
+        "ko": "제203강. 베를린의 마리 슈타이너에게 보낸 편지 (1923년 12월 13일, 도르나흐)",
+        "de": "19231213",
+        "en": "187. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_204",
+      "group": "lecture",
+      "date": "1923-12-13",
+      "title": {
+        "ko": "제204강. 베를린의 마리 슈타이너에게 보낸 전보",
+        "de": "19231213a",
+        "en": "187. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_205",
+      "group": "lecture",
+      "date": "1923-12-14",
+      "title": {
+        "ko": "제205강. 베를린의 마리 슈타이너에게 보낸 전보",
+        "de": "19231214",
+        "en": "188. Telegram to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_206",
+      "group": "lecture",
+      "date": "1924-03-14",
+      "title": {
+        "ko": "제206강. 마리 슈타이너의 생일을 위한 시구",
+        "de": "19240314",
+        "en": "189. Verses for Marie Steiner's Birthday"
+      }
+    },
+    {
+      "section_id": "lecture_207",
+      "group": "lecture",
+      "date": "1924-03-15",
+      "title": {
+        "ko": "제207강. 마리 슈타이너의 생일을 위한 시구",
+        "de": "19240315",
+        "en": "190. Verses for Marie Steiner's Birthday"
+      }
+    },
+    {
+      "section_id": "lecture_208",
+      "group": "lecture",
+      "date": "1924-05-20",
+      "title": {
+        "ko": "제208강. 뉘른베르크의 마리 슈타이너에게 보낸 전보",
+        "de": "19240520",
+        "en": "191. Telegram to Marie Steiner in Nuremberg"
+      }
+    },
+    {
+      "section_id": "lecture_209",
+      "group": "lecture",
+      "date": "1924-05-21",
+      "title": {
+        "ko": "제209강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19240521",
+        "en": "192. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_210",
+      "group": "lecture",
+      "date": "1924-05-22",
+      "title": {
+        "ko": "제210강. 아이제나흐의 마리 슈타이너에게 보낸 편지",
+        "de": "19240522",
+        "en": "193. Letter to Marie Steiner in Eisenach"
+      }
+    },
+    {
+      "section_id": "lecture_211",
+      "group": "lecture",
+      "date": "1924-05-26",
+      "title": {
+        "ko": "제211강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19240526",
+        "en": "194. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_212",
+      "group": "lecture",
+      "date": "1924-05-27",
+      "title": {
+        "ko": "제212강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19240527",
+        "en": "195. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_213",
+      "group": "lecture",
+      "date": "1924-05-28",
+      "title": {
+        "ko": "제213강. 195a. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19240528",
+        "en": "195a. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_214",
+      "group": "lecture",
+      "date": "1924-05-31",
+      "title": {
+        "ko": "제214강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19240531",
+        "en": "196. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_215",
+      "group": "lecture",
+      "date": "1924-06-01",
+      "title": {
+        "ko": "제215강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19240601",
+        "en": "197. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_216",
+      "group": "lecture",
+      "date": "1924-06-04",
+      "title": {
+        "ko": "제216강. 루돌프 슈타이너에게 보낸 엽서",
+        "de": "19240604",
+        "en": "198. Postcard to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_217",
+      "group": "lecture",
+      "date": "1924-10-02",
+      "title": {
+        "ko": "제217강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241002",
+        "en": "199. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_218",
+      "group": "lecture",
+      "date": "1924-10-04",
+      "title": {
+        "ko": "제218강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241004",
+        "en": "200. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_219",
+      "group": "lecture",
+      "date": "1924-10-05",
+      "title": {
+        "ko": "제219강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19241005",
+        "en": "201. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_220",
+      "group": "lecture",
+      "date": "1924-10-06",
+      "title": {
+        "ko": "제220강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241006",
+        "en": "202. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_221",
+      "group": "lecture",
+      "date": "1924-10-08",
+      "title": {
+        "ko": "제221강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241008",
+        "en": "203. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_222",
+      "group": "lecture",
+      "date": "1924-10-09",
+      "title": {
+        "ko": "제222강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지 (1924년 10월 9일)",
+        "de": "19241009a",
+        "en": "206. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_223",
+      "group": "lecture",
+      "date": "1924-10-09",
+      "title": {
+        "ko": "제223강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지 (1924년 10월 9일, 다른 판본)",
+        "de": "19241009b",
+        "en": "206. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_224",
+      "group": "lecture",
+      "date": "1924-10-09",
+      "title": {
+        "ko": "제224강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19241009m",
+        "en": "206. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_225",
+      "group": "lecture",
+      "date": "1924-10-11",
+      "title": {
+        "ko": "제225강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241011",
+        "en": "207. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_226",
+      "group": "lecture",
+      "date": "1924-10-12",
+      "title": {
+        "ko": "제226강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241012",
+        "en": "208. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_227",
+      "group": "lecture",
+      "date": "1924-10-13",
+      "title": {
+        "ko": "제227강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241013",
+        "en": "209. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_228",
+      "group": "lecture",
+      "date": "1924-10-15",
+      "title": {
+        "ko": "제228강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지 (1924년 10월 15일)",
+        "de": "19241015m",
+        "en": "211. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_229",
+      "group": "lecture",
+      "date": "1924-10-15",
+      "title": {
+        "ko": "제229강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19241015r",
+        "en": "211. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_230",
+      "group": "lecture",
+      "date": "1924-10-18",
+      "title": {
+        "ko": "제230강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241018",
+        "en": "212. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_231",
+      "group": "lecture",
+      "date": "1924-10-20",
+      "title": {
+        "ko": "제231강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19241020",
+        "en": "213. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_232",
+      "group": "lecture",
+      "date": "1924-10-21",
+      "title": {
+        "ko": "제232강. 오이리트미 순회공연 중인 마리 슈타이너에게 보낸 편지",
+        "de": "19241021",
+        "en": "214. Letter to Marie Steiner on a eurythmy tour"
+      }
+    },
+    {
+      "section_id": "lecture_233",
+      "group": "lecture",
+      "date": "1924-10-22",
+      "title": {
+        "ko": "제233강. 베를린의 마리 슈타이너에게 보낸 편지",
+        "de": "19241022",
+        "en": "215. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_234",
+      "group": "lecture",
+      "date": "1924-10-23",
+      "title": {
+        "ko": "제234강. 베를린의 마리 슈타이너에게 보낸 편지 (제1판본)",
+        "de": "19241023a",
+        "en": "217. Letter to Marie Steiner in Berlin (version 2)"
+      }
+    },
+    {
+      "section_id": "lecture_235",
+      "group": "lecture",
+      "date": "1924-10-23",
+      "title": {
+        "ko": "제235강. 베를린의 마리 슈타이너에게 보낸 편지 (다른 판본)",
+        "de": "19241023b",
+        "en": "217. Letter to Marie Steiner in Berlin (version 2)"
+      }
+    },
+    {
+      "section_id": "lecture_236",
+      "group": "lecture",
+      "date": "1924-10-26",
+      "title": {
+        "ko": "제236강. 베를린의 마리 슈타이너에게 보낸 편지",
+        "de": "19241026",
+        "en": "218. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_237",
+      "group": "lecture",
+      "date": "1924-10-31",
+      "title": {
+        "ko": "제237강. 베를린의 마리 슈타이너에게 보낸 편지",
+        "de": "19241031",
+        "en": "219. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_238",
+      "group": "lecture",
+      "date": "1924-11-03",
+      "title": {
+        "ko": "제238강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19241103",
+        "en": "220. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_239",
+      "group": "lecture",
+      "date": "1924-11-05",
+      "title": {
+        "ko": "제239강. 카셀의 마리 슈타이너에게 보낸 전보",
+        "de": "19241105",
+        "en": "221. Telegram to Marie Steiner in Kassel"
+      }
+    },
+    {
+      "section_id": "lecture_240",
+      "group": "lecture",
+      "date": "1924-11-08",
+      "title": {
+        "ko": "제240강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19241108",
+        "en": "222. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_241",
+      "group": "lecture",
+      "date": "1924-11-09",
+      "title": {
+        "ko": "제241강. 슈투트가르트의 마리 슈타이너에게 보낸 편지",
+        "de": "19241109",
+        "en": "223. Letter to Marie Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_242",
+      "group": "lecture",
+      "date": "1924-11-15",
+      "title": {
+        "ko": "제242강. 도르나흐 한지 하우스의 마리 슈타이너에게 보낸 편지",
+        "de": "19241115",
+        "en": "224. Letter to Marie Steiner in Dornach, Haus Hansi"
+      }
+    },
+    {
+      "section_id": "lecture_243",
+      "group": "lecture",
+      "date": "1924-11-23",
+      "title": {
+        "ko": "제243강. 도르나흐 하우스 한지의 마리 슈타이너에게 보낸 편지",
+        "de": "19241123",
+        "en": "225. Letter to Marie Steiner in Dornach, Haus Hansi"
+      }
+    },
+    {
+      "section_id": "lecture_244",
+      "group": "lecture",
+      "date": "1924-99-99",
+      "title": {
+        "ko": "제244강. 마리 슈타이너를 위한 성탄절 시구",
+        "de": "19249999",
+        "en": "226. Christmas Verses for Marie Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_245",
+      "group": "lecture",
+      "date": "1925-02-17",
+      "title": {
+        "ko": "제245강. 도르나흐 하우스 한지의 마리 슈타이너에게 보낸 편지",
+        "de": "19250217",
+        "en": "227. Letter to Marie Steiner in Dornach, Haus Hansi"
+      }
+    },
+    {
+      "section_id": "lecture_246",
+      "group": "lecture",
+      "date": "1925-02-25",
+      "title": {
+        "ko": "제246강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19250225",
+        "en": "228. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_247",
+      "group": "lecture",
+      "date": "1925-02-27",
+      "title": {
+        "ko": "제247강. 베를린의 마리 슈타이너에게 보낸 편지",
+        "de": "19250227",
+        "en": "229. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_248",
+      "group": "lecture",
+      "date": "1925-03-05",
+      "title": {
+        "ko": "제248강. 베를린의 마리 슈타이너에게 보낸 전보",
+        "de": "19250305m",
+        "en": "231. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_249",
+      "group": "lecture",
+      "date": "1925-03-05",
+      "title": {
+        "ko": "제249강. 베를린의 마리 슈타이너에게 보낸 편지",
+        "de": "19250305r",
+        "en": "231. Letter to Marie Steiner in Berlin"
+      }
+    },
+    {
+      "section_id": "lecture_250",
+      "group": "lecture",
+      "date": "1925-03-08",
+      "title": {
+        "ko": "제250강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19250308",
+        "en": "232. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_251",
+      "group": "lecture",
+      "date": "1925-03-13",
+      "title": {
+        "ko": "제251강. 슈투트가르트의 마리 슈타이너에게 보낸 편지",
+        "de": "19250313",
+        "en": "233. Letter to Marie Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_252",
+      "group": "lecture",
+      "date": "1925-03-18",
+      "title": {
+        "ko": "제252강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19250318",
+        "en": "234. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_253",
+      "group": "lecture",
+      "date": "1925-03-20",
+      "title": {
+        "ko": "제253강. 슈투트가르트의 마리 슈타이너에게 보낸 편지",
+        "de": "19250320",
+        "en": "235. Letter to Marie Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_254",
+      "group": "lecture",
+      "date": "1925-03-23",
+      "title": {
+        "ko": "제254강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19250323m",
+        "en": "237. Letter to Marie Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_255",
+      "group": "lecture",
+      "date": "1925-03-23",
+      "title": {
+        "ko": "제255강. 슈투트가르트의 마리 슈타이너에게 보낸 편지",
+        "de": "19250323r",
+        "en": "237. Letter to Marie Steiner in Stuttgart"
+      }
+    },
+    {
+      "section_id": "lecture_256",
+      "group": "lecture",
+      "date": "1925-03-25",
+      "title": {
+        "ko": "제256강. 루돌프 슈타이너에게 보낸 편지",
+        "de": "19250325",
+        "en": "238. Letter to Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "lecture_257",
+      "group": "lecture",
+      "date": "1925-05-03",
+      "title": {
+        "ko": "제257강. 마리 슈타이너가 오스트리아 호른의 레오폴디네 슈타이너에게 보낸 편지",
+        "de": "19250503",
+        "en": "239. Marie Steiner to Leopoldine Steiner in Horn, Austria"
+      }
+    },
+    {
+      "section_id": "front_258",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "서문을 대신하여: 루돌프 슈타이너의 기록",
+        "de": "Zur Einführung Aufzeichnungen Rudolf Steiners",
+        "en": "Zur Einführung Aufzeichnungen Rudolf Steiners"
+      }
+    }
+  ]
+}

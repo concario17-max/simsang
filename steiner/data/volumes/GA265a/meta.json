@@ -1,0 +1,967 @@
+{
+  "ga": "GA265a",
+  "title": {
+    "ko": "GA265a",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1906-04-09",
+      "title": {
+        "ko": "제1강. 프리메이슨에 관하여",
+        "de": "Über Freimaurerei",
+        "en": "On Freemasonry"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1906-12-12",
+      "title": {
+        "ko": "제2강. 로지에 친숙해지기",
+        "de": "Das Heimischwerden In Der Loge",
+        "en": "Making a Home in the Lodge"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1907-12-22",
+      "title": {
+        "ko": "제3강. 빛나는 존재가 됨",
+        "de": "Strahlend Werden",
+        "en": "Radiant Beings"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1908-03-15",
+      "title": {
+        "ko": "제4강. 온열 인간: 산소 인간과 탄소 인간",
+        "de": "Wärmemenschen: Sauerstoffmenschen Und Kohlenstoffmenschen",
+        "en": "Warm-blooded: Oxygen and Carbon"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1908-04-16",
+      "title": {
+        "ko": "제5강. 올바른 표상을 익히는 것의 중요성에 관하여",
+        "de": "Über die Wichtigkeit, Sich Richtige Vorstellungen Anzueignen",
+        "en": "The Importance of Developing the Right Mental Images"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1908-06-16",
+      "title": {
+        "ko": "제6강. 까마귀와 장미십자가",
+        "de": "Rabe und Rosenkreuz",
+        "en": "The Raven and the Rosicrucian Cross"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1908-09-04",
+      "title": {
+        "ko": "제7강. 세 가지 덕목",
+        "de": "Drei Tugenden",
+        "en": "The Three Virtues"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1908-09-06",
+      "title": {
+        "ko": "제8강. 세 가지 경외심",
+        "de": "Drei Ehrfurchten",
+        "en": "The Three Acts of Reverence"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1908-10-01",
+      "title": {
+        "ko": "제9강. 삶과 죽음의 신비",
+        "de": "Das Mysterium Des Lebens Und Des Todes",
+        "en": "The Mystery of Life and Death"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1908-12-25",
+      "title": {
+        "ko": "제10강. 성탄절, 육체 그리고 그리스도 존재",
+        "de": "Weihnachten, Physischer Leib und Christuswesenheit",
+        "en": "Christmas, the Physical Body and Christ Consciousness"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1909-07-06",
+      "title": {
+        "ko": "제11강. 로지의 과제들에 관하여",
+        "de": "Von Den Aufgaben Einer Loge",
+        "en": "The Tasks of a Lodge"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1909-07-07",
+      "title": {
+        "ko": "제12강. 다듬지 않은 돌에서 정육면체로",
+        "de": "Vom Unbehauenen Stein zum Kubus",
+        "en": "From the Unhewn Stone to the Cube"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1910-02-05",
+      "title": {
+        "ko": "제13강. 솔로몬 시대, 모세 시대, 아브라함 시대",
+        "de": "Das Salomonische, Mosaische, Abrahamitische Zeitalter",
+        "en": "The Solomonic, Mosaic, Abrahamic Ages"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1910-03-08",
+      "title": {
+        "ko": "제14강. 구원받고자 하는 충동에 관하여",
+        "de": "Vom Trieb, Selig Werden zu Wollen",
+        "en": "The Drive to Become Blessed"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1910-05-01",
+      "title": {
+        "ko": "제15강. 이기심의 극복",
+        "de": "Überwindung des Egoismus",
+        "en": "Overcoming Selfishness"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1910-06-24",
+      "title": {
+        "ko": "제16강. 인류를 위로 이끄는 것",
+        "de": "Was die Menschheit Hinaufführt",
+        "en": "What Leads Humankind Upwards"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1910-10-02",
+      "title": {
+        "ko": "제17강. 수업: 눈",
+        "de": "Lehrstunde: Das Auge",
+        "en": "Lesson: The Eye"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1910-12-16",
+      "title": {
+        "ko": "제18강. 마야(Maya)",
+        "de": "Maya",
+        "en": "Maya"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1911-08-29",
+      "title": {
+        "ko": "제19강. 명상 지침: 야긴, 보아스, 마크베나",
+        "de": "Meditationsanleitungen: Jachin, Boas, Machbena Aufzeichnungen von Günther Wagner Dritter Grad Strömungen im Astralkörper nachfühlen [Dazu Notizen von Paula Hübbe-Schleiden:] J: Das höhere Ich sich vorstellen; zu dem Punkt zwischen den Augenbrauen hinziehen, über den Kopf nach der Rückenmitte. A: Dann am Rücken hinaufziehen, am Ohr herum zum Kehlkopf (die Linie, wie die Hand liegt beim Gruß) dem kleinen i, dem menschlichen Ich, hinströmen lassen und abwärts die Brust hinunterleiten. B: Vorn am Kopf hin zum Herzen (O) leiten, dann bis zum A, Rückenmitte, hinaufleiten bis zum kosmischen Gehirn S. [Mach]: Das große Welten-Ich hineinströmen lassen durch die Zirbeldrüse bis A und weiter bis zum Nabel, dann hinaufleiten bis zur Stirnhöhle, dann hinunter (Ben = Sohn) bis hinten zum A.",
+        "en": "Sign, Gesture and Word"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1911-08-29",
+      "title": {
+        "ko": "제20강. 표징, 악수 그리고 말씀",
+        "de": "Zeichen, Griff Und Wort",
+        "en": "Sign, Gesture and Word"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1911-08-30",
+      "title": {
+        "ko": "제21강. 부활체에 관하여",
+        "de": "Vom Auferstehungsleib",
+        "en": "On the Resurrection Body"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1911-10-28",
+      "title": {
+        "ko": "제22강. 지혜, 아름다움, 힘",
+        "de": "Weisheit, Schönheit, Stärke",
+        "en": "Wisdom, Beauty, Strength"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1911-12-03",
+      "title": {
+        "ko": "제23강. 세 가지 계시와 인간의 세 덮개의 연관",
+        "de": "Die Drei Offenbarungen und die Drei Hullen des Menschen in Ihrem Zusammenhang",
+        "en": "The Three Revelations and the Three “Husks” of Man"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1911-12-16",
+      "title": {
+        "ko": "제24강. 지혜, 아름다움, 힘 — 표징, 악수 그리고 말씀",
+        "de": "Weisheit, Schönheit, Stärke Zeichen, Griff Und Wort",
+        "en": "The Primordial Form of the Physical Body"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1911-12-16",
+      "title": {
+        "ko": "제25강. 육체의 근원 형태에 관하여",
+        "de": "Von Der Urform des Physischen Leibes",
+        "en": "The Primordial Form of the Physical Body"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1911-12-17",
+      "title": {
+        "ko": "제26강. 세 촛대에 관한 가르침",
+        "de": "Belehrung Über Die Drei Leuchter",
+        "en": "The Three Lights"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1911-12-20",
+      "title": {
+        "ko": "제27강. 명상 이미지",
+        "de": "Meditationsbild",
+        "en": "Meditation Image"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1911-12-25",
+      "title": {
+        "ko": "제28강. 세 빛: 지혜, 아름다움, 힘",
+        "de": "Die Drei Lichter: Weisheit, Schönheit, Stärke",
+        "en": "The Three Lights: Wisdom, Beauty, Strength"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1911-12-31",
+      "title": {
+        "ko": "제29강. 사유 속의 진리, 참된 경건함, 활동적인 덕행",
+        "de": "Wahrheit Im Denken, Wahre Frömmigkeit, Tätige Tugend",
+        "en": "Truth in Thought, True Piety, Active Virtue"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1912-01-09",
+      "title": {
+        "ko": "제30강. 코페르니쿠스 체계: 루치퍼의 행위",
+        "de": "Das Kopernikanische System: Eine Tat Luzifers",
+        "en": "The Copernican System: A Luciferian Deed"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1912-03-06",
+      "title": {
+        "ko": "제31강. 귄터 바그너의 70세 생일 축하 행사",
+        "de": "Feier Zum 70. Geburtstag Von Günther Wagner",
+        "en": "Celebration of Günther Wagner's 70th Birthday"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1912-03-20",
+      "title": {
+        "ko": "제32강. 계시를 이해해야 할 필요성에 관하여",
+        "de": "Von der Notwendigkeit, Die Offenbarungen Zu Verstehen",
+        "en": "On the Necessity of Understanding the Revelations"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1912-04-24",
+      "title": {
+        "ko": "제33강. 세 직인",
+        "de": "Die Drei Gesellen",
+        "en": "The Three Journeymen"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1912-05-09",
+      "title": {
+        "ko": "제34강. 정신과학적 의미에서의 인간의 생애",
+        "de": "Der Lebenslauf Des Menschen Im Geisteswissenschaftlichen Sinne",
+        "en": "The Spiritual Development of Man"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1912-08-01",
+      "title": {
+        "ko": "제35강. 루치퍼와 아리만 사이의 인간의 과제",
+        "de": "Die Aufgabe Des Menschen Zwischen Luzifer Und Ahriman",
+        "en": "The Task of Man Between Lucifer And Ahriman"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1912-09-04",
+      "title": {
+        "ko": "제36강. 신들이 한때 인간을 위해 의도했던 바",
+        "de": "Wofür Der Mensch Einst Von Den Göttern Gedacht War",
+        "en": "What the Gods Once Intended for Man"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1912-09-05",
+      "title": {
+        "ko": "제37강. 첫 번째 기도: “태고의 형제들이여”",
+        "de": "Das Erste Gebet: «Brüder Der Vorzeit»",
+        "en": "The First Prayer: “Brothers of Antiquity”"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1912-09-24",
+      "title": {
+        "ko": "제38강. 직각, 도(Tao), 여명, 야킨, 보아스",
+        "de": "Über Den Rechten Winkel, Tao, Die Morgenröte, Jachin, Boas",
+        "en": "The Square, Tao, Dawn, Jachin, and Boaz"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1912-09-25",
+      "title": {
+        "ko": "제39강. 동양의 영성에서 서양의 영성으로",
+        "de": "Von Der Östlichen Zur Westlichen Spiritualität",
+        "en": "From Eastern to Western Spirituality"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1912-09-28",
+      "title": {
+        "ko": "제40강. 자기 인식",
+        "de": "Selbsterkenntnis",
+        "en": "Self-Knowledge"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1912-09-30",
+      "title": {
+        "ko": "제41강. 죽음을 바라봄으로써 여러분의 영혼 안에서 살아나십시오!",
+        "de": "Werdet Durch Den Anblick Des Todes Lebendig In Euren Seelen!",
+        "en": "Come to Life in Your Souls at the Sight of Death!"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1912-11-11",
+      "title": {
+        "ko": "제42강. 분필이란 무엇인가?",
+        "de": "Was Ist Kreide?",
+        "en": "What Is Chalk?"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1912-11-30",
+      "title": {
+        "ko": "제43강. 열세 낮과 밤을 위한 명상 그림",
+        "de": "Meditationsbild Für Die Dreizehn Tage Und Nächte",
+        "en": "Meditation Image for the Holy Days and Nights"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "1913-01-01",
+      "title": {
+        "ko": "제44강. 우림 - 툼밈",
+        "de": "Urim - Tummim",
+        "en": "Urim - Tummim"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "1913-01-02",
+      "title": {
+        "ko": "제45강. 한 스승 — 네 개성",
+        "de": "Ein Meister - Vier Individualitäten",
+        "en": "One Master – Four Individualities"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "1913-02-06",
+      "title": {
+        "ko": "제46강. 그리스도-예수의 세 외피",
+        "de": "Die Drei Hüllen Des Christus-Jesus",
+        "en": "The Three Sheaths of Christ"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "1913-02-10",
+      "title": {
+        "ko": "제47강. 핵심과 껍질",
+        "de": "Kern und Schale",
+        "en": "The Elements and their Entities"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "1913-02-10",
+      "title": {
+        "ko": "제48강. 원소들과 그 존재들",
+        "de": "Die Elemente Und Ihre Wesen",
+        "en": "The Elements and their Entities"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "1913-03-01",
+      "title": {
+        "ko": "제49강. 위대한 침묵",
+        "de": "Das Grosse Schweigen",
+        "en": "The Great Silence"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "1913-05-01",
+      "title": {
+        "ko": "제50강. 루치퍼와 아리만에 맞선 투쟁 속에서",
+        "de": "Im Kampf Gegen Luzifer Und Ahriman",
+        "en": "The Fight Against Lucifer and Ahriman"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "1913-05-11",
+      "title": {
+        "ko": "제51강. 자연의 체험과 그리스도 원리",
+        "de": "Das Erleben der Natur und das Christus-Prinzip",
+        "en": "Experiencing Nature and the Christ Principle"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "1913-05-12",
+      "title": {
+        "ko": "제52강. 열두 감각",
+        "de": "Die Zwölf Sinne",
+        "en": "The Twelve Senses"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "1913-05-20",
+      "title": {
+        "ko": "제53강. 열두 감각과 일곱 생명 과정",
+        "de": "Die Zwölf Sinne Und Die Sieben Lebensprozesse",
+        "en": "The Twelve Senses And The Seven Life Processes"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "1913-09-04",
+      "title": {
+        "ko": "제54강. 죽음, 악, 그리고 말씀",
+        "de": "Der Tod, Das Böse Und Das Wort",
+        "en": "Death, Evil and the Word"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "1913-09-05",
+      "title": {
+        "ko": "제55강. 형태, 힘, 수",
+        "de": "Form, Kraft, Zahl",
+        "en": "Form, Strength, Number"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "1913-10-02",
+      "title": {
+        "ko": "제56강. 네 동물 — 우리 안에서 네 겹으로 작용하는 것",
+        "de": "Über Die Vier Tiere Das Vierfach Wirksame In Uns",
+        "en": "The Four Animals with Fourfold Effect Within Us"
+      }
+    },
+    {
+      "section_id": "lecture_57",
+      "group": "lecture",
+      "date": "1913-10-05",
+      "title": {
+        "ko": "제57강. 일곱 말씀",
+        "de": "Die Sieben Worte",
+        "en": "The Seven Words"
+      }
+    },
+    {
+      "section_id": "lecture_58",
+      "group": "lecture",
+      "date": "1913-11-11",
+      "title": {
+        "ko": "제58강. 당혹감에 맞서",
+        "de": "Gegen Die Ratlosigkeit",
+        "en": "Against Confusion"
+      }
+    },
+    {
+      "section_id": "lecture_59",
+      "group": "lecture",
+      "date": "1913-11-19",
+      "title": {
+        "ko": "제59강. ‘껍질 문화’에 맞서",
+        "de": "Gegen Die «Rindenkultur»",
+        "en": "Against Superficial Culture"
+      }
+    },
+    {
+      "section_id": "lecture_60",
+      "group": "lecture",
+      "date": "1913-12-08",
+      "title": {
+        "ko": "제60강. 인간과 세계의 미래 황폐화",
+        "de": "Die Zukünftige Verödung Des Menschen Und Der Welt",
+        "en": "The Future Desolation of Man and the World"
+      }
+    },
+    {
+      "section_id": "lecture_61",
+      "group": "lecture",
+      "date": "1914-03-30",
+      "title": {
+        "ko": "제61강. “내 나라는 이 세상에 속하지 않는다.”",
+        "de": "«Mein Reich Ist Nicht Von Dieser Welt.»",
+        "en": "My Kingdom Is Not of This World"
+      }
+    },
+    {
+      "section_id": "lecture_62",
+      "group": "lecture",
+      "date": "1914-04-27",
+      "title": {
+        "ko": "제62강. 육체, 에테르체, 아스트랄체, 그리고 자아를 통한 신들의 도구로서의 인간",
+        "de": "Der Mensch Als Werkzeug Der Götter Durch Seinen Physischen, Ätherischen, Astralischen Leib Und Durch Sein Ich",
+        "en": "Man As A Tool Of The Gods"
+      }
+    },
+    {
+      "section_id": "lecture_63",
+      "group": "lecture",
+      "date": "1914-05-02",
+      "title": {
+        "ko": "제63강. 지구의 영의 눈으로서의 인간",
+        "de": "Der Mensch Als Auge Des Erdgeistes",
+        "en": "Man as the Eye of the Earth Spirit"
+      }
+    },
+    {
+      "section_id": "lecture_64",
+      "group": "lecture",
+      "date": "1914-05-10",
+      "title": {
+        "ko": "제64강. 인간: 위계들의 영적 눈",
+        "de": "Der Mensch: Das Geistige Auge Der Hierarchien",
+        "en": "The Human Being: The Spiritual Eye of the Hierarchies"
+      }
+    },
+    {
+      "section_id": "lecture_65",
+      "group": "lecture",
+      "date": "1914-06-01",
+      "title": {
+        "ko": "제65강. 현재에서 인간 사고의 중요성",
+        "de": "Die Wichtigkeit Des Menschlichen Denkens In Der Gegenwart",
+        "en": "The Importance of Human Thought in the Present Day"
+      }
+    },
+    {
+      "section_id": "lecture_66",
+      "group": "lecture",
+      "date": "1914-12-04",
+      "title": {
+        "ko": "제66강. 만트람: '나는 이 감각 세계로 들어왔다.'",
+        "de": "Mantram: «Ich trat in diese Sinneswelt.»",
+        "en": "Mantram: I Entered this World of the Senses"
+      }
+    },
+    {
+      "section_id": "lecture_67",
+      "group": "lecture",
+      "date": "1923-05-21",
+      "title": {
+        "ko": "제67강. 문턱의 수호자",
+        "de": "Der Hüter Der Schwelle",
+        "en": "The Guardian of the Threshold"
+      }
+    },
+    {
+      "section_id": "lecture_68",
+      "group": "lecture",
+      "date": "1923-05-27",
+      "title": {
+        "ko": "제68강. '바흐스무트-레르헨펠트 그룹'을 위한 세 번의 비의 시간 I",
+        "de": "Drei Esoterische Stunden Für Die «Wachsmuth-Lerchenfeld-Gruppe» I",
+        "en": "Esoteric Hour for the “Wachsmuth-Lerchenfeld Group” I"
+      }
+    },
+    {
+      "section_id": "lecture_69",
+      "group": "lecture",
+      "date": "1923-10-23",
+      "title": {
+        "ko": "제69강. '바흐스무트-레르헨펠트 그룹'을 위한 세 번의 비의 시간 II (1923년 10월 23일)",
+        "de": "19231023fm",
+        "en": "Esoteric Hour for the “Wachsmuth-Lerchenfeld Group” II"
+      }
+    },
+    {
+      "section_id": "lecture_70",
+      "group": "lecture",
+      "date": "1924-01-03",
+      "title": {
+        "ko": "제70강. '바흐스무트-레르헨펠트 그룹'을 위한 세 번의 비의 시간 III (1924년 1월 3일)",
+        "de": "19240103fm",
+        "en": "Esoteric Hour for the “Wachsmuth-Lerchenfeld Group” III"
+      }
+    },
+    {
+      "section_id": "front_71",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "마틸데 숄의 프리메이슨리 메모 I",
+        "de": "Freemasonry Note by Mathilde Scholl I",
+        "en": "Freemasonry Note by Mathilde Scholl I"
+      }
+    },
+    {
+      "section_id": "front_72",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "마틸데 숄의 프리메이슨리 메모 II",
+        "de": "Freemasonry Note by Mathilde Scholl II",
+        "en": "Freemasonry Note by Mathilde Scholl II"
+      }
+    },
+    {
+      "section_id": "front_73",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "마틸데 숄의 프리메이슨리 메모 III",
+        "de": "Freemasonry Note by Mathilde Scholl III",
+        "en": "Freemasonry Note by Mathilde Scholl III"
+      }
+    },
+    {
+      "section_id": "front_74",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "마틸데 숄의 프리메이슨리 메모 IV",
+        "de": "Freemasonry Note by Mathilde Scholl IV",
+        "en": "Freemasonry Note by Mathilde Scholl IV"
+      }
+    },
+    {
+      "section_id": "front_75",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "마틸데 숄의 프리메이슨리 메모 V",
+        "de": "Freemasonry Note by Mathilde Scholl V",
+        "en": "Freemasonry Note by Mathilde Scholl V"
+      }
+    },
+    {
+      "section_id": "front_76",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "오이게니 폰 브레도의 프리메이슨리 메모 I",
+        "de": "Freemasonry Note by Eugenie von Bredow I",
+        "en": "Freemasonry Note by Eugenie von Bredow I"
+      }
+    },
+    {
+      "section_id": "front_77",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "오이게니 폰 브레도의 프리메이슨리 메모 II",
+        "de": "Freemasonry Note by Eugenie von Bredow II",
+        "en": "Freemasonry Note by Eugenie von Bredow II"
+      }
+    },
+    {
+      "section_id": "front_78",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "초청장",
+        "de": "Einladungsschreiben",
+        "en": "Einladungsschreiben"
+      }
+    },
+    {
+      "section_id": "front_79",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "페르디난트 게오르크 프리드리히 폰 브랑겔 남작이 루돌프 슈타이너에게 보낸 편지",
+        "de": "Brief Von Baron Ferdinand Georg Friedrich Von Wrangell An Rudolf Steiner",
+        "en": "Brief Von Baron Ferdinand Georg Friedrich Von Wrangell An Rudolf Steiner"
+      }
+    },
+    {
+      "section_id": "front_80",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "엘리자베트 빙클러가 요한나와 리나 아르놀트에게 보낸 편지",
+        "de": "Brief Von Elisabeth Winkler An Johanna Und Lina Arnold",
+        "en": "Brief Von Elisabeth Winkler An Johanna Und Lina Arnold"
+      }
+    },
+    {
+      "section_id": "front_81",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "아돌프 메스머가 마리 폰 지버스에게 보낸 편지",
+        "de": "Brief Von Adolf Messmer An Marie Von Sivers",
+        "en": "Brief Von Adolf Messmer An Marie Von Sivers"
+      }
+    },
+    {
+      "section_id": "front_82",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1921년 겨울의 M.D. 모임에 관하여",
+        "de": "Über Eine M.D.-Versammlung Im Winter 1921",
+        "en": "Über Eine M.D.-Versammlung Im Winter 1921"
+      }
+    },
+    {
+      "section_id": "front_83",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "[1923년 5월] 오슬로의 M.E. 모임에 관하여",
+        "de": "Über Eine M.E.-Versammlung In Oslo [Im Mai 1923]",
+        "en": "Über Eine M.E.-Versammlung In Oslo [Im Mai 1923]"
+      }
+    },
+    {
+      "section_id": "front_84",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "알렉산더 슈트라코슈가 에밀 보크에게 보낸 편지",
+        "de": "Brief Von Alexander Strakosch An Em. Bock",
+        "en": "Brief Von Alexander Strakosch An Em. Bock"
+      }
+    },
+    {
+      "section_id": "front_85",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "프리메이슨리에 관한 알렉산더 슈트라코슈의 진술에 대한 에밀 보크의 기록 (날짜·장소 미상)",
+        "de": "Aufzeichnungen Von Emil Bock Zu Angaben Von Alexander Strakosch Über Fm (Ohne Datum, Ohne Ort)",
+        "en": "Aufzeichnungen Von Emil Bock Zu Angaben Von Alexander Strakosch Über Fm (Ohne Datum, Ohne Ort)"
+      }
+    },
+    {
+      "section_id": "front_86",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "전설",
+        "de": "Legende",
+        "en": "Legende"
+      }
+    },
+    {
+      "section_id": "front_87",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "전설 (다른 판본)",
+        "de": "Legende (Andere Fassung)",
+        "en": "Legende (Andere Fassung)"
+      }
+    },
+    {
+      "section_id": "front_88",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "수, 척도, 그리고 무게",
+        "de": "Zahl, Mass Und Gewicht",
+        "en": "Zahl, Mass Und Gewicht"
+      }
+    },
+    {
+      "section_id": "front_89",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "불로써 자연은 온전히 새로워진다(Igne Natura Renovatur Integra): 장미십자의 모토",
+        "de": "Igne Natura Renovatur Integra Das Rosenkreuzerische Motto",
+        "en": "Igne Natura Renovatur Integra Das Rosenkreuzerische Motto"
+      }
+    },
+    {
+      "section_id": "front_90",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "어느 프리메이슨리에서 나온 생각들",
+        "de": "Gedanken Aus Einer Freemasonry",
+        "en": "Gedanken Aus Einer Freemasonry"
+      }
+    },
+    {
+      "section_id": "front_91",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "내밀한 가르침(Intim)",
+        "de": "Intim",
+        "en": "Intim"
+      }
+    },
+    {
+      "section_id": "front_92",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "영원한 신비(Mystica Aeternis)",
+        "de": "Mystica Aeternis",
+        "en": "Mystica Aeternis"
+      }
+    },
+    {
+      "section_id": "front_93",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "파라켈수스",
+        "de": "Paracelsus",
+        "en": "Paracelsus"
+      }
+    },
+    {
+      "section_id": "front_94",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "의지의 별",
+        "de": "Der Willensstern",
+        "en": "Der Willensstern"
+      }
+    },
+    {
+      "section_id": "front_95",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "수의 비밀",
+        "de": "Geheimnis Der Zahl",
+        "en": "Geheimnis Der Zahl"
+      }
+    }
+  ]
+}

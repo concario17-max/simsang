@@ -1,0 +1,291 @@
+{
+  "ga": "GA260",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "1923-12-25",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제4강. 보편 인지학회 창립총회",
+    "de": "4. Gründungsversammlung der allgemeinen anthroposophischen Gesellschaft",
+    "en": "Meeting of the Vorstand and the General Secretaries of the National Societies and their Secretaries"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "4. 보편 인지학회 창립총회",
+      "de": "4. Gründungsversammlung der allgemeinen anthroposophischen Gesellschaft",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "사랑하는 친구 여러분!",
+      "de": "Meine lieben Freunde!",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이로써 인지학회 창립총회의 개회를 선언합니다. 저의 첫 번째 과제는 각국 지회의 위임을 받아 이 자리에서 발언할 각 사무총장들의 명단을 발표하는 것입니다.",
+      "de": "[ 1 ] Ich darf die Gründungsversammlung der Anthroposophischen Gesellschaft hiermit für eröffnet erklären. Meine erste Aufgabe ist, mitzuteilen die Namen der einzelnen Generalsekretäre, die hier im Auftrag der Ländergesellschaften zu sprechen haben werden:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "미국: 몽제스(Monges) 씨. 벨기에: 문츠(Muntz) 부인. 덴마크: 홀렌베르크(Hohlenberg) 씨. 독일: 이사회 위임 — 웅거(Unger) 박사, 자유 인지학회 위임 — 뷔헨바허(Büchenbacher) 박사. 영국: 콜리슨(Collison) 씨. 핀란드: 도너(Donner) 씨. 프랑스: 자우어바인(Sauerwein) 양. 네덜란드: 제일만스 판 에미호번(Zeylmans van Emmichoven) 박사. 호놀룰루: 페레리(Ferreri) 부인. 이탈리아: 이사회 위임 — 로마의 데 렌치스(de Renzis) 남작부인, 체사로(Cesaro) 공작, 밀라노의 슈바르츠(Schwarz) 양. 노르웨이: 잉게뢰(Ingerö) 씨. 오스트리아: 이사회 위임 — 폴처(Polzer) 백작. 스웨덴: 위임 — 헨스트룀(Henström) 양. 스위스: 슈테펜(Steffen) 씨. 체코슬로바키아: 위임 — 아이젤트(Eiselt) 박사, 크르카베츠(Krkavec) 박사.",
+      "de": "Amerika, die Vereinigten Staaten: Mr. Monges. Belgien: Madame Muntz. Dänemark: Herr Hohlenberg. Deutschland: Im Auftrag des Vorstandes: Dr. Unger; im Auftrag der Freien Anthroposophischen Gesellschaft: Dr. Büchenbacher. England: Mr. Collison. Finnland: Herr Donner. Frankreich: Mademoiselle Sauerwein. Holland: Dr. Zeylmans van Emmichoven. Honolulu: Madame Ferreri. Italien: Im Auftrag des Vorstands: Baronin de Renzis, Rom, Herzog von Cesaro, Fräulein Schwarz, Mailand. Norwegen: Herr Ingerö. Österreich: Im Auftrag des Vorstands: Graf Polzer. Schweden: Im Auftrag: Fräulein Henström. Schweiz: Herr Steffen. Tschechoslowakei: Im Auftrag: Dr. Eiselt, Dr. Krkavec.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 2 ] 두 번째로 접수된 전보 한 통을 낭독하겠습니다. 「스웨덴 인지학자들의 이름으로 총회에 가장 따뜻한 인사와 훌륭한 결실을 기원하는 최선의 축원을 전해 주시기 바랍니다.」",
+      "de": "[ 2 ] Ich habe zweitens zur Verlesung zu bringen ein eingelaufenes Telegramm: «Bitte überbringen Sie der Versammlung unsere herzlichsten Grüße und besten Wünsche für ein gutes Resultat, im Namen von Schwedens Anthroposophen.»",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 3 ] 의사일정을 시작하기 전에, 의사진행과 관련하여 의사일정에 대해 발언하실 분이 계신지 여쭙고자 합니다.",
+      "de": "[ 3 ] Bevor wir die Tagesordnung eröffnen, möchte ich fragen, ob irgend jemand geschäftsordnungsmäßig etwas zur Tagesordnung zu sagen wünscht?",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 4 ] 없으신 것 같습니다.",
+      "de": "[ 4 ] Das ist nicht der Fall.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 5 ] 그러면 의사일정의 첫 번째 안건으로 넘어가겠습니다. 우리가 손님으로 머물고 있는 이곳 스위스의 사무총장이기도 한 슈테펜 선생께 발언권을 드리겠습니다.",
+      "de": "[ 5 ] Dann kommen wir zum ersten Punkt der Tagesordnung. Ich erteile Herrn Steffen, der zu gleicher Zeit sprechen wird als Generalsekretär der Schweiz, innerhalb deren Grenzen wir hier zu Gaste sind, das Wort.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "알베르트 슈테펜이 발언합니다.",
+      "de": "Albert Steffen ergreift das Wort.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "끝부분에서 스위스 대의원들의 결의문이 낭독됩니다.",
+      "de": "Am Schlusse kommt eine Resolution der schweizerischen Delegierten zur Verlesung:",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "스위스 지부 대의원들은 오늘 창립총회를 계기로 다음과 같은 결의문을 대외적으로 공표하기로 결의했습니다.",
+      "de": "Die Delegierten der schweizerischen Zweige beschlossen, folgende Resolution heute anläßlich der Gründungsversammlung in der Öffentlichkeit bekanntzugeben:",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "quote",
+      "ko": "「오늘 도르나흐에서 보편 인지학 세계협회 창립총회가 열리는 가운데, 스위스 인지학회는 온 인류의 문화생활에 봉사하는 괴테아눔이 바로 스위스 땅에 다시 세워질 수 있게 된 데 대해 감사와 열정을 표하고자 합니다. 우리는 이를 우리 나라에 주어진 선한 운명이자 큰 영예로 봅니다. 루돌프 슈타이너의 저작이 세상에 전하는 마르지 않는 영적 충동의 풍요가 이곳으로부터 계속 흘러나갈 수 있도록 모든 노력을 다할 의지를 밝히고자 합니다. 또한 다른 각국 지회들과의 공동 작업을 통해 이 순수하고 치유력 있는 샘물이 그것을 찾는 모든 인간에게 닿기를 희망합니다.」",
+      "de": "«Heute, da in Dornach die Gründungsversammlung der allgemeinen anthroposophischen Weltgesellschaft stattfindet, möchte die Anthroposophische Gesellschaft in der Schweiz ihrer Dankbarkeit und Begeisterung dafür Ausdruck geben, daß das dem Kulturleben der ganzen Menschheit dienende Goetheanum gerade in der Schweiz wiederum errichtet werden darf. Sie sieht darin ein gutes Geschick und eine große Ehre für ihr Land. Sie möchte ihren Willen bezeugen, alles zu tun, damit die unerschöpfliche Fülle geistiger Impulse, die Rudolf Steiners Werke der Welt vermitteln, von hier aus weiterströmen können. Sie möchte in gemeinsamer Arbeit mit den anderen Ländergesellschaften hoffen dürfen, daß der reine und heilsame Quell Zugang zu allen Menschen finde, die ihn suchen.»",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 6 ] 슈타이너 박사: 사랑하는 친구 여러분, 방금 들은 것과 같은 보고에 대한 토론은 회의의 진행 과정에서 스스로 결정될 추후의 시점으로 미루는 것이 총회의 올바른 진행에 부합한다고 생각합니다.",
+      "de": "[ 6 ] Dr. Steiner: Meine lieben Freunde, es scheint mir im richtigen Fortgange der Versammlung zu liegen, daß die Debatte über solche Mitteilungen, wie das eben Gehörte, auf einen späteren Zeitpunkt verschoben werde, der dann aus dem Verlaufe der Verhandlungen heraus selber bestimmt werden soll.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그리고 이제 두 번째 순서, 즉 의사일정의 두 번째 안건으로 각국 지회 사무총장들이 전할 보고들을 이곳에 넣고자 합니다. 이러한 의사 진행 순서에 동의하지 않으시는 분이 계시면 손을 들어 주시기 바랍니다.",
+      "de": "[ 7 ] Und ich möchte jetzt an zweiter Stelle, als zweiten Punkt der Tagesordnung hier einfügen die Mitteilungen, die die verschiedenen Sekretäre der verschiedenen Ländergesellschaften zu machen haben. Ich bitte, wenn irgend jemand mit diesen Anordnungen des Tagesverlaufes nicht einverstanden ist, die Hand zu erheben.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 8 ] 없으신 것 같습니다.",
+      "de": "[ 8 ] Es scheint nicht der Fall zu sein.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그러면 이 진행 순서를 따르겠습니다. 해당 사무총장들께서는 연단에 올라 친구들에게 말씀해 주시기 바랍니다. — 먼저 미국 사무총장 몽제스 씨에게 발언권을 드리겠습니다.",
+      "de": "[ 9 ] Dann werden wir diesen Tagesverlauf einhalten. Ich bitte die entsprechenden Generalsekretäre, vom Podium aus zu den Freunden zu sprechen. - Ich habe in erster Linie dem Generalsekretär der Vereinigten Staaten von Amerika, Mr. Monges, das Wort zu erteilen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "몽제스 씨가 보고합니다.",
+      "de": "Mr. Monges gibt seinen Bericht.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 10 ] 슈타이너 박사: 이제 벨기에 사무총장 문츠 부인에게 발언권을 드리겠습니다.",
+      "de": "[ 10 ] Dr. Steiner: Ich möchte nun dem Generalsekretär von Belgien, Madame Muntz, das Wort erteilen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "문츠 부인은 영예에 감사를 표하고, 모든 설명에 전적으로 동의하며 최선의 진행을 기원합니다.",
+      "de": "Madame Muntz dankt für die Ehre, erklärt sich ganz mit allen Ausführungen einverstanden und wünscht besten Verlauf.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 11 ] 슈타이너 박사: 이제 덴마크 사무총장 홀렌베르크 씨에게 발언권을 드리겠습니다.",
+      "de": "[ 11 ] Dr. Steiner: Ich habe nun dem Generalsekretär von Dänemark, Herrn Hohlenberg, das Wort zu erteilen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "홀렌베르크 씨가 보고합니다.",
+      "de": "Herr Hohlenberg berichtet.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 12 ] 슈타이너 박사: 이제 독일 이사회 대표 웅거 박사에게 발언권을 드리겠습니다.",
+      "de": "[ 12 ] Dr. Steiner: Ich habe nun das Wort zu erteilen dem Vertreter des Vorstandes in Deutschland, Dr. Unger.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "웅거 박사가 독일 지회의 활동에 대해 보고합니다. 그는 속기록에 남아 있는 다음과 같은 말로 마무리합니다.",
+      "de": "Dr. Unger berichtet über die Arbeit der deutschen Landesgesellschaft. Er schließt mit den Worten, die im Stenogramm vorliegen:",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "quote",
+      "ko": "우리는 현재 이 협회를 통합하기 위해 부분적으로 방대한 기구를 필요로 하지만, 그것은 보편 협회 창립의 취지에 따라 슈타이너 박사께서 이곳에 제출하신 정관과 완전히 일치하도록 정비되어야 합니다. 우리는 독일 인지학회가 이 정관의 모든 조항을 자체 정관에 수용하고, 이 정관 전체를 독일 인지학회의 정관이나 규정의 맨 앞에 둘 것임을 선언합니다. 아울러 저는 슈타이너 박사께서 보편 인지학회 창립과 함께 떠안으신 무거운 책무를 맡아 주신 데 대해 깊은 감사를 표하라는 특별한 위임을 받았습니다. 바로 이번 대회의 인상 속에서, 독일 지회처럼 큰 협회에서 수행되어 온 모든 작업이 도르나흐가 지향하는 바에 올바른 의미로 동참할 수 있고 또 동참하고자 하는지가 시험대에 오르게 될 것입니다. 슈타이너 박사께서 도르나흐에 거처를 두시고 도르나흐의 활동이 시작된 이래로, 그분의 활동 중심을 도르나흐에서 일어나는 일에서 바라보는 것은 언제나 당연한 일이었습니다. 독일 지회의 활동에 관해 덧붙일 이야기는 앞으로 이어질 모임들에서 말씀드리는 것이 더 나을 것입니다. 미리 말씀드리자면, 우리는 지난 몇 달간 대중을 향해 매우 집중적인 활동을 펼쳤습니다. 온갖 종류의, 특히 순수한 인지학적 의지에서 나온 수백 회의 강연이 특히 독일 남서부에서 가장 작은 마을들에 이르기까지 열렸습니다. 우리는 참여한 모든 이 — 그리고 참여자는 매우 많았습니다 — 의 일치된 의견으로, 가장 작은 마을들에 이르기까지 어디서나 인지학에 대한 진정한 관심이 존재하며, 어디서나 마음들이 그것을 기다리고 있고, 슈타이너 박사께서 세상에 주신 정신 탐구의 토대 위에 서고자 하는 뜻을 솔직하고 분명하게 밝히는 곳이라면 어디서나 사람들이 참으로 다음과 같이 느낀다는 사실을 확실히 확인했습니다. 곧, 자신이 영혼을 지니고 있다는 사실을 일깨움받고, 그 영혼이 자신의 존재를 다시 의식하기 시작한다는 것입니다. — 가장 작은 마을에 이르기까지 모든 인간의 영혼 속에서 그러하며, 따라서 우리는 확신을 가지고 앞으로의 활동을 내다볼 수 있습니다.",
+      "de": "Wir benötigen nun für die Zusammenfassung dieser Gesellschaft zurzeit einen teilweise umfänglichen Apparat, der aber im Sinne der Gründung der allgemeinen Gesellschaft in volle Übereinstimmung gebracht werden muß mit den Statuten, die hier von Dr. Steiner vorgelegt worden sind. Wir erklären, daß die Anthroposophische Gesellschaft in Deutschland alle Punkte dieser Statuten aufnehmen wird in das eigene Statut und dieses Statut als Ganzes voranstellen wird den Statuten oder den Bestimmungen der Anthroposophischen Gesellschaft in Deutschland. Zugleich bin ich noch besonders beauftragt, dem tiefen Dank Ausdruck zu geben gegenüber Herrn Dr. Steiner für die Übernahme der schweren Verpflichtung, die er mit der Gründung der Allgemeinen Anthroposophischen Gesellschaft auf sich genommen hat. Gerade unter dem Eindrucke dieser Tagung wird es zur Geltung zu kommen haben, ob alles das, was in einer großen Gesellschaft, wie es die deutsche ist, gearbeitet worden ist, in rechtem Sinne teilnehmen kann und will an dem, was Dornach will. Immer war es, seit Dr. Steiner seinen Wohnsitz in Dornach hat, seit die Dornacher Arbeit besteht, selbstverständlich, den Mittelpunkt seines Wirkens in dem zu erblicken, was in Dornach geschieht. Was noch über die Arbeit der Gesellschaft in Deutschland zu sagen sein wird, ist wohl besser vorzubringen im weiteren Verlauf unserer Versammlungen. Wir haben, um es vorauszuschicken, in den letzten Monaten eine ganz intensive Arbeit in der Öffentlichkeit entfaltet. Hunderte von Vorträgen der verschiedensten Art, aber insbesondere auch aus rein anthroposophischem Wollen heraus, sind gehalten worden, besonders in Südwestdeutschland, bis in die kleinsten Orte hinein. Wir haben in einwandfreier Weise festgestellt, mit Übereinstimmung aller, die beteiligt waren - und es waren viele -, daß überall bis in die kleinsten Orte hinein ein wirkliches Interesse vorhanden ist für die Anthroposophie, daß überall die Herzen darauf warten und daß überall, wo man in offener, klarer Weise ausspricht, wie man stehen will auf dem Boden der Geistesforschung, die Dr. Steiner der Welt gegeben hat, es wirklich so ist, daß die Menschen empfinden: Man wird daran erinnert, daß man eine Seele besitzt, und diese Seele beginnt sich ihres Daseins wieder bewußt zu werden. - So ist es in allen Menschenseelen bis in die kleinsten Orte herein, und so dürfen wir zuversichtlich dem Weiterarbeiten entgegensehen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 13 ] 슈타이너 박사: 이어서 독일 자유 인지학회 대표 뷔헨바허 박사에게 발언권을 드리겠습니다.",
+      "de": "[ 13 ] Dr. Steiner: Ich habe noch das Wort zu erteilen dem Vertreter der Freien Anthroposophischen Gesellschaft in Deutschland, Herrn Dr. Büchenbacher.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "뷔헨바허 박사가 보고하고 다음과 같은 말로 마무리합니다. 슈타이너 박사께서 직접 인지학회의 지도를 맡아 주신 데 대해 우리가 가장 깊은 감사를 느끼고 있음을 말씀드리고자 합니다. 이는 우리가 가진 힘으로 인지학회의 이 보편적인 힘의 흐름에 함께 일할 의지와 용기를 줍니다. 그분께서 이 일을 행해 주신 데 대해 가장 깊은 감사를 표합니다. 자유 인지학회 역시 그 역량에 따라 슈타이너 박사께서 부여하신 이 과제들의 수행에 자신의 몫으로 동참할 수 있기를 청합니다.",
+      "de": "Dr. Büchenbacher berichtet und schließt mit den Worten: Ich darf aussprechen, daß wir ein Gefühl tiefster Dankbarkeit dafür haben, daß Dr. Steiner die Führung der Anthroposophischen Gesellschaft selbst übernommen hat. Es gibt uns den Willen und den Mut, mitzuarbeiten mit den Kräften, die wir haben, an diesem allgemeinen Kräftestrom der Anthroposophischen Gesellschaft. Wir sprechen unsern tiefsten Dank dafür aus, daß er diese Tat getan hat. Wir bitten, daß auch die Freie Anthroposophische Gesellschaft ihren Fähigkeiten nach an der Erfüllung dieser Aufgaben, die Herr Dr. Steiner ihr gesetzt hat, in ihrem Teile mitarbeiten darf.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 14 ] 슈타이너 박사: 이제 영국 인지학회 사무총장 콜리슨 씨에게 발언권을 드리겠습니다.",
+      "de": "[ 14 ] Dr. Steiner: Ich darf nun das Wort erteilen dem Generalsekretär der Englischen Anthroposophischen Gesellschaft, Mr. Collison.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "콜리슨 씨가 보고합니다.",
+      "de": "Mr. Collison berichtet.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 15 ] 슈타이너 박사: 이제 핀란드 인지학회 사무총장 도너 씨에게 발언권을 드리겠습니다.",
+      "de": "[ 15 ] Dr. Steiner: Ich habe nun das Wort zu erteilen dem Generalsekretär der Anthroposophischen Gesellschaft in Finnland, Herrn Donner.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "도너 씨가 보고합니다.",
+      "de": "Herr Donner berichtet.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 16 ] 슈타이너 박사: 이제 프랑스 인지학회 사무총장 자우어바인 양에게 발언권을 드리겠습니다.",
+      "de": "[ 16 ] Dr. Steiner: Ich habe nun das Wort zu erteilen dem Generalsekretär der Anthroposophischen Gesellschaft von Frankreich, Mademoiselle Sauerwein.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "자우어바인 양이 보고합니다.",
+      "de": "Mademoiselle Sauerwein berichtet.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 17 ] 슈타이너 박사: 이제 네덜란드 인지학회 사무총장 제일만스 판 에미호번 박사에게 발언권을 드리겠습니다.",
+      "de": "[ 17 ] Dr. Steiner: Ich habe nun das Wort zu erteilen dem holländischen Generalsekretär der Anthroposophischen Gesellschaft, Herrn Dr. Zeylmans van Emmichoven.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "제일만스 판 에미호번 박사가 보고합니다.",
+      "de": "Dr. Zeylmans van Emmichoven berichtet.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 18 ] 슈타이너 박사: 사랑하는 친구 여러분, 이제 몇 분만 더 자리에 앉아 계시기를 부탁드립니다. 첫 번째로 알려드릴 사항은, 이번 대회에서도 잊어버리고 두고 가신 여러 분실물이 나와 모두 모아 두었으니, 잃어버리신 분들은 여기 출구의 켈러뮐러(Kellermüller) 씨에게서 찾아가실 수 있다는 것입니다.",
+      "de": "[ 18 ] Dr. Steiner: Ich werde Sie jetzt bitten, meine lieben Freunde, nur noch ein paar Minuten auf Ihren Sitzen zu bleiben. Das erste, was ich mitzuteilen habe, ist dieses, daß auch anläßlich dieser Tagung verschiedene vom Vergessen herrührende Fundgegenstände daliegen, die alle gesammelt werden und von den Verlierern am Ausgange hier bei Herrn Kellermüller in Empfang genommen werden können.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 19 ] 두 번째로 알려드릴 사항은 앞으로의 일정입니다. 오늘 오후 2시 30분에 이사회와 사무총장들, 그리고 그들이 동반한 서기들이 아래쪽 유리집(Glashaus)의 건축가 사무실에 모입니다. 즉 우리 이사회와 사무총장들, 그리고 경우에 따라 그들의 서기들만 참석합니다.",
+      "de": "[ 19 ] Zweitens habe ich mitzuteilen, daß die folgende Tageseinteilung diese sein wird: daß heute um 2 Uhr 30 der Vorstand mit den Generalsekretären und den von ihnen mitgebrachten Sekretären sich unten im Glashaus, im Architektenbüro versammeln wird, also nur unser Vorstand, die Generalsekretäre und eventuell deren Sekretäre.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 20 ] 오후 4시 30분에는 이곳에서 성탄극(Christgeburtspiel) 공연이 있습니다.",
+      "de": "[ 20 ] Um 4 Uhr 30 wird die Aufführung des Christgeburtspieles hier sein.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 21 ] 그리고 오이리트미(Eurythmie) 리허설을 진행해야 하므로 저의 저녁 강연은 오후 8시 30분에 시작해야 합니다.",
+      "de": "[ 21 ] Dann muß wegen einer Eurythmieprobe, die abgehalten werden muß, mein Abendvortrag um 8 Uhr 30 beginnen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 22 ] 오늘의 회원총회는 이제 내일 오전 10시까지 휴회하고자 하며, 내일 오전 10시에 이 회원총회를 속개하겠습니다. 그때 저는 먼저 호놀룰루 대표 페레리 부인에게, 이어서 오늘 발언하지 못한 각 그룹의 대표들에게 발언권을 드리는 영광을 갖겠습니다. 이로써 총회는 내일 오전 10시까지 휴회합니다.",
+      "de": "[ 22 ] Die heutige Mitgliederversammlung bitte ich Sie jetzt vertagen zu dürfen bis morgen um 10 Uhr, wo wir diese Mitgliederversammlung fortsetzen werden. Ich werde dann die Ehre haben, zuerst dem Vertreter von Honolulu, Madame Ferreri, das Wort zu erteilen, dann den Vertretern der einzelnen Gruppen, die heute nicht gesprochen haben. Hiermit ist also die Versammlung bis morgen um 10 Uhr vertagt.",
+      "en": ""
+    }
+  ]
+}

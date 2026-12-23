@@ -1,0 +1,52 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_71",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "마틸데 숄의 프리메이슨리 메모 I",
+    "de": "Freemasonry Note by Mathilde Scholl I",
+    "en": "Freemasonry Note by Mathilde Scholl I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "마틸데 숄의 프리메이슨리 메모 I",
+      "de": "Freemasonry Note by Mathilde Scholl I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "마틸데 숄의 유고에서 나온 프리메이슨리(FM) 상징이 담긴 연대 미상의 메모지",
+      "de": "Undatiertes Notizblatt mit FM-Symbolik aus dem Nachlass von Mathilde Scholl",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "괴테아눔 기록 보관소 소장 (GoeA D.02 Scholl, Mathilde 005, Nr. 34; 마틸데 숄의 필체)",
+      "de": "im Archiv der Dokumentation am Goetheanum (GoeA D.02 Scholl, Mathilde 005, Nr. 34; Handschrift von Mathilde Scholl)",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "나는 존재한다(Ich bin) / 그것은 생각한다(후두) / 그녀는 느낀다(심장) / 그는 의지한다(배꼽) / 들이쉼(같은 경로로 아래로) / 내쉼(척수를 통해 위로)",
+      "de": "Ich bin es denkt Kehlkopf sie fühlt Herz er will Nabel Einatmen (denselben Weg herunter) Ausatmen (durch das Rückenmark nach oben)",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-54.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

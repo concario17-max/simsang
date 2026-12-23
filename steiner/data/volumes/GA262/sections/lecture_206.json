@@ -1,0 +1,37 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_206",
+  "group": "lecture",
+  "date": "1924-03-14",
+  "location": "",
+  "title": {
+    "ko": "제206강. 마리 슈타이너의 생일을 위한 시구",
+    "de": "19240314",
+    "en": "189. Verses for Marie Steiner's Birthday"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "1924년 3월 14일 마리 슈타이너에게",
+      "de": "Für Marie Steiner zum 14. März 1924",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-27.webp",
+      "alt": "Verses"
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-28.webp",
+      "alt": "Marie"
+    }
+  ]
+}

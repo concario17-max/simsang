@@ -1,0 +1,31 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_176",
+  "group": "lecture",
+  "date": "1922-12-25",
+  "location": "",
+  "title": {
+    "ko": "제176강. 성탄절에 마리 슈타이너에게 바치는 시",
+    "de": "19221225",
+    "en": "159. Verses for Marie Steiner at Christmas"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "마리 슈타이너를 위하여, 1922년 12월 25일",
+      "de": "Für Marie Steiner, 25. Dezember 1922",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-25.webp",
+      "alt": "Note"
+    }
+  ]
+}

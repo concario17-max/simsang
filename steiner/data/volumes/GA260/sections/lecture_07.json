@@ -1,0 +1,913 @@
+{
+  "ga": "GA260",
+  "section_id": "lecture_07",
+  "group": "lecture",
+  "date": "1923-12-27",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제7강. 창립총회 속개",
+    "de": "7. Fortsetzung der Gründungsversammlung",
+    "en": "Continuation of the Foundation Meeting"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "7. 창립총회 속개",
+      "de": "7. Fortsetzung der Gründungsversammlung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "주제: 인지학과 자연 인식",
+      "de": "Thema: Anthroposophie und Natur-Erkenntnis",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "귄터 바흐스무트 박사의 강연: 〈인지학과 지구의 운명〉",
+      "de": "Vortrag von Dr. G. Wachsmuth: «Anthroposophie und Erdenschicksal»",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "오전 11시 15분: 초석 정초의 말씀, 이어서 정관 심의",
+      "de": "11 Uhr 15: Die Worte der Gundsteinlegung, dann Statutenberatung",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "슈타이너 박사:",
+      "de": "Dr. Steiner:",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분!",
+      "de": "Meine lieben Freunde!",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 1 ] 시대의 징표 속에서 우리에게 필요한 자기 인식을 올바른 방식으로 부여하고자 하는 이 말씀을 다시금 우리 마음 깊이 새겨 봅시다.",
+      "de": "[ 1 ] Lassen wir wiederum an unsere Herzen dringen die Worte, welche uns aus den Zeichen der Zeit heraus die notwendige Selbsterkenntnis in der rechten Weise geben sollen:",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "quote",
+      "ko": "인간의 영혼이여! 그대는 사지(四肢) 속에서 사노니, 그 사지는 정신의 바다 같은 존재 안에서 그대를 공간의 세계를 통해 실어 나르느니라. 영혼의 깊은 곳에서 정신-기억(Geist-Erinnern)을 수련하라. 다스리는 세계 창조자의 존재 안에서 그대 자신의 자아가 신의 자아 안에서 본질화되는 곳에서; 그리하면 그대는 인간-세계-존재 안에서 참되게 살리라.",
+      "de": "Menschenseele! Du lebest in den Gliedern, Die dich durch die Raumeswelt Im Geistesmeereswesen tragen: Übe Geist-Erinnern In Seelentiefen, Wo in waltendem Weltenschöpfer-Sein Das eigne Ich Im Gottes-Ich Erweset; Und du wirst wahrhaft leben Im Menschen-Welten-Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "인간의 영혼이여! 그대는 심장과 폐의 박동 속에서 사노니, 그 박동은 시간의 리듬을 통해 그대를 자신의 영혼 본질의 느낌으로 이끄느니라. 영혼의 균형 속에서 정신-숙고(Geist-Besinnen)를 수련하라. 출렁이는 세계 생성의 행위들이 그대 자신의 자아를 세계-자아와 하나로 결합하는 곳에서; 그리하면 그대는 인간-영혼-작용 안에서 참되게 느끼리라.",
+      "de": "Menschenseele! Du lebest in dem Herzens-Lungen-Schlage, Der dich durch den Zeitenrhythmus Ins eigne Seelenwesensfühlen leitet: Übe Geist-Besinnen Im Seelengleichgewichte, Wo die wogenden Welten-Werde-Taten Das eigne Ich Dem Welten-Ich Vereinen; Und du wirst wahrhaft fühlen Im Menschen-Seelen-Wirken.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "quote",
+      "ko": "인간의 영혼이여! 그대는 고요히 쉬는 머릿속에서 사노니, 그 머리는 영원의 근거에서 그대에게 세계 사유를 열어 주느니라. 사유의 고요 속에서 정신-관조(Geist-Erschauen)를 수련하라. 영원한 신들의 목표들이 세계 본질의 빛을 그대 자신의 자아에게 자유로운 의지로 선사하는 곳에서; 그리하면 그대는 인간-정신-근거 안에서 참되게 사유하리라.",
+      "de": "Menschenseele! Du lebest im ruhenden Haupte, Das dir aus Ewigkeitsgründen Die Weltgedanken erschließer: Übe Geist-Erschauen In Gedanken-Ruhe, Wo die ew’gen Götterziele Welten-Wesens-Licht Dem eignen Ich Zu freiem Wollen Schenken; Und du wirst wahrhaft denken In Menschen-Geistes-Gründen.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 2 ] 점차 정신적으로 그 구조에까지 깊이 들어가기 위해, 우리는 다시금 이 세계의 잠언들에서 하나의 리듬을 우리 영혼 앞에 새기고자 합니다. 첫 번째 잠언에서 다음 말씀을 취합니다.",
+      "de": "[ 2 ] Wiederum wollen wir aus diesen Weltensprüchen einen Rhythmus uns vor die Seele schreiben, um allmählich geistig zur Struktur vorzudringen. Wir nehmen aus dem ersten Spruch die Worte:",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[구술하며 칠판에 적는다. 필사본은 부록 4, 도판 II 참조]",
+      "de": "[Es wird gesprochen und an die Tafel geschrieben. Faksimile siehe Beilage 4, Tafel II]",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "quote",
+      "ko": "그대 자신의 자아가 신의 자아 안에서 본질화되는 곳에서.",
+      "de": "Das eigne Ich Im Gottes-Ich Erweset.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그리고 두 번째 영혼 과정을 담고 있는 두 번째 잠언에서 다음 말씀을 취합니다.",
+      "de": "[ 3 ] Und wir nehmen aus dem zweiten Spruch, der einen zweiten Seelenprozeß in sich enthält:",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "quote",
+      "ko": "그대 자신의 자아를 세계-자아와 하나로 결합하는,",
+      "de": "Das eigne Ich Dem Welten-Ich Vereinen,",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 4 ] 그리고 세 번째 잠언에서 다음 말씀을 취합니다.",
+      "de": "[ 4 ] Und wir nehmen aus dem dritten Spruch:",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "그대 자신의 자아에게 자유로운 의지로 선사하는.",
+      "de": "Dem eignen Ich Zu freiem Wollen Schenken.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 5 ] 그리고 우리는 이 말씀들이 언제나 울려 퍼지며, 제가 여기 칠판에 적은 내용과 내적인 영혼의 연관성을 지니는 다음 말씀들을 이에 상응하는 리듬으로 결합합니다.",
+      "de": "[ 5 ] Und wir vereinigen damit zu dem entsprechenden Rhythmus die Worte, an den diese Worte immer anklingen, und die einen inneren Seelenzusammenhang haben mit demjenigen, was ich hier auf die",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 6 ] 칠판에 적은 말씀은 다음과 같습니다.",
+      "de": "[ 6 ] Tafel geschrieben habe:",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "quote",
+      "ko": "그리하면 그대는 인간-세계-존재 안에서 참되게 살리라.",
+      "de": "Und du wirst wahrhaft leben Im Menschen-Welten-Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 7 ] 두 번째 잠언에서는 이러합니다.",
+      "de": "[ 7 ] Aus dem zweiten Spruch:",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "quote",
+      "ko": "그리하면 그대는 인간-영혼-작용 안에서 참되게 느끼리라.",
+      "de": "Und du wirst wahrhaft fühlen Im Menschen-Seelen-Wirken.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 8 ] 세 번째 연은 다음과 같은 조화로 울려 끝맺습니다.",
+      "de": "[ 8 ] Die dritte Strophe klingt in seine Harmonie aus:",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "quote",
+      "ko": "그리하면 그대는 인간-정신-근거 안에서 참되게 사유하리라.",
+      "de": "Und du wirst wahrhaft denken In Menschen-Geistes-Gründen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[칠판 판서]",
+      "de": "[Tafelanschrift]",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 9 ] 인간-세계-존재 / 인간-영혼-작용 / 인간-정신-근거",
+      "de": "[ 9 ] Menschen-Welten-Wesen Menschen-Seelen-Wirken Menschen-Geistes-Gründen",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 10 ] 친애하는 벗 여러분, 이 잠언들 속에 담긴 내적 리듬에 주의를 기울이고, 이 내적 리듬을 영혼 앞에 현존하게 하며 그에 상응하는 명상, 즉 그 위에서 사유적으로 고요히 머무는 일을 스스로 행하신다면, 이 말씀들이 세계의 비밀이 인간의 영혼 안에서 인간의 자기 인식으로 부활할 때 울려 나오는 세계 비밀의 말씀처럼 느껴진다는 것을 발견하실 것입니다.",
+      "de": "[ 10 ] Sie werden finden, meine lieben Freunde, daß, wenn Sie auf die inneren Rhythmen achten, die in diesen Spüchen liegen, wenn Sie diese inneren Rhythmen der Seele dann gegenwärtig machen und eine entsprechende Meditation, das heißt ein gedankliches Ruhen darüber in sich selber anstellen, diese Aussprüche dann zu empfinden sind wie die Aussprüche der Weltengeheimnisse, insofern diese Weltengeheimnisse in der Menschenseele auferstehen als menschliche Selbsterkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 11 ] 자, 친애하는 벗 여러분, 이제 우리는 정관에 관한 일종의—이 투박한 표현을 용서하십시오—'총괄 토론(Generaldebatte)'을 시작하려 합니다. 시작에 앞서 이 총괄 토론에서 고려해야 할 요점들이 무엇인지 말씀드리고자 합니다. 정관의 개별 조항에 관한 구체적인 사안들은 그다음에—더 투박한 표현이지만 용서하십시오—일종의 '축조 토론(Spezialdebatte)'에서 협의하게 될 것입니다.",
+      "de": "[ 11 ] Nun, meine lieben Freunde, wir schicken uns jetzt an, eine Art gestatten Sie das häßliche Wort — Generaldebatte über die Statuten anzustellen, und ich darf im Beginne darauf aufmerksam machen, was für Punkte in dieser Generaldebatte in Betracht kommen werden. Über die speziellen Anliegen zu den einzelnen Paragraphen der Statuten werden wir dann — verzeihen Sie das noch häßlichere Wort - in einer Art Spezialdebatte konferieren.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 12 ] 고려해야 할 첫 번째 사항은, 앞으로 도르나흐에 자리 잡은 집행 이사회가 진정으로 각 개별 사안마다 필요한 중앙의 주도적 발의를 챙기는 이사회가 되어야 한다는 점입니다. 따라서 이 이사회에서는 '저기 어딘가에 이사회가 있어서 이런저런 일을 문의할 수 있다'고 아는 것만으로는—물론 그렇게 할 수 있고 또 그렇게 해야 합니다만—충분하지 않습니다. 중요한 것은 이사회가 인지학 운동의 제반 사안에서 스스로 주도적으로 활동하며, 정관의 마지막 조항의 취지에 따라 실제로 주어져야 할 자극들을 제시하는 능력을 계발하는 것입니다.",
+      "de": "[ 12 ] Das erste, das in Betracht kommt, würde dieses sein: daß in der künftigen Zeit der in Dornach befindliche Ausschuß-Vorstand wirklich ein Vorstand sein soll, der die Zentral-Initiative, die in jedem einzelnen Falle notwendig ist, für dieses oder jenes beachtet. So daß es also bei diesem Vorstande weniger darauf ankommen wird, daß man weiß: das ist ein Vorstand, der ist da oder dort, und an den kann man sich mit dem oder jenem wenden - das kann man natürlich auch und soll es auch -, aber es wird sich darum handeln, daß der Vorstand die Fähigkeit entwickelt, aus sich selber in Angelegenheiten der anthroposophischen Bewegung initiativ tätig zu sein, Anregungen zu geben, die tatsächlich gegeben werden sollten im Sinne des letzten Punkts, des letzten Paragraphen der Statuten:",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 13 ] '학회 기관지는 《괴테아눔》으로 하며, 이를 위해 학회의 공식 공지 사항을 수록하는 부록을 첨부한다. 이 증보판 《괴테아눔》은 인지학회 회원에게만 배포한다.'",
+      "de": "[ 13 ] «Gesellschaftsorgan ist das «Goetheanum>, das zu diesem Ziele mit einer Beilage versehen wird, die die offiziellen Mitteilungen der Gesellschaft enthalten soll. Diese vergrößerte Ausgabe des «Goetheanum wird nur an die Mitglieder der anthroposophischen Gesellschaft abgegeben.»",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 14 ] 이 부록에는 이사회가 생각하고 있고, 기꺼이 하고자 하며, 아마 이곳저곳에서 실행할 수 있을 모든 내용이 담길 것입니다. 그러므로 바로 이 《괴테아눔》 부록을 통해 이사회가 끊임없이 생동감 있게 외부로 작용해 나가는 것이 의도되어야 합니다. 그러나 아시다시피 혈액 순환에는 원심적으로 작용하는 힘뿐만 아니라 구심적으로 작용하여 다시 되돌아오는 힘도 필요합니다. 그러므로 상당수의 회원이 좁은 의미의 인지학회뿐만 아니라 인지학회의 활동과 연관된 현대의 전체 정신생활에 관한 모든 일에서 자신의 영혼을 이사회와 긴밀히 결합하도록 배려해야 합니다. 즉, 상당수의 회원이 이사회와의 긴밀한 영혼적 공동체 안에서 바깥세상에서 일어나는 일들의 매개자가 되어야 합니다. 이로써 우리는 자유로운 교류에 바탕을 둔, 완전히 자유로운 인지학회 체제에 이르게 됩니다. 이로써 모든 방향에서 자극이 흘러나오게 됩니다. 이러한 자극들은 사람들이 사안을 인식하는 방식에 따라 저마다 열매를 맺을 것입니다. 따라서 도르나흐에 자리 잡고 이곳에서 일할 이사회의 통신원(Korrespondenten)들을 두는 일이 마련되어야 합니다.",
+      "de": "[ 14 ] In dieser Beilage wird man alles das finden, was der Vorstand sich denkt, gern tun möchte und vielleicht auch da oder dort wird tun können. So daß also ein fortwährendes lebendiges Hinauswirken des Vorstandes gerade durch diese Beilage des «Goetheanum» beabsichtigt sein muß. Aber Sie wissen, man braucht nicht nur zu einer Blutzirkulation Kräfte, die zentrifugal wirken, sondern auch solche, die zentripetal wirken, zurückwirken wiederum. Und daher sollte auch dafür gesorgt werden, daß eine Anzahl von Mitgliedern gewissermaßen eng in ihrer Seele mit dem Vorstande sich vereinigen in all dem, was nicht nur die Anthroposophische Gesellschaft in engerem Sinne betrifft, sondern das ganze geistige Leben der Gegenwart im Zusammenhang mit dem Wirken der Anthroposophischen Gesellschaft betreffen kann, daß eine Anzahl von Mitgliedern in enger Seelengemeinschaft mit dem Vorstand Vermittler sein soll desjenigen, was draußen in der Welt geschieht. Dadurch kommen wir zu einer völlig freien, auf freiem Verkehr beruhenden Konstitution der Anthroposophischen Gesellschaft. Wir kommen dadurch dazu, daß von jeder Richtung Anregungen ausgehen. Diese Anregungen werden ihre Früchte tragen je nach der Art, in der man die Dinge erkennt. So daß also gesorgt werden muß für Korrespondenten des Vorstandes, der in Dornach lokalisiert sein und hier arbeiten wird.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 15 ] 이제 중요한 것은 인지학회 발전의 바로 이 순간에 우리가 원칙에서가 아니라 현실로부터 우리의 제도를 마련하는 일입니다. 학회의 구조가 어떻게 짜이면 가장 좋을지 머리로 궁리한 다음 그대로 제도화할 수도 있겠지만, 그렇게 되면 원칙적이고 도식적인 구조만 남게 됩니다. 그런 것들은 최근에 이미 충분히 겪었습니다. 그것들은 조금도 도움이 되지 않았고 오히려 많은 영역에서 우리를 매우 심각한 어려움 속으로 몰아넣었습니다. 그러므로 앞으로 저는 이미 존재하고 이미 작용해 왔으며, 그들이 놓인 맥락을 볼 때 앞으로도 작용할 수 있음이 분명한 학회의 현실적 힘으로부터 모든 것이 우러나오도록 형성하고자 노력하려 합니다. 그래서 우선 적어도 정신적인 차원에서, 바깥세상의 정신생활에서 주목할 만하고 인지학회가 관심을 가질 만한 일들에 대해 매주 이곳으로 편지를 써 보내는 자발적 의무를 맡아줄 일종의 이사회 통신원 제도에 대해 우리가 뜻을 모으면 좋겠습니다. 물론 앞으로 계속 늘려갈 수 있는 일련의 인물들이 지금 당장 그러한 의무를 맡아 주어야 합니다. 우선 저 나름대로 몇 분을 바로 제안하고자 합니다. 이분들은 앞서 말씀드린 대로 도르나흐에 상주해야 하는—즉 도르나흐에 거주하지 않는 사람은 단 한 명도 속하지 않는—중앙 역량 이사회에 대해 완전히 대등한 외부 역량 이사회를 일종으로 형성하게 될 것입니다. 그러면 우리는 진정한 혈액 순환을 얻게 될 것입니다. 이러한 목적을 위해 제가 생각하듯 매주 주기적으로 이사회와 생동감 있게 연결될 인물들로서—다소 일반화하는 것을 용서하십시오, 이에 대해서는 더 논의할 수 있습니다만—다음과 같은 분들을 제안하고자 합니다. 먼저 앞으로 다른 영역에서도 바깥 주변부에서 우리 인지학 대의를 위해 매우 활발히 활동하기로 결심하신 분, 곧 판 레어 씨를 떠올리지 않을 수 없었습니다. 그다음으로는 다음 분들을 떠올립니다. 몽게스 씨, 콜리슨 씨, 매켄지 부인, 잉게뢰 씨, 제일만스 씨, 자우어바인 양, 드 렌치스 남작 부인, 페레리 부인, 슈바르츠 양, 폴처 백작, 웅거 박사, 라인하스 씨, 뷔헨바허 박사입니다.",
+      "de": "[ 15 ] Nun handelt es sich darum, daß wir in diesem Augenblick der Entwickelung der Anthroposophischen Gesellschaft tatsächlich aus dem Realen heraus, nicht aus dem Prinzip heraus, unsere Einrichtungen treffen. Nicht wahr, es ist ein Unterschied, ob man nachdenkt darüber, wie am besten die Struktur einer Gesellschaft sein kann, und dann sie so einrichtet, aber da hat man eine prinzipielle, schematische Struktur; derlei Dinge haben wir in der letzten Zeit genug gehabt; sie haben nicht das mindeste genützt, sondern auf vielen Gebieten uns in recht arge Schwierigkeiten hineingebracht. Daher möchte ich bemüht sein, in der Zukunft die Dinge so zu gestalten, daß sie aus den realen Kräften der Gesellschaft hervorgehen, die schon da sind, schon gewirkt haben, bei denen man sieht aus dem Zusammenhang, in dem sie stehen, daß sie wirken können. Und so würde ich denn meinen, daß es gut wäre, wenn wir uns wenigstens dem Geiste nach zunächst klar würden über eine solche Einrichtung gewissermaßen von Korrespondenten des Vorstandes, welche die freiwillige Verpflichtung etwa übernehmen würden, jede Woche uns hier einen Brief zu schreiben über das, was sie draußen in der Welt bemerkenswert finden im geistigen Leben und was die Anthroposophische Gesellschaft interessieren könnte. Eine Reihe von Persönlichkeiten, die natürlich immer vermehrt werden könnte, sollte solche Verpflichtungen jetzt schon übernehmen. Nun würde ich meinerseits einige Persönlichkeiten zunächst gleich vorschlagen, die also gewissermaßen den ganz gleichwertigen äußeren Kräftevorstand bilden zu dem zentralen Kräftevorstand, der hier, wie ich schon sagte, lokalisiert sein muß, das heißt in dem kein Mitglied sein soll, das nicht in Dornach wohnt. Aber wir würden dann eine wirkliche Blutzirkulation bekommen. Zu diesem Zweck möchte ich vorschlagen, daß in lebendiger, eben wie ich meine, allwöchentlich periodisch sich abspielender Verbindung mit dem Vorstande Persönlichkeiten sein möchten - verzeihen Sie, wenn ich generalisiere - von der folgenden Art - es kann weiter darüber gesprochen werden -, aber ich meine von folgender Art: Zuerst mußte ich bei solchen Persönlichkeiten denken an denjenigen, der ja in der nächsten Zeit sich vorgenommen hat, auch auf anderen Gebieten sehr stark draußen in der Peripherie für unsere anthroposophische Sache zu wirken: an Herrn van Leer. In zweiter Linie muß ich denken an folgende Persönlichkeiten: Mr. Monges, Mr. Collison, Mrs. Mackenzie, Herrn Ingerö, Herrn Zeylmans, Mademoiselle Sauerwein, Baronin de Renzis, Madame Ferreri, Fräulein Schwarz, den Grafen Polzer, Dr. Unger, Herrn Leinhas, Dr. Büchenbacher.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 16 ] 제가 우선 이분들의 성함을 거론한 까닭은, 이분들이 자발적으로 매주 《괴테아눔》 편집부에 보고 편지를 써 보내기로 약정해 주신다면—인지학 분야에서 일어나는 일뿐만 아니라 세상의 정신생활과 그 밖의 삶에서 인지학도들이 관심을 가질 만한 모든 일에 대해—우리가 이 《괴테아눔》 부록을 참으로 결실 있게 꾸려나갈 좋은 가능성을 얻게 되리라 생각하기 때문입니다.",
+      "de": "[ 16 ] Ich habe die Namen zunächst genannt, weil meine Meinung ist, daß wenn sich diese Persönlichkeiten freiwillig verpflichten würden, jede Woche an die redaktionelle Leitung des «Goetheanum» einen berichtenden Brief zu schreiben, ich meine nun nicht nur über das, was etwa auf anthroposophischem Felde vorgeht, sondern über alles das, was die Anthroposophen interessieren kann im geistigen und sonstigen Leben der Welt, dann würden wir eine gute Möglichkeit haben, diese Beilage zum «Goetheanum» in einer recht fruchtbaren Weise zu gestalten.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 17 ] 이제 정관에 관한 총괄 토론에 속하는 두 번째 사항은, 제가 여러분께 제안한 이러한 이사회를 구성함으로써 이제 실제로 인지학회가 대표성을 갖게 되며, 그로 인해 인지학 대의를 증진하기 위해 존재하는 다른 모임들과 단체들이 어디서든 이 중앙 이사회와 보조를 맞출 수 있게 된다는 점입니다. 중앙 이사회는 오직 정관의 실현만을 자신의 과제로 여길 것이며, 정관의 실현 방향에 놓인 모든 일을 수행할 것입니다. 이로써 큰 자유가 주어집니다. 그러나 동시에 사람들은 이 중앙 이사회가 어떤 존재인지 분명히 알게 됩니다. 정관이 있고, 그 정관을 통해 이사회가 앞으로 행할 바에 대한 완전한 상을 얻을 수 있기 때문입니다. 이로써 예를 들어 괴테아눔 건축협회와 같은 단체들이 생겨나는 모든 곳에서 현실적인 토대 위에 설 수 있는 가능성도 마련됩니다. 그리고 앞으로 며칠 동안 새로 구성된 이사회와 괴테아눔 건축협회 사이에 적절한 관계를 정립하는 것이 과제가 될 것입니다. 물론 오늘도 정관과 관련하여 이 방향에 대해 마음에 품고 계신 바가 있다면 정관 총괄 토론에서 제기하실 수 있습니다.",
+      "de": "[ 17 ] Das zweite, was nun in die Generaldebatte über die Statuten gehört, das ist, daß durch die Einrichtung eines solchen Vorstandes, wie ich ihn Ihnen vorgeschlagen habe, nun ja tatsächlich die Anthroposophische Gesellschaft repräsentiert sein wird, und dadurch werden andere Verbindungen, andere Vereinigungen, die zur Förderung der anthroposophischen Sache bestehen, sich an diesen Zentralvorstand überall halten können. Der Zentralvorstand wird als seine Aufgabe lediglich die Realisierung der Statuten zu betrachten haben; er wird alles zu tun haben, was in der Richtung der Realisierung der Statuten liegt. Und damit ist eine große Freiheit gegeben. Aber zugleich weiß man auch, was man an diesem Zentralvorstande hat, denn man hat die Statuten und kann aus ihnen ein vollständiges Bild gewinnen von dem, was er jemals tun wird. Dadurch ist auch die Möglichkeit geschaffen, überall auf realem Boden zu stehen, wo solche Vereinigungen entstehen, wie zum Beispiel der Goetheanum-Bauverein. Und es wird in den nächsten Tagen die Aufgabe sein, zwischen dem Vorstand, der sich gebildet hat, und dem Goetheanum-Bauverein die entsprechende Relation zu bilden. Doch es kann auch heute dasjenige, was jemand nach dieser Richtung auf dem Herzen hat - eben in Anlehnung an die Statuten -, in der Generaldebatte über die Statuten vorgebracht werden.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 18 ] 세 번째 사항은, 스위스 인지학회 회원들의 대의원 회의 취지에 따라 이곳 괴테아눔 주변에 좁은 의미에서 상주하거나 일시적으로 체류하는 인지학회 회원들과 스위스 인지학회 회원들 간의 관계를 질서 있게 정립하는 일입니다. 최근 스위스 벗들의 대의원 회의에서 제기된 바는 정당한 지적입니다. 즉, 우연히 이곳에 와 있는 사람들—혹은 우연은 아니더라도 일시적으로 잠깐 머무는 사람들—이 스위스 학회 문제에 지나치게 강하게 개입하면, 스위스 벗들이 자신들의 협의에서 압박감을 느끼게 된다는 것입니다. 따라서 괴테아눔 지부가 누구나 쉽게 알 수 있는 이유들로 인해 스위스 인지학회 안에 분명히 속해야 하고 또 속해 있어야 함에도 불구하고, 비스위스인 회원이 있다 하더라도 결코 다수결로 압도하거나 설득으로 밀어붙이는 도구(스위스 회원들은 이곳에서 열린 어느 대의원 회의에서 바로 이 점 때문에 가장 큰 압박감을 느꼈습니다)가 되지 않도록 하는 지위를 부여하는 것이 관건입니다. 이 문제는 다음과 같은 이유들로 인해 다소 까다로워졌습니다.",
+      "de": "[ 18 ] Das dritte wird sein, daß wir im Sinne einer Delegiertenversammlung der schweizerischen Mitglieder der Anthroposophischen Gesellschaft in der Schweiz das Verhältnis der um das Goetheanum im engeren Sinne hier entweder dauernd oder vorübergehend weilenden Mitglieder der Anthroposophischen Gesellschaft und dasjenige der Mitglieder der Anthroposophischen Gesellschaft in der Schweiz ordnen. Es kann ja mit Recht gesagt werden, was hier bei einer Delegierten-Versammlung der schweizerischen Freunde neulich gesagt worden ist: daß, wenn in schweizerische Gesellschaftsangelegenheiten allzu stark hineinreden diejenigen, die zufällig da sind — oder meinetwillen nicht zufällig, aber eben temporär, für kurze Zeit -, daß dadurch die schweizerischen Freunde sich bedrückt fühlen in ihren Verhandlungen. Es würde sich also darum handeln, daß wir dem Zweig am Goetheanum - obwohl er aus Gründen, die leicht erkannt werden können, in der Anthroposophischen Gesellschaft in der Schweiz durchaus drinnen sein soll und drinnen sein muß - eine solche Stellung geben, daß er auch dann, wenn er nichtschweizerische Mitglieder hat, nicht zu einem Majorisierungs- oder Überredungsinstrumente — durch das haben sich die schweizerischen Mitglieder hauptsächlich bedrückt gefühlt bei einer ihrer Delegiertenversammlungen hier — jemals werden kann. Es ist ja mit dieser Sache etwas schwierig geworden aus folgenden Gründen:",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 19 ] 저는 각국 학회들을 설립하고, 그 토대 위에서 이번 성탄절에 이곳에서 일반 인지학회를 창립하자는 제안을 한 바 있습니다. 실제로 인지학도들이 있는 거의 모든 나라에서 예외 없이 각국 학회들이 결성되었습니다. 보십시오, 이 모든 인지학 각국 창립총회에서는 사실 '스위스에 이미 존재하는 것과 같은 각국 학회를 설립하자'는 말이 나왔습니다. 즉, 스위스 인지학회를 본보기로 삼아 곳곳에서 각국 학회들을 설립한 것입니다. 그런데 일어나는 일들은 어디서든 명확한 표현으로 정리될 필요가 있습니다. 그렇지 않았기 때문에 '어디서나 각국 학회가 설립되니 스위스 각국 학회도 새로 설립해야 한다'는 오해가 생겨날 수 있었습니다. 스위스 각국 학회야말로 바로 다른 나라들의 본보기였습니다. 다만 스위스 각국 학회에는 본래의 의미의 이사회가 없었고, 여러 지부의 임원들로 이사회를 구성했을 뿐인데, 이는 유연하기는 하나 언제나 불분명한 형태로 남게 됩니다. 그러므로 앞으로 이 일들이 질서 있게 정리되려면, 스위스 인지학회 역시 다른 인지학 각국 학회들과 마찬가지로 진정한 의미의 이사회를 갖추고—원한다면 사무총장도 두어—스스로를 구성할 필요가 있습니다. 그래야만 괴테아눔 지부와의 관계도 정립될 수 있습니다. 이는 단지 하나의 제안일 뿐입니다. 그러나 이와 연관하여 또 한 가지 말씀을 드리고자 합니다.",
+      "de": "[ 19 ] Es war von mir die Anregung gegeben worden, daß sich Landesgesellschaften begründen, auf deren Untergrunde man dann hier zu Weihnachten die Allgemeine Anthroposophische Gesellschaft begründen werde. Diese Landesgesellschaften haben sich ja gebildet, und zwar fast ausnahmslos in allen Ländern, wo Anthroposophen sind. Überall, sehen Sie, bei diesen anthroposophischen Gründungsversammlungen wurde eigentlich das Wort ausgesprochen, man solle eine solche Landesgesellschaft begründen, wie sie in der Schweiz schon besteht. Also man hat nach dem Muster der schweizerischen Anthroposophischen Gesellschaft überall Landesgesellschaften begründet. Aber es ist schon notwendig, daß überall die Dinge, die geschehen, auch wirklich auf klare Formulierungen gebracht werden; sonst hätte es nicht mißverstanden werden können dahingehend, daß nun das Wort gefallen ist: Wenn sich überall Landesgesellschaften begründen, so müsse sich auch eine schweizerische Landesgesellschaft begründen. — Die schweizerische Landesgesellschaft war ja gerade das Muster für die anderen. Aber es war allerdings so, daß die schweizerische Landesgesellschaft nicht einen eigentlichen Vorstand hatte, sondern aus den Vorständen der Zweige den Vorstand bildete, was immer ein elastisches zwar, aber unbestimmmtes Gebilde bleibt. Wenn also diese Dinge in der Zukunft geordnet erscheinen sollen, so wird es notwendig sein, daß die schweizerische Anthroposophische Gesellschaft wirklich sich mit ihrem Vorstande gerade so bildet, meinetwillen auch mit einem Generalsekretär so bildet, wie die anderen anthroposophischen Landesgesellschaften. Dann kann das Verhältnis zum Zweige am Goetheanum geregelt werden. Das soll nur eine Anregung sein. Aber im Zusammenhang damit möchte ich ein anderes sagen.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이곳 괴테아눔에서 활동하는 중앙 이사회가 직무를 수행하는 방식 전반을 고려할 때, 이 이사회의 직책과 인지학회 내의 다른 직책들 사이에는 겸직 불가 원칙(Inkompatibilität)이 성립하는 것이 필연적이라고 여깁니다. 따라서 여기에서 여러분께 제안된 인지학회 이사회의 위원은 인지학회 내에서 다른 어떤 직책도 맡아서는 안 됩니다. 그렇습니다, 친애하는 벗 여러분, 일을 제대로 하려면 직책 위에 직책을 쌓아 올려서는 안 됩니다. 무엇보다 앞으로 우리는 직책 위에 직책을 쌓는 일을 지양해야 합니다. 그러므로 우리 스위스의 친애하는 벗들께서도 새로 사무총장을 선출하는 일을 고민하실 필요가 있습니다. 왜냐하면 우리가 일종의 세계 학회로서 손님으로 머물고 있는 스위스를 대표하는 인물로서 슈테펜 씨가 이곳 중앙 학회의 제2의장을 맡게 될 것이기 때문입니다. 여러분 모두가 지극히 정당한 기쁨으로 이를 환영해 주셨습니다. 제가 말씀드리는 것은 다른 외부 직책과의 겸직이 불가하다는 뜻이 아니라, 인지학회 내의 다른 직책과의 겸직이 불가하다는 뜻입니다.",
+      "de": "[ 20 ] Aus der ganzen Art, wie ich mir gedacht habe, daß der am Goetheanum hier wirkende Zentralvorstand sein Amt ausüben soll, erscheint es mir als eine Notwendigkeit, daß eine Inkompatibilität bestehe zwischen den Ämtern dieses Vorstandes und anderen Ämtern der Anthroposophischen Gesellschaft, so daß also ein Mitglied des Ihnen hier vorgeschlagenen Vorstandes der Anthroposophischen Gesellschaft kein anderes Amt innerhalb der Anthroposophischen Gesellschaft innehaben sollte. Ja, meine lieben Freunde, wenn man arbeiten soll, dann muß man nicht Ämter auf Ämter häufen. Vor allen Dingen wollen wir in der Zukunft von dem Ämter-aufÄmter-Häufen absehen. Daher wird es auch notwendig sein, daß sich unsere lieben Freunde in der Schweiz damit beschäftigen, einen Generalsekretär zu wählen, weil Herr Steffen, wie Sie ja alle mit so ungeheuer berechtigter Freude es begrüßt haben, in der Zukunft als Repräsentant der Schweizer, bei denen wir gewissermaßen als Weltgesellschaft zu Gaste sind, den zweiten Vorsitz in der Zentralgesellschaft hier führen wird. Ich sage nicht: mit anderen Ämtern ist das nicht vereinbar -, aber mit anderen Ämtern innerhalb der Anthroposophischen Gesellschaft.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 21 ] 다음으로 말씀드릴 사항은, 제가 도르나흐의 정신과학 대학을 여러 분과(Sektionen)로 나누어 제5항을 실현하고자 한다는 점입니다. 이 분과들은 학급(Klassen)과는 다른 것입니다. 학급은 분과와 교차하게 됩니다. 바흐스무트 박사가 그린 것과 비슷한 도표를—똑같지는 않지만, 부디 이 도표도 그만큼 지구를 아우르는 것이기를 바라며—제가 그려 보겠습니다. 학급은 다음과 같이 구성됩니다. 일반 인지학회, 그리고 자유 정신과학 대학의 제1학급, 제2학급, 제3학급입니다. [부록 4, 도판 VIII 참조]",
+      "de": "[ 21 ] Das Weitere, was zu sagen wäre, ist dieses, daß ich beabsichtige, den Punkt 5 in der Weise zu realisieren, daß ich gliedern werde die Hochschule für Geisteswissenschaft in Dornach in Sektionen, und zwar in die folgenden Sektionen. Diese Sektionen werden etwas anderes sein als Klassen: die Klassen werden sich kreuzen mit den Sektionen. Gestatten Sie, daß ich eine ähnliche Zeichnung, wie Dr. Wachsmuth sie gemacht hat, mache, aber nicht die gleiche - hoffentlich ist sie auch so erdumspannend. Es werden die Klassen so sein: Allgemeine Anthroposophische Gesellschaft, 1. Klasse, 2. Klasse, 3. Klasse der Freien Hochschule für Geisteswissenschaft. [Siehe Beilage 4, Tafel VIII]",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "image",
+      "src": "data/volumes/GA260/images/260-03.webp",
+      "alt": "AltName"
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 22 ] 분과들은 위에서 아래로 관통하므로, 누구나 각 분과 안에서 해당 학급에 속할 수 있습니다. 제가 설립하고자 하는 분과들은 다음과 같습니다.",
+      "de": "[ 22 ] Die Sektionen werden von oben nach unten durchgreifen, so daß man in jeder Sektion in der entsprechenden Klasse sein kann. Und an Sektionen möchte ich begründen:",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 23 ] 첫째는 일반 분과로, 우선은 교육 분과와 통합되어 자유 정신과학 대학의 전체 운영에 제가 직접 포함시키고자 합니다. 그다음으로 이 자유 정신과학 대학을—이러한 분과들을 이끌 인물들이 오직 이곳에만 있다고 믿기 때문에—각 개별 분과를 책임 있는 분과장에게 맡기는 방식으로 편성하고자 합니다. 그리하여 하나의 분과는 '미학·문학(Schöne Wissenschaften)', 곧 프랑스에서 '벨레트르(belles-lettres)'라 부르는 영역을 포괄할 것입니다. 둘째 분과는 오이리트미와 연관된 언어 예술 및 음악 예술을 포괄할 것입니다. 셋째 분과는 조형 예술을 포괄할 것입니다. 넷째 분과는 의학을 포괄할 것입니다. 다섯째 분과는 수학·천문학을 포괄할 것입니다. 그리고 잠정적으로 마지막 분과는 자연과학 분과가 될 것입니다. 그리하여 저 자신이 직접 관장할 일반 인지학 사안에 잠정적으로 책임 있게 편입할 수 있는 영역들이 이곳에서 각기 상응하는 대표성을 갖게 될 것입니다. 물론 이 분과들의 책임자들은 반드시 이곳에 상주해야 합니다.",
+      "de": "[ 23 ] Erstens eine allgemeine, die zunächst vereinigt sein wird mit der pädagogischen, die ich zu der Gesamtleitung der Freien Hochschule für Geisteswissenschaft hinzu nehmen möchte. Dann möchte ich diese Freie Hochschule für Geisteswissenschaft zunächst gliedern weil ich glaube, daß für die Leitung solcher Sektionen nur hier Persönlichkeiten vorhanden sind -, ich möchte diese Freie Hochschule für Geisteswissenschaft so gliedern, daß die einzelnen Sektionen verantwortlichen Leitern unterstellt werden. So daß eine Sektion umfassen wird «Schöne Wissenschaften», das, was man in Frankreich «belles-lettres» nennt. Dann wird eine zweite umfassen die redenden Künste, die musischen Künste im Zusammenhang mit der Eurythmie. Eine dritte Sektion soll umfassen die bildenden Künste. Eine vierte Sektion soll umfassen die Medizin. Eine fünfte Sektion soll umfassen das Mathematisch-Astronomische. Und eine vorläufig letzte Sektion soll die naturwissenschaftliche sein. So daß also dasjenige, was vorläufig hier verantwortlich eingefügt werden kann der allgemeinen anthroposophischen Sache, die mir selber unterstehen wird, hier die entsprechende Vertretung finden wird. Die Leiter dieser Sektionen müssen selbstverständlich durchaus auch hier am Orte dauernd sein.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 24 ] 이상이 제가 우선 총괄 토론의 기본 논점으로 삼고자 하는 주요 사항들입니다. 이제 이미 접수된 발언 신청들이 이 총괄 토론에 그대로 유효한지 여쭈어 보고자 합니다. 발언 신청자는 라인하스 씨, 콜리스코 박사, 슈타인 박사, 팔머 박사, 베르베크 씨, 크로스 양, 리우에 양, 하르트-니브리히 부인, 드 한 씨, 슈티베 씨, 팀스트라 씨, 차그베인 씨, 융크비스트 부인이며, 스위스 측에서는 실무위원회, 체코슬로바키아 측에서는 크르카베츠 박사, 폴라크 씨, 라이헬 박사, 프로인트 부인입니다. 이 신청들이 지금 개시될 토론에 유효한 것인지 여쭙습니다. (여러 곳에서 '아니오!'라는 외침이 들림.)",
+      "de": "[ 24 ] Das ist dasjenige, was ich als die leitenden Punkte der Generaldebatte zunächst der Generaldebatte zu Grunde gelegt haben möchte. Nun bitte ich um Auskunft darüber, ob zu dieser Generaldebatte die Anmeldungen gelten sollen, die bereits eingelaufen sind. Es sind Wortmeldungen eingelaufen von: Herrn Leinhas, Dr. Kolisko, Dr. Stein, Dr. Palmer, Herrn Werbeck, Miss Cross, Mademoiselle Rihouet, Frau Hart-Nibbrig, Herrn de Haan, Herrn Stibbe, Herrn Tymstra, Herrn Zagwijn, Frau Ljungquist. Für die Schweiz der Arbeitsausschuß, für die Tschechoslowakei Dr. Krkavec, Herr Pollak, Dr. Reichel, Frau Freund. - Ich möchte fragen, ob diese Meldungen gelten für die Debatte, die jetzt eröffnet werden soll? (Von verschiedenen Seiten ertönt der Ruf: Nein!)",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 25 ] 슈타이너 박사: 그렇다면 새로 발언 신청을 받겠으며, 해당 발언자께서는 여기 연단으로 나오셔서 말씀해 주시기 바랍니다. 우선 총괄 토론 범위 안에서 발언 신청을 부탁드립니다.",
+      "de": "[ 25 ] Dr. Steiner: Dann werde ich bitten um Wortmeldungen und werde die betreffenden Redner bitten, hier vom Podium aus zu sprechen. Bitte also zunächst um Wortmeldungen innerhalb der Generaldebatte.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "제일만스 박사: 존경하는 참석자 여러분! 저는 슈타이너 박사님께서 제게 맡겨 주신 직책을 기꺼이 수락하겠으며, 매주 네덜란드의 활동 소식을 도르나흐로 보내도록 노력하겠다고 말씀드리고자 합니다.",
+      "de": "Dr. Zeylmans: Sehr verehrte Anwesende! Ich möchte nur erklären, daß ich sehr gerne das Amt übernehmen werde, das Herr Dr. Steiner mir übertragen hat, und daß ich versuchen werde, jede Woche eine Nachricht über die Arbeit in Holland nach Dornach zu schicken.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 26 ] 슈타이너 박사: 이 사안은 제가 방금 거명한 분들—물론 이 명단이 최종적인 것은 아닙니다—께서 호의로 거수해 주시는 방식으로 처리하면 어떨까요? (모두 거수함.)",
+      "de": "[ 26 ] Dr. Steiner: Vielleicht läßt sich diese Angelegenheit in der Weise erledigen, daß diejenigen Persönlichkeiten, die ich zunächst genannt habe - die Liste braucht nicht vollständig zu sein -, die Liebenswürdigkeit haben würden, die Hand zu erheben. (Alle erheben die Hand.)",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 27 ] 거명된 분들 가운데 이 의무를 맡고 싶지 않으신 분이 계십니까? 계시다면 지금 거수해 주십시오. (아무도 거수하지 않음.) 보십시오, 첫 번째 요점에 관해 아주 훌륭한 모범이 제시되었습니다. 거명된 모든 분께서 매주 이곳 《괴테아눔》 편집부로 보고서를 보내는 의무를 기꺼이 수락해 주셨습니다. 이로써 슈테펜 씨에게 참으로 적지 않은 일감을 안겨드리게 되겠지만, 반드시 해야 할 일입니다. 그 보고서들은 이곳에서 읽혀야 합니다. 총괄 토론에 대해 달리 발언하실 분 계십니까? 그렇지 않다면, 우선 원칙적으로 이 정관을 일반 인지학회의 정관으로 인정하는 데 동의하시는 벗 여러분께 거수를 부탁드립니다. 원칙적인 동의이며, 이어서 제2독회에서 각 조항에 대한 축조 토론을 진행할 것입니다. 원칙적으로 동의하시는 분은 거수해 주십시오. (거수함.)",
+      "de": "[ 27 ] Ist jemand von den Persönlichkeiten, der die Verpflichtung nicht übernehmen will? Den bitte ich jetzt, die Hand zu erheben. (Niemand meldet sich.) — Also Sie sehen, es wird mit sehr gutem Beispiel mit Bezug auf den ersten Punkt vorgegangen. Die sämtlichen Persönlichkeiten haben sich bereit erklärt, die Verpflichtung zu übernehmen, in jeder Woche einen Bericht hier an die Redaktion des «Goetheanum» zu senden. Wir werden ja Herrn Steffen wirklich eine Arbeit damit aufladen, aber die muß eben gemacht werden. Die Berichte müssen hier auch gelesen werden. - Wünscht sonst jemand das Wort weiter zur Generaldebatte? - Wenn das nicht der Fall ist, so bitte ich die Freunde, die damit einverstanden sind, daß zunächst im Prinzip die Statuten als Statuten der Allgemeinen Anthroposophischen Gesellschaft betrachtet werden - im Prinzip, es handelt sich nachher in der zweiten Lesung um die Spezialdebatte über die verschiedenen Paragraphen -, wer also im Prinzip damit einverstanden ist, den bitte ich, die Hand zu erheben. (Es geschieht.)",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 28 ] 이 정관을 원칙적으로 반대하시는 분은 거수해 주십시오. (아무도 거수하지 않음.)",
+      "de": "[ 28 ] Ich bitte um Handerheben derjenigen, die diese Statuten im Prinzip ablehnen möchten. (Niemand erhebt die Hand.)",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 29 ] 이로써 정관 초안이 제1독회에서 통과되었습니다. (열띤 박수.)",
+      "de": "[ 29 ] Damit ist der Statutenentwurf in erster Lesung angenommen. (Lebhaftes Beifallklatschen.)",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이제 제2독회인 축조 토론으로 넘어가겠습니다. 바흐스무트 박사께 추가 축조 토론을 위해 조항을 하나씩 낭독해 주시기를 부탁드리겠습니다. 먼저 제1조를 낭독해 주십시오.",
+      "de": "[ 30 ] Wir kommen nun zu der Spezialdebatte, zur zweiten Lesung, und ich werde Herrn Dr. Wachsmuth bitten, Paragraph für Paragraph vorzulesen zur weiteren Spezialdebatte. Bitte also zunächst den §1 zu verlesen.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "바흐스무트 박사가 정관 제1조를 낭독합니다.",
+      "de": "Dr. Wachsmuth verliest §1 der Statuten:",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "quote",
+      "ko": "'1. 인지학회는 정신세계에 대한 참된 인식의 토대 위에서 개별 인간과 인간 사회 안의 영혼 생활을 가꾸고자 하는 사람들의 연합체여야 한다.'",
+      "de": "«1. Die Anthroposophische Gesellschaft soll eine Vereinigung von Menschen sein, die das seelische Leben im einzelnen Menschen und in der menschlichen Gesellschaft auf der Grundlage einer wahren Erkenntnis der geistigen Welt pflegen wollen.»",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 31 ] 슈타이너 박사: 이제 벗 여러분께 여쭙겠습니다. 이 정관 제1조의 내용이나 문체적·형식적 표현에 대해 발언하실 분이 계십니까? 친애하는 벗 여러분, 정관은 이미 사흘 넘게 여러분 손에 들려 있었습니다. 이에 대해 깊이 숙고하셨으리라 확신합니다.",
+      "de": "[ 31 ] Dr. Steiner: Nun frage ich die Freunde, ob jemand das Wort nehmen will zu der inhaltlichen oder stilistisch-formalen Fassung dieses §1 der Statuten? — Ja, meine lieben Freunde, die Statuten sind mehr als drei Tage in Ihren Händen. Ich bin überzeugt, daß Sie tief nachgedacht haben darüber.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "졸로투른의 카이저 씨: 저는 단지 '영혼 생활(das seelische Leben)'이라는 표현에 대해 한 말씀 드리고자 합니다. 왜 그냥 '전체 삶'이라고 하지 않는가 하는 의문이 들 수 있습니다. 제가 드릴 말씀은 이것입니다. 아마 '영혼적(seelisch)'이라는 말 대신 다른 표현, 어쩌면 좀 더 포괄적인 표현을 쓸 수 있지 않을까 싶습니다.",
+      "de": "Herr Kaiser, Solothurn: Ich möchte bloß auf den Ausdruck «das seelische Leben» hinweisen. Man könnte sich fragen: warum nicht das ganze Leben? Das ist das eine, das ich zu sagen habe. Vielleicht könnte man einen anderen Ausdruck setzen statt «seelisch», etwas Umfassenderes vielleicht.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 32 ] 슈타이너 박사: 선생님의 의도를 더 잘 이해할 수 있도록 어떤 대안을 제안해 주시겠습니까?",
+      "de": "[ 32 ] Dr. Steiner: Möchten Sie etwas vorschlagen, damit man Ihre Intentionen besser kennenlernt?",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "카이저 씨: 실은 방금 전에야 그 표현이 마음에 걸렸습니다. 지금 당장 제게 더 나은 표현이 떠오르지 않으니 박사님의 도움에 기대야겠습니다. 다만 세간에서 혹시 우리가 어떤 영혼의 은신처 속으로 숨어들어 스위스 사람들이 말하는 '흐물흐물한' 무언가를 하려 한다고 오해하며 거부감을 느끼지 않을까 우려되어 말씀드린 것입니다.",
+      "de": "Herr Kaiser: Die Sache ist so, daß mir erst vorhin der Ausdruck aufgestoßen ist. Ich muß auf Ihre Hilfe vertrauen, mir selbst kommt im Moment nichts Besseres. Ich möchte bloß darauf hinweisen, daß man sich vielleicht in der Öffentlichkeit daran stoßen wird, daß man sich so in seelische Schlupfwinkel verkriechen will und daraus so etwas Schwabbliges, wie die Schweizer sagen, treiben will.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 33 ] 슈타이너 박사: 여기서 핵심은 다음과 같습니다. 제1조의 형식적 구성을 살펴보시면, 문체상 특수하게 어떤 영혼 생활의 함양을 가리키고는 있지만, 인지학회 활동의 개별적인 내용들이 무엇인지는 아직 말하지 않고 있습니다. 저는 바로 현시대에 인지학회가 영혼 생활을 중심에 둔다는 점을 지적하는 것이 지극히 중요하다고 생각합니다. 그래서 '인지학회는 영혼 생활을…'—다른 문구들은 나중에 이야기할 수 있고, 학회가 그 밖에 하는 일들은 이어지는 조항들에 나옵니다—'영혼 생활을 그와 같이 가꾸는 사람들의 연합체여야 한다'고 말한 것입니다. 이에 대해서는 계속 이야기하겠습니다. 이것이 제1조입니다. 제1조에서도 이미 가능한 한 구체적인 무언가가 제시되어야 합니다. 보십시오, 친애하는 벗 여러분, 제가 '작가란 무엇인가?'라고 말해야 한다면, '작가란 자신의 사유를 표현하기 위해 언어를 사용하는 사람이다' 또는 그와 비슷한 말을 할 것입니다. 그렇게 말한다고 해서 그의 인간적 활동 전체가 그 안에 다 포함된다고 말한 것이 아니라, 그가 바로 작가라는 점에서 지니는 구체적인 특성을 지적한 것입니다. 마찬가지로 제1조에서도 인지학회가 다음 조항들에 나오는 여러 다른 일들 가운데서도 개별 인간과 인간 사회 안의 영혼 생활을 정신세계에 대한 참된 인식의 토대 위에서 가꾼다는 점을 지적한 것입니다. 제가 보기에 카이저 씨는 이 조항 안에 이어지는 모든 조항에 대한 일종의 개요가 담겨야 한다고 생각하신 듯합니다. 우리는 바로 그런 식으로 진행하지 않고 언제나 구체적인 것에 머물고자 합니다. 제1조에서는 오직 영혼 생활을 어떻게 가꾸고자 하는지만 말합니다. 그다음에 우리가 하고자 하는 일과 하지 않고자 하는 일이 나옵니다. 사안을 이렇게 이해한다면 이 조항에 대해 이의를 제기할 일은 없다고 생각합니다. 혹시 그렇지 않습니까? 좋은 제안이 있다면 저는 기꺼이 '영혼적'이라는 단어를 다른 말로 바꿀 의향이 있습니다. 하지만 보십시오, 카이저 씨는 잠시 생각해 보셨으나 다른 표현을 찾지 못하셨습니다. 저는 정말로 오랫동안, 몇 주 동안 고민했지만 이 조항에 쓸 다른 표현을 찾지 못했습니다. 인지학회의 보편적 활동을 가리키는 데 다른 표현을 찾기도 매우 어려울 것입니다. 왜냐하면 영혼 생활은 실제로 모든 영역에 깊이 관여하기 때문입니다. 한편으로 실생활을 보십시오. 우리는 인간이 실생활에 유능한 인간이 될 수 있도록 영혼 생활을 가꾸고자 합니다. 또 학문을 보십시오. 우리는 인간의 영혼이 그 안에서 만족을 얻을 수 있도록 학문을 연구하고자 합니다. 그러므로 '영혼 생활'이라는 표현을 올바르게 이해한다면, 실로 그 안에 보편성이 담겨 있는 것입니다.",
+      "de": "[ 33 ] Dr. Steiner: Um was es sich dabei handelt, ist das Folgende: Wenn Sie sich die formale Fassung des § 1 ansehen, so ist er stilistisch so angeordnet, daß zwar im Speziellen hingewiesen wird auf eine gewisse Pflege des seelischen Lebens, daß aber nicht gesagt wird, welches die einzelnen Inhalte der Tätigkeit der Anthroposophischen Gesellschaft sein sollen. Es ist, glaube ich, gerade in der gegenwärtigen Zeit von einer eminenten Wichtigkeit, hinzuweisen darauf, daß? man in der Anthroposophischen Gesellschaft das seelische Leben in den Mittelpunkt stellt. Und deshalb ist gesagt worden, die Anthroposophische Gesellschaft soll eine Vereinigung von Menschen sein, die das seelische Leben - also über die anderen Worte können wir ja nachher reden; was sie sonst noch tut, das kommt ja in den folgenden Punkten -, die das seelische Leben so pflegt. Wir werden weiter darüber sprechen. Das ist der erste Paragraph. Im ersten Paragraphen sollte auch schon etwas möglichst Konkretes gegeben werden. Nun sehen Sie, meine lieben Freunde, wenn ich sagen soll, was ist ein Schriftsteller? so werde ich sagen: Ein Schriftsteller ist derjenige, der zum Ausdruck seiner Gedanken sich der Sprache bedient, oder dergleichen. - Ich habe damit nicht gesagt, daß damit seine gesamte menschliche Tätigkeit darin eingeschlossen ist, sondern ich habe auf dieses Konkrete hingewiesen, was er ist dadurch, daß er eben Schriftsteller ist. Und so, meine ich, ist im ersten Punkte darauf hingewiesen, daß die Anthroposophische Gesellschaft unter mancherlei anderem, was sie tut, und was ja dann in den nächsten Punkten kommt, das Seelenleben so pflegt im einzelnen Menschen und in der menschlichen Gesellschaft, daß diese Pflege auf Grundlage einer wahren Erkenntnis der geistigen Welt ist. Ich glaube, Herr Kaiser hat mehr gedacht, es soll in diesem Punkte eine Art Übersicht über alle folgenden Punkte gegeben werden. So wollen wir eben gerade nicht vorgehen, sondern wollen immer im Konkreten stehen bleiben. Im ersten Punkte soll nur gesagt werden, wie man das seelische Leben pflegen will. Dann kommt das andere, was man tun will und nicht tun will. Wenn die Sache so verstanden wird, glaube ich nicht, daß gegen diesen Paragraphen etwas einzuwenden ist. Oder doch? Ich bin gern bereit, wenn eine Anregung gegeben wird, das Wort «seelisch» durch etwas anderes zu ersetzen. Aber, sehen Sie, Herr Kaiser hat kurz nachgedacht über die Sache und hat keinen anderen Ausdruck gefunden. Ich habe wirklich recht lange, wochenlang nachgedacht und auch keinen anderen Ausdruck für diesen Paragraphen gefunden. Es wird auch sehr schwer sein, für das, was mehr auf die universelle Tätigkeit der Anthroposophischen Gesellschaft hinweist, einen anderen Ausdruck zu finden. Denn das seelische Leben greift ja tatsächlich in alles hinein. Betrachten Sie auf der einen Seite die Lebenspraxis: Wir wollen das seelische Leben so pflegen, daß der Mensch ein lebenspraktischer Mensch werden kann. Nehmen Sie dann die Wissenschaft: Wir wollen die Wissenschaft so treiben, daß die menschliche Seele ihre Befriedigung dabei findet. Also, beim Ausdruck «seelisches Leben», wenn er richtig verstanden wird, ist in der Tat das Universelle gegeben.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 34 ] 제1조에 대해 더 발언하실 분 계십니까? 그렇지 않다면 정관 제1조를 표결에 부치겠습니다. 이 조항의 채택에 찬성하시는 존경하는 벗 여러분께서는 거수해 주시기 바랍니다. 이 표결은 오직 이 개별 조항에만 해당하며, 정관의 다른 어떤 조항에 대해서도 의무를 지는 것이 아님을 분명히 말씀드립니다. (표결이 진행됨.)",
+      "de": "[ 34 ] Verlangt noch jemand das Wort zu §1? Wenn das nicht der Fall ist, bringe ich diesen Punkt 1 der Statuten zur Abstimmung. Ich bitte diejenigen verehrten Freunde, die dafür sind, daß dieser Punkt angenommen wird, die Hand zu erheben. Ich bemerke ausdrücklich, daß man mit dieser Abstimmung nur den einzelnen Punkt trifft, sich also nicht für irgend etwas anderes in den Statuten verpflichtet. (Es erfolgt die Abstimmung.)",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 35 ] 제1조에 반대하시는 분은 거수해 주십시오. (아무도 거수하지 않음.) 이로써 제1조가 채택되었습니다. 정관 제2조를 낭독해 주십시오. 바흐스무트 박사가 제2조를 낭독합니다.",
+      "de": "[ 35 ] Diejenigen, die den §1 ablehnen, wollen die Hand erheben. (Niemand erhebt die Hand.) Unser Punkt 1 ist damit angenommen. Bitte den Punkt 2 der Statuten verlesen. Dr. Wachsmuth verliest den §2:",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 36 ] '2. 이 학회의 기본 토대는 1923년 성탄절에 도르나흐의 괴테아눔에 모인 인물들, 곧 개인들과 대표를 파견한 그룹들로 형성된다. 이들은 현재 정신세계에 관한 참된 학문이 이미 존재하며, 오늘날의 문명에는 그러한 학문의 함양이 결여되어 있다는 견해로 충만해 있다. 인지학회는 이러한 함양을 자신의 과제로 삼아야 한다. 인지학회는 도르나흐의 괴테아눔에서 가꾸어지는 인지학 정신과학과, 인간 공동생활의 형제애, 도덕적·종교적 삶, 그리고 예술적·일반 정신적 삶을 위해 인간 존재 안에서 거두는 그 성과들을 자신의 노력의 중심으로 삼음으로써 이 과제를 해결하고자 한다.'",
+      "de": "[ 36 ] «2. Den Grundstock dieser Gesellschaft bilden die in der Weihnachtszeit 1923 am Goetheanum in Dornach versammelten Persönlichkeiten, sowohl die Einzelnen wie auch die Gruppen, die sich vertreten ließen. Sie sind von der Anschauung durchdrungen, daß es gegenwärtig eine wirkliche Wissenschaft von der geistigen Welt schon gibt und daß der heutigen Zivilisation die Pflege einer solchen Wissenschaft fehlt. Die Anthroposophische Gesellschaft soll diese Pflege zu ihrer Aufgabe haben. Sie wird diese Aufgabe so zu lösen versuchen, daß sie die im Goetheanum zu Dornach gepflegte anthroposophische Geisteswissenschaft mit ihren Ergebnissen für die Brüderlichkeit im menschlichen Zusammenleben, für das moralische und religiöse sowie für das künstlerische und allgemein geistige Leben im Menschenwesen zum Mittelpunkte ihrer Bestrebungen macht.»",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 37 ] 슈타이너 박사: 이 조항에서는 우선 인지학회의 개별 회원들을 하나로 묶어주는 것이 무엇인지를 표현하고자 했습니다. 며칠 전 일반 토론에서도 말씀드렸듯이, 우리는 이제 이곳에서 사유나 원칙이 아니라 사실 위에 세우고자 합니다. 고려해야 할 첫 번째 사실은, 기쁘게도 지금 이곳 도르나흐에 무언가를 선언할 수 있는 800명의 사람들이 모여 있다는 점입니다. 그러나 이들은 자신들이 따르고자 하는 관념적 원칙을 선언하는 것이 아니라, 다음과 같이 선언해야 합니다. '도르나흐의 괴테아눔에는 어떤 근본 확신이 있다. 이 조항에 표명된 이 근본 확신을 우리는 본질적으로 공유하며, 이로써 인지학회의 기본 토대를 이룬다.' 그러므로 오늘 우리가 다루는 것은 원칙이 아니라 인간입니다. 여러분은 오랫동안 이곳 괴테아눔에서 이 확신에 따라 일해 온 이들로서 우선 이 확신을 지닌 사람들이 여러분 앞에 앉아 있는 것을 보고 계십니다. 여러분은 인지학회를 창립하기 위해 오셨습니다. 여러분은 도르나흐의 괴테아눔에서 행해지는 일에 대해 정관상 동의를 표명하는 것입니다. 이로써 학회는 우선 인간적으로 형성됩니다. 사람들이 이러저러하게 해석할 수 있는 조항들에 동의하는 것이 아니라, 사람들이 사람들 주위로 모이는 것입니다. 제2조에 대해 발언하실 분 계십니까?",
+      "de": "[ 37 ] Dr. Steiner: In diesem Paragraphen soll zunächst ausgedrückt werden, was die einzelnen Mitglieder der Anthroposophischen Gesellschaft vereint. Ich habe schon in einer allgemeinen Aussprache vor einigen Tagen gesagt, daß wir jetzt hier auf Tatsachen, nicht auf Gedanken und Prinzipien bauen wollen. Die erste Tatsache, die in Betracht kommt, ist die, daß in Dornach jetzt in erfreulicher Weise achthundert Menschen hier versammelt sind, die etwas erklären können. Aber sie sollen nicht ideelle Prinzipien erklären, an die sie sich halten wollen, sondern sie sollen erklären: Da ist am Goetheanum in Dornach eine gewisse Grundüberzeugung. Diese Grundüberzeugung, die ausgesprochen ist in diesem Punkte, die teilen wir im Wesentlichen und sind damit der Grundstock der Anthroposophischen Gesellschaft. - Also es handelt sich heute nicht um Prinzipien, sondern um Menschen. Sie sehen diese Menschen hier vor sich sitzen, die zunächst diese Überzeugung haben, als diejenigen, die hier seit längerer Zeit am Goetheanum aus dieser Überzeugung heraus gearbeitet haben. Sie sind gekommen, die Anthroposophische Gesellschaft zu begründen. Sie erklären statutarisch ihre Zustimmung zu dem, was am Goetheanum in Dornach gemacht wird. Damit ist die Gesellschaft zunächst formiert, menschlich formiert; Menschen gliedern sich um Menschen, nicht erklären Menschen ihre Zustimmung zu Paragraphen, die man dann so oder so auslegen kann und dergleichen. - Wünscht jemand zu §2 das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "웅거 박사: 친애하는 벗 여러분! 이곳에 모인 사람들을 하나로 이끈 바로 그 출발점에서 볼 때, 이 제2조는 이곳에 모인 인지학회 회원 전체가 표명하는 바로 간주되어야 합니다. 우리를 하나로 모이게 한 것에 대한 바로 그 고백이 중요합니다. 그래서 저는 '이들은 현재 정신세계에 관한 참된 학문이 이미 존재하며…'라고 되어 있는 대목을 좀 더 힘 있게 표현할 수 있지 않을까 생각합니다. 지금 표현은 마치 이 정신과학이 그냥 막연히 존재하기만 하는 것처럼 들릴 수도 있는 반면, 사실 그것은 수년간 구축되어 온 것이며 이곳의 모든 개인이 알고 있고 또 밖으로 전파할 의무를 받아들인 것입니다. 넓은 영역에서 수년간 활동해 온 사실을 가리키는 표현이 가능하지 않을까 여쭈어 봅니다. 슈타이너 박사님께서 잘못된 인상을 줄 수 있으므로 여기에 자신의 이름이 언급되기를 원치 않으신다는 점은 충분히 알고 있습니다. 우리는 학회를 통해 이 정신세계의 학문이 존재하며 방대한 문헌 속에 담겨 모든 사람 앞에 제시되어 있음을 보여줄 수 있어야 합니다. 바로 이렇게 모든 사람 앞에 제시되어 있다는 점을 통해 이곳에서 학회를 하나로 묶어주는 바가 더욱 강하게 드러날 수 있을 것입니다.",
+      "de": "Dr. Unger: Meine lieben Freunde! Gerade ausgehend von dem, was die Menschen, die hier zusammengekommen sind, zusammengeführt hat, muß ja dieser Punkt 2 betrachtet werden als etwas, was ausgesprochen wird von der Gesamtheit der hier zusammengekommenen Mitglieder der Anthroposophischen Gesellschaft. Es ist gerade das Bekenntnis zu dem, was uns zusammengeführt hat, wichtig. Da meine ich, ob an der Stelle, wo es heißt: «Sie sind von der Anschauung durchdrungen, daß es gegenwärtig eine wirkliche Wissenschaft von der geistigen Welt schon gibt... .», ob dieses nicht kräftiger ausgesprochen werden kann. Es klingt vielleicht doch so, als ob diese Geisteswissensschaft nur so existiere, während sie etwas seit Jahren aufgebautes ist, was jeder Einzelne hier kennt, und wovon er auch die Verpflichtung aufgenommen hat, es hinauszutragen. Ich frage mich, ob nicht eine Formulierung möglich wäre, die auf ein jahrelanges Wirken in weiten Kreisen hinweist. Ich bin mir durchaus bewußt, daß Herr Dr. Steiner nicht wünscht, seinen Namen hier erwähnt zu sehen, da es einen falschen Anschein erwecken könnte. Wir sollten durch die Gesellschaft imstande sein darzutun, daß diese Wissenschaft von der geistigen Welt da ist und in einer großen Literatur vorhanden ist, vor alle Menschen gestellt worden ist. So daß vielleicht gerade durch dieses Vor-die-Menschen-Gestelltsein noch stärker zum Ausdruck kommt, was hier die Gesellschaft vereinigt.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 38 ] 슈타이너 박사: 글쎄요, 친애하는 벗 여러분, 이 문장을 다듬느라 저 역시 꽤 골머리를 앓았다는 것을 짐작하실 수 있을 것입니다. 그렇지 않으십니까? 하지만 웅거 박사님께서 직접 대안을 제안해 보실 수 있습니다.",
+      "de": "[ 38 ] Dr. Steiner: Nun, meine lieben Freunde, Sie können sich denken, daß natürlich die Formulierung dieses Satzes mir auch einige Kopfschmerzen gemacht hat. Oder glauben Sie nicht? - Aber Dr. Unger kann selber etwas vorschlagen.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "웅거 박사가 제안합니다: '수년간 문헌적 저작을 통해 모든 사람 앞에 제시되어 있는.' 이것을 그 표현 안에 간단히 삽입할 수 있을 것입니다.",
+      "de": "Dr. Unger schlägt vor: «durch ein literarisches Werk vor alle Menschen gestellt ist, seit Jahren.» Das könnte einfach eingefügt werden in diese Formulierung.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 39 ] 슈타이너 박사: 그렇다면 여기를 다음과 같이 쓰면 선생님의 제안에 부합하겠습니까?",
+      "de": "[ 39 ] Dr. Steiner: Würde das also dann Ihre Anregung treffen, wenn wir hier schreiben würden:",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 40 ] '이들은 현재 수년간 연구되어 주요 부분이 출간된, 정신세계에 관한 참된 학문이 이미 존재하며…'",
+      "de": "[ 40 ] «Sie sind von der Anschauung durchdrungen, daß es gegenwärtig eine wirkliche, seit Jahren erarbeitete und in wichtigen Teilen veröffentlichte Wissenschaft von der geistigen Welt schon gibt.»?",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "웅거 박사: 예.",
+      "de": "Dr. Unger: Ja.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 41 ] 슈타이너 박사: 그러니까 '… 수년간 연구되어 주요 부분이…'입니다. 달리 발언하실 분 계십니까?",
+      "de": "[ 41 ] Dr. Steiner: Also: «... seit Jahren erarbeitete und in wichtigen Teilen... .». — Wünscht sonst noch jemand das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "슈미델 박사가 '수년간' 대신 '수십 년간…'이라고 하기를 희망합니다.",
+      "de": "Dr. Schmiedel wünscht, statt «seit Jahren», zu sagen: «seit Jahrzehnten ...»",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 42 ] 슈타이너 박사: 이 정신과학을 《자유의 철학》 출간 시점까지 거슬러 올라가 계산한다면 수십 년이 겨우 20여 년이라고 이의를 제기할 사람들도 많으리라 생각합니다. 하지만 강한 표현을 쓰는 것이 중요한 것은 아닙니다. 이 방향으로 무언가를 말하고자 한다면 저는 '수십 년간'이 아니라 '여러 해 동안 연구되어 주요 부분이 출간된'이라고 제안하겠습니다. 달리 발언하실 분 계십니까?",
+      "de": "[ 42 ] Dr. Steiner: Ich glaube, daß von vielen Menschen geltend gemacht werden könnte, daß die Jahrzehnte zweie sind, wenn man diese Geisteswissenschaft zurückdatiert bis zum Erscheinen der «Philosophie der Freiheit». Aber ich denke, auf starke Worte kommt es nicht an. Wenn schon nach dieser Richtung etwas gesagt werden soll, würde ich nicht vorschlagen «seit Jahrzehnten», sondern: «seit vielen Jahren erarbeitete und in wichtigen Teilen veröffentlichte». - Wünscht sonst jemand das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "파이퍼스 박사: 저는 이 대목에 슈타이너 박사님의 이름을 넣지 못할 이유를 모르겠습니다. 반대 제안으로서 '슈타이너 박사가 창시한 정신과학 안에서'라는 문구를 삽입할 것을 제안합니다.",
+      "de": "Dr. Peipers: Ich sehe nicht ein, warum nicht an dieser Stelle der Name Dr. Steiners genannt werden kann. Ich möchte als Gegenvorschlag bringen, daß eingefügt werde: «in der von Dr. Steiner begründeten Geisteswissenschaft».",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 43 ] 슈타이너 박사: 친애하는 벗 여러분, 그것은 불가능합니다. 왜냐하면 여기서 행해지는 일은 실제로 최선의 형식(in forma optima)으로 통용되고 또 그렇게 대변되어야 하기 때문입니다. 이 정관 초안의 구상이 제게서 나왔다는 사실이 세상에 알려질 텐데, 바로 그 자리에 제 이름이 그대로 적히는 것은 있을 수 없는 일입니다. 그것은 지극히 큰 오해와 공격의 빌미를 줄 것입니다. 저는 그 문장을 일반성 속에 남겨두어 '여러 해 동안 연구되어 주요 부분이 이미 출간되기도 한…'이라고 하는 것만으로 완전히 충분하다고 생각합니다. 여기서 일어난 전체 경위는 분명 세상에 알려질 것이며, 그럴 때 사안 자체가 내적으로 옳아야 합니다. 달리 발언하실 분 계십니까?",
+      "de": "[ 43 ] Dr. Steiner: Es ist dieses unmöglich, meine lieben Freunde, denn das, was hier getan worden ist, muß ja tatsächlich in forma optima, in bester Form muß es gelten und muß als solches vertreten werden. Und es geht nicht an, daß in der Welt bekannt werde, daß der Statuten-Entwurf in seinem Konzept von mir herrührt und daß an dieser Stelle mein Name wörtlich genannt wird. Das würde zu den allergrößten Mißßverständnissen und Angriffspunkten Veranlassung geben. Ich glaube auch, daß es vollständig genügend ist, wenn wir den Satz in seiner Allgemeinheit lassen: «seit vielen Jahren erarbeitete und in wichtigen Teilen auch schon veröffentlichte ...». Es ist ganz zweifellos, daß der ganze Hergang hier bekannt wird, und dann muß tatsächlich die Sache innerlich stimmen. Wünscht sonst noch jemand das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "판 레어 씨: 여기에 괴테아눔이 언급되어 있습니다만, 우리에게는 괴테아눔이 없습니다.",
+      "de": "Herr van Leer: Es ist das Goetheanum hier erwähnt, wir haben aber kein Goetheanum.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 44 ] 슈타이너 박사: 우리는 우리에게 괴테아눔이 없다고 생각하지 않습니다. 보십시오, 친애하는 판 레어 씨, 우리는 건물이 없을 뿐이며 가능한 한 빨리 건물을 세우게 될 것입니다. 그러나 우리는 괴테아눔이 그대로 남아 있다고 생각합니다. 바로 그 이유 때문에—물론 마음의 절실한 요구에서 비롯된 것이기도 합니다만—작년에 바깥에서 불길이 아직 타오르고 있을 때에도, 슈테펜 씨가 말씀하셨듯 우리가 잠 한숨 자지 않고 바로 다음 날 이곳에서 작업을 계속해야만 했습니다. 그것은 바로 '우리는 영혼 속의 괴테아눔으로서, 물론 가능한 한 빨리 외적 건물을 갖추어야 할 영혼적 괴테아눔으로서 여기 서 있다'는 사실을 세상 앞에 증언하기 위해서였습니다.",
+      "de": "[ 44 ] Dr. Steiner: Wir sind nicht der Ansicht, daß wir kein Goetheanum haben. Sehen sie, mein lieber Herr vari Leer, wir sind der Ansicht, daß wir keinen Bau haben, daß wir aber möglichst bald einen haben werden. Aber wir sind der Ansicht, daß das Goetheanum geblieben ist. Gerade aus diesem Grunde mußte, allerdings aus einem Herzensbedürfnis heraus, im vorigen Jahr, wo draußen die Flammen noch brannten, mußte hier unsere Arbeit am nächsten Tage schon, wie Herr Steffen gesagt hat, ohne daß wir geschlafen haben, fortgesetzt werden, um eben gerade vor der Welt zu dokumentieren: Wir stehen da als Goetheanum in der Seele, als seelisches Goetheanum, das natürlich möglichst bald den äußeren Bau haben muß.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "판 레어 씨: 바깥세상에서, 혹은 20년 뒤에는 사람들이 '1923년에는 도르나흐에 괴테아눔이 서 있지 않았다'고 말하지 않겠습니까?",
+      "de": "Herr van Leer: In der Außenwelt, oder in zwanzig Jahren, wird man sich doch auch sagen: Im Jahre 1923 stand kein Goetheanum in Dornach.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 45 ] 슈타이너 박사: 저는 정말로 그렇게 말할 수는 없다고 생각합니다. 영혼적으로는 그 건물이 남아 있다고 말할 수 있습니다. 친애하는 판 레어 씨, 다른 모든 곳에서와 마찬가지로 여기서도 우리가 정신적인 것을 전면에 내세운다는 점을 분명히 하는 것이 중요하지 않겠습니까? 그리하여 육안의 시선이 우리로 하여금 '괴테아눔에서'라고 말하는 것을 가로막지 않도록 말입니다. 우리의 정신적 시선 앞에는 괴테아눔이 우뚝 서 있습니다!",
+      "de": "[ 45 ] Dr. Steiner: Ich meine, so kann man doch wirklich nicht sprechen. Man kann sagen: Seelisch blieb der Bau. Ist es nicht doch wichtig, mein lieber Herr van Leer, gerade geltend zu machen, daß - wie überall, so auch hier - wir das Geistige in den Vordergrund stellen? Daß uns also der physische Blick nicht hindert zu sagen «am Goetheanum». Vor unserem geistigen Blick steht das Goetheanum da!",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "판 레어 씨: 예, 그렇습니다!",
+      "de": "Herr van Leer: Ja, ja!",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 46 ] 슈타이너 박사: 제2조에 대해 달리 발언하실 분 계십니까?",
+      "de": "[ 46 ] Dr. Steiner: Wünscht sonst noch jemand zu §2 das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "라인하스 씨: 저는 '주요 부분이 이미 출간된'이라는 문구를 이 자리에 그대로 두는 것이 과연 바람직한지 의문을 제기하고 싶습니다. 일간지 보도들에서는 그동안 출간되지 않은 강연집들처럼 일부 비공개 문서가 존재한다고 언급되고 있는데, 그 비공개 원칙은 정관의 취지에 따라 해제될 것이기 때문입니다. 이 대목에서 그동안 출간되지 않은 문서들을 굳이 암시하는 것이 전적으로 옳은지 여쭙고 싶습니다.",
+      "de": "Herr Leinhas: Ich möchte nur die Frage aufwerfen, ob es ratsam ist, diese Worte «und in wichtigen Teilen schon veröffentlichte» an dieser Stelle zu lassen? während doch in Tagesmeldungen erwähnt wird, daß zum Teil Geheimschriften da sind, wie die seither nicht veröffentlichten Zyklen, deren Geheimhaltung aber im Laufe der Statuten aufgehoben wird; ob es ganz richtig ist, an diesem Punkte auf die seither nicht veröffentlichten Schriften hinzuweisen?",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 47 ] 슈타이너 박사: 실은 그런 뜻조차 아닙니다. 강연집들에도 전혀 담겨 있지 않고, 아직 대중 앞에, 심지어 강연집에도 나오지 않은 다른 진리들이 여전히 존재한다는 뜻일 뿐입니다. 그러나 이는 '여러 해 동안 연구되어 주요 부분이 이미 출간된' 또는 '이미 출간되기도 한'이라고 함으로써 해소할 수 있다고 생각합니다. 그러면 그 우려가 충분히 반영될 것입니다. '이미(schon)'라는 말이 그 우려를 온전히 고려해 줄 것입니다. 이 정관 제2조에 대해 달리 발언하실 분 계십니까?",
+      "de": "[ 47 ] Dr. Steiner: Das ist allerdings nicht einmal gemeint. Sondern es ist nur gemeint, daß es noch andere, gar nicht in den Zyklen enthaltene Wahrheiten gibt, die eben noch nicht vor die Öffentlichkeit getreten sind, auch in den Zyklen nicht. Aber ich glaube, dem kann dadurch abgeholfen werden: «seit vielen Jahren erarbeitete und in wichtigen Teilen schon veröffentlichte» oder «auch schon veröffentlichte». Dann wird ja dem Rechnung getragen sein. Das «schon» wird durchaus diesem Bedenken Rechnung tragen. - Wünscht sonst noch jemand zu diesem § 2 der Statuten das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "잉게뢰 씨: 순전히 실무적인 질문입니다. 여기에는 개인 회원들뿐만 아니라 대표를 파견한 그룹들의 대표자들도 와 있습니다. 대표를 파견한 그룹들이 이 정관에 동의하리라는 것은 당연합니다. 그런데 이 정관이 공식적인 비준을 받아야 하는 것인지, 즉 우리가 고국으로 돌아가서 이 사안을 다시 회원들에게 제출해 승인을 받은 뒤 이곳으로 승인되었다고 회신해야 하는 것인지 여쭙고 싶습니다.",
+      "de": "Herr Ingerö: Es ist nur eine rein praktische Frage: Es sind hier sowohl Einzelmitglieder als auch Vertreter von Gruppen, die sich vertreten lassen. Es ist selbstverständlich, daß die Gruppen, die sich vertreten lassen, diesen Statuten beistimmen werden. Aber ist es so gemeint, daß diese Statuten auch eine förmliche Ratifikation erhalten sollen oder nicht, daß, wenn wir nach Hause kommen, wir diese Sache nochmals den Mitgliedern zur Annahme vorlegen sollen, und dann hierher zurückschreiben, daß sie angenommen sind?",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[ 48 ] 슈타이너 박사: 아닙니다. 저는 이곳에 참석한 각 그룹의 대의원들이 전권 위임(Totalmandat)을 받고 오셨다고, 즉 각 그룹을 대표해 완전한 결정을 내릴 권한을 위임받으셨다고 전제했습니다. 이 문장은 바로 그 취지로 작성되었습니다. (박수와 동의.) 제가 참석했던 각국 지부 창립총회들에서도 저는 언제나 그렇게 이해했습니다. 그러므로 각국 그룹의 대의원들이 전권 위임을 가지고 이곳에서 동의를 표명하는 것만으로 완전히 충분합니다. 그렇지 않으면 지금 여기서 정관을 완전히 채택할 수조차 없을 것입니다.",
+      "de": "[ 48 ] Dr. Steiner: Nein, ich habe angenommen, daß die Delegierten der einzelnen Gruppen, die hier erscheinen, mit einem Totalmandat erscheinen, daß sie also übertragen bekommen haben, die volle Entscheidung im Namen ihrer Gruppen zu treffen. Gerade dahin ist dieser Satz formuliert. (Beifall und Zustimmung.) Und so habe ich auch die Auffassung gehabt bei all den einzelnen Begründungen der Landesgruppen, bei denen ich dabei war. Also es würde vollständig ausreichen - sonst würden sie gar nicht vollständig jetzt angenommen werden können -, wenn mit dem Totalmandat eben die Delegierten der Landesgruppen ihre Zustimmung hier geben.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "콜리스코 박사: 저는 이전에도 이미 인지학회가 존재했고 세간에 인지학회로 알려져 있었는데, 여기서는 완전히 새로운 창립으로 나타나 제2조에 지금까지 인지학회로 존재해 온 것에 대한 언급이 전혀 없다는 점을 여쭙고 싶습니다. 의식적으로 완전히 새로운 창립으로 제시되고 있습니다. 그렇다면 지난 10년간 인지학회로 존재해 온 것에 대한 언급 없이 완전히 새로운 것만 언급했다는 이의가 제기되지 않을지 한번 생각해 보고 싶습니다.",
+      "de": "Dr. Kolisko: Ich möchte die Frage stellen, wie es sich damit verhält, daß immerhin eine Anthroposophische Gesellschaft bereits bestanden hat, in der Öffentlichkeit früher als Anthroposophische Gesellschaft bekannt war, hier aber als völlige Neugründung auftritt, also im §2 nicht auf das hingewiesen wird, was bisher als Anthroposophische Gesellschaft bestanden hat. So daß ja mit Bewußtsein eine völlige Neugründung hingestellt wird. Nun möchte ich doch bedenken, ob man nicht vielleicht einwenden könnte, daß gar nicht hingewiesen ist auf das, was seit einem Jahrzehnt als Anthroposophische Gesellschaft besteht, sondern auf ein völlig Neues.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "[ 49 ] 슈타이너 박사: 저도 그 문제에 대해 숙고해 보았으며, 정관이 인쇄되는 동안 이 조항에 주석을 달아 '여기에 창립된 일반 인지학회는 1912년에 설립된 인지학회를 그 전신으로 한다'와 같이 덧붙이면 어떨까 생각했습니다. 이 주석의 정확한 문구는 축조 심의 말미에 제안하겠습니다. 지금은 조항 자체를 논의하는 편이 좋겠습니다. 저는 이를 정관의 주석으로 추가할 것입니다. 지난 며칠간 느껴졌고 제가 며칠 전 '1912년에 실마리를 이으려 했던 바로 그 지점에서 다시 실마리를 잇고자 한다'는 말로 표현했던 바가 매우 강하게 의식될 필요가 있다고 봅니다. 그리하여 이번 성탄절 총회에서 진행되는 인지학회 창립의 계기에 실로 강한 빛이 비추어지도록 말입니다. 그러므로 저는 정관 본문 안에서 역사를 서술하기보다는 기껏해야 제가 나중에 제안할 주석에서 역사적 사실을 언급하는 편이 낫다고 봅니다. 그것으로 충분하리라 생각합니다. 제2조의 문구와 관련해 달리 발언하실 분 계십니까? 그렇지 않다면 이 제2조의 채택에 찬성하시는 친애하는 벗 여러분께 거수를 부탁드립니다. (거수함.) 제2조에 반대하시는 분은 거수해 주십시오. 이로써 제2조가 채택되었습니다. 제3조를 낭독해 주십시오. 바흐스무트 박사가 제3조를 낭독합니다.",
+      "de": "[ 49 ] Dr. Steiner: Über diese Frage habe ich auch nachgedacht und habe gedacht, während die Statuten im Druck waren, vielleicht in einer Anmerkung zu diesem Punkte hinzuzufügen: «Die hier gegründete Allgemeine Anthroposophische Gesellschaft hat ihre Vorläuferin in der 1912 begründeten Anthroposophischen Gesellschaft.» So etwa. Aber diese Anmerkung werde ich noch am Schlusse der Spezialberatung im Wortlaut vorschlagen. Es ist vielleicht jetzt gut, wenn wir den Paragraphen als solchen besprechen. Ich werde dies als einen Zusatz in der Anmerkung der Statuten hinzufügen. Ich glaube allerdings, daß es nötig ist, daß dasjenige, was ja in den letzten Tagen bemerklich war und was ich vor einigen Tagen ausgesprochen habe mit dem Satze: daß wir an dem Faden wieder anknüpfen wollen, wo wir ihn im Jahre 1912 anzuknüpfen versuchten, — daß das sehr stark zum Bewußtsein kommen sollte, so daß in der Tat auf das Moment der Begründung der Anthroposophischen Gesellschaft hier in dieser Weihnachtstagung ein starkes Licht geworfen werde. Ich möchte also, daß nicht in den Statuten Geschichte getrieben wird, indem einfach auf eine historische Tatsache hingewiesen wird, sondern höchstens in einer Anmerkung, die ich noch vorschlagen werde. Ich glaube nämlich, das wird genügen. - Wünscht sonst noch jemand das Wort, insofern der §2 formuliert ist? Wenn das nicht der Fall ist, bitte ich diejenigen lieben Freunde, die für die Annahme dieses §2 sind, die Hand zu erheben. (Es geschieht.) Bitte diejenigen, die den §2 ablehnen, die Hand zu erheben. - Der §2 ist hiermit angenommen. Ich bitte, den §3 zu verlesen. Dr. Wachsmuth verliest den §3.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "quote",
+      "ko": "'3. 학회의 기본 토대로서 도르나흐에 모인 인물들은 다음 사항에 관한 괴테아눔 지도부의 견해에 동의하며 이를 인정한다. \"괴테아눔에서 가꾸어지는 인지학은 민족, 신분, 종교의 차별 없이 모든 인간에게 정신생활을 위한 자극으로 기여할 수 있는 성과로 이끈다. 이 성과는 형제애에 기반한 참된 사회생활로 이끌 수 있다. 이 성과를 삶의 토대로 받아들이는 일은 학문적 교양 수준에 매여 있지 않으며, 오직 편견 없는 인간 본성에만 달려 있다. 그러나 이에 대한 연구와 그 연구 성과의 객관적 판단은 단계적으로 습득해야 하는 정신과학적 수련에 따른다. 이 성과들은 나름의 방식으로 참된 자연과학의 성과만큼이나 엄밀하다. 이 성과들이 자연과학의 성과와 같은 방식으로 보편적 인정을 받게 되면, 정신적 영역뿐만 아니라 실천적 영역에서도 삶의 모든 분야에서 그와 동등한 진보를 가져올 것이다.\"'",
+      "de": "«3. Die als Grundstock der Gesellschaft in Dornach versammelten Persönlichkeiten erkennen zustimmend die Anschauung der Goetheanum-Leitung in bezug auf das Folgende an: «Die im Goetheanum gepflegte Anthroposophie führt zu Ergebnissen, die jedem Menschen ohne Unterschied der Nation, des Standes, der Religion als Anregung für das geistige Leben dienen können. Sie können zu einem wirklich auf brüderliche Liebe aufgebauten sozialen Leben führen. Ihre Aneignung als Lebensgrundlage ist nicht an einen wissenschaftlichen Bildungsgrad gebunden, sondern nur an das unbefangene Menschenwesen. Ihre Forschung und die sachgemäße Beurteilung ihrer Forschungsergebnisse unterliegt aber der geisteswissenschaftlichen Schulung, die stufenweise zu erlangen ist. Diese Ergebnisse sind auf ihre Art so exakt wie die Ergebnisse der wahren Naturwissenschaft. Wenn sie in derselben Art wie diese zur allgemeinen Anerkennung gelangen, werden sie auf allen Lebensgebieten einen gleichen Fortschritt wie diese bringen, nicht nur auf geistigem, sondern auch auf praktischem Gebiete».",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "[ 50 ] 슈타이너 박사: 친애하는 벗 여러분, 인쇄 과정에서 한 가지가 제대로 표현되지 않았음을 양지해 주시기 바랍니다. 이 조항은 다음과 같이 되어야 합니다. '학회의 기본 토대로서 도르나흐에 모인 인물들은 다음 사항에 관한 괴테아눔 지도부의 견해에 동의하며 이를 인정한다.'—여기에 이제 인용 부호가 들어가고 조항 끝에도 다시 인용 부호가 들어갑니다—'\"괴테아눔에서 가꾸어지는…\"'부터 '\"…실천적 영역에서도…\"'까지입니다. 이는 제가 여기서 순수하게 인간적인 것 위에 세워야 한다고 말씀드린 것과 관련이 있습니다. 예전과의 차이를 생각해 보십시오. 예전에는 '인지학회는 민족 등의 차별 없이 인류의 형제애를 인정하는 사람들의 연합체이다'라고 하고 다른 조항들을 나열했습니다. 그것은 원칙에 대한 동의이며, 이미 교조적 신조의 냄새를 매우 강하게 풍깁니다. 그러나 존재할 수 있는 가장 현대적인 학회(왜냐하면 여기서 창립되는 인지학회야말로 가장 현대적인 학회여야 하기 때문입니다)에서는 그러한 교조적 신조가 배제되어야 합니다. 여기 인용 부호 안에 있는 것은 괴테아눔 지도부의 견해이며, 제3조에서는 우리가 괴테아눔 지도부의 이 견해에 동의하는 태도를 취한다는 점을 상기시킵니다. 우리가 마주한 것은 어떤 원칙이 아니라, 이러한 확신과 견해를 지닌 사람들입니다. 우리는 이 사람들과 결합하여 인지학회를 이루고자 하는 것입니다. 가장 중요한 문장은 정신과학의 성과, 곧 그 전체 성과는 차별 없이 모든 인간의 마음에 납득될 수 있지만, 반면에 그 연구 성과를 판단하기 위해서는 앞으로 자유 정신과학 대학의 세 학급 안에서 가꾸어질 수련이 필요하다는 것입니다. 따라서 누군가에게 민족, 인종 등의 차별 없는 형제애를 신봉하라고 말하는 것이 아니라, 지금까지 괴테아눔 지도부를 맡아 온 이들의 확신이 바로 거기서 가꾸어지는 것이 형제애와 여기 언급된 바들로 이끈다는 것이며, 이 조항을 채택함으로써 그에 동의하는 태도를 취하는 것입니다. 이상이 해석을 위해 덧붙이고자 한 말씀입니다.",
+      "de": "[ 50 ] Dr. Steiner: Ich bitte zu berücksichtigen, meine lieben Freunde, daß hier im Druck etwas nicht zum Ausdrucke gekommen ist. Der Paragraph soll so heißen: Die als Grundstock der Gesellschaft in Dornach versammelten Persönlichkeiten erkennen zustimmend die Anschauung der Goetheanum-Leitung in bezug auf das Folgende an: — hier kommen nun Gänsefüßchen, also Anführungszeichen, und am Schluß des Paragraphen wiederum Anführungszeichen — «Die im Goetheanum gepflegte... .» bis «... sondern auch auf praktischem Gebiete.» Es hängt das damit zusammen, daß ich sagte, es soll hier auf rein Menschliches gebaut werden. Bedenken Sie den Unterschied gegenüber dem Früheren. Früher hat man gesagt: Die Anthroposophische Gesellschaft ist eine Vereinigung von Menschen, die anerkennen Brüderlichkeit der Menschen ohne Unterschied der Nationen - und so weiter und die anderen Punkte. - Das ist die Zustimmung zu Prinzipien, das riecht schon sehr stark nach einem dogmatischen Bekenntnis. Solches dogmatisches Bekenntnis soll aber aus der modernsten Gesellschaft, die es geben kann - denn die modernste Gesellschaft soll eben die Anthroposophische Gesellschaft sein, die hier begründet wird -, ausgeschlossen sein. Das, was hier in Anführungszeichen steht, ist die Anschauung der Goetheanum-Leitung, und im § 3 wird daran erinnert, daß man zustimmend sich verhält zu dieser Anschauung der Goetheanum-Leitung. Wir haben es nicht mit einem Prinzip zu tun, sondern Menschen haben wir vor uns, die haben diese Überzeugung, diese Anschauung. Mit diesen Menschen wollen wir uns vereinigen zu der Anthroposophischen Gesellschaft. Der wichtigste Satz ist der, daß die Ergebnisse, und zwar die gesamten Ergebnisse der Geisteswissenschaft, jedem Menschengemüt ohne Unterschied einleuchten können, daß dagegen zur Beurteilung der Forschungsergebnisse die Schulung notwendig ist, wie sie dann in der Freien Hochschule für Geisteswissenschaft innerhalb der drei Klassen gepflegt werden soll. Also es wird nicht gesagt, jemand soll sich bekennen zur Brüderlichkeit ohne Unterschied von Nation, Rasse und so weiter, sondern es wird gesagt: Es ist die Überzeugung derjenigen, die mit der Goetheanum-Leitung bis jetzt betraut waren, daß das, was da gepflegt wird, zu dem führt: zur Brüderlichkeit und dem, was hier gesagt wird. Und zu dem verhält man sich, indem man diesen Paragraphen annimmt, zustimmend. Das ist das, was ich noch zur Interpretation sagen möchte.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "트림러 박사: 대외적인 이유에서 여기서 '괴테아눔 지도부'가 누구인지 명시할 필요가 있지 않겠습니까? 그렇지 않으면 이 문장 안에 '괴테아눔 지도부'라는 추상적 개념이 남게 됩니다.",
+      "de": "Dr. Trimler: Wird es nicht aus Gründen der Öffentlichkeit hier notwendig werden, die Goetheanum-Leitung anzugeben? Sonst ist in dem Satz darin ein abstrakter Begriff, «Goetheanum-Leitung».",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 51 ] 슈타이너 박사: 정관의 이어지는 조항에서는 자유 정신과학 대학의 지도부에 대해 언급하고 있으며, 정관의 한 대목에서는 이사회에 대해 언급하고 이사회 위원들의 이름이 기재될 것입니다. 그러면 선생님의 의도에 부합하지 않겠습니까? 아마 우리가 정관의 마지막 조항으로 삼을 내용일 텐데, 이사회를 명시하고 이사회와 괴테아눔 지도부가 동일하다고 밝히는 것입니다. 하지만 그것이 더 적절하다고 보신다면 이렇게 말할 수도 있습니다.",
+      "de": "[ 51 ] Dr. Steiner: Im folgenden Paragraphen der Statuten ist von der Leitung der Freien Hochschule für Geisteswissenschaft die Rede, und in den Statuten wird an einer Stelle die Rede von dem Vorstand sein; die Namen der Vorstandsmitglieder werden da stehen. Das wird ja wohl dann Ihren Intentionen genügen? Aber das ist etwas, was wir wahrscheinlich als den letzten Punkt der Statuten betrachten, daß der Vorstand genannt wird, daß gesagt wird, der Vorstand und die Goetheanum-Leitung sind identisch. Aber wenn Sie das für passender ansehen, so könnte man sagen:",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "[ 52 ] '학회의 기본 토대로서 도르나흐에 모인 인물들은 이 창립총회에서 임명된 이사회가 대표하는 괴테아눔 지도부의 다음 견해에 동의하며 이를 인정한다.' 물론 이렇게 삽입할 수 있습니다. 즉 '창립총회에서 구성된 이사회가 대표하는 괴테아눔 지도부의 견해에 동의하며 이를 인정한다'로 말입니다. 그러면 충분할 것입니다. 달리 발언하실 분 계십니까?",
+      "de": "[ 52 ] «Die als Grundstock der Gesellschaft in Dornach versammelten Persönlichkeiten erkennen zustimmend die Anschauung der durch den in dieser Gründungs-Versammlung ernannten Vorstand vertretenen Goetheanum-Leitung in bezug auf das Folgende an.» Das kann natürlich eingefügt werden. Also: «erkennen zustimmend die Anschauung der durch den bei der Gründungs-Versammlung gebildeten Vorstand vertretenen Goetheanum-Leitung ... an». Das wird ja dann genügen. Wünscht jemand weiter das Wort?",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "라인하스 씨: 지금 구성된 이사회를 박사님의 협력자로 임명하시지 않는다면, 루돌프 슈타이너가 자유 대학을 설치하고 자신의 협력자들과 향후 후계자를 임명한다는 제7조와 모순이 생기지 않겠습니까?",
+      "de": "Herr Leinhas: Entsteht dadurch ein Widerspruch mit Punkt 7, wo es heißt, daß Rudolf Steiner die Freie Hochschule einrichtet und seine Mitarbeiter und seinen eventuellen Nachfolger zu ernennen hat, wenn Sie nicht den Vorstand, wie er jetzt gebildet ist, zu Ihren Mitarbeitern ernennen?",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 53 ] 슈타이너 박사: 왜 모순이 생기겠습니까? 보십시오, 사안은 이렇습니다—이미 언급한 바 있습니다만—이곳에 괴테아눔 지도부로서 지금 구성된 이사회가 존재할 것이며, 이 이사회에 자유 정신과학 대학의 각 분과장들이 공동 협의자로 합류하게 될 것입니다. 그러므로 그것이 앞으로 괴테아눔의 지도부가 될 것입니다. 그래도 여전히 모순이 보이십니까?",
+      "de": "[ 53 ] Dr. Steiner: Warum soll ein Widerspruch entstehen? Sehen Sie, die Sache ist so - ich habe sie sogar bereits erwähnt —: Es wird hier bestehen als Goetheanum-Leitung der Vorstand, der jetzt gebildet ist, und zu diesem Vorstand werden hinzukommen als Mitberatende die jeweiligen Leiter der einzelnen Sektionen der Freien Hochschule für Geisteswissenschaft. Also das wird in Zukunft die Leitung des Goetheanums sein. Sehen Sie noch immer einen Widerspruch darin?",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "라인하스 씨: 아닙니다.",
+      "de": "Herr Leinhas: Nein.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "슈미트 씨: 제게 한 가지 우려가 있습니다. 누군가 '그러나 이에 대한 연구와 그 연구 성과의 객관적 판단은 정신과학적 수련에 따른다…'라는 문장을 읽을 때, 여기서 일종의 기계적 훈련(einexerziert)을 받는다는 인상을 갖지 않을까 생각합니다.",
+      "de": "Herr Schmidt: Ich habe ein Bedenken: Ich stelle mir vor, wenn jemand den Satz liest: «Ihre Forschung und die sachgemäße Beurteilung ihrer Forschungsergebnisse unterliegt aber der geisteswissenschaftlichen Schulung... .», daß man bei diesem Satze die Vorstellung haben wird: Hier wird man gewissermaßen einexerziert.",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "[ 54 ] 슈타이너 박사: 무엇이 기계적으로 훈련된다는 말씀입니까?",
+      "de": "[ 54 ] Dr. Steiner: Was wird einexerziert?",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "슈미트 씨: 그런 상상이 가능합니다. 저 개인적으로는 '슈타이너 박사의 출간된 저작들에서 제안된, 단계적으로 습득해야 하는 정신과학적 수련에 따른다'라고 쓰면 더 좋겠습니다. 그래야 외부인이 보기에 사안이 그리 명확하지 않거나 이해할 수 없다는 인상을 받지 않을 것입니다.",
+      "de": "Herr Schmidt: Die Vorstellung ist möglich. Mir wäre es persönlich lieber, wenn man schriebe: «unterliegt der geisteswissenschaftlichen, stufenweise zu erlangenden Schulung, die in den veröffentlichten Werken Dr. Steiners vorgeschlagen ist», so daß man nicht den Eindruck haben kann, die Sache ist nicht ganz klar, ist nicht verständlich für den Außenstehenden.",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "[ 55 ] 슈타이너 박사: 그러나 그렇게 하면 바로 강연집의 취급 문제 때문에 반드시 포함되어야 할 핵심이 제거되고 맙니다. 우리가 얻어내야 할 것은—이미 말씀드렸듯이—다음과 같습니다. 우리는 판단에 근거를 마련해 주어야 합니다. 논리적 근거가 아니라 진정한 토대를 부여하여, 성과의 인정이 아니라 연구의 판단에 있어서 전문 지식과 식견을 갖춘 사람들과 그 분야의 문외한이 구별될 수 있게 해야 합니다. 문외한들은 이어지는 조항에서 우리가 아예 거절하고 그들과는 어떤 토론도 하지 않습니다. 제가 말씀드렸듯, 편미분방정식의 적분 분야에서와 똑같이 바로 이러한 구별을 도입하고자 하는 것입니다. 이로써 누군가 '나는 슈타이너 박사의 책 《어떻게 고차 세계의 인식에 이르는가?》를 읽었으니, 거기서 출간되는 모든 것에 대해 판단할 자격이 있다'고 말할 가능성에 도덕적으로 맞서는 것입니다. 이는 단호히 거부되어야 합니다. 즉, 제가 출간한 저작들을 토대로 앞으로 더 말씀드릴 모든 것에 대한 판단력을 얻을 수 있다는 해결책은 바로 거부되어야 할 것입니다. 그것을 거부하지 않는다면 잘못일 것입니다.",
+      "de": "[ 55 ] Dr. Steiner: Damit wird aber das Wesentliche, das enthalten sein muß gerade und wegen der Behandlung der Zyklen, eliminiert. Denn was wir erlangen müssen - ich habe es schon erwähnt -, ist das Folgende: Wir müssen das Urteil begründen - ich meine jetzt nicht: logisch begründen, sondern ihm eine wirkliche Unterlage geben, so daß es entstehen kann, daß es - nicht für die Anerkennung der Ergebnisse, sondern für die Beurteilung der Forschung — Menschen gibt mit Sach- und Fachkenntnis, und solche, die darin Laien sind. Diejenigen, die darin Laien sind, die lehnen wir ja in dem folgenden Paragraphen überhaupt ab, lassen uns mit ihnen in keine Diskussion ein. Diesen Unterschied wollen wir, habe ich gesagt, genau ebenso wie auf dem Gebiet der Integration partieller Differential-Gleichungen, einfach einführen. Und damit begegnen wir moralisch der Möglichkeit, daß jemand sagt: Ich habe das Buch von Dr. Steiner «Wie erlangt man Erkenntnisse der höheren Welten?» gelesen, also bin ich für alles kompetent, was da veröffentlicht wird. Dies muß abgelehnt werden. Also diese Lösung, daß auf Grund der von mir veröffentlichten Schriften ein Urteil zu erlangen ist über alles dasjenige, was noch weiterhin gesprochen wird, das ist gerade abzulehnen. Es wäre falsch, wenn wir das nicht ablehnen würden.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "슈미트 씨가 자신이 오해받았다고 느낍니다.",
+      "de": "Herr Schmidt fühlt sich mißverstanden.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "[ 56 ] 슈타이너 박사: 여기에는 '그러나 이에 대한 연구와 그 연구 성과의 객관적 판단은 단계적으로 습득해야 하는 정신과학적 수련에 따른다'라고 적혀 있습니다. 여기서 무엇이 불명확합니까? 기계적 훈련에 대한 이야기는 전혀 없으며, 세상 다른 일에서도 판단을 내리기 전에 먼저 무언가를 배워야 한다는 이야기에 가깝습니다. 다른 관점에서 인지학적 사안을 판단할 수 있다는 생각을 바로 물리치려는 것입니다. 보십시오, 이에도 역사가 있습니다. 그 일을 말씀드리겠습니다. 이 모든 문구 속에는 아까 언급된 수십 년간의 경험이 담겨 있습니다. 언젠가 제가 브레멘에서 강연 연작을 한 적이 있습니다. 그것은 지적 성숙도가 아니라 도덕적 성숙도를 통해 참여가 허락된 특정한 모임을 위한 것이었습니다. 그런데 아주 유명한 플라톤 철학자 한 분이—플라톤을 다 읽은 사람이라면 인지학에 대해서도 판단할 수 있어야 한다는 원칙에서 출발하여—제게 사람들을 보내며 '이들은 훌륭한 철학자들이니 판단 능력이 있으므로 당연히 참여가 허락되어야 한다'고 말했습니다. 물론 그들은 자신의 영혼 상태로 인해 판단 능력을 갖춘 소박하고 평범한 사람들보다 판단력이 훨씬 떨어졌습니다. 저는 그들을 배제할 수밖에 없었습니다. 그러므로 바로 이 조항에서 우리는 지극히 엄밀해야 합니다. 제가 출간한 저작들을 토대로 수련을 얻을 수 있다고 말한다면 엄밀하지 못할 것입니다. 이 수련의 해석에 있어서는 제8조가 고려되어야 합니다. '학회의 모든 간행물은 다른 공적 단체들의 간행물과 마찬가지로 공개된다. 이러한 공개성에서 자유 정신과학 대학의 간행물도'—앞으로의 강연집들을 말합니다—'예외가 되지 않는다. 다만 대학 지도부는 이 저술들이 탄생한 수련에 근거하지 않은 모든 판단에 대해 애초에 그 정당성을 부인할 권리를 유보한다. 이러한 의미에서 지도부는 공인된 학문 세계에서 통용되는 바와 같이 상응하는 예비 연구에 근거하지 않은 어떤 판단에도 정당성을 인정하지 않을 것이다. 그러므로…' 이렇게 이어집니다. 따라서 제3조의 요구는 제8조의 요구와 일치해야 합니다. 다른 표현을 아신다면 말씀해 주십시오! 하지만 방금 제안하신 표현은 도저히 불가능한 것입니다.",
+      "de": "[ 56 ] Dr. Steiner: Hier steht: «Ihre Forschung und die sachgemäße Beurteilung ihrer Forschungsergebnisse unterliegt aber der geisteswissenschaftlichen Schulung, die stufenweise zu erlangen ist.» Was ist darin unklar? Von einexerzieren ist da nicht die Rede, mehr von dem, daß man auch sonst in der Welt etwas lernen muß, bevor man ein Urteil hat. Es soll eben gerade das abgewiesen werden, daß man anthroposophische Sachen beurteilen kann von anderen Gesichtspunkten aus. Sehen Sie, auch das hat seine Geschichte. Ich will Ihnen die Dinge erzählen. In all diesen Fassungen liegen nämlich die Erfahrungen der Jahrzehnte, von denen gesprochen worden ist. Ich habe einmal einen Vortrags-Zyklus gehalten in Bremen. Der war gedacht für einen bestimmten Kreis, nicht gerade durch ihre intellektuelle, aber durch ihre moralische Reife zugelassener Persönlichkeiten. Und nun hat mir ein sehr bekannter platonischer Philosoph, der von dem Grundsatz ausging: wenn einer Plato ausgelesen hat, muß er auch über Anthroposophie urteilen können - er hat mir Leute hingeschickt, von denen er gesagt hat: Sie sind gute Philosophen, die müßten eigentlich zugelassen werden, denn sie sind urteilsfähig. — Sie waren natürlich weniger urteilsfähig als irgendwelche einfache, schlichte Leute, die durch ihre Seelenverfassung urteilsfähig waren. Ich mußte sie ausschließen. Also es handelt sich darum, daß wir gerade bei diesem Paragraphen außerordentlich exakt sind, und exakt wären wir nicht, wenn man sagt, daß auf Grundlage der von mir veröffentlichten Schriften die Schulung zu erlangen ist, sondern bei dieser Schulung kommt es darauf an, daß dann für ihre Interpretation der § 8 in Betracht kommt: «Alle Publikationen der Gesellschaft werden öffentlich in der Art wie diejenigen anderer öffentlicher Gesellschaften sein. Von dieser Öffentlichkeit werden auch die Publikationen der Freien Hochschule für Geisteswissenschaft» sagen wir: in der Zukunft die Zyklen - «keine Ausnahme machen; doch nimmt die Leitung der Schule für sich in Anspruch, daß sie von vorneherein jedem Urteile über diese Schriften die Berechtigung bestreitet, das nicht auf die Schulung gestützt ist, aus der sie hervorgegangen sind. Sie wird in diesem Sinne keinem Urteil Berechtigung zuerkennen, das nicht auf entsprechende Vorstudien gestützt ist, wie das in der anerkannten wissenschaftlichen Welt üblich ist. Deshalb werden» und so weiter. - Also diese Forderung des § 3 muß mit der des §8 zusammenstimmen. Wenn Sie eine Formulierung wissen, bitte! Aber diejenige, die Sie vorschlugen, ist eine ganz unmögliche.",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "슈미트 씨: 어쩌면 여기서 제8조를 참조하도록 하여, 예를 들어 거기서 출간되는 저술들을 통해 수련의 원리를 인식할 수 있다는 주석을 달면 어떨까요?",
+      "de": "Herr Schmidt: Vielleicht wird man sich hier auf § 8 beziehen, etwa durch eine Anmerkung, die besagt, daß durch die Schriften, die dort veröffentlicht werden, die Prinzipien der Schulung erkannt werden können.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "[ 57 ] 슈타이너 박사: 물론 주석으로 그렇게 말할 수 있습니다. 하지만 그렇다면 그 주석은 모든 저술이 공개된다는 대목, 즉 수련의 조건에 관한 저술들도 공개된다는 대목에 들어가야 합니다. 거기에 넣을 수 있습니다. 다만 저는 '모든 저술이 공개된다, 모든 간행물이 공개된다'고 말하면 수련에 관한 저술들도 공개된다는 뜻이 이미 그 안에 담겨 있다고 생각했습니다.",
+      "de": "[ 57 ] Dr. Steiner: Gewiß, das kann man natürlich in einer Anmerkung sagen. Aber dann gehört diese Anmerkung dahin, wo steht, daß alle Schriften öffentlich sein werden, also auch die Schriften über die Bedingungen der Schulung. Dahin kann man sie stellen. Aber ich habe gedacht, das liege schon darin, wenn es heißt: alle Schriften werden öffentlich sein, alle Publikationen werden öffentlich sein -, daß auch die Schriften der Schulung öffentlich sein werden.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "X 양: 여기에 '인지학 정신과학'이라고 해서, '그 연구 성과의 객관적 판단은 인지학 정신과학적 수련에 따른다'라고 해야 하지 않을까요?",
+      "de": "Fräulein X: Sollte es hier nicht heißen: anthroposophische Geisteswissenschaft, «und die sachgemäße Beurteilung ihrer Forschungsergebnisse unterliegen aber der anthroposophischen geisteswissenschaftlichen Schulung»?",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "[ 58 ] 슈타이너 박사: 제8조에서 도르나흐를 가리키고 있으므로 선생님께서 원하시는 바는 이미 아주 분명히 드러납니다. 우리가 '인지학적'이라고 말하면 또다시 추상적인 단어를 택하게 됩니다. 저는 여기서 모든 것이 구체적임을 표현하고자 합니다. 그리하여 여기서 뜻하는 정신과학적 수련이—정관 전체에서 드러나듯이—도르나흐에서 대변하는 바로 그 수련임을 드러내려는 것입니다. '인지학 정신과학'이라고 말한다고 해서 우리가 보호받는 것은 아닙니다. 당연히 누구나 자신이 정신과학이라고 여기는 것을 인지학이라 부를 수 있기 때문입니다.",
+      "de": "[ 58 ] Dr. Steiner: Das geht ja ganz klar hervor, was Sie wollen, indem im § 8 auf Dornach hingewiesen ist. Wenn wir sagen «anthroposophisch», dann haben wir wieder ein abstraktes Wort gewählt. Hier möchte ich gerade zum Ausdruck bringen, daß alles konkret ist, so daß also die geisteswissenschaftliche Schulung, die gemeint ist - es geht das aus dem Statut hervor -, die ist, die in Dornach vertreten wird. Wenn wir sagen «anthroposophische Geisteswissenschaft», dadurch sind wir nicht geschützt, denn selbstverständlich kann jeder das, was er als Geisteswissenschaft ansieht, Anthroposophie nennen.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "판 레어 씨: 저는 마지막 문장의 '정신적 영역뿐만 아니라 실천적 영역에서도' 대신 '정신적 영역과 실천적 영역 모두에서'라고 했으면 합니다.",
+      "de": "Herr van Leer: Ich möchte, daß es im Schlußsatz, statt «nicht nur auf geistigem, sondern auch auf praktischem Gebiet», heißt: «sowohl auf geistigem wie auf praktischem Gebiet».",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "[ 59 ] 슈타이너 박사: 제가 이 문장을 그렇게 표현한 것은 삶 속에서 우러나와 생각했기 때문입니다. 저는 이렇게 생각했습니다. 여기서 말하는 바가 정신적 영역에서 진보를 가져올 수 있다는 점은 사람들이 쉽게 인정할 것입니다. 물론 거기서도 반대가 있겠지만, 인지학이 실천적 영역에서도 무언가를 가져올 수 있다는 점에 비하면 반대가 덜할 것입니다. 실천적 영역에 대해서는 반대가 더 큽니다. 그래서 제가 이 문장을 그렇게 표현한 것입니다. 반면에 '정신적 영역과 실천적 영역 모두에서'라고 하면 둘이 대등하고 추상적으로 나란히 서게 됩니다. 하지만 제 표현은 삶 속에서 우러나와 생각한 것입니다. 인지학도들 가운데서도 '그래, 정신적 영역에서는 아주 많은 일을 할 수 있지'라고 쉽게 인정하는 사람은 매우 많습니다. 그러나 실천적 영역에서도 무언가를 할 수 있다는 점에는 동의하지 않는 인지학도들이 이미 매우 많습니다. 그래서 제가 이 문장을 그렇게 표현한 것입니다.",
+      "de": "[ 59 ] Dr. Steiner: Ich habe diesen Satz so formuliert, weil ich ihn aus dem Leben heraus dachte. Ich dachte dabei so: Von dem, was man hier sagt, werden leicht Menschen hier zugeben, daß er einen Fortschritt bedingen kann auf geistigem Gebiet. Das wird weniger Widerspruch finden — natürlich auch, aber weniger - als jenes, daß Anthroposophie auch auf praktischem Gebiet etwas bringen kann. Das findet mehr Widerspruch. Deshalb habe ich den Satz so formuliert; währenddem es sonst so gleichwertig abstrakt nebeneinandersteht: «sowohl auf geistigem wie auf praktischem Gebiet». Aber dies ist aus dem Leben heraus gedacht. Es sind unter den Anthroposophen sehr viele, die werden leicht zugeben: Ja, auf geistigem Gebiet kann man sehr viel machen. - Daß man auch auf praktischem Gebiet etwas machen kann, damit sind schon sehr viele Anthroposophen nicht einverstanden. Deshalb habe ich den Satz so formuliert.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "카우프만 씨: 죄송합니다만, 제게는 라인하스 씨가 말씀하신 제3조와 제7조 사이의 모순이 여전히 남아 있는 것처럼 보입니다. 제7조에는 '자유 정신과학 대학의 설치는 우선 루돌프 슈타이너가 맡으며, 그는 자신의 협력자들과 향후 후계자를 임명한다'고 되어 있습니다. 저는 슈타이너 박사님께서 제안하신 이사회가 이 총회에서 일괄적으로 선출되었다는 인상을 받았습니다. 그런데 이제 제3조에서 창립총회에서 선출된 이사회를 괴테아눔 지도부로 언급한다면, 이는 제7조와 모순되는 것처럼 보입니다. 저는 이 제3조를 괴테아눔 지도부가 슈타이너 박사님과 박사님께서 이미 임명하셨거나 앞으로 임명하실 인물들이며, 그들이 제7조에 따라 박사님에 대한 신뢰 속에서 괴테아눔 지도부로서 제3조 인용 부호 안의 견해를 지니고, 참석자들이 이에 동의하며 인정하는 것으로 이해했습니다. 그러나 만약 그것이 여기서 선출된 인지학회 이사회를 통해 이루어진다면, 적어도 문구상으로는 외견상 모순이 있는 것처럼 보입니다.",
+      "de": "Mr. Kaufmann: Ich möchte um Verzeihung bitten, aber es scheint mir doch, daß der Widerspruch zwischen § 3 zu § 7, von dem Herr Leinhas gesprochen hat, noch immer da ist. Im § 7 heißt es: «Die Einrichtung der Freien Hochschule für Geisteswissenschaft obliegt zunächst Rudolf Steiner, der seine Mitarbeiter und seinen eventuellen Nachfolger zu ernennen hat.» Ich war unter dem Eindruck, daß der von Dr. Steiner vorgeschlagene Vorstand von dieser Versammlung in toto gewählt worden ist. Wenn nun der § 3 den bei der Gründungsversammlung gewählten Vorstand als GoetheanumLeitung erwähnt, so scheint das ein Widerspruch mit § 7 zu sein. Ich hatte diesen § 3 so aufgefaßt, daß die Goetheanum-Leitung Dr. Steiner ist und solche Persönlichkeiten, die er entweder schon ernannt hat oder ernennen wird, und die dann, im Vertrauen zu ihm als Goetheanum-Leitung, die nach § 7 gilt, die im § 3 in Anführungszeichen genannte Anschauung haben, welche von den Anwesenden als zustimmend anerkannt wird. Wenn aber das durch den Vorstand der Anthroposophischen Gesellschaft, der hier gewählt worden ist, geschieht, so erscheint mir das ein scheinbarer Widerspruch zu sein, wenigstens dem Wortlaute nach.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "[ 60 ] 슈타이너 박사: 여쭈어 보겠습니다. 이사회가 언제 선출되었습니까? 이사회가 언제 선출되었지요?",
+      "de": "[ 60 ] Dr. Steiner: Ich möchte fragen: Wann ist denn der Vorstand gewählt worden? -— Wann ist der Vorstand gewählt worden?",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "카우프만 씨: 박사님께서 제안하셨을 때 채택되었고, 사람들이 매우 분명하게 인정을 표했다는 인상을 받았습니다.",
+      "de": "Mr. Kaufmann: Ich war unter dem Eindruck, daß er angenommen war, als Sie ihn vorgeschlagen haben; und man hat seine Anerkennung sehr deutlich ausgedrückt.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "[ 61 ] 슈타이너 박사: 그렇지 않습니다, 저는 그것을 선거로 보지 않습니다. 그래서 방금 전에도 '창립총회에서 선출된 이사회가 대표하는 괴테아눔 지도부'라고 제안하지 않고, '구성된(gebildeten)' 이사회라고 제안한 것입니다.",
+      "de": "[ 61 ] Dr. Steiner: Nicht wahr, ich fasse das nicht als eine Wahl auf, deshalb habe ich vorhin nicht vorgeschlagen: «der durch den bei der Gründungsversammlung gewählten Vorstand vertretenen Goetheanum-Leitung», sondern «gebildeten» Vorstand.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "카우프만 씨: 이 이사회가 제7조에 언급된 것과 동일합니까?",
+      "de": "Mr. Kaufmann: Ist dieser Vorstand identisch mit dem in §7 erwähnten?",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "[ 62 ] 슈타이너 박사: 이사회가 다섯 명의 서로 다른 구성원으로 이루어져 있는데, 어떻게 저 한 사람과 동일할 수 있겠습니까!",
+      "de": "[ 62 ] Dr. Steiner: Nicht wahr, der Vorstand kann doch nicht identisch sein mit meiner einzigen Person, wenn er aus fünf verschiedenen Gliedern besteht!",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "카우프만 씨가 다시 질문합니다.",
+      "de": "Mr. Kaufmann frägt nochmals.",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "[ 63 ] 슈타이너 박사: 아닙니다, 그것과는 동일하지 않습니다. 제7조는 제가 방금 개요를 말씀드린 자유 정신과학 대학의 설치에 관한 것입니다. 이사회는 마지막 조항에서 별도로 명시할 것입니다. 그러나 저는 이 이사회가 정관 전체의 구성과 절대적으로 결합되어 있다고 봅니다. 저는 이 이사회를 제게 그저 시중드는 사람들의 모임으로 제안한 것이 아니라, 말씀드렸듯이 각자가 자신의 행위에 대해 온전한 책임을 지는 사람들로 제안했습니다. 저는 바로 이 이사회 구성의 의의를, 앞으로 제가 스스로 함께 제대로 일할 수 있다고 믿는 사람들이 진정으로 이사회에 있게 된다는 데서 찾습니다. 그러므로 이사회는 우선 학회의 이사회이고, 제7조에 언급된 것은 자유 정신과학 대학의 지도부입니다. 이 둘은 별개입니다. 그러나 앞으로 자유 정신과학 대학이 기능할 것이며, 제가 그 책임자가 될 것입니다. 그리고 각 분과의 책임자들이 일종의 대학 교수단을 이룰 것입니다. 그다음으로 여러분이 지금 알고 계신 인지학회 이사회가 있으며, 이 이사회는 이미 이사회에 속하지 않은 자유 정신과학 대학 각 분과장들로 보완될 것입니다. 이해가 되시지 않습니까?",
+      "de": "[ 63 ] Dr. Steiner: Nein, damit ist er nicht identisch. Der §7 bezieht sich auf die Einrichtung der Freien Hochschule für Geisteswissenschaft, die ich vorhin skizziert habe. Den Vorstand werden wir noch nominieren in einem letzten Paragraphen. Aber diesen Vorstand, den betrachte ich so, daß er mit der ganzen Konstitution des Statuts absolut verbunden ist. Ich habe diesen Vorstand nicht vorgeschlagen als eine Gruppe von Leuten, die mir etwa bloß dienstbar sein sollen, sondern, wie ich gesagt habe, als Leute, von denen jeder einzelne die volle Verantwortlichkeit für sein Tun tragen wird. Ich sehe die Bedeutung gerade der Bildung dieses Vorstandes darinnen, daß in der Zukunft wirklich diejenigen Leute im Vorstande sind, von denen ich selber glaube, daß richtig mit ihnen gearbeitet werden kann. Also der Vorstand ist zunächst der Vorstand der Gesellschaft; das, was im § 7 erwähnt ist, ist die Leitung der Freien Hochschule für Geisteswissenschaft. Das sind zwei Dinge. Aber funktionieren wird in der Zukunft die Freie Hochschule für Geisteswissenschaft; sie wird mich als Leiter haben. Und die Vorsteher der einzelnen Sektionen, das wird sozusagen das Kollegium der Hochschule sein. Dann wird es den Vorstand der Anthroposophischen Gesellschaft geben, den Sie jetzt kennen, und der sich ergänzen wird aus denjenigen Leitern der einzelnen Sektionen der Freien Hochschule für Geisteswissenschaft, die nicht sonst schon im Vorstande sind. Ist das nicht verständlich?",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "카우프만 씨: 예, 하지만 문구상으로는 여전히 모순이 있는 것처럼 보입니다.",
+      "de": "Mr. Kaufmann: Ja, aber im Wortlaut scheint mir immer noch der Widerspruch zu sein.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "[ 64 ] 슈타이너 박사: 어디에 모순이 있습니까?",
+      "de": "[ 64 ] Dr. Steiner: Worin liegt der Widerspruch?",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "카우프만 씨: 그 문구를 읽으면 이사회가 박사님 개인에 의해 임명되었다고 믿게 될 것입니다. 그러면 제7조와 어긋나게 됩니다.",
+      "de": "Mr. Kaufmann: Man würde glauben, wenn man es liest, daß der Vorstand von Ihnen persönlich ernannt worden ist. Das würde in Unstimmung sein mit §7.",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "[ 65 ] 슈타이너 박사: 예, 그런데 왜 그것으로 충분하지 않습니까? 그것은 제7조와는 아무 관련이 없습니다. 제7조는 오직 앞선 제5조, 곧 자유 정신과학 대학에만 관련됩니다. 지금 우리가 정하는 것은 제7조와 전혀 무관합니다. 여기서 중요한 것은 오직 이사회가 구성되었다는 사실입니다. 이사회는 상상할 수 있는 가장 자유로운 방식으로 구성되었습니다. 저는 학회의 지도부를 맡겠으나, 오직 학회가 제게 이 이사회를 승인해 줄 경우에만 맡겠다고 말했습니다. 학회가 이 이사회를 승인했으므로, 이제 이사회가 구성된 것입니다. 저는 사안이 더할 나위 없이 엄밀하다고 생각합니다. 물론 정관에 이사회가 저에 의해 '임명되었다'고 표현된다면 그것은 일어날 수 있는 최악의 일일 것입니다. 실제로 여기서처럼 학회 전체의 동의가 주어진 경우에는 그것이 사실도 아닙니다.",
+      "de": "[ 65 ] Dr. Steiner: Ja, aber warum genügt denn das nicht? Mit §7 hat das gar nichts zu tun. Der §7 bezieht sich nur auf den vorhergehenden §5, die Freie Hochschule für Geisteswissenschaft. Mit §7 hat das gar nichts zu tun, was wir jetzt regeln. Es handelt sich nur darum, daß der Vorstand gebildet worden ist. Er ist ja gebildet worden auf die freieste Weise, die man sich denken kann. Ich sagte, ich würde die Führung der Gesellschaft übernehmen, aber ich tue es nur, wenn mir von der Gesellschaft dieser Vorstand zugebilligt wird. Diesen Vorstand hat die Gesellschaft zugebilligt, also ist er jetzt gebildet. Ich glaube, die Sache ist so exakt wie nur möglich. Es ist natürlich das Schlimmste, was passieren kann, wenn hier im Statut ausgedrückt wird, daß der Vorstand von mir «ernannt» worden ist. Das ist ja auch in dem Falle nicht mehr wahr, wenn eben in einer solchen Weise die Zustimmung der ganzen Gesellschaft gegeben worden ist, wie es hier der Fall war.",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "카이저 씨: 다시 이렇게 염치없이 발언하게 되어 죄송합니다. 저는 이 조항의 표현에서 단 한 글자도 바꾸고 싶지 않습니다. 제1조에 대해서는 다른 말 없이 그저 '삶'이라고만 쓰고 '지적'이나 '영혼적' 같은 말 없이 단순히 '삶'이라고 쓰자는 것 외에는 달리 제안할 바가 없습니다.",
+      "de": "Herr Kaiser: Entschuldigen Sie, wenn ich schon wieder so unbescheiden bin und das Wort ergreife. Ich möchte kein Wort in der Fassung dieses Paragraphen ändern. Zu §1 wüßte ich gar nichts vorzuschlagen, als daß man einfach setzt «Leben» und gar nichts sonst, kein «intellektuelles» und kein «seelisches», einfach «Leben».",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "[ 66 ] 제3조에 대해서는 슈타이너 박사님께서 거의 수학적 엄밀함으로 주신 표현에서 단 한 글자도 바꾸고 싶지 않습니다. 다만 존경하는 벗의 우려를 덜어드리기 위해 '단계적으로 습득해야 하는'이라는 문구만 빼는 것을 제안하고자 합니다.",
+      "de": "[ 66 ] Zu Punkt 3 möchte ich kein Wort ändern an der Fassung, die Herr Dr. Steiner mit mathematischer Schärfe fast gegeben hat. Um den Bedenken des verehrten Freundes entgegenzukommen, möchte ich bloß vorschlagen, daß man die Worte «die stufenweise zu erlangen ist» einfach wegläßt.",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "[ 67 ] 슈타이너 박사: 예, 하지만 그렇게 하면 표현되어야 할 바, 곧 수련이 정말로 단계적으로 습득해야 하는 것이라는 점이 표현되지 않습니다. 그렇지 않습니까? 우리는 강연집에 제1학급, 제2학급, 제3학급이라고 인쇄하게 될 것입니다. 게다가 수련에 단계가 있다는 점이 어떻게든 표현될 필요가 있습니다. 정신과학에는 실제로 그러한 단계가 있기 때문입니다. 그렇지 않으면 우리는 아마추어리즘과 수련을 구별할 방법이 전혀 없게 됩니다. 겨우 첫 번째 단계의 수련만 거친 사람은 두 번째와 세 번째 단계에 대해서는 문외한입니다. 그러므로 저는 이 표현을 넘어설 수 없다고 생각합니다.",
+      "de": "[ 67 ] Dr. Steiner: Ja, aber dann ist das nicht ausgedrückt, was ausgedrückt werden soll: daß die Schulung wirklich stufenweise zu erlangen ist. Nicht wahr, wir werden dann aufgedruckt haben auf den Zyklen: Klasse 1, 2, 3. Und außerdem ist es schon notwendig, daß irgendwie zum Ausdruck kommt, daß es Stufen der Schulung gibt. Die gibt es eben einfach in der Geisteswissenschaft. Sonst, nicht wahr, haben wir wirklich keine Möglichkeit, eben zwischen Dilettantismus und Schulung zu unterscheiden. Derjenige, der eben erst die erste Stufe der Schulung hat, ist ein Dilettant für die zweite und dritte Stufe. Also ich denke, wir kommen über diese Fassung nicht hinweg.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "웅거 박사: 이 제3조에 대한 토론 종결을 동의하고자 합니다.",
+      "de": "Dr. Unger: Ich möchte Schluß der Debatte beantragen über diesen dritten Punkt.",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "한 발언자: 제1조는 심의에서 도출된 그 표현 그대로 인정하는 것이 타당하다고 생각합니다.",
+      "de": "Ein Redner: Ich glaube, daß es billig wäre, den § 1 in der Formulierung anzuerkennen, wie er aus der Beratung hervorgegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "다른 발언자: 작은 제안을 하나만 하겠습니다. 개선할 수 있는 단어 하나, 제3조 마지막 문장의 '동등한 진보(einen gleichen Fortschritt)'에서 '동등한(gleichen)'이라는 말을 삭제하고 대신 '마찬가지로 진보를(ebenso Fortschritte)'이라고 했으면 합니다.",
+      "de": "Ein anderer: Ich möchte nur eine kleine Anregung machen. Ein Wort, das sich verbessern ließe: das Wort «gleichen» in «einen gleichen Fortschritt» im letzten Satze des §3, ich möchte es gestrichen haben und statt dessen sagen «ebenso Fortschritte».",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "[ 68 ] 슈타이너 박사: 물론 그렇게 할 수는 있습니다만, 그렇게 되면 우리는—어떻게 말해야 할까요—진정으로 내용이 풍부하지 못한 언어를 택하게 됩니다. '동등한(gleiche)'은 독일어에서 바로 이런 맥락에서 점차 심하게 망가져 버린 아주 아름다운 단어입니다. 우리가 추상적인 단어들을 쓰지 않고 할 수 있는 곳에서는 어디서나 구체적인 단어들을 사용하여, 사안이 여전히 생생한 향기를 품도록 표현하는 편이 훨씬 낫습니다. 보십시오, 제가 뜻한 바는 '다른 영역에서와 동등한 진보'입니다. 이렇게 되어 있지 않습니까? '이 성과들은 나름의 방식으로 참된 자연과학의 성과만큼이나 엄밀하다. 이 성과들이 자연과학의 성과와 같은 방식으로 보편적 인정을 받게 되면, 모든 분야에서 그와 동등한 진보를 가져올 것이다…'",
+      "de": "[ 68 ] Dr. Steiner: Das kann man ja natürlich tun, aber wir wählen damit eine nicht eigentlich — wie soll ich sagen - inhaltsvolle Sprache. Das «gleiche» ist ein so schönes Wort, das in der deutschen Sprache gerade in solchem Zusammenhang nach und nach arg verschlampt worden ist, und es wäre besser, wenn wir wirklich uns auch so ausdrückten, daß die Sache noch duftet - wenn wir uns nicht abstrakter Worte bedienen würden, sondern da, wo wir es können, überall uns konkreter Worte bedienen würden. Sehen Sie, «einen gleichen Fortschritt wie auf den anderen Gebieten» habe ich gemeint. Nicht wahr, es ist so: «Diese Ergebnisse sind auf ihre Art so exakt wie die Ergebnisse der wahren Naturwissenschaft. Wenn sie in derselben Art wie diese zur allgemeinen Anerkennung gelangen, werden sie auf allen Gebieten einen gleichen Fortschritt wie diese bringen ...»",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "[ 69 ] 물론 저는 여기에 고집을 부리지는 않겠습니다만, 독일어의 본래 울림이 풍부한 단어를 추상적인 단어로 대체하기보다는 그대로 유지하거나 다시 인정받게 하는 것이 결코 나쁘지 않다고 생각합니다. 우리는 어차피 안타깝게도 언어에서도 추상화의 길로 나아가고 있습니다.",
+      "de": "[ 69 ] Natürlich, ich versteife mich nicht darauf, aber ich finde, daß es gar nicht schlecht ist, wenn man ein ursprünglich klangvolles Wort der deutschen Sprache beibehält oder wieder zur Anerkennung bringt, statt daß man es durch ein abstraktes Wort ersetzt. Wir sind ja ohnehin leider auch in der Sprache auf dem Wege zur Abstraktion.",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "[ 70 ] 이제 상황은 이렇습니다. 제3조에 대해 아직 더 발언하실 분이 있다면, 토론 종결 동의가 제출되었으므로 다음 조항에 대한 토론은 내일로 연기해야 할 것입니다. 표결에 이르지 못할 테니까요. 다만 의사 진행 규칙상 토론 종결 동의는 제가 즉시 표결에 부쳐야 한다는 점을 양지해 주시기 바랍니다. 따라서 의사 진행 규칙에 따라 토론 종결 동의에 찬성하시는 벗 여러분께서는 동의를 표해 주시기 바랍니다.",
+      "de": "[ 70 ] Es ist jetzt so: Wenn noch zu dem §3 gesprochen werden soll, müßte ich, nachdem Schluß der Debatte beantragt worden ist, diese Debatte zu dem kommenden Paragraphen für morgen vertagen. Wir würden nicht zur Abstimmung kommen können. Ich bitte aber, daß berücksichtigt werde, daß ich einen Antrag auf Schluß der Debatte sogleich zur Abstimmung bringen muß. Ich bitte deshalb im geschäftsordnungsmäßigen Sinne diejenigen Freunde, welche den Antrag auf Schluß der Debatte stellen, ihre Zustimmung zu geben.",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "웅거 박사: 제3조에만 해당하는 것입니다. 우리는 지금 축조 토론 중입니다.",
+      "de": "Dr. Unger: Es handelt sich nur um Punkt 3. Wir sind ja in der Spezialdebatte.",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "[ 71 ] 슈타이너 박사: 토론 종결에 반대하시는 분은 거수해 주십시오. 예, 안 됩니다, 죄송합니다! 이제 제3조의 채택 여부에 대한 표결로 들어가겠습니다. 제3조의 채택에 찬성하시는 존경하는 벗 여러분께서는 거수해 주시기 바랍니다. (거수함.)",
+      "de": "[ 71 ] Dr. Steiner: Ich bitte diejenigen, die gegen den Schluß der Debatte sind, die Hand zu erheben. - Ja, es geht nicht, verzeihen Sie! Wir kommen nun zur Abstimmung über Annahme oder Ablehnung des § 3. Ich bitte die verehrten Freunde, welche dafür sind, daß der Punkt 3 angenommen wird, die Hand zu erheben. (Es geschieht.)",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "[ 72 ] 반대하시는 존경하는 벗 여러분께서는 거수해 주시기 바랍니다. (아무도 거수하지 않음.) 이로써 제3조가 제2독회에서 채택되었습니다. 내일 축조 토론을 이어가겠으며, 내일은 제4조부터 시작하겠습니다.",
+      "de": "[ 72 ] Ich bitte diejenigen verehrten Freunde, welche dagegen sind, die Hand zu erheben. (Es erhebt niemand die Hand.) — Der Punkt 3 ist damit in zweiter Lesung angenommen. Wir kommen morgen zur Fortsetzung der Spezialdebatte, morgen werden wir mit Punkt 4 beginnen.",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "[ 73 ] 내일 총회도 오늘과 마찬가지로 얀 슈투텐 씨의 〈음악과 정신세계〉 강연이 끝난 뒤에 열겠습니다. 그러므로 축조 토론의 속개는 내일 오늘과 같은 시각에 열리는 총회에서 진행될 것입니다. 오후 4시 30분에는 동방박사극(Dreikönig-Spiel)이 있습니다.",
+      "de": "[ 73 ] Wir werden die Versammlung ansetzen ebenso wie heute, nach dem Vortrag von Herrn Jan Stuten über «Die Musik und die geistige Welt». Also die Fortsetzung der Spezialdebatte wird in der morgigen Versammlung, die zur gleichen Zeit sein wird wie heute, stattfinden. Nachmittags 4 Uhr 30 ist das Dreikönig-Spiel.",
+      "en": ""
+    }
+  ]
+}

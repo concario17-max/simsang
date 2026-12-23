@@ -1,0 +1,187 @@
+{
+  "ga": "GA265a",
+  "section_id": "lecture_12",
+  "group": "lecture",
+  "date": "1909-07-07",
+  "location": "",
+  "title": {
+    "ko": "제12강. 다듬지 않은 돌에서 정육면체로",
+    "de": "Vom Unbehauenen Stein zum Kubus",
+    "en": "From the Unhewn Stone to the Cube"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "다듬지 않은 돌에서 정육면체로",
+      "de": "Vom Unbehauenen Stein zum Kubus",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "프란츠 자일러의 기록 (뒤에서부터 시작):",
+      "de": "Aufzeichnungen von Franz Seiler Von hinten anfangend :",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "재 = 혼돈, 곧 토성기에 앞선 세계들의 잔여물. 물 = 소금 = 육화된 지혜의 형태, 인간 육체 속의 뼈.",
+      "de": "Asche = Chaos - Überrest aus dem Saturn vorhergegangenen Welten. Wasser = Salz = Verkörperte Weisheitsform, Knochen im Menschenleib.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/Saturn16.png",
+      "alt": "Saturn16.png"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/Moon16.png",
+      "alt": "Moon16.png"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/Sun16.png",
+      "alt": "Sun16.png"
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "도식 = 소금 과정, 우주 에테르. 예: 따뜻한 소금 용액의 냉각을 통한 소금의 침전. 지혜가 결정을 형성합니다.",
+      "de": "Schema = Salzprozess, Weltenäther, Beispiel: Niederschlag des Salzes durch Abkühlung einer warmen Salzlösung. Weisheit formt die Kristalle.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "기하학 = 우리가 정신 속에서 어떻게 삼각형(그리고 아마 다른 도형들도)을 창조할 수 있는지 보여 줍니다.",
+      "de": "Geometrie = Zeigt uns, wie wir im Geist ein Dreieck schaffen können (wahrscheinlich auch andere Figuren).",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "자연과학: 자연과학의 위대한 성과들은 현존하는 말씀의 [재해석]에 지나지 않습니다. 조합입니다. 모든 성과는 유용성, 이기심, 쾌락, 향락에 봉사합니다.",
+      "de": "Naturwissenschaft: Die großen Errungenschaften derselben [sind] weiter nichts als [Umdeutungen] des vorhandenen Wortes. Zusammensetzung. Alle Errungenschaften dienen der Nützlichkeit, dem Egoismus, Vergnügen, Genuss.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "학문의 기술: 학문에서 위대한 것은 그 기술입니다. 우리는 이것을 익혀야 합니다. 기술을 마음에 새겨야 합니다.",
+      "de": "Technik der Wissenschaft: Das Große bei der Wissenschaft ist die Technik. Diese sollen wir uns aneignen. Beherzigung der Technik.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "그러나 그 내용은 더 높은 영역에서 취해야 합니다.",
+      "de": "Den Inhalt aber sollen wir aus höheren Regionen nehmen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "학문의 내용: 거의 아무것도 없습니다. [사람은] 오직 형식만을 알게 됩니다. 그러나 이 형식은 쓸모가 있을 것이며, 우리는 그것을 새로운 정신으로 채워야 합니다.",
+      "de": "Inhalt der Wissenschaft: So viel wie nichts; [man] erfährt nur Form; diese Form wird aber brauchbar sein; wir müssen sie mit neuem Geist erfüllen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "신: 학문적인 것으로 인정받지 못합니다. 오직 [딜타이]만 예외입니다. 왜일까요? 감각적인 것 너머, [물질적인 것] 배후에 있는 사물들을 다루기 때문입니다.",
+      "de": "Gott: Wird nicht als wissenschaftlich anerkannt, nur [Dilthey]. Warum? Weil er Dinge behandelt, die über dem Sinnlichen liegen, hinter [dem Materiellen].",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "색채론: 깊은 지혜를 담고 있습니다. 색채가 그 가치에 따라 기하학적으로 어떻게 표현될 수 있는지 보여 줍니다.",
+      "de": "Farbenlehre: Enthält tiefe Weisheiten. Zeigt, wie sich Farbe geometrisch in ihren Werten darstellen lässt.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "양의 기하학 = 색채의 기하학 = 색채의 양, 그 강도.",
+      "de": "Geometrie der Quantitäten = Geometrie der Farben = die Menge der Farben, ihre Intensität",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "질의 기하학 = 색채의 도식 = 색채들의 혼합과 상호 관계.",
+      "de": "Geometrie der Qualitäten = Schema der Farben = ihre Mischung und ihr Verhältnis zueinander.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "야코프 뵈메: 아우로라(Aurora) = 아침노을(여명).",
+      "de": "Jakob Böhme: Aurora = Morgenröte",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-06.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "아침노을 = 상징 = 열쇠: 어머니들에게로 내려가게 합니다. 어머니들 = 토성, 태양, 달; 현재는 지구; 아이들 = [목성], [금성], 불칸.",
+      "de": "Morgenrot = Symbol = Schlüssel: führt herunter zu den Müttern Die Mütter = Saturn, Sonne, Mond; jetzt ist Erde; die Kinder = , , Vulkan",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/Jupiter16.png",
+      "alt": "Jupiter16.png"
+    },
+    {
+      "id": "b020",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/Venus16.png",
+      "alt": "Venus16.png"
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "메피스토, 파우스트 = 감각적인 세계에서 [한 마리] 개인 메피스토; 그 역시 지식을 지니고 있으나, 아래로 내려가는 것을 무(無)로 여깁니다. 어머니들의 영역으로 내려가는 파우스트는 「너의 무 속에서 나는 전체를 찾기를 희망한다」고 말합니다.",
+      "de": "Mephisto, Faust = Mephisto, der im Sinnlichen [ein] Hund [ist]; er hat auch das Wissen, er betrachtet aber das, was hinunterführt als Nichts. Faust, der ins Reich der Mütter steigt, sagt, in deinem Nichts hoffe ich das Alles zu finden.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "상징들: 표상에만 매달리는 사람은 더 깊이 나아가지 못합니다. 표상적, 감정적, 의지적으로 파악해야 합니다. 스승들이 주신 상징들은 숭고한 세계의 비밀을 감추고 있습니다. 무한한 내용을 지니고 있습니다. 감정적이고 의지적인 파악은 우리 세계 계열의 태초 시대로까지 되돌아가게 합니다.",
+      "de": "Symbole: Wer nur an Vorstellungen haften bleibt, der kommt nicht tiefer. Vorstellungs-, gefühls-, willensmäßig erfassen. Von den Meistern gegeben: Sie verbergen hehre Weltengeheimnisse. Haben unendlichen Inhalt: Gefühls- und willensmäßiges Erfassen führt bis in die ersten Zeiten unserer Weltenkerte zurück.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "다듬지 않은 돌 = 작은 규모로 우리 앞에 마주 서는 혼돈. 정육면체 돌 = 우리가 형태 없는 것에 부여해야 할 조형, 곧 규칙성과 아름다움.",
+      "de": "Unbehauener Stein = Chaos, das uns entgegentritt im Kleinen. Kubische Steine = Die Gestaltung, welche wir dem Ungeformten geben sollen: Regelmäßigkeit, Schönheit.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "표상, 이마기나치온, 이념, 개념에 관하여: 오늘날의 학문은 명료한 표상과 조형적 개념을 추상적인 것이라 부릅니다. 감각적 대상으로 존재하는 것만이 오늘날의 학문에게는 구체적인 것입니다. 메마르고 추상적인 개념입니다.",
+      "de": "Von der Vorstellung, Imagination, Idee, Begriff: Die heutige Wissenschaft nennt die klare Vorstellung und den plastischen Begriff = Abstraktes. Nur das, was als sinnliches Objekt vorhanden ist, ist für sie konkret. Trockener, abstrakter Begriff.",
+      "en": ""
+    }
+  ]
+}

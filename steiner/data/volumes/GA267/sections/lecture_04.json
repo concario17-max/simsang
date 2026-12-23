@@ -1,0 +1,123 @@
+{
+  "ga": "GA267",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "04--",
+  "location": "",
+  "title": {
+    "ko": "제4강. 명상하고 삶에서 유념해야 할 열두 가지 덕목 (월별 덕목)",
+    "de": "Die Zwölf Zu Meditierenden Und Im Leben Zu Berücksichtigenden Tugenden (Monatstugenden)",
+    "en": "Die Zwölf Zu Meditierenden Und Im Leben Zu Berücksichtigenden Tugenden (Monatstugenden)"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "명상하고 삶에서 유념해야 할 열두 가지 덕목 (월별 덕목)",
+      "de": "Die Zwölf Zu Meditierenden Und Im Leben Zu Berücksichtigenden Tugenden (Monatstugenden)",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "quote",
+      "ko": "덕목들을 황도 십이궁에 배정한 것은 H. P. 블라바츠키에서 유래하며, 영어 표현들의 번역(전승된 이형들은 둥근 괄호 안에 표시됨)과 «…이 된다»라는 보충 구절은 루돌프 슈타이너의 것입니다.",
+      "de": "Die Zuordnung der Tugenden zum Tierkreis stammt von H. P. Blavatsky, die Übersetzung der englischen Ausdrücke - überlieferte Varianten stehen in runden Klammern - sowie die Ergänzungen «wird zu ...» gehen auf Rudolf Steiner zurück.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "언제나 전달 21일 무렵에 수행을 시작하여 다다음 달 1일까지 이어 가십시오. 예를 들어 '헌신'은 3월 21일부터 5월 1일까지 수행하는 식입니다.",
+      "de": "Immer mit dem Üben anfangen um den 21. des vorigen Monats bis zum übernächsten 1., zum Beispiel: Devotion vom 21. März bis 1. Mai usw.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "양자리 | 4월 | 헌신(경외심) | 희생의 힘으로 변화합니다",
+      "de": "Widder | April | Devotion (Ehrfurcht) | wird zu Opferkraft",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "황소자리 | 5월 | (내적) 균형 | 진보로 변화합니다",
+      "de": "Stier | Mai | (Inneres) Gleichgewicht | wird zu Fortschritt",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "쌍둥이자리 | 6월 | 인내(지구력, 확고함) | 신의로 변화합니다",
+      "de": "Zwillinge | Juni | Ausdauer (Durchhaltekraft, Standhaftigkeit) | wird zu Treue",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "게자리 | 7월 | 이타심 | 카타르시스(정화)로 변화합니다",
+      "de": "Krebs | Juli | Selbstlosigkeit | wird zu Katharsis",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "사자자리 | 8월 | 연민 | 자유로 변화합니다",
+      "de": "Löwe | August | Mitleid | wird zu Freiheit",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "처녀자리 | 9월 | 예의 | 마음의 섬세함(심장의 감각)으로 변화합니다",
+      "de": "Jungfrau | September | Höflichkeit | wird zu Herzenstakt",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "천칭자리 | 10월 | 만족 | 평정심으로 변화합니다",
+      "de": "Waage | Oktober | Zufriedenheit | wird zu Gelassenheit",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "전갈자리 | 11월 | 참을성 | 통찰로 변화합니다",
+      "de": "Skorpion | November | Geduld | wird zu Einsicht",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "궁수자리 | 12월 | 사고의 절제(언어의 통제, 혀의 절제 «너의 혀를 지키라») | 진리에 대한 감각으로 변화합니다",
+      "de": "Schütze | Dezember | Gedankenkontrolle (Kontrolle der Sprache Beherrschung der Zunge «Hüte deine Zunge») | wird zu Wahrheitsempfinden",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "염소자리 | 1월 | 용기 | 구원의 힘으로 변화합니다",
+      "de": "Steinbock | Januar | Mut | wird zu Erlöserkraft",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "물병자리 | 2월 | 신중함(침묵을 지킴) | 명상의 힘으로 변화합니다",
+      "de": "Wassermann | Februar | Diskretion (Verschwiegenheit) | wird zu Meditationskraft",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "물고기자리 | 3월 | 관대함 | 사랑으로 변화합니다",
+      "de": "Fisch | März | Großmut | wird zu Liebe",
+      "en": ""
+    }
+  ]
+}

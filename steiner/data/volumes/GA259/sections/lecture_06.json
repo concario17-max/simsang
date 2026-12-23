@@ -1,0 +1,46 @@
+{
+  "ga": "GA259",
+  "section_id": "lecture_06",
+  "group": "lecture",
+  "date": "1923-01-14",
+  "location": "",
+  "title": {
+    "ko": "제6강. 주간지 《괴테아눔》에 실린 화재에 관한 첫 공고들",
+    "de": "Erste Verlautbarungen Über Den Brand in der Wochenschrift «Das Goetheanum»",
+    "en": "Initial Announcements about the Fire in “Das Goetheanum”"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "주간지 《괴테아눔》에 실린 화재에 관한 첫 공고들",
+      "de": "Erste Verlautbarungen Über Den Brand in der Wochenschrift «Das Goetheanum»",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "화재 이후 발행된 첫 호(1923년 1월 7일자 제22호)에는 알베르트 슈테펜의 논설 〈화재로 인한 괴테아눔의 파괴〉와 〈화재에 대한 신문 논평들〉이 실린다.",
+      "de": "In der ersten Nummer nach dem Brand (Nr. 22 vom 7. Januar 1923) erscheinen ein Aufsatz von Albert Steffen «Die Vernichtung des Goetheanum durch Feuer» und «Zeitungsstimmen über den Brand».",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "다음 호(1923년 1월 14일자 제23호)에서는 루돌프 슈타이너의 논설 〈괴테아눔의 10년〉 제1회가 시작되며, 알베르트 슈테펜은 〈역사 속의 괴테아눔〉에 대해 기고한다. 이 호의 마지막 페이지에는 1923년 한 해 동안 매호마다 실리게 되는 다음의 호소문이 처음으로 등장한다.",
+      "de": "In der nächsten Nummer (Nr. 23 vom 14. Januar 1923) beginnt die erste Folge von Rudolf Steiners Aufsatz «Das Goetheanum in seinen zehn Jahren»; Albert Steffen schreibt über «Das Goetheanum in der Geschichte». Auf der letzten Seite dieser Nummer findet sich erstmals der während des ganzen Jahres 1923 in jeder Nummer erscheinende Aufruf:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "괴테아눔 재건을 위한 기부금은 루돌프 슈타이너 박사님께 보내 주시기 바랍니다(계좌: 괴테아눔 재건 기금, 바젤 스위스 신탁은행).",
+      "de": "Es wird gebeten, die Spenden für den Wiederaufban des Goetheanum an Herrn Dr. Rudolf Steiner (Konto: Fonds für den Wiederaufbau des Goetheanum, Schweizerische Kreditanstalt Basel) zu senden.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_76",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "오이게니 폰 브레도의 프리메이슨리 메모 I",
+    "de": "Freemasonry Note by Eugenie von Bredow I",
+    "en": "Freemasonry Note by Eugenie von Bredow I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "오이게니 폰 브레도의 프리메이슨리 메모 I",
+      "de": "Freemasonry Note by Eugenie von Bredow I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "오이게니 폰 브레도의 것으로 추정되는 연대 미상의 메모지",
+      "de": "Undatiertes Notizblatt vermutlich von Eugenie von Bredow",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "왼쪽, 위에서 아래로: 초기 레무리아 시대 / 마크베나(Makbena) / 더욱 높은 것 [비스듬히 적힘]; 1 지구가 더 단단해졌고, 해파리 같았던 인간은 골격을 얻었습니다: 마크베나 / 굳어지는 청동 바다. 보아스(Boas) 힘(아름다움?) / 야킨(Jakin) 지혜 / 히람 아비프 — 후속 발전을 미리 꿈꾸었습니다.",
+      "de": "Links, von oben nach unten: Frühe lemurische Zeit Makbena noch Höheres [Schräg geschrieben]; 1 Die Erde wurde fester, der Mensch, der quallenartig gewesen, bekam ein Knochengerüst: / Makbena Das sich verlestigende Erz (eherne) Meer. Boas Stärke (Schönheit?) Jakin Weisheit Hiram Abif — träumte die Weiterentwicklung voraus",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "오른쪽, 위에서 아래로: 청동 바다는 인간이 빛이 투과된 금속처럼 단단해지고, 마치 달팽이가 자신의 집을 지고 다니듯이 자신의 몸을 바깥에서 다스림으로써 새롭게 생겨납니다.",
+      "de": "Rechts, von oben nach unten: Das eherne Meer entsteht neu indem der Mensch fest wird wie durch leuchtetes Metall und seinen Körper von außen regiert wie z.B. 1 Schnecke ihr Haus trägt.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-59.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

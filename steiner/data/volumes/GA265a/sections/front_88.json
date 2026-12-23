@@ -1,0 +1,51 @@
+{
+  "ga": "GA265a",
+  "section_id": "front_88",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "수, 척도, 그리고 무게",
+    "de": "Zahl, Mass Und Gewicht",
+    "en": "Zahl, Mass Und Gewicht"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "수, 척도, 그리고 무게",
+      "de": "Zahl, Mass Und Gewicht",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "작자 미상의 기록, 함부르크",
+      "de": "Aufzeichnungen von Unbekannt, Hamburg",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "전망:",
+      "de": "Aussicht:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-44.webp",
+      "alt": "Diagram"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA265a/images/265a-45.webp",
+      "alt": "Diagram"
+    }
+  ]
+}

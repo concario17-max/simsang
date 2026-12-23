@@ -1,0 +1,107 @@
+{
+  "ga": "GA234",
+  "title": {
+    "ko": "인지학 — 21년 만의 총괄",
+    "de": "Anthroposophie. Eine Zusammenfassung nach einundzwanzig Jahren",
+    "en": ""
+  },
+  "date_range": "1924",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1924-01-19",
+      "title": {
+        "ko": "제1강",
+        "de": "Erster Vortrag",
+        "en": "Anthroposophy as What Men Long For Today"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1924-01-20",
+      "title": {
+        "ko": "제2강",
+        "de": "Zweiter Vortrag",
+        "en": "Meditation"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1924-01-27",
+      "title": {
+        "ko": "제3강",
+        "de": "Dritter Vortrag",
+        "en": "The Transition from Ordinary Knowledge to the Science of Initiation"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1924-02-01",
+      "title": {
+        "ko": "제4강. : 명상과 인스피라치온",
+        "de": "Vierter Vortrag",
+        "en": "Meditation and Inspiration"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1924-02-02",
+      "title": {
+        "ko": "제5강. : 사랑, 인투이치온, 그리고 인간의 자아",
+        "de": "Fünfter Vortrag",
+        "en": "Love, Intuition and the Human Ego"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1924-02-03",
+      "title": {
+        "ko": "제6강. : 호흡, 열, 그리고 자아",
+        "de": "Sechster Vortrag",
+        "en": "Respiration, Warmth and the Ego"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1924-02-08",
+      "title": {
+        "ko": "제7강. : 꿈의 삶과 외부 현실",
+        "de": "Siebenter Vortrag",
+        "en": "Dream-life and External Reality"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1924-02-09",
+      "title": {
+        "ko": "제8강. : 꿈, 이마기나치온 인식, 그리고 운명의 형성",
+        "de": "Achter Vortrag",
+        "en": "Dreams, Imaginative Cognition, and the Building of Destiny"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1924-02-10",
+      "title": {
+        "ko": "제9강. : 기억의 여러 단계와 참된 자기",
+        "de": "Neunter Vortrag",
+        "en": "Phases of Memory and the Real Self"
+      }
+    }
+  ]
+}

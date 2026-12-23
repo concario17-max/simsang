@@ -1,0 +1,38 @@
+{
+  "ga": "GA262",
+  "section_id": "lecture_244",
+  "group": "lecture",
+  "date": "1924-99-99",
+  "location": "",
+  "title": {
+    "ko": "제244강. 마리 슈타이너를 위한 성탄절 시구",
+    "de": "19249999",
+    "en": "226. Christmas Verses for Marie Steiner"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "마리 슈타이너를 위하여, 1924년 성탄절. 친필 영인본은 다음 쪽에 있습니다.",
+      "de": "Für Marie Steiner, Weihnacht 1924. Faksimile nächste Seite.",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "이 명상 시구는 1940년대 중반에 마리 슈타이너가 특별한 기념식을 위해 괴테아눔 낭송 합창단에 전한 것입니다.",
+      "de": "Diese Meditationsworte übergab Marie Steiner Mitte der vierziger Jahre dem Goetheanum-Sprechchor für besondere Feiern.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA262/images/262-29.webp",
+      "alt": "Verses"
+    }
+  ]
+}

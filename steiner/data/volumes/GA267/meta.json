@@ -1,0 +1,227 @@
+{
+  "ga": "GA267",
+  "title": {
+    "ko": "GA267",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "01--",
+      "title": {
+        "ko": "제1강. 일반 규칙",
+        "de": "Allgemeine Regeln",
+        "en": "Allgemeine Regeln"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "02--",
+      "title": {
+        "ko": "제2강. «일반적 요구 사항»을 잇는 추가 규칙",
+        "de": "Weitere Regeln In Fortsetzung Der «Allgemeinen Anforderungen»",
+        "en": "Weitere Regeln In Fortsetzung Der «Allgemeinen Anforderungen»"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "03--",
+      "title": {
+        "ko": "제3강. 요일별 수행",
+        "de": "Für Die Tage Der Woche",
+        "en": "Für Die Tage Der Woche"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "04--",
+      "title": {
+        "ko": "제4강. 명상하고 삶에서 유념해야 할 열두 가지 덕목 (월별 덕목)",
+        "de": "Die Zwölf Zu Meditierenden Und Im Leben Zu Berücksichtigenden Tugenden (Monatstugenden)",
+        "en": "Die Zwölf Zu Meditierenden Und Im Leben Zu Berücksichtigenden Tugenden (Monatstugenden)"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "05--",
+      "title": {
+        "ko": "제5강. 수행의 본질에 대하여",
+        "de": "Über das Wesentliche des Übens",
+        "en": "Über das Wesentliche des Übens"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "06--",
+      "title": {
+        "ko": "제6강. 명상구 «태양보다 더 찬란하게 ...»와 «길 위의 빛 ...»의 문장들을 활용한 수행",
+        "de": "Übungen mit dem Meditationsspruch «Strahlender als die Sonne ...» und Sätzen aus «Licht auf den Weg ...»",
+        "en": "Übungen mit dem Meditationsspruch «Strahlender als die Sonne ...» und Sätzen aus «Licht auf den Weg ...»"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "07--",
+      "title": {
+        "ko": "제7강. 명상 정형구 «나는 존재한다 - 그것이 생각한다 - 그녀가 느낀다 - 그가 의지한다»를 활용한 수행",
+        "de": "Übungen mit der Meditationsformel «Ich bin - Es denkt - Sie fühlt - Er will»",
+        "en": "Übungen mit der Meditationsformel «Ich bin - Es denkt - Sie fühlt - Er will»"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "08--",
+      "title": {
+        "ko": "제8강. 명상구 「빛의 순수한 광선 속에서 ...」를 활용한 수행",
+        "de": "Übungen mit dem Meditationsspruch «In den reinen Strahlen des Lichtes ...»",
+        "en": "Übungen mit dem Meditationsspruch «In den reinen Strahlen des Lichtes ...»"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "09--",
+      "title": {
+        "ko": "제9강. 명상구 「빛의 순수한 광선 속에서 ...」와 그 역순 「세계의 신성 안에서 ...」를 활용한 수행",
+        "de": "Übungen mit dem Meditationsspruch «In den reinen Strahlen des Lichtes ...» und dessen Umkehrung zu «In der Gottheit der Welt ...»",
+        "en": "Übungen mit dem Meditationsspruch «In den reinen Strahlen des Lichtes ...» und dessen Umkehrung zu «In der Gottheit der Welt ...»"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "10--",
+      "title": {
+        "ko": "제10강. 「빛의 순수한 광선 속에서 ...」의 역순인 명상구 「세계의 신성 안에서 ...」를 활용한 수행",
+        "de": "Übungen mit dem Meditationsspruch «In der Gottheit der Welt ...» als Umkehrung von «In den reinen Strahlen des Lichtes ...»",
+        "en": "Übungen mit dem Meditationsspruch «In der Gottheit der Welt ...» als Umkehrung von «In den reinen Strahlen des Lichtes ...»"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "11--",
+      "title": {
+        "ko": "제11강. 명상구 「나는 세계의 신성 안에서 쉽니다 ...」의 변형들을 활용한 수행",
+        "de": "Übungen mit Abwandlungen des Meditationsspruches «Ich ruhe in der Gottheit der Welt ...»",
+        "en": "Übungen mit Abwandlungen des Meditationsspruches «Ich ruhe in der Gottheit der Welt ...»"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "12--",
+      "title": {
+        "ko": "제12강. 공식구 「나는 굳건히 존재 속에 섭니다 ...」를 활용한 수행",
+        "de": "Übungen mit dem Formelspruch «Standhaft stell ich mich ins Dasein ...»",
+        "en": "Übungen mit dem Formelspruch «Standhaft stell ich mich ins Dasein ...»"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "13--",
+      "title": {
+        "ko": "제13강. 명상구 「빛을 발하는 형상들이여 ...」와 그 역순 「나의 자아(Ich)가 의식적으로 나섭니다 ...」를 활용한 수행",
+        "de": "Übungen mit dem Meditationsspruch «Licht erstrahlende Gebilde ...» und dessen Umkehrung zu «Es tritt bewußt mein Ich ...»",
+        "en": "Übungen mit dem Meditationsspruch «Licht erstrahlende Gebilde ...» und dessen Umkehrung zu «Es tritt bewußt mein Ich ...»"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "14--",
+      "title": {
+        "ko": "제14강. 1906년경부터 1923년 사이의 요한복음 관련 명상 지시를 담은 수행",
+        "de": "Übungen mit Meditationsangaben zum Johannes-Evangelium zwischen ca. 1906 und 1923",
+        "en": "Übungen mit Meditationsangaben zum Johannes-Evangelium zwischen ca. 1906 und 1923"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "15--",
+      "title": {
+        "ko": "제15강. 날짜 미상의 수련들",
+        "de": "Übungen mit unbekanntem Datum",
+        "en": "Übungen mit unbekanntem Datum"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "16--",
+      "title": {
+        "ko": "제16강. 날짜가 알려진 수련들 (1910년경–1924년)",
+        "de": "Übungen mit bekanntem Datum ca. 1910–1924",
+        "en": "Übungen mit bekanntem Datum ca. 1910–1924"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "17--",
+      "title": {
+        "ko": "제17강. 날짜 미상의 수련들",
+        "de": "Übungen mit unbekanntem Datum",
+        "en": "Übungen mit unbekanntem Datum"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "18--",
+      "title": {
+        "ko": "제18강. 날짜가 알려진 수련들",
+        "de": "Übungen mit bekanntem Datum",
+        "en": "Übungen mit bekanntem Datum"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "19--",
+      "title": {
+        "ko": "제19강. «연꽃 - 차크라», «쿤달리니»에 관한 몇 장의 메모",
+        "de": "Einige Blätter mit Notizen zu «Lotusblumen - Chakras» «Kundalini»",
+        "en": "Einige Blätter mit Notizen zu «Lotusblumen - Chakras» «Kundalini»"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "20--",
+      "title": {
+        "ko": "제20강. «나는 존재한다 - 그것은 사유한다 - 그녀는 느낀다 - 그는 의지한다»라는 정식에 대하여",
+        "de": "Zu der Formel «Ich bin - Es denkt - Sie fühlt - Er will»",
+        "en": "Zu der Formel «Ich bin - Es denkt - Sie fühlt - Er will»"
+      }
+    },
+    {
+      "section_id": "front_21",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "루돌프 슈타이너 전집 속 인지학적 수련길 서술에 대한 서론",
+        "de": "Zur Einführung zu Den Darstellungen Des Anthroposophischen Schulungsweges in Rudolf Steiners Gesamtwerk",
+        "en": "Zur Einführung zu Den Darstellungen Des Anthroposophischen Schulungsweges in Rudolf Steiners Gesamtwerk"
+      }
+    }
+  ]
+}
