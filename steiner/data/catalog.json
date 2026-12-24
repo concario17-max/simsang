@@ -214,6 +214,25 @@
       "cover": "data/volumes/GA011/cover.jpg"
     },
     {
+      "ga": "GA012",
+      "theme": "foundations",
+      "title": {
+        "ko": "고차 인식의 단계",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 6,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA012/cover.jpg"
+    },
+    {
       "ga": "GA013",
       "theme": "foundations",
       "title": {
@@ -233,6 +252,82 @@
         "pdf": "data/volumes/GA013/exports/GA013_신비학_개론_완역본.pdf"
       },
       "cover": "data/volumes/GA013/cover.jpg"
+    },
+    {
+      "ga": "GA014",
+      "theme": "foundations",
+      "title": {
+        "ko": "네 편의 신비극",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 55,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA014/cover.jpg"
+    },
+    {
+      "ga": "GA015",
+      "theme": "foundations",
+      "title": {
+        "ko": "인간과 인류의 정신적 인도: 인류 발달에 관한 정신과학적 연구 결과",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 4,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA015/cover.jpg"
+    },
+    {
+      "ga": "GA016",
+      "theme": "foundations",
+      "title": {
+        "ko": "인간 자아 인식으로 가는 하나의 길. 8단계 명상",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 10,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA016/cover.jpg"
+    },
+    {
+      "ga": "GA017",
+      "theme": "foundations",
+      "title": {
+        "ko": "정신세계의 문지방",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 18,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA017/cover.jpg"
     },
     {
       "ga": "GA026",

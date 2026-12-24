@@ -1,0 +1,340 @@
+{
+  "ga": "GA014",
+  "section_id": "front_50",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제9장면",
+    "de": "Neuntes Bild",
+    "en": "Neuntes Bild"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제9장면",
+      "de": "Neuntes Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "(제6장면과 같은 숲속 초원. 요제프 퀴네, 퀴네 부인, 그들의 딸 베르타. 이어 농부들, 나중에 수도사, 마지막으로 퀴네의 양녀 체칠리아(일명 칠리)와 토마스.)",
+      "de": "(Die Waldwiese wie im sechsten Bild, Joseph Kühne, Frau Kühne, deren Tochter Berta; dann Bauern, später der Mönch; zuletzt Caecilia (genannt Cilli), Kühnes Pflegetochter und Thomas.)",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "베르타: 어머니, 전에 칠리가 자주 말하던 그 이야기를 어머니 입에서 꼭 듣고 싶어요. 사랑하는 아버지가 기사님들께 듣고 집으로 가져오시는 동화들을 어머니는 다 아시잖아요. 많은 사람들이 그 이야기를 아주 기쁘게 듣는걸요.",
+      "de": "Berta: Ich möchte gar zu gerne, liebe Mutter, aus deinem Munde die Geschichte hören, von welcher Cilli früher öfter sprach. Du weißt ja alle Märchen zu erzählen, die unser lieber Vater von den Rittern nach Hause bringt, und welche viele Leute mit größter Freude gern vernehmen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 동화는 참된 영혼의 보배란다. 동화가 영에게 주는 것은 우리가 죽은 뒤에도 남아 훗날의 지상 생애에서 열매를 맺지. 동화는 우리에게 진실을 어렴풋이 예감하게 해 주고, 우리 영혼은 그 예감에서 삶에 필요한 인식을 만들어 낸단다. 사람들이 기사님들이 베풀어 주시는 모든 것을 이해할 수만 있다면 얼마나 좋을까. 체칠리아와 토마스는 안타깝게도 다른 곳에서 지혜를 받아들이느라 이제 이런 일에는 귀를 닫아 버렸구나.",
+      "de": "Joseph Kühne: Die Märchen sind ein wahrer Seelenschatz. Was sie dem Geiste geben, bleibt erhalten noch über unsern Tod hinaus, und wird in spätern Erdenleben Früchte bringen. Sie lassen uns das Wahre dunkel ahnen; und aus der Ahnung machen unsre Seelen Erkenntnis, die uns nötig ist im Leben. Ja, wenn die Leute nur verstehen könnten, was unsre Ritter ihnen alles schenken. Caecilia und Thomas haben leider für diese Dinge jetzt nur taube Ohren, weil sie die Weisheit anderswo empfangen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "베르타: 오늘은 선과 악에 관한 이야기를 듣고 싶어요.",
+      "de": "Berta: Ich möchte heute die Geschichte hören, die von dem Guten und dem Bösen handelt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "퀴네 부인: 기꺼이 들려주마, 잘 듣거라. 옛날에 세상의 많은 일들을 곰곰이 생각하는 한 남자가 살았단다. 그의 머리를 가장 괴롭힌 것은 악의 기원을 알고 싶을 때였지. 거기에는 아무런 답도 내릴 수 없었어. »세상은 하느님에게서 왔고,« 그는 스스로에게 말했지, »하느님 안에는 오직 선만 있을 뿐이다. 그런데 어떻게 선에서 악한 인간들이 나오는가?« 그는 거듭 헛되이 고민했지만 답은 찾을 수 없었지. 그러던 어느 날, 그 사색가가 길을 가다가 도끼와 이야기를 나누고 있는 나무 한 그루를 보았단다. 도끼가 나무에게 말했지. »네가 할 수 없는 일을 나는 할 수 있다. 나는 너를 찍어 넘길 수 있지만, 너는 나를 그렇게 할 수 없지.« 그러자 나무가 거만한 도끼에게 말했단다. »일 년 전 어떤 사람이 다른 도끼로 내 몸에서 나무를 베어 내어 네 자루를 만들었느니라.« 그 남자가 이 말을 들었을 때, 그의 영혼 속에 하나의 생각이 떠올랐지. 비록 말로 분명히 옮길 수는 없었지만, 선에서 어떻게 악이 나올 수 있는가 하는 물음에 온전한 답을 주는 생각이었단다.",
+      "de": "Frau Kühne: Ich will sie dir recht gern erzählen, höre: Es lebt’ einmal ein Mann, der sann über viel Weltendinge nach. Es quälte sein Gehirn am meisten, wenn er des Bösen Ursprung kennen wollte. Da konnte er sich keine Antwort geben. »Es ist die Welt von Gott, - so sagt’ er sich, und Gott kann nur das Gute in sich haben. Wie kommen böse Menschen aus dem Guten?« Und immer wieder sann er ganz vergebens; die Antwort wollte sich nicht finden lassen. Da traf es sich einmal, daß jener Grübler Auf seinem Wege einen Baum erblickte, der im Gespräche war mit einer Axt. Es sagte zu dem Baume jene Axt: »Was dir zu tun nicht möglich ist, ich kann es tun. ich kann dich fällen, du mich aber nicht.« Da sagte zu der eitlen Axt der Baum: »Vor einem Jahre nahm ein Mann ein Holz, woraus er deinen Stiel verfertigt hat, durch eine andre Axt aus meinem Leib.« Und als der Mann die Rede hatt’ gehört, erstand in seiner Seele ein Gedanke, den er nicht klar in Worte bringen konnte, der aber volle Antwort gab der Frage: wie Böses aus dem Guten stammen kann.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 딸아, 그 이야기를 곰곰이 생각해 보거라. 그러면 자연을 관찰하는 일이 인간의 머리속에 어떻게 인식을 만들어 내는지 보게 될 것이다. 우리 기사님들이 가르쳐 주시는 동화들을 생각하며 이어 나갈 때 내가 얼마나 많은 것을 스스로 이해할 수 있는지 나는 안단다.",
+      "de": "Joseph Kühne: Bedenke die Geschichte, meine Tochter; und sehen wirst du, wie Naturbetrachtung Erkenntnis schaffen kann im Menschenkopfe. Ich weiß, wie viel ich mir erklären kann, wenn ich die Märchen denkend weiterspinne, durch welche unsre Ritter uns belehren.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "베르타: 저는 정말 단순한 아이여서, 똑똑한 사람들이 학식 있는 말로 자기들 학문에 대해 들려주는 것은 분명 아무것도 이해 못 할 거예요. 그런 일에는 감각도 전혀 없거든요. 토마스가 자기 일들을 들려주려고 하면 저는 금방 졸려요. 하지만 사랑하는 아버지가 성채에서 동화를 가져와 몇 시간이고 아버지 말씀을 보태어 들려주실 때면 끝없이 귀 기울이고 싶어져요. 칠리는 제게 경건한 마음이 부족하다고 자주 말하지만, 저는 동화를 눈앞에 그려 보며 진심으로 기뻐할 때야말로 참된 경건함을 느껴요.",
+      "de": "Berta: Ich bin fürwahr ein recht einfältig Ding, und würde sicher nichts von dem verstehen, was kluge Leute mit gelehrten Worten von ihrer Wissenschaft erzählen können. Mir fehlt auch jeder Sinn für solche Dinge. Ich werde ganz verschlafen, wenn der Thomas Von seinen Sachen uns berichten will. Doch wenn mein lieber Vater seine Märchen von unsrer Burg nach Hause bringt, und oft durch viele Stunden seine eignen Worte mit dem verbindet, was er uns erzählt, so hör’ ich gerne ohne Ende zu. Die Cilli spricht gar oft vom frommen Sinn, der mir nach ihrer Meinung fehlen soll. Ich fühle aber rechte Frömmigkeit, wenn ich die Märchen mir vor Augen stelle, und mich an ihnen herzlich freuen kann.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "(요제프 퀴네, 퀴네 부인, 베르타가 퇴장한다.)",
+      "de": "(Joseph Kühne, Frau Kühne und Berta gehen ab.)",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "(잠시 후 농부들이 초원으로 들어온다.)",
+      "de": "(Es betreten nach einer Pause Bauern die Wiese.)",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒",
+      "de": "‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "농부 1: 어제 우리 삼촌이 고향에 돌아오셨어. 오랫동안 보헤미아에서 광부로 성실히 일하며 지내셨지. 여행 중에 들은 이야기가 아주 많더군. 사방이 들썩이고 있어. 이제 사람들이 영의 기사들을 몰아붙이고 있대. 우리 결사 형제들을 향해서도 이미 모든 준비가 끝났어. 성채가 곧 포위될 거야.",
+      "de": "1. Bauer: Es ist mein Oheim gestern heimgekommen. Es hat sich lange Zeit in Böhmen als Bergmann redlich durchgeschlagen. Er weiß gar vieles zu erzählen, das er auf seiner Reise hat gehört. Die Aufregung ist überall vorhanden. Man rückt den Geistes-Rittern jetzt zu Leibe. Auch gegen unsre Bundesbrüder ist nun schon alles vorbereitet. Die Burg wird bald belagert werden.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "농부 2: 오래 기다리게 하지 않았으면 좋겠군. 우리 쪽에서도 분명 적지 않은 사람들이 기꺼이 싸움꾼으로 합류할 걸세. 나는 틀림없이 맨 앞줄에 설 거야.",
+      "de": "2. Bauer: Sie sollen nur nicht lange warten lassen. Es wird bei uns gewiß so mancher sich ihnen gern als Kämpfer zugesellen. Ich werde sicher zu den ersten zählen.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "농부 아내 1: 제 발로 파멸을 향해 달려가는 셈이군요. 성채가 얼마나 견고하게 요새화되어 있는지도 생각지 않는 이토록 어리석은 사람이 어디 있나요. 싸움은 끔찍할 거예요.",
+      "de": "1. Bäuerin: Du wirst in dein Verderben rennen. Wer kann so unverständig sein, und nicht bedenken wollen, wie stark die Burg befestigt ist. Der Kampf wird furchtbar sein.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "농부 아내 2: 농부들은 자기가 알지도 못하는 일에 끼어들면 안 돼요. 그런데도 요즘 적지 않은 사람들이 이 고장 저 고장을 돌아다니며 부지런히 반란을 부추기고 있어요. 벌써 환자들이 속수무책으로 신음하는 지경에 이르렀어요. 예전에 그토록 많은 사람들을 도와주던 그 착한 사람이 이제는 성채 밖으로 나오지도 못해요. 사람들이 그를 끔찍하게 때려눕혔거든요.",
+      "de": "2. Bäuerin: Die Bauern sollten sich nicht mischen in Dinge, die sie nicht verstehn. Statt dessen zieht so mancher jetzt von Ort zu Ort in unsrer Gegend und schürt recht fleißig die Empörung. Man hat es schon so weit gebracht, daß Kranke hilflos jammern müssen. Der gute Mann, der früher so vielen Menschen hilfreich war, er kann nicht mehr die Burg verlassen; man hat ihn furchtbar zugerichtet.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "농부 아내 3: 우리 암소들 사이에 퍼진 병이 어디서 왔는지 듣고 사람들이 격분한 거예요 ‒ ‒. 유대인이 마법을 걸어 병을 퍼뜨렸대요. 지옥의 힘으로 악한 권능들의 목적을 섬기려고 겉으로만 사람들을 고쳐 주는 척하는 거라더군요.",
+      "de": "3. Bäuerin: Verbittert waren eben viele Menschen, als sie gehört, woher die Krankheit kommt, die unter unsern Kühen ausgebrochen ‒ ‒. Der Jude hat sie ihnen angezaubert. Er heilt die Menschen nur zum Schein, damit er mit den Höllenkräften den Zwecken böser Mächte dienen kann.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "농부 3: 이단 운운하며 떠들어 대는 것만으로는 별 소용이 없었지. 사람들은 필요한 걸 다 얻고 있었으니, 한가한 시간에 험담이나 늘어놓는 것 말고는 아무 일도 안 했거든. 그런데 사람 심리를 잘 아는 어떤 자가 유대인이 우리 가축에 마법을 걸었다는 헛소문을 교묘하게 퍼뜨리자, 그제야 폭풍이 터진 거야.",
+      "de": "3. Bauer: Mit allem Schwätzen von der Ketzerei war wenig auszurichten; die Leute hatten, was sie brauchten, und kamen so zu weiter nichts, als daß sie sich mit üblen Reden die freie Zeit vertrieben. Da hat geschickt ein Menschenkenner den Unsinn ausgesonnen, der Jude hätte unser Vieh verzaubert; Da brach der Sturm erst los.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "농부 4: 전쟁과 전란이 무엇인지 너희도 다 알 텐데. 온 땅이 군대로 뒤덮였던 시절에 겪어야 했던 일을 아버지들이 우리에게 들려주셨지 않나.",
+      "de": "4. Bauer: Ich denk’, ihr könntet alle wissen, was Krieg und Kriegsnot heißt. Die Väter haben uns erzählt, was sie erleben mußten in jenen Zeiten, als das Land von Truppen überall besetzt gewesen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "농부 아내 4: 내가 늘 말했잖아요. 저 호사는 사라져야 한다고. 성채를 포위하러 오는 군대를 우리가 어떻게 섬기고 잘 보살펴 줄 수 있는지 꿈에서 이미 보았어요.",
+      "de": "4. Bäuerin: Ich hab es immer schon gesagt: es muß die Herrlichkeit verschwinden. Mir hat ein Traum schon vorgestellt, wie wir den Truppen dienen können, die zur Belagerung erscheinen, und sie recht gut versorgen.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "농부 6: 꿈을 믿을 수 있는지 없는지는 묻지 말세. 기사들은 우리를 우리 아버지들보다 더 똑똑하게 만들려 했지. 이제 우리가 얼마나 더 영리해졌는지 맛보게 해 주겠어. 아버지들은 그들을 받아들였지만, 우리는 그들을 쫓아낼 거야. 나는 성채 안으로 들어가는 비밀 통로를 알고 있어. 화가 나서 뛰쳐나오기 전까지 거기서 일했거든. 지식이 우리에게 어떻게 쓸모가 있는지 기사들에게 보여 주겠어.",
+      "de": "6. Bauer: Ob Träume uns noch glaubhaft sind, das wollen wir nicht fragen. Die Ritter wollten uns gescheiter machen als unsre Väter waren. Sie sollen jetzt erfahren, wie wir viel klüger sind geworden. Die Väter haben sie hereingelassen; Wir werden sie verjagen. Ich kenne die geheimen Schliche, durch die man in die Burg gelangt. Ich war darin in Arbeit, bis mich der Zorn herausgetrieben hat. Ich will den Rittern zeigen, daß Wissenschaft uns nützen kann.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "농부 아내 5: 저 사람은 분명 좋은 생각을 품고 있지 않아요. 저 말을 들으니 무서워지네요.",
+      "de": "5. Bäuerin: Der denkt gewiß an gute Dinge nicht, mir wurde Angst bei seiner Rede.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "농부 5: 배신자가 비밀 통로로 적들을 성채 안으로 안내하는 모습이 이미 내 영적 형상에 보였어.",
+      "de": "5. Bauer: Mir hat sich schon im Geistesbild gezeigt, wie ein Verräter auf geheimen Wegen die Feinde in die Burg geleitet.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "농부 아내 6: 그런 형상은 참으로 해로워요. 아직 그리스도교적으로 생각할 줄 아는 사람이라면, 배신이 아니라 정직함이 우리를 악에서 구해 준다는 것을 알아요.",
+      "de": "6. Bäuerin: Ich finde solche Bilder ganz verderblich. Wer christlich jetzt noch denken kann, der weiß, daß Ehrlichkeit, und nicht Verräterei, vom Bösen uns befreien wird.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "농부 6: 사람들이야 뭐라든 나는 쓸모 있는 일을 하겠어. 용기가 없어 스스로 못 하는 일을 불의라고 욕하는 자들이 많지. 자, 어서 가세. 저기 신부님이 오시는군. 방해하지 말자고. – 전에는 그분 말씀을 다 쉽게 따라갔는데, 오늘은 설교 중에 이해가 잘 안 되는 말이 꽤 있었어.",
+      "de": "6. Bauer: Ich laß die Leute reden Und tu’, was nützen kann. Gar mancher schilt als Unrecht, was er nicht selbst verrichten kann, weil er den Mut nicht hat. Doch laßt uns weitergehn; es kommt des Weges schon der Pater. Wir wollen ihn nicht stören. – Ich konnte ihm doch sonst so leicht in allem folgen; doch heute war in seiner Predigt mir manches Wort recht unverständlich.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "(농부들이 숲 쪽으로 퇴장한다.)",
+      "de": "(Die Bauern gehen nach dem Walde zu ab.)",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "(잠시 후 수도사가 초원 길로 걸어온다.)",
+      "de": "(Es kommt nach einer Pause der Mönch über den Wiesenweg.)",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "수도사: 영혼이 자기 고유한 본질을 따르려 하면 그 길은 혼란에 빠질 수밖에 없구나. 내가 저 집에 있었을 때 내 눈앞에 망상의 형상들을 세운 것은 오직 내 마음의 나약함 때문이었다. 그들이 서로 다투며 내 앞에 섰다는 사실 자체가, 내 안에서 영혼의 힘들이 아직 얼마나 하나로 모이지 못하고 있는지 보여 줄 뿐이다. 그러므로 나는 다시금 내 내면에서 영의 높이로부터 빛을 보내 주는 말씀에 불을 지피려 힘쓰리라. 오직 고유 망상에 눈이 먼 자만이 다른 길을 갈망할 수 있다. 영혼은 오직 지혜의 말씀 속에서 사랑의 샘물로부터 영의 빛을 계시하려는 은총을 받을 자격이 있음을 증명할 때에만 기만을 이길 수 있다. 경건히 헌신하는 마음으로 자만의 어둠에서 달아날 수 있다면, 조상들의 가르침을 내게 밝혀 줄 고귀한 힘인 너를 반드시 찾으리라는 것을 안다.",
+      "de": "Mönch: Der Seele Wege müssen sich verwirren, wenn sie dem eignen Wesen folgen will. Es konnte nur die Schwäche meines Herzens die Wahngestalten mir vor Augen stellen, als ich in jenem Hause mich befand. Daß sie im Streit sich vor mich stellen mußten, es zeigt doch nur, wie wenig noch in mir die Seelenkräfte sich vereinen können. Ich will deshalb von neuem mich bestreben, im Innern mir die Worte zu entzünden, die mir das Licht aus Geisteshöhen senden. Nach andren Wegen kann nur der begehren, dem Eigenwahn den Sinn verblendet hält. Es kann die Seele nur den Trug besiegen, wenn sie der Gnade würdig sich erweist, die ihr das Geisteslicht aus Liebequellen im Weisheitsworte offenbaren will. Ich weiß, ich finde dich, du edle Kraft, die mir beleuchten kann der Väter Lehren, wenn ich des Eigendünkels Finsternissen mit fromm ergebnem Herzen kann entfliehn.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "(수도사가 퇴장한다.)",
+      "de": "(Der Mönch geht ab.)",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "(잠시 후 체칠리아, 일명 칠리와 토마스가 초원으로 걸어온다.)",
+      "de": "(Es kommen nach einer Pause auf die Wiese Caecilia, genannt Cilli, und Thomas.)",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "체칠리아: 사랑하는 오라버니, 내가 고요한 기도 속에서 온 영혼을 다해 세계의 근원에 몸을 숙이고 그분과 하나 되고자 하는 그리움으로 마음을 채울 때면, 내 영 앞에 한 줄기 빛이 나타났어요. ‒ 온화한 온기가 흘러나오더니, 그 빛이 한 인간의 형상을 이루었어요. 그 형상은 부드러운 눈으로 나를 바라보았고, 그 형상에서 내게 말씀이 울려 퍼졌어요. 이렇게 들렸지요. »너는 한때 인간의 망상으로 버려졌으나, 이제는 인간의 사랑으로 받들어지고 있느니라. 그러니 그리움이 너에게로 이끌어 줄 길을 찾을 때까지 기다리거라.« 그 인간의 형상은 아주 자주 내게 그렇게 말했어요. 나는 그 말의 뜻을 풀 수 없었지만, 언젠가 그 말씀이 내게 이루어지리라는 어렴풋한 예감이 나를 적셔 주었어요. 그러다 사랑하는 오라버니, 당신이 와서 내가 처음 당신을 보았을 때, 감각의 힘이 사라지는 것을 느꼈어요. 당신은 그 사람의 얼굴과 똑같았거든요.",
+      "de": "Cäcilia: Mein lieber Bruder, wenn ich oft inbrünstig Im stillen Beten mich dem Quell der Welt Mit ganzer Seele neigte, und die Sehnsucht, Vereint mit ihm zu sein, mein Herz erfüllte, Da trat vor meinen Geist ein Lichtesschein. ‒ Es strömte eine milde Wärme aus; Es formte sich der Schein zum Menschenbilde; Das schaute mich mit sanftem Auge an, Und Worte tönten mir aus diesem Bilde. Sie klangen so: »Du wardst verlassen einst durch Menschenwahn, Du wirst getragen jetzt durch Menschenliebe, So warte, bis die Sehnsucht finden wird Den Weg, der sie zu dir geleiten kann.« So sprach das Menschenbild gar oft zu mir. Ich konnte seine Worte mir nicht deuten; Die dunkle Ahnung doch erquickte mich, Daß sie sich mir dereinst erfüllen werden. Und dann, als du, geliebter Bruder, kamst, Und ich zum erstem Mal dich sehen konnte, Da fühlte ich der Sinne Kraft entschwinden; Du glichest jenem Menschenantlitz ganz.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "토마스: 꿈과 예감이 너를 속이지 않았구나. 그리움이 너를 내게로 이끌어 주었네.",
+      "de": "Thomas: Es hat dich Traum und Ahnung nicht getäuscht, Es hat die Sehnsucht dich zu mir geleitet.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "체칠리아: 그리고 당신이 나를 반려자로 청했을 때, 나는 당신이 영께서 내게 정해 주신 분이라 믿었어요.",
+      "de": "Cäcilia: Und als du zur Gefährtin mich begehrtest, Da glaubt’ ich dich vom Geiste mir bestimmt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "토마스: 영께서 우리를 만나게 하려 하셨다는 것은 분명히 드러났네. 비록 처음에는 우리가 그 뜻을 오해했지만. 처음 너를 알았을 때 나는 영께서 내게 아내를 주시려는 줄 알았지. 그런데 어릴 적 잃어버린 누이를 다시 찾았구나!",
+      "de": "Thomas: Daß uns der Geist zusammenführen wollte, Fürwahr, es zeigt sich uns mit voller Klarheit, Obgleich wir ihn erst mißverstanden haben. Als ob er mir das Weib bescheren wollte, So schien es mir, als ich dich kennen lernte. Ich fand die früh verlorne Schwester wieder!",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "체칠리아: 이제 그 무엇도 우리를 더는 갈라놓지 못할 거예요.",
+      "de": "Cäcilia: Und nun soll nichts uns ferner trennen können.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "토마스: 그런데도 우리 사이에 얼마나 많은 것이 가로놓여 있는가! 양부모님은 내가 배척해야만 하는 그 형제단과 너무나 깊이 맺어져 있네.",
+      "de": "Thomas: Und doch, wie vieles stellt sich zwischen uns! Die Pflegeeltern sind so eng verbunden Der Brüderschaft, die ich verwerfen muß.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "체칠리아: 그분들은 사랑과 선함으로 가득 차 계세요. 오라버니에게도 좋은 벗이 되어 주실 거예요.",
+      "de": "Cäcilia: Sie sind von Lieb’ und Güte ganz erfüllt; Du wirst an ihnen gute Freunde haben.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "토마스: 내 믿음이 나를 그분들과 갈라놓을 것이네.",
+      "de": "Thomas: Es wird mein Glaube mich von ihnen trennen.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "체칠리아: 나를 통해 그분들에게 가는 길을 찾게 되실 거예요.",
+      "de": "Cäcilia: Du wirst durch mich den Weg zu ihnen finden.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "토마스: 착하신 퀴네 어른은 고집이 완고하시네. 내게는 모든 빛의 근원인 것이 그분에게는 언제나 어둠으로만 보일 걸세. 나는 성숙한 나이가 되어서야 이 지혜의 빛으로 향할 수 있었네. 어릴 적 그 빛에 대해 들은 것은 내 영에 거의 의식되지 않았지. 그리고 나중에는 생계를 유지해 줄 기술을 제대로 익히는 데만 몰두했네. 이곳에 와서야 비로소 내 영혼을 해방시켜 줄 스승을 만날 수 있었어. 그분이 내게 들려주신 말씀들은 모든 진리의 참된 표징을 지니고 있네. 그분은 온화함과 선함으로 베푸는 가르침에 심장과 머리가 동시에 굴복하지 않을 수 없도록 말씀하시네. 그전에는 다른 정신적 방식을 이해해 보려고 온 힘을 쏟았지. 그러나 그것이 오류로 이끌 수밖에 없음을 알게 되었어. 그것은 지상의 삶에서는 확실히 인도할지 몰라도 더 높은 세계로는 이끌지 못하는 영적 힘에만 매달리고 있네. 그런데 모든 구원을 오직 이 오류에서만 기대하는 사람들의 마음으로 내가 어찌 길을 찾을 수 있겠는가.",
+      "de": "Thomas: Es hat der liebe Kühne starren Sinn: Es wird ihm stets als Finsternis nur gelten, Was mir doch alles Lichtes Quelle ist. Ich habe mich in reifen Jahren erst Zu diesem Weisheitslichte wenden dürfen. Was ich als Kind von ihm vernommen habe, Ist meinem Geiste kaum bewußt geworden. Und später war ich nur darauf bedacht, Die Wissenschaft mir richtig anzueignen, Die mir das Leben unterhalten sollte. Und hier erst konnte ich den Führer finden, Der mir die Seele hat befreien können. Die Worte, welche er mich hören ließ, Sie tragen aller Wahrheit echte Zeichen. Er spricht in solcher Art, daß Herz und Kopf Zugleich der Lehre sich ergeben müssen, Die er voll Milde und voll Güte gibt. Vorher verwandte ich die größte Mühe, Die andre Geistesart mir klar zu machen. Ich fand, daß sie in Irrtum führen muß. Sie hält sich nur an jene Geisteskräfte, Die wohl im Erdentreiben sicher führen, Doch nicht zu höhern Welten führen können. Und wie soll ich den Weg nun finden können, Zum Herzen solcher Menschen, die alles Heil Von diesem Irrtum nur erwarten wollen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "체칠리아: 사랑하는 오라버니, 당신의 말씀을 듣고 있어요. 평화에서 나온 말씀 같지는 않군요. 하지만 그 말씀 때문에 내 영혼 앞에 옛날의 평화로운 형상 하나가 떠올랐어요. 여러 해 전 성금요일이었지요. 그때도 내가 말한 그 형상을 보았어요. 사랑하는 오라버니의 얼굴을 한 그 남자가 그때 내게 말했어요. »신의 존재에서 인간 영혼이 솟아났으니, 영혼은 죽으며 본질의 근원으로 잠겨 들 수 있고, 언젠가 죽음으로부터 영을 풀어내리라.« 나중에야 나는 그것이 우리 기사들의 표어라는 것을 분명히 알게 되었어요.",
+      "de": "Cäcilia: Ich höre deine Worte, lieber Bruder; sie scheinen nicht vom Frieden eingegeben. Mir aber ließen sie ein Friedensbild aus frühern Tagen vor die Seele treten. Am Karfreitag war’s, vor vielen Jahren, da sah ich auch das Bild, von dem ich sprach. Es sagte mir zu jener Zeit der Mann, der meines lieben Bruders Züge trug: »Aus Gottessein erstand die Menschenseele, sie kann in Wesensgründe sterbend tauchen, sie wird dem Tod dereinst den Geist entbinden.« Erst später ist mir klar bewußt geworden, daß dieses unsrer Ritter Wahlspruch ist.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "토마스: 오 누이야, 적대자들이 가장 높은 영적 진리의 내용으로 여기는 그 사악한 구절이 네 입에서 울려 나오다니.",
+      "de": "Thomas: O Schwester, so muß mir aus deinem Munde der böse Spruch ertönen, der den Gegnern als höchster Geisteswahrheit Inhalt gilt.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "체칠리아: 나는 마음속으로 이 기사단의 외적인 행위에는 전혀 호감이 없으며, 오라버니를 세워 주는 그 믿음에 충실해요. 그러나 이렇게 영혼의 길을 그려 놓고 가르침의 목표로 삼는 사람들이 그리스도의 발자취를 따르지 않는다고는 결코 확신할 수 없었어요. 나는 영의 신실한 제자이며, 그날 오라버니의 영이 영혼의 평화라는 목표에 대해 말하려 했다고 믿고 싶다고 고백해야겠어요.",
+      "de": "Cäcilia: Ich bin im Herzen gänzlich abgeneigt den äußern Taten dieser Ritterschaft, und bin dem Glauben treu, der dich erbaut. Doch niemals konnte ich mich überzeugen, daß nicht in Christi Spuren wandeln sollten die Menschen, die als ihrer Lehre Ziel sich so die Seelenpfade vorgezeichnet. Ich bin des Geistes treu ergebne Schülerin, Und muß bekennen, daß ich glauben will, Es habe meines Bruders Geist an jenem Tage Von Seelenfriedenszielen sprechen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "토마스: 운명의 권능들은 우리 삶에 영혼의 평화라는 목표를 정해 주지 않은 듯하네. 우리에게 아버지를 돌려준 바로 그 시간에 아버지를 우리에게서 빼앗아 갔으니.",
+      "de": "Thomas: Durch Schicksalsmächte scheinen unserm Leben Die Seelenfriedensziele nicht bestimmt; Sie haben unsern Vater uns genommen In jener Stunde, die ihn uns gegeben.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "체칠리아: 오라버니가 아버지에 대해 그렇게 말하는 것을 들으면 아픔 때문에 정신이 아득해져요. 오라버니의 마음은 사랑으로 아버지에게 이끌리면서도, 살아 있는 동안 아버지와 하나 된다고 생각하려 하면 몸서리를 치네요. 오라버니는 우리의 지혜로운 스승님을 신실하게 따르면서도, 그분의 말씀의 힘을 통해 사랑의 소식이 그토록 따뜻하게 흘러나올 때 정작 그것을 듣지 못하네요. 어두운 수수께끼 앞에 서 있는 기분이에요. 오라버니의 착한 마음과 믿음을 보면서도, 그 둘 사이에 끔찍하게 깊어지는 심연 앞에 전율하며 서 있을 수밖에 없어요. 사랑이 언제나 승리한다는 희망이 나를 위로하며 살아 있지 않다면, 이 고통을 견딜 용기가 없을 거예요.",
+      "de": "Cäcilia: Es raubt der Schmerz mir alle Sinnenklarheit, Wenn ich dich so vom Vater sprechen höre. Dein Herz, es zieht dich liebend hin zu ihm, Und doch erbebst du, wenn du denken willst, Im Leben noch mit ihm vereint zu sein. Du folgst in Treue unserm weisen Führer, Und kannst nicht hören, wenn der Liebe Botschaft So herzlich strömt durch seiner Worte Kraft. Vor einem dunklen Rätsel fühl’ ich mich: Ich seh’ dein gutes Herz und deinen Glauben, Und kann nur schaudernd vor dem Abgrund stehn, Der zwischen beiden furchtbar sich vertieft. Und lebte tröstend mir die Hoffnung nicht, Daß Liebe siegend sich stets zeigen muß, So fehlte mir der Mut, dies Leid zu tragen.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "토마스: 사랑하는 누이야, 사유의 힘이 인간의 영혼을 온전히 사로잡을 때 얼마나 강압적으로 작용하는지 너는 아직 모르고 있네. 여기서 아버지와 맞서고 있는 것은 아들이 아니라, 사유가 사유에게서 등을 돌리고 있는 것이네. ‒ ‒ 내 영혼 속에서 그 힘이 느껴지네. 그 힘에 맞서는 것은 내 고유한 본질의 참된 영적 죽음이 될 것이네.",
+      "de": "Thomas: Es ist dir noch verborgen, liebe Schwester, Wie zwingend sich Gedankenkraft erweist, Wenn sie des Menschen Seele ganz ergreift. Nicht steht der Sohn dem Vater hier entgegen; Gedanke wendet von Gedanken sich. ‒ ‒ Ich fühle seine Macht in meiner Seele; Sich ihr zu widersetzen, wäre mir Des eignen Wesens wahrer Geistestod.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "(토마스와 체칠리아가 초원에 남아 있는 가운데 막이 내린다.)",
+      "de": "(Der Vorhang fällt, während noch Thomas und Caecilia auf der Wiese sind.)",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ga": "GA014",
+  "section_id": "front_39",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "등장인물",
+    "de": "PERSONEN",
+    "en": "PERSONEN"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "등장인물",
+      "de": "PERSONEN",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "a) 서곡 및 간주곡의 등장인물:",
+      "de": "a) DES VORSPIELES UND ZWISCHENSPIELES:",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "소피아 / 에스텔라 / 두 아이",
+      "de": "Sophia Estella Zwei Kinder",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "b) 신비극의 등장인물:",
+      "de": "b) DES MYSTERIUMS:",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "요하네스 토마시우스 / 마리아 / 베네딕투스 / 테오도시우스(그의 원형은 극이 진행되면서 사랑의 영으로 드러난다) / 로마누스(그의 원형은 극이 진행되면서 실행력의 영으로 드러난다) / 레타르두스(오직 영으로만 작용한다) / 게르만(그의 원형은 극이 진행되면서 대지 두뇌의 영으로 드러난다) / 필리아, 아스트리드, 루나(마리아의 벗들로, 그들의 원형은 극이 진행되면서 마리아의 영혼 힘들의 영들로 드러난다) / 헬레나(그녀의 원형은 극이 진행되면서 루치퍼로 드러난다) / 카페시우스 교수 / 슈트라더 박사 / 펠릭스 발데(자연영의 담지자로 드러난다) / 발데 부인 / 또 다른 마리아(그녀의 원형은 극이 진행되면서 사랑의 영혼으로 드러난다) / 예언자 테오도라 / 아리만(오직 영혼으로만 작용하는 것으로 생각된다) / 원소들의 영(오직 영으로만 작용하는 것으로 생각된다) / 한 아이(그의 원형은 극이 진행되면서 어린 영혼으로 드러난다)",
+      "de": "Johannes Thomasius Maria Benedictus Theodosius, dessen Urbild im Verlaufe als Geist der Liebe sich offenbart Romanus, dessen Urbild im Verlaufe als Geist der Tatkraft sich offenbart Retardus, nur als Geist wirksam German, dessen Urbild im Verlaufe als Geist des Erdgehirns sich offenbart Philia, Astrid, Luna, Freundinnen Marias, deren Urbilder im Verlaufe als Geister von Marias Seelenkräften sich offenbaren Helena, deren Urbild im Verlaufe als Lucifer sich offenbart Professor Capesius Doktor Strader Felix Balde, der sich als ein Träger des Naturgeistes offenbart Frau Balde Die andre Maria, deren Urbild im Verlaufe sich als Seele der Liebe offenbart Theodora, Seherin Ahriman, nur als Seele wirksam gedacht Der Geist der Elemente, nur als Geist wirksam gedacht Ein Kind, dessen Urbild im Verlaufe als junge Seele sich offenbart",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "ga": "GA014",
+  "section_id": "front_47",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제6장면",
+    "de": "Sechstes Bild.",
+    "en": "Sechstes Bild."
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제6장면",
+      "de": "Sechstes Bild.",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "이어지는 내용은 14세기 초엽에 일어난 사건들의 형상을 보여 준다. 극이 진행되면서 이 장면들이 카페시우스, 토마시우스, 마리아가 자신들의 전생을 회고하는 내용임이 드러날 것이다.",
+      "de": "Das Folgende stellt Bilder von Vorgängen aus dem ersten Drittel des vierzehnten Jahrhunderts dar. Der Fortgang wird zeigen, daß in ihnen die Rückschau von Capesius, Thomasius und Maria in ihr früheres Erdenleben zu sehen ist.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "(숲속의 초원. 배경에는 높은 바위들이 있고 그 위에 성채가 서 있다. 여름 저녁 분위기. 농부들, 유대인 시몬, 광산 감독관 토마스, 한 수도사.)",
+      "de": "(Eine Waldwiese. Im Hintergrunde hohe Felsen, auf denen eine Burg steht. Sommerabendstimmung. Bauern, der Jude Simon; der Bergwerkmeister Thomas, ein Mönch.)",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "(농부들이 초원을 지나가다가 멈춰 서서 이야기를 나눈다):",
+      "de": "(Bauern über die Wiese gehend, und während sie stehen bleiben, sprechend):",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "농부 1: 저기 저 사악한 유대인을 보게. 우리와 같은 길로 갈 엄두는 못 낼 걸세. 한동안 귀가 가려울 소리를 듣게 될 테니.",
+      "de": "1. Bauer: Seht dort den bösen Juden; er wird nicht wagen, denselben Weg zu gehn wie wir; er könnte Dinge hören, die lange seine Ohren jucken.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "농부 2: 슬며시 기어들어 온 우리 소박한 고향 땅에서 그 뻔뻔함을 더는 용납하지 않는다는 걸 한 번쯤은 따끔하게 보여 주어야 해.",
+      "de": "2. Bauer: Wir müssen seiner Dreistigkeit einmal recht deutlich fühlen lassen, daß wir sie nicht mehr länger dulden in unsrem biedern Heimatland, in das er sich hereingeschlichen hat.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "농부 아내 1: 저자는 저 위 성채에 사는 높은 나리들의 보호를 받고 있어요. 우리 가운데는 아무도 거기 못 들어가는데, 유대인은 기꺼이 받아들이지요. 저자도 기사들이 원하는 대로 다 해 주니까요.",
+      "de": "1. Bäuerin: Er steht im Schutze der hohen Herrn, die oben auf dem Schlosse wohnen; von uns darf niemand dort hinein, den Juden nimmt man gerne auf. Er tut auch was die Ritter wollen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "농부 3: 누가 하느님을 섬기고 누가 지옥을 섬기는지 알기 참 어렵군. 우리는 우리 기사님들께 감사해야 하네. 그분들이 우리에게 빵도 주시고 일자리도 주시지 않나. 그분들이 안 계시면 우리가 어찌 되겠나?",
+      "de": "3. Bauer: Es ist recht schwer zu wissen, wer Gott und wer der Hölle dient. Wir müssen unsern Rittern dankbar sein; Sie geben uns das Brot und auch die Arbeit. Was wären wir denn ohne sie?",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "농부 아내 2: 나는 그 유대인을 칭찬할 수밖에 없어요. 그가 약으로 내 중병을 고쳐 주었고, 그동안 얼마나 다정하고 친절했는지 몰라요. 다른 많은 사람들에게도 똑같이 해 주었지요.",
+      "de": "2. Bäuerin: Ich muß den Juden loben. Er hat von meiner schweren Krankheit Durch seine Mittel mich befreit Und war so lieb und gut dabei. Das gleiche hat er vielen schon getan.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "농부 아내 3: 하지만 어떤 수도사님이 내게 일러 주셨어요. 유대인이 병을 고치는 건 악마의 짓이래요. 그의 독을 조심해야 한대요. 그게 몸속에서 변해 온갖 죄가 들어오게 만든다는군요.",
+      "de": "3. Bäuerin: Mir aber hat ein Mönch verraten, daß teuflisch ist, womit der Jude heilt. Man muß vor seinem Gift sich hüten; es soll im Leibe sich verwandeln und allen Sünden Einlaß geben.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "농부 4: 기사들을 섬기는 자들은 우리 옛 풍습을 공격하고 있어. 그들은 유대인이 구원과 축복을 가져다주고 장차 높이 평가받게 될 많은 것을 알고 있다고 말하지.",
+      "de": "4. Bauer: Die Menschen, die den Rittern dienen, bekämpfen unsre alten Sitten. Sie sagen, daß der Jude vieles weiß, was Heil und Segen bringt, und was man künftig erst noch schätzen wird.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "농부 5: 새롭고 더 나은 시대가 오고 있어. 육체의 눈으로는 볼 수 없는 것을 영혼의 형상이 내게 보여 줄 때, 나는 이미 영 안에서 그 시대를 미리 보고 있어. 기사들이 우리에게 그 모든 것을 이루어 주려 하네.",
+      "de": "5. Bauer: Es kommen neue bessre Zeiten, ich schau’ sie schon voraus im Geiste, wenn mir die Seelenbilder zeigen, was Leibesaugen nicht erblicken können. Die Ritter wollen uns das alles schaffen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "농부 아내 4: 우리는 악마의 환영과 죽음과 지옥의 고통에서 우리 영혼을 구해 주는 교회에 충성을 바쳐야 해요. 수도사님들은 기사들과 마법사인 저 유대인을 경계하라고 경고하세요.",
+      "de": "4. Bäuerin: Wir sind der Kirche Treue schuldig, die unsre Seele vor den Teufelsbildern, vor Tod und Höllenqualen rettet. Die Mönche warnen vor den Rittern, und vor dem Zaubrer auch, dem Juden.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "농부 아내 5: 기사들이 우리에게 지운 멍에를 인내하며 견디는 것도 이제 잠시뿐이에요. 성채는 곧 폐허가 될 거예요. 꿈속 계시가 내게 그것을 보여 주었어요.",
+      "de": "5. Bäuerin: Wir sollen nur noch kurze Zeit geduldig unser Joch ertragen, das uns die Ritter auferlegen. Die Burg wird bald in Trümmern liegen; das hat ein Traumgesicht mir offenbart.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "농부 아내 6: 기사들이 우리를 망치려 한다는 말을 자주 들을 때마다 무거운 죄를 짓는 것 같아 두려움이 나를 괴롭혀요. – 내 눈에는 그분들에게서 언제나 좋은 일만 오는 것 같은데, 그분들도 그리스도교인으로 인정해야 해요.",
+      "de": "6. Bäuerin: Mich quält die Angst vor schwerer Sünde, wenn ich oft hören muß, die Ritter wollten uns verderben. – Ich seh’ nur Gutes stets von ihnen kommen; ich muß sie auch als Christen gelten lassen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "농부 6: 장차 사람들이 무엇을 생각할지는 우리 뒤에 살 사람들에게 맡겨 두게. 기사들에게 우리는 그들이 참으로 그리스도교적인 것을 공격하는 악마의 술수의 도구일 뿐이야. 그들이 쫓겨나면 우리는 지배에서 벗어나 우리 고향에서 우리 뜻대로 살 수 있게 되네. 자, 이제 저녁 기도를 드리러 가세. 거기서 우리 영혼에 필요한 것과 조상들의 풍습에 맞는 것을 찾을 수 있네. 새로운 가르침은 우리에게 맞지 않아.",
+      "de": "6. Bauer: Was künftig Menschen denken wollen, das soll man denen überlassen, die nach uns leben werden. Den Rittern sind wir nur Das Werkzeug für die Teufelskünste, mit denen sie bekämpfen, was wahrhaft christlich ist. Wenn sie vertrieben werden, sind wir der Führung ledig, und können dann nach eignem Sinn in unsrer Heimat leben. Wir wollen jetzt zur Abendandacht gehn; da finden wir, was unsre Seelen brauchen, und was der Väter Sitten angemessen ist. Die neuen Lehren taugen nicht für uns.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "(농부들이 퇴장한다.)",
+      "de": "(Die Bauern gehen ab.)",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "(유대인 시몬이 숲에서 나온다.)",
+      "de": "(Simon, der Jude, kommt aus dem Walde.)",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "시몬: 사방에서 내가 들어야 하는 것은 언제나 해묵은 증오와 조롱뿐이구나. 그런데도 그런 것들에 내몰린 자신을 볼 때마다 매번 아픔이 나를 채우네. 사람들이 나를 이토록 대하는 데에는 아무런 이유도 없어 보이건만. 그럼에도 우리가 체험하는 모든 것에는 의미가 담겨 있다는 진리를 내 감각 앞에 세워 주는 한 생각이 자주 나를 따라다니네. 그러니 내 민족이 고통받아야 하는 데에도 분명 까닭이 있으리라. 저 성채의 영주들을 바라보면, 그들의 운명이 내 운명과 닮았음을 느끼네. 자연의 권능이 나를 내몬 자리를, 그들은 목표를 품고 스스로 선택했을 뿐이지. 그들은 자신들의 목표를 찾을 힘을 고독 속에 정진하며 기르기 위해 모든 사람들과 떨어져 지내네. 그렇게 나는 나를 고독으로 축복해 준 운명에 내가 무엇을 빚졌는지 느끼네. 오직 내 영혼에만 의지하며 나는 학문의 나라에 몸을 바쳤네. 학문의 가르침을 통해 우리 시대가 새로운 목표로 기울고 있음을 깨달을 수 있었지. 지금까지 인간에게 낯설었던 자연 법칙들이 이제 인간에게 계시되어야 하네. 그렇게 인간은 감각 세계를 정복하고, 그 속에서 힘을 펼쳐 자신의 봉사에 세우게 될 것이네. 나는 그런 방식으로 의술을 발전시키기 위해 내가 할 수 있는 일을 다했네. 이 정진이 나를 저 결사에 귀한 존재로 만들었지. 형제들은 새로운 치료법을 연구할 수 있도록 자신들의 영지에서 식물 속에 잠들어 있고 땅속에서 찾을 수 있는 힘들을 조사하게 해 주었네. ‒ 그렇게 나는 그들의 뜻과 목표에 따라 행하며, 내 길 위에서 적지 않은 열매를 기쁘게 딸 수 있었음을 고백할 수 있네.",
+      "de": "Simon: So sind’s nur stets der alte Hass und Spott, die ich von allen Seiten hören muß. Und doch erfüllt mich immer wieder Schmerz, wenn ich mich ihnen bloßgestellt muß sehn. Es scheint kein Grund vorhanden für die Art, wie ich behandelt werde von den Leuten. Und doch verfolgt mich Ein Gedanke oft, der mir die Wahrheit vor die Sinne rückt, daß Sinn in allem liegt, was wir erleben. So muß gewiß auch dies begündet sein, daß Menschen meines Stammes leiden müssen. Und blick’ ich auf die Herren jener Burg, so find’ ich ihr Geschick dem meinen ähnlich. Sie haben sich nur zielvoll selbst gewählt, wozu Naturgewalten mich verhalten. Sie sondern sich von allen Menschen ab, um einsam strebend Kräfte auszubilden, durch die sie ihre Ziele finden können. Ich fühle so, was ich dem Schicksal schulde, das mich mit Einsamkeit gesegnet hat. Nur auf die eigne Seele hingewiesen, ergab ich mich dem Reich der Wissenschaft. Erkennen konnte ich aus ihren Lehren, daß unsre Zeit sich neuen Zielen neigt. Es müssen sich dem Menschen offenbaren Naturgesetze, die bisher ihm fremd; Er wird sich so die Sinnenwelt erobern, und aus ihr Kräfte sich entfalten lassen, die er in seine Dienste stellen wird. Ich habe nun getan, was ich vermocht, ich solcher Art die Heilkunst fortzubilden. Dies Streben machte mich dem Bunde wert. Die Brüder ließen mich auf ihren Gütern die Kräfte, welche in den Pflanzen ruhn und die im Erdengrunde aufzufinden, zu neuem Heilverfahren untersuchen. ‒ So handle ich nach ihrem Sinn und Ziel und darf bekennen, daß ich manche Frucht auf meinem Wege freudig pflücken konnte.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "(숲 안쪽으로 계속 걸어간다.)",
+      "de": "(Geht weiter in den Wald hinein.)",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "(광산 감독관 토마스가 숲에서 나온다. 그에게 수도사가 다가온다.)",
+      "de": "(Der Bergwerksmeister Thomas kommt aus dem Walde. Ihm begegnet der Mönch.)",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "토마스: 여기 잠시 앉아 쉬어야겠다. 나를 덮친 그런 폭풍을 겪은 뒤에는 영혼이 스스로를 찾을 평화가 필요하군.",
+      "de": "Thomas: Ich will mich hier ein wenig niederlassen. Es braucht die Seele Ruhe, sich zu finden Nach solchen Stürmen, wie sie mich getroffen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "(수도사가 다가온다.)",
+      "de": "(Der Mönch kommt hinzu.)",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "수도사: 진심으로 반갑구나, 씩씩한 아들아. 여기서 고독을 찾았구나. 고된 일 뒤에 고요한 평화를 얻어 마음을 영의 세계로 향하려 하는군. 사랑하는 제자의 이런 모습을 보니 기쁘구나. 그런데 눈빛이 슬퍼 보이는구나? 근심이 네 영혼을 괴롭히는 듯하구나.",
+      "de": "Mönch: Ich grüße dich recht herzlich, wackrer Sohn. Du hast die Einsamkeit hier aufgesucht; Nach vieler Arbeit willst du stillen Frieden, zu lenken deinen Sinn nach Geisteswelten. So seh’ ich meinen lieben Schüler gerne. Es blickt dein Auge aber wehmutvoll? Es scheint, daß Sorgen deine Seele quälen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "토마스: 아픔은 종종 가장 큰 행복 가까이에 있더군요. 요즘 제 삶이 그것을 보여 줍니다.",
+      "de": "Thomas: Der Schmerz ist nahe oft dem höchsten Glücke; Das zeigt mein Leben mir in diesen Tagen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "수도사: 그럼 행복과 아픔을 동시에 겪었단 말이냐?",
+      "de": "Mönch: So hast du Glück und Schmerz zugleich erfahren?",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "토마스: 존경하는 스승님, 제가 광산 감시원의 딸을 사랑하며 그녀 역시 저를 진심으로 사모한다는 것을 말씀드린 적이 있습니다. 그녀가 아내가 되어 저와 삶을 함께하기로 했습니다.",
+      "de": "Thomas: Mein hoher Herr, ich hab’ Euch anvertraut, daß ich des Bergaufsehers Tochter liebe, und daß auch sie mir herzlich zugetan. Sie wird als Weib mit mir das Leben teilen.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "수도사: 그녀는 기쁨과 슬픔 속에서 너를 신실하게 따를 것이다. 교회에 경건히 헌신하는 딸이니까.",
+      "de": "Mönch: Sie wird dir treu im Glück und Leide folgen; sie ist der Kirche fromm ergebne Tochter.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "토마스: 오직 그런 여인만이 제 곁에 설 수 있습니다. 사랑하는 스승님께 제가 참된 신에 대한 헌신을 배웠으니까요.",
+      "de": "Thomas: Nur solch’ ein Weib kann mir zur Seite stehn; da ich von Euch, mein vielgeliebter Führer, die wahre Gottergebenheit gelernt.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "수도사: 그리고 내가 옳은 길로 보여 준 그 길을 네 영혼이 앞으로도 계속 걸어가리라고 스스로 확신하느냐?",
+      "de": "Mönch: Und bist du auch der eignen Seele sicher, daß sie den Weg auch ferner wandeln wird, den ich ihr als den rechten zeigen durfte?",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "토마스: 제 몸속에서 심장이 뛰는 한, 당신의 아들은 스승님의 입에서 들을 수 있었던 그 높은 가르침에 영원히 신실하게 헌신할 것입니다.",
+      "de": "Thomas: So wahr mein Herz in meinem Leibe schlägt, so wahr soll Euer Sohn für alle Zeiten den hohen Lehren treu ergeben sein, die er aus eurem Munde hören durfte.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "수도사: 자, 이제 네 행복에 대해 들었으니, 네 슬픔도 들려주렴.",
+      "de": "Mönch: Und habt Ihr mir von eurem Glück gesprochen, so laßt mich Euer Leid nun auch erfahren.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "토마스: 제가 어떻게 살아왔는지는 스승님께 자주 말씀드렸습니다. – 어린 시절을 막 벗어나자마자 저는 세상을 떠돌기 시작했습니다. 일터도 자주 바꾸었지요. 좋은 일이라곤 겪어 본 적 없지만 제가 사랑했던 아버지를 만나고 싶다는 소원이 늘 제 마음속에 살아 있었습니다. 아버지는 아내와 아이들에게 얽매이지 않고 새로운 삶을 얻겠다며 착한 어머니를 버리고 떠나셨지요. 아버지에게는 모험을 향한 충동이 있었습니다. 아버지가 우리를 떠났을 때 저는 아직 어린아이였고, 여동생은 막 태어난 참이었습니다. 어머니는 얼마 지나지 않아 슬픔으로 세상을 떠나셨지요. 여동생은 착한 사람들의 보살핌을 받게 되었는데, 그들이 나중에 고향을 떠나 버려 여동생 소식은 더 이상 들을 수 없었습니다. 저는 친척들의 도움을 받아 광산 일을 배웠고, 일자리를 구하는 곳마다 언제나 일할 수 있을 만큼 실력을 쌓았습니다. 아버지를 다시 찾게 되리라는 희망은 결코 사라지지 않았습니다. 그런데 이제 그 희망이 이루어지자마자, 동시에 영원히 빼앗겨 버렸습니다. – 어제 업무 일로 제 상관에게 보고할 일이 있었습니다. 스승님께서 그의 적대자라는 사실을 알게 된 뒤로, 제 일의 총책임자인 그 기사를 제가 얼마나 좋아하지 않는지 스승님도 아시지요. 그때부터 저는 이 성채의 봉사에 더는 머물지 않기로 결심했습니다. 그런데 그 기사는 제가 알지 못하는 까닭으로 우리 대화를 이끌어가더니, 자신이 바로 ‒ 제 아버지임을 제게 밝혔습니다… 그 뒤에 일어난 일은… 오, 차마 입에 담고 싶지 않습니다… 고통에 굽은 채 옛 시절을 이야기하는 아버지 앞에 섰을 때, 그가 어머니와 제게 안겨 준 모든 고통을 저는 잊을 수 있었습니다. 그러나 그의 안에서 바로 스승님의 적대자가 제 앞에 서 있었습니다. 제가 그토록 사랑하고 싶었고 그토록 오랫동안 그리워하며 찾았던 그분과 저를 영원히 갈라놓아야 할 깊은 심연, 오직 그 하나만 분명히 깨달을 수 있었습니다. ‒ 저는 아버지를 두 번째로 잃었습니다. 제가 겪어야 했던 일을 저는 그렇게 느낍니다.",
+      "de": "Thomas: Ich hab’ Euch oft erzählt, wie ich gelebt. – Als ich der Kindheit kaum entwachsen war, begann ich in der Welt umherzureisen. Ich habe oft den Arbeitsort verändert. Es lebte mir im Herzen stets der Wunsch, dem Vater zu begegnen, den ich liebte, obgleich ich Gutes nicht von ihm erfahren. Verlassen hat er meine gute Mutter, weil er, von Weib und Kindern ungehindert, ein neues Leben sich gewinnen wollte. Der Trieb nach Abenteuern lag in ihm. Ich war ein Kind noch, als er von uns ging; Und meine Schwester eben erst geboren. Die Mutter starb aus Gram nach kurzer Zeit. Die Schwester kam in guter Leute Pflege, die später meinen Heimatsort verlassen haben. Ich konnte nichts mehr von dem Mädchen hören. Ich lernte, von Verwandten unterstützt, das Bergfach, und ich kam so weit darin, daß ich stets Arbeit fand, wo ich sie suchte. Mir hat die Hoffnung niemals schwinden können, daß ich den Vater wiederfinden müßte. Und jetzt, da meine Hoffnung sich erfüllt, ist sie zugleich für immer mir genommen. – Ich hatte gestern wegen Dienstessachen Bei meinem Vorgesetzten mich zu melden. Ihr wißt, wie wenig ich den Ritter liebe, der meiner Arbeit Oberleiter ist, seit mir bekannt, daß Ihr sein Gegner seid. Seit dieser Zeit hab’ ich mir vorgenommen, im Dienste dieses Schlosses nicht zu bleiben. Der Ritter brachte unsre Unterredung, aus Gründen, die mir unbekannt geblieben, zu solcher Wendung, die ihm möglich machte, sich als – mein Vater mir zu offenbaren … Was folgte … o ich möchte es verschweigen … Ich hätte alles Leid vergessen können, das er der Mutter und mir selbst bereitet, als ich dem Vater gegenüberstand, der schmerzgebeugt von alten Zeiten sprach. Doch Euer Gegner stand in ihm vor mir. Ich konnte nur das eine klar mir machen, welche tiefe Kluft mich trennen muß für immer, von ihm, den ich so gerne lieben würde, den ich so lange sehnsuchtsvoll gesucht. ‒ Ich habe ihn zum zweiten Mal verloren. So fühle ich, was ich erleben mußte.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "수도사: 핏줄이 네게 지운 유대에서 너를 떼어 놓으려는 뜻은 내게 결코 없다. 그러나 내가 네 영혼에 줄 수 있는 것은 언제나 사랑으로 네게 주어질 것이다.",
+      "de": "Mönch: Ich werde niemals dich entfremden wollen den Banden, die das Blut dir auferlegt. Doch was ich deiner Seele geben kann, soll dir in Liebe stets beschieden sein.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "(두 사람이 퇴장하는 가운데 막이 내린다.)",
+      "de": "(Vorhang, während beide abgehen.)",
+      "en": ""
+    }
+  ]
+}

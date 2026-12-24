@@ -1,0 +1,46 @@
+{
+  "ga": "GA015",
+  "section_id": "front_04",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "서문",
+    "de": "Vorwort",
+    "en": "Vorwort"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "서문",
+      "de": "Vorwort",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이어지는 서술에는 올해 6월 코펜하겐에서 스칸디나비아 신지학회 총회에 이어 제가 행한 강연의 내용이 담겨 있습니다. 따라서 여기서 말하는 내용은 정신과학, 즉 신지학에 익숙한 청중 앞에서 이야기된 것입니다. 그러므로 이 책 역시 그러한 사전 지식을 전제로 합니다. 이 내용은 모든 면에서 저의 저서 『신지학(Theosophie)』과 『신비학(Geheimwissenschaft)』에서 제시한 토대 위에 세워져 있습니다. 만약 이러한 전제에 익숙하지 않은 사람이 이 글을 손에 쥐게 된다면, 그는 이 글을 단순한 공상의 기이한 산물로 여길 수밖에 없을 것입니다. 앞서 언급한 두 책은 여기서 말하는 모든 내용의 학문적 토대를 보여 줍니다.",
+      "de": "[ 1 ] In den folgenden Ausführungen wird der Inhalt von Vorträgen wiedergegeben, welche von mir im Juni dieses Jahres in Kopenhagen im Anschlüsse an die Generalversammlung der skandinavischen Theosophischen Gesellschaft gehalten worden sind. Was ausgesprochen wird, ist also vor Zuhörern gesagt worden, welche mit der Geisteswissenschaft oder Theosophie bekannt sind. Deshalb setzt es auch diese Bekanntschaft voraus. Es ist überall auf die Grundlagen aufgebaut, welche in meinen Büchern «Theosophie» und «Geheimwissenschaft» gegeben sind. Wenn jemand diese Schrift in die Hand bekommen sollte, der nicht mit diesen Voraussetzungen bekannt ist, so müßte sie ein solcher als kuriosen Ausfluß einer bloßen Phantastik ansehen. Die genannten Bücher zeigen die wissenschaftlichen Unterlagen für alles hier Gesagte.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 강연의 속기록은 제가 완전히 개고하였으나, 출간에 있어서는 구두 강연이 지니고 있던 성격을 그대로 유지하고자 하였습니다. 이 점을 여기서 특별히 언급해 두고자 합니다. 일반적으로 독서를 목적으로 하는 서술의 형식은 구두 강연에 사용되는 형식과 완전히 달라야 한다는 것이 저의 견해이기 때문입니다. 저는 출판을 목적으로 한 이전의 모든 저술에서도 이러한 원칙을 지켜 왔습니다. 이번에 구두 강연의 말투에 좀 더 밀착하여 이 서술을 내놓는 이유는, 바로 이 시점에 이 글을 출간해야 할 사정이 있으며, 위의 원칙에 완전히 부합하도록 개고하려면 매우 오랜 시간이 걸릴 것이기 때문입니다.",
+      "de": "[ 2 ] Es ist die stenographische Nachschrift der Vorträge zwar von mir vollständig umgearbeitet worden; dennoch lag die Absicht bei Veröffentlichung vor, den Charakter beizubehalten, welcher der mündlichen Rede gegeben war. Dies soll hier besonders erwähnt werden, weil es im allgemeinen meine Ansicht ist, daß die Form von Ausführungen, die für das Lesen bestimmt sind, eine ganz andere sein muß als diejenige, welche für die mündliche Rede gebraucht wird. Diesen meinen Grundsatz habe ich auch bei allen meinen früheren Schriften zum Ausdruck gebracht, sofern dieselben für den Druck bestimmt waren. Wenn ich diesmal in engerer Anlehnung an das mündliche Wort diese Ausführungen gebe, so geschieht es, weil ich Gründe habe, diese Schrift gerade in diesem Zeitpunkte erscheinen zu lassen und eine völlig dem obigen Grundsatz entsprechende Bearbeitung sehr lange Zeit beanspruchen würde.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "뮌헨, 1911년 8월 20일",
+      "de": "München, 20. August 1911",
+      "en": ""
+    }
+  ]
+}

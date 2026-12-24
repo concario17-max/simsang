@@ -1,0 +1,242 @@
+{
+  "ga": "GA014",
+  "section_id": "front_40",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "서곡",
+    "de": "Vorspiel.",
+    "en": "Vorspiel."
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "서곡",
+      "de": "Vorspiel.",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "(소피아 부인의 방, 황적색 색조로 꾸며져 있다. 소피아와 그녀의 두 아이, 사내아이와 여자아이, 이어서 에스텔라.)",
+      "de": "(Zimmer der Frau Sophia, in gelbrötlichem Farbenton gehalten. Sophia mit ihren beiden Kindern, einem Knaben und einem Mädchen, dann Estella.)",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "아이들의 노래 (소피아가 피아노로 반주한다): 태양의 빛이 공간의 광활함을 적시고, 새들의 노래가 공기의 들판에 울려 퍼지며, 식물의 축복이 대지의 본질에서 싹트고, 인간의 영혼들이 감사의 마음으로 세계의 영들에게로 솟아오르네.",
+      "de": "Singen der Kinder (Sophia begleitet auf dem Klavier) Der Sonne Licht durchflutet Des Raumes Weiten, Der Vögel Singen durchhallet Der Luft Gefilde, Der Pflanzen Segen entkeimet Dem Erdenwesen, Und Menschenseelen erheben In Dankgefühlen Sich zu den Geistern der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "소피아: 자, 얘들아, 이제 너희 방으로 가서 방금 우리가 연습한 노랫말을 곰곰이 생각해 보렴.",
+      "de": "Sophia: Und nun, Kinder, geht in eure Stube und überdenkt die Worte, die wir eben geübt haben",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "(소피아가 아이들을 밖으로 배웅하고, 에스텔라가 들어온다.)",
+      "de": "(Sophia geleitet die Kinder hinaus, Estella tritt ein.)",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "에스텔라: 안녕, 사랑하는 소피. 방해하는 건 아니겠지.",
+      "de": "Estella: Sei mir gegrüßt, meine liebe Sophie. Ich störe dich doch nicht.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "소피아: 아니야, 착한 에스텔라. 진심으로 환영해.",
+      "de": "Sophia: Nein, meine gute Estella. Sei mir herzlich willkommen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "(에스텔라에게 자리를 권하고 자신도 앉는다.)",
+      "de": "(Fordert Estella zum Sitzen auf und setzt sich selbst.)",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "에스텔라: 남편에게서 좋은 소식 있니?",
+      "de": "Estella: Hast du gute Nachrichten von deinem Manne?",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "소피아: 아주 좋은 소식이야. 심리학자 학회가 흥미롭다고 편지를 보내왔어. 물론 거기서 몇몇 중대한 문제가 다루어지는 방식은 별로 마음에 들지 않지만 말이야. 하지만 영혼 연구자인 그에게는, 사람들이 특정한 정신적 근시안 때문에 본래의 비밀을 자유롭게 바라보지 못하게 스스로를 가로막는 방식 자체가 오히려 흥미로운가 봐.",
+      "de": "Sophia: Recht gute. Er schreibt mir, daß der Kongress der Psychologen ihn interessiere, trotzdem die Art, wie da manche große Frage behandelt wird, wenig ansprechend sei. Ihn, als Seelenforscher interessiert aber gerade, wie die Menschen sich durch eine bestimmte Weise geistiger Kurzsichtigkeit die freie Aussicht auf die eigentlichen Geheimnisse unmöglich machen.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "에스텔라: 그렇지 않아도 남편분께서 직접 중요한 주제로 강연하실 예정이지 않니?",
+      "de": "Estella: Nicht wahr, er hat doch vor, selbst über ein wichtiges Thema zu sprechen?",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "소피아: 그래, 그에게도 내게도 아주 중요하게 여겨지는 주제야. 다만 학회 참가자들의 과학적 사고방식을 생각하면, 자기 발표가 어떤 효과를 거둘 거라고는 기대하지 않는 눈치야.",
+      "de": "Sophia: Ja, über ein Thema, das ihm und auch mir sehr wichtig scheint. Eine Wirkung verspricht er sich allerdings nicht von seinen Ausführungen, in Anbetracht der wissenschaftlichen Vorstellungsarten der Kongress-Teilnehmer.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "에스텔라: 소피, 부탁이 있어서 왔어. 오늘 저녁을 함께 보내지 않을래? 오늘 「육체와 영혼의 상속을 박탈당한 자들」 공연이 있거든. 나와 함께 공연을 보러 가 준다면 그보다 더 큰 기쁨은 없을 거야.",
+      "de": "Estella: Es führt mich ein Wunsch zu dir, meine liebe Sophie. Könnten wir diesen Abend nicht gemeinsam verbringen? Es ist heute die Aufführung der »Enterbten des Leibes und der Seele«, und du könntest mir keine größere Freude machen, als wenn du mit mir zusammen die Vorstellung besuchen wolltest.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "소피아: 에스텔라, 잊었구나. 바로 오늘 저녁이 우리 모임 자체에서 오랫동안 준비해 온 공연 날이야.",
+      "de": "Sophia: Es ist dir entfallen, liebe Estella, daß heute abend gerade für unsere Gesellschaft selbst die Aufführung ist, auf die wir uns seit langer Zeit vorbereitet haben.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "에스텔라: 아, 맞다, 그걸 깜빡했네. 오랜 친구와 이 저녁을 함께 보내고 싶었는데. 네 곁에서 우리 현재 삶의 깊은 이면을 들여다보길 진심으로 기대했거든. ‒ 하지만 내게는 너무나 낯선 너의 사상 세계가, 우리가 학교 책상에 나란히 앉았던 시절부터 우리 마음을 이어 주던 아름다운 유대의 마지막 조각마저 무너뜨리려 하는구나.",
+      "de": "Estella: Ach ja, das hatte ich vergessen. So gern hätte ich diesen Abend mit der alten Freundin verlebt. Ich freute mich von ganzem Herzen, an deiner Seite in die tiefen Untergründe unseres gegenwärtigen Lebens zu schauen. ‒ Doch deine mir so fremde Ideenwelt wird auch noch den letzten Rest des schönen Bandes zerstören, das unsere Herzen verknüpft, seit wir zusammen auf der Schulbank gesessen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "소피아: 전에도 자주 그런 말을 했지. 하지만 함께 보낸 어린 시절부터 우리 각자의 마음속에 서로를 향해 살아 있는 감정 사이에 우리의 의견이 벽을 쌓을 필요는 없다고 너도 매번 인정했잖아.",
+      "de": "Sophia: Das sagtest du mir schon oft; doch hast du mir immer wieder zugeben müssen, daß unsere Meinungen keine Scheidewand aufzurichten brauchten zwischen den Gefühlen, welche seit der gemeinsam verlebten Jugend in jeder von uns für die andere leben.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "에스텔라: 맞아, 자주 그랬지. 하지만 해가 갈수록 네 감정이 내 삶에서 소중하다고 여기는 모든 것과 점점 더 멀어지는 걸 보아야 하니, 매번 씁쓸한 마음이 들어.",
+      "de": "Estella: Es ist wahr, das habe ich oft gesagt. Doch erweckt es mir immer wieder Bitternis, wenn ich sehen muß, wie mit jedem Jahre fremder dein Empfinden wird allem , was mir im Leben wertvoll scheint.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "소피아: 서로 다른 성향이 우리를 이끌어 간 각자의 영역을 서로 인정해 준다면, 바로 그 점에서 우리가 서로에게 큰 의미가 될 수 있을 텐데.",
+      "de": "Sophia: Wir könnten einander eben dadurch viel sein, daß wir uns gegenseitig gelten ließen in dem, wozu unsere verschiedenen Anlagen uns geführt.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "에스텔라: 아, 내 이성은 네 말이 옳다고 자주 말해 줘. 그런데도 내 안에는 네가 삶을 바라보는 방식에 반발하는 무언가가 있어.",
+      "de": "Estella: Ach, oft lasse ich mir von meinem Verstande sagen, daß du darinnen recht hast. Und doch ist etwas in mir, was sich auflehnt gegen die Art, wie du das Leben betrachtest.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "소피아: 진지하게 한번 인정해 봐. 그건 사실 내게 내 가장 깊은 본질의 핵심을 부정하라고 요구하는 셈이잖아.",
+      "de": "Sophia: Gib dir doch ernstlich einmal zu, daß du damit eigentlich von mir die Verleugnung meines innersten Wesenskernes verlangst.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "에스텔라: 그래, 단 한 가지만 아니라면 나도 그 모든 걸 인정하고 싶어. 서로 다른 사고방식을 가진 사람들이 감정의 온전한 공감 속에서 만날 수 있다는 건 나도 충분히 생각할 수 있어. 하지만 너의 사상 방향은 네게 일종의 우월감을 가지라는 내적 의무를 지우는 것 같아. 다른 사람들은 자기 견해가 여러 가능한 관점에 따라 달라질 뿐이며 서로 동등한 권리를 지니고 나란히 서 있다고 생각하며 지낼 수 있어. 그런데 너의 세계관은 다른 모든 견해에 비해 스스로를 더 깊은 것으로 내세워. 다른 견해들은 그저 열등한 인간 발달 단계의 산물로만 보잖아.",
+      "de": "Estella: Ja, ich wollte das auch alles gelten lassen, wenn nur Eines nicht wäre. Ich kann mir ganz gut denken, daß Menschen verschiedener Vorstellungsarten sich in völliger Sympathie der Gefühle begegnen. Deine Ideen-Richtung legt dir aber förmlich die innere Verpflichtung zu einer gewißen Überhebung auf. Andere Menschen können ganz gut so zueinander stehen, daß sie von ihren Ansichten denken, diese seien durch verschiedene mögliche Standpunkte bedingt und stehen als gleichberechtigt neben einander. Deine Anschauung aber gibt sich allen anderen gegenüber als die tiefere. Sie sieht in den andern nur Ausflüsse eines untergeordneten menschlichen Entwicklungsgrades.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "소피아: 우리가 그토록 자주 나눈 이야기를 생각하면 너도 알 수 있을 텐데, 내 동료들은 궁극적으로 사람의 가치를 그의 의견이나 지식으로 재지 않아. 물론 우리는 우리의 이념을 살아 있게 파악하지 못하면 다른 모든 삶이 올바른 토대를 잃는다고 여기지만, 그렇다고 해서 누군가가 바로 우리의 삶의 내용을 담는 도구가 되었다고 그 사람을 과대평가하지 않으려고 최대한 진지하게 노력하고 있어.",
+      "de": "Sophia: Aus dem, was wir so oft besprochen, könntest du aber wissen, daß meine Gesinnungsgenossen den Wert des Menschen im letzten Grunde doch nicht nach seiner Meinung und seinem Wissen bemessen. Und wenn wir auch unsere Ideen als diejenigen betrachten, ohne deren lebendige Erfassung alles andere Leben ohne rechten Grund ist, so bemühen wir uns doch so ernstlich als möglich, den Menschen deshalb nicht zu überschätzen, weil er sich zum Werkzeug gerade unseres Lebensinhaltes machen darf.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "에스텔라: 다 멋지게 들리는 말이지. 하지만 내 의구심을 지워 주지는 못해. 스스로에게 절대적인 깊이를 부여하는 세계관은 결국 꾸며 낸 깊이라는 우회로를 거쳐 일종의 피상성으로 흐를 수밖에 없다는 생각을 떨칠 수가 없거든. 너는 내게 너무나 소중한 친구이기에, 너희 이념을 맹신하며 영혼의 공허함과 진부함이 말 한마디와 행동 하나하나에서 다 드러나는데도 최악의 정신적 오만을 뽐내는 네 동료들 이야기를 꺼내고 싶지는 않아. 또한 너희 추종자들 가운데 적지 않은 이들이 이웃에게 얼마나 무디고 무정한지도 지적하고 싶지 않아. 네 큰 영혼은 참된 의미에서 선하다고 일컬어질 모든 인간에게 일상생활이 요구하는 바를 결코 외면할 수 없었으니까. 하지만 바로 오늘, 진정한 예술적 생명이 말하는 자리에 나를 혼자 남겨 둔다는 사실이, 너에게서조차 너희 이념이 이 삶에 대해 ‒ 이런 표현을 용서해 줘 ‒ 일종의 피상성을 낳고 있음을 보여 주는구나.",
+      "de": "Estella: Das scheint alles schön gesprochen. Es will mir aber einen Argwohn nicht nehmen. Denn ich kann mich davor nicht verschließen, daß eine Weltansicht, welche sich eine unbedingte Tiefe zuschreibt, nur auf dem Umweg einer vorgetäuschten Tiefe zu einer gewißen Oberflächlichkeit führen muß. Du bist mir eine viel zu liebe Freundin, als daß ich dir kommen möchte mit dem Hinweis auf diejenigen deiner Gesinnungsgenossen, die auf eure Ideen schwören und den geistigen Hochmut in schlimmster Art zur Schau tragen, trotzdem die Leerheit und Banalität ihrer Seele aus jedem ihrer Worte und aus ihrem ganzen Verhalten spricht. Und auch darauf will ich dich nicht weisen, wie stumpf und gefühllos gegen ihre Mitmenschen gerade manche eurer Anhänger sich zeigen. Deine große Seele hat sich ja doch niemals dem entziehen können, was das tägliche Leben nun einmal von jedem Menschen verlangt, der im echten Sinne als ein guter bezeichnet werden muß. Doch gerade, daß du mich heute allein lässt, da, wo echtes, künstlerisches Leben spricht, das zeigt mir auch an dir, daß eure Ideen doch gegenüber diesem Leben ‒ verzeihe das Wort ‒ eine gewisse Oberflächlichkeit erzeugen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "소피아: 그 피상성이 대체 어디에 있다는 거니?",
+      "de": "Sophia: Und wo liegt diese Oberflächlichkeit?",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "에스텔라: 나를 오래 알았으니 너도 알잖아. 내가 관습과 진부한 의견이 시키는 대로만 하루하루 쫓아가는 삶의 방식에서 어떻게 벗어나려 몸부림쳤는지. 왜 그토록 많은 사람들이 아무런 죄도 없이 고통받아야 하는지 알고 싶었어. 삶의 낮은 곳과 높은 곳에 가까이 다가가려 애썼지. 온갖 해답을 얻으려고 내가 접근할 수 있는 범위에서 학문에도 물어보았고. ‒ 자, 바로 이 순간이 제시하는 한 가지 점만 놓고 보자. 나는 진정한 예술이 무엇인지 깨닫게 되었어. 예술이 어떻게 삶의 본질을 붙잡고 참된, 더 높은 현실을 우리 영혼 앞에 세워 놓는지 이해한다고 믿어. 그런 예술을 접할 때면 시대의 맥박이 느껴지는 것 같아. 그런데 사랑하는 소피, 네가 생동감 넘치는 예술에 대한 이 관심보다, 내 눈에는 살아 있는 인간 대신 인형 같은 그림자를 바라보고 일상에서 우리의 연민과 적극적인 참여를 부르는 모든 것과는 동떨어진 상징적 사건들에 감탄하는 저 낡은 교훈적·우의적 방식을 더 선호한다고 생각하니 소름이 돋는구나.",
+      "de": "Estella: Du solltest doch wissen, da du mich so lange kennst, wie ich mich losgerungen von einer Lebensart, die von Tag zu Tag nur jagt nach dem, was Herkommen und banale Meinungen vorschreiben. Ich habe gesucht, kennen zu lernen, warum so viele Menschen anscheinend unverdient leiden müssen. Ich bestrebte mich, den Niederungen und den Höhen des Lebens nahezutreten. Ich habe auch die Wissenschaften, soweit sie mir zugänglich sind, befragt, um allerlei Aufschlüsse zu erlangen. ‒ Nun, halten wir uns an Einen Punkt, der gerade durch diesen Augenblick geboten ist. Es ist mir bewußt geworden, was echte Kunst ist. Ich glaube zu verstehen, wie sie das Wesen des Lebens erfaßt und die wahre, die höhere Wirklichkeit vor unsere Seele hinstellt. Ich meine den Pulsschlag der Zeit zu Spüren, wenn ich solche Kunst auf mich wirken lasse. Und mir graut, wenn ich nun denken soll: Du, meine liebe Sophie, ziehst diesem Interesse an lebensvoller Kunst etwas vor, was mir doch nichts anderes zu sein scheint als die abgetane lehrhaft-allegorische Art, welche puppenhafte Schemen statt lebendiger Menschen betrachtet und sinnbildliche Vorgänge bewundert, die fern stehen allem, was im Leben täglich an unser Mitleid, an unsere tätige Anteilnahme sich wendet.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "소피아: 사랑하는 에스텔라, 너는 네가 그저 교묘하게 꾸며 낸 생각만 보는 그곳에 오히려 가장 풍요로운 생명이 있을 수 있다는 것을 이해하려 하지 않는구나. 그리고 네가 말하는 그 생동감 넘치는 현실이 정작 그것이 솟아나오는 근원에 비추어 보지 않는다면 오히려 빈약하다고 부를 수밖에 없는 사람들도 있다는 것을 말이야. 내 말이 다소 거칠게 들릴 수도 있겠지. 하지만 우리의 우정은 꾸밈없는 솔직함을 요구해. 너는 많은 사람들처럼, 영이라 불리는 것 가운데 오직 지식의 담지자인 측면만 알고 있어. 영의 사유적 측면만 의식하고 있는 거야. 자연 속의 씨앗 힘이 존재들을 빚어내듯 근원적인 힘으로 인간을 빚어내는 살아 있고 창조적인 영에는 마음을 열려 하지 않아. 너 역시 많은 사람들처럼 예술에서도 내 관점의 영을 부정하는 것을 순수하고 원초적이라고 부르지. 하지만 우리의 세계관은 온전한 의식적 자유를 순수한 생성의 힘과 결합해. 우리는 순수한 것을 의식적으로 받아들이면서도 그 신선함과 풍요로움, 원초성을 앗아가지 않아. 너는 인간의 성격에 대해 그저 생각만 할 수 있을 뿐 성격은 저절로 형성되어야 한다고 믿지. 사유가 창조하는 영 속으로 잠겨 들어 존재의 태초 샘에 닿아 창조적 씨앗 그 자체로 드러난다는 것을 보려 하지 않아. ‒ 씨앗의 힘이 식물에게 어떻게 자라야 하는지 가르치는 것이 아니라 식물 안에서 살아 있는 존재로 드러나듯, 우리의 이념도 가르치는 것이 아니라 생명에 불을 지피고 생명을 베풀며 우리 존재 속으로 흘러들어. 내게 열린 이념들 덕분에 나는 삶을 의미 있게 느끼는 모든 것을 얻었어. 그 이념들 덕분에 용기뿐만 아니라 통찰과 힘도 얻었고, 그래서 내 아이들을 단지 관습적인 의미에서 일 잘하고 외적인 삶에 쓸모 있는 사람이 아니라 영혼 속에 내적 평화와 만족을 지닌 인간으로 키울 수 있으리라는 희망을 품게 되었지. 그리고 다른 이야기로 빠지지 않기 위해 한 가지만 더 말할게. 네가 많은 이들과 함께 나누는 그 꿈들은, 사람들이 현실과 생명이라 부르는 것을 네가 그토록 자주 공상과 몽상이라 불렀던 더 깊은 체험에 연결할 수 있을 때에만 실현될 수 있다고 나는 믿어. 네게는 진정한 예술로 보이는 많은 것들을 나는 그저 메마른 삶에 대한 비판으로만 느낀다고 고백하면 이상하게 들리겠지. 굶주림과 눈물 젖은 얼굴, 타락한 인간들의 겉모습만 무대 위에 보여 준다고 해서 어떤 굶주림도 채워지지 않고, 어떤 눈물도 마르지 않으며, 타락의 근원도 보이지 않으니까. 보통 그것이 보여지는 방식은 삶의 참된 깊이와 존재들의 연관성과는 말할 수 없이 동떨어져 있어.",
+      "de": "Sophia: Meine liebe Estella, du willst eben nicht begreifen, daß da erst das reichste Leben sein kann, wo du nur ausgeklügelte Gedanken siehst. Und daß es Menschen geben darf, welche deine lebensvolle Wirklichkeit dann arm nennen müssen, wenn sie nicht gemessen wird an dem, woraus sie eigentlich hervorsprudelt. Es mag dir manches herb klingen an meinen Worten. Allein unsere Freundschaft fordert ungeschminkte Aufrichtigkeit. Du kennst, wie so viele, von dem, was Geist genannt wird, nur das was Träger des Wissens ist; du hast nur ein Bewußtsein von der Gedankenseite des Geistes. Auf den lebendigen, den schöpferischen Geist, der Menschen gestaltet mit elementarer Macht, wie Keimeskräfte in der Natur Wesen gestalten, willst du dich nicht einlassen. Du nennst wie so viele z. B. in der Kunst das naiv und ursprünglich, was den Geist in meiner Auffassung verleugnet. Unsere Art der Weltauffassung vereinigt aber volle bewußte Freiheit mit der Kraft des naiven Werdens. Wir nehmen bewußt in uns auf, was naiv ist, und berauben es dadurch nicht der Frische, Fülle und Ursprünglichkeit. Du glaubst, man könne sich nur Gedanken über einen menschlichen Charakter machen: dieser aber müsse sich gleichsam von selbst formen. Du willst nicht einsehen, wie der Gedanke in den schaffenden Geist taucht, an des Daseins Urquell rührt und sich entpuppt als der schöpferische Keim selbst. ‒ So wenig die Samenkräfte die Pflanze erst lehren, wie sie wachsen soll, sondern sich als lebendig Wesen in ihr erweisen, so lehren unsere Ideen nicht: sie ergießen sich, Leben entzündend, Leben spendend in unser Wesen. Ich verdanke den Ideen, die mir zugänglich geworden sind, alles, was mir das Leben sinnvoll erscheinen lässt. Ich verdanke ihnen den Mut nicht nur, sondern auch die Einsicht und die Kraft, die mich hoffen lassen, aus meinen Kindern Menschen zu machen, die nicht nur im hergebrachten Sinne arbeitstüchtig und für ein äußeres Leben brauchbar sind, sondern die innere Ruhe und Befriedigung in der Seele tragen werden. Und, um nicht in alles mögliche zu verfallen, will ich dir noch sagen: Ich glaube zu wissen, daß die Träume, welche du mit so vielen teilst, sich nur dann verwirklichen können, wenn es den Menschen gelingt, das, was sie Wirklichkeit und Leben nennen, anzuknüpfen an die tieferen Erfahrungen, die du Phantastereien und Schwärmereien so oft genannt hast. Es mag dir sonderbar erscheinen, wenn ich dir gestehe, daß ich so manches, was dir echte Kunst dünkt, nur als unfruchtbare Lebenskritik empfinde. Denn es wird kein Hunger gestillt, keine Träne getrocknet, kein Quell der Verkommenheit geschaut, wenn man bloß die Außenseite des Hungers, der tränenvollen Gesichter, der verkommenen Menschen auf den Brettern zeigt. Wie das gewöhnlich gezeigt wird, steht den wahren Tiefen des Lebens und den Zusammenhängen der Wesenheiten unsäglich ferne.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "에스텔라: 네가 그렇게 말할 때 네가 이해되지 않는 게 아니라, 네가 삶의 진실을 바라보기보다는 역시 환상에 취해 있기를 더 좋아한다는 것만 보여 줄 뿐이야. 이 길에서 우리는 결국 갈라서는구나. ‒ 오늘 저녁은 친구 없이 보내야겠네.",
+      "de": "Estella: Wenn du so sprichst, bist du mir nicht etwa unverständlich, sondern du zeigst mir nur, daß du eben doch lieber in Phantasien schwelgen willst, als des Lebens Wahrheit schauen. Auf diesen Wegen gehen wir ja doch auseinander. ‒ Ich muß heute abend auf meine Freundin verzichten.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "(일어서며.)",
+      "de": "(Aufstehend.)",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "이제 가야겠어. 그래도 우리는 여전히 오랜 친구로 남겠지.",
+      "de": "Jetzt muß ich dich verlassen; ich denke, wir bleiben doch die alten Freundinnen.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "소피아: 정말 그래야만 해.",
+      "de": "Sophia: Wir müssen es wirklich bleiben.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "(마지막 말을 나누는 동안 소피아가 친구를 문 앞까지 배웅한다.",
+      "de": "(Während die letzten Worte gesprochen werden, geleitet Sophia die Freundin zur Türe.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "막이 내린다.)",
+      "de": "Der Vorhang fällt.)",
+      "en": ""
+    }
+  ]
+}

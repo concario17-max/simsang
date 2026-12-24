@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 181,
+  "total_done": 186,
   "sections": [
     {
       "num": 1,
@@ -90,7 +90,7 @@
           "ga": "GA012",
           "raw_id": "GA012",
           "label": "고차 인식의 단계",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA013",
@@ -102,25 +102,25 @@
           "ga": "GA014",
           "raw_id": "GA014",
           "label": "네 편의 신비극",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA015",
           "raw_id": "GA015",
           "label": "인간과 인류의 정신적 인도: 인류 발달에 관한 정신과학적 연구 결과",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA016",
           "raw_id": "GA016",
           "label": "인간 자아 인식으로 가는 하나의 길. 8단계 명상",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA017",
           "raw_id": "GA017",
           "label": "정신세계의 문지방",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA018",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 14
+      "done_count": 19
     },
     {
       "num": 2,

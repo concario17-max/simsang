@@ -1,0 +1,57 @@
+{
+  "ga": "GA015",
+  "title": {
+    "ko": "인간과 인류의 정신적 인도: 인류 발달에 관한 정신과학적 연구 결과",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "제1장",
+        "de": "Kapitel I",
+        "en": "Kapitel I"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "제2장",
+        "de": "Kapitel II",
+        "en": "Kapitel II"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "제3장",
+        "de": "Kapitel III",
+        "en": "Kapitel III"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "서문",
+        "de": "Vorwort",
+        "en": "Vorwort"
+      }
+    }
+  ]
+}

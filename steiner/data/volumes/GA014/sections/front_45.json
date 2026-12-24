@@ -1,0 +1,165 @@
+{
+  "ga": "GA014",
+  "section_id": "front_45",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제4장면",
+    "de": "Viertes Bild",
+    "en": "Viertes Bild"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제4장면",
+      "de": "Viertes Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "(제1장면과 같은 방. 카페시우스와 슈트라더.)",
+      "de": "(Dasselbe Zimmer wie im ersten Bild. Capesius und Strader.)",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "카페시우스 (들어오는 슈트라더에게): 수많은 뜨거운 논쟁에서 나를 상대로 씩씩하게 맞서 주던 벗을 기쁘게 맞이하네. 오랫동안 내 집에 얼굴을 비추지 않았군. – 예전에는 그토록 즐겨 찾아왔는데.",
+      "de": "Capesius (zu dem eintretenden Strader): Mir Freuden grüße ich den Freund, der mir in mancher heißen Redeschlacht Recht wacker stand gehalten. Ihr habt Euch lange nicht In meinem Hause sehen lassen. – Ihr habt es früher doch so gern besucht.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "슈트라더: 시간이 없었습니다. 제 삶이 크게 바뀌었거든요. 이제는 희망 없는 생각의 실타래로 두뇌를 괴롭히지 않습니다. 제가 쌓은 지식을 삶에 보탬이 되는 참된 일에 바치기로 했습니다.",
+      "de": "Strader: Es fehlte mir an Zeit. Mein Leben hat sich stark verändert. Ich martre mein Gehirn nicht mehr mit hoffnungslosen Denkgespinsten. Ich hab’ das Wissen, das ich mir erwarb, der echten Arbeit Dienst gewidmet, die Nutzen stiften kann im Leben.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "카페시우스: 그렇다면 탐구자의 길을 떠난 것인가?",
+      "de": "Capesius: So habt Ihr denn verlassen Euren Forscherweg?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "슈트라더: 그 길이 나를 떠났다고 말할 수도 있겠지요.",
+      "de": "Strader: Man könnt’ auch sagen, ich sei von ihm verlassen worden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "카페시우스: 그럼 어떤 목표로 방향을 돌렸는가?",
+      "de": "Capesius: Und welchem Ziele habt Ihr Euch denn zugewandt?",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "슈트라더: 삶은 인간에게 빛으로 꿰뚫어 볼 수 있는 목표를 가리켜 주기에 적합하지 않습니다. 삶은 그저 우리를 톱니바퀴 속으로 끌어들이는 기계 장치일 뿐 ‒ ‒ 우리의 힘이 다 소진되면 지친 우리를 어둠 속으로 내던져 버리지요.",
+      "de": "Strader: Das Leben ist geeignet nicht, dem Menschen Ziele anzuweisen, die lichtvoll er durchschauen kann. Ein Triebwerk ist es nur, das uns in seine Räderläufe zieht – –, und müde ins in Finsternis verwirft, wenn unsrer Kräfte Maß erschöpft sich hat.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "카페시우스: 자네가 높은 용기로 존재의 수수께끼에 대담하게 도전하던 시절의 자네를 나는 알고 있네. 또한 자네가 쟁취한 지식의 보배가 바닥없는 심연으로 가라앉는 것을 지켜보며, 깊이 뒤흔들린 영혼으로 실망한 탐구자의 꿈이라는 쓴 잔을 마신 것도 알고 있네. 그러나 자네를 그토록 온전히 채웠던 그 충동을 자네 심장에서 찢어 낼 수 있으리라고는 결코 생각지 않았네.",
+      "de": "Capesius: Ich habe Euch gekannt, als Ihr mit hohem Mut euch kühn an Daseinsrätsel wagtet. Erfahren hab’ ich auch, wie Ihr errungne Wissensschätze ins Bodenlose sinken saht, und tief erschüttert eure Seele den bittren Kelch enttäuschter Forscherträume trank. Doch lag mir stets die Meinung ferne, daß Ihr aus eurem Herzen reißen könntet den Trieb, der Euch so ganz erfüllte.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "슈트라더: 한 예언자가 진실된 말로 내 길의 오류를 분명히 일깨워 주었던 그날을 기억하십니까? 나는 모든 사유의 작업이 생명의 참된 근원을 어디서도 찾을 수 없다는 사실을 스스로 인정하지 않을 수 없었습니다. 저 여인이 지닌 영혼의 힘에 가장 높은 지혜의 빛이 열릴 수 있다면, 모든 사유는 필연적으로 오류에 빠질 수밖에 없지요. 엄격한 과학이 그러한 계시를 향해 나아가려 해 봐야 헛수고일 뿐입니다. 내 탐구 망상의 패배가 그 한 번으로 그쳤다면 ‒ 나는 처음부터 다시 시작해 내 길을 저 다른 길들과 연결할 수 있었으리라 믿습니다. 그러나 내 눈에는 그저 광기로만 보이는 기이한 정신적 방식이 무력함을 창조력으로 바꾸어 놓는 것을 보아야 했을 때 – 나의 모든 희망은 사라졌습니다. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ 우리가 의심스러운 영의 길 위에서 함께 만났던 그 젊은 화가를 기억하십니까? – 그런 운명의 타격을 받은 뒤 나는 여러 주 동안 광기에 가까운 둔한 정신으로 지냈습니다. 그리고 자연이 나를 다시 제정신으로 되돌려 놓았을 때, 더 이상의 모든 탐구를 피하겠다는 결심이 바위처럼 굳어졌습니다. 완전히 건강을 되찾기까지는 오랜 시간이 걸렸습니다. 나는 그 시간을 참으로 기쁨 없이 보냈지요. 나를 삶의 실무로 이끄는 일들을 익혔습니다. 그리하여 오늘날 나는 나사를 압연하는 작업장을 맡고 있습니다. 하지만 내 실체 없는 몸부림이 얼마나 고통스러웠는지 여러 시간 동안 잊을 수 있게 해 주는 이 일에 감사합니다.",
+      "de": "Strader: Gedenkt Ihr noch des Tages, da eine Seherin durch ihrer Worte Wahrheit mir klar des eignen Weges Irrtum wies? Nicht konnt’ ich anders, als mir selbst gestehn, daß alles Denkens Werk des Lebens echte Quellen nirgends finden kann. Es muß ja alles Denken irren, wenn sich der höchsten Weisheit Licht erschließen kann der Seelenkraft, die jene Frau ihr eigen nannte. Gewiß doch strebt vergebens strenge Wissenschaft zu solcher Offenbarung. Und wär’ es noch geblieben bei dieser einen Niederlage meines Forscherwahns: ‒ ich glaube, daß vermocht ich hätte, von vorne wieder anzufangen, und meine eignen Wege mit jenen andern Wegen zu verbinden. Doch als ich sehen mußte, wie eine sonderbare Geistesart, die mir als Wahnwitz nur erscheint, in Schaffenskraft die Ohnmacht wandelt: – da schwand mir alle Hoffnung. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ Gedenkt des jungen Malers Ihr, den wir zusammen trafen auf zweifelhaften Geisteswegen? – Nach solchen Schicksalsschlägen verlebt ich viele Wochen mit dumpfem Sinn, dem Wahnsinn nah. Und als Natur mich wieder zur Besinnung brachte, da stand es mir auch felsenfest, zu meiden alles weitre Suchen. Um ganz gesund zu werden, bedurft’ ich langer Zeit. Ich habe sie recht freudelos verlebt. Ich übte mich in solchen Dingen, die mich zur Lebenspraxis führten. So steh’ ich heute einer Werkstatt vor, in der man Schrauben walzt. Doch dank’ ich dieser Arbeit, daß ich vergessen kann durch viele Stunden, wie qualvoll war mein wesenloses Ringen.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "카페시우스: 오늘 내 앞에 서 있는 사람에게서 예전의 벗을 거의 찾아볼 수 없음을 고백해야겠군. – ‒ 방금 말한 그런 시간들 말고도, 옛 폭풍이 다시 일어나 자네를 이 둔한 삶에서 몰아내려는 시간은 겪지 않는가?",
+      "de": "Capesius: Bekennen muß ich, daß ich kaum den frühern Freund kann wiederfinden, in dem, der heute mir sich zeigt. – ‒ Erlebt Ihr außer jenen Stunden, von denen Ihr mir spracht, nicht solche auch, in welchen alte Stürme sich erneuern, die Euch aus diesem dumpfen Leben drängen?",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "슈트라더: 내 영혼 속에서 무력함이 오직 무력함과 싸우려 드는 시간들이 내게 면제되지는 않습니다. 그러나 내 운명은 이 완전히 잃어버린 삶에 새로운 희망의 빛줄기가 심장으로 스며드는 것을 허락하지 않았습니다. 나는 체념을 쟁취하려 합니다. 지금 체념이 요구하는 그 힘이 내게 다른 방식으로 탐구의 길을 걸을 재능을 가져다주기를 바랄 뿐입니다. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ 만약 이 지상 삶이 다시 되풀이된다면 말이지요.",
+      "de": "Strader: Es sind mir nicht erspart die Stunden, in welchen Ohnmacht nur mit Ohnmacht in meiner Seele kämpfen will. Doch hat mein Schicksal nicht gewollt, daß neue Hoffnungsstrahlen für dieses ganz verlorne Leben ins Herz mir dringen können. Entsagung will ich mir erringen; Die Kraft, die jetzt sie fordert, Sie möge mir Begabung bringen, den Forschungsweg in andrer Art zu wandeln, ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ wenn dieser Erdenlauf sich wiederholen sollt’.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "카페시우스: 자네 방금 ‒ 오, 내가 제대로 들었는가, 지상 삶의 반복이라고 말했군. 그렇다면 오늘날에도 여전히 의심스럽다고만 치부하는 저 영의 길 위에서, 자네 역시 그 운명적인 진리를 얻은 것인가?",
+      "de": "Capesius: Ihr spracht –, o hab ich recht gehört, von Wiederholung Eures Erdenlaufs. So habt Ihr doch gewonnen die schicksalsschwere Wahrheit auf jenen Geistesbahnen, die Ihr auch heute noch als zweifelhaft nur gelten lassen wollt?",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "슈트라더: 교수님께서 직접 내가 새로운 삶을 시작하도록 더욱 굳히게 만든 세 번째 이유를 찾아내셨군요. 병상에 누워 있을 때, 다른 목표로 방향을 돌리기 전에 내가 쌓아 온 지식의 영역을 마지막으로 한 번 더 돌아보려 했습니다. 그리고 백 번도 넘게 스스로에게 물었지요. 우리가 이미 조망할 수 있는 자연 인식이 무엇을 가르칠 수 있는가? – ‒ ‒ 거기에는 피할 길이 없었습니다 ‒ ‒ ‒ 오랜 세월 탐구자들의 노고가 밝혀낸 모든 것과 단절하려 하지 않는 한, 어떤 사유도 지상 삶의 반복을 부정할 수 없고 부정해서도 안 됩니다.",
+      "de": "Strader: Ihr selbst habt so das dritte aufgefunden, daß mich bestärkt noch hat, ein neues Leben zu beginnen. Auf meinem Krankenlager suchte ich zum letzten Male noch zu überblicken des Wissens Umkreis, den ich mir erworben hatte. Ich tat’s, bevor zu andrem Ziele ich mich wandte. Und hundertmal wohl fragt’ ich mich: Was kann Naturerkenntnis lehren, wie wir sie jetzt schon überschauen können? – ‒ ‒ Es gibt da kein Entweichen – ‒ ‒: Des Erdenlebens Wiederholung, die kann und darf kein Denken leugnen, daß nicht mit allem brechen will, was Forscherfleiß erkannt in langer Zeiten Lauf.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "카페시우스: 그런 체험이 있었더라면 내게서 참으로 많은 고통이 덜어졌을 텐데. 잠 못 이루며 보낸 수많은 밤 동안 나는 그런 종류의 사유가 내게 구원을 가져다주기를 갈망했네.",
+      "de": "Capesius: Es wäre mir durch solch Erlebnis gar vieles Leid erspart geblieben. Ersehnt hab’ ich in mancher Nacht, die schlaflos ich vollbracht, daß mir Gedanken dieser Art Erlösung bringen möchten.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "슈트라더: 하지만 이 영의 번개는 내 마지막 힘마저 앗아갔습니다. 사유가 진리로 제시하는 바를 삶에서 검증하는 것이 언제나 내 영혼의 가장 강한 충동이었지요. 그 힘겨운 날들에 우연이 내 자신의 존재를 통해 이 중대한 진리가 얼마나 잔혹한지 보여 주었습니다. 그 진리는 삶의 기쁨과 고통을 우리 고유한 본질의 결과로 보게 만듭니다. 그리고 그것은 종종 견디기 참으로 어렵습니다.",
+      "de": "Strader: Doch hat mir dieser Geistesblitz Die letzten Kräfte noch geraubt. Ich fühlte stets als meiner Seele stärksten Trieb, am Leben nachzuprüfen, was mir das Denken als die Wahrheit gibt. Es wollt’ ein Zufall nur in jenen schweren Tagen am eignen Dasein mir erweisen, wie grausam diese folgenschwere Wahrheit ist. Sie läßt die Lebensfreuden und das Lebensleid als Folgen unsres eignen Wesens uns erscheinen. Und dies ist oft recht schwer zu tragen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "카페시우스: 그런 체험은 불가능해 보이네. – 우리가 끊임없이 찾고 영에게 확신을 주는 진리를 뛰어넘는 것이 무엇이 있겠는가?",
+      "de": "Capesius: Unmöglich scheint mir dies Erlebnis. – Was könnte eine Wahrheit überstrahlen, die wir doch unabläsig suchen, Und die dem Geist Gewißheit gibt?",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "슈트라더: 교수님께는 그럴지도 모릅니다. 하지만 저는 다르게 느낄 수밖에 없습니다. 제 기이한 삶의 길은 잘 아시지요 ‒ 부모님의 뜻을 가로막은 우연처럼 보였던 일 말입니다. – 부모님은 나를 수도사로 만들려 하셨습니다. 아들의 이단적 태도를 평생의 가장 큰 슬픔으로 여겨야 한다고 내게 자주 말씀하셨지요.",
+      "de": "Strader: Es mag für Euch so sein. Doch ich muß anders fühlen. Bekannt ist Euch mein sonderbarer Lebensweg –, ein Zufall schien’s zu sein, Der meiner Eltern Absicht kreuzte. – Sie hatten mich zum Mönche machen wollen. Sie haben mir es oft gesagt, daß sie als ihres Lebens größten Schmerz des Sohnes Ketzerei betrachten müßten.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "나는 그 모든 것과 ‒ 그 밖의 많은 일들을, 탄생과 죽음을 지상 순례의 경계로 삼을 때 삶을 받아들이는 방식 그대로 받아들였습니다. 그리고 짓밟힌 모든 희망과 함께한 내 이후의 삶 역시 그 자체로만 설명되는 형상으로 보였습니다. 오, 나를 다른 생각으로 이끈 그날이 결코 오지 않았더라면 좋았을 것을. 알아 두십시오, 운명이 내게 지운 모든 것을 나는 교수님께 다 털어놓지 않았습니다. 나는 나를 수도사로 만들려 했던 그 사람들의 친아들이 아닙니다. 내가 태어난 지 불과 며칠 되지 않았을 때 그들이 나를 양자로 들인 것입니다. 나의 참된 출신은 알지 못합니다. 그렇게 나는 부모 집에서부터 이미 이방인이었습니다. 그리고 이후에 내 주위에서 겪은 모든 것에도 계속 이방인으로 남았습니다. 그런데 이제 내 사유는, 내가 스스로를 세계에서 박탈해 버렸던 옛 시절로 시선을 돌리라고 내게 의무를 지웁니다. 생각에 생각이 이어지지요. 의식이 싹트기도 전에 이미 세계의 이방인이 되도록 정해진 자는, 생각하며 의지할 수 있기 전에 이미 이 운명을 원했던 것입니다. 그리고 그 뒤로도 내가 처음과 똑같이 남아 있으니, 내게 운명의 실타래를 잣으면서도 스스로를 계시하려 하지 않는 권능들에게 내가 둔감하게 굴복하고 있다는 데는 어떤 의심의 여지도 없습니다. 내 고유한 존재를 가리는 베일이 얼마나 두꺼운지 내게 잔혹하게 증명하는 데 무엇이 더 필요하겠습니까! 자, 이제 헛된 지식욕 없이 판단해 보십시오. 나의 새로운 진리가 내게 빛을 가져다주었는지요? 오히려 그 진리는 내가 불확실함 속에 머물러야 한다는 확실함만을 주었습니다. 그 진리는 내게 운명을 그렇게 제시했고, 나는 반쯤은 고통에 차서, 반쯤은 운명을 조롱하듯 같은 방식으로 되갚아 주었습니다. 참으로 끔찍한 감정이 나를 덮쳤습니다. 쓰라린 조롱감에 시달리며 나는 삶에 맞서야 했고, 모든 운명의 환상극을 비웃으며 어둠에 몸을 맡겼습니다. 내게 남은 생각은 오직 하나뿐이었습니다. 삶의 톱니바퀴여, 나를 통째로 삼켜라. 네가 어떻게 돌아가는지 나는 알고 싶지 않다.",
+      "de": "Ich nahm dies alles hin – ‒ und vieles noch dazu, wie man das Leben eben nimmt, wenn man Geburt und Tod zu Grenzen macht der Erdenpilgerschaft. Und auch mein spätres Leben mit allen zertretnen Hoffnungen, es stellte sich mir als Gebilde dar, das sich durch sich nur selbst erklären läßt. O wäre nie der Tag gekommen, der mich zu andrer Meinung hat gebracht. Denn wißt, ich habe Euch nicht alles anvertraut, was mir das Schicksal auferlegt. Ich bin nicht jener Leute Kind, die mich zum Mönche haben machen wollen. Sie haben, als ich wenige Tage alt erst war, an Kindesstatt mich angenommen. Meine wahre Herkunft ist mir unbekannt. So war ich Fremdling schon im Elternhaus. Und fremd bin ich geblieben allem, was ich um mich erlebt in spätrer Zeit. Und jetzt verpflichtet mich mein Denken, den Blick in alte Zeiten hinzuwenden, in welchen ich mich selbst der Welt beraubt. Es fügt sich ja Gedanke and Gedanke: Wer so zum Weltenfremdling ist bestimmt noch ehe sein Bewußtsein dämmert, der hat dies Schicksal schon gewollt, bevor er denkend wollen konnte. Und da ich ferner so geblieben bin, wie ich im Anfang war, so muß mir jeder Zweifel schwinden, daß ich in Dumpfheit Mächten unterliege, die mir die Schicksalsfaden spinnen, und die sich mir nicht offenbaren wollen. Was fehlt da noch, mir grausam zu beweisen, wie dicht die Schleier sind, die mir das eigne Sein verhüllen! Und jetzt, o, urteilt ohne falsche Wissenssucht, ob meine neue Wahrheit mir das Licht gebracht? Gewißheit hat sie mir jedoch gegeben, daß ich im Ungewissen bleiben muß. Sie hat mir so das Schicksal vorgestellt, daß ich ihm, halb vom Schmerz erfüllt, und halb wie seiner spottend, mit gleicher Münze zahlte. Es kam ganz furchtbar über mich: Mit bittrem Hohngefühl durchpeinigt, mußt’ ich dem Leben mich entgegenstellen; und alles Schicksalsgaukelspiel verlachend, ergab ich mich der Finsternis. Ich konnte nur noch Eines denken: Nimm mich ganz hin, du Lebensräderwerk; ich will nicht wissen, wie du’s treibst.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "카페시우스: 내가 자네 안에서 알아본 그 사람은, 설령 스스로 원한다 해도 그런 앎의 황무지에 오래 머물 수 없을 걸세. 우리가 서로 다른 모습으로 다시 만나게 될 날들이 이미 내 눈앞에 보이네.",
+      "de": "Capesius: Der Mann, den ich erkannt in Euch, Er kann in solcher Wissensöde nicht lange bleiben, auch wenn er wollte. Mir stehn die Tage schon vor Augen, In denen wir uns anders finden werden.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "(두 사람이 마주 서 있는 가운데 막이 내린다.)",
+      "de": "(Vorhang fällt, während die beiden noch sich gegenüberstehen.)",
+      "en": ""
+    }
+  ]
+}

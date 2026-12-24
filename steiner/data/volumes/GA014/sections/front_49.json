@@ -1,0 +1,256 @@
+{
+  "ga": "GA014",
+  "section_id": "front_49",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제8장면",
+    "de": "Achtes Bild",
+    "en": "Achtes Bild"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제8장면",
+      "de": "Achtes Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "(앞 장면과 같은 홀. 제1 교사, 요제프 퀴네, 이어 대총장과 시몬, 나중에 제1 의전관과 제2 의전관. 요제프 퀴네가 먼저 와 있고, 교사가 그에게 다가온다.)",
+      "de": "(Derselbe Saal wie im vorigen Bilde. Der erste Praeceptor, Joseph Kühne, dann der Großmeister mit Simon, später der erste und der zweite Ceremonienmeister. Joseph Kühne ist zuerst da; der Praeceptor tritt zu ihm.)",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "제1 교사: 나와 이야기하기를 원하셨소. 무슨 할 말이 있으시오?",
+      "de": "Der erste Praeceptor: Ihr wünschtet mich zu sprechen. Was habt Ihr mir zu sagen?",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 나리께도 제게도 중대한 일이 저를 이곳으로 이끌었습니다. 광산 감독관 토마스를 아시지요? 나리 휘하에서 일하고 있습니다.",
+      "de": "Joseph Kühne: Bedeutsam ist für Euch und mich, was mich hierher getrieben hat. Ihr kennt den Bergmeister Thomas? Er steht bei euch in Euren Diensten.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "제1 교사: 그 성실한 사람을 잘 알지. 우리는 그의 현명한 일 처리를 높이 평가하고 있고, 그의 지휘 아래 있는 모든 사람들이 그를 사랑하네.",
+      "de": "Der erste Praeceptor: Wohl kenne ich den wackern Mann, wir schätzen seine kluge Leistung; und alle Menschen lieben ihn, die seiner Führung unterstellt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 그리고 제 딸 칠리도 아시겠지요?",
+      "de": "Joseph Kühne: Und wohl auch Cilli, meine Tochter, kennt Ihr?",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "제1 교사 (동요하며): 자네 가족들과 함께 있는 자네를 만났을 때 보았네.",
+      "de": "Der erste Praeceptor (bewegt): Ich habe sie gesehn, wenn ich mit Euren Leuten Euch begegnet.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 토마스가 이곳에 온 지 얼마 안 되어 우리 집에 아주 자주 들르게 되었습니다. 그 뒤로 더욱 자주 찾아왔지요. 곧 그가 우리 칠리에게 깊은 애정을 품었다는 것을 알았습니다. 그건 그리 이상한 일이 아니었지요. 하지만 칠리의 성격상 그녀가 그에게 마음을 열리라고는 오랫동안 생각지 않았습니다. 칠리는 늘 기도만 하며 살았고 사람들과 어울리는 것을 거의 피했으니까요. 그런데 그녀가 온 마음을 다해 그 외지인에게 기울어 있다는 것이 점점 분명해졌습니다. 상황이 이러하니, 토마스와 혼인하겠다는 아이의 소원을 거역할 수 없게 되었습니다.",
+      "de": "Joseph Kühne: Es traf sich, daß wir Thomas recht oft in unserm Hause sahn, schon bald, nachdem er zugereist. Er kam dann immer öfter. Wir sahen, daß er bald zu unsrer Cilli die tiefste Neigung faßte. Das war uns nicht gerade sonderbar. Doch wollten wir bei Cillis Wesen an Gegenliebe lange Zeit nicht denken. Sie lebte stets nur im Gebet und floh fast aller Menschen Umgang. Doch zeigt es sich stets klarer, daß sie aus vollen Herzen dem fremden Mann ergeben ist. Und wie die Dinge stehen, sind wir gezwungen, unsres Kindes Wunsch uns nicht zu widersetzen, das Thomas in die Ehe folgen will.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "제1 교사 (불안한 몸짓으로): 왜 이 혼인이 자네 뜻에 어긋나는가?",
+      "de": "1. Praeceptor (mit unsichern Gebärden): Warum ist diese Ehe wider Euren Willen?",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 존경하는 나리, 제가 결사의 영에 얼마나 신실하게 헌신하고 있는지 아시지 않습니까. 제 딸이 나리와 저를 이단이라 비난하는 저쪽에 온 사랑을 쏟는 것을 무거운 마음으로 견딜 수밖에 없었습니다. 이웃 수도원의 수장이 되어 결사의 목표를 끊임없이 공격하는 그 수도사가 제 딸의 영혼을 완전히 사로잡아 버렸습니다. 칠리가 제 집에 있는 한, 영의 어둠에서 빛으로 돌아오는 길을 찾으리라는 희망이 결코 사라지지 않을 것입니다. 하지만 그녀가 자기와 마찬가지로 저 수도사의 뜻에서 인간의 구원을 찾는 그 남자의 아내가 된다면, 그녀를 잃어버린 셈 쳐야 합니다. 그 신부는 자기가 가진 생각을 토마스에게도 믿음으로 주입하는 데 완전히 성공했습니다. 결사 이야기가 나올 때마다 토마스의 입에서 쏟아져 나오는 저주를 저는 늘 몸서리치며 들어야 했습니다.",
+      "de": "Joseph Kühne: Mein hoher Herr, Ihr wißt, wie treu ergeben ich dem Geist des Bundes hin. Nur schweren Herzens konnte ich ertragen, daß meine Tochter ihre ganze Liebe nach jener Seite hat gewandt, die Euch und mich der Ketzerei beschuldigt. Der Mönch, der unsres Nachbarklosters Haupt jetzt ist, und der des Bundes Ziele stets bekämpft, er hat die Seele unsrer Tochter ganz erobert. So lange sie in meinem Hause ist, wird mir die Hoffnung niemals schwinden, daß sie den Weg zurück muß finden aus Geistesfinsternis zum Licht. Doch muß ich sie verloren geben, ist sie des Mannes Frau geworden, der gleich ihr selbst das Menschenheil im Sinnes jenes Mönches sucht. Es ist dem Pater ganz gelungen, die Meinung, die er selber hat, dem Thomas auch als Glauben aufzudrängen. Nur schaudernd konnt’ ich immer hören die Flüche, die aus Thomas’ Munde flossen, wenn auf den Bund die Rede kam.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "제1 교사: 우리에게는 적이 많으니, 그 수가 하나 더 늘어난다 해도 대수롭지 않네. 내가 이 혼인과 무슨 상관이 있는지 자네 말로는 이해가 안 되는군.",
+      "de": "1. Praeceptor: Wie haben viele Feinde, und wenig kann es nur bedeuten, daß ihre Zahl um Einen sich vermehrt. Mir leuchtet nicht aus Euren Worten ein, was ich mit diesem Ehebund zu tun kann haben.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 존경하는 나리, 이 꾸러미를 보십시오 ‒ ‒. 이 안에는 확실한 증거 문서들이 들어 있습니다. 지금까지 저와 제 아내만 읽었을 뿐, 이 고장에서는 아무도 모릅니다. 이 순간 나리께서도 이 내용을 아셔야만 합니다. 저희 딸로 알려진 그 아이는 저와 제 아내의 친자식이 아닙니다. 어머니가 세상을 떠났을 때 우리가 그 아이를 맡아 길렀지요. 앞으로 들으실 내용을 생각하면, 이 모든 일이 어떻게 일어났는지 굳이 말씀드릴 필요는 없을 것 같습니다. 우리는 오랫동안 양녀의 아버지가 누구인지 몰랐고, 칠리는 오늘날까지도 자신의 참된 출신을 모릅니다. 우리를 친부모로 알고 있지요. 친자식처럼 사랑하니 언제까지나 그렇게 지낼 수도 있었습니다. 그런데 어머니가 죽은 지 여러 해 뒤에, 우리 양녀의 아버지가 누구인지 분명히 밝혀 주는 이 문서들이 우리 손에 들어왔습니다.",
+      "de": "Joseph Kühne: Mein hoher Herr, Ihr seht dies Bündel – ‒. sein Inhalt birgt mir sichre Zeugnisse. Nur ich und meine Frau, wir lasen ihn bisher. sonst war er hierzulande allen unbekannt. Er muß in diesem Augenblicke Auch Euch vertraut nun werden. Das Mädchen, das als unsre Tochter gilt, ist mein und meines Weibes Sprosse nicht. Wir haben dieses Kind in Pflege übernommen, als seine Mutter ihm gestorben war. Ich glaube, daß, was Ihr noch weiter hören sollt, es nötig nicht erscheinen lassen wird, zu sagen, wie dies alles so gekommen ist. Wir kannten unsres Pfleglings Vater lange nicht, und Cilli kennt noch heute ihren wahren Ursprung nicht. Sie sieht in uns die wahren Eltern. Es hätte immer so auch bleiben können; denn lieb ist uns das Kind wie unser eignes. Es wurden viele Jahre nach der Mutter Tod uns diese Schriften zugebracht, die Klarheit geben, wer unsres Pflegekindes Vater ist.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "(교사가 완전히 흔들린다.)",
+      "de": "(Der Praeceptor wird vollends unsicher.)",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "나리께서 그분을 아시는지 모르겠지만, 이제 제게는 확실합니다 ‒ ‒ ‒ ‒ ‒ – 그분이 바로 나리 자신이시라는 것이. 더 말씀드릴 필요는 없겠지요. 하지만 나리의 핏줄에 관한 일이니, 나리의 도움을 청합니다. 어쩌면 우리가 힘을 합쳐 그 아이를 어둠에서 구해 낼 수 있을지도 모릅니다.",
+      "de": "Ich weiß nicht, ob er Euch bekannt; doch mir ist nun gewiß – ‒ ‒ ‒ ‒ – daß Ihr es selber seid. Ich brauche Euch wohl mehr zu sagen nicht. Doch da es sich um Euer Blut hier handelt, so bitt’ ich Euch um Euren Beistand. Vielleicht gelingt es uns zusammen, das Mädchen vor der Finsternis zu retten.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "제1 교사: 사랑하는 퀴네, 자네는 언제나 신실했네. 앞으로도 자네를 믿고 싶네. 이 성벽 안팎에서, 이 고장에서 내가 그 아이와 어떤 관계인지 아는 사람은 아무도 없겠지?",
+      "de": "1. Praeceptor: Mein lieber Kühne, Ihr erwieset Euch stets treu. Ich möcht’ auf Euch auch weiter gerne zählen können. Es wird doch in und außer diesen Mauern, in dieser Gegend niemand hören, wie ich zu diesem Mädchen stehe?",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 제 말을 걸고 약속드립니다. 나리께 해를 끼치지 않겠습니다. 오직 도움을 청할 뿐입니다.",
+      "de": "Joseph Kühne: Dafür verbürg’ ich Euch mein Wort. Ich werde Euch nicht schaden. Ich bitte nur um eure Hilfe.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "제1 교사: 이번에는 자네와 더 이상 이야기할 수 없음을 이해해 주게. 내일 다시 내 말을 들으러 와 주게나.",
+      "de": "1. Praeceptor: Begreift, daß ich Euch dieses Mal nicht länger Rede stehen kann. Ich bitte Euch, mich morgen anzuhören.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "요제프 퀴네: 오겠습니다 – ‒ ‒ ‒ ‒ ‒.",
+      "de": "Joseph Kühne: Ich werde kommen – ‒ ‒ ‒ ‒ ‒.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "(퀴네가 퇴장한다.)",
+      "de": "(Kühne geht ab.)",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "제1 교사 (혼자서): 내 운명이 얼마나 잔혹하게 이루어지는가! 나는 아내와 아이들을 족쇄로 여겨 비참함 속에 버려두었다. 허영이 보여 준 길은 나를 이 영적 결사로 이끌었다. 나는 숭고하게 울리는 말로 인류애의 과업에 나를 바쳤다. 사랑의 반대에서 비롯된 그 죄를 짊어진 채로도 나는 그렇게 할 수 있었다. 결사의 지혜로운 인간 인도가 나에게 분명히 드러났다. 결사는 나를 그 가운데 받아들이고 엄격한 규율을 주었다. 나는 다른 삶의 길에서는 내게 멀리 머물렀을 자기 인식을 강요받게 되었다. 그 뒤 운명의 섭리로 아들이 내 가까이 왔을 때, 높은 권능들이 자비롭게 내게 속죄의 길을 보여 주시는 줄 알았다. 퀴네의 양녀가 내가 버린 딸이라는 것도 오래전부터 알고 있었다. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ 결사는 몰락을 앞두고 있다. 형제들은 자신들이 목숨을 바치는 목표가 살아남으리라는 것을 알며 죽음에 몸을 바칠 것이다. 그러나 나는 그런 죽음을 맞을 자격이 없음을 오래전부터 느끼고 있었다. 그래서 스승님께 내 처지를 밝히고 탈퇴를 허락해 달라고 청하겠다는 결심이 점점 더 굳어졌다. 그러고 나서 내 아이들에게 헌신하여, 이 지상 삶에서나마 내가 할 수 있는 속죄를 치르려 했다. 이제 분명히 보인다. 아들을 이곳으로 이끈 것은 아버지를 향한 그리움이 아니었다. 그의 착한 마음이 그렇게 믿었을 뿐이다. 그를 이끈 것은 누이와 그를 맺어 주는 핏줄의 힘이었다. 아버지의 불의로 인해 옛 핏줄의 유대가 느슨해졌기에, 저 수도사가 내게서 그를 이토록 완전히 빼앗아 갈 수 있었던 것이다. 그 약탈이 너무나 성공적이어서 이제 오빠와 함께 여동생마저 아버지에게서 멀어지게 되었다. 이제 내게 남은 일은 아이들이 진실을 알도록 조치한 뒤, 우리 삶의 죄의 장부를 기록하는 저 권능들로부터 순종하며 속죄를 기다리는 것뿐이다. –",
+      "de": "Der 1. Praeceptor (allein): Wie grausam sich mein Schicksal doch erfüllt! Im Elend ließ ich Weib und Kind, weil ich als Fesseln sie empfand. Die Wege, welche mir die Eitelkeit gezeigt, sie führten mich in diesen Geistesbund. Ich habe mit den Worten, die erhaben klingen, dem Werk der Menschenliebe mich verpflichtet. Ich konnte dies, mit jener Schuld beladen, die aus der Liebe Gegenteil entsprungen. Des Bundes weise Menschenführung, sie hat an mir sich klar gezeigt. Er hat in seine Mitte mich genommen und seine strengen Regeln mir gegeben. Ich sah zur Selbsterkenntnis mich gezwungen, die wohl auf andern Lebenspfaden mir ferne hätte bleiben müssen. Als dann durch Schicksalsfügung der Sohn in meine Nähe kam, vermeinte ich, daß hohe Mächte mitleidvoll den Weg zur Sühne mich erkennen ließen. Ich wußte längst, daß Kühnes Pflegekind die Tochter ist, die ich verlassen habe. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ Dem Bunde steht der Untergang bevor, Die Brüder werden sich dem Tode weihn, bewußt sich, daß die Ziele leben werden, für welche sie das Leben opfern. Ich fühle nun seit lange schon, daß ich nicht würdig eines solchen Todes bin. So reifte nur der Vorsatz immer mehr, dem Meister meine Lage zu enthüllen, ihn bittend, mir den Austritt zu gewähren. Ich wollte dann mich meinen Kindern widmen, um so in diesem Erdenleben noch zu bringen jene Sühne, die mir möglich ist. Ich seh’ es klar, den Sohn hat nicht die Sehnsucht nach dem Vater hergeführt; das hat sein gutes Herz geglaubt. Ihn führten seines Blutes Kräfte, die mit der Schwester ihn verbinden. Gelockert durch des Vaters Unrecht erwiesen sich die alten Blutesbande. Sonst hätte jener Mönch es nicht vermocht ihn mir so ganz zu rauben. Es ist der Raub so gut gelungen, daß mit dem Bruder nun die Schwester auch dem Vater sich entfremden wird. So bleibt mir weiter nichts zu tun, als jetzt zu sorgen, daß die Kinder den wahren Sachverhalt erfahren, und dann die Sühne in Ergebenheit von jenen Mächten zu erwarten, die unsres Lebens Schuldbuch führen. –",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "(교사가 퇴장한다.)",
+      "de": "(Praeceptor geht ab.)",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "(잠시 후 대총장과 시몬이 홀로 들어온다.)",
+      "de": "(Es treten nach einer Pause in den Saal der Großmeister und Simon.)",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "대총장: 시몬, 이제부터는 성채 안에 머물러야 하네. 마법이라는 헛소문이 퍼진 뒤로, 이 고장에서 자네가 내딛는 모든 걸음이 위험해졌네.",
+      "de": "Großmeister: Ihr müßt fortan im Schlosse bleiben, Simon. Seit man das Märchen von der Zauberei verbreitet hat, wa’ jeder Schritt gefährlich, den Ihr in dieser Gegend machen wolltet.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "유대인 시몬: 사람들이 어리석음 때문에 자기 자신의 복지를 위한 도움에 적대적인 태도를 보일 수 있다는 사실이 참으로 가슴 아픕니다.",
+      "de": "Der Jude: Es macht mir wahrlich großen Schmerz, zu wissen, daß Menschen sich durch ihren Unverstand der Hilfeleistung feindlich zeigen können, die ihrem eignen Wohle dienen soll.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "대총장: 높은 영의 권능들의 은총으로 인간 영혼 속을 들여다볼 수 있는 자는, 그들 안에서 자기 자신의 본질에 맞서는 적들을 본다네. 적대자들이 우리에게 벌이는 싸움은, 마음속 한 권능이 다른 권능에 대한 적대감으로 끊임없이 벌여야 하는 거대한 전쟁의 반영일 뿐이네.",
+      "de": "Großmeister: Wer durch die Gnade hoher Geistesmächte die Blicke werden darf in Menschenseelen, der schaut die Feinde, die, in ihnen selbst, sich ihrem eignen Wesen widersetzen. Der Kampf, den unsre Gegner uns bereiten, ist nur ein Bild des großen Krieges, den eine Macht im Herzen unaufhörlich aus Feindschaft gegen andre führen muß.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "유대인 시몬: 숭고하신 나리, 지금 하신 말씀이 제 가장 깊은 영혼을 찌릅니다. 저는 결코 몽상가로 태어나지 않았습니다. 그런데도 홀로 들과 숲을 거닐 때면, 눈으로 보는 사물들처럼 의지로 제어할 수 없는 한 형상이 자주 제 영혼 앞에 나타납니다. 제게 사랑스럽게 손을 내밀려는 한 인간 존재가 제 앞에 서 있습니다. 그의 얼굴에는 어떤 얼굴에서도 본 적 없는 고통이 어려 있습니다. 이 인간의 위대함과 아름다움이 제 모든 영혼의 힘을 사로잡아, 무릎을 꿇고 겸손히 다른 세계의 사자에게 저를 바치고 싶어집니다. – ‒ 그런데 바로 다음 순간 제 심장에서 거친 분노가 타오릅니다. 내 영혼의 저항을 불러일으키는 내 안의 충동을 억누를 수 없어 ‒ ‒ 그토록 사랑스럽게 내밀어진 그 손을 뿌리쳐야만 합니다. 제정신이 돌아오면 빛의 형상은 이미 내게서 사라지고 없습니다. 영 안에서 자주 나타난 이 일을 사유로 되새겨 보면, 가장 깊은 심장을 뒤흔드는 생각이 영혼 앞에 떠오릅니다. 태양의 나라에서 내려와 인간의 감각 형상을 통해 나타나 인간 마음에 이해되고자 했던 그 영적 존재를 계시하는 당신들의 가르침에 저는 이끌립니다. 당신들의 고귀한 가르침이 지닌 아름다움에 마음을 닫을 수 없으면서도, 제 영혼을 거기에 바칠 수는 없습니다. 당신들의 영적 존재 안에서 인간 본질의 원형을 분명히 알아보면서도, 믿음으로 그에게 향하려 하면 제 고유한 본질이 완강하게 저를 가로막습니다. 그렇게 저는 모든 외적인 투쟁의 원형인 전쟁을 제 안에서 직접 겪어야만 합니다. 제 온 삶의 운명을 건 무거운 수수께끼가 자주 저를 두렵게 합니다. 당신들을 이해하면서도 당신들의 고귀한 계시의 내용에 믿음으로 나를 바칠 수 없다는 것을 어찌 받아들여야 합니까? 당신들이 보여 주는 본보기를 신실하게 따르면서도, 내 본보기의 목표이자 근원인 모든 것과 모순 속에 있습니다. 이렇게 나 자신을 바라볼 수밖에 없으니, 이번 지상 삶에서 나 자신을 찾으리라는 모든 믿음을 의심이 덮어 버립니다. 심지어 이 의심의 혼란스러운 잔재가 내 미래의 지상 생애들까지 따라다니지 않을까 하는 두려움과 근심이 자주 나를 채웁니다.",
+      "de": "Der Jude: Mein hoher Herr, Ihr sprechet jetzt ein Wort, das mich in tiefster Seele treffen muß. Ich bin zum Träumer wahrlich nicht geboren; doch wenn ich einsam Feld und Wald durchwandle, da tritt vor meine Seele oft ein Bild, das ich so wenig mit dem Willen meistre, wie jene Dinge, welche Augen schauen. Es stellt sich vor mich hin ein Meschenwesen, das seine Hand mir liebend reichen will. In seinen Zügen drückt ein Schmerz sich aus, den ich in keinem Antlitz noch gesehn. Die Größe und die Schönheit dieses Menschen ergreifen alle meine Seelenkräfte; ich möchte niedersinken, und in Demut ergeben mich dem Boten andrer Welten. – ‒ Da flammt im nächsten Augenblicke schon ein wilder Zorn in meinem Herzen auf. Ich kann dem Trieb in mir nicht widerstehn, der meiner Seele Widerstand entfacht ‒ –, und von mir stoßen muß ich jene Hand, die sich so liebend mir entgegenhält. Sobald Besonnenheit mir wiederkehrt, ist schon die Lichtgestalt von mir gewichen. Wenn ich mir dann im Denken wiederhole, was sich mir oft im Geiste vorgestellt, dann tritt mir der Gedanke vor die Seele, der mich im tiefsten Herzen kann erschüttern. Zu euren Lehren fühl’ ich mich gezogen, die von dem Geisteswesen offenbaren, das aus dem Sonnenreiche niederstieg, und durch des Menschen Sinnenform erscheinend, begreiflich wollte Menschenherzen werden; verschließen kann ich mich der Schönheit nicht, die eurer edlen Lehren eigen ist; und kann ihr doch die Seele nicht ergeben. Ich muß des Menschenwesens Urgestalt in eurem Geisteswesen wohl erkennen; doch hält mich trotzig ab mein Eigenwesen, wenn ich mich gläubig an sie wenden will. So muß ich in mir selbst der Krieg erleben, der aller äußern Kämpfe Urbild ist. Mich ängstigt oft die schwere Rätselfrage, die meines ganzen Lebens Schicksal trifft: Wie soll ich fassen, daß ich euch verstehn, doch nicht im Glauben mich ergeben kann dem Inhalt eurer edlen Offenbarung? Ich folge treu dem Vorbild, das Ihr gebt, und bin im Widerspruch mit allem doch, was Ziel und Ursprung meines Vorbilds ist. Und wenn ich so mich selbst erkennen muß, so übertönt der Zweifel jeden Glauben, in diesem Erdensein mich selbst zu finden. Und oft sogar erfüllt mich Furcht und Sorge, es könnte dieses Zweifels wirrer Rest durch meine künft’gen Erdenleben ziehen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "대총장: 사랑하는 시몬, 자네가 본 그 형상은 자네가 생생하게 말로 그려 낼 때 내 영 앞에도 온전한 빛 속에 서 있었네. 그리고 자네가 계속 말하는 동안 그 형상이 내 시선 앞에 넓어졌고, 나는 세계의 목표와 인간의 운명을 맺어 주는 일들을 바라볼 수 있었네.",
+      "de": "Großmeister: Das Bild, das du geschaut, mein lieber Simon, es stand vor meinem Geist in vollem Licht, als du es mir in Worten lebhaft maltest. Und während du dann weiter zu mir sprachst, erweitert’ sich das Bild vor meinem Blick; und ich vermochte Dinge zu erschauen, die Weltenziel und Menschenschicksal binden.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "(대총장과 시몬이 퇴장한다.)",
+      "de": "(Der Großmeister und Simon gehen ab.)",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "(잠시 후 두 의전관이 홀로 들어온다.)",
+      "de": "(Es treten nach einer Pause die beiden Ceremonienmeister in den Saal.)",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "제1 의전관: 사랑하는 형제여, 솔직히 고백하건대, 우리 적대자들의 불의가 얼마나 큰지 보아야 할 때마다 우리 수장님의 온화함이 종종 이해되지 않네. 그들은 우리의 가르침을 알지도 못한 채, 그것을 이단과 악마의 짓으로 사람들의 영혼 앞에 끔찍하게 그려 내고 있어. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒",
+      "de": "I. Ceremonienmeister: Ich muß dir frei gestehen, lieber Bruder, daß unverständlich unsres Hauptes Milde mir oft erscheint, wenn ich erblicken muß, wie stark das Unrecht unsrer Gegner ist. Sie wollen unsre Lehren nicht erfahren, die sie als Ketzerei und Teufelswerk den Menschen grausig vor die Seelen malen. ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒ ‒",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "제2 의전관: 스승님의 온화함은 우리의 가르침에서 흘러나오는 것이네. 우리가 모든 인간 영혼에 대한 이해를 가장 높은 삶의 목표로 선포하면서 정작 우리 적대자들을 오해해서는 안 되지. 그들 가운데에도 참으로 그리스도의 본보기를 따라 사는 사람들이 많네. 설령 그들이 외적인 귀로 우리의 가르침을 들으려 해도, 그 가장 깊은 뜻은 여전히 그들의 영혼에 닫혀 있을 수밖에 없네. 사랑하는 형제여, 자네 자신도 내적 저항을 느끼며 조심스럽게 영의 귀를 열려 했던 때를 떠올려 보게. 우리는 스승님의 계시를 통해, 장차 인간들이 영의 빛으로 단 한 번 지상 육체에 거하셨던 그 높은 태양 존재를 바라보게 될 것임을 아네. 우리는 인도자들을 신뢰하며 따르기에 그 계시를 기쁘게 믿지. 그러나 얼마 전 우리의 수장이신 분께서 뜻깊게 말씀하셨네. »장차 인간들에게 드러날 바를 지금 이미 예언적으로 바라보려 한다면, 그대들의 영혼은 천천히 무르익어야 하네. – 첫 번째 영혼의 시련을 거친 뒤에 곧바로 이 미래의 예지가 그대들에게 나타나리라 믿어서는 안 되네.« 스승님은 이어 말씀하셨네. »모든 인간 삶이 되풀이된다는 확신이 이미 주어졌다 해도, 그대들의 고유 망상의 사슬을 풀어 영의 빛을 망치려 드는 두 번째 시련이 비로소 그대들에게 다가온다네.« 그리고 스승님은 엄숙한 경고도 주셨네. »가장 고요한 기도의 시간에, 이 망상이 영혼의 괴물로서 영을 찾는 자의 길에 얼마나 위험해지는지 자주 탐구하라. 그 망상에 빠지는 자는, 오직 영이 영의 빛에만 자신을 계시하려는 곳에서도 인간의 존재를 보려 한다네. 그리스도 본질의 지혜의 빛을 영혼의 눈으로 받아들일 자격을 갖추려 한다면, 영혼이 고유 망상에서 가장 멀리 떨어져 있다고 믿을 때 오히려 그 망상에 빠지지 않도록 스스로를 조심히 지켜야 하네.« 이 말씀을 눈앞에 분명히 세우면, 우리 영혼이 고백하는 높은 가르침을 우리 시대에 손쉽게 전할 수 있으리라는 잘못된 생각은 곧 사라질 것이네. 우리는 이미 요즘에도 미래의 지상 생애를 위한 씨앗을 무의식중에 받아들이는 영혼들을 적지 않게 만날 수 있다는 사실만으로도 행복을 느껴야 하네. 그리고 이 씨앗은 인간 안에서 처음에는 훗날 자신이 향하게 될 바로 그 권능들의 적대자로 드러날 수도 있네. 나는 우리를 쫓는 수많은 증오 속에서 오직 훗날의 사랑의 씨앗만을 발견할 수 있네.",
+      "de": "II. Ceremonienmeister: Des Meisters Milde fließt aus unsern Lehren. Wir dürfen nicht als höchstes Lebensziel Verständnis aller Menschenseelen künden, und unsre Gegner selbst doch mißverstehen. Es sind in ihrer Mitte viele Menschen, die wahrhaft nach dem Vorbild Christi leben. Verschlossen bleiben müßte ihren Seelen auch dann noch unsrer Lehre tiefster Sinn, wenn sie mit äußrem Ohr ihn hören wollten. Bedenke, lieber Bruder, wie du selbst mit innerm Widerstreben, zaghaft nur, dem Geistgehör dich hast erschließen wollen. Wir wissen aus des Meisters Offenbarung, wie künftig Menschen durch das Geisteslicht das hohe Sonnenwesen schauen werden, das einmal nur im Erdenleibe wohnte. Wir glauben freudig an die Offenbarung, weil wir vertrauensvoll den Führern folgen. Doch sprach vor kurzer Zeit bedeutungsvoll der Mann, in dem wir unser Haupt erkennen: »Es müssen langsam eure Seelen reifen, wenn ihr schon jetzt prophetisch schauen wollt, was sich den Menschen künftig zeigen wird. – Ihr sollt nicht glauben, ‒ sprach der Meister ferner, ‒ Daß schon nach eurer ersten Seelenprüfung dies Vorgesicht der Zukunft euch erscheint. Auch wenn euch Sicherheit bereits gewährt, daß alles Menschenleben wiederkehrt, so tritt die zweite Prüfung erst an euch heran, die eurem Eigenwahn die Fesseln löst, so daß er euch das Geisteslicht verdirbt.« Und auch die ernste Mahnung gab der Meister: »Erforscht in stillsten Andachtsstunden oft, wie dieser Wahn, als Seelenungeheuer, gefährlich wird dem Pfad des Geistessuchers. Wer ihm verfällt, der möchte Menschensein auch dort erblicken, wo der Geist allein dem Geisteslicht sich offenbaren will. Wenn ihr euch würdig wollet vorbereiten, das Weisheitslicht von Christi Wesenheit in euer Seelenauge aufzunehmen, so müsset ihr euch sorgsam selbst bewachen, daß Eigenwahn euch nicht befallen mag, wenn eure Seele ihn am fernsten glaubt.« Wenn wir dies Wort uns klar vor Augen stellen, wird uns die falsche Meinung bald verlassen, daß wir in unsrer Zeit in leichter Art die hohen Lehren überliefern können, zu denen unsre Seelen sich bekennen. Beglückend müssen wir schon dies empfinden, daß wir so manche Seele treffen können, die schon in diesen Tagen unbewußt dem Keim empfängt für künft’ge Erdenleben. Und dieser Keim, er kann im Menschen erst als Gegner jener Mächte sich erweisen, zu denen er sich später wenden will. Ich kann in vielem Hass, der uns verfolgt, den Samen spätrer Liebe nur entdecken.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "제1 의전관: 가장 높은 진리의 목표가 오직 그런 말씀 속에서만 열릴 수 있음은 분명하네. 하지만 이미 이 시대에 삶을 온전히 그 뜻에 따라 이끄는 일은 참으로 어려워 보이는군.",
+      "de": "I. Ceremonienmeister: Es ist gewiß, daß höchster Wahrheit Ziel sich nur in solchen Worten kann erschließen; doch schwer erscheint es, schon in diesen Tagen, das Dasein ganz in ihrem Sinn zu lenken.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "제2 의전관: 그 점에서도 나는 스승님의 말씀을 따르네. 대지의 미래 존재를 미리 살아 내는 일은 온 인류에게 주어진 것이 아니네. 그러나 훗날의 본질을 바라볼 수 있으며, 모든 존재를 현재에서 건져 올려 영원을 위해 지키려는 저 힘들에 자신의 감정을 바치는 인간들이 언제나 있어야만 하네.",
+      "de": "II. Ceremonienmeister: Auch darin folg’ ich meines Meisters Worten. Es ist der ganzen Menschheit nicht verliehn, der Erden Zukunftsein voraus zu leben. Doch müssen solche Menschen stets sich finden, die spätrer Tage Wesen schauen können, und die ihr Fühlen jenen Kräften weihn, die alles Sein der Gegenwart entreißen und für die Ewigkeit bewahren wollen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "(두 의전관이 홀에 남아 있는 가운데 막이 내린다.)",
+      "de": "(Vorhang fällt, während die beiden Ceremonienmeister noch im Saale sind.)",
+      "en": ""
+    }
+  ]
+}
