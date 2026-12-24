@@ -119,6 +119,101 @@
       "cover": "data/volumes/GA005/cover.jpg"
     },
     {
+      "ga": "GA006",
+      "theme": "foundations",
+      "title": {
+        "ko": "괴테의 세계관",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 15,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA006/cover.jpg"
+    },
+    {
+      "ga": "GA008",
+      "theme": "foundations",
+      "title": {
+        "ko": "신비적 사실로서 그리스도교와 고대의 신비 성지",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 14,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA008/cover.jpg"
+    },
+    {
+      "ga": "GA009",
+      "theme": "foundations",
+      "title": {
+        "ko": "신지학. 초감각적 세계 인식과 인간 규정성에 관하여",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 11,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA009/cover.jpg"
+    },
+    {
+      "ga": "GA010",
+      "theme": "foundations",
+      "title": {
+        "ko": "고차 세계의 인식으로 가는 길: 어떻게 더 높은 세계를 인식하는가?",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 15,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA010/cover.jpg"
+    },
+    {
+      "ga": "GA011",
+      "theme": "foundations",
+      "title": {
+        "ko": "아카샤 연대기에서",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 21,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA011/cover.jpg"
+    },
+    {
       "ga": "GA013",
       "theme": "foundations",
       "title": {

@@ -1,0 +1,39 @@
+{
+  "ga": "GA009",
+  "section_id": "front_08",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제9판 서문",
+    "de": "Vorrede Zur Neunten Auflage",
+    "en": "Vorrede Zur Neunten Auflage"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제9판 서문",
+      "de": "Vorrede Zur Neunten Auflage",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "이 책의 이전 개정판들을 펴내기 전과 마찬가지로, 저는 이번에도 본문의 서술을 다시 처음부터 끝까지 면밀히 검토하였습니다. 이러한 검토 작업을 통해 이번 개정판에서는 내용상 상당히 많은 부분의 확장과 보완이 이루어졌습니다. 특히 「정신의 재육화와 운명」 장은 거의 전면적으로 개고되었음을 확인하실 수 있을 것입니다. 이전 판들에서 정신과학적 성과로 제시된 모든 내용에 대해서는 수정할 필요를 느끼지 못하였습니다. 따라서 이전에 이 책에 실려 있던 본질적인 내용은 하나도 삭제하지 않았습니다. 반면에 많은 내용이 새로이 추가되었습니다. 정신과학 분야에서는 자신이 한 번 제시한 서술에 대해, 여러 각도에서 새로운 빛을 비추어 이미 말한 바를 한층 더 명료하게 밝히고자 하는 욕구를 늘 느끼게 됩니다. 이 과정에서 계속 이어지는 영혼의 경험이 선사하는 바를 언어의 주조와 표현의 다듬기에 활용하지 않을 수 없게 된다는 점에 대해서는, 이미 제6판 서문에서 말씀드린 바 있습니다. 저는 특히 이번 개정판에서 이러한 내적 요청에 충실히 따랐습니다. 그러므로 바로 이 판본이야말로 ‘다방면으로 확장되고 보완된 판’이라 부를 수 있을 것입니다.",
+      "de": "[ 1 ] Wie vor dem Erscheinen früherer Neuauflagen dieses Buches, habe ich auch diesmal seine Ausführungen wieder durchgearbeitet. Und diese Durcharbeitung hat für die vorliegende Neuausgabe zu einer ziemlich großen Zahl von Erweiterungen und Ergänzungen des Inhaltes geführt. Man wird besonders das Kapitel «Wiederverkörperung des Geistes und Schicksal» fast ganz umgearbeitet finden. An allem, was als geisteswissenschaftliche Ergebnisse in vorigen Auflagen geltend gemacht worden ist, habe ich nichts zu ändern nötig befunden. Daher ist nichts Wesentliches weggelassen, was früher in dem Buche gestanden hat Dagegen ist vieles hinzugefügt. — Auf dem geisteswissenschaftlichen Gebiete fühlt man gegenüber einer Darstellung, die man gegeben hat, stets das Bedürfnis, das einmal Gesagte durch gewisse Lichter, die man von verschiedenen. Seiten her auf dasselbe werfen möchte, zu einer größeren Klarheit zu bringen. Wie man da sich genötigt sieht, für die Prägung des Wortes, für die Ausgestaltung des Ausdruckes zu verwerten, was die fortlaufende Seelenerfahrung gewährt, darüber habe ich mich schon in der Vorrede zur sechsten Auflage ausgesprochen. Ich bin dieser Nötigung besonders bei dieser Neuausgabe gefolgt. Deshalb darf gerade sie als «vielfach erweiterte und ergänzte» bezeichnet werden.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "베를린, 1918년 7월. 루돌프 슈타이너",
+      "de": "Berlin, Juli 1918. Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

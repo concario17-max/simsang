@@ -1,0 +1,109 @@
+{
+  "ga": "GA009",
+  "section_id": "front_06",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제3판 서문 (1910)",
+    "de": "Vorrede zur 3. Auflage (1910)",
+    "en": "Vorrede zur 3. Auflage (1910)"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제3판 서문 (1910)",
+      "de": "Vorrede zur 3. Auflage (1910)",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "이 책의 제2판을 출간할 때 말씀드렸던 바는 이번 제3판에 대해서도 그대로 말씀드릴 수 있습니다. 이번에도 서술된 내용을 더욱 정확하게 다듬는 데 중요하다고 생각되는 ‘보완과 확장’을 여러 곳에 삽입하였습니다. 그러나 초판과 제2판에 이미 담겨 있던 내용을 본질적으로 수정해야 할 필요는 어느 곳에서도 느끼지 못하였습니다. 또한 이 저서의 과제에 관하여 초판 출간 당시 이미 밝힌 바와 제2판 서문에 덧붙인 내용 역시 현재로서는 수정할 필요가 없습니다. 따라서 여기에 초판 서문과 이어서 제2판 서문에 덧붙였던 내용을 그대로 싣고자 합니다.",
+      "de": "[ 1 ] Was anlässlich der Veröffentlichung der zweiten Auflage dieses Buches gesagt worden ist, darf auch dieser dritten gegenüber ausgesprochen werden. Es sind auch diesmal «Ergänzungen und Erweiterungen» an einzelnen Stellen eingeschaltet worden, welche zu der genaueren Prägung des Dargestellten mir wichtig scheinen; zu wesentlichen Änderungen dessen, was schon in der ersten und zweiten Auflage enthalten war, schien mir nirgends eine Nötigung vorzuliegen. Und auch dasjenige, was über die Aufgabe der Schrift schon bei ihrem ersten Erscheinen gesagt worden und in der Vorrede zur zweiten Auflage hinzugefügt worden ist, bedarf gegenwärtig einer Änderung nicht. Deshalb soll hier die Vorrede der ersten Auflage und dann auch dasjenige wiedergegeben werden, was in der Vorrede zur zweiten Auflage hinzugefügt worden ist:",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이 책에서는 초감각적 세계의 몇몇 영역을 묘사하고자 합니다. 오직 감각적 세계만을 인정하려는 사람은 이러한 묘사를 실체 없는 공상의 산물로 여길 것입니다. 그러나 감각 세계 밖으로 나아가는 길을 찾고자 하는 사람은, 인간의 삶이 오직 다른 세계를 통찰함으로써만 가치와 의미를 얻게 된다는 점을 곧 깨닫게 될 것입니다. 많은 이들이 두려워하는 것처럼, 인간은 그러한 통찰 때문에 ‘현실의’ 삶에서 소외되지 않습니다. 오히려 그 통찰을 통해서야 비로소 이 삶 속에 확고하고 든든히 서는 법을 배우기 때문입니다. 그러한 통찰이 없다면 인간은 마치 눈먼 사람처럼 결과들 사이를 더듬거리며 지나갈 뿐이지만, 통찰을 얻으면 삶의 원인들을 인식하는 법을 배우게 됩니다. 초감각적인 것의 인식을 통해서야 비로소 감각적인 ‘현실’이 의미를 얻습니다. 그러므로 이 인식을 통해 인간은 삶에 덜 적합한 존재가 아니라 더욱 적합한 존재가 됩니다. 진정으로 ‘실천적인’ 인간이 될 수 있는 사람은 오직 삶을 이해하는 사람뿐입니다.",
+      "de": "[ 2 ] In diesem Buche soll eine Schilderung einiger Teile der übersinnlichen Welt gegeben werden. Wer nur die sinnliche gelten lassen will, wird diese Schilderung für ein wesenloses Phantasiegebilde halten. Wer aber die Wege suchen will, die aus der Sinnenwelt hinausführen, der wird alsbald verstehen lernen, dass menschliches Leben nur Wert und Bedeutung durch den Einblick in eine andere Welt gewinnt. Der Mensch wird nicht — wie viele fürchten — durch solchen Einblick dem «wirklichen» Leben entfremdet. Denn er lernt durch ihn erst sicher und fest in diesem Leben stehen. Er lernt die Ursachen des Lebens erkennen, während er ohne denselben wie ein Blinder sich durch die Wirkungen hindurchtastet. Durch die Erkenntnis des Übersinnlichen gewinnt das sinnliche «Wirkliche» erst Bedeutung. Deshalb wird man durch diese Erkenntnis tauglicher und nicht untauglicher für das Leben. Ein wahrhaft «praktischer» Mensch kann nur werden, wer das Leben versteht.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이 책의 저자는 경험, 곧 이러한 영역에서 얻을 수 있는 그러한 종류의 경험을 통해 증언할 수 없는 것은 단 하나도 서술하지 않습니다.",
+      "de": "[ 3 ] Der Verfasser dieses Buches schildert nichts, wovon er nicht Zeugnis ablegen kann durch Erfahrung, durch eine solche Art von Erfahrung, die man in diesen Gebieten machen kann.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "오직 이러한 의미에서 스스로 체험한 것만을 서술하고자 합니다. 우리 시대에 사람들이 흔히 책을 읽는 방식으로는 이 책을 읽을 수 없습니다. 어떤 면에서는 독자가 한 쪽 한 쪽, 심지어 수많은 문장을 스스로 공들여 탐구해야 할 것입니다. 이는 의도적으로 추구한 바입니다. 오직 그렇게 할 때에만 이 책이 독자에게 마땅히 되어야 할 바가 될 수 있기 때문입니다. 그저 훑어 읽기만 하는 사람은 이 책을 전혀 읽지 않은 것이나 다름없습니다. 이 책의 진리들은 체험되어야 합니다. 정신과학은 오직 이러한 의미에서만 가치를 지닙니다.",
+      "de": "[ 4 ] Nur in diesem Sinne Selbsterlebtes soll dargestellt werden. Wie man Bücher in unserem Zeitalter zu lesen pflegt, kann dieses nicht gelesen werden. In einer gewissen Beziehung wird von dem Leser jede Seite, ja mancher Satz erarbeitet werden müssen. Das ist mit Bewusstsein angestrebt worden. Denn nur so kann das Buch dem Leser werden, was es ihm werden soll. Wer es bloß durchliest, der wird es gar nicht gelesen haben. Seine Wahrheiten müssen erlebt werden. Geisteswissenschaft hat nur in diesem Sinne einen Wert.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이 책은 그러한 판단의 관점을 책 자체에서 얻지 않는 한, 통상적인 학문의 관점에서는 평가할 수 없습니다. 비평가가 이 책 자체에서 얻은 관점에 선다면, 이 서술들이 참된 학문성에 단 한 점도 어긋나려 하지 않음을 분명히 보게 될 것입니다. 저자는 단 한 마디의 말로도 자신의 학문적 양심에 어긋나려 한 적이 없음을 스스로 알고 있습니다.",
+      "de": "[ 5 ] Vom Standpunkt der landläufigen Wissenschaft kann das Buch nicht beurteilt werden, wenn nicht der Gesichtspunkt zu solcher Beurteilung aus dem Buche selbst gewonnen wird. Wenn der Kritiker diesen Gesichtspunkt einnehmen wird, dann wird er freilich sehen, dass durch diese Ausführungen wahrer Wissenschaftlichkeit in nichts widersprochen werden soll. Der Verfasser weiß, dass er durch kein Wort mit seiner wissenschaftlichen Gewissenhaftigkeit hat in Widerspruch kommen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "여기에 서술된 진리들을 또 다른 길에서 찾고자 하는 분은 저의 『자유의 철학』에서 그러한 길을 발견하실 수 있습니다. 이 두 책은 서로 다른 방식으로 동일한 목표를 지향합니다. 한 책을 이해하기 위해 다른 책이 반드시 필요한 것은 아니지만, 어떤 분들에게는 분명 도움이 될 것입니다.",
+      "de": "[ 6 ] Wer noch auf einem anderen Wege die hier dargestellten Wahrheiten suchen will, der findet einen solchen in meiner «Philosophie der Freiheit». In verschiedener Art streben diese beiden Bücher nach dem gleichen Ziele. Zum Verständnis des einen ist das andere durchaus nicht notwendig, wenn auch für manchen gewiss förderlich.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이 책에서 ‘궁극의’ 진리들을 찾는 분이라면 어쩌면 만족하지 못한 채 책을 덮으실지도 모릅니다. 이 책에서는 정신과학의 전체 영역 가운데 우선 기초 진리들만을 제시하고자 했기 때문입니다.",
+      "de": "[ 7 ] Wer in diesem Buche nach den «allerletzten» Wahrheiten sucht, wird es vielleicht unbefriedigt aus der Hand legen. Es sollten eben aus dem Gesamtgebiete der Geisteswissenschaft zunächst die Grundwahrheiten gegeben werden.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "물론 세계의 시작과 끝, 존재의 목적, 그리고 신의 본질에 대해 곧장 묻는 것은 인간의 본성에 속하는 일입니다. 그러나 지성을 위한 말과 개념이 아니라 삶을 위한 실제적 인식을 염두에 두는 사람은, 정신 인식의 출발점을 다루는 저서에서 더 높은 지혜의 단계에 속하는 것들을 말해서는 안 된다는 점을 알고 있습니다. 바로 이 출발점을 이해함으로써 비로소 더 높은 물음들을 어떻게 제기해야 하는지가 분명해지기 때문입니다. 이 책에 이어지는 또 다른 저서, 곧 저자의 『신비학 개론』에서 여기서 다룬 영역에 관한 더 깊은 서술을 찾으실 수 있습니다.",
+      "de": "[ 8 ] Es liegt ja gewiss in der Natur des Menschen, gleich nach Anfang und Ende der Welt, nach dem Zwecke des Daseins und nach der Wesenheit Gottes zu fragen. Wer aber nicht Worte und Begriffe für den Verstand, sondern wirkliche Erkenntnisse für das Leben im Sinne hat, der weiß, dass er in einer Schrift, die vom Anfange der Geist-Erkenntnis handelt, nicht Dinge sagen darf, die den höheren Stufen der Weisheit angehören. Es wird ja durch das Verständnis dieses Anfanges erst klar, wie höhere Fragen gestellt werden sollen. In einer anderen, sich an diese anschließenden Schrift, nämlich in des Verfassers «Geheimwissenschaft», findet man weitere Mitteilungen über das hier behandelte Gebiet.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "제2판 서문에서는 다음의 내용이 보완되어 덧붙여졌습니다.",
+      "de": "[ 9 ] In der Vorrede zur zweiten Auflage wurde ergänzend hinzugefügt:",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "오늘날 초감각적 사실에 관한 서술을 내놓는 사람은 두 가지 점을 분명히 인식해야 합니다. 첫째는 우리 시대가 초감각적 인식의 함양을 필요로 한다는 점이며, 둘째는 오늘날 정신생활 속에 수많은 표상과 감각이 자리 잡고 있어 많은 이들에게 이러한 서술이 그야말로 허황된 공상이나 몽상으로 비치게 만든다는 점입니다. 현재 시대가 초감각적 인식을 필요로 하는 까닭은, 인간이 통상적인 방식으로 세계와 삶에 대해 경험하는 모든 것이 그 안에 무수한 물음을 불러일으키며, 이 물음들은 오직 초감각적 진리를 통해서만 답을 얻을 수 있기 때문입니다. 이에 대해서는 스스로를 속여서는 안 됩니다. 오늘날의 정신적 조류 안에서 존재의 토대에 관해 전해 들을 수 있는 것들은, 깊이 느끼는 영혼에게는 세계와 삶의 위대한 수수께끼에 대한 해답이 아니라 오히려 물음일 뿐입니다. 한동안 어떤 이들은 ‘엄밀한 과학적 사실의 성과들’과 오늘날 여러 사상가의 추론 속에 존재의 수수께끼에 대한 해답이 주어져 있다고 믿을지도 모릅니다. 그러나 영혼이 진정으로 자기 자신을 이해하고자 할 때 반드시 내려가야 하는 그 깊은 곳에 이르면, 처음에는 해답처럼 보였던 것이 비로소 참된 물음을 일깨우는 자극에 불과했음이 드러납니다. 그리고 이 물음에 대한 답은 단순히 인간의 호기심을 충족시키는 데 그치지 않으며, 영혼 생활의 내적 평온과 통일성이 바로 거기에 달려 있습니다. 그러한 답을 얻는 것은 단지 지식욕을 채워 줄 뿐 아니라, 인간을 일할 수 있는 능력을 갖추고 삶의 과제들을 감당할 수 있는 존재로 만들어 줍니다. 반면 해당 물음들에 대한 해답의 결여는 인간을 영혼적으로, 그리고 마침내는 육체적으로도 마비시킵니다. 초감각적인 것의 인식은 단지 이론적 욕구를 위한 것이 아니라, 참된 삶의 실천을 위한 것입니다. 그러므로 바로 오늘날 정신생활의 성격 때문에 정신 인식은 우리 시대에 없어서는 안 될 인식 영역인 것입니다.",
+      "de": "[ 10 ] Wer gegenwärtig eine Darstellung übersinnlicher Tatsachen gibt, der sollte sich über zweierlei klar sein. Das erste ist, dass unsere Zeit die Pflege übersinnlicher Erkenntnisse braucht; das andere aber, dass heute im Geistesleben eine Fülle von Vorstellungen und Empfindungen vorhanden ist, die eine solche Darstellung für viele geradezu als wüste Phantasterei und Träumerei erscheinen lassen. Es braucht die Gegenwart übersinnliche Erkenntnisse, weil alles dasjenige, was auf die gebräuchliche Art der Mensch über Welt und Leben erfährt, eine Unzahl von Fragen in ihm anregt, die nur durch die übersinnlichen Wahrheiten beantwortet werden können. Denn darüber sollte man sich nicht täuschen: was man über die Grundlagen des Daseins innerhalb der heutigen Geistesströmung mitgeteilt erhalten kann, sind für die tiefer empfindende Seele nicht Antworten, sondern Fragen in bezug auf die großen Rätsel von Welt und Leben. Eine Zeitlang mag sich mancher der Meinung hingeben, dass er in den «Ergebnissen streng wissenschaftlicher Tatsachen» und in den Folgerungen manches gegenwärtigen Denkers eine Lösung der Daseinsrätsel gegeben habe. Geht die Seele aber bis in jene Tiefen, in die sie gehen muss, wenn sie sich wirklich selbst versteht, so erscheint ihr das, was ihr anfänglich wie Lösung vorgekommen ist, erst als Anregung zu der wahren Frage. Und eine Antwort auf diese Frage soll nicht bloß einer menschlichen Neugierde entgegenkommen, sondern von ihr hängt ab die innere Ruhe und Geschlossenheit des Seelenlebens. Das Erringen einer solchen Antwort befriedigt nicht bloß den Wissensdrang, sondern sie macht den Menschen arbeitstüchtig und gewachsen den Aufgaben des Lebens, während ihn der Mangel einer Lösung der entsprechenden Fragen seelisch und zuletzt auch physisch lähmt. Erkenntnis des Übersinnlichen ist eben nicht bloß etwas für das theoretische Bedürfnis, sondern für eine wahre Lebenspraxis. Gerade wegen der Art des gegenwärtigen Geisteslebens ist daher Geist-Erkenntnis ein unentbehrliches Erkenntnisgebiet für unsere Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "다른 한편으로는 오늘날 많은 사람들이 자신에게 가장 절실히 필요한 것을 가장 강하게 거부한다는 사실이 존재합니다. ‘확실한 과학적 경험’을 토대로 구축해 놓은 수많은 견해들의 강제력이 어떤 이들에게는 너무나 커서, 그들은 이 책과 같은 서술을 터무니없는 헛소리로 여길 수밖에 없습니다. 초감각적 인식을 서술하는 사람은 이러한 상황에 대해 어떠한 환상도 품지 않고 마주할 수 있습니다. 물론 그러한 서술자에게 자신이 제시하는 바에 대해 ‘흠잡을 데 없는’ 증명을 내놓으라고 요구하고 싶은 유혹에 빠지기 쉽습니다. 그러나 사람들은 그렇게 함으로써 스스로 착각에 빠지고 있다는 점을 미처 생각하지 못합니다. 왜냐하면 그들은 스스로 의식하지 못한 채, 사안 자체에 내재한 증명이 아니라 오직 자신이 인정하고자 하거나 인정할 수 있는 증명만을 요구하고 있기 때문입니다. 이 저서의 저자는 오늘날의 자연인식 토대 위에 서 있는 사람이라면 누구나 인정할 수 없는 내용은 이 책에 단 하나도 담겨 있지 않음을 알고 있습니다. 그는 자연과학의 모든 요구를 충족시킬 수 있으며, 바로 그렇기 때문에 여기서 제시된 초감각적 세계에 관한 서술 방식이 그 자체로 근거가 탄탄함을 발견할 수 있다는 것을 알고 있습니다. 그렇습니다. 오히려 진정한 자연과학적 표상 방식이야말로 이 서술 안에서 편안함과 친숙함을 느껴야 합니다. 이렇게 생각하는 사람이라면, 괴테의 지극히 진실한 말, 곧 “거짓된 학설은 반박할 수 없다. 왜냐하면 그것은 거짓이 참이라는 확신 위에 놓여 있기 때문이다”라는 말로 특징지어지는 방식으로 여러 논쟁을 받아들이게 될 것입니다. 자신의 사고방식 안에 놓인 증명만을 인정하려는 사람 앞에서는 논쟁이 아무런 결실도 맺지 못합니다. ‘증명’의 본질을 아는 사람은 인간의 영혼이 논쟁이 아닌 다른 길에서 진리를 발견한다는 사실을 분명히 알고 있습니다. 이러한 마음가짐으로 이 책의 제2판 역시 세상에 내놓습니다.",
+      "de": "[ 11 ] Auf der anderen Seite liegt die Tatsache vor, dass viele heute dasjenige am stärksten zurückweisen, was sie am notwendigsten brauchen. Die zwingende Macht vieler Meinungen, welche man sich auf der Grundlage «sicherer wissenschaftlicher Erfahrungen» aufgebaut hat, ist für manche so groß, dass sie gar nicht anders können, als die Darstellung eines Buches, wie dieses eines ist, für bodenlosen Unsinn zu halten. Der Darsteller übersinnlicher Erkenntnisse kann solchen Dingen durchaus ohne alle Illusion gegenüberstehen. — Man wird ja allerdings leicht versucht sein, von einem solchen Darsteller zu verlangen, er solle «einwandfreie» Beweise für das geben, was er vorbringt. Man bedenkt dabei nur nicht, dass man damit sich einer Täuschung hingibt. Denn man verlangt — allerdings ohne dass man sich dessen bewusst ist — nicht die in der Sache liegenden Beweise, sondern diejenigen, welche man selbst anerkennen will oder anzuerkennen in der Lage ist. Der Verfasser dieser Schrift weiß, dass in ihr nichts steht, was nicht jeder anerkennen kann, der auf dem Boden der Naturerkenntnis der Gegenwart steht. Er weiß, dass man allen Anforderungen der Naturwissenschaft gerecht werden kann und gerade deswegen die Art der hier von der übersinnlichen Welt gegebenen Darstellung in sich gegründet finden kann. Ja, gerade echte naturwissenschaftliche Vorstellungsart sollte sich heimisch in dieser Darstellung fühlen. Und wer so denkt, der wird sich von mancher Diskussion in einer Art berührt fühlen, welche durch das tiefwahre Goethesche Wort gekennzeichnet ist: «Eine falsche Lehre lässt sich nicht widerlegen, denn sie ruht ja auf der Überzeugung, dass das Falsche wahr sei.» Diskussionen sind fruchtlos demjenigen gegenüber, der nur Beweise gelten lassen will, die in seiner Denkungsweise liegen. Wer mit dem Wesen des «Beweisens» bekannt ist, der ist sich klar darüber, dass die Menschenseele auf anderen Wegen als durch Diskussion das Wahre findet. — Aus solcher Gesinnung heraus sei dieses Buch auch in zweiter Auflage der Öffentlichkeit übergeben.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 (1910)",
+      "de": "Rudolf Steiner (1910)",
+      "en": ""
+    }
+  ]
+}

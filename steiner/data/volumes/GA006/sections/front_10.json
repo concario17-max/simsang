@@ -1,0 +1,53 @@
+{
+  "ga": "GA006",
+  "section_id": "front_10",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "대기 현상에 관한 고찰",
+    "de": "Betrachtungen über atmosphärische Erscheinungen",
+    "en": "Betrachtungen über atmosphärische Erscheinungen"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "대기 현상에 관한 고찰",
+      "de": "Betrachtungen über atmosphärische Erscheinungen",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "1815년 괴테는 루크 하워드의 『구름의 자연사와 물리학 시론』을 접하게 됩니다. 이로써 그는 구름의 형성과 기상 현상에 대해 더욱 예리하게 사색하도록 자극받습니다. 물론 그 이전에도 그는 이러한 현상들에 관해 여러 관찰을 하고 기록해 둔 바 있습니다. 그러나 경험한 바를 종합하기에는 그에게 「조망과 학문적 연결 고리」가 부족했습니다. 하워드의 논문에서는 다양한 구름 형성이 일정한 기본 형태들로 환원되어 있습니다. 괴테는 이제 그동안 자신에게 낯설었던 기상학으로 들어가는 입구를 찾았습니다. 당대에 이 학문 분야가 다루어지던 방식에서는 무언가를 얻어 내는 것이 그의 천성상 불가능했기 때문입니다. 「숫자와 기호로 도표화되어 제시되는 기상학 전체 복합체를 파악하는 것은… 나의 천성상 불가능했습니다. 나는 그 필수적인 한 부분이 나의 성향과 생활 방식에 알맞다는 사실에 기뻐했으며, 이 무한한 우주 속에서는 모든 것이 영원하고 확실한 관계 속에 놓여 하나가 다른 하나를 산출하거나 상호 산출되므로, 눈의 감각으로 파악할 수 있는 것에 시선을 날카롭게 집중하고 대기와 지상의 현상들 사이의 관계를 기압계와 온도계와 조화시키는 데 익숙해졌습니다…」",
+      "de": "[ 1 ] Im Jahre 1815 lernt Goethe Luke Howards «Versuch einer Naturgeschichte und Physik der Wolken» kennen. Er wird dadurch zu schärferem Nachdenken über Wolkenbildungen und Witterungsverhältnisse angeregt. Zwar hat er schon früher mancherlei Beobachtungen über diese Erscheinungen gemacht und aufgezeichnet. Das Erfahrene jedoch zusammenzustellen fehlten ihm «Umsicht und wissenschaftliche Verknüpfungszweige». In dem Howardschen Aufsatze sind die mannigfaltigen Wolkenbildungen auf gewisse Grundformen zurückgeführt. Goethe findet nun einen Eingang in die Witterungskunde, die ihm bisher fremd geblieben ist, weil es seiner Natur unmöglich war, aus der Art, wie dieser Wissenszweig zu seiner Zeit behandelt wurde, etwas zu gewinnen. «Den ganzen Komplex der Witterungskunde, wie er tabellarisch durch Zahlen und Zeichen aufgestellt wird, zu erfassen ... war meiner Natur unmöglich; ich freute mich, einen integrierenden Teil derselben meiner Neigung und Lebensweise angemessen zu finden, und weil in diesem unendlichen All alles in ewiger, sicherer Beziehung steht, eins das andere hervorbringt oder wechselweise hervorgebracht wird, so schärfte ich meinen Blick auf das dem Sinne der Augen Erfaßliche und gewöhnte mich, die Bezüge der atmosphärischen und irdischen Erscheinungen mit Barometer und Thermometer in Einklang zu setzen...»",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "기압계의 눈금이 모든 기상 조건과 정확한 관계에 놓여 있으므로, 그것은 곧 괴테의 대기 현상 관찰의 중심으로 들어옵니다. 이 관찰을 오래 계속할수록 그는 「가깝고 먼 곳, 그리고 서로 다른 경도, 위도, 고도에 위치한 여러 관찰 지점」에서 기압계 수은의 상승과 하강이, 한 지점의 상승이나 하강에 같은 시각 다른 모든 지점의 거의 동일한 크기의 상승이나 하강이 상응하는 방식으로 일어난다는 점을 더욱 확신하게 됩니다. 기압계 변화의 이러한 규칙성으로부터 괴테는 거기에 어떤 지구 밖의 영향도 작용할 수 없다는 결론을 끌어냅니다. 달이나 행성, 계절에 그러한 영향을 돌리거나 대기의 조수 간만을 말한다면 이 규칙성은 설명되지 않습니다. 이러한 모든 영향은 같은 시각에 서로 다른 지점에서 가장 다양한 방식으로 나타나야 할 것이기 때문입니다. 오직 지구 자체 내부에 이 변화의 원인이 있을 때에만 그것이 설명 가능하다고 괴테는 봅니다. 이제 수은의 높이가 공기의 압력에 달려 있으므로, 괴테는 지구가 전체 대기를 번갈아 압축했다가 다시 팽창시킨다고 표상합니다. 공기가 압축되면 압력이 높아져 수은이 올라가고, 팽창할 때는 그 반대가 일어납니다. 괴테는 전체 공기 덩어리의 이러한 교대적인 수축과 팽창을 지구의 인력이 겪는 변화 가능성에 돌립니다. 그는 이 힘의 증감이 지구의 일정한 고유 생명에 근거한다고 보고, 그것을 유기체의 들숨과 날숨에 비유합니다.",
+      "de": "[ 2 ] Da der Stand des Barometers in genauem Bezug zu allen Witterungsverhälmissen steht, so tritt er auch bald für Goethe in den Mittelpunkt seiner Beobachtungen über atmosphärische Verhältnisse. Je länger er diese Beobachtungen fortsetzt, um so mehr glaubt er zu erkennen, da das Steigen und Fallen des Quecksilbers im Barometer an verschiedenen «näher und ferner, nicht weniger in unterschiedenen Längen, Breiten und Höhen gelegenen Beobachtungsorten» so geschieht, daß einem Steigen oder Fallen an einem Orte ein fast gleich großes Steigen oder Fallen an allen andern Orten zu gleichen Zeiten entspricht. Aus dieser Regelmäßigkeit der Barometerveränderungen zieht Goethe die Folgerung, daß auf dieselben keine außerirdischen Einflüsse wirken können. Wenn man dem Monde, den Planeten, den Jahreszeiten einen solchen Einfluß zuschreibt, wenn man von Ebbe und Flut in der Atmosphäre spricht, so wird die Regelmäßigkeit nicht erklärt. Alle diese Einflüsse müßten sich zu gleichen Zeiten in der verschiedensten Weise an verschiedenen Orten geltend machen. Nur wenn innerhalb der Erde selbst die Ursache für diese Veränderungen liegt, sind sie erklärbar, meint Goethe. Da nun der Stand des Quecksilbers von dem Druck der Luft abhängt, so stellt sich Goethe vor, daß die Erde abwechselnd die ganze Atmosphäre zusammenpreßt und wieder ausdehnt. Wird die Luft zusammengepreßt, so erhöht sich ihr Druck und das Quecksilber steigt; das Umgekehrte findet bei der Ausdehnung statt. Goethe schreibt diese abwechselnde Zusammenziehung und Ausdehnung der ganzen Luftmasse einer Veränderlichkeit zu, welcher die Anziehungskraft der Erde unterworfen ist. Das Vermehren und Vermindern dieser Kraft sieht er in einem gewissen Eigenleben der Erde begründet und vergleicht es mit dem Ein- und Ausatmen eines Organismus.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이에 따라 괴테는 지구 역시 단순히 기계적인 방식으로만 작용한다고 생각하지 않습니다. 지질학적 과정을 순수하게 기계적·물리적으로 설명하지 않는 것과 마찬가지로, 기압계 변동에서도 그렇게 하지 않습니다. 그의 자연관은 현대의 자연관과 날카롭게 대립합니다. 현대 자연관은 일반 원칙에 따라 대기 과정을 물리적으로 파악하고자 합니다. 대기 중의 온도 차이가 여러 지점의 기압 차이를 일으키고, 따뜻한 지역에서 차가운 지역으로 향하는 기류를 만들어 내며, 습도를 높이거나 낮추고, 구름 형성과 강수를 일으킵니다. 이러한 요인들과 유사한 요인들로부터 기압의 변동, 곧 기압계의 상승과 하강이 설명됩니다. 또한 인력의 증감에 관한 괴테의 표상은 현대의 기계적 개념과도 모순됩니다. 현대의 개념에 따르면 한 지점에서의 인력의 세기는 언제나 동일하기 때문입니다.",
+      "de": "[ 3 ] Demnach denkt sich Goethe auch die Erde nicht in bloß mechanischer Weise wirksam. So wenig er die geologischen Vorgänge rein mechanisch und physikalisch erklärt, ebensowenig tut er dies bei den Barometerschwankungen. Seine Naturansicht steht in scharfem Gegensatz zu der modernen. Diese sucht, ihren allgemeinen Grundsätzen gemäß, die atmosphärischen Vorgänge physikalisch zu begreifen. Die Temperaturunterschiede in der Atmosphäre bewirken eine Verschiedenheit des Luftdrucks an verschiedenen Orten, erzeugen Luftströmungen von wärmeren nach kälteren Gebieten, vermehren oder vermindern den Feuchtigkeitsgehalt, bringen Wolkenbildungen und Niederschläge hervor. Aus solchen und ähnlichen Faktoren werden die Schwankungen des Luftdrucks und damit das Steigen und Fallen des Barometers erklärt. Auch widerspricht Goethes Vorstellung von einer Vermehrung und Verminderung der Anziehungskraft den modernen mechanischen Begriffen. Nach diesen ist die Stärke der Anziehungskraft an einem Orte stets dieselbe.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "괴테는 오직 관찰에 의해 요구된다고 여겨지는 한도 내에서만 기계적 표상을 적용합니다.",
+      "de": "[ 4 ] Goethe wendet mechanische Vorstellungen nur so weit an, als es ihm durch die Beobachtung geboten erscheint.",
+      "en": ""
+    }
+  ]
+}

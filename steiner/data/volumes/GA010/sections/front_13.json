@@ -1,0 +1,39 @@
+{
+  "ga": "GA010",
+  "section_id": "front_13",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제8~11천 부 판 서문 (1918)",
+    "de": "Vorrede zum achten bis elften Tausend (1918)",
+    "en": "Vorrede zum achten bis elften Tausend (1918)"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제8~11천 부 판 서문 (1918)",
+      "de": "Vorrede zum achten bis elften Tausend (1918)",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이 책의 새 판본을 다시 검토하면서 내용상으로는 약간의 수정만이 필요하다고 여겼습니다. 대신 이번 판에는 「후기(Nachwort)」를 덧붙였는데, 이를 통해 이 책의 내용이 오해 없이 받아들여지기 위해 바탕이 되어야 할 영혼적 토대에 관한 여러 사항을 이전보다 더 분명하게 밝히고자 노력했습니다. 저는 이 후기의 내용이 인지학적 정신과학의 여러 반대자들에게도, 그들이 자신의 판단을 유지할 수 있는 것은 오직 이 정신과학을 실제 모습과는 전혀 다른 것으로 표상하고 있기 때문이며 정작 그것이 무엇인지는 전혀 직시하지 않고 있다는 점을 일깨워 줄 수 있으리라 믿습니다.",
+      "de": "[ 1 ] An dem Inhalte dieser Neuauflage des vorliegenden Buches schienen mir beim neuerlichen Durcharbeiten nur geringe Änderungen notwendig. Dagegen habe ich dieser Ausgabe ein «Nachwort» hinzugefügt, durch das ich mich bemüht habe, manches deutlicher als früher zu sagen, was die seelischen Grundlagen betrifft, auf welche die Mitteilungen des Buches gestellt werden müssen, damit sie ohne Mißverständnis entgegengenommen werden. Ich glaube, daß der Inhalt dieses Nachwortes auch geeignet sein könnte, manchen Gegner der anthroposophischen Geisteswissenschaft darüber aufzuklären, daß er sein Urteil nur dadurch aufrechterhalten kann, weil er sich unter dieser Geisteswissenschaft etwas ganz anderes vorstellt, als sie ist; während er, was sie ist, gar nicht ins Auge faßt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "1918년 5월 루돌프 슈타이너",
+      "de": "Mai 1918 Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

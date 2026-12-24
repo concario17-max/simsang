@@ -1,0 +1,515 @@
+{
+  "ga": "GA009",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "인간의 본질",
+    "de": "Das Wesen des Menschen",
+    "en": "Das Wesen des Menschen"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "인간의 본질",
+      "de": "Das Wesen des Menschen",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "괴테의 다음 말은 인간의 본질을 인식할 수 있는 길 가운데 하나의 출발점을 아름답게 가리켜 줍니다. “인간은 자기 주위의 대상들을 알아차리자마자 그것들을 자기 자신과 관련지어 고찰합니다. 이는 정당한 일입니다. 왜냐하면 그 대상들이 자신에게 마음에 드는지 안 드는지, 자신을 끌어당기는지 밀어내는지, 자신에게 이로운지 해로운지에 그의 온 운명이 달려 있기 때문입니다. 사물을 바라보고 판단하는 이 지극히 자연스러운 방식은 필요한 만큼이나 쉬워 보이지만, 그럼에도 인간은 이 과정에서 자신을 종종 부끄럽게 만들고 삶을 쓰라리게 하는 수많은 오류에 노출됩니다. 자연의 대상들을 그 자체로서, 그리고 서로 간의 관계 속에서 관찰하려는 왕성한 지식욕을 지닌 이들은 훨씬 더 어려운 과업을 떠맡습니다. 그들은 인간으로서 사물을 자신과 관련지어 고찰할 때 도움이 되었던 척도를 곧 잃어버리기 때문입니다. 그들에게는 호오(好惡), 인력(引力)과 척력(斥力), 이해(利害)의 척도가 결여되어 있습니다. 그들은 이 척도를 완전히 포기해야 하며, 무관심하고 말하자면 신적인 존재로서 마음에 드는 것이 아니라 ‘존재하는 것’을 찾고 탐구해야 합니다. 그리하여 참된 식물학자는 식물의 아름다움에도 유용성에도 흔들리지 말아야 하며, 식물의 형성과 나머지 식물계와의 관계를 탐구해야 합니다. 그리고 모든 식물이 태양에 의해 이끌려 나와 햇빛을 받듯이, 그는 한결같이 고요한 시선으로 그 모든 식물을 바라보고 조망하며, 이 인식을 위한 척도와 판단의 자료를 자기 자신에게서가 아니라 자신이 관찰하는 사물들의 영역에서 취해야 합니다.”",
+      "de": "[ 1 ] Die folgenden Worte Goethes bezeichnen in schöner Art den Ausgangspunkt eines der Wege, auf denen das Wesen des Menschen erkannt werden kann: «Sobald der Mensch die Gegenstände um sich her gewahr wird, betrachtet er sie in bezug auf sich selbst; und mit Recht, denn es hängt sein ganzes Schicksal davon ab, ob sie ihm gefallen oder missfallen, ob sie ihn anziehen oder abstoßen, ob sie ihm nützen oder schaden. Diese ganz natürliche Art, die Dinge anzusehen und zu beurteilen, scheint so leicht zu sein, als sie notwendig ist, und doch ist der Mensch dabei tausend Irrtümern ausgesetzt, die ihn oft beschämen und ihm das Leben verbittern. — Ein weit schwereres Tagewerk übernehmen diejenigen, deren lebhafter Trieb nach Kenntnis die Gegenstände der Natur an sich selbst und in ihren Verhältnissen untereinander zu beobachten strebt: denn sie vermissen bald den Maßstab, der ihnen zu Hilfe kam, wenn sie als Menschen die Dinge in bezug auf sich betrachten. Es fehlt ihnen der Maßstab des Gefallens und Missfallens, des Anziehens und Abstoßens, des Nutzens und Schadens. Diesem sollen sie ganz entsagen, sie sollen als gleichgültige und gleichsam göttliche Wesen suchen und untersuchen, was ist, und nicht, was behagt. So soll den echten Botaniker weder die Schönheit noch die Nutzbarkeit der Pflanzen rühren, er soll ihre Bildung, ihr Verhältnis zu dem übrigen Pflanzenreiche untersuchen; und wie sie alle von der Sonne hervorgelockt und beschienen werden, so soll er mit einem gleichen ruhigen Blicke sie alle ansehen und übersehen und den Maßstab zu dieser Erkenntnis, die Data der Beurteilung nicht aus sich, sondern aus dem Kreise der Dinge nehmen, die er beobachtet.»",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "괴테가 표현한 이 사상은 인간의 주의를 세 가지로 향하게 합니다. 첫째는 감각의 문을 통해 끊임없이 소식을 전해 주는 대상들, 곧 인간이 만지고 냄새 맡고 맛보고 듣고 보는 대상들입니다. 둘째는 그 대상들이 인간에게 주는 인상들로서, 어떤 것은 호감이 가고 어떤 것은 반감이 들며, 어떤 것은 이롭고 어떤 것은 해롭다고 여기는 가운데 호오와 욕구 또는 혐오로 특징지어지는 것들입니다. 그리고 셋째는 인간이 ‘말하자면 신적인 존재’로서 대상들에 관해 획득하는 인식들, 곧 그 대상들의 작용과 존재의 비밀이 그에게 드러나는 것입니다.",
+      "de": "[ 2 ] Auf dreierlei lenkt dieser von Goethe ausgesprochene Gedanke die Aufmerksamkeit des Menschen. Das erste sind die Gegenstände, von denen ihm durch die Tore seiner Sinne fortwährend Kunde zufließt, die er tastet, riecht, schmeckt, hört und sieht. Das zweite sind die Eindrücke, die sie auf ihn machen und die sich als sein Gefallen und Missfallen, sein Begehren oder Verabscheuen dadurch kennzeichnen, dass er das eine sympathisch, das andere antipathisch, das eine nützlich, das andere schädlich findet. Und das dritte sind die Erkenntnisse, die er sich als «gleichsam göttliches Wesen» über die Gegenstände erwirbt; es sind die Geheimnisse des Wirkens und Daseins dieser Gegenstände, die sich ihm enthüllen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "인간의 삶에서 이 세 영역은 뚜렷하게 구분됩니다. 그리하여 인간은 자신이 세 가지 방식으로 세계와 얽혀 있음을 깨닫게 됩니다. 첫 번째 방식은 그가 이미 마주하여 주어진 사실로 받아들이는 것입니다. 두 번째 방식을 통해 그는 세계를 자기 자신의 일, 곧 자신에게 의미를 지니는 것으로 만듭니다. 세 번째 방식은 그가 끊임없이 지향해야 할 목표로 여기는 것입니다.",
+      "de": "[ 3 ] Deutlich scheiden sich diese drei Gebiete im menschlichen Leben. Und der Mensch wird daher gewahr, dass er in einer dreifachen Art mit der Welt verwoben ist. — Die erste Art ist etwas, was er vorfindet, was er als eine gegebene Tatsache hinnimmt. Durch die zweite Art macht er die Welt zu seiner eigenen Angelegenheit, zu etwas, das eine Bedeutung für ihn hat. Die dritte Art betrachtet er als ein Ziel, zu dem er unaufhörlich hinstreben soll.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "왜 인간에게 세계는 이 세 가지 방식으로 나타납니까? 간단한 고찰을 통해 이를 알 수 있습니다. 나는 꽃이 핀 초원을 걷습니다. 꽃들은 나의 눈을 통해 나에게 자신의 색깔을 알려 줍니다. 이것이 내가 주어진 사실로 받아들이는 것입니다. 나는 그 화려한 색채를 보고 기뻐합니다. 이로써 나는 그 사실을 나 자신의 일로 만듭니다. 나는 나의 감정을 통해 꽃들을 나 자신의 존재와 결합합니다. 일 년 뒤 나는 다시 같은 초원을 걷습니다. 다른 꽃들이 피어 있습니다. 그 꽃들로부터 새로운 기쁨이 나에게 솟아납니다. 지난해의 기쁨은 기억으로 떠오를 것입니다. 그 기쁨은 내 안에 있지만, 그것을 불러일으킨 대상은 지나가 버렸습니다. 그러나 내가 지금 보는 꽃들은 지난해의 꽃들과 같은 종이며, 지난해의 꽃들과 같은 법칙에 따라 자랐습니다. 내가 이 종과 이 법칙에 대해 깨우쳤다면, 나는 지난해의 꽃들에서 인식했던 바를 올해의 꽃들에서도 똑같이 발견합니다. 그리고 나는 아마 이렇게 숙고하게 될 것입니다. 지난해의 꽃들은 지나가 버렸고, 그 꽃들에 대한 나의 기쁨은 오직 나의 기억 속에만 남았다. 그것은 오직 나의 존재에만 묶여 있다. 그러나 내가 지난해에 꽃들에서 인식했고 올해 다시 인식하는 것은 그러한 꽃들이 자라는 한 계속 남을 것이다. 그것은 나에게 계시되었지만, 나의 기쁨과 같은 방식으로 나의 존재에 종속되어 있지는 않은 무언가이다. 나의 기쁨의 감정은 내 안에 머물지만, 꽃들의 법칙과 본질은 나의 바깥 세계에 머문다.",
+      "de": "[ 4 ] Warum erscheint dem Menschen die Welt in dieser dreifachen Art? Eine einfache Betrachtung kann das lehren: Ich gehe über eine mit Blumen bewachsene Wiese. Die Blumen künden mir ihre Farben durch mein Auge. Das ist die Tatsache, die ich als gegeben hinnehme. — Ich freue mich über die Farbenpracht. Dadurch mache ich die Tatsache zu meiner eigenen Angelegenheit. Ich verbinde durch meine Gefühle die Blumen mit meinem eigenen Dasein. Nach einem Jahre gehe ich wieder über dieselbe Wiese. Andere Blumen sind da. Neue Freude erwächst mir aus ihnen. Meine Freude vom Vorjahre wird als Erinnerung auftauchen. Sie ist in mir; der Gegenstand, der sie angefacht hat, ist vergangen. Aber die Blumen, die ich jetzt sehe, sind von derselben Art wie die vorjährigen; sie sind nach denselben Gesetzen gewachsen wie jene. Habe ich mich über diese Art, über diese Gesetze aufgeklärt, so finde ich sie in den diesjährigen Blumen so wieder, wie ich sie in den vorjährigen erkannt habe. Und ich werde vielleicht also nachsinnen: Die Blumen des Vorjahres sind vergangen; meine Freude an ihnen ist nur in meiner Erinnerung geblieben. Sie ist nur mit meinem Dasein verknüpft. Das aber, was ich im vorigen Jahre an den Blumen erkannt habe und dies Jahr wieder erkenne, das wird bleiben, solange solche Blumen wachsen. Das ist etwas, was sich mir offenbart hat, was aber von meinem Dasein nicht in gleicher Art abhängig ist wie meine Freude. Meine Gefühle der Freude bleiben in mir; die Gesetze, das Wesen der Blumen bleiben außerhalb meiner in der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이처럼 인간은 끊임없이 이 세 가지 방식으로 세계의 사물들과 결합합니다. 우선 이 사실에 아무것도 덧붙이지 말고, 그것이 드러나는 그대로 받아들여 봅시다. 이 사실로부터 인간의 본질에는 세 측면이 있음이 드러납니다. 여기서는 우선 오직 이 점만을 육체(Leib), 영혼(Seele), 정신(Geist)이라는 세 단어로 가리키고자 합니다. 이 세 단어에 어떤 선입견이나 가설을 결부시키는 사람은 이어지는 서술을 필연적으로 오해하게 될 것입니다. 여기서 육체란 위의 예에서 초원의 꽃들처럼 주변 세계의 사물들이 인간에게 드러나게 하는 매개체를 뜻합니다. 영혼이라는 말은 인간이 사물들을 자신의 존재와 결합하고, 그 사물들에 대해 호오와 쾌·불쾌, 기쁨과 고통을 느끼게 하는 바를 가리킵니다. 정신이란 괴테의 표현대로 인간이 사물들을 ‘말하자면 신적인 존재’로서 바라볼 때 그의 안에서 드러나는 바를 뜻합니다. 이러한 의미에서 인간은 육체, 영혼, 정신으로 이루어져 있습니다.",
+      "de": "[ 5 ] So verbindet sich der Mensch immerwährend in dieser dreifachen Art mit den Dingen der Welt. Man lege zunächst nichts in diese Tatsache hinein, sondern fasse sie auf, wie sie sich darbietet. Es ergibt sich aus ihr, dass der Mensch drei Seiten in seinem Wesen hat. Dies und nichts anderes soll hier vorläufig mit den drei Worten Leib, Seele und Geist angedeutet werden. Wer irgendwelche vorgefassten Meinungen oder gar Hypothesen mit diesen drei Worten verbindet, wird die folgenden Auseinandersetzungen notwendig missverstehen müssen. Mit Leib ist hier dasjenige gemeint, wodurch sich dem Menschen die Dinge seiner Umwelt offenbaren, wie in obigem Beispiele die Blumen der Wiese. Mit dem Worte Seele soll auf das gedeutet werden, wodurch er die Dinge mit seinem eigenen Dasein verbindet, wodurch er Gefallen und Missfallen, Lust und Unlust, Freude und Schmerz an ihnen empfindet. Als Geist ist das gemeint, was in ihm offenbar wird, wenn er, nach Goethes Ausdruck, die Dinge als «gleichsam göttliches Wesen» ansieht. — In diesem Sinne besteht der Mensch aus Leib, Seele und Geist.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "육체를 통해 인간은 그 순간 사물들과 관계를 맺을 수 있습니다. 영혼을 통해 그는 사물들이 자신에게 주는 인상들을 자기 안에 보존하며, 정신을 통해 사물들 스스로 간직하고 있는 바가 그에게 계시됩니다. 오직 인간을 이 세 측면에서 고찰할 때에만 우리는 그의 본질에 대한 해명을 얻을 수 있습니다. 이 세 측면은 인간이 나머지 세계와 세 가지 서로 다른 방식으로 친연성을 맺고 있음을 보여 주기 때문입니다.",
+      "de": "[ 6 ] Durch seinen Leib vermag sich der Mensch für den Augenblick mit den Dingen in Verbindung zu setzen. Durch seine Seele bewahrt er in sich die Eindrücke, die sie auf ihn machen; und durch seinen Geist offenbart sich ihm das, was sich die Dinge selbst bewahren. Nur wenn man den Menschen nach diesen drei Seiten betrachtet, kann man hoffen, Aufschluss über seine Wesenheit zu erhalten. Denn diese drei Seiten zeigen ihn in dreifach verschiedener Art mit der übrigen Welt verwandt.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "육체를 통해 인간은 외부로부터 자신의 감각에 주어지는 사물들과 친연성을 맺습니다. 외적 세계의 물질들이 이 육체를 구성하며, 외적 세계의 힘들이 육체 안에서도 작용합니다. 인간이 감각으로 외적 세계의 사물들을 관찰하듯이, 그는 자신의 육체적 존재도 관찰할 수 있습니다. 그러나 영혼적 존재를 똑같은 방식으로 관찰하는 것은 불가능합니다. 나에게 일어나는 모든 육체적 과정은 육체적 감각으로도 지각할 수 있습니다. 그러나 나의 호오, 나의 기쁨과 고통은 나 자신도 다른 사람도 육체적 감각으로는 지각할 수 없습니다. 영혼적인 것은 육체적 직관으로는 접근할 수 없는 영역입니다. 인간의 육체적 존재는 모든 이의 눈앞에 드러나 있지만, 영혼적 존재는 그가 자신의 세계로서 자기 안에 지니고 있습니다. 반면 정신을 통해서는 외적 세계가 더 높은 방식으로 인간에게 드러납니다. 물론 외적 세계의 비밀들은 그의 내면에서 드러나지만, 그는 정신 속에서 자기 밖으로 나아가 사물들이 자기 자신에 대해, 곧 인간을 위한 의미가 아니라 사물 자체를 위한 의미에 대해 말하도록 둡니다. 인간이 별이 빛나는 하늘을 올려다볼 때, 그의 영혼이 체험하는 황홀감은 그에게 속하지만, 그가 사고 속에서 곧 정신 속에서 파악하는 별들의 영원한 법칙은 그에게가 아니라 별들 자체에 속합니다.",
+      "de": "[ 7 ] Durch seinen Leib ist er mit den Dingen verwandt, die sich seinen Sinnen von außen darbieten. Die Stoffe der Außenwelt setzen diesen seinen Leib zusammen; die Kräfte der Außenwelt wirken auch in ihm. Und wie er die Dinge der Außenwelt mit seinen Sinnen betrachtet, so kann er auch sein eigenes leibliches Dasein beobachten. Aber unmöglich ist es, in derselben Art das seelische Dasein zu betrachten. Alles, was an mir leibliche Vorgänge sind, kann auch mit den leiblichen Sinnen wahrgenommenen werden. Mein Gefallen und Missfallen, meine Freude und meinen Schmerz kann weder ich noch ein anderer mit leiblichen Sinnen wahrnehmen. Das Seelische ist ein Gebiet, das der leiblichen Anschauung unzugänglich ist. Das leibliche Dasein des Menschen ist vor aller Augen offenbar; das seelische trägt er als seine Welt in sich. Durch den Geist aber wird ihm die Außenwelt in einer höheren Art offenbar. In seinem Innern enthüllen sich zwar die Geheimnisse der Außenwelt; aber er tritt im Geiste aus sich heraus und lässt die Dinge über sich selbst sprechen, über dasjenige, was nicht für ihn, sondern für sie Bedeutung hat. Der Mensch blickt zum gestirnten Himmel auf: das Entzücken, das seine Seele erlebt, gehört ihm an; die ewigen Gesetze der Sterne, die er im Gedanken, im Geiste erfasst, gehören nicht ihm, sondern den Sternen selbst an.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "이처럼 인간은 세 세계의 시민입니다. 육체를 통해 그는 자신의 육체로 지각하는 세계에 속하며, 영혼을 통해 자기만의 세계를 구축하고, 정신을 통해 앞의 두 세계 위에 우뚝 선 세계가 그에게 계시됩니다.",
+      "de": "[ 8 ] So ist der Mensch Bürger dreier Welten. Durch seinen Leib gehört er der Welt an, die er auch mit seinem Leibe wahrnimmt; durch seine Seele baut er sich seine eigene Welt auf; durch seinen Geist offenbart sich ihm eine Welt, die über die beiden anderen erhaben ist.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "이 세 세계의 본질적 차이 때문에, 이 세계들과 거기에 대한 인간의 참여를 분명히 파악하려면 역시 세 가지 서로 다른 고찰 방식을 통해서만 가능하다는 점이 자명해 보입니다.",
+      "de": "[ 9 ] Es scheint einleuchtend, dass man, wegen der wesentlichen Verschiedenheit dieser drei Welten, auch nur durch drei verschiedene Betrachtungsarten Klarheit über sie und den Anteil des Menschen an ihnen wird gewinnen können.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "heading",
+      "ko": "I. 인간의 육체적 본질",
+      "de": "I. Die leibliche Wesenheit des Menschen",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "육체적 감각을 통해 우리는 인간의 육체를 알게 됩니다. 이때의 고찰 방식은 감각적으로 지각되는 다른 사물들을 알게 되는 방식과 다를 수 없습니다. 광물, 식물, 동물을 고찰하듯이 인간도 고찰할 수 있습니다. 인간은 이 세 가지 존재 형태와 친연성을 지닙니다. 광물처럼 자연의 물질로 육체를 구축하고, 식물처럼 성장하고 번식하며, 동물처럼 주위의 대상들을 지각하고 그 인상을 바탕으로 자기 안에 내적 체험을 형성합니다. 그러므로 인간에게 광물적·식물적·동물적 존재가 있다고 말할 수 있습니다.",
+      "de": "[ 10 ] Durch leibliche Sinne lernt man den Leib des Menschen kennen. Und die Betrachtungsart kann dabei keine andere sein als diejenige, durch welche man andere sinnlich wahrnehmbare Dinge kennen lernt. Wie man die Mineralien, die Pflanzen, die Tiere betrachtet, so kann man auch den Menschen betrachten. Er ist mit diesen drei Formen des Daseins verwandt. Gleich den Mineralien baut er seinen Leib aus dem Stoffen der Natur auf; gleich den Pflanzen wächst er und pflanzt sich fort; gleich den Tieren nimmt er die Gegenstände um sich herum wahr und bildet auf Grund ihrer Eindrücke in sich innere Erlebnisse. Ein mineralisches, ein pflanzliches und ein tierisches Dasein darf man daher dem Menschen zusprechen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "광물, 식물, 동물의 구조 차이는 그 세 가지 존재 형태에 상응합니다. 그리고 이 구조, 곧 형태야말로 감각으로 지각되는 것이며 오직 이것만을 육체라 부를 수 있습니다. 그런데 인간의 육체는 동물의 육체와 다릅니다. 인간과 동물의 친연성에 대해 달리 어떻게 생각하든, 누구나 이 차이를 인정하지 않을 수 없습니다. 모든 영혼적인 것을 부정하는 가장 급진적인 유물론자조차 카루스가 『자연과 정신 인식의 기관』에서 말한 다음 문장에 동의하지 않을 수 없을 것입니다. “물론 신경계와 특히 뇌의 더욱 미세하고 내밀한 구조는 여전히 생리학자와 해부학자에게 풀리지 않은 수수께끼로 남아 있습니다. 그러나 그 구조의 집중이 동물 계열을 올라갈수록 점점 높아져 인간에게서는 다른 어떤 존재에서도 찾아볼 수 없는 단계에 이른다는 것은 완전히 확립된 사실입니다. 이는 인간의 정신 발달에 지극히 중요하며, 실로 우리는 이것이 이미 충분한 설명이라고까지 단언할 수 있습니다. 그러므로 소두증 환자나 백치에게서 보듯 뇌의 구조가 제대로 발달하지 못하고 작고 빈약함이 드러나는 곳에서는, 생식 기관이 완전히 기형인 인간에게서 종의 존속을 논할 수 없는 것과 마찬가지로 고유한 관념의 발현이나 인식을 논할 수 없음은 자명합니다. 반면 인간 전체와 특히 뇌의 힘차고 아름답게 발달한 구조는 그 자체만으로 천재를 만들어 내지는 않더라도, 적어도 고차 인식을 위한 첫 번째이자 가장 필수적인 조건을 제공합니다.”",
+      "de": "[ 11 ] Die Verschiedenheit im Bau der Mineralien, Pflanzen und Tiere entspricht den drei Formen ihres Daseins. Und dieser Bau — die Gestalt — ist es, was man mit den Sinnen wahrnimmt und was man allein Leib nennen kann. Nun ist aber der menschliche Leib von dem tierischen verschieden. Diese Verschiedenheit muss jedermann anerkennen, wie er auch über die Verwandtschaft des Menschen mit den Tieren sonst denken mag. Selbst der radikalste Materialist, der alles Seelische leugnet, wird nicht umhin können, den folgenden Satz zu unterschreiben, den Carus in seinem «Organon der Erkenntnis der Natur und des Geistes» ausspricht: «Noch immer bleibt zwar der feinere innerlichste Bau des Nervensystems und namentlich des Hirns dem Physiologen und Anatomen ein unaufgelöstes Rätsel; aber dass jene Konzentration der Gebilde mehr und mehr in der Tierreihe steigt und im Menschen einen Grad erreicht, wie durchaus in keinem anderen Wesen, dies ist eine vollkommen festgestellte Tatsache; es ist für die Geistesentwicklung des Menschen von höchster Bedeutung, ja wir dürfen es geradezu aussprechen, eigentlich schon die hinreichende Erklärung. Wo der Bau des Hirns daher nicht gehörig sich entwickelt hat, wo Kleinheit und Dürftigkeit desselben, wie beim Mikrozephalen und Idioten, sich verraten, da versteht es sich von selbst, dass vorn Hervortreten eigentümlicher Ideen und vom Erkennen gerade so wenig die Rede sein kann wie in Menschen mit völlig verbildeten Generationsorganen von Fortbildung der Gattung. Ein kräftig und schön entwickelter Bau des ganzen Menschen dagegen und des Gehirns insbesondere wird zwar noch nicht allein den Genius setzen, aber doch jedenfalls die erste unerlässlichste Bedingung für höhere Erkenntnis gewähren.»",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "인간의 육체에 광물적·식물적·동물적이라는 세 존재 형태를 부여하듯이, 우리는 거기에 네 번째 형태, 곧 고유한 인간적 형태를 부여해야 합니다. 광물적 존재 형태를 통해 인간은 보이는 모든 것과 친연성을 맺고, 식물적 형태를 통해 성장하고 번식하는 모든 존재와, 동물적 형태를 통해 주변을 지각하고 외적 인상을 바탕으로 내적 체험을 갖는 모든 존재와 친연성을 맺습니다. 그리고 인간적 형태를 통해 인간은 이미 육체적 측면에서도 그 자체로 하나의 독자적인 영역을 이룹니다.",
+      "de": "[ 12 ] Wie man dem menschlichen Leib die drei Formen des Daseins, die mineralische, die pflanzliche und die tierische, zuspricht, so muss man ihm noch eine vierte, die besondere menschliche, zusprechen. Durch seine mineralische Daseinsform ist der Mensch verwandt mit allem Sichtbaren, durch seine pflanzliche mit allen Wesen, die wachsen und sich fortpflanzen; durch seine tierische mit allen, die ihre Umgebung wahrnehmen und auf Grund äußerer Eindrücke innere Erlebnisse haben; durch seine menschliche bildet er schon in leiblicher Beziehung ein Reich für sich.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "heading",
+      "ko": "II. 인간의 영혼적 본질",
+      "de": "II. Die seelische Wesenheit des Menschen",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "고유한 내면세계로서 인간의 영혼적 본질은 그의 육체성과 구별됩니다. 이 고유함은 가장 단순한 감각 인상으로 주의를 돌릴 때 곧바로 드러납니다. 우선 그 누구도 다른 사람이 그러한 단순한 감각 인상을 자기와 정확히 같은 방식으로 체험하는지 알 수 없습니다. 색맹인 사람들이 있다는 것은 잘 알려진 사실입니다. 그들은 사물을 오직 여러 명암의 회색으로만 봅니다. 부분 색맹인 사람들은 특정 색조를 지각하지 못합니다. 그들의 눈이 주는 세계상은 이른바 정상인의 세계상과 다릅니다. 다른 감각들에 대해서도 정도의 차이는 있으나 마찬가지입니다. 이로부터 이미 단순한 감각 인상조차 내면세계에 속한다는 사실이 곧바로 드러납니다. 나는 나의 육체적 감각으로 다른 사람도 지각하는 붉은 탁자를 지각할 수 있지만, 다른 사람이 느끼는 붉음의 감각은 지각할 수 없습니다. 따라서 감각 인상을 영혼적인 것이라 불러야 합니다. 이 사실만 온전히 분명히 파악하더라도, 내적 체험을 단순한 뇌 과정 따위로 여기는 일은 곧 멈추게 될 것입니다. 감각 인상에는 우선 감정이 뒤따릅니다. 어떤 감각은 인간에게 쾌락을 주고, 다른 감각은 불쾌를 줍니다. 이는 그의 내적·영혼적 삶의 움직임입니다. 인간은 자신의 감정 속에서 외부로부터 자신에게 작용하는 세계에 더해 두 번째 세계를 스스로 창조합니다. 여기에 세 번째 요소인 의지가 더해집니다. 의지를 통해 인간은 다시 외적 세계에 반작용합니다. 이로써 그는 자신의 내적 본질을 외적 세계에 각인합니다. 인간의 영혼은 그의 의지 행위 속에서 말하자면 바깥으로 흘러나옵니다. 인간의 행위가 외적 자연의 사건과 구별되는 점은, 전자가 그의 내면생활의 각인을 지니고 있다는 데 있습니다. 이처럼 영혼은 인간의 고유한 것으로서 외적 세계와 마주 섭니다. 인간은 외적 세계로부터 자극을 받지만, 이 자극에 따라 자기만의 세계를 형성합니다. 육체성은 영혼적인 것의 토대가 됩니다.",
+      "de": "[ 13 ] Als eigene Innenwelt ist die seelische Wesenheit des Menschen von seiner Leiblichkeit verschieden. Das Eigene tritt sofort entgegen, wenn man die Aufmerksamkeit auf die einfachste Sinnesempfindung lenkt. Niemand kann zunächst wissen, ob ein anderer eine solche einfache Sinnesempfindung in genau der gleichen Art erlebt wie er selbst. Bekannt ist, dass es Menschen gibt, die farbenblind sind. Solche sehen die Dinge nur in verschiedenen Schattierungen von Grau. Andere sind teilweise farbenblind. Sie können daher gewisse Farbennuancen nicht wahrnehmen. Das Weltbild, das ihnen ihr Auge gibt, ist ein anderes als dasjenige sogenannter normaler Menschen. Und ein Gleiches gilt mehr oder weniger für die andern Sinne. Ohne weiteres geht daraus hervor, dass schon die einfache Sinnesempfindung zur Innenwelt gehört. Mit meinen leiblichen Sinnen kann ich den roten Tisch wahrnehmen, den auch der andere wahrnimmt; aber ich kann nicht des andern Empfindung des Roten wahrnehmen. — Man muss demnach die Sinnesempfindung als Seelisches bezeichnen. Wenn man sich diese Tatsache nur ganz klar macht, dann wird man bald aufhören, die Innenerlebnisse als bloße Gehirnvorgänge oder ähnliches anzusehen. — An die Sinnesempfindung schließt sich zunächst das Gefühl. Die eine Empfindung macht dem Menschen Lust, die andere Unlust. Das sind Regungen seines inneren, seines seelischen Lebens. In seinen Gefühlen schafft sich der Mensch eine zweite Welt zu derjenigen hinzu, die von außen auf ihn einwirkt. Und ein Drittes kommt hinzu: der Wille. Durch ihn wirkt der Mensch wieder auf die Außenwelt zurück. Und dadurch prägt er sein inneres Wesen der Außenwelt auf. Die Seele des Menschen fließt in seinen Willenshandlungen gleichsam nach außen. Dadurch unterscheiden sich die Taten des Menschen von den Ereignissen der äußeren Natur, dass die ersteren den Stempel seines Innenlebens tragen. So stellt sich die Seele als das Eigene des Menschen der Außenwelt gegenüber. Er erhält von der Außenwelt die Anregungen; aber er bildet in Gemäßheit dieser Anregungen eine eigene Welt aus. Die Leiblichkeit wird zum Untergrunde des Seelischen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "heading",
+      "ko": "III. 인간의 정신적 본질",
+      "de": "III. Die geistige Wesenheit des Menschen",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "인간의 영혼적인 것은 육체에 의해서만 규정되지 않습니다. 인간은 방향도 목표도 없이 이 감각 인상에서 저 감각 인상으로 떠돌아다니지 않으며, 외부로부터나 육체적 과정을 통해 자신에게 가해지는 아무 자극에나 이끌려 행동하지도 않습니다. 그는 자신의 지각과 행동에 대해 숙고합니다. 지각에 대한 숙고를 통해 그는 사물에 관한 인식을 얻고, 행동에 대한 숙고를 통해 자신의 삶에 이성적인 연관을 부여합니다. 그리고 그는 인식에서도 행동에서도 올바른 사고의 인도를 받을 때에만 인간으로서의 과제를 품위 있게 완수한다는 사실을 알고 있습니다. 따라서 영혼적인 것은 이중의 필연성 앞에 서 있습니다. 육체의 법칙에 의해서는 자연적 필연성으로 규정되지만, 자신을 올바른 사고로 이끄는 법칙에 의해서는 그 필연성을 자유롭게 인정하기 때문에 규정됩니다. 신진대사의 법칙에는 인간이 자연에 의해 복속되어 있지만, 사고의 법칙에는 스스로 복속합니다. 이로써 인간은 육체를 통해 속해 있는 질서보다 더 높은 질서의 구성원이 됩니다. 이 질서가 바로 정신적 질서입니다. 육체적인 것이 영혼적인 것과 다른 만큼, 영혼적인 것 역시 정신적인 것과 다릅니다. 육체 안에서 움직이는 탄소, 수소, 질소, 산소 입자들에 대해서만 말하는 동안에는 영혼을 바라보지 못하고 있는 것입니다. 영혼적 삶은 그러한 움직임 속에서 ‘나는 단맛을 느낀다’거나 ‘나는 쾌감을 느낀다’는 감각이 나타나는 지점에서 비로소 시작됩니다. 마찬가지로 인간이 외적 세계와 육체적 삶에 온전히 자신을 내맡길 때 그를 스쳐 지나가는 영혼적 체험들만 바라보는 동안에는 정신을 바라보지 못하고 있는 것입니다. 오히려 이 영혼적인 것은 육체적인 것이 영혼적인 것의 토대이듯이, 정신적인 것의 토대에 불과합니다. 자연과학자는 육체를, 심리학자는 영혼을, 정신연구자는 정신을 다룹니다. 자기 자신에 대한 성찰을 통해 육체, 영혼, 정신의 차이를 분명히 하는 것은, 사고를 통해 인간의 본질을 깨우치고자 하는 이에게 요구되는 과제입니다.",
+      "de": "[ 14 ] Das Seelische des Menschen wird nicht allein durch den Leib bestimmt. Der Mensch schweift nicht richtungs- und ziellos von einem Sinneseindruck zum andern; er handelt auch nicht unter dem Eindrucke jedes beliebigen Reizes, der von außen oder durch die Vorgänge seines Leibes auf ihn ausgeübt wird. Er denkt über seine Wahrnehmungen und über seine Handlungen nach. Durch das Nachdenken über die Wahrnehmungen erwirbt er sich Erkenntnisse über die Dinge; durch das Nachdenken über seine Handlungen bringt er einen vernunftgemäßen Zusammenhang in sein Leben. Und er weiß, dass er seine Aufgabe als Mensch nur dann würdig erfüllt, wenn er sich durch richtige Gedanken sowohl im Erkennen wie im Handeln leiten lässt. Das Seelische steht also einer zweifachen Notwendigkeit gegenüber. Von den Gesetzen des Leibes wird es durch Naturnotwendigkeit bestimmt; von den Gesetzen, die es zum richtigen Denken führen, lässt es sich bestimmen, weil es deren Notwendigkeit frei anerkennt. Den Gesetzen des Stoffwechsels ist der Mensch durch die Natur unterworfen; den Denkgesetzen unterwirft er sich selbst. — Dadurch macht sich der Mensch zum Angehörigen einer höheren Ordnung, als diejenige ist, der er durch seinen Leib angehört. Und diese Ordnung ist die geistige. So verschieden das Leibliche vom Seelischen, so verschieden ist dieses wieder vom Geistigen. Solange man bloß von den Kohlenstoff-, Wasserstoff-, Stickstoff-, Sauerstoffteilchen spricht, die sich im Leibe bewegen, hat man nicht die Seele im Auge. Das seelische Leben beginnt erst da, wo innerhalb solcher Bewegung die Empfindung auftritt: ich schmecke süß oder ich fühle Lust. Ebensowenig hat man den Geist im Auge, solange man bloß die seelischen Erlebnisse ansieht, die durch den Menschen ziehen, wenn er sich ganz der Außenwelt und seinem Leibesleben überlässt. Dieses Seelische ist vielmehr erst die Grundlage für das Geistige, wie das Leibliche die Grundlage für das Seelische ist. — Der Naturforscher hat es mit dem Leibe, der Seelenforscher (Psychologe) mit der Seele und der Geistesforscher mit dem Geiste zu tun. Durch Besinnung auf das eigene Selbst sich den Unterschied von Leib, Seele und Geist klarzumachen ist eine Anforderung, die an denjenigen gestellt werden muss, der sich denkend über das Wesen des Menschen aufklären will.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "heading",
+      "ko": "IV. 육체, 영혼, 정신",
+      "de": "IV. Leib, Seele und Geist",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "인간은 자신의 본질 안에서 사고가 지니는 의미를 분명히 할 때에만 자기 자신을 올바르게 깨우칠 수 있습니다. 뇌는 사고의 육체적 도구입니다. 인간이 잘 형성된 눈으로만 색깔을 볼 수 있듯이, 그에 맞게 구성된 뇌가 그에게 사고를 위해 봉사합니다. 인간의 온 육체는 정신 기관인 뇌에서 정점을 이루도록 형성되어 있습니다. 인간 뇌의 구조는 그 과제를 염두에 두고 고찰할 때에만 이해할 수 있습니다. 그 과제는 사고하는 정신의 육체적 토대가 되는 것입니다. 동물계를 비교해 살펴보면 이 점이 드러납니다. 양서류에서는 뇌가 척수에 비해 아직 작고, 포유류에서는 상대적으로 커집니다. 인간에게서는 나머지 온몸에 비해 뇌가 가장 큽니다.",
+      "de": "[ 15 ] Der Mensch kann sich in richtiger Art nur über sich aufklären, wenn er sich die Bedeutung des Denkens innerhalb seiner Wesenheit klarmacht. Das Gehirn ist das leibliche Werkzeug des Denkens. Wie der Mensch nur mit einem wohlgebildeten Auge Farben sehen kann, so dient ihm das entsprechend gebaute Gehirn zum Denken. Der ganze Leib des Menschen ist so gebildet, dass er in dem Geistesorgan, im Gehirn, seine Krönung findet. Man kann den Bau des menschlichen Gehirnes nur verstehen, wenn man es im Hinblick auf seine Aufgabe betrachtet. Diese besteht darin, die Leibesgrundlage des denkenden Geistes zu sein. Das zeigt ein vergleichender Überblick über die Tierwelt. Bei den Amphibien ist das Gehirn noch klein gegenüber dem Rückenmark; bei den Säugetieren wird es verhältnismäßig größer. Beim Menschen ist es am größten gegenüber dem ganzen übrigen Leib.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "여기서 제시하는 것과 같은 사고에 관한 언급에 대해서는 여러 편견이 지배하고 있습니다. 많은 사람들은 사고를 과소평가하고 ‘깊은 감정 생활’이나 ‘감각’을 더 높이 두려는 경향이 있습니다. 심지어 ‘냉철한 사고’가 아니라 감정의 따뜻함, 감각의 직접적인 힘을 통해 고차 인식으로 고양된다고 말하기도 합니다. 이렇게 말하는 이들은 명료한 사고가 감정을 무디게 만들까 두려워합니다. 오직 유용한 사물에만 관계하는 일상적 사고에서는 분명 그러합니다. 그러나 존재의 더 높은 영역으로 이끄는 사고에서는 정반대의 일이 일어납니다. 고차 세계와 관계된 순수하고 수정처럼 맑은 사고에 의해 불타오르는 감정의 따뜻함, 아름다움, 고양감과 견줄 수 있는 감정이나 열정은 존재하지 않습니다. 가장 높은 감정은 ‘저절로’ 찾아오는 감정이 아니라, 힘찬 사고의 노력을 통해 쟁취되는 감정입니다.",
+      "de": "[ 16 ] Gegen solche Bemerkungen über das Denken, wie sie hier vorgebracht werden, herrscht manches Vorurteil. Manche Menschen sind geneigt, das Denken zu unterschätzen und das «innige Gefühlsleben», die «Empfindung», höher zu stellen. Ja man sagt wohl: nicht durch das «nüchterne Denken», sondern durch die Wärme des Gefühls, durch die unmittelbare Kraft der Empfindungen erhebe man sich zu den höheren Erkenntnissen. Menschen, die so sprechen, fürchten, durch klares Denken die Gefühle abzustumpfen. Beim alltäglichen Denken, das sich nur auf die Dinge der Nützlichkeit bezieht, ist das sicher der Fall. Aber bei den Gedanken, die in höhere Regionen des Daseins führen, tritt das Umgekehrte ein. Es gibt kein Gefühl und keinen Enthusiasmus, die sich mit den Empfindungen an Wärme, Schönheit und Gehobenheit vergleichen lassen, welche angefacht werden durch die reinen, kristallklaren Gedanken, die sich auf höhere Welten beziehen. Die höchsten Gefühle sind eben nicht diejenigen, die «von selbst» sich einstellen, sondern diejenigen, welche in energischer Gedankenarbeit errungen werden.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "인간의 육체는 사고에 부합하는 구조를 지니고 있습니다. 광물계에도 존재하는 동일한 물질과 힘들이 인간 육체 안에서는 그 결합을 통해 사고가 계시될 수 있도록 짜여 있습니다. 자신의 과제에 따라 형성된 이 광물적 구조를 이어지는 고찰에서는 인간의 육체(physischer Körper)라 부르겠습니다.",
+      "de": "[ 17 ] Der Menschenleib hat einen dem Denken entsprechenden Bau. Dieselben Stoffe und Kräfte, die auch im Mineralreich vorhanden sind, finden sich im menschlichen Leib so gefügt, dass sich durch diese Zusammenfügung das Denken offenbaren kann. Dieser mineralische, in Gemäßheit seiner Aufgabe gebildete Bau soll für die folgende Betrachtung der physische Körper des Menschen heißen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "뇌를 중심으로 질서 잡힌 이 광물적 구조는 생식을 통해 생겨나며 성장을 통해 완성된 형태를 얻습니다. 생식과 성장은 인간이 식물 및 동물과 공유하는 특성입니다. 생식과 성장을 통해 살아 있는 것은 생명이 없는 광물과 구별됩니다. 살아 있는 것은 씨앗을 통해 살아 있는 것으로부터 생겨납니다. 후손은 생명체의 계열 속에서 조상에 이어집니다. 광물을 생겨나게 하는 힘은 광물을 구성하는 물질 자체를 향해 있습니다. 수정은 그 안에 결합된 규소와 산소에 내재한 힘에 의해 형성됩니다. 반면 참나무를 형성하는 힘은 씨앗을 거쳐 어미 식물과 아비 식물 속에서 찾아야 합니다. 그리고 참나무의 형태는 생식을 통해 조상에서 후손으로 유지됩니다. 살아 있는 것에는 타고난 내적 조건이 있습니다. 하등 동물, 심지어 물고기까지도 진흙에서 생겨날 수 있다고 믿었던 것은 소박한 자연관이었습니다. 살아 있는 것의 형태는 유전을 통해 이어집니다. 한 생명체가 어떻게 발달하는지는 어떤 아비 존재나 어미 존재로부터 생겨났는가, 다시 말해 어떤 종에 속하는가에 달려 있습니다. 그것을 구성하는 물질은 끊임없이 바뀌지만, 종은 살아 있는 동안 유지되며 후손에게 유전됩니다. 따라서 종이야말로 물질의 결합을 규정하는 것입니다. 이 종을 형성하는 힘을 생명력이라 부르겠습니다. 광물적 힘이 결정(結晶) 속에 표현되듯이, 형성하는 생명력은 식물적·동물적 생명의 종이나 형태 속에 표현됩니다. (주: 「개별 주석 및 보완」 35쪽 참조.)",
+      "de": "[ 18 ] Der auf das Gehirn, als seinen Mittelpunkt, hingeordnete mineralische Bau entsteht durch Fortpflanzung und erhält seine ausgebildete Gestalt durch Wachstum. Fortpflanzung und Wachstum hat der Mensch mit den Pflanzen und Tieren gemein. Durch Fortpflanzung und Wachstum unterscheidet sich das Lebendige von dem leblosen Mineral. Lebendiges entsteht aus Lebendigem durch den Keim. Der Nachkomme schließt sich an den Vorfahren in der Reihe des Lebendigen. Die Kräfte, durch die ein Mineral entsteht, sind auf die Stoffe selbst gerichtet, die es zusammensetzen. Ein Bergkristall bildet sich durch die dem Silizium und dem Sauerstoff innewohnenden Kräfte, die in ihm vereinigt sind. Die Kräfte, die einen Eichbaum gestalten, müssen wir auf dem Umwege durch den Keim in Mutter- und Vaterpflanze suchen. Und die Form der Eiche erhält sich bei der Fortpflanzung von den Vorfahren zu den Nachkommen. Es gibt innere, dem Lebenden angeborene Bedingungen. — Es war eine rohe Naturanschauung, die glaubte, dass niedere Tiere, selbst Fische, aus Schlamm sich bilden können. Die Form des Lebenden pflanzt sich durch Vererbung fort. Wie ein lebendes Wesen sich entwickelt, hängt davon ab, aus welchem Vater- oder Mutterwesen es entstanden ist, oder mit anderen Worten, welcher Art es angehört. Die Stoffe, aus denen es sich zusammensetzt, wechseln fortwährend; die Art bleibt während des Lebens bestehen und vererbt sich auf die Nachkommen. Die Art ist damit dasjenige, was die Zusammenfügung der Stoffe bestimmt. Diese artbildende Kraft soll Lebenskraft genannt werden. Wie sich die mineralischen Kräfte in den Kristallen ausdrücken, so die bildende Lebenskraft in den Arten oder Formen des pflanzlichen und tierischen Lebens.1Sieh Bemerkungen und Ergänzungen Zu Seite 35",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "광물적 힘은 인간이 육체적 감각을 통해 지각합니다. 그리고 인간은 오직 그에 해당하는 감각을 지닌 것만을 지각할 수 있습니다. 눈 없이는 빛의 지각이 없고, 귀 없이는 소리의 지각이 없습니다. 가장 하등한 유기체들은 인간이 지닌 감각 가운데 일종의 촉각만을 지니고 있습니다. 그들에게는 인간적 지각 방식에서 오직 촉각에 자신을 드러내는 광물적 힘만이 존재합니다. (주: 「개별 주석 및 보완」 36쪽 참조.) 고등 동물에게 다른 감각들이 발달한 정도에 따라, 인간도 지각하는 주변 세계가 그들에게도 더 풍요롭고 다양해집니다. 그러므로 외적 세계에 존재하는 것이 그 존재 자신에게도 지각과 감각으로 존재하느냐는 그 존재의 기관에 달려 있습니다. 공기 속에 일정한 운동으로 존재하는 것이 인간 안에서는 소리 감각이 됩니다. 생명력의 발현은 인간이 보통의 감각으로는 지각하지 못합니다. 인간은 식물의 색깔을 보고 향기를 맡지만, 생명력은 이러한 관찰에는 숨겨져 있습니다. 그러나 선천적 맹인이 색깔을 정당하게 부정할 수 없듯이, 보통의 감각도 생명력을 부정할 수 없습니다. 선천적 맹인이 수술을 받자마자 그에게 색깔이 존재하게 되듯이, 인간에게도 생명력을 지각할 기관이 열리면 개체들뿐만 아니라 생명력이 창조한 식물과 동물의 다양한 종들 자체가 지각으로 존재하게 됩니다. 이 기관이 열림으로써 인간에게는 완전히 새로운 세계가 펼쳐집니다. 그는 이제 더 이상 생명체들의 색깔과 냄새 등만을 지각하는 것이 아니라, 이 생명체들의 생명 자체를 지각합니다. 모든 식물과 동물 속에서 그는 육체적 형태 외에 생명으로 충만한 정신 형태를 느낍니다. 이를 가리키는 표현으로 이 정신 형태를 에테르체 또는 생명체라 부르겠습니다. (주: 이 책의 저자는 본서를 집필한 지 오랜 시간이 지난 뒤, 잡지 『제국(Das Reich)』 제1권 제4호[1917년 1월]에서 여기서 에테르체 또는 생명체라 부른 것을 ‘형성력체(Bilde-Kräfte-Leib)’라고도 불렀습니다. 이렇게 명명한 까닭은, 여기서 에테르체라 일컫는 것을 옛 자연과학의 ‘생명력’과 혼동하는 오해를 막기 위해 아무리 주의를 기울여도 지나치지 않다고 믿었기 때문입니다. 현대 자연과학의 의미에서 생명력이라는 옛 표상을 배격하는 문제에 관한 한, 저자는 어떤 면에서 그러한 힘에 반대하는 이들의 입장에 서 있습니다. 옛 표상으로는 유기체 안에서 무기적 힘들이 작용하는 특수한 방식을 설명하려 했기 때문입니다. 그러나 유기체 안에서 무기적으로 작용하는 것은 무기 세계의 영역에서와 다르게 작용하지 않습니다. 무기 자연의 법칙은 유기체 안에서도 수정 안에서와 다르지 않습니다. 다만 유기체 안에는 무기적이지 않은 것, 곧 형성하는 생명이 존재합니다. 이 바탕에 에테르체 곧 형성력체가 놓여 있습니다. 이를 상정한다고 해서, 무기 자연에서 관찰한 힘의 작용을 유기체 세계 안까지 추적하는 자연과학의 정당한 과제가 방해받지는 않습니다. 유기체 안에서 이 작용이 어떤 특수한 생명력에 의해 변형된다고 생각하는 것을 거부하는 태도는 참된 정신과학 역시 정당하다고 봅니다. 정신연구자가 에테르체에 대해 말하는 것은 유기체 안에서 무생물과는 다른 무언가가 계시되는 한에서입니다. 그럼에도 저자는 여기서 ‘에테르체’라는 명칭을 ‘형성력체’로 바꾸지 않기로 했는데, 여기의 전체 문맥 안에서는 보려는 의지가 있는 사람이라면 누구도 오해할 여지가 없기 때문입니다. 오해는 이 문맥을 보여 주지 못하는 서술에서 그 명칭을 사용할 때에만 생길 수 있습니다. 이 책 말미의 「개별 주석 및 보완」도 참조하십시오.) 정신생활의 탐구자에게 이 사안은 다음과 같이 드러납니다. 그에게 에테르체는 육체의 물질과 힘의 단순한 결과가 아니라, 바로 그 물리적 물질과 힘을 비로소 생명으로 불러일으키는 독립적이고 실재적인 존재입니다. 정신과학의 의미에서 말하자면, 단순한 물리적 물체(예컨대 수정)는 무생물에 내재한 물리적 형성력에 의해 그 형태를 지니지만, 살아 있는 몸은 이 힘들에 의해 형태를 지니지 않습니다. 생명이 떠나고 물리적 힘들에만 맡겨지는 순간 그 몸은 붕괴하기 때문입니다. 생명체는 살아 있는 동안 매 순간 육체가 붕괴하지 않도록 지켜 주는 존재입니다. 이 생명체를 보고 다른 존재에게서 그것을 지각하려면 깨어난 정신의 눈이 필요합니다. 이 눈이 없어도 논리적 근거로 그 존재를 상정할 수는 있지만, 육체적 눈으로 색깔을 보듯 그것을 직접 보려면 정신의 눈이 필요합니다. ‘에테르체’라는 표현에 거부감을 가질 필요는 없습니다. 여기서 ‘에테르’는 물리학의 가설적 에테르와는 다른 것을 가리킵니다. 그저 여기서 서술되는 바를 가리키는 명칭으로 받아들이십시오. 그리고 인간의 육체가 그 구조에서 자신의 과제의 모상이듯이, 인간의 에테르체 역시 그러합니다. 에테르체 역시 사고하는 정신을 염두에 두고 고찰할 때에만 이해할 수 있습니다. 사고하는 정신을 향해 질서 잡혀 있다는 점에서 인간의 에테르체는 식물과 동물의 에테르체와 구별됩니다. 인간이 육체를 통해 광물계에 속하듯이, 에테르체를 통해 생명계에 속합니다. 죽음 뒤에 육체는 광물계로, 에테르체는 생명계로 용해됩니다. ‘체(Leib)’란 어떤 존재에게 어떤 종류의 ‘형태’, ‘형식’을 부여하는 것을 가리킵니다. ‘체’라는 표현을 감각적 신체 형태와 혼동해서는 안 됩니다. 이 저서에서 말하는 의미에서 ‘체’라는 명칭은 영혼적이고 정신적인 것으로 형성되는 바에도 사용될 수 있습니다.",
+      "de": "[ 19 ] Die mineralischen Kräfte nimmt der Mensch durch die leiblichen Sinne wahr. Und er kann nur dasjenige wahrnehmen, wofür er solche Sinne hat. Ohne das Auge gibt es keine Licht-, ohne das Ohr keine Schallwahrnehmung. Die niedersten Organismen haben von den bei den Menschen vorhandenen Sinnen nur eine Art Tastsinn. Für sie sind in der Art der menschlichen Wahrnehmung nur diejenigen mineralischen Kräfte vorhanden, die sich dem Tastsinn zu erkennen geben.2Sieh Bemerkungen und Ergänzungen Zu Seite 36 In dem Maße, in dem bei den höheren Tieren die anderen Sinne entwickelt sind, ist für sie die Umwelt, die auch der Mensch wahrnimmt, reicher, mannigfaltiger. Es hängt also von den Organen eines Wesens ab, ob das, was in der Außenwelt vorhanden ist, auch für das Wesen selbst als Wahrnehmung, als Empfindung vorhanden ist Was in der Luft als eine gewisse Bewegung vorhanden ist, wird im Menschen zur Schallempfindung. — Die Äußerungen der Lebenskraft nimmt der Mensch durch die gewöhnlichen Sinne nicht wahr. Er sieht die Farben der Pflanze, er riecht ihren Duft; die Lebenskraft bleibt dieser Beobachtung verborgen. Aber sowenig der Blindgeborene mit Recht die Farben ableugnet, sowenig dürften die gewöhnlichen Sinne die Lebenskraft ableugnen. Die Farben sind für den Blindgeborenen da, sobald er operiert worden ist; ebenso sind für den Menschen die mannigfaltigen, durch die Lebenskraft geschaffenen Arten der Pflanzen und Tiere, nicht bloß die Individuen, auch als Wahrnehmung vorhanden, wenn sich ihm das Organ dafür erschließt. — Eine ganz neue Welt geht dem Menschen durch die Erschließung dieses Organs auf. Er nimmt nun nicht mehr bloß die Farben, Gerüche und so weiter der Lebewesen, sondern das Leben dieser Lebewesen selbst wahr. In jeder Pflanze, in jedem Tier empfindet er außer der physischen Gestalt noch die lebenerfüllte Geistgestalt. Um einen Ausdruck dafür zu haben, sei diese Geistgestalt der Ätherleib oder Lebensleib genannt. 3Der Verfasser dieses Buches hat lange Zeit nach Abfassung desselben (vgl. Zeitschrift «Das Reich», viertes Buch des ersten Jahrgangs [Januar 19171) dasjenige, was hier Äther- oder Lebensleib genannt wird, auch «Bilde-Kräfte-Leib» genannt. Zu dieser Namengebung fühlte er sich veranlasst, weil er glaubt, dass man nicht genug tun kann, um dem Missverständnis vorzubeugen, das hier mit Ätherleib Gemeinte zu verwechseln mit der «Lebenskraft» der älteren Naturwissenschaft. Wo es sich um Abweisung dieser älteren Vorstellung einer Lebenskraft im Sinne der modernen Naturwissenschaft handelt, steht der Verfasser in einem gewissen Sinne auf dem Standpunkt der Gegner einer solchen Kraft. Denn mit dieser wollte man die besondere Wirkungsweise der unorganischen Kräfte im Organismus erklären. Aber was im Organismus unorganisch wirkt, das wirkt da nicht anders als in dem Bereich der unorganischen Welt. Die Gesetze der unorganischen Natur sind im Organismus keine anderen als im Kristall usw. Aber im Organismus liegt eben etwas vor, was nicht unorganisch ist: das bildende Leben. Diesem liegt der Äther- oder Bilde-Kräfte-Leib zugrunde. Durch seine Annahme wird die berechtigte Aufgabe der Naturforschung nicht gestört: dasjenige, was sie über Kräftewirksamkeiten in der unorganischen Natur beobachtet, auch in die Organismenwelt hinein zu verfolgen. Und es abzulehnen, diese Wirksamkeit innerhalb des Organismus durch eine besondere Lebenskraft abgeändert zu denken, das sieht auch eine wahre Geisteswissenschaft als berechtigt an. Der Geistesforscher spricht vom Ätherleib insofern, als im Organismus sich noch anderes offenbart als im Leblosen. — Trotz alledem findet sich der Verfasser dieses Buches nicht veranlasst, hier den Namen «Ätherleib» durch den anderen «Bilde-Kräfte-Leib» zu ersetzen, da innerhalb des ganzen Zusammenhanges, der hier sich findet, für jeden, der sehen will, ein Missverständnis ausgeschlossen ist. Ein solches kann nur eintreten, wenn man den Namen in einer Ausführung gebraucht, die diesen Zusammenhang nicht zeigen kann. (Man vergleiche damit auch das am Schlusse dieses Buches unter «Einzelne Bemerkungen und Ergänzungen» Gesagte.) — Für den Erforscher des geistigen Lebens stellt sich diese Sache in der folgenden Art dar. Ihm ist der Ätherleib nicht etwa bloß ein Ergebnis der Stoffe und Kräfte des physischen Leibes, sondern eine selbständige, wirkliche Wesenheit, welche die genannten physischen Stoffe und Kräfte erst zum Leben aufruft. Im Sinne der Geisteswissenschaft spricht man, wenn man sagt: ein bloßer physischer Körper hat seine Gestalt — zum Beispiel ein Kristall durch die dem Leblosen innewohnenden physischen Gestaltungskräfte; ein lebendiger Körper hat seine Form nicht durch diese Kräfte, denn in dem Augenblicke, wo das Leben aus ihm gewichen ist und er nur den physischen Kräften überlassen ist, zerfällt er. Der Lebensleib ist eine Wesenheit, durch welche in jedem Augenblicke während des Lebens der physische Leib vor dem Zerfalle bewahrt wird. — Um diesen Lebensleib zu sehen, ihn an einem anderen Wesen wahrzunehmen, braucht man eben das erweckte geistige Auge. Ohne dieses kann man aus logischen Gründen seine Existenz annehmen; schauen kann man ihn aber mit dem geistigen Auge, wie man die Farbe mit dem physischen Auge schaut. — Man sollte sich an dem Ausdruck «Ätherleib» nicht stoßen. «Äther» bezeichnet hier etwas anderes als den hypothetischen Äther der Physik. Man nehme die Sache einfach als Bezeichnung für das hin, was hier beschrieben wird. Und wie der physische Menschenleib in seinem Bau ein Abbild seiner Aufgabe ist, so ist es auch des Menschen Ätherleib. Man versteht auch diesen nur, wenn man ihn im Hinblick auf den denkenden Geist betrachtet. Durch seine Hinordnung auf den denkenden Geist unterscheidet sich der Ätherleib des Menschen von demjenigen der Pflanzen und Tiere. — So wie der Mensch durch seinen physischen Leib der mineralischen, so gehört er durch seinen Ätherleib der Lebenswelt an. Nach dem Tode löst sich der physische Leib in der Mineralwelt, der Ätherleib in der Lebenswelt auf. Mit «Leib» soll bezeichnet werden, was einem Wesen von irgendeiner Art «Gestalt», «Forum» gibt. Man sollte den Ausdruck «Leib» nicht mit sinnlicher Körperform verwechseln. In dem in dieser Schrift gemeinten Sinne kann die Bezeichnung «Leib» auch für das gebraucht werden, was sich als Seelisches und Geistiges gestaltet.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "생명체는 아직 인간에게 외적인 것입니다. 감각의 첫 움직임과 함께 비로소 내면 자체가 외적 세계의 자극에 응답합니다. 외적 세계라 부를 수 있는 것을 아무리 끝까지 추적해도 감각은 발견할 수 없습니다. 빛줄기가 눈으로 들어가 망막까지 전달되고, 거기서 (이른바 시홍[視紅]에서) 화학적 과정을 일으키며, 이 자극의 작용이 시신경을 통해 뇌까지 이어져 거기서 또 다른 물리적 과정이 일어납니다. 이것을 관찰할 수 있다 해도 외적 세계의 다른 곳에서와 같은 물리적 과정을 볼 뿐입니다. 생명체를 관찰할 수 있다면, 뇌의 물리적 과정이 동시에 생명 과정임을 지각하게 될 것입니다. 그러나 빛줄기를 받아들이는 이가 느끼는 파란색의 감각은 이 경로의 어디에서도 찾을 수 없습니다. 그것은 오직 이 수용자의 영혼 안에서 비로소 생겨납니다. 따라서 이 수용자의 본질이 육체와 에테르체로 다해진다면 감각은 존재할 수 없을 것입니다. 감각을 사실로 만드는 활동은 생명형성력의 작용과 본질적으로 구별됩니다. 그 활동을 통해 이 작용으로부터 하나의 내적 체험이 이끌려 나옵니다. 이 활동이 없다면 식물에서도 관찰되는 단순한 생명 과정만 존재할 것입니다. 사방으로부터 인상을 받아들이는 인간을 떠올려 보십시오. 동시에 그가 이 인상을 받아들이는 모든 방향을 향해 앞서 말한 활동의 원천이라고 생각해야 합니다. 사방을 향해 감각들이 인상에 응답합니다. 이 활동의 원천을 감각혼이라 부르겠습니다. 이 감각혼은 육체만큼이나 실재적입니다. 내 앞에 서 있는 사람의 감각혼을 도외시하고 그를 오직 육체로만 표상한다면, 그것은 그림에서 오직 캔버스만 표상하는 것과 같습니다. 감각혼의 지각에 대해서도 앞서 에테르체와 관련해 말한 것과 비슷한 말을 해야 합니다. 육체적 기관들은 감각혼에 대해 ‘눈이 멀어’ 있습니다. 생명을 생명 자체로 지각할 수 있는 기관 역시 그러합니다. 그러나 그 기관을 통해 에테르체를 보듯이, 한층 더 높은 기관을 통해 감각의 내면세계가 특수한 종류의 초감각적 지각이 될 수 있습니다. 그러면 인간은 물리적 세계와 생명계의 인상을 느낄 뿐만 아니라 감각 자체를 보게 됩니다. 그러한 기관을 지닌 사람 앞에는 다른 존재의 감각 세계가 마치 외적 실재처럼 펼쳐집니다. 자신의 감각 세계를 체험하는 것과 다른 존재의 감각 세계를 직관하는 것을 구별해야 합니다. 물론 모든 인간은 자신의 감각 세계 안을 들여다볼 수 있지만, 다른 존재의 감각 세계를 볼 수 있는 것은 ‘정신의 눈’이 열린 예지자뿐입니다. 예지자가 아닌 인간은 감각 세계를 오직 ‘내적인 것’, 곧 자기 영혼의 숨겨진 고유 체험으로만 알지만, ‘정신의 눈’이 열리면 평소에는 다른 존재의 ‘내면’에만 살아 있는 것이 외적인 정신적 시야 앞에 빛나며 드러납니다.",
+      "de": "[ 20 ] Der Lebensleib ist noch etwas dem Menschen Äußerliches. Mit dem ersten Regen der Empfindung antwortet das Innere selbst auf die Reize der Außenwelt. Man mag dasjenige, was man Außenwelt zu nennen berechtigt ist, noch so weit verfolgen: die Empfindung wird man nicht finden können. — Die Lichtstrahlen dringen in das Auge; sie pflanzen sich innerhalb desselben bis zur Netzhaut fort. Da rufen sie chemische Vorgänge (im sogenannten Sehpurpur) hervor; die Wirkung dieser Reize setzt sich durch den Sehnerv bis zum Gehirn fort; dort entstehen weitere physische Vorgänge. Könnte man diese beobachten, so sähe man eben physische Vorgänge wie anderswo in der Außenwelt. Vermag ich den Lebensleib zu beobachten, so werde ich wahrnehmen, wie der physische Gehirnvorgang zugleich ein Lebensvorgang ist. Aber die Empfindung der blauen Farbe, die der Empfänger der Lichtstrahlen hat, kann ich auf diesem Wege nirgends finden. Sie ersteht erst innerhalb der Seele dieses Empfängers. Wäre also das Wesen dieses Empfängers mit dem physischen Körper und dem Ätherleib erschöpft, so könnte die Empfindung nicht dasein. Ganz wesentlich unterscheidet sich die Tätigkeit, durch welche die Empfindung zur Tatsache wird, von dem Wirken der Lebensbildekraft. Ein inneres Erlebnis wird durch jene Tätigkeit aus diesem Wirken hervorgelockt. Ohne diese Tätigkeit wäre ein bloßer Lebensvorgang da, wie man ihn auch an der Pflanze beobachtet. Man stelle sich den Menschen vor, wie er von allen Seiten Eindrücke empfängt. Man muss sich ihn zugleich nach allen Richtungen hin, woher er diese Eindrücke empfängt, als Quell der bezeichneten Tätigkeit denken. Nach allen Seiten hin antworten die Empfindungen auf die Eindrücke. Dieser Tätigkeitsquell soll Empfindungsseele heißen. Diese Empfindungsseele ist ebenso wirklich wie der physische Körper. Wenn ein Mensch vor mir steht und ich sehe von seiner Empfindungsseele ab, indem ich ihn mir bloß als physischen Leib vorstelle, so ist das gerade so, als wenn ich mir von einem Gemälde bloß die Leinwand vorstelle. Auch in bezug auf die Wahrnehmung der Empfindungsseele muss ähnliches gesagt werden wie vorher im Hinblick auf den Ätherleib. Die leiblichen Organe sind «blind» für sie. Und auch das Organ, von dem das Leben als Leben wahrgenommen werden kann, ist es. Aber so, wie durch dieses Organ der Ätherleib geschaut wird, so kann durch ein noch höheres Organ die innere Welt der Empfindungen zu einer besonderen Art übersinnlicher Wahrnehmungen werden. Der Mensch empfindet dann nicht nur die Eindrücke der physischen und der Lebenswelt, sondern er schaut die Empfindungen. Vor einem Menschen mit einem solchen Organ liegt die Welt der Empfindungen eines andern Wesens wie eine äußere Wirklichkeit da. Man muss unterscheiden zwischen dem Erleben der eigenen Empfindungswelt und dem Anschauen der Empfindungswelt eines andern Wesens. In seine eigene Empfindungswelt hineinschauen kann natürlich jeder Mensch; die Empfindungswelt eines andern Wesens schauen kann nur der Seher mit dem geöffneten «geistigen Auge». Ohne Seher zu sein, kennt der Mensch die Empfindungswelt nur als «innere», nur als die eigenen verborgenen Erlebnisse seiner Seele; mit dem geöffneten «geistigen Auge» leuchtet vor dem äußeren geistigen Anblick auf, was sonst nur «im Innern» des andern Wesens lebt.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "오해를 막기 위해 여기서 분명히 말씀드립니다. 예지자는 다른 존재가 자신의 감각 세계의 내용으로 자기 안에 지니고 있는 것과 똑같은 것을 자기 안에서 체험하는 것이 아닙니다. 그 존재는 자기 내면의 관점에서 감각을 체험하고, 예지자는 그 감각 세계의 계시, 곧 발현을 지각합니다.",
+      "de": "[ 21 ] Um Missverständnissen vorzubeugen, sei hier ausdrücklich gesagt, dass der Seher nicht etwa in sich dasselbe erlebt, was das andere Wesen als seinen Inhalt der Empfindungswelt in sich hat. Dieses erlebt die Empfindungen von dem Gesichtspunkte seines Innern; der Seher nimmt eine Offenbarung, eine Äußerung der Empfindungswelt wahr.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "감각혼은 그 작용에 있어 에테르체에 의존합니다. 감각으로 빛나게 할 바를 에테르체로부터 끌어내기 때문입니다. 그리고 에테르체가 육체 안의 생명이므로, 감각혼은 간접적으로 육체에도 의존합니다. 올바르게 살아 있고 잘 구성된 눈이 있을 때에만 그에 상응하는 색채 감각이 가능합니다. 이로써 육체성이 감각혼에 작용합니다. 따라서 감각혼은 그 작용력에 있어 육체에 의해 규정되고 제한됩니다. 감각혼은 육체성이 그어 놓은 한계 안에서 삽니다. 그러므로 육체는 광물적 물질로 구축되고 에테르체에 의해 생명을 얻으며, 스스로 감각혼을 제한합니다. 따라서 앞서 언급한 감각혼을 ‘보는’ 기관을 지닌 사람은 감각혼이 육체에 의해 제한되어 있음을 인식합니다. 그러나 감각혼의 경계는 육체의 경계와 일치하지 않습니다. 이 영혼은 육체 바깥으로 돌출되어 있습니다. 이를 통해 감각혼이 육체보다 더 강력함이 드러납니다. 그러나 감각혼에 경계를 긋는 힘은 육체에서 나옵니다. 이로써 한쪽의 육체와 에테르체, 다른 쪽의 감각혼 사이에 인간 본질의 또 하나의 특수한 구성체가 자리 잡게 됩니다. 그것이 바로 영혼체 또는 감각체입니다. 에테르체의 한 부분이 나머지 부분보다 더 섬세하며, 이 더 섬세한 부분이 감각혼과 하나의 통일체를 이루는 반면, 더 거친 부분은 육체와 일종의 통일체를 이룬다고 말할 수도 있습니다. 그러나 앞서 말했듯이 감각혼은 영혼체 바깥으로도 돌출되어 있습니다.",
+      "de": "[ 22 ] Die Empfindungsseele hängt in bezug auf ihre Wirkung vom Ätherleib ab. Denn aus ihm holt sie ja das hervor, was sie als Empfindung aufglänzen lassen soll. Und da der Ätherleib das Leben innerhalb des physischen Leibes ist, so ist die Empfindungsseele auch von diesem mittelbar abhängig. Nur bei richtig lebendem, wohl gebautem Auge sind entsprechende Farbenempfindungen möglich. Dadurch wirkt die Leiblichkeit auf die Empfindungsseele. Diese ist also durch den Leib in ihrer Wirksamkeit bestimmt und begrenzt. Sie lebt innerhalb der ihr durch die Leiblichkeit gezogenen Grenzen. — Der Leib wird also aus den mineralischen Stoffen auferbaut, durch den Ätherleib belebt, und er begrenzt selbst die Empfindungsseele. Wer also das obenerwähnte Organ zum «Schauen» der Empfindungsseele hat, der erkennt sie durch den Leib begrenzt. — Aber die Grenze der Empfindungsseele fällt nicht mit derjenigen des physischen Körpers zusammen. Diese Seele ragt über den physischen Leib hinaus. Man sieht daraus, dass sie sich mächtiger erweist, als er ist. Aber die Kraft, durch die ihr die Grenze gesetzt ist, geht von dem physischen Leibe aus. Damit stellt sich zwischen den physischen Leib und den Ätherleib einerseits und die Empfindungsseele andererseits noch ein besonderes Glied der menschlichen Wesenheit hin. Es ist der Seelenleib oder Empfindungsleib. Man kann auch sagen: ein Teil des Ätherleibes sei feiner als der übrige, und dieser feinere Teil des Ätherleibes bildet eine Einheit mit der Empfindungsseele, während der gröbere Teil eine Art Einheit mit dem physischen Leib bildet. Doch ragt, wie gesagt, die Empfindungsseele über den Seelenleib hinaus.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "여기서 감각이라 부르는 것은 영혼적 본질의 일부에 불과합니다. (간단히 하기 위해 감각혼이라는 표현을 택했습니다.) 감각에는 쾌락과 불쾌의 감정, 충동, 본능, 열정이 뒤따릅니다. 이 모든 것은 감각과 마찬가지로 고유한 삶의 성격을 지니며, 감각과 마찬가지로 육체성에 의존합니다.",
+      "de": "[ 23 ] Was hier Empfindung genannt wird, ist nur ein Teil des seelischen Wesens. (Der Ausdruck Empfindungsseele wird der Einfachheit halber gewählt.) An die Empfindungen schließen sich die Gefühle der Lust und Unlust, die Triebe, Instinkte, Leidenschaften. All das trägt denselben Charakter des Eigenlebens wie die Empfindungen und ist, wie sie, von der Leiblichkeit abhängig.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "육체와 마찬가지로 감각혼은 사고, 곧 정신과도 상호작용합니다. 우선 사고가 감각혼에 봉사합니다. 인간은 자신의 감각에 대해 사고를 형성하며, 이로써 외적 세계에 대해 깨우칩니다. 불에 덴 아이는 생각한 끝에 ‘불은 뜨겁다’는 생각에 이릅니다. 인간은 자신의 충동, 본능, 열정에도 맹목적으로 따르지 않으며, 그의 숙고가 그것들을 충족할 기회를 마련해 줍니다. 물질문화라 불리는 것은 전적으로 이 방향으로 움직입니다. 그것은 사고가 감각혼에 바치는 봉사로 이루어집니다. 헤아릴 수 없는 양의 사고력이 이 목표를 향해 투입됩니다. 배, 철도, 전신, 전화를 만든 것이 바로 사고력이며, 이 모든 것은 압도적으로 감각혼의 욕구를 충족시키는 데 봉사합니다. 생명형성력이 육체를 관통하듯이, 사고력은 감각혼을 관통합니다. 생명형성력이 육체를 조상과 후손에 묶어 단순한 광물적인 것과는 무관한 법칙성 속에 놓듯이, 사고력은 영혼을 단순한 감각혼으로서는 속하지 않는 법칙성 속에 놓습니다. 감각혼을 통해 인간은 동물과 친연성을 지닙니다. 동물에게서도 우리는 감각, 충동, 본능, 열정의 존재를 봅니다. 그러나 동물은 이것들을 직접 따릅니다. 동물에게서 그것들은 직접적인 체험을 넘어서는 독립적인 사고들로 짜여 있지 않습니다. (주: 「개별 주석 및 보완」 43쪽 참조.) 발달하지 않은 인간에게서도 어느 정도는 그러합니다. 그러므로 단순한 감각혼은 사고를 자신의 봉사에 세우는 발달된 더 높은 영혼 구성체와 구별됩니다. 사고의 봉사를 받는 이 영혼을 오성혼(Verstandesseele)이라 부르겠습니다. 이를 심정혼(Gemütsseele) 또는 심정(Gemüt)이라 부를 수도 있습니다.",
+      "de": "[ 24 ] Ebenso wie mit dem Leibe tritt die Empfindungsseele auch mit dem Denken, dem Geiste, in Wechselwirkung. Zunächst dient ihr das Denken. Der Mensch bildet sich Gedanken über seine Empfindungen. Dadurch klärt er sich über die Außenwelt auf. Das Kind, das sich verbrannt hat, denkt nach und gelangt zu dem Gedanken: «das Feuer brennt». Auch seinen Trieben, Instinkten und Leidenschaften folgt der Mensch nicht blindlings; sein Nachdenken führt die Gelegenheit herbei, durch die er sie befriedigen kann. Was man materielle Kultur nennt, bewegt sich durchaus in dieser Richtung. Sie besteht in den Diensten, die das Denken der Empfindungsseele leistet. Unermessliche Summen von Denkkräften werden auf dieses Ziel gerichtet. Denkkraft ist es, die Schiffe, Eisenbahnen, Telegraphen, Telephone gebaut hat; und alles das dient zum weitaus größten Teil zur Befriedigung von Bedürfnissen der Empfindungsseelen. In ähnlicher Art, wie die Lebensbildekraft den physischen Körper durchdringt, so durchdringt die Denkkraft die Empfindungsseele. Die Lebensbildekraft knüpft den physischen Körper an Vorfahren und Nachkommen und stellt ihn dadurch in eine Gesetzmäßigkeit hinein, die das bloß Mineralische nichts angeht. Ebenso stellt die Denkkraft die Seele in eine Gesetzmäßigkeit hinein, der sie als bloße Empfindungsseele nicht angehört. — Durch die Empfindungsseele ist der Mensch dem Tiere verwandt. Auch beim Tiere bemerken wir das Vorhandensein von Empfindungen, Trieben, Instinkten und Leidenschaften. Aber das Tier folgt diesen unmittelbar. Sie werden bei ihm nicht mit selbständigen, über das unmittelbare Erleben hinausgehenden Gedanken durchwoben.4Sieh Bemerkungen und Ergänzungen Zu Seite 43 Auch beim unentwickelten Menschen ist das bis zu einem gewissen Grade der Fall. Die bloße Empfindungsseele ist daher verschieden von dem entwickelten höheren Seelengliede, welches das Denken in seinen Dienst stellt. Als Verstandesseele sei diese vom Denken bediente Seele bezeichnet. Man könnte sie auch die Gemütsseele oder das Gemüt nennen.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "오성혼은 감각혼을 관통합니다. 따라서 영혼을 ‘보는’ 기관을 지닌 사람은 오성혼을 단순한 감각혼과 구별되는 특수한 존재로 봅니다.",
+      "de": "[ 25 ] Die Verstandesseele durchdringt die Empfindungsseele. Wer das Organ zum «Schauen» der Seele hat, sieht daher die Verstandesseele als eine besondere Wesenheit gegenüber der bloßen Empfindungsseele an.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "사고를 통해 인간은 개인적 고유 삶 너머로 인도됩니다. 그는 자신의 영혼 너머로 뻗어 있는 무언가를 획득합니다. 사고의 법칙이 세계 질서와 일치한다는 것은 그에게 자명한 확신입니다. 이 일치가 존재하기 때문에 그는 자기 자신을 세계의 토박이로 여깁니다. 이 일치는 인간이 자신의 본질을 알게 되는 중대한 사실들 가운데 하나입니다. 인간은 자기 영혼 속에서 진리를 찾으며, 이 진리를 통해 영혼뿐만 아니라 세계의 사물들이 스스로를 말합니다. 사고를 통해 진리로 인식되는 것은 자기 영혼만이 아니라 세계의 사물들에 관계하는 독립적인 의미를 지닙니다. 별이 빛나는 하늘에 대한 나의 황홀감으로는 내가 내 안에 살지만, 천체들의 궤도에 대해 내가 형성하는 사고는 나의 사고에게와 마찬가지로 다른 모든 이의 사고에게도 똑같은 의미를 지닙니다. 나 자신이 존재하지 않는다면 나의 황홀감에 대해 말하는 것은 무의미하겠지만, 나와의 관계없이 나의 사고에 대해 말하는 것은 같은 방식으로 무의미하지 않습니다. 내가 오늘 생각하는 진리는 비록 내가 오늘에야 그것을 다룰지라도 어제도 참이었고 내일도 참일 것이기 때문입니다. 어떤 인식이 나에게 기쁨을 준다면, 그 기쁨은 내 안에 살아 있는 동안에만 의미가 있지만, 그 인식의 진리성은 이 기쁨과 전혀 무관하게 자신의 의미를 지닙니다. 진리를 파악하는 가운데 영혼은 자기 안에 가치를 지닌 무언가와 결합합니다. 그리고 이 가치는 영혼의 감각과 함께 생겨나지 않았듯이 영혼의 감각과 함께 사라지지도 않습니다. 진정으로 진리인 것은 생겨나지도 사라지지도 않으며, 파괴될 수 없는 의미를 지닙니다. 인간의 개별적인 ‘진리들’이 일정한 시간이 지나면 부분적 혹은 전적인 오류로 판명되어 일시적인 가치만을 지닌다는 사실도 이에 모순되지 않습니다. 왜냐하면 인간은 자신의 사고가 영원한 진리의 덧없는 현상 형태에 불과할지라도 진리 자체는 그 자체로 존속한다고 스스로 말하지 않을 수 없기 때문입니다. 레싱처럼 온전하고 순수한 진리는 오직 신에게만 있을 수 있으므로 자신은 진리를 향한 영원한 추구로 만족한다고 말하는 사람조차 진리의 영원한 가치를 부정하는 것이 아니라, 오히려 그러한 말을 통해 그것을 확증합니다. 오직 그 자체로 영원한 의미를 지닌 것만이 자신을 향한 영원한 추구를 불러일으킬 수 있기 때문입니다. 만약 진리가 그 자체로 독립적이지 않고 인간 영혼의 감각을 통해 비로소 가치와 의미를 얻는다면, 그것은 모든 인간을 위한 하나의 목표가 될 수 없을 것입니다. 진리를 추구하려 한다는 사실 자체가 진리에 독립적인 본질을 인정하는 것입니다.",
+      "de": "[ 26 ] Durch das Denken wird der Mensch über das Eigenleben hinausgeführt. Er erwirbt sich etwas, das über seine Seele hinausreicht. Es ist für ihn eine selbstverständliche Überzeugung, dass die Denkgesetze in Übereinstimmung mit der Weltordnung sind. Er betrachtet sich deshalb als ein Einheimischer in der Welt, weil diese Übereinstimmung besteht. Diese Übereinstimmung ist eine der gewichtigen Tatsachen, durch die der Mensch seine eigene Wesenheit kennen lernt. In seiner Seele sucht der Mensch nach Wahrheit; und durch diese Wahrheit spricht sich nicht allein die Seele, sondern sprechen sich die Dinge der Welt aus. Was durch das Denken als Wahrheit erkannt wird, hat eine selbständige Bedeutung, die sich auf die Dinge der Welt bezieht, nicht bloß auf die eigene Seele. Mit meinem Entzücken über den Sternenhimmel lebe ich in mir; die Gedanken, die ich mir über die Bahnen der Himmelskörper bilde, haben für das Denken jedes anderen dieselbe Bedeutung wie für das Meinige. Es wäre sinnlos, von meinem Entzücken zu sprechen, wenn ich selbst nicht vorhanden wäre; aber es ist nicht in derselben Weise sinnlos, von meinen Gedanken auch ohne Beziehung auf mich zu sprechen. Denn die Wahrheit, die ich heute denke, war auch gestern wahr und wird morgen wahr sein, obschon ich mich nur heute mit ihr beschäftige. Macht eine Erkenntnis mir Freude, so ist diese Freude so lange von Bedeutung, als sie in mir lebt; die Wahrheit der Erkenntnis hat ihre Bedeutung ganz unabhängig von dieser Freude. In dem Ergreifen der Wahrheit verbindet sich die Seele mit etwas, das seinen Wert in sich selbst trägt. Und dieser Wert verschwindet nicht mit der Seelenempfindung, ebensowenig wie er mit dieser entstanden ist. Was wirklich Wahrheit ist, das entsteht nicht und vergeht nicht: das hat eine Bedeutung, die nicht vernichtet werden kann. — Dem widerspricht es nicht, dass einzelne menschliche «Wahrheiten» nur einen vorübergehenden Wert haben, weil sie in einer gewissen Zeit als teilweise oder ganze Irrtümer erkannt werden. Denn der Mensch muss sich sagen, dass die Wahrheit doch in sich selbst besteht, wenn auch seine Gedanken nur vergängliche Erscheinungsformen der ewigen Wahrheiten sind. Auch wer — wie Lessing — sagt, er begnüge sich mit dem ewigen Streben nach Wahrheit, da die volle, reine Wahrheit doch nur für einen Gott dasein könne, der leugnet nicht den Ewigkeitswert der Wahrheit, sondern er bestätigt ihn gerade durch solchen Ausspruch. Denn nur was eine ewige Bedeutung in sich selbst hat, kann ein ewiges Streben nach sich hervorrufen. Wäre die Wahrheit nicht in sich selbständig, erhielte sie ihren Wert und ihre Bedeutung durch die menschliche Seelenempfindung, dann könnte sie nicht ein einiges Ziel für alle Menschen sein. Indem man nach ihr streben will, gesteht man ihr ihre selbständige Wesenheit zu.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "참된 것과 마찬가지로 참으로 선한 것도 그러합니다. 도덕적 선은 성향과 열정에 명령받지 않고 오히려 그것들에 명령하는 한에서 그것들과 무관합니다. 호오와 욕구·혐오는 인간 자신의 영혼에 속하지만, 의무는 호오 위에 서 있습니다. 의무는 인간에게 그를 위해 목숨까지 바칠 만큼 높게 설 수 있습니다. 그리고 인간은 자신의 성향과 호오를 고귀하게 가꾸어, 그것들이 강제나 굴복 없이 스스로 인식된 의무를 따르게 할수록 더 높은 경지에 서게 됩니다. 도덕적 선 역시 진리와 마찬가지로 자신의 영원한 가치를 자기 안에 지니며, 감각혼을 통해 그것을 얻지 않습니다.",
+      "de": "[ 27 ] Und wie mit dem Wahren, so ist es mit dem wahrhaft Guten. Das Sittlich-Gute ist unabhängig von Neigungen und Leidenschaften, insofern es sich nicht von ihnen gebieten lässt, sondern ihnen gebietet. Gefallen und Missfallen, Begehren und Verabscheuen gehören der eigenen Seele des Menschen an; die Pflicht steht über Gefallen und Missfallen. So hoch kann dem Menschen die Pflicht stehen, dass er für sie das Leben opfert. Und der Mensch steht um so höher, je mehr er seine Neigungen, sein Gefallen und Missfallen dahin veredelt hat, dass sie ohne Zwang, ohne Unterwerfung durch sich selbst der erkannten Pflicht folgen. Das Sittlich-Gute hat ebenso wie die Wahrheit seinen Ewigkeitswert in sich und erhält ihn nicht durch die Empfindungsseele.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "독립적인 참과 선을 자기 내면에서 살아나게 함으로써 인간은 단순한 감각혼 위로 고양됩니다. 영원한 정신이 감각혼 안으로 비쳐 들어옵니다. 썩지 않는 빛이 그 안에서 떠오릅니다. 영혼이 이 빛 속에서 사는 한, 영혼은 영원한 것에 참여하며, 자신의 존재를 그것과 결합합니다. 영혼이 참되고 선한 것으로 자기 안에 지니는 것은 영혼 안에서 불멸합니다. 영혼 속에서 영원한 것으로 빛나는 이 요소를 여기서 의식혼(Bewusstseinsseele)이라 부르겠습니다. 물론 더 낮은 영혼의 움직임에 대해서도 의식이라 말할 수 있습니다. 가장 일상적인 감각도 의식의 대상입니다. 그런 한에서는 동물에게도 의식이 있습니다. 여기서 의식혼이라 함은 인간 의식의 핵심, 곧 영혼 속의 영혼을 뜻합니다. 의식혼은 여기서 오성혼과 구별되는 영혼의 특수한 구성체로 구분됩니다. 오성혼은 아직 감각, 충동, 정서 등에 얽혀 있습니다. 모든 인간은 우선 자신이 감각 등에서 선호하는 것을 참으로 여긴다는 사실을 알고 있습니다. 그러나 진정으로 남는 진리는 감각 등의 호감과 반감이 남기는 모든 뒷맛에서 벗어난 진리뿐입니다. 진리는 모든 개인적 감정이 그것에 반발하더라도 참입니다. 이 진리가 사는 영혼의 부분을 의식혼이라 부르겠습니다.",
+      "de": "[ 28 ] Indem der Mensch das selbständige Wahre und Gute in seinem Innern aufleben lässt, erhebt er sich über die bloße Empfindungsseele. Der ewige Geist scheint in diese herein. Ein Licht geht in ihr auf, das unvergänglich ist. Sofern die Seele in diesem Lichte lebt, ist sie eines Ewigen teilhaftig. Sie verbindet mit ihm ihr eigenes Dasein. Was die Seele als Wahres und Gutes in sich trägt, ist unsterblich in ihr. — Das, was in der Seele als Ewiges aufleuchtet, sei hier Bewusstseinsseele genannt. — Von Bewusstsein kann man auch bei den niedrigeren Seelenregungen sprechen. Die alltäglichste Empfindung ist Gegenstand des Bewusstseins. Insofern kommt auch dem Tiere Bewusstsein zu. Der Kern des menschlichen Bewusstseins, also die Seele in der Seele, ist hier mit Bewusstseinsseele gemeint. Die Bewusstseinsseele wird hier noch als ein besonderes Glied der Seele von der Verstandesseele unterschieden. Diese letztere ist noch in die Empfindungen, in die Triebe, Affekte und so weiter verstrickt. Jeder Mensch weiß, wie ihm zunächst das als wahr gilt, was er in seinen Empfindungen und so weiter vorzieht. Erst diejenige Wahrheit aber ist die bleibende, die sich losgelöst hat von allem Beigeschmack solcher Sympathien und Antipathien der Empfindungen und so weiter. Die Wahrheit ist wahr, auch wenn sich alle persönlichen Gefühle gegen sie auflehnen. Derjenige Teil der Seele, in dem diese Wahrheit lebt, soll Bewusstseinsseele genannt werden.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "이렇게 하여 육체에서와 마찬가지로 영혼에서도 세 구성체, 곧 감각혼, 오성혼, 의식혼을 구별할 수 있습니다. 그리고 아래로부터는 육체성이 영혼을 제한하는 방향으로 작용하듯이, 위로부터는 정신성이 영혼을 확장하는 방향으로 작용합니다. 영혼이 참되고 선한 것으로 더 많이 채워질수록 영혼 속의 영원한 것이 더욱 넓고 포괄적이 되기 때문입니다. 영혼을 ‘볼’ 수 있는 사람에게, 인간의 영원한 것이 확장되면서 그로부터 뿜어져 나오는 광채는, 감각적 눈에게 불꽃에서 퍼져 나오는 빛이 실재적인 것과 똑같은 실재입니다. ‘보는 자’에게 육체적 인간은 전체 인간의 일부에 불과합니다. 육체는 가장 거친 형상으로서, 육체와 서로를 관통하는 다른 형상들의 한가운데에 놓여 있습니다. 에테르체가 하나의 생명 형태로서 육체를 채우고 있으며, 그 사방으로 돌출되어 영혼체(아스트랄 형태)가 보입니다. 그리고 다시 그 위로 감각혼이, 이어서 오성혼이 돌출되어 있는데, 오성혼은 참되고 선한 것을 자기 안에 더 많이 받아들일수록 더 커집니다. 바로 이 참되고 선한 것이 오성혼의 확장을 일으키기 때문입니다. 오직 자신의 성향과 호오만을 따르며 사는 인간은 오성혼의 경계가 감각혼의 경계와 일치할 것입니다. 육체가 마치 구름 속처럼 그 한가운데에 나타나는 이 형상들을 인간의 아우라(Aura)라 부를 수 있습니다. 이 저서가 서술하려는 방식으로 ‘인간의 본질’을 바라볼 때, 인간의 본질은 바로 이 아우라만큼 더 풍요로워집니다.",
+      "de": "[ 29 ] So hätte man, wie in dem Leib, auch in der Seele drei Glieder zu unterscheiden: die Empfindungsseele, die Verstandesseele und die Bewusstseinsseele. Und wie von unten herauf die Leiblichkeit auf die Seele begrenzend wirkt, so wirkt von oben herunter die Geistigkeit auf sie erweiternd. Denn je mehr sich die Seele von dem Wahren und Guten erfüllt, desto weiter und umfassender wird das Ewige in ihr. — Für denjenigen, der die Seele zu «schauen» vermag, ist der Glanz, der von dem Menschen ausgeht, weil sein Ewiges sich erweitert, eine eben solche Wirklichkeit, wie für das sinnliche Auge das Licht wirklich ist, das von einer Flamme ausstrahlt. Für den «Sehenden» gilt der leibliche Mensch nur als ein Teil des ganzen Menschen. Der Leib liegt als das gröbste Gebilde inmitten anderer, die ihn und sich selbst gegenseitig durchdringen. Als eine Lebensform erfüllt den physischen Körper der Ätherleib; an allen Seiten über diesen hinausragend erkennt man den Seelenleib (Astralgestalt). Und wieder über diesen hinausragend die Empfindungsseele, dann die Verstandesseele, die um so größer wird, je mehr sie von dem Wahren und Guten in sich aufnimmt. Denn dieses Wahre und Gute bewirkt die Erweiterung der Verstandesseele. Ein Mensch, der lediglich seinen Neigungen, seinem Gefallen und Missfallen leben würde, hätte eine Verstandesseele, deren Grenzen mit denen seiner Empfindungsseele zusammenfielen. Diese Gebilde, inmitten deren der physische Körper wie in einer Wolke erscheint, kann man die menschliche Aura nennen. Sie ist dasjenige, um das sich das «Wesen des Menschen» bereichert, wenn es in der Art geschaut wird, wie diese Schrift versucht, es darzustellen.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "어린 시절의 발달 과정에서 인간의 삶에는, 그가 나머지 세계 전체와 마주 선 하나의 독립된 존재로서 자기 자신을 처음으로 느끼는 순간이 찾아옵니다. 섬세하게 느끼는 사람들에게 이는 의미심장한 체험입니다. 시인 장 파울은 자신의 자서전에서 이렇게 이야기합니다. “아직 아무에게도 말하지 않은 내 안의 현상을 나는 결코 잊지 못한다. 나는 장소와 시간까지 댈 수 있는 내 자의식의 탄생 자리에 서 있었다. 어느 날 오전, 아주 어린아이였던 내가 집 대문 아래 서서 왼쪽 장작더미를 바라보고 있을 때, 갑자기 ‘나는 하나의 자아(Ich)다’라는 내적 계시가 하늘에서 번개처럼 내게 내리꽂혔고 그 이후로 빛나며 머물러 있다. 그때 나의 자아(Ich)가 처음으로, 그리고 영원히 자기 자신을 보았던 것이다. 인간의 가려진 지성소에서만 일어난 사건(그 새로움만으로 그토록 일상적인 주변 정황에 영속성을 부여한 사건)에 다른 사람의 이야기가 덧붙여져 섞일 수 없으므로, 여기서는 기억의 착각이란 거의 생각할 수 없다.” 어린아이들이 자기 자신에 대해 “카를은 착해”, “마리는 저것을 갖고 싶어”라고 말하는 것은 잘 알려진 사실입니다. 아이들이 아직 자신의 독립된 본질을 의식하지 못하고 자기 자신에 대한 의식이 아직 그들 안에서 태어나지 않았기 때문에, 자기 자신을 남처럼 부르는 것을 자연스럽게 여깁니다. (주: 「개별 주석 및 보완」 48쪽 참조.) 자의식을 통해 인간은 자신을 다른 모든 것으로부터 구분된 독립적 존재, 곧 ‘자아(Ich)’로 지칭합니다. ‘자아(Ich)’ 안에서 인간은 육체적·영혼적 존재로서 체험하는 모든 것을 하나로 묶습니다. 육체와 영혼은 ‘자아(Ich)’의 담지자이며, 자아는 그 안에서 작용합니다. 육체가 뇌에 중심을 두듯, 영혼은 ‘자아(Ich)’에 중심을 둡니다. 감각은 외부로부터 자극받고, 감정은 외적 세계의 작용으로 나타나며, 의지는 외적 행위로 실현되므로 외적 세계와 관계합니다. 그러나 인간의 본래적 본질인 ‘자아(Ich)’는 완전히 보이지 않는 채로 남습니다. 그러므로 장 파울이 ‘자아(Ich)’의 알아차림을 “오직 인간의 가려진 지성소에서만 일어난 사건”이라 부른 것은 지극히 적절합니다. 자신의 ‘자아(Ich)’와 함께 인간은 완전히 홀로 있기 때문입니다. 그리고 이 ‘자아(Ich)’가 바로 인간 자신입니다. 이는 인간이 이 ‘자아(Ich)’를 자신의 참된 본질로 여기게 하는 정당한 근거가 됩니다. 그러므로 인간은 자신의 육체와 영혼을 자신이 그 안에서 사는 ‘외피(Hüllen)’라 부를 수 있으며, 자신이 그를 통해 작용하는 육체적 조건이라 부를 수 있습니다. 발달 과정에서 인간은 이 도구들을 점점 더 자신의 ‘자아(Ich)’의 종으로 사용하는 법을 배웁니다. 예를 들어 독일어에서 쓰이는 ‘Ich(나)’라는 짧은 단어는 다른 모든 이름과 구별되는 이름입니다. 이 이름의 본성에 대해 적절히 숙고하는 이에게는, 동시에 더 깊은 의미에서 인간의 본질을 인식하는 통로가 열립니다. 다른 모든 이름은 모든 인간이 그에 상응하는 사물에 똑같은 방식으로 적용할 수 있습니다. 탁자는 누구나 ‘탁자’라 부를 수 있고, 의자는 누구나 ‘의자’라 부를 수 있습니다. 그러나 ‘자아(Ich)’라는 이름의 경우는 그렇지 않습니다. 그 누구도 다른 사람을 가리키는 데 이 이름을 쓸 수 없으며, 각자는 오직 자기 자신만을 ‘나(Ich)’라 부를 수 있습니다. ‘나(Ich)’라는 이름이 나를 가리키는 호칭으로서 외부로부터 내 귀에 들려올 수는 결코 없습니다. 오직 내면으로부터, 오직 자기 자신을 통해서만 영혼은 자신을 ‘나(Ich)’라 부를 수 있습니다. 따라서 인간이 스스로에게 ‘나(Ich)’라고 말할 때, 그의 안에서는 지금까지 언급한 ‘외피들’이 취해진 어느 세계와도 관계가 없는 무언가가 말하기 시작합니다. ‘자아(Ich)’는 점점 더 육체와 영혼의 주인이 됩니다. 이 역시 아우라 속에 표현됩니다. 자아(Ich)가 육체와 영혼의 주인이 될수록 아우라는 더욱 분화되고 다양하며 다채로워집니다. ‘보는 자’는 아우라에 미치는 자아의 작용을 볼 수 있습니다. ‘자아(Ich)’ 자체는 그에게도 보이지 않습니다. 그것은 진정으로 ‘인간의 가려진 지성소’ 안에 있기 때문입니다. 그러나 자아(Ich)는 인간 안에서 영원한 빛으로 떠오르는 빛의 광선들을 자기 안에 받아들입니다. 인간이 육체와 영혼의 체험을 ‘자아(Ich)’ 안에 하나로 묶듯이, 진리와 선의 사고들도 ‘자아(Ich)’ 안으로 흘러들어 오게 합니다. 한쪽에서는 감각 현상들이, 다른 쪽에서는 정신이 ‘자아(Ich)’에게 자신을 계시합니다. 육체와 영혼은 ‘자아(Ich)’에게 봉사하기 위해 자신을 내어 주고, ‘자아(Ich)’는 정신이 자신을 채우도록 정신에 자신을 내어 줍니다. ‘자아(Ich)’는 육체와 영혼 안에 살며, 정신은 ‘자아(Ich)’ 안에 삽니다. 그리고 자아 안에 있는 정신의 요소는 영원합니다. 자아는 자신이 결합하는 대상으로부터 본질과 의미를 얻기 때문입니다. 육체 안에 사는 한 광물적 법칙에, 에테르체를 통해서는 생식과 성장의 법칙에, 감각혼과 오성혼을 통해서는 영혼세계의 법칙에 복속되며, 정신적인 것을 자기 안에 받아들이는 한 정신의 법칙에 복속됩니다. 광물적 법칙과 생명 법칙이 형성하는 것은 생겨나고 사라지지만, 정신은 생성과 소멸과는 무관합니다.",
+      "de": "[ 30 ] Im Laufe der Kindheitsentwicklung tritt im Leben des Menschen der Augenblick ein, in dem er sich zum erstenmal als ein selbständiges Wesen gegenüber der ganzen übrigen Welt empfindet. Fein empfindenden Menschen ist das ein bedeutsames Erlebnis. Der Dichter Jean Paul erzählt in seiner Lebensbeschreibung: «Nie vergess' ich die noch keinem Menschen erzählte Erscheinung in mir, wo ich bei der Geburt meines Selbstbewusstseins stand, von der ich Ort und Zeit anzugeben weiß. An einem Vormittag stand ich als ein sehr junges Kind unter der Haustür und sah links nach der Holzlege, als auf einmal das innere Gesicht, ich bin ein Ich, wie ein Blitzstrahl vom Himmel auf mich fuhr und seitdem leuchtend stehenblieb: da hatte mein Ich zum erstenmal sich selber gesehen und auf ewig. Täuschungen des Erinnerns sind hier schwerlich denkbar, da kein fremdes Erzählen sich in eine bloß im verhangenen Allerheiligsten des Menschen vorgefallene Begebenheit, deren Neuheit allein so alltäglichen Nebenumständen das Bleiben gegeben, mit Zusätzen mengen konnte.» — Es ist bekannt, dass kleine Kinder von sich sagen: «Karl ist brav», «Marie will das haben». Man findet es angemessen, dass sie von sich so wie von andern reden, weil sie sich ihrer selbständigen Wesenheit noch nicht bewusst geworden sind, weil das Bewusstsein vom Selbst noch nicht in ihnen geboren ist.5Sieh Bemerkungen und Ergänzungen Zu Seite 48 Durch das Selbstbewusstsein bezeichnet sich der Mensch als ein selbständiges, von allem übrigen abgeschlossenes Wesen, als «Ich». Im «Ich» fasst der Mensch alles zusammen, was er als leibliche und seelische Wesenheit erlebt. Leib und Seele sind die Träger des «Ich»; in ihnen wirkt es. Wie der physische Körper im Gehirn, so hat die Seele im «Ich» ihren Mittelpunkt. Zu Empfindungen wird der Mensch von außen angeregt; Gefühle machen sich geltend als Wirkungen der Außenwelt; der Wille bezieht sich auf die Außenwelt, denn er verwirklicht sich in äußeren Handlungen. Das «Ich» bleibt als die eigentliche Wesenheit des Menschen ganz unsichtbar. Treffend nennt daher Jean Paul das Gewahrwerden des «Ich» eine «bloß im verhangenen Allerheiligsten des Menschen vorgefallene Begebenheit». Denn mit seinem «Ich» ist der Mensch ganz allein. — Und dieses «Ich» ist der Mensch selbst. Das berechtigt ihn, dieses «Ich» als seine wahre Wesenheit anzusehen. Er darf deshalb seinen Leib und seine Seele als die «Hüllen» bezeichnen, innerhalb deren er lebt; und er darf sie als leibliche Bedingungen bezeichnen, durch die er wirkt. Im Laufe seiner Entwicklung lernt er diese Werkzeuge immer mehr als Diener seines «Ich» gebrauchen. Das Wörtchen «Ich», wie es zum Beispiel in der deutschen Sprache angewendet wird, ist ein Name, der sich von allen anderen Namen unterscheidet. Wer über die Natur dieses Namens in zutreffender Art nachdenkt, dem eröffnet sich damit zugleich der Zugang zur Erkenntnis der menschlichen Wesenheit im tieferen Sinne. Jeden andern Namen können alle Menschen in der gleichen Art auf das ihm entsprechende Ding anwenden. Den Tisch kann jeder «Tisch», den Stuhl jeder «Stuhl» nennen. Bei dem Namen «Ich» ist dies nicht der Fall. Es kann ihn keiner anwenden zur Bezeichnung eines andern; jeder kann nur sich selbst «Ich» nennen. Niemals kann der Name «Ich» von außen an mein Ohr dringen, wenn er die Bezeichnung für mich ist. Nur von innen heraus, nur durch sich selbst kann die Seele sich als «Ich» bezeichnen. Indem der Mensch also zu sich «Ich» sagt, beginnt in ihm etwas zu sprechen, was mit keiner der Welten etwas zu tun hat, aus denen die bisher genannten «Hüllen» entnommen sind. Das «Ich» wird immer mehr Herrscher über Leib und Seele. — Auch das kommt in der Aura zum Ausdrucke. Je mehr das Ich Herrscher ist über Leib und Seele, desto gegliederter, mannigfaltiger, farbenreicher ist die Aura. Die Wirkung des Ich auf die Aura kann der «Sehende» schauen. Das «Ich» selbst ist auch ihm unsichtbar: dieses ist wirklich indem «verhangenen Allerheiligsten des Menschen». — Aber das Ich nimmt in sich die Strahlen des Lichtes auf, das als ewiges Licht in dem Menschen aufleuchtet. Wie dieser die Erlebnisse des Leibes und der Seele in dem «Ich» zusammenfasst, so lässt er auch die Gedanken der Wahrheit und Güte in das «Ich» einfließen. Die Sinneserscheinungen offenbarten sich dem «Ich» von der einen, der Geist von der andern Seite. Leib und Seele geben sich dem «Ich» hin, um ihm zu dienen; das «Ich» aber gibt sich dem Geiste hin, dass er es erfülle. Das «Ich» lebt in Leib und Seele; der Geist aber lebt im «Ich». Und was vom Geiste im Ich ist, das ist ewig. Denn das Ich erhält Wesen und Bedeutung von dem, womit es verbunden ist. Insofern es im physischen Körper lebt, ist es den mineralischen Gesetzen, durch den Ätherleib ist es den Gesetzen der Fortpflanzung und des Wachstums, vermöge der Empfindungs- und Verstandesseele den Gesetzen der seelischen Welt unterworfen; insofern es das Geistige in sich aufnimmt, ist es den Gesetzen des Geistes unterworfen. Was die mineralischen, was die Lebensgesetze bilden, entsteht und vergeht; der Geist aber hat mit Entstehung und Untergang nichts zu tun.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "자아(Ich)는 영혼 안에 삽니다. 비록 ‘자아(Ich)’의 가장 높은 발현이 의식혼에 속한다 하더라도, 이 ‘자아(Ich)’는 거기서 방사되어 영혼 전체를 채우고 영혼을 통해 육체에 자신의 작용을 드러낸다고 말해야 합니다. 그리고 자아 안에는 정신이 살아 있습니다. 자아(Ich)가 육체와 영혼을 자신의 ‘외피’로 삼아 그 안에 살듯이, 정신은 자아 안으로 빛을 비추며 자아를 자신의 ‘외피’로 삼아 그 안에 삽니다. 정신은 내면에서 바깥으로 자아를 형성하고, 광물계는 바깥에서 내면으로 자아를 형성합니다. ‘자아(Ich)’를 형성하고 ‘자아(Ich)’로서 사는 정신을 ‘영아(靈我, Geistselbst)’라 부르겠습니다. 그것이 인간의 ‘자아’ 또는 ‘자기(Selbst)’로 나타나기 때문입니다. ‘영아(靈我)’와 ‘의식혼’의 차이는 다음과 같이 분명히 할 수 있습니다. 의식혼은 모든 반감과 호감으로부터 독립하여 그 자체로 존속하는 진리에 닿고, 영아(靈我)는 그와 동일한 진리를 자기 안에 지니되 ‘자아(Ich)’에 의해 수용되고 감싸여, 자아를 통해 개체화되고 인간의 독립된 본질 속으로 받아들여진 진리를 지닙니다. 영원한 진리가 이처럼 독립화되어 ‘자아(Ich)’와 하나의 본질로 결합됨으로써 ‘자아(Ich)’ 자체도 영원성을 얻습니다.",
+      "de": "[ 31 ] Das Ich lebt in der Seele. Wenn auch die höchste Äußerung des «Ich» der Bewusstseinsseele angehört, so muss man doch sagen, dass dieses «Ich» von da ausstrahlend die ganze Seele erfüllt und durch die Seele seine Wirkung auf den Leib äußert. Und in dem Ich ist der Geist lebendig. Es strahlt der Geist in das Ich und lebt in ihm als in seiner «Hülle», wie das Ich in Leib und Seele als seinen «Hüllen» lebt. Der Geist bildet das Ich von innen nach außen, die mineralische Welt von außen nach innen. Der ein «Ich» bildende und als «Ich» lebende Geist sei «Geistselbst» genannt, weil er als «Ich» oder «Selbst» des Menschen erscheint. Den Unterschied zwischen dem «Geistselbst» und der «Bewusstseinsseele» kann man sich in folgender Art klarmachen. Die Bewusstseinsseele berührt die von jeder Antipathie und Sympathie unabhängige, durch sich selbst bestehende Wahrheit; das Geistselbst trägt in sich dieselbe Wahrheit, aber aufgenommen und umschlossen durch das «Ich»; durch das letztere individualisiert und in die selbständige Wesenheit des Menschen übernommen. Dadurch, dass die ewige Wahrheit so verselbständigt und mit dem «Ich» zu einer Wesenheit verbunden wird, erlangt das «Ich» selbst die Ewigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "다른 한쪽에서 감각 인상이 자아(Ich) 안에서의 물리적 세계의 계시이듯이, 영아(靈我)는 자아(Ich) 안에서의 정신세계의 계시입니다. 붉고, 푸르고, 밝고, 어둡고, 단단하고, 부드럽고, 따뜻하고, 차가운 것 속에서 우리는 물질세계의 계시를 인식하고, 참되고 선한 것 속에서 정신세계의 계시를 인식합니다. 물질적인 것의 계시를 감각이라 부르는 것과 똑같은 의미에서, 정신적인 것의 계시를 인투이치온(Intuition)이라 부르겠습니다. 가장 단순한 사고조차 이미 인투이치온을 담고 있습니다. 사고는 손으로 만질 수도, 눈으로 볼 수도 없으며, 자아(Ich)를 통해 정신으로부터 그 계시를 받아들여야 하기 때문입니다. 발달하지 않은 사람과 발달한 사람이 똑같은 식물을 바라볼 때, 한 사람의 자아 안에는 다른 사람의 자아 안에 있는 것과는 전혀 다른 것이 살아 있습니다. 그럼에도 두 사람의 감각은 똑같은 대상에 의해 불러일으켜졌습니다. 그 차이는 한 사람이 다른 사람보다 그 대상에 대해 훨씬 더 완전한 사고를 형성할 수 있다는 데 있습니다. 대상들이 오직 감각을 통해서만 자신을 계시한다면, 정신적 발달의 진보는 있을 수 없을 것입니다. 미개인도 자연을 느끼지만, 자연 법칙은 오직 인투이치온으로 결실을 맺은 고도로 발달한 인간의 사고에만 계시됩니다. 어린아이도 외적 세계의 자극을 의지의 충동으로 느끼지만, 도덕적 선의 계명은 오직 발달 과정에서 정신 속에 살고 그 계시를 이해하는 법을 배울 때에만 열립니다.",
+      "de": "[ 32 ] Das Geistselbst ist eine Offenbarung der geistigen Welt innerhalb des Ich, wie von der andern Seite her die Sinnesempfindung eine Offenbarung der physischen Welt innerhalb des Ich ist. In dem, was rot, grün, hell, dunkel, hart, weich, warm, kalt ist, erkennt man die Offenbarungen der körperlichen Welt; in dem, was wahr und gut ist, die Offenbarungen der geistigen Welt. In dem gleichen Sinne, wie die Offenbarung des Körperlichen Empfindung heißt, sei die Offenbarung des Geistigen Intuition genannt. Der einfachste Gedanke enthält schon Intuition, denn man kann ihn nicht mit Händen tasten, nicht mit Augen sehen: man muss seine Offenbarung aus dem Geiste durch das Ich empfangen. — Wenn ein unentwickelter und ein entwickelter Mensch eine Pflanze ansehen, so lebt in dem Ich des einen etwas ganz anderes als in dem des zweiten. Und doch sind die Empfindungen beider durch denselben Gegenstand hervorgerufen. Die Verschiedenheit liegt darin, dass der eine sich weit vollkommenere Gedanken über den Gegenstand machen kann als der andere. Offenbarten die Gegenstande sich allein durch die Empfindung, dann könnte es keinen Fortschritt in der geistigen Entwicklung geben. Die Natur empfindet auch der Wilde; die Naturgesetze offenbaren sich erst den von der Intuition befruchteten Gedanken des höher entwickelten Menschen. Die Reize der Außenwelt empfindet auch das Kind als Antrieb des Willens, die Gebote des sittlich Guten gehen ihm aber nur im Laufe der Entwicklung auf, indem es im Geiste leben und dessen Offenbarung verstehen lernt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "눈이 없다면 색채 감각이 없을 것이듯이, 영아(靈我)의 더 높은 사고가 없다면 인투이치온도 없을 것입니다. (주: 「개별 주석 및 보완」 52쪽과 53쪽 참조.) 그리고 감각이 색깔이 나타나는 식물을 창조하지 않듯이, 인투이치온 역시 정신적인 것을 창조하지 않고 오히려 그것에 관한 소식을 전할 뿐입니다.",
+      "de": "[ 33 ] Wie ohne das Auge keine Farbenempfindungen da wären, so ohne das höhere Denken des Geistselbst keine Intuitionen.6Sieh Bemerkungen und Ergänzungen Zu Seite 52 und 53 Und sowenig die Empfindung die Pflanze schafft, an der die Farbe erscheint, sowenig schafft die Intuition das Geistige, von welchem sie vielmehr nur Kunde gibt.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "감각을 통해 물리적 세계로부터 소식을 가져오듯이, 영혼 속에서 살아나는 인간의 자아(Ich)는 인투이치온을 통해 위로부터, 곧 정신세계로부터 소식을 가져옵니다. 이로써 자아는 감각을 매개로 물리적 세계를 영혼의 고유한 삶으로 만들듯이, 정신세계 역시 영혼의 고유한 삶으로 만듭니다. 영혼, 곧 영혼 속에서 빛나는 자아(Ich)는 양쪽을 향해—물질적인 것의 방향과 정신적인 것의 방향을 향해—자신의 문을 엽니다.",
+      "de": "[ 34 ] Durch die Intuitionen holt sich das Ich des Menschen, das in der Seele auflebt, die Botschaften von oben, von der Geisteswelt, wie es sich durch die Empfindungen die Botschaften aus der physischen Welt holt. Und dadurch macht es die Geisteswelt ebenso zum Eigenleben seiner Seele wie vermittels der Sinne die physische Welt. Die Seele, oder das in ihr aufleuchtende Ich, öffnet nach Zwei Seiten in seine Tore: nach der Seite des Körperlichen und nach derjenigen des Geistigen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "물리적 세계가 자신의 물질과 힘으로 의식 있는 영혼이 그 안에 살면서 자기 바깥의 물질적인 것을 지각할 기관을 지닐 수 있는 신체를 구축함으로써만 자아(Ich)에게 자신에 관한 소식을 전할 수 있듯이, 정신세계 역시 자신의 정신 물질과 정신 힘으로 자아(Ich)가 그 안에 살면서 인투이치온을 통해 정신적인 것을 지각할 수 있는 정신체(Geistkörper)를 구축합니다. (정신 물질, 정신체라는 표현이 문자적으로는 모순을 담고 있음은 자명합니다. 이는 오직 정신적 영역에서 인간의 육체에 상응하는 바로 사고를 이끌기 위해서만 사용하는 표현입니다.)",
+      "de": "[ 35 ] Wie nun die physische Welt dem Ich nur dadurch von sich Kunde geben kann, dass sie aus ihren Stoffen und Kräften einen Körper aufbaut, in dem die bewusste Seele leben kann und innerhalb dessen diese Organe besitzt, um das Körperliche außer sich wahrzunehmen, so baut auch die geistige Welt mit ihren Geistesstoffen und ihren Geisteskräften einen Geistkörper auf, in dem das Ich leben und durch Intuitionen das Geistige wahrnehmen kann. (Es ist einleuchtend, dass die Ausdrücke Geiststoff, Geistkörper dem Wortsinne nach einen Widerspruch enthalten. Sie sollen nur gebraucht werden, um den Gedanken auf dasjenige hinzulenken, was im Geistigen dem physischen Leibe des Menschen entspricht.)",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "그리고 물리적 세계 안에서 개별 인간 신체가 하나의 분리된 존재로 구축되듯이, 정신세계 안에서도 정신체가 그렇게 구축됩니다. 정신세계에도 인간에게는 물리적 세계에서와 마찬가지로 안과 밖이 있습니다. 인간이 물리적 환경으로부터 물질을 섭취하여 자신의 육체 안에서 소화하듯이, 그는 정신적 환경으로부터 정신적인 것을 섭취하여 자기 것으로 만듭니다. 정신적인 것은 인간의 영원한 양식입니다. 그리고 인간이 물리적 세계로부터 태어나듯이, 참되고 선한 것의 영원한 법칙을 통해 정신으로부터 태어납니다. 그는 전체 물리적 세계로부터 하나의 독립된 존재로 분리되어 있듯이, 자기 바깥에 있는 정신세계로부터도 분리되어 있습니다. 이 독립된 정신적 존재를 ‘영인(靈人, Geistmensch)’이라 부르겠습니다.",
+      "de": "[ 36 ] Und ebenso wie innerhalb der physischen Welt der einzelne menschliche Körper als eine abgesonderte Wesenheit aufgebaut wird, so innerhalb der Geisteswelt der Geistkörper. Es gibt in der Geisteswelt für den Menschen ebenso ein Innen und Außen wie in der physischen Welt. Wie der Mensch aus der physischen Umwelt die Stoffe aufnimmt und sie in seinem physischen Leib verarbeitet, so nimmt er aus der geistigen Umwelt das Geistige auf und macht es zu dem Seinigen. Das Geistige ist die ewige Nahrung des Menschen. Und wie der Mensch aus der physischen Welt geboren ist, so wird er aus dem Geiste durch die ewigen Gesetze des Wahren und Guten geboren. Er ist von der außer ihm befindlichen Geisteswelt abgetrennt, wie er von der gesamten physischen Welt als ein selbständiges Wesen abgetrennt ist. Diese selbständige geistige Wesenheit sei «Geistmensch» genannt.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "인간의 육체를 조사해 보면 그 바깥의 나머지 물리적 세계에 존재하는 것과 동일한 물질과 힘들이 그 안에 들어 있음을 발견합니다. 영인(靈人)도 마찬가지입니다. 영인 안에서는 외적 정신세계의 요소들이 맥동하며, 나머지 정신세계의 힘들이 활동합니다. 물리적 피부 안에서 살고 느끼는 존재가 자기 안에 닫혀 있듯이, 정신세계에서도 그러합니다. 영인(靈人)을 통일된 정신세계로부터 구분하여, 그 안에서 스스로 살고 세계의 정신 내용을 직관적으로 지각하는 독립된 정신 존재로 만들어 주는 이 ‘정신적 피부’를 정신외피(아우라 외피)라 부르겠습니다. 다만 이 ‘정신적 피부’는 인간의 발달이 진전됨에 따라 끊임없이 확장되어, 인간의 정신적 개체성(그의 아우라 외피)이 무한히 커질 수 있다는 점을 분명히 기억해야 합니다.",
+      "de": "[ 37 ] Wenn wir den physischen Menschenkörper untersuchen, finden wir in ihm dieselben Stoffe und Kräfte, die außerhalb desselben in der übrigen physischen Welt vorhanden sind. So ist es auch mit dem Geistmenschen. In ihm pulsieren die Elemente der äußeren Geisteswelt, in ihm sind die Kräfte der übrigen Geisteswelt tätig. Wie in der physischen Haut ein Wesen in sich abgeschlossen wird, das lebend und empfindend ist, so auch in der Geisteswelt. Die geistige Haut, die den Geistmenschen von der einheitlichen Geisteswelt abschließt, ihn innerhalb derselben zu einem selbständigen Geisteswesen macht, das in sich lebt und intuitiv den Geistesinhalt der Welt wahrnimmt, diese «geistige Haut» sei Geisteshülle (aurische Hülle) genannt. Nur muss festgehalten werden, dass diese «geistige Haut» sich fortdauernd mit der fortschreitenden menschlichen Entwicklung ausdehnt, so dass die geistige Individualität des Menschen (seine aurische Hülle) einer unbegrenzten Vergrößerung fähig ist.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "이 정신외피 안에 영인(靈人)이 삽니다. 육체가 물리적 생명력에 의해 구축되는 것과 똑같은 의미에서, 영인은 정신적 생명력에 의해 구축됩니다. 에테르체에 대해 말하듯이, 영인(靈人)과 관련해서도 에테르정신(Äthergeist)에 대해 말해야 합니다. 이 에테르정신을 생명영(Lebensgeist)이라 부르겠습니다. 따라서 인간의 정신적 본질은 세 부분, 곧 영인(靈人), 생명영, 영아(靈我)로 구분됩니다.",
+      "de": "[ 38 ] Innerhalb dieser Geisteshülle lebt der Geistesmensch. Dieser wird durch die geistige Lebenskraft in demselben Sinne auferbaut, wie der physische Leib durch die physische Lebenskraft. In ähnlicher Weise, wie man von einem Ätherleib spricht, muss man daher von einem Äthergeist in bezug auf den Geistesmenschen sprechen. Dieser Äthergeist sei Lebensgeist genannt In drei Teile gliedert sich also die geistige Wesenheit des Menschen: in den Geistmenschen, den Lebensgeist und das Geistselbst.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "정신적 영역을 ‘보는 자’에게 인간의 이 정신적 본질은 아우라의 더 높은—본래적으로 정신적인—부분으로서 지각 가능한 실재입니다. 그는 정신외피 안에서 영인(靈人)을 생명영으로서 ‘보며’, 이 ‘생명영’이 정신적 외적 세계로부터 정신적 양식을 섭취함으로써 끊임없이 커지는 모습을 ‘봅니다’. 나아가 그는 이 섭취를 통해 정신외피가 계속 넓어지고 영인(靈人)이 점점 더 커지는 것을 봅니다. 이 ‘커짐’이 공간적으로 ‘보이는’ 한 그것은 물론 실재의 한 상(像)일 뿐입니다. 그럼에도 이 상의 표상 속에서 인간 영혼은 그에 상응하는 정신적 실재를 향해 있습니다. 인간의 정신적 본질이 육체적 본질과 다른 점은, 후자는 제한된 크기를 지니는 반면 전자는 무한히 성장할 수 있다는 것입니다. 섭취되는 정신적 양식은 영원한 가치를 지니기 때문입니다. 그러므로 인간의 아우라는 서로 관통하는 두 부분으로 이루어집니다. 한 부분에는 인간의 육체적 존재가, 다른 부분에는 정신적 존재가 색채와 형태를 부여합니다. 자아(Ich)는 둘 사이의 구분을 이루는데, 물질적인 것이 자신의 고유성에 따라 자신을 내어 주어 영혼이 그 안에서 살아날 수 있는 육체를 구축하고, 자아(Ich)는 다시 자신을 내어 주어 자기 안에서 정신이 살아나게 하며, 이제 그 정신이 영혼을 관통하여 영혼에게 정신세계 속의 목표를 부여하는 방식입니다. 육체를 통해 영혼은 물질적인 것 안에 갇혀 있지만, 영인(靈人)을 통해 영혼에는 정신세계 속에서 움직일 날개가 돋아납니다.",
+      "de": "[ 39 ] Für den in den geistigen Gebieten «Sehenden» ist diese geistige Wesenheit des Menschen als der höhere — eigentliche geistige — Teil der Aura eine wahrnehmbare Wirklichkeit. Er «schaut» innerhalb der Geisteshülle den Geistesmenschen als Lebensgeist; und «er schaut», wie sich dieser «Lebensgeist» fortwährend durch Aufnahme von Geistesnahrung aus der geistigen Außenwelt vergrößert. Und ferner sieht er, wie durch diese Aufnahme sich die Geisteshülle fortdauernd weitet, wie der Geistmensch immer größer und größer wird. Insofern dieses «Größerwerden» räumlich «geschaut» wird» ist es selbstverständlich nur ein Bild der Wirklichkeit. Dessen ungeachtet ist in der Vorstellung dieses Bildes die Menschenseele auf die entsprechende geistige Wirklichkeit hin gerichtet. Es ist der Unterschied der geistigen Wesenheit des Menschen von seiner physischen, dass die letztere eine begrenzte Größe hat, während die erstere unbegrenzt wachsen kann. Was an geistiger Nahrung aufgenommen wird, hat ja einen Ewigkeitswert. Aus zwei sich durchdringenden Teilen setzt sich deshalb die menschliche Aura zusammen. Dem einen gibt Färbung und Form das physische Dasein des Menschen, dem andern sein geistiges. Das Ich gibt die Trennung zwischen beiden, in der Art, dass sich das Physische in seiner Eigenart hingibt und einen Leib aufbaut, der eine Seele in sich aufleben lässt; und das Ich gibt sich wieder hin und lässt in sich den Geist aufleben, der nun seinerseits die Seele durchdringt und ihr das Ziel gibt in der Geisteswelt. Durch den Leib ist die Seele eingeschlossen im Physischen, durch den Geistesmenschen wachsen ihr die Flügel zur Bewegung in der geistigen Welt.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "전체 인간을 파악하고자 한다면, 지금까지 언급한 구성 요소들로 이루어져 있다고 생각해야 합니다. 육체는 물리적 물질세계로부터 구축되되, 그 구조가 사고하는 자아(Ich)를 향해 질서 잡혀 있습니다. 육체는 생명력으로 관통되어 에테르체 또는 생명체가 됩니다. 이러한 생명체로서 육체는 감각 기관들 속에서 바깥을 향해 열리며 영혼체가 됩니다. 이 영혼체를 감각혼이 관통하여 그와 하나의 통일체를 이룹니다. 감각혼은 외적 세계의 인상을 감각으로 받아들일 뿐 아니라, 한쪽에서는 감각을 통해, 다른 쪽에서는 사고를 통해 똑같이 결실을 맺는 자기만의 삶을 지닙니다. 그리하여 감각혼은 오성혼이 됩니다. 감각혼이 그렇게 될 수 있는 것은 아래로는 감각에 열리듯 위로는 인투이치온에 열리기 때문입니다. 이로써 그것은 의식혼이 됩니다. 의식혼이 그렇게 될 수 있는 까닭은, 육체가 영혼에 감각 기관을 형성해 주듯이 정신세계가 영혼 안에 인투이치온 기관을 형성해 주기 때문입니다. 감각들이 영혼체를 통해 영혼에 감각을 매개하듯이, 정신은 인투이치온 기관을 통해 영혼에 인투이치온을 매개합니다. 이로써 육체가 영혼체 안에서 감각혼과 결합하듯이, 영인(靈人)은 의식혼과 하나의 통일체로 결합합니다. 의식혼과 영아(靈我)는 하나의 통일체를 이룹니다. 에테르체가 영혼체의 육체적 생명 토대를 이루듯이, 이 통일체 안에서 영인(靈人)은 생명영으로서 삽니다. 그리고 육체가 물리적 피부 안에서 닫혀 있듯이, 영인(靈人)은 정신외피 안에서 닫혀 있습니다. 이에 따라 전체 인간의 구성은 다음과 같이 정리됩니다.",
+      "de": "[ 40 ] Will man den ganzen Menschen erfassen, so muss man ihn aus den genannten Bestandteilen zusammengesetzt denken. Der Leib baut sich aus der physischen Stoffwelt auf, so dass dieser Bau auf das denkende Ich hingeordnet ist Er ist von Lebenskraft durchdrungen und wird dadurch zum Ätherleib oder Lebensleib. Als solcher schließt er sich in den Sinnesorganen nach außen auf und wird zum Seelenleib. Diesen durchdringt die Empfindungsseele und wird eine Einheit mit ihm. Die Empfindungsseele empfängt nicht bloß die Eindrücke der Außenwelt als Empfindungen; sie hat ihr eigenes Leben, das sich durch das Denken auf der andern Seite ebenso befruchtet wie durch die Empfindungen auf der einen. So wird sie zur Verstandesseele. Sie kann das dadurch, dass sie sich nach oben hin den Intuitionen erschließt wie nach unten hin den Empfindungen. Dadurch ist sie Bewusstseinsseele. Das ist ihr deshalb möglich, weil ihr die Geisteswelt das Intuitionsorgan hineinbildet, wie ihr der physische Leib die Sinnesorgane bildet. Wie die Sinne durch den Seelenleib die Empfindungen, so vermittelt ihr der Geist durch das Intuitionsorgan die Intuitionen. Der Geistmensch ist dadurch mit der Bewusstseinsseele in einer Einheit verbunden wie der physische Körper mit der Empfindungsseele im Seelenleib. Bewusstseinsseele und Geistselbst bilden eine Einheit. In dieser Einheit lebt der Geistesmensch als Lebensgeist, wie der Ätherleib für den Seelenleib die leibliche Lebensgrundlage bildet. Und wie der physische Körper in der physischen Haut sich abschließt, so der Geistmensch in der Geisteshülle. Es ergibt sich die Gliederung des ganzen Menschen in folgender Art:",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "quote",
+      "ko": "육체",
+      "de": "Physischer Körper",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "quote",
+      "ko": "에테르체 또는 생명체",
+      "de": "Ätherleib oder Lebensleib",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "quote",
+      "ko": "영혼체",
+      "de": "Seelenleib",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "quote",
+      "ko": "감각혼",
+      "de": "Empfindungsseele",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "quote",
+      "ko": "오성혼",
+      "de": "Verstandesseele",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "quote",
+      "ko": "의식혼",
+      "de": "Bewusstseinsseele",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "quote",
+      "ko": "영아(靈我)",
+      "de": "Geistselbst",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "quote",
+      "ko": "생명영",
+      "de": "Lebensgeist",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "quote",
+      "ko": "영인(靈人)",
+      "de": "Geistesmensch",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "지상의 인간에게서 영혼체(C)와 감각혼(D)은 하나의 통일체이며, 의식혼(F)과 영아(靈我)(G) 역시 마찬가지입니다. 이로써 지상 인간의 일곱 구성체가 도출됩니다.",
+      "de": "Seelenleib (C) und Empfindungsseele (D) sind eine Einheit im irdischen Menschen; ebenso Bewusstseinsseele (F) und Geistselbst (G). — Dadurch ergeben sich sieben Teile des irdischen Menschen:",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "quote",
+      "ko": "육체",
+      "de": "Der physische Körper",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "quote",
+      "ko": "에테르체 또는 생명체",
+      "de": "Der Äther- oder Lebensleib",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "quote",
+      "ko": "감각하는 영혼체",
+      "de": "Der empfindende Seelenleib",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "quote",
+      "ko": "오성혼",
+      "de": "Die Verstandesseele",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "quote",
+      "ko": "정신으로 충만한 의식혼",
+      "de": "Die geisterfüllte Bewusstseinsseele",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "quote",
+      "ko": "생명영",
+      "de": "Der Lebensgeist",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "영인(靈人)",
+      "de": "Der Geistesmensch",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "영혼 안에서 ‘자아(Ich)’가 번쩍이며 정신으로부터 충격(Einschlag)을 받아들이고, 이로써 영인(靈人)의 담지자가 됩니다. 이로써 인간은 ‘세 세계’(물리적 세계, 영혼세계, 정신세계)에 참여합니다. 인간은 육체, 에테르체, 영혼체를 통해 물리적 세계에 뿌리를 내리고, 영아(靈我), 생명영, 영인(靈人)을 통해 정신세계로 꽃을 피워 올립니다. 그리고 한쪽으로는 뿌리를 내리고 다른 쪽으로는 꽃을 피우는 줄기가 바로 영혼 자체입니다.",
+      "de": "[ 41 ] In der Seele blitzt das «Ich» auf, empfängt aus dem Geiste den Einschlag und wird dadurch zum Träger des Geistmenschen. Dadurch nimmt der Mensch an den «drei Welten» (der physischen, seelischen und geistigen) teil. Er wurzelt durch physischen Körper, Ätherleib und Seelenleib in der physischen Welt und blüht durch das Geistselbst, den Lebensgeist und Geistesmenschen in die geistige Welt hinauf. Der Stamm aber, der nach der einen Seite wurzelt, nach der andern blüht, das ist die Seele selbst.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "인간의 이러한 구분과 완전히 일치하는 가운데, 이보다 단순화된 형태를 제시할 수도 있습니다. 인간의 ‘자아(Ich)’는 의식혼 속에서 빛나지만, 영혼적 본질 전체를 관통합니다. 애초에 이 영혼적 본질의 부분들은 육체의 기관들처럼 날카롭게 분리되어 있지 않고, 더 높은 의미에서 서로 관통합니다. 이때 오성혼과 의식혼을 자아의 서로 속하는 두 외피로, 자아를 그 핵심으로 본다면, 인간을 육체, 생명체, 아스트랄체, 자아(Ich)로 구분할 수 있습니다. 여기서 아스트랄체라는 표현은 영혼체와 감각혼을 합친 것을 가리킵니다. 이 표현은 옛 문헌에 나오는 것으로, 여기서는 인간 본질 가운데 감각적으로 지각되는 것 너머에 있는 바에 자유롭게 적용합니다. 감각혼이 어떤 면에서는 자아의 힘으로 관통되기도 하지만 영혼체와 너무나 긴밀히 연결되어 있으므로, 둘을 합쳐 생각할 때 하나의 표현을 쓰는 것이 정당합니다. 이제 자아(Ich)가 영아(靈我)로 관통될 때, 이 영아(靈我)는 영혼적인 것으로부터 아스트랄체가 변형되는 방식으로 나타납니다. 아스트랄체 안에서는 우선 인간의 충동, 욕망, 열정이 지각되는 한에서 작용하며, 감각적 지각도 그 안에서 작용합니다. 감각적 지각은 외적 세계로부터 인간에게 오는 구성체인 영혼체를 통해 생겨납니다. 충동, 욕망, 열정 등은 감각혼이 내면으로부터 힘으로 관통되되, 이 내면이 아직 영아(靈我)에 자신을 내어 주기 전에 생겨납니다. ‘자아(Ich)’가 영아(靈我)로 관통되면, 영혼은 다시 이 영아(靈我)로 아스트랄체를 힘차게 관통합니다. 이는 충동, 욕망, 열정이 자아가 정신으로부터 받은 빛으로 환히 비추어지는 모습으로 표현됩니다. 그러면 자아는 정신세계에 대한 자신의 참여 덕분에 충동과 욕망 등의 세계에서 주인이 됩니다. 자아가 주인이 된 만큼 아스트랄체 속에 영아(靈我)가 나타나며, 이로써 아스트랄체 자체가 변모합니다. 그러면 아스트랄체 자체가 일부는 변모하지 않고 일부는 변모한 이중적 존재로 나타납니다. 그러므로 인간에게 계시되는 영아(靈我)를 변모한 아스트랄체라 부를 수 있습니다. 인간이 자신의 자아 안에 생명영을 받아들일 때도 이와 비슷한 일이 일어납니다. 그러면 생명체가 변모합니다. 생명체가 생명영으로 관통되며, 생명영은 생명체가 다른 존재가 되는 방식으로 자신을 계시합니다. 그러므로 생명영은 변모한 생명체라고도 말할 수 있습니다. 그리고 자아가 영인(靈人)을 자기 안에 받아들이면, 그로써 육체를 영인으로 관통할 강한 힘을 얻습니다. 이렇게 육체에서 변모한 부분은 물론 육체적 감각으로는 지각할 수 없습니다. 육체에서 바로 정신화된 부분이 영인(靈人)이 되었기 때문입니다. 그것은 감각적 지각에는 감각적인 것으로 존재하며, 이 감각적인 것이 정신화된 한에서는 정신적 인식 능력으로 지각되어야 합니다. 외적 감각에는 정신적인 것으로 관통된 물리적인 것 역시 오직 감각적으로만 보이기 때문입니다. 이 모든 것을 토대로 인간을 다음과 같이 구분할 수도 있습니다.",
+      "de": "[ 42 ] Man kann, durchaus im Einklange mit dieser Gliederung des Menschen, eine vereinfachte Form derselben geben. Obwohl das menschliche «Ich» in der Bewusstseinsseele aufleuchtet, so durchdringt es doch das ganze seelische Wesen. Die Teile dieses seelischen Wesens sind überhaupt nicht so scharf gesondert wie die Leibesglieder; sie durchdringen sich in einem höheren Sinne. Fasst man dann Verstandesseele und Bewusstseinsseele als die zwei zusammengehörigen Hüllen des Ich und dieses als den Kern derselben ins Auge, dann kann man den Menschen gliedern in: physischen Leib, Lebensleib, Astralleib und Ich. Mit dem Ausdruck Astralleib wird dabei hier das bezeichnet, was Seelenleib und Empfindungsseele zusammen sind. Der Ausdruck findet sich in der älteren Literatur und sei hier frei angewendet auf dasjenige in der menschlichen Wesenheit, was über das Sinnlich-Wahrnehmbare hinausliegt. Trotzdem die Empfindungsseele in gewisser Beziehung auch von dem Ich durchkraftet wird, hängt sie mit dem Seelenleib so eng zusammen, dass für beide, vereinigt gedacht, ein einziger Ausdruck berechtigt ist. Wenn nun das Ich sich mit dem Geistselbst durchdringt, so tritt dieses Geistselbst so auf, dass der Astralleib von dem Seelischen aus umgearbeitet wird. In dem Astralleib wirken zunächst des Menschen Triebe, Begierden, Leidenschaften, insofern diese empfunden werden; und es wirken in ihm die sinnlichen Wahrnehmungen. Die sinnlichen Wahrnehmungen entstehen durch den Seelenleib als ein Glied im Menschen, das ihm von der äußeren Welt zukommt. Die Triebe, Begierden, Leidenschaften und so weiter entstehen in der Empfindungsseele, insofern diese vom Innern durchkraftet wird, bevor dieses Innere sich dem Geistselbst hingegeben hat. Durchdringt sich das «Ich» mit dem Geistselbst, so durchkraftet die Seele den Astralleib wieder mit diesem Geistselbst Es drückt sich dies so aus, dass dann die Triebe, Begierden und Leidenschaften durchleuchtet sind von dem, was das Ich aus dem Geiste empfangen hat. Das Ich ist dann vermöge seines Anteiles an der geistigen Welt Herr geworden in der Welt der Triebe, Begierden und so weiter. In dem Maße, als es dies geworden ist, erscheint das Geistselbst im Astralleib. Und dieser selbst wird dadurch verwandelt. Der Astralleib erscheint dann selbst als zweigliedrige Wesenheit, als zum Teil unverwandelt, zum Teil verwandelt. Daher kann man das Geistselbst in seiner Offenbarung am Menschen als den verwandelten Astralleib bezeichnen. Ein ähnliches geht in dem Menschen vor, wenn er in sein Ich den Lebensgeist aufnimmt. Dann verwandelt sich der Lebensleib. Er wird durchdrungen von dem Lebensgeist. Dieser offenbart sich in der Art, dass der Lebensleib ein anderer wird. Daher kann man auch sagen, dass der Lebensgeist der verwandelte Lebensleib ist. Und nimmt das Ich den Geistesmenschen in sich auf, so erhält es dadurch die starke Kraft, den physischen Leib damit zu durchdringen. Es ist natürlich, dass dasjenige, was so von dem physischen Leibe verwandelt ist, nicht mit der physischen Sinnen wahrzunehmen ist. Es ist ja gerade das am physischen Leib Geistesmensch geworden, was vergeistigt ist. Es ist dann für die sinnliche Wahrnehmung als Sinnliches vorhanden; und insofern dieses Sinnliche vergeistigt ist, muss es vom geistigen Erkenntnisvermögen wahrgenommen werden. Den äußeren Sinnen erscheint eben auch das vom Geistigen durchdrungene Physische nur sinnlich. Mit Zugrundelegung von alledem kann man auch folgende Gliederung des Menschen geben:",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "quote",
+      "ko": "육체",
+      "de": "Physischer Leib",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "quote",
+      "ko": "생명체",
+      "de": "Lebensleib",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "quote",
+      "ko": "아스트랄체",
+      "de": "Astralleib",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "영혼의 핵심으로서의 자아(Ich)",
+      "de": "Ich als Seelenkern",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "quote",
+      "ko": "변모한 아스트랄체로서의 영아(靈我)",
+      "de": "Geistselbst als verwandelter Astralleib",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "변모한 생명체로서의 생명영",
+      "de": "Lebensgeist als verwandelter Lebensleib",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "quote",
+      "ko": "변모한 육체로서의 영인(靈人) (주: 「개별 주석 및 보완」 36~60쪽 참조.)",
+      "de": "Geistesmensch als verwandelter physischer Leib.7Sieh Bemerkungen und Ergänzungen Zu Seite 36-60",
+      "en": ""
+    }
+  ]
+}

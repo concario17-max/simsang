@@ -1,0 +1,46 @@
+{
+  "ga": "GA006",
+  "section_id": "front_14",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "신판 서문",
+    "de": "Vorrede zur neuen Ausgabe",
+    "en": "Vorrede zur neuen Ausgabe"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "신판 서문",
+      "de": "Vorrede zur neuen Ausgabe",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "이 글에서 시도한 괴테 세계관에 대한 서술은, 제가 여러 해에 걸쳐 괴테의 정신생활을 고찰하면서 얻은 바를 종합적으로 정리하기 위해 1897년에 착수한 것입니다. 당시 제가 저의 목표를 어떻게 느꼈는지는 「초판 서문」이 잘 보여 줍니다. 만약 제가 오늘날 이 서문을 쓴다면 내용 면에서는 결코 다르게 쓰지 않을 것이며, 오직 문체 면에서만 다르게 작성할 것입니다. 그러나 이 책의 본질적인 부분을 달리 변경할 만한 뚜렷한 이유가 없는 이상, 20년 전 이 책을 세상에 내보낼 때 품었던 감정을 오늘날 다른 어조로 말하는 것은 불성실하게 여겨질 것입니다. 이 책의 출간 이후 괴테에 관한 문헌에서 제가 살펴본 내용도, 최신 자연 연구가 산출한 성과도 이 책에 표명된 저의 사상을 바꾸지 못했습니다. 저는 지난 20년간 이 연구가 이룬 위대한 진보에 대해 이해가 없지 않다고 믿습니다. 그러나 그 진보로 인해 오늘날 괴테의 세계관에 대해 제가 1897년에 말한 것과 다르게 말해야 할 이유가 생겼다고는 생각하지 않습니다. 괴테의 세계관과 당시 일반적으로 인정되던 자연 이념의 수준 사이의 관계에 관해 제가 말한 바는 오늘날의 자연과학에 대해서도 여전히 타당하다고 여겨집니다. 만약 제가 이 책을 오늘날 비로소 썼더라도 이 책의 태도는 다르지 않았을 것입니다. 오직 저에게 중요하게 여겨지는 몇몇 대목의 확장과 보충만이 신판을 구판과 구별 짓습니다.",
+      "de": "[ 1 ] Die in dieser Schrift versuchte Schilderung der Goetheschen Weltanschauung habe ich im Jahre 1897 unternommen als zusammenfassende Darstellung dessen, was mit die Betrachtung des Goethe'schen Geisteslebens im Laufe vieler Jahre gegeben hatte. Wie ich damals mein Ziel empfunden habe, davon gibt die «Vorrede zur ersten Auflage» ein Bild. Diese Vorrede würde ich, schriebe ich sie heute, keineswegs dem Inhalte, sondern nur dem Stile nach anders verfassen. Da aber kein mir ersichtlicher Grund vorliegt, ein Wesentliches an diesem Buche sonst zu ändern, so erschiene es mir als eine Unaufrichtigkeit, von den Empfindungen, mit denen ich vor zwanzig Jahren das Buch in die Welt sandte, heute in einer anderen Tonart zu reden. Weder hat, was ich seit seiner Veröffentlichung in der Literatur über Goethe habe verfolgen können, noch was an Ergebnissen die neueste Naturforschung erbracht hat, meine in dem Buche ausgesprochenen Gedanken geändert. Ich glaube nicht ohne Verständnis zu sein für die großen Fortschritte dieser Forschung in den letzten zwanzig Jahren. Daß durch sie ein Grund gegeben ist, über Goethes Weltanschauung gegenwärtig anders zu sprechen, als ich es 1897 getan habe, glaube ich nicht. Was ich über das Verhältnis der Goetheschen Weltanschauung zu dem damaligen Stand der allgemein anerkannten Natur-Ideen gesagt habe, scheint mir auch zu gelten mit Bezug auf die Naturwissenschaft unserer Tage. Die Haltung meines Buches wäre keine andere, wenn ich es in der Gegenwart erst geschrieben hätte. Nur mir wichtig erscheinende Erweiterungen und Ergänzungen an manchen Stellen unterscheiden die neue Ausgabe von der alten.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "제가 지난 16년간 정신과학에 관해 발표해 온 내용 역시 저로 하여금 본질적인 내용 변경을 하도록 촉구하지 않는다는 점에 대해서는, 이 신판에 덧붙인 「후기」에서 밝혔습니다.",
+      "de": "[ 2 ] Daß mich auch zu keiner wesentlichen Änderung des Inhalts drängen kann, was ich seit sechzehn Jahren über Geisteswissenschaft veröffentlicht habe, darüber habe ich mich in dem dieser Neuausgabe angefügten «Nachwort» ausgesprochen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너",
+      "de": "Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

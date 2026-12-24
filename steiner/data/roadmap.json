@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 176,
+  "total_done": 181,
   "sections": [
     {
       "num": 1,
@@ -54,7 +54,7 @@
           "ga": "GA006",
           "raw_id": "GA006",
           "label": "괴테의 세계관",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA007",
@@ -66,25 +66,25 @@
           "ga": "GA008",
           "raw_id": "GA008",
           "label": "신비적 사실로서 그리스도교와 고대의 신비 성지",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA009",
           "raw_id": "GA009",
           "label": "신지학. 초감각적 세계 인식과 인간 규정성에 관하여",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA010",
           "raw_id": "GA010",
           "label": "고차 세계의 인식으로 가는 길: 어떻게 더 높은 세계를 인식하는가?",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA011",
           "raw_id": "GA011",
           "label": "아카샤 연대기에서",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA012",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 9
+      "done_count": 14
     },
     {
       "num": 2,
