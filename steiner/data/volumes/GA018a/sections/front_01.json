@@ -1,0 +1,60 @@
+{
+  "ga": "GA018a",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "서문",
+    "de": "Vorrede",
+    "en": "Vorrede"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "서문",
+      "de": "Vorrede",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이 저술에서는 괴테와 칸트로부터 다윈과 헤켈에 이르기까지의 세계관과 인생관의 발전을 서술하고자 합니다. 이 발전은 인간 정신의 거대한 투쟁으로 나타납니다. 그것은 19세기 초에 존재의 위대한 수수께끼 같은 물음들을 풀기 위해 사유력을 가장 대담하게 펼침으로써 시작되었으며, 우리 시대의 자연과학적 인식을 심화하는 가운데 잠정적인 만족을 찾고 있습니다.",
+      "de": "[ 1 ] In dieser Schrift wird der Versuch gemacht, die Entwickelung der Welt- und Lebensanschauungen von Goethe und Kant bis zu Darwin und Haeckel darzustellen. Diese Entwickelung stellt sich als ein gewaltiges Ringen des menschlichen Geistes dar, das im Anfange des neunzehnten Jahrhunderts mit der kühnsten Entfaltung der Denkkraft behufs Lösung der großen Rätselfragen des Daseins begann, und das in der Vertiefung der naturwissenschaftlichen Erkenntnisse unserer Zeit eine vorläufige Befriedigung sucht.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이 저술은 두 권으로 나뉩니다. 본권은 정신들이 스스로의 내면으로부터 진리를 길어 올리고자 애썼던 19세기의 처음 50년을 다룹니다. 이 시기를 관념론적 시기라고 부를 수 있을 것입니다. 제2권은 자연과학의 시대, 곧 실재론적 시기를 대상으로 삼을 것입니다. 이 시기는 지난 50년 동안 사실 관찰이 이룩한 중대한 진보들을 활용하여 세계의 수수께끼에 다가가고자 합니다.",
+      "de": "[ 2 ] In zwei Bände zerfällt diese Schrift. Der vorliegende behandelrt die ersten fünf Jahrzehnte des Jahrhunderts, in denen die Geister bestrebt waren, aus sich selbst heraus die Wahrheit zu holen. Man könnte diesen Zeitabschnitt die idealistische Periode nennen. Der zweite Band wird das Zeitalter der Naturwissenschaft, die realistische Periode, zum Gegenstande haben. Sie trachtet durch Verwertung der bedeutsamen Fortschritte, welche die Beobachtung der Tatsachen in den letzten fünf Jahrzehnten gemacht hat, den Welträtseln nahe zu kommen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 저자는 이 책이 가장 넓은 독자층에게 다가갈 수 있도록 이해하기 쉽고 대중적인 서술 방식을 추구하였으나, 지나간 19세기 세계관 발전의 전문가들이 저자가 관련 물음들을 지극히 엄밀하게 탐구하고자 했음을 간과하지 않기를 희망합니다. 예를 들어 칸트, 괴테, 피히테, 헤겔 및 슈티르너의 세계관에 대한 서술을 동일한 주제를 다룬 다른 역사적 논의들과 비교해 본다면, 여기서 일련의 새로운 관점들이 획득되었음을 발견하게 될 것입니다.",
+      "de": "[ 3 ] Der Verfasser gibt sich der Hoffnung hin, dass wegen seines Strebens nach einer leicht fasslichen, populären Darstellungsweise, die dem Buche in weitesten Kreisen Eingang verschaffen soll, die Kenner der Weltanschauungsentwickelung unseres abgelaufenen Jahrhunderts nicht übersehen werden, dass er mit aller Strenge den in Betracht kommenden Fragen nachzugehen suchte. Sie werden finden, dass hier eine Reihe neuer Gesichtspunkte gewonnen worden ist, wenn sie z.B. die Darstellung der Kant’schen, Goethe’schen, Fichte’schen, Hegel’schen und Stirner’schen Weltanschauung mit anderen geschichtlichen Auseinandersetzungen desselben Gegenstandes vergleichen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 무엇보다도 현대 세계관의 구축에 참여한 모든 인격에게 정당한 평가를 온전히 부여하고자 노력하였습니다. 저는 저 자신의 견해에 있어 현시대 가장 위대한 자연연구자인 에른스트 헤켈이 도달한 결과들과 완전히 일치합니다. 저는 특히 저의 『자유의 철학』에서 이러한 일치를 지적한 바 있으며, 방금 저서 『우주의 수수께끼』에서 자신의 사상 체계를 전면적으로 전개한 에른스트 헤켈이 제 책의 헌정을 수락해 준 것을 영광으로 여깁니다. 이 현대 세계관에 대한 참된 이해는 상반된 사상들에도 편견 없이 깊이 침잠함으로써 본질적으로 증진될 것입니다. 예컨대 이 책에서 셸링의 견해는, 제가 믿기로는, 단호한 반대자가 말하고 있다는 사실조차 알아차리기 어려울 정도로 공정하게 다루어집니다. 제가 의도한 바는 일방적인 비판이 아니라 충실한 역사적 고찰이었습니다. 저의 뚜렷하게 확립된 고유한 세계관이 타인의 사상을 바라보는 저의 시야를 흐리게 한 것이 아니라 오히려 날카롭게 다듬어 주었다고 식견 있는 독자들이 평가해 준다면, 저는 그것을 행복으로 여기겠습니다.",
+      "de": "[ 4 ] Vor allen Dingen wurde angestrebt, jeder Persönlichkeit, die sich an dem Aufbau der modernen Weltanschauung beteiligt hat, ihr volles Recht zuteilwerden zu lassen. Ich stehe mit meinen eigenen Anschauungen in vollem Einklange mit den Ergebnissen, zu denen der größte Naturforscher der Gegenwart, Ernst Haeckel, gelangt ist. Ich habe auf diesen Einklang besonders in meiner «Philosophie der Freiheit» hingewiesen und darf es mir zur Ehre anrechnen, dass Ernst Haeckel, der soeben in seinem Werke «Die Welträtsel» sein Ideengebäude allseitig ausgeführt hat, die Widmung meines Buches angenommen hat. Das wahre Verständnis dieser modernen Weltanschauung wird dadurch wesentlich gefördert werden, dass man sich auch in die entgegengesetzten Gedanken vorurteilslos vertieft. So kommt in diesem Buche z.B. die Ansicht Schellings in einer Art zur Sprache, der man, wie ich glaube, nicht einmal anmerkt, dass ein entschiedener Gegner redet. Um treue geschichtliche Erörterungen, nicht um einseitige Kritik war es mir zu tun; und ich würde mich glücklich schätzen, wenn Kundige fänden, dass meine scharf ausgeprägte eigene Weltanschauung mir den Blick für die Gedanken anderer nicht getrübt, sondern geschärft habe.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "1900년 2월, 베를린에서. 루돌프 슈타이너.",
+      "de": "Berlin, im Februar 1900. Rudolf Steiner.",
+      "en": ""
+    }
+  ]
+}

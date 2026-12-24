@@ -1,0 +1,87 @@
+{
+  "ga": "GA020",
+  "title": {
+    "ko": "인간의 수수께끼에 관하여: 독일과 오스트리아 출신 몇몇 인물의 사고와 관점, 의견에서 말로 표현된, 혹은 표현되지 않은 것들",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "사상 세계, 인격, 민족성",
+        "de": "Gedankenwelt, Persönlichkeit, Volkheit",
+        "en": "Gedankenwelt, Persönlichkeit, Volkheit"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "영혼의 깨어남으로서의 관념론: 요한 고틀리프 피히테",
+        "de": "Der Idealismus als Seelenerwachen: Johann Gottlieb Fichte",
+        "en": "Der Idealismus als Seelenerwachen: Johann Gottlieb Fichte"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "자연관 및 정신관으로서의 관념론: 프리드리히 빌헬름 요제프 셸링",
+        "de": "Der Idealismus als Natur- und Geistesanschauung: Friedrich Wilhelm Joseph Schelling",
+        "en": "Der Idealismus als Natur- und Geistesanschauung: Friedrich Wilhelm Joseph Schelling"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "사유 직관으로서의 독일 관념론: 헤겔",
+        "de": "Der deutsche Idealismus als Gedankenanschauung: Hegel",
+        "en": "Der deutsche Idealismus als Gedankenanschauung: Hegel"
+      }
+    },
+    {
+      "section_id": "front_05",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "독일 사상계에서 잊힌 한 흐름",
+        "de": "Eine vergessene Strömung im deutschen Gedankenleben",
+        "en": "Eine vergessene Strömung im deutschen Gedankenleben"
+      }
+    },
+    {
+      "section_id": "front_06",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "오스트리아 사상계의 풍경들",
+        "de": "Bilder aus dem Gedankenleben Österreichs",
+        "en": "Bilder aus dem Gedankenleben Österreichs"
+      }
+    },
+    {
+      "section_id": "front_07",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "전망",
+        "de": "Ausblicke",
+        "en": "Ausblicke"
+      }
+    }
+  ]
+}

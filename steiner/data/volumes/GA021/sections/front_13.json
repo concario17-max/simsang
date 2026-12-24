@@ -1,0 +1,74 @@
+{
+  "ga": "GA021",
+  "section_id": "front_13",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "머리말",
+    "de": "Vorwort",
+    "en": "Vorwort"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "머리말",
+      "de": "Vorwort",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이 책에 묶인 논문들은 인지학적 인식의 길을 정당화하기 위해 제가 꼭 말씀드려야 한다고 여기는 바의 일부를 제시하고자 집필한 것입니다.",
+      "de": "[ 1 ] Die in dieser Schrift vereinigten Aufsätze sind von mir geschrieben, um einiges von dem vorzubringen, was ich zu einer Rechtfertigung des anthroposophischen Erkenntnisweges glaube sagen zu müssen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 첫 번째 논문 〈인간학과 인지학〉에서 저는 짧은 서술을 통해, 참된 자연과학적 고찰이 제가 '인지학'으로 이해하는 바와 어떠한 모순에도 놓여 있지 않을 뿐만 아니라, 후자의 정신과학적 길이 전자의 인식 수단들에 의해 필연적인 것으로 요구될 수밖에 없음을 보여 주고자 합니다. 자연과학의 인간학적 인식들이 스스로 그러하다고 주장해야만 하는 바가 되려면, 인지학적 정신과학이 존재해야 합니다. 인지학의 존재 근거가 정당하든지, 아니면 자연과학적 통찰에도 진리 가치를 인정할 수 없든지 둘 중 하나입니다. 저는 첫 번째 논문에서 이미 출간된 제 저술들 속에 소질로는 담겨 있으나 아직 그렇게 명시적으로 표현된 적은 없는 형태로 이 점을 밝히고자 노력하였습니다.",
+      "de": "[ 2 ] In dem ersten «Anthropologie und Anthroposophie» suche ich in einer kurzen Darstellung zu zeigen, wie wahre naturwissenschaftliche Betrachtung nicht nur in keinem Widerspruche steht mit demjenigen, was ich unter «Anthroposophie» verstehe, sondern wie der geisteswissenschaftliche Weg der letzteren von den Erkenntnismitteln der ersteren als etwas Notwendiges gefordert werden muß. Es muß eine anthroposophische Geisteswissenschaft geben, wenn die anthropologischen Erkenntnisse der Naturwissenschaft das sein wollen, was zu sein sie beanspruchen müssen. Entweder sind die Gründe für das Vorhandensein einer Anthroposophie berechtigte, oder es ist auch den naturwissenschaftlichen Einsichten kein Wahrheitswert zuzuerkennen. Dies bestrebe ich mich in dem ersten Aufsatze in einer Form auszusprechen, wie man sie in meinen bereits veröffentlichten Schriften ausgesprochen noch nicht, wenn auch veranlagt findet.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 두 번째 논문 〈막스 데수아르의 인지학론〉에 대해서는, 이를 집필하고자 하는 주관적 욕구가 저에게는 없었다는 점을 고백합니다. 그러나 이 논문은 반드시 써야만 했습니다. 이를 쓰지 않으면 일부 집단에서 인지학의 대변자가 다른 표상 방식의 대표자들과 학문적 토론에 나서기를 꺼린다는 오해가 생길 수 있기 때문입니다. 저는 인지학에 대한 많은 공격에 전혀 응답하지 않고 넘어갑니다. 이는 단지 이 영역에서의 논쟁을 제 과제로 여기지 않기 때문만이 아니라, 이러한 공격의 압도적 다수가 이 분야에서 결실 있는 토론을 위해 필요한 진지함을 결여하고 있기 때문입니다. 학문적 동기에서 인지학을 배격해야 한다고 믿는 공격자들조차, 인지학이 스스로를 위해 필요로 하는 학문적 사유에 비추어 볼 때 자신들의 반론이 얼마나 비학문적인지를 전혀 알지 못하는 경우가 흔합니다. 막스 데수아르의 인지학 공격에 관한 논문이 제가 기꺼이 만들고 싶었던 모습으로 나오지 못한 점을 저는 몹시 안타깝게 생각합니다. 저는 한편으로 데수아르가 신봉하는 표상 방식과 다른 한편으로 인지학적 표상 방식에 관해 기꺼이 토론에 들어가고 싶었습니다. 그러나 그 대신 저는 데수아르의 '비판' 때문에, 그가 제 견해의 왜곡된 희화화를 독자들 앞에 내놓고는 제 견해가 아니라 제 견해와는 티끌만큼도 관련이 없는 자신이 지어낸 내용에 대해 말하고 있음을 보여 주어야만 했습니다. 저는 막스 데수아르가 자신이 배격하고자 나선 책들을 어떻게 '읽는지'를 보여 주어야 했습니다. 그 결과 제 논문은 사소해 보일 수 있는 일들의 논의로 채워지게 되었습니다. 하지만 진실을 드러내기 위해 사소한 일들이 필요할 때, 달리 어떻게 처신할 수 있겠습니까? 막스 데수아르가 제가 대변하는 인지학을 가리켜 자신이 '특정 영혼 과정에 대한 그릇된 해석과 사라진 세계관의 잘못 평가된 잔재가 뒤섞인 것'이라고 말하는 정신 조류들 속에 편입시킴으로써 폄하할 권리가 있는지 없는지는, 이 '비평가'가 제 책을 읽은 방식에 비추어 제 견해를 얼마나 이해할 수 있었는지를 본서에서 읽어 낼 독자 여러분의 판단에 맡깁니다. (다른 반대파의 저서와 논문들에 관해서는 본서의 맺음말을 참조하시기 바랍니다.) 근본적으로 저는 데수아르의 글 때문에 불가피해진 이러한 논쟁을 발표하는 일이 이 시대의 엄중함에 어울리지 않는다고 느낍니다. 그러나 이 경우에는 그러한 공격이 던진 도전에 대한 응답을 회피할 수 없었습니다.",
+      "de": "[ 3 ] Von dem zweiten Aufsatze «Max Dessoir über Anthroposophie» gestehe ich, daß ich ein subjektives Verlangen, ihn zu schreiben, nicht gehabt habe. Allein er mußte geschrieben werden, weil durch die Unterlassung in manchen Kreisen die mißverständliche Meinung sich bilden könnte, der Vertreter der Anthroposophie scheue davor zurück, in eine wissenschaftliche Diskussion mit Vertretern anderer Vorstellungsarten einzutreten. Ich lasse ja viele Angriffe auf die Anthroposophie gänzlich unbeantwortet, nicht nur weil ich Polemik auf diesem Gebiete doch nicht als meine Aufgabe betrachte, sondern weil weitaus die meisten dieser Angriffe des Ernstes ermangeln, der für eine fruchtbare Diskussion in diesem Bereiche nötig ist. Auch diejenigen Angreifer, welche glauben aus wissenschaftlichen Beweggründen heraus die Anthroposophie bekämpfen zu sollen, wissen oftmals gar nicht, wie unwissenschaftlich ihre Einwände gegenüber dem wissenschaftlichen Denken sind, das die Anthroposophie für sich nötig hat. - Daß der Aufsatz über Max Dessoirs Angriff gegen die Anthroposophie nicht sein konnte, wozu ich ihn gerne gemacht hätte, bedauere ich außerordentlich. Ich wäre gerne in eine Diskussion eingetreten über die Vorstellungsart, zu der Dessoir sich bekennt, einerseits und die anthroposophische andrerseits. Statt dessen bin ich durch Dessoirs «Kritik» genötigt worden, zu zeigen, wie er ein Zerrbild meiner Anschauungen vor seine Leser bringt, und dann nicht über diese, sondern über das von ihm Vorgebrachte spricht, das mit meinen Anschauungen nicht das geringste zu tun hat. Ich mußte zeigen, wie Max Dessoir die Bücher «liest», die er zu bekämpfen unternimmt. Dadurch ist mein Aufsatz mit der Besprechung von Dingen erfüllt, die kleinlich erscheinen können. Wie soll man aber anders verfahren, wenn Kleinlichkeiten nötig sind, um die Wahrheit darzustellen? Ob Max Dessoir das Recht hat, die von mir vertretene Anthroposophie dadurch herabzusetzen, daß er sie in Geistesströmungen einreiht, von denen er sagt, sie seien «eine Mischung aus falschen Deutungen gewisser seelischer Vorgänge und falsch gewerteten Überbleibseln einer verschwundenen Weltanschauung»: das zu beurteilen, überlasse ich den Lesern meiner Schrift, die aus dieser entnehmen werden, wie viel dieser «Kritiker» von meinen Anschauungen hat verstehen können nach der Art, wie er meine Bücher gelesen hat. 1 Über andere gegnerische Schriften und Aufsätze vergleiche die Schlußbemerkung dieser Schrift. Im Grunde empfinde ich es als dem Ernste dieser Zeit nicht angemessen, solche Polemik erscheinen zu lassen, wie die mir durch Dessoirs Schrift notwendig gewordene. Allein ich durfte mich in diesem Falle der Antwort auf die Herausforderung durch einen solchen Angriff nicht entziehen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 세 번째 논문 〈프란츠 브렌타노〉(추모사)에 대해서는 정반대의 말씀을 드려야 하겠습니다. 이 글을 쓰는 것은 저에게 가장 깊은 내적 욕구였습니다. 그리고 이 글과 관련해 제가 무언가 안타깝게 여기는 것이 있다면, 그것은 오래전에 이 글을 써서 브렌타노의 눈앞에 직접 내보이려는 시도를 하지 못했다는 점입니다. 비록 제가 아주 오래전부터 브렌타노 저술의 열성적인 독자였음에도 불구하고, 그의 생애 업적이 본서에서 서술하는 방식으로 인지학과의 관계를 드러낼 수 있을 만큼 제 영혼 앞에 뚜렷이 떠오른 것은 비로소 지금입니다. 존경하는 이분의 타계가 저로 하여금 그의 생애 업적을 사유 속에서 다시 체험하도록 이끌었으며, 그로부터 그 업적에 관한 견해들이 비로소 제 논문의 서술 토대가 되는 잠정적 완결에 이르게 되었습니다.",
+      "de": "[ 4 ] Von dem dritten Aufsatz «Franz Brentano» (ein Nachruf) habe ich das Gegenteil zu sagen. Ihn zu schreiben, war mir tiefstes Bedürfnis. Und wenn ich in bezug auf ihn etwas bedauere, so ist es dieses, daß ich ihn nicht vor langer Zeit habe schreiben und den Versuch unternehmen können, ihn Brentano noch vor Augen treten zu lassen. Allein trotzdem ich ein eifriger Leser von Brentanos Schriften seit sehr langer Zeit bin: erst jetzt ist mir sein Lebenswerk so vor die Seele getreten, daß ich das Verhältnis desselben zur Anthroposophie in der Art darstellen kann, wie es in dieser Schrift geschieht. Der Hingang des verehrten Mannes hat mich gedrängt, dieses Lebenswerk wieder in Gedanken durchzuleben; und daraus sind die Ansichten über dasselbe erst zu dem vorläufigen Abschluß gekommen, welcher den Ausführungen meines Aufsatzes zugrunde liegt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 이 세 편의 논문에 저는 인지학적 연구 결과를 제시하는 〈본서 내용의 스케치적 확장〉을 덧붙였습니다. 현시대의 여건상 저는 이 서술들에서 본래 훨씬 더 상세한 논의를 필요로 하는 결과들에 대해 단지 암시만을 제시하게 되었으며, 그 일부는 지금까지 구두 강연에서만 발표해 온 내용입니다. 저는 이 서술들에서 인지학으로부터 철학, 심리학, 생리학으로 이어져야 할 학문적 실마리 몇 가지를 끌어내고 있습니다.",
+      "de": "[ 5 ] Angegliedert habe ich an diese drei Aufsätze «Skizzenhafte Erweiterungen des Inhaltes dieser Schrift», die anthroposophische Forschungsergebnisse darstellen. Die Verhältnisse der Gegenwart bringen es mit sich, daß ich in diesen Darstellungen Andeutungen über Ergebnisse gebe, die eigentlich eine viel ausführlichere Besprechung notwendig machen, wie ich sie bisher - aber auch nur teilweise - in mündlichen Vorträgen vorgebracht habe. Ich ziehe in diesen Darstellungen einige der wissenschaftlichen Fäden, die von der Anthroposophie zur Philosophie, zur Psychologie und zur Physiologie gezogen werden müssen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 현시대에 인간의 관심사는 다음 고찰들이 움직이는 방향과는 다른 방향을 향해야만 할 것처럼 보일 수도 있습니다. 그러나 저는 이러한 고찰을 통해 이 직접적인 현재에 대한 엄중한 의무로부터 멀어지지 않을 뿐만 아니라, 오히려 이 고찰 속에 담긴 바가 어쩌면 당장 눈에 띄지는 않더라도 그만큼 더 강력하게 이 현재의 체험과 맺고 있는 충동들을 통해 바로 이 현재에 이바지한다고 믿습니다.",
+      "de": "[ 6 ] Es könnte wohl scheinen, als ob in der gegenwärtigen Zeit die Interessen des Menschen nach anderer Richtung gehen müßten als diejenige ist, in welcher die folgenden Betrachtungen sich bewegen. Doch glaube ich, daß man nicht nur nicht abgezogen von den ernsten Pflichten dieser unmittelbaren Gegenwart gegenüber durch solche Betrachtungen wird, sondern daß, was in ihnen liegt, gerade dieser Gegenwart dient durch Impulse, die vielleicht weniger unmittelbar hervorstechende, aber dafür um so stärkere Beziehungen zu dem Erleben dieser Gegenwart haben.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "베를린, 1917년 9월 10일 루돌프 슈타이너",
+      "de": "Berlin, 10. September 1917 Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

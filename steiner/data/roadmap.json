@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 186,
+  "total_done": 191,
   "sections": [
     {
       "num": 1,
@@ -126,31 +126,31 @@
           "ga": "GA018",
           "raw_id": "GA018",
           "label": "윤곽으로 그린 철학 역사 속 철학의 수수께끼",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA018a",
           "raw_id": "GA018a",
           "label": "철학의 수수께끼 보충",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA019",
           "raw_id": "GA019",
           "label": "전집 목록 24에 포함",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA020",
           "raw_id": "GA020",
           "label": "인간의 수수께끼에 관하여: 독일과 오스트리아 출신 몇몇 인물의 사고와 관점, 의견에서 말로 표현된, 혹은 표현되지 않은 것들",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA021",
           "raw_id": "GA021",
           "label": "영혼의 수수께끼에 관하여",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA022",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 19
+      "done_count": 24
     },
     {
       "num": 2,
