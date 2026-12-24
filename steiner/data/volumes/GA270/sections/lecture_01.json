@@ -1,0 +1,431 @@
+{
+  "ga": "GA270",
+  "section_id": "lecture_01",
+  "group": "lecture",
+  "date": "1924-02-15",
+  "location": "",
+  "title": {
+    "ko": "제1강",
+    "de": "Erste Stunde",
+    "en": "Lesson I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제1강",
+      "de": "Erste Stunde",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분! 오늘 이 시간을 통해 저는 자유정신과학대학(Freie Hochschule)을 하나의 밀교적(에소테릭) 기관으로서, 최근 몇 년 동안 빼앗길 위기에 처해 있던 본래의 과제로 다시 되돌려 놓고자 합니다. 오늘 이 도입이자 기초를 놓는 시간에는 방금 말씀드린 문장을 자세히 설명하는 것이 과제는 아닙니다. 그러나 이 문장을 말씀드림으로써 저는 이 시간의 의의를 분명히 지적하고자 하며, 특히 날이 갈수록 참으로 더욱 위태로워지고 내부로부터 침식당하고 있는 우리 운동 전체에 고유하게 갖추어져야 할 진지함이, 무엇보다도 우리 학교 안에서 표현되어야 한다는 점을 강조하고자 합니다. 이러한 언급은 결코 불필요한 것이 아닙니다. 왜냐하면 이제 이 진지함을 참으로 마땅히 고려하리라는 태도가 모든 곳에서 드러났다고는 결코 말할 수 없었기 때문입니다.",
+      "de": "Meine lieben Freunde! Mit dieser Stunde möchte ich die Freie Hochschule als eine esoterische Institution wiederum zurückgeben der Aufgabe, der sie drohte in den letzten Jahren entrissen zu werden. Es wird heute in dieser einleitenden und begründenden Stunde nicht die Aufgabe sein, über dasjenige zu sprechen, was den eben geäußerten Satz näher erläutert; aber ich möchte durch das Aussprechen dieses Satzes eben auf die Bedeutung dieser Stunde doch hingewiesen haben, möchte namentlich darauf hingewiesen haben, dass der Ernst, der unserer ganzen Bewegung, die mit jedem Tage wirklich mehr gefährdet und unterminiert wird, dass der Ernst, der unserer ganzen Bewegung eigen sein muss, dass dieser Ernst insbesondere in unserer Schule zum Ausdrucke kommen muss. Und es ist dies keine unnötige Bemerkung, weil ja keineswegs überall zu bemerken war, dass man diesem Ernste nunmehr wirklich Rechnung tragen werde.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 오늘은 일종의 예비적인 서론을 드리고자 합니다. 여기서 제가 무엇보다도 강조하고 싶은 것은, 이 학교 안에서는 정신생활이 그 참된 의미로 받아들여져야 한다는 점입니다. 그리하여 여러분은 이 학교와 더불어 세워진 것이 바로 정신으로부터, 곧 우리 시대에 정신으로부터 스스로를 계시하는 정신생활로부터 주어질 수 있는 기관이라는 사실을 참으로 깊이 유념하셔야 합니다. 이러한 정신생활은 모든 영역에서 심화될 수 있습니다. 그러나 이러한 심화가 이루어지는 하나의 중심이 존재해야 하며, 이 학교에 구성원으로 속하고자 하는 이들에게는 바로 도르나흐(Dornach)의 괴테아눔(Goetheanum)이 그 중심으로 여겨져야 합니다.",
+      "de": "Eine Art vorbereitender Einleitung soll heute gegeben werden, meine lieben Freunde. Und da möchte ich vor allen Dingen betonen, dass innerhalb dieser Schule das Geistesleben in seiner wahren Bedeutung genommen werden soll, sodass Sie wirklich in aller Tiefe berücksichtigen sollen, dass dasjenige, was mit dieser Schule begründet ist, eine Institution darstellt, die aus dem Geiste heraus, aus dem unserer Zeit aus dem Geiste heraus sich offenbarenden Geistesleben gegeben werden kann. Es kann dieses Geistesleben auf allen Gebieten vertieft werden. Aber es muss ein Zentrum bestehen, von dem aus diese Vertiefung geschieht, und dieses Zentrum soll für diejenigen, die dieser Schule als Mitglieder angehören wollen, eben am Goetheanum in Dornach gesehen werden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "그러므로 오늘 저는 지금까지 회원증을 발급할 수 있었던 학교의 구성원 여러분과 함께 이 학교를 시작하고자 합니다. 우선 여러분이 다음 사실을 자각하는 가운데 시작하고자 합니다. 곧, 이 학교 안에서 말해지는 모든 말은 우리 시대에 스스로를 계시하는 정신, 곧 수세기와 수천 년을 거쳐 인류에게 스스로를 계시하되 각 시대마다 고유한 방식으로 계시하는 그 정신에 대한 전적인 책임감을 바탕으로 하여 말해집니다. 그리고 이 정신은 인간이 오직 정신을 통해서만 발견할 수 있는 것을 인간에게 주고자 합니다.",
+      "de": "Daher möchte ich heute - mit denjenigen Mitgliedern der Schule, für die es uns bisher möglich war, die Zertifikate auszustellen - diese Schule beginnen; beginnen zunächst so, dass Sie sich bewusst werden: Es wird innerhalb dieser Schule jedes Wort, das gesprochen wird, so gesprochen, dass ihm zugrunde liegt die volle Verantwortlichkeit gegenüber dem in unserem Zeitalter sich offenbarenden Geiste, jenem Geiste, der sich durch die Jahrhunderte und Jahrtausende der Menschheit offenbart, aber in jedem Zeitalter auf eine besondere Weise. Und dieser Geist, er will dasjenige dem Menschen geben, was der Mensch eben nur durch den Geist finden kann.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "우리는 처음부터 분명히 알아야 합니다. 정신과학을 위한 학교에서 정신의 계시를 바라본다고 해서, 그것이 감각 세계를 통해 인간에게 다가오는 모든 것에 대한 적대감을 뜻하는 것은 아닙니다. 또한 우리는 감각의 세계가 삶에 그토록 필요한 위대한 계시들과 필수적인 실천적 지침을 인간에게 준다는 사실을 깊이 인정해야 하며, 감각 세계로부터 인간에게 다가오는 것을 어떤 식으로든 가볍게 여길 이유가 전혀 없다는 점을 분명히 인식해야 합니다.",
+      "de": "Wir müssen uns vom Anfange an klar sein, dass es nicht eine Feindlichkeit gegenüber all dem ist, was durch die Sinneswelt dem Menschen zukommt, wenn in einer Schule für Geisteswissenschaft auf die Offenbarungen des Geistes hingesehen wird. Wir müssen uns auch klar darüber sein, wie wir anerkennen - anerkennen in aller Tiefe -, anerkennen, dass die Welt der Sinne ihre großen, für das Leben so notwendigen Offenbarungen, notwendigen praktischen Winke dem Menschen gibt, müssen uns durch nichts veranlasst fühlen, dasjenige, was aus der Sinneswelt dem Menschen zukommt, irgendwie gering zu achten.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그러나 여기서 중요한 것은 정신의 계시 그 자체를 온전한 진지함으로 받아들이는 일입니다. 미리 말씀드려야 하겠습니다만, 오늘날 아직도 학교의 구성원들 안에 깊이 자리 잡고 있는 많은 편견과 아집, 자기 고집이 앞으로 무너져야 할 것입니다. 그리고 이 학교가 되고자 하는 바를 올바로 바라보지 못하게 가로막는 자기 자신의 아집과 고집에 이르는 길을 어떻게 찾아낼 것인지 탐구해야 할 것입니다. 오늘날 많은 이들이 아직 이 학교에 대해 충분히 진지하게 생각하지 않기 때문입니다. 이는 점차적으로 이루어져야 합니다. 그리고 결국 이 학교에는 모든 세부 사항에 이르기까지 이 학교를 진정으로 진지하게 받아들이는 이들만이 남게 되는 것 외에는 다른 길이 없습니다.",
+      "de": "Aber hier kommt es darauf an, die Geistesoffenbarung als solche in allem Ernste entgegenzunehmen. Da wird - das muss ich im Voraus sagen - manches Vorurteil, mancher Eigensinn, mancher Eigenwille, der heute noch tief auch in den Mitgliedern der Schule sitzt, noch fallen müssen. Und es wird erforscht werden müssen, wie man die Wege findet zu diesem seinem eigenen Eigensinn und Eigenwillen, die verhindern, richtig hinzuschauen auf dasjenige, was die Schule sein will. Denn mancher denkt heute noch nicht ernst genug über diese Schule. Und das muss allmählich geschehen. Und es ist gar nicht anders möglich, als dass nach und nach in der Schule nur diejenigen sind, die sie wirklich in allen Einzelheiten ernst nehmen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "이는 첫째로 일 그 자체가 요구하는 바이며, 다른 한편으로는 사방에서 날마다 더욱 거세지는 저항과 침식에 맞서 우리가 걸어가야 할 험난한 길이 요구하는 바이기도 합니다. 학교의 구성원들조차 아직 이 점에 충분히 높은 수준으로 주의를 기울이지 않고 있습니다. 친애하는 벗 여러분, 이 모든 것이 마땅히 고려되어야 합니다.",
+      "de": "Das fordert erstens die Sache selbst, und das fordert auf der anderen Seite der schwere Weg, den wir werden zu gehen haben den Widerständen und der Unterminierung gegenüber, die sich von allen Seiten mit jedem Tage mehr einstellen. Darauf achten auch die Mitglieder der Schule keineswegs schon in hinlänglich hohem Grade. Das alles, meine lieben Freunde, muss gebührend berücksichtigt werden.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "물론 이 학교에서 우선 우리의 영혼의 눈앞에 놓이는 것은 주로 정신으로부터 주어질 수 있는 것을 받아들이는 일로 이루어질 것입니다. 그러나 또한 적절한 전달을 통해, 장애와 침식에 맞서 걸어가야 할 그 험난한 길에 함께 동참할 것을 바로 학교의 구성원들에게 요구해야 할 것입니다.",
+      "de": "Es wird ja dasjenige, was zunächst uns in dieser Schule vor das Seelenauge tritt, natürlich in der Hauptsache bestehen in dem Empfangen dessen, was aus dem Geiste heraus gegeben werden kann. Es wird aber auch gerade von den Mitgliedern der Schule in entsprechenden Mitteilungen gefordert werden müssen, dass sie mitgehen mit jenem schweren Wege, der gegenüber Hemmnissen und Unterminierungen zu gehen sein wird.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "저는 이 전체 사안에 대해 우리의 회보 「인지학회 안에서 일어나고 있는 일(Was in der Anthroposophischen Gesellschaft vorgeht)」에서 이미 입장을 밝혔으며, 거기서 일반 인지학회(Allgemeine Anthroposophische Gesellschaft)와 이 학교를 명확히 구분했습니다. 학교의 구성원들이 이 차이를 온전히 명료하게 느끼고, 또한 이 차이의 취지에 따라 살아가는 것이 필요합니다. 그리하여 이 학교가 삶의 모든 세부 사항에서 진정으로 인지학의 대의를 대표하고자 하는 인격들만을 구성원으로 두는 데 실제로 이를 수 있어야 합니다. 저는 이 일의 진지함을 지적하기 위해 오늘 이 문장들을 모범적인 기준으로서 말씀드립니다.",
+      "de": "Ich habe mich über diese ganze Sache ja ausgesprochen in unserem Mitteilungsblatte «Was in der Anthroposophischen Gesellschaft vorgeht» und habe da genau unterschieden zwischen der Allgemeinen Anthroposophischen Gesellschaft und dieser Schule. Und es ist notwendig, dass dieser Unterschied mit aller Deutlichkeit von der Mitgliedschaft der Schule gefühlt wird und dass auch im Sinne dieses Unterschiedes gelebt wird, sodass die Schule wirklich dazu kommen kann, nur diejenigen Persönlichkeiten als ihre Mitglieder zu haben, die sich wirklich zu Repräsentanten der anthroposophischen Sache im Leben in allen Einzelheiten machen wollen. Ich spreche diese Sätze heute paradigmatisch aus, um eben auf den Ernst der Sache hinzuweisen.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "이제 일종의 첫 번째 청동판처럼 우리 학교 위에 세워져야 할 말씀을 무엇보다 먼저 여러분의 마음과 영혼 앞에 가져오고자 합니다. 중요한 것은, 정신의 생명으로부터 탐구되어 이 학교 안에서 우리의 영혼의 귀와 영혼의 인식에 다가오는 것과 우리가 참으로 온전히 하나가 되는 일입니다. 그리하여 우리는 다음 말씀으로 시작합니다.",
+      "de": "Dasjenige, was gewissermaßen wie eine erste eherne Tafel über unserer Schule stehen soll, das möchte ich zuallererst nunmehr vor Ihre Herzen, vor Ihre Seelen bringen. Es wird sich darum handeln, dass wir uns wirklich ganz identifizieren mit demjenigen, was, ergründet aus dem Leben des Geistes heraus, innerhalb dieser Schule an unser Seelenohr und an unsere seelische Auffassung herankommt. Und so beginnen wir mit den Worten:",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "대지의 터전 위에서, 빛깔에 빛깔이 어우러져,\n생명이 창조하며 스스로를 드러내는 곳;\n대지의 물질로부터, 형태에 형태가 이어져,\n생명 없는 것이 모습을 갖추는 곳;\n느끼는 존재들이, 의지의 힘으로,\n자신의 현존 안에서 기꺼이 온기를 얻는 곳;\n오 인간이여, 그대 스스로 육체의 존재를\n흙과 공기와 빛으로부터 얻는 곳:\n그곳에서 그대는 고유 본질의 깊은 곳,\n밤으로 덮인 차가운 어둠에 발을 디디나니;\n광활한 어둠 속에서 그대는 결코 묻지 못하리라,\n그대가 누구이며, 누구였고, 누구가 될 것인지를.\n그대의 고유한 존재를 위해 낮은 어두워져\n영혼의 밤으로, 정신의 어둠으로 변하나니;\n이에 그대는 영혼을 염려하며 향하노라,\n어둠 속에서 힘을 발하는 그 빛을 향하여.",
+      "de": "Wo auf Erdengründen, Farb’ an Farbe, Sich das Leben schaffend offenbart; Wo aus Erdenstoffen, Form an Form, Sich das Lebenslose ausgestaltet; Wo erfühlende Wesen, willenskräftig, Sich am eignen Dasein freudig wärmen; Wo du selbst, o Mensch, das Leibessein Dir aus Erd’ und Luft und Licht erwirbst: Da betrittst du deines Eigenwesens Tiefe, nachtbedeckte, kalte Finsternis; Du erfragest im Dunkel der Weiten Nimmer, wer du bist und warst und werdest. Für dein Eigensein finstert der Tag Sich zur Seelennacht, zum Geistesdunkel; Und du wendest seelensorgend dich An das Licht, das aus Finsternissen kraftet.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "한 번 더 읽어 드리겠습니다.",
+      "de": "Ich will es noch einmal lesen:",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "quote",
+      "ko": "대지의 터전 위에서, 빛깔에 빛깔이 어우러져,\n생명이 창조하며 스스로를 드러내는 곳;\n대지의 물질로부터, 형태에 형태가 이어져,\n생명 없는 것이 모습을 갖추는 곳;\n느끼는 존재들이, 의지의 힘으로,\n자신의 현존 안에서 기꺼이 온기를 얻는 곳;\n오 인간이여, 그대 스스로 육체의 존재를\n흙과 공기와 빛으로부터 얻는 곳:\n그곳에서 그대는 고유 본질의 깊은 곳,\n밤으로 덮인 차가운 어둠에 발을 디디나니;\n광활한 어둠 속에서 그대는 결코 묻지 못하리라,\n그대가 누구이며, 누구였고, 누구가 될 것인지를.\n그대의 고유한 존재를 위해 낮은 어두워져\n영혼의 밤으로, 정신의 어둠으로 변하나니;\n이에 그대는 영혼을 염려하며 향하노라,\n어둠 속에서 힘을 발하는 그 빛을 향하여.",
+      "de": "Wo auf Erdengründen, Farb’ an Farbe, Sich das Leben schaffend offenbart; Wo aus Erdenstoffen, Form an Form, Sich das Lebenslose ausgestaltet; Wo erfühlende Wesen, willenskräftig, Sich am eignen Dasein freudig wärmen; Wo du selbst, o Mensch, das Leibessein Dir aus Erd’ und Luft und Licht erwirbst: Da berrittst du deines Eigenwesens Tiefe, nachtbedeckte, kalte Finsternis; Du erfragest im Dunkel der Weiten Nimmer, wer du bist und warst und werdest. Für dein Eigensein finstert der Tag Sich zur Seelennacht, zum Geistesdunkel; Und du wendest seelensorgend dich An das Licht, das aus Finsternissen kraftet.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "이 말씀이 우리에게 전하고자 하는 바는 다음과 같습니다. 세계는 참으로 아름답고 장엄하며 위대하고 숭고합니다. 잎과 꽃 속에서 살아 있는 것으로 샘솟아 오르며 눈에 보이는 우주로부터 빛깔에 빛깔을 더하여 우리 눈앞에 보내오는 모든 것에서 계시의 무한한 광채가 우리에게 흘러넘칩니다. 또한 이 말씀은 우리 발밑의 대지 물질 속에서, 물과 공기 속에서, 구름과 별들 속에서 수천, 수만의 결정 형태와 비결정 형태로 생명 없는 것, 무생물로부터 드러나는 모든 것이 신적인 것을 계시하고 있음을 일깨워 줍니다. 나아가 광활한 공간 속에서 동물의 생명으로 뛰놀며 자신의 현존을 기뻐하고 자신의 현존 속에서 온기를 얻는 모든 것이 신적·정신적 계시임을 우리에게 가까이 느끼게 해 줍니다. 그리고 우리가 우리 자신의 육체를 거기서 형태를 이루고 빛깔에 빛깔을 더하며 푸르게 자라고 존재하는 그 모든 것으로부터 취했다는 사실을 기억하게 합니다. 그러나 동시에 이 말씀은, 감각에 그토록 아름답고 숭고하며 장대하고 신적으로 보이는 그 모든 것 속에서 우리가 인간으로서 과연 무엇인지를 물어보았자 헛되다는 사실을 우리에게 자각시켜 줍니다.",
+      "de": "Es soll uns dieses sagen, dass ja schön und herrlich und groß und erhaben die Welt ist und unendlicher Glanz der Offenbarungen aus allem an uns heranquillt, was als Lebendiges in Blatt und Blume quellt und was unserem Auge entgegensendet Farb’ an Farbe aus dem sichtbaren Weltenall; es soll uns erinnern, dass alles dasjenige Göttliches offenbart, das aus Leblosem, aus Unlebendigem heraus im Erdenstoffe in tausend und abertausend kristallenen und unkristallenen Formen zu unseren Füßen, in Wasser und Luft, in Wolken und Sternen sich offenbart; es soll uns das nahebringen, dass alles das göttlich-geistige Offenbarung ist, was sich als Tierisches in den Weiten tummelt und sich des eigenen Daseins freut und sich am eigenen Dasein wärmt. Und es soll uns ins Gedächtnis rufen, wie wir unseren eigenen Leib entnommen haben all dem, was sich da gestaltet, was Farb’ an Farbe grünt und west. Aber es soll uns auch zum Bewusstsein bringen, wie in alledem, was schön und erhaben und großartig und göttlich ist für die Sinne, vergeblich angefragt wird, was wir selber als Menschen sind.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "자연의 존재는 아무리 위대하고 장엄하게 우리를 향해 빛나고 울려 퍼지며 힘을 발하고 온기를 전해 준다 해도, 비록 수많은 것, 엄청난 것, 신적으로 광활한 것에 대해 우리에게 알려 준다 해도, 우리 자신에 대해서는 결코 아무런 해답도 주지 못합니다. 왜냐하면 우리는 언제나 스스로에게 이렇게 말해야 하기 때문입니다. 우리가 내면에서 우리 자신으로 느끼는 그것은, 외부 자연으로부터, 곧 인간 바깥의 세계로부터 아름다움과 영광과 위대함과 장엄함으로 우리에게 다가오는 그 모든 것으로 짜여 있지 않다고 말입니다. 그리하여 우리 영혼 앞에는 이러한 물음이 떠오릅니다. 우리 자신이 비롯된 그 본질적인 것은 어째서 우리 주위에서 어둡고 침묵한 채 남아 있는가?",
+      "de": "Das Naturdasein, es mag noch so groß und gewaltig uns entgegenleuchten, entgegentönen, entgegenkraften, entgegenwärmen — das Naturdasein, es gibt uns nimmermehr, trotzdem es uns über vieles, über Ungeheures, über Göttlich-Weites Auskunft gibt, es gibt uns nimmermehr Auskunft über uns selbst. Denn wir müssen jederzeit uns sagen: Dasjenige, was wir erfühlen als unser Selbst in unserem Inneren, es ist nicht gewoben aus all dem, was uns als Schönheit und Herrlichkeit und Größe und Gewaltigkeit aus der äußeren Natur, aus dem Außermenschlichen, entgegenkraftet. Und es entsteht vor unserer Seele die Frage: Warum bleibt finster und stumm um uns jenes Wesenhafte, aus dem wir selber sind?",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "그리고 우리는 결핍처럼 보일 수 있는 그것을 하나의 은총으로 체험해야 합니다. 가장 깊은 진지함과 명료한 엄격함으로 스스로에게 이렇게 말하며 체험해야 합니다. 우리는 먼저 우리 자신을 인간으로, 곧 영혼으로 온기를 품고 정신으로 강해진 인간으로 만들어야만 합니다. 그래야 비로소 인간 안의 정신으로서 세계 안의 정신을 발견할 수 있습니다.",
+      "de": "Und wir müssen dasjenige, was wie Entbehrung uns erscheinen könnte, wie eine Gnade erleben, erleben so, dass wir uns sagen, sagen in allem tiefsten Ernste, sagen mit aller klaren Strenge: Wir müssen eben uns erst selber zum Menschen machen, zum seelendurchwärmten, geisterstarkten Menschen machen, damit wir als Geist im Menschen finden den Geist in der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "그러나 이를 위해서는 정신의 계시가 우리에게 열릴 수 있는 감각 세계의 그 경계에 가벼운 마음으로 다가가지 않도록 스스로를 준비하는 것이 필요합니다. 이를 위해서는 다음과 같이 스스로에게 말할 수 있어야 합니다. 만일 우리가 준비되지 않은 채 이 경계에 다가섰다가 곧바로 정신의 온전한 빛이 우리를 향해 다가온다면, 우리가 아직 정신을 받아들일 만한 정신적 강인함과",
+      "de": "Dazu ist aber notwendig, dass wir uns bereiten, nicht mit Leichtigkeit zu kommen an jene Grenze der Sinnenwelt, an der uns die Offenbarung des Geistes aufgehen kann. Dazu ist notwendig, dass wir uns sagen: Wenn wir unvorbereitet an diese Grenze herantreten und uns sogleich das volle Licht des Geistes entgegenkommen würde, so würde, weil wir noch nicht das Geistig-Starke und das",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "영혼의 온기를 불러일으키지 못했기 때문에, 그 정신은 우리를 산산이 부수어 버리고 우리의 무력함과 보잘것없음 속으로 되돌려 던져 버릴 것입니다.",
+      "de": "Seelen-Warme für das Empfangen des Geistes aufgerufen haben, so würde der Geist uns zerschmettern, würde uns in unsere Nichtigkeit zurückwerfen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "그러므로 감각 세계와 정신 세계의 경계에는 저 신들의 사자(使者), 곧 정신의 사자가 서 있습니다. 우리는 앞으로 이어질 시간들 속에서 그에 대해 점점 더 많이 듣게 될 것이며, 그를 점점 더 정확히 알게 될 것입니다. 우리가 올바른 방식으로 정신 세계의 계시에 다가갈 수 있도록, 우리가 어떠해야 하며 무엇을 내려놓아야 하는지 일깨워 주는 그 정신의 사자가 거기 서 있습니다.",
+      "de": "Daher steht an der Grenze zwischen Sinneswelt und Geisteswelt jener Götterbote, jener Geistesbote, von dem wir immer mehr und mehr in den nächsten Stunden hier hören werden, den wir immer genauer und genauer kennenlernen wollen. Es steht jener Geistesbote da, der mahnend zu uns spricht, wie wir sein sollen und was wir ablegen sollen, damit wir in der rechten Art an die Offenbarungen der Geisteswelt herantreten.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 자연의 모든 아름답고 위대하고 숭고한 것 맞은편에, 우선 인간의 인식 앞에는 정신적 어둠이 놓여 있으며, 우리가 누구이며 누구였고 누구가 될 것인지를 말해 주는 그 빛은 바로 이 어둠 속에서 비로소 태어나야 한다는 점을 이해했다면, 우리는 이 어둠 속에서 가장 먼저 이해해야 할 존재가 바로 우리에게 마땅한 경고를 보내는 그 정신의 사자라는 사실도 분명히 알아야 합니다. 그러므로 이제 이 정신의 사자의 말씀을 우리 영혼 속에 울려 퍼지게 하고, 이 정신의 사자의 모습이 우리 영혼의 눈앞에 밝히 드러나게 합시다.",
+      "de": "Und haben wir erst begriffen, meine lieben Freunde, dass es allem Schönen, allem Großen, allem Erhabenen der Natur gegenüber geistige Finsternis gibt, zunächst für das menschliche Erkennen, aus der heraus erst jenes Licht geboren werden muss, das uns sagt, was wir sind und waren und werden, dann müssen wir uns auch klar sein, dass als Erstes aus dieser Finsternis heraus begriffen werden muss jener Geistesbote, der uns die entsprechenden Mahnungen entgegensendet. Daher lassen wir auch die Worte dieses Geistesboten in unserer Seele erklingen und lassen wir die Charakteristik dieses Geistesboten vor unserem Seelenauge aufleuchten:",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "그리고 어둠 속에서 밝아 오나니 — 그대를",
+      "de": "Und aus Finsternissen hellet sich — Dich",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "— 여기서 부름을 받는 존재는 인간입니다 —",
+      "de": "- der Mensch ist angesprochen —",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "...원상의 모상(模像)으로 드러내면서도,\n또한 비유로 그대를 빚어내는 이,\n우주 에테르 속에서 엄숙한 정신의 말씀을\n그대의 마음에 들리도록 힘차게 작용케 하는 이,\n오직 홀로 그대의 길을 밝혀 줄 수 있는\n정신의 사자(使者)가 그대 앞에 밝아 오나니;\n그의 앞에는 감각의 들판이 펼쳐져 있고,\n그의 뒤에는 아득한 심연의 깊이가 입을 벌리고 있노라.\n그리고 그의 어두운 정신의 들판 앞,\n입을 벌린 존재의 심연 바로 곁에서,\n그의 태초의 장엄한 창조의 말씀이 울려 퍼지나니:\n보라, 나는 인식에 이르는 유일한 문이로다.",
+      "de": "...im Ebenbilde offenbarend, Doch zum Gleichnis auch dich bildend, Ernstes Geisteswort im Weltenäther Deinem Herzen hörbar kraftvoll wirkend Dir der Geistesbote, der allein Dir den Weg erleuchten kann; Vor ihm breiten sich die Sinnesfelder, Hinter ihm, da gähnen Abgrundtiefen. Und vor seinen finstern Geistesfeldern, Dicht am gähnenden Abgrund des Seins, Da ertönt sein urgewaltig Schöpferwort: Sieh, ich bin der Erkenntnis einzig Tor.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "우리는 이 정신의 사자로부터 우리 영혼에 경고로 다가오는 모든 것을 반드시 숙지해야 한다는 점을 완전히 분명히 알아야 합니다. 앞서 말씀드렸듯이 우리는 앞으로의 시간들 속에서 그를 점점 더 깊이 알게 될 것입니다. 감각의 들판 이편이 아니라 입을 벌린 심연 저편에 정신적으로 펼쳐져 있으되, 우선 인간의 인식에는 깊은 어둠 속에 잠겨 있는 그것을 탐구하려 나서기 전에, 우리는 이 모든 것을 숙지해야 합니다. 그 어둠 속에서 오직 저 정신의 사자의 얼굴만이 밝아 오는데, 그는 처음에는 인간 자신과 닮은 모습으로 나타나면서도 거대하고 장엄하게 펼쳐져 있으며, 그러면서도 인간과 그토록 닮았음에도 마치 인간의 단순한 비유처럼 그림자 같은 형상을 띱니다. 그러나 그는 마땅한 진지함 없이는 누구도 입을 벌린 심연 저편에 있는 것에 들어가려 해서는 안 된다고 경고합니다. 엄숙한 정신의 사자는 우리에게 진지함을 촉구합니다.",
+      "de": "Wir müssen uns völlig klar sein, dass wir von all dem, was kommen kann von diesem Geistesboten mahnend an unsere Seele, dass wir von alldem Kenntnis nehmen müssen - und wir werden ihn, wie gesagt, in den nächsten Stunden immer mehr und mehr kennenlernen -, dass wir von alldem Kenntnis nehmen müssen, ehe wir uns anschicken, dasjenige zu ergründen, was nicht diesseits in den Sinnesfeldern, sondern jenseits des gähnenden Abgrundes geistig sich ausbreitet, aber zunächst für Menschenerkenntnis in tiefe Finsternis getaucht ist, aus der nur heraus sich erhellt jenes Antlitz des Geistesboten, der zunächst erscheint wie ähnlich dem Menschen selber, aber ins riesengroß Gewaltige ausgebildet, dabei doch wiederum, so sehr er auch ähnelt dem Menschen, sich schattenhaft bildet, wie zum Gleichnis des Menschen bloß, der aber mahnt, dass keiner ohne den entsprechenden Ernst Einlass suchen soll in dasjenige, was jenseits des gähnenden Abgrundes ist. Zum Ernste mahnt der ernste Geistesbote.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "그리고 우리가 그의 목소리를 마땅한 진지함으로 영혼 속에 받아들일 때, 우리는 다음을 자각해야 합니다. 처음에는 아주 조용히, 지극히 조용히, 그리고 오직 우리에게 지침과 방향만을 주기 위한 추상적인 형태로, 우리가 경솔한 발걸음을 내딛지 않도록 우리를 붙들어 주는 정신의 사자가 서 있는 그 입을 벌린 심연 너머의 정신 세계로부터 이러한 말씀이 울려 건너옵니다.",
+      "de": "Und dann, wenn wir dessen Stimme in gebührendem Ernste in der Seele erfassen, dann sollen wir uns bewusst sein, wie uns - zunächst leise, ganz leise und in Abstraktionen, die uns nur Richtlinien geben sollen, uns die Orientierung geben sollen - aus der geistigen Welt über den Abgrund herüber, der vor uns gähnt und an dem uns zurückhält, damit wir nicht einen unvorsichtigen Schritt machen, der Geistesbote, wie es da herübertönt:",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "quote",
+      "ko": "빛 속에서 존재를 체험하는\n공간 존재들의 광활함으로부터,\n창조 속에서 작용을 발견하는\n시간의 행보의 발걸음으로부터,\n자아 속에서 세계가 그 근원을 드러내는\n마음의 느낌의 깊은 곳으로부터:\n거기 영혼의 말 속에서 울려 퍼지고,\n거기 정신의 사유로부터 밝히 비추나니,\n신적인 치유의 힘에서 비롯되어\n세계를 형성하는 권능들 속에서\n물결치며 작용하는 존재의 말씀이여:\n오, 그대 인간이여, 너 자신을 알라.",
+      "de": "Aus den Weiten der Raumeswesen, Die im Lichte das Sein erleben, Aus dem Schritte des Zeitenganges, Der im Schaffen das Wirken findet, Aus den Tiefen des Herzempfindens, Wo im Selbst sich die Welt ergründet: Da ertönt im Seelensprechen, Da erleuchtet aus Geistgedanken Das aus göttlichen Heileskräften In den Weltgestaltungsmächten Wellend wirkende Daseinswort: O, du Mensch, erkenne dich selbst.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "한 번 더 말씀드리겠습니다.",
+      "de": "Ich will es noch einmal sagen:",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "quote",
+      "ko": "빛 속에서 존재를 체험하는\n공간 존재들의 광활함으로부터,\n창조 속에서 작용을 발견하는\n시간의 행보의 발걸음으로부터,\n자아 속에서 세계가 그 근원을 드러내는\n마음의 느낌의 깊은 곳으로부터:\n거기 영혼의 말 속에서 울려 퍼지고,\n거기 정신의 사유로부터 밝히 비추나니,\n신적인 치유의 힘에서 비롯되어\n세계를 형성하는 권능들 속에서\n물결치며 작용하는 존재의 말씀이여:\n오, 그대 인간이여, 너 자신을 알라.",
+      "de": "Aus den Weiten der Raumeswesen, Die im Lichte das Sein erleben, Aus dem Schritte des Zeitenganges, Der im Schaffen das Wirken findet, Aus den Tiefen des Herzempfindens, Wo im Selbst sich die Welt ergründer: Da ertönt im Seelensprechen, Da erleuchtet aus Geistgedanken Das aus göttlichen Heileskräften In den Weltgestaltungsmächten Wellend wirkende Daseinswort: O, du Mensch, erkenne dich selbst.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "이 말씀을 통해 우리는 다음을 분명히 알 수 있습니다. 존재의 비밀들은 공간의 광활함 속에서 직조되고 현존하며 그 광활함으로부터 스스로를 계시하는 모든 것으로부터 탐구되어야 합니다. 또한 시간의 행보의 발걸음 속에서 창조적 작용으로 스스로를 계시할 수 있는 것이 참된 인식을 향해 탐구되어야 하며, 인간 마음의 깊은 곳에서 하나의 세계로 스스로를 계시하는 모든 것이 정직한 영혼의 탐구 앞에 열려야 합니다. 왜냐하면 이 모든 것만이 인간이 인식을 위해 필요로 하는 탐구, 곧 자기 자신의 자아를 탐구하는 일의 토대가 될 수 있기 때문입니다. 세계는 그럼에도 자신의 모든 비밀의 총합을 바로 이 자아 속에 담아 두었으며, 그리하여 그것들이 이 자아로부터 인간의 자기 인식으로 발견될 수 있게 했습니다. 또한 그로부터 인간이 탄생과 죽음 사이의 지상 삶의 길에서 건강할 때나 병들었을 때나 필요로 하는 모든 것과, 죽음과 새로운 탄생 사이의 또 다른 존재의 길에서 적용해야 할 모든 것이 발견될 수 있습니다.",
+      "de": "Mit diesen Worten kann uns klar werden, wie die Geheimnisse des Daseins ergründet werden müssen aus alledem, was webt und west in den Raumesweiten und sich aus den Raumesweiten heraus offenbart, wie ergründet werden muss zur wirklichen Erkenntnis dasjenige, was im Schritte des Zeitenganges sich als schaffendes Wirken offenbaren kann, und wie alles dasjenige, was in den Tiefen des Menschenherzens sich als Welt offenbart, sich erschließen muss dem ehrlichen Seelensuchen. Denn all das, es kann allein die Grundlage bilden für jene Ergründung, die der Mensch braucht zur Erkenntnis, für die Ergründung des eigenen Selbstes, in das die Welt dennoch die ganze Summe ihrer Geheimnisse gelegt hat, sodass sie aus diesem Selbst heraus als menschliche Selbsterkenntnis gefunden werden können, dass daraus gefunden werden kann alles dasjenige, was der Mensch braucht in gesunden und kranken Tagen auf seinem Daseinsweg zwischen der Geburt und dem Tode und was er auch anwenden muss auf dem anderen Daseinsweg zwischen dem Tode und einer neuen Geburt.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "그러나 이 학교의 구성원이라고 느끼는 모든 이들은 또한 다음 사실을 아주 분명히 알아야 합니다. 이러한 마음가짐으로 얻지 않은 다른 모든 것은 참된 인식이 아니라 단지 외적인 가짜 인식(Scheinerkenntnis)에 지나지 않으며, 인간이 정신적 인식으로 나아가는 문턱의 문지기가 주는 경고에 대한 의식을 갖추기 전에 받아들이는, 세간에서 학문이나 지식으로 통하는 모든 것은 단지 가짜 지식(Scheinwissen)일 뿐이라는 사실입니다. 그것이 언제까지나 가짜 지식으로 머물러야 하는 것은 아닙니다. 우리는 외적인 가짜 지식을 경멸하지 않습니다. 그러나 우리는 그것이 가짜 지식의 단계에서 벗어나려면, 인식의 입을 벌린 심연 곁에서 경고하는 수호의 정신 사자가, 어둠 속에서 빛나는 정신의 수호 사자가 정신 세계의 가장 선한 영들과 가장 선한 정신적 거주자들의 위임을 받아 인간에게 외치는 바를 이해함으로써 얻는 자기 본질의 정화와 변모(Metamorphosierung)를 통해 변화되어야 한다는 점을 분명히 알아야 합니다.",
+      "de": "Aber all diejenigen, die sich als Glieder dieser Schule fühlen, sie sollten sich auch klar, ganz klar darüber sein, dass alles andere, was nicht in dieser Gesinnung erworben wird, nicht wirkliche Erkenntnis ist, sondern nur äußere Scheinerkenntnis, dass alles dasjenige, was sonst als Wissenschaft gilt, als Wissen gilt, das aufgenommen wird von dem Menschen, ehe er sich ein Bewusstsein erworben hat von den Mahnungen des Hüters der Schwelle zur geistigen Erkenntnis, dass alles das nur ein Scheinwissen ist. Es braucht nicht Scheinwissen zu bleiben. Wir verachten nicht das äußere Scheinwissen. Aber klar müssen wir uns darüber sein, dass es aus dem Stadium des Scheinwissens erst herauskommt, wenn es sich umgewandelt hat durch all dasjenige, was der Mensch wissen kann über jene Läuterung seines Wesens, über jene Metamorphosierung seines Wesens, die er sich erwirbt, wenn er versteht, was mahnend der hütende Geistesbote am gähnenden Abgrund der Erkenntnis, was mahnend der hütende Geistesbote des aus der Finsternis heraus leuchtenden Geistes dem Menschen zuzurufen hat, zuzurufen hat im Auftrage der besten Geister, der besten geistigen Bewohner der geistigen Welt.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "탄생과 죽음 사이의 지상 삶을 살아가는 동안 우리가 머물러야 하는 감각의 들판과 정신의 들판에 있는 것 사이에 입을 벌린 심연이 가로놓여 있다는 의식을 갖추지 못한 사람은, 그에 대해 마땅한 의식을 갖추지 못한 사람은 참되고 진정한 인식을 얻을 수 없습니다. 오직 이 의식을 가지고서만 인간은 참되고 진정한 인식 안으로 들어갈 수 있기 때문입니다. 물론 정신 세계로부터 오는 인식은 참된 투시(Hellsichtigkeit)에서 비롯되지만, 인간이 반드시 투시가가 되어야 하는 것은 아닙니다. 다만 공간의 비밀들, 시간의 비밀들, 그리고 인간 마음 자체의 비밀들이 놓인 입을 벌린 심연 곁에 경고로 존재하는 바에 대한 의식을 갖추어야 합니다. 우리가 공간의 광활함으로 나아가든 거기에 그 심연이 서 있고, 시간의 전환점들로 나아가든 거기에 그 심연이 서 있으며, 자신의 마음속으로 들어가든 거기에 그 심연이 서 있기 때문입니다.",
+      "de": "Wer da kein Bewusstsein davon erwirbt, dass zwischen dem Aufenthalt in den Sinnesfeldern, mit denen wir leben müssen während unseres Erdendaseins zwischen der Geburt und dem Tode, dass zwischen dem Aufenthalt in den Sinnesfeldern und demjenigen, was in den Geistesfeldern ist, ein gähnender Abgrund waltet, wer darüber sich nicht ein gebührendes Bewusstsein erwirbt, kann nicht wahrhaftige, wirkliche Erkenntnis erwerben. Denn allein mit diesem Bewusstsein kann der Mensch eintreten in wahrhaftige, wirkliche Erkenntnis. Nicht hellsehend braucht er zu werden, obzwar aus wahrer Hellsichtigkeit die Erkenntnisse aus der Geisteswelt kommen, aber ein Bewusstsein muss er sich erwerben von demjenigen, was da vorhanden ist als Mahnung am gähnenden Abgrunde der Geheimnisse des Raumes, der Geheimnisse der Zeit, der Geheimnisse des Menschenherzens selber. Denn ob wir hinausgehen in die Raumesweiten, der Abgrund steht da; ob wir hinauswandeln in die Zeitenwenden, der Abgrund steht da; ob wir hineingehen in das eigene Herz, der Abgrund steht da.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "그리고 이 세 심연은 세 개의 심연이 아니라 단 하나의 심연입니다. 우리가 공간의 광활함 속으로 나아가 그 광활함이 경계를 이루는 곳에서 정신을 발견할 때까지 걸어가든, 시간의 전환점 속에서 그 전환점들이 순환의 시초에서 비롯되는 곳까지 걸어가든, 인간 마음의 깊은 곳으로 들어가 우리가 자기 자신을 탐구할 수 있는 가장 깊은 곳까지 내려가든, 이 세 길은 세 개의 서로 다른 장소가 아니라 단 하나의 목표, 단 하나의 종착지로 이끕니다. 이 세 길은 모두 세계의 근원적 샘에서 솟아오르며, 그 세계의 근원적 샘으로부터 모든 존재를 잉태하고 양육할 뿐만 아니라 인간에게 모든 존재를 탐구하고 인식하도록 가르치는 동일한 신적·정신적 존재로 이끕니다.",
+      "de": "Und diese drei Abgründe, sie sind nicht drei Abgründe, sie sind ein einziger Abgrund. Denn wandeln wir in die Raumesweiten hinaus, so weit, bis wir, da wo die Raumesweiten sich grenzen, den Geist finden, wandeln wir in der Zeitenwende bis dahin, wo diese Zeitenwenden im Beginne der Zyklen ihren Anfang finden, wandeln wir hinein in die Tiefen des Menschenherzens, so tief, als wir nur uns selber ergründen können: Diese drei Wege führen zu einem einzigen Ziele, zu einem einzigen Endorte, nicht zu drei verschiedenen Orten. Sie führen alle drei zu dem gleichen Göttlich-Geistigen, das im Urquell der Welt sprudelt, aus dem Urquell der Welt heraus alles Dasein befruchtet, ernährt, aber auch alles Dasein für den Menschen ergründen, erkennen lehrt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "이처럼 진지한 의식을 품고 우리는 오늘 생각 속에서 엄숙한 정신의 사자가 말씀하시는 자리에 서서, 바로 우리 시대, 우리 현재의 특수한 성질로부터 참된 정신 인식에 이르기 위해 우리가 치워야 할 장애물로 그가 무엇을 꼽는지 귀 기울여 들어야 합니다.",
+      "de": "In solch ernstem Bewusstsein sollen wir uns heute in Gedanken hinstellen da, wo der ernste Geistesbote spricht, und wir sollen anhören, was er gerade aus der besonderen Beschaffenheit unserer Zeit, unserer Gegenwart, als die Hindernisse auffasst, die wir hinwegräumen müssen, um zu wahrer Geist-Erkenntnis zu kommen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 정신 인식의 장애물은 어느 시대에나 있었습니다. 어느 시대에나 인간들은 정신 세계로 가는 문턱의 엄숙한 문지기의 경고 아래 이것저것을 극복하고 이것저것을 내려놓아야 했습니다. 그러나 각 시대에는 또다시 그 시대만의 특수한 장애물이 있습니다. 그리고 인간의 지상 문명에서 나오는 것은 대체로 정신 세계로 들어가는 데 도움이 되는 수단이 아니라 오히려 방해가 되는 수단입니다. 각 시대의 인간은 바로 일상적인 지상 문명에서 나오는 것들 가운데서, 시대로부터 자신의 본성 속에 심어졌으며 앞서 말한 입을 벌린 심연을 건너기 전에 반드시 벗어 던져야 할 특수한 장애물들을 찾아내야 합니다.",
+      "de": "Hindernisse, meine lieben Freunde, Hindernisse der Geist-Erkenntnis gab es zu allen Zeiten. Zu allen Zeiten mussten die Menschen dies und jenes überwinden, dies und jenes ablegen unter der Mahnung des ernsten Hüters der Schwelle zur geistigen Welt. Aber jede Zeit hat wiederum ihre besonderen Hindernisse. Und dasjenige, was aus der menschlichen Erdenzivilisation herauskommt, ist zum großen Teil nicht Förderungsmittel, sondern gerade Hinderungsmittel, um in die geistige Welt hineinzukommen. Und gerade aus dem, was aus der gewöhnlichen Erdenzivilisation herauskommt, muss der Mensch eines jeden Zeitalters die besonderen Hindernisse finden, die in seine Natur aus der Zeit heraus hineinverpflanzt werden und die er ablegen muss, bevor er den gähnenden Abgrund, von dem gesprochen worden ist, übersetzen kann.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "그러므로 바로 이 점에 대해 엄숙한 수호의 신들의 사자가 말씀하시는 바를 들어 봅시다.",
+      "de": "Daher hören wir gerade über dieses den ernsten hütenden Götterboten sprechen:",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "quote",
+      "ko": "그러나 그대는 심연을 경외해야 하리니;\n그렇지 않고 나를 스쳐 서둘러 지나간다면,\n심연의 짐승들이 그대를 삼키리라;\n그대의 시대가 그대 안에 그것들을\n인식의 적들로 세워 놓았노라.\n첫째 짐승을 보라, 등은 굽어 있고,\n머리는 해골 같으며, 몸은 바짝 말랐고,\n그 피부는 온통 탁한 푸른빛이로다;\n정신의 창조적 존재에 대한 그대의 두려움이\n그대의 의지 속에 이 괴물을 빚어냈나니;\n오직 그대의 인식의 용기만이 그것을 이기리라.\n둘째 짐승을 보라, 일그러진 얼굴에\n이빨을 드러내며, 조롱 속에서 거짓을 말하고,\n그 몸은 회색빛이 감도는 누런빛이로다;\n정신의 계시에 대한 그대의 증오가\n그대의 느낌 속에 이 나약한 자를 빚어냈나니;\n그대의 인식의 불꽃이 그것을 길들여야 하리라.\n셋째 짐승을 보라, 입은 갈라져 있고,\n눈은 유리처럼 흐리며, 자세는 축 늘어졌고,\n그 형상은 더러운 붉은빛으로 그대에게 보이도다;\n정신의 빛의 권능에 대한 그대의 의심이\n그대의 사고 속에 이 유령을 빚어냈나니;\n인식의 창조 앞에서 그것은 물러나야 하리라.\n오직 이 셋을 그대가 정복할 때 비로소,\n그대의 영혼에 날개가 돋아나리니,\n그대가 치유를 구하며 마음의 갈망으로\n헌신하고자 하는 그 인식의 들판으로부터\n그대를 갈라놓는 심연을 건너기 위함이로다.",
+      "de": "Doch du musst den Abgrund achten; Sonst verschlingen seine Tiere Dich, wenn du an mir vorübereilt’st; Sie hat deine Weltenzeit in dir Als Erkenntnisfeinde hingestellt. Schau das erste Tier, den Rücken krumm, Knochenhaft das Haupt, von dürrem Leib, Ganz von stumpfem Blau ist seine Haut; Deine Furcht vor Geistes-Schöpfer-Sein Schuf das Ungetüm in deinem Willen; Dein Erkenntnismut nur überwindet es. Schau das zweite Tier, es zeigt die Zähne Im verzerrten Angesicht, es lügt im Spotten, Gelb mit grauem Einschlag ist sein Leib; Dein Hass auf Geistes-Offenbarung Schuf den Schwächling dir im Fühlen; Dein Erkenntnisfeuer muss ihn zähmen. Schau das dritte Tier, mit gespaltnem Maul, Glasig ist sein Auge, schlaff die Haltung, Schmurtzigrot erscheint dir die Gestalt; Dein Zweifel an Geistes-Licht-Gewalt Schuf dir dies Gespenst in deinem Denken; Dem Erkenntnisschaffen muss es weichen. Erst wenn die drei von dir besiegt, Werden Flügel deiner Seele wachsen, Um den Abgrund zu übersetzen, Der dich trennet vom Erkenntnisfelde, Dem sich deine Herzenssehnsucht Heilerstrebend weihen möchte.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "한 번 더 읽어 드리겠습니다.",
+      "de": "Ich lese es noch einmal:",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "quote",
+      "ko": "문지기가 말씀합니다:\n그러나 그대는 심연을 경외해야 하리니;\n그렇지 않고 나를 스쳐 서둘러 지나간다면,\n심연의 짐승들이 그대를 삼키리라;\n그대의 시대가 그대 안에 그것들을\n인식의 적들로 세워 놓았노라.\n첫째 짐승을 보라, 등은 굽어 있고,\n머리는 해골 같으며, 몸은 바짝 말랐고,\n그 피부는 온통 탁한 푸른빛이로다;\n정신의 창조적 존재에 대한 그대의 두려움이\n그대의 의지 속에 이 괴물을 빚어냈나니;\n오직 그대의 인식의 용기만이 그것을 이기리라.\n둘째 짐승을 보라, 일그러진 얼굴에\n이빨을 드러내며, 조롱 속에서 거짓을 말하고,\n그 몸은 회색빛이 감도는 누런빛이로다;\n정신의 계시에 대한 그대의 증오가\n그대의 느낌 속에 이 나약한 자를 빚어냈나니;\n그대의 인식의 불꽃이 그것을 길들여야 하리라.\n셋째 짐승을 보라, 입은 갈라져 있고,\n눈은 유리처럼 흐리며, 자세는 축 늘어졌고,\n그 형상은 더러운 붉은빛으로 그대에게 보이도다;\n정신의 빛의 권능에 대한 그대의 의심이\n그대의 사고 속에 이 유령을 빚어냈나니;\n인식의 창조 앞에서 그것은 물러나야 하리라.\n오직 이 셋을 그대가 정복할 때 비로소,\n그대의 영혼에 날개가 돋아나리니,\n그대가 치유를 구하며 마음의 갈망으로\n헌신하고자 하는 그 인식의 들판으로부터\n그대를 갈라놓는 심연을 건너기 위함이로다.",
+      "de": "Der Hüter spricht: Doch du musst den Abgrund achten; Sonst verschlingen seine Tiere Dich, wenn du an mir vorübereilt’st; Sie hat deine Weltenzeit in dir Als Erkenntnisfeinde hingestellt. Schau das erste Tier, den Rücken krumm, Knochenhaft das Haupt, von dürrem Leib, Ganz von stumpfem Blau ist seine Haut; Deine Furcht vor Geistes-Schöpfer-Sein Schuf das Ungetüm in deinem Willen; Dein Erkenntnismut nur überwindet es. Schau das zweite Tier, es zeigt die Zähne Im verzerrten Angesicht, es lügt im Spotten, Gelb mit grauem Einschlag ist sein Leib; Dein Hass auf Geistes-Offenbarung Schuf den Schwächling dir im Fühlen; Dein Erkenntnisfeuer muss ihn zähmen. Schau das dritte Tier, mit gespaltnem Maul, Glasig ist sein Auge, schlaff die Haltung, Schmutzigrot erscheint dir die Gestalt; Dein Zweifel an Geistes-Licht-Gewalt Schuf dir dies Gespenst in deinem Denken; Dem Erkenntnisschaffen muss es weichen. Erst wenn die drei von dir besiegt, Werden Flügel deiner Seele wachsen, Um den Abgrund zu übersetzen, Der dich trennet vom Erkenntnisfelde, Dem sich deine Herzenssehnsucht Heilerstrebend weihen möchte.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 이것이 바로 현재의, 곧 오늘날 인간의 세 가지 큰 인식의 적들입니다.",
+      "de": "Das, meine lieben Freunde, sind die drei großen Erkenntnisfeinde der Gegenwart, des gegenwärtigen Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "오늘날의 인간은 정신의 창조적 존재에 대해 두려움을 품고 있습니다. 그 두려움은 영혼의 깊은 밑바닥에 자리 잡고 있습니다. 그리고 인간은 이 두려움을 스스로 속여 감추려 합니다. 그리하여 자신의 두려움을 온갖 그럴듯한 논리적 이유들로 포장하고, 그 이유들을 통해 정신적인 것의 계시를 반박하려 합니다.",
+      "de": "Der gegenwärtige Mensch hat Furcht vor des Geistes SchöpferSein. Die Furcht sitzt tief unten im Seelendasein. Und er möchte diese Furcht hinwegtäuschen. Da kleidet er seine Furcht in allerlei scheinlogische Gründe, durch die er die Offenbarung des Geistigen widerlegen möchte.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 여러분은 이쪽저쪽에서 정신 인식에 반대하여 이런저런 이의가 제기되는 것을 듣게 될 것입니다. 그것은 때로는 영리한, 때로는 교활한, 때로는 어리석은 논리적 규칙들로 포장되어 있습니다. 그러나 어떤 이가 정신 인식을 거부하는 진짜 이유는 결코 그 논리적 규칙들이 아닙니다. 진실은 인간의 깊은 내면에 자리 잡고 작용하며 힘을 발하는 두려움의 영이 머리로 기어 올라오면서 논리적 이유들로 변모한 것입니다. 그것은 두려움입니다.",
+      "de": "Ihr werdet hören, meine lieben Freunde, von dieser oder jener Seite gegen die Geist-Erkenntnis dies oder jenes eingewendet. Es ist zuweilen in kluge, zuweilen in schlaue, zuweilen in törichte logische Regeln gekleidet. Niemals sind aber eigentlich die logischen Regeln die Gründe, warum der eine oder der andere die Geist-Erkenntnis zurückweist. In Wahrheit ist es der Geist der Furcht, der tief unten im menschlichen Inneren ruht und arbeitet und kraftet und der, indem er zum Kopfe heraufspukt, sich metamorphosiert als logische Gründe. Furcht ist es.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "그러나 우리는 분명히 알아야 합니다. 단지 '나는 두려움이 없다'고 말하는 것만으로는 충분하지 않습니다. 물론 누구나 그렇게 말할 수는 있습니다. 우리는 먼저 이 두려움의 자리와 본질을 탐구해야 합니다. 우리는 아리만(Ahriman)의 측면에서 두려움의 영들이 심어 놓인 현대 속에서 태어나고 자랐으며, 이 두려움의 영들에 사로잡혀 있다는 사실을 스스로에게 말해야 합니다. 우리가 그것들에 대해 스스로를 속인다고 해서 그것들이 실제로 우리에게서 사라지는 것은 아닙니다. 우리는 — 그리고 이 학교가 그 안내를 제공할 것입니다 — 우리 의지 속에 괴물처럼 자리 잡고 있는 이 두려움의 영들에 맞서 인식의 용기를 찾는 수단과 길을 찾아야 합니다. 오늘날 많은 사람들을 인식으로 이끈다거나, 그들이 스스로를 인식으로 이끈다고 말하는 그런 것들이 참된 인식을 가져다주는 것이 아니라, 오직 참되고 진정하며 빛으로 가득한 정신 인식으로 이끄는 길을 걸어갈 수 있는 힘과 능력을 붙잡는 내면의 영혼적 용기만이 참된 인식을 가져다줄 수 있기 때문입니다.",
+      "de": "Aber seien wir uns nur klar, es genügt nicht, dass wir sagen: Ich habe keine Furcht. Das kann sich natürlich jeder sagen. Wir müssen den Sitz und das Wesen dieser Furcht erst ergründen. Wir müssen uns ja sagen, dass wir herausgeboren, herauserzogen sind aus der Gegenwart, in die von ahrimanischer Seite die Furchtgeister hineingestellt worden sind, und dass wir behaftet sind mit diesen Furchtgeistern. Dadurch, dass wir uns über sie hinwegtäuschen, sind sie nicht von uns hinweg in Wirklichkeit. Und wir müssen die Mittel und Wege finden - und diese Schule wird dazu Anleitung geben -, gegenüber diesen Geistern der Furcht, die als Ungetüm in unserem Willen sitzen, Erkenntnismut zu finden. Denn nicht dasjenige, was heute vielfach die Menschen zur Erkenntnis treibt oder wovon sie sagen, dass es sie zur Erkenntnis treibe, kann wirkliche Erkenntnis bringen, sondern allein der Mut, der innerliche seelische Mut, der da die Kräfte und Fähigkeiten ergreift, die die Wege gehen können, die zur wahren, zur echten, zur lichtvollen Geist-Erkenntnis führen.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "그리고 오늘날 시대정신으로부터 인간의 영혼 속에 스며들어 인식의 적이 되는 둘째 짐승, 어디를 가나 도처에 도사리고 있으며, 오늘날 대부분의 현대 문학 작품에서, 대부분의 미술관에서, 대부분의 조각과 그 밖의 예술 작품에서, 온갖 음악에서 인간에게 다가오고, 학교에서 행패를 부리며 사회에서 행패를 부리고, 인간의 삶의 행보 어디에나 존재하는 이 둘째 짐승은, 정신에 대한 자신의 두려움을 스스로 인정하지 않기 위해 내면적으로 흥분하여 정신적 지식을 조롱하는 바로 그것입니다.",
+      "de": "Und das zweite Tier, das aus dem Zeitengeiste heraus sich in die Menschenseele heute einschleicht, um ein Erkenntnisfeind zu werden, dieses zweite Tier, das überall lauert, wo man hinkommt, das aus den meisten Literaturwerken der Gegenwart, aus den meisten Galerien, aus den meisten Plastiken, aus den meisten sonstigen Kunstwerken, aus allem möglichen Musikalischen heute an den Menschen herantritt, das in Schulen sein Unwesen führt, das in der Gesellschaft sein Unwesen führt, das überall da ist im Wandel der Menschen, das zweite Getier, es ist dasjenige, was, um die Furcht vor dem Geiste sich nicht zu gestehen zu brauchen, sich innerlich erregt fühlt, über das geistige Wissen zu spotten.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "이 조롱이 언제나 겉으로 드러나는 것은 아닙니다. 사람들은 자기 안에 무엇이 있는지 의식하지 못하기 때문입니다. 그러나 저는 이렇게 말씀드리고 싶습니다. 오늘날 인간의 마음속에서 참된 정신 인식을 도처에서 조롱하고자 하는 것은, 오직 얇은 거미줄 두께의 벽 하나로만 머리의 의식과 갈라져 있을 뿐입니다. 그리고 그 조롱이 겉으로 드러나는 것은, 오직 현대인의 의식적이거나 무의식적인 뻔뻔함이 두려움을 어느 정도 억누를 때뿐입니다. 그러나 기묘한 내면의 힘들에 부추김을 받아, 오늘날 근본적으로 모든 인간은 정신의 계시에 맞서고 있습니다. 그리고 이 조롱은 가장 기이한 수단들을 통해 스스로를 드러냅니다.",
+      "de": "Dieser Spott, er äußert sich ja nicht immer, denn die Menschen bringen sich nicht zum Bewusstsein, was in ihnen ist. Aber ich möchte sagen, nur durch eine leichte, spinnwebendicke Wand ist vom Bewusstsein des Kopfes getrennt dasjenige, was im Herzen des Menschen heute überall spotten will über wirkliche GeistErkenntnis. Und wenn der Spott zutage tritt, so ist es nur dann, wenn eben die mehr oder weniger bewusste oder unbewusste Frechheit des gegenwärtigen Menschen die Furcht etwas zurückdrängt. Aber aufgestachelt durch innere sonderbare Kräfte ist schon im Grunde jeder Mensch heute gegen die Offenbarungen des Geistes. Und durch die allersonderbarsten Mittel offenbart sich dieses Spotten.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "그리고 셋째 짐승은 사고의 나태함, 사고의 안일함입니다. 그것은 온 세계를 하나의 영화관으로 만들고자 하는 사고입니다. 왜 영화관인가 하면, 그러면 생각할 필요가 없고 모든 것이 눈앞에 저절로 펼쳐지며 생각은 그저 펼쳐지는 것을 따라가기만 하면 되기 때문입니다. 오늘날에는 심지어 학문조차 수동적인 사고로 외적 존재를 뒤따라가고자 합니다. 인간은 사고를 능동적인 활동으로 이끌기에 너무 안일하고 너무 나태합니다. 오늘날 인류의 사고는 마치 바닥에 떨어진 무언가를 주우려 하면서도 그 자리에 서서 양손을 바지 주머니에 찔러 넣은 채 바닥에 있는 것을 주울 수 있다고 믿는 사람과 같습니다. 그는 그것을 주울 수 없습니다. 마찬가지로 팔짱을 끼고 가만히 있는 사고는 존재를 붙잡을 수 없습니다. 우리가 무언가를 붙잡으려면 몸을 움직이고 팔과 손을 움직여야 하듯이, 우리가 정신적인 것을 붙잡으려면 우리의 사고를 능동성, 곧 활동 속으로 이끌어야 합니다.",
+      "de": "Und das dritte Tier, es ist die Schlaffheit des Denkens, es ist die Bequemlichkeit des Denkens, es ist jenes Denken, das aus der ganzen Welt ein Kino machen möchte, ein Kino aus dem Grunde, weil man dann nicht zu denken braucht, sondern weil alles abrollt vor einem und die Gedanken nur dem Abrollenden zu folgen brauchen. So möchte heute sogar die Wissenschaft dem äußeren Dasein mit den passiven Gedanken folgen. Der Mensch ist zu bequem, ist zu schlaff, um das Denken in Aktivität zu bringen. Es ist mit dem Denken der Menschheit heute so, wie es wäre bei einem Menschen, der irgendetwas aufheben wollte, was am Boden liegt, und sich hinstellt und die Hände an die Hosentaschen legt und glaubt, er kann das, was auf dem Boden liegt, dann aufheben. Er kann es nicht. So kann das Sein nicht ergreifen ein Denken, das die Hände an sich anlegt. Wir müssen uns rühren, wir müssen unsere Arme und Hände rühren, wenn wir etwas ergreifen wollen, wir müssen unser Denken in Aktivität, in Tätigkeit bringen, wenn wir das Geistige ergreifen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "문턱의 문지기는 우리 의지 속에 두려움으로 도사리고 있는 첫째 짐승을 특징적으로 묘사합니다. 등이 굽고, 얼굴은 뼈가 드러날 정도로 일그러졌으며, 몸은 바짝 마른 짐승입니다. 온 표면이 탁한 푸른빛을 띤 이 짐승은, 실제로 오늘날의 인간을 위해 문턱의 문지기 곁에서 심연으로부터 올라오는 바로 그 존재입니다. 그리고 문턱의 문지기는 오늘날의 인간에게 분명히 일깨워 줍니다. 바로 저기, 탁한 푸른빛을 띠고 등이 굽었으며 해골처럼 일그러진 얼굴에 바짝 마른 저 짐승이 있다. 이 짐승은 실은 네 안에 있다. 그리고 인식의 들판 앞에 놓인 입을 벌린 심연으로부터 올라오는 이 짐승은, 네 안에 있는 인식의 적들 가운데 하나, 곧 너의 의지 속에 도사리고 있는 인식의 적을 거울처럼 비추어 보여 주는 것이다.",
+      "de": "Charakteristisch spricht der Hüter der Schwelle von dem ersten Tier, das als Furcht in unserem Willen lauert, als von einem Tiere mit krummem Rücken und mit bis zur Knochenhaftigkeit verzerrtem Angesicht, dürrem Leib. Dieses Tier, das ein stumpfes Blau in seiner ganzen Oberfläche hat, das ist tatsächlich dasjenige, das neben dem Hüter der Schwelle für den heutigen Menschen aus dem Abgrunde heraufkommt. Und der Hüter der Schwelle macht klar dem Menschen von heute: Da ist es, dieses Tier im stumpfen Blau, mit krummem Rücken, mit bis zu Knochigkeit verzerrtem Angesicht, dürr. Dieses Tier ist eigentlich in dir. Und hier steigt aus dem gähnenden Abgrund, der vor dem Erkenntnisfelde liegt, dieses Tier herauf, bildet ab wie im Spiegel dasjenige, was in dir selber einer der Erkenntnisfeinde ist, derjenige Erkenntnisfeind, der in deinem Willen lauert.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "그리고 오늘날 정신 세계를 향한 조롱의 욕구와 관련된 둘째 짐승도 문턱의 문지기는 비슷한 방식으로 묘사합니다. 그것은 다른 괴물 곁으로 올라오지만, 온 자세에서 나약함을 드러냅니다. 그 자세는 축 늘어져(나약해) 있습니다. 그러나 이 축 늘어진(나약한) 자세와 회색빛이 감도는 누런 몸으로, 그것은 일그러진 얼굴에 이빨을 드러냅니다.",
+      "de": "Und das zweite Tier, das mit der Spottlust gegenüber der geistigen Welt heute zusammenhängt, das charakterisiert der Hüter der Schwelle in einer ähnlichen Weise. Neben dem anderen Ungetüm kommt es herauf, aber indem es in seiner ganzen Haltung die Schwächlichkeit zeigt. Schlaff [schwächlich] ist seine Haltung. Aber mit dieser schlaffen [schwächlichen] Haltung und mit dem gräulichgelben Leib fletscht es die Zähne im verzerrten Angesicht.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "그리고 웃고 싶어 하면서도 웃음 속에서 거짓을 말하는 — 조롱은 그에게 거짓이기 때문입니다 — 이 이빨 드러냄으로부터, 그것은 우리 자신의 느낌 속에 살며 우리의 인식을 방해하고 우리의 인식의 적이 되는 그 짐승의 거울상으로서 우리를 향해 비웃으며 다가옵니다.",
+      "de": "Und aus diesem Fletschen der Zähne, das lachen möchte, aber im Lachen lügt, weil das Spotten ihm Lüge ist, grinst es uns als das Spiegelbild desjenigen Getiers entgegen, das in dem eigenen Fühlen lebt und uns an der Erkenntnis hindert, Feind unserer Erkenntnis ist.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "그리고 정신 속에서 세계의 내용에 다가가려 하지 않는 셋째 짐승에 대해 문턱의 문지기는 이렇게 묘사합니다. 그것은 세 번째로 심연에서 올라오는데, 입은 갈라져 있고, 입이 둘로 쩍 갈라져 있으며, 눈은 유리처럼 흐립니다. 사고가 능동적이려 하지 않기 때문에 시선은 둔탁하고, 온 자세는 축 늘어져 있으며, 형상은 더러운 붉은빛입니다. 그리하여 이 갈라진 입에서 흘러나오고 온 형상의 더러운 붉은빛 속에 표현되는 것은 거짓된 의심, 곧 정신의 빛의 권능에 대한 의심이며, 이것이 바로 우리 안에 도사리고 있는 세 번째 인식의 적입니다. 이 적들은 우리를 지상에 무겁게 얽매이게 합니다.",
+      "de": "Und das dritte Tier, das nicht herankommen will an den Inhalt der Welt im Geiste, es charakterisiert der Hüter der Schwelle so, dass es aus dem Abgrunde herauf als das Dritte kommt, mit gespaltenem Maul, auseinandergespalten das Maul, mit glasigem Auge; stumpf ist der Blick, weil das Denken nicht aktiv sein will, schlaff die ganze Haltung und schmutzigrot die Gestalt. Und so ist ein erlogener Zweifel, der sich ausspricht aus diesem gespaltenen Maul und der sich ausdrückt in diesem schmutzigen Rote der ganzen Gestalt, der Zweifel an des Geistes-Licht-Gewalt, also der dritte der Erkenntnisfeinde, die in uns lauern. Sie machen uns erdenschwer.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "만일 우리가 문턱의 문지기의 경고를 유념하지 않은 채 그것들을 지닌 채로 정신 인식을 향해 나아간다면, 거기에는 입을 벌린 심연이 놓여 있습니다. 지상의 무거움으로는, 두려움과 조롱과 의심으로는 그 심연을 건널 수 없습니다. 오직 사고 속에서 존재의 정신성을 파악하고, 느낌 속에서 존재의 영혼성을 체험하며, 의지 속에서 존재의 작용하는 힘을 강화했을 때 비로소 그 심연을 건널 수 있습니다. 그때 존재의 정신적인 것, 영혼적인 것, 작용하는 것이 우리에게 날개가 되어 우리를 지상의 무거움으로부터 들어 올려 줍니다. 그때 우리는 심연을 건널 수 있습니다.",
+      "de": "Und gehen wir mit ihnen der Geist-Erkenntnis entgegen, ohne die Mahnung des Hüters der Schwelle zu achten: Der gähnende Abgrund ist da. Über ihn kann man nicht mit Erdenschwere hinübersetzen, nicht mit Furcht und Spott und nicht mit Zweifel. Über ihn kann man nur hinübersetzen, wenn man im Denken erfasst hat die Geistigkeit des Seins, wenn man im Fühlen erlebt hat das Seelische des Seins, wenn man im Wollen erkraftet hat das Wirkende des Seins. Dann wird Geistiges, Seelisches, Wirkendes des Seins uns zu Flügeln, die uns der Erdenschwere entheben. Dann können wir hinüber über den Abgrund.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "우리가 인식의 용기, 인식의 불꽃, 인식의 창조를 스스로 체득하지 않는다면, 우리를 심연으로 떨어뜨리는 편견의 발걸음은 이처럼 세 겹으로 되어 있습니다. 그러나 우리가 사고 속에서 창조적 인식을 붙잡고, 사고를 활성화하고자 하며, 나태한 무력함이 아니라 내면의 마음의 불꽃으로 정신을 맞이하고, 정신적인 것을 단지 물질적인 이미지로만 다가오게 두지 않고 실제로 정신적인 것으로 파악할 용기를 가질 때, 오늘날 스스로에게 정직하게 살아가는 모든 인간의 마음이 갈망하는 그 인식의 들판으로 심연을 넘어 우리를 이끌어 줄 날개가 우리에게 돋아날 것입니다.",
+      "de": "Dreifach ist der Schritt des Vorurteils, das uns in den Abgrund wirft, wenn wir nicht Erkenntnismut, Erkenntnisfeuer, Erkenntnisschaffen uns aneignen. Dann aber, wenn wir die schaffende Erkenntnis im Denken ergreifen, wenn wir das Denken aktivieren wollen, wenn wir nicht in schlaffer Lässigkeit dem Geiste entgegengehen wollen, sondern mit innerem Herzensfeuer den Geist empfangen, und wenn wir Mut haben, um das Geistige tatsächlich als Geistiges zu erfassen, nicht es als Materielles nur im Bilde an uns herankommen zu lassen, dann wachsen uns die Flügel, die uns über den Abgrund hinüberführen zu dem Erkenntnisfelde, wonach doch jedes ehrlich mit sich selber lebende Menschenherz sich heute sehnt.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 이것이 바로 이 정신과학대학을 시작하는 제1강의 서론이 오늘 우리 영혼 앞에 가져오고자 하는 바입니다.",
+      "de": "Das ist dasjenige, was vor unsere Seele heute hinbringen will, meine lieben Freunde, diese Einleitung zur ersten Stunde, mit der diese Schule für Geisteswissenschaft beginnen soll.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "끝으로, 문지기와 함께하는 이 사유된 체험의 시작과 중간과 끝을 다시 한 번 우리 영혼 앞에 펼쳐 봅시다.",
+      "de": "Lassen wir zum Schlusse Anfang, Mitte und Ende des gedachten Erlebnisses mit dem Hüter noch einmal an unserer Seele vorüberziehen:",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "quote",
+      "ko": "대지의 터전 위에서, 빛깔에 빛깔이 어우러져,\n생명이 창조하며 스스로를 드러내는 곳;\n대지의 물질로부터, 형태에 형태가 이어져,\n생명 없는 것이 모습을 갖추는 곳;\n느끼는 존재들이, 의지의 힘으로,\n자신의 현존 안에서 기꺼이 온기를 얻는 곳;\n오 인간이여, 그대 스스로 육체의 존재를\n흙과 공기와 빛으로부터 얻는 곳:\n그곳에서 그대는 고유 본질의 깊은 곳,\n밤으로 덮인 차가운 어둠에 발을 디디나니;\n광활한 어둠 속에서 그대는 결코 묻지 못하리라,\n그대가 누구이며, 누구였고, 누구가 될 것인지를.\n그대의 고유한 존재를 위해 낮은 어두워져\n영혼의 밤으로, 정신의 어둠으로 변하나니;\n이에 그대는 영혼을 염려하며 향하노라,\n어둠 속에서 힘을 발하는 그 빛을 향하여.\n그리고 어둠 속에서 밝아 오나니 — 그대를\n원상의 모상(模像)으로 드러내면서도,\n또한 비유로 그대를 빚어내는 이,\n우주 에테르 속에서 엄숙한 정신의 말씀을\n그대의 마음에 들리도록 힘차게 작용케 하는 이,\n오직 홀로 그대의 길을 밝혀 줄 수 있는\n정신의 사자(使者)가 그대 앞에 밝아 오나니;\n그의 앞에는 감각의 들판이 펼쳐져 있고,\n그의 뒤에는 아득한 심연의 깊이가 입을 벌리고 있노라.\n그리고 그의 어두운 정신의 들판 앞,\n입을 벌린 존재의 심연 바로 곁에서,\n그의 태초의 장엄한 창조의 말씀이 울려 퍼지나니:\n보라, 나는 인식에 이르는 유일한 문이로다.",
+      "de": "Wo auf Erdengründen, Farb’ an Farbe, Sich das Leben schaffend offenbart; Wo aus Erdenstoffen, Form an Form, Sich das Lebenslose ausgestaltet; Wo erfühlende Wesen, willenskräftig, Sich am eignen Dasein freudig wärmen; Wo du selbst, o Mensch, das Leibessein Dir aus Erd’ und Luft und Licht erwirbst: Da betrittst du deines Eigenwesens Tiefe, nachtbedeckte, kalte Finsternis; Du erfragest im Dunkel der Weiten Nimmer, wer du bist und warst und werdest. Für dein Eigensein finstert der Tag Sich zur Seelennacht, zum Geistesdunkel; Und du wendest seelensorgend dich An das Licht, das aus Finsternissen kraftet. Und aus Finsternissen hellet sich — Dich im Ebenbilde offenbarend, Doch zum Gleichnis auch dich bildend, Ernstes Geisteswort im Weltenäther Deinem Herzen hörbar kraftvoll wirkend Dir der Geistesbote, der allein Dir den Weg erleuchten kann; Vor ihm breiten sich die Sinnesfelder, Hinter ihm, da gähnen Abgrundtiefen. Und vor seinen finstern Geistesfeldern, Dicht am gähnenden Abgrund des Seins, Da ertönt sein urgewaltig Schöpferwort: Sieh, ich bin der Erkenntnis einzig Tor.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "문지기가 말씀합니다:",
+      "de": "Der Hüter spricht:",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "quote",
+      "ko": "빛 속에서 존재를 체험하는\n공간 존재들의 광활함으로부터,\n창조 속에서 작용을 발견하는\n시간의 행보의 발걸음으로부터,\n자아 속에서 세계가 그 근원을 드러내는\n마음의 느낌의 깊은 곳으로부터:\n거기 영혼의 말 속에서 울려 퍼지고,\n거기 정신의 사유로부터 밝히 비추나니,\n신적인 치유의 힘에서 비롯되어\n세계를 형성하는 권능들 속에서\n물결치며 작용하는 존재의 말씀이여:\n오, 그대 인간이여, 너 자신을 알라.",
+      "de": "Aus den Weiten der Raumeswesen, Die im Lichte das Sein erleben, Aus dem Schritte des Zeitenganges, Der im Schaffen das Wirken finder, Aus den Tiefen des Herzempfindens, Wo im Selbst sich die Welt ergründet: Da ertönt im Seelensprechen, Da erleuchtet aus Geistgedanken Das aus göttlichen Heileskräften In den Weltgestaltungsmächten Wellend wirkende Daseinswort: O, du Mensch, erkenne dich selbst.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "그리고 문지기가 이어서 말씀합니다:",
+      "de": "Und der Hüter spricht weiter:",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "quote",
+      "ko": "그러나 그대는 심연을 경외해야 하리니;\n그렇지 않고 나를 스쳐 서둘러 지나간다면,\n심연의 짐승들이 그대를 삼키리라;\n그대의 시대가 그대 안에 그것들을\n인식의 적들로 세워 놓았노라.\n첫째 짐승을 보라, 등은 굽어 있고,\n머리는 해골 같으며, 몸은 바짝 말랐고,\n그 피부는 온통 탁한 푸른빛이로다;\n정신의 창조적 존재에 대한 그대의 두려움이\n그대의 의지 속에 이 괴물을 빚어냈나니;\n오직 그대의 인식의 용기만이 그것을 이기리라.\n둘째 짐승을 보라, 일그러진 얼굴에\n이빨을 드러내며, 조롱 속에서 거짓을 말하고,\n그 몸은 회색빛이 감도는 누런빛이로다;\n정신의 계시에 대한 그대의 증오가\n그대의 느낌 속에 이 나약한 자를 빚어냈나니;\n그대의 인식의 불꽃이 그것을 길들여야 하리라.\n셋째 짐승을 보라, 입은 갈라져 있고,\n눈은 유리처럼 흐리며, 자세는 축 늘어졌고,\n그 형상은 더러운 붉은빛으로 그대에게 보이도다;\n정신의 빛의 권능에 대한 그대의 의심이\n그대의 사고 속에 이 유령을 빚어냈나니;\n인식의 창조 앞에서 그것은 물러나야 하리라.\n오직 이 셋을 그대가 정복할 때 비로소,\n그대의 영혼에 날개가 돋아나리니,\n그대가 치유를 구하며 마음의 갈망으로\n헌신하고자 하는 그 인식의 들판으로부터\n그대를 갈라놓는 심연을 건너기 위함이로다.",
+      "de": "Doch du musst den Abgrund achten; Sonst verschlingen seine Tiere Dich, wenn du an mir vorübereilt'st; Sie hat deine Weltenzeit in dir Als Erkenntnisfeinde hingestellt. Schau das erste Tier, den Rücken krumm, Knochenhaft das Haupt, von dürrem Leib, Ganz von stumpfem Blau ist seine Haut; Deine Furcht vor Geistes-Schöpfer-Sein Schuf das Ungetüm in deinem Willen; Dein Erkenntnismut nur überwindet es. Schau das zweite Tier, es zeigt die Zähne Im verzerrten Angesicht, es lügt im Spotten, Gelb mit grauem Einschlag ist sein Leib; Dein Hass auf Geistes-Offenbarung Schuf den Schwächling dir im Fühlen; Dein Erkenntnisfeuer muss ihn zähmen. Schau das dritte Tier, mit gespaltnem Maul, Glasig ist sein Auge, schlaff die Haltung, Schmutzigrot erscheint dir die Gestalt; Dein Zweifel an Geistes-Licht-Gewalt Schuf dir dies Gespenst in deinem Denken; Dem Erkenntnisschaffen muss es weichen. Erst wenn die drei von dir besiegt, Werden Flügel deiner Seele wachsen, Um den Abgrund zu übersetzen, Der dich trennet vom Erkenntnisfelde, Dem sich deine Herzenssehnsucht Heilerstrebend weihen möchte.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "문턱의 문지기를 지나쳐 나아갈 때 무엇을 체험해야 하는지, 문지기의 빛을 지나 저 어둠 속으로 발을 디디기 위해 느끼고 의지하고 생각하며 무엇을 체험해야 하는지 — 그러나 그 어둠으로부터 바로 우리가 우리 자신의 인간적 자아의 빛을 다시 알아보고 그리하여 '오 인간이여, 너 자신을 알라!'에 이르게 되는 그 빛이 샘솟아 오릅니다 — 정신적인 것에 의해 밝아지는 그 어둠 속에서 무엇이 말하고 무엇이 스스로를 계시하는지에 대해서는, 친애하는 벗 여러분, 다음 주 금요일 제1반의 다음 시간에 계속 말씀드리겠습니다.",
+      "de": "Was zu erfahren ist beim Vorüberschreiten an dem Hüter der Schwelle, was notwendig ist, fühlend, wollend, denkend zu erleben, um an dem Lichte des Hüters vorbeizukommen, hineinzuschreiten in jene Finsternisse, aus denen aber jenes Licht quillt, in dem wir das eigene Licht des eigenen menschlichen Selbstes wiedererkennen und so zu dem «O Mensch, erkenne dich selbst!» gelangen, was da heraus spricht, heraus sich offenbart aus den vom Geistigen sich erleuchtenden Finsternissen, davon dann, meine lieben Freunde, am nächsten Freitag in der nächsten Stunde der ersten Klasse.",
+      "en": ""
+    }
+  ]
+}

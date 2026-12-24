@@ -1,0 +1,77 @@
+{
+  "ga": "GA268",
+  "title": {
+    "ko": "GA268",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "01--",
+      "title": {
+        "ko": "제1강. 영혼 수련",
+        "de": "Seelenübungen",
+        "en": "Seelenübungen"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "02--",
+      "title": {
+        "ko": "제2강. 요일별 명상",
+        "de": "Meditationen für die Tage der Woche",
+        "en": "Meditationen für die Tage der Woche"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "03--",
+      "title": {
+        "ko": "제3강. 생명력의 강화를 위하여",
+        "de": "Zur Stärkung der Lebenskräfte",
+        "en": "Zur Stärkung der Lebenskräfte"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "04--",
+      "title": {
+        "ko": "제4강. 타인을 돕기 위하여",
+        "de": "Zur Hilfe Für Andere",
+        "en": "Zur Hilfe Für Andere"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "05--",
+      "title": {
+        "ko": "제5강. 세상을 떠난 이들을 기리며",
+        "de": "Zum Gedenken An Verstorbene",
+        "en": "Zum Gedenken An Verstorbene"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "06--",
+      "title": {
+        "ko": "제6강. 인지학적 작업 공동체를 위한 만트라 구절들",
+        "de": "Mantrische Sprüche Für Anthroposophische Arbeitszusammenhänge",
+        "en": "Mantrische Sprüche Für Anthroposophische Arbeitszusammenhänge"
+      }
+    }
+  ]
+}

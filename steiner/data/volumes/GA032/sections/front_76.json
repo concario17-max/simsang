@@ -1,0 +1,39 @@
+{
+  "ga": "GA032",
+  "section_id": "front_76",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "76. 각주",
+    "de": "76. Fußnote",
+    "en": "76. Fußnote"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "76. 각주",
+      "de": "76. Fußnote",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] A. 베르크가 영어에서 번역한 논문 「비극적 성공」에 대한 각주(조지 뒤 모리에의 『화성인』에 관한 글)",
+      "de": "[ 1 ] zu dem Aufsatz «Ein tragischer Erfolg», aus dem Englischen 1 Betrifft: George du Maurier «The Martian». übersetzt von A. Berg]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 『타임스』가 새로 창간한 월간지 『문학』 1897년 제2호에 실린 이 논문을 제가 전재하는 주된 이유는, 위에서 다룬 것과 같은 문제를 표현하는 영국식 방식이 독일식 방식과 얼마나 다른지 보여 주기 위해서입니다. 이 논문에 나오는 여러 문장은 독일 저술가라면 결코 쓰지 않았을 표현들입니다.",
+      "de": "[ 2 ] Diesen Aufsatz aus Nr. 2. - [1897] - der von der «Times» neubegründeten Monatsschrift «Literature» bringe ich hauptsächlich deshalb zum Abdruck, weil er zeigt, wie verschieden die englische Art von der deutschen ist, sich über Fragen wie oben behandelte auszudrücken. Manche der in dem Aufsatze vorkommenden Sätze würde nie ein deutscher Schriftsteller niederschreiben.",
+      "en": ""
+    }
+  ]
+}

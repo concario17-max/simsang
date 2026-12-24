@@ -1,0 +1,977 @@
+{
+  "ga": "GA032",
+  "title": {
+    "ko": "GA032",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1. 독자와 비평가",
+        "de": "1. Leser und Kritiker",
+        "en": "1. Leser und Kritiker"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "2. 루트비히 안첸그루버",
+        "de": "2. Ludwig Anzengruber",
+        "en": "2. Ludwig Anzengruber"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "3. 입센의 칠순 생일에 부쳐",
+        "de": "3. Zu Ibsens siebzigstem Geburtstage",
+        "en": "3. Zu Ibsens siebzigstem Geburtstage"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "4. 호프만 폰 팔러스레벤",
+        "de": "4. Hoffmann von Fallersleben",
+        "en": "4. Hoffmann von Fallersleben"
+      }
+    },
+    {
+      "section_id": "front_05",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "5. 빌리발트 알렉시스",
+        "de": "5. Willibald Alexis",
+        "en": "5. Willibald Alexis"
+      }
+    },
+    {
+      "section_id": "front_06",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "6. 볼프강 멘첼",
+        "de": "6. Wolfgang Menzel",
+        "en": "6. Wolfgang Menzel"
+      }
+    },
+    {
+      "section_id": "front_07",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "7. 빌헬름 요르단",
+        "de": "7. Wilhelm Jordan",
+        "en": "7. Wilhelm Jordan"
+      }
+    },
+    {
+      "section_id": "front_08",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "8. 프리드리히 슈필하겐",
+        "de": "8. Friedrich Spielhagen",
+        "en": "8. Friedrich Spielhagen"
+      }
+    },
+    {
+      "section_id": "front_09",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "9. 발자크",
+        "de": "9. Balzac",
+        "en": "9. Balzac"
+      }
+    },
+    {
+      "section_id": "front_10",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "10. 로자 마이레더",
+        "de": "10. Rosa Mayreder",
+        "en": "10. Rosa Mayreder"
+      }
+    },
+    {
+      "section_id": "front_11",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "11. 마리 폰 에브너에셴바흐",
+        "de": "11. Marie Von Ebner-Eschenbach",
+        "en": "11. Marie Von Ebner-Eschenbach"
+      }
+    },
+    {
+      "section_id": "front_12",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "12. 현대 문학 I",
+        "de": "12. Moderne Dichtung I",
+        "en": "12. Moderne Dichtung I"
+      }
+    },
+    {
+      "section_id": "front_13",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "13. 현대 문학 II",
+        "de": "13. Moderne Dichtung II",
+        "en": "13. Moderne Dichtung II"
+      }
+    },
+    {
+      "section_id": "front_14",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "14. 마리 오이게니 델레 그라치에",
+        "de": "14. Marie Eugenie delle Grazie",
+        "en": "14. Marie Eugenie delle Grazie"
+      }
+    },
+    {
+      "section_id": "front_15",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "15. 루트비히 야코보프스키",
+        "de": "15. Ludwig Jacobowski",
+        "en": "15. Ludwig Jacobowski"
+      }
+    },
+    {
+      "section_id": "front_16",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "16. 페르디난트 프라일리그라트",
+        "de": "16. Ferdinand Freiligrath",
+        "en": "16. Ferdinand Freiligrath"
+      }
+    },
+    {
+      "section_id": "front_17",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "17. 현대의 독일 시문학",
+        "de": "17. Deutsche Dichtungen der Gegenwart",
+        "en": "17. Deutsche Dichtungen der Gegenwart"
+      }
+    },
+    {
+      "section_id": "front_18",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "18. 오스트리아의 두 민족 시인",
+        "de": "18. Zwei nationale Dichter Österreichs",
+        "en": "18. Zwei nationale Dichter Österreichs"
+      }
+    },
+    {
+      "section_id": "front_19",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "19. 《괴테와 사랑》과 《괴테의 희곡》",
+        "de": "19. Goethe und die Liebe und Goethes Dramen",
+        "en": "19. Goethe und die Liebe und Goethes Dramen"
+      }
+    },
+    {
+      "section_id": "front_20",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "20. 괴테 자신의 방법으로 해설된 파우스트",
+        "de": "20. Faust nach Goethes eigener Methode erläutert",
+        "en": "20. Faust nach Goethes eigener Methode erläutert"
+      }
+    },
+    {
+      "section_id": "front_21",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "21. 《호문쿨루스》",
+        "de": "21. «Homunkulus»",
+        "en": "21. «Homunkulus»"
+      }
+    },
+    {
+      "section_id": "front_22",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "22. 에밀 마리오트의 장편소설 《불만족한 자들》",
+        "de": "22. «Die Unzufriedenen» Roman von Emil Marriot",
+        "en": "22. «Die Unzufriedenen» Roman von Emil Marriot"
+      }
+    },
+    {
+      "section_id": "front_23",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "23. 《괴테의 이피게니에》",
+        "de": "23. «Goethes Iphigenie»",
+        "en": "23. «Goethes Iphigenie»"
+      }
+    },
+    {
+      "section_id": "front_24",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "24. 헤르만 바르의 《러시아 여행》",
+        "de": "24. «Russische Reise» von Hermann Bahr",
+        "en": "24. «Russische Reise» von Hermann Bahr"
+      }
+    },
+    {
+      "section_id": "front_25",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "25. 시대의 심각한 징후들",
+        "de": "25. Ernste Zeichen der Zeit",
+        "en": "25. Ernste Zeichen der Zeit"
+      }
+    },
+    {
+      "section_id": "front_26",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "26. 막스 슈티르너와 프리드리히 니체",
+        "de": "26. Max Stirner und Friedrich Nietzsche",
+        "en": "26. Max Stirner und Friedrich Nietzsche"
+      }
+    },
+    {
+      "section_id": "front_27",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "27. R. M. 자이치크 박사의 《우리 시대의 심리학에 관하여》",
+        "de": "27. «Zur Psychologie unserer Zeit» von Dr. R.M. Saitschik",
+        "en": "27. «Zur Psychologie unserer Zeit» von Dr. R.M. Saitschik"
+      }
+    },
+    {
+      "section_id": "front_28",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "28. 《도스토옙스키와 톨스토이의 세계관》",
+        "de": "28. «Die Weltanschauung Dostojewskis und Tolstois»",
+        "en": "28. «Die Weltanschauung Dostojewskis und Tolstois»"
+      }
+    },
+    {
+      "section_id": "front_29",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "29. 괴테의 《파우스트》에 관한 새 책",
+        "de": "29. Ein Neues Buch über Goethes «Faust»",
+        "en": "29. Ein Neues Buch über Goethes «Faust»"
+      }
+    },
+    {
+      "section_id": "front_30",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "30. 마리 외제니 델레 그라치에",
+        "de": "30. Marie Eugenie delle Grazie",
+        "en": "30. Marie Eugenie delle Grazie"
+      }
+    },
+    {
+      "section_id": "front_31",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "31. 오베르키르히의 처녀",
+        "de": "31. Das Mädchen von Oberkirch",
+        "en": "31. Das Mädchen von Oberkirch"
+      }
+    },
+    {
+      "section_id": "front_32",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "32. 한 빈의 시인",
+        "de": "32. Ein Wiener Dichter",
+        "en": "32. Ein Wiener Dichter"
+      }
+    },
+    {
+      "section_id": "front_33",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "33. 루돌프 슈트라우스: 《단편소설 초연》",
+        "de": "33. Rudolf Strauss: «Novellen-Premieren»",
+        "en": "33. Rudolf Strauss: «Novellen-Premieren»"
+      }
+    },
+    {
+      "section_id": "front_34",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "34. 신지학자들",
+        "de": "34. Theosophen",
+        "en": "34. Theosophen"
+      }
+    },
+    {
+      "section_id": "front_35",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "35. 또 한 명의 민중 출신 지성",
+        "de": "35. Wieder ein Geist aus dem Volke",
+        "en": "35. Wieder ein Geist aus dem Volke"
+      }
+    },
+    {
+      "section_id": "front_36",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "36. 베를린 '자유 문학 협회'의 첫 강연회",
+        "de": "36. Der Erste Vortragsabend der Berliner «Freien Literarischen Gesellschaft»",
+        "en": "36. Der Erste Vortragsabend der Berliner «Freien Literarischen Gesellschaft»"
+      }
+    },
+    {
+      "section_id": "front_37",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "37. 라이프치히의 '문학 협회'",
+        "de": "37. Die «Literarische Gesellschaft» in Leipzig",
+        "en": "37. Die «Literarische Gesellschaft» in Leipzig"
+      }
+    },
+    {
+      "section_id": "front_38",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "38. 괴테의 세계관과 현재",
+        "de": "38. Goethes Weltanschauung und die Gegenwart",
+        "en": "38. Goethes Weltanschauung und die Gegenwart"
+      }
+    },
+    {
+      "section_id": "front_39",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "39. 웃는 부인",
+        "de": "39. Die lachende Dame",
+        "en": "39. Die lachende Dame"
+      }
+    },
+    {
+      "section_id": "front_40",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "40. 로베르트 자이치크: 《괴테의 성격》",
+        "de": "40. Robert Saitschick: «Goethes Charakter»",
+        "en": "40. Robert Saitschick: «Goethes Charakter»"
+      }
+    },
+    {
+      "section_id": "front_41",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "41. 막스 슈티르너",
+        "de": "41. Max Stirner",
+        "en": "41. Max Stirner"
+      }
+    },
+    {
+      "section_id": "front_42",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "42. 여기 한 인간이 있다(Voilà un homme)",
+        "de": "42. Voilà un homme",
+        "en": "42. Voilà un homme"
+      }
+    },
+    {
+      "section_id": "front_43",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "43. '문학적 교양'",
+        "de": "43. «Literarische Bildung»",
+        "en": "43. «Literarische Bildung»"
+      }
+    },
+    {
+      "section_id": "front_44",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "44. 프란츠 제르파에스: 《발효》",
+        "de": "44. Franz Servaes: «Gärungen»",
+        "en": "44. Franz Servaes: «Gärungen»"
+      }
+    },
+    {
+      "section_id": "front_45",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "45. 마테를링크, '자유정신'",
+        "de": "45. Maeterlinck, Der «Freie Geist»",
+        "en": "45. Maeterlinck, Der «Freie Geist»"
+      }
+    },
+    {
+      "section_id": "front_46",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "46. 로키",
+        "de": "46. Loki",
+        "en": "46. Loki"
+      }
+    },
+    {
+      "section_id": "front_47",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "47. 우상과 고백",
+        "de": "47. Idole und Beichten",
+        "en": "47. Idole und Beichten"
+      }
+    },
+    {
+      "section_id": "front_48",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "48. 존 헨리 맥케이의 발전",
+        "de": "48. John Henry Mackays Entwickelung",
+        "en": "48. John Henry Mackays Entwickelung"
+      }
+    },
+    {
+      "section_id": "front_49",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "49. 19세기 독일 문학과 사회",
+        "de": "49. Deutsche Literatur und Gesellschaft im neunzehnten Jahrhundert",
+        "en": "49. Deutsche Literatur und Gesellschaft im neunzehnten Jahrhundert"
+      }
+    },
+    {
+      "section_id": "front_50",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "50. 19세기 문학과 사회",
+        "de": "50. Literatur und Gesellschaft im neunzehnten Jahrhundert",
+        "en": "50. Literatur und Gesellschaft im neunzehnten Jahrhundert"
+      }
+    },
+    {
+      "section_id": "front_51",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "51. S. 루블린스키의 《19세기 문학과 사회》",
+        "de": "51. Literatur Und Gesellschaft Im Neunzehnten Jahrhundert von S. Lublinski",
+        "en": "51. Literatur Und Gesellschaft Im Neunzehnten Jahrhundert von S. Lublinski"
+      }
+    },
+    {
+      "section_id": "front_52",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "52. 루트비히 야코보프스키의 《빛나는 나날》",
+        "de": "52. Ludwig Jacobowskis «Leuchtende Tage»",
+        "en": "52. Ludwig Jacobowskis «Leuchtende Tage»"
+      }
+    },
+    {
+      "section_id": "front_53",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "53. 루트비히 야코보프스키",
+        "de": "53. Ludwig Jacobowski",
+        "en": "53. Ludwig Jacobowski"
+      }
+    },
+    {
+      "section_id": "front_54",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "54. 시선집 《독일의 영혼으로부터》에 대한 논평",
+        "de": "54. Bemerkungen zu der Sammlung: «Aus Deutscher Seele»",
+        "en": "54. Bemerkungen zu der Sammlung: «Aus Deutscher Seele»"
+      }
+    },
+    {
+      "section_id": "front_55",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "55. '현대 영혼'에 관하여",
+        "de": "55. Von der «Modernen Seele»",
+        "en": "55. Von der «Modernen Seele»"
+      }
+    },
+    {
+      "section_id": "front_56",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "56. 막스 슈티르너의 알려지지 않은 논문 한 편",
+        "de": "56. Ein Unbekannter Aufsatz von Max Stirner",
+        "en": "56. Ein Unbekannter Aufsatz von Max Stirner"
+      }
+    },
+    {
+      "section_id": "front_57",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "57. 막스 슈티르너: B. 바우어의 《최후의 심판의 나팔》에 관하여",
+        "de": "57. Über B. Bauers «Posaune des jüngsten Gerichts» von Max Stirner",
+        "en": "57. Über B. Bauers «Posaune des jüngsten Gerichts» von Max Stirner"
+      }
+    },
+    {
+      "section_id": "front_58",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "58. 에른스트 게오르기: 《구원자》",
+        "de": "58. Ernst Georgy: «Die Erlöserin»",
+        "en": "58. Ernst Georgy: «Die Erlöserin»"
+      }
+    },
+    {
+      "section_id": "front_59",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "59. 카를 하우프트만의 《일기》에 부쳐",
+        "de": "59. Zu Carl Hauptmanns «Tagebuch»",
+        "en": "59. Zu Carl Hauptmanns «Tagebuch»"
+      }
+    },
+    {
+      "section_id": "front_60",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "60. 안젤름 하이네: 《문턱에서》",
+        "de": "60. Anselm Heine: «Auf Der Schwelle»",
+        "en": "60. Anselm Heine: «Auf Der Schwelle»"
+      }
+    },
+    {
+      "section_id": "front_61",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "61. 클라라 피비히: 《여인들의 마을》",
+        "de": "61. Clara Viebig: «Das Weiberdorf»",
+        "en": "61. Clara Viebig: «Das Weiberdorf»"
+      }
+    },
+    {
+      "section_id": "front_62",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "62. 루트비히 야코보프스키",
+        "de": "62. Ludwig Jacobowski",
+        "en": "62. Ludwig Jacobowski"
+      }
+    },
+    {
+      "section_id": "front_63",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "63. 프란츠 페르디난트 하이트뮐러: 《하늘의 보물》",
+        "de": "63. Franz Ferdinand Heitmüller: «Der Schatz Im Himmel»",
+        "en": "63. Franz Ferdinand Heitmüller: «Der Schatz Im Himmel»"
+      }
+    },
+    {
+      "section_id": "front_64",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "64. 고트셰트 기념비",
+        "de": "64. Ein Gottsched-Denkmal",
+        "en": "64. Ein Gottsched-Denkmal"
+      }
+    },
+    {
+      "section_id": "front_65",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "65. 로키",
+        "de": "65. Loki",
+        "en": "65. Loki"
+      }
+    },
+    {
+      "section_id": "front_66",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "66. 규범에서 벗어난",
+        "de": "66. Inkorrekt",
+        "en": "66. Inkorrekt"
+      }
+    },
+    {
+      "section_id": "front_67",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "67. 시류에 맞서며",
+        "de": "67. Gegen den Strom Flugschriften einer literarisch-künstlerischen Gesellschaft XVII. Pikante Lektüre. XVII. Moderne Wohltäter Wien 1888 [ 1 ] Diese literarisch-künstlerische Gesellschaft hat sich im Großen und Ganzen eine bedeutsame und zeitgemäße Aufgabe gestellt, und ihre Veröffentlichungen, von denen uns hier das XVII. und XVIII. Heft vorliegt, haben oft mitten ins Schwarze getroffen, wenn sie ihre Pfeile gegen die literarischen und gesellschaftlichen Missstände unserer Zeit abschossen. «Wien war eine Theaterstadt», «Die gebildete Welt», «Die Lektüre des Volkes» sind meisterhaft in ihrer Art; das letztere Heft hat in weiteren Kreisen die lebhafteste Diskussion hervorgerufen. Das soll uns aber nicht abhalten zu sagen, dass inmitten des vielen Guten sehr Schwaches gebracht wurde. Die Tendenz ist zwar immer eine gute, aber die Art, wie man kämpft, trägt zuweilen alle Fehler der Gegner an sich. Man wendet sich gegen die jede positive Arbeit zersetzende, kritisierende Verstandesrichtung der Gegenwart, und dies in einer Weise, die die berührte Verkehrtheit in erhöhtem Maße, ja bis zur Karikatur verzerrt, zeigt. Wahre Zerrbilder des alles zersetzenden Verstandes sind: «Der Roman, bei dem man sich langweilt», «Nach der Schablone», «Das Vorrecht der Frau», «Der Leitfaden der Reklame». In der letzten Zeit ist bis auf Nr. XVI, «Größenwahn», die allerdings zu den bedeutendsten der ganzen Sammlung gehört, überdies eine erhebliche Abnahme an Wert bei diesen Publikationen eingetreten. Und auch die beiden uns eben vorliegenden Hefte sind, auch wieder bei anzuerkennender guter Tendenz, ziemlich schwach. «Pikante Lektüre» zieht gegen die durch gewissenlose Buchhändler in die Gesellschaft eingeschmuggelte Zotenliteratur zu Felde und führt uns, wobei allerdings auch etwas stark in Pikanterie gemacht wird, in einen wahren literarischen Morast. Es wird eine reiche Literatur angeführt über Dinge, die zu den scheußlichsten und ekelhaftesten Auswüchsen des Menschenlebens gehören. Diese Schandbücher werden aber von Leuten verschlungen, denen die Broschüren «Gegen den Strom» nicht in die Hand kommen. Gegen diese gibt es aber überhaupt kein literarisches Ankämpfen. Da hilft nur polizeiliches Einschreiten gegen die betreffenden Buchhändler. Jedenfalls hätte der Verfasser nicht nötig gehabt, das ganze Inhaltsverzeichnis möglicher geschlechtlicher Ausschreitungen der Menschheit in aller Breite vorzuführen. Muss man denn just pikant sein, wenn man gegen die Pikanterie schreibt? «Moderne Wohltäter» geiBelt jene Art von Hilfsbereitschaft, die nicht gibt, um dem Mangel, dem Elend abzuhelfen, sondern um zu glänzen. «Man erweist die Wohltaten nicht mehr, man inszeniert sie.» Die Freude am Geben ist selten geworden, dagegen umso häufiger die, seinen Namen in Verknüpfung mit einem Wohltätigkeitsakte in der Zeitung zu sehen. Die Barmherzigkeit ist zumeist nur ein Mittel, um Reklame für sich zu machen, wie das bei Schauspielern, Sängern etc. der Fall ist, die Wohltätigkeitsvorstellungen veranstalten. Nicht im stillen Geben findet man Befriedigung, sondern möglichst geräuschvoll muss alles gemacht werden, man ruft deshalb Wohltätigkeitsvereine ins Leben, bietet dem Publikum Matineen, Konzerte, Akademien usw. Eine klaffende Wunde unserer Gesellschaft ist damit berührt, und das ist immerhin ein Verdienst. Auch in der Form ist dieses Heft viel ansprechender als das vorige, bei dem eben die Darstellungsgabe des Verfassers und die Art, wie er sich zu seiner Aufgabe stellt, viel zu wünschen übrig lässt.",
+        "en": "67. Gegen den Strom Flugschriften einer literarisch-künstlerischen Gesellschaft XVII. Pikante Lektüre. XVII. Moderne Wohltäter Wien 1888 [ 1 ] Diese literarisch-künstlerische Gesellschaft hat sich im Großen und Ganzen eine bedeutsame und zeitgemäße Aufgabe gestellt, und ihre Veröffentlichungen, von denen uns hier das XVII. und XVIII. Heft vorliegt, haben oft mitten ins Schwarze getroffen, wenn sie ihre Pfeile gegen die literarischen und gesellschaftlichen Missstände unserer Zeit abschossen. «Wien war eine Theaterstadt», «Die gebildete Welt», «Die Lektüre des Volkes» sind meisterhaft in ihrer Art; das letztere Heft hat in weiteren Kreisen die lebhafteste Diskussion hervorgerufen. Das soll uns aber nicht abhalten zu sagen, dass inmitten des vielen Guten sehr Schwaches gebracht wurde. Die Tendenz ist zwar immer eine gute, aber die Art, wie man kämpft, trägt zuweilen alle Fehler der Gegner an sich. Man wendet sich gegen die jede positive Arbeit zersetzende, kritisierende Verstandesrichtung der Gegenwart, und dies in einer Weise, die die berührte Verkehrtheit in erhöhtem Maße, ja bis zur Karikatur verzerrt, zeigt. Wahre Zerrbilder des alles zersetzenden Verstandes sind: «Der Roman, bei dem man sich langweilt», «Nach der Schablone», «Das Vorrecht der Frau», «Der Leitfaden der Reklame». In der letzten Zeit ist bis auf Nr. XVI, «Größenwahn», die allerdings zu den bedeutendsten der ganzen Sammlung gehört, überdies eine erhebliche Abnahme an Wert bei diesen Publikationen eingetreten. Und auch die beiden uns eben vorliegenden Hefte sind, auch wieder bei anzuerkennender guter Tendenz, ziemlich schwach. «Pikante Lektüre» zieht gegen die durch gewissenlose Buchhändler in die Gesellschaft eingeschmuggelte Zotenliteratur zu Felde und führt uns, wobei allerdings auch etwas stark in Pikanterie gemacht wird, in einen wahren literarischen Morast. Es wird eine reiche Literatur angeführt über Dinge, die zu den scheußlichsten und ekelhaftesten Auswüchsen des Menschenlebens gehören. Diese Schandbücher werden aber von Leuten verschlungen, denen die Broschüren «Gegen den Strom» nicht in die Hand kommen. Gegen diese gibt es aber überhaupt kein literarisches Ankämpfen. Da hilft nur polizeiliches Einschreiten gegen die betreffenden Buchhändler. Jedenfalls hätte der Verfasser nicht nötig gehabt, das ganze Inhaltsverzeichnis möglicher geschlechtlicher Ausschreitungen der Menschheit in aller Breite vorzuführen. Muss man denn just pikant sein, wenn man gegen die Pikanterie schreibt? «Moderne Wohltäter» geiBelt jene Art von Hilfsbereitschaft, die nicht gibt, um dem Mangel, dem Elend abzuhelfen, sondern um zu glänzen. «Man erweist die Wohltaten nicht mehr, man inszeniert sie.» Die Freude am Geben ist selten geworden, dagegen umso häufiger die, seinen Namen in Verknüpfung mit einem Wohltätigkeitsakte in der Zeitung zu sehen. Die Barmherzigkeit ist zumeist nur ein Mittel, um Reklame für sich zu machen, wie das bei Schauspielern, Sängern etc. der Fall ist, die Wohltätigkeitsvorstellungen veranstalten. Nicht im stillen Geben findet man Befriedigung, sondern möglichst geräuschvoll muss alles gemacht werden, man ruft deshalb Wohltätigkeitsvereine ins Leben, bietet dem Publikum Matineen, Konzerte, Akademien usw. Eine klaffende Wunde unserer Gesellschaft ist damit berührt, und das ist immerhin ein Verdienst. Auch in der Form ist dieses Heft viel ansprechender als das vorige, bei dem eben die Darstellungsgabe des Verfassers und die Art, wie er sich zu seiner Aufgabe stellt, viel zu wünschen übrig lässt."
+      }
+    },
+    {
+      "section_id": "front_68",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "68. 빈첸츠 크나우어: 『아나크레온의 노래』",
+        "de": "68. Vincenz Knauer: «Die Lieder Des Anakreon»",
+        "en": "68. Vincenz Knauer: «Die Lieder Des Anakreon»"
+      }
+    },
+    {
+      "section_id": "front_69",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "69. 피러의 교양 백과사전",
+        "de": "69. Pierers Konversations-Lexikon",
+        "en": "69. Pierers Konversations-Lexikon"
+      }
+    },
+    {
+      "section_id": "front_70",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "70. 볼프강 아르투어 요르단의 『시편』",
+        "de": "70. «Psalmen» von Wolfgang Arthur Jordan",
+        "en": "70. «Psalmen» von Wolfgang Arthur Jordan"
+      }
+    },
+    {
+      "section_id": "front_71",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "71. 『인간의 재탄생』",
+        "de": "71. «Die Wiedergeburt des Menschen»",
+        "en": "71. «Die Wiedergeburt des Menschen»"
+      }
+    },
+    {
+      "section_id": "front_72",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "72. 새로운 『퀴르슈너』",
+        "de": "72. Der neue «Kürschner»",
+        "en": "72. Der neue «Kürschner»"
+      }
+    },
+    {
+      "section_id": "front_73",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "73. 막스 링",
+        "de": "73. Max Ring",
+        "en": "73. Max Ring"
+      }
+    },
+    {
+      "section_id": "front_74",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "74. 에두아르트 폰 엥게르트",
+        "de": "74. Eduard von Engerth",
+        "en": "74. Eduard von Engerth"
+      }
+    },
+    {
+      "section_id": "front_75",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "75. 펠릭스 되르만: 『독신자들』",
+        "de": "75. Felix Dörmann: «Ledige Leute»",
+        "en": "75. Felix Dörmann: «Ledige Leute»"
+      }
+    },
+    {
+      "section_id": "front_76",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "76. 각주",
+        "de": "76. Fußnote",
+        "en": "76. Fußnote"
+      }
+    },
+    {
+      "section_id": "front_77",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "77. 퀴르슈너의 문학 연감",
+        "de": "77. Kürschners Literaturkalender",
+        "en": "77. Kürschners Literaturkalender"
+      }
+    },
+    {
+      "section_id": "front_78",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "78. 레오 교수를 추모하며",
+        "de": "78. Nachruf Für Professor Dr. Leo",
+        "en": "78. Nachruf Für Professor Dr. Leo"
+      }
+    },
+    {
+      "section_id": "front_79",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "79. 빅토어 보디치카",
+        "de": "79. Victor Wodiczka",
+        "en": "79. Victor Wodiczka"
+      }
+    },
+    {
+      "section_id": "front_80",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "80. 현대 서정시",
+        "de": "80. Moderne Lyrik",
+        "en": "80. Moderne Lyrik"
+      }
+    },
+    {
+      "section_id": "front_81",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "81. 오스트리아의 독일 민족주의 투쟁 시인들에 대하여",
+        "de": "81. Über Deutschnationale Kampfdichter in Österreich",
+        "en": "81. Über Deutschnationale Kampfdichter in Österreich"
+      }
+    },
+    {
+      "section_id": "front_82",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "82. 테오도어 폰타네 추모식",
+        "de": "82. Gedächtnisfeier für Theodor Fontane",
+        "en": "82. Gedächtnisfeier für Theodor Fontane"
+      }
+    },
+    {
+      "section_id": "front_83",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "83. 폰타네 추모 행사",
+        "de": "83. Fontane-Feier",
+        "en": "83. Fontane-Feier"
+      }
+    },
+    {
+      "section_id": "front_84",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "84. 콘라트 텔만 추모식",
+        "de": "84. Gedächtnisfeier Für Konrad Telmann",
+        "en": "84. Gedächtnisfeier Für Konrad Telmann"
+      }
+    },
+    {
+      "section_id": "front_85",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "85. 검사와 시인",
+        "de": "85. Staatsanwalt und Dichter",
+        "en": "85. Staatsanwalt und Dichter"
+      }
+    },
+    {
+      "section_id": "front_86",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "86. 게르하르트 하우프트만에 관한 쥐스 교수의 연설",
+        "de": "86. Rede Von Professor Süss auf Gerhart Hauptmann",
+        "en": "86. Rede Von Professor Süss auf Gerhart Hauptmann"
+      }
+    },
+    {
+      "section_id": "front_87",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "87. 「유명한 여류 시인」 기사에 대한 정정문",
+        "de": "87. Eine Berichtigung zum Artikel «Eine berühmte Dichterin»",
+        "en": "87. Eine Berichtigung zum Artikel «Eine berühmte Dichterin»"
+      }
+    },
+    {
+      "section_id": "front_88",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "88. 마리 크레스토프스키: 『아들』",
+        "de": "88. Marie Krestowski: «Der Sohn»",
+        "en": "88. Marie Krestowski: «Der Sohn»"
+      }
+    },
+    {
+      "section_id": "front_89",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "89. 이르마 폰 트롤-보로슈티아니의 단편소설집 『굶주림과 사랑』",
+        "de": "89. «Hunger Und Liebe» Novellen Von Irma V. Troll-Borostyani Verlag von Wilhelm Friedrich, Leipzig. [ 1 ] Diese kurzen, knappen Geschichten sind Kampfstücke. Irma v. Troll-Borostyani ficht darin mit Mut und Erbitterung für die Rechte der Frau. Die Form, in der sie das tut, lässt sich bekritteln: Die Stoffe, man fühlt es, sind aus der Wirklichkeit gegriffen, üben aber dennoch den Eindruck der Konstruktion. Man glaubt wohl an die Existenz der Wesen, die hier blutig leiden, an ihr Sein und ihr Bestehen in der Außenwelt, aber man glaubt nicht daran, dass die Verfasserin tatsächlich sie begegnete, sie tatsächlich lebte oder schaute. Blutlos und schattenhaft schreiten sie einher, fremd in dem Milieu, in dem sie sich bewegen. Auch die Sprache, der Dialog, hat nicht die Farbe des Lebens. Die Sätze fließen breit und glatt dahin, tadellos, doch nicht charakteristisch; schön, doch nicht bestimmend. Dafür ist der Inhalt umso echter. Da spricht eine ungestüme Natur, warm und fühlend, hart und leidenschaftlich, ihre tiefste, heiligste Überzeugung aus. Etwas Priesterhaftes ist dadurch in diesem Buche, etwas hieratisch Feierliches, das seltsam rührt. Besonders eindrucksstark wirkt daneben auch die Tatsache, dass Irma v. Troll-Borostyanis Frauenfreundlichkeit sich nicht mit Männerfeindlichkeit verbindet, dass sie das Dasein großmütiger Männer anerkennt (wie jenes alten, der seiner jungen Frau in der Geschichte „Kuss» die Freiheit wiedergibt) und andererseits elender Frauen (wie jener würdigen Staatsrätin v. Hilldorf, die in «Lieb-Mütterchens Sorge» im Interesse ihres Sohnes gewissenlos saubere Dienstmädchen anwirbt). So ist die innere Wahrheit in diesen Novellen größer als die äußere Wahrscheinlichkeit. Inhalt und Form gehen hier, wie schon bedeutet, meilenweit auseinander; zwei Seelen wohnen in Frau v. Troll-Borostyanis Brust: die starke, große Seele eines Zola und das kleine, schönfärberische Seelchen einer Marlitt - vielleicht wird das ihre Leserzahl verdoppeln, vielleicht dividieren.",
+        "en": "89. «Hunger Und Liebe» Novellen Von Irma V. Troll-Borostyani Verlag von Wilhelm Friedrich, Leipzig. [ 1 ] Diese kurzen, knappen Geschichten sind Kampfstücke. Irma v. Troll-Borostyani ficht darin mit Mut und Erbitterung für die Rechte der Frau. Die Form, in der sie das tut, lässt sich bekritteln: Die Stoffe, man fühlt es, sind aus der Wirklichkeit gegriffen, üben aber dennoch den Eindruck der Konstruktion. Man glaubt wohl an die Existenz der Wesen, die hier blutig leiden, an ihr Sein und ihr Bestehen in der Außenwelt, aber man glaubt nicht daran, dass die Verfasserin tatsächlich sie begegnete, sie tatsächlich lebte oder schaute. Blutlos und schattenhaft schreiten sie einher, fremd in dem Milieu, in dem sie sich bewegen. Auch die Sprache, der Dialog, hat nicht die Farbe des Lebens. Die Sätze fließen breit und glatt dahin, tadellos, doch nicht charakteristisch; schön, doch nicht bestimmend. Dafür ist der Inhalt umso echter. Da spricht eine ungestüme Natur, warm und fühlend, hart und leidenschaftlich, ihre tiefste, heiligste Überzeugung aus. Etwas Priesterhaftes ist dadurch in diesem Buche, etwas hieratisch Feierliches, das seltsam rührt. Besonders eindrucksstark wirkt daneben auch die Tatsache, dass Irma v. Troll-Borostyanis Frauenfreundlichkeit sich nicht mit Männerfeindlichkeit verbindet, dass sie das Dasein großmütiger Männer anerkennt (wie jenes alten, der seiner jungen Frau in der Geschichte „Kuss» die Freiheit wiedergibt) und andererseits elender Frauen (wie jener würdigen Staatsrätin v. Hilldorf, die in «Lieb-Mütterchens Sorge» im Interesse ihres Sohnes gewissenlos saubere Dienstmädchen anwirbt). So ist die innere Wahrheit in diesen Novellen größer als die äußere Wahrscheinlichkeit. Inhalt und Form gehen hier, wie schon bedeutet, meilenweit auseinander; zwei Seelen wohnen in Frau v. Troll-Borostyanis Brust: die starke, große Seele eines Zola und das kleine, schönfärberische Seelchen einer Marlitt - vielleicht wird das ihre Leserzahl verdoppeln, vielleicht dividieren."
+      }
+    },
+    {
+      "section_id": "front_90",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "90. 두 편의 에세이",
+        "de": "90. Zwei Essays",
+        "en": "90. Zwei Essays"
+      }
+    },
+    {
+      "section_id": "front_91",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "91. 『골짜기와 봉우리에서 비치는 햇살』",
+        "de": "91. «Sonnenstrahlen aus Tal und Höhen»",
+        "en": "91. «Sonnenstrahlen aus Tal und Höhen»"
+      }
+    },
+    {
+      "section_id": "front_92",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "92. 신간 서적",
+        "de": "92. Neue Bücher",
+        "en": "92. Neue Bücher"
+      }
+    },
+    {
+      "section_id": "front_93",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "93. 반론",
+        "de": "93. Erwiderung",
+        "en": "93. Erwiderung"
+      }
+    },
+    {
+      "section_id": "front_94",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "94. 앞선 글에 대한 몇 마디",
+        "de": "94. Ein Paar Worte zu dem Vorigen",
+        "en": "94. Ein Paar Worte zu dem Vorigen"
+      }
+    },
+    {
+      "section_id": "front_95",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "95. 시인 '물타툴리'에 관한 강연",
+        "de": "95. Vortrag Über Den Dichter «Multatuli»",
+        "en": "95. Vortrag Über Den Dichter «Multatuli»"
+      }
+    },
+    {
+      "section_id": "front_96",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "96. 프라일리그라트의 밤",
+        "de": "96. Ein Freiligrath-Abend",
+        "en": "96. Ein Freiligrath-Abend"
+      }
+    }
+  ]
+}

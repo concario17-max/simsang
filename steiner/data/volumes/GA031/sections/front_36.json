@@ -1,0 +1,95 @@
+{
+  "ga": "GA031",
+  "section_id": "front_36",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "123. 안내 말씀",
+    "de": "123. Ankündigung",
+    "en": "123. Ankündigung"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "123. 안내 말씀",
+      "de": "123. Ankündigung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "이번 호부터 《문학 잡지》가 제67권의 해를 시작합니다.",
+      "de": "Mit dieser Nummer beginnt das «Magazin für Literatur» seinen 67. Jahrgang.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이 잡지가 66년의 역사를 되돌아볼 수 있다는 사실은, 그 존재가 넓은 계층에서 필수적인 것으로 인식되고 있음을 증명합니다.",
+      "de": "[ 1 ] Daß diese Zeitschrift auf eine 66jährige Vergangenheit zurückblicken darf, ist ein Beweis dafür, daß ihre Existenz in weiten Kreisen als eine notwendige empfunden wird.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이 오랜 존속은 동시에 《잡지》가 대규모 독자층의 요구에 부합하는 방식으로 운영되고 있음을 보증합니다. 오랜 세월 동안 이 독자층의 요구에 관해 축적된 경험이 현재의 편집진에게 큰 도움이 되고 있습니다.",
+      "de": "[ 2 ] Dieser lange Bestand bietet zugleich eine Gewähr dafür, daß das «Magazin» in einer Weise geleitet wird, die dem Bedürfnisse eines großen Leserkreises entspricht. Die Erfahrungen, die im Laufe vieler Jahre über die Forderungen dieses Kreises gesammelt worden sind, kommen der gegenwärtigen Leitung zugute.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 현 편집진은 현대의 과제에 걸맞은 방식으로 이 잡지의 목표를 실현하고자 힘쓸 것입니다.",
+      "de": "[ 3 ] Diese Leitung wird bestrebt sein, die Ziele der Zeitschrift in einer den Aufgaben der Gegenwart entsprechenden Weise zu verwirklichen.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 《잡지》는 현대 정신생활의 상을 제시하고자 합니다. 문학적·예술적 발전은 전문가들의 필치로 추적되며, 뛰어난 시인과 작가들의 작품을 통해 생생하게 펼쳐질 것입니다.",
+      "de": "[ 4 ] Ein Bild des geistigen Lebens der Gegenwart will das «Magazin» geben. Die dichterische und künstlerische Entwicklung soll durch Arbeiten aus der Feder von Kennern verfolgt und durch Leistungen bedeutender Dichter und Schriftsteller abgespielt werden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 시대의 학문적 성취는 사리에 맞고 심도 있는 비평을 받게 될 것입니다. 편집진은 현대를 움직이는 모든 문제와 정신생활 모든 분야의 진보에 관한 보고와 평론을 가능한 한 신속하게 독자들에게 전달하고자 노력할 것입니다.",
+      "de": "[ 5 ] Die wissenschaftlichen Errungenschaften der Zeit sollen eine sachgemäße, eingehende Besprechung erfahren. Die Leitung wird bestrebt sein, den Lesern über alle die Gegenwart bewegenden Fragen, über die Fortschritte auf allen Gebieten des geistigen Lebens möglich rasch Berichte und BeurteiJungen zu bringen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 시대의 사회적·정치적 조류도 《잡지》에서 다루어질 것입니다. 일상 정치에는 개입하지 않으면서, 정치적 문제들이 문화적 문제인 한에서 논의될 것입니다.",
+      "de": "[ 6 ] Die sozialen und politischen Strömungen der Zeit sollen im «Magazin» Berücksichtigung finden. Ohne die Tagespolitik zu berühren, werden politische Fragen, insofern sie Kulturfragen sind, zur Besprechung kommen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 자유롭고 거리낌 없는 판단과 정직한 예술적 창작이 《잡지》에 자리를 잡을 것입니다.",
+      "de": "[ 7 ] Das freie, rückhaltlose Urteil, das ehrliche künstlerische Schaffen sollen im «Magazin» eine Stätte finden.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이번 호부터 《잡지》의 일부가 ‘연극학 부록(Dramaturgische Beilage)’으로 발행됩니다. 이 부록의 목표는 연극 생활과 관련된 모든 과제를 증진하는 것입니다. 잡지 편집진은 이 새로운 기획을 통해 관심 독자층이 크게 확대되기를 희망합니다.",
+      "de": "[ 8 ] Ein Teil des «Magazins» erscheint von dieser Nummer an als Dramaturgische Beilage . Das Ziel dieser Beilage ist, alle auf das Theaterleben bezüglichen Aufgaben zu fördern. Die Leitung der Zeitschrift hofft, den Interessentenkreis durch diese neue Einrichtung wesentlich zu vergrößern.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "편집부",
+      "de": "Die Redaktion",
+      "en": ""
+    }
+  ]
+}

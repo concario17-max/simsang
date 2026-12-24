@@ -87,6 +87,101 @@
       "cover": "data/volumes/GA027/cover.jpg"
     },
     {
+      "ga": "GA029",
+      "theme": "karma",
+      "title": {
+        "ko": "GA029",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 155,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA029/cover.jpg"
+    },
+    {
+      "ga": "GA030",
+      "theme": "karma",
+      "title": {
+        "ko": "GA030",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 90,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA030/cover.jpg"
+    },
+    {
+      "ga": "GA031",
+      "theme": "karma",
+      "title": {
+        "ko": "GA031",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 139,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA031/cover.jpg"
+    },
+    {
+      "ga": "GA032",
+      "theme": "karma",
+      "title": {
+        "ko": "GA032",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 96,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA032/cover.jpg"
+    },
+    {
+      "ga": "GA033",
+      "theme": "karma",
+      "title": {
+        "ko": "GA033",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 9,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA033/cover.jpg"
+    },
+    {
       "ga": "GA040",
       "theme": "lectures",
       "title": {
@@ -3007,6 +3102,63 @@
       "lecture_count": 20,
       "exports": {},
       "cover": "data/volumes/GA267/cover.jpg"
+    },
+    {
+      "ga": "GA268",
+      "theme": "karma",
+      "title": {
+        "ko": "GA268",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 6,
+      "exports": {},
+      "cover": "data/volumes/GA268/cover.jpg"
+    },
+    {
+      "ga": "GA269",
+      "theme": "karma",
+      "title": {
+        "ko": "GA269",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 7,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA269/cover.jpg"
+    },
+    {
+      "ga": "GA270",
+      "theme": "karma",
+      "title": {
+        "ko": "GA270",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA270/cover.jpg"
     },
     {
       "ga": "GA277a",

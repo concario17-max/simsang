@@ -1,0 +1,88 @@
+{
+  "ga": "GA031",
+  "section_id": "front_32",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "12. 《도이체 보헨슈리프트》 기고문",
+    "de": "12. Aufsätze aus «Deutsche Wochenschrift»",
+    "en": "12. Aufsätze aus «Deutsche Wochenschrift»"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "12. 《도이체 보헨슈리프트》 기고문",
+      "de": "12. Aufsätze aus «Deutsche Wochenschrift»",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 빌헬름 황제의 장례식이 끝났습니다. 엄청난 인파와 지금까지 전례가 없었을 외국의 왕족들이 대거 참석한 가운데, 독일을 새로이 통일하고 상상조차 못 했던 위대함으로 끌어올린 노영웅은 샤를로텐부르크 영묘의 부모님 곁에 안장되었습니다. 최근 며칠간 베를린의 기온이 매우 낮게 유지된 탓에 중한 병세로 아직 궁성을 나서지 못하는 프리드리히 황제는 자신의 방 창가에서 장례 행렬이 지나가는 모습을 지켜보았습니다. 며칠 뒤 그는 제국의회와 프로이센 하원에 교서를 내려 황제와 국왕의 권력을 승계했음을 알리고, 제국과 프로이센의 헌법을 충실히 지키겠다는 서면 서약을 했습니다. 동시에 엘자스-로트링겐에 보내는 포고문도 발표되었는데, 지극히 중요한 새로운 역사적 문서로서 그 전문을 여기에 싣습니다.",
+      "de": "[ 1 ] Das Leichenbegängnis Kaiser Wilhelms ist vorüber; unter ungeheurem Zudrang der Bevölkerung und einer bisheran wohl nie dagewesenen Teilnahme fremder Fürstlichkeiten ist der greise Held, der Deutschland neugeeint und zu ungeahnter Größe erhoben, im Mausoleum zu Charlottenburg neben seinen königlichen Eltern bestattet worden. Kaiser Friedrich, dessen schweres Leiden ihm noch immer nicht das Verlassen des Schlosses erlaubt, zumal die Temperatur in Berlin einen sehr niedrigen Stand behalten in den letzten Tagen, sah den Leichenzug vom Fenster seines Zimmers an sich vorüberziehen. Einige Tage darauf erließ er eine Botschaft an den Reichstag und das Preußische Abgeordnetenhaus, in welchem er die Übernahme der kaiserlichen und königlichen Gewalt anzeigte und das schriftliche Gelöbnis ablegte, die Verfassung von Reich und Preußen treu zu halten. Zu gleicher Zeit erfolgte auch die Proklamation an ElsaßLothringen, welches wir als ein neues historisches Dokument von höchster Wichtigkeit hier folgen lassen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "quote",
+      "ko": "하느님의 은총으로 독일 황제 겸 프로이센 국왕인 짐 프리드리히는 이에 공포하고 알리노라.",
+      "de": "Wir Friedrich, von Gottes Gnaden deutscher Kaiser, König von Preußen, tun kund und fügen hiemit zu wissen:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "사랑하는 부황 폐하, 선대 빌헬름 황제께서 하느님의 뜻에 따라 이 세상을 떠나심에 따라, 독일 황제위와 더불어 제국 법률에 의거한 제국 직할령의 통치권이 짐에게 넘어왔다. 짐은 제국의 이름으로 이를 인수하였다. 오랜 세월을 거쳐 다시 조국과 결합된 이 독일 영토들에 대한 제국의 권리를 수호하기로 결심하면서, 짐은 이 지역에서 독일 정신과 독일 풍속을 가꾸고 법과 정의를 수호하며 주민들의 복지와 번영을 증진해야 할 과제를 자각하고 있다. 이 과제를 다하려는 짐의 노력에 있어, 짐은 주민들의 신뢰와 헌신, 그리고 모든 관청과 관리들의 충실한 의무 이행을 믿는다. 짐은 법률의 양심적인 준수를 요구하고 기대하며, 그 대신 짐 역시 모든 이의 권리에 황제의 보호를 베풀 것이다. 공정한 사법과 합법적이고 호의적이며 신중하되 확고한 손으로 이끌어 가는 행정을 통해, 엘자스-로트링겐과 독일 제국의 시효 없는 결합은 이 독일 땅들이 동족과 동포들과의 유구한 영광스러운 결합에서 떼어져 나가기 전 우리 선조들의 시대에 그러했던 것처럼 다시금 긴밀해질 것이다.",
+      "de": "Nachdem unseres geliebten Herrn Vaters Majestät, weiland Kaiser Wilhelm, nach Gottes Ratschluß aus dieser Zeitlichkeit geschieden, ist die deutsche Kaiserwürde und damit in Gemäßheit der Reichsgesetze die Regierung der Reichslande auf uns übergegangen. Wir haben dieselben im Namen des Reiches übernommen. Entschlossen, die Rechte des Reiches über diese deutschen, nach langer Zwischenzeit wiederum mit dem Vaterlande vereinigten Gebiete zu wahren, sind wir uns der Aufgabe bewußt, in denselben deutschen Sinn und deutsche Sitte zu pflegen, Recht und Gerechtigkeit zu schirmen und die Wohlfahrt und das Gedeihen der Bewohner zu fördern. Bei unserem Bestreben, dieser Aufgabe gerecht zu werden, zählen wir auf das Vertrauen und die Ergebenheit der Bevölkerung, sowie auf die treue Pflichterfüllung aller Behörden und Beamten. Wir fordern und erwarten die gewissenhafte Beobachtung der Gesetze, dagegen werden auch wir jedermanns Rechten unseren kaiserlichen Schutz gewähren. Durch unparteiische Rechtspflege und eine gesetzmäßige, wohlwollende und umsichtige, aber mit fester Hand geführte Verwaltung wird die unver‚jährbare Verbindung Elsaß-Lothringens mit dem Deutschen Reiche wieder eine so innige werden, wie sie in den Zeiten unserer Vorfahren gewesen ist, bevor diese deutschen Lande aus der uralten und ruhmvollen Verbindung mit ihren Stammesgenossen und Landsleuten losgerissen wurden.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "quote",
+      "ko": "짐은 이 칙령을 법령집을 통해 공포할 것을 명한다.",
+      "de": "Wir befehlen, diesen Erlaß durch das Gesetzblatt zu verkünden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "quote",
+      "ko": "1888년 3월 15일 샤를로텐부르크에서. 서명: 프리드리히 | 부서: 호엔로에 공",
+      "de": "Gegeben Charlottenburg, den ı5. März 1888. gez.: Friedrich | Gegengez.: Fürst v. Hohenlohe",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 2 ] 하원과 제국의회는 국민의 감정을 충실히 반영한 충성 답신으로 프리드리히 3세의 교서에 응답했으며, 이어 제국의회는 폐회했습니다. 황제는 큰 공을 세운 전 참모총장 블루멘탈 백작 장군을 육군 원수로 임명했습니다.",
+      "de": "[ 2 ] Abgeordnetenhaus und Reichstag beantworteten die Botschaft Friedrichs III. in einer die Empfindung des Volkes treu widerspiegelnden Ergebenheitsadresse; alsdann wurde der Reichstag geschlossen. Der Kaiser ernannte seinen früheren hochverdienten Generalstabschef, General Graf Blumenthal, zum Feldmarschall.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그사이 오스트리아에서는 육군부에서 지극히 중요한 교체가 이루어졌습니다. 오랫동안 탁월한 활동을 펼친 빌란트-라이트 백작이 물러나고, 지금까지 빈 관구 사령관이었던 오스트리아의 가장 뛰어난 장교 중 한 사람인 바우어 남작 포병대장이 제국 육군장관으로 임명되었습니다. 황제는 또한 특별 명령서를 통해 보병 총감 직위를 신설하고 아들 루돌프 황태자를 그 자리에 임명함으로써, 오스트리아 군사력의 미래를 좌우할 크고 독자적인 직책을 그에게 맡겼습니다. 한편 하원은 형사법원이 요청한 리터 폰 쇠네러 의원의 체포 동의안을 심의하여 거의 만장일치로 가결했습니다. 빈에서는 새 시의회 선거가 치러졌으며, 전반적으로 독일자유주의 선거위원회의 패배로 끝났습니다.",
+      "de": "[ 3 ] In Österreich vollzog sich inzwischen ein überaus wichtiger Wechsel im Kriegsministerium, von welchem nach langer, ausgezeichneter Tätigkeit Graf Bylandt-Rheidt zurücktrat, während der bisherige Landeskommandierende von Wien, Feldzeugmeister Freiherr v. Bauer, einer der hervortagendsten Österreichischen Offiziere, zum Reichs-Kriegsminister ernannt wurde. Der Kaiser systemisierte außerdem durch ein besonderes Befehlsschreiben die Stelle eines General-Inspektors der Infanterie und ernannte seinen Sohn, den Kronprinzen Rudolf, zu demselben, so ihm einen großen und für die Zukunft der österreichischen Militärmacht maßgebenden selbständigen Posten übertragend. Das Abgeordnetenhaus verhandelte inzwischen über die vom Strafgerichte verlangte Auslieferung des Abgeordneten Ritter von Schönerer, wozu nahezu mit Einstimmigkeit die Bewilligung erteilt wurde. In Wien haben sich neue Gemeinderatswahlen vollzogen, die im allgemeinen mit einer Niederlage des deutsch-liberalen Wahlkomitees endeten.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 4 ] 프랑스에서는 결국 다시 큰 불랑제 소동이 벌어졌습니다. 허영심 많고 야심 찬 이 장군은 육군장관의 명령을 어기고 여러 차례 주둔지를 떠나 파리로 갔습니다. 이러한 군기 위반의 결과로 그는 육군장관의 제청에 따라 공화국 대통령에 의해 대기발령 처분을 받았습니다. 그러나 그를 기어이 적극적인 정치적 역할로 밀어 넣으려는 친구들의 압박 때문에 결국 해임 또는 예편에 이르게 될 것으로 보입니다. 티보댕에 이어 이제 불랑제—이것이 공화국의 행보입니다. 특히 폴 드 카사냐크가 촉발한 프랑스 하원의 불랑제 관련 격론은 정치적 의미가 없으며 단지 흥밋거리로서의 관심만 끌 뿐입니다.",
+      "de": "[ 4 ] In Frankreich gab es nun doch wieder einen größeren Boulanger-Rummel. Der eitle und ehrgeizige General hat gegen den Befehl des Kriegsministers mehrmals seine Garnison verlassen und sich nach Paris begeben. Infolge dieses Vergehens gegen die Disziplin wurde er auf Antrag des Kriegsministers vom Präsidenten der Republik zur Disposition gestellt; es scheint jedoch, daß das Drängen seiner Freunde, die ihn durchaus in eine politische aktive Rolle drängen wollen, seine Absetzung bzw. Pensionierung nach sich ziehen wird. Nach Thibaudin jetzt Boulanger, das ist der Lauf der Republik. Lebhafte, namentlich von Paul de Cassagnac hervorgerufene, Boulanger betreffende Debatten in der französischen Kammer entbehren der politischen Bedeutung und erregen lediglich das Interesse von Pikanterien.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 5 ] 동방에서는 정세에 변화가 일어나지 않았으나, 머지않아 불가리아 문제에서 러시아의 새로운 조치가 있으리라 예상됩니다. 그사이 페르디난트 공은 소피아에서 한결 편안하게 자리를 잡고 있습니다.",
+      "de": "[ 5 ] Im Orient ist eine Veränderung der Lage nicht eingetreten, doch erwartet man in Kürze neue russische Schritte in der bulgarischen Frage. Fürst Ferdinand richtet sich inzwischen etwas bequemer in Sofia ein.",
+      "en": ""
+    }
+  ]
+}

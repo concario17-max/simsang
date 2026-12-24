@@ -1,0 +1,620 @@
+{
+  "ga": "GA270",
+  "section_id": "lecture_08",
+  "group": "lecture",
+  "date": "1924-04-18",
+  "location": "",
+  "title": {
+    "ko": "제8강",
+    "de": "Achte Stunde",
+    "en": "Lesson VIII"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제8강",
+      "de": "Achte Stunde",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분! 오늘 이 학급에는 이전에 참석하지 않으셨던 많은 인지학 벗들이 새로 자리하셨으므로, 학교의 구성과 취지에 관해 몇 마디 서두의 말씀을 드리는 것이 저의 의무입니다. 괴테아눔에서 열린 성탄절 총회와 더불어 인지학 운동에 새로운 흐름이 들어왔다는 사실을 우리는 온전한 진지함으로 마음에 새겨야 합니다. 그리고 이 새로운 흐름의 도래는 특히 우리 자유 정신과학 대학의 회원들의 의식 속으로 철저히 스며들어야 합니다. 저는 이 점을 이미 여러 차례 언급한 바 있으나, 오늘 이 자리에 아직 이 이야기를 듣지 못한 인지학 벗들이 많이 계시다는 것을 알기에 다시 한 번 강조하지 않을 수 없습니다.",
+      "de": "Meine lieben Freunde! Da heute eine größere Anzahl von anthroposophischen Freunden in der Klasse hier erscheinen, welche vorher noch nicht anwesend waren, so obliegt es mir, mit einigen einleitenden Worten über die Einrichtung der Schule zu sprechen. Es ist ja in allem Ernste festzuhalten, dass mit der Weihnachtstagung am Goetheanum hier ein neuer Zug in die anthroposophische Bewegung gekommen ist. Und dieses Eintreten eines neuen Zuges muss durchaus in das Bewusstsein insbesondere der Mitglieder unserer Freien Hochschule für Geisteswissenschaft übergehen. Ich habe es ja öfter angedeutet, aber ich weiß, wie viele anthroposophische Freunde heute hier sind, die die Sache noch nicht gehört haben, sodass ich sie noch einmal betonen muss.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "성탄절 총회 이전까지는 인지학 운동과 인지학회를 엄격히 구분해야 한다는 점이 거듭 강조되어야 했습니다.",
+      "de": "Es ist ja so, dass bis zur Weihnachtstagung es immer wieder betont werden musste: Streng auseinanderzuhalten sind anthroposophische Bewegung und Anthroposophische Gesellschaft.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "인지학 운동은 오늘날 우리 시대를 위해 정신세계로부터 직접 길어 올릴 수 있고 또한 길어 올려야만 하는 정신적 지혜와 정신적 생명 충동이 인류 문명 속으로 흘러 들어오는 것을 뜻했습니다. 이 인지학 운동이 존재하는 것은 인간들이 그렇게 원해서가 아니라, 세계를 이끌고 인도하며 인류 역사를 빚어가는 정신적 권능들이 인지학을 통해 올 수 있는 정신의 빛을 오늘날 알맞은 방식으로 인류 문명 속에 흘려보내는 것이 옳다고 여기기 때문입니다.",
+      "de": "Anthroposophische Bewegung stellte dar das Einfließen in die Menschheitszivilisation der geistigen Weistümer und geistigen Lebensimpulse, die unmittelbar für unsere heutige Zeit aus der geistigen Welt geschöpft werden können und auch geschöpft werden sollen. Diese anthroposophische Bewegung, sie ist da, nicht weil es Menschen so gefällt, dass sie da ist, sondern sie ist da, weil es den geistigen Mächten, welche die Welt lenken und leiten, die Menschheitsgeschichte bewirken, weil es diesen geistigen Mächten als das Richtige erscheint, das Geisteslicht, das durch Anthroposophie kommen kann, heute in der entsprechenden Weise in die Menschheitszivilisation einfließen zu lassen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이를 위해 인지학회가 설립되었으며, 인지학회는 하나의 행정적 단체로서 인지학의 지혜와 생명 자산을 관리하는 역할을 맡았습니다. 그래서 인지학은 단체를 초월하는 것이며, 인지학회는 단지 그 외적 관리자일 뿐이라는 점이 끊임없이 강조되어야 했습니다.",
+      "de": "Dazu war dann die Anthroposophische Gesellschaft begründet, um als eine Verwaltungsgesellschaft das anthroposophische Weisheits- und Lebensgut zu verwalten. Und immerzu musste betont werden, dass Anthroposophie etwas Übergesellschaftliches ist und dass die Anthroposophische Gesellschaft eben die exoterische Verwalterin ist.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그러나 이곳 괴테아눔의 성탄절 총회 이후로 상황이 바뀌었습니다. 그 성탄절 총회 이후로는 정반대의 상황이 되었습니다. 그리고 바로 이 정반대의 상황이 되었기 때문에 저는 성탄절 총회에서 구성되어 이제 시작해야 할 그에 걸맞은 작업을 함께 수행할 수 있는 이사회와 더불어, 성탄절에 새롭게 설립된 인지학회의 회장직을 맡겠다고 승낙할 수 있었습니다. 이로써 일어난 일을 저는 한 문장으로 요약할 수 있습니다. 그 문장은 이렇습니다. 그때까지는 인지학이 인지학회에 의해 관리되었으나, 이제는 인지학회를 통해 일어나는 모든 일 그 자체가 인지학이어야 합니다. 성탄절 이후로는 인지학회 안에서 인지학이 직접 행해져야 합니다. 개개의 모든 행위는 그로 말미암아 직접적으로 비의적(秘儀的) 성격을 지녀야 합니다. 따라서 성탄절 총회에서 도르나흐 이사회를 세운 것은 하나의 비의적 조치였으며, 정신세계로부터 직접 비롯된 조치로 생각해야 합니다. 이 사실이 우리 인지학 벗들의 의식 속에 자리할 때에만, 그때 설립된 인지학회가 번영할 수 있습니다. 그리하여 이제 인지학 운동과 인지학회는 하나가 되었습니다.",
+      "de": "Das hat sich seit der Weihnachtstagung am Goetheanum hier geändert. Seit dieser Weihnachtstagung ist das Gegenteil der Fall. Und nur weil dieses Gegenteil der Fall ist, konnte ich mich bereit erklären, mit dem Vorstande, der auf der Weihnachtstagung gebildet worden ist und mit dem die entsprechende, nun aufzunehmende Arbeit geleistet werden kann, konnte ich mich bereit erklären, mit dem Vorstand zusammen den Vorsitz der damals zu Weihnachten begründeten Anthroposophischen Gesellschaft zu übernehmen. Denn dasjenige, was dadurch geschehen ist, kann ich in einen Satz kleiden. Dieser Satz ist der: Bis dahin wurde Anthroposophie verwaltet durch die Anthroposophische Gesellschaft; jetzt muss alles dasjenige, was durch die Anthroposophische Gesellschaft geschieht, selber Anthroposophie sein. Es muss seit Weihnachten Anthroposophie in der Anthroposophischen Gesellschaft getan werden. Jedes einzelne Tun muss unmittelbar dadurch einen esoterischen Charakter haben. Die Einsetzung des Dornacher Vorstandes auf der Weihnachtstagung war daher eine esoterische Maßnahme, die Maßnahme, die unmittelbar gedacht werden muss als aus der geistigen Welt heraus geworden. Nur wenn dies im Bewusstsein unserer anthroposophischen Freunde liegt, kann die Anthroposophische Gesellschaft, die damals begründet worden ist, gedeihen. Sodass anthroposophische Bewegung und Anthroposophische Gesellschaft nunmehr identisch geworden ist.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "그러므로 성탄절 총회에서도 이미 강조했듯이 도르나흐 이사회는 주도적 이사회입니다. 물론 행정 업무도 수행해야 합니다. 그러나 이사회는 행정을 자신의 최우선 과제로 여기지 않으며, 인지학이 인지학회를 통해 흘러가도록 하고 그 목표에 이르게 하는 모든 일을 행하는 것을 자신의 과제로 여깁니다.",
+      "de": "Daher ist der Dornacher Vorstand, wie schon auf der Weihnachtstagung betont wurde, ein Initiativ-Vorstand. Selbstverständlich muss verwaltet werden. Aber das Verwalten ist nicht dasjenige, das er in erster Linie als seine Aufgabe betrachtet, sondern er betrachtet es als seine Aufgabe, Anthroposophie durch die Anthroposophische Gesellschaft fließen zu lassen und alles dasjenige zu tun, was zu diesem Ziele führen kann.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이로써 인지학회 안에서 도르나흐 이사회가 차지하는 위상 또한 분명해집니다. 이제 인지학회 안의 모든 관계는 어떠한 관료주의에도 기초할 수 없으며, 오직 인간적인 것에 기초해야 한다는 점이 분명해야 합니다. 따라서 성탄절 총회에서는 '회원이 되려면 이것을 신조로 고백해야 하고, 저것에 동의해야 한다'는 식의 조항을 담은 정관을 내놓지 않았습니다. 대신 정관 속에서는 괴테아눔의 이사회가 무엇을 지향하는지를 서술하고 전달했습니다. 오늘날 인지학회는 이처럼 구성되어 있습니다. 인간적인 관계 위에 세워져 있는 것입니다.",
+      "de": "Damit aber ist auch die Stellung des Dornacher Vorstandes innerhalb der Anthroposophischen Gesellschaft gegeben. Und es muss klar sein, dass nunmehr jedes Verhältnis innerhalb der Anthroposophischen Gesellschaft nicht auf irgendwelchen Bürokratismus gebaut werden kann, sondern dass es gebaut wird durchaus auf Menschliches. Man hat daher auf der Weihnachtstagung nicht Statuten vorgelegt, die Paragrafen enthalten: Das muss man bekennen, wenn man ein Mitglied ist, zu dem muss man seine Zustimmung geben oder dergleichen, - sondern es wurde erzählt in den Statuten, mitgeteilt, was der Vorstand am Goetheanum will. Und so ist die Anthroposophische Gesellschaft heute konstituiert. Auf das menschliche Verhältnis ist sie begründet.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "사소한 일처럼 보일지 모르나 저는 거듭 강조해야 하겠습니다. 모든 회원에게는 제가 직접 서명한 회원증이 교부됩니다. 이는 비록 처음에는 추상적인 일일지라도 어떤 방식으로든 곧바로 개인적인 관계가 형성되도록 하기 위함입니다. 제 서명을 도장으로 만들어 찍자는 제안도 받았습니다. 그러나 저는 그렇게 하지 않습니다. 만 이천 장의 회원증에 하나하나 서명하는 일이 결코 편한 일은 아니지만, 제가 도장을 쓰지 않는 까닭은 비록 몇 분, 아니 잠시일지라도 제 눈길이 회원증을 지닌 이의 이름 위에 머무름으로써 비록 가장 추상적인 형태일지라도 개개의 회원과 첫 번째 개인적 관계가 맺어지기 때문입니다. 물론 다른 모든 관계들은 더욱 인간적이 될 것이지만, 우리 학회 안의 구체적인 활동은 바로 여기서 시작됩니다.",
+      "de": "Es ist eine Kleinigkeit, aber ich muss es immer wieder betonen: Es wird jedem Mitgliede eine Mitgliedskarte ausgehändigt, die von mir selber unterschrieben ist, sodass wenigstens, wenn das auch eine abstrakte Sache zunächst ist, gleich das persönliche Verhältnis in irgendeiner Weise vorhanden ist. Es wurde mir nahegelegt, einen Stempel aufdrucken zu lassen mit meinem Namenszug. Ich tue das nicht - trotzdem es nicht gerade eine Bequemlichkeit ist, zwölftausend Mitgliedskarten zu unterschreiben nach und nach -, aber ich tue es nicht, weil das erste, allerdings abstrakteste persönliche Verhältnis dadurch begründet wird zu jedem einzelnen Mitgliede, dass einmal, wenn auch nur für Minuten, das Auge ruht auf dem Namen desjenigen, der die Mitgliedskarte trägt. Und selbstverständlich werden alle anderen Verhältnisse noch menschlicher, aber es beginnt eben damit das konkrete Wirken innerhalb unserer Gesellschaft.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "그러므로 저는 이 점 또한 강조해야 하겠습니다. 이미 이에 어긋나는 일이 있었기에 강조하는 바입니다. '보편 인지학회'라는 명칭을 사용할 때에는 먼저 괴테아눔 이사회의 동의를 구해야 한다는 사실이 회원들의 의식 속에 분명히 자리해야 합니다. 마찬가지로 도르나흐의 괴테아눔에서 나오는 어떤 것을 비의적인 것으로서 계속 사용하려 할 때에도 오직 괴테아눔 이사회와의 합의에 기초해서만 그렇게 해야 합니다. 따라서 괴테아눔 이사회와의 합의 없이 보편 인지학회의 이름으로 행해지는 일이나, 괴테아눔에서 주어진 공식과 가르침을 임의로 사용하는 일은 이곳 우리에 의해 정당한 것으로 인정받지 못할 것입니다. 앞으로는 추상적인 관계가 아니라 오직 구체적인 관계만이 가능할 것입니다. 괴테아눔에서 나오는 것은 괴테아눔으로부터 구체적으로 받아들여야 합니다. 그러므로 어딘가에서 열리는 강연의 제목 위에 '보편 인지학회'라는 명칭을 붙이려 하거나, 이곳에서 주어진 공식 등을 인지학회의 활동 회원으로서 다른 이에게 전달하고자 할 때에는, 괴테아눔 이사회의 동의를 얻기 위해 괴테아눔 인지학회 서기인 베그만 여사에게 서신을 보내야 합니다. 앞으로 괴테아눔 이사회가 진정으로 인지학 운동의 중심점으로 이해되는 것이 필요합니다.",
+      "de": "Daher muss auch - ich muss das auch betonen - klar sein, im Bewusstsein der Mitgliedschaft liegen, dass - ich betone es, weil dagegen schon gesündigt worden ist —, es muss im Bewusstsein der Mitgliedschaft liegen, dass, wenn der Name «Allgemeine Anthroposophische Gesellschaft» gebraucht wird, dass dann erst eingeholt werde die Zustimmung des Vorstandes am Goetheanum. Ebenso, dass, wenn irgendetwas, was vom Goetheanum in Dornach ausgeht und weiter verwendet wird als ein Esoterisches, dies nur geschehe auf Grundlage einer Verständigung mit dem Vorstande am Goetheanum. Sodass also nichts anerkannt werden wird, was im Namen der Allgemeinen Anthroposophischen Gesellschaft auftritt, von uns hier nichts anerkannt werden wird als berechtigt, was hier an Formeln und an Lehren gegeben wird vom Goetheanum aus, wenn nicht eine Verständigung mit dem Vorstande am Goetheanum stattfindet. Es wird kein abstraktes Verhältnis in der Zukunft möglich sein, sondern nur ein konkretes Verhältnis. Dasjenige, was vom Goetheanum ausgeht, muss konkret vom Goetheanum entgegengenommen werden. Daher ist für den Gebrauch des Titels «Allgemeine Anthroposophische Gesellschaft», den man etwa über Vorträge setzt, die irgendwo gehalten werden, oder für den Gebrauch von Formeln und dergleichen, die hier gegeben werden und die man weiter mitteilen will als tätiges Mitglied der Anthroposophischen Gesellschaft, zu schreiben an den Schriftführer der Anthroposophischen Gesellschaft am Goetheanum, an Frau Wegman, um die Zustimmung des Vorstandes am Goetheanum dazu zu erhalten. Es ist nötig, dass der Vorstand am Goetheanum wirklich als der Mittelpunkt der anthroposophischen Bewegung in der Zukunft aufgefasst werde.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "이제 다시 이 학교와 인지학회의 관계가 회원들의 의식 속으로 정확히 들어가야 합니다. 세계를 향해 나아가고자 하는 인지학의 지혜 자산과 생명 충동을 알아가고 그와 함께 살아가고자 하는 내면의 간절한 마음의 충동을 지닌다면 누구나 인지학회의 회원이 됩니다. 이때 인지학 자체로부터 자신의 영혼과 마음에 자연스럽게 우러나오는 것 외에는 어떠한 다른 의무도 떠맡지 않습니다. 이러한 일반 회원 자격을 가지고 일정 기간(잠정적으로 최소 2년으로 정해져 있습니다) 보편 인지학회 회원으로 지낸 뒤에 자유 정신과학 대학의 회원 자격을 신청할 수 있습니다.",
+      "de": "Nun, wiederum dasjenige, was Verhältnis dieser Schule zur Anthroposophischen Gesellschaft ist, muss genau in das Bewusstsein der Mitgliedschaft übergehen. Mitglied der Anthroposophischen Gesellschaft wird man, wenn man den inneren Herzensdrang hat, dasjenige kennenzulernen, mit demjenigen mit zu leben, was als anthroposophisches Weisheitsgut und Lebensimpuls durch die Welt gehen will. Man übernimmt keine anderen Verpflichtungen als diejenigen, die sich einem für Seele und Herz aus der Anthroposophie heraus selbst ergeben. Aus dieser allgemeinen Mitgliedschaft kann man dann, wenn eine gewisse Zeit - vorläufig ist das Minimum zwei Jahre festgesetzt -, wenn eine gewisse Zeit der Mitgliedschaft in der Allgemeinen Anthroposophischen Gesellschaft verflossen ist, dann kann um die Mitgliedschaft in der Freien Hochschule für Geisteswissenschaft angesucht werden.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "이 정신과학 대학에서는 이제 학회를 위해, 곧 인지학의 대의를 위해 진정하고 진지한 의무를 떠맡는 것이 중요합니다. 이는 회원으로서 세상 앞에서 인지학의 대의를 대표하는 진정한 대변자가 되고자 함을 뜻합니다. 오늘날에는 이것이 필요합니다. 다른 조건하에서는 자유 정신과학 대학의 지도부가 누군가와 회원으로서 함께 일하는 데 동의할 수 없습니다.",
+      "de": "Bei dieser Hochschule für Geisteswissenschaft handelt es sich nun darum, dass man nun auch wirkliche ernste Verpflichtungen für die Gesellschaft, das heißt für die anthroposophische Sache übernimmt, das heißt, dass man als Mitglied wirklich sein will ein echter Repräsentant der anthroposophischen Sache vor der Welt. Das ist heute notwendig. Unter anderen Bedingungen kann die Leitung der Freien Hochschule für Geisteswissenschaft sich nicht bereit erklären, mit jemandem zusammen als Mitglied zu arbeiten.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 이것을 자유의 제한이라고 말하지 마십시오. 자유란 그 일에 참여하는 모든 이가 자유로워야 함을 전제로 합니다. 누구나 학교의 회원이 될 수 있고 그 점에서 자유로워야 하는 것과 마찬가지로, 학교의 지도부 역시 자유로워야 합니다. 곧 누구와 함께 일하고 누구와는 함께 일하지 않을지를 밝힐 수 있어야 합니다. 그러므로 학교의 지도부가 어떤 관점에서 보아 한 회원이 세상 앞에서 인지학의 대의를 진정으로 대표할 수 없다고 판단해야 한다면, 입회를 신청했을 때 그 입회를 승인하지 않거나, 이미 입회가 이루어져 회원이 된 경우라 하더라도 회원 자격이 종료되어야 한다고 말할 수 있어야 합니다. 앞으로 이 원칙은 가장 엄격한 의미에서 반드시 지켜져야 합니다. 그래야만 학교 지도부와 회원들 사이에 진정으로 자유로운 협력이 이루어질 것입니다.",
+      "de": "Sagen Sie nicht, meine lieben Freunde, das sei eine Beschränkung der Freiheit. Freiheit bedingt, dass alle, die daran beteiligt sind, frei sind. Und ebenso wie man Mitglied der Schule sein kann und frei sein soll in dieser Beziehung, so muss auch die Leitung der Schule frei sein, das heißt erklären können, mit wem sie zusammenarbeiten will und mit wem nicht. Wenn daher die Leitung der Schule aus irgendeinem Gesichtspunkte heraus die Ansicht haben muss, dass ein Mitglied nicht ein wirklicher Repräsentant der anthroposophischen Sache vor der Welt sein kann, so muss es dieser Leitung der Schule möglich sein, entweder, wenn die Aufnahme angesucht wird, diese Aufnahme nicht zu bewilligen, oder auch, wenn die Aufnahme stattgefunden hat, der Betreffende schon Mitglied geworden ist, zu sagen, dass die Mitgliedschaft erlöschen muss. Das muss unbedingt im strengsten Sinne in der Zukunft eingehalten werden; sodass da in der Tat ein freies Zusammenwirken der Leitung der Schule und der Mitgliedschaft dadurch gegeben sein wird.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "이제 우리는 한 걸음씩(이 모든 내용은 이미 주간지 『괴테아눔』에 첨부되는 소식지에 밝혀져 있습니다) 괴테아눔에서 계속되는 학교의 작업에 직접 참여할 수 없는 분들도 어떤 방식으로든 그 작업에 동참할 수 있도록 시도할 것입니다. 우리는 언제나 네 번째 걸음 다음에야 다섯 번째 걸음을 내디딜 수 있지, 첫 번째 걸음 다음에 곧바로 일곱 번째 걸음을 내디딜 수는 없습니다. 우리는 하나씩 차례대로 해 나가야 하며, 성탄절 총회 이후 이곳에는 할 일이 매우 많습니다. 그러나 우리가 할 수 있는 범위 안에서 모든 일이 차근차근 시작될 것입니다. 우리는 회람 서신을 발행하여 외부에 계신 분들도 외부 회원으로서 이곳 학교에서 진행되는 일에 참여할 수 있게 할 것입니다. 우선은 베그만 박사님이 발송한 회람 서신을 통해 학교에 참여하는 의사들이 학교의 작업에 동참할 수 있게 하는 것으로 첫걸음을 떼었습니다. 모든 일은 여건이 허락하는 대로 계속 진전될 것입니다. 이 점에 대해서는 물론 인내심을 가져 주시기를 부탁드립니다.",
+      "de": "Nun werden wir Schritt für Schritt - das alles ist ja schon in den Mitteilungen, die dem «Goetheanum» beigegeben werden, ausgesprochen -, wir werden Schritt für Schritt versuchen, auch diejenigen, die nicht am Goetheanum teilnehmen können an der fortlaufenden Arbeit der Schule, in irgendeiner Weise an ihr teilnehmen zu lassen. Es wird - wir können immer nur den fünften Schritt nach dem vierten machen, nicht den siebenten Schritt nach dem ersten; wir müssen eins nach dem anderen machen, und es ist seit der Weihnachtstagung sehr viel hier zu tun -, aber es wird schon alles eingeleitet werden in dem Maße, als wir das können. Wir werden zu Rundbriefen kommen, durch die teilnehmen können diejenigen, die auswärts sind - als auswärtige Mitglieder -, an demjenigen, was in der Schule hier vorgeht. Beginnen konnten wir ja nur damit zunächst, dass die an der Schule beteiligten Mediziner in einem Rundbrief, den Frau Doktor Wegman verschickt hat, an der Arbeit der Schule teilnehmen konnten. Die Dinge werden aber schon ihren Fortgang nehmen, je nach den Möglichkeiten. Ich bitte Sie, in Bezug darauf natürlich Geduld zu üben.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "덧붙여 언급해야 할 또 한 가지는, 이 학교가 인간의 충동에 의해 세워진 것이 아니라 정신세계 편에서 세워진 것으로 이해되어야 한다는 점입니다. 가능한 수단을 통해 정신세계의 결의가 이루어졌으므로, 이 학교는 모든 시대의 신비학에서 언제나 그러했듯이 현대를 위한 정신세계의 기관으로 이해되어야 합니다. 그리하여 오늘날 우리는 이렇게 말할 수 있습니다. 이 학교는 우리 시대에 진정한 신비학 학교가 될 수 있는 모습으로 발전해 나가야 합니다. 그렇게 함으로써 이 학교는 인지학 운동의 영혼이 될 것입니다.",
+      "de": "Das Weitere, was noch zu erwähnen wäre, wäre dieses, dass diese Schule aufgefasst werden muss im Besonderen nicht als die Einsetzung durch menschlichen Impuls, sondern als die Einsetzung von Seiten der geistigen Welt. Ein Ratschluss der geistigen Welt ist mit den Mitteln, die möglich sind, eingeholt worden; sodass diese Schule als eine Institution der geistigen Welt für die Gegenwart aufzufassen ist, wie es immer zu allen Zeiten in den Mysterien der Fall war; sodass heute gesagt werden darf: Diese Schule muss sich entwickeln zu demjenigen, was in unserer Zeit eine wirkliche Mysterienschule sein kann. Dadurch wird sie die Seele sein der anthroposophischen Bewegung.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "이로써 이 학교의 회원 자격이 얼마나 진지한 의미로 받아들여져야 하는지도 이미 암시되었습니다. 이전에 수행된 모든 비의적 작업이 이 학교의 작업 속으로 흘러 들어오는 것은 당연합니다. 이 학교가 인지학 운동 안에서 이루어지는 모든 비의적 활동의 비의적 토대이자 근원이기 때문입니다. 따라서 어떤 배경에서든 괴테아눔 이사회와의 연관 없이 세상에 어떤 비의적인 것을 세울 수 있다고 여기는 인물들은 괴테아눔 이사회와 온전히 합의하거나, 그렇지 않다면 괴테아눔에서 나오는 그 어떤 것도 자신의 가르침이나 충동 속으로 흘려보낼 수 없습니다. 방금 말씀드린 조건이 아닌 다른 조건으로 비의적 활동을 하고자 하는 사람은 이 학교의 회원이 될 수 없습니다. 그런 사람은 학교 밖에서, 이 학교의 인정을 받지 않은 채 자신의 비의적 활동을 해야 하며, 거기에는 원래 이 학교에서 비롯된 것이 아무것도 담길 수 없다는 점을 분명히 알아야 합니다. 학교와의 결합은 철저히 구체적인 것으로 이해되어야 합니다. 따라서 도르나흐 괴테아눔의 자유 정신과학 대학의 모든 회원은 다음 사실을 분명히 자각해야 합니다. 학교는 그 회원이 세상 앞에서 인지학의 대의를 대표하는 진정한 대변자라고 여길 수 있어야 하며, 모든 회원은 학교의 회원으로서 마땅히 그래야 하듯 외적으로도 인지학을 대변해야 합니다.",
+      "de": "Damit ist aber auch schon angedeutet, in welchem ernsten Sinne die Mitgliedschaft zu dieser Schule aufzufassen ist. Es ist selbstverständlich, dass alles dasjenige, was an esoterischer Arbeit vorher geleistet worden ist, einläuft in die Arbeit dieser Schule. Denn diese Schule ist der esoterische Grundstock und Grundquell alles esoterischen Wirkens innerhalb der anthroposophischen Bewegung. Und es müssen daher diejenigen Persönlichkeiten, welche aus irgendwelchen Untergründen heraus vermeinen, irgendetwas Esoterisches in der Welt zu begründen ohne den Zusammenhang mit dem Vorstande am Goetheanum, die müssen entweder sich mit dem Vorstande am Goetheanum voll verständigen oder aber sie können unmöglich irgendetwas, was vom Goetheanum ausgeht, in ihre Lehren oder in ihre Impulse einfließen lassen. Wer Esoterik treiben will unter anderen Bedingungen als die eben ausgesprochenen, kann nicht Mitglied dieser Schule werden. Er muss dann außerhalb der Schule, unanerkannt von dieser Schule, seine Esoterik treiben, muss aber sich klar sein darüber, dass in dieser nichts enthalten sein kann, was von dieser Schule ursprünglich ausgeht. Die Verbindung mit der Schule muss als eine durchaus konkrete aufgefasst werden. Sodass also jedes Mitglied der Freien Hochschule für Geisteswissenschaft am Goetheanum in Dornach, dass jedes Mitglied sich klar sein muss: Die Schule muss der Meinung sein können, das Mitglied sei ein wirklicher Repräsentant der anthroposophischen Sache vor der Welt und ein jedes Mitglied vertrete exoterisch die Anthroposophie so, wie es sie vertreten muss als Mitglied der Schule,",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "제가 아직 직접 지도부를 맡지 않고 인지학회의 회장직도 맡지 않았던 시절에는 괴테아눔을 어떤 방식으로든 다른 일반 대학들의 본을 따서 만들려는 시도가 있었습니다. 하지만 주어진 여건 아래에서는 그것이 불가능합니다. 이곳에서는 다른 대학들에서는 결코 찾을 수 없는 바로 그 비의적인 것을 발견하게 될 것입니다. 그리고 애초에 세상의 일반 대학들과 어떤 식으로든 경쟁하려는 것이 아니라, 오늘날 삶의 어느 영역에서든 진실하게 탐구하는 인간이 비의학 밖에서는 답을 얻을 수 없는 물음들을 제기하게 되는 바로 그 지점에서 시작하고자 합니다.",
+      "de": "Es ist ja versucht worden, das Goetheanum in der Zeit, als ich noch nicht selber die Leitung hatte, nicht den Vorsitz der Anthroposophischen Gesellschaft hatte, in einer gewissen Weise nachzubilden den anderen Hochschulen. Allein das geht unter den gegebenen Verhältnissen nicht. Hier wird man dasjenige Esoterische finden, was man eben an sonstigen Hochschulen nicht finden kann. Und es wird gar nicht angestrebt werden, irgendwie in Konkurrenz mit den Hochschulen der Welt zu treten zunächst, sondern gerade da zu beginnen, wo der ehrlich strebende Mensch heute auf irgendeinem Gebiete des Lebens dazu kommt, Fragen aufzuwerfen, die eben außerhalb der Esoterik nicht beantwortet werden.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "그러므로 특히 학교의 회원들은 앞으로 이 점을 분명히 해야 합니다. 일이란 본래 이렇습니다. 성탄절 총회를 통해 실제로 무언가가 일어났으므로 거기서 일어난 일을 진지하게 받아들여야 합니다. 이곳 괴테아눔이라는 장소에서 뻗어 나가야 할 충동이 가장 진지한 의미에서 자신의 과제를 완수해야 하기에, 그 과제가 반드시 완수되어야 한다는 입장에 무조건적으로 서야 합니다. 따라서 앞으로 학교의 회원들에게는 '나는 괴테아눔에서 나오는 인지학의 대변자로서 여기 서 있다'고 솔직하고 자유롭게 고백하기를 번번이 주저하며 움츠러드는 온갖 겉치레와 허식이 사라져야 합니다. 그것을 원하지 않고, 부자유하고 솔직하지 못한 태도로 늘 '먼저 인지학에 대해서는 침묵하고 사람들을 천천히 준비시켜야 한다'는 말만 되풀이하며, 어떻게든 그런 방향으로 처세술을 부려 먼저 우리를 부인함으로써 나중에 우리에게로 이끌 수 있다고 믿는 사람(대개는 우리에게로 이끌지도 못합니다)은 차라리 지금 당장 학교의 회원 자격을 포기하는 편이 낫습니다. 저는 앞으로 학교의 회원 자격이 가장 진지한 의미로 다루어질 것임을 여러분께 약속할 수 있습니다. 다른 어떤 이유에서가 아니라 진정으로 인지학 자체를 위해, 인지학의 뜻에 따라 활동하는 학교 회원들에게는 이것이 마음 깊이 반가운 일일 것이라고 믿습니다. 그러나 '사람들에게 곧바로 인지학을 꺼낼 수는 없다, 그들의 비위를 맞춰 주어야 한다'는 식의 상투적인 말만 거듭하는 이들은 학교 밖에 자신의 자리를 잡는 길을 선택하면 될 것입니다.",
+      "de": "Es muss daher, insbesondere von den Mitgliedern der Schule, in der Zukunft - diese Dinge sind ja nun einmal so: weil mit der Weihnachtstagung wirklich etwas geschehen ist, es muss daher das, was mit ihr geschehen ist, ernst genommen werden; es ist nun einmal so, dass in der Zukunft deshalb, weil die Impulsivität, welche von dieser Stätte hier am Goetheanum ausgehen soll, im ernstesten Sinne ihre Aufgabe erfüllen muss, sich unbedingt stellen muss auf den Standpunkt, dass die Aufgabe erfüllt werden muss -, es muss daher klar sein, dass in der Zukunft all der Firlefanz aufhören muss, für die Mitglieder der Schule aufhören muss, der da immer wieder und wiederum zurückzuckt davor, frank und frei sich zu bekennen dazu: Ich bin da als Repräsentant der vom Goetheanum ausgehenden Anthroposophie. - Wer das nicht will, wer in einer unfreien und nicht freimütigen Weise immer wieder und wiederum nur damit kommt, man müsse erst schweigen über Anthroposophie, die Leute langsam vorbereiten, wer in irgendeiner Weise nach dieser Richtung Politik treiben will und glaubt, dass er weiterkommt damit, dass er erst uns verleugnet, um dann zu uns zu führen - es führt ja gewöhnlich nicht zu uns -, der möge lieber seine Mitgliedschaft zur Schule sogleich aufgeben. Ich kann Ihnen versprechen, dass die Mitgliedschaft zur Schule in der Zukunft im allerernstesten Sinne genommen werden wird. Das wird, wie ich glaube, denjenigen Mitgliedern der Schule, die es nun wirklich um der Anthroposophie willen, nicht aus irgendeinem anderen Grunde halten, um der Anthroposophie willen halten mit ihrem Wirken, im Sinne der Anthroposophie halten mit ihrem Wirken, denen wird es etwas Herzliebes sein; diejenigen, die aber immer wieder und wiederum mit der Phrase kommen: Man kann den Leuten nicht gleich mit Anthroposophie kommen, man muss ihnen zum Munde reden oder dergleichen - die können ja wählen, eben ihren Standpunkt außerhalb der Schule zu nehmen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "이것이 바로 반드시 전제되어야 할 사항입니다. 그리고 지금까지 이 학교의 작업에 참여하지 않았던 수많은 인지학 벗들이 오늘 자리에 계시기에 오늘 이 점을 언급해야만 했습니다. 바로 오늘 이처럼 많은 벗들이 새로 오셨기 때문에 우리가 이 강의의 시작을 그토록 오래 기다려야 했고, 강의를 시작하기 전에 이 서두의 말씀도 들어야 했으며, 따라서 어떤 의미에서 오늘 이 강의는 일종의 예비 강의가 되었습니다. 저는 두 번째 강의를 열 것이며, 그 시간은 추후 알려 드리겠습니다. 그러나 그 두 번째 강의에는 오늘 이미 이곳에 계신 분들 외에 다른 벗들은 참여하실 수 없습니다. 그러니 나중에 오시는 분들을 잘 달래 주시기 바랍니다. 이곳에서 강의가 열릴 때마다 매번 새로운 분들이 계속 들어오시면 우리는 도무지 진도를 나갈 수 없습니다. 우선 회원으로서 참여할 수 있는 범위는 오늘 강의로 마무리지어야 합니다. 물론 앞으로도 회원이 될 수는 있지만, 다음 강의에는 오늘 이미 이곳에 계신 분들만 참여하실 수 있습니다. 다음 강의는 오늘 강의의 연속일 뿐이기 때문입니다.",
+      "de": "Das ist dasjenige, was nun einmal vorausgesetzt werden muss. Und es musste heute erwähnt werden, weil eben zahlreiche anthroposophische Freunde da sind, welche bisher nicht an den Arbeiten dieser Schule teilgenommen haben. Gerade aus dem Grunde, weil heute ja so viele Freunde neu gekommen sind, mussten wir so lange auf den Beginn dieser Stunde warten, mussten auch hier noch, bevor diese Stunde begonnen hat, diese Einleitung hören, und es ist daher in gewissem Sinne diese heutige Stunde eine Art Vorbereitung. Ich werde eine zweite Stunde halten, deren Zeitpunkt ich noch angeben werde; aber an dieser zweiten Stunde werden keine anderen Freunde teilnehmen können als diejenigen, die schon heute da sind. Also ich bitte diejenigen, die später kommen, zu beruhigen. Wir kommen sonst überhaupt nicht zustande, wenn jedes Mal, wenn eine Stunde hier gehalten wird, immer wiederum Neue ankommen. Mit der heutigen Stunde muss dasjenige erschöpft sein, was Mitgliedschaft zunächst sein kann. Gewiss, man kann Mitglied werden; aber an der nächsten Stunde können nur diejenigen teilnehmen, die auch heute schon da sind. Sie wird ja nur die Fortsetzung der heutigen sein.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "이제 오늘 저는 여러분이 우선 아무것도 필기하지 않고 그저 귀 기울여 듣기만 하시는 가운데, 한 만트라 구절을 낭송하는 것으로 시작하고자 합니다. 이 구절은 모든 시대를 거쳐(먼저 신비학에서 비롯되었으나, 신비학을 위해서는 별들과 온 우주에 새겨진 글로부터 비롯되어) 인간의 영혼과 인간의 마음속으로 울려 퍼지는 것, 곧 인간에게 자기 자신에 대한 참된 인식을 향해 정진하라고 촉구하는 위대한 부름을 가리킵니다. '오 인간이여, 그대 자신을 알라!' 하는 이 부름은 온 우주로부터 울려 퍼집니다.",
+      "de": "Nun möchte ich heute damit beginnen — ohne dass Sie zunächst irgendetwas notieren, dass Sie zunächst nur anhören -, jene mantrische Formel hier auszusprechen, welche hinweist auf dasjenige, was durch alle Zeiten - zunächst ausgehend von den Mysterien, dann aber für die Mysterien ausgehend von der in den Sternen, im ganzen Kosmos geschriebenen Schrift - in die Menschenseele, in das Menschenherz hereintönt, hereintönt als die große Aufforderung an den Menschen, nach einer wirklichen Erkenntnis seiner selbst zu streben. Diese Aufforderung: «O Mensch, erkenne dich selbst!», sie ertönt aus dem ganzen Kosmos heraus.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "우리가 항성(恒星)들을, 특히 황도십이궁 속에 유난히 뚜렷한 글자로 서 있는 저 별들을, 일정한 형상으로 모여 위대한 우주적 필체를 드러내는 저 항성들을 우러러보면, 이 글자를 이해하는 이에게는 먼저 '오 인간이여, 그대 자신을 알라!' 하는 우주 말씀의 내용이 울려 퍼집니다.",
+      "de": "Blicken wir auf zu den Ruhesternen, zu denjenigen Sternen, die in besonders deutlicher Schrift im Tierkreis stehen, zu jenen Ruhesternen, die durch ihr Zusammenlagern in gewissen Formen die groRen kosmischen Schriftzüge zum Ausdruck bringen, dann wird für den, der diese Schrift versteht, zunächst angeschlagen der Inhalt des Weltenwortes: «O Mensch, erkenne dich selbst!»",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "또한 행성(行星)들이 그 운행 속에서 펼치는 것, 먼저 태양과 달, 그리고 태양과 달에 속한 다른 행성들의 운행을 우러러보면, 항성들의 형상 속에서 우주적 권능과 영혼의 위력을 지닌 우주 말씀의 내용이 드러나는 것과 마찬가지로, 이 행성들의 운행 속에서는 마음의 내용, 곧 우주 심장의 내용, 정서의 내용이 계시됩니다.",
+      "de": "Blickt man auf zu demjenigen, was die Wandelsterne in ihren Bewegungen ausführen, zunächst Sonne und Mond, aber auch die anderen Wandelsterne, welche zur Sonne und zum Mond gehören, dann offenbart sich in den Bewegungen dieser Wandelsterne, wie sich in den Formen der Ruhesterne der Inhalt des weltenkräftigen, seelengewaltigen Weltenwortes enthüllt, so in den Bewegungen der Wandelsterne der Herzens-, der Weltenherzensinhalt, der Gemütsinhalt.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "그리고 지구의 둘레 바깥에서 우리를 둘러싸고 있으며, 우리가 참여하고 있고, 우리의 피부와 감각과 우리 안의 모든 것을 통해 우리 안으로 들어와 우리 자신의 육체 안에서 작용하는 원소들(흙, 물, 불, 공기) 속에서 우리가 체험하는 것을 통해, 의지의 충동이 이 말씀 속에 부어집니다.",
+      "de": "Und durch dasjenige, was wir in den Elementen erleben, die draußen im Umkreise der Erde um uns sind, an denen wir teilnehmen, die auch durch unsere Haut, durch unsere Sinne, durch alles, was wir an uns haben, in uns einziehen und in unserem eigenen Körper wirken — Erde, Wasser, Feuer, Luft -, durch das wird der Willensimpuls in diese Worte eingegossen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "그리하여 우리는 인간을 향해 울려 퍼지는 이 우주의 말씀을 다음의 만트라 구절과 함께 우리 영혼에 작용하도록 할 수 있습니다.",
+      "de": "Und so können wir dieses zum Menschen ertönende Weltenwort auf unsere Seele wirken lassen bei den mantrischen Worten:",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "quote",
+      "ko": "오 인간이여, 그대 자신을 알라!\n우주의 말씀이 이처럼 울려 퍼지노라.\n그대는 영혼의 힘으로 그것을 듣고,\n그대는 정신의 위력으로 그것을 느끼노라.\n누가 이토록 우주적 권능으로 말씀하는가?\n누가 이토록 마음 깊이 말씀하는가?\n그것은 공간의 광활한 빛줄기를 통해\n그대 감각의 존재 체험 속에 작용하는가?\n그것은 시간의 물결치는 짜임을 통해\n그대 생명의 생성 흐름 속에 울려 퍼지는가?\n공간의 감각 속에서, 시간의 체험 속에서\n스스로 그 말씀을 창조하는 자는 바로 그대 자신이 아닌가,\n시간의 소멸 흐름 속에서 사유의 힘을 잃어버렸기에\n공간의 영혼 없는 공허 속에서 자신을 낯설게 느끼는 그대 자신이 아닌가.",
+      "de": "O Mensch, erkenne dich selbst! So tönt das Weltenwort. Du hörst es seelenkräftig, Du fühlst es geistgewaltig. Wer spricht so weltenmächtig? Wer spricht so herzinniglich? Wirkt es durch des Raumes Weitenstrahlung In deines Sinnes Seinserleben? Tönt es durch der Zeiten Wellenweben In deines Lebens Werdestrom? Bist du es selbst, der sich Im Raumesfühlen, im Zeiterleben Das Wort erschafft, dich fremd Erfühlend in Raumes Seelenleere, Weil du des Denkens Kraft Verlierst im Zeitvernichtungsstrome.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 친애하는 자매와 형제 여러분, 정신세계에 다가가지 않는 인식은 없습니다. 인식이라 불리면서도 정신세계로부터 직접 탐구되지 않았거나 정신세계를 탐구할 수 있는 이들에 의해 전달되지 않은 모든 것은 참된 인식이 아닙니다. 인간은 세상과 자연의 영역들을 둘러보며, 색채마다 색채가 깃들어 있는 것, 광채마다 광채가 드러나는 것, 저 위 빛나는 별들 속에 살아 있는 것, 따스한 태양 속에 현존하는 것, 저 아래 땅의 깊은 곳으로부터 싹터 오르는 것을 바라볼 때 한 가지 사실을 분명히 알아야 합니다. 이 모든 것 안에는 숭고하고 위대하며 아름답고 지혜로운 것이 담겨 있습니다. 인간이 이 아름답고 숭고하며 장엄하고 지혜로운 것을 그냥 지나쳐 버린다면 지극히 그릇된 일을 행하는 것입니다. 인간은 비의학도가 되어 참된 인식에 다가갈 때에도 자신을 둘러싼 세상의 것들에 대해 열리고 자유로운 감각을 지녀야 합니다. 탄생과 죽음 사이의 시간, 곧 지상 생애 동안에는 대지의 힘으로부터 자신의 힘을 길어 올리고 대지의 힘 속에서 자신의 일을 수행하는 것이 인간의 의무이기 때문입니다.",
+      "de": "Meine lieben Freunde, meine lieben Schwestern und Brüder, es gibt kein Erkennen, das nicht herandringt an die geistige Welt; alles dasjenige, was man Erkennen nennt und was nicht entweder erforscht wird aus der geistigen Welt heraus oder mitgeteilt wird von solchen, die forschen können in der geistigen Welt, das ist kein wirkliches Erkennen. Denn der Mensch muss sich klar sein darüber, wenn er herumschaut in der Welt, in den Reichen der Natur, schaut dasjenige, was Farb’ an Farbe west, dasjenige, was Glanz an Glanz sich offenbart, dasjenige, was oben lebt in den strahlenden Sternen, dasjenige, was in der wärmenden Sonne weset, dasjenige, was unten sprosst aus den Tiefen der Erde heraus: Es ist in alledem Erhabenes, Großes, Schönes, Weisheitsvolles. Und der Mensch würde höchst unrecht tun, wenn er vorbeigehen würde an diesem Schönen, Erhabenen, Gewaltigen, Weisheitsvollen. Der Mensch muss auch, wenn er Esoteriker wird, wenn er an wirkliche Erkenntnis herandringt, er muss einen Sinn haben für dasjenige, was ihn in der Welt umgibt, einen offenen, freien Sinn. Denn während der Zeit zwischen Geburt und Tod, während seines irdischen Daseins, obliegt es ihm, aus den Kräften der Erde heraus seine Kraft zu ziehen, in die Kräfte der Erde hinein seine Arbeit zu leisten.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "그러나 인간이 외적 영역에서 자신을 둘러싸고 있는 색채와 색채, 소리와 소리, 온기와 온기, 별과 별, 구름과 구름, 자연 존재와 자연 존재의 모든 것에 진실로 참여해야 한다는 사실이 참인 것만큼이나, 인간이 자신의 감각이 전해 줄 수 있는 그 모든 위대하고 장엄하며 숭고하고 지혜롭고 아름다운 것을 향해 밖을 내다볼 때 정작 자기 자신이 무엇인지는 거기서 찾지 못한다는 사실 역시 참입니다. 지상 생애에서 주변의 숭고하고 아름답고 위대한 것에 대해 올바른 감각을 지닐 때에야 비로소 인간은 다음 사실을 깨닫게 됩니다. 이 밝고 환한 지상의 영역에는 자기 자신의 존재의 가장 깊은 근원이 없다는 것입니다. 그 근원은 다른 곳에 있습니다. 그리고 이 사실을 온전히 체감하는 것이 인간으로 하여금 우리가 '정신세계의 문턱'이라 부르는 곳으로 자신을 데려다주는 의식 상태를 찾게 만듭니다. 심연 바로 앞에 놓인 이 문턱에 우리는 다가가야 하며, 거기서 떠올려야 합니다. 탄생과 죽음 사이의 지상 생애에서 우리를 둘러싸고 있는 이 모든 것 안에 인간의 근원은 없다는 것을 말입니다.",
+      "de": "Aber so wahr es ist, dass der Mensch wahrhaftig teilnehmen müsse an alledem, was ihn Farb’ an Farbe, Ton an Ton, Warmheit an Warmheit, Stern an Stern, Wolke an Wolke, Naturwesen an Naturwesen im äußeren Reiche umgibt, so wahr ist es, dass, wenn da der Mensch hinausschaut in all das, was ihm an Großem, Gewaltigem, Erhabenem, Weisheitsvollem, Schönem seine Sinne übermitteln können, er dann nicht dasjenige findet, was er selbst ist. Gerade dann, wenn er einen rechten Sinn hat für das Erhabene, Schöne, Große in seiner Umgebung im Erdenleben, dann wird er darauf aufmerksam: In diesem lichten, hellen Reich der Erde ist der innerste Urquell des eigenen Seins nicht vorhanden. Der ist woanders. Und das volle Erfühlen davon, das bringt den Menschen dazu, aufzusuchen jenen Bewusstseinszustand, der ihn versetzt an dasjenige, was wir nennen die Schwelle zur geistigen Welt. Diese Schwelle, die unmittelbar vor einem Abgrunde liegt, an sie muss man herantreten, an ihr muss man sich erinnern: In all dem, was einen auf der Erde umgibt im irdischen Dasein zwischen Geburt und Tod, liegt der Urquell des Menschen nicht.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "그때 우리는 이 문턱에 '문턱의 수호자'라 불리는 한 정신적 형상이 서 있음을 알아야 합니다. 저 문턱의 수호자는 인간에게 이로운 방식으로, 인간이 준비되지 않은 채(제가 방금 말씀드린 그 감정들을 영혼의 깊은 곳에서 온전히 겪어내지 않은 채) 이 문턱에 다가서지 않도록 보살핍니다.",
+      "de": "Dann muss man wissen: An dieser Schwelle steht eine Geistgestalt, die man nennt den Hüter der Schwelle. Jener Hüter der Schwelle, er sorgt in einer dem Menschen wohltätigen Weise dafür, dass der Mensch nicht unvorbereitet - nicht, ohne jene Empfindungen in aller Tiefe in der Seele durchlebt zu haben, von denen ich eben gesprochen habe -, dass der Mensch nicht unvorbereitet an diese Schwelle herantrete.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "그러나 인간이 내면의 진지함으로 정신 인식을 위해 참으로 준비되었을 때(영시적 의식으로 직접 그것을 획득하든, 건전한 인간 이성에 전달받아 얻든 두 가지 모두 가능합니다. 어느 경우든 문턱의 수호자에 관해 직접 보거나 알아야 합니다), 비로소 문턱의 수호자가 진정으로 안내하는 손을 내밀어 인간으로 하여금 심연 너머를 바라보게 할 수 있습니다. 그러나 인간이 자신의 가장 깊은 본질에 따라 뿌리내리고 있는 곳, 자신의 기원을 둔 그곳에는 문턱 너머에서 우선 지극한 어둠이 놓여 있습니다.",
+      "de": "Dann aber, wenn der Mensch wirklich mit innerlichem Ernst vorbereitet ist für Geisteserkennen - sei es, dass er es im hellsichtigen Bewusstsein erwirbt, sei es, dass er es für den gesunden Menschenverstand, denn beides ist möglich, mitgeteilt erhält: Er muss in beiden Fällen entweder schauen oder wissen in Bezug auf den Hüter der Schwelle -, erst dann ist es möglich, dass der Hüter der Schwelle wirklich die weisende Hand ausstreckt und den Menschen über den Abgrund hinüberschauen lässt. Da, wo der Mensch seinem innersten Wesen nach urständet, seinen Ursprung hat, da aber liegt zunächst - jenseits der Schwelle - die äußerste Finsternis.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 친애하는 자매와 형제 여러분, 우리는 빛 속에서 우리 자신의 인간 본질을 그 기원으로부터 바라보기 위해 빛을 찾습니다. 그러나 우선은 어둠이 펼쳐집니다. 우리가 찾는 이 빛은 어둠 속에서부터 비쳐 나와야 합니다. 그리고 그 빛은 우리 영혼 생활의 세 가지 근본 충동인 사유, 감정, 의지가 이 지상 생애에서 우리의 육체에 의해 어떻게 하나로 묶여 있는지를 우리가 깨달을 때에만 어둠 속에서 비쳐 나옵니다. 육체적·지상적 생애에서는 사유, 감정, 의지가 하나로 결합해 있습니다.",
+      "de": "Meine lieben Freunde, meine lieben Schwestern und Brüder, Licht suchen wir, um in dem Lichte unser eigenes menschliches Wesen seinem Ursprunge nach zu sehen. Finsternis breitet sich zu nächst aus. Dieses Licht, das wir suchen, es muss herausstrahlen aus der Finsternis. Und es strahlt nur heraus aus der Finsternis, wenn wir gewahr werden, wie dasjenige, was die drei Grundimpulse unseres Seelenlebens sind, Denken, Fühlen, Wollen, hier in diesem Erdendasein durch unseren physischen Leib zusammengehalten wird. Verbunden ist Denken, Fühlen und Wollen im physisch-irdischen Dasein.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "이것이 어떻게 결합해 있는지를 도식적으로 그려 보자면 이렇게 그려야 합니다[748쪽 참조]. 사유[노란색]가 있고, 그 사유 속으로 감정[초록색]이 뻗어 들어가며, 그 감정 속으로 의지[빨간색]가 뻗어 들어갑니다. 그리하여 지상 생애에서 인간에게는 이 셋이 하나로 연결되어 있습니다.",
+      "de": "Soll ich schematisch aufzeichnen, wie das verbunden ist, so muss ich das so zeichnen [siehe Seite 748] : Das Denken [gelb] ; in das Denken erstreckt sich hinein das Fühlen [grün] ; in das Fühlen erstreckt sich hinein das Wollen [rot] . Sodass die Dreie in dem irdischen Dasein für den Menschen verbunden sind.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "인간은 이 셋이 서로 분리된다는 것을 느낄 줄 알아야 합니다. 그리고 이곳 학교에서 권하는 명상들을 자신의 영혼 생활의 힘찬 내용으로 점점 더 삼아 나간다면, 다음과 같은 일이 자신에게 다가옴을 깨닫게 될 것입니다[다시 그림을 그림]. 사유[노란색]가 자유로워져 감정과의 결합에서 풀려나고, 감정[초록색]은 홀로 서며, 의지[빨간색]도 홀로 섭니다. 인간이 자신의 육체 없이 지각하는 법을 배우기 때문입니다.",
+      "de": "Es muss der Mensch empfinden lernen, dass die Dreie sich voneinander scheiden. Und er wird - wenn er immer mehr und mehr jene Meditationen, die ihm von der Schule aus hier empfohlen werden, zum kraftvollen Inhalt seines Seelenlebens macht -, er wird merken, dass das an ihn herantritt [es wird nochmals gezeichnet] ; Das Denken [gelb] wird frei, löst sich heraus aus der Verbindung mit dem Fühlen, das Fühlen [grün] wird für sich; das Wollen [rot] wird für sich. Denn der Mensch lernt wahrnehmen ohne seinen physischen Leib.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "육체가 사유와 감정과 의지를 하나로 묶어 서로 밀착시켜 두었던 것입니다[첫 번째 그림 둘레에 타원을 그림]. 여기[사유, 감정, 의지의 두 번째 그림]에는 육체가 존재하지 않습니다.",
+      "de": "Der physische Leib hat zusammengehalten Denken, Fühlen und Wollen, sie ineinander gedrängt [um die erste Zeichnung wird ein Oval gezeichnet] ; hier [bei der zweiten Zeichnung von Denken, Fühlen, Wollen] ist der physische Leib nicht vorhanden.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "인간은 이곳 학교에서 받는 명상들을 통해 점차 자신의 육체 바깥에 있는 자신을 느끼게 됩니다. 그리하여 세계였던 것이 자신에게는 자아(Ich)가 되고, 자아였던 것이 자신에게는 세계가 되는 상태에 이릅니다. 우리가 여기 지상의 생애에서 땅 위에 서 있을 때, 우리는 자신을 인간으로 느끼며 내면으로 자각하면서 말합니다. '이것은 나의 심장이다, 이것은 나의 폐다, 이것은 나의 간이다, 이것은 나의 위다.' 우리가 우리의 기관들이라 부르는 것, 육체적 인간 조직이라 부르는 것을 우리는 우리 자신의 것으로 일컫습니다. 그리고 위를 가리키며 말합니다. '저것은 태양이다, 저것은 달이다, 저것들은 별이고 구름이다, 저것은 나무이고 강이다.' 우리는 이러한 존재들을 우리 바깥에 있는 것으로 여깁니다. 우리는 우리 기관들 안에 들어 있습니다. 우리는 우리가 가리키는 것들, 곧 태양과 달과 별들 등의 바깥에 있습니다.",
+      "de": "Der Mensch kommt allmählich durch die Meditationen, die er hier von der Schule empfängt, dazu, sich außerhalb seines Leibes zu fühlen; und er kommt in jenen Zustand, in dem dasjenige, was Welt ist, für ihn Selbst wird, und dasjenige, was Selbst war, für ihn Welt wird. Stehen wir hier auf der Erde in unserem irdischen Dasein: Wir fühlen uns als Mensch; wir sagen, indem wir uns innerlich gewahr werden: Dies ist mein Herz, dies ist meine Lunge, dies ist meine Leber, dies ist mein Magen. Dasjenige, was wir unsere Organe nennen, was wir die physische Menschenorganisation nennen, das bezeichnen wir als unser Eigenes. Und wir weisen hinauf: Das ist die Sonne, das ist der Mond, das sind die Sterne, die Wolken, das ist der Baum, der Fluss. Wir bezeichnen diese Wesenheiten als außer uns stehend. Wir sind in unseren Organen drinnen. Wir sind außerhalb dessen, worauf wir hinweisen: Das ist die Sonne, das ist der Mond, das sind die Sterne und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "그러나 우리가 영혼을 충분히 준비시켜 육체 없이, 곧 육체 바깥의 정신 우주 속에서 지각할 수 있게 되면, 우리에게는 정확히 정반대의 의식이 찾아옵니다. 우리는 지금 지상 생애에서 우리의 심장에 말하듯 태양을 향해 말합니다. '이것은 나의 심장이다.' 달을 향해 말합니다. '이것은 나의 형상의 창조자다.' 구름을 향해서는 지상에서 우리의 머리카락에 말하듯 말합니다. 지상 인간에게 우주의 지체들인 것을 우리는 우리의 유기체라고 부릅니다. 그리고 가리키며 말합니다. '저기를 보라, 한 인간의 심장, 인간의 폐, 인간의 간이 있다. 저것은 객관적인 것이며, 저것은 세계다.' 우리가 여기 육체 안에서 세계를 바라볼 때 인간으로부터 태양과 달을 바라보는 것과 마찬가지로, 우주로부터 바라볼 때에는 태양과 달과 별과 구름과 강과 산이 우리 안에 있고, 우리는 우리의 외부 세계인 인간을 향해 바라봅니다. 어려움은 오직 공간적 관계에 있을 뿐입니다. 그리고 이 어려움은 극복됩니다.",
+      "de": "Wenn wir genügend unsere Seele zubereitet haben, dass sie ohne den Leib, das heißt, außerhalb des Leibes im Geistes-All wahrnehmen kann, dann tritt für uns gerade das umgekehrte Bewusstsein ein. Wir sprechen zur Sonne, wie wir jetzt hier im irdischen Dasein zu unserem Herzen sprechen: Das ist mein Herz. Wir sprechen zum Monde: Das ist der Schöpfer meiner Gestalt. Wir sprechen zu den Wolken etwa so, wie wir auf der Erde zu unseren Haaren sprechen. Wir nennen dasjenige, was Glieder des Weltenalls für den irdischen Menschen sind, unseren Organismus. Und wir weisen hin: Siehe da, ein menschliches Herz, eine menschliche Lunge, eine menschliche Leber: Das ist objektiv, das ist Welt. So, wie wir hier vom Menschen aus sehen nach Sonne und Mond, wenn wir im physischen Leibe die Welt schauen, so schauen wir vom Weltenall aus so, dass Sonne und Mond und Sterne und Wolken und Flüsse und Berge in uns sind, auf den Menschen hin, der unsere Außenwelt ist. Die Schwierigkeit ist nur in den Raumesverhältnissen gegeben. Und diese Schwierigkeit wird überwunden.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "그리하여 우리가 우리의 사유와 함께 육체 밖으로 나서자마자 우리는 다음을 지각합니다. 이 사유는 항성들 속에서 드러나는 모든 것과 하나입니다. 우리가 여기서 뇌를 우리 자신의 것이라 부르며 사유의 도구로 일컫듯, 우리가 바깥 세계에 나가 이제 우리 바깥에 서 있는 인간을 내려다볼 때에는 항성들, 특히 황도십이궁의 항성들을 우리의 뇌로 느끼기 시작합니다.",
+      "de": "So nehmen wir wahr, sobald wir mit unserem Denken herausgetreten sind aus unserem physischen Leibe: Dieses Denken ist eins mit alledem, was in den Ruhesternen sich offenbart. Wie wir hier das Gehirn unser Eigen nennen, es ansprechen als Werkzeug unseres Denkens, so beginnen wir die Ruhesterne, namentlich die Ruhesterne des Tierkreises als unser Gehirn zu empfinden, wenn wir draußen sind in der Welt und auf den Menschen herniederschauen als auf das uns jetzt Außenstehende.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "그리고 행성들로서 순환하는 것을 우리는 우리의 감정으로 느낍니다. 그러면 우리의 감정은 태양의 운행, 달의 운행, 다른 행성들의 운행 속에서 짜여 나갑니다. 그렇습니다. 우리가 항성들 속에서 사유(우주 사유)로 체험하는 것과 감정 사이에는 우리 자신 안에 태양이 있고, 감정과 의지 사이에는 우리가 우리 안에서 느끼는 달이 놓여 있습니다. [두 번째 그림의 노란색과 초록색 사이에 태양 기호를, 초록색과 빨간색 사이에 달 기호를 그려 넣음.] 그리고 이 도형을 그저 명상하는 것만으로도, 이 도형 안에는 우리를 정신적 직관에 점점 더 가까이 이끌어 주는 힘이 깃들어 있습니다. 제가 여기서 말씀드리는 이 말들로 표현된 바가 실제로 내면에서 체험될 수 있다는 점만 깨달으면 됩니다. 곧 육체 밖으로 나가는 것, 우주 전체로 확장되는 것, 우주의 지체들(태양과 달, 별들 등)을 자신의 기관으로 느끼는 것, 그리고 인간을 우리의 외부 세계로 바라보는 것입니다.",
+      "de": "Und dasjenige, was als Wandelsterne kreist, wir empfinden es als dasjenige, was unser Fühlen ist. Unser Fühlen webt dann im Laufe der Sonne, im Laufe des Mondes, im Laufe der anderen Wandelsterne. Ja, es ist zwischen dem, was wir erleben als Denken in den Ruhesternen - Weltendenken - und dem Fühlen, die Sonne in uns selber, und zwischen dem Fühlen und dem Wollen liegt der Mond, die wir in uns fühlen. [Zwischen Gelb und Grün der zweiten Zeichnung wird das Sonnenzeichen und zwischen Grün und Rot wird das Mondenzeichen gesetzt.] Und einfach, indem wir diese Figur meditieren, liegt in dieser Figur die Kraft, immer mehr und mehr uns einer geistigen Anschauung zu nähern. Man muss nur darauf kommen, dass dasjenige, was mit diesen Worten, die ich hier sage, ausgesprochen wird, wirklich innerlich erlebt werden kann: das Herausgehen aus dem physischen Leibe, das Sichausdehnen über den Kosmos, das Fühlen der Glieder des Kosmos - Sonne und Mond, Sterne und so weiter - als die eigenen Organe, das Hinschauen auf den Menschen als auf unsere Außenwelt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "그러나 이때 우리에게는 다음 사실이 완전히 분명해져야 합니다. 지상에서 오직 육체를 통해서만 통일체였던 우리의 사유, 감정, 의지가 이제 하나의 삼위일체(세 갈래)가 된다는 것입니다. 그리고 무엇보다 사유 자체를 바라볼 때 우리는 이 삼위일체를 느낄 줄 알게 됩니다.",
+      "de": "Da aber muss uns völlig klar werden: Unser Denken, unser Fühlen, unser Wollen werden aus einer Einheit, die sie ja nur durch den physischen Leib auf der Erde sind, eine Dreiheit. Und wir lernen empfinden diese Dreiheit, wenn wir vor allen Dingen auf das Denken selbst hinschauen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 친애하는 자매와 형제 여러분, 인간이 탄생과 죽음 사이의 이 지상에서 행하는 이 사유는 사실 하나의 시체입니다. 그것은 살아 있지 않습니다. 인간이 자신의 뇌를 통해 주변의 지상 세계에 관해 아무리 아름답고 숭고하며 위대한 생각을 떠올린다 해도, 이 생각들은 살아 있지 않습니다. 그것들이 살아 있었던 것은 지상 생애 이전의 존재에서였습니다. 우리가 아직 육체적 세계로 내려오지 않고 저 위 정신-영혼의 세계에서 정신-영혼적 존재로 살고 있을 때 이 생각들은 살아 있었습니다. 우리가 여기 지상에서 지닌 이 생각들은 그곳에서는 살아 있었으며, 우리가 지상으로 내려올 때 우리의 육체는 죽어가는 사유 세계가 묻히는 무덤이 됩니다. 그래서 이곳에서 우리는 생각의 시체들을 우리 안에 지니고 다닙니다. 그리고 살아 있는 생각이 아니라 생각의 시체들로 여기 지상의 감각적 환경 속에 있는 것들을 생각합니다. 그러나 우리가 이 육체적 세계로 내려오기 전에는 우리 안에 살아 있는 사유가 있었습니다.",
+      "de": "Liebe Freunde, liebe Schwestern und Brüder, dieses Denken, das der Mensch übt hier auf der Erde zwischen Geburt und Tod, es ist ja ein Leichnam. Es lebt nicht. Was der Mensch auch durch sein Gehirn ausdenken mag an noch so Schönem, Erhabenem, Großem über die irdische Welt seiner Umgebung: Diese Gedanken leben nicht. Gelebt haben sie im vorirdischen Dasein. Gelebt haben sie, diese Gedanken, als wir noch nicht heruntergestiegen waren in die physische Welt, sondern als geistig-seelische Wesen oben in der geistig-seelischen Welt gelebt haben. Da waren diese Gedanken lebendig, die wir hier haben auf der Erde, und unser physischer Leib ist das Grab, in dem die sterbende Gedankenwelt begraben wird, wenn wir heruntersteigen auf die Erde. Und hier tragen wir die Gedankenleichname in uns. Und mit Gedankenleichnamen, nicht mit lebendigen Gedanken, denken wir dasjenige, was in der sinnlichen Umgebung hier auf Erden ist. Aber bevor wir heruntergestiegen sind in diese physische Welt, da war in uns ein lebendiges Denken.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 온 힘을 다해 내면의 박력으로 이 진리를 거듭거듭 자신에게 스며들게 하기만 하면, 의식 속에서 그것이 참이라는 앎을 길러 낼 수 있습니다. 그렇게 하여 인간을 알게 됩니다. 인간을 바라보며 이렇게 알게 되는 것입니다. 저기 인간의 머리가 있습니다. 이 인간의 머리는 지상의 시체 사유를 담는 그릇이자 토양입니다. 거기서 눈으로 지각한 것, 귀로 지각한 것, 온각과 다른 감각들로 지각한 것 위로 쏟아져 나오는 생각들이 싹터 나오지만, 그것들은 죽어 있습니다. 우리는 거기서 지상에 관계된 사유를 바라봅니다.",
+      "de": "Meine lieben Freunde, man braucht nur mit aller inneren Wucht und Kraft immer wieder und wieder sich von dieser Wahrheit zu durchdringen: Man kommt dazu, im Bewusstsein ein Wissen zu entwickeln, dass das so ist. Man lernt so den Menschen kennen. Man lernt ihn so kennen, dass man ihn anschaut dann: Da ist das menschliche Haupt. Dieses menschliche Haupt ist der Träger und Boden für das irdische Leichnamdenken. Da sprossen heraus, aber tot, die Gedanken, die sich ergießen über das durch die Augen Wahrgenommene, durch die Ohren Wahrgenommene, durch den Wärmesinn, durch andere Sinne Wahrgenommene. Da schauen wir hin auf das Denken, das sich auf die Erde bezieht.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "그러나 우리는 점차 이 사유를 꿰뚫어 보는 법을 배웁니다. 그 너머 인간 머리의 정신의 방 안에는 우리가 육체적 세계로 내려오기 전에 그 안에서 살았던 참되고 살아 있는 사유의 메아리가 여전히 남아 있습니다. 인간을 바라보면[머리의 윤곽을 그림], 우선은 사실 그의 죽은 사유를 보게 되지만[머리의 빨간 부분], 이 죽은 사유 너머 머리의 정신의 방 안에는 살아 있는 사유가 있습니다[머리의 노란 부분]. 그리고 이 살아 있는 사유가 바로 우리의 뇌를 비로소 형성할 힘을 함께 가져왔습니다. 뇌는 사유를 만들어 내는 기관이 아니라, 탄생 이전의 살아 있는 사유가 낳은 산물입니다.",
+      "de": "Aber wir lernen allmählich durchschauen durch dieses Denken. Dahinter in der Geisteszelle des menschlichen Hauptes, da ist noch der Nachklang des wahren, lebendigen Denkens, in dem wir gelebt haben, bevor wir heruntergestiegen sind in die physische Welt. Schaut man hin auf den Menschen [es wird der Umriss eines Hauptes gezeichnet] , dann - eigentlich schaut man auf sein totes Denken zunächst [rot des Hauptes] —, aber hinter diesem toten Denken ist in der Kopfes-Geisteszelle das lebendige Denken [gelber Teil des Hauptes] ; und dieses lebendige Denken hat die Kraft mitgebracht, unser Gehirn erst zu bilden. Das Gehirn ist nicht der Erzeuger des Denkens, sondern das Produkt des vorgeburtlichen lebendigen Denkens.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "그러므로 올바로 발달한 의식으로 인간을 바라보면, 인간은 머리의 표면에서는 지상적이고 죽은 사유를 드러내지만, 그 너머 정신의 방 안을 들여다보면 살아 있는 사유를 보게 됩니다. 이 살아 있는 사유는 사실 인간의 운동 체계 안에서 보통 우리가 의지로 지각하는 것, 사실상 우리 안에서 잠들어 있는 의지와 같습니다. 생각이 이것이나 저것을 원하려는 의도를 품을 때 어떻게 우리의 근육 등으로 내려가는지를 우리는 알지 못하기 때문입니다. 우리 안에 의지로 살아 있는 것을 바라보십시오. 우리는 감각적인 것을 향한 사유 너머의 정신의 방 안에서 의지를 사유로서 보게 됩니다. 그런데 거기서 우리가 사유로서 지각하는 이 의지는 우리의 사유 기관에 대해 창조적입니다. 그곳에서 이 사유는 더 이상 인간의 사유가 아니라 우주의 사유입니다.",
+      "de": "Schaut man daher mit dem richtig entwickelten Bewusstsein hin auf den Menschen: Er offenbart an der Oberfläche seines Hauptes das irdisch-tote Denken; schaut man hinein in die Geisteszelle dahinter, dann schaut man auf das lebendige Denken, das eigentlich so ist wie ein Wollen, das man gewahr wird als Wollen sonst in dem menschlichen motorischen System, das eigentlich schlafend in uns ist. Denn wir wissen nicht, wie der Gedanke hinuntergeht - wenn er die Absicht hat, dies oder jenes zu wollen - in unsere Muskeln und so weiter. Schauen wir auf dasjenige, was als Wollen in uns lebt: Wir erblicken das Wollen als Denken in der Geisteszelle hinter dem auf das Sinnliche gerichteten Denken. Dann aber ist dieses Wollen, das wir als Denken da gewahr werden, schöpferisch für unser Denkorgan; da ist dieses Denken nicht mehr menschliches Denken, da ist dieses Denken Weltendenken.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "우리가 지상의 사유를 꿰뚫어, 애초에 뇌 속에서 지상 사유의 토대를 마련한 그 사유를 바라볼 수 있을 만큼 인간을 이해하게 되면, 감각적 사유는 우주의 무(無) 속으로 흘러 사라지고, 영원한 사유가 의지처럼 다시 일어납니다.",
+      "de": "Können wir den Menschen so verstehen, dass wir gewissermaßen durch das irdische Denken hindurchblicken auf dasjenige Denken, im vorderen das erst die Grundlage für das irdische Denken im Gehirn gemacht hat, dann verfließt ins Weltennichts das sinnliche Denken und aufersteht wie ein Wollen das ewige Denken.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "다음의 만트라 구절이 우리 안에서 작용하도록 할 때 우리는 이 모든 것을 의식하게 됩니다.",
+      "de": "Das alles bringen wir uns zum Bewusstsein, wenn wir in uns wirken lassen die mantrischen Worte:",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "quote",
+      "ko": "사유의 감각빛 너머를 보라,\n어두운 정신의 방 안에서\n의지가 육체의 깊은 곳으로부터 솟아오르는 것을.\n그대 영혼의 힘으로\n죽은 사유를 우주의 무(無) 속으로 흘려보내라.\n그러면 의지가 솟아오르리니,\n우주 사유의 창조로서.",
+      "de": "Sich hinter des Denkens Sinneslicht, Wie in der finstren Geisteszelle Wollen sich hebt aus Leibestiefen; Lasse fließen durch deiner Seele Stärke Totes Denken in das Weltennichts; Und das Wollen, es erstchet Als Weltgedankenschaffen.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "친애하는 벗 여러분, 이 이마기나치온이 점차 여러분 앞에 서야 합니다. 곧 머리로부터 감각 세계를 향한 죽은 사유가 뻗어 나가고, 그 너머에는(처음에는 어둠처럼 보이지만) 감각적 생각들을 꿰뚫고 비추는 참된 사유, 인간이 정신세계에서 육체적 세계로 내려올 때 비로소 뇌를 창조하는 참된 사유가 놓여 있다는 이마기나치온입니다. 그런데 이것은 의지와 같습니다. 그러면 인간으로부터 의지가 솟아올라[아래에서 위로 몇 개의 흰 선을 그림] 퍼져 나가며 머리 안에서 우주 사유가 되는 것이 보입니다[머리 안의 흰 형상]. 의지 속에 사유로 살아 있는 것은 이미 우주 사유이기 때문입니다.",
+      "de": "Diese Imagination muss allmählich vor Euch stehen, meine lieben Freunde, diese Imagination, dass vom Kopfe ausstrahlt das Gedankentote, das auf die Sinneswelt gerichtet ist. Dahinter liegt - zunächst wie als Finsternis - das durch die Sinnesgedanken hindurchscheinende wahre Denken, das das Gehirn erst schafft, indem der Mensch heruntersteigt aus der geistigen Welt in die physische. Das ist aber wie ein Wollen. Und man sieht dann, wie aus dem Menschen heraufsteigt das Wollen [einige weiße Striche von unten nach oben] , sich ausbreitet und im Haupte zum Weltendenken wird [weiße Form im Haupte] , weil, was im Wollen als Denken lebt, eben schon Weltendenken ist.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "그러므로 이 말들을 통해 다음과 같은 방식으로 영혼 속에 담을 수 있는 만트라 사유를 점점 더 잘 이해하고, 점점 더 깊이 파악하며, 점점 더 생생한 형상으로 떠올리려 노력해야 합니다. [이제 첫 번째 연을 칠판에 적음. 748-749쪽 참조]",
+      "de": "Man suche daher immer besser zu verstehen, immer mehr zu begreifen, immer mehr und mehr zur Bildhaftigkeit zu bringen die mantrischen Gedanken, die man mit diesen Worten in die Seele hineinlegen kann in der folgenden Weise: [Die erste Strophe wird nun an die Tafel geschrieben; siehe Seite 748-749]",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "quote",
+      "ko": "사유의 감각빛 너머를 보라,\n어두운 정신의 방 안에서",
+      "de": "Sieh hinter des Denkens Sinneslicht, Wie in der finstren Geisteszelle",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "— 곧 사유의 '너머(뒤)'를 보아야 합니다 — ['너머(hinter)'에 밑줄을 그음]",
+      "de": "- also man muss hinter das Denken schauen - [«hinter» wird dabei unter strichen]",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "quote",
+      "ko": "의지가 육체의 깊은 곳으로부터 솟아오르는 것을.",
+      "de": "Wollen sich hebt aus Leibestiefen;",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "— 이제 영혼 안에서 강해져서 일상의 감각적 사유를 흘려보내야 합니다 —",
+      "de": "— nun muss man stark werden in der Seele, verfließen lassen das gewöhnliche Sinnendenken —",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "quote",
+      "ko": "그대 영혼의 힘으로\n죽은 사유를 우주의 무(無) 속으로 흘려보내라.\n그러면 의지가 솟아오르리니,\n우주 사유의 창조로서.",
+      "de": "Lasse fließen durch deiner Seele Stärke Totes Denken in das Weltennichts; Und das Wollen, es erstehet Als Weltgedankenschaffen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "이 일곱 행 안에 사실상 우주와 연관된 인간 사유의 비밀이 담겨 있습니다.",
+      "de": "In diesen sieben Zeilen ist eigentlich das Geheimnis des menschlichen Denkens in seinem Zusammenhang mit dem Weltenall enthalten.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "이것을 지성으로 파악하려 해서는 안 됩니다. 이것을 명상으로서 마음속에 살아 숨 쉬게 해야 합니다. 이 말들에는 힘이 있습니다. 그것들은 조화롭게 짜여 있습니다. '사유', '의지', '우주의 무(無)', '의지', 그리고 '우주 사유의 창조'[칠판에서 이 단어들에 밑줄을 그음]는 이마기나치온적 의식에 작용할 수 있도록 내적 사유 조직 속에서 결합해 있습니다.",
+      "de": "Man muss nicht Anspruch machen darauf, diese Dinge mit dem Intellekt aufzufassen. Man muss diese Dinge im Gemüte als Meditation leben lassen. Und diese Worte haben Kraft. Sie sind harmonisch gebaut. «Denken», «Wollen», «Weltennichts», «Wollen» und «Weltgedankenschaffen» [diese Worte werden an der Tafel unterstrichen] sind hier zusammengefügt in innerer Gedankenorganisation so, dass sie auf das imaginative Bewusstsein wirken können.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "우리가 인간의 머리를 바라볼 수 있고 인간의 머리가 우주 사유의 창조 속을 들여다보는 수단이 되는 것과 마찬가지로, 우리는 인간의 심장을 인간 영혼의 대표자, 곧 육체적 대표자이자 이마기나치온적 대표자로 바라볼 수 있습니다. 사유가 인간 정신의 추상적 대표자인 것처럼, 우리는 인간의 심장을 감정의 대표자로 바라볼 수 있습니다. 다시금 우리는 탄생과 죽음 사이의 지상 생애에서 지상 존재를 향해 있는 감정 속을 들여다볼 수 있습니다. 그러나 이제는 감정의 '너머(뒤)'가 아니라 감정의 '속'을 들여다보아야 합니다[그림: 노란색 빗금이 쳐진 노란 타원]. 우리가 사유 너머의 정신의 방 안에서 우주 사유의 창조를 지각하듯, 심장이 대표하는 감정 속에서는 감정을 관통해 흐르며 온 우주로부터 인간 안으로 들어오고 나가는 무언가를 지각하기 때문입니다. 우리는 우주의 생명을 지각합니다. 인간 안에서 인간 영혼의 생명이 되는 우주의 생명을 지각하는 것입니다.",
+      "de": "Ebenso wie wir hinschauen können auf das menschliche Haupt, das menschliche Haupt uns ein Mittel wird, in das Weltgedankenschaffen hineinzuschauen, so können wir hinblicken auf das menschliche Herz als den Repräsentanten, den physischen Repräsentanten, den imaginativen Repräsentanten der menschlichen Seele. Wie das Denken der abstrakte Repräsentant des menschlichen Geistes ist, so können wir hinblicken auf das menschliche Herz als den Repräsentanten des Fühlens. Wiederum können wir in das Fühlen, wie es zugewandt ist dem Erdenwesen im menschlichen irdischen Dasein zwischen Geburt und Tod, wir können in das Fühlen hineinschauen, aber jetzt nicht hinter das Fühlen, sondern in das Fühlen. [Zeichnung: gelbes Oval mit gelber Schraffur.] Denn so, wie wir in der Geisteszelle hinter dem Denken wahrnehmen das Weltgedankenschaffen, so nehmen wir in dem Fühlen, dessen Repräsentant das Herz ist, wir nehmen in dem Fühlen wahr, das Fühlen durchströmend, etwas, was vom ganzen Kosmos im Menschen ein- und ausgeht: Weltenleben nehmen wir wahr, Weltenleben, das im Menschen Menschenseelenleben wird.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[첫 번째 구절에서] '사유의 감각빛 너머를'이라고 해야 했다면, 첫 번째 구절과 조화롭게 어우러져야 하는 두 번째 만트라에서는 이제 '감정의 … 속을'이라고 해야 합니다.",
+      "de": "Muss da stehen [im ersten Spruch] : «hinter des Denkens Sinneslicht», so muss es nun heißen: «in des Fühlens» im zweiten Mantram, das mit dem ersten harmonisch zusammenverwoben werden muss:",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "quote",
+      "ko": "감정의 영혼 짜임 속을 보라,\n꿈의 황혼 속에서\n생명이 먼 우주의 저편으로부터 흘러드는 것을.\n마음의 고요를 통해\n인간의 감정이 잠 속으로 고요히 흩어지게 하라.\n그러면 우주의 생명이 영적으로 깃들리니,\n인간 존재의 권능으로서.",
+      "de": "Sieh in des Fühlens Seelenweben, Wie in dem Träumedämmern Leben aus Weltenfernen strömt; Lass in Schlaf durch die Herzensruhe Menschenfühlen still verwehen; Und das Weltenleben geistert Als Menschenwesensmacht.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[이제 두 번째 연을 칠판에 적음.]",
+      "de": "[Diese zweite Strophe wird nun an die Tafel geschrieben:]",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "quote",
+      "ko": "감정의 영혼 짜임 속을 보라,\n꿈의 황혼 속에서",
+      "de": "Sieh in des Fühlens Seelenwehen, Wie in dem Träumedämmern",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "감정은 깨어 있는 상태에서 꾸는 꿈에 불과합니다. 감정은 생각만큼 인간에게 뚜렷이 의식되지 않습니다. 감정은 꿈의 이미지들 정도로만 의식됩니다. 그래서 감정은 깨어 있는 채로 꾸는 꿈입니다. 그러므로 이렇게 말합니다.",
+      "de": "Das Fühlen ist nur ein wachendes Träumen. Die Gefühle werden dem Menschen nicht so bewusst wie die Gedanken. Sie werden ihm so bewusst wie die Bilder des Träumens. So ist das Fühlen ein Träumen im Wachen. Daher heißt es:",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "quote",
+      "ko": "감정의 영혼 짜임 속을 보라,\n꿈의 황혼 속에서",
+      "de": "Sieh in des Fühlens Seelenwehen, Wie in dem Träumedämmern",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[계속해서 적음.]",
+      "de": "[Es wird weitergeschrieben:]",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "quote",
+      "ko": "생명이",
+      "de": "Leben",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "— 저기[첫 번째 구절]에서는 '의지'가 육체의 깊은 곳으로부터 솟아오르지만, 여기서는 먼 우주의 저편으로부터 '생명'이 영혼의 짜임 속으로 흘러듭니다 — ['생명'이라는 단어에 밑줄을 긋고 만트라 행을 계속 적음.]",
+      "de": "—hier [beim ersten Spruch] strömt «Wollen» aus Leibestiefen herauf; hier aber strömt aus Weltenfernen ein in das Seelenwehen «Leben» - [Das Wort «Leben» wird unterstrichen und die Mantramzeile weiter angeschrieben.]",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "먼 우주의 저편으로부터 흘러드는 것을.",
+      "de": "aus Weltenfernen strömt;",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[그림에 네 개의 가로 화살표를 그림.]",
+      "de": "[In der Zeichnung werden vier waagerechte Pfeile gemacht.]",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "이제 저기[첫 번째 구절]에서 영혼의 힘을 통해 사유가 우주의 무(無) 속으로 흘러가야 했던 것처럼, 여기서는 감정의 꿈들이 흩어지게 두고 그 대신 감정의 영혼 짜임 속에서 우주의 생명으로 흘러드는 것을 지각하는 것이 중요합니다. 감정의 꿈이 온전히 잠 속으로 흩어지고 개체적 인간 감정이 그칠 때, 우주의 생명이 인간 안으로 짜여 들어옵니다.",
+      "de": "Nun handelt es sich darum, wie hier [im ersten Spruch] das Denken ins Weltennichts durch die Seelenstärke verfließen soll, dass wir jetzt verwehen lassen die Träume des Fühlens, dafür aber in dem Seelenweben des Fühlens wahrnehmen, was als Weltenleben hereinströmt. Wenn das Träumen des Fühlens ganz in Schlaf verweht, wenn das einzelne menschliche Fühlen aufhört, dann webt herein in den Menschen Weltenleben:",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "생명이 먼 우주의 저편으로부터 흘러드는 것을",
+      "de": "Leben aus Weltenfernen strömt",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[계속해서 적음.]",
+      "de": "[Es wird weitergeschrieben.]",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "마음의 고요를 통해 잠 속으로",
+      "de": "Lass in Schlaf durch die Herzensruhe",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "저기[첫 번째 구절]에서는 영혼의 힘이 필요했고, 여기[두 번째 구절]에서는 내면의 완전한 고요가 필요합니다. 그러면 감정의 꿈들이 잠 속으로 흩어지고, 신성한 우주의 생명이 인간의 영혼 속으로 흘러듭니다.",
+      "de": "Hier [im ersten Spruch] brauchen wir Seelenstärke; hier [im zweiten Spruch] brauchen wir innere vollständige Beruhigung, dann verwehen in Schlaf die Träume des Fühlens, und das göttliche Weltenleben strömt in das menschliche Seelische herein:",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "quote",
+      "ko": "마음의 고요를 통해 잠 속으로",
+      "de": "Lass in Schlaf durch die Herzensruhe",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[계속해서 적으며 '흩어지게 하라', '우주의 생명', '인간 존재의 권능'에 밑줄을 그음.]",
+      "de": "[Es wird weitergeschrieben und dabei werden die Worte «verwehen», «Weltenleben» und «Menschenwesensmacht» unterstrichen:]",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "quote",
+      "ko": "인간의 감정이 고요히 흩어지게 하라.\n그러면 우주의 생명이 영적으로 깃들리니,\n인간 존재의 권능으로서.",
+      "de": "Menschenfühlen still verwehen; Und das Weltenleben geistert Als Menschenwesensmacht.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "이 일곱 행 안에 인간의 감정이 통일체에서 삼위일체로 어떻게 자립할 수 있는지에 관한 온전한 비밀이 담겨 있습니다. 마찬가지로 우리는 의지가 드러나는 인간의 사지(四肢)를 바라볼 수 있습니다. 의지가 드러나는 이 인간의 사지를 바라볼 때[그림: 흰색 팔], 우리는 '너머를 보라'거나 '속을 보라'고 말할 수 없고, '위를 보라'고 말해야 합니다. 머리로부터 사유가 의지 속으로 흘러내려 오기 때문입니다[팔 안의 흰색 화살표]. 물론 인간은 일상 의식에서는 그것을 볼 수 없지만, 사지 안에서 의지가 작용할 수 있도록 머리로부터 사지로 생각이 흘러내립니다.",
+      "de": "In diesen sieben Zeilen ist das ganze Geheimnis des menschlichen Fühlens, wie es sich verselbstständigen kann aus der Einheit in die Dreiheit, enthalten. Ebenso können wir hinschauen auf die menschlichen Glieder, in denen sich das Wollen äußert. Da können wir, wenn wir auf diese menschlichen Glieder, in denen sich das Wollen äußert, hinschauen [Zeichnung: Arm, weiß] , da können wir nicht sagen «Sieh hinter», «Sich in», da müssen wir sagen «Sich über», denn vom Haupte strömt herunter in das Wollen das Denken [weißer Pfeil im Arm] , allerdings ohne dass es der Mensch im gewöhnlichen Bewusstsein schauen kann, aber es strömt vom Haupte in die Glieder der Gedanke, damit in den Gliedern das Wollen wirken kann.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "그러나 우리가 사지 안에서 작용하는 의지를 바라볼 때, 팔의 모든 움직임과 다리의 모든 움직임 속에서 의지의 흐름이 흐르는 것을 볼 때, 우리는 이 의지 속에 하나의 은밀한 사유가, 인간 안에서 지상 존재를 직접 붙잡는 사유가 살아 있음을 깨닫게 됩니다. 사실 근본적으로는 이전 지상 생애에서 온 우리의 존재가 사지를 통해 지상 생애를 붙잡아, 우리가 그 붙잡음 속에서 현재의 생애를 영위하게 하는 것입니다. 사유가 사지 속으로 내려앉습니다. 그런데 우리가 사지의 의지 속에서 이 사유가 거기 내려앉는 모습을 볼 때, 우리는 의지 속에서 사유를 보게 됩니다[그림: 머리에서 팔 아래로 내려오는 빨간색].",
+      "de": "Dann aber, wenn wir in den Gliedern das Wollen wirkend schauen, wenn wir sehen in jeder Armbewegung, in jeder Beinbewegung, wie der Strom des Wollens strömt, dann werden wir auch gewahr, wie in diesem Wollen ein geheimes Denken lebt, ein Denken, das im Menschen unmittelbar das irdische Sein ergreift. Es ist ja im Grunde genommen unser Wesen aus früheren Erdenleben, das da durch die Glieder das irdische Dasein ergreift, damit wir in diesem Ergreifen das gegenwärtige Dasein haben. Denken senkt sich herunter in die Glieder. Aber wenn wir es im Wollen der Glieder sehen, wie es sich da heruntersenkt, dieses Denken, dann erblicken wir im Wollen das Denken [Zeichnung: rot vom Haupte abwärts in den Arm] .",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "그러면 팔과 손, 다리와 발, 발가락 안에 평소에는 우리에게 감추어져 있던 사유가 살아 있음을 영혼으로 바라보면서, 우리는 이 사유가 곧 빛임을 보아야 합니다. 사유가 빛으로서 팔과 손, 다리와 발가락을 통해 흐릅니다. 그리고 평소 사지 안에서 잠든 의지로 살아 있던 의지가 변화하며, 사유는 정신이 된 이전 지상 생애로부터 인간을 현재의 지상 생애로 데려다주는 '의지의 마법적 존재'로 나타납니다.",
+      "de": "Dann müssen wir, indem wir hinschauen mit der Seele, wie im Arm, in den Händen, in den Beinen, in den Füßen, in den Zehen Denken lebt, das uns nur sonst verborgen wird, dann müssen wir sehen, wie dieses Denken Licht ist. Es strömt das Denken als Licht durch Arme und Hände, durch Beine und Zehen. Und es verwandelt sich das Wollen, das sonst in den Gliedern als ein schlafendes Wollen lebt, es verwandelt sich das Wollen, und das Denken erscheint als Willenszauberwesen, das den Menschen aus früheren, zu Geist gewordenen Erdenleben in das gegenwärtige Erdenleben hereinversetzt:",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "quote",
+      "ko": "의지의 육체 작용 위를 보라,\n잠들어 있는 작용의 들판 속으로\n사유가 머리의 힘으로부터 내려앉는 것을.\n영혼의 관조를 통해\n인간의 의지가 빛으로 변화하게 하라.\n그러면 사유가 나타나리니,\n의지의 마법적 존재로서.",
+      "de": "Sieh über des Wollens Leibeswirken, Wie in schlafende Wirkensfelder Denken sich senkt aus Haupteskräften; Lass durch die Seelenschau zu Licht Menschenwollen sich verwandlen; Und das Denken, es erscheinet Als Willenszauberwesen.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "그것은 마법을 부립니다. 곧 보이지 않는 사유가 사지의 의지 안에서 마법적으로 작용합니다. 우리가 의지 안에서 잠들어 있기 때문에, 의지 속에서 보이지 않는 생각이 사지 안에서 의지로서 마법적으로 작용한다는 것을 아는 사람만이 비로소 인간을 이해합니다. 그리고 이 마법을 먼저 팔과 손, 다리와 발가락을 통해 살아 숨 쉬는 생각으로 관조하는 사람만이 비로소 참된 마법을 이해합니다.",
+      "de": "Es zaubert, das heißt, es wirkt magisch das unsichtbare Denken in dem Willen der Glieder. Der erst versteht den Menschen, der da weiß, dass der Gedanke, weil wir im Wollen schlafen, dass der Gedanke, der nicht im Wollen geschaut wird, magisch wirkt in den Gliedern als Wollen. Und der versteht erst wahre Magie, der diese Magie zunächst erschaut als den Gedanken, der durch Arme und Hände, durch Beine und Zehen lebt.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[이제 세 번째 연을 칠판에 적으며, '사유', '변화하게', '사유', '의지의 마법적 존재'라는 단어들에 밑줄을 그음.]",
+      "de": "[Es wird nun die dritte Strophe an die Tafel geschrieben, und dabei werden die Worte «Denken», «verwandlen», «Denken», «Willenszauberwesen» unter strichen:]",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "quote",
+      "ko": "의지의 육체 작용 위를 보라,\n잠들어 있는 작용의 들판 속으로\n사유가 머리의 힘으로부터 내려앉는 것을.\n영혼의 관조를 통해\n인간의 의지가 빛으로 변화하게 하라.\n그러면 사유가 나타나리니,\n의지의 마법적 존재로서.",
+      "de": "Sieh über des Wollens Leibeswirken, Wie in schlafende Wirkensfelder Denken sich senkt aus Haupteskräften; Lass durch die Seelenschau zu Licht Menschenwollen sich verwandlen; Und das Denken, es erscheinet Als Willenszauberwesen.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "이 안에 인간의 의지가 그러한 의지로서 우주로부터 창조하며, 마법적으로 창조하며 인간 안에서 어떻게 작용하는지에 관한 비밀이 담겨 있습니다.",
+      "de": "Darinnen ist das Geheimnis des menschlichen Wollens, wie es als solches Wollen aus dem Weltenall heraus schaffend, magisch schaffend im Menschen wirkt, enthalten.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "그러니 친애하는 벗 여러분, 친애하는 자매와 형제 여러분, 이것을 하나의 토대로 삼읍시다. 추후 알려 드릴 시간에 이 토대 위에 조금 더 쌓아 올리겠습니다. 거듭거듭 명상하며 다음의 만트라 구절들이 우리 영혼을 관통해 흐르게 함으로써 이것을 토대로 삼읍시다.",
+      "de": "Und so wollen wir denn, meine lieben Freunde, meine lieben Schwestern und Brüder, dieses als eine Grundlage betrachten - zu einer Zeit, die ich noch ankündigen werde, auf dieser Grundlage etwas weiterbauen -, als eine Grundlage betrachten, indem wir uns immer wieder und wieder meditierend die mantrischen Worte durch die Seele ziehen lassen: Sieh hinter des Denkens Sinneslicht, Wie in der finstren Geisteszelle Wollen sich hebt aus Leibestiefen; Lasse fließen durch deiner Seele Stärke Totes Denken in das Weltennichts; Und das Wollen, es erstehet Als Weltgedankenschaffen.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "quote",
+      "ko": "사유의 감각빛 너머를 보라,\n어두운 정신의 방 안에서\n의지가 육체의 깊은 곳으로부터 솟아오르는 것을.\n그대 영혼의 힘으로\n죽은 사유를 우주의 무(無) 속으로 흘려보내라.\n그러면 의지가 솟아오르리니,\n우주 사유의 창조로서.",
+      "de": "Sieh hinter des Denkens Sinneslicht, Wie in der finstren Geisteszelle Wollen sich hebt aus Leibestiefen; Lasse fließen durch deiner Seele Stärke Totes Denken in das Weltennichts; Und das Wollen, es erstehet Als Weltgedankenschaffen.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "감정의 영혼 짜임 속을 보라,\n꿈의 황혼 속에서\n생명이 먼 우주의 저편으로부터 흘러드는 것을.\n마음의 고요를 통해\n인간의 감정이 잠 속으로 고요히 흩어지게 하라.\n그러면 우주의 생명이 영적으로 깃들리니,\n인간 존재의 권능으로서.",
+      "de": "Sieh in des Fühlens Seelenwehen, Wie in dem Träumedämmern Leben aus Weltenfernen strömt; Lass in Schlaf durch die Herzensruhe Menschenfühlen still verwehen; Und das Weltenleben geistert Als Menschenwesensmacht.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "의지의 육체 작용 위를 보라,\n잠들어 있는 작용의 들판 속으로\n사유가 머리의 힘으로부터 내려앉는 것을.\n영혼의 관조를 통해\n인간의 의지가 빛으로 변화하게 하라.\n그러면 사유가 나타나리니,\n의지의 마법적 존재로서.",
+      "de": "Sieh über des Wollens Leibeswirken, Wie in schlafende Wirkensfelder Denken sich senkt aus Haupteskräften; Lass durch die Seelenschau zu Licht Menschenwollen sich verwandlen; Und das Denken, es erscheinet Als Willenszauberwesen.",
+      "en": ""
+    }
+  ]
+}

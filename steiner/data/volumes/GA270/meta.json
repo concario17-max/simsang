@@ -1,0 +1,107 @@
+{
+  "ga": "GA270",
+  "title": {
+    "ko": "GA270",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1924-02-15",
+      "title": {
+        "ko": "제1강",
+        "de": "Erste Stunde",
+        "en": "Lesson I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1924-02-22",
+      "title": {
+        "ko": "제2강",
+        "de": "Zweite Stunde",
+        "en": "Lesson II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1924-02-29",
+      "title": {
+        "ko": "제3강",
+        "de": "Dritte Stunde",
+        "en": "Lesson III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1924-03-07",
+      "title": {
+        "ko": "제4강",
+        "de": "Vierte Stunde",
+        "en": "Lesson IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1924-03-14",
+      "title": {
+        "ko": "제5강",
+        "de": "Fünfte Stunde",
+        "en": "Lesson V"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1924-03-21",
+      "title": {
+        "ko": "제6강",
+        "de": "Sechste Stunde",
+        "en": "Lesson VI"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1924-04-11",
+      "title": {
+        "ko": "제7강",
+        "de": "Siebente Stunde",
+        "en": "Lesson VII"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1924-04-18",
+      "title": {
+        "ko": "제8강",
+        "de": "Achte Stunde",
+        "en": "Lesson VIII"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1924-04-22",
+      "title": {
+        "ko": "제9강",
+        "de": "Neunte Stunde",
+        "en": "Lesson IX"
+      }
+    }
+  ]
+}

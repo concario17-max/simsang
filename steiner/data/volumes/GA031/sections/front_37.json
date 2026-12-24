@@ -1,0 +1,32 @@
+{
+  "ga": "GA031",
+  "section_id": "front_37",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "124. 블레즈 파스칼의 편지 한 통",
+    "de": "124. Ein Brief Von Blaise Pascal",
+    "en": "124. Ein Brief Von Blaise Pascal"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "124. 블레즈 파스칼의 편지 한 통",
+      "de": "124. Ein Brief Von Blaise Pascal",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 도덕 분야에서 예수회의 몇 가지 중요한 가르침을 다룬 블레즈 파스칼의 편지 번역본이 라이프치히의 브뤼크너 & 니만 출판사에서 출간되었습니다. 이 편지는 이른바 개연론(Probabilismus), 즉 일상적 의식이 비도덕적이라고 여기는 특정한 인간 행위라도 행위자가 선한 목적을 가지고 있음이 입증된다면 허용될 수 있다는 가르침을 다룹니다. 특히 결투와 살인이 이러한 관점에서 고찰됩니다. 이러한 사안에 관한 예수회의 논란 많고 지극히 기이한 견해를 알고자 하는 이들에게 이 소책자는 유익할 것입니다.",
+      "de": "[ 1 ] Die Übersetzung eines Briefes von Blaise Pascal über einige wichtige Lehren der Jesuiten auf dem Gebiet der Moral ist bei Brückner & Niemann in Leipzig erschienen. Der Brief handelt von dem sogenannten Probabilismus oder die Lehre, daß gewisse menschliche Handlungen, die das gewöhnliche Bewußtsein für unmoralisch hält, doch erlaubt sein können, wenn sich nachweisen läßt, daß der Vollbringende einen guten Zweck hat. Im besonderen werden Duell und Mord unter diesem Gesichtspunkte betrachtet. Wer sich über die viel angefochtenen und höchst merkwürdigen Ansichten der Jesuiten über solche Dinge unterrichten will, dem wird die Flugschrift nützlich sein.",
+      "en": ""
+    }
+  ]
+}

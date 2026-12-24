@@ -1,0 +1,917 @@
+{
+  "ga": "GA030",
+  "title": {
+    "ko": "GA030",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1. 새로운 미학의 아버지로서의 괴테",
+        "de": "1. Goethe als Vater einer neuen Ästhetik",
+        "en": "1. Goethe als Vater einer neuen Ästhetik"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "2. 통일적 자연관과 인식의 한계",
+        "de": "2. Einheitliche Naturanschauung und Erkenntnisgrenzen",
+        "en": "2. Einheitliche Naturanschauung und Erkenntnisgrenzen"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "3. 괴테의 자연관",
+        "de": "3. Goethes Naturanschauung",
+        "en": "3. Goethes Naturanschauung"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "4. 괴테의 비밀 계시",
+        "de": "4. Goethes Geheime Offenbarung",
+        "en": "4. Goethes Geheime Offenbarung"
+      }
+    },
+    {
+      "section_id": "front_05",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "5. 철학에서의 개인주의",
+        "de": "5. Der Individualismus in der Philosophie",
+        "en": "5. Der Individualismus in der Philosophie"
+      }
+    },
+    {
+      "section_id": "front_06",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "6. 헤켈과 그의 반대자들",
+        "de": "6. Haeckel und seine Gegner",
+        "en": "6. Haeckel und seine Gegner"
+      }
+    },
+    {
+      "section_id": "front_07",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "7. 괴테 연구: 근본 이념들",
+        "de": "7. Goethe-Studien: Grund-Ideen",
+        "en": "7. Goethe-Studien: Grund-Ideen"
+      }
+    },
+    {
+      "section_id": "front_08",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "8. 괴테 연구: 도덕과 그리스도교",
+        "de": "8. Goethe-Studien: Moral und Christentum",
+        "en": "8. Goethe-Studien: Moral und Christentum"
+      }
+    },
+    {
+      "section_id": "front_09",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "9. 자연과학에서의 괴테의 정당성: 하나의 옹호",
+        "de": "9. Goethes Recht in der Naturwissenschaft: Eine Rettung",
+        "en": "9. Goethes Recht in der Naturwissenschaft: Eine Rettung"
+      }
+    },
+    {
+      "section_id": "front_10",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "10. 현재를 향한 자유로운 시선",
+        "de": "10. Ein Freier Blick in die Gegenwart",
+        "en": "10. Ein Freier Blick in die Gegenwart"
+      }
+    },
+    {
+      "section_id": "front_11",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "11. 자연과 우리의 이상",
+        "de": "11. Die Natur und unsere Ideale",
+        "en": "11. Die Natur und unsere Ideale"
+      }
+    },
+    {
+      "section_id": "front_12",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "12. 독일 철학의 위상, 과거와 현재",
+        "de": "12. Das Ansehen der Deutschen Philosophie Einst und Jetzt",
+        "en": "12. Das Ansehen der Deutschen Philosophie Einst und Jetzt"
+      }
+    },
+    {
+      "section_id": "front_13",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "13. 요하네스 폴켈트: 현대의 독일 사상가",
+        "de": "13. Johannes Volkelt: Ein deutscher Denker der Gegenwart",
+        "en": "13. Johannes Volkelt: Ein deutscher Denker der Gegenwart"
+      }
+    },
+    {
+      "section_id": "front_14",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "14. 현재의 정신적 특징",
+        "de": "14. Die geistige Signatur der Gegenwart",
+        "en": "14. Die geistige Signatur der Gegenwart"
+      }
+    },
+    {
+      "section_id": "front_15",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "15. 미학자로서의 괴테",
+        "de": "15. Goethe als Ästhetiker",
+        "en": "15. Goethe als Ästhetiker"
+      }
+    },
+    {
+      "section_id": "front_16",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "16. 괴테 아카이브 출판물을 통해 얻은 괴테의 자연과학적 업적에 대한 우리 직관의 성과에 관하여",
+        "de": "16. Über den Gewinn unserer Anschauungen von Goethes Naturwissenschaftlichen Arbeiten durch die Publikationen des Goethe-Archivs",
+        "en": "16. Über den Gewinn unserer Anschauungen von Goethes Naturwissenschaftlichen Arbeiten durch die Publikationen des Goethe-Archivs"
+      }
+    },
+    {
+      "section_id": "front_17",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "17. 에두아르트 폰 하르트만: 그의 사상과 의의",
+        "de": "17. Eduard von Hartmann: Seine Lehre und seine Bedeutung",
+        "en": "17. Eduard von Hartmann: Seine Lehre und seine Bedeutung"
+      }
+    },
+    {
+      "section_id": "front_18",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "18. 괴테의 자필 유고에 관한 단상",
+        "de": "18. Gedanken zu dem Handschriftlichen nachlasse Goethes",
+        "en": "18. Gedanken zu dem Handschriftlichen nachlasse Goethes"
+      }
+    },
+    {
+      "section_id": "front_19",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "19. 현재의 철학과 그 미래의 전망",
+        "de": "19. Die Philosophie in der Gegenwart und ihre Aussichten für die Zukunft",
+        "en": "19. Die Philosophie in der Gegenwart und ihre Aussichten für die Zukunft"
+      }
+    },
+    {
+      "section_id": "front_20",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "20. 「단편: 자연에 대하여」에 관하여",
+        "de": "20. Zu dem «Fragment» Über die Natur",
+        "en": "20. Zu dem «Fragment» Über die Natur"
+      }
+    },
+    {
+      "section_id": "front_21",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "21. 철학사에 관하여",
+        "de": "21. Zur Geschichte der Philosophie",
+        "en": "21. Zur Geschichte der Philosophie"
+      }
+    },
+    {
+      "section_id": "front_22",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "22. 최면술 문제에 대하여",
+        "de": "22. Zur Hypnotismusfrage",
+        "en": "22. Zur Hypnotismusfrage"
+      }
+    },
+    {
+      "section_id": "front_23",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "23. 헤르만 헬름홀츠",
+        "de": "23. Hermann Helmholtz",
+        "en": "23. Hermann Helmholtz"
+      }
+    },
+    {
+      "section_id": "front_24",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "24. 빌헬름 프라이어: 1897년 7월 15일 별세",
+        "de": "24. Wilhelm Preyer: Gestorben am 15. Juli 1897",
+        "en": "24. Wilhelm Preyer: Gestorben am 15. Juli 1897"
+      }
+    },
+    {
+      "section_id": "front_25",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "25. 찰스 라이엘: 탄생 100주년을 맞이하여",
+        "de": "25. Charles Lyell: Zur hundertjährigen Wiederkehr seines Geburtstages",
+        "en": "25. Charles Lyell: Zur hundertjährigen Wiederkehr seines Geburtstages"
+      }
+    },
+    {
+      "section_id": "front_26",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "26. 헤르만 그림: 일흔 번째 생신을 맞이하여",
+        "de": "26. Herman Grimm: Zu seinem siebzigsten Geburtstage",
+        "en": "26. Herman Grimm: Zu seinem siebzigsten Geburtstage"
+      }
+    },
+    {
+      "section_id": "front_27",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "27. 아름다움과 예술",
+        "de": "27. Das Schöne und die Kunst",
+        "en": "27. Das Schöne und die Kunst"
+      }
+    },
+    {
+      "section_id": "front_28",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "28. 레오 톨스토이 백작: 예술이란 무엇인가?",
+        "de": "28. Graf Leo Tolstoi: Was Ist Kunst? [ 1 ] Graf Leo Tolstoi hat eine Schrift «Was ist Kunst?» veröffentlicht. Der russische Romancier hat sich, seit er unter die Moralprediger gegangen ist, die Sympathien eines großen Teiles seiner ehemaligen Verehrer zerstört. Der Inhalt seiner Morallehre steht durchaus nicht auf der Höhe seines Künstlertums. Eine Gefühlsmoral, die sich auf allgemeine Menschenliebe und Mitleid stützt und die auf Bekämpfung des Egoismus abzielt, ist dieser Inhalt. Verwässertes Christentum ist der beste Ausdruck, den man dafür finden kann. Vom Standpunkte dieser Morallehre beantwortet Tolstoi auch die Frage, die er sich jetzt stellt: «Was ist Kunst?» Zunächst weist er darauf hin, welch ungeheure menschliche Arbeitskraft dazu aufgewendet werden muß, um ein Werk der Kunst zustande zu bringen. Er geht von einer Opernprobe aus, bei der er einmal anwesend war. Er schildert, welche Zeit und Mühe eine solche Probe kostet und wie lieblos die Leiter derselben das Personal behandeln, mit dem sie es zu tun haben. Und dann sagt er sich: was kommt bei all der Mühe und Arbeit heraus? «Für wen geschieht denn das alles? Wem kann es gefallen? Wenn auch dann und wann in dieser Oper schöne Motive vorkommen, die angenehm zu hören sind, so könnte man sie doch einfach absingen, ohne diese dummen Verkleidungen, Aufzüge, Rezitative und Armschwingungen. Ein Ballett aber, in dem halbnackte Frauen sinnlich aufregende Bewegungen vorführen und sich in Girlanden verwickeln, ist nichts weiter als eine moralverderbende Vorstellung, so daß man nicht einmal begreifen kann, für wen sie berechnet ist. Ein gebildeter Mensch hat die Sachen satt bekommen, und ein gewöhnlicher Arbeiter versteht sie einfach nicht. Sie kann nur — was ich auch noch bezweifeln möchte — denen gefallen, die von sogenannten herrschaftlichen Vergnügungen noch nicht übersättigt sind, aber sich herrschaftliche Bedürfnisse angeeignet haben und ihre Bildung zeigen wollen wie etwa junge Lakaien... Und diese ganze häßliche Dummheit wird nicht gutmütig, nicht einfach heiter, sondern mit Bosheit, mit tierischer Grausamkeit einstudiert.» Man muß, weil die Kunst solche Opfer fordert, sich fragen: Was ist der Zweck der Kunst? Was trägt die Kunst zum Ganzen der menschlichen Kulturentwickelung bei? Um sich diese Frage zu beantworten, hält Tolstoi Umschau bei den deutschen, französischen und englischen Ästhetikern, die über die Aufgaben der Kunst ihre Anschauungen veröffentlicht haben. Er kommt zu einem ungünstigen Urteil über diese Ästhetiker. Er findet, daß keine Übereinstimmung herrscht über den Begriff der Kunst. «Sieht man» — sagt er — «von den ganz ungenauen und den Begriff der Kunst nicht deckenden Definitionen der Schönheit ab, welche deren Wesen bald im Nutzen, bald in der Zweckmäßigkeit, bald in der Symmetrie, bald in der Ordnung, bald. in der Proportionalität, bald in der Glätte, bald in der Harmonie der Teile, bald in der Einheit, bald in der Mannigfaltigkeit, bald in den verschiedenen Verbindungen dieser Prinzipien finden, sieht man von diesen ungenügenden Versuchen objektiver Definitionen ab, — so können alle ästhetischen Bestimmungen der Schönheit auf zwei Grundansichten zurückgeführt werden: die erste, daß die Schönheit etwas für sich Bestehendes ist, eine der Erscheinungen des absolut Vollkommenen, der Idee, des Geistes, des Willens, von Gott, — und die zweite, daß die Schönheit ein gewisses von uns empfundenes . Vergnügen ist, welches persönliche Vorteile nicht zum Zwecke hat.» [ 2 ] Tolstoi findet beide Ansichten unvollkommen, und er sieht den Grund der Unvollkommenheit darin, daß sie auf einer primitiven Ansicht von der menschlichen Kultur beruhen. Auf einer primitiven Stufe der Anschauungen sehen die Menschen auch den Zweck des Essens in dem Genusse, den ihnen das Essen bereitet. Eine höhere Stufe der Einsicht ist die, wenn sie erkennen, daß die Ernährung und damit die Förderung des Lebens der Zweck des Essens ist, und wenn sie den Genuß nur als eine untergeordnete Beigabe betrachten. In gleicher Weise steht der Mensch auf einer niedrigen Stufe, welcher glaubt, daß der Zweck der Kunst in dem Genusse der Schönheit bestehe. «Um die Kunst genau zu definieren, muß man vor allen Dingen aufhören, sie als Mittel zum Genuß zu betrachten, dagegen muß man in der Kunst eine der Bedingungen des menschlichen Lebens sehen. Von diesem Gesichtspunkte ausgehend, müssen wir zugeben, daß die Kunst eines der Mittel zum Verkehr der Menschen untereinander ist.» Nicht als Selbstzweck läßt Tolstoi die Kunst gelten. Die Menschen sollen einander verstehen, lieben und fördern; das ist ihm der Zweck jeder Kultur. Die Kunst soll nur ein Mittel sein, diesen höheren Zweck zu verwirklichen. Durch die Worte teilen sich die Menschen ihre Gedanken und ihre Erfahrungen mit. Der Einzelne lebt durch die Sprache in und mit dem Ganzen des Menschengeschlechtes. Was Worte allein nicht vermögen, um dieses Zusammenleben hervorzubringen, das soll die Kunst bewirken. Sie soll die Empfindungen und Gefühle von Mensch zu Mensch vermitteln, wie es die Worte mit den Erfahrungen und Gedanken machen. «Die Tätigkeit der Kunst beruht darauf, daß der Mensch, indem er durch das Ohr oder das Auge den Ausdruck der Gefühle eines anderen wahrnimmt, diese Gefühle nachzuempfinden vermag.» [ 3 ] Ich glaube, daß von Tolstoi übersehen wird, welchen Ursprung die Kunst hat. Nicht auf die Mitteilung kommt es dem Künstler zunächst an. Wenn ich eine Erscheinung der Natur oder des Menschenlebens sehe, so treibt mich ein ursprünglicher Trieb dazu, mir im Geiste ein Bild von dieser Erscheinung zu machen. Und meine Phantasie drängt mich dazu, dieses Bild in einer Weise um- und auszugestalten, die gewissen Neigungen in mir entspricht. Zur Ausgestaltung dieses Bildes bediene ich mich der Mittel, die meinen Fähigkeiten entsprechen. Wenn diese Mittel die Farben sind, so male ich, und wenn es die Vorstellungen sind, so dichte ich. Ich tue das nicht, um mich mitzuteilen, sondern weil ich das Bedürfnis habe, mir von der Welt Bilder zu machen, die meine Phantasie mir eingibt. Ich bin nicht zufrieden mit der Gestalt, welche die Natur und das Menschenleben für mich haben, wenn ich sie bloß als passiver Zuschauer betrachte. Ich will Bilder machen, die ich selbst erfinde oder die ich doch — wenn ich sie auch von außen aufnehme — in meiner Weise wiedergebe. Der Mensch will nicht bloßer Betrachter, er will nicht reiner Zuschauer den Weltereignissen gegenüber sein. Er will auch aus Eigenem etwas zu dem hinzu erschaffen, das von außen auf ihn eindringt. Deshalb wird er Künstler. Wie dies Geschaffene dann weiter wirkt, ist eine Folgeerscheinung. Und wenn von der Wirkung der Kunst auf die menschliche Kultur gesprochen werden soll, so mag Tolstoi Recht haben. Aber die Berechtigung der Kunst als solche muß, unabhängig von ihrer Wirkung, in einem ursprünglichen Bedürfnisse der menschlichen Natur gesucht werden.",
+        "en": "28. Graf Leo Tolstoi: Was Ist Kunst? [ 1 ] Graf Leo Tolstoi hat eine Schrift «Was ist Kunst?» veröffentlicht. Der russische Romancier hat sich, seit er unter die Moralprediger gegangen ist, die Sympathien eines großen Teiles seiner ehemaligen Verehrer zerstört. Der Inhalt seiner Morallehre steht durchaus nicht auf der Höhe seines Künstlertums. Eine Gefühlsmoral, die sich auf allgemeine Menschenliebe und Mitleid stützt und die auf Bekämpfung des Egoismus abzielt, ist dieser Inhalt. Verwässertes Christentum ist der beste Ausdruck, den man dafür finden kann. Vom Standpunkte dieser Morallehre beantwortet Tolstoi auch die Frage, die er sich jetzt stellt: «Was ist Kunst?» Zunächst weist er darauf hin, welch ungeheure menschliche Arbeitskraft dazu aufgewendet werden muß, um ein Werk der Kunst zustande zu bringen. Er geht von einer Opernprobe aus, bei der er einmal anwesend war. Er schildert, welche Zeit und Mühe eine solche Probe kostet und wie lieblos die Leiter derselben das Personal behandeln, mit dem sie es zu tun haben. Und dann sagt er sich: was kommt bei all der Mühe und Arbeit heraus? «Für wen geschieht denn das alles? Wem kann es gefallen? Wenn auch dann und wann in dieser Oper schöne Motive vorkommen, die angenehm zu hören sind, so könnte man sie doch einfach absingen, ohne diese dummen Verkleidungen, Aufzüge, Rezitative und Armschwingungen. Ein Ballett aber, in dem halbnackte Frauen sinnlich aufregende Bewegungen vorführen und sich in Girlanden verwickeln, ist nichts weiter als eine moralverderbende Vorstellung, so daß man nicht einmal begreifen kann, für wen sie berechnet ist. Ein gebildeter Mensch hat die Sachen satt bekommen, und ein gewöhnlicher Arbeiter versteht sie einfach nicht. Sie kann nur — was ich auch noch bezweifeln möchte — denen gefallen, die von sogenannten herrschaftlichen Vergnügungen noch nicht übersättigt sind, aber sich herrschaftliche Bedürfnisse angeeignet haben und ihre Bildung zeigen wollen wie etwa junge Lakaien... Und diese ganze häßliche Dummheit wird nicht gutmütig, nicht einfach heiter, sondern mit Bosheit, mit tierischer Grausamkeit einstudiert.» Man muß, weil die Kunst solche Opfer fordert, sich fragen: Was ist der Zweck der Kunst? Was trägt die Kunst zum Ganzen der menschlichen Kulturentwickelung bei? Um sich diese Frage zu beantworten, hält Tolstoi Umschau bei den deutschen, französischen und englischen Ästhetikern, die über die Aufgaben der Kunst ihre Anschauungen veröffentlicht haben. Er kommt zu einem ungünstigen Urteil über diese Ästhetiker. Er findet, daß keine Übereinstimmung herrscht über den Begriff der Kunst. «Sieht man» — sagt er — «von den ganz ungenauen und den Begriff der Kunst nicht deckenden Definitionen der Schönheit ab, welche deren Wesen bald im Nutzen, bald in der Zweckmäßigkeit, bald in der Symmetrie, bald in der Ordnung, bald. in der Proportionalität, bald in der Glätte, bald in der Harmonie der Teile, bald in der Einheit, bald in der Mannigfaltigkeit, bald in den verschiedenen Verbindungen dieser Prinzipien finden, sieht man von diesen ungenügenden Versuchen objektiver Definitionen ab, — so können alle ästhetischen Bestimmungen der Schönheit auf zwei Grundansichten zurückgeführt werden: die erste, daß die Schönheit etwas für sich Bestehendes ist, eine der Erscheinungen des absolut Vollkommenen, der Idee, des Geistes, des Willens, von Gott, — und die zweite, daß die Schönheit ein gewisses von uns empfundenes . Vergnügen ist, welches persönliche Vorteile nicht zum Zwecke hat.» [ 2 ] Tolstoi findet beide Ansichten unvollkommen, und er sieht den Grund der Unvollkommenheit darin, daß sie auf einer primitiven Ansicht von der menschlichen Kultur beruhen. Auf einer primitiven Stufe der Anschauungen sehen die Menschen auch den Zweck des Essens in dem Genusse, den ihnen das Essen bereitet. Eine höhere Stufe der Einsicht ist die, wenn sie erkennen, daß die Ernährung und damit die Förderung des Lebens der Zweck des Essens ist, und wenn sie den Genuß nur als eine untergeordnete Beigabe betrachten. In gleicher Weise steht der Mensch auf einer niedrigen Stufe, welcher glaubt, daß der Zweck der Kunst in dem Genusse der Schönheit bestehe. «Um die Kunst genau zu definieren, muß man vor allen Dingen aufhören, sie als Mittel zum Genuß zu betrachten, dagegen muß man in der Kunst eine der Bedingungen des menschlichen Lebens sehen. Von diesem Gesichtspunkte ausgehend, müssen wir zugeben, daß die Kunst eines der Mittel zum Verkehr der Menschen untereinander ist.» Nicht als Selbstzweck läßt Tolstoi die Kunst gelten. Die Menschen sollen einander verstehen, lieben und fördern; das ist ihm der Zweck jeder Kultur. Die Kunst soll nur ein Mittel sein, diesen höheren Zweck zu verwirklichen. Durch die Worte teilen sich die Menschen ihre Gedanken und ihre Erfahrungen mit. Der Einzelne lebt durch die Sprache in und mit dem Ganzen des Menschengeschlechtes. Was Worte allein nicht vermögen, um dieses Zusammenleben hervorzubringen, das soll die Kunst bewirken. Sie soll die Empfindungen und Gefühle von Mensch zu Mensch vermitteln, wie es die Worte mit den Erfahrungen und Gedanken machen. «Die Tätigkeit der Kunst beruht darauf, daß der Mensch, indem er durch das Ohr oder das Auge den Ausdruck der Gefühle eines anderen wahrnimmt, diese Gefühle nachzuempfinden vermag.» [ 3 ] Ich glaube, daß von Tolstoi übersehen wird, welchen Ursprung die Kunst hat. Nicht auf die Mitteilung kommt es dem Künstler zunächst an. Wenn ich eine Erscheinung der Natur oder des Menschenlebens sehe, so treibt mich ein ursprünglicher Trieb dazu, mir im Geiste ein Bild von dieser Erscheinung zu machen. Und meine Phantasie drängt mich dazu, dieses Bild in einer Weise um- und auszugestalten, die gewissen Neigungen in mir entspricht. Zur Ausgestaltung dieses Bildes bediene ich mich der Mittel, die meinen Fähigkeiten entsprechen. Wenn diese Mittel die Farben sind, so male ich, und wenn es die Vorstellungen sind, so dichte ich. Ich tue das nicht, um mich mitzuteilen, sondern weil ich das Bedürfnis habe, mir von der Welt Bilder zu machen, die meine Phantasie mir eingibt. Ich bin nicht zufrieden mit der Gestalt, welche die Natur und das Menschenleben für mich haben, wenn ich sie bloß als passiver Zuschauer betrachte. Ich will Bilder machen, die ich selbst erfinde oder die ich doch — wenn ich sie auch von außen aufnehme — in meiner Weise wiedergebe. Der Mensch will nicht bloßer Betrachter, er will nicht reiner Zuschauer den Weltereignissen gegenüber sein. Er will auch aus Eigenem etwas zu dem hinzu erschaffen, das von außen auf ihn eindringt. Deshalb wird er Künstler. Wie dies Geschaffene dann weiter wirkt, ist eine Folgeerscheinung. Und wenn von der Wirkung der Kunst auf die menschliche Kultur gesprochen werden soll, so mag Tolstoi Recht haben. Aber die Berechtigung der Kunst als solche muß, unabhängig von ihrer Wirkung, in einem ursprünglichen Bedürfnisse der menschlichen Natur gesucht werden."
+      }
+    },
+    {
+      "section_id": "front_29",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "29. 예술 작품의 진실성과 개연성에 대하여",
+        "de": "29. Über Wahrheit und Wahrscheinlichkeit der Kunstwerke",
+        "en": "29. Über Wahrheit und Wahrscheinlichkeit der Kunstwerke"
+      }
+    },
+    {
+      "section_id": "front_30",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "30. 어느 이단자의 새해 고찰",
+        "de": "30. Neujahrsbetrachtung eines Ketzers",
+        "en": "30. Neujahrsbetrachtung eines Ketzers"
+      }
+    },
+    {
+      "section_id": "front_31",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "31. 루트비히 뷔히너: 1899년 4월 30일 서거",
+        "de": "31. Ludwig Büchner: Gestorben am 30. April 1899",
+        "en": "31. Ludwig Büchner: Gestorben am 30. April 1899"
+      }
+    },
+    {
+      "section_id": "front_32",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "32. 에른스트 헤켈과 《우주의 수수께끼》",
+        "de": "32. Ernst Haeckel und die «Welträtsel»",
+        "en": "32. Ernst Haeckel und die «Welträtsel»"
+      }
+    },
+    {
+      "section_id": "front_33",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "33. 현대 세계관과 반동적 노선",
+        "de": "33. Moderne Weltanschauung und reaktionärer Kurs",
+        "en": "33. Moderne Weltanschauung und reaktionärer Kurs"
+      }
+    },
+    {
+      "section_id": "front_34",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "34. 천재적 인간",
+        "de": "34. Der Geniale Mensch",
+        "en": "34. Der Geniale Mensch"
+      }
+    },
+    {
+      "section_id": "front_35",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "35. 카오스",
+        "de": "35. Das Chaos",
+        "en": "35. Das Chaos"
+      }
+    },
+    {
+      "section_id": "front_36",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "36. 헤켈의 『우주의 수수께끼』를 둘러싼 논쟁",
+        "de": "36. Die Kämpfe um Haeckels «Welträtsel»",
+        "en": "36. Die Kämpfe um Haeckels «Welträtsel»"
+      }
+    },
+    {
+      "section_id": "front_37",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "37. 바르톨로메우스 카르네리: 다윈주의의 윤리학자",
+        "de": "37. Bartholomäus Carneri: Der Ethiker des Darwinismus",
+        "en": "37. Bartholomäus Carneri: Der Ethiker des Darwinismus"
+      }
+    },
+    {
+      "section_id": "front_38",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "38. 현대 영혼 연구",
+        "de": "38. Moderne Seelenforschung",
+        "en": "38. Moderne Seelenforschung"
+      }
+    },
+    {
+      "section_id": "front_39",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "39. 헤르만 그림: 1901년 6월 16일 타계",
+        "de": "39. Herman Grimm: Gestorben am 16. Juni 1901",
+        "en": "39. Herman Grimm: Gestorben am 16. Juni 1901"
+      }
+    },
+    {
+      "section_id": "front_40",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "40. 리하르트 발레 박사: 뇌와 의식",
+        "de": "40. Dr. Richard Wahle: Gehirn und Bewusstsein",
+        "en": "40. Dr. Richard Wahle: Gehirn und Bewusstsein"
+      }
+    },
+    {
+      "section_id": "front_41",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "41. 토마스 제베크와 괴테 색채론의 관계에 대하여",
+        "de": "41. Über das Verhältnis Thomas Seebecks zu Goethes Farbenlehre",
+        "en": "41. Über das Verhältnis Thomas Seebecks zu Goethes Farbenlehre"
+      }
+    },
+    {
+      "section_id": "front_42",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "42. 백 년 전으로: 색채론에 부쳐",
+        "de": "42. Hundert Jahre zurück: Zur Farbenlehre",
+        "en": "42. Hundert Jahre zurück: Zur Farbenlehre"
+      }
+    },
+    {
+      "section_id": "front_43",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "43. 에른스트 멜처: 괴테의 철학적 발전",
+        "de": "43. Ernst Melzer: Goethes Philosophische Entwicklung",
+        "en": "43. Ernst Melzer: Goethes Philosophische Entwicklung"
+      }
+    },
+    {
+      "section_id": "front_44",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "44. 바이마르 판을 통해 괴테 연구가 자연과학적 측면에서 얻은 성과에 대하여",
+        "de": "44. Über den Gewinn der Goethe-Studien durch die Weimarer Ausgabe in naturwissenschaftlicher Beziehung",
+        "en": "44. Über den Gewinn der Goethe-Studien durch die Weimarer Ausgabe in naturwissenschaftlicher Beziehung"
+      }
+    },
+    {
+      "section_id": "front_45",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "45. 에두아르트 그림: 인식 문제의 역사에 대하여",
+        "de": "45. Eduard Grimm: Zur Geschichte des Erkenntnisproblems",
+        "en": "45. Eduard Grimm: Zur Geschichte des Erkenntnisproblems"
+      }
+    },
+    {
+      "section_id": "front_46",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "46. 알랑 카르데크: 천국과 지옥",
+        "de": "46. Allan Kardec: Der Himmel und die Hölle",
+        "en": "46. Allan Kardec: Der Himmel und die Hölle"
+      }
+    },
+    {
+      "section_id": "front_47",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "47. 「현대의 비판」에 관한 또 하나의 장",
+        "de": "47. Auch ein Kapitel zur «Kritik der Moderne»",
+        "en": "47. Auch ein Kapitel zur «Kritik der Moderne»"
+      }
+    },
+    {
+      "section_id": "front_48",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "48. 아돌프 슈토이델: 철학의 황금 ABC",
+        "de": "48. Adolf Steudel: Das Goldene ABC der Philosophie",
+        "en": "48. Adolf Steudel: Das Goldene ABC der Philosophie"
+      }
+    },
+    {
+      "section_id": "front_49",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "49. J. R. 민데: 최면술에 대하여",
+        "de": "49. J. R. Minde: Über Hypnotismus",
+        "en": "49. J. R. Minde: Über Hypnotismus"
+      }
+    },
+    {
+      "section_id": "front_50",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "50. 빌헬름 쇨러만: 외광(Freilicht)!",
+        "de": "50. Wilhelm Schölermann: Freilicht!",
+        "en": "50. Wilhelm Schölermann: Freilicht!"
+      }
+    },
+    {
+      "section_id": "front_51",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "51. 프란츠 브렌타노: 천재",
+        "de": "51. Franz Brentano: Das Genie",
+        "en": "51. Franz Brentano: Das Genie"
+      }
+    },
+    {
+      "section_id": "front_52",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "52. 카를 블라이프트로이: 궁극적 진리들",
+        "de": "52. Karl Bleibtreu: Letzte Wahrheiten",
+        "en": "52. Karl Bleibtreu: Letzte Wahrheiten"
+      }
+    },
+    {
+      "section_id": "front_53",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "53. 유물론에 맞서",
+        "de": "53. Gegen den Materialismus",
+        "en": "53. Gegen den Materialismus"
+      }
+    },
+    {
+      "section_id": "front_54",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "54. 쾌락, 고통, 사랑으로서의 현존",
+        "de": "54. Das Dasein als Lust, Leid und Liebe",
+        "en": "54. Das Dasein als Lust, Leid und Liebe"
+      }
+    },
+    {
+      "section_id": "front_55",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "55. 바이마르 괴테 전집: 편집자 및 간행자 보고",
+        "de": "55. Weimarer Goethe-Ausgabe: Bericht der Redaktoren und Herausgeber",
+        "en": "55. Weimarer Goethe-Ausgabe: Bericht der Redaktoren und Herausgeber"
+      }
+    },
+    {
+      "section_id": "front_56",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "56. J. G. 포크트: 의지의 부자유",
+        "de": "56. J. G. Vogt: Die Unfreiheit des Willens",
+        "en": "56. J. G. Vogt: Die Unfreiheit des Willens"
+      }
+    },
+    {
+      "section_id": "front_57",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "57. R. v. 쾨버 박사: 삶의 물음",
+        "de": "57. Dr. R.V. Koeber: Die Lebensfrage",
+        "en": "57. Dr. R.V. Koeber: Die Lebensfrage"
+      }
+    },
+    {
+      "section_id": "front_58",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "58. 프란츠 브렌타노: 철학의 미래에 관하여",
+        "de": "58. Franz Brentano: Über die Zukunft der Philosophie",
+        "en": "58. Franz Brentano: Über die Zukunft der Philosophie"
+      }
+    },
+    {
+      "section_id": "front_59",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "59. 철학 및 철학 비평 잡지",
+        "de": "59. Zeitschrift für Philosophie und philosophische Kritik",
+        "en": "59. Zeitschrift für Philosophie und philosophische Kritik"
+      }
+    },
+    {
+      "section_id": "front_60",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "60. 레오폴트 드러커 박사: 암시와 그 법의학적 의의",
+        "de": "60. Dr. Leopold Drucker: Die Suggestion und ihre forensische Bedeutung",
+        "en": "60. Dr. Leopold Drucker: Die Suggestion und ihre forensische Bedeutung"
+      }
+    },
+    {
+      "section_id": "front_61",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "61. 율리우스 두보크: 결정론의 관점에서 본 통일적 충동론 개요",
+        "de": "61. Julius Duboc: Grundriss einer Einheitlichen Trieblehre vom Standpunkte des Determinismus",
+        "en": "61. Julius Duboc: Grundriss einer Einheitlichen Trieblehre vom Standpunkte des Determinismus"
+      }
+    },
+    {
+      "section_id": "front_62",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "62. 1828년 베를린 독일 자연과학자 및 의사 회의와 괴테의 관계",
+        "de": "62. Goethes Beziehungen zur Versammlung Deutscher Naturforscher und Ärzte in Berlin 1828",
+        "en": "62. Goethes Beziehungen zur Versammlung Deutscher Naturforscher und Ärzte in Berlin 1828"
+      }
+    },
+    {
+      "section_id": "front_63",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "63. 현대 비평",
+        "de": "63. Moderne Kritik",
+        "en": "63. Moderne Kritik"
+      }
+    },
+    {
+      "section_id": "front_64",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "64. 안톤 폰 베르너",
+        "de": "64. Anton von Werner",
+        "en": "64. Anton von Werner"
+      }
+    },
+    {
+      "section_id": "front_65",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "65. 야코프 부르크하르트",
+        "de": "65. Jacob Burckhardt",
+        "en": "65. Jacob Burckhardt"
+      }
+    },
+    {
+      "section_id": "front_66",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "66. 빅토르 마이어",
+        "de": "66. Viktor Meyer",
+        "en": "66. Viktor Meyer"
+      }
+    },
+    {
+      "section_id": "front_67",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "67. 다윈주의와 현재",
+        "de": "67. Darwinismus und Gegenwart",
+        "en": "67. Darwinismus und Gegenwart"
+      }
+    },
+    {
+      "section_id": "front_68",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "68. 루돌프 하이덴하인",
+        "de": "68. Rudolf Heidenhain",
+        "en": "68. Rudolf Heidenhain"
+      }
+    },
+    {
+      "section_id": "front_69",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "69. 페르디난트 콘",
+        "de": "69. Ferdinand Cohn",
+        "en": "69. Ferdinand Cohn"
+      }
+    },
+    {
+      "section_id": "front_70",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "70. 카를 프렌첼",
+        "de": "70. Karl Frenzel",
+        "en": "70. Karl Frenzel"
+      }
+    },
+    {
+      "section_id": "front_71",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "71. 한스 부세: 필적학과 법정 필적 감정",
+        "de": "71. Hans Busse: Graphologie und gerichtliche Handschriften-Untersuchungen",
+        "en": "71. Hans Busse: Graphologie und gerichtliche Handschriften-Untersuchungen"
+      }
+    },
+    {
+      "section_id": "front_72",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "72. 지열에 관한 새로운 이론",
+        "de": "72. Eine neue Theorie der Erdwärme",
+        "en": "72. Eine neue Theorie der Erdwärme"
+      }
+    },
+    {
+      "section_id": "front_73",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "73. 아르투어 아들러: 수험생의 심리학",
+        "de": "73. Arthur Adler: Die Psychologie des Examen-Kandidaten",
+        "en": "73. Arthur Adler: Die Psychologie des Examen-Kandidaten"
+      }
+    },
+    {
+      "section_id": "front_74",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "74. 에밀 리골라주: 오귀스트 콩트의 사회학",
+        "de": "74. Emile Rigolage: La Sociologie Par Auguste Comte",
+        "en": "74. Emile Rigolage: La Sociologie Par Auguste Comte"
+      }
+    },
+    {
+      "section_id": "front_75",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "75. 자연 장관의 극장",
+        "de": "75. Das Theater Der Naturschauspiele",
+        "en": "75. Das Theater Der Naturschauspiele"
+      }
+    },
+    {
+      "section_id": "front_76",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "76. M. 라차루스: 영혼의 삶",
+        "de": "76. M. Lazarus: Das Leben der Seele",
+        "en": "76. M. Lazarus: Das Leben der Seele"
+      }
+    },
+    {
+      "section_id": "front_77",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "77. 카를 옌치: 사회 도태",
+        "de": "77. Karl Jentsch: Sozialauslese",
+        "en": "77. Karl Jentsch: Sozialauslese"
+      }
+    },
+    {
+      "section_id": "front_78",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "78. 여성의 의학 전공 허용",
+        "de": "78. Die Zulassung der Frauen zum medizinischen Studium",
+        "en": "78. Die Zulassung der Frauen zum medizinischen Studium"
+      }
+    },
+    {
+      "section_id": "front_79",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "79. 포츠담 다리에 자연과학자 흉상 건립",
+        "de": "79. Die Aufstellung von Naturforscher-Büsten auf der Potsdamer Brücke",
+        "en": "79. Die Aufstellung von Naturforscher-Büsten auf der Potsdamer Brücke"
+      }
+    },
+    {
+      "section_id": "front_80",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "80. 예술가의 교양",
+        "de": "80. Künstlerbildung",
+        "en": "80. Künstlerbildung"
+      }
+    },
+    {
+      "section_id": "front_81",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "81. 제70차 독일 자연과학자 및 의사 학술대회",
+        "de": "81. Die siebzigste Versammlung Deutscher Naturforscher und Ärzte",
+        "en": "81. Die siebzigste Versammlung Deutscher Naturforscher und Ärzte"
+      }
+    },
+    {
+      "section_id": "front_82",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "82. 베를린 과학아카데미의 «라이프니츠» 현상논문 과제",
+        "de": "82. Preisaufgabe Der Berliner Akademie Der Wissenschaften Über «Leibniz»",
+        "en": "82. Preisaufgabe Der Berliner Akademie Der Wissenschaften Über «Leibniz»"
+      }
+    },
+    {
+      "section_id": "front_83",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "83. 피르호의 런던 «헉슬리 강연»",
+        "de": "83. «Huxley-Vorlesung» von Virchow in London",
+        "en": "83. «Huxley-Vorlesung» von Virchow in London"
+      }
+    },
+    {
+      "section_id": "front_84",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "84. C. A. 프리드리히: 현대 그리스도교인의 세계관",
+        "de": "84. C. A. Friedrich: Die Weltanschauung eines modernen Christen",
+        "en": "84. C. A. Friedrich: Die Weltanschauung eines modernen Christen"
+      }
+    },
+    {
+      "section_id": "front_85",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "85. 로베르트 치머만",
+        "de": "85. Robert Zimmermann",
+        "en": "85. Robert Zimmermann"
+      }
+    },
+    {
+      "section_id": "front_86",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "86. 에른스트 헤켈: 자연의 예술 형태들",
+        "de": "86. Ernst Haeckel: Die Kunstformen der Natur",
+        "en": "86. Ernst Haeckel: Die Kunstformen der Natur"
+      }
+    },
+    {
+      "section_id": "front_87",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "87. 파울 니콜라우스 코스만: 경험적 목적론의 요소들",
+        "de": "87. Paul Nikolaus Cossmann: Elemente der empirischen Teleologie",
+        "en": "87. Paul Nikolaus Cossmann: Elemente der empirischen Teleologie"
+      }
+    },
+    {
+      "section_id": "front_88",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "88. 하인리히 폰 쇨러 박사: 과학적 인식 비판",
+        "de": "88. Dr. Heinrich V. Schoeler: Kritik der wissenschaftlichen Erkenntnis",
+        "en": "88. Dr. Heinrich V. Schoeler: Kritik der wissenschaftlichen Erkenntnis"
+      }
+    },
+    {
+      "section_id": "front_89",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "89. 브레사 상",
+        "de": "89. Der Bressa-Preis",
+        "en": "89. Der Bressa-Preis"
+      }
+    },
+    {
+      "section_id": "front_90",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "90. 괴테와 의학",
+        "de": "90. Goethe und die Medizin",
+        "en": "90. Goethe und die Medizin"
+      }
+    }
+  ]
+}

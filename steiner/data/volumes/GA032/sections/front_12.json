@@ -1,0 +1,158 @@
+{
+  "ga": "GA032",
+  "section_id": "front_12",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "12. 현대 문학 I",
+    "de": "12. Moderne Dichtung I",
+    "en": "12. Moderne Dichtung I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "12. 현대 문학 I",
+      "de": "12. Moderne Dichtung I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "M. E. 델레 그라치에",
+      "de": "M. E. delle Grazie",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "오늘날 문학의 현대적 조류를 논하는 사람은 누구나 비웃음을 살 위험을 감수해야 합니다. 얼마나 많은 미숙하고 아마추어적인 것들이 오늘날 현대적이라는 이름으로 불리고 있는지요! 인간 정신이 자신의 발전 과정에서 이미 무엇을 낳았는지 전혀 알지 못하는 비평가들이, 통찰력 있는 이에게는 오래전에 이미 있었던 것의 변형에 불과한 것들을 현대적이라고 부릅니다. 우리 시대에 학문적 확신 못지않게 예술적 창작에서도 근본적인 전환이 일어나고 있다고 말할 때, 저는 이러한 비평가들과 한데 묶이고 싶지 않습니다. 이 전환은 비로소 최근에야 눈에 띄기 시작한 것이 아닙니다. 괴테의 청년기 문학이 이미 그 징표 아래 서 있었습니다. 그의 「프로메테우스」는 제가 현대적이라 부르고 싶은 정신으로 충만합니다. 그러나 괴테는 그 깊이와 정신의 보편성에도 불구하고, 자신이 주춧돌을 놓은 건물을 세워 올릴 만큼 충분히 강력하지 못했습니다. 그의 노년은 청년기와 잘 어울리지 않습니다. 그가 우리에게 약속했던 바의 실현은 어디에서도 찾을 수 없습니다. 프로메테우스의 당당한 시구들을 한번 나란히 놓고 보십시오.",
+      "de": "[ 1 ] Es setzt sich heute jeder, der von modernen Strömungen in der Literatur spricht, der Gefahr aus, der Lächerlichkeit geziehen zu werden. Wie viel Unreifes, Dilettantenhaftes wird heute als modern bezeichnet! Die Kritiker, die oft keine Ahnung davon haben, was der Menschengeist im Verlauf seiner Entwicklung bereits aus sich hervorgebracht hat, bezeichnen manches als modern, was dem Einsichtigen nur als Modifikation eines längst Da gewesenen sich darstellt. Mit diesen Kritikern möchte ich nicht zusammengeworfen werden, wenn ich sage, dass sich in unserer Zeit ein radikaler Umschwung, des künstlerischen Schaffens nicht weniger wie der wissenschaftlichen Überzeugung, vollzieht. Dieser Umschwung ist nicht erst in jüngster Zeit zu bemerken. Goethes Jugenddichtung stand bereits in dem Zeichen desselben. Sein «Prometheus» ist erfüllt von dem Geiste, den ich als modern bezeichnen möchte. Aber Goethe war trotz seiner Tiefe, trotz der Universalität seines Geistes nicht energisch genug, das Gebäude aufzuführen, zu dem er den Grundstein gelegt hatte. Sein Alter stimmt schlecht zu seiner Jugend. Wir finden nirgends die Erfüllung dessen, was er uns versprochen hat. Man halte doch zusammen die stolzen Verse des Prometheus:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "여기 앉아 나는 인간을 빚는다\n나의 형상을 따라,\n나와 닮은 한 겨레를,\n고통받고 울며,\n누리고 기뻐하며,\n너를 거들떠보지도 않을 겨레를,\n나처럼!",
+      "de": "Hier sitz ich, forme Menschen Nach meinem Bilde, Ein Geschlecht, das mir gleich sei, Zu leiden, zu weinen, Zu genießen und zu freuen sich, Und dein nicht zu achten, Wie ich!",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이것을 『파우스트』 제2부의 겸손한 시구들과 견주어 보십시오.",
+      "de": "[ 2 ] mit den demutsvollen im zweiten Teile des «Faust»:",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "quote",
+      "ko": "끊임없이 노력하며 애쓰는 자,\n그를 우리는 구원할 수 있노라.\n게다가 저 위로부터의 사랑까지\n그에게 함께하였으니,\n축복받은 무리가 진심 어린 환영으로\n그를 맞이하리라.",
+      "de": "Wer immer strebend sich bemüht, Den können wir erlösen. Und hat an ihm die Liebe gar Von oben teilgenommen, Begegnet ihm die selige Schar Mit herzlichem Willkommen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "삶의 지주를 자기 안에서 찾는 ‘자유 정신’이 신의 은총으로부터 존재의 구원을 기다리는 귀의의 정신으로 바뀌었습니다. 이로써 괴테 창작의 두 극이 지시됩니다. 그 변화는 느리고 점진적으로 이루어졌습니다. 만일 괴테가 청년기의 입장에 머물렀더라면, 우리는 『이피게니에』와 『타소』를 갖지 못했겠지만, 대신 이제 미래로부터 기대해야 할 문학 작품들을 어쩌면 이미 얻었을지도 모릅니다. 괴테가 「프로메테우스」로부터 일직선으로 더 발전해 나갔더라면 그의 작품들이 『이피게니에』나 『타소』만큼 예술적으로 완벽해지지는 못했을 수도 있습니다. 그러나 그것들은 새로운 시대의 최초의 위대한 산물이 되었을 것입니다. 운명은 다르게 뜻했습니다. 괴테는 청년기의 경향을 포기했습니다. 그는 새로운 시대의 메시아가 되지 못했습니다. 그 대신 그는 이제는 사멸한 한 시대의 가장 아름답고 가장 원숙한 완성을 우리에게 가져다주었습니다. 그의 후기 문학은 원숙하고 지나치게 원숙하지만, 하나의 발전 계열의 마지막 산물입니다. 그것도 또한 좋습니다. 백 년이 지난 지금도 우리가 희미한 윤곽으로나마 겨우 짐작하는 문제들을 다루기에 그 시대는 아직 무르익지 않았기 때문입니다. 현재의 품속에서 탄생을 기다리는 이 문제들에 대한 온전한 의식을 지니고, 우리가 기다림의 시대에 살고 있으며 과거의 것을 계속 갉아먹을 권리가 없음을 아는 사람, 그를 저는 현대적 정신이라 부릅니다. 바이런에게서 동트기 시작한 이 진정한 현대적 추구의 표지를 저는 동시대인 가운데 그 누구보다도 오스트리아의 여류 시인 M. E. 델레 그라치에에게서 가장 선명하고 뚜렷하게 발견했습니다. 저는 이러한 견해를 그녀의 초기 저작들인 『시집』, 『집시 여인』, 『헤르만』, 『사울』(모두 빈의 레오 & Co., 카를 코네겐 출판사 간행)에서가 아니라, 최근 여러 잡지에 발표된 그녀의 시들에서 얻었습니다. 이 시들은 깊고 강렬하게 느끼며 명료하게 보고 위대한 예술적 조형력을 갖춘 영혼으로부터 나온, 현대 세계관의 엄격히 법칙적인 거울상입니다. 풍부한 감성과 긍지를 지닌 본성이 이 세계관 때문에 어떤 고통을 겪어야 하는지를 델레 그라치에는 자신의 시에서 표현해 냈습니다. 고귀한 정신이 옛 위대한 이상들의 붕괴를 목도할 때, 현대 자연관이 이 이상들을 실체 없는 거품과 안개 형상처럼 허무와 공허 속으로 흩어 버리는 것을 보아야 할 때 무엇을 느끼는지 우리는 이 시인의 창작에서 듣게 됩니다. 거기서 우리를 마주하는 것은 현재의 정조와 미래에 대한 절망입니다. 우리 시대를 관통하는 정신에 귀를 닫는 자나, 황폐함의 면전에 대고 웃을 만큼 천박한 자만이 델레 그라치에 문학의 깊은 의의를 못 알아볼 수 있습니다. 여기서 울려 퍼지는 고통스러운 음조에는 사소한 것이 전혀 없습니다. 델레 그라치에의 고통은 일상을 지배하는 운명에서 비롯된 것이 아니라, 우주의 부조화와 인류의 역사적 발전 속에 그 근거를 두고 있습니다. 그 고통은 중대한 배경 위에서 두드러집니다. 그래서 우리는 그녀의 시 어디에서도 낙담이나 소심함을 보지 못하고, 오히려 고통 위로 당당하고 대담하게 솟아오르는 모습을 봅니다. 더럽고 비천하고 저속한 것의 허무함이 가차 없이 폭로되지만, 예술가는 늘 당당히 고개를 들어 자신이 채찍질하는 그 경멸스러운 것들로부터 자유로워집니다. 델레 그라치에는 인간 존재에 깃든 깊은 아이러니를 꿰뚫어 보았습니다. 그녀는 인식이나 이상을 아무것도 아닌 것으로 여깁니다. 그것들은 인류가 향해 나아가지만 결국 가치 없고 실체 없는 가상으로 드러나 더욱 철저한 실망을 안겨 주는 것들일 뿐입니다. 그러나 시인 안에는 당당한 정신이 살아 있습니다. 그녀는 존재에 대한 욕망을 멈추었기에 존재의 허무함을 향해 미소 지을 수 있는 높이까지 스스로를 끌어올릴 줄 압니다.",
+      "de": "[ 3 ] Aus dem «freien Geiste», der den Halt des Lebens in sich selbst findet, ist ein Geist der Ergebenheit geworden, der von der göttlichen Gnade das Heil des Daseins erwartet. Damit sind die beiden Pole des Goethe’schen Schaffens bezeichnet. Langsam und allmählich vollzog sich die Umwandlung. Wäre Goethe auf dem Standpunkt seiner Jugend verblieben: wir hätten keine «Iphigenie» und keinen «Tasso», aber wir hätten vielleicht Dichtungen, die wir nun erst von der Zukunft zu erwarten haben. So künstlerisch vollkommen wie «Iphigenie» und «Tasso» wären die Werke Goethes vielleicht nicht geworden, wenn er sich in gerader Linie vom «Prometheus» aus weiterentwickelt hätte. Aber sie wären die ersten, großen Produkte einer nenen Zeit geworden. Das Schicksal hat es anders gewollt. Goethe hat die Tendenzen seiner Jugend aufgegeben. Er wurde nicht der Messias einer neuen Zeit. Dafür aber brachte er uns die schönste, die reifste Erfüllung einer nunmehr abgestorbenen Epoche. Reif, überreif sind seine späteren Dichtungen, aber sie sind die letzten Produkte einer Entwicklungsreihe. Es ist auch so gut. Die Zeit war noch nicht reif für Probleme, die wir, hundert Jahre später, kaum in verschwommenen Umrissen ahnen. Wer ein volles Bewusstsein von diesen Problemen hat, die im Schoße der Gegenwart ihrer Geburt entgegensehen, wer weiß, dass wir in einem Zeitalter der Erwartung leben und kein Recht haben, am Vergangenen weiter zu zehren, den nenne ich einen modernen Geist. Ich habe nun dieses Kennzeichen echt modernen Strebens, das in Byron aufdämmerte, bei keinem Zeitgenossen so prägnant, so klar umrissen gefunden wie bei der österreichischen Dichterin M. E. delle Grazie. Ich habe mir diese Ansicht nicht aus ihren Erstlingsschriften: «Gedichte», «Die Zigeunerin», «Hermann», «Saul» 1 Sämtlich bei Leo & Co. (Karl Konegen) in Wien erschienen. gebildet, sondern aus ihren in letzter Zeit in verschiedenen Zeitschriften erschienenen Gedichten. Diese Dichtungen sind das streng gesetzmäßige Spiegelbild der modernen Weltanschauung aus einer tiefen, stark empfindenden, klar sehenden und mit einer großen künstlerischen Gestaltungskraft ausgestatteten Seele. Was eine gemütvolle und stolze Natur von dieser Anschauung zu leiden hat, das hat delle Grazie in ihren Gedichten zum Ausdruck gebracht. Was ein edler Geist empfindet, wenn er den Zusammenbruch der alten, großen Ideale sieht, wenn er wahrnehmen muss, wie die moderne Naturauffassung diese Ideale als wesenlose Schaumblasen und Dunstgebilde ins Nichtige, Leere zerstäuben lässt, das vernehmen wir aus den Schöpfungen dieser Dichterin. Es sind Gegenwartsstimmung und Zukunfts-Hoffnungslosigkeit, die uns da entgegentreten. Nur wer sich dem Geiste, der unsere Zeit durchdringt, verschließt, oder wer flach genug ist, um der Öde ins Angesicht zu lachen, der kann die tiefe Bedeutung von delle Grazies Dichtungen verkennen. Es ist nichts Kleinliches in den schmerzlichen Tönen, die uns hier erklingen. Delle Grazies Leiden entspringen nicht dem Schicksal, das über dem Alltäglichen waltet; sie haben ihren Grund in den Disharmonien des Kosmos und der geschichtlichen Entwickelung der Menschheit. Sie heben sich von einem bedeutenden Hintergrunde ab. Deshalb finden wir auch nirgends in ihnen Verzagtheit und Kleinmut, sondern stolzes, kühnes Erheben über den Schmerz. Rücksichtslos wird das Schmutzige, Niedrige, Gemeine in seiner Nichtigkeit gezeigt, aber immer erhebt die Künstlerin stolz das Haupt, um frei zu sein von dem Verachteten, das sie mit ihrer Geißel trifft. Die tiefe Ironie, die im Menschendasein liegt, hat delle Grazie durchschaut. Sie hält nichts von Erkenntnis, von Idealen. Das sind ihr Dinge, denen die Menschheit zustrebt, um sich dann umso gründlicher enttäuscht zu fühlen, wenn sie sich als wert- und wesenloser Schein entpuppen. Aber es lebt ein stolzer Geist in der Dichterin. Sie vermag sich selbst bis zu der Höhe zu erheben, wo man über die Nichtigkeit des Seins lächeln kann, weil man aufgehört hat, Verlangen nach demselben zu haben.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "저는 바로 여기서 델레 그라치에의 최신 시집 『이탈리아 스케치』(라이프치히, 1892, 브라이트코프 & 헤르텔, VII, 132쪽, 3마르크, 양장 4마르크)에 흐르는 정조의 근거를 찾습니다. 로마의 발전 과정에는 인간의 위대함이 인간의 허무함과 가장 가까이 맞부딪친 지점이 있습니다. 황제의 권력이 인간의 나약함과, 예술의 정점이 윤리적 부패와 짝을 이루었습니다. 민족들을 호령하던 입이 가장 비천한 여인의 입맞춤을 탐욕스레 갈구했고, 지배자의 정신은 고귀한 신분의 창녀가 안아 길들일 때 노예의 정신으로 전락했습니다. 그것이 오늘날에도 옛 시대의 유적 속에 돌처럼 굳어 있으면서도 꿰뚫어 보는 시선에는 해석 가능하게 드러나는 모습을 이 ‘스케치’들은 이렇게 노래합니다.",
+      "de": "[ 4 ] Ich suche hierinnen den Grund zu der Stimmung in delle Grazies neuster Gedichtsammlung: «Italische Vignetten». In Roms Entwicklung ist ein Punkt, wo menschliche Größe am engsten zusammenstieß mit menschlicher Nichtigkeit. Cäsarenmacht mit menschlicher Schwäche, Kunsthöhe mit ethischer Fäulnis paarte sich hier. Der Mund, der Völker befehligte, lechzte gierig nach dem Kusse des elendesten Weibes; Herrensinn wurde zum Sklavensinn, wenn die Umarmungen hochgestellter Dirnen ihn bändigten. Wie sich das in den Resten alter Zeit heute noch versteinert, aber deutbar dem hellsehenden Blicke kundtut, das sprechen diese «Vignetten» aus: 2 Leipzig 1892, Breitkopf & Härtel (VII, 132 $.) 3 M., geb. 4 M.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "신의 위엄과 신의 권리를\n그대들은 대담히 참칭했으나,\n자의가 미친 듯이 방탕을 일삼던 곳에서\n정신과 덕은 종이 되었노라.",
+      "de": "Götterwürd’ und Götterrechte Habt ihr kühn euch angemaßt, Geist und Tugend wurden Knechte, Wo die Willkür toll geprasst.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "델레 그라치에는 로마 황제들에 대해 이렇게 노래합니다. 그리고 영원의 도시에서 자신을 사로잡은 정조를 다음과 같은 말로 전합니다.",
+      "de": "[ 5 ] singt delle Grazie von den römischen Cäsaren. Die Stimmung, die sich ihrer in der ewigen Stadt bemächtigte, gibt sie wieder mit den Worten:",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "비가(悲歌)의 속삭임과 함께\n황량한 팔라티노 언덕에서\n외로운 소나무 한 그루가 음울하게\n고요한 포룸을 내려다본다.",
+      "de": "Mit elegischem Geflüster Blickt vom öden Palatin Eine einz’ge Pinie düster Nach dem stillen Forum hin.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "진정한 역사적 정신으로 충만한 이 시구들 곁에는, 이탈리아의 현재를 생생하게 우리 영혼 앞에 펼쳐 보이는 시구들도 빠지지 않습니다. 여기서 델레 그라치에는 사물의 본성상 유쾌한 유머가 주어질 때면 애수의 어조만큼이나 유머의 어조도 훌륭하게 포착합니다. 여러 편의 시는 타소의 자취가 시인에게 불러일으킨 인상에서 태어났습니다.",
+      "de": "[ 6 ] Neben diesen Strophen, die von wahrhaft historischem Geiste erfüllt sind, fehlt es auch an solchen nicht, die Italiens Gegenwart anschaulich uns vor die Seele zaubern. Hier trifft delle Grazie den Ton der Wehmut ebenso gut wie den des heiteren Humors, wenn er in der Natur der Sache gegeben ist. Eine Anzahl von Gedichten sind den Eindrücken entsprossen, die Tassos Spuren in der Dichterin hervorriefen:",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "quote",
+      "ko": "그대의 무덤 앞에서 온갖 헛된 망상은 사라지고,\n여기 그대의 명성은 장엄한 고요 속에 좌정해 있네.\n그러나 인간이 고통받았던 곳에서 나는 눈물을 보았고,\n여기 그대처럼 흐느끼며 꿈꿀 수 있었노라!",
+      "de": "Vor deiner Gruft erstirbt jed’ eitles Wähnen, Hier thront dein Ruhm in majestät'scher Ruh’, Doch wo der Mensch gelitten, fand ich Tränen, Und schluchzen, träumen durft ich hier wie du!",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "「그림과 형상들」이라는 제목 아래 델레 그라치에는 구에르치노의 「성녀 아녜스」, 마데르나의 「성녀 체칠리아」, 「벨베데레의 아폴론」, 「오트리콜리의 제우스」, 미켈란젤로의 「모세」 같은 위대한 이탈리아 예술 작품들을 바라볼 때의 감정을 우리에게 전해 줍니다. 저는 이 시들에서 인상의 깊이뿐만 아니라 그것을 재현하는 영혼의 풍부함에도 감탄하지 않을 수 없습니다. 나폴리, 폼페이, 소렌토, 카프리는 뛰어난 형식미를 지닌 깊은 감정의 시들로 노래됩니다. 저는 특히 「소렌토」 연작 가운데 「두 광인」이라는 제목의 시에 깊이 마음을 빼앗겼습니다. 이 땅을 함께 거닐었던 타소와 니체가 서로 마주 놓여 있습니다.",
+      "de": "[ 7 ] Unter dem Namen «Bilder und Gestalten» teilt uns delle Grazie ihre Empfindungen bei dem Anblicke großer italischer Kunstwerke mit, wie der Sant’ Agnese von Guercino, St. Cäcilia von Maderna, Apoll von Belvedere, Zeus von Otricoli, Moses von Michelangelo. — Ich muss in diesen Dichtungen die Tiefe de Eindrücke ebenso bewundern wie das Geistvolle der Wiedergabe derselben. Neapel, Pompeji, Sorrent, Capri sind in tiefempfundenen Gedichten von großer Formschönheit besungen. Mich hat besonders das mit der Überschrift «Zwei Wahnsinnige» aus dem Zyklus «Sorrent» ergriffen. Tasso und Nietzsche, die beide auf diesem Boden wandelten, sind einander gegenübergestellt:",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "quote",
+      "ko": "두 위대한 인간이 이 길을 걸었노라,\n그리고 종종 두 사람이 문득 내 뇌리에 떠오르네.\n신의 은총을 입은 시인의 왕 타소와,\n프리드리히 니체… 그들의 수확은 같았으니,\n그 이름은 광기였노라…",
+      "de": "Zwei große Menschen schritten diese Pfade Und oft stehn beide jäh mir vor dem Sinn: Tasso, der Dichterfürst von Gottes Gnade, Und Friedrich Nietzsche ... gleich war ihr Gewinn, Und Wahnwitz hieß er ...",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "두 정신에게는 하나의 공통점이 있었습니다. 그들의 가슴속에는 존재의 깊은 곳을 향해 고삐 풀린 듯 치닫는 충동이 살아 있었고, 두 사람 모두 인간이 대지에 묶여 있으며 일정한 높이를 넘어 올라가면 숨을 쉴 수 없게 된다는 사실을 잊었습니다. 육체와 마찬가지로 인간 정신 역시 자신의 삶이 태어난 매질에 의존합니다. 그러나 타소와 니체는 하늘의 높이에서 지상의 것을 내려다보기 위해 이 매질 밖에 자신의 입지를 두려 했습니다. 바로 그 때문에 그들은 스스로를 소진하고 말았습니다.",
+      "de": "[ 8 ] Beiden Geistern war eines gemeinsam: in ihrer Brust lebte ein Trieb, der ungezügelt in die Tiefen des Seins strebte; beide vergaßen darüber, dass der Mensch an die Erde gefesselt ist und dass er aufhören muss zu atmen, wenn er sich bis über eine gewisse Höhe erhebt. Wie der Körper, so ist auch der menschliche Geist von dem Medium abhängig, in das sein Leben einmal hineingeboren ist. Tasso wie Nietzsche wollten aber ihren Standpunkt außer diesem Medium nehmen, um von Himmels Höhen auf das Irdische zu schauen. Darob aber verzehrten sie sich selbst.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "델레 그라치에는 이탈리아에서 볼 수 있는 모든 장엄함을 바라보았습니다.",
+      "de": "[ 9 ] Delle Grazie hat in Italien all die Herrlichkeit geschaut, die da zu schauen ist:",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "quote",
+      "ko": "모든 이처럼 너도 나를 끌어당겨\n매혹하고 사로잡으며 홀렸노라,\n폐허 위에서 내게 거짓된 행복을 속삭였으니,\n햇살의 찬란함 속에서 네가 모질게 부숴 버린 행복을.",
+      "de": "Wie alle hast du mich an dich gezogen, Bezaubert, hingerissen und betört, Auf Trümmern mir von einem Glück gelogen, Das du im Sonnenglanze hart zerstört —",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "그러나 그녀는 오직 하나의 위대한 사례를 통해 자신의 세계관이 확증되는 것을 보았을 뿐입니다.",
+      "de": "[ 10 ] Sie hat aber nur an einem großen Beispiele ihre Weltanschauung bestätigt gefunden:",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "quote",
+      "ko": "그래도 나는 원망하지 않노라…, 다시 고향으로 돌아가네,\n비록 부러진 초라한 나그네 지팡이를 짚고서라도.\n그 지팡이와 함께 나는 옛 고통을 도로 가져가며\n여기서나 저기서나 그것을 무덤 위에 내려놓으리라!",
+      "de": "Doch groll ich nicht ..., zur Heimat geht es wieder, Wenn auch mit schnöd gebroch’nem Wanderstab — Ich bring mit ihm die alten Qualen wieder Und hier wie dort leg ich ihn auf ein Grab!",
+      "en": ""
+    }
+  ]
+}
