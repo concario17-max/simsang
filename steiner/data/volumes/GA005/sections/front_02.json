@@ -1,0 +1,956 @@
+{
+  "ga": "GA005",
+  "section_id": "front_02",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "2. 초인",
+    "de": "2. Der Übermensch",
+    "en": "2. Der Übermensch"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "2. 초인",
+      "de": "2. Der Übermensch",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "10",
+      "de": "10",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 다른 모든 생명체와 마찬가지로 인간의 모든 노력은 자연이 심어 준 충동과 본능을 최선의 방식으로 충족하는 데 있습니다. 인간이 덕, 정의, 인식, 예술을 추구한다면, 그것은 덕과 정의 등이 인간의 본능을 그 본성에 맞게 발전시킬 수 있게 해주는 수단이기 때문입니다. 이러한 수단이 없다면 본능은 위축될 것입니다. 그런데 인간에게는 자신의 삶의 조건과 자연적 충동 사이의 이러한 연관성을 잊어버리고, 자연에 부합하는 힘찬 삶을 위한 저 수단들을 그 자체로 무조건적인 가치를 지닌 무언가로 여기는 특성이 있습니다. 그러면 인간은 이렇게 말합니다. 덕, 정의, 인식 등은 그 자체를 위해 추구되어야 한다. 그것들은 삶에 봉사함으로써 가치를 얻는 것이 아니라, 오히려 삶이 저 이상적인 선들을 추구함으로써 비로소 가치를 얻는다. 인간은 동물처럼 본능에 따라 살기 위해 존재하는 것이 아니라, 본능을 더 높은 목적에 봉사하게 함으로써 본능을 고귀하게 만들어야 한다. 이런 식으로 인간은 자신이 본래 충동을 충족하기 위해 창조한 것을, 자신의 삶에 비로소 참된 성스러움을 부여하는 이상으로 숭배하게 됩니다. 그는 자기 자신보다 더 높이 평가하는 이상에 대한 복종을 요구합니다. 그는 현실이라는 모태로부터 떨어져 나와 자신의 존재에 더 높은 의미와 목적을 부여하고자 합니다. 그는 자신의 이상을 위해 부자연스러운 기원을 지어냅니다. 그는 그것을 '신의 뜻', '영원한 도덕 계율'이라 부릅니다. 그는 '진리를 위한 진리', '덕을 위한 덕'을 추구하고자 합니다. 그는 자신이 이기심, 곧 자연적 본능을 길들이고 사심 없이 이상적 목표를 따르는 데 성공했다고 여길 때에야 비로소 자신을 선한 인간으로 간주합니다. 그러한 이상주의자에게는 이러한 자기 극복에 이르지 못한 인간이 비천하고 '악한' 인간으로 여겨집니다.",
+      "de": "[ 1 ] Alles Streben des Menschen besteht, wie das eines jeden Lebewesens, darin, von der Natur eingepflanzte Triebe und Instinkte in der besten Weise zu befriedigen. Wenn die Menschen nach Tugend, Gerechtigkeit, Erkenntnis und Kunst streben, so geschieht dies deshalb, weil Tugend, Gerechtigkeit und so weiter Mittel sind, durch die die menschlichen Instinkte sich so entwickeln können, wie es deren Natur entsprechend ist. Die Instinkte würden ohne diese Mittel verkümmern. Es ist nun eine Eigentümlichkeit des Menschen, dass er diesen Zusammenhang seiner Lebensbedingungen mit seinen natürlichen Trieben vergisst und jene Mittel zu einem naturgemäßen, machtvollen Leben als etwas ansieht, das an sich einen unbedingten Wert hat. Der Mensch sagt dann: Tugend, Gerechtigkeit, Erkenntnis und so weiter müssen um ihrer selbst willen erstrebt werden. Sie haben nicht dadurch einen Wert, dass sie dem Leben dienen, sondern vielmehr das Leben erhalte erst einen Wert dadurch, dass es nach jenen idealen Gütern strebt. Der Mensch sei nicht dazu da, nach Maßgabe seiner Instinkte zu leben, wie das Tier; sondern er solle seine Instinkte dadurch adeln, dass er sie in den Dienst höherer Zwecke stelle. Auf diese Weise kommt der Mensch dazu, das, was er selbst erst zur Befriedigung seiner Triebe geschaffen hat, als Ideale anzubeten, die seinem Leben erst die rechte Weihe geben. Er fordert Unterwerfung unter die Ideale, die er höher schätzt, als sich selbst. Er löst sich los von dem Mutterboden der Wirklichkeit und will seinem Dasein einen höheren Sinn und Zweck geben. Er erfindet einen unnatürlichen Ursprung für seine Ideale. Er nennt sie den «Willen Gottes», die «ewigen sittlichen Gebote». Er will die «Wahrheit um der Wahrheit willen», «die Tugend um der Tugend willen» anstreben. Er betrachtet sich als einen guten Menschen erst dann, wenn es ihm angeblich gelungen ist, seine Selbstsucht, das heißt seine natürlichen Instinkte zu bändigen und selbstlos einem idealen Ziele zu folgen. Einem solchen Idealisten gilt der Mensch als unedel und «böse», der es bis zu solcher Selbstüberwindung nicht gebracht hat.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 그러나 원래 모든 이상은 자연적 본능에서 비롯됩니다. 그리스도교인이 신이 자신에게 계시해 준 덕으로 여기는 것조차 원래는 어떤 본능을 충족하기 위해 인간이 발명한 것입니다. 자연적 기원은 잊히고 신적 기원이 덧붙여진 것입니다. 철학자들과 도덕 설교자들이 세우는 덕들도 마찬가지입니다.",
+      "de": "[ 2 ] Nun stammen ursprünglich alle Ideale aus natürlichen Instinkten. Auch was der Christ als Tugend ansieht, die ihm Gott geoffenbart hat, ist ursprünglich von Menschen erfunden, um irgendwelche Instinkte zu befriedigen. Der natürliche Ursprung ist vergessen und der göttliche hinzugedichtet worden. Ähnlich verhält es sich mit den Tugenden, die die Philosophen und Moralprediger aufstellen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 만약 인간이 오직 건강한 본능만을 지니고 그에 따라 자신의 이상을 규정한다면, 이 이상의 기원에 관한 이론적 오류는 해가 되지 않을 것입니다. 이상주의자들은 자기 목표의 유래에 대해 그릇된 견해를 갖기는 하겠지만, 그 목표 자체는 건강할 것이고 삶은 번영할 것입니다. 그러나 삶의 강화와 증진이 아니라 삶의 약화와 위축을 겨냥하는 건강하지 못한 본능들이 있습니다. 이 본능들이 앞서 말한 이론적 오류를 장악하여 그것을 실천적인 삶의 목적으로 만듭니다. 그것들은 인간으로 하여금 '완전한 인간은 자기 자신과 자신의 삶에 봉사하려는 자가 아니라 이상의 실현에 헌신하는 자이다'라고 말하도록 유혹합니다. 이 본능들의 영향 아래 인간은 자신의 목표에 비자연적이거나 초자연적인 기원을 그릇되게 꾸며 대는 데 그치지 않고, 실제로 삶의 욕구에 봉사하지 않는 이상들을 스스로 만들어내거나 타인에게서 받아들입니다. 그는 더 이상 자신의 인격 속에 잠재한 힘들을 빛 아래로 끌어내려 애쓰지 않고, 자신의 본성에 강요된 모범상에 따라 살아갑니다. 그가 이 목표를 종교에서 가져오든, 아니면 자신의 본성에 있지 않은 특정한 전제들에 근거하여 스스로 규정하든 그것은 중요하지 않습니다. 인류의 보편적 목적을 염두에 두고 그로부터 자신의 도덕적 이상을 도출하는 철학자는, 인간들에게 '이것이 신이 너희에게 세워 준 목표이니 너희는 이를 따라야 한다'고 말하는 종교 창시자와 똑같이 인간 본성에 족쇄를 채웁니다. 인간이 신의 모상이 되려 하든, 아니면 '완전한 인간'이라는 이상을 지어내어 그것과 가능한 한 닮으려 하든 역시 매한가지입니다. 현실적인 것은 오직 개별 인간과 이 개별 인간의 충동 및 본능뿐입니다. 오직 자기 자신의 인격의 욕구에 눈을 돌릴 때에만 인간은 자신의 삶에 무엇이 유익한지를 알 수 있습니다. 개별 인간은 자신을 부인하고 어떤 모범과 닮아갈 때 '완전해지는' 것이 아니라, 자신 안에서 실현되기를 재촉하는 바를 실현할 때 완전해집니다. 인간의 활동은 비인격적인 외적 목적에 봉사함으로써 비로소 의미를 얻는 것이 아니라, 자기 자신 안에 그 의미를 지니고 있습니다.",
+      "de": "[ 3 ] Wenn die Menschen bloß gesunde Instinkte hätten und diesen gemäß ihre Ideale bestimmten, so würde der theoretische Irrtum über den Ursprung dieser Ideale nicht schaden. Die Idealisten hätten zwar falsche Ansichten über die Herkunft ihrer Ziele, aber diese Ziele selbst wären gesund, und das Leben müsste gedeihen. Aber es gibt ungesunde Instinkte, die nicht auf Stärkung, Förderung des Lebens, sondern auf dessen Schwächung, Verkümmerung abzielen. Diese bemächtigen sich des genannten theoretischen Irrtums und machen ihn zum praktischen Lebenszwecke. Sie verleiten den Menschen, zu sagen: ein vollkommener Mensch ist nicht derjenige, der sich selbst, seinem Leben dienen will, sondern derjenige, der sich der Verwirklichung eines Ideals hingibt. Unter dem Einfluss dieser Instinkte bleibt der Mensch nicht bloß dabei stehen, irrtümlich seinen Zielen einen un- oder übernatürlichen Ursprung anzudichten, sondern er macht sich wirklich solche Ideale zurecht oder übernimmt sie von anderen, die nicht den Bedürfnissen des Lebens dienen. Er strebt nicht mehr darnach, die in seiner Persönlichkeit liegenden Kräfte ans Tageslicht zu ziehen, sondern er lebt nach einem seiner Natur aufgezwungenen Musterbilde. Ob er dieses Ziel einer Religion entnimmt, oder ob er es selbst auf Grund gewisser, nicht in seiner Natur liegenden Voraussetzungen bestimmt: darauf kommt es nicht an. Der Philosoph, der einen allgemeinen Zweck der Menschheit im Auge hat und aus diesem seine sittlichen Ideale ableitet, legt der menschlichen Natur ebenso Fesseln an, wie der Religionsstifter, der den Menschen sagt: dies ist das Ziel, das euch Gott gesetzt hat; und dem müsst ihr folgen. Es ist auch gleichgültig, ob der Mensch sich vorsetzt, ein Ebenbild Gottes zu werden, oder ob er ein Ideal des «vollkommenen Menschen» erfindet und diesem möglichst ähnlich werden will. Wirklich ist nur der einzelne Mensch und die Triebe und Instinkte dieses einzelnen Menschen. Nur wenn er auf die Bedürfnisse seiner eigenen Person sein Augenmerk richtet, kann der Mensch erfahren, was seinem Leben frommt. Der einzelne Mensch wird nicht «vollkommen», wenn er sich verleugnet und einem Vorbilde ähnlich wird, sondern wenn er das verwirklicht, was in ihm zur Verwirklichung drängt. Die menschliche Tätigkeit erhält nicht erst einen Sinn, wenn sie einem unpersönlichen, äußeren Zwecke dient; sie hat ihren Sinn in sich selbst.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 물론 반관념론자는 인간이 자신의 가장 고유한 본능으로부터 건강하지 못하게 등을 돌리는 것 속에서도 여전히 하나의 본능 발현을 볼 것입니다. 그는 인간이 본능에 반하는 일조차 오직 본능에 의해서만 행할 수 있음을 압니다. 그러나 의사가 질병이 특정한 원인으로부터 자연스럽게 발생했음을 알면서도 질병과 싸우듯이, 그 역시 반본능적인 것과 싸울 것입니다. 그러므로 반관념론자에게 '당신은 인간이 추구하는 모든 것, 따라서 모든 이상도 자연스럽게 생겨났다고 주장하면서 어째서 관념론과 싸우는가?'라는 반론을 제기해서는 안 됩니다. 물론 이상은 질병만큼이나 자연스럽게 생겨납니다. 그러나 건강한 자는 질병과 싸우듯이 관념론과 싸웁니다. 반면 관념론자는 이상을 소중히 가꾸고 보살펴야 할 무언가로 여깁니다.",
+      "de": "[ 4 ] Der Anti-Idealist wird zwar auch in der ungesunden Abkehr des Menschen von seinen ureigenen Instinkten noch eine Instinktäußerung erblicken. Er weiß, dass der Mensch selbst das Instinktwidrige nur aus Instinkt vollbringen kann. Er wird aber doch die Instinktwidrigkeit bekämpfen, wie der Arzt eine Krankheit bekämpft, trotzdem er weiß, dass sie naturgemäß aus bestimmten Ursachen entstanden ist. Es darf also dem Anti-Idealisten nicht der Einwurf gemacht werden: du behauptest, alles, was der Mensch erstrebt, also auch alle Ideale, seien naturgemäß entstanden; dennoch bekämpfst du den Idealismus. Gewiss entstehen Ideale ebenso naturgemäß wie Krankheiten; aber der Gesunde bekämpft den Idealismus, wie er die Krankheit bekämpft. Der Idealist aber sieht die Ideale als etwas an, das gehegt und gepflegt werden muss.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 인간이 '더 높은' 목적에 봉사할 때에야 비로소 완전해진다는 믿음은 니체의 견해에 따르면 극복되어야 할 무언가입니다. 인간은 자기 자신을 되돌아보고, 자신이 오직 자기 자신에게 봉사하기 위해서만 이상을 창조했음을 깨달아야 합니다. 자연에 부합하게 사는 것이 현실에서 비롯되지 않았다고 주장되는 이상을 쫓는 것보다 더 건강합니다. 비인격적 목표에 봉사하지 않고 자기 존재의 목적과 의미를 자기 자신 안에서 찾으며, 자신의 힘의 전개와 권력의 충만함에 봉사하는 덕들을 자기 것으로 삼는 인간—니체는 이 인간을 이타적인 이상주의자보다 더 높이 평가합니다.",
+      "de": "[ 5 ] Der Glaube, dass der Mensch vollkommen erst wird, wenn er «höheren» Zwecken dient, ist, nach Nietzsches Meinung, etwas, das überwunden werden muss. Der Mensch muss sich auf sich selbst besinnen und erkennen, dass er Ideale nur erschaffen hat, um sich zu dienen. Naturgemäß leben, ist gesünder, als Idealen nachjagen, die angeblich nicht aus der Wirklichkeit stammen. Den Menschen, der nicht unpersönlichen Zielen dient, sondern der den Zweck und Sinn seines Daseins in sich selbst sucht, der solche Tugenden zu den seinigen macht, die seiner Kraftentfaltung, seiner Machtvollkommenheit dienen — diesen Menschen stellt Nietzsche höher als den selbstlosen Idealisten.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이것이 그가 자신의 차라투스트라를 통해 선포하는 바입니다. 자신이 오직 자신의 본성으로부터만 살 수 있음을 알고, 자신의 본질에 부합하는 삶의 형성에서 개인적 목표를 보는 주권적 개인이 니체에게는 초인입니다. 이는 자기 바깥에 있는 목적에 봉사하기 위해 삶이 주어졌다고 믿는 인간과 대립합니다.",
+      "de": "[ 6 ] Dies ist es, was er durch seinen «Zarathustra» verkündet. Das souveräne Individuum, das weiß, dass es nur aus seiner Natur heraus leben kann, und das in einer seinem Wesen entsprechenden Lebensgestaltung sein persönliches Ziel sieht, ist für Nietzsche der Übermensch, im Gegensatz zu dem Menschen, der glaubt: ihm sei das Leben geschenkt, um einem außer ihm selbst liegenden Zwecke zu dienen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 차라투스트라는 초인, 곧 자연에 부합하게 살 줄 아는 인간을 가르칩니다. 그는 인간들에게 자신의 덕을 자신의 피조물로 여기라고 가르치며, 자신의 덕을 자기 자신보다 더 높이 여기는 자들을 경멸하라고 명합니다.",
+      "de": "[ 7 ] Den Übermenschen, das heißt den Menschen, der naturgemäß zu leben versteht, lehrt Zarathustra. Er lehrt die Menschen, ihre Tugenden als ihre Geschöpfe betrachten; er heißt sie diejenigen verachten, die ihre Tugenden höher als sich selbst achten.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 차라투스트라는 인간들이 자신의 덕 앞에서 고개 숙이는 겸손으로부터 자유로워지기 위해 고독 속으로 들어갔습니다. 그는 삶에 봉사하려 하지 않고 삶을 길들이려 하는 덕들을 경멸하는 법을 배운 뒤에야 비로소 다시 인간들 속으로 내려갑니다. 이제 그는 춤추는 자처럼 가볍게 움직입니다. 그는 오직 자기 자신과 자신의 의지만을 따르며 덕들이 그에게 그어 놓은 선에는 신경 쓰지 않기 때문입니다. 오직 자기 자신만을 따르는 것이 부당하다는 믿음은 더 이상 그의 등을 무겁게 짓누르지 않습니다. 차라투스트라는 이제 이상을 꿈꾸기 위해 잠들지 않습니다. 그는 현실에 자유롭게 맞서는 깨어 있는 자입니다. 자기 자신을 잃고 자기 피조물 앞의 먼지 속에 엎드려 있는 인간은 그에게 더러운 강물입니다. 초인은 스스로 더러워지지 않고 이 강물을 받아들이는 바다입니다. 초인은 자기 자신을 발견했고, 스스로를 자기 덕의 주인이자 창조자로 인식하기 때문입니다. 차라투스트라는 인간 위에 놓이는 모든 덕이 역겨워지는 위대한 체험을 했습니다.",
+      "de": "[ 8 ] Zarathustra ist in die Einsamkeit gegangen, um sich frei zu machen von der Demut, in der sich die Menschen beugen vor ihren Tugenden. Er geht erst wieder unter Menschen, als er die Tugenden verachten gelernt hat, die das Leben bändigen und nicht dem Leben dienen wollen. Er bewegt sich nun leicht wie ein Tänzer, denn er folgt nur sich und seinem Willen und achtet nicht auf die Linien, die ihm von den Tugenden vorgezeichnet werden. Nicht schwer mehr lastet der Glaube auf seinem Rücken, dass es unrecht sei, nur sich selbst zu folgen. Zarathustra schläft nun nicht mehr, um von Idealen zu träumen; er ist ein Wachender, der der Wirklichkeit sich frei gegenüberstellt. Ein schmutziger Strom ist ihm der Mensch, der sich selbst verloren hat und vor seinen eigenen Geschöpfen im Staube liegt. Der Übermensch ist ihm ein Meer, das diesen Strom aufnimmt, ohne selbst unrein zu werden. Denn der Übermensch hat sich selbst gefunden; er erkennt sich als Herrn und Schöpfer seiner Tugenden. Zarathustra hat das Große erlebt, dass ihm alle Tugend zum Ekel geworden ist, die über den Menschen gesetzt wird.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 「그대들이 체험할 수 있는 가장 위대한 것은 무엇인가? 그것은 위대한 경멸의 시간이다. 그대들의 행복마저 그대들에게 역겨워지고, 그대들의 이성과 덕 역시 그러해지는 시간이다.」",
+      "de": "[ 9 ] «Was ist das Größte, das ihr erleben könnt? Das ist die Stunde der großen Verachtung. Die Stunde, in der euch auch euer Glück zum Ekel wird und ebenso eure Vernunft und eure Tugend.»",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "heading",
+      "ko": "11",
+      "de": "11",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 10 ] 차라투스트라의 지혜는 '근대의 교양인들'의 뜻과는 맞지 않습니다. 그들은 모든 인간을 서로 똑같이 만들고자 합니다. 모두가 오직 하나의 목표만을 추구하면 지상에 만족과 행복이 찾아온다고 그들은 말합니다. 인간은 자신의 특별한 개인적 소망을 억제하고 오직 공공과 공동의 행복에만 봉사해야 한다고 그들은 요구합니다. 그러면 지상에 평화와 평온이 지배할 것입니다. 모두가 똑같은 욕구를 가지면 아무도 다른 이의 영역을 방해하지 않습니다. 개인은 자기 자신과 자신의 개별적 목표를 염두에 두어서는 안 되며, 일단 정해진 틀에 따라 모두가 살아야 합니다. 모든 개별적 삶은 사라지고 모두가 공동의 세계 질서의 구성원이 되어야 합니다.",
+      "de": "[ 10 ] Die Weisheit Zarathustras ist nicht nach dem Sinne der «modernen Gebildeten». Sie möchten alle Menschen einander gleich machen. Wenn alle nur nach einem Ziele streben, sagen sie, dann ist Zufriedenheit und Glück auf Erden. Der Mensch soll zurückhalten, so fordern sie, seine besonderen persönlichen Wünsche und nur der Allgemeinheit, dem gemeinsamen Glücke dienen. Friede und Ruhe wird dann auf der Erde herrschen. Wenn jeder die gleichen Bedürfnisse hat, dann stört keiner die Kreise des andern. Nicht sich und seine individuellen Ziele soll der Einzelne im Auge haben, sondern nach der einmal bestimmten Schablone sollen alle leben. Verschwinden soll alles einzelne Leben, und Glieder der gemeinsamen Weltordnung sollen alle werden.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 11 ] 「목자는 없고 오직 하나의 가축 떼만 있을 뿐! 누구나 똑같은 것을 원하고, 누구나 똑같다. 다르게 느끼는 자는 자진해서 정신병원으로 간다.",
+      "de": "[ 11 ] «Kein Hirt und Eine Herde! Jeder will das gleiche, jeder ist gleich: wer anders fühlt, geht freiwillig ins Irrenhaus.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 12 ] '예전에는 온 세상이 미쳐 있었다'고 가장 영리한 자들이 말하며 눈을 깜박인다.",
+      "de": "[ 12 ] ‹Ehemals war alle Welt irre› — sagen die Feinsten und blinzeln.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 13 ] 사람들은 영리하며 일어난 모든 일을 안다. 그래서 조롱할 거리가 끝이 없다. 사람들은 여전히 다투지만 곧 화해한다. 그렇지 않으면 위장을 상하게 하기 때문이다.」",
+      "de": "[ 13 ] Man ist klug und weiß alles, was geschehn ist: so hat man kein Ende zu spotten. Man zankt sich noch, aber man versöhnt sich bald; sonst verdirbt es den Magen.»",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 14 ] 차라투스트라는 그러한 지혜에 경의를 표하기에는 너무나 오랫동안 은둔자였습니다. 그는 서로 다른 이의 말만 되뇌는 시장의 소음에서 벗어나 있을 때 인격의 내면에서 울려 나오는 고유한 소리들을 들었습니다. 그리고 그는 인간들의 귀에 대고 외치고 싶어 합니다. 그대들 각자 안에서만 울려 나오는 목소리에 귀 기울이라. 오직 그 목소리들만이 자연에 부합하며, 오직 그 목소리들만이 각자에게 자신이 무엇을 할 수 있는지 말해 주기 때문이다. 이 목소리들을 듣지 못한 채 사라지게 두고 인간들의 공통된 아우성에 귀 기울이는 자는 풍요롭고 충만한 삶의 적입니다. 차라투스트라는 모든 인간의 평등을 사랑하는 자들에게 말하려 하지 않습니다. 그들은 그를 오해할 뿐이기 때문입니다. 그들은 그의 초인이 모두가 똑같이 닮아야 할 저 이상적 모범상이라고 믿을 것입니다. 그러나 차라투스트라는 인간들에게 어떻게 되어야 하는지에 관한 규정을 내리려 하지 않으며, 오직 각 개인을 자기 자신에게로 돌려보내며 이렇게 말하고자 합니다. 너 자신을 너 자신에게 맡기라, 오직 너 자신만을 따르라, 너 자신을 덕과 지혜와 인식 위에 세우라. 자기 자신을 찾고자 하는 이들에게 차라투스트라는 말합니다. 공동의 목표를 찾는 군중이 아니라, 그와 마찬가지로 자기만의 길을 가는 동료들에게 그의 말이 향합니다. 오직 그들만이 그를 이해합니다. 그들은 그가 '보라, 이것이 초인이니 그처럼 되라'고 말하는 것이 아니라, '보라, 나는 나 자신을 찾았다. 내가 너희에게 가르치는 대로 내가 이러하니, 가서 너희도 똑같이 너희 자신을 찾으라, 그러면 너희는 초인을 얻으리라'고 말함을 알기 때문입니다.",
+      "de": "[ 14 ] Zarathustra ist zu lange Einsiedler gewesen, um solcher Weisheit zu huldigen. Er hat die eigenartigen Töne gehört, die aus dem Innern der Persönlichkeit erklingen, wenn der Mensch abseits steht von dem Lärm des Marktes, wo einer nur die Worte des andern nachspricht. Und er möchte es den Menschen in die Ohren rufen: höret auf die Stimmen, die nur in jedem Einzelnen von euch erklingen. Denn die nur sind naturgemäß, die nur sagen jedem, was er vermag. Ein Feind des Lebens, des reichen, vollen Lebens, ist derjenige, welcher diese Stimmen ungehört verhallen lässt und auf das gemeinsame Geschrei der Menschen hört. Zu den Freunden der Gleichheit aller Menschen will Zarathustra nicht sprechen. Sie könnten ihn nur missverstehen. Denn sie würden glauben, dass sein Übermensch jenes ideale Musterbild sei, dem alle gleich werden sollen. Aber Zarathustra will den Menschen keine Vorschriften darüber machen, wie sie sein sollen; er will nur jeden Einzelnen auf sich selbst verweisen und ihm sagen: überlasse dich dir selbst, folge nur dir allein, stelle dich über Tugend, Weisheit und Erkenntnis. Zu solchen, die sich suchen wollen, spricht Zarathustra; nicht einer Menge, die ein gemeinsames Ziel sucht, sondern solchen Gefährten gelten seine Worte, die gleich ihm einen eigenen Weg gehen. Sie allein verstehen ihn, denn sie wissen, dass er nicht sagen will: seht, dies ist der Übermensch, werdet wie er, sondern: seht, ich habe mich gesucht; so bin ich, wie ich es euch lehre; geht hin und sucht euch ebenso, dann habt ihr den Übermenschen.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 15 ] 「나는 은둔자들에게, 그리고 둘이서 은둔하는 자들에게 나의 노래를 부르리라. 그리고 아직 전대미문의 것을 들을 귀를 가진 자의 마음을 나의 행복으로 무겁게 채우리라.」",
+      "de": "[ 15 ] «Den Einsiedlern werde ich mein Lied singen und den Zweisiedlern; und wer noch Ohren hat für Unerhörtes, dem will ich sein Herz schwer machen mit meinem Glücke.»",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "heading",
+      "ko": "12",
+      "de": "12",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 16 ] 두 동물, 곧 가장 영리한 동물인 뱀과 가장 긍지 높은 동물인 독수리가 차라투스트라를 동반합니다. 그것들은 그의 본능의 상징입니다. 차라투스트라는 영리함을 높이 평가합니다. 영리함은 인간에게 현실의 뒤얽힌 오솔길을 찾는 법을 가르치고, 삶에 필요한 것을 알게 해주기 때문입니다. 또한 차라투스트라는 긍지도 사랑합니다. 긍지는 인간이 자기 자신을 자기 존재의 의미와 목적으로 여기게 해주는 자존감을 낳기 때문입니다. 긍지 높은 자는 자신의 지혜와 덕을 자기 자신 위에 놓지 않습니다. 긍지는 인간이 '더 높고 성스러운' 목표들 때문에 자기 자신을 잊어버리지 않도록 지켜 줍니다. 차라투스트라는 긍지보다는 차라리 영리함을 잃고자 합니다. 긍지가 동반되지 않은 영리함은 자신을 인간의 작품으로 여기지 않기 때문입니다. 긍지와 자존감이 결여된 자는 자신의 영리함이 하늘에서 주어졌다고 믿습니다. 그런 자는 인간은 어리석으며 오직 하늘이 선물하고자 하는 만큼의 지혜만 가질 뿐이라고 말합니다.",
+      "de": "[ 16 ] Zwei Tiere: die Schlange, als das klügste, und der Adler, als das stolzeste Tier, begleiten Zarathustra. Sie sind die Symbole seiner Instinkte. Klugheit schätzt Zarathustra, denn sie lehrt den Menschen, die verschlungenen Pfade der Wirklichkeit finden; sie lehrt ihn kennen, was er zum Leben braucht. Und auch den Stolz liebt Zarathustra, denn der Stolz bringt die Selbstachtung des Menschen hervor, durch die dieser dazu kommt, sich selbst als den Sinn und Zweck seines Daseins zu betrachten. Der Stolze stellt seine Weisheit, seine Tugend nicht über sich selbst. Der Stolz bewahrt den Menschen davor, sich selbst zu vergessen über «höheren, heiligeren» Zielen. Lieber noch als den Stolz möchte Zarathustra die Klugheit verlieren. Denn die Klugheit, die nicht von Stolz begleitet ist, sieht sich nicht als Menschenwerk an. Wem der Stolz und die Selbstachtung fehlt, der glaubt, seine Klugheit sei ihm vom Himmel geschenkt. Ein solcher sagt: ein Tor ist der Mensch, und er hat nur so viel Weisheit, als ihm der Himmel schenken will.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 17 ] 「그리고 언젠가 나의 영리함이 나를 떠난다면—아, 영리함은 날아가 버리기를 좋아하니—그때 나의 긍지는 나의 어리석음과 함께라도 날아가기를!」",
+      "de": "[ 17 ] «Und wenn mich einst meine Klugheit verlässt: ach, sie liebt es, davonzufliegen! — möge mein Stolz dann noch mit meiner Torheit fliegen!»",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "heading",
+      "ko": "13",
+      "de": "13",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 18 ] 인간의 정신이 자기 자신을 찾기까지는 세 가지 변신을 거쳐야 합니다. 차라투스트라는 이를 가르칩니다. 처음에 정신은 경외심을 지닙니다. 그것은 자신을 짓누르는 것을 덕이라 부릅니다. 그것은 자신의 덕을 높이기 위해 자기 자신을 낮춥니다. 그것은 모든 지혜가 신에게 있으며 나는 신의 길을 따라야 한다고 말합니다. 신은 나의 힘이 강하고 인내하며 견디는지 시험하기 위해 가장 무거운 짐을 내게 지운다고 말합니다. 인내하는 자만이 강하다고 합니다. 이 단계의 정신은 세계 정신의 계명이 무슨 의미인지 묻지 않고 복종하여 실행하겠다고 말합니다. 정신은 더 높은 권력이 자신에게 가하는 압박을 느낍니다. 정신은 자신의 길이 아니라 자신이 섬기는 자의 길을 갑니다. 그러다 정신이 자신에게 말하는 신이 없음을 깨닫는 때가 옵니다. 그때 정신은 자유로워지고 자기 자신의 세계에서 주인이 되려 합니다. 그것은 자신의 운명을 위한 지침을 찾습니다. 이제 더 이상 세계 정신에게 삶을 어떻게 꾸려야 할지 묻지 않습니다. 그러나 확고한 법칙, 성스러운 '너는 해야 한다'를 추구합니다. 그것은 사물의 가치를 재는 척도와 선악을 구별하는 기준을 찾습니다. 이 단계의 정신은 나와 나의 의지에 의존하지 않는 내 삶의 규칙이 있어야 하며, 나는 이 규칙에 순응하겠다고 말합니다. 정신은 자신이 자유롭지만 오직 그러한 규칙에 복종하기 위해서만 자유롭다고 여깁니다.",
+      "de": "[ 18 ] Drei Verwandlungen muss der menschliche Geist durchmachen, bis er sich selbst gefunden hat. Dies lehrt Zarathustra. Ehrfürchtig ist der Geist zuerst. Er nennt Tugend, was auf ihm lastet. Er erniedrigt sich, um seine Tugend zu erhöhen. Er sagt: alle Weisheit ist bei Gott, und Gottes Wegen muss ich folgen. Gott legt mir das Schwerste auf, um meine Kraft zu prüfen, ob sie auch stark sei und geduldig ausharre. Nur der Geduldige ist stark. Gehorchen will ich, sagt der Geist auf dieser Stufe, und ausführen die Gebote des Weltengeistes, ohne zu fragen, was der Sinn dieser Gebote ist. Der Geist fühlt den Druck, den eine höhere Macht auf ihn ausübt. Nicht seine Wege geht der Geist, sondern die Wege dessen, dem er dient. Es kommt die Zeit, wo der Geist inne wird, dass kein Gott zu ihm redet. Dann will er frei sein und Herr in seiner eigenen Welt. Er sucht nach einer Richtschnur für seine Geschicke. Er frägt nicht mehr den Weltengeist, wie er sein Leben einrichten solle. Aber nach einem festen Gesetz, nach einem heiligen «du sollst» strebt er. Er sucht nach einem Maßstab, um den Wert der Dinge zu messen; er sucht nach einem Unterscheidungszeichen von Gut und Böse. Es muss eine Regel für mein Leben geben, die nicht von mir, von meinem Willen abhängt, so spricht der Geist auf dieser Stufe. Dieser Regel will ich mich fügen. Frei bin ich, meint der Geist, aber nur frei, um einer solchen Regel zu gehorchen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 19 ] 정신은 이 단계마저 극복합니다. 정신은 놀이를 할 때 이것이나 저것을 어떻게 해야 하느냐고 묻지 않고 오직 자신의 의지를 실행하며 오직 자기 자신만을 따르는 어린아이처럼 됩니다. 「이제 정신은 자신의 의지를 의욕하며, 세계를 잃었던 자는 자신의 세계를 획득한다.",
+      "de": "[ 19 ] Auch diese Stufe überwindet der Geist. Er wird wie das Kind, das bei seinem Spielen nicht fragt: wie soll ich dies oder jenes machen, sondern das nur seinen Willen ausführt, das nur sich selbst folgt. «Seinen Willen will nun der Geist, seine Welt gewinnt sich der Weltverlorene.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 20 ] 나는 그대들에게 정신의 세 가지 변신을 말했다. 정신이 어떻게 낙타가 되고, 낙타가 사자가 되며, 사자가 마침내 어린아이가 되는지를. 차라투스트라는 이렇게 말했다.」",
+      "de": "[ 20 ] Drei Verwandlungen nannte ich euch des Geistes: wie der Geist zum Kamele ward, und zum Löwen das Kamel, und der Löwe zuletzt zum Kinde. — Also sprach Zarathustra.»",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "heading",
+      "ko": "14",
+      "de": "14",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 21 ] 덕을 인간 위에 세우는 현자들은 무엇을 원하는가? 차라투스트라는 묻습니다. 그들은 자신의 의무를 다하고 성스러운 '너는 해야 한다'를 따른 자만이 영혼의 평온을 얻을 수 있다고 말합니다. 인간은 의무를 다한 뒤 성취된 이상을 꿈꾸고 양심의 가책을 느끼지 않기 위해 유덕해야 합니다. 양심의 가책을 느끼는 인간은 악몽 때문에 밤잠을 설치는 잠든 자와 같다고 유덕한 자들은 말합니다.",
+      "de": "[ 21 ] Was wollen die Weisen, die die Tugend über den Menschen stellen? fragt Zarathustra. Sie sagen: die Ruhe der Seele kann nur haben, wer seine Pflicht getan hat, wer dem heiligen «du sollst» gefolgt ist. Tugendhaft soll der Mensch sein, damit er nach getaner Pflicht träumen könne von erfüllten Idealen und keine Gewissensbisse fühle. Ein Mensch mit Gewissensbissen gleicht, sagen die Tugendhaften, einem Schlafenden, dem böse Träume die Nachtruhe stören.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 22 ] 「소수만이 이를 알지만, 잘 자기 위해서는 모든 덕을 갖추어야 한다. 내가 거짓 증언을 할 것인가? 내가 간음을 할 것인가?",
+      "de": "[ 22 ] «Wenige wissen das: aber man muss alle Tugenden haben, um gut zu schlafen. Werde ich falsch Zeugnis reden? Werde ich ehebrechen?",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 23 ] 내가 이웃의 여종을 탐낼 것인가? 그 모든 것은 숙면과 잘 어울리지 않는다…",
+      "de": "[ 23 ] Werde ich mich gelüsten lassen meines Nächsten Magd? Das alles vertrüge sich schlecht mit gutem Schlafe ...",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 24 ] 신과 이웃과의 평화—숙면은 그것을 원한다. 그리고 이웃의 악마와도 평화를 이루어야 한다! 그렇지 않으면 그가 밤중에 네 집을 배회할 것이다.」",
+      "de": "[ 24 ] Friede mit Gott und dem Nachbar: so will es der gute Schlaf Und Friede auch noch mit des Nachbars Teufel! Sonst geht er bei dir des Nachts um.»",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 25 ] 유덕한 자는 자신의 충동이 명하는 바가 아니라 영혼의 평온을 가져오는 바를 행합니다. 그는 평온하게 삶에 대해 꿈꾸기 위해 삽니다. 그가 영혼의 평온이라 부르는 잠을 어떤 꿈도 방해하지 않는다면 그에게는 더욱 좋습니다. 즉 유덕한 자에게는 어딘가로부터 자기 행위의 규칙을 받아두고 그 밖에는 자신의 평온을 누리는 것이 가장 좋습니다. 「그의 지혜는 잘 자기 위해 깨어 있는 것이다. 그리고 진실로 삶에 아무런 의미가 없어 내가 무의미를 선택해야 한다면, 나에게도 이것이 가장 선택할 만한 무의미일 것이다」라고 차라투스트라는 말합니다.",
+      "de": "[ 25 ] Nicht was sein Trieb ihn heißt, tut der Tugendhafte, sondern was Seelenruhe bewirkt. Er lebt, um in Ruhe über das Leben träumen zu können. Noch lieber ist es ihm, wenn den Schlaf, den er Seelenruhe nennt, gar kein Traum stört. Das heißt: dem Tugendhaften ist es am liebsten, wenn er irgendwoher die Regeln seines Handelns erhält und im übrigen seine Ruhe genießen kann. «Seine Weisheit heißt: wachen, um gut zu schlafen. Und wahrlich, hätte das Leben keinen Sinn, und müsste ich Unsinn wählen, so wäre auch mir dies der wählenswürdigste Unsinn», spricht Zarathustra.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 26 ] 차라투스트라에게도 세계 바깥에 거하는 정신, 곧 신이 세계를 창조했다고 믿던 시절이 있었습니다. 차라투스트라는 불만족스럽고 고통받는 신을 생각했습니다. 자기 만족을 얻고 고통에서 벗어나기 위해 신이 세계를 창조했다고 차라투스트라는 한때 여겼습니다. 그러나 그는 그것이 자기 자신이 만들어낸 망상이었음을 깨달았습니다. 「아, 형제들이여, 내가 창조한 이 신은 모든 신들과 마찬가지로 인간의 작품이요 광기였다!」 차라투스트라는 자신의 감각을 사용하여 세계를 바라보는 법을 배웠습니다. 그리고 그는 세계에 만족하게 되었고, 더 이상 그의 생각은 피안으로 방황하지 않았습니다. 그는 예전에 눈이 멀어 세계를 볼 수 없었기 때문에 세계 바깥에서 구원을 찾았습니다. 그러나 차라투스트라는 보는 법을 배웠고, 세계가 자기 자신 안에 그 의미를 지니고 있음을 인식하게 되었습니다.",
+      "de": "[ 26 ] Auch für Zarathustra gab es eine Zeit, da er glaubte, ein außerhalb der Welt wohnender Geist, ein Gott, habe die Welt geschaffen. Einen unzufriedenen, leidenden Gott dachte sich Zarathustra. Um sich eine Befriedigung zu verschaffen, um von seinem Leiden loszukommen, habe Gott die Welt erschaffen, meinte einst Zarathustra. Aber er hat einsehen gelernt, dass es ein Wahnbild war, das er sich selbst geschaffen hatte. «Ach, ihr Brüder, dieser Gott, den ich schuf, war Menschen-Werk und -Wahnsinn gleich allen Göttern !» Zarathustra hat seine Sinne gebrauchen und die Welt betrachten gelernt. Und zufrieden wurde er mit der Welt; nicht mehr schweiften seine Gedanken ins Jenseits. Blind war er ehemals und konnte die Welt nicht sehen, deshalb suchte er sein Heil außerhalb der Welt. Aber Zarathustra hat sehen gelernt und erkennen, dass die Welt in sich selbst ihren Sinn habe.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 27 ] 「나의 자아(Ich)가 나에게 새로운 긍지를 가르쳤으니, 나는 그것을 인간들에게 가르친다. 더 이상 천상의 것들이라는 모래 속에 머리를 파묻지 말고, 대지의 의미를 창조하는 대지의 머리를 자유롭게 들고 다니라!」",
+      "de": "[ 27 ] «Einen neuen Stolz lehrte mich mein Ich, den lehre ich die Menschen: nicht mehr den Kopf in den Sand der himmlischen Dinge zu stecken, sondern frei ihn zu tragen, einen Erden-Kopf, der der Erde Sinn schafft!»",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "heading",
+      "ko": "15",
+      "de": "15",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 28 ] 관념론자들은 인간을 육체와 영혼으로 갈라놓았고, 모든 존재를 이념과 현실로 나누었습니다. 그리고 현실과 육체를 더욱 경멸할 수 있도록 영혼, 정신, 이념을 특별히 가치 있는 것으로 만들었습니다. 그러나 차라투스트라는 말합니다. 오직 하나의 현실, 오직 하나의 육체만 있을 뿐이며, 영혼은 육체에 속한 무언가이고 이념은 현실에 속한 무언가일 뿐입니다. 인간의 육체와 영혼은 하나의 통일체이며, 몸과 정신은 하나의 뿌리에서 비롯됩니다. 정신은 오직 자기 안에서 정신을 발전시킬 힘을 지닌 몸이 있기 때문에 존재합니다. 식물이 자기 자신에게서 꽃을 피우듯, 몸은 자기 자신에게서 정신을 펼칩니다.",
+      "de": "[ 28 ] In Leib und Seele haben die Idealisten den Menschen gespalten, in Idee und Wirklichkeit haben sie alles Dasein geteilt. Und sie haben die Seele, den Geist, die Idee zu einem besonders Wertvollen gemacht, um die Wirklichkeit, den Leib umso mehr verachten zu können. Zarathustra aber sagt: Nur eine Wirklichkeit, nur einen Leib gibt es, und die Seele ist nur etwas am Leibe, die Idee nur etwas an der Wirklichkeit. Eine Einheit sind Leib und Seele des Menschen; aus einer Wurzel entspringen Körper und Geist. Der Geist ist nur da, weil ein Körper da ist, der Kräfte hat, an sich den Geist zu entwickeln. Wie die Pflanze an sich die Blüte, so entfaltet der Körper an sich den Geist.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 29 ] 「형제여, 너의 사유와 감정 배후에는 강력한 명령자, 알지 못하는 현자가 서 있으니 그 이름은 자기(Selbst)이다. 그는 너의 육체 안에 살고 있으며, 그는 곧 너의 육체이다.」",
+      "de": "[ 29 ] «Hinter deinen Gedanken und Gefühlen, mein Bruder, steht ein mächtiger Gebieter, ein unbekannter Weiser der heißt Selbst. In deinem Leibe wohnt er, dein Leib ist er.»",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 30 ] 현실적인 것에 대한 감각을 지닌 사람은 현실 안에서 그리고 현실 곁에서 정신과 영혼을 찾으며, 현실 안에서 이성을 찾습니다. 오직 현실을 정신 없는 것, '단순히 자연적인 것', '거친 것'으로 여기는 자만이 정신과 영혼에 별도의 존재를 부여합니다. 그는 현실을 정신의 단순한 거처로 만듭니다. 그러나 그런 자에게는 정신 자체를 지각할 감각도 결여되어 있습니다. 오직 현실 안에서 정신을 보지 못하기 때문에 다른 곳에서 정신을 찾는 것입니다.",
+      "de": "[ 30 ] Wer einen Sinn hat für das Wirkliche, der sucht den Geist, die Seele in und an dem Wirklichen, er sucht die Vernunft in dem Wirklichen; nur wer die Wirklichkeit für geistlos, für «bloß natürlich», für «roh» hält, der gibt dem Geiste, der Seele ein besonderes Dasein. Er macht die Wirklichkeit zur bloßen Wohnung des Geistes. Einem solchen fehlt aber auch der Sinn für die Wahrnehmung des Geistes selbst. Nur weil er den Geist in der Wirklichkeit nicht sieht, sucht er ihn anderswo.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 31 ] 「너의 최선의 지혜보다 너의 육체 안에 더 많은 이성이 있다…",
+      "de": "[ 31 ] «Es ist mehr Vernunft in deinem Leibe, als in deiner besten Weisheit...",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 32 ] 육체는 하나의 위대한 이성이며, 하나의 의미를 지닌 다수성이고, 전쟁이자 평화이며, 가축 떼이자 목자이다.",
+      "de": "[ 32 ] Der Leib ist eine große Vernunft, eine Vielheit mit Einem Sinne, ein Krieg und ein Frieden, eine Herde und ein Hirt.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 33 ] 형제여, 네가 '정신'이라 부르는 너의 작은 이성 역시 너의 육체의 도구이며, 너의 위대한 이성의 작은 연장이고 장난감이다.」",
+      "de": "[ 33 ] Werkzeug deines Leibes ist auch deine kleine Vernunft, mein Bruder, die du ‹Geist› nennst, ein kleines Werk- und Spielzeug deiner großen Vernunft.»",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 34 ] 식물에서 꽃을 꺾어 내고 그 꺾인 꽃이 여전히 열매로 자랄 것이라고 믿는 자는 어리석습니다. 자연으로부터 정신을 분리해 내고 그렇게 분리된 정신이 여전히 창조할 수 있다고 믿는 자도 똑같이 어리석습니다.",
+      "de": "[ 34 ] Ein Tor ist, wer die Blüte von der Pflanze reißt und glaubt, die abgerissene Blüte werde nun sich noch zur Frucht entwickeln. Ein Tor ist ebenso, wer den Geist von der Natur absondert und glaubt, ein solcher abgesonderter Geist könne noch schaffen.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 35 ] 병든 본능을 지닌 인간들이 정신과 몸의 분리를 감행했습니다. 오직 병든 본능만이 '나의 나라는 이 세상에 속하지 않는다'고 말할 수 있습니다. 건강한 본능의 나라는 오직 이 세상뿐입니다.",
+      "de": "[ 35 ] Menschen mit kranken Instinkten haben die Scheidung von Geist und Körper vorgenommen. Ein kranker Instinkt nur kann sagen: mein Reich ist nicht von dieser Welt. Eines gesunden Instinktes Reich ist nur diese Wett.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "heading",
+      "ko": "16",
+      "de": "16",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 36 ] 이 현실의 경멸자들은 대체 어떤 이상을 창조했습니까! '차안에서 시선을 돌려 피안을 바라보라!'고 말하는 금욕주의자들의 이상을 살펴봅시다. 금욕주의적 이상은 무엇을 의미하는가? 이 물음과 이에 답하는 추측들을 통해 니체는 서구 근대 문화에 만족하지 못한 자신의 마음 가장 깊은 곳을 우리에게 들여다보게 해주었습니다(『도덕의 계보』 제3논문).",
+      "de": "[ 36 ] Was für Ideale haben sie doch geschaffen, diese Verächter der Wirklichkeit! Fassen wir sie ins Auge, die Ideale der Asketen, die da sagen: wendet ab euren Blick vom Diesseits und schaut nach dem Jenseits! Was bedeuten asketische Ideale? Mit dieser Frage und den Vermutungen, mit denen er sie beantwortet, hat uns Nietzsche am tiefsten hineinblicken lassen in sein von der abendländischen neueren Kultur unbefriedigtes Herz. («Genealogie der Moral», 3. Abhandlung.)",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 37 ] 예컨대 리하르트 바그너 같은 예술가가 창작의 말년에 금욕주의적 이상의 신봉자가 된다 해도 그것은 큰 의미가 없습니다. 예술가는 평생 자신의 창조물 위에 서 있습니다. 그는 위에서 아래로 자신의 현실들을 내려다봅니다. 그는 자기 자신의 현실이 아닌 현실들을 창조합니다. 「호메로스가 아킬레우스였고 괴테가 파우스트였다면, 호메로스는 아킬레우스를, 괴테는 파우스트를 시로 쓰지 못했을 것이다.」 (『도덕의 계보』 제3논문 제4절.) 그러므로 그러한 예술가가 어느 날 자기 자신의 존재를 진지하게 받아들여 자기 자신과 자신의 개인적 견해를 현실로 옮기려 할 때, 매우 비현실적인 무언가가 생겨나는 것은 놀라운 일이 아닙니다. 리하르트 바그너는 쇼펜하우어의 철학을 알게 된 뒤 자신의 예술에 관한 견해를 완전히 바꾸었습니다. 이전에는 음악이 표현을 부여할 대상, 곧 드라마를 필요로 하는 표현 수단이라고 여겼습니다. 1851년에 쓴 저작 『오페라와 드라마』에서 그는 오페라와 관련하여 빠질 수 있는 가장 큰 오류는 「표현의 수단(음악)이 목적이 되고, 표현의 목적(드라마)이 수단이 된 것」이라고 말합니다.",
+      "de": "[ 37 ] Wenn ein Künstler, wie zum Beispiel Richard Wagner, in der letzten Zeit seines Schaffens, Anhänger des asketischen Ideales wird, so hat das nicht viel zu bedeuten. Der Künstler steht sein ganzes Leben hindurch über seinen Schöpfungen. Er sieht von oben herab auf seine Wirklichkeiten. Er schafft Wirklichkeiten, die nicht seine Wirklichkeit sind. «Ein Homer hätte keinen Achill, ein Goethe keinen Faust gedichtet, wenn Homer ein Achill, und wenn Goethe ein Faust gewesen wäre.» («Genealogie», 3. Abhandlung, § 4.) Wenn nun ein solcher Künstler sein eigenes Dasein einmal ernst nimmt, sich selbst und seine persönlichen Ansichten in Wirklichkeit umsetzen will, so ist es kein Wunder, wenn etwas sehr Unreales entsteht. Richard Wagner hat über seine Kunst vollständig umgelernt, als ihm die Philosophie Schopenhauers bekannt wurde. Vorher hielt er die Musik für ein Ausdrucksmittel, das etwas braucht, dem es Ausdruck verschafft, das Drama. In seiner Schrift «Oper und Drama», die 183 1 geschrieben ist, spricht er aus, dass der größte Irrtum, dem man sich in bezug auf die Oper hingeben kann, der ist, «dass ein Mittel des Ausdrucks (die Musik) zum Zwecke, der Zweck des Ausdrucks (das Drama) aber zum Mitte/gemacht war.»",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 38 ] 그는 쇼펜하우어의 음악 이론을 알게 된 뒤 다른 견해를 고백했습니다. 쇼펜하우어는 음악을 통해 사물의 본질 자체가 우리에게 말한다고 봅니다. 모든 사물 안에 살아 있는 영원한 의지는 다른 모든 예술에서는 오직 그 모상인 이데아 속에서만 구현되지만, 음악은 의지의 단순한 모상이 아니라 그 안에서 의지가 직접 자신을 드러냅니다. 우리의 모든 표상 속에서는 오직 반영으로만 나타나는 것, 곧 모든 존재의 영원한 근거인 의지를 쇼펜하우어는 음악의 울림 속에서 직접 듣는다고 믿습니다. 쇼펜하우어에게 음악은 피안으로부터의 소식을 전합니다. 이 견해가 리하르트 바그너에게 작용했습니다. 그는 더 이상 음악을 드라마 속에 구현된 현실적 인간 정념의 표현 수단으로 인정하지 않고, 「사물의 '자체'를 대변하는 일종의 대변인, 피안의 전화기」로 여겼습니다. 이제 리하르트 바그너는 더 이상 현실을 음향으로 표현한다고 믿지 않았습니다. 「신의 복화술사인 그는 그 후로 음악만 말한 것이 아니라 형이상학을 말했다. 그러니 그가 마침내 어느 날 금욕주의적 이상을 말하게 된들 무엇이 놀랍겠는가?…」 (『도덕의 계보』 제3논문 제5절.)",
+      "de": "[ 38 ] Er bekannte sich zu einer andern Ansicht, nachdem er Schopenhauers Lehre von der Musik kennen gelernt hatte. Schopenhauer ist der Ansicht, dass durch die Musik das Wesen der Dinge selbst zu uns spricht. Der ewige Wille, der in allen Dingen lebt, er wird in allen anderen Künsten nur in seinen Abbildern, in den Ideen, verkörpert; die Musik ist kein bloßes Bild des Willens: in ihr gibt sich der Wille unmittelbar kund. Was uns in allen unseren Vorstellungen nur im Abglanz erscheint: der ewige Grund alles Seins, der Wille, ihn glaubt Schopenhauer in den Klängen der Musik unmittelbar zu vernehmen. Kunde aus dem Jenseits bringt für Schopenhauer die Musik. Diese Ansicht wirkte auf Richard Wagner. Nicht mehr als Ausdrucksmittel wirklicher menschlicher Leidenschaften, wie sie im Drama verkörpert sind, ließ er die Musik gelten, sondern als «eine Art Mundstück des ‹Ansich› der Dinge, ein Telephon des Jenseits». Richard Wagner glaubte jetzt nicht mehr die Wirklichkeit in Tönen auszudrücken; «er redete fürderhin nicht nur Musik, dieser Bauchredner Gottes, — er redete Metaphysik: was Wunder, dass er endlich eines Tages asketische Ideale redete?...» («Genealogie», 3. Abhandlung, § 5.)",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 39 ] 만약 리하르트 바그너가 음악의 의미에 관한 자신의 견해만 바꾸었다면, 니체는 그를 비난할 이유가 없었을 것입니다. 그때 니체는 기껏해야 '바그너는 예술 작품 외에도 예술에 관한 온갖 그릇된 이론을 만들어냈다'고 말할 수 있었을 뿐입니다. 그러나 바그너가 창작의 마지막 시기에 쇼펜하우어적인 피안 신앙을 자신의 예술 작품 속에도 구현하고, 현실로부터의 도피를 찬미하는 데 자신의 음악을 사용했다는 사실이 니체의 취향에 거슬렸습니다.",
+      "de": "[ 39 ] Hätte Richard Wagner bloß seine Ansicht über die Bedeutung der Musik geändert, so hätte Nietzsche keinen Anlas, ihm etwas vorzuwerfen. Nietzsche könnte dann höchstens sagen: Wagner hat außer seinen Kunstwerken auch noch allerlei verkehrte Theorien über die Kunst geschaffen. Dass aber Wagner in der letzten Zeit seines Schaffens den Schopenhauerschen Jenseitsglauben auch in seinen Kunstwerken verkörpert hat, dass er seine Musik dazu verwendet hat, die Flucht vor der Wirklichkeit zu verherrlichen: das ging Nietzsche wider den Geschmack.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 40 ] 그러나 차안을 희생시켜 피안을 찬미하는 것의 의미, 곧 금욕주의적 이상의 의미가 문제일 때 '바그너의 경우'는 아무것도 말해 주지 않습니다. 예술가들은 자기 발로 서 있지 않습니다. 리하르트 바그너가 쇼펜하우어에게 의존했듯이, 예술가들은 「모든 시대에 어떤 도덕이나 철학, 혹은 종교의 시종이었다」는 것입니다.",
+      "de": "[ 40 ] Aber der «Fall Wagner» besagt nichts, wenn es sich um die Bedeutung der Verherrlichung des Jenseits auf Kosten des Diesseits, wenn es sich um die Bedeutung der asketischen Ideale handelt. Künstler stehen nicht auf eigenen Füßen. Wie Richard Wagner von Schopenhauer abhängig ist, so waren die Künstler «zu allen Zeiten Kammerdiener einer Moral oder Philosophie oder Religion».",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 41 ] 철학자들이 현실의 경멸과 금욕주의적 이상을 옹호하고 나설 때는 사정이 다릅니다. 그들은 깊은 본능으로부터 그렇게 합니다.",
+      "de": "[ 41 ] Anders ist es, wenn die Philosophen für die Verachtung der Wirklichkeit, für die asketischen Ideale eintreten. Sie tun das aus einem tiefen Instinkte heraus.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 42 ] 쇼펜하우어는 예술 작품의 창조와 향유에 대해 자신이 제시한 묘사를 통해 이 본능을 드러냈습니다. 「그러므로 예술 작품이 미적 향유를 구성하는 이데아의 파악을 그토록 용이하게 해주는 것은, 예술이 본질적인 것을 부각하고 비본질적인 것을 제거함으로써 사물을 더 뚜렷하고 특징적으로 묘사하기 때문일 뿐만 아니라, 사물의 본질을 순수하게 객관적으로 파악하는 데 요구되는 의지의 완전한 침묵이 관조되는 대상 자체가 의지와 관계를 맺을 수 있는 사물의 영역에 전혀 놓여 있지 않을 때 가장 확실하게 달성되기 때문이기도 하다.」 (『의지와 표상으로서의 세계』 제3권 보유 제30장.) 「그러나 외적 계기나 내적 정조가 우리를 갑자기 의욕의 끝없는 흐름에서 들어 올려 인식을 의지의 노예 상태에서 해방시키고, 이제 주의력이 더 이상 의욕의 동기를 향하지 않고 사물을 의지와의 관계에서 벗어나 파악하여 아무런 이해관계나 주관성 없이 순수하게 객관적으로 관조하며, 그것이 동기가 아니라 단순한 표상인 한에서 그것에 온전히 헌신할 때… 에피쿠로스가 최고선이자 신들의 상태로 찬양했던 고통 없는 상태가 도래한다. 그 순간 우리는 비천한 의지 충동에서 벗어나 의욕의 강제 노동의 안식일을 누리며, 익시온의 바퀴가 멈춰 서기 때문이다.」 (『의지와 표상으로서의 세계』 제38절.)",
+      "de": "[ 42] Schopenhauer hat diesen Instinkt verraten durch die Beschreibung, die er von dem Schaffen und Genießen eines Kunstwerkes gibt. «Dass also das Kunstwerk die Auffassung der Ideen, in welcher der ästhetische Genuss besteht, so sehr erleichtert, beruht nicht bloß darauf, dass die Kunst durch Hervorhebung des Wesentlichen und Aussonderung des Unwesentlichen die Dinge deutlicher und charakteristischer darstellt, sondern ebenso sehr darauf, dass das zur rein Objektiven Auffassung des Wesens der Dinge erforderte gänzliche Schweigen des Willens am sichersten dadurch erreicht wird, dass das angeschaute Objekt selbst gar nicht im Gebiete der Dinge liegt, weiche einer Beziehung zum Willen fähig sind.» («Ergänzungen zum 3. Buch der ‹Welt als Wille und Vorstellung›», Kap. 30.) «Wann aber äußerer Anlas oder innere Stimmung uns plötzlich aus dem endlosen Strome des Wollens heraushebt, die Erkenntnis dem Sklavendienste des Willens entreißt, die Aufmerksamkeit nun nicht mehr auf die Motive des Wollens gerichtet wird, sondern die Dinge frei von ihrer Beziehung auf den Willen auffasst, also ohne Interesse, ohne Subjektivität, rein objektiv sie betrachtet, ihnen ganz hingegeben, sofern sie bloß Vorstellungen, nicht sofern sie Motive sind: dann ist... der schmerzenlose Zustand, den Epikuros als das höchste Gut und als den Zustand der Götter pries, eingetreten: denn wir sind für jenen Augenblick des schnöden Willensdranges entledigt, wir feiern den Sabbat der Zuchthausarbeit des Wollens, das Rad des Ixion steht still.» («Welt als Wille und Vorstellung», § 38.)",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이는 오직 철학자에게서만 나타나는 미적 향유 방식에 대한 묘사입니다. 니체는 이에 맞서 「진정한 관객이자 예술가인 스탕달」이 제시한 다른 묘사를 내세우는데, 스탕달은 아름다움을 「행복의 약속(une promesse de bonheur)」이라 부릅니다. 쇼펜하우어는 예술 작품을 고찰할 때 모든 의지적 관심과 모든 현실적 삶을 배제하고 오직 정신으로만 향유하고자 합니다. 반면 스탕달은 예술 작품에서 행복의 약속, 즉 삶을 가리키는 지표를 보며, 예술과 삶의 이러한 연관성 속에서 예술의 가치를 봅니다.",
+      "de": "[ 43 ] Dies ist eine Beschreibung einer Art des ästhetischen Genusses, die nur bei dem Philosophen vorkommt. Nietzsche stellt ihr gegenüber eine andere Beschreibung, «die ein wirklicher Zuschauer und Artist gemacht hat -Stendhal», der das Schöne «une promesse de bonheur» nennt. Schopenhauer möchte alles Willensinteresse, alles wirkliche Leben ausschalten, wenn es sich um die Betrachtung eines Kunstwerkes handelt, und nur mit dem Geiste genießen; Stendhal sieht in dem Kunstwerke ein Versprechen von Glück, also einen Hinweis auf das Leben, und sieht in diesem Zusammenhang der Kunst mit dem Leben den Wert der Kunst.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 44 ] 칸트는 아름다운 예술 작품이 아무런 이해관계 없이 쾌감을 주어야 한다고, 즉 우리를 현실의 삶에서 들어 올려 순수하게 정신적인 향유를 제공해야 한다고 요구합니다.",
+      "de": "[ 44 ] Kant fordert vom schönen Kunstwerk, dass es ohne Interesse gefalle, das heißt dass es uns heraushebe aus dem wirklichen Leben und einen rein geistigen Genuss gewähre.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 45 ] 철학자는 예술적 향유 속에서 무엇을 찾습니까? 현실로부터의 구원입니다. 철학자는 예술 작품을 통해 현실과 동떨어진 정조 속으로 옮겨지기를 원합니다. 그는 이를 통해 자신의 근본 본능을 드러냅니다. 철학자는 현실에서 벗어날 수 있는 순간에 가장 편안함을 느낍니다. 미적 향유에 관한 그의 견해는 그가 현실을 사랑하지 않음을 보여줍니다.",
+      "de": "[ 45 ] Was sucht der Philosoph in dem künstlerischen Genuss? Erlösung von der Wirklichkeit. In eine Wirklichkeit-fremde Stimmung will der Philosoph durch das Kunstwerk versetzt werden. Er verrät dadurch seinen Grundinstinkt. Der Philosoph fühlt sich in den Augenblicken am wohlsten, in denen er von der Wirklichkeit loskommen kann. Seine Ansicht vom ästhetischen Genuss zeigt, dass er die Wirklichkeit nicht liebt.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 46 ] 철학자들은 자신의 이론에서 삶을 향한 관객이 예술 작품에 요구하는 바를 말하지 않고, 오직 자기 자신에게 알맞은 바만을 말합니다. 그리고 철학자에게는 삶으로부터의 이탈이 매우 유익합니다. 그는 자신의 뒤얽힌 사유의 길이 현실에 의해 가로막히는 것을 원치 않습니다. 사유는 철학자가 삶에서 물러날 때 더 잘 번성합니다. 그러므로 이 철학적 근본 본능이 실로 삶에 적대적인 정조로 발전하는 것은 놀라운 일이 아닙니다. 우리는 대다수 철학자에게서 이러한 정조가 형성되어 있음을 봅니다. 그리고 철학자가 삶에 대한 자신의 반감을 하나의 학설로 발전시켜 모든 인간이 그 학설을 신봉하도록 요구하는 것은 자연스러운 일입니다. 쇼펜하우어가 그렇게 했습니다. 그는 세상의 소음이 자신의 사유 작업을 방해한다고 느꼈습니다. 그는 현실에서 도피할 때 현실에 대해 가장 잘 사유할 수 있다고 느꼈습니다. 동시에 그는 현실에 관한 모든 사유가 오직 이 현실에서 비롯될 때에만 가치를 지닌다는 사실을 잊었습니다. 그는 철학자가 현실에서 물러나는 것은 오직 삶에서 떨어져 생겨난 철학적 사상들이 나중에 삶에 더욱 잘 봉사할 수 있도록 하기 위해서만 이루어질 수 있다는 점을 간과했습니다. 철학자가 오직 철학자로서의 자신에게만 유익한 근본 본능을 인류 전체에 강요하려 할 때, 그는 삶의 적이 됩니다.",
+      "de": "[ 46 ] Nicht was der dem Leben zugewandte Zuschauer von dem Kunstwerke verlangt, sagen uns die Philosophen in ihren Theorien, sondern nur, was ihnen selbst angemessen ist. Und dem Philosophen ist die Abkehr von dem Leben sehr förderlich. Er will sich seine verschlungenen Gedankenwege nicht durchkreuzen lassen von der Wirklichkeit. Das Denken gedeiht besser, wenn sich der Philosoph von dem Leben abkehrt. Es ist nun kein Wunder, wenn dieser philosophische Grundinstinkt geradezu zu einer lebensfeindlichen Stimmung wird. Wir finden eine solche Stimmung bei der Mehrzahl der Philosophen ausgebildet. Und nahe liegt es, dass der Philosoph seine eigene Antipathie gegen das Leben zu einer Lehre ausbildet und fordert, dass sich alle Menschen zu einer solchen Lehre bekennen. Schopenhauer hat dieses getan. Er fand, dass der Lärm der Welt seine Gedankenarbeit störte. Er empfand, dass man über die Wirklichkeit am besten nachdenken kann, wenn man dieser Wirklichkeit entflieht. Zugleich vergaß er, dass alles Denken über die Wirklichkeit doch nur dann einen Wert hat, wenn es aus dieser Wirklichkeit entspringt. Er beachtete nicht, dass das Zurückziehen des Philosophen von der Wirklichkeit nur geschehen kann, damit die entfernt von dem Leben entstandenen philosophischen Gedanken dann dem Leben um so besser dienen können. Wenn der Philosoph den Grundinstinkt, der nur ihm als Philosophen förderlich ist, der ganzen Menschheit aufdrängen will, dann wird er zu einem Feinde des Lebens.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 47 ] 세계 도피를 삶에 우호적인 사상을 창조하기 위한 수단이 아니라 목적과 목표로 여기는 철학자는 오직 무가치한 것만 창조할 수 있습니다. 진정한 철학자는 한쪽에서 현실을 도피하더라도 오직 다른 쪽에서 현실 속으로 더욱 깊이 파고들기 위해서만 그렇게 합니다. 그러나 이 근본 본능이 철학자로 하여금 세계 도피 그 자체를 가치 있는 것으로 여기도록 쉽게 유혹할 수 있다는 것은 이해할 만합니다. 그때 철학자는 세계 부정의 옹호자가 됩니다. 그는 삶으로부터의 이탈, 곧 금욕주의적 이상을 가르칩니다. 그는 「일정한 금욕주의… 최선의 의지로 행하는 가혹하고 명랑한 체념은 최고의 정신성을 위한 유리한 조건이자 그 가장 자연스러운 결과에 속한다. 그러므로 금욕주의적 이상이 바로 철학자들에 의해 결코 편견 없이 다루어진 적이 없다는 것은 처음부터 놀라운 일이 아니다」(『도덕의 계보』 제3논문 제9절)라고 봅니다.",
+      "de": "[ 47 ] Der Philosoph, der die Weltflucht nicht als Mittel betrachtet, umweltfreundliche Gedanken zu schaffen, sondern als Zweck, als Ziel, kann nur Wertloses schaffen. Der wahre Philosoph flieht auf der einen Seite die Wirklichkeit nur, um sich auf der andern um so tiefer in sie einzubohren. Aber es ist begreiflich, dass dieser Grundinstinkt den Philosophen leicht dazu verführen kann, die Weltflucht als solche für wertvoll zu halten. Dann wird der Philosoph zu einem Anwalt der Weltverneinung. Er lehrt Abkehr vom Leben, asketisches Ideal. Er findet: «Ein gewisser Asketismus... eine harte und heitere Entsagsamkeit besten Willens gehört zu den günstigen Bedingungen höchster Geistigkeit, insgleichen auch zu deren natürlichsten Folgen: so wird es von vornherein nicht wundernehmen, wenn das asketische Ideal gerade von den Philosophen nie ohne einige Voreingenommenheit behandelt worden ist.» («Genealogie der Moral», 3. Abhandlung, § 9.)",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "heading",
+      "ko": "17",
+      "de": "17",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 48 ] 사제들의 금욕주의적 이상은 다른 기원을 지닙니다. 철학자에게서는 자신에게 정당한 충동이 과도하게 자라남으로써 생겨나는 것이, 사제적 활동에서는 근본 이상을 이룹니다. 사제는 인간이 현실적 삶에 헌신하는 것을 하나의 오류로 보며, 단순한 자연적 힘보다 더 높은 힘에 의해 이끌리는 다른 삶에 비해 이 삶을 하찮게 여기라고 요구합니다. 사제는 현실적 삶이 자기 자신 안에 의미를 지닌다는 점을 부정하고, 더 높은 의지를 주입함으로써 이 삶에 의미가 부여되어야 한다고 요구합니다. 그는 시간성 속의 삶을 불완전한 것으로 보고, 이에 맞서 영원하고 완전한 삶을 세웁니다. 사제는 시간성으로부터의 이탈과 영원하고 불변하는 것으로의 귀의를 가르칩니다. 저는 사제적 사유 방식을 특히 잘 보여주는 예로 14세기에 쓰인 유명한 책 『독일 신학』의 몇 구절을 인용하고자 합니다. 루터는 성서와 성 아우구스티누스를 제외하면 신과 그리스도와 인간이 무엇인지 이 책만큼 많이 배운 책이 없다고 말했습니다. 쇼펜하우어 역시 이 책에 그리스도교의 정신이 완전하고 힘차게 표현되어 있다고 봅니다. 알려지지 않은 이 저자는 세상의 모든 사물이 「자기 자신과 자신의 본질 안에 모든 존재를 포괄하고 품고 있으며, 그것 없이는 그리고 그것 바깥에는 참된 존재가 없고 그 안에서 모든 사물이 자신의 존재를 지니는」 완전한 것에 비해 불완전하고 나뉜 것에 불과하다고 설명한 뒤, 인간이 「피조물성, 만들어짐, 자아성, 자기성 따위를 모두 잃고」 자신 안에서 무화시켰을 때에만 이 본질 속으로 들어갈 수 있다고 서술합니다. 완전한 것으로부터 흘러나와 인간이 자신의 현실 세계로 인식하는 것은 다음과 같이 규정됩니다. 「그것은 참된 존재가 아니며 완전한 것 안에서가 아니면 어떠한 존재도 지니지 않는다. 오히려 그것은 하나의 우연이거나, 불꽃이나 태양이나 빛 속에서 광채가 흘러나오는 그곳 외에는 존재도 없고 존재를 지니지도 않는 광채이자 가상일 뿐이다. 성서와 신앙과 진리가 말하기를, 죄란 피조물이 불변하는 선에서 돌아서서 변하는 것으로 향하는 것, 즉 완전한 것에서 나뉘고 불완전한 것으로, 무엇보다도 자기 자신에게로 향하는 것 외에 아무것도 아니다. 이제 명심하라. 피조물이 존재, 생명, 지식, 인식, 능력 등 요컨대 선이라 불려야 할 모든 것 가운데 어떤 선을 자기 것으로 취하여, 자기가 그것이거나 그것이 자기 것이거나 자기에게 속하거나 자기로부터 나온 것이라고 여길 때, 그런 일이 일어날 때마다 피조물은 등을 돌리는 것이다. 악마가 저지른 일이나 그의 타락과 배반이 자기도 무언가이며 무언가가 자기 것이고 자기에게도 무언가 속한다고 여긴 것 외에 무엇이었던가? 이 취함과 그의 '나', 그의 '나를', 그의 '나에게', 그의 '나의 것'이 곧 그의 배반이자 타락이었다. 지금도 마찬가지이다… 선이라 여기거나 선이라 불러야 할 모든 것은 오직 신 자신인 영원한 참된 선 외에는 아무에게도 속하지 않으며, 그것을 자기 것으로 취하는 자는 불의를 행하고 신을 거스르는 것이다.」 (『독일 신학』 제1·2·4장, 파이퍼 역 제3판.)",
+      "de": "[ 48 ] Einen andern Ursprung haben die asketischen Ideale der Priester. Was bei dem Philosophen durch das Überwuchern eines bei ihm berechtigten Triebes entsteht, das bildet das Grundideal des eine große Gefahr, die den Gesunden, Starken, Selbstbewussten von den Verunglückten, Niedergeworfenen, Zerbrochenen droht. Die letzteren hassen die Gesunden und die leiblich und seelisch priesterlichen Wirkens. Der Priester sieht in der Hingabe des Menschen an das wirkliche Leben einen Irrtum; er verlangt, dass man dieses Leben gering achte gegenüber einem andern Leben, das von höheren als bloß natürlichen Kräften gelenkt wird. Der Priester leugnet, dass das wirkliche Leben einen Sinn in sich selbst habe, und er fordert, dass ihm dieser Sinn verliehen werde durch Einimpfung eines höheren Willens. Er sieht das Leben in der Zeitlichkeit als unvollkommen an und stellt ihm ein ewiges, vollkommenes Leben gegenüber. Abkehr von der Zeitlichkeit und Einkehr in das Ewige, Unwandelbare lehrt der Priester. Ich möchte als besonders bezeichnend für die priesterliche Denkweise einige Sätze aus dem berühmten Buche «Die deutsche Theologie» anführen, das aus dem 14. Jahrhundert stammt und von dem Luther sagt, dass er aus keinem Buche, die Bibel und den heiligen Augustin ausgenommen, mehr gelernt habe, was Gott, Christus und der Mensch sei, als aus diesem. Auch Schopenhauer findet, dass der Geist des Christentums in diesem Buche vollkommen und kräftig ausgesprochen ist. Nachdem der Verfasser, der uns unbekannt ist, auseinandergesetzt hat, dass alle Dinge der Welt nur ein Unvollkommenes und Geteiltes seien gegenüber dem Vollkommenen, «das in sich und in seinem Wesen alle Wesen begriffen und beschlossen hat, und ohne das und außer dem kein wahres Wesen ist und in dem alle Dinge ihr Wesen haben», führt er aus, dass der Mensch in dieses Wesen nur eindringen kann, wenn er «Kreatürlichkeit, Geschaffenheit, Ichheit, Selbstheit und dergleichen alles verloren» und in sich zunichte gemacht hat. Was von dem Vollkommenen ausgeflossen ist und was der Mensch als seine wirkliche Welt erkennt, das wird folgendermaßen charakterisiert: «Das ist kein wahres Wesen und hat kein Wesen anders denn in dem Vollkommenen, sondern es ist ein Zufall oder ein Glanz und ein Schein, der kein Wesen ist oder kein Wesen hat anders als in dem Feuer, wo der Glanz ausfließt, oder in der Sonne, oder in einem Lichte. -Die Schrift spricht und der Glaube und die Wahrheit: Sünde sei nichts anders, denn dass sich die Kreatur abkehrt von dem unwandelbaren Gute und kehret sich zu dem wandelbaren, das ist: dass sie sich kehrt von dem Vollkommenen zu dem Geteilten und Unvollkommenen und allermeist zu sich selber. Nun merke. Wenn sich die Kreatur etwas Gutes annimmt, als Wesens, Lebens, Wissens, Erkennens, Vermögens und kürzlich alles dessen, das man gut nennen soll, und meint, dass sie das sei oder dass es das Ihre sei oder ihr zugehöre oder dass es von ihr sei: so oft und viel das geschieht, so kehrt sie sich ab. (1) Was tat der Teufel anders oder was war sein Fall und Abkehren anders, denn daß er sich annahm, er wäre auch etwas und etwas wäre sein und ihm gehörte auch etwas zu*? Dies Annehmen und sein Ich und sein Mich, sein Mir und sein Mein, das war sein Abkehren und sein Fall. Also ist es noch... Denn alles das, was man für gut hält oder gut nennen soll, das gehört niemand zu, denn allein dem ewigen wahren Gut, der Gott allein ist, und wer sich dessen annimmt, der tut Unrecht und wider Gott.» (i., 2., 4. Kap. der «Deutsch. Theol.», 3. Aufl., übersetzt von Pfeiffer.)",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이 문장들은 모든 사제의 정신 태도를 표현합니다. 그것들은 사제성의 본래적 성격을 표현합니다. 그리고 이 성격은 니체가 더 높은 가치를 지닌 것, 살 가치가 있는 것으로 지칭하는 성격과 정반대입니다. 더 높은 가치의 인간 유형은 자신이 존재하는 모든 것을 오직 자기 자신을 통해 존재하고자 하며, 자신이 선하다고 여기고 선하다고 부르는 모든 것이 자기 자신 외에는 아무에게도 속하지 않기를 원합니다.",
+      "de": "[ 49 ] Diese Sätze sprechen die Gesinnung jedes Priesters aus. Sie sprechen den eigentlichen Charakter der Priesterlichkeit aus. Und dieser Charakter ist das Gegenteil desjenigen, den Nietzsche als den höherwertigen, den lebenswürdigen bezeichnet. Der höherwertige Typus Mensch will alles, was er ist, nur durch sich sein; er will, daß alles, was er für gut hält und gut nennt, niemand zugehört, denn ihm selbst.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 50 ] 그러나 저 열등한 정신 태도는 예외적인 경우가 아닙니다. 「그것은 존재하는 가장 넓고 긴 사실들 가운데 하나이다. 먼 별에서 읽는다면, 어쩌면 우리 지상 존재의 대문자 글씨는 지구가 본래 금욕주의적인 별이며, 자기 자신과 대지와 모든 삶에 대한 깊은 불만을 결코 떨쳐버리지 못하는 불만스럽고 오만하며 역겨운 피조물들의 구석이라는 결론으로 유혹할지도 모른다.」 (『도덕의 계보』 제3논문 제11절.) 금욕주의적 사제가 필연적인 이유는 대다수 인간이 생명력의 '억제와 피로'로 고통받고 있으며 현실로 인해 고통받고 있기 때문입니다. 금욕주의적 사제는 삶으로 인해 고통받는 자들의 위로자이자 의사입니다. 그는 그들에게 '너희가 고통받는 이 삶은 참된 삶이 아니다. 참된 삶은 이 삶에 매달려 헌신하는 건강한 자들보다 이 삶으로 인해 고통받는 자들에게 훨씬 더 쉽게 도달할 수 있다'고 말함으로써 그들을 위로합니다. 이러한 발언을 통해 사제는 이 현실적 삶에 대한 경멸과 중상을 육종합니다. 그는 마침내 '참된 삶에 도달하기 위해서는 이 현실적 삶이 부정되어야 한다'는 태도를 산출합니다. 이 태도를 확산시키는 데서 금욕주의적 사제는 자신의 힘을 찾습니다. 그는 이 태도를 육종함으로써 실패하고 쓰러지고 부서진 자들로부터 건강하고 강하며 자의식 있는 자들에게 닥치는 큰 위험을 제거합니다. 전자들은 자연으로부터 힘을 얻는 건강하고 심신으로 행복한 자들을 증오합니다. 약자들이 강자들을 상대로 끊임없는 섬멸전을 벌이는 방식으로 표출될 수밖에 없는 이 증오를 사제는 억누르려 합니다. 그 때문에 그는 강자들을 무가치하고 인간답지 못한 삶을 사는 자들로 묘사하고, 반면 참된 삶은 오직 지상적 삶에서 손상 입은 자들에게만 도달 가능하다고 주장합니다. 「금욕주의적 사제는 병든 가축 떼의 예정된 구세주이자 목자이며 변호인으로 여겨져야 한다. 그럴 때에야 비로소 우리는 그의 거대한 역사적 사명을 이해한다. 고통받는 자들에 대한 지배가 그의 왕국이며, 그의 본능이 그를 거기로 인도하고, 그 안에 그의 가장 고유한 기술과 거장성, 그만의 행복이 있다.」 (『도덕의 계보』 제3논문 제15절.) 이러한 사유 방식이 마침내 그 신봉자들로 하여금 삶을 경멸할 뿐만 아니라 실로 삶의 파괴를 향해 나아가게 만드는 것은 놀라운 일이 아닙니다. 오직 고통받는 자, 약한 자만이 참으로 더 높은 삶에 도달할 수 있다는 말을 듣게 되면, 마침내 고통과 약함이 추구될 것입니다. 「자기 자신에게 고통을 가하고 자신 안의 의지를 완전히 죽이는 것이 진정한 성스러움을 추구하는 자의 목표이자 쾌락이 된다. 모든 재산의 포기, 모든 거처와 모든 가족의 떠남, 침묵의 관조 속에서 자발적인 고행과 끔찍하고 느린 자기 학대와 함께 보내는 깊고 완전한 고독—이는 의지의 완전한 사멸을 위한 것이며, 마침내 굶주림을 통한 자발적 죽음, 악어에게 걸어 들어가는 것, 히말라야의 신성한 바위 절벽에서 몸을 던지는 것, 산 채로 매장되는 것, 심지어 무희들의 노래와 환호와 춤 속에서 신상을 싣고 굴러가는 거대한 수레바퀴 아래 몸을 던지는 데까지 이른다.」 이것이 금욕주의적 태도의 최후의 열매입니다(쇼펜하우어, 『의지와 표상으로서의 세계』 제68절).",
+      "de": "[ 50 ] Aber jene minderwertige Gesinnung ist kein Ausnahmefall. «Sie ist eine der breitesten und längsten Tatsachen, die es gibt. Von einem fernen Gestirn aus gelesen, würde vielleicht die Majuskel-Schrift unsres Erden-Daseins zu dem Schluß verführen, die Erde sei der eigentlich asketische Stern, ein Winkel mißvergnügter, hochmütiger und widriger Geschöpfe, die einen tiefen Verdruß an sich, an der Erde, an allem Leben gar nicht los würden.» («Genealogie der Moral», 3. Abhandlung, § 11.) Der asketische Priester ist deshalb eine Notwendigkeit, weil die Mehrzahl der Menschen an einer «Hemmung und Ermüdung» der Lebenskräfte leidet, weil sie an der Wirklichkeit leidet. Der asketische Priester ist der Tröster und Arzt derjenigen, die am Leben leiden. Er tröstet sie dadurch, dass er ihnen sagt: dieses Leben, an dem ihr leidet, ist nicht das wahre Leben; das wahre Leben ist denjenigen, die an diesem Leben leiden, viel leichter erreichbar als den Gesunden, die an diesem Leben hängen und sich ihm hingeben. Durch solche Aussprüche züchtet der Priester die Verachtung, die Verleumdung dieses wirklichen Lebens. Er bringt endlich die Gesinnung hervor, die sagt: um das wahre Leben zu erreichen, muss dieses wirkliche Leben verneint werden. In der Verbreitung dieser Gesinnung sucht der asketische Priester seine Stärke. Er beseitigt durch die Züchtung dieser Gesinnung Glücklichen, die ihre Kräfte aus der Natur nehmen. Diesen Hass, der sich dadurch äußern müsste, dass die Schwachen gegen die Starken einen fortwährenden Vernichtungskrieg führten, sucht der Priester niederzuhalten. Er stellt deshalb die Starken als diejenigen hin, die ein wertloses, menschenunwürdiges Leben führen und behauptet dagegen, dass das wahre Leben allein denen erreichbar ist, die von dem Erdenleben geschädigt werden. «Der asketische Priester muss uns als der vorherbestimmte Heiland, Hirt und Anwalt der kranken Herde gelten: damit erst verstehen wir seine ungeheure historische Mission. Die Herrschaft über Leidende ist sein Reich, auf sie weist ihn sein Instinkt an, in ihr hat er seine eigenste Kunst, seine Meisterschaft, seine Art von Glück.» («Genealogie», 3. Abhandlung, § 15.) Es ist kein Wunder, wenn eine solche Denkweise endlich dazu führt, dass ihre Anhänger nicht nur das Leben verachten, sondern geradezu auf seine Zerstörung hinarbeiten. Wenn den Menschen gesagt wird, nur der Leidende, der Schwache kann wirklich zu einem höheren Leben kommen, so wird endlich das Leiden, die Schwäche gesucht werden. Sich selbst Schmerz zuzufügen, den Willen in sich ganz ertöten, das wird Ziel Wollust für den, welcher eigentliche Heiligkeit anstrebt; Wegwerfung alles Eigentums, Verlassung jedes Wohnortes, aller Angehörigen, tiefe, gänzliche Einsamkeit, zugebracht in stillschweigender Betrachtung, mit freiwilliger Buße und schrecklicher, langsamer Selbstpeinigung, zur gänzlichen Mortifikation des Willens, welche zuletzt bis zum freiwilligen Tode geht durch Hunger, auch durch Entgegengehen den Krokodilen, durch Herabstürzen vom geheiligten Felsengipfel im Himalaya, durch lebendig Begrabenwerden, auch durch Hinwerfung unter die Räder des unter Gesang, Jubel und Tanz der Bajaderen die Götterbilder umherfahrenden ungeheuren Wagens», dies sind die letzten Früchte der asketischen Gesinnung. (Schopenhauer, «Welt als Wille und Vorstellung», § 68.)",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 51 ] 이러한 사유 방식은 삶으로 인한 고통에서 비롯되었으며, 그 무기를 삶에 겨눕니다. 건강하고 삶이 즐거운 자가 이에 감염되면, 그것은 그 안의 건강하고 강한 본능을 말살합니다. 니체의 저작은 이 학설에 맞서 다른 것, 곧 건강하고 잘 자란 자들을 위한 견해를 내세우는 데서 절정에 이릅니다. 실패하고 망가진 자들은 금욕주의적 사제의 학설에서 구원을 찾도록 내버려 두고, 니체는 건강한 자들을 자기 주위에 모아 삶에 적대적인 모든 이상보다 그들에게 더 잘 어울리는 견해를 말하고자 합니다.",
+      "de": "[ 51 ] Diese Denkweise ist dem Leiden am Leben entsprungen, und sie richtet ihre Waffen gegen das Leben. Wenn der Gesunde, Lebensfrohe von ihr angesteckt wird, dann tilgt sie bei ihm die gesunden, starken Instinkte aus. Nietzsches Werk gipfelt darinnen, dieser Lehre gegenüber etwas anderes geltend zu machen, eine Ansicht für Gesunde, Wohlgeratene. Mögen die Missratenen, Verdorbenen in der Lehre der asketischen Priester ihr Heil suchen; die Gesunden will Nietzsche um sich sammeln und ihnen eine Meinung sagen, die ihnen besser zu Gesichte steht, als jedes lebensfeindliche Ideal.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "heading",
+      "ko": "18",
+      "de": "18",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 52 ] 현대 과학의 종사자들 안에도 여전히 금욕주의적 이상이 숨어 있습니다. 물론 이 과학은 모든 낡은 신앙 표상을 배 밖으로 내던지고 오직 현실만을 붙든다고 자랑합니다. 그것은 세고, 계산하고, 무게를 달고, 보고, 만질 수 없는 것은 아무것도 인정하려 하지 않습니다. 이런 식으로 「존재를 수학자들을 위한 계산 노예의 연습이나 방구석 책상물림의 일로」 격하시킨다는 것은 현대 학자들에게 아무런 상관이 없습니다(『즐거운 학문』 제373절). 그러한 학자는 자신의 감각과 이성 앞을 스쳐 지나가는 세계의 사건들을 자신의 사유로 지배할 수 있도록 해석할 권리를 스스로에게 부여하지 않습니다. 그는 진리가 자신의 해석 기술로부터 독립적이어야 하며, 자신은 진리를 창조할 것이 아니라 세계의 현상들로부터 진리를 받아 적어야 한다고 말합니다.",
+      "de": "[ 52 ] Auch in den Pflegern der modernen Wissenschaft steckt noch das asketische Ideal. Zwar rühmt sich diese Wissenschaft, alle alten Glaubensvorstellungen über Bord geworfen zu haben und sich nur an die Wirklichkeit zu halten. Sie will nichts gelten lassen, was sich nicht zählen, berechnen, wägen, sehen und greifen lässt. Dass man auf diese Weise «das Dasein zu einer Rechenknechts-Übung und Stubenhockerei für Mathematiker» herabwürdigt, ist den modernen Gelehrten gleichgültig. («Fröhliche Wissenschaft», § 373.) Ein Recht, die vor seinen Sinnen und seiner Vernunft vorüberziehenden Vorkommnisse der Welt zu interpretieren, so dass er sie mit seinem Denken beherrschen kann, schreibt sich ein solcher Gelehrter nicht zu. Er sagt: die Wahrheit muss von meiner Interpretationskunst unabhängig sein, und ich habe die Wahrheit nicht zu schaffen, sondern ich muss sie mir von den Erscheinungen der Welt diktieren lassen.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 53 ] 이 현대 과학이 세계 현상을 정리하는 모든 작업을 삼갈 때 마침내 어디에 도달하는지를, 이 과학의 한 신봉자(리하르트 발레)가 최근 출간된 책(『철학의 전체와 그 종말』)에서 다음과 같이 말했습니다. 「세계의 틀 안을 들여다보며 사건의 본질과 목표에 관한 물음을 자기 안에서 굴리던 정신이 마침내 대답으로 무엇을 발견할 수 있겠는가? 주위 세계와 겉보기에 대립하여 서 있던 정신이 해체되어 사건들의 흐름 속에서 모든 사건들과 함께 녹아드는 일이 일어났다. 정신은 더 이상 세계를 '알지' 못했다. 그것은 '아는 자들이 존재한다는 것은 확실하지 않으며, 오직 사건들이 단적으로 존재할 뿐이다'라고 말했다. 물론 사건들은 앎이라는 개념이 성급하고 부당하게 생겨날 수 있는 방식으로 도래한다. 그리고 '개념들'이 사건들에 빛을 비추기 위해 솟아올랐지만, 그것은 도깨비불이요 앎에 대한 소망의 영혼이며 채워지지 않은 앎 형식의 자명성 없는 비참한 요청들이었다. 변화 속에는 미지의 요인들이 작용하고 있음이 틀림없다. 그 본성 위에는 어둠이 드리워져 있었다. 사건들은 참된 것의 베일이다.」",
+      "de": "[ 53 ] Wozu diese moderne Wissenschaft zuletzt gelangt, wenn sie sich alles Zurechtlegens der Welterscheinungen enthält, das hat ein Anhänger dieser Wissenschaft (Richard Wahle) in einem soeben erschienenen Buche («Das Ganze der Philosophie und ihr Ende») ausgesprochen: «Was könnte der Geist, der, ins Weltgehäuse spähend und in sich die Fragen nach dem Wesen und dem Ziele des Geschehens herumwälzte, endlich als Antwort finden? Es ist ihm widerfahren, dass er, wie er so scheinbar im Gegensatze zur umgebenden Welt dastand, sich auflöste und in einer Flucht von Vorkommnissen mit allen Vorkommnissen zusammenfloss. Er ‹wusste› nicht mehr die Welt; er sagte, ich bin nicht sicher, dass Wissende da sind, sondern Vorkommnisse sind da schlechthin. Sie kommen freilich in solcher Weise, dass der Begriff eines Wissens vorschnell, ungerechtfertigt, entstehen konnte. Und ‹Begriffe› huschten empor, um Licht in die Vorkommnisse zu bringen, aber es waren Irrlichter, Seelen der Wünsche nach Wissen, erbärmliche, in ihrer Evidenz nichtssagende Postulate einer unausgefüllten Wissensform. Unbekannte Faktoren müssen im Wechsel walten. Über ihre Natur war Dunkel gebreitet. Vorkommnisse sind der Schleier des Wahrhaften.»",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 54 ] 인간의 인격이 현실의 사건들 속에 의미를 불어넣고 사건들의 변화 속에서 작용하는 미지의 요인들을 자기 자신의 능력으로 보충할 수 있다는 생각은 현대 학자들이 하지 않습니다. 그들은 현상의 흐름을 자신의 인격에서 비롯된 관념들로 해석하려 하지 않습니다. 그들은 현상을 단지 관찰하고 기술할 뿐 해석하려 하지 않습니다. 그들은 사실적인 것에 머무르려 하며, 창조적 상상력이 현실에 관한 내적으로 조직된 상을 만들어내는 것을 허용하지 않습니다.",
+      "de": "[ 54 ] Dass die menschliche Persönlichkeit in die Vorkommnisse der Wirklichkeit einen Sinn hineinlegen könne und die unbekannten Faktoren, die im Wechsel der Ereignisse walten, aus eigenem Vermögen ergänzen könne, daran denken die modernen Gelehrten nicht. Sie wollen nicht die Flucht der Erscheinungen durch die Ideen interpretieren, die aus ihrer Persönlichkeit stammen. Sie wollen die Erscheinungen bloß beobachten und beschreiben, aber nicht deuten. Sie wollen bei dem Tatsächlichen stehen bleiben und es der schöpferischen Phantasie nicht gestatten, sich ein in sich gegliedertes Bild von der Wirklichkeit zu machen.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 55 ] 예컨대 에른스트 헤켈처럼 상상력이 풍부한 자연과학자가 개별 관찰의 결과들로부터 지구상 유기적 생명의 발전에 관한 전체상을 그려내면, 이 사실성의 광신도들은 그에게 달려들어 진리에 죄를 지었다고 비난합니다. 그가 자연 속의 삶에 관해 그려낸 상들을 그들은 눈으로 보거나 손으로 만질 수 없기 때문입니다. 그들에게는 인격의 정신으로 물든 판단보다 비인격적인 판단이 더 좋습니다. 그들은 관찰할 때 아예 인격을 완전히 배제하고 싶어 합니다.",
+      "de": "[ 55 ] Wenn ein phantasievoller Naturforscher, wie zum Beispiel Ernst Haeckel, aus den Ergebnissen einzelner Beobachtungen ein Gesamtbild der Entwicklung des organischen Lebens auf der Erde entwirft, dann fallen diese Fanatiker der Tatsächlichkeit über ihn her und zeihen ihn der Versündigung an der Wahrheit. Die Bilder, die er von dem Leben in der Natur entwirft, können sie nicht mit Augen sehen, oder mit Händen greifen. Ihnen ist das unpersönliche Urteil lieber, als das durch den Geist der Persönlichkeit gefärbte. Sie möchten bei ihren Beobachtungen am liebsten die Persönlichkeit ganz ausschalten.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 56 ] 사실성의 광신도들을 지배하는 것이 바로 금욕주의적 이상입니다. 그들은 개인적이고 개별적인 판단 너머의 진리를 원합니다. 인간이 사물 속에 '상상해 넣을' 수 있는 것은 그들에게 중요하지 않습니다. 그들에게 '진리'는 절대적으로 완전한 무언가, 곧 하나의 신입니다. 인간은 그것을 발견하고 그것에 헌신해야지, 그것을 창조해서는 안 됩니다. 오늘날 자연과학자들과 역사가들은 똑같은 금욕주의적 이상의 정신에 사로잡혀 있습니다. 도처에 사실의 열거와 기술만 있을 뿐 그 이상의 것은 없습니다. 사실을 정리하고 해석하는 모든 시도는 금기시됩니다. 모든 개인적 판단은 중지되어야 합니다.",
+      "de": "[ 56 ] Es ist das asketische Ideal, das die Fanatiker der Tatsächlichkeit beherrscht. Sie wollen eine Wahrheit jenseits des persönlichen, individuellen Urteiles. Was der Mensch in die Dinge «hineinphantasieren» kann, bekümmert sie nicht; die «Wahrheit» ist ihnen etwas absolut Vollkommenes, ein Gott; der Mensch soll sie entdecken, sich ihr ergeben, aber sie nicht schaffen. Die Naturforscher und die Geschichtsschreiber sind gegenwärtig von dem gleichen Geiste des asketischen Ideals beseelt. Überall Aufzählen, Beschreiben von Tatsachen, und nichts darüber. Jedes Zurechtlegen der Tatsachen ist verpönt. Alles persönliche Urteilen soll unterbleiben.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 57 ] 이 현대 학자들 가운데는 무신론자들도 있습니다. 그러나 이 무신론자들은 신을 믿는 동시대인들보다 더 자유로운 정신이 아닙니다. 현대 과학의 수단으로는 신의 존재를 증명할 수 없습니다. 현대 과학의 거장 중 한 사람(뒤부아-레몽)은 '세계 영혼'의 가정에 대해 이렇게 말한 바 있습니다. 자연과학자가 그러한 가정을 내리기 전에, 그는 「세계 어딘가에 신경교(Neuroglia)에 싸여 적당한 압력의 따뜻한 동맥혈을 공급받으며 그러한 영혼의 정신적 능력에 상응하는 규모의 신경절 세포구와 신경섬유 다발이 자신에게 제시되기」를 요구한다는 것입니다(『자연인식의 한계』). 현대 과학은 신에 대한 믿음이 '객관적 진리'에 대한 믿음과 공존할 수 없기 때문에 신에 대한 믿음을 거부합니다. 그러나 이 '객관적 진리'는 옛 신을 물리친 새로운 신에 불과합니다. 「따라서 무조건적이고 정직한 무신론(이 시대의 더 정신적인 인간들인 우리는 오직 그 공기만을 호흡한다!)은 겉보기와 달리 저 [금욕주의적] 이상과 대립하지 않는다. 오히려 그것은 그 이상의 마지막 발전 단계들 중 하나이며, 그 최종 형태이자 내적 귀결들 중 하나이다. 그것은 마침내 신에 대한 믿음 속의 거짓말을 스스로 금지하게 되는 2천 년간의 진리 훈육이 낳은 경외스러운 파국이다.」 (『도덕의 계보』 제3논문 제27절.) 그리스도교인은 신을 모든 진리의 원천으로 여기기 때문에 신 안에서 진리를 찾고, 현대의 무신론자는 자신의 신, 곧 진리의 이상이 신에 대한 믿음을 금지하기 때문에 신에 대한 믿음을 거부합니다. 현대 정신은 신을 인간의 창조물로 보지만, '진리'는 인간의 어떠한 관여도 없이 스스로 존재하는 무언가로 봅니다. 진정으로 '자유로운 정신'은 한 걸음 더 나아갑니다. 그는 「모든 진리에의 의지는 무엇을 의미하는가?」라고 묻습니다. 진리는 무엇을 위함인가? 모든 진리는 결국 인간이 세계의 현상들에 대해 숙고하고 사물에 대한 사상을 형성함으로써 생겨납니다. 인간 자신이 진리의 창조자입니다. '자유로운 정신'은 자신이 진리를 창조한다는 의식에 도달합니다. 그는 더 이상 진리를 자신이 복종해야 할 무언가로 여기지 않고, 자신의 피조물로 여깁니다.",
+      "de": "[ 57 ] Unter diesen modernen Gelehrten finden sich auch Atheisten. Diese Atheisten sind aber keine freieren Geister als ihre Zeitgenossen, die an Gott glauben. Mit den Mitteln der modernen Wissenschaft lässt sich das Dasein Gottes nicht beweisen. Hat sich doch eine der Leuchten moderner Wissenschaft (Du Bois-Reymond) über die Annahme einer «Weltseele» also geäußert: bevor der Naturforscher sich zu einer solchen Annahme entschließt, verlangt er, «dass ihm irgendwo in der Welt, in Neuroglia gebettet und mit warmem arteriellen Blut unter richtigem Drucke gespeist, ein dem geistigen Vermögen solcher Seele an Umfang entsprechendes Konvolut von Ganglien-Kugeln und Nervenfasern gezeigt» werde («Grenzen des Naturerkennens»). Die moderne Wissenschaft lehnt den Glauben an Gott ab, weil dieser Glaube neben dem Glauben an die «objektive Wahrheit» nicht bestehen kann. Diese «objektive Wahrheit» ist aber nichts anderes als ein neuer Gott, der über den alten gesiegt hat. «Der unbedingte redliche Atheismus (- und seine Luft allein atmen wir, wir geistigeren Menschen dieses Zeitalters!) steht demgemäss nicht im Gegensatz zu jenem [asketischen] Ideale, wie es den Anschein hat; er ist vielmehr nur eine seiner letzten Entwicklungsphasen, eine seiner Schlussformen und inneren Folgerichtigkeiten, — er ist die Ehrfurcht gebietende Katastrophe einer zweitausendjährigen Zucht zur Wahrheit, welche am Schlusse sich die Lüge im Glauben an Gott verbietet.» («Genealogie», 3. Abhandlung, § 27.) Der Christ sucht die Wahrheit in Gott, weil er Gott für den Quell aller Wahrheit hält; der moderne Atheist lehnt den Glauben an Gott ab, weil ihm sein Gott, sein Ideal von Wahrheit diesen Glauben verbietet. Der moderne Geist sieht in Gott eine menschliche Schöpfung; in der «Wahrheit» sieht er etwas, was ohne alles menschliche Zutun durch sich selbst besteht. Der wirklich «freie Geist» geht noch weiter. Er fragt: «Was bedeutet aller Wille zur Wahrheit?» Wozu Wahrheit? Alle Wahrheit entsteht doch dadurch, dass der Mensch über die Erscheinungen der Welt nachdenkt, sich Gedanken über die Dinge bildet. Der Mensch selbst ist der Schöpfer der Wahrheit. Der «freie Geist» kommt zum Bewusstsein seines Schaffens der Wahrheit. Er betrachtet die Wahrheit nicht mehr als etwas, dem er sich unterordnet; er betrachtet sie als sein Geschöpf.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "heading",
+      "ko": "19",
+      "de": "19",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 58 ] 약하고 실패한 인식 본능을 지닌 인간들은 자기 인격의 개념 형성 능력으로부터 세계 현상에 의미를 부여할 용기를 내지 못합니다. 그들은 '자연의 합법칙성'이 하나의 사실 상태로서 자신의 감각 앞에 나타나기를 원합니다. 인간 정신의 구조에 따라 형성된 주관적 세계상은 그들에게 무가치해 보입니다. 그러나 세계의 사건들을 단순히 관찰하는 것만으로는 우리에게 연관성도 없고 그렇다고 개별 항목으로 구분되지도 않은 세계상만 주어질 뿐입니다. 사물을 단순히 관찰하는 자에게는 어떤 대상이나 사건도 다른 것보다 더 중요하거나 의미 있어 보이지 않습니다. 우리가 숙고해 보면 삶의 발전에 아무런 의미가 없어 보이는 유기체의 흔적 기관조차, 우리가 객관적 사실 상태만 바라보는 한 유기체의 가장 고귀한 부분과 똑같은 주목을 요구하며 서 있습니다. 원인과 결과 역시 우리가 단순히 관찰하는 한 무언가로 구분되지 않은 채 서로 흘러드는 연속적인 현상들일 뿐입니다. 우리가 사유를 개입시켜 서로 흘러드는 현상들을 구분하고 사유 속에서 서로 연관 지을 때에야 비로소 합법칙적인 연관이 눈에 보입니다. 오직 사유만이 한 현상을 원인으로, 다른 현상을 결과로 선언합니다. 우리는 빗방울이 땅에 떨어져 패인 자국을 만드는 것을 봅니다. 사유할 수 없는 존재는 여기서 원인과 결과를 보지 못하고 오직 현상들의 연속만을 볼 것입니다. 사유하는 존재는 현상들을 분리하고, 분리된 사실들을 관계 속에 놓으며, 한 사실을 원인으로, 다른 사실을 결과로 규정합니다. 관찰을 통해 지성은 사상을 산출하고 이를 관찰된 사실들과 융합하여 사상이 담긴 세계상을 만들도록 자극받습니다. 인간이 이렇게 하는 것은 관찰의 총합을 사유로 지배하고자 하기 때문입니다. 자신 앞에 마주 선 사상 없는 것은 미지의 권력처럼 그를 짓누릅니다. 그는 이 권력에 저항하며 그것을 사유 가능하게 만듦으로써 극복합니다. 현상을 세고 무게를 달고 계산하는 모든 행위 역시 똑같은 이유에서 일어납니다. 인식 충동 속에서 자신을 펼쳐 보이는 것은 곧 권력에의 의지입니다. (저는 인식 과정의 세부 사항을 저의 두 저작 『진리와 학문』 및 『자유의 철학』에서 서술한 바 있습니다.)",
+      "de": "[ 58 ] Die mit schwachen, missratenen Erkenntnisinstinkten ausgestatteten Menschen wagen es nicht, aus der Begriffe bildenden Macht ihrer Persönlichkeit heraus den Welterscheinungen einen Sinn unterzulegen. Sie wollen, dass ihnen die «Gesetzmäßigkeit der Natur» als Tatbestand vor die Sinne trete. Ein subjektives, der Einrichtung des menschlichen Geistes gemäß geformtes Weltbild scheint ihnen wertlos. Aber die bloße Beobachtung der Vorkommnisse in der Welt liefert uns nur ein zusammenhangloses und doch nicht in Einzelheiten gesondertes Weltbild. Dem bloßen Beobachter der Dinge erscheint kein Gegenstand, kein Geschehnis wichtiger, bedeutungsvoller als das andere. Das rudimentäre Organ eines Organismus, das vielleicht dann, wenn wir darüber nachgedacht haben, ohne alle Bedeutung für die Entwicklung des Lebens erscheint, steht gerade mit demselben Anspruch auf Beachtung da, wie der edelste Teil des Organismus, so lange wir bloß den objektiven Tatbestand beschauen. Ursache und Wirkung sind aufeinanderfolgende Erscheinungen, die ineinander überfließen, ohne durch etwas getrennt zu sein, so lange wir sie bloß beobachten. Erst wenn wir mit unserem Denken einsetzen, die ineinander fließenden Erscheinungen sondern und gedanklich aufeinander beziehen, wird ein gesetzmäßiger Zusammenhang sichtbar. Erst das Denken erklärt die eine Erscheinung für die Ursache, die andere für die Wirkung. Wir sehen einen Regentropfen auf den Erdboden fallen und eine Vertiefung hervorrufen. Ein Wesen, das nicht denken kann, wird hier nicht Ursache und Wirkung sehen, sondern nur eine Aufeinanderfolge von Erscheinungen. Ein denkendes Wesen isoliert die Erscheinungen, bringt die isolierten Fakten in ein Verhältnis und bezeichnet das eine Faktum als Ursache, das andere als Wirkung. Durch die Beobachtung wird der Intellekt angeregt, Gedanken zu produzieren und diese mit den beobachteten Tatsachen zu einem gedankenvollen Weltbilde zu verschmelzen. Der Mensch tut dies, weil er die Summe der Beobachtungen gedanklich beherrschen will. Ein ihm gegenüberstehendes Gedankenleeres drückt auf ihn wie eine unbekannte Macht. Er widersetzt sich dieser Macht, überwindet sie, indem er sie denkbar macht. Auch alles Zählen, Wägen und Berechnen der Erscheinungen geschieht aus demselben Grunde. Es ist der Wille zur Macht, der sich in dem Erkenntnistriebe auslebt. (Ich habe den Erkenntnisprozess im einzelnen dargestellt in meinen beiden Schriften: «Wahrheit und Wissenschaft» und «Die Philosophie der Freiheit».)",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 59 ] 둔하고 약한 지성은 권력을 향한 자신의 노력의 표현으로서 현상을 해석하는 주체가 바로 자기 자신임을 인정하려 하지 않습니다. 그것은 자신의 해석마저 하나의 사실 상태로 여깁니다. 그리고 인간이 어떻게 현실 속에서 그러한 사실 상태를 발견하게 되는지를 묻습니다. 예컨대 지성이 어떻게 연속하는 두 현상 속에서 원인과 결과를 인정하게 되는지를 묻습니다. 로크, 흄, 칸트에서 오늘날에 이르기까지 모든 인식론자들이 이 물음을 다루었습니다. 그들이 이 탐구에 쏟아부은 현학적인 논변들은 결실을 맺지 못했습니다. 해답은 권력을 향한 인간 지성의 노력 속에 주어져 있습니다. 물음은 결코 '현상에 대한 판단과 사상이 가능한가?'가 아니라 '인간 지성이 그러한 판단을 필요로 하는가?'입니다. 지성이 그것을 필요로 하기 때문에 그것을 적용하는 것이지, 그것이 가능하기 때문이 아닙니다. 중요한 것은 「우리와 같은 존재의 보존을 위해 그러한 판단들이 참으로 믿어져야만 한다는 점, 그러므로 그것들이 당연히 거짓된 판단일 수도 있다는 점을 파악하는 것」(『선악의 저편』 제11절)입니다. 「그리고 우리는 원칙적으로 가장 거짓된 판단들이… 우리에게 가장 필수적이며, 논리적 허구를 인정하지 않고는, 무조건적이고 자기 동일한 순수하게 지어낸 세계를 척도로 현실을 재지 않고는, 수(數)를 통한 세계의 끊임없는 위조 없이는 인간이 살 수 없으며, 거짓된 판단을 포기하는 것은 삶을 포기하고 삶을 부정하는 것일 터이라고 주장하는 경향이 있다.」 (같은 책 제4절.) 이 발언이 역설적으로 들리는 사람은, 세상에 실제로 기하학적으로 규칙적인 선이나 면 등이 어디에도 없음에도 불구하고 기하학을 현실에 적용하는 일이 얼마나 풍요로운 결실을 맺는지를 떠올려 보십시오.",
+      "de": "[ 59 ] Der stumpfe, schwache Intellekt will sich nicht eingestehen, dass er es selbst ist, der als Äußerung seines Strebens nach Macht die Erscheinungen interpretiert. Er hält auch seine Interpretation für einen Tatbestand. Und er fragt: wie der Mensch dazu kommt, einen solchen Tatbestand in der Wirklichkeit zu finden. Er fragt zum Beispiel: wie kommt es, dass der Intellekt in zwei aufeinander folgenden Erscheinungen Ursache und Wirkung anerkennt? Alle Erkenntnistheoretiker von Locke, Hume, Kant bis auf die Gegenwart haben sich mit dieser Frage beschäftigt. Die Spitzfindigkeiten, die sie auf diese Untersuchung verwendet haben, sind unfruchtbar geblieben. Die Erklärung ist gegeben in dem Streben des menschlichen Intellekts nach Macht, Die Frage ist gar nicht: sind Urteile, Gedanken über die Erscheinungen möglich, sondern: hat der menschliche Intellekt solche Urteile nötig? Weil er sie nötig hat, deshalb wendet er sie an, und nicht weil sie möglich sind. Es kommt darauf an, «zu begreifen, dass zum Zweck der Erhaltung von Wesen unserer Art solche Urteile als wahr geglaubt werden müssen; weshalb sie natürlich noch falsche Urteile sein könnten!» («Jenseits von Gut und Böse», § II.) «Und wir sind grundsätzlich geneigt zu behaupten, dass die falschesten Urteile... uns die unentbehrlichsten sind, dass ohne ein Geltenlassen der logischen Fiktionen, ohne ein Messen der Wirklichkeit an der rein erfundenen Welt des Unbedingten, Sich-selbst-Gleichen, ohne eine beständige Fälschung der Welt durch die Zahl der Mensch nicht leben könnte, — dass Verzichtleisten auf falsche Urteile ein Verzichtleisten auf Leben, eine Verneinung des Lebens wäre.» (Ebenda, § 4.) Wem dieser Ausspruch paradox erscheint, der besinne sich darauf, wie fruchtbar die Anwendung der Geometrie auf die Wirklichkeit ist, obgleich es nirgends in der Welt wirklich geometrisch regelmäßige Linien, Flächen und so weiter gibt.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 60 ] 둔하고 약한 지성은 사물에 관한 모든 판단이 자기 자신에서 비롯되어 자신에 의해 산출되고 관찰과 융합된다는 사실을 깨달으면, 이 판단들을 거리낌 없이 적용할 용기를 잃습니다. 그것은 '이런 종류의 판단은 우리에게 사물의 참된 본질에 관한 인식을 전해 줄 수 없다'고 말합니다. 따라서 이 '참된 본질'은 우리의 인식에 닫혀 있는 채로 남습니다.",
+      "de": "[ 60 ] Wenn der stumpfe, schwache Intellekt einsieht, dass alle Urteile über die Dinge aus ihm selbst stammen, durch ihn produziert und mit den Beobachtungen verschmolzen werden, dann hat er nicht den Mut, diese Urteile rückhaltlos anzuwenden. Er sagt: Urteile solcher Art können uns keine Erkenntnis von dem «wahren Wesen» der Dinge vermitteln. Dieses «wahre Wesen» bleibt daher unserer Erkenntnis verschlossen.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 61 ] 약한 지성은 또 다른 방식으로도 인간 인식을 통해서는 어떠한 확고한 것도 얻을 수 없음을 증명하려 합니다. 그것은 이렇게 말합니다. 인간은 사물과 과정을 보고 듣고 만진다. 이때 그가 지각하는 것은 자신의 감각 기관에 가해진 인상들이다. 그가 어떤 색깔이나 소리를 지각할 때, 그는 오직 '나의 눈, 나의 귀가 색깔과 소리를 지각하도록 어떤 방식으로 규정된다'고만 말할 수 있다. 인간은 자기 바깥의 무언가를 지각하는 것이 아니라, 오직 자기 자신의 기관의 규정, 곧 변형만을 지각한다. 지각 속에서 눈과 귀 등은 어떤 방식으로 느끼도록 유발되며, 특정한 상태에 놓인다. 인간은 자기 기관의 이러한 상태들을 색깔, 소리, 냄새 등으로 지각한다. 모든 지각에서 인간은 오직 자기 자신의 상태만을 지각한다. 그가 외부 세계라 부르는 것은 오직 이러한 자신의 상태들로만 구성되어 있으며, 따라서 본래적 의미에서 그의 작품이다. 그로 하여금 자기 안에서 외부 세계를 자아내게 하는 사물들은 그가 알지 못하며, 오직 자신의 기관에 미치는 그 작용만을 알 뿐이다. 이러한 조명 아래 세계는 어떤 미지의 것에 의해 유발되어 인간이 꾸는 꿈과 같아 보입니다.",
+      "de": "[ 61 ] Noch in einer anderen Art sucht der schwache Intellekt zu beweisen, dass durch das menschliche Erkennen kein Feststehendes gewonnen werden kann. Er sagt: Der Mensch sieht, hört, tastet die Dinge und Vorgänge. Was er dabei wahrnimmt, sind Eindrücke auf seine Sinnesorgane. Wenn er eine Farbe, einen Ton wahrnimmt, so kann er nur sagen: mein Auge, mein Ohr werden in einer gewissen Art bestimmt, Farbe, Ton wahrzunehmen. Nicht etwas außer ihm nimmt der Mensch wahr, sondern nur eine Bestimmung, eine Modifikation seiner eigenen Organe. In der Wahrnehmung werden das Auge, das Ohr und so weiter dazu veranlasst, in einer gewissen Weise zu empfinden; sie werden in einen bestimmten Zustand versetzt. Diese Zustände seiner eigenen Organe nimmt der Mensch als Farben, Töne, Gerüche und so weiter wahr. In aller Wahrnehmung nimmt der Mensch nur seine eigenen Zustände wahr. Was er Außenwelt nennt, ist nur aus diesen seinen Zuständen zusammengesetzt; ist also im eigentlichen Sinne sein Werk. Die Dinge, die ihn veranlassen, aus sich heraus die Außenwelt zu spinnen, kennt er nicht; nur ihre Wirkungen auf seine Organe. Einem von dem Menschen geträumten Traume gleich, der durch ein Unbekanntes veranlasst wird, erscheint die Welt in dieser Beleuchtung.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 62 ] 이 사상을 일관되게 끝까지 밀고 나가면 다음과 같은 귀결이 뒤따릅니다. 인간은 자신의 기관마저도 오직 그것을 지각하는 한에서만 알며, 그것은 그의 지각 세계의 한 부분입니다. 그리고 인간은 자기 자신의 자아마저도 오직 세계의 상들을 자기 안에서 자아내는 한에서만 의식하게 됩니다. 그는 꿈의 상들을 지각하고, 이 꿈의 상들 한가운데서 그 상들이 스쳐 지나가는 하나의 '자아(Ich)'를 지각합니다. 모든 꿈의 상은 이 '자아(Ich)'를 동반하여 나타납니다. 또한 모든 꿈의 상은 꿈의 세계 한가운데서 언제나 이 '자아(Ich)'와의 관계 속에서 나타난다고 말할 수도 있습니다. 이 '자아(Ich)'는 규정으로서, 속성으로서 꿈의 상들에 붙어 있습니다. 따라서 그것은 꿈의 상들의 규정으로서 그 자신도 꿈과 같은 것입니다. J. G. 피히테는 이 견해를 다음과 같은 말로 요약합니다. 「앎을 통해 그리고 앎으로부터 생겨나는 것은 오직 앎뿐이다. 그러나 모든 앎은 단지 모상일 뿐이며, 그 안에서는 언제나 그 상에 상응하는 무언가가 요구된다. 이 요구는 어떠한 앎으로도 충족될 수 없으며, 앎의 체계는 필연적으로 아무런 실재성도 의미도 목적도 없는 단순한 상들의 체계이다.」 피히테에게 '모든 실재성'은 「꿈꾸어지는 삶도 없고 꿈꾸는 정신도 없는 기이한 꿈」, 「자기 자신에 대한 꿈 속에서 연결되어 있는 꿈」입니다(『인간의 사명』 제2권).",
+      "de": "[ 62 ] Wenn dieser Gedanke konsequent zu Ende gedacht wird, so zieht er folgenden Nachsatz nach sich. Auch seine Organe kennt der Mensch nur, insofern er sie wahrnimmt; sie sind Glieder in seiner Wahrnehmungswelt. Und seines eigenen Selbst wird sich der Mensch nur bewusst, insofern er die Bilder der Welt aus sich herausspinnt. Traumbilder nimmt er wahr und inmitten dieser Traumbilder ein «Ich», an dem diese Traumbilder vorüberziehen. Jedes Traumbild erscheint in Begleitung dieses «Ich». Man kann auch sagen: jedes Traumbild erscheint inmitten der Traumwelt immer in Beziehung auf dieses «Ich». Dieses «Ich» haftet als Bestimmung, als Eigenschaft an den Traumbildern. Es ist somit, als Bestimmung von Traumbildern, selbst ein Traumhaftes. J. G. Fichte fasst diese Ansicht in die Worte zusammen: «Was durch das Wissen und aus dem Wissen entsteht, ist nur ein Wissen. Alles Wissen aber ist nur Abbildung, und es wird in ihm immer etwas gefordert, das dem Bilde entspreche. Diese Forderung kann durch kein Wissen befriedigt werden; und ein System des Wissens ist notwendig, ein System bloßer Bilder, ohne alle Realität, Bedeutung und Zweck.» «Alle Realität» ist für Fichte ein wunderbarer «Traum, ohne ein Leben, von welchem geträumt wird, und ohne einen Geist, dem da träumt»; ein Traum, «der in einem Traume von sich selbst zusammenhängt». («Bestimmung des Menschen», 2. Buch.)",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 63 ] 이 전체 사유 연쇄는 어떤 의미를 지닙니까? 자기 자신으로부터 세계에 의미를 부여하려 들지 않는 약한 지성이 관찰의 세계 속에서 그 의미를 찾는 것입니다. 단순한 관찰에는 사상이 비어 있으므로 당연히 거기서는 의미를 찾을 수 없습니다.",
+      "de": "[ 63 ] Was hat diese ganze Gedankenkette für eine Bedeutung? Ein schwacher Intellekt, der sich nicht unterfangen will, der Welt aus sich heraus einen Sinn zu geben, sucht diesen Sinn in der Welt der Beobachtungen. Er kann ihn da natürlich nicht finden, weil die bloße Beobachtung gedankenleer ist.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 64 ] 강하고 생산적인 지성은 자신의 개념 세계를 사용하여 관찰들을 해석합니다. 반면 약하고 비생산적인 지성은 스스로 그렇게 하기에 너무 무력하다고 선언하며, '나는 현상들 속에서 아무런 의미도 찾을 수 없다. 그것들은 내 앞을 스쳐 지나가는 단순한 상들일 뿐이다'라고 말합니다. 존재의 의미는 현상 세계 바깥, 그 너머에서 찾아져야 한다는 것입니다. 이로써 현상 세계, 곧 인간의 현실은 꿈이자 착각이자 무(無)로 선언되며, 현상의 '참된 본질'은 어떠한 관찰이나 인식도 미치지 못하는, 즉 인식하는 자가 아무런 표상도 가질 수 없는 '물자체' 속에서 찾아집니다. 따라서 이 '참된 본질'은 인식하는 자에게 완전히 텅 빈 사상, 곧 무(無)에 대한 사상입니다. '물자체'를 말하는 저 철학자들에게 현상 세계는 꿈이며, 그들이 이 현상 세계의 '참된 본질'로 여기는 것은 무(無)입니다. '물자체'를 말하며 근대에 특히 칸트에 기대고 있는 철학적 운동 전체는 무(無)에 대한 믿음이며, 철학적 허무주의입니다.",
+      "de": "[ 64 ] Der starke, produktive Intellekt verwendet seine Begriffswelt dazu, die Beobachtungen zu deuten; der schwache, unproduktive Intellekt erklärt sich selbst für zu ohnmächtig, um das zu tun und sagt: ich kann in den Erscheinungen der ~ keinen Sinn finden; sie sind bloße Bilder, die an mir vorüberziehen. Der Sinn des Daseins muss außerhalb, jenseits der Erscheinungswelt gesucht werden. Dadurch wird die Erscheinungswelt, das heißt die menschliche Wirklichkeit für einen Traum, eine Täuschung, ein Nichts erklärt und das «wahre Wesen» der Erscheinungen wird in einem «Ding an sich» gesucht, bis zu dem keine Beobachtung, kein Erkennen reicht, das heißt von dem sich der Erkennende keine Vorstellung machen kann. Dieses «wahre Wesen» ist also für den Erkennenden ein völlig leerer Gedanke, der Gedanke an ein Nichts. Traum ist bei jenen Philosophen, die von dem «Ding an sich» sprechen, die Erscheinungswelt. Nichts ist aber das, was sie als das «wahre Wesen» dieser Erscheinungswelt ansehen. Die ganze philosophische Bewegung, die von dem «Ding an sich» spricht und die in der neueren Zeit sich namentlich auf Kant stützt, ist der Glaube an das Nichts, ist philosophischer Nihilismus.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "heading",
+      "ko": "20",
+      "de": "20",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 65 ] 강한 정신이 인간의 행위와 성취의 원인을 찾을 때, 그것은 언제나 개별 인격의 권력에의 의지에서 그 원인을 발견합니다. 그러나 약하고 용기 없는 지성을 지닌 인간은 이를 인정하려 하지 않습니다. 그는 스스로 자기 행위의 주인이자 방향 제시자가 될 만큼 강하다고 느끼지 못합니다. 그는 자신을 이끄는 충동들을 낯선 권력의 명령으로 해석합니다. 그는 '나는 내가 원하는 대로 행위한다'고 말하지 않고, '나는 명령에 따라, 내가 해야 하는 대로 행위한다'고 말합니다. 그는 스스로에게 명령하려 하지 않고 복종하려 합니다. 발전의 한 단계에서 인간들은 자신의 행위 충동을 신의 계명으로 여기고, 다른 단계에서는 자기 내면에서 자신에게 명령하는 목소리를 듣는다고 믿습니다. 후자의 경우에도 그들은 '거기서 명령하는 것은 바로 나 자신이다'라고 감히 말하지 못하고, '내 안에서 더 높은 의지가 말하고 있다'고 주장합니다. 어떤 이는 자신의 양심이 매 순간 어떻게 행위해야 하는지 말해 준다고 여기고, 다른 이는 정언명령이 자신에게 명령한다고 주장합니다. J. G. 피히테의 말을 들어 봅시다. 「그것이 마땅히 일어나야 하기 때문에 단적으로 어떤 일이 일어나야 한다. 곧 양심이 지금 나에게 요구하는 바로 그것이 일어나야 한다. 그것이 일어나도록 하기 위해, 오직 그것을 위해 나는 존재한다. 그것을 인식하기 위해 나는 오성을 가지고 있고, 그것을 완수하기 위해 힘을 가지고 있다.」 (『인간의 사명』 제3권.) 제가 즐겨 J. G. 피히테의 발언을 인용하는 이유는, 그가 철두철미한 일관성으로 '약하고 실패한 자들'의 견해를 끝까지 사유해 냈기 때문입니다. 이러한 견해들이 마침내 어디로 이끄는지는 그것이 끝까지 사유된 곳을 찾아갈 때에만 인식할 수 있습니다. 모든 사상을 중간까지만 사유하는 반쪽짜리들에게는 기댈 수 없습니다.",
+      "de": "[ 65 ] Wenn der starke Geist nach der Ursache eines menschlichen Handelns und Vollbringens sucht, so findet er diese immer in dem Willen zur Macht der einzelnen Persönlichkeit. Der Mensch mit schwachem, mutlosem Intellekt will dies aber nicht zugeben. Er fühlt sich nicht kräftig genug, sich zum Herrn und Richtunggeber seines Handelns zu machen. Er deutet die Triebe, die ihn lenken, als Gebote einer fremden Macht. Er sagt nicht: ich handle, wie ich will; sondern er sagt: ich handle gemäß einem Gebote, wie ich soll. Er will sich nicht befehlen, er will gehorchen. Auf der einen Stufe der Entwicklung sehen die Menschen ihre Antriebe zum Handeln als Gebote Gottes an, auf einer andern Stufe glauben sie in ihrem Innern eine Stimme zu vernehmen, die ihnen gebietet. Sie wagen es im letzteren Falle nicht, zu sagen: ich bin es selbst, der da befiehlt; sie behaupten: in mir spricht ein höherer Wille sich aus. Dass sein Gewissen ihm in jedem einzelnen Falle sagt, wie er handeln soll, ist die Meinung des einen; dass ein kategorischer Imperativ ihm befiehlt, behauptet ein anderer. Hören wir, was J. G. Fichte sagt: «Es soll schlechthin etwas geschehen, weil es nun einmal geschehen soll: dasjenige, was das Gewissen nun eben von mir ... fordert; dass es geschehe, dazu, lediglich dazu bin ich da; um es zu erkennen, habe ich Verstand: um es zu vollbringen, Kraft.» («Bestimmung des Menschen», 3. Buch.) Ich führe mit Vorliebe J. G. Fichtes Aussprüche an, weil er mit eiserner Konsequenz die Meinung der «Schwachen und Missratenen» bis ans Ende gedacht hat. Wozu diese Meinungen zuletzt führen, kann man nur erkennen, wenn man sie da aufsucht, wo sie zu Ende gedacht worden sind; auf die Halben, die jeden Gedanken nur bis in seine Mitte denken, kann man sich nicht stützen.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 66 ] 앞서 언급한 방식으로 사유하는 이들은 앎의 원천을 개별 인격 안에서 찾지 않고, 이 인격 너머의 '의지 자체'에서 찾습니다. 바로 이 '의지 자체'가 '신의 목소리'나 '양심의 목소리', '정언명령' 등으로서 개인에게 말한다는 것입니다. 그것이 인간 행위의 보편적 조종자이자 도덕의 근원이며 도덕적 행위의 목적도 규정한다는 것입니다. 「나는 행위의 계명 자체가 그 자체로 나에게 목적을 설정한다고 말한다. 내가 그렇게 행위해야 한다고 생각하도록 강제하는 내 안의 바로 그것이, 이 행위로부터 무언가가 생겨날 것이라고 믿도록 강제한다. 그것은 눈에 다른 세계에 대한 전망을 열어 준다.」 「내가 복종 속에서 살아가듯이, 나는 동시에 그 목적의 직관 속에서 살아가며, 그것이 나에게 약속하는 더 나은 세계 속에서 살아간다.」 (피히테, 『인간의 사명』 제3권.) 이처럼 사유하는 자는 스스로 자신의 목표를 설정하려 하지 않고, 자신이 복종하는 더 높은 의지에 의해 어떤 목표로 이끌리기를 원합니다. 그는 자신의 고유 의지를 벗어버리고 스스로를 '더 높은' 목적의 도구로 만들고자 합니다. 제가 아는 한 복종과 겸손의 감각이 낳은 가장 아름다운 산물에 속하는 말들로, 피히테는 '영원한 의지 자체'에 대한 헌신을 묘사합니다. 「어떠한 이름도 부르지 못하고 어떠한 개념도 포괄하지 못하는 숭고하고 살아 있는 의지여, 나는 참으로 나의 마음을 당신께 들어 올릴 수 있습니다. 당신과 나는 분리되어 있지 않기 때문입니다. 당신의 목소리가 내 안에서 울리고, 나의 목소리가 당신 안에서 메아리치며, 나의 모든 사상은 참되고 선하기만 하다면 당신 안에서 사유된 것입니다. 파악할 수 없는 당신 안에서 나는 나 자신에게, 그리고 세계가 나에게 완전히 파악 가능해지며, 내 존재의 모든 수수께끼가 풀리고 내 정신 안에 가장 완전한 조화가 생겨납니다.」 「나는 당신 앞에서 내 얼굴을 가리고 입에 손을 얹습니다. 내가 결코 당신 자신이 될 수 없는 것이 확실하듯이, 당신이 당신 자신에게 어떠한 모습이며 당신 자신에게 어떻게 나타나는지 나는 결코 통찰할 수 없습니다. 수백만 번의 영적 삶을 겪은 뒤에도 나는 흙으로 된 이 오두막에 있는 지금과 마찬가지로 당신을 파악하지 못할 것입니다.」 (『인간의 사명』 제3권.)",
+      "de": "[ 66 ] Nicht in der Einzelpersönlichkeit wird von denen, die in der angedeuteten Weise denken, der Quell des Wissens gesucht; sondern jenseits dieser Persönlichkeit in eine «Willen an sich». Eben dieser «Wille an sich» soll als «Stimme Gottes» oder «als Stimme des Gewissens», «kategorischer Imperativ» und so weiter zu dem Einzelnen sprechen. Er soll der universelle Lenker des menschlichen Handelns und der Urquell der Sittlichkeit sein und auch die Zwecke des sittlichen Handelns bestimmen. «Ich sage, das Gebot des Handelns selbst ist es, welches durch sich selbst mir einen Zweck setzt: dasselbe in mir, was mich nötigt, zu denken, dass ich so handeln solle, nötigt mich, zu glauben, dass aus diesem Handeln etwas erfolgen werde; es eröffnet dem Auge die Aussicht auf eine andere Welt.» «Wie ich im Gehorsam lebe, lebe ich zugleich in der Anschauung seines Zweckes, lebe ich in der bessern Welt, die er mir verheißt.» (Fichte, «Die Bestimmung des Menschen», 3. Buch.) Der also Denkende will sich nicht selbst sein Ziel setzen; er will von dem höheren Willen, dem er gehorcht, sich zu einem Ziele führen lassen. Er will sich seines Eigenwillens entledigen und sich zum Werkzeug «höherer» Zwecke machen. In Worten, die zu den schönsten Erzeugnissen des Sinnes für Gehorsam und Demut gehören, die mir bekannt sind, schildert Fichte die Hingabe an den «ewigen Willen an sich». «Erhabener, lebendiger Wille, den kein Name nennt und kein Begriff umfasst, wohl darf ich mein Gemüt zu dir erheben; denn du und ich sind nicht getrennt. Deine Stimme ertönt in mir, die meinige tönt in dir wieder; und alle meine Gedanken, wenn sie nur wahr und gut sind, sind in dir gedacht. — In dir, dem Unbegreiflichen, werde ich mir selbst, und wird mir die Welt vollkommen begreiflich, alle Rätsel meines Daseins werden gelöst, und die vollendetste Harmonie entsteht in meinem Geiste.» «Ich verhülle vor dir mein Angesicht und lege die Hand auf den Mund. Wie du für dich selbst bist und dir selbst erscheinst, kann ich nie einsehen, so gewiss ich nie du selbst werden kann. Nach tausendmal tausend durchlebten Geisterleben werde ich dich noch ebenso wenig begreifen als jetzt, in dieser Hütte von Erde.» («Bestimmung des Menschen», 3. Buch.)",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 67 ] 이 의지가 마침내 인간을 어디로 이끌고자 하는지는 개인이 알 수 없습니다. 그러므로 이 의지를 믿는 자는 자신이 자기 행위의 궁극 목적에 대해 아무것도 알지 못함을 고백하는 셈입니다. 그러나 더 높은 의지를 믿는 그러한 신자에게는 개인이 창조하는 목표들이 '참된' 목표가 아닙니다. 따라서 그는 개인이 창조한 긍정적인 개별 목표들의 자리에, 그 사상 내용이 무(無)인 인류 전체의 궁극 목적을 놓습니다. 그러한 신자는 도덕적 허무주의자입니다. 그는 상상할 수 있는 최악의 무지에 사로잡혀 있습니다. 니체는 이러한 종류의 무지를 미완성 저작 『권력에의 의지』의 별도 권에서 다루고자 했습니다(니체 전집 제8권 부록 참조).",
+      "de": "[ 67 ] Wohin dieser Wille den Menschen zuletzt führen will, das kann der Einzelne nicht wissen. Wer an diesen Willen glaubt, gesteht also damit, dass er über die Endzwecke seines Handelns nichts weiß. Die Ziele, die sich der Einzelne schafft, sind aber für einen solchen Gläubigen eines höheren Willens keine «wahren» Ziele. Er setzt somit an die Stelle der durch das Individuum geschaffenen positiven Einzelziele einen Endzweck der ganzen Menschheit, dessen Gedankeninhalt aber ein Nichts ist. Ein solcher Gläubiger ist moralischer Nihilist. Er ist in der schlimmsten Art von Unwissenheit befangen, die sich erdenken lässt. Nietzsche wollte diese Art von Unwissenheit in einem besonderen Buche seines unvollendet gebliebenen Werkes «Der Wille zur Macht» behandeln. (Vgl. Anhang zu Band VIII der Gesamtausgabe von Nietzsches Werken.)",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 68 ] 도덕적 허무주의에 대한 찬양을 우리는 다시 피히테의 『인간의 사명』(제3권)에서 발견합니다. 「나는 유한성의 본질에 의해 나에게 거부되어 있고 나에게 아무런 유익도 주지 않을 일을 시도하지 않으려 합니다. 당신이 당신 자신 안에서 어떠한지 나는 알고자 하지 않습니다. 그러나 유한한 나 및 모든 유한한 것들과 맺는 당신의 관계와 비율은 내 눈앞에 환히 열려 있습니다—내가 되어야 할 바가 되게 하소서!—그리고 그것들은 내 자신의 존재 의식보다 더 밝은 명료함으로 나를 감싸고 있습니다. 당신은 내 안에서 나의 의무, 이성적 존재들의 대열 속에서의 나의 사명에 대한 인식을 작용시키십니다. 어떻게 그러신지 나는 알지 못하며 알 필요도 없습니다. 당신은 내가 생각하고 의욕하는 바를 알고 인식하십니다. 당신이 어떻게 아실 수 있는지, 어떤 행위로 이 의식을 이루어 내시는지에 대해 나는 아무것도 이해하지 못합니다. 나아가 나는 행위, 특히 의식의 특수한 행위라는 개념이 오직 나에게만 해당할 뿐 무한한 당신에게는 해당하지 않음을 매우 잘 압니다. 당신은 의욕하십니다. 나의 자유로운 복종이 영원토록 결과를 낳기를 의욕하시기 때문입니다. 당신 의지의 행위를 나는 파악하지 못하며, 오직 그것이 나의 의지와 유사하지 않다는 것만 알 뿐입니다. 당신은 행하시고 당신의 의지 자체가 행위이지만, 당신의 작용 방식은 내가 유일하게 사유할 수 있는 방식과 정반대입니다. 당신은 살아 계시고 존재하십니다. 유한한 이성에 편재하며 알고 의욕하고 작용하시기 때문입니다. 그러나 당신은 내가 영원토록 유일하게 존재라고 사유할 수 있는 방식으로는 존재하지 않으십니다.」",
+      "de": "[ 68 ] Die Lobpreisung des moralischen Nihilismus finden wir wieder in Fichtes «Bestimmung des Menschen» (3. Buch): «Ich will nicht versuchen, was mir durch das Wesen der Endlichkeit versagt ist, und was mir zu nichts nützen würde; wie du an dir selbst bist, will ich nicht wissen. Aber deine Beziehungen und Verhältnisse zu mir, dem Endlichen, und zu allem Endlichen, liegen offen vor meinem Auge: werde ich, was ich sein soll! — und sie umgeben mich in hellerer Klarheit, als das Bewusstsein meines eignen Daseins. Du wirkest in mir die Erkenntnis von meiner Pflicht, von meiner Bestimmung in der Reihe der vernünftigen Wesen; wie, das weiß ich nicht, noch bedarf ich es zu wissen. Du weißt und erkennst, was ich denke und will; wie du wissen kannst, — durch welchen Akt du dieses Bewusstsein zustande bringst, darüber verstehe ich nichts; ja ich weiß sogar sehr wohl, dass der Begriff eines Akts, und eines besonderen Akts des Bewusstseins nur von mir gilt, nicht aber von dir, dem Unendlichen. Du willst, denn du willst, dass mein freier Gehorsam Folgen habe in alle Ewigkeit; den Akt deines Willens begreift ich nicht, und weiß nur so viel, dass er nicht ähnlich ist dem meinigen. Du tust, und dein Wille selbst ist Tat; aber deine Wirkungsweise ist der, die ich allein zu denken vermag, geradezu entgegengesetzt. Du lebest und bist, denn du weißt, willst und wirkest, allgegenwärtig der endlichen Vernunft; aber du bist nicht, wie ich alle Ewigkeiten hindurch allein ein Sein werde denken können.»",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[ 69 ] 도덕적 허무주의에 맞서 니체는 창조하는 개별 의지가 스스로에게 설정하는 목표들을 세웁니다. 체념의 스승들을 향해 차라투스트라는 외칩니다.",
+      "de": "[ 69 ] Dem moralischen Nihilismus stellt Nietzsche die Ziele gegenüber, die der schaffende Einzelwille sich setzt. Den Lehrern der Ergebung ruft Zarathustra zu:",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 70 ] 「이 체념의 스승들! 작고 병들고 딱지 앉은 곳이면 어디든 그들은 이처럼 기어다닌다. 오직 나의 역겨움만이 내가 그들을 눌러 터뜨리지 못하게 막을 뿐이다. 좋다! 이것이 그들의 귀를 위한 나의 설교이다. 나는 신 없는 자 차라투스트라이다. 나는 말한다. '나보다 더 신 없는 자가 누구인가, 내가 그의 가르침을 기뻐하리니?' 나는 신 없는 자 차라투스트라이다. 어디서 나와 같은 부류를 찾을 수 있는가? 스스로에게 자신의 의지를 부여하고 모든 체념을 떨쳐버리는 자들이 모두 나와 같은 부류이다.」",
+      "de": "[ 70 ] «Diese Lehrer der Ergebung! Überall hin, wo es klein und krank und grindig ist, kriechen sie, gleich Läusen; und nur mein Ekel hindert mich, sie zu knacken. Wohlan! Dies ist meine Predigt für ihre Ohren: ich bin Zarathustra, der Gottlose, der da spricht: ‹wer ist gottloser denn ich, dass ich mich seiner Unterweisung freue?› Ich bin Zarathustra, der Gottlose: wo finde ich meinesgleichen? Und alle die sind meinesgleichen, die sich selber ihren Willen geben und alle Ergebung von sich abtun.»",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "heading",
+      "ko": "21",
+      "de": "21",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "[ 71 ] 목표를 창조하는 강한 인격은 그것을 실행하는 데 거침이 없습니다. 반면 약한 인격은 오직 신의 뜻이나 '양심의 목소리' 혹은 '정언명령'이 긍정하는 바만을 실행합니다. 이 긍정에 부합하는 것을 약한 자는 선이라 부르고, 이 긍정에 반하는 것을 악이라 부릅니다. 강한 자는 이 '선과 악'을 인정할 수 없습니다. 약한 자가 자신의 선악을 규정받도록 맡기는 그 권력을 강한 자는 인정하지 않기 때문입니다. 강한 자가 의욕하는 것이 그에게는 선이며, 그는 저항하는 모든 세력에 맞서 그것을 관철합니다. 이 관철을 방해하는 것은 극복하려 합니다. 그는 '영원한 세계 의지'가 모든 개별적 의지 결단을 하나의 위대한 조화로 이끈다고 믿지 않으며, 모든 인간 발전이 개별 인격들의 의지 충동에서 비롯되고, 개별적 의지 표명들 사이에는 언제나 더 강한 의지가 더 약한 의지를 이기는 영원한 전쟁이 존재한다고 봅니다. 약하고 용기 없는 자들은 스스로에게 법칙과 목적을 부여하려는 강한 인격을 악하고 죄스럽다고 부릅니다. 그 인격은 두려움을 불러일으킵니다. 전통적 질서를 깨뜨리고, 약한 자들이 가치 있다고 부르는 데 익숙한 것을 무가치하다 부르며, 이전에는 알려지지 않았던 새로운 것을 발명하여 가치 있다고 부르기 때문입니다. 「모든 개별적 행위, 모든 개별적 사유 방식은 전율을 불러일으킨다. 역사의 전 과정에서 바로 가장 희귀하고 탁월하며 독창적인 정신들이 언제나 악하고 위험한 자들로 여겨졌으며, 심지어 스스로도 자신을 그렇게 여겼기 때문에 얼마나 고통받았을지는 도저히 헤아릴 수 없다. 관습의 도덕이 지배하는 아래에서 모든 종류의 독창성은 나쁜 양심을 얻게 되었다. 이 순간까지도 최선의 자들의 하늘은 그 때문에 마땅히 그러해야 할 것보다 더 어두워져 있다.」 (『아침놀』 제9절.)",
+      "de": "[ 71 ] Die starke Persönlichkeit, die Ziele schafft, ist rücksichtslos in der Ausführung derselben. Die schwache Persönlichkeit dagegen führt nur das aus, wozu der Wille Gottes oder die «Stimme des Gewissens» oder der «kategorische Imperativ» Ja sagt. Was diesem Ja entspricht, bezeichnet der Schwache als gut, was diesem Ja zuwider ist als böse. Der Starke kann dieses «gut und bös» nicht anerkennen; denn er erkennt diejenige Macht nicht an, von der sich der Schwache sein Gutes und Böses bestimmen lässt. Was er, der Starke, will, ist für ihn gut; er führt es durch gegen alle widerstrebenden Mächte. Was ihn in dieser Durchführung stört, das sucht er zu überwinden. Er glaubt nicht, dass ein «ewiger Weltwille» alle einzelnen Willensentschlüsse zu einer großen Harmonie lenkt; aber er ist der Ansicht, dass alle menschliche Entwicklung aus den Willensimpulsen der Einzelpersönlichkeiten sich ergibt, und dass ein ewiger Krieg besteht zwischen den einzelnen Willensäußerungen, in dem immer der stärkere Wille über den schwächeren siegt. Von den Schwachen und Mutlosen wird die starke Persönlichkeit, die sich selbst Gesetz und Zweck geben will, als böse, als sündhaft bezeichnet. Sie erregt Furcht, denn sie durchbricht die hergebrachten Ordnungen; sie nennt wertlos, was die Schwachen gewohnt sind, wertvoll zu nennen, und sie erfindet Neues, vor ihr Unbekanntes, das sie als wertvoll bezeichnet. «Jede individuelle Handlung, jede individuelle Denkweise erregt Schauder; es ist gar nicht auszurechnen, was gerade die selteneren, ausgesuchteren, ursprünglicheren Geister im ganzen Verlauf der Geschichte dadurch gelitten haben müssen, dass sie immer als die bösen und gefährlichen empfunden wurden, ja dass sie sich selber so empfanden. Unter der Herrschaft der Sittlichkeit der Sitte hat die Originalität jeder Art ein böses Gewissen bekommen; bis diesen Augenblick ist der Himmel der Besten noch dadurch verdüsterter, als er sein müsste.» («Morgenröte», § 9.)",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "[ 72 ] 진정으로 자유로운 정신은 단적으로 최초의 결단을 내리지만, 부자유한 정신은 관습에 따라 결정합니다. 「도덕성은 관습에 대한 복종, 그것이 어떤 종류의 관습이든 간에 그 복종 외에 아무것도 아니다(특히 그 이상이 아니다!). 그러나 관습이란 행위하고 평가하는 전통적인 방식이다.」 (『아침놀』 제9절.) 도덕주의자들이 '영원한 의지', '정언명령'으로 해석하는 것이 바로 이 관습입니다. 그러나 모든 관습은 개별 인간이나 전체 종족, 민족 등의 자연에 부합하는 충동과 본능의 결과입니다. 그것은 예컨대 각 지역의 기상 조건과 마찬가지로 자연적 원인의 산물입니다. 자유로운 정신은 자신이 이 관습에 묶여 있지 않다고 선언합니다. 그에게는 자신의 개별적 충동과 본능이 있으며, 이는 다른 이들의 그것에 못지않게 정당합니다. 그는 원인이 갖추어졌을 때 구름이 지표면에 비를 내리듯이 이 충동들을 행위로 옮깁니다. 자유로운 정신은 관습이 선과 악으로 여기는 것의 저편에 서 있습니다. 그는 스스로 자신의 선과 악을 창조합니다.",
+      "de": "[ 72 ] Der wahrhaft freie Geist fasst schlechthin erste Entschlüsse; der unfreie entscheidet sich nach dem Herkommen. «Sittlichkeit ist nichts anderes (also namentlich nicht mehr!), als Gehorsam gegen Sitten, welcher Art diese auch sein mögen; Sitten aber sind die herkömmliche Art zu handeln und abzuschätzen.» («Morgenröte», § 9.) Dieses Herkommen ist es, was von den Moralisten als «ewiger Wille», «kategorischer Imperativ» gedeutet wird. Jedes Herkommen ist aber das Ergebnis der naturgemäßen Triebe und Impulse einzelner Menschen, ganzer Stämme, Völker und so weiter. Es ist ebenso das Produkt natürlicher Ursachen, wie etwa die Witterungsverhältnisse einzelner Gegenden. Der freie Geist erklärt sich durch dieses Herkommen nicht gebunden. Er hat seine individuellen Triebe und Impulse, und diese sind nicht weniger berechtigt als die der anderen. Er setzt diese Impulse in Handlungen um, wie eine Wolke Regen auf die Erdoberfläche sendet, wenn die Ursachen dazu vorhanden sind. Der freie Geist steht jenseits dessen, was das Herkommen als gut und böse ansieht. Er schafft sich selbst sein Gut und Böse.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[ 73 ] 「내가 인간들에게 갔을 때, 나는 그들이 낡은 자만 위에 앉아 있는 것을 보았다. 모두가 인간에게 무엇이 선하고 악한지 이미 오래전부터 안다고 자만하고 있었다. 덕에 관한 모든 말은 그들에게 낡고 지친 이야기로 여겨졌으며, 잘 자고자 하는 자는 잠자리에 들기 전에 여전히 '선'과 '악'을 이야기했다. 나는 '무엇이 선하고 악한지는 아직 아무도 모른다—창조하는 자가 아니라면!'이라고 가르침으로써 이 졸음을 깨웠다. 창조하는 자란 인간의 목표를 창조하고 대지에 그 의미와 미래를 부여하는 자이다. 바로 이 자가 비로소 무언가가 선하고 악하게 만든다.」 (『차라투스트라』 제3부, 「낡은 서판과 새 서판에 대하여」.)",
+      "de": "[ 73 ] «Als ich zu den Menschen kam, da fand ich sie sitzen auf einem alten Dünkel: Alle dünkten sich lange schon zu wissen, was dem Menschen gut und böse sei. Eine alte müde Sache dünkte ihn alles Reden von Tugend; und wer gut schlafen wollte, der sprach vor dem Schlafengehen noch von ‹Gut› und ‹Böse›. Diese Schläferei störte ich auf, als ich lehrte: was gut und böse ist, das weiß noch niemand — es sei denn der Schaffende! — Das aber ist der, welcher des Menschen Ziel schafft und der Erde ihren Sinn gibt und ihre Zukunft: dieser erst schafft es, dass etwas gut und böse ist.» («Zarathustra», 3. Teil, «Von alten und neuen Tafeln.»)",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 74 ] 자유로운 정신이 관습에 부합하게 행위할 때에도, 그가 그렇게 하는 것은 전통적인 동기를 자기 것으로 삼고자 하기 때문이며, 특정한 경우에 전통적인 것의 자리에 새로운 것을 세울 필요가 없다고 여기기 때문입니다.",
+      "de": "[ 74 ] Auch dann wenn der freie Geist handelt, wie es dem Herkommen gemäß ist, dann tut er es, weil er die herkömmlichen Motive zu den seinigen machen will, und weil er es in bestimmten Fällen nicht für nötig hält. an die Stelle des Herkömmlichen etwas Neues zu setzen.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "heading",
+      "ko": "22",
+      "de": "22",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "[ 75 ] 강한 자는 자신의 창조하는 자아를 관철하는 데서 자신의 삶의 과제를 찾습니다. 이러한 이기심이 그를 자신이 선이라 부르는 것에 사심 없이 헌신하는 데서 도덕을 보는 약한 자들과 구별 짓습니다. 약한 자들은 이타심을 최고의 덕으로 설교합니다. 그러나 그들의 이타심은 오직 창조력이 결여된 결과일 뿐입니다. 그들에게 창조하는 자아가 있다면 그들 역시 그것을 관철하고자 할 것입니다. 강한 자는 전쟁을 사랑합니다. 저항하는 세력들에 맞서 자신의 창조물을 관철하기 위해 전쟁이 필요하기 때문입니다.",
+      "de": "[ 75 ] Der Starke sucht in der Durchsetzung seines schaffenden Selbst seine Lebensaufgabe. Diese Selbstsucht unterscheidet ihn von den Schwachen, die in der selbstlosen Hingabe an das, was sie das Gute nennen, die Sittlichkeit sehen. Die Schwachen predigen die Selbstlosigkeit als die höchste Tugend. Ihre Selbstlosigkeit ist aber nur die Folge ihres Mangels an Schaffenskraft. Hätten sie ein schaffendes Selbst, so würden sie dieses auch durchsetzen wollen. Der Starke liebt den Krieg, denn er braucht den Krieg, um seine Schöpfungen gegen die widerstrebenden Mächte durchzusetzen.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 76 ] 「그대들은 그대들의 적을 찾아야 하며, 그대들의 전쟁을, 그것도 그대들의 사상을 위해 치러야 한다! 그리고 그대들의 사상이 패배하더라도, 그대들의 정직함은 그 위에서 여전히 승리를 외쳐야 한다!",
+      "de": "[ 76 ] «Euren Feind sollt ihr suchen, euren Krieg sollt ihr führen und für eure Gedanken! Und wenn euer Gedanke unterliegt, so soll eure Redlichkeit darüber noch Triumph rufen!",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "[ 77 ] 그대들은 평화를 새로운 전쟁을 위한 수단으로 사랑해야 한다. 그리고 긴 평화보다 짧은 평화를 더 사랑해야 한다.",
+      "de": "[ 77 ] Ihr sollt den Frieden lieben als Mittel zu neuen Kriegen. Und den kurzen Frieden mehr als den langen.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "[ 78 ] 나는 그대들에게 노동이 아니라 투쟁을 권한다. 나는 그대들에게 평화가 아니라 승리를 권한다. 그대들의 노동이 투쟁이 되고, 그대들의 평화가 승리가 되게 하라!…",
+      "de": "[ 78 ] Euch rate ich nicht zur Arbeit, sondern zum Kampfe. Euch rate ich nicht zum Frieden, sondern zum Siege. Eure Arbeit sei ein Kampf, euer Friede sei ein Sieg! ...",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "[ 79 ] 그대들은 대의명분이 전쟁마저 신성하게 만든다고 말하는가? 나는 그대들에게 말한다. 훌륭한 전쟁이야말로 모든 명분을 신성하게 만든다.",
+      "de": "[ 79 ] Ihr sagt, die gute Sache sei es, die sogar den Krieg heilige? Ich sage euch: der gute Krieg ist es, der jede Sache heiligt.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "[ 80 ] 전쟁과 용기가 이웃 사랑보다 더 많은 위대한 일을 해냈다. 지금까지 불행에 빠진 자들을 구한 것은 그대들의 동정이 아니라 그대들의 용감함이었다.」 (『차라투스트라』 제1부, 「전쟁과 전사들에 대하여」.)",
+      "de": "[ 80 ] Der Krieg und der Mut haben mehr große Dinge getan, als die Nächstenliebe. Nicht euer Mitleiden, sondern eure Tapferkeit rettete bisher die Verunglückten.» («Zarathustra», 1. Teil. «Vom Krieg und Kriegsvolke.»)",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "[ 81 ] 창조하는 자는 가차 없이, 저항하는 것을 아끼지 않고 행위합니다. 그는 고통받는 자들의 덕인 동정을 알지 못합니다. 창조하는 자의 충동은 타인의 고통에 대한 감정에서가 아니라 자신의 힘에서 나옵니다. 그는 고통받고 약한 것이 보살핌받도록 하는 것이 아니라 힘이 승리하도록 헌신합니다. 쇼펜하우어는 온 세상을 야전병원으로 선언하고, 고통받는 자들에 대한 연민에서 비롯된 행위들을 최고의 덕으로 선언했습니다. 이로써 그는 그리스도교의 도덕을 그리스도교 자체와는 다른 형태로 표현했습니다. 창조하는 자는 간호사의 역할을 수행할 소명을 느끼지 않습니다. 유능하고 건강한 자들이 약하고 병든 자들을 위해 존재할 수는 없습니다. 동정은 힘과 용기와 용감함을 약화시킵니다.",
+      "de": "[ 81 ] Unerbittlich und ohne Schonung des Widerstrebenden handelt der Schaffende. Er kennt nicht die Tugend der Leidenden: das Mitleid. Aus seiner Kraft kommen die Antriebe des Schaffenden, nicht aus dem Gefühle des fremden Leidens. Dass die Kraft siege, dafür setzt er sich ein, nicht dass das Leidende, Schwache gepflegt werde. Schopenhauer hat die ganze Welt für ein Lazarett erklärt, und die aus dem Mitgefühle mit den Leidenden entspringenden Handlungen für die höchsten Tugenden. Er hat damit die Moral des Christentums in anderer Form ausgesprochen, als dieses selbst es tut. Der Schaffende fühlt sich nicht berufen, Krankenwärterdienste zu verrichten. Die Tüchtigen, Gesunden können nicht um der Schwachen, Kranken willen da sein. Das Mitleid schwächt die Kraft, den Mut, die Tapferkeit.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "[ 82 ] 동정은 바로 강한 자가 극복하고자 하는 것, 곧 약함과 고통을 보존하려 합니다. 약한 자에 대한 강한 자의 승리가 모든 자연적 발전과 마찬가지로 모든 인간 발전의 의미입니다. 「삶 자체는 본질적으로 낯설고 약한 자의 점유, 상해, 제압, 억압, 가혹함, 자기 형식의 강요, 합병이며, 최소한 가장 온건하게 말해도 착취이다.」 (『선악의 저편』 제259절.)",
+      "de": "[ 82 ] Das Mitleid sucht gerade das zu erhalten, was der Starke überwinden will: die Schwäche, das Leiden. Der Sieg des Starken über das Schwache ist der Sinn aller menschlichen wie aller natürlichen Entwicklung. «Leben selbst ist wesentlich Aneignung, Verletzung, Überwältigung des Fremden und Schwächeren, Unterdrückung, Härte, Aufzwängung eigner Formen, Einverleibung und mindestens, mildestens, Ausbeutung.» («Jenseits von Gut und Böse», § 259.)",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "[ 83 ] 「그리고 그대들이 운명이 되고 가차 없는 자가 되려 하지 않는다면, 어찌 나와 함께 승리할 수 있겠는가? 그대들의 단단함이 번쩍이며 자르고 베려 하지 않는다면, 어찌 언젠가 나와 함께 창조할 수 있겠는가? 창조하는 자들은 단단하기 때문이다. 밀랍 위에 누르듯 수천 년 위에 그대들의 손을 누르는 것이 그대들에게 지복으로 여겨져야 한다—청동 위에 새기듯 수천 년의 의지 위에 쓰는 것이 지복이어야 한다—청동보다 더 단단하고 청동보다 더 고귀하게. 오직 가장 고귀한 것만이 완전히 단단하다. 오 나의 형제들이여, 이 새로운 서판을 내가 그대들 위에 세우노니: 단단해지라!」 (『차라투스트라』 제3부, 「낡은 서판과 새 서판에 대하여」.)",
+      "de": "[ 83 ] «Und wollt ihr nicht Schicksale sein und Unerbittliche: wie könntet ihr mit mir — siegen? Und wenn eure Härte nicht blitzen und schneiden und zerschneiden will: wie könntet ihr einst mit mir — schaffen? Die Schaffenden nämlich sind hart. Und Seligkeit muss es euch dünken, eure Hand auf Jahrtausende zu drücken wie auf Wachs — Seligkeit, auf dem Willen von Jahrtausenden zu schreiben wie auf Erz — härter als Erz, edler als Erz. Ganz hart ist allein das Edelste. Diese neue Tafel, 0 meine Brüder, stelle ich über euch: werdet hart!» («Zarathustra», 3. Teil. «Von alten und neuen Tafeln.»)",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "[ 84 ] 자유로운 정신은 동정을 요구하지 않습니다. 자신을 동정하려는 자에게 그는 '내가 내 고통을 스스로 감당하지 못할 만큼 나를 약하게 보는가?'라고 물어야 할 것입니다. 그에게 모든 동정은 수치심에 반합니다. 니체는 동정에 대한 강한 자의 혐오를 『차라투스트라』 제4부에서 생생하게 보여줍니다. 차라투스트라는 방랑 중에 '뱀의 죽음'이라 불리는 골짜기에 이릅니다. 여기에는 어떠한 생명체도 없습니다. 오직 일종의 추한 초록빛 뱀들만이 죽기 위해 이곳으로 찾아옵니다. 이 골짜기를 '가장 추한 인간'이 찾아왔습니다. 그는 자신의 추함 때문에 어떤 존재에게도 보이고 싶지 않습니다. 이 골짜기에서는 신 외에는 아무도 그를 보지 않습니다. 그러나 그는 신의 시선마저 견딜 수 없습니다. 신의 눈길이 모든 공간에 스며든다는 의식이 그에게 짐이 됩니다. 그래서 그는 신을 죽였습니다. 즉 자기 안에서 신에 대한 믿음을 죽였습니다. 그는 자신의 추함 때문에 무신론자가 되었습니다. 차라투스트라가 이 인간을 보았을 때, 자신이 영원히 내면에서 지워버렸다고 믿었던 것, 곧 끔찍한 추함에 대한 동정이 다시 한 번 그를 덮칩니다. 이는 차라투스트라의 유혹입니다. 그러나 그는 곧 동정의 감정을 물리치고 다시 단단해집니다. 가장 추한 인간이 그에게 말합니다. '당신의 단단함이 나의 추함을 존중해 주는군요. 나는 어떤 인간의 동정도 견뎌내기에는 너무나 추함이 가득합니다. 동정은 수치심에 반합니다.'",
+      "de": "[ 84 ] Der freie Geist macht keinen Anspruch auf Mitleid. Wer ihn bemitleiden wollte, den müsste er fragen: hältst du mich für so schwach, dass ich mein Leid nicht selbst tragen kann? Ihm geht jedes Mitleid gegen die Scham. Nietzsche bringt den Widerwillen des Starken gegen das Mitleiden im vierten Teil seines «Zarathustra» zur Anschauung. Zarathustra kommt auf seinen Wanderungen in ein Tal, das «Schlangentod» heißt. Kein Lebewesen findet sich hier. Nur eine Art hässlicher grüner Schlangen kommt hierher, um zu sterben. Dieses Tal hat der «hässlichste Mensch» aufgesucht. Dieser will von keinem Wesen gesehen werden wegen seiner Hässlichkeit. In diesem Tal sieht ihn niemand außer Gott. Aber auch dessen Anblick kann er nicht ertragen. Das Bewusstsein, dass Gottes Blicke in alle Räume dringen, ist ihm zur Last. Er hat deshalb Gott getötet, das heißt er hat den Glauben an Gott in sich ertötet. Er ist zum Atheisten geworden wegen seiner Hässlichkeit. Als Zarathustra diesen Menschen sieht, überfällt ihn noch einmal das, was er für immer in sich getilgt zu haben glaubt: das Mitleid mit der furchtbaren Hässlichkeit. Dies ist eine Versuchung Zarathustras. Er weist aber das Gefühl des Mitleids bald zurück und wird wieder hart. Der hässlichste Mensch sagt zu ihm: Deine Härte ehrt meine Hässlichkeit. Ich bin zu reich an Hässlichkeit, um irgend eines Menschen Mitleid zu ertragen. Mitleid geht gegen die Scham.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "[ 85 ] 동정을 필요로 하는 자는 홀로 설 수 없으며, 자유로운 정신은 완전히 자기 자신 위에 서고자 합니다.",
+      "de": "[ 85 ] Wer Mitleid braucht, kann nicht allein stehen, und der freie Geist will vollständig auf sich selbst gestellt sein.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "heading",
+      "ko": "23",
+      "de": "23",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "[ 86 ] 인간 행위의 원인으로서 자연적인 권력에의 의지를 제시하는 것으로 약한 자들은 만족하지 못합니다. 그들은 인간 발전 속의 자연적 연관성만 찾는 것이 아니라, 인간 행위가 자신들이 '의지 자체', '영원한 도덕적 세계 질서'라 부르는 것과 맺는 관계를 찾습니다. 이 세계 질서에 반하여 행위하는 자에게 그들은 죄책을 돌립니다. 그리고 그들은 행위를 그 자연적 결과에 따라 평가하는 것으로도 만족하지 않고, 죄책 있는 행위는 도덕적 결과, 곧 형벌도 뒤따라야 한다고 요구합니다. 그들은 자신의 행위가 도덕적 세계 질서와 일치하지 않음을 발견하면 스스로를 유죄라 부르며, 자신 안의 악의 원천으로부터 혐오감을 가지고 돌아서고 이 감정을 나쁜 양심이라 부릅니다. 강한 인격은 이러한 모든 개념을 인정하지 않습니다. 그는 오직 자기 행위의 자연적 결과에만 관심을 둡니다. 그는 '나의 행위 방식이 삶에 얼마나 가치가 있는가? 내가 의욕했던 바에 부합하는가?'라고 묻습니다. 강한 자는 행위가 실패하여 결과가 자신의 의도에 부합하지 않을 때 속상해할 수는 있습니다. 그러나 스스로를 고발하지는 않습니다. 그는 자신의 행위 방식을 자연 바깥의 척도로 재지 않기 때문입니다. 그는 자신이 자신의 자연적 충동에 부합하게 행위함을 알며, 기껏해야 그 충동이 더 낫지 못함을 유감스러워할 뿐입니다. 타인의 행위를 평가할 때도 마찬가지입니다. 그는 행위에 대한 도덕적 평가를 알지 못합니다. 그는 비도덕주의자입니다.",
+      "de": "[ 86 ] Mit der Aufzeigung des natürlichen Willens zur Macht als Ursache der menschlichen Handlungen geben sich die Schwachen nicht zufrieden. Sie suchen nicht bloß nach natürlichen Zusammenhängen in der Menschenentwicklung, sondern sie suchen das Verhältnis der menschlichen Handlungen zu dem, was sie als den «Willen an sich», die «ewige, sittliche Weltordnung» nennen. Wer dieser Weltordnung zuwiderhandelt, dem sprechen sie eine Schuld zu. Und sie begnügen sich auch nicht damit, eine Handlung nach ihren natürlichen Folgen zu bewerten, sondern sie machen den Anspruch darauf, dass eine schuldvolle Handlung auch moralische Folgen, Strafen nach sich ziehe. Sie nennen sich selbst schuldig, wenn sie ihr Handeln mit der sittlichen Weltordnung nicht in Übereinstimmung finden; sie wenden sich mit Abscheu von dem Quell des Bösen in sich ab und nennen dies Gefühl böses Gewissen. Alle diese Begriffe lässt die starke Persönlichkeit nicht gelten. Sie kümmert sich nur um die natürlichen Folgen ihrer Handlungen. Sie fragt: wie viel ist meine Handlungsweise für das Leben wert? Entspricht sie dem, was ich gewollt habe? Der Starke kann sich grämen, wenn ihm eine Handlung fehlschlägt, wenn das Resultat seinen Absichten nicht entspricht. Aber er klagt sich nicht an. Denn er misst seine Handlungsweise nicht an außernatürlichen Maßstäben. Er weiß, dass er so handelt, wie es seinen natürlichen Trieben entspricht, und kann höchstens bedauern, dass diese nicht besser sind. Ebenso hält er es mit der Beurteilung fremder Handlungen. Ein moralisches Abschätzen der Handlungen kennt er nicht. Er ist Immoralist.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "[ 87 ] 관습이 악이라 부르는 것도 비도덕주의자는 선과 마찬가지로 인간 본능의 발현으로 봅니다. 형벌은 그에게 도덕적으로 조건 지어진 것이 아니라, 타인에게 해로운 특정 인간들의 본능을 근절하기 위한 수단일 뿐입니다. 비도덕주의자의 견해에 따르면 사회가 처벌하는 것은 죄책을 속죄할 '도덕적 권리'를 가졌기 때문이 아니라, 오직 전체에 반하는 본능을 지닌 개인보다 사회가 더 강하다는 사실 때문입니다. 사회의 권력이 개인의 권력에 맞서 서 있습니다. 이것이 개인의 '악한' 행위와 사회의 사법 및 그 개인에 대한 처벌 사이의 자연적 연관입니다. 사회의 사법 속에서 표현되는 것은 권력에의 의지, 곧 대다수 인간에게 존재하는 본능들을 펼쳐 보이려는 의지입니다. 모든 처벌은 개인에 대한 다수의 승리입니다. 만약 개인이 사회를 이겼다면, 그의 행위 방식이 선으로, 다른 이들의 행위 방식이 악으로 불려야 했을 것입니다. 그때그때의 법은 사회가 자신의 권력에의 의지를 위한 최선의 토대로 인정하는 바를 표현할 뿐입니다.",
+      "de": "[ 87 ] Was das Herkommen als böse bezeichnet, sieht der Immoralist ebenso als Ausfluss menschlicher Instinkte an, wie das Gute. Die Strafe gilt ihm nicht als moralisch bedingt, sondern nur als ein Mittel, Instinkte gewisser Menschen, die andern schädlich sind, auszurotten. Die Gesellschaft straft nach Ansicht des Immoralisten nicht deswegen, weil sie ein «moralisches Recht» hat, die Schuld zu sühnen, sondern allein, weil sie sich stärker erweist, als der Einzelne, welcher der Gesamtheit widerstrebende Instinkte hat. Die Macht der Gesellschaft steht gegen die Macht des Einzelnen. Dies ist der natürliche Zusammenhang einer «bösen» Handlung des Einzelnen mit der Rechtsprechung der Gesellschaft und der Bestrafung dieses Einzelnen. Es ist der Wille zur Macht, das heißt zum Ausleben jener Instinkte, die bei der Mehrzahl der Menschen vorhanden sind, der sich in der Rechtspflege einer Gesellschaft äußert. Der Sieg einer Mehrheit über einen Einzelnen ist jede Bestrafung. Siegte der Einzelne über die Gesellschaft, so müsste seine Handlungsweise als gut, die der andern als böse bezeichnet werden. Das jeweilige Recht drückt nur aus, was die Gesellschaft eben als die beste Grundlage ihres Willens zur Macht anerkennt.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "heading",
+      "ko": "24",
+      "de": "24",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "[ 88 ] 니체는 인간의 행위 방식에서 오직 본능의 발현만을 보며 이 본능은 사람마다 다르기 때문에, 그들의 행위 방식도 달라야 한다고 봅니다. 그러므로 니체는 '모든 이에게 평등한 권리와 평등한 의무'라는 민주주의 원칙의 단호한 반대자입니다. 인간들은 불평등하므로 그들의 권리와 의무도 불평등해야 합니다. 세계사의 자연스러운 행로는 언제나 강한 인간과 약한 인간, 창조하는 인간과 불모의 인간을 드러낼 것입니다. 그리고 강한 자들은 언제나 약한 자들에게 목표를 규정해 줄 소명을 가질 것입니다. 나아가 강한 자들은 약한 자들을 목적을 위한 수단, 곧 노예로 이용할 것입니다. 물론 니체는 강한 자들이 노예를 보유할 '도덕적' 권리를 말하는 것이 아닙니다. 그는 '도덕적' 권리를 인정하지 않습니다. 오히려 그는 모든 삶의 원리로 여기는 강자에 의한 약자의 극복이 필연적으로 노예제로 이어질 수밖에 없다고 봅니다.",
+      "de": "[ 88 ] Weil Nietzsche in der menschlichen Handlungsweise nur einen Ausfluss der Instinkte sieht, und diese letzteren bei verschiedenen Menschen verschieden sind, scheint es ihm notwendig, dass auch deren Handlungsweisen verschieden sind. Nietzsche ist deshalb ein entschiedener Gegner des demokratischen Grundsatzes: Gleiche Rechte und gleiche Pflichten für alle. Die Menschen sind ungleich, deshalb müssen auch ihre Rechte und Pflichten ungleich sein. Der natürliche Gang der Weltgeschichte wird stets starke und schwache, schaffende und unfruchtbare Menschen aufweisen. Und die Starken werden immer dazu berufen sein, den Schwachen die Ziele zu bestimmen. Ja noch mehr: die Starken werden sich der Schwachen als Mittel zum Zwecke, das heißt als Sklaven bedienen. Nietzsche spricht natürlich nicht von einem «moralischen» Recht der Starken zur Haltung von Sklaven. «Moralische» Rechte erkennt er nicht an. Sondern er ist der Meinung, dass die Überwindung des Schwächeren durch den Stärkeren, die er für das Prinzip alles Lebens hält, notwendig zur Sklaverei führen muss.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "[ 89 ] 극복당한 자가 극복한 자에게 반항하는 것도 자연스럽습니다. 이 반항이 행위로 표출될 수 없다면 적어도 감정으로 표출됩니다. 그리고 이 감정의 표현이 바로 복수심이며, 이는 어떤 방식으로든 더 나은 소질을 지닌 자들에게 극복당한 이들의 마음속에 언제나 깃들어 있습니다. 니체는 현대 사회민주주의 운동을 바로 이 복수심의 발현으로 봅니다. 이 운동의 승리는 그에게 더 나은 자들에게 불리하게 실패하고 손해 본 자들을 높이는 일이 될 것입니다. 니체가 추구하는 것은 정반대, 곧 강하고 자주적인 인격의 함양입니다. 그리고 그는 모든 것을 똑같이 만들고 주권적 개인을 보편적 평범함의 바다 속에 사라지게 하려는 욕구를 증오합니다.",
+      "de": "[ 89 ] Es ist auch natürlich, dass sich der Überwundene gegen den Überwinder auflehnt. Wenn diese Auflehnung sich nicht durch die Tat äußern kann, so äußert sie sich wenigstens im Gefühle. Und der Ausdruck dieses Gefühles ist die Rache, die stets in den Herzen derer wohnt, die in irgend einer Weise von den besser Veranlagten überwunden worden sind. Als Ausfluss dieser Rache sieht Nietzsche die moderne sozialdemokratische Bewegung an. Der Sieg dieser Bewegung würde ihm eine Erhöhung der Missratenen, Übel-Weggekommenen zu Ungunsten der Besseren sein. Gerade das Gegenteil strebt Nietzsche an: die Pflege der starken, selbstherrlichen Persönlichkeit. Und er hasst die Sucht, die alles gleich machen und die souveräne Individualität in dem Meere der allgemeinen Mittelmäßigkeit verschwinden lassen will.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "[ 90 ] 니체는 모두가 똑같은 것을 소유하고 누려야 하는 것이 아니라, 각자가 자신의 개인적 힘의 크기에 따라 도달할 수 있는 것을 소유하고 누려야 한다고 봅니다.",
+      "de": "[ 90 ] Nicht alle sollen dasselbe haben und genießen, meint Nietzsche, sondern jeder soll haben und genießen, was er nach Maßgabe seiner persönlichen Stärke erreichen kann.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "heading",
+      "ko": "25",
+      "de": "25",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "[ 91 ] 인간의 가치는 오직 그의 본능의 가치에 달려 있습니다. 다른 어떤 것으로도 인간의 가치는 규정될 수 없습니다. 사람들은 노동의 가치를 말합니다. 노동이 인간을 고귀하게 만든다고 합니다. 그러나 노동은 그 자체로 아무런 가치도 없습니다. 오직 인간에게 봉사함으로써만 노동은 가치를 얻습니다. 노동이 인간의 성향이 낳은 자연스러운 결과로 나타나는 한에서만 그것은 인간에게 걸맞습니다. 스스로를 노동의 하인으로 만드는 자는 자신을 비하하는 것입니다. 자기 스스로 자신의 가치를 규정할 수 없는 인간만이 자신의 작품의 크기로 그 가치를 재려 합니다. 인간의 가치를 평가할 때 그의 노동에 따르는 것은 근대 민주주의 시민 계급의 특징입니다. 심지어 괴테조차 이러한 태도에서 자유롭지 못합니다. 그는 자신의 파우스트가 행한 노동의 의식 속에서 완전한 만족을 찾게 하기 때문입니다.",
+      "de": "[ 91 ] Was der Mensch wert ist, hängt allein von dem Wert seiner Instinkte ab. Durch nichts anderes kann der Wert des Menschen bestimmt werden. Man spricht von dem Werte der Arbeit. Die Arbeit soll den Menschen adeln. Aber die Arbeit hat an sich gar keinen Wert. Nur dadurch, dass sie dem Menschen dient, erhält sie einen Wert. Nur insofern sich die Arbeit als natürliche Folge der menschlichen Neigungen darstellt, ist sie des Menschen würdig. Wer sich zum Diener der Arbeit macht, entwürdigt sich. Nur der Mensch, der nicht sich selbst seinen Wert bestimmen kann, sucht diesen Wert an der Größe seines Werkes abzumessen. Es ist charakteristisch für das demokratische Bürgertum der neueren Zeit, dass es in der Wertbemessung des Menschen sich nach dessen Arbeit richtet. Sogar Goethe ist von dieser Gesinnung nicht frei. Lässt er doch seinen Faust die volle Befriedigung in dem Bewusstsein getaner Arbeit finden.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "heading",
+      "ko": "26",
+      "de": "26",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "[ 92 ] 예술 역시 니체의 견해에 따르면 오직 개별 인간의 삶에 봉사할 때에만 가치를 지닙니다. 여기서도 니체는 강한 인격의 견해를 대변하며, 약한 본능들이 예술에 관해 말하는 모든 것을 거부합니다. 거의 모든 독일 미학자들은 약한 본능의 입장을 대변합니다. 예술은 '유한' 속의 '무한', '시간' 속의 '영원', '현실' 속의 '이념'을 표현해야 한다는 것입니다. 예컨대 셸링에게 모든 감각적 아름다움은 우리가 감각으로는 결코 지각할 수 없는 저 무한한 아름다움의 반영일 뿐입니다. 예술 작품은 그 자체를 위해서 그리고 그것이 존재하는 바에 의해서 아름다운 것이 아니라, 미의 이념을 모사하기 때문에 아름답습니다. 감각적 형상은 오직 초감각적 내용을 위한 표현 수단이자 형식일 뿐입니다. 그리고 헤겔은 아름다움을 '이념의 감각적 현현'이라 부릅니다. 다른 독일 미학자들에게서도 유사한 견해를 찾을 수 있습니다. 니체에게 예술은 삶을 증진하는 요소이며, 오직 그러할 때에만 정당성을 지닙니다. 자신이 직접 지각하는 그대로의 삶을 견딜 수 없는 자는 자신의 욕구에 따라 삶을 변형하며, 이로써 예술 작품을 창조합니다. 그리고 향유하는 자가 예술 작품에서 원하는 것은 무엇입니까? 그는 삶의 기쁨의 고양, 생명력의 강화, 현실이 충족시켜 주지 못하는 욕구의 충족을 원합니다. 그러나 그의 감각이 현실적인 것을 향해 있다면, 그는 예술 작품을 통해 신적이고 초지상적인 것의 반영을 보려 하지 않습니다. 니체가 비제의 『카르멘』으로부터 받은 인상을 어떻게 묘사하는지 들어 봅시다. 「이 비제가 나에게 말을 걸어오면 나는 더 나은 인간이 된다. 더 나은 음악가, 더 나은 청중도 된다. 대체 이보다 더 잘 들을 수 있을까? 나는 이 음악 아래에 귀를 파묻고 그 원인을 듣는다. 나는 그 탄생을 체험하는 듯하다—어떤 모험에 뒤따르는 위험 앞에서 전율하고, 비제에게는 책임이 없는 행운의 우연에 황홀해진다. 그리고 기이하게도 근본적으로 나는 그것을 생각하지 않거나, 내가 그것을 얼마나 생각하고 있는지 알지 못한다. 그사이 완전히 다른 생각들이 내 머릿속을 스쳐 지나가기 때문이다… 음악이 정신을 자유롭게 하고 사상에 날개를 달아준다는 것, 더 음악가가 될수록 더 철학자가 된다는 것을 알아차렸는가? 추상의 잿빛 하늘이 번개에 꿰뚫린 듯하고, 빛은 사물의 모든 세공을 비추기에 충분히 강하며, 위대한 문제들이 손에 잡힐 듯 가까이 있고, 세계가 마치 산 위에서 내려다보이듯 조망된다. 나는 방금 철학적 파토스를 정의했다. 그리고 문득 해결된 문제들과 얼음과 지혜의 작은 우박 같은 대답들이 내 무릎 위로 떨어진다… 나는 어디에 있는가? 비제는 나를 풍요롭게 한다. 모든 선한 것은 나를 풍요롭게 한다. 나에게는 다른 감사가 없으며, 무엇이 선한지에 대한 다른 증거도 없다.」 (『바그너의 경우』 제1절.) 리하르트 바그너의 음악은 그에게 이러한 작용을 하지 않았기 때문에 니체는 그것을 거부했습니다. 「바그너의 음악에 대한 나의 반론은 생리학적 반론이다… 나의 '사실', 나의 '작은 진실'은 이 음악이 나에게 작용하기만 하면 내가 더 이상 쉽게 숨 쉬지 못한다는 것, 곧바로 나의 발이 그것에 화를 내며 반란을 일으킨다는 것이다. 나의 발은 박자, 춤, 행진을 필요로 하며… 음악으로부터 우선 잘 걷고, 행진하고, 춤추는 데서 오는 황홀감을 요구한다. 그런데 나의 위장도, 심장도, 혈액순환도 항의하지 않는가? 나의 내장이 우울해지지 않는가? 나는 그 와중에 문득 목이 쉬지 않는가?… 그래서 나는 자문한다. 대체 나의 온 육체가 음악 전반에 원하는 것은 무엇인가? 나는 그것이 육체의 가벼워짐이라고 믿는다. 마치 모든 동물적 기능들이 가볍고 대담하며 분방하고 자신감 넘치는 리듬에 의해 가속되어야 하듯이, 마치 청동 같고 납처럼 무거운 삶이 황금빛의 다정하고 기름처럼 부드러운 선율에 의해 그 무게를 잃어야 하듯이 말이다. 나의 우울은 완전함의 은신처와 심연 속에서 쉬고 싶어 한다. 이를 위해 나는 음악이 필요하다.」 (『니체 대 바그너』, 「내가 반론을 제기하는 곳」 장.)",
+      "de": "[ 92 ] Auch die Kunst hat nach Nietzsches Meinung nur Wert, wenn sie dem Leben des Einzelmenschen dient. Auch hier vertritt Nietzsche die Ansicht der starken Persönlichkeit und lehnt alles ab, was die schwachen Instinkte über die Kunst aussprechen. Fast alle deutschen Ästhetiker vertreten den Standpunkt der schwachen Instinkte. Die Kunst soll ein «Unendliches» im «Endlichen», ein «Ewiges» im «Zeitlichen», eine «Idee» in der «Wirklichkeit» darstellen. Für Schelling zum Beispiel ist alle sinnliche Schönheit nur ein Abglanz jener unendlichen Schönheit, die wir nie mit den Sinnen wahrnehmen können. Das Kunstwerk ist nicht um seiner selbst willen und durch das, was es ist, schön, sondern weil es die Idee der Schönheit abbildet. Das sinnliche Bild ist nur ein Ausdrucksmittel, nur die Form für einen übersinnlichen Inhalt. Und Hegel nennt das Schöne «das sinnliche Scheinen der Idee». Ähnliches kann man auch bei den andern deutschen Ästhetikern finden. Für Nietzsche ist die Kunst ein lebensförderndes Element, und nur, wenn sie dieses ist, hat sie Berechtigung. Wer das Leben, wie er es unmittelbar wahrnimmt, nicht ertragen kann, der formt es sich nach seinem Bedürfnisse um, und damit schafft er ein Kunstwerk. Und was will der Genießende vom Kunstwerk? Er will Erhöhung seiner Lebensfreude, Stärkung seiner Lebenskräfte, Befriedigung von Bedürfnissen, die ihm die Wirklichkeit nicht befriedigt. Aber er will, wenn sein Sinn auf das Wirkliche gerichtet ist, nicht durch das Kunstwerk den Abglanz des Göttlichen, Überirdischen erblicken. Hören wir, wie Nietzsche den Eindruck schildert, den Bizets Carmen auf ihn gemacht: «Ich werde ein besserer Mensch, wenn mir dieser Bizet zuredet. Auch ein besserer Musikant, ein besserer Zuhörer. Kann man überhaupt noch besser zuhören? — Ich vergrabe meine Ohren noch unter diese Musik, ich höre deren Ursache. Es scheint mir, dass ich ihre Entstehung erlebe — ich zittere vor Gefahren, die irgend ein Wagnis begleiten, ich bin entzückt über Glücksfälle, an denen Bizet unschuldig ist. — Und seltsam! im Grunde denke ich nicht daran, oder weiß es nicht, wie sehr ich daran denke. Denn ganz andere Gedanken laufen mir währenddem durch den Kopf... Hat man bemerkt, dass die Musik den Geist frei macht? dem Gedanken Flügel gibt? dass man um so mehr Philosoph wird, je mehr man Musiker wird? — Der graue Himmel der Abstraktion wie von Blitzen durchzuckt; das Licht stark genug für alles Filigran der Dinge; die großen Probleme nahe zum Greifen; die Welt wie von einem Berge aus überblickt. — Ich definierte eben das philosophische Pathos. — Und unversehens fallen mir Antworten in den Schoß, ein kleiner Hagel von Eis und Weisheit, von gelösten Problemen ... Wo bin ich? — Bizet macht mich fruchtbar. Alles Gute macht mich fruchtbar. Ich habe keine andre Dankbarkeit, ich habe auch keinen andern Beweis dafür, was gut ist.» — («Der Fall Wagner», § 1.) Weil Richard Wagners Musik eine solche Wirkung nicht auf ihn machte, deshalb lehnte sie Nietzsche ab: «Meine Einwände gegen die Musik Wagners sind physiologische Einwände... Meine ‹Tatsache›, mein ‹petit fait vrai› ist, dass ich nicht mehr leicht atme, wenn diese Musik erst auf mich wirkt; dass alsbald mein Fuß gegen sie böse wird und revoltiert: er hat das Bedürfnis nach Takt, Tanz, Marsch... er verlangt von der Musik vorerst die Entzückungen, welche in gutem Gehn, Schreiten, Tanzen liegen. Protestiert aber nicht auch mein Magen? mein Herz? mein Blutlauf? Betrübt sich nicht mein Eingeweide? Werde ich nicht unversehens heiser dabei?... Und so frage ich mich: was will eigentlich mein ganzer Leib von der Musik überhaupt?... Ich glaube, seine Erleichterung: wie als ob alle animalischen Funktionen durch leichte, kühne, ausgelassne, selbstgewisse Rhythmen beschleunigt werden sollten; wie als ob das eherne, das bleierne Leben durch goldene zärtliche ölgleiche Melodien seine Schwere verlieren sollte. Meine Schwermut will in den Verstecken und Abgründen der Vollkommenheit ausruhn: dazu brauche ich Musik.» («Nietzsche contra Wagner». Kap.: «Wo ich Einwände mache»)—",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "[ 93 ] 저술 경력의 초기에 니체는 자신의 본능이 예술에 요구하는 바를 스스로 착각했고, 그래서 당시에는 바그너의 추종자였습니다. 그는 쇼펜하우어 철학의 연구를 통해 관념론에 유혹되었습니다. 그는 한동안 관념론을 믿으며 인위적인 욕구, 이상적인 욕구를 스스로에게 꾸며 댔습니다. 삶의 더 나아간 과정에서야 그는 모든 관념론이 자신의 충동과 정반대임을 깨달았습니다. 이제 그는 자기 자신에게 더 솔직해졌습니다. 그는 자신이 느끼는 그대로를 말했습니다. 그리고 그것은 이미 바그너의 마지막 활동 목표의 특징으로 제시한 금욕주의적 성격을 점점 더 띠어가던 바그너의 음악에 대한 완전한 거부로 이어질 수밖에 없었습니다.",
+      "de": "[ 93 ] Im Anfange seiner schriftstellerischen Laufbahn täuschte sich Nietzsche über das, was seine Instinkte von der Kunst verlangen, deshalb war er damals ein Anhänger Wagners. Er hat sich durch das Studium der Schopenhauerschen Philosophie zum Idealismus verführen lassen. Er glaubte einige Zeit hindurch an den Idealismus und täuschte sich künstliche Bedürfnisse, ideale Bedürfnisse vor. Erst im weiteren Verlaufe seines Lebens merkte er, dass aller Idealismus seinen Trieben gerade entgegengesetzt ist. Er wurde nun aufrichtiger gegen sich selbst. Er sprach aus, wie er selbst empfand. Und das konnte nur zur vollständigen Ablehnung von Wagners Musik führen, die ja immer mehr den asketischen Charakter annahm, den wir bereits als Kennzeichen von Wagners letztem Wirkensziel aufgeführt haben.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "[ 94 ] 이념을 감각화하고 신적인 것을 구현하는 일을 예술의 과제로 삼는 미학자들은 이 영역에서도 인식과 도덕의 영역에서의 철학적 허무주의자들과 유사한 견해를 대변합니다. 그들은 예술 대상 속에서 피안적인 것을 찾지만, 그것은 현실 감각 앞에서 무(無)로 해체되고 맙니다. 미적 허무주의도 존재하는 것입니다.",
+      "de": "[ 94 ] Die Ästhetiker, die es der Kunst zur Aufgabe machen, die Idee zu versinnlichen, das Göttliche zu verkörpern, vertreten auf diesem Gebiete eine ähnliche Ansicht wie die philosophischen Nihilisten auf dem Gebiete der Erkenntnis und der Moral. Sie suchen in den Kunstobjekten ein Jenseitiges, das sich aber vor dem Wirklichkeitssinn in ein Nichts auflöst. Es gibt auch einen ästhetischen Nihilismus.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "[ 95 ] 이에 맞서 예술에서 현실의 모상, 곧 인간이 일상성보다 더 즐겨 향유하는 더 높은 현실을 보는 강한 인격의 미학이 서 있습니다.",
+      "de": "[ 95 ] Diesem steht die Ästhetik der starken Persönlichkeit gegenüber, die in der Kunst ein Abbild der Wirklichkeit, eine höhere Wirklichkeit sieht, die der Mensch lieber genießt als die Alltäglichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "heading",
+      "ko": "27",
+      "de": "27",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "[ 96 ] 니체는 약한 자와 강한 자라는 두 인간 유형을 서로 대립시킵니다. 전자는 인식을 외부 세계로부터 자신의 정신으로 흘러들어와야 할 객관적 사실 상태로 찾습니다. 그는 자신의 선과 악을 '영원한 세계 의지'나 '정언명령'으로부터 받아 적습니다. 그는 이 세계 의지가 아니라 오직 창조적인 고유 의지에 의해 규정된 모든 행위를 도덕적 형벌이 뒤따라야 할 죄로 지칭합니다. 그는 모든 인간에게 평등한 권리를 선포하고 외적 척도에 따라 인간의 가치를 규정하려 합니다. 마지막으로 그는 예술에서 신적인 것의 모상, 피안으로부터의 소식을 보려 합니다. 반면 강한 자는 모든 인식을 권력에의 의지의 표현으로 봅니다. 그는 인식을 통해 사물들을 사유 가능하게 만들고 그로써 자신에게 복종시키려 합니다. 그는 자기 자신이 진리의 창조자이며, 자기 자신 외에는 아무도 자신의 선과 악을 창조할 수 없음을 압니다. 그는 인간의 행위를 자연적 충동의 결과로 보며, 결코 죄로 여겨지거나 도덕적 단죄를 받을 일이 아닌 자연 사건으로 인정합니다. 그는 인간의 가치를 그의 본능의 유능함에서 찾습니다. 건강, 정신, 아름다움, 인내, 고귀함을 향한 본능을 지닌 인간을 그는 약함, 추함, 노예 근성을 향한 본능을 지닌 인간보다 더 높이 평가합니다. 그는 예술 작품을 그것이 자신의 힘을 고양하는 데 기여하는 정도에 따라 평가합니다.",
+      "de": "[ 96 ] Zwei Menschentypen stellt Nietzsche einander gegenüber: den Schwachen und den Starken. Der erstere sucht die Erkenntnis als einen objektiven Tatbestand, der von der Außenwelt in seinen Geist einfließen soll. Er lässt sich sein Gutes und Böses von einem «ewigen Weltwillen» oder einem «kategorischen Imperativ» diktieren. Er bezeichnet jede nicht von diesem Weltwillen, sondern nur von dem schöpferischen Eigenwillen bestimmte Handlung als Sünde, die eine moralische Strafe nach sich ziehen muss. Er möchte für alle Menschen gleiche Rechte dekretieren und den Wert des Menschen nach einem äußeren Maßstabe bestimmen. Er möchte endlich in der Kunst ein Abbild des Göttlichen, eine Kunde aus dem Jenseits erblicken. Der Starke dagegen sieht alle Erkenntnis als den Ausdruck des Willens zur Macht an. Er sucht durch die Erkenntnis die Dinge denkbar und sich dadurch untertan zu machen. Er weiß, dass er selbst der Schöpfer der Wahrheit ist; dass niemand als er selbst sein Gutes und sein Böses schaffen kann. Er betrachtet die Handlungen des Menschen als Folgen natürlicher Triebe und lässt sie gelten als Naturereignisse, die niemals als Sünden zu betrachten sind und nicht eine moralische Verurteilung verdienen. Er sucht den Wert des Menschen in der Tüchtigkeit seiner Instinkte. Einen Menschen mit den Instinkten für Gesundheit, Geist, Schönheit, Ausdauer, Vornehmheit schätzt er höher als einen solchen mit den Instinkten für Schwäche, Hässlichkeit, Sklaverei. Er beurteilt ein Kunstwerk nach dem Grade, in dem es zur Steigerung seiner Kräfte beiträgt.",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "[ 97 ] 바로 이 후자의 인간 유형을 니체는 자신의 초인으로 이해합니다. 그러한 초인들은 지금까지 오직 우연한 상황들의 결합을 통해서만 생겨날 수 있었습니다. 그들의 발전을 인류의 의식적인 목표로 삼는 것이 차라투스트라가 품은 의도입니다. 지금까지 사람들은 인간 발전의 목표를 어떤 이상들 속에서 보았습니다. 여기서 니체는 견해의 전환이 필요하다고 봅니다. 「더 높은 가치의 유형은 이미 충분히 자주 존재해 왔다. 그러나 행운의 사례로, 예외로서였지 결코 의욕된 것으로서는 아니었다. 오히려 그것은 바로 가장 크게 두려움의 대상이 되었으며 지금까지 거의 두려운 것 그 자체였다. 그리고 그 두려움으로부터 정반대의 유형이 의욕되고 육종되고 달성되었다. 곧 가축, 가축 떼 동물, 병든 동물 인간—그리스도교인이다…」 (『안티크리스트』 제3절.)",
+      "de": "[ 97 ] Diesen letzteren Menschentypus versteht Nietzsche unter seinem Übermenschen. Solche Übermenschen konnten bisher nur durch das Zusammentreffen zufälliger Umstände entstehen. Ihre Entwicklung zum bewussten Ziele der Menschheit zu machen, ist die Absicht, die Zarathustra hat. Man sah bisher das Ziel der menschlichen Entwicklung in irgendwelchen Idealen. Hier hält Nietzsche eine Änderung der Anschauungen für nötig. Der «höherwertigere Typus ist oft genug schon da gewesen: aber als ein Glücksfall, als eine Ausnahme, niemals als gewollt. Vielmehr ist er gerade am besten gefürchtet worden, er war bisher beinahe das Furchtbare; — und aus der Furcht heraus wurde der umgekehrte Typus gewollt, gezüchtet, erreicht: das Haustier, das Herdentier, das kranke Tier Mensch — der Christ ...» («Antichrist», § 3.)",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "[ 98 ] 차라투스트라의 지혜는 저 다른 유형이 단지 하나의 과도기일 뿐인 이 초인을 가르치려는 것입니다.",
+      "de": "[ 98 ] Zarathustras Weisheit soll diesen Übermenschen, zu dem jener andere Typus nur ein Übergang ist, lehren.",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "[ 99 ] 니체는 이 지혜를 디오니소스적 지혜라 부릅니다. 그것은 외부에서 인간에게 주어지는 지혜가 아니라 스스로 창조한 지혜입니다. 디오니소스적 현자는 탐구하지 않고 창조합니다. 그는 자신이 인식하고자 하는 세계 바깥에 관찰자로 서 있지 않고, 자신의 인식과 하나가 되어 있습니다. 그는 신을 찾지 않습니다. 그가 여전히 신적인 것으로 표상할 수 있는 것은 오직 자기 자신의 세계의 창조자인 그 자신뿐입니다. 이 상태가 인간 유기체의 모든 힘으로 확장되면 디오니소스적 인간이 나타나는데, 그에게는 어떤 암시도 이해하지 못하는 일이 불가능합니다. 그는 정념의 어떠한 징후도 놓치지 않으며, 최고의 전달 기술을 지닌 것처럼 최고의 이해하고 짐작하는 본능을 지닙니다. 그는 모든 피부 속으로, 모든 정념 속으로 들어가 끊임없이 자신을 변신시킵니다. 디오니소스적 현자의 반대편에는 자신이 언제나 인식 대상 바깥에 객관적이고 수동적인 방관자로 서 있다고 믿는 단순한 관찰자가 서 있습니다. 디오니소스적 인간에 맞서는 것은 「무엇보다도 눈을 흥분된 상태로 유지하여 환시의 힘을 얻는」 아폴론적 인간입니다. 아폴론적 정신이 추구하는 것은 스스로 창조한 지혜가 아니라 인간 현실 너머에 서 있는 사물들의 환시와 형상입니다.",
+      "de": "[ 99 ] Nietzsche nennt diese Weisheit eine dionysische. Es ist eine Weisheit, die nicht dem Menschen von außen gegeben wird; es ist eine selbstgeschaffene Weisheit. Der dionysische Weise forscht nicht; er schafft. Er steht nicht als Betrachter außer der Welt, die er erkennen will; er ist Eins geworden mit seiner Erkenntnis. Er sucht nicht nach einem Gotte; was er sich noch als göttlich vorstellen kann, ist nur Er selbst als Schöpfer seiner eigenen Welt. Wenn dieser Zustand auf alle Kräfte des menschlichen Organismus sich erstreckt, so gibt das den dionysischen Menschen, dem es unmöglich ist, irgendeine Suggestion nicht zu verstehen; er übersieht kein Zeichen des Affekts, er hat den höchsten Grad des verstehenden und erratenden Instinktes, wie er den höchsten Grad von Mitteilungskunst besitzt. Er geht in jede Haut, in jeden Affekt ein: er verwandelt sich beständig. Dem dionysischen Weisen steht der bloße Betrachter gegenüber, der sich immer außerhalb seiner Erkenntnisobjekte stehend glaubt, als objektiver, leidender Zuschauer. Dem dionysischen Menschen steht der apollinische gegenüber, der «vor allem das Auge erregt hält, so dass es die Kraft der Vision bekommt». Visionen, Bilder von Dingen, die jenseits der Menschen-Wirklichkeit stehen, erstrebt der apollinische Geist, nicht eine durch ihn selbst geschaffene Weisheit.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "heading",
+      "ko": "28",
+      "de": "28",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "[ 100 ] 아폴론적 지혜는 진지함의 성격을 띱니다. 그것은 오직 형상으로만 소유하고 있는 피안의 지배를 무거운 압박으로, 자신에게 저항하는 권력으로 느낍니다. 아폴론적 지혜는 비록 형상과 환시를 통해 매개된 것일지라도 자신이 피안으로부터의 소식을 소유하고 있다고 믿기 때문에 진지합니다. 아폴론적 정신은 다른 세계에서 온 짐을 지고 있기 때문에 자신의 인식으로 무겁게 눌린 채 걸어갑니다. 그리고 무한한 것의 계시 앞에서는 모든 웃음이 멎어야 하므로 엄숙한 표정을 짓습니다.",
+      "de": "[ 100 ] Die apollinische Weisheit hat den Charakter des Ernstes. Sie empfindet die Herrschaft des Jenseits, das sie nur im Bilde besitzt, als einen schweren Druck, als eine ihr widerstrebende Macht. Ernst ist die apollinische Weisheit, denn sie glaubt sich im Besitze einer Kunde aus dem Jenseits, wenn diese auch nur durch Bilder, Visionen vermittelt sein soll. Schwer beladen mit seiner Erkenntnis wandelt der apollinische Geist einher, denn er trägt eine Bürde, die aus einer andern Welt stammt. Und den Ausdruck der Würde nimmt er an, denn vor den Kundgebungen des Unendlichen muss jedes Lachen verstummen.",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "[ 101 ] 그러나 바로 이 웃음이 디오니소스적 정신을 특징짓습니다. 그는 자신이 지혜라 부르는 모든 것이 오직 자신의 지혜이며, 삶을 가볍게 만들기 위해 자신이 발명한 것임을 압니다. 그의 지혜는 오직 이 한 가지, 곧 삶에 긍정할 수 있게 해주는 수단일 뿐입니다. 디오니소스적 인간에게는 중력의 영이 거슬립니다. 그것은 삶을 가볍게 하지 않고 짓누르기 때문입니다. 스스로 창조한 지혜는 명랑한 지혜입니다. 스스로 자신의 짐을 창조하는 자는 자신이 가볍게 질 수 있는 짐만을 창조하기 때문입니다. 스스로 창조한 지혜를 지니고 디오니소스적 정신은 춤추는 자처럼 가볍게 세계를 누빕니다.",
+      "de": "[ 101 ] Dieses Lachen aber charakterisiert den dionysischen Geist. Er weiß, dass alles, was er Weisheit nennt, nur seine Weisheit ist, von ihm erfunden, um sich das Leben leicht zu machen. Nur dieses Eine soll ja seine Weisheit sein: ein Mittel, das ihm erlaubt, zum Leben Ja zu sagen. Dem dionysischen Menschen ist der Geist der Schwere zuwider, weil er das Leben nicht erleichtert, sondern niederdrückt. Die selbstgeschaffene Weisheit ist eine heitere Weisheit, denn wer sich selbst seine Bürde schafft, der schafft sich nur eine solche, die er auch leicht tragen kann. Mit der selbstgeschaffenen Weisheit bewegt sich der dionysische Geist leicht durch die Welt wie ein Tänzer.",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "[ 102 ] 「그러나 내가 지혜를 좋아하고 종종 너무 좋아하는 이유는, 지혜가 나에게 삶을 너무나 닮아 보이기 때문이다!",
+      "de": "[ 102 ] «Dass ich aber der Weisheit gut bin und oft zu gut: das macht, sie erinnert mich gar sehr an das Leben!",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "[ 103 ] 지혜는 삶의 눈과 웃음, 심지어 황금 낚싯대마저 가지고 있다. 둘이 그토록 닮아 보이는 것을 내가 어찌하겠는가?」",
+      "de": "[ 103 ] Sie hat ihr Auge, ihr Lachen und sogar ihr goldnes Angelrütchen: was kann ich dafür, dass die beiden sich so ähnlich sehn?»",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "[ 104 ] 「오 삶이여, 나는 최근 너의 눈을 들여다보았다. 너의 밤빛 눈 속에서 황금이 반짝이는 것을 보았다—이 쾌락 앞에 내 심장이 멎었다.",
+      "de": "[ 104 ] «In dein Auge schaute ich jüngst, O Leben: Gold sah ich in deinem Nacht-Auge blinken — mein Herz stand still vor dieser Wollust:",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "[ 105 ] 나는 밤바다 위에서 반짝이는 황금 조각배를 보았다. 가라앉고 마시고 다시 손짓하는 황금 흔들배를!",
+      "de": "[ 105 ] —einen goldenen Kahn sah ich blinken auf nächtigen Gewässern, einen sinkenden, trinkenden, wieder winkenden goldenen Schaukel-Kahn!",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "[ 106 ] 춤에 미친 내 발을 향해 너는 눈길 하나를 던졌다. 웃고 묻고 녹아내리는 흔들리는 눈길을.",
+      "de": "[ 106 ] Nach meinem Fuße, dem tanzwütigen, warfst du einen Blick, einen lachenden, fragenden, schmelzenden Schaukel-Blick:",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "[ 107 ] 작은 손으로 네가 딱따기를 단 두 번 흔들었을 뿐인데—내 발은 춤의 광기로 흔들렸다.",
+      "de": "[ 107 ] Zweimal nur regtest du deine Klapper mit kleinen Händen — da schaukelte mein Fuß vor Tanz-Wut.—",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "[ 108 ] 내 발꿈치가 솟구쳤고, 내 발가락이 너를 이해하려 귀 기울였다. 춤추는 자는 자신의 귀를—발가락에 지니고 다니기 때문이다!」 (『차라투스트라』 제2·3부, 「춤의 노래」.)",
+      "de": "[ 108 ] Meine Fersen bäumten sich, meine Zehen horchten, dich zu verstehen: doch trägt der Tänzer sein Ohr — in seinen Zehen!» («Zarathustra», z. u. 3. Teil. «Die Tanzlieder.»)",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "heading",
+      "ko": "29",
+      "de": "29",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "[ 109 ] 디오니소스적 정신은 자신의 행위의 모든 충동을 자기 자신으로부터 끌어내며 어떠한 외적 권력에도 복종하지 않기 때문에 자유로운 정신입니다. 자유로운 정신이란 오직 자신의 본성만을 따르는 자이기 때문입니다. 그런데 니체의 저작에서는 자유로운 정신의 충동으로 오직 본능만이 언급됩니다. 저는 여기서 니체가 더 세밀한 고찰을 요하는 일련의 충동들을 하나의 이름으로 묶어 놓았다고 봅니다. 니체는 동물에게 존재하는 영양 및 자기보존 충동뿐만 아니라, 예컨대 인식 충동, 도덕적 척도에 따라 행위하려는 충동, 예술 작품을 즐기려는 충동 등 인간 본성의 가장 높은 충동들까지 모두 본능이라 부릅니다. 물론 이 모든 충동은 동일한 근본 힘의 표현 형태들입니다. 그러나 그것들은 이 힘의 발전에서 서로 다른 단계들을 나타냅니다. 예컨대 도덕적 충동은 본능의 특별한 단계입니다. 그것이 감각적 본능의 더 높은 형태일 뿐이라고 인정할 수 있더라도, 인간 안에서는 특별한 방식으로 존재하게 됩니다. 이는 인간이 감각적 본능으로 직접 환원될 수 없고 오직 본능의 더 높은 형태라 부를 수 있는 저 충동들로만 환원되는 행위들을 수행할 수 있다는 점에서 드러납니다. 인간은 자신의 감각적 충동이 아니라 오직 의식적 사유로부터만 도출될 수 있는 행위의 충동들을 스스로 창조합니다. 그는 개별적 목적을 설정하되 의식을 가지고 설정합니다. 그리고 무의식적으로 생겨나 사후에야 의식에 수용된 본능을 따르는 것과, 처음부터 완전한 의식을 가지고 스스로 산출한 사상을 따르는 것 사이에는 큰 차이가 있습니다. 영양 충동이 재촉하여 내가 음식을 먹는 것은 내가 수학 문제를 푸는 것과 본질적으로 다릅니다. 세계 현상을 사유로 파악하는 것은 보편적 지각 능력의 특별한 형태를 나타냅니다. 그것은 단순한 감각적 지각과 구별됩니다. 인간에게는 본능 생활의 더 높은 발전 형태들도 낮은 형태들만큼이나 자연스럽습니다. 둘이 조화를 이루지 못하면 인간은 부자유에 처하게 됩니다. 완전히 건강한 감각적 본능을 지닌 약한 인격이 정신적 본능만은 약한 경우가 생길 수 있습니다. 그러면 그는 감각 생활에 있어서는 자신의 개성을 펼치겠지만, 행위의 사상적 충동은 관습에서 빌려오게 됩니다. 두 충동 세계 사이에 부조화가 생길 수 있습니다. 감각적 충동은 자기 인격의 펼침을 재촉하고, 정신적 충동은 외적 권위의 마력 아래 놓입니다. 그러한 인격의 정신 생활은 감각적 본능에 의해, 감각 생활은 정신적 본능에 의해 폭정당합니다. 두 권력이 서로 어울리지 않고 하나의 본질에서 자라나지 않았기 때문입니다. 따라서 진정으로 자유로운 인격에는 건강하게 발달한 개별적 감각 충동 생활뿐만 아니라, 삶을 위한 사상적 충동을 스스로 창조하는 능력도 속합니다. 행위로 이어지는 사상까지 스스로 산출할 수 있는 인간만이 완전히 자유롭습니다. 저는 순수하게 사상적인 행위의 원동력을 창조하는 능력을 저의 저서 『자유의 철학』에서 '도덕적 상상력'이라 불렀습니다. 오직 이 도덕적 상상력을 지닌 자만이 진정으로 자유롭습니다. 인간은 의식적인 원동력에 따라 행위해야 하며, 스스로 그것을 산출할 수 없다면 외적 권위나 양심의 목소리 형태로 자신 안에서 말하는 관습으로부터 그것을 받아야 하기 때문입니다. 단순히 자신의 감각적 본능에만 자신을 맡기는 인간은 동물처럼 행위하고, 자신의 감각적 본능을 타인의 사상 아래 두는 인간은 부자유하게 행위하며, 스스로 자신의 도덕적 목표를 창조하는 인간만이 자유롭게 행위합니다. 니체의 서술에는 이 도덕적 상상력이 결여되어 있습니다. 그의 사상을 끝까지 사유하는 사람은 필연적으로 이 개념에 도달하게 됩니다. 그러나 다른 한편 이 개념을 니체의 세계관에 편입시키는 것은 절대적인 필연성이기도 합니다. 그렇지 않으면 니체의 세계관에 대해 '디오니소스적 인간은 관습이나 피안의 의지의 노예는 아니지만, 자기 자신의 본능의 노예이다'라는 반론이 끊임없이 제기될 수 있기 때문입니다.",
+      "de": "[ 109 ] Weil der dionysische Geist aus sich selbst alle Antriebe seines Tuns entnimmt und keiner äußeren Macht gehorcht, ist er ein freier Geist. Denn ein freier Geist ist derjenige, der nur seiner Natur folgt. Nun ist allerdings in Nietzsches Werken nur die Rede von Instinkten als den Antrieben des freien Geistes. Ich glaube, dass hier Nietzsche mit einem Namen eine Reihe von Antrieben zusammengefasst hat, die eine mehr ins Einzelne gehende Betrachtung erfordern. Nietzsche nennt Instinkte sowohl die bei den Tieren vorhandenen Triebe zur Ernährung und Selbsterhaltung, wie auch die höchsten Antriebe der menschlichen Natur, zum Beispiel den Erkenntnistrieb, den Trieb, nach sittlichen Maßstäben zu handeln, den Trieb, sich an Kunstwerken zu ergötzen und so weiter. Nun sind zwar alle diese Triebe Äußerungsformen einer und derselben Grundkraft. Aber sie stellen doch verschiedene Stufen in der Entwicklung dieser Kraft dar. Die moralischen Antriebe zum Beispiel sind eine besondere Stufe der Instinkte. Wenn auch zugegeben werden kann, dass sie nur höhere Formen sinnlicher Instinkte sind, so treten sie doch im Menschen auf eine besondere Art ins Dasein. Dies zeigt sich darin, dass es dem Menschen möglich ist, Handlungen zu vollführen, die nicht unmittelbar auf sinnliche Instinkte zurückzuführen sind, sondern nur auf jene Antriebe, die eben als höhere Formen des Instinktes zu bezeichnen sind. Der Mensch schafft sich Antriebe seines Handelns, die nicht aus seinen sinnlichen Trieben abzuleiten sind, sondern nur aus dem bewussten Denken. Er setzt sich individuelle Zwecke vor, aber er setzt sich diese mit Bewusstsein vor. Und es ist ein großer Unterschied, ob er einem unbewusst entstandenen und erst hinterher in das Bewusstsein aufgenommenen Instinkte oder einem Gedanken folgt, den er von vornherein mit vollem Bewusstsein produziert hat. Wenn ich esse, weil mein Nahrungstrieb mich drängt, so ist dies etwas wesentlich anderes, als wenn ich eine mathematische Aufgabe löse. Die denkende Erfassung der Welterscheinungen stellt eine besondere Form des allgemeinen Wahrnehmungsvermögens dar. Sie unterscheidet sich von der bloßen sinnlichen Wahrnehmung. Dem Menschen sind nun die höheren Entwicklungsformen des Instinktlebens ebenso natürlich wie die niederen. Stehen beide nicht im Einklange, dann ist er zur Unfreiheit verurteilt. Es kann der Fall eintreten, dass eine schwache Persönlichkeit mit vollkommen gesunden sinnlichen Instinkten nur schwache geistige Instinkte hat. Dann wird sie zwar in bezug auf ihr Sinnenleben ihre eigene Individualität entfalten, aber die gedanklichen Antriebe ihres Handelns wird sie aus dem Herkommen entlehnen. Es kann eine Disharmonie beider Triebwelten entstehen. Die sinnlichen Triebe drängen zum Ausleben der eigenen Persönlichkeit, die geistigen Antriebe stehen in dem Banne einer äußeren Autorität. Das Geistesleben einer solchen Persönlichkeit wird von den sinnlichen, das sinnliche Leben von den geistigen Instinkten tyrannisiert. Denn beide Gewalten gehören nicht zusammen, sind nicht aus einer Wesenheit erwachsen. Zur wirklich freien Persönlichkeit gehört also nicht nur ein gesund entwickeltes individuelles sinnliches Triebleben, sondern auch die Fähigkeit, sich die gedanklichen Antriebe für das Leben zu schaffen. Erst derjenige Mensch ist vollkommen frei, der auch Gedanken produzieren kann, die zum Handeln führen. Ich habe das Vermögen, rein gedankliche Triebfedern des Handelns zu schaffen, in meiner Schrift «Die Philosophie der Freiheit» die «moralische Phantasie» genannt. Nur wer diese moralische Phantasie hat, ist wirklich frei, denn der Mensch muss nach bewussten Triebfedern handeln. Und wenn er solche nicht selbst produzieren kann, dann muss er sich dieselben von äußeren Autoritäten oder von dem in Form der Gewissensstimme in ihm sprechenden Herkommen geben lassen. Ein Mensch, der sich bloß seinen sinnlichen Instinkten überlässt, handelt wie ein Tier; ein Mensch, der seine sinnlichen Instinkte unter fremde Gedanken stellt, handelt unfrei; erst der Mensch, der sich selbst Seine moralischen Ziele schafft, handelt frei. Die moralische Phantasie fehlt in Nietzsches Ausführungen. Wer dessen Gedanken zu Ende denkt, muss notwendig auf diesen Begriff kommen. Aber andererseits ist es auch eine unbedingte Notwendigkeit, dass dieser Begriff der Nietzscheschen Weltanschauung eingefügt wird. Sonst könnte gegen dieselbe immerfort eingewendet werden: Zwar ist der dionysische Mensch kein Knecht des Herkommens oder des «jenseitigen Willens», aber er ist ein Knecht seiner eigenen Instinkte.",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "paragraph",
+      "ko": "[ 110 ] 니체는 인간 안의 근원적이고 고유한 인격적인 것에 시선을 돌렸습니다. 그는 현실에 적대적인 세계관이 이 고유한 인격적인 것을 감싸 놓은 비인격적인 외투로부터 그것을 벗겨내려 했습니다. 그러나 그는 인격 자체 내부에서 삶의 단계들을 구별하는 데까지는 이르지 못했습니다. 그 때문에 그는 인간 인격에 대한 의식의 의미를 과소평가했습니다. 「의식성은 유기적인 것의 최후이자 가장 늦은 발전이며, 따라서 그 가운데 가장 미완성이고 가장 무력한 것이다. 의식성으로부터 무수한 실책이 비롯되어, 동물이나 인간이 필요한 것보다 더 일찍, 호메로스의 말대로 '운명을 넘어서' 몰락하게 만든다. 본능들의 보존적 연합이 그토록 압도적으로 더 강력하여 전체로서 조절자 역할을 하지 않았더라면, 눈을 뜬 채로 행하는 그릇된 판단과 공상, 불철저함과 경솔한 믿음 때문에, 요컨대 바로 자신의 의식성 때문에 인류는 몰락했을 것이다」라고 니체는 말합니다(『즐거운 학문』 제11절).",
+      "de": "[ 110 ] Nietzsche hat seinen Blick auf das Ursprüngliche, Eigenpersönliche im Menschen gerichtet. Er suchte dieses Eigenpersönliche herauszulösen aus dem Mantel des Unpersönlichen, in den es eine wirklichkeitsfeindliche Weltanschauung eingehüllt hat. Aber er ist nicht dazu gekommen, die Stufen des Lebens innerhalb der Persönlichkeit selbst zu unterscheiden. Er hat deshalb die Bedeutung des Bewusstseins für die menschliche Persönlichkeit unterschätzt. «Die Bewusstheit ist die letzte und späteste Entwicklung des Organischen und folglich auch das Unfertigste und Unkräftigste daran. Aus der Bewusstheit stammen unzählige Fehlgriffe, welche machen, dass ein Tier, ein Mensch zugrunde geht, früher als es nötig wäre, ‹über das Geschick‹, wie Homer sagt. Wäre nicht der erhaltende Verband der Instinkte so überaus viel mächtiger, diente er nicht im ganzen als Regulator: an ihrem verkehrten Urteilen und Phantasieren mit offenen Augen, an ihrer Ungründlichkeit und Leichtgläubigkeit, kurz eben an ihrer Bewusstheit müsste die Menschheit zugrunde gehen», sagt Nietzsche. («Fröhliche Wissenschaft», § II.)",
+      "en": ""
+    },
+    {
+      "id": "b131",
+      "type": "paragraph",
+      "ko": "[ 111 ] 이 점은 분명 인정할 수 있습니다. 그러나 인간이 오직 의식 안에서 자기 행위의 사상적 원동력을 창조할 수 있는 한에서만 자유롭다는 것 역시 못지않게 참입니다.",
+      "de": "[ 111 ] Dies ist zwar durchaus zuzugeben; aber nicht minder wahr ist es, dass der Mensch nur insoweit frei ist, als er sich gedankliche Triebfedern seines Handelns innerhalb des Bewusstseins schaffen kann.",
+      "en": ""
+    },
+    {
+      "id": "b132",
+      "type": "paragraph",
+      "ko": "[ 112 ] 그러나 사상적 원동력에 대한 고찰은 더 나아갑니다. 인간들이 자기 자신으로부터 산출하는 이러한 사상적 원동력들이 각 개인들 사이에서 어느 정도 일치를 보인다는 것은 경험의 사실입니다. 개별 인간이 완전히 자유롭게 자기 자신으로부터 사상을 창조하더라도, 이 사상들은 어떤 방식으로 다른 인간들의 사상과 일치합니다. 이로부터 자유로운 자는 인간 사회가 주권적 개인들로 구성될 때 조화가 저절로 도래한다고 가정할 권리를 얻습니다. 그는 이 견해를, 다수 인간의 행위는 오직 외적 권력에 의해 공동의 목표로 이끌릴 때에만 조화를 이룬다고 믿는 부자유의 옹호자에게 맞세울 수 있습니다. 그러므로 자유로운 정신은 동물적 충동이 절대적으로 자유롭게 작용하도록 내버려 두고 그 때문에 모든 법적 질서를 폐지하려는 견해의 신봉자가 결코 아닙니다. 다만 그는 단순히 동물적 본능만 따르려는 자들이 아니라 도덕적 원동력, 곧 자기 자신의 선과 악을 창조할 수 있는 자들을 위해 절대적 자유를 요구합니다.",
+      "de": "[ 112 ] Die Betrachtung der gedanklichen Triebfedern führt aber noch weiter. Es ist eine Tatsache der Erfahrung, dass diese gedanklichen Triebfedern, die die Menschen aus sich heraus produzieren, bei den einzelnen Individuen doch bis zu einem gewissen Grade eine Übereinstimmung zeigen. Auch wenn der einzelne Mensch ganz frei aus sich heraus Gedanken schafft, so stimmen diese in gewisser Weise mit den Gedanken anderer Menschen überein. Daraus folgt für den Freien die Berechtigung, anzunehmen, dass die Harmonie in der menschlichen Gesellschaft von selbst eintritt, wenn sie aus souveränen Individuen besteht. Er kann diese Meinung dem Verteidiger der Unfreiheit gegenüberstellen, der glaubt, dass die Handlungen einer Mehrheit von Menschen nur zusammenstimmen, wenn sie durch eine äußere Gewalt nach einem gemeinsamen Ziele hingelenkt werden. Der freie Geist ist deshalb durchaus kein Anhänger jener Ansicht, welche die tierischen Triebe absolut frei walten lassen und alle gesetzlichen Ordnungen deshalb abschaffen will. Aber er verlangt absolute Freiheit für diejenigen, die nicht bloß ihren tierischen Instinkten folgen wollen, sondern die imstande sind, moralische Triebfedern, ihr eigenes Gutes und Böses, zu schaffen.",
+      "en": ""
+    },
+    {
+      "id": "b133",
+      "type": "paragraph",
+      "ko": "[ 113 ] 오직 니체가 스스로 이끌어내지 않은 그의 세계관의 최후의 귀결을 이끌어낼 수 있을 만큼 니체를 깊이 꿰뚫어 보지 못한 사람만이, 그에게서 「지금까지 아마도 거대한 범죄자 유형의 가장 은밀한 영혼 바닥에 숨어 도사리고 있었을 것들을 일종의 문체적 쾌락으로 폭로할 용기를 찾은」(루트비히 슈타인, 『프리드리히 니체의 세계관과 그 위험성』 5쪽) 인간을 볼 수 있을 뿐입니다. 여전히 독일 교수의 평균적 교양은 한 인격의 위대함을 그의 작은 오류들로부터 분리해 낼 수준에 이르지 못했습니다. 그렇지 않다면 그러한 교수의 비판이 바로 이 작은 오류들을 향하는 일을 겪지 않았을 것입니다. 저는 참된 교양이란 한 인격의 위대함을 받아들이고 작은 오류를 바로잡거나 미완성된 사상을 끝까지 사유하는 것이라고 생각합니다.",
+      "de": "[ 113 ] Nur wer Nietzsche nicht so weit durchdrungen hat, dass er die letzten Konsequenzen von dessen Weltanschauung zu ziehen vermag, trotzdem sie Nietzsche nicht selbst gezogen hat, kann in ihm einen Menschen sehen, der «mit einer gewissen stilistischen Wollust zu enthüllen den Mut gefunden hat, was bisher etwa im geheimsten Seelengrunde grandioser Verbrechertypen ... verborgen gelauert haben mag». (Ludwig Stein, «Friedrich Nietzsches Weltanschauung und ihre Gefahren», S. 5.) Noch immer ist die Durchschnittsbildung eines deutschen Professors nicht so weit, das Große einer Persönlichkeit von deren kleinen Irrtümern abzutrennen. Sonst könnte man es nicht erleben, dass die Kritik eines solchen Professors gerade gegen diese kleinen Irrtümer sich richtet. Ich denke, wahrhafte Bildung nimmt das Große einer Persönlichkeit auf und verbessert kleine Irrtümer oder denkt halbfertige Gedanken zu Ende.",
+      "en": ""
+    }
+  ]
+}

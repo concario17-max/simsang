@@ -1,0 +1,109 @@
+{
+  "ga": "GA002",
+  "section_id": "front_09",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "9. 사유와 의식",
+    "de": "9. Denken und Bewußtsein",
+    "en": "9. Denken und Bewußtsein"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "9. 사유와 의식",
+      "de": "9. Denken und Bewußtsein",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "그런데 이제 우리가 우리의 인식론에서 그토록 단호하게 멀리하려 했던 주관주의적 요소를 우리 스스로 끌어들이는 것처럼 보입니다. 나머지 지각 세계는 아닐지라도, 적어도 생각만큼은 우리의 견해에 따르더라도 주관적 성격을 띠지 않느냐고 우리의 논의에서 읽어 낼 수 있기 때문입니다.",
+      "de": "[ 1 ] Nun aber scheint es, als ob wir hier das subjektivistische Element, das wir doch so entschieden von unserer Erkenntnistheorie fernhalten wollten, selbst einführten. Wenn schon nicht die übrige Wahrnehmungswelt - könnte man aus unseren Auseinandersetzungen herauslesen - so trage doch der Gedanke, selbst nach unserer Ansicht, einen subjektiven Charakter.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이 반론은 우리 생각들의 무대와, 생각들이 그 내용적 규정과 내적 법칙성을 부여받는 요소를 혼동한 데서 비롯됩니다. 우리는 어떤 사유 내용을 산출할 때, 우리의 생각들이 어떤 결합을 이루어야 하는지를 스스로 규정하는 식으로 산출하는 것이 결코 아닙니다. 우리는 단지 사유 내용이 자기 자신의 본성에 따라 전개될 수 있도록 계기적 원인만을 제공할 뿐입니다. 우리는 생각 a와 생각 b를 붙잡고, 그것들을 서로 상호 작용하게 함으로써 법칙적인 결합에 들어갈 기회를 줍니다. a와 b의 이 연관성을 특정한 방식으로 규정하는 것은 우리의 주관적 조직이 아니라, 오직 a와 b 자체의 내용입니다. a가 b에 대해 다른 방식이 아니라 바로 특정한 방식으로 관계한다는 사실에 우리는 털끝만큼의 영향도 미치지 못합니다. 우리 정신은 오직 사유 덩어리들의 내용에 따라서만 그것들의 결합을 수행합니다. 그러므로 우리는 사유 속에서 경험의 원리를 가장 엄격한 형태로 충족합니다.",
+      "de": "[ 2 ] Dieser Einwand beruht auf einer Verwechslung des Schauplatzes unserer Gedanken mit jenem Elemente, von dem sie ihre inhaltlichen Bestimmungen, ihre innere Gesetzlichkeit erhalten. Wir produzieren einen Gedankeninhalt durchaus nicht so, daß wir in dieser Produktion bestimmten, welche Verbindungen unsere Gedanken einzugehen haben. Wir geben nur die Gelegenheitsursache her, daß sich der Gedankeninhalt seiner eigenen Natur gemäß entfalten kann. Wir fassen den Gedanken a und den Gedanken b und geben denselben Gelegenheit, in eine gesetzmäßige Verbindung einzugehen, indem wir sie miteinander in Wechselwirkung bringen. Nicht unsere subjektive Organisation ist es, die diesen Zusammenhang von a und b in einer gewissen Weise bestimmt, sondern der Inhalt von a und b selbst ist das allein Bestimmende. Daß sich a zu b gerade in einer bestimmten Weise verhält und nicht anders, darauf haben wir nicht den mindesten Einfluß. Unser Geist vollzieht die Zusammensetzung der Gedankenmassen nur nach Maßgabe ihres Inhaltes. Wir erfüllen also im Denken das Erfahrungsprinzip in seiner schroffsten Form.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이로써 우리가 세계를 설명하기 위해 받아들이는 법칙들이 단지 우리 자신의 정신적 조직의 산물일 뿐이며, 우리가 우리의 정신적 개체성 덕분에 그 법칙들을 세계 안으로 집어넣을 뿐이라는 칸트와 쇼펜하우어, 그리고 더 넓은 의미에서 피히테의 견해는 반박됩니다.",
+      "de": "[ 3 ] Damit ist die Ansicht Kants und Schopenhauers und im weiteren Sinne auch Fichtes widerlegt, daß die Gesetze, die wir behufs Erklärung der Welt annehmen, nur ein Resultat unserer eigenen geistigen Organisation seien, daß wir sie nur vermöge unserer geistigen Individualität in die Welt hineinlegen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "주관주의적 입장에서는 한 가지 반론을 더 제기할 수 있습니다. 설령 사유 덩어리들의 법칙적 연관이 우리의 조직에 따라 수행되는 것이 아니라 그 내용에 달려 있다 하더라도, 바로 그 내용 자체가 순수하게 주관적인 산물, 곧 우리 정신의 단순한 성질일 수 있지 않겠느냐는 것입니다. 그렇다면 우리는 우리 스스로 먼저 만들어 낸 요소들을 결합할 뿐일 것이고, 우리의 사유 세계 역시 그에 못지않은 주관적 가현(假現)일 것입니다. 그러나 이 반론은 아주 쉽게 물리칠 수 있습니다. 만약 그 반론이 근거가 있다면, 우리는 우리 사유의 내용을 도대체 어디서 왔는지 알 수 없는 법칙들에 따라 결합하고 있는 셈이 되기 때문입니다. 그 법칙들이 우리의 주관성에서 비롯되지 않는다면—이는 우리가 방금 부인했고 이제 해결된 것으로 볼 수 있습니다—우리가 스스로 만들어 낸 내용에 대한 결합 법칙을 대체 무엇이 우리에게 제공해 준다는 말입니까?",
+      "de": "[ 4 ] Man könnte vom subjektivistischen Standpunkte aus noch etwas einwenden. Wenn schon der gesetzliche Zusammenhang der Gedankenmassen von uns nicht nach Maß gabe unserer Organisation vollzogen wird, sondern von ihrem Inhalt abhängt, so könnte doch eben dieser Inhalt ein rein subjektives Produkt, eine bloße Qualität unseres Geistes sein; so daß wir nur Elemente verbinden würden, die wir erst selbst erzeugten. Dann wäre unsere Gedankenwelt nicht minder ein subjektiver Schein. Diesem Einwande ist aber ganz leicht zu begegnen. Wir würden nämlich, wenn er begründet wäre, den Inhalt unseres Denkens nach Gesetzen verknüpfen, von denen wir wahrhaftig nicht wüßten, wo sie herkommen. Wenn dieselben nicht aus unserer Subjektivität entspringen, was wir vorhin doch in Abrede stellten und jetzt als abgetan betrachten können, was soll uns denn Verknüpfungsgesetze für einen Inhalt liefern, den wir selbst erzeugen?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "따라서 우리의 사유 세계는 전적으로 자기 자신 위에 세워진 존재이며, 그 자체로 완결되고 완전하며 완성된 전체성입니다. 여기서 우리는 사유 세계의 두 측면 가운데 어느 쪽이 본질적인지 봅니다. 곧 사유 세계가 나타나는 주관적 측면이 아니라, 그 내용의 객관적 측면입니다.",
+      "de": "[ 5 ] Unsere Gedankenwelt ist also eine völlig auf sich selbst gebaute Wesenheit, eine in sich selbst geschlossene, in sich vollkommene und vollendete Ganzheit. Wir sehen hier, welche von den zwei Seiten der Gedankenwelt die wesentliche ist: die objektive ihres Inhaltes und nicht die subjektive ihres Auftretens.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "사유의 내적 견실함과 완전성에 대한 이 통찰은 헤겔의 학문 체계에서 가장 명료하게 나타납니다. 헤겔만큼 사유에 자기 자신으로부터 하나의 세계관을 정초할 수 있는 그토록 완전한 힘을 신뢰한 이는 없습니다. 헤겔은 사유에 대한 절대적 신뢰를 지니고 있으며, 실로 사유는 그가 가장 참된 의미에서 신뢰하는 유일한 현실 요인입니다. 그의 견해가 대체로 그토록 옳음에도 불구하고, 사유를 지나치게 거친 형태로 옹호함으로써 사유의 모든 권위를 떨어뜨린 이도 바로 그입니다. 그가 자신의 견해를 제시한 방식이 우리의 '사유에 대한 사유' 속에 들어온 걷잡을 수 없는 혼란의 원인입니다. 그는 사유의 필연성을 동시에 사실들의 필연성이라 부름으로써 생각, 곧 이념의 의미를 아주 생생하게 보여 주고자 했습니다. 그러나 그로 인해 사유의 규정들이 순수하게 이념적인 것이 아니라 사실적인 것이라는 오류를 불러일으켰습니다. 사람들은 곧 그의 견해를 마치 그가 감각적 현실의 세계 자체 안에서 생각을 하나의 사물처럼 찾은 것처럼 이해했습니다. 그 자신도 이를 완전히 명확히 밝히지는 못했던 듯합니다. 생각의 장(場)은 오직 인간의 의식뿐이라는 점이 분명히 확정되어야 합니다. 그런 다음 이 사정 때문에 사유 세계가 객관성을 조금도 잃지 않는다는 점이 입증되어야 합니다. 헤겔은 생각의 객관적 측면만을 강조했고, 반면 대다수의 사람들은 그편이 더 쉽기 때문에 주관적 측면만을 보며, 헤겔이 순수하게 이념적인 것을 사물처럼 다루고 신비화했다고 여깁니다. 오늘날의 많은 학자들조차 이 오류에서 자유롭지 못합니다. 그들은 헤겔에게 실제로는 없는 결함—물론 그가 해당 사안을 충분히 명확히 밝히지 않았기 때문에 그에게 덧씌울 수는 있는 결함—을 이유로 헤겔을 단죄합니다.",
+      "de": "[ 6 ] Am klarsten tritt diese Einsicht in die innere Gediegenheit und Vollkommenheit des Denkens in dem wissenschaftlichen Systeme Hegels auf. Keiner hat in dem Grade, wie er, dem Denken eine so vollkommene Macht zugetraut, daß es aus sich heraus eine Weltanschauung begründen könne. Hegel hat ein absolutes Vertrauen auf das Denken, ja es ist der einzige Wirklichkeitsfaktor, dem er im wahren Sinne des Wortes vertraut. So richtig seine Ansicht im allgemeinen auch ist, so ist es aber gerade er, der das Denken durch die allzuschroffe Form, in der er es verteidigt, um alles Ansehen gebracht hat. Die Art, wie er seine Ansicht vorgebracht hat, ist schuld an der heillosen Verwirrung, die in unser «Denken über das Denken» gekommen ist. Er hat die Bedeutung des Gedankens, der Idee, so recht anschaulich machen wollen dadurch, daß er die Denknotwendigkeit zu gleich als die Notwendigkeit der Tatsachen bezeichnete. Damit hat er den Irrtum hervorgerufen, daß die Bestimmungen des Denkens nicht rein ideelle seien, sondern tatsächliche. Man faßte seine Ansicht bald so auf. als ob er in der Welt der sinnenfälligen Wirklichkeit selbst den Gedanken wie eine Sache gesucht hätte. Er hat das wohl auch nie so ganz klargelegt. Es muß eben festgestellt werden, daß das Feld des Gedankens einzig das menschliche Bewußtsein ist. Dann muß gezeigt werden, daß durch diesen Umstand die Gedankenwelt nichts an Objektivität einbüßt. Hegel kehrte nur die objektive Seite des Gedankens hervor; die Mehrheit aber sieht, weil dies leichter ist, nur die subjektive; und es dünkt ihr, daß jener etwas rein Ideelles wie eine Sache behandelt, mystifiziert habe. Selbst viele Gelehrte der Gegenwart sind von diesem Irrtum nicht freizusprechen. Sie verdammen Hegel wegen eines Mangels, den er nicht an sich hat, den man aber freilich in ihn hineinlegen kann, weil er die betreffende Sache zu wenig klargestellt hat.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "여기서 우리의 판단력에 어려움이 있다는 점은 인정합니다. 그러나 의욕적인 사유라면 누구나 이 어려움을 극복할 수 있다고 믿습니다. 우리는 두 가지를 동시에 표상해야 합니다. 하나는 우리가 이념적 세계를 능동적으로 현상하게 한다는 점이고, 동시에 우리가 능동적으로 존재로 불러내는 바로 그것이 자기 자신의 법칙들에 근거하고 있다는 점입니다. 물론 우리는 어떤 현상을 우리가 단지 수동적으로 관찰하며 마주하기만 하면 되는 것으로 표상하는 데 익숙합니다. 그러나 그것은 무조건적인 요건이 아닙니다. 우리가 스스로 객관적인 것을 능동적으로 현상하게 한다는 표상, 달리 말해 어떤 현상을 단순히 지각할 뿐만 아니라 동시에 산출한다는 표상이 아무리 낯설게 느껴지더라도, 그것은 결코 부당한 표상이 아닙니다.",
+      "de": "[ 7 ] Wir geben zu, daß hier für unser Urteilsvermögen eine Schwierigkeit vorliegt. Wir glauben aber, daß dieselbe für jedes energische Denken zu überwinden ist. Wir müssen uns zweierlei vorstellen: einmal, daß wir die ideelle Welt tätig zur Erscheinung bringen, und zugleich, daß das, was wir tätig ins Dasein rufen, auf seinen eigenen Gesetzen beruht. Wir sind nun freilich gewohnt, uns eine Erscheinung so vorzustellen, daß wir ihr nur passiv, beobachtend gegenüberzutreten brauchten. Allein das ist kein unbedingtes Erfordernis. So ungewohnt uns die Vorstellung sein mag, daß wir selbst ein Objektives tätig zur Erscheinung bringen, daß wir mit anderen Worten eine Erscheinung nicht bloß wahrnehmen, sondern zugleich produzieren: sie ist keine unstatthafte.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "우리는 그저 인간 개체 수만큼 사유 세계가 존재한다는 통상적인 의견을 버리기만 하면 됩니다. 이 의견은 어차피 오래된 편견에 불과합니다. 그것은 적어도 그에 못지않게 다른 의견도 가능하다는 의식도, 어느 쪽의 타당성 근거가 먼저 검토되어야 한다는 의식도 없이 어디서나 암묵적으로 전제됩니다. 이 의견 대신 다음의 의견을 한번 놓아 보십시오. 즉, 애초에 단 하나의 사유 내용만이 존재하며, 우리의 개별 사유는 우리 자신, 곧 우리의 개별 인격이 세계의 사유 중심 안으로 파고들어 일하는 것에 불과하다는 것입니다. 이 견해가 옳은지 그른지를 탐구하는 것은 여기서의 과제가 아닙니다. 그러나 그것은 가능하며, 이로써 우리는 우리가 원하던 바를 이루었습니다. 곧 우리가 필연적인 것으로 제시한 사유의 객관성이 다른 측면에서도 모순 없이 성립할 수 있음을 보인 것입니다.",
+      "de": "[ 8 ] Man braucht einfach die gewöhnliche Meinung aufzugeben, daß es so viele Gedankenwelten gibt als menschliche Individuen. Diese Meinung ist ohnehin nichts weiter als ein althergebrachtes Vorurteil. Sie wird überall stillschweigend vorausgesetzt, ohne Bewußtsein, daß eine andere zum mindesten ebensogut möglich ist, und daß die Gründe der Gültigkeit der einen oder der andern denn doch erst erwogen werden müssen. Man denke sich an Stelle dieser Meinung einmal die folgende gesetzt: Es gibt überhaupt nur einen einzigen Gedankeninhalt, und unser individuelles Denken sei weiter nichts als ein Hineinarbeiten unseres Selbstes, unserer individuellen Persönlichkeit in das Gedankenzentrum der Welt. Ob diese Ansicht richtig ist oder nicht, das zu untersuchen ist hier nicht der Ort; aber möglich ist sie, und wir haben erreicht, was wir wollten; nämlich gezeigt, daß es immerhin ganz gut angeht, die von uns als notwendig hingestellte Objektivität des Denkens auch anderweitig als widerspruchslos erscheinen zu lassen.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "객관성이라는 관점에서 보면 사상가의 작업은 기계공의 작업과 아주 잘 비교할 수 있습니다. 기계공이 자연의 힘들을 상호 작용 속에 넣어 합목적적인 활동과 힘의 발현을 이끌어 내듯, 사상가는 사유 덩어리들이 살아 있는 상호 작용을 하도록 만들고, 그리하여 그것들은 우리의 학문들을 이루는 사유 체계들로 발전합니다.",
+      "de": "[ 9 ] In Anbetracht der Objektivität läßt sich die Arbeit des Denkers ganz gut mit der des Mechanikers vergleichen. Wie dieser die Kräfte der Natur in ein Wechselspiel bringt und dadurch eine zweckmäßige Tätigkeit und Kraftäußerung herbeiführt, so läßt der Denker die Gedankenmassen in lebendige Wechselwirkung treten, und sie entwickeln sich zu den Gedankensystemen, die unsere Wissenschaften ausmachen.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "어떤 견해를 그에 대립하는 오류들을 폭로하는 것보다 더 잘 비추어 주는 것은 없습니다. 여기서도 우리는 이미 여러 차례 유익하게 적용한 이 방법을 다시 사용하고자 합니다.",
+      "de": "[ 10 ] Durch nichts wird eine Anschauung besser beleuchtet als durch die Aufdeckung der ihr entgegenstehenden Irrtümer. Wir wollen hier diese von uns schon wiederholt mit Vorteil angewendete Methode wieder anrufen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "사람들은 흔히 우리가 어떤 개념들을 더 큰 복합체로 결합하거나, 혹은 일반적으로 특정한 방식으로 사유하는 이유가 그렇게 해야 한다는 어떤 내적(논리적) 강제를 느끼기 때문이라고 믿습니다. 폴켈트 역시 이 견해에 동조했습니다. 그러나 이 견해가 우리 의식 안에 사유 세계 전체가 현존하는 투명한 명료성과 어떻게 조화될 수 있겠습니까? 우리는 세상에서 우리의 생각보다 더 정확하게 아는 것이 전혀 없습니다. 모든 것이 이토록 명료한데, 어떻게 내적 강제에 근거하여 어떤 연관성이 만들어진다는 말입니까? 내가 결합할 대상의 본성을 속속들이 알고 있어서 그 본성에 따라 행동할 수 있는데, 대체 강제가 왜 필요합니까? 우리의 모든 사유 작용은 강제에 따른 것이 아니라, 생각들의 본질에 대한 통찰에 근거하여 수행되는 과정입니다. 그러한 강제는 사유의 본성에 모순됩니다.",
+      "de": "[ 11 ] Man glaubt gewöhnlich, wir verbinden gewisse Begriffe deshalb zu größeren Komplexen, oder wir denken überhaupt in einer gewissen Weise deshalb, weil wir einen gewissen inneren (logischen) Zwang verspüren, dies zu tun. Auch Volkelt hat sich dieser Ansicht angeschlossen. Wie stimmt sie aber zu der durchsichtigen Klarheit, mit der unsere ganze Gedankenwelt in unserem Bewußtsein gegenwärtig ist? Wir kennen überhaupt nichts in der Welt genauer als unsere Gedanken. Soll - da nun ein gewisser Zusammenhang auf Grund eines inneren Zwanges hergestellt werden, wo alles so klar ist? Was brauche ich den Zwang, wenn ich die Natur des zu Verbindenden kenne, durch und durch kenne, und mich also nach ihr richten kann. Alle unsere Gedankenoperationen sind Vorgänge, die sich vollziehen auf Grund der Einsicht in die Wesenheiten der Gedanken und nicht nach Maßgabe eines Zwanges. Ein solcher Zwang widerspricht der Natur des Denkens.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "설령 사유의 본질상 사유가 자신의 현상 속에 동시에 자신의 내용을 각인한다 하더라도, 우리가 우리 정신의 조직 때문에 그 내용을 직접 지각할 수는 없는 것이 아닐까 생각할 수도 있습니다. 그러나 그렇지 않습니다. 사유 내용이 우리에게 다가오는 방식은 우리가 여기서 사안의 본질을 눈앞에 두고 있다는 보증입니다. 우리는 사유 세계 안의 모든 과정을 우리 정신으로 동반하고 있음을 의식하기 때문입니다. 현상 형태는 사안의 본질에 의해 조건 지어진다고만 생각할 수 있습니다. 우리가 사안의 본질을 알지 못한다면 어떻게 그 현상 형태를 다시 창조할 수 있겠습니까? 현상 형태가 이미 완성된 전체로 우리 앞에 마주 서고 우리가 그 핵심을 찾는다는 것은 생각할 수 있습니다. 그러나 현상을 산출하는 데 협력하면서 그 산출을 핵심으로부터 이끌어 내지 않는다는 견해는 결코 성립할 수 없습니다.",
+      "de": "[ 12 ] Es könnte immerhin sein, daß es zwar im Wesen des Denkens liege, in seine Erscheinung zugleich seinen Inhalt einzuprägen, daß wir den letzteren aber trotzdem vermöge der Organisation unseres Geistes nicht unmittelbar wahrnehmen können. Das ist aber nicht der Fall. Die Art, wie der Gedankeninhalt an uns herantritt, ist uns eine Bürgschaft dafür, daß wir hier das Wesen der Sache vor uns haben. Wir sind uns ja bewußt, daß wir jeden Vorgang innerhalb der Gedankenwelt mit unserem Geiste begleiten. Man kann sich doch nur denken, daß die Erscheinungsform von dem Wesen der Sache bedingt ist. Wie sollten wir die Erscheinungsform nachschaffen, wenn wir das Wesen der Sache nicht kennten. Man kann sich wohl denken, daß uns die Erscheinungsform als fertiges Ganze gegenübertritt und wir dann den Kern derselben suchen. Man kann aber durchaus nicht der Ansicht sein, daß man zur Hervorbringung der Erscheinung mitwirkt, ohne dieses Hervorbringen von dem Kerne heraus zu bewirken.",
+      "en": ""
+    }
+  ]
+}

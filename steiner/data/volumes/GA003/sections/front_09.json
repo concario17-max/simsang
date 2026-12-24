@@ -1,0 +1,571 @@
+{
+  "ga": "GA003",
+  "section_id": "front_09",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "서론",
+    "de": "Einleitung",
+    "en": "Einleitung"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "서론",
+      "de": "Einleitung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이어지는 논의는 궁극적 요소로 거슬러 올라가는 인식 작용의 분석을 통해 인식 문제를 올바르게 정식화하고 그 해결의 길을 제시하는 것을 과제로 삼습니다. 이 논의는 칸트의 사고 과정에 입각한 인식론들을 비판함으로써, 그러한 입장에서는 해당 물음들의 해결이 결코 불가능함을 보여 줍니다. 물론 경험 개념에 관한 철저한 탐구를 담은 폴켈트의 기초 선행 연구(주1: 요하네스 폴켈트, 『경험과 사유. 인식론의 비판적 정초』, 함부르크·라이프치히 1886.)가 없었다면 우리가 시도하는 '주어진 것' 개념의 정밀한 규정이 매우 어려웠으리라는 점은 인정해야 합니다. 그러나 우리는 칸트에서 비롯된 인식론들에 달라붙어 있는 주관주의를 극복할 토대를 마련했다는 희망을 품습니다. 그리고 학문에 의해 가공되기 전에 세계상이 인식 작용 앞에 나타나는 주관적 형식은 오직 필연적인 통과 단계일 뿐이며 인식 과정 자체 속에서 극복된다는 점을 입증함으로써 이를 이루었다고 믿습니다. 실증주의와 신칸트주의가 유일하게 확실한 것으로 내세우기 좋아하는 이른바 경험은 우리에게는 오히려 가장 주관적인 것입니다. 그리고 이 점을 보여 줌으로써 우리는 스스로를 이해하는 인식론의 필연적 귀결로서 객관적 관념론을 정초합니다. 이 객관적 관념론은 현실이 주어진 존재와 개념으로 분열하는 근거를 인식 주체 안에서 찾으며, 그 매개를 객관적 세계 변증법이 아니라 주관적 인식 과정 속에서 본다는 점에서 헤겔의 형이상학적·절대적 관념론과 구별됩니다. 이 글의 필자는 물론 방법면에서는 본서와 본질적으로 다르고 인식의 최초 요소들로 거슬러 올라가는 작업도 결여되어 있지만, 1885년 저서 『괴테 세계관의 인식론 강요』에서 이미 한 차례 이 입장을 문필로 대변한 바 있습니다.",
+      "de": "[ 1 ] Die folgenden Erörterungen haben die Aufgabe, durch eine auf die letzten Elemente zurückgehende Analyse des Erkenntnisaktes das Erkenntnisproblem richtig zu formulieren und den Weg zu einer Lösung desselben anzugeben. Sie zeigen durch eine Kritik der auf Kantschem Gedankengange fußenden Erkenntnistheorien, daß von diesem Standpunkte aus niemals eine Lösung der einschlägigen Fragen möglich sein wird. Dabei ist allerdings anzuerkennen, daß ohne die grundlegenden Vorarbeiten Volkelts 1«Erfahrung und Denken. Kritische Grundlegung der Erkenntnistheorie», von Johannes Volkelt. Hamburg und Leipzig 1886 mit ihren gründlichen Untersuchungen über den Erfahrungsbegriff die präzise Fassung des Begriffes des «Gegebenen», wie wir sie versuchen, sehr erschwert worden wäre. Wir geben uns aber der Hoffnung hin, daß wir zu einer Überwindung des Subjektivismus, der den von Kant ausgehenden Erkenntnistheorien anhaftet, den Grund gelegt haben. Und zwar glauben wir dies durch unseren Nachweis getan zu haben, daß die subjektive Form, in welcher das Weltbild vor der Bearbeitung desselben durch die Wissenschaft für den Erkenntnisakt auftritt, nur eine notwendige Durchgangsstufe ist, die aber im Erkenntnisprozesse selbst überwunden wird. Uns gilt die sogenannte Erfahrung, die der Positivismus und der Neukantianismus so gerne als das einzig Gewisse hinstellen möchten, gerade für das Subjektivste. Und indem wir dieses zeigen, begründen wir den objektiven Idealismus als notwendige Folge einer sich selbst verstehenden Erkenntnistheorie. Derselbe unterscheidet sich von dem Hegelschen metaphysischen, absoluten Idealismus dadurch, daß er den Grund für die Spaltung der Wirklichkeit in gegebenes Sein und Begriff im Erkenntnissubjekt sucht und die Vermittlung derselben nicht in einer objektiven Weltdialektik, sondern im subjektiven Erkenntnisprozesse sieht. Der Schreiber dieser Zeilen hat diesen Standpunkt schon einmal auf Grund von Untersuchungen, die sich in der Methode von den vorliegenden freilich wesentlich unterscheiden, und denen auch das Zurückgehen auf die ersten Elemente des Erkennens fehlt, im Jahre 1885 in seinen «Grundlinien einer Erkenntnistheorie der Goetheschen Weltanschauung» schriftstellerisch vertreten.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이 논의와 관련하여 고려되는 최근 문헌은 다음과 같습니다. 여기서는 우리의 서술이 직접 참조하는 저작뿐만 아니라 우리가 논의하는 것과 유사한 물음들을 다루는 모든 저술을 함께 열거합니다. 본래적 의미의 철학 고전 저작들은 별도로 열거하지 않겠습니다.",
+      "de": "[ 2 ] Die neuere Literatur, die für diese Erörterungen in Betracht kommt, ist folgende. Wir führen dabei nicht nur dasjenige an, worauf unsere Darstellung unmittelbar Bezug hat, sondern auch alle jene Schriften, in denen Fragen behandelt werden, die den von uns erörterten ähnlich sind. Von einer besonderen Anführung der Schriften der eigentlichen philosophischen Klassiker sehen wir ab.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 인식론 일반과 관련하여 고려되는 문헌은 다음과 같습니다.",
+      "de": "[ 3 ] Für die Erkenntnistheorie im allgemeinen kommen in Betracht:",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "quote",
+      "ko": "R. 아베나리우스, 『최소 에너지 원리에 따른 세계 사유로서의 철학』 외, 라이프치히 1876 / 『순수 경험 비판』 제1권, 라이프치히 1888",
+      "de": "R. Avenarius, Philosophie als Denken der Welt gemäß dem Prinzip des kleinsten Kraftmaßes usw.; Leipzig 1876 ___Kritik der reinen Erfahrung; 1. Bd. Leipzig 1888",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "quote",
+      "ko": "J. F. A. 반젠, 『세계의 지식과 본질 속의 모순』 제1권, 라이프치히 1882",
+      "de": "J. F. A. Bahnsen, Der Widerspruch im Wissen und Wesen der Welt; 1. Bd. Leipzig 1882",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "quote",
+      "ko": "J. 바우만, 『세계에 대한 방향 잡기로서의 철학』, 라이프치히 1872",
+      "de": "J. Baumann, Philosophie als Orientierung über die Welt; Leipzig 1872",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "quote",
+      "ko": "J. S. 베크, 『비판 철학을 판단해야 하는 유일하게 가능한 입장』, 리가 1796",
+      "de": "J. 5. Beck, Einzig möglicher Standpunkt, aus welchem die kritische Philosophie beurteilt werden muß; Riga 1796",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "F. E. 베네케, 『형이상학 및 종교철학 체계』 외, 베를린 1839",
+      "de": "F. E. Beneke, System der Metaphysik und Religionsphilosophie usw.; Berlin 1839",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "quote",
+      "ko": "율리우스 베르크만, 『존재와 인식』 외, 베를린 1880",
+      "de": "Julius Bergmann, Sein und Erkennen usw.; Berlin 1880",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "A. E. 비더만, 『그리스도교 교의학』 제2판, 베를린 1884/85",
+      "de": "A. E. Biedermann, Christliche Dogmatik; 2. Aufl. Berlin 1884/85",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "quote",
+      "ko": "H. 코엔, 『칸트의 경험 이론』, 베를린 1871",
+      "de": "H. Cohen, Kants Theorie der Erfahrung; Berlin 1871",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "quote",
+      "ko": "P. 도이센, 『형이상학의 요소들』 제2판, 라이프치히 1890",
+      "de": "P. Deussen, Die Elemente der Metaphysik; 2. Auflage, Leipzig 1890",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "quote",
+      "ko": "W. 딜타이, 『정신과학 서설』 외, 라이프치히 1883. 특히 인식론과 다른 학문들의 관계를 다루는 서론 장들. 또한 같은 저자의 다음 논문도 고려된다: 「외부 세계의 실재성에 대한 우리 믿음의 기원과 그 정당성 문제 해결을 위한 기고」, 베를린 프로이센 왕립학술원 회의록, 베를린 1890, 977쪽",
+      "de": "W. Dilthey, Einleitung in die Geisteswissenschaften usw.; Leipzig 1883. - Besonders die einleitenden Kapitel, welche das Verhältnis der Erkenntnistheorie zu den übrigen Wissenschaften behandeln. - Ferner käme vom gleichen Verfasser auch noch in Betracht: Beiträge zur Lösung der Frage vom Ursprung unseres Glaubens an die Realität der Außenwelt und seinem Recht; Sitzungsberichte der Kgl. Preuß. Akademie der Wissenschaften zu Berlin, Berlin 1890, S.977",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "quote",
+      "ko": "A. 도르너, 『인간의 인식』 외, 베를린 1887",
+      "de": "A. Dorner, Das menschliche Erkennen usw.; Berlin 1887",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "quote",
+      "ko": "E. 드레어, 『지각과 사유에 대하여』, 베를린 1878",
+      "de": "E. Dreher, Über Wahrnehmung und Denken; Berlin 1878",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "G. 엥겔, 『존재와 사유』, 베를린 1889",
+      "de": "G. Engel, Sein und Denken; Berlin 1889",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "quote",
+      "ko": "W. 에노흐, 『지각의 개념』, 함부르크 1890",
+      "de": "W. Enoch, Der Begriff der Wahrnehmung; Hamburg 1890",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "quote",
+      "ko": "B. 에르트만, 『순수이성비판 초판과 재판에서의 칸트의 비판주의』, 라이프치히 1878",
+      "de": "B. Erdmann, Kants Kriticismus in der ersten und zweiten Auflage seiner Kritik der reinen Vernunft; Leipzig 1878",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "quote",
+      "ko": "F. 폰 펠데크, 『세계 질서의 토대로서의 감정』, 빈 1890",
+      "de": "F. v. Feldegg, Das Gefühl als Fundament der Weltordnung; Wien 1890",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "E. L. 피셔, 『인식론의 근본 물음들』, 마인츠 1887",
+      "de": "E. L. Fischer, Die Grundfragen der Erkenntnistheorie; Mainz 1887",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "quote",
+      "ko": "K. 피셔, 『논리학과 형이상학 체계 또는 지식학』 제2판, 하이델베르크 1865 / 『근대철학사』, 만하임 1860 (특히 칸트에 관한 부분들)",
+      "de": "K. Fischer, System der Logik und Metaphysik oder Wissenschaftslehre; 2. Auflage, Heidelberg 1865. ___Geschichte der neueren Philosophie; Mannheim 1860 (besonders die auf Kant bezüglichen Teile)",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "A. 간저, 『진리』, 그라츠 1890",
+      "de": "A. Ganser, Die Wahrheit; Graz 1890",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "quote",
+      "ko": "C. 괴링, 『비판 철학 체계』, 라이프치히 1874 / 「경험의 개념에 대하여」, 『학문적 철학 계간지』, 라이프치히 제1권 1877, 384쪽",
+      "de": "C. Göring, System der kritischen Philosophie; Leipzig 1874 ___Über den Begriff der Erfahrung; Vierteljahrsschrift für wissenschaftliche Philosophie; Leipzig 1. Jg. 1877, S.384",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "quote",
+      "ko": "E. 그림, 『인식 문제의 역사에 대하여』 외, 라이프치히 1890",
+      "de": "E. Grimm, Zur Geschichte des Erkenntnisproblems usw.; Leipzig 1890",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "quote",
+      "ko": "F. 그룽, 『확실성의 문제』, 하이델베르크 1886",
+      "de": "F. Grung, Das Problem der Gewißheit; Heidelberg 1886",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "quote",
+      "ko": "R. 하멀링, 『의지의 원자론』, 함부르크 1891",
+      "de": "R. Hamerling, Die Atomistik des Willens; Hamburg 1891",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "quote",
+      "ko": "F. 하름스, 『칸트 이후의 철학』, 베를린 1876",
+      "de": "F. Harms, Die Philosophie seit Kant; Berlin 1876",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "quote",
+      "ko": "E. 폰 하르트만, 『초월적 실재론의 비판적 정초』 제2판, 베를린 1875 / 『J. H. 폰 키르히만의 인식론적 실재론』, 베를린 1875 / 『인식론의 근본 문제』 외, 라이프치히 1889 / 『현대 철학의 비판적 편력』, 라이프치히 1889",
+      "de": "E. v. Hartmann, Kritische Grundlegung des transzendentalen Realismus; 2. Aufl. Berlin 1875 ___J. H. v. Kirchmanns erkenntnistheoretischer Realismus; Berlin 1875 ___Das Grundproblem der Erkenntnistheorie usw.; Leipzig 1889 ___Kritische Wanderungen durch die Philosophie der Gegenwart; Leipzig 1889",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "quote",
+      "ko": "H. L. F. 폰 헬름홀츠, 『지각 속의 사실들』, 베를린 1879",
+      "de": "H. L. F. v. Helmholtz, Die Tatsachen in der Wahrnehmung; Berlin 1879",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "quote",
+      "ko": "G. 헤이만스, 『학문적 사유의 법칙과 요소들』, 라이덴 1890",
+      "de": "G. Heymans, Die Gesetze und Elemente des wissenschaftlichen Denkens; Leyden 1890",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "quote",
+      "ko": "A. 횔더, 『칸트 인식론의 서술』, 튀빙겐 1874",
+      "de": "A. Hölder, Darstellung der Kantischen Erkenntnistheorie; Tübingen 1874",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "quote",
+      "ko": "A. 호르비츠, 『사유의 분석』 외, 할레 1875",
+      "de": "A. Horwicz, Analyse des Denkens usw.; Halle 1875",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "quote",
+      "ko": "F. H. 야코비, 『믿음에 관한 데이비드 흄, 또는 관념론과 실재론』, 브레슬라우 1787",
+      "de": "F. H. Jacobi, David Hume über den Glauben oder Idealismus und Realismus; Breslau 1787",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "quote",
+      "ko": "M. 카페스, 『스코틀랜드인 토머스 리드의 철학에서 확실성의 원리로서의 '상식(Common Sense)'』, 뮌헨 1890",
+      "de": "M. Kappes, Der « Common Sense » als Prinzip der Gewißheit in der Philosophie des Schotten Thomas Reid; München 1890",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "quote",
+      "ko": "M. 카우프만, 『인식론과 지식학의 토대』, 라이프치히 1890",
+      "de": "M. Kauffmann, Fundamente der Erkenntnistheorie und Wissenschaftslehre; Leipzig 1890",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "quote",
+      "ko": "B. 케리, 『경계 영역 이론의 체계』, 빈 1890",
+      "de": "B. Kerry, System einer Theorie der Grenzgebiete; Wien 1890",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "quote",
+      "ko": "J. H. 폰 키르히만, 『철학 저작 연구 입문으로서의 지식론』, 베를린 1868",
+      "de": "J. H. v. Kirchmann, Die Lehre vom Wissen als Einleitung in das Studium philosophischer Werke; Berlin 1868",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "quote",
+      "ko": "E. 라스, 「자아의 인과성」, 『학문적 철학 계간지』, 라이프치히 제4권(1880), 1쪽 이하, 185쪽 이하, 311쪽 이하 / 『관념론과 실증주의』, 베를린 1879",
+      "de": "E. Laas, Die Kausalität des Ich; Vierteljahrsschrift für wissenschaftliche Philosophie; Leipzig, 4. Jahrgang (1880) S.1 ff, 185ff, 311 ff ___Idealismus und Positivismus; Berlin 1879",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "quote",
+      "ko": "F. A. 랑게, 『유물론의 역사』, 이저론 1873/75",
+      "de": "F. A. Lange, Geschichte des Materialismus; Iserlohn 1873/75",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "quote",
+      "ko": "A. 폰 르클레르, 『일원론적 인식론을 위한 기고』, 브레슬라우 1882 / 「사유의 정언적 각인」, 『학문적 철학 계간지』, 라이프치히 제7권(1883), 257쪽 이하",
+      "de": "A. v. Leclair, Beiträge zu einer monistischen Erkenntnistheorie; Breslau 1882 Das kategorische Gepräge des Denkens; Vierteljahrsschrift für wissenschaftliche Philosophie, Leipzig, 7.Jahrgang (1883) S.257 ff",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "quote",
+      "ko": "O. 리프만, 『칸트와 후예들』, 슈투트가르트 1865 / 『현실의 분석을 위하여』, 슈트라스부르크 1880 / 『사상과 사실』, 슈트라스부르크 1882 / 『이론들의 정점』, 슈트라스부르크 1884",
+      "de": "O. Liebmann, Kant und die Epigonen; Stuttgart 1865 ___Zur Analysis der Wirklichkeit; Straßburg 1880 ___Gedanken und Tatsachen; Straßburg 1882 ___Die Klimax der Theorien; Straßburg 1884",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "quote",
+      "ko": "Th. 립스, 『영혼 생활의 근본 사실들』, 본 1883",
+      "de": "Th. Lipps, Grundtatsachen des Seelenlebens; Bonn 1883",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "quote",
+      "ko": "H. R. 로체, 『철학 체계』 제1부: 논리학, 라이프치히 1874",
+      "de": "H. R. Lotze, System der Philosophie, 1. Teil: Logik; Leipzig 1874",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "quote",
+      "ko": "J. V. 마이어, 『인식에 대하여』, 프라이부르크 1885",
+      "de": "J. V. Mayer, Vom Erkennen; Freiburg i. Br. 1885",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "quote",
+      "ko": "A. 마이농, 『흄 연구』, 빈 1877",
+      "de": "A. Meinong, Hume-Studien; Wien 1877",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "quote",
+      "ko": "J. S. 밀, 『귀납적·연역적 논리학 체계』, 1843; 독일어역 브라운슈바이크 1849",
+      "de": "J. St. Mill, System der induktiven und deduktiven Logik; 1843; deutsch Braunschweig 1849",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "quote",
+      "ko": "W. 뮌츠, 『칸트 인식론의 기초』 제2판, 브레슬라우 1885",
+      "de": "W. Münz, Die Grundlagen der Kantschen Erkenntnistheorie; 2. Auflage, Breslau 1885",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "quote",
+      "ko": "G. 노이데커, 『인식론의 근본 문제』, 뇌르틀링겐 1881",
+      "de": "G. Neudecker, Das Grundproblem der Erkenntnistheorie; Nördlingen 1881",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "quote",
+      "ko": "F. 파울젠, 『칸트 인식론 발전사 시론』, 라이프치히 1875",
+      "de": "F. Paulsen, Versuch einer Entwicklungsgeschichte der Kantschen Erkenntnistheorie; Leipzig 1875",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "quote",
+      "ko": "J. 렘케, 『지각과 개념으로서의 세계』 외, 베를린 1880",
+      "de": "J. Rehmke, Die Welt als Wahrnehmung und Begriff usw.; Berlin 1880",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "quote",
+      "ko": "Th. 리드, 『건전한 상식의 원리에 따른 인간 정신 탐구』, 1764; 독일어역 라이프치히 1782",
+      "de": "Th. Reid, Untersuchungen über den menschlichen Geist nach Prinzipien des gesunden Menschenverstandes; 1764, deutsch Leipzig 1782",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "quote",
+      "ko": "A. 릴, 『철학적 비판주의와 실증 과학에 대한 그 의의』, 라이프치히 1887",
+      "de": "A. Riehl, Der philosophische Kritizismus und seine Bedeutung für die positive Wissenschaft; Leipzig 1887",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "quote",
+      "ko": "J. 륄프, 『세계 사상과 사상 세계의 학문, 새로운 형이상학의 체계』, 라이프치히 1888",
+      "de": "J. Rülf, Wissenschaft des Weltgedankens und der Gedankenwelt, System einer neuen Metaphysik; Leipzig 1888",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "quote",
+      "ko": "R. 폰 슈베르트-졸데른, 『인식론의 기초』, 라이프치히 1884",
+      "de": "R. v. Schubert-Soldern, Grundlagen einer Erkenntnistheorie; Leipzig 1884",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "quote",
+      "ko": "G. E. 슐체, 『아이네시데무스』, 헬름슈테트 1792",
+      "de": "G. E. Schulze, Aenesidemus; Helmstädt 1792",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "quote",
+      "ko": "W. 슈페, 「무전제적 인식론을 위하여」, 『철학 월보』, 베를린·라이프치히·하이델베르크 1882, 제18권 제6·7호",
+      "de": "W. Schuppe, Zur voraussetzungslosen Erkenntnistheorie; Philosophische Monatshefte, Berlin, Leipzig, Heidelberg 1882, Band XVIII, Heft 6 u. 7",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "quote",
+      "ko": "R. 자이델, 『논리학 또는 지식의 학문』, 라이프치히 1866",
+      "de": "R. Seydel, Logik oder Wissenschaft vom Wissen; Leipzig 1866",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "quote",
+      "ko": "크리스토프 폰 지크바르트, 『논리학』, 프라이부르크 1878",
+      "de": "Christoph v. Sigwart, Logik; Freiburg i. Br. 1878",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "quote",
+      "ko": "A. 슈타들러, 『칸트 철학에서의 순수 인식론의 원칙들』, 라이프치히 1876",
+      "de": "A. Stadler, Die Grundsätze der reinen Erkenntnistheorie in der Kantischen Philosophie; Leipzig 1876",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "quote",
+      "ko": "H. 텐, 『지성론(De l'Intelligence)』 제5판, 파리 1888",
+      "de": "H. Taine, De l'Intelligence; 5. Auflage, Paris 1888",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "A. 트렌델렌부르크, 『논리적 탐구』, 라이프치히 1862",
+      "de": "A. Trendelenburg, Logische Untersuchungen; Leipzig 1862",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "quote",
+      "ko": "F. 위버베크, 『논리학 체계』 제3판, 본 1882",
+      "de": "F. Ueberweg, System der Logik; 3. Auflage, Bonn 1882",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "quote",
+      "ko": "H. 파이힝거, 『하르트만, 뒤링 그리고 랑게』, 이저론 1876",
+      "de": "H. Vaihinger, Hartmann, Dühring und Lange; Iserlohn 1876",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "quote",
+      "ko": "Th. 밤뷜러, 『순수이성비판 반박』, 라이프치히 1890",
+      "de": "Th. Vambühler, Widerlegung der Kritik der reinen Vernunft; Leipzig 1890",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "quote",
+      "ko": "J. 폴켈트, 『임마누엘 칸트의 인식론』 외, 함부르크 1879 / 『경험과 사유』, 함부르크 1886",
+      "de": "J. Volkelt, Immanuel Kants Erkenntnistheorie usw.; Hamburg 1879 ___Erfahrung und Denken; Hamburg 1886",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "quote",
+      "ko": "R. 발레, 『뇌와 의식』, 빈 1884",
+      "de": "R. Wahle, Gehirn und Bewußtsein; Wien 1884",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "W. 빈델반트, 『전주곡』, 프라이부르크 1884 / 「칸트의 '물자체' 학설의 여러 단계」, 『학문적 철학 계간지』, 라이프치히 제1권(1877), 224쪽 이하",
+      "de": "W. Windelband, Präludien; Freiburg i. Br. 1884 ___Die verschiedenen Phasen der Kantschen Lehre vom « Ding an sich»; Vierteljahrsschrift für wissenschaftliche Philosophie, Leipzig, 1.Jahrgang (1877), S.224 ff",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "quote",
+      "ko": "J. H. 비테, 『칸트 이해를 위한 기고』, 베를린 1874 / 『경험 불가능한 존재의 인식을 위한 예비 연구』, 본 1876",
+      "de": "J. H. Witte, Beiträge zum Verständnis Kants; Berlin 1874 ___Vorstudien zur Erkenntnis des unerfahrbaren Seins; Bonn 1876",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "H. 볼프, 『우리 표상들과 우리 바깥 사물들의 연관에 대하여』, 라이프치히 1874",
+      "de": "H. Wolff, Über den Zusammenhang unserer Vorstellungen mit den Dingen außer uns; Leipzig 1874",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "quote",
+      "ko": "J. 볼프, 『의식과 그 대상』, 베를린 1889",
+      "de": "J. Wolff, Das Bewußtsein und sein Objekt; Berlin 1889",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "quote",
+      "ko": "W. 분트, 『논리학』 제1권: 인식론, 슈투트가르트 1880",
+      "de": "W. Wundt, Logik, 1. Bd.: Erkenntnislehre; Stuttgart 1880",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "피히테와 관련하여 고려되는 문헌은 다음과 같습니다.",
+      "de": "Für Fichte kommen in Betracht:",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "quote",
+      "ko": "F. C. 비더만, 『발생적 철학 방식과 방법, 특히 피히테·셸링·헤겔에 관하여 — 피히테의 종합적 방법을 제시하는 학위논문 제1부』 외, 라이프치히 1835",
+      "de": "F. C. Biedermann, De Genetica philosophandi ratione et methodo, praesertim Fichtii, Schellingii, Hegelii, Dissertationis particula prima, syntheticam Fichtii methodum exhibens usw.; Lipsiae 1835",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "quote",
+      "ko": "F. 프레데리히스, 『칸트와 피히테의 자유 개념』, 베를린 1886",
+      "de": "F. Frederichs, Der Freiheitsbegriff Kants und Fichtes; Berlin 1886",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "quote",
+      "ko": "O. 귈호프, 『초월적 관념론』, 할레 1888",
+      "de": "O. Gühlhof, Der transcendentale Idealismus; Halle 1888",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "quote",
+      "ko": "P. P. 헨젤, 『피히테의 순수 자아와 칸트의 통각 통일의 관계에 대하여』, 프라이부르크 1885",
+      "de": "P. P. Hensel, Über die Beziehung des reinen Ich bei Fichte zur Einheit der Apperception bei Kant; Freiburg i. Br. 1885",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "quote",
+      "ko": "G. 슈바베, 『피히테와 쇼펜하우어의 의지 학설 및 그것이 세계 파악과 삶의 영위에 미치는 귀결』, 예나 1887",
+      "de": "G. Schwabe, Fichtes und Schopenhauers Lehre vom Willen mit ihren Consequenzen für Weltbegreifung und Lebensführung; Jena 1887",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 4 ] 1862년 피히테 기념일에 출간된 수많은 저술은 물론 여기서는 고려하지 않습니다. 기껏해야 비교적 중요한 이론적 관점을 담고 있는 트렌델렌부르크의 연설(A. 트렌델렌부르크, 『J. G. 피히테를 기리며』, 베를린 1862) 정도만 언급해 두고자 합니다.",
+      "de": "[ 4 ] Die zahlreichen zum Fichte-Jubiläum 1862 erschienenen Schriften finden natürlich hier keine Berücksichtigung. Höchstens die Rede Trendelenburgs (A. Trendelenburg, Zur Erinnerung an J. G. Fichte; Berlin 1862), welche wichtigere theoretische Gesichtspunkte enthält, möge erwähnt werden.",
+      "en": ""
+    }
+  ]
+}

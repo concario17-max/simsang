@@ -24,6 +24,101 @@
       "cover": "data/volumes/GA001/cover.jpg"
     },
     {
+      "ga": "GA001f",
+      "theme": "foundations",
+      "title": {
+        "ko": "괴테 자연과학 저작 서설 부록/단편",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 8,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA001f/cover.jpg"
+    },
+    {
+      "ga": "GA002",
+      "theme": "foundations",
+      "title": {
+        "ko": "실러를 각별히 고려한 괴테 세계관의 인식론 기본 노선들",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 23,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA002/cover.jpg"
+    },
+    {
+      "ga": "GA003",
+      "theme": "foundations",
+      "title": {
+        "ko": "진실과 과학",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 10,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA003/cover.jpg"
+    },
+    {
+      "ga": "GA004",
+      "theme": "foundations",
+      "title": {
+        "ko": "자유의 철학: 현대 세계관의 특징/자연과학적 방법에 따른 영적 관찰 결과",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 18,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA004/cover.webp"
+    },
+    {
+      "ga": "GA005",
+      "theme": "foundations",
+      "title": {
+        "ko": "프리드리히 니체, 시대에 저항한 투사",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 8,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA005/cover.jpg"
+    },
+    {
       "ga": "GA013",
       "theme": "foundations",
       "title": {

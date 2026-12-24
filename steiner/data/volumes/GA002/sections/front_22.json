@@ -1,0 +1,67 @@
+{
+  "ga": "GA002",
+  "section_id": "front_22",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "1886년 초판 서문",
+    "de": "Vorwort zur ersten Auflage 1886",
+    "en": "Vorwort zur ersten Auflage 1886"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "1886년 초판 서문",
+      "de": "Vorwort zur ersten Auflage 1886",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "퀴르슈너 교수님으로부터 『독일 국민문학 총서』를 위해 괴테의 자연과학 저작들을 편집·출간해 달라는 영예로운 의뢰를 받았을 때, 나는 그러한 작업 앞에서 내가 마주하게 될 어려움들을 아주 잘 의식하고 있었습니다. 나는 거의 보편적으로 굳어진 하나의 견해에 맞서야 했습니다.",
+      "de": "[ 1 ] Als mir durch Herrn Prof. Kürschner der ehrenvolle Auftrag wurde, die Herausgabe von Goethes naturwissenschaftlichen Schriften für die Deutsche National-Literatur zu besorgen, war ich mir der Schwierigkeiten sehr wohl bewußt, die mir bei einem solchen Unternehmen gegenüberstehen. Ich mußte einer Ansicht, die sich fast allgemein festgesetzt hat, entgegentreten.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "괴테의 문학 작품들이 우리 전체 교양의 토대라는 확신은 갈수록 널리 퍼지고 있는 반면, 괴테의 학문적 노력을 가장 폭넓게 인정하는 사람들조차 거기서 후대 학문의 과정에서 온전한 확증을 얻은 진리들의 막연한 예감 이상을 보지 않습니다. 그의 천재적인 시선이 여기서 자연법칙성들을 예감하는 데 성공했고, 그것이 나중에 그와는 무관하게 엄밀한 학문에 의해 다시 발견되었다는 것입니다. 괴테의 다른 활동에 대해서는 모든 교양인이 반드시 대면해야 한다고 온전히 인정하면서도, 그의 학문적 견해에 대해서는 이를 거부합니다. 사람들은 시인의 학문적 저작에 깊이 들어감으로써 오늘날의 학문이 그 없이도 제공하지 못할 무언가를 얻을 수 있다는 점을 결코 인정하려 하지 않습니다.",
+      "de": "[ 2 ] Während die Überzeugung immer mehr an Verbreitung gewinnt, daß Goethes Dichtungen die Grundlage unserer ganzen Bildung sind, sehen selbst jene, die am weitesten in der Anerkennung seiner wissenschaftlichen Bestrebungen gehen, in diesen nicht mehr als Vorahnungen von Wahrheiten, die im späteren Verlaufe der Wissenschaft ihre volle Bestätigung gefunden haben. Seinem genialischen Blicke soll es hier gelungen sein, Naturgesetzlichkeiten zu ahnen, die dann unabhängig von ihm von der strengen Wissenschaft wieder gefunden wurden. Was man der übrigen Tätigkeit Goethes im vollsten Maße zugesteht, daß sich jeder Gebildete mit ihr auseinanderzusetzen hat, das wird bei seiner wissenschaftlichen Ansicht abgelehnt. Man wird durchaus nicht zugeben, daß man durch ein Eingehen auf des Dichters wissenschaftliche Werke etwas gewinnen könne, was die Wissenschaft nicht auch ohne ihn heute bieten würde.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "내가 지극히 존경하는 스승 K. J. 슈뢰어를 통해 괴테의 세계관에 입문했을 때, 나의 사유는 이미 시인의 단순한 개별 발견들을 넘어 핵심으로 향할 수 있는 방향을 잡고 있었습니다. 곧 괴테가 그러한 개별 사실을 자신의 자연관 전체 속에 어떻게 편입시켰는지, 자연 존재들의 연관성에 대한 통찰에 도달하기 위해—혹은 그 자신이 (「직관적 판단력」이라는 논문에서[주1: 괴테, 「직관적 판단력」: 퀴르슈너의 『독일 국민문학 총서』 중 『괴테의 자연과학 저작』 제1권 115쪽 참조.]) 매우 적절히 표현했듯 자연의 산출에 정신적으로 참여하기 위해—그것을 어떻게 활용했는지에 주목하게 된 것입니다. 나는 곧 오늘날의 학문이 괴테에게 인정해 주는 저 성과들은 비본질적인 것이며, 정작 중대한 바는 간과되고 있음을 깨달았습니다. 저 개별 발견들은 정말로 괴테의 연구 없이도 이루어졌을 것입니다. 그러나 그의 웅대한 자연관은 학문이 그것을 괴테 자신으로부터 직접 길어 올리지 않는 한 결여된 채로 남을 것입니다. 이로써 나의 편집본 서문들이 나아가야 할 방향이 주어졌습니다. 그 서문들은 괴테가 표명한 모든 개별 견해가 그의 천재성의 전체성으로부터 도출되어야 함을 보여 주어야 합니다.[주2: 나의 견해가 괴테 세계관의 전체상에 어떻게 부합하는지에 대해서는 슈뢰어가 『괴테의 자연과학 저작』(퀴르슈너 『국민문학 총서』 제1권 I-XIV쪽)에 붙인 서문에서 다루고 있습니다. (그의 『파우스트』 주석판 제2부 제6판, 슈투트가르트 1926, V쪽도 참조.)]",
+      "de": "[ 3 ] Als ich durch K.J.Schröer, meinen vielgeliebten Lehrer, in die Weltansicht Goethes eingeführt wurde, hatte mein Denken bereits eine Richtung genommen, die es mir möglich machte, mich über die bloßen Einzelentdeckungen des Dichters hinweg zur Hauptsache zu wenden: zu der Art, wie Goethe eine solche Einzeltatsache dem Ganzen seiner Naturauffassung einfügte, wie er sie verwertete, um zu einer Einsicht in den Zusammenhang der Naturwesen zu gelangen oder wie er sich selbst (in dem Aufsatze «Anschauende Urteilskraft») 1Goethe, «Anschauende Urteilskraft»: Vergleiche Goethes Naturwissenschaftliche Schriften, Band I, Seite 115, in Kürschners Deutscher, National-Literatur. so treffend ausdrückt, um an den Produktionen der Natur geistig teilzunehmen. Ich erkannte bald, daß jene Errungenschaften, die Goethe von der heutigen Wissenschaft zugestanden werden, das Unwesentliche sind, während das Bedeutsame gerade übersehen wird. Jene Einzelentdeckungen wären wirklich auch ohne Goethes Forschen gemacht worden; seiner großartigen Naturauffassung aber wird die Wissenschaft solange entbehren, als sie sie nicht direkt von ihm selbst schöpft. Damit war die Richtung gegeben, die die Einleitungen zu meiner Ausgabe zu nehmen haben. Sie müssen zeigen, daß jede einzelne von Goethe ausgesprochene Ansicht aus der Totalität seines Genius abzuleiten ist.2Über die Art, wie sich meine Ansichten dem Gesamtbilde Goethescher Weltanschauung einfügen, handelt Schröer in seinem Vorworte zu Goethes Naturwissenschaftlichen Schriften (Kürschners National-Literatur, Band I, Seite I-XIV). (Vergleiche auch dessen Faust-Ausgabe, II. Teil, 6. Auflage, Stuttgart 1926, Seite V.)",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이 작업이 따라야 할 원리들이 바로 이 소책자의 주제입니다. 이 책은 우리가 괴테의 학문적 견해로 제시하는 바가 독자적인 정초 또한 가능함을 보여 주고자 합니다.",
+      "de": "[ 4 ] Die Prinzipien, nach denen dies zu geschehen hat, sind der Gegenstand des vorliegenden Schriftchens. Es soll zeigen, daß das, was wir als Goethes wissenschaftliche Anschauungen hinstellen, auch einer selbständigen Begründung fähig ist.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이로써 이어지는 논문들 앞에 미리 밝혀 두어야 할 필요한 말은 모두 다한 셈입니다. 이제 나에게 남은 것은 즐거운 의무 하나를 이행하는 일, 곧 나의 학문적 노력에 언제나 각별히 호의적인 태도로 화답해 주셨으며 이 소책자에도 친절히 후원을 아끼지 않으신 퀴르슈너 교수님께 깊은 감사의 말씀을 올리는 일뿐입니다.",
+      "de": "[ 5 ] Damit hätte ich alles gesagt, was mir den folgenden Abhandlungen voranzuschicken nötig schien. Es obliegt mir nur noch, eine angenehme Pflicht zu erfüllen, nämlich Herrn Prof. Kürschner, der in der außerordentlich wohlwollenden Weise, in der er meinen wissenschaftlichen Bemühungen stets entgegengekommen ist, auch diesem Schriftchen seine Förderung freundlichst angedeihen ließ, meinen tiefgefühltesten Dank auszusprechen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "1886년 4월 말, 루돌프 슈타이너",
+      "de": "Ende April 1886 Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

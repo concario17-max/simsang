@@ -1,0 +1,53 @@
+{
+  "ga": "GA005",
+  "section_id": "front_07",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "초판 서문",
+    "de": "Vorrede zur ersten Auflage",
+    "en": "Vorrede zur ersten Auflage"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "초판 서문",
+      "de": "Vorrede zur ersten Auflage",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 제가 6년 전 프리드리히 니체의 저작들을 알게 되었을 때, 저의 내면에는 이미 그의 사상과 유사한 관념들이 형성되어 있었습니다. 저는 그와는 독립적으로, 그리고 그와는 다른 길을 통해 니체가 자신의 저작 『차라투스트라』, 『선악의 저편』, 『도덕의 계보』, 『우상의 황혼』에서 표명한 바와 일치하는 견해들에 도달했습니다. 이미 1886년에 출간된 저의 작은 책 『괴테 세계관의 인식론』에서도 앞서 언급한 니체의 저작들과 동일한 정신적 태도가 표현되어 있습니다.",
+      "de": "[ 1 ] Als ich vor sechs Jahren die Werke Friedrich Nietzsches kennen lernte, waren in mir bereits Ideen ausgebildet, die den seinigen ähnlich sind. Unabhängig von ihm und auf anderen Wegen als er, bin ich zu Anschauungen gekommen, die im Einklang stehen mit dem, was Nietzsche in seinen Schriften: «Zarathustra», «Jenseits von Gut und Böse», «Genealogie der Moral» und «Götzen-Dämmerung» ausgesprochen hat. Schon in meinem 1886 erschienenen kleinen Buche «Erkenntnistheorie der Goetheschen Weltanschauung» kommt dieselbe Gesinnung zum Ausdruck wie in den genannten Werken Nietzsches.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이것이 제가 니체의 표상과 감정의 삶을 하나의 초상으로 그려내고자 하는 내적 충동을 느낀 이유입니다. 저는 이러한 초상이 앞서 언급한 그의 후기 저작들에 따라 구성될 때 니체 본연의 모습과 가장 닮게 된다고 믿습니다. 그래서 저는 그렇게 서술했습니다. 니체의 초기 저작들은 우리에게 탐구하는 자로서의 그를 보여줍니다. 그 저작들 속에서 그는 쉼 없이 위를 향해 나아가는 자로 나타납니다. 그의 후기 저작들에서 우리는 그가 자신의 고유한 정신적 기질에 걸맞은 높이를 지닌 정상에 도달한 모습을 보게 됩니다. 지금까지 니체에 관해 출간된 대부분의 저작들은 그의 발전을 마치 그가 저술 활동의 여러 시기에 서로 다소 상이한 견해들을 가졌던 것처럼 서술합니다. 저는 니체에게서 견해의 변화란 말할 수 없으며, 오직 상승 운동, 곧 초기 저작들을 집필할 당시에는 아직 자신의 견해에 상응하는 표현 형식을 찾지 못했던 한 인격의 자연스러운 발전만이 존재한다는 점을 보이고자 했습니다.",
+      "de": "[ 2 ] Dies ist der Grund, warum ich mich gedrängt fühlte, ein Bild von dem Vorstellungs- und Empfindungsleben Nietzsches zu zeichnen. Ich glaube, dass ein solches Bild Nietzsche am ähnlichsten dann wird, wenn man es seinen erwähnten letzten Schriften gemäß schafft. So habe ich es getan. Die früheren Schriften Nietzsches zeigen uns ihn als Suchenden. Er stellt sich uns in ihnen dar als rastlos aufwärts Strebender. In seinen letzten Schriften sehen wir ihn auf dem Gipfel angelangt, der eine seiner ureigenen Geistesart angemessene Höhe hat. In den meisten der bis jetzt über Nietzsche erschienenen Schriften wird dessen Entwicklung so dargestellt, als ob er in den verschiedenen Zeiten seiner Schriftstellerlaufbahn voneinander mehr oder weniger abweichende Meinungen gehabt hätte. Ich habe zu zeigen versucht, dass von einem Meinungswechsel bei Nietzsche nicht die Rede sein kann, sondern nur von einer Aufwärts-Bewegung, von der naturgemäßen Entwicklung einer Persönlichkeit, die noch nicht die ihren Anschauungen entsprechende Ausdrucksform gefunden hatte, als sie ihre ersten Schriften schrieb.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 니체 활동의 궁극적 목표는 '초인(Übermensch)'이라는 유형을 그려내는 것입니다. 저는 이 유형의 성격을 규정하는 일을 제 저작의 주요 과제 중 하나로 여겼습니다. 제가 그린 초인의 상은 현재 니체에 관해 가장 널리 퍼져 있는 루 안드레아스-살로메 여사의 책에서 그려진 왜곡된 초상과 정반대의 것이 되었습니다. 살로메 여사가 초인으로부터 만들어낸 그 신비주의적 괴물만큼 니체의 정신에 더 크게 반하는 것을 세상에 내놓을 수는 없습니다. 저의 책은 니체의 사상 어디에서도 신비주의의 흔적은 단 조금도 찾아볼 수 없음을 보여줍니다. 『인간적인, 너무나 인간적인』에 담긴 니체의 사상이 『심리학적 관찰』과 『도덕적 감정의 기원』 등의 저자인 파울 레의 서술에 영향을 받았다는 살로메 여사의 견해를 반박하는 일에는 저는 관여하지 않았습니다. 파울 레처럼 평범한 두뇌가 니체에게 중대한 인상을 줄 수는 없었기 때문입니다. 살로메 여사의 책이 니체에 관한 실로 불쾌한 견해들을 퍼뜨리는 데 그토록 큰 기여를 하지 않았더라면, 저는 이곳에서도 이러한 사안들을 언급하지 않았을 것입니다. 니체 저작의 탁월한 편집자인 프리츠 쾨겔은 『문학 잡지』에서 이 졸작에 마땅한 비판을 가한 바 있습니다.",
+      "de": "[ 3 ] Das Endziel von Nietzsches Wirken ist die Zeichnung des Typus «Übermensch». Diesen Typus zu charakterisieren, habe ich als eine der Hauptaufgaben meiner Schrift betrachtet. Mein Bild des Übermenschen ist genau das Gegenteil des Zerrbildes geworden, das in dem augenblicklich verbreitetsten Buche über Nietzsche von Frau Lou Andreas-Salomé entworfen ist. Man kann nichts dem Nietzscheschen Geiste mehr Zuwiderlaufendes in die Welt setzen, als das mystische Ungetüm, das Frau Salomé aus dem Übermenschen gemacht hat. Mein Buch zeigt, dass in Nietzsches Ideen nirgends auch nur die geringste Spur von Mystik anzutreffen ist. Auf die Widerlegung der Ansicht von Frau Salomé, dass Nietzsches Gedanken in «Menschliches, Allzumenschliches» von den Ausführungen Paul Rées, des Verfassers der «Psychologischen Beobachtungen» und des «Ursprungs der moralischen Empfindungen» und so weiter, beeinflusst seien, habe ich mich nicht eingelassen. Ein so mittelmäßiger Kopf wie Paul Rée konnte auf Nietzsche keinen bedeutenden Eindruck machen. Ich würde diese Dinge auch hier nicht berühren, wenn nicht das Buch von Frau Salomé so viel beigetragen hätte, geradezu widerwärtige Ansichten über Nietzsche zu verbreiten. Fritz Koegel, der ausgezeichnete Herausgeber von Nietzsches Werken, hat im «Magazin für Literatur» diesem Machwerke die gebührende Abfertigung angedeihen lassen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 저는 제 저작이 집필되는 동안 니체의 여동생인 푀르스터-니체 여사로부터 받은 수많은 호의에 진심으로 감사를 표하지 않고서는 이 짧은 서문을 마칠 수 없습니다. 나움부르크의 '니체 아카이브'에서 보낸 시간들 덕분에, 이어지는 사상들이 쓰인 그 분위기가 저에게 주어졌습니다.",
+      "de": "[ 4 ] Ich kann diese kurze Vorrede nicht beschließen, ohne Frau Förster-Nietzsche, der Schwester Nietzsches, herzlichst zu danken für die vielen Freundlichkeiten, die ich von ihr während der Zeit erfahren habe, in der meine Schrift entstanden ist. Den im «Nietzsche-Archiv» in Naumburg verlebten Stunden verdanke ich die Stimmung, aus der heraus die folgenden Gedanken geschrieben sind.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "ga": "GA003",
+  "title": {
+    "ko": "진실과 과학",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1. 예비 고찰",
+        "de": "1. Vorbemerkungen",
+        "en": "1. Vorbemerkungen"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "2. 칸트의 인식론적 근본 물음",
+        "de": "2. Kants erkenntnistheoretische Grundfrage",
+        "en": "2. Kants erkenntnistheoretische Grundfrage"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "3. 칸트 이후의 인식론",
+        "de": "3. Die Erkenntnistheorie nach Kant",
+        "en": "3. Die Erkenntnistheorie nach Kant"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "4. 인식론의 출발점들",
+        "de": "4. Die Ausgangspunkte der Erkenntnistheorie",
+        "en": "4. Die Ausgangspunkte der Erkenntnistheorie"
+      }
+    },
+    {
+      "section_id": "front_05",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "5. 인식과 현실",
+        "de": "5. Erkennen und Wirklichkeit",
+        "en": "5. Erkennen und Wirklichkeit"
+      }
+    },
+    {
+      "section_id": "front_06",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "6. 무전제적 인식론과 피히테의 지식학",
+        "de": "6. Die voraussetzunglose Erkenntnistheorie und Fichtes Wissenschaftslehre",
+        "en": "6. Die voraussetzunglose Erkenntnistheorie und Fichtes Wissenschaftslehre"
+      }
+    },
+    {
+      "section_id": "front_07",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "7. 인식론적 결론 고찰",
+        "de": "7. Erkenntnistheoretische Schlussbetrachtung",
+        "en": "7. Erkenntnistheoretische Schlussbetrachtung"
+      }
+    },
+    {
+      "section_id": "front_08",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "8. 실천적 결론 고찰",
+        "de": "8. Praktische Schlussbetrachtung",
+        "en": "8. Praktische Schlussbetrachtung"
+      }
+    },
+    {
+      "section_id": "front_09",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "서론",
+        "de": "Einleitung",
+        "en": "Einleitung"
+      }
+    },
+    {
+      "section_id": "front_10",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "1892년 초판 서문",
+        "de": "Vorrede zur 1. Auflage 1892",
+        "en": "Vorrede zur 1. Auflage 1892"
+      }
+    }
+  ]
+}

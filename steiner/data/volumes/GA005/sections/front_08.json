@@ -1,0 +1,144 @@
+{
+  "ga": "GA005",
+  "section_id": "front_08",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "니체의 저작",
+    "de": "Nietzsches Werke",
+    "en": "Nietzsches Werke"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "니체의 저작",
+      "de": "Nietzsches Werke",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "저는 독자의 이해를 돕기 위해 지금까지 출간되었으며 저의 서술에서 고려되는 니체의 저작들을 여기에 열거하고, 각 저작마다 초판 출간 연도를 덧붙입니다.",
+      "de": "Ich führe hier zur Orientierung die bis jetzt erschienenen und für meine Ausführungen in Betracht kommenden Schriften Nietzsches an und füge zu jeder einzelnen die Jahreszahl des Erscheinens der ersten Auflage hinzu.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "『비극의 탄생. 혹은 그리스 정신과 염세주의』. 초판은 1872년에 출간되었습니다. 「자기비판의 시도」를 앞머리에 수록한 신판은 1886년에 출간되었습니다.",
+      "de": "Die Geburt der Tragödie. Oder: Griechentum und Pessimismus. Die 1. Aufl. erschien 1872. Eine neue Ausgabe mit vorgedrucktem \"Versuch einer Selbstkritik\" erschien 1886.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "『반시대적 고찰』. 제1편: 다비트 슈트라우스, 고백자이자 저술가, 초판 1873년. — 제2편: 삶에 대한 역사의 공과, 초판 1874년. — 제3편: 교육자로서의 쇼펜하우어, 초판 1874년. — 제4편: 바이로이트의 리하르트 바그너, 초판 1876년.",
+      "de": "Unzeitgemäße Betrachtungen. Erstes Stück: David Strauß, der Bekenner und der Schriftsteller 1. Aufl. 1873. — Zweites Stück: Vom Nutzen und Nachteil der Historie für das Leben 1. Aufl. 1874. — Drittes Stück: Schopenhauer als Erzieher 1. Aufl. 1874. — Viertes Stück: Richard Wagner in Bayreuth 1. Aufl. 1876.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "『인간적인, 너무나 인간적인. 자유정신을 위한 책』 제1권. 초판 1878년. 입문 서문이 덧붙여진 신판은 1886년에 출간되었습니다.",
+      "de": "Menschliches, Allzumenschliches. Ein Buch für freie Geister 1. Band. 1. Aufl. 1878. Eine neue Ausgabe mit einer einführenden Vorrede erschien 1886.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "『인간적인, 너무나 인간적인. 자유정신을 위한 책』 제2권. 이 책의 두 부인 「여러 가지 의견과 잠언」과 「방랑자와 그의 그림자」는 처음에 각각 별도의 책으로 출간되었습니다. 첫 번째 것은 1879년에 『인간적인, 너무나 인간적인. 자유정신을 위한 책. 부록: 여러 가지 의견과 잠언』이라는 제목으로, 두 번째 것은 1880년에 출간되었습니다. 두 부는 1886년에 한 권으로 합쳐져 입문 서문이 덧붙여졌으며, 『인간적인, 너무나 인간적인. 자유정신을 위한 책. 제2권. 입문 서문이 붙은 신판』이라는 제목을 달았습니다.",
+      "de": "Menschliches, Allzumenschliches. Ein Buch für freie Geister 2. Band. Die beiden Abteilungen dieses Buches: \"Vermischte Meinungen und Sprüche\" und \"Der Wanderer und sein Schatten\" erschienen zuerst jede als besonderes Buch. Die erste 1879 unter dem Titel: \"Menschliches, Allzumenschliches. Ein Buch für freie Geister. Anhang: Vermischte Meinungen und Sprüche\", die zweite 1880. Beide Abteilungen wurden 1886 zu einem Bande vereinigt, der mit einer einführenden Vorrede versehen wurde und der den Titel trug: \"Menschliches, Allzumenschliches. Ein Buch für freie Geister. Zweiter Band. Neue Ausgabe mit einer einführenden Vorrede.\"",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "『아침놀. 도덕적 편견에 관한 사유』 초판 1881년. 입문 서문이 붙은 신판 1887년.",
+      "de": "Morgenröte. Gedanken über die moralischen Vorurteile 1. Aufl. 1881. Neue Ausgabe mit einer einführenden Vorrede 1887.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "『즐거운 학문(La gaya scienza)』. 초판 1882년. 서문이 붙은 신판 1887년.",
+      "de": "Die fröhliche Wissenschaft («La gaya scienza»). 1. Aufl. 1882. Neue Ausgabe mit einer Vorrede 1887.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "『차라투스트라는 이렇게 말했다』. 각 부는 처음에 개별적으로 출간되었습니다. 제1부 1883년, 제2부 1883년, 제3부 1884년. 세 부의 첫 합본은 1886년에 출간되었습니다. 제4부는 1885년에 오직 친구들만을 위해 40부 인쇄되었으며, 1891년에야 비로소 초판으로 출간되었습니다.",
+      "de": "Also sprach Zarathustra. Die Teile erschienen zuerst einzeln: 1. Teil 1883; 2. Teil 1883; 3. Teil 1884. Die erste Gesamtausgabe der drei Teile erschien 1886. Der vierte Teil erschien 1885 in 40 Abzügen bloß für Freunde und erst 1891 als 1. Aufl.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "『선악의 저편. 미래 철학의 서곡』. 초판 1886년.",
+      "de": "Jenseits von Gut und Böse. Vorspiel einer Philosophie der Zukunft. 1. Aufl. 1886.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "『도덕의 계보. 논쟁서』. 초판 1887년.",
+      "de": "Zur Genealogie der Moral. Eine Streitschrift. 1.Aufl. 1887.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "『바그너의 경우. 한 악사의 문제』. 초판 1888년.",
+      "de": "Der Fall Wagner. Ein Musikanten-Problem. 1. Aufl. 1888.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "『우상의 황혼, 혹은 망치로 철학하는 법』. 초판 1889년.",
+      "de": "Götzen-Dämmerung oder Wie man mit dem Hammer philosophiert. 1. Aufl. 1889.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "『니체 대 바그너. 한 심리학자의 기록』. 1895년 전집에서 처음으로 출간되었습니다. 1888년에 이미 한 차례 인쇄되었으나 배포되지는 않았습니다.",
+      "de": "Nietzsche contra Wagner. Aktenstücke eines Psychologen. Erschien 1895 in der Gesamtausgabe zum ersten Mal. 1888 bereits einmal gedruckt, aber nicht ausgegeben.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "『안티크리스트. 그리스도교 비판의 시도』. 니체의 미완성 저작 『권력에의 의지』의 제1권입니다. 전집(1895년)에서 처음으로 인쇄되었습니다.",
+      "de": "Der Antichrist. Versuch einer Kritik des Christentums. Das erste Buch des unvollendeten Werkes Nietzsches \"Der Wille zur Macht\". In der Gesamtausgabe (1895) zum erstenmal gedruckt.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "『시집』. 1895년 전집 수록.",
+      "de": "Gedichte. In der Gesamtausgabe1895.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "총 8권으로 된 니체 전집이 1895년 라이프치히의 C. G. 나우만 출판사에서 출간되었습니다. 이 전집에는 다음 저작들이 수록되어 있습니다: 『비극의 탄생』 제4판, 『반시대적 고찰』 제3판, 『인간적인, 너무나 인간적인』 제1·2권 제4판, 『아침놀』 제2판, 『즐거운 학문』 제2판, 『차라투스트라』 제4판, 『선악의 저편』 제5판, 『도덕의 계보』 제4판, 『바그너의 경우』 제3판, 『우상의 황혼』 제3판, 『니체 대 바그너』, 『안티크리스트』, 『시집』.",
+      "de": "Eine Gesamtausgabe von Nietzsches Werken in 8 Bänden ist 1895 bei C. G. Naumann in Leipzig erschienen. In derselben sind enthalten: \"Die Geburt der Tragödie\", 4. Aufl.; die \"Unzeitgemäßen Betrachtungen\", 3. Aufl.; \"Menschliches. Allzumenschliches\", 1. u. 2. Bd., 4. Aufl.; \"Morgenröte\" 14 2. Aufl.; \"Fröhliche Wissenschaft\", 2. Aufl.; \"Zarathustra\", 4. Aufl.; \"Jenseits von Gut und Böse\", 5. Aufl.; \"Genealogie der Moral\", 4. Aufl.; \"Der Fall Wagner\", 3 Aufl.; \" Götzen-Dämmerung\", 3. Aufl.; \" Nietzsche contra Wagner\"; \" Antichrist\"; \"Gedichte\".",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "니체의 아직 인쇄되지 않은 저작들과 집필 초고, 단편 등의 출간이 곧 예정되어 있습니다.",
+      "de": "Die Veröffentlichung der noch ungedruckten Arbeiten Nietzsches sowie seiner Entwürfe zu Arbeiten, seiner Fragmente und so weiter steht bevor.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "ga": "GA002",
+  "section_id": "front_21",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "21. 인식과 예술적 창작",
+    "de": "21. Erkennen und künstlerisches Schaffen",
+    "en": "21. Erkennen und künstlerisches Schaffen"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "21. 인식과 예술적 창작",
+      "de": "21. Erkennen und künstlerisches Schaffen",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "우리의 인식론은 흔히 인식에 부여되는 단순한 수동적 성격을 벗겨 내고, 인식을 인간 정신의 활동으로 파악했습니다. 보통 사람들은 학문의 내용이 외부로부터 받아들여진 것이라고 믿으며, 심지어 정신이 파악한 소재에 자기 자신의 첨가를 삼갈수록 학문의 객관성을 그만큼 더 높은 수준으로 지킬 수 있다고 여깁니다. 그러나 우리의 논의는 학문의 참된 내용이 지각된 외적 소재가 아니라, 단순한 경험으로서의 외부 세계를 분해하고 관찰하는 모든 작업보다 우리를 세계의 운행 속으로 더 깊이 이끌어 주는, 정신 안에서 파악된 이념임을 보여 주었습니다. 이념이 학문의 내용입니다. 따라서 수동적으로 받아들인 지각에 맞서, 학문은 인간 정신 활동의 산물입니다.",
+      "de": "[ 1 ] Unsere Erkenntnistheorie hat das Erkennen des bloß passiven Charakters, den man ihm oft beilegt, entkleidet und es als Tätigkeit des menschlichen Geistes aufgefaßt. Gewöhnlich glaubt man, der Inhalt der Wissenschaft sei ein von außen aufgenommener; ja man meint, der Wissenschaft die Objektivität in einem um so höheren Grad wahren zu können, als sich der Geist jeder eigenen Zutat zu dem aufgefaßten Stoff enthält. Unsere Ausführungen haben gezeigt, daß der wahre Inhalt der Wissenschaft überhaupt nicht der wahrgenommene äußere Stoff ist, sondern die im Geiste erfaßte Idee, welche uns tiefer in das Weltgetriebe einführt, als alles Zerlegen und Beobachten der Außenwelt als bloßer Erfahrung. Die Idee ist Inhalt der Wissenschaft. Gegenüber der passiv aufgenommenen Wahrnehmung ist die Wissenschaft somit ein Produkt der Tätigkeit des menschlichen Geistes.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이로써 우리는 인식을 역시 인간의 능동적 산출인 예술적 창작에 가까이 끌어왔습니다. 그러나 동시에 이 둘의 상호 관계를 명확히 밝혀야 할 필요성도 불러일으켰습니다.",
+      "de": "[ 2 ] Damit haben wir das Erkennen dem künstlerischen Schaffen genähert, das ja auch ein tätiges Hervorbringen des Menschen ist. Zugleich haben wir aber auch die Notwendigkeit herbeigeführt, die gegenseitige Beziehung beider klarzustellen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "인식 활동과 예술 활동은 모두 인간이 산물로서의 현실에서 산출자로서의 현실로 올라서는 데, 곧 창조된 것에서 창조함으로, 우연성에서 필연성으로 올라서는 데 근거합니다. 외적 현실이 우리에게 언제나 창조하는 자연의 피조물만을 보여 줄 때, 우리는 정신 안에서 우리에게 창조자로 나타나는 자연의 통일성으로 올라섭니다. 현실의 모든 대상은 창조하는 자연의 품속에 감추어져 있는 무한한 가능성들 가운데 하나를 우리에게 보여 줍니다. 우리 정신은 이 모든 가능성이 담겨 있는 저 근원의 직관으로 올라섭니다. 이제 학문과 예술은 인간이 이 직관이 제공하는 바를 각인하는 대상들입니다. 학문에서는 그것이 오직 이념의 형태, 곧 직접적인 정신적 매체 속에서 일어나고, 예술에서는 감각적으로나 정신적으로 지각 가능한 대상 속에서 일어납니다. 학문에서는 자연이 '모든 개별적인 것을 포괄하는 것'으로서 순수하게 이념적으로 나타나고, 예술에서는 외부 세계의 한 대상이 이 포괄적인 것을 표현하며 나타납니다. 학문이 유한한 것 안에서 찾고 이념으로 표현하고자 하는 무한한 것을, 예술은 존재의 세계에서 취한 소재에 각인합니다. 학문에서 이념으로 나타나는 것이 예술에서는 상(像, Bild)입니다. 학문과 예술의 대상인 무한한 것은 동일하며, 다만 저기서와 여기서 다르게 나타날 뿐입니다. 표현 방식이 다릅니다. 그렇기 때문에 괴테는 마치 아름다움이 이념의 감각적 반영이 아닌 것처럼 '아름다움의 이념'에 대해 말하는 것을 비판했습니다.",
+      "de": "[ 3 ] Sowohl die erkennende wie die künstlerische Tätigkeit beruhen darauf, daß der Mensch von der Wirklichkeit als Produkt sich zu ihr als Produzenten erhebt; daß er von dem Geschaffenen zum Schaffen, von der Zufälligkeit zur Notwendigkeit aufsteigt. Indem uns die äußere Wirklichkeit stets nur ein Geschöpf der schaffenden Natur zeigt, erheben wir uns im Geiste zu der Natureinheit, die uns als die Schöpferin erscheint. Jeder Gegenstand der Wirklichkeit stellt uns eine von den unendlichen Möglichkeiten dar, die im Schoße der schaffenden Natur verborgen liegen. Unser Geist erhebt sich zur Anschauung jenes Quelles, in dem alle diese Möglichkeiten enthalten sind. Wissenschaft und Kunst sind nun die Objekte, denen der Mensch einprägt, was ihm diese Anschauung bietet. In der Wissenschaft geschieht es nur in der Form der Idee, das heißt in dem unmittelbar geistigen Medium; in der Kunst in einem sinnenfällig oder geistig wahrnehmbaren Objekte. In der Wissenschaft erscheint die Natur als «das alles Einzelne Umfassende» rein ideell; in der Kunst erscheint ein Objekt der Außenwelt dieses Umfassende darstellend. Das Unendliche, das die Wissenschaft im Endlichen sucht und in der Idee darzustellen sucht, prägt die Kunst einem aus der Seinswelt genommenen Stoffe ein. Was in der Wissenschaft als Idee erscheint, ist in der Kunst Bild. Es ist dasselbe Unendliche, das Gegenstand der Wissenschaft wie der Kunst ist, nur daß es dort anders als hier erscheint. Die Art der Darstellung ist eine verschiedene. Goethe tadelte es daher, daß man von einer Idee des Schönen spricht, als ob das Schöne nicht einfach der sinnliche Abglanz der Idee wäre.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "여기서 참된 예술가가 어떻게 모든 존재의 근원으로부터 직접 길어 올려야 하는지, 그리고 우리가 학문에서 자연과 정신 속에서 이념적으로 찾는 필연적인 것을 어떻게 자신의 작품에 각인하는지가 드러납니다. 학문은 자연으로부터 그 법칙성을 엿듣고, 예술 역시 그에 못지않게 엿듣되, 예술은 나아가 그 법칙성을 거친 소재에 심어 넣습니다. 예술품은 자연물 못지않은 자연이며, 다만 예술품에는 자연법칙성이 인간 정신에 나타난 바로 그 모습으로 이미 부어져 있을 뿐입니다. 괴테가 이탈리아에서 본 위대한 예술 작품들은 그에게 인간이 자연 속에서 지각하는 필연적인 것의 직접적 각인으로 보였습니다. 그렇기 때문에 그에게 예술 역시 감추어진 자연법칙들의 현현입니다.",
+      "de": "[ 4 ] Hier zeigt sich, wie der wahre Künstler unmittelbar aus dem Urquell alles Seins schöpfen muß, wie er seinen Werken das Notwendige einprägt, das wir ideell in Natur und Geist in der Wissenschaft suchen. Die Wissenschaft lauscht der Natur ihre Gesetzlichkeit ab; die Kunst nicht minder, nur daß sie die letztere noch dem rohen Stoffe einpflanzt. Ein Kunstprodukt ist nicht minder Natur als ein Naturprodukt, nur daß ihm die Naturgesetzlichkeit schon so eingegossen wurde, wie sie dem Menschengeist erschienen ist. Die großen Kunstwerke, die Goethe in Italien sah, erschienen ihm als der unmittelbare Abdruck des Notwendigen, das der Mensch in der Natur gewahr wird. Ihm ist daher auch die Kunst eine Manifestation geheimer Naturgesetze.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "예술 작품에서는 예술가가 소재에 이념을 얼마나 심어 넣었는가에 모든 것이 달려 있습니다. 그가 무엇을 다루느냐가 아니라 어떻게 다루느냐가 관건입니다. 학문에서는 외부로부터 지각된 소재가 완전히 가라앉아 오직 그 본질인 이념만 남아야 하는 반면, 예술품에서는 소재가 그대로 남아 있되, 그 고유한 성질과 우연성이 예술적 처리를 통해 완전히 극복되어야 합니다. 대상은 우연적인 것의 영역에서 완전히 끌어올려져 필연적인 것의 영역으로 옮겨져야 합니다. 예술미 안에는 예술가가 자신의 정신을 각인하지 않은 것이 아무것도 남아 있어서는 안 됩니다. '무엇(Was)'은 '어떻게(Wie)'에 의해 극복되어야 합니다.",
+      "de": "[ 5 ] Alles kommt beim Kunstwerke darauf an, inwiefern der Künstler dem Stoffe die Idee eingepflanzt hat. Nicht was er behandelt, sondern wie er es behandelt, darauf kommt es an. Hat in der Wissenschaft der von außen wahrgenommene Stoff völlig unterzutauchen, so daß nur sein Wesen, die Idee zurückbleibt, so hat er in dem Kunstprodukte zu verbleiben, nur daß seine Eigentümlichkeit, seine Zufälligkeit vollkommen durch die künstlerische Behandlung zu überwinden ist. Das Objekt muß ganz aus der Sphäre des Zufälligen herausgehoben und in jene des Notwendigen versetzt werden. Es darf im Kunstschönen nichts zurückbleiben, dem nicht der Künstler seinen Geist aufgedrückt hätte. Das Was muß durch das Wie besiegt werden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "정신을 통한 감각성의 극복이 예술과 학문의 목표입니다. 학문은 감각성을 온전히 정신으로 해소함으로써 감각성을 극복하고, 예술은 감각성에 정신을 심어 넣음으로써 감각성을 극복합니다. 학문은 감각성을 투과하여 이념을 바라보고, 예술은 감각성 안에서 이념을 바라봅니다. 이 진리들을 포괄적으로 표현한 괴테의 한 문장으로 우리의 고찰을 마무리하고자 합니다. \"내 생각에 학문은 보편적인 것에 대한 앎, 곧 추상된 지식이라 부를 수 있을 것이다. 반면 예술은 행위로 옮겨진 학문일 것이다. 학문은 이성이고 예술은 이성의 메커니즘이므로, 예술을 실천적 학문이라 부를 수도 있을 것이다. 그리하여 마침내 학문은 정리(定理)요, 예술은 문제(問題)일 것이다.\"",
+      "de": "[ 6 ] Überwindung der Sinnlichkeit durch den Geist ist das Ziel von Kunst und Wissenschaft. Diese überwindet die Sinnlichkeit, indem sie sie ganz in Geist auflöst; jene, indem sie ihr den Geist einpflanzt. Die Wissenschaft blickt durch die Sinnlichkeit auf die Idee, die Kunst erblickt die Idee in der Sinnlichkeit. Ein diese Wahrheiten in umfassender Weise ausdrückender Satz Goethes mag unsere Betrachtungen abschließen: «Ich denke, Wissenschaft könnte man die Kenntnis des Allgemeinen nennen, das abgezogene Wissen; Kunst dagegen wäre Wissenschaft zur Tat verwendet; Wissenschaft wäre Vernunft, und Kunst ihr Mechanismus, deshalb man sie auch praktische Wissenschaft nennen könnte. Und so wäre denn endlich Wissenschaft das Theorem, Kunst das Problem.»",
+      "en": ""
+    }
+  ]
+}

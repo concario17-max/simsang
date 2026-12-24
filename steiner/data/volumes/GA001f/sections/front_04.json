@@ -1,0 +1,74 @@
+{
+  "ga": "GA001f",
+  "section_id": "front_04",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "형태학에 대하여 III",
+    "de": "Zur Morphologie III",
+    "en": "Zur Morphologie III"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "형태학에 대하여 III",
+      "de": "Zur Morphologie III",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[이문(異文) 해제 서문, 279–282쪽:]",
+      "de": "[Einleitung zu den Lesarten, S. 279-282:]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "자연과학 저작집 제8권이자 《형태학》 제3권인 이 권은 가장 넓은 의미의 동물학에 관한 괴테의 모든 저작을 수록합니다. 괴테는 1790년부터, 특히 1784년 간악골(중간턱뼈) 발견을 토대로 얻은 동물 유기체의 형성과 변형에 관한 자신의 직관과 경험들을 체계적인 연관 속에서 서술하고자 하는 의도를 품고 있었습니다. 1790년에 그는 그 첫 시도를 행하였는데, 필사본으로 보존된 단편 《동물의 형태에 대하여》(261–275쪽)가 그 증거입니다. 또한 1795년에는 막스 야코비에게 그러한 서술의 서론격 논문들을 구술 받아쓰게 하였으며, 그 제목은 《골학에서 출발하는 비교해부학 일반 서설의 첫 번째 초안》(5–58쪽, 《연대기》 제35권 45쪽 13–28행 참조)입니다. 이 구상이 완전히 실현되지는 못했습니다. 그중 일부만이 정교하게 다듬어졌고, 그마저도 종종 단편적인 형태에 머물렀습니다. 괴테는 이것들을 부분적으로는 《형태학에 대하여》(1817–1824) 책자들에 발표하였고, 부분적으로는 괴테 문서고의 소장품 속에 필사본으로 남아 있었습니다.",
+      "de": "Der achte Band der naturwissenschaftlichen Schriften, der dritte der «Morphologie», enthält alle auf die Zoologie im weitesten Sinne bezüglichen Arbeiten Goethes. Seit dem Jahre 1790 hatte derselbe die Absicht, seine, namentlich auf Grund der Entdeckung des Zwischenknochens 1784 gewonnenen Anschauungen und Erfahrungen über die Bildung und Umbildung der thierischen Organismen in systematischem Zusammenhange darzustellen. 1790 machte er einen Ansatz dazu, wofür das handschriftlich erhaltene Fragment: «Über die Gestalt der Thiere» (S. 261-275) den Beweis liefert; und 1795 dictirte er Max Jacobi die einleitenden Aufsätze einer solchen Darstellung in die Feder, unter dem Titel: «Erster Entwurf einer allgemeinen Einleitung in die vergleichende Anatomie, ausgehend von der Osteologie» (S. 5-58. Vergl. Tag- und Jahres-Hefte. 35. Band 45,13-28). Zur vollständigen Durchführung dieser Idee ist es nicht gekommen. Nur einzelne Theile davon sind ausgearbeitet worden, selbst diese oft nur fragmentarisch. Goethe hat sie zum Theile in den Heften: «Zur Morphologie» (181724) veröffentlicht, zum Theile fanden sie sich in den Beständen des Goethe-Archivs handschriftlich vor.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이 권의 개별 논문과 단편들의 배열은 우연한 성립 순서에 따르지 않고, 가능한 한 괴테의 해부학적·동물학적 체계에 대한 상(像)을 제시할 수 있도록 구성하였습니다. 개별 서술들에서 파악할 수 있는 괴테의 도식을 토대로 삼아, 그에 따라 저작들을 서로 연결하여 편성하였습니다.",
+      "de": "Die Anordnung der einzelnen Aufsätze und Fragmente dieses Bandes entspricht nicht der zufälligen Folge ihrer Entstehung, sondern sie ist eine solche, dass hierdurch, soweit es möglich ist, ein Bild von Goethes anatomisch-zoologischem Systeme geliefert wird. Das aus den einzelnen Ausführungen erkennbare Goethe’sche Schema wurde zum Grunde gelegt, und dem entsprechend die Arbeiten aneinander gegliedert",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "서두는 전체의 원리와 계획을 담고 있는 앞서 언급한 《첫 번째 초안》(5–60쪽)이 장식합니다. 58–60쪽에 인쇄된 시 〈동물의 변태(Ἀθροισμός)〉는 (《일기》 III 178쪽 25행에 따르면) 적어도 구상 면에서는 1806년으로 거슬러 올라가며, 《초안》의 사상을 보완하는 동시에 동물계에 관한 변태론의 일반적 이념을 제시합니다. 《강연들》(61–89쪽)은 1796년에 작성된 것으로 《초안》의 처음 세 장을 더욱 상세히 서술한 것입니다. 그다음에는 1784년에 처음 구상된 《위턱의 간악골이 인간과 다른 동물들에게 공통으로 존재함을 밝히는 비교골학 시론》이 이어집니다. 이 논문에 기술된 괴테의 발견은 괴테 형태학 전체의 가장 중요한 토대 가운데 하나였습니다. 이 발견은 그로 하여금 인간을 포함한 모든 생명체의 통일된 유기적 조직이라는 사상을 품고, 시간과 힘이 허락하는 한 세부적으로 전개해 나갈 용기를 주었습니다. 여기에 인쇄된 이 논문의 형태는 괴테 자신이 형태학 책자(1820년)에 실은 것입니다. 다만 권말에 첨부된 도판들에 관한 부분(97–101쪽)만은 예외입니다. 도판 역시 그것이 처음 실렸던 《노바 악타》(1830년)에서 가져와야 했기 때문에, 이 부분은 《노바 악타》 판본을 따랐습니다. 1820년 판본에는 삽화가 들어 있지 않습니다. 간악골 논문의 최초 구상은 파랄리포메나에 수록합니다. 다음 논문 《통용되는 분류와 용어에 비추어 본 여러 동물의 간악골 기술》(140–164쪽)은 앞선 논문들의 근본 표상에서 도출된 비교 방법에 따라 여러 동물과 인간의 간악골을 다룹니다. 자이델의 필적으로 현존하는 이 미간행 저작은 어쨌든 간악골 발견 직후인 1784–1786년에서 비롯된 것입니다. 165–166쪽은 앞의 내용에 이어지는 일반적 성격의 메모로서 1824년(형태학 책자)에 인쇄된 것입니다. 167–169쪽은 역시 1824년에 인쇄된 것으로, 괴테가 1790년 베네치아에서 양의 두개골을 관찰하며 얻은 두개골의 척추 본성에 관한 견해를 간략히 서술한 글이며, 여기서 말한 내용은 138–139쪽의 비고에 대한 보완을 이룹니다.",
+      "de": "Den Anfang macht der bereits erwähnte «Erste Entwurf» (S. 5-60), der die Principien und den Plan des Ganzen enthält. Das S. 58-60 abgedruckte Gedicht, AYgotoyog, das (nach Tagebuch III 178,25) wenigstens der Conception nach, in das Jahr 1806 zurückführt, ergänzt die Gedanken des «Entwurfs» und giebt zugleich die allgemeinen Ideen der Metamorphosenlehre, insofern sie sich auf die Thierwelt bezieht. Die «Vorträge» (S. 61-89) sind eine ausführlichere Darstellung der drei ersten Capitel des «Entwurfs» aus dem Jahre 1796. Hierauf folgt der im Jahre 1784 zuerst concipirte «Versuch aus der vergleichenden Knochenlehre, dass der Zwischenknochen der obern Kinnlade dem Menschen mit den übrigen Thieren gemein sei». Die in diesem Aufsatz beschriebene, von Goethe gemachte Entdeckung war wohl eine der wichtigsten Grundlagen der ganzen Goethe’schen Morphologie. Sie ermuthigte ihn, den Gedanken einer einheitlichen Organisation aller Lebewesen, den Menschen miteingeschlossen, zu fassen, und, soweit es ihm Zeit und Kräfte gestatteten, im Einzelnen durchzuführen. Die Gestalt, in der der Aufsatz hier gedruckt ist, ist die von Goethe selbst in den morphologischen Heften (1820) gegebene. Eine Ausnahme macht nur der Theil, der sich auf die am Schluss des Bandes angeführten Tafeln bezieht S. 97101. Derselbe entspricht nämlich dem Abdruck in den «Nova Acta» (1830), weil wir auch die Tafeln daher, wo sie zum ersten Male erschienen sind, nehmen mussten. Der Abdruck von 1820 enthält keine Abbildungen. Die erste Conception des Aufsatzes über den Zwischenknochen drucken wir in den Paralipomena ab. Die nächste Abhandlung: «Beschreibung des Zwischenknochens mehrerer Thiere bezüglich auf die beliebte Eintheilung und Terminologie» (S. 140-164) behandelt den Zwischenknochen nach der vergleichenden Methode, wie sie sich aus den Grundvorstellungen der vorangehenden Aufsätze ergiebt, bei einer Reihe von Thieren und auch beim Menschen. Diese bisher ungedruckte Arbeit, die in Seidels Handschrift vorhanden ist, entstammt jedenfalls den Jahren 1784-86, der Zeit unmittelbar nach Entdeckung des Zwischenknochens. S. 165-166 enthalten eine in’s Allgemeine gehende, sich an das Vorhergehende anschliessende Notiz, die im Jahre 1824 (in den morphologischen Heften) gedruckt wurde. S. 167-169 bringen die auch 1824 gedruckte kurze Darstellung von Goethes Ansichten über die Wirbelnatur der Schädelknochen, die er 1790 bei Betrachtung eines Schafschädels in Venedig gemacht hatte; das hier Gesagte bildet eine Ergänzung zu den Bemerkungen auf S. 138-139.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그다음의 《일반 골학 시론》(171–208쪽)은 처음에는 간악골에만 적용했던 방법을 두부의 다른 여러 뼈로 확장합니다. 이 글은 지금까지 미간행 상태였으며 문서고에 괴체의 필사본으로 보관되어 있습니다. 다만 구개골에 관한 장(182–185쪽)만은 주판의 관찰에 따르면 헤르더의 아들 아우구스트의 필적으로 쓰여 있습니다. 후자의 사정(아우구스트 헤르더는 1794년 가을에 뇌샤텔로 갔고, 괴테는 1793년 8월에 마인츠 포위전에서 귀환했습니다)은 이 논문이 1794년에 성립되었다는 견해로 이어집니다. 《청각 기관의 뼈》(209–213쪽)는 1824년 형태학 책자에 처음 실렸습니다. 유기체의 다른 부위들에 대해서는 괴테가 《척골과 요골》 및 《경골과 비골》(214–222쪽)을 상세히 다루었으며, 이 글들이 여기에 이어지고 역시 1824년에 처음 인쇄되었습니다. 이에 이어서 괴테가 동시대인들의 동물학 저작들을 접하고 그와 대결하면서 집필한 논문들을 배치하였습니다. 《나무늘보와 후피동물》(223–232쪽), 《화석 황소》(233–243쪽), 《두 번째 원시 황소》(244–245쪽), 《설치류의 골격》(246–254쪽), 《따개비류》(255–259쪽)가 그것입니다. 세부 사항에 대한 비고 외에도 이 글들에는 동물학의 근본 문제에 관한 일반적 이념과 논의가 담겨 있어, 이 권을 마무리하는 필사본 저작 《동물의 형태에 관한 시론》으로의 이행을 이룹니다. 이 글은 괴테의 확신을 가장 깊고 포괄적인 방식으로 표명합니다. 비록 이미 1790년에 성립되었으나, 내용상으로는 괴테가 이 권에 수록된 형태학적 경험과 견해들로부터 도출한 최종적 귀결로 간주해야 합니다. 1790년 브레슬라우의 군사적 소란 속에서 성립되었다는 점은 1790년 《연대기》와 종이, 그리고 괴테의 구술을 받아 적은 괴체의 필적이 뒷받침합니다. 내적 근거도 이를 지지합니다. 《첫 번째 초안》에서 전개된 개별 사상들이 여기서는 명백히 더 오래된 형태를 띠고 있습니다.",
+      "de": "Der folgende «Versuch einer allgemeinen Knochenlehre» (S. 171-208) dehnt die erst nur auf den Zwischenkiefer angewandte Methode auf einige andere Knochen des Kopfes aus. Er ist bisher ungedruckt und im Archiv in einer Handschrift Götzes enthalten. Nur das Capitel über das Gaumenbein (S. 182-185) ist, nach Suphans Beobachtung, von der Hand des Sohnes Herders, August, geschrieben. Der letztere Umstand (August Herder ging im Herbste 1794 nach Neuenburg, während Goethe August 1793 von der Belagerung von Mainz heimkehrte) führt zu der Ansicht, dass diese Abhandlung im Jahre 1794 entstanden ist. «Die Knochen der Gehörwerkzeuge» (S. 209-213) erschienen zuerst in den morphologischen Heften 1824. Von andern Partien des Organismus behandelte Goethe ausführlich noch «Ulna und Radius» und «Tibia und Fibula» (S. 214 bis 222), die sich hier anschliessen und 1824 zuerst gedruckt sind. Hieran gliedern wir die Aufsätze, die in Anlehnung an zoologische Werke von Goethes Zeitgenossen entstanden, mit denen er sich auseinandersetzte. Es sind: «Die Faulthiere und die Dickhäutigen» (S. 223-232), «Fossiler Stier» (S. 233243), «Zweiter Urstier» (S. 244-245), «Die Skelette der Nagethiere» (S. 246-254), «Die Lepaden» (S. 255-259). Neben Bemerkungen über Einzelheiten sind hier auch allgemeine Ideen und Erörterungen über Grundfragen der Zoologie enthalten, die den Übergang bilden zu dem handschriftlich vorhandenen «Versuch über die Gestalt der Thiere», der den Band beschliesst. Er spricht Goethes Überzeugungen in tiefgehendster und umfassendster Weise aus. Obwohl er bereits 1790 entstanden ist, muss er doch sachlich als die letzte Consequenz gelten, die Goethe aus den in diesem Bande enthaltenen morphologischen Erfahrungen und Ansichten gezogen hat. Für die Entstehung im Jahre 1790 in Breslau während des militärischen Getümmels, sprechen die Annalen 1790, das Papier und die Hand Götzes, von der der Aufsatz nach einem Goethe’schen Dictat geschrieben ist. Auch innere Gründe können dafür angeführt werden. Einzelne in dem «Ersten Entwurf» ausgeführte Gedanken haben entschieden hier ihre ältere Gestalt.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "아직 남아 있는 예비 작업, 개별 경험, 메모들 가운데 체계적 순서의 어느 지점에도 적절히 편입시킬 수 없었던 것들은 파랄리포메나로 넘겼습니다. 여기에 함께 인쇄된 단편들을 보면, 괴테가 골학뿐만 아니라 인대·근육·신경학 영역의 관찰에도 몰두했음을 알 수 있습니다.",
+      "de": "Was an Vorarbeiten, einzelnen Erfahrungen und Notizen noch vorhanden ist und sich der systematischen Folge an keinem Puncte entsprechend eingliedern liess, ist in die Paralipomena verwiesen. Aus den hierbei auch gedruckten Fragmenten geht hervor, dass sich Goethe nicht nur mit der Osteologie, sondern auch mit Beobachtungen aus den Gebieten der Bänder-, Muskel- und Nervenlehre beschäftigt hat.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이 권의 편찬자는 카를 폰 바르델레벤이며, 괴테-실러 문서고에서 본문과 이문(異文)을 작성하는 데 루돌프 슈타이너가 그를 지원하였습니다. 편집 주간은 베른하르트 주판입니다.",
+      "de": "Herausgeber des Bandes ist Karl von Bardeleben, der bei Herstellung des Textes und der Lesarten vom Goethe- und Schiller-Archiv aus durch Rudolf Steiner unterstützt wurde. Redactor ist Bernhard Suphan.",
+      "en": ""
+    }
+  ]
+}

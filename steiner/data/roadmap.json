@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 171,
+  "total_done": 176,
   "sections": [
     {
       "num": 1,
@@ -18,25 +18,25 @@
           "ga": "GA001f",
           "raw_id": "GA001f",
           "label": "괴테 자연과학 저작 서설 부록/단편",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA002",
           "raw_id": "GA002",
           "label": "실러를 각별히 고려한 괴테 세계관의 인식론 기본 노선들",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA003",
           "raw_id": "GA003",
           "label": "진실과 과학",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA004",
           "raw_id": "GA004",
           "label": "자유의 철학: 현대 세계관의 특징/자연과학적 방법에 따른 영적 관찰 결과",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA004a",
@@ -48,7 +48,7 @@
           "ga": "GA005",
           "raw_id": "GA005",
           "label": "프리드리히 니체, 시대에 저항한 투사",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA006",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 4
+      "done_count": 9
     },
     {
       "num": 2,

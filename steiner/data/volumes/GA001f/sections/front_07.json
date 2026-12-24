@@ -1,0 +1,179 @@
+{
+  "ga": "GA001f",
+  "section_id": "front_07",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "자연과학에 대하여, 일반 자연학 I",
+    "de": "Zur Naturwissenschaft, Allgemeine Naturlehre I",
+    "en": "Zur Naturwissenschaft, Allgemeine Naturlehre I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "자연과학에 대하여, 일반 자연학 I",
+      "de": "Zur Naturwissenschaft, Allgemeine Naturlehre I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[이문(異文) 해제 서문, 323–328쪽:]",
+      "de": "[Einleitung zu den Lesarten, S. 323-328:]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "자연과학 저작집 제11권은 괴테의 자연철학적 이념들과, 자연의 법칙적 작용에 대한 만족스러운 통찰을 얻는 방법에 관해 그가 품었던 표상들을 보여 주고자 합니다. 이 목적을 달성하기 위해 개별 논문과 초고들을 배열할 때 두 가지 관점에서 출발해야 했습니다. 첫째는 이념들의 내용적 연관성을, 둘째는 그 이념들의 영향 아래 자연과학이 겪게 되는 방법론적 취급을 직관적으로 드러내는 것이었습니다. 괴테는 자신의 고찰 방식을 유기체 탐구를 통해 길러 냈지만, 자신의 이념들이 학문적 방법론에 대해 갖는 의의는 덜 복잡한 무기적 자연의 현상들을 다루면서 비로소 완전히 분명해졌습니다. 그는 이 영역에서 일반적 관점과 개별 관찰의 연관성에 대해서도 가장 예리하게 표명했습니다. 따라서 이에 관한 그의 서술들은, 괴테가 자신의 이념을 어떻게 적용하고자 했는지를 가장 잘 예증하는 물리학 강연들(176–239쪽)과 마찬가지로 이 권에 속합니다.",
+      "de": "Der elfte Band der naturwissenschaftlichen Schriften soll ein Bild liefern von Goethes naturphilosophischen Ideen und von den Vorstellungen, die er sich über die Methoden machte, durch die man eine befriedigende Einsicht in das gesetzliche Wirken der Natur erlangt. Um diesen Zweck zu erreichen, musste bei der Anordnung der einzelnen Aufsätze und Skizzen von zwei Gesichtspuncten ausgegangen werden. Erstens war der inhaltliche Zusammenhang der Ideen, zweitens die methodische Behandlung anschaulich zu machen, welche die Naturwissenschaft unter ihrem Einflüsse erfährt. Goethe hat seine Betrachtungsweise an der Erforschung der Organismen zwar herangebildet; die Bedeutung seiner Ideen für die wissenschaftliche Methodik ist ihm aber erst vollständig klar geworden, als er sich mit den weniger verwickelten Erscheinungen der anorganischen Natur beschäftigte. Für dieses Gebiet hat er sich auch über den Zusammenhang von allgemeinen Gesichtspuncten und Einzelbeobachtungen am schärfsten ausgesprochen. Seine hierauf bezüglichen Ausführungen gehören daher ebensowohl in diesen Band wie die physikalischen Vorträge (176-239), die am besten illustriren, wie Goethe seine Ideen angewendet wissen will.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이 권의 서두는 논문 《자연》(1–9쪽)이 장식합니다(괴테의 저작 여부에 대해서는 《괴테 학회 총서》 제7권 393쪽 이하 참조). 이 글은 1780년대 초(1783년) 괴테의 자연관을 일반적인 사상들로 서술하며, 그 안에는 후기 저작들의 지도적 관점이 될 맹아들이 이미 드러나 있습니다. 자신의 발전 과정 속에서 이 논문을 어떻게 보았는지에 대해서는 1828년에 직접 밝힙니다. 자신의 사유 방식에 대한 이러한 평가와, 저 논문의 요구 가운데 학문적 수단으로 실현할 수 있었던 바를 밝힌 글이 바로 이어집니다(10–12쪽). 그다음의 《행복한 사건》(13–20쪽)은 괴테가 실러의 영향 아래 자신의 연구 방식을 학문적으로 정당화할 이론적 전제를 어떻게 모색했는지를 묘사합니다. 《주관과 객관의 매개자로서의 실험》(21–37쪽)은 그러한 연구 방식에 부합하는 방법을 제시하고자 합니다. 이 논문은 1792년에 성립되었습니다. 38–41쪽과 42–44쪽은 이 방법이 어떻게 객관적인 자연법칙을 도출할 수밖에 없는지를 보여 주며, 이는 13–20쪽에서 전개된 직관을 21–37쪽의 방법론적 서술에 적용함으로써 얻어집니다. 《경험과 학문》은 1798년 실러와의 학문적 논의에서 비롯되었습니다(《전집》 IV, 13권 12쪽 이하 참조). 45–46쪽은 《형태학에 대하여》 책자들에서도 여기에 이어지는 논문 《근대 철학의 영향》 앞에 놓여 있습니다. 47–53쪽은 동시대 철학자들에 대한 괴테의 관계를 서술한 것으로, 자신의 자연과학적 노력에 독자적인 방식으로 철학적 토대를 마련하고자 한 앞선 논문들의 속편입니다. 38–44쪽에서 예증된 이성과 이념에 부합하는 방법이 칸트의 《판단력 비판》과 맞닿아 있음을 괴테는 여기서 보여 줍니다. 그러나 유기체의 학문적 설명을 위해 괴테는 칸트를 넘어서야 했습니다. 칸트는 목적론이 학문적이지 않음을 보여 주었지만 이를 완전히 추방하지는 않았습니다. 그는 목적 원인을 토대로 삼으면 설명에는 이르지 못하더라도 유기적 세계에 대한 유익한 고찰에는 이를 수 있다는 의미에서 목적론을 유지했습니다. 괴테는 이 점마저 반박하고, 목적 원인을 배제하더라도 역학과 마찬가지로 학문적 유기체학이 가능하다고 주장해야 했습니다. 그는 칸트적 견해의 발전적 계승을 담은 논문 《직관적 판단력》(54–55쪽)에서 이를 행했습니다. 이로써 유기체 학문에서도 무기적 자연학과 유사한 원리들을 세울 가능성이 열렸고, 유기체와 무기체의 특수성을 고려하지 않고 다시 자연과학 일반을 다루는 뒤이은 논문들의 토대가 마련되었습니다. 56–57쪽의 《우려와 체념》은 이념과 경험의 관계 문제를 다루는데, 괴테가 유기체학의 이념들로 학문적 이념 영역을 본질적으로 확장했기 때문에 이 문제는 그에게 새로운 형태를 띠게 되었습니다. 이어지는 서술들은 괴테가 설정한 자연 연구의 객관적 목표를 달성하기 위해 관찰자가 충족해야 할 주관적 요구 조건들에 관한 것입니다. 칸트에게서 나타나는 사유와 직관의 외적인 결합이야말로 자연 전체를 통일적으로 파악하는 데 걸림돌이었습니다. 따라서 괴테의 정신 속에서는 사유와 직관이 더욱 긴밀한 관계로 결합되었고, 하인로트는 이를 위해 ‘대상적 사유(gegenständliches Denken)’라는 표현을 찾아냈으며, 괴테는 논문 《단 하나의 기지 넘치는 말로 인한 중대한 촉진》(58–64쪽)에서 이를 다룹니다. 주관적 인식 능력과 인식 욕구에 대한 검증 요구는 《화해를 위한 제안》(65–67쪽)에서 제기됩니다. 괴테가 제시한 형태로 이 요구를 따르는 것이 주관적·개인적 준칙이 아니라 자연과 인식하는 정신 모두에 똑같이 고유한 객관적 법칙성임은 《분석과 종합》(68–72쪽)에서 해명되며, 슈티덴로트의 심리학에 대한 비고(73–77쪽)에서 영혼 능력들의 종합에 대해 더욱 전개됩니다. 따라서 1–77쪽의 배열 원칙은 다음과 같습니다. 먼저 괴테 자연철학의 일반적 경향을 앞세우고(1–12쪽), 물리적 현상들을 길잡이 삼아 방법론적으로 유용한 이념들을 획득하려 한 노력(13–44쪽)과, 그 정당화를 위해 동시대 철학과의 접점을 모색한 노력(45–53쪽)을 이어 배치함으로써, 그때까지 소박하게 실천해 온 유기체학의 방법을 위한 학문적 토대를 마련하는 것입니다(54–55쪽). 그 뒤의 지면들은 《직관적 판단력》에 관한 사상에서 당대 철학이 제시한 토대를 넘어서는 일이 철학적·심리학적으로 가능해 보이기 위해 괴테가 필연적으로 말해야 했던 모든 내용을 담고 있습니다.",
+      "de": "Den Beginn des Bandes bildet der Aufsatz: «Die Natur» (1-9). (Über Goethes Autorschaft vergl. Schriften der Goethe-Gesellschaft VII. Bd. S. 393 ff.) Er stellt Goethes Naturauffassung vom Anfang der achtziger Jahre (1783) in allgemeinen Gedanken dar, in denen die Keime der leitenden Gesichtspuncte für seine späteren Arbeiten bereits zu erkennen sind. Wie er diesen Aufsatz im Verhältniss zu seiner Entwicklung ansah, darüber spricht er sich 1828 aus. Diese Beurtheilung seiner Denkweise und Klarlegung dessen, was er von den Forderungen jenes Aufsatzes mit wissenschaftlichen Mitteln erfüllen konnte, schliesst sich unmittelbar an (10-12). Das Folgende «Glückliches Ereigniss» (13-20) schildert, wie Goethe unter Schillers Einfluss die theoretischen Voraussetzungen zu gewinnen sucht für eine wissenschaftliche Rechtfertigung seiner Forschungsweise. «Der Versuch als Vermittler von Subject und Object» (21-37) sucht die jener Forschungsweise gemässe Methode darzulegen. Der Aufsatz ist 1792 entstanden. 38-41 und 42-44 zeigen wie diese Methode objective Naturgesetze ergeben muss, was sich durch Anwendung der 13-20 entwickelten Anschauungen auf die methodologischen Ausführungen 21-37 ergiebt. «Erfahrung und Wissenschaft» ging aus wissenschaftlichen Auseinandersetzungen mit Schiller im Jahre 1798 hervor (vergl. Werke IV, 13 S. 12 ff.) 45-46 steht auch in den Heften «Zur Morphologie» vor dem Aufsatz: «Einwirkung der neuern Philosophie», der hier folgt. 47-53 ist eine Darlegung von Goethes Verhältniss zu seinen philosophischen Zeitgenossen, also eine Fortsetzung der vorhergehenden Aufsätze, in denen er in selbständiger Weise für seine naturwissenschaftlichen Bestrebungen eine philosophische Basis zu gewinnen sucht. Von der vernunft- und ideengemässen Methode, wie sie 38-44 veranschaulicht wird, zeigt Goethe hier, dass sie sich berührt mit Kants Kritik der Urtheilskraft. Zur wissenschaftlichen Erklärung der Organismen musste Goethe aber über Kant hinausgehen. Dieser hatte gezeigt, dass die Zweckmässigkeitslehre nicht wissenschaftlich ist, aber sie doch nicht ganz verbannt; er behielt sie in dem Sinne bei, dass wir bei Zugrundelegung der Zweckursachen zwar zu keiner Erklärung, wohl aber zu einer fruchtbaren Betrachtung der organischen Welt kämen. Goethe musste auch das bestreiten und dafür eintreten, dass auch bei Vermeidung der Zweckursachen eine wissenschaftliche Organik ebenso wie eine Mechanik möglich ist. Er that das in dem Aufsatz «Anschauende Urtheilskraft» (54-55), der eine Weiterbildung Kantischer Ansichten in sich schliesst. Die Möglichkeit, in der Wissenschaft des Organischen ähnliche Principien wie in der unorganischen Naturlehre aufzustellen, ist damit gegeben und die Grundlage geschaffen für die folgenden Aufsätze, die sich wieder mit Naturwissenschaft im Allgemeinen befassen, ohne auf die Besonderheiten des Organischen und Anorganischen Rücksicht zu nehmen. 56-57 «Bedenken und Ergebung» behandelt die Frage nach dem Verhältniss von Idee und Erfahrung, die für Goethe eine neue Gestalt angenommen hat, weil er den wissenschaftlichen Ideenbereich durch die Ideen der Organik wesentlich vermehrt hat. Die folgenden Ausführungen beziehen sich auf die subjectiven Anforderungen, denen der Beobachter zu entsprechen hat, wenn die von Goethe aufgestellten objectiven Ziele der Naturforschung erreicht werden sollen. Die äusserliche Zusammenkoppelung von Denken und Anschauung, wie sie sich bei Kant findet, war gerade das Hinderniss für eine einheitliche Erfassung des Naturganzen. Denken und Anschauen waren daher in Goethes Geist in ein näheres Verhältniss gebracht, und Heinroth hat dafür den Ausdruck gegenständliches Denken gefunden, über den Goethe in dem Aufsatz: «Bedeutende Förderniss durch ein einziges geistreiches Wort» handelt (58-64). Die Forderung nach einer Prüfung der subjectiven Erkenntnisskräfte und Erkenntnissbedürfnisse erhebt der «Vorschlag zur Güte» (65-67). Dass die Befolgung dieser Forderung in der von Goethe aufgestellten Gestalt nicht eine subjectiv-persönliche Maxime, sondern eine objective, der Natur und dem erkennenden Geiste gleich eigenthümliche Gesetzmässigkeit ist, wird in: «Analyse und Synthese» klargelegt (68-72); und in den Bemerkungen zu Stiedenroths Psychologie (73-77) für die Synthese der Seelenkräfte weiter ausgeführt. Das Princip der Anordnung für S. 1-77 war somit: an die vorangestellten allgemeinen Tendenzen der Naturphilosophie Goethes (1-12) die Bestrebungen zu reihen, die ihn an der Hand der physikalischen Erscheinungen methodisch brauchbare Ideen gewinnen (13-44) und dann den Anschluss an die zeitgenössische Philosophie, zur Rechtfertigung, suchen liessen (45-53), um dadurch den wissenschaftlichen Boden für seine bis dahin naiv beobachtete Methode in der Organik zu schaffen (54-55). Die folgenden Seiten enthalten alles, was Goethe nothwendig sagen musste, wenn das Hinausgehen über die durch die damalige Philosophie gegebenen Grundlagen in den Gedanken über «Anschauende Urtheilskraft» philosophisch und psycholo gisch möglich erscheinen soll.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "유기체학에서 목적론의 배타적 사용이 괴테의 직관 방식에 걸림돌이었다면, 물리학에서는 수학의 지배가 그러했습니다. 수학의 적용 한계가 어디에 있는지는 78–102쪽에서 논의됩니다. 103–163쪽은 괴테 자연관의 정수를 개별 잠언들로 담고 있습니다. 그 대부분은 《유고집》에 인쇄되어 있습니다. 이미 인쇄된 이 부분(96–102쪽에도 해당)에 대해서는 《유고집》의 배열을 그대로 유지하였습니다. 현존하는 필사본들의 날짜로 보아 괴테가 대부분 직접 에커만과 함께 편집을 마쳤음이 드러나기 때문입니다. 괴테의 몫과 에커만의 사후 작업을 가려내는 것은 불가능해 보입니다. 본 판본에서는 오직 두 군데에만 (필사본으로 남아 있는) 잠언 하나씩을 삽입했는데, 두 곳 모두 해당 위치(132쪽 6–10행과 132쪽 16행–133쪽 2행)에서 착오로 누락되었음이 분명합니다. 나머지 미간행 글들은 이미 인쇄된 부분 뒤에 별도의 장으로 덧붙였습니다. 이로써 일반 자연학과 방법론에 속하는 내용은 모두 다루었으며, 이제 앞에서 제시된 이념과 방법을 직접 토대로 삼아 성립된 물리학 저작들이 이어집니다. 164–166쪽은 가장 보편적인 원현상으로서의 극성(極性)을, 167–169쪽은 자연법칙으로 간주되는 원현상의 언어적 표현이 지닌 의의를, 170–174쪽은 (11쪽에서) 도출된 극성과 고양의 원리에 따라 배열한 물리적 작용의 계열을, 175쪽은 일반 물리학적 관찰을, 176–239쪽은 물리적 현상들에 관한 괴테의 체계를 다룹니다. 이를 상세히 전개할 계기가 된 것은 괴테가 1805–1806년 겨울 바이마르 귀부인 모임에서 행한 강연들입니다. 필사본으로 보존된 이 강연들의 초고는 완전히 완결된 상을 보여 줍니다. 괴테는 이해하기 쉽게 서술하려는 의도 때문에 자신이 세운 학문적 요구를 훼손하지 않았고, 그 목적을 위해 자신의 원리에 따라 물리학이 취해야 할 고유한 형태로 물리학을 정교하게 다듬었으므로, 이 강연들의 도식은 그가 자신의 방법론적 관점을 구체적으로 어떻게 관철하고자 했는지를 보여 주는 모범으로 여기에 자리합니다. 색채론의 도식적 서술(221–239쪽)이 이 자리에 실린 것은 그것이 괴테 물리학 체계에 속하기 때문입니다. 이 글은 전체 속에 편입됨으로써 고유한 가치를 지니며, 색채론의 〈파랄리포메나〉로 넘겼다면 그 가치는 상실되었을 것입니다. 물리학적 도식화에 이어 논문 《물리·화학·역학적 문제》(240–243쪽)가 나옵니다. 자연과학적 이념들의 내적(내용적) 연관성에 관한 저작들 다음에는 그것들의 시간적(역사적) 관계에 관한 저작들이 이어집니다. 《학문적 발견의 기원이 미치는 영향》(244–245쪽), 《문예 하늘의 유성들》(246–254쪽), 《발명과 발견》(255–258쪽), 그리고 259–262쪽이 여기에 속합니다. 마지막 장에서는 이미 인쇄된 잠언들(261쪽 6행–262쪽 8행)과 미간행 잠언들(259쪽 1행–261쪽 5행)을 하나로 묶었으며, 이는 《수학과 수학자들에 관한 추가 논의》(96–102쪽)가 《수학과 그 오용》(78–95쪽)에 이어지는 것과 같은 방식으로 앞선 논문에 이어집니다. 263–264쪽 《자연철학》과 265–266쪽 《하나이자 모든 것》은 자연과학 저작에 속합니다. 전자는 내용과 제목 때문이고, 후자는 괴테 자신이 형태학 책자(II, 1)에 수록했기 때문입니다. 이 두 글은 좁은 의미의 자연관의 경계를 넘어 그로부터 괴테의 일반 세계관으로 이끌어 가는 사상을 담고 있으므로 〈일반 자연과학〉 논문들의 마무리를 이룹니다. 313–319쪽에 인쇄된 스피노자 연구 역시 같은 목적에 이바지하는데, 순전히 인식론적 내용 때문에 자연과학 논문의 구성 요소는 될 수 없으나 일종의 부록으로 간주할 수 있습니다. 자연철학 저작들에 이어 푸르키네의 저서 《주관적 관점에서의 시각》에 의거하여 집필된 정신물리학 논문(269–284쪽)과 같은 영역에 속하는 《음향론》(287–294쪽)이 배치됩니다. 이 권의 끝은 필사본으로 보존된 괴테의 《자연과학적 발전 과정》 개관(295–302쪽)이 장식하며, 303쪽의 전기적 세부 사항이 그 뒤에 이어집니다. 이어서 《독단론과 회의론》, 《귀납》에 관한 초고들과, 물리학에서 고려 대상이 되는 자료를 수학적 영역과 화학적 영역으로 나누는 도식 《물리학 대 물리학의 사안에서》가 나옵니다. 이것들은 순전히 교훈적·교육적 관점이므로 연속적인 이념 전개 속에 편입시킬 수 없습니다.",
+      "de": "War in der Organik die ausschliessliche Verwendung der Teleologie der Goethischen Anschauungsweise im Wege, so war es in der Physik die Herrschaft der Mathematik. Wo die Grenzen der Anwendbarkeit der letzteren liegen, findet sich 78-102 auseinandergesetzt. 103-163 enthält die Quintessenz der Goethischen Naturansicht in einzelnen Aphorismen. Die Mehrzahl derselben ist in den Nachgelassenen Werken gedruckt. Wir haben für diesen bereits gedruckten Theil (dies bezieht sich auf S. 96-102) die Anordnung der Nachgelassenen Schriften beibehalten, weil aus den Daten, die sich auf den vorhandenen Handschriften finden, hervorgeht, dass Goethe zum grössten Theile selbst noch mit Eckermann die Redaction besorgt hat. Zu sondern, was Goethes Antheil und was nachträgliche Arbeit Eckermanns ist, erscheint nicht möglich. Eingefügt worden ist in dieser Ausgabe nur an zwei Stellen je ein (handschriftlich vorhandener) Spruch; beide können an den betreffenden Stellen (132,6-10 und 132,16-133,2) nur irrthümlich weggelassen sein. Alles übrige Ungedruckte ist an die bereits gedruckte Masse als ein besonderes Capitel angereiht worden. Damit ist erschöpft, was zur allgemeinen Naturlehre und Methodologie gehört; es folgen nun Arbeiten über Physik, die unmittelbar mit Zugrundelegung der dargelegten Ideen und Methoden entstanden sind. S. 164-166 behandelt die Polarität als allgemeinstes Urphänomen; 167-169 die Bedeutung des als Naturgesetz angesehenen sprachlichen Ausdrucks der Urphänomene; 170-174 die Reihe der physikalischen Wirkungen, geordnet nach den (S. 11) gewonnenen Principien der Polarität und Steigerung; S. 175 eine allgemeine physikalische Beobachtung; S. 176-239 Goethes System der physikalischen Erscheinungen. Den Anlass, dasselbe ausführlich zu entwickeln, gaben die Vorträge, die er im Winter 1805-6 einem Kreise von Weimarer Damen gehalten hat. Die handschriftlich erhaltenen Skizzen dieser Vorträge geben ein vollständig abgeschlossenes Bild. Da Goethe nicht erwa durch die Absicht, eine leichtfassliche Darstellung zu bieten, die wissenschaftlichen Forderungen beeinträchtigen liess, die er stellte, und für den angegebenen Zweck die Physik in der individuellen Gestalt durcharbeitete, die sie seinen Principien gemäss annehmen musste, so steht das Schema dieser Vorträge hier als Beispiel, wie er seine methodischen Gesichtspuncte im Besonderen durchgeführt wissen wollte. Die schematische Darstellung der Farbenlehre (221-239) erscheint an dieser Stelle, weil sie zu dem System der Goethischen Physik gehört. Sie hat durch diese Einfügung in ein Ganzes einen eigenthümlichen Werth, der durch Verweisung in die «Paralipomena» der Farbenlehre verloren gehen würde. An die physikalischen Schematisirungen schliesst sich dann der Aufsatz über ein «Physisch-chemisch-mechanisches Problem» (240-243). Auf die Arbeiten über den inneren (sachlichen) Zusammenhang der naturwissenschaftlichen Ideen folgen die über das zeitliche (geschichtliche) Verhältniss derselben. Dazu gehören: «Einfluss des Ursprungs wissenschaftlicher Entdeckungen» (244-245), «Meteore des litterarischen Himmels» (246-254), «Erfinden und Entdecken» (255-258) und 259-262. In letzterem Capitel wurde eine Anzahl bereits gedruckter (261,6-262,8) mit ungedruckten (259,1-261,5) Sprüchen vereinigt, die sich an den vorhergehenden Aufsatz in gleicher Weise anschliessen wie: «Ferneres über Mathematik und Mathematiker» (96-102) an: «Mathematik und deren Missbrauch» (78-95). 263-264: «Naturphilosophie» und 265-266: «Eins und Alles» gehören zu den naturwissenschaftlichen Schriften, das erste wegen des Inhalts und der Überschrift, das zweite, weil es von Goethe selbst in die morphologischen Hefte (II, 1) aufgenommen wurde. Sie bilden den Schluss der Aufsätze zur «Allgemeinen Naturwissenschaft», weil sie Gedanken enthalten, welche über die Grenze der Naturanschauung im engeren Sinne hinausgehen und von dieser in die Goethische allgemeine Weltanschauung hinüberleiten. Einem gleichen Zwecke dient die S. 313-319 gedruckte Studie nach Spinoza, die wegen des rein erkenntniss-theoretischen Inhaltes kein Bestandstück der naturwissenschaftlichen Aufsätze bilden kann, wohl aber als eine Art Anhang zu denselben zu betrachten ist. Angegliedert an die naturphilosophischen Arbeiten ist der psychophysische Aufsatz (269-284), der mit Anlehnung an Purkinje’s Schrift «Das Sehen in subjectiver Hinsicht» verfasst ist (269-284), und die dem gleichen Gebiete angehörige «Tonlehre» (287-294). Den Schluss des Bandes bildet ein handschriftlich erhaltener Überblick über Goethes «naturwissenschaftlichen Entwicklungsgang» (295-302), dem sich die biographische Einzelheit auf S. 303 anreiht. Hierauf folgen noch die Skizzen über «Dogmatismus und Skepticismus», über «Induction», sowie das Schema: «In Sachen der Physik contra Physik», das den für die Physik in Betracht kommenden Stoff auf das mathematische, beziehungsweise chemische Gebiet vertheilt. Es sind das rein didaktische Gesichtspuncte; daher können sie nicht der fortlaufenden Ideenentwicklung eingegliedert werden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이 권의 편찬자는 루돌프 슈타이너이며, 편집 주간은 베른하르트 주판입니다.",
+      "de": "Herausgeber des Bandes ist Rudolf Steiner, Redactor Bernhard Suphan.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[이문(異文) 해제 중 선별된 본문:]",
+      "de": "[Ausgewählte Texte in den Lesarten:]",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[329–331쪽] 이 단편 [《자연》]은 (필사본으로만) 《티푸르트 저널》 제32호에 처음 실렸습니다. 이 필사본은 C. A. H. 부르크하르트가 정리한 이 저널의 원본 원고들 가운데(《괴테 학회 총서》 제7권 358쪽 및 386쪽 참조) 작센 대공가 문서고에 소장되어 있으며, 자이델의 필적으로 쓰여 있습니다. 이 논문은 [《최종 결정판》] C¹에 처음 인쇄되었고, 거기서 모든 후속 판본으로 이어졌습니다. 괴테의 저작 여부에 대해서는 서문 323쪽[본서 71쪽 이하]을 참조하십시오. 일기 기록에 따르면, 이 논문은 1828년 5월 23일 뮐러 대법관이 안나 아말리아 공작부인의 서신 유품에서 꺼내어 괴테에게 전달했습니다(“폰 뮐러 대법관이 아말리아 공작부인의 서신 유품에서 기이한 자연철학 논문 한 편을 가져왔다. 질문: 내가 쓴 것인가”). 괴테는 《티푸르트 저널》(1783년)에 발표된 이래 이 논문을 잊고 지냈으며, 1828년에 그것이 자신의 저작에 속하는지 그리고 《최종 결정판》에 수록해야 하는지 질문을 받았을 때 이미 완전히 기억하지 못하고 있었습니다. 괴테 문서고의 자연과학 서류들 가운데 발견된 한 장의 종이에는 이에 관한 뮐러 대법관의 다음과 같은 기록이 담겨 있습니다.",
+      "de": "[S. 329-331] Dieses Fragment [Die Natur] erschien zuerst (bloss handschriftlich) im 32. Stück des Tiefurter Journals. Die Handschrift befindet sich unter den von C. A. H. Burkhardt zusammengestellten Original-Manuscripten dieses Journals (vergl. Schriften der GoetheGesellschaft VII. Bd. S. 358 und 386) im Grossherzoglich Sächsischen Hausarchiv und zwar von Seidels Hand. Gedruckt wurde der Aufsatz zuerst in [der Ausgabe letzter Hand] C' und ging von da aus in alle folgenden Ausgaben über. Über Goethes Autorschaft vergl. die Einleitung S. 323 [hier S. 71 f.]. Der Aufsatz wurde, nach einer Eintragung im Tagebuch, am 23. Mai 1828 Goethe durch den Kanzler von Müller aus der brieflichen Verlassenschaft der Herzogin Anna Amalia mitgetheilt. («Herr C. von Müller brachte einen merkwürdigen naturphilosophischen Aufsatz aus der brieflichen Verlassenschaft der Herzogin Amalia. Frage: ob er er von mir verfaßt sei».) Goethe hatte den Aufsatz seit seinem Erscheinen im Tiefurter Journal (1783) aus dem Auge verloren und ihn 1828 bereits vollständig vergessen, als die Frage an ihn herantrat, ob er zu seinen Schriften gehöre, und in die Werke letzter Hand aufgenommen werden solle. Ein Blatt, das im Goethe-Archiv unter den Papieren zur Naturwissenschaft sich findet, enthält darüber folgende Aufzeichnungen des Kanzlers von Müller:",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "quote",
+      "ko": "1828년 5월 25일. 앞의 논문은 의심할 여지 없이 괴테의 작품으로, 아마도 《티푸르트 저널》을 위해 쓴 것이며 아인지델이 거기에 ‘제3호’라고 표기해 두었고, 괴테 자신이 내게 추측을 밝힌 바와 같이 대략 1780년대 초, 그러나 《식물의 변태》 이전에 쓰인 것인데, 1828년 5월 24일 그가 나에게 전달해 주었다. 그가 이를 인쇄할 예정이므로, 나는 우선 필사해 두는 데 아무런 거리낌이 없었다.",
+      "de": "Den 25. Mai 1828. Vorstehender Aufsatz, ohne Zweifel von Goethe, wahrscheinlich für das Tiefurter Journal bestimmt, von Einsiedeln dazu mit Nr. 3 bezeichnet, und also etwa aus den ersten 80ger Jahren, jedoch vor der Metamorphose der Pflanzen geschrieben, wie G. selbst mir die Vermuthung äußerte, war mir am 24. Mai 1828 von ihm communicirt. Da er ihn drucken lassen wird, so habe ich kein Bedenken gefunden, ihn vorläufig abzuschreiben.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "quote",
+      "ko": "괴테는 이에 대해 매우 우아하게 표현했다. 그는 그것을 최상급을 가리키지만 [아직] 최상급에 이르지는 못한 비교급이라고 불렀다. 저자는 속물보다는 나은 상태에 있다. 더 나아가 있기는 하지만 아직 완성이 결여되어 있다.",
+      "de": "G. drückt sich sehr anmuthig darüber aus. Er nannte es einen Comparativ, der auf ein[en] Superlativ hindeute, der ihn [aber] noch nicht bringe. Der Verfasser befindet sich besser dran als ein Philister. Er ist weiter; aber es fehlt noch die Vollendung.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "1828년 5월 30일. 대화(1828년 5월 30일)에 따르면 괴테는 이를 온전한 확신으로 완전히 자신의 것으로 인정하지는 않는다. 나에게도 그것은 비록 괴테의 사상이기는 하나 그 자신이 직접 쓴 것이 아니라 매개(per traducem)를 거쳐 적힌 것으로 보였다. 필적은 나중에 재무관이 된 자이델의 것이며, 그가 괴테의 표상들에 깊이 통달해 있었고 그러한 사상에 경도되어 있었으므로(특히 종속적인 역할을 암시하는 결말에서 내가 느끼는 바와 같이), 저 사상들이 괴테의 입에서 나온 것을 그가 모아 적은 것일 개연성이 크다. 최근 아말리아 공작부인의 유품에서 이 논문을 꺼내어 괴테에게 전달한 대공 전하 역시 비슷한 의견, 즉 이 논문이 자이델의 손과 이해에서 비롯되었다는 의견이라고 한다.",
+      "de": "Den 30. Mai 1828. Nach einem Gespräch (den 30. Mai 1828) bekennt sich G. nicht mit voller Überzegung ganz dazu; und auch mir hat geschienen, daß es zwar seine Gedanken aber nicht von ihm selbst sondern per traducem niedergeschrieben. Die Handschrift ist Seidels, des nachherigen Rentbeamten, und da dieser in Goethes Vorstellungen eingeweiht war, und eine Tendenz zu solchen Gedanken hatte, so ist es wahrscheinlich (wie mir aus dem Schluße zumal beigehen will, der eine subalterne Rolle andeutet), daß jene Gedanken als aus Goethes Munde collectiv von ihm niedergeschrieben. Auch Serenissimus, der diesen Aufsatz aus dem Nachlaß der Herzogin Amalie an Goethen dieser Tage mitgetheilt, soll einer ähnlichen Meinung sein, nämlich daß der Aufsatz von Seidels Hand und Auffassung herrühre.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[다음 괴테 본문에 대한 필사본 기술: WA II 11, 5–9; LA I 11, 3–5; GA 1b, 5–9.",
+      "de": "[Beschreibung der Handschrift zu folgendem Text von Goethe: WA II 11,5-9; LA111,3-5; GA 1b, 5-9.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "뮐러 대법관의 기록을 재현한 이 글 속의 각괄호는 루돌프 슈타이너가 붙인 것입니다.]",
+      "de": "Die eckigen Klammern in dieser Wiedergabe der Aufzeichnungen des Kanzlers von Müller stammen von Rudolf Steiner.]",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[335쪽] 《자연》(5–9쪽). 1783년 《티푸르트 저널》 제32호에 처음 실렸습니다. 저작 여부에 대해서는 329쪽 이하[본서 78쪽 이하]를 참조하십시오. [필사본] H는 자이델의 필적에 괴테의 교정이 들어간 것입니다. 우리 본문에서 옛 구두점을 유지한 것은 이 논문의 문체적 성격에 의해 정당화됩니다. 이 글은 사상 전개의 논리보다는 말하고 듣는 호흡을 염두에 두고 구두점을 찍었기 때문입니다. H에서는 구두점이 한층 더 드뭅니다. 우리 본문은 대체로 [《최종 결정판》] C를 따르며, 구두점에서 C가 H와 다른 수많은 경우는 일일이 밝히지 않고 가장 중요한 것들만 기록합니다.",
+      "de": "[S. 335] Die Natur. (S. 5-9.) zuerst im 32. Stück des Tiefurter Journals 1783 erschienen. Über die Autorschaft vgl. S. 329ff. [hier S. 78 f.]. [Die Handschrift] 7 ist von Seidels Hand mit Goethes Correcturen. Die Beibehaltung der veralteten Interpunction in unserem Texte rechtfertigt der Stilcharakter des Aufsatzes. Er ist mehr in Hinblick auf Sprechen und Hören als auf die Logik des Gedankenganges interpunctirt. In 4 ist die Interpunction eine noch spärlichere. Unser Text folgt im wesentlichen [der Ausgabe letzter Hand] C, ohne die zahlreichen Fälle, wo C von H in der Interpunction abweicht, besonders zu bemerken. Nur die wichtigsten werden verzeichnet.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[다음 괴테 본문의 이문에 대한 서언: WA II 11, 5–9; LA I 11, 3–5; GA 1b, 5–9]",
+      "de": "[Vorbemerkung zu den Lesarten des folgenden Textes von Goethe: WA I111,5-9; LA111,3-5; GA 1b, 5-9]",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[352쪽] [필사본] H¹에서 ‘갈바니즘’ 뒤에는 괴테의 물리학적 이념이 아니라 구두 강연에만 의미가 있었던 한 대목이 있으므로 이를 생략합니다. 강연들은 외적 사정(제때 실험 기구가 준비되지 않은 것 등) 때문에 괴테가 구상한 체계적 순서대로 진행될 수 없었습니다. 여기서는 그가 우연히 표명한 형식을 고수하는 것이 아니라 괴테의 물리학적 사상 체계에 대한 표상을 제시하는 것이 중요하므로, 우리는 체계적 순서를 복원하였습니다. 따라서 구두 강연에서 체계적 순서로부터의 이탈을 해명하기 위해 넣은 내용은 모두 생략합니다.",
+      "de": "[S. 352] Nach Galvanismus steht in [der Handschrift] H' eine Stelle, die wir weglassen, weil sie nur Bedeutung hatte für den mündlichen Vortrag, nicht für Goethes physikalische Ideen. Die Vorträge konnten aus äusseren Gründen (wegen Nichtvorhandensein der Apparate zur rechten Zeit u.s.w. ...) nicht in der von Goethe angenommenen systematischen Folge gehalten werden. Wir haben die letztere wieder hergestellt, da es hier darauf ankommt, eine Vorstellung von Goethes physikalischem Ideengebäude zu geben und nicht darauf, die zufällige Form, in der er sich darüber geäussert hat, festzuhalten. Deshalb bleibt auch alles weg, was im mündlichen Vortrag bestimmt war, die Abweichung von der systematischen Folge zu motiviren.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[괴테 본문 《도식화된 물리학 강연》에 대한 내용 해설: WA II 11, 199; LA I 11, 83]",
+      "de": "[Sacherläuterung zum Text von Goethe: Physikalische Vorträge schematisirt: WA II 11,199; LAT 11,83]",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[360쪽] 《발명과 발견. 학문의 역사》(259–262쪽). 이 장은 학문적 발견과 발명의 의의 및 학문 발전사에 관한 흩어진 필사본 잠언들을 우리가 모아 구성한 것입니다. 지금까지 《산문 잠언집》에 실려 있던 것들 가운데서는 동일한 주제에 관한 잠언들만 덧붙였습니다.",
+      "de": "[S. 360] Erfinden und Entdecken. Geschichte der Wissenschaften. (S. 259-262.). Dieses Capitel ist von uns aus zerstreuten handschriftlichen Sprüchen, die auf die Bedeutung wissenschaftlicher Entdeckungen und Erfindungen sowie auf die Entwicklungsgeschichte der Wissenschaften Bezug haben, zusammengestellt. Beigefügt sind von den bisher unter «Sprüche in Prosa» vorkommenden nur jene Aphorismen, welche auf den gleichen Gegenstand Bezug haben.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[다음 괴테 본문의 이문에 대한 서언: WA II 11, 259–262; LA 미수록; GA 1e 《산문 잠언집》 수록]",
+      "de": "[Vorbemerkung zu den Lesarten des folgenden Textes von Goethe: WA 11 11, 259-262; nicht in LA; GA le, in «Sprüche in Prosa»]",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[362쪽] 《음향론》(287–294쪽). 음향론에 관한 다음 글은 《괴테와 첼터의 서신 교환》 제4권 220쪽과 221쪽 사이에 도표 형식으로 처음 인쇄되었습니다. 이 도표는 괴테 문서고에 필사본으로, 그리고 괴테 국립박물관에 다른 사본 한 부로 소장되어 있습니다. 우리는 사안의 내용과 무관한 도표 형식을 연속된 본문으로 풀어내고, 각 장의 상위·병렬·하위 관계를 숫자와 문자로 표시하였습니다. 괴테가 이 내용을 도표 형식으로 어떻게 정리하게 했는지는 다음이 예증합니다.",
+      "de": "[S. 362] Tonlehre. (S. 287-294). Das Folgende über Tonlehre ist zum erstenmale im «Briefwechsel zwischen Goethe und Zelter.» 4. Bd. zwischen S. 220 und 221 in Form einer Tabelle gedruckt. Diese Tabelle ist handschriftlich im Goethe-Archiv und in einem andern Exemplar im Goethe-National-Museum vorhanden. Wir haben die Tabellenform, die mit dem Inhalt der Sache nichts zu thun hat, in fortlaufenden Text aufgelöst und die Über-, Neben- und Unterordnung der Capitel durch Zahlen und Buchstaben angedeutet. Wie Goethe die Sache in Tabellenform bringen liess, soll Folgendes veranschaulichen:",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[다음 괴테 본문에 대한 서언: WA II 11, 287–294, 363; LA I 11, 134–138; GA 1e, 596–600]",
+      "de": "[Vorbemerkung zum folgenden Text von Goethe: WA II 11, 287-294, 363; LA I 11, 134-138; GA 1e, 596-600]",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[377쪽] 파랄리포메나 II. 논문 《근대 철학의 영향》(47–53쪽)에 대한 가장 중요한 증거 자료로, 표지에 크로이터의 필적으로 ‘자신의 철학적 예비 작업과 칸트 철학, 1790년경’이라고 적힌 한 노트의 내용을 수록합니다. 이 표제는 내용과 일치하지 않는데, 온전히 괴테의 친필로 쓰인 이 노트에는 칸트 저작의 발췌문만 들어 있기 때문입니다. 이 발췌문들은 같은 노트에 실려 있으며 이 연구와 관련된 시 〈카를 아우구스트에게〉에서 알 수 있듯이 1791년 3월에 성립되었습니다. 아래 381쪽을 참조하십시오.",
+      "de": "[S. 377] Paralipomena II. Als wichtigsten Beleg zu dem Aufsatze «Einwirkung der neuern Philosophie» (S. 4753) bringen wir den Inhalt eines Heftes, das auf dem Umschlag von Kräuters Hand die Aufschrift trägt: «Eigene Philosophische Vorarbeiten und Kantische Philosophie. circa 1790». Diese Aufschrift entspricht nicht dem Inhalt, denn das Heft, das ganz von Goethes eigener Hand geschrieben ist, enthält nur Auszüge aus Kantischen Werken. Entstanden sind diese Auszüge im März 1791, wie aus dem in demselben Heft befindlichen und auf diese Studien bezüglichen Gedicht: «An Carl August» hervorgeht. Vergl. unten S. 381.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[다음 괴테 본문들에 대한 서언: WA II 11, 377–381; LA II 1a, 72–77 (M 7)]",
+      "de": "[Vorbemerkung zu folgenden Texten von Goethe: WA II 11, 377-381; LA II 1a, 72-77 (M7)]",
+      "en": ""
+    }
+  ]
+}

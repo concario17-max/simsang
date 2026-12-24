@@ -1,0 +1,130 @@
+{
+  "ga": "GA004",
+  "section_id": "front_02",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제2부록",
+    "de": "Zweiter Anhang",
+    "en": "Zweiter Anhang"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제2부록",
+      "de": "Zweiter Anhang",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "아래에는 이 책의 초판에 일종의 '서문'으로 실렸던 글의 본질적인 내용을 그대로 옮겨 놓았습니다. 이 글은 책의 내용과 직접적인 관련을 맺기보다는 25년 전 제가 이 책을 집필할 당시의 사상적 분위기를 전해 주는 것이므로, 여기에 '부록'으로 배치합니다. 이를 완전히 삭제하지 않으려는 이유는, 제가 후기의 정신과학 저술들 때문에 초기 저술의 일부를 억누르려 한다는 견해가 거듭 제기되기 때문입니다.",
+      "de": "[ 1 ] In dem Folgenden wird in allem Wesentlichen wiedergegeben, was als eine Art «Vorrede» in der ersten Auflage dieses Buches stand. Da es mehr die Gedankenstimmung gibt, aus der ich vor fünfundzwanzig Jahren das Buch niederschrieb, als daß es mit dem Inhalte desselben unmittelbar etwas zu tun hätte, setze ich es hier als «Anhang» her. Ganz weglassen möchte ich es aus dem Grunde nicht, weil immer wieder die Ansicht auftaucht, ich habe wegen meiner späteren geisteswissenschaftlichen Schriften etwas von meinen früheren Schriften zu unterdrücken.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "우리 시대는 오직 인간 본질의 깊은 곳에서만 진리를 길어 올리고자 할 수 있습니다. (주: 여기서는 오늘날 저에게 전혀 본질적이지 않아 보이는 초판 서술의 맨 첫 도입 문장들만 완전히 생략했습니다. 그러나 그 이후에 말한 내용은 동시대인들의 자연과학적 사고방식에도 불구하고, 아니 바로 그 사고방식 때문에라도 현재 역시 반드시 말할 필요가 있다고 생각합니다.) 실러의 잘 알려진 두 길,",
+      "de": "[ 2 ] Unser Zeitalter kann die Wahrheit nur aus der Tiefe des menschlichen Wesens schöpfen wollen. 1Ganz weggelassen sind hier nur die allerersten Eingangssätze (der ersten Auflage) dieser Ausführungen, die mir heute ganz unwesentlich erscheinen. Was aber des weiteren darin gesagt ist, scheint mir auch gegenwärtig trotz der naturwissenschaftlichen Denkart unserer Zeitgenossen, ja gerade wegen derselben, zu sagen notwendig. Von Schillers bekannten zwei Wegen:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "「우리 둘 다 진리를 찾는다네. 그대는 밖의 삶에서, 나는 안의 / 마음속에서. 그리하여 각자는 진리를 확실히 발견하리라. / 눈이 건강하다면 밖에서 창조주를 만날 것이요, / 마음이 건강하다면 안에서 세계를 확실히 비추리라.」",
+      "de": "«Wahrheit suchen wir beide, du außen im Leben, ich innen In dem Herzen, und so findet sie jeder gewiß. Ist das Auge gesund, so begegnet es außen dem Schöpfer; Ist es das Herz, dann gewiß spiegelt es innen die Welt»",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "가운데 현재에는 특히 두 번째 길이 유익할 것입니다. 외부로부터 우리에게 오는 진리는 언제나 불확실성의 낙인을 지니고 있습니다. 우리 각자의 내면에서 진리로 드러나는 것만을 우리는 믿고자 합니다.",
+      "de": "wird der Gegenwart vorzüglich der zweite frommen. Eine Wahrheit, die uns von außen kommt, trägt immer den Stempel der Unsicherheit an sich. Nur was einem jeden von uns in seinem eigenen Innern als Wahrheit erscheint, daran mögen wir glauben.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "오직 진리만이 우리의 개별적 힘들을 발전시키는 데 확실함을 가져다줄 수 있습니다. 의심에 시달리는 사람의 힘은 마비됩니다. 자신에게 수수께끼로 남아 있는 세계 속에서 그는 자기 창조의 목표를 찾을 수 없습니다.",
+      "de": "[ 3 ] Nur die Wahrheit kann uns Sicherheit bringen im Entwickeln unserer individuellen Kräfte. Wer von Zweifeln gequält ist, dessen Kräfte sind gelähmt. In einer Welt, die ihm rätselhaft ist, kann er kein Ziel seines Schaffens finden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "우리는 더 이상 그저 믿기만 하려 하지 않습니다. 우리는 알고자 합니다. 신앙은 우리가 완전히 꿰뚫어 보지 못하는 진리들의 인정을 요구합니다. 그러나 우리가 완전히 꿰뚫어 보지 못하는 것은 모든 것을 자신의 가장 깊은 내면으로 체험하고자 하는 개별적인 것에 거스릅니다. 어떤 외적 규범에도 굴복하지 않고 인격의 내면생활에서 솟아나는 지식만이 우리를 만족시킵니다.",
+      "de": "[ 4 ] Wir wollen nicht mehr bloß glauben; wir wollen wissen. Der Glaube fordert Anerkennung von Wahrheiten, die wir nicht ganz durchschauen. Was wir aber nicht ganz durchschauen, widerstrebt dem Individuellen, das alles mit seinem tiefsten Innern durchleben will. Nur das Wissen befriedigt uns, das keiner äußeren Norm sich unterwirft, sondern aus dem Innenleben der Persönlichkeit entspringt.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "우리는 또한 얼어붙은 학파의 규칙들 속에 단번에 굳어져 모든 시대에 통용되는 개요서 안에 보관된 그러한 지식도 원하지 않습니다. 우리는 각자가 자신의 가장 가까운 경험과 직접적 체험에서 출발하여, 그로부터 전체 우주의 인식으로 상승할 권리가 있다고 여깁니다. 우리는 확실한 지식을 추구하되, 각자 자기 고유의 방식으로 추구합니다.",
+      "de": "[ 5 ] Wir wollen auch kein solches Wissen, das in eingefrorenen Schulregeln sich ein für allemal ausgestaltet hat, und in für alle Zeiten gültigen Kompendien aufbewahrt ist. Wir halten uns jeder berechtigt, von seinen nächsten Erfahrungen, seinen unmittelbaren Erlebnissen auszugehen, und von da aus zur Erkenntnis des ganzen Universums aufzusteigen. Wir erstreben ein sicheres Wissen, aber jeder auf seine eigene Art.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "우리의 학문적 가르침 역시 더 이상 그 인정이 무조건적인 강제의 문제인 듯한 형태를 띠어서는 안 됩니다. 오늘날 우리 중 누구도 학술 저서에 옛날 피히테처럼 「최신 철학의 본래적 본질에 관하여 일반 대중에게 드리는 태양처럼 명백한 보고. 독자로 하여금 이해하도록 강제하려는 시도」와 같은 제목을 붙이고 싶어 하지 않을 것입니다. 오늘날에는 그 누구도 이해하도록 강제받아서는 안 됩니다. 특별하고 개별적인 욕구가 어떤 직관으로 이끌지 않는 사람에게 우리는 인정도 동의도 요구하지 않습니다. 아직 미성숙한 인간인 아이에게도 우리는 현재 지식을 억지로 주입하려 하지 않으며, 오히려 아이가 더 이상 이해하도록 강제받을 필요 없이 스스로 이해하고자 하도록 그 능력을 계발하려 합니다.",
+      "de": "[ 6 ] Unsere wissenschaftlichen Lehren sollen auch nicht mehr eine solche Gestalt annehmen, als wenn ihre Anerkennung Sache eines unbedingten Zwanges wäre. Keiner von uns möchte einer wissenschaftlichen Schrift einen Titel geben, wie einst Fichte: «Sonnenklarer Bericht an das größere Publikum über das eigentliche Wesen der neuesten Philosophie. Ein Versuch, die Leser zum Verstehen zu zwingen.» Heute soll niemand zum Verstehen gezwungen werden. Wen nicht ein besonderes, individuelles Bedürfnis zu einer Anschauung treibt, von dem fordern wir keine Anerkennung, noch Zustimmung. Auch dem noch unreifen Menschen, dem Kinde, wollen wir gegenwärtig keine Erkenntnisse eintrichtern, sondern wir suchen seine Fähigkeiten zu entwickeln, damit es nicht mehr zum Verstehen gezwungen zu werden braucht, sondern verstehen will.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "저는 제 시대에 대한 이러한 특징 규정에 관해 어떤 환상도 품고 있지 않습니다. 개성 없는 도식주의가 얼마나 많이 살아 숨 쉬며 퍼져 있는지 잘 압니다. 그러나 저는 또한 많은 동시대인들이 제가 암시한 방향에 따라 자신의 삶을 꾸려 가려 노력한다는 사실도 마찬가지로 잘 압니다. 그분들께 이 책을 바치고자 합니다. 이 책은 진리로 가는 '유일하게 가능한' 길을 제시하려는 것이 아니라, 진리를 구하는 한 사람이 걸어간 그 길에 대해 이야기하고자 합니다.",
+      "de": "[ 7 ] Ich gebe mich keiner Illusion hin in bezug auf diese Charakteristik meines Zeitalters. Ich weiß, wie viel individualitätloses Schablonentum lebt und sich breit macht. Aber ich weiß ebenso gut, daß viele meiner Zeitgenossen im Sinne der angedeuteten Richtung ihr Leben einzurichten suchen. Ihnen möchte ich diese Schrift widmen. Sie soll nicht «den einzig möglichen» Weg zur Wahrheit führen, aber sie soll von demjenigen erzählen, den einer eingeschlagen hat, dem es um Wahrheit zu tun ist.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "이 책은 먼저 보다 추상적인 영역으로 독자를 이끌며, 그곳에서 사고는 확실한 지점에 도달하기 위해 날카로운 윤곽을 그려야 합니다. 그러나 독자는 메마른 개념들로부터 벗어나 구체적인 삶 속으로도 이끌리게 됩니다. 저는 존재를 모든 방향으로 온전히 체험하고자 한다면 개념들의 에테르 왕국으로도 스스로를 고양해야 한다는 견해를 확고히 지니고 있습니다. 오직 감각으로만 향유할 줄 아는 사람은 삶의 진미를 알지 못합니다. 동양의 현자들은 자신들이 아는 바를 제자들에게 전해 주기 전에, 먼저 수년간의 극기와 금욕의 삶을 보내게 합니다. 서양은 학문을 위해 더 이상 경건한 수행이나 금욕을 요구하지 않지만, 그 대신 잠시 동안 삶의 직접적인 인상들로부터 물러나 순수한 사고 세계의 영역으로 들어갈 선의를 요구합니다.",
+      "de": "[ 8 ] Die Schrift führt zuerst in abstraktere Gebiete, wo der Gedanke scharfe Konturen ziehen muß, um zu sichern Punkten zu kommen. Aber der Leser wird aus den dürren Begriffen heraus auch in das konkrete Leben geführt. Ich bin eben durchaus der Ansicht, daß man auch in das Ätherreich der Begriffe sich erheben muß, wenn man das Dasein nach allen Richtungen durchleben will. Wer nur mit den Sinnen zu genießen versteht, der kennt die Leckerbissen des Lebens nicht. Die orientalischen Gelehrten lassen die Lernenden erst Jahre eines entsagenden und asketischen Lebens verbringen, bevor sie ihnen mitteilen, was sie selbst wissen. Das Abendland fordert zur Wissenschaft keine frommen Übungen und keine Askese mehr, aber es verlangt dafür den guten Willen, kurze Zeit sich den unmittelbaren Eindrücken des Lebens zu entziehen, und in das Gebiet der reinen Gedankenwelt sich zu begeben.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "삶의 영역은 많습니다. 그 각각의 영역마다 특수 학문들이 발전합니다. 그러나 삶 자체는 하나의 통일체이며, 학문들이 개별 영역으로 깊이 파고들려 할수록 살아 있는 세계 전체에 대한 직관에서는 그만큼 더 멀어집니다. 인간을 온전한 삶으로 다시 데려가기 위해 개별 학문들 속에서 그 요소들을 찾는 지식이 있어야 합니다. 학문적 전문 연구자는 자신의 인식을 통해 세계와 그 작용에 대한 의식을 획득하려 하지만, 이 책의 목표는 철학적인 것입니다. 곧 학문 자체가 유기적으로 살아 숨 쉬게 되어야 합니다. 개별 학문들은 여기서 추구하는 학문의 전 단계입니다. 예술에서도 이와 유사한 관계가 지배합니다. 작곡가는 작곡론에 기초하여 작업합니다. 작곡론은 그것을 소유하는 것이 작곡의 필수 전제 조건이 되는 지식의 총합입니다. 작곡 속에서 작곡론의 법칙들은 삶, 곧 실제적 현실에 봉사합니다. 정확히 이와 동일한 의미에서 철학은 하나의 예술입니다. 모든 참된 철학자들은 개념의 예술가였습니다. 그들에게 인간의 이념들은 예술 재료가 되었고, 학문적 방법은 예술적 기법이 되었습니다. 이로써 추상적 사유는 구체적이고 개별적인 생명을 얻습니다. 이념들은 삶의 힘이 됩니다. 그러면 우리는 단순히 사물에 관한 지식을 지니는 데 그치지 않고, 지식을 스스로를 지배하는 실제적 유기체로 만들게 되며, 우리의 현실적이고 능동적인 의식은 진리를 단순히 수동적으로 받아들이는 수준을 넘어섭니다.",
+      "de": "[ 9 ] Der Gebiete des Lebens sind viele. Für jedes einzelne entwickeln sich besondere Wissenschaften. Das Leben selbst aber ist eine Einheit, und je mehr die Wissenschaften be strebt sind, sich in die einzelnen Gebiete zu vertiefen, desto mehr entfernen sie sich von der Anschauung des lebendigen Weltganzen. Es muß ein Wissen geben, das in den einzelnen Wissenschaften die Elemente sucht, um den Menschen zum vollen Leben wieder zurückzuführen. Der wissenschaftliche Spezialforscher will sich durch seine Erkenntnisse ein Bewußtsein von der Welt und ihren Wirkungen erwerben; in dieser Schrift ist das Ziel ein philosophisches: die Wissenschaft soll selbst organisch-lebendig werden. Die Einzelwissenschaften sind Vorstufen der hier angestrebten Wissenschaft. Ein ähnliches Verhältnis herrscht in den Künsten. Der Komponist arbeitet auf Grund der Kompositionslehre. Die letztere ist eine Summe von Kenntnissen, deren Besitz eine notwendige Vorbedingung des Komponierens ist. Im Komponieren dienen die Gesetze der Kompositionslehre dem Leben, der realen Wirklichkeit. Genau in demselben Sinne ist die Philosophie eine Kunst. Alle wirklichen Philosophen waren Begriffskünstler. Für sie wurden die menschlichen Ideen zum Kunstmateriale und die wissenschaftliche Methode zur künstlerischen Technik. Das abstrakte Denken gewinnt dadurch konkretes, individuelles Leben. Die Ideen werden Lebensmächte. Wir haben dann nicht bloß ein Wissen von den Dingen, sondern wir haben das Wissen zum realen, sich selbst beherrschenden Organismus gemacht; unser wirkliches, tätiges Bewußtsein hat sich über ein bloß passives Aufnehmen von Wahrheiten gestellt.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "예술로서의 철학이 인간의 자유와 어떤 관계를 맺는지, 자유란 무엇인지, 그리고 우리가 그 자유에 참여하고 있는지 혹은 참여할 수 있는지가 이 책의 핵심 물음입니다. 다른 모든 학문적 서술은 궁극적으로 제가 보기에 인간에게 가장 가까이 놓인 저 물음들에 해명을 제공하기 위해서만 여기에 자리합니다. 이 지면들 속에서 하나의 『자유의 철학』이 제시될 것입니다.",
+      "de": "[ 10 ] Wie sich die Philosophie als Kunst zur Freiheit des Menschen verhält, was die letztere ist, und ob wir ihrer teilhaftig sind oder es werden können: das ist die Hauptfrage meiner Schrift. Alle anderen wissenschaftlichen Ausführungen stehen hier nur, weil sie zuletzt Aufklärung geben über jene, meiner Meinung nach, den Menschen am nächsten liegenden Fragen. Eine «Philosophie der Freiheit» soll in diesen Blättern gegeben werden.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "인간 인격의 존재 가치를 높이는 데로 나아가지 않는다면, 모든 학문은 한가로운 호기심의 충족에 불과할 것입니다. 학문들은 그 결과가 지닌 인간적 의미를 서술함으로써 비로소 참된 가치를 얻습니다. 개별 영혼 능력 하나를 고상하게 만드는 것이 개인의 궁극적 목적일 수는 없으며, 우리 안에 잠들어 있는 모든 능력을 발전시키는 것이야말로 그 목적입니다. 지식은 온전한 인간 본성의 전면적 전개에 기여함으로써만 가치를 지닙니다.",
+      "de": "[ 11 ] Alle Wissenschaft wäre nur Befriedigung müßiger Neugierde, wenn sie nicht auf die Erhöhung des Daseinswertes der menschlichen Persönlichkeit hinstrebte. Den wahren Wert erhalten die Wissenschaften erst durch eine Darstellung der menschlichen Bedeutung ihrer Resultate. Nicht die Veredlung eines einzelnen Seelenvermögens kann Endzweck des Individuums sein, sondern die Entwickelung aller in uns schlummernden Fähigkeiten. Das Wissen hat nur dadurch Wert, daß es einen Beitrag liefert zur allseitigen Entfaltung der ganzen Menschennatur.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "그러므로 이 책은 학문과 삶의 관계를 인간이 이념 앞에 굴복하고 자신의 힘을 이념에 봉사하는 데 바쳐야 하는 것으로 파악하지 않고, 인간이 이념 세계를 장악하여 단순한 학문적 목표를 넘어서는 자신의 인간적 목표들을 위해 그것을 사용하는 의미로 파악합니다.",
+      "de": "[ 12 ] Diese Schrift faßt deshalb die Beziehung zwischen Wissenschaft und Leben nicht so auf, daß der Mensch sich der Idee zu beugen hat und seine Kräfte ihrem Dienst weihen soll, sondern in dem Sinne, daß er sich der Ideenwelt bemächtigt, um sie zu seinen menschlichen Zielen, die über die bloß wissenschaftlichen hinausgehen, zu gebrauchen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "인간은 체험하면서 이념과 마주 설 수 있어야 합니다. 그렇지 않으면 이념의 노예 상태에 빠지고 맙니다.",
+      "de": "[ 13 ] Man muß sich der Idee erlebend gegenüberstellen können; sonst gerät man unter ihre Knechtschaft.",
+      "en": ""
+    }
+  ]
+}

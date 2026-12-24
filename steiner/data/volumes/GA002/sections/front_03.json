@@ -1,0 +1,46 @@
+{
+  "ga": "GA002",
+  "section_id": "front_03",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "3. 우리 학문의 과제",
+    "de": "3. Die Aufgabe unserer Wissenschaft",
+    "en": "3. Die Aufgabe unserer Wissenschaft"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "3. 우리 학문의 과제",
+      "de": "3. Die Aufgabe unserer Wissenschaft",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "모든 학문에 대해 궁극적으로 타당한 것은 괴테가 매우 적절하게 표현한 다음의 말입니다. \"이론은 그 자체로는 아무 쓸모가 없으며, 오직 현상들의 연관성을 믿게 해 주는 한에서만 유용하다.\" 우리는 언제나 학문을 통해 서로 분리된 경험의 사실들을 하나의 연관 속으로 끌어들입니다. 우리는 무기 자연에서 원인과 결과가 분리되어 있는 것을 보고 해당 학문들 속에서 그 연관성을 찾습니다. 우리는 유기 세계에서 유기체들의 종과 속을 지각하고 그것들의 상호 관계를 밝히려 애씁니다. 역사에서는 인류의 개별 문화 시대들이 우리 앞에 나타나며, 우리는 한 발전 단계가 다른 발전 단계에 맺고 있는 내적 의존 관계를 인식하려 노력합니다. 이처럼 모든 학문은 특정한 현상 영역에서 앞서 인용한 괴테의 명제에 따라 활동해야 합니다.",
+      "de": "[ 1 ] Von aller Wissenschaft gilt zuletzt das, was Goethe so bezeichnend mit den Worten ausspricht: «Die Theorie an und für sich ist nichts nütze, als insofern sie uns an den Zusammenhang der Erscheinungen glauben macht.» Stets bringen wir durch die Wissenschaft getrennte Tatsachen der Erfahrung in einen Zusammenhang. Wir sehen in der unorganischen Natur Ursachen und Wirkungen getrennt und suchen nach deren Zusammenhang in den entsprechenden Wissenschaften. Wir nehmen in der organischen Welt Arten und Gattungen von Organismen wahr und bemühen uns, die gegenseitigen Verhältnisse derselben festzustellen. In der Geschichte treten uns einzelne Kulturepochen der Menschheit gegenüber; wir bemühen uns, die innere Abhängigkeit der einen Entwicklungsstufe von der andern zu erkennen. So hat jede Wissenschaft in einem bestimmten Erscheinungsgebiete im Sinne des obigen Goetheschen Satzes zu wirken.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "각 학문은 현상들의 연관성을 찾는 자기만의 영역을 가지고 있습니다. 그런데도 우리의 학문적 노력 속에는 여전히 하나의 커다란 대립이 남아 있습니다. 곧 한쪽에는 학문들을 통해 얻어진 이념적 세계가, 다른 한쪽에는 그 바탕에 놓인 대상들이 자리하고 있는 것입니다. 여기에서도 상호 관계를 명확히 밝혀 주는 학문이 반드시 있어야 합니다. 이념적 세계와 실재적 세계, 곧 이념과 현실의 대립이 바로 그러한 학문의 과제입니다. 이 대립 역시 그 상호 관계 속에서 인식되어야 합니다.",
+      "de": "[ 2 ] Jede Wissenschaft hat ihr Gebiet, auf dem sie den Zusammenhang der Erscheinungen sucht. Dann bleibt noch immer ein großer Gegensatz in unseren wissenschaftlichen Bemühungen bestehen: die durch die Wissenschaften gewonnene ideelle Welt einerseits und die ihr zugrunde liegenden Gegenstände andererseits. Es muß eine Wissenschaft geben, die auch hier die gegenseitigen Beziehungen klarlegt. Die ideelle und reale Welt, der Gegensatz von Idee und Wirklichkeit, sind die Aufgabe einer solchen Wissenschaft. Auch diese Gegensätze müssen in ihrer gegenseitigen Beziehung erkannt werden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이러한 관계들을 탐구하는 것이 앞으로의 논의가 지닌 목적입니다. 한쪽의 학문이라는 사실과 다른 한쪽의 자연 및 역사를 서로 관계 지어야 합니다. 인간의 의식 속에 외부 세계가 비치는 것은 어떤 의미를 지니며, 현실의 대상들에 대한 우리의 사유와 그 대상들 자체 사이에는 어떤 관계가 성립하는 것일까요?",
+      "de": "[ 3 ] Diese Beziehungen zu suchen, ist der Zweck der folgenden Ausführungen. Die Tatsache der Wissenschaft einerseits und die Natur und Geschichte andererseits sind in ein Verhältnis zu bringen. Was für eine Bedeutung hat die Spiegelung der Außenwelt in dem menschlichen Bewußtsein, welche Beziehung besteht zwischen unserem Denken über die Gegenstände der Wirklichkeit und den letzteren selbst?",
+      "en": ""
+    }
+  ]
+}

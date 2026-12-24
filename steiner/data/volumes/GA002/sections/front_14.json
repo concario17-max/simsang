@@ -1,0 +1,67 @@
+{
+  "ga": "GA002",
+  "section_id": "front_14",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "14. 사물들의 근거와 인식",
+    "de": "14. Der Grund der Dinge und das Erkennen",
+    "en": "14. Der Grund der Dinge und das Erkennen"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "14. 사물들의 근거와 인식",
+      "de": "14. Der Grund der Dinge und das Erkennen",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "칸트는 인간을 자기 자신에게로 되돌려 놓았다는 점에서 철학에 큰 발걸음을 내디뎠습니다. 인간은 자신의 주장이 지닌 확실성의 근거를 외부로부터 강요된 진리에서가 아니라, 자신의 정신적 능력 안에 주어진 바에서 찾아야 합니다. 오직 자기 자신을 통한 학문적 확신, 이것이 칸트 철학의 표어입니다. 그렇기 때문에 그는 특히 자신의 철학을, 완성된 주장들을 전수받아 사후에 그 증명을 찾는 독단적 철학에 맞세워 비판적 철학이라 불렀습니다. 이로써 두 학문적 방향의 대립이 주어졌지만, 칸트는 이 대립을 그것이 지닐 수 있는 날카로움까지 사유하지는 못했습니다.",
+      "de": "[ 1 ] Kant hat insofern einen großen Schritt in der Philosophie vollbracht, als er den Menschen auf sich selbst gewiesen hat. Er soll die Gründe der Gewißheit seiner Behauptungen aus dem suchen, was ihm in seinem geistigen Vermögen gegeben ist und nicht in von außen aufgedrängten Wahrheiten. Wissenschaftliche Überzeugung nur durch sich selbst, das ist die Losung der Kantischen Philosophie. Deshalb vorzüglich nannte er sie eine kritische im Gegensatze zur dogmatischen, welche fertige Behauptungen überliefert erhält und zu solchen nachträglich die Beweise sucht. Damit ist ein Gegensatz zweier Wissenschaftsrichtungen gegeben; er ist aber von Kant nicht in jener Schärfe gedacht worden, deren er fähig ist.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "학문의 주장이 어떻게 성립할 수 있는지 엄밀히 주시해 봅시다. 학문의 주장은 두 가지를 결합합니다. 곧 개념과 지각을 결합하거나, 두 개념을 결합합니다. 후자의 예가 '원인 없는 결과는 없다'라는 주장입니다. 이제 두 개념이 하나로 합쳐지는 사안적 근거가 두 개념 자체가 담고 있는 것—따라서 나에게 유일하게 주어진 것—너머에 놓여 있을 수 있습니다. 그때 나는 여전히 나를 특정한 사유 결합으로 이끄는 어떤 형식적 근거(무모순성, 특정 공리들)를 지닐 수는 있습니다. 그러나 이것들은 사안 자체에는 아무런 영향도 미치지 못합니다. 그 주장은 내가 사안적으로 결코 도달할 수 없는 무언가에 의지합니다. 따라서 나에게는 사안 자체에 대한 참된 통찰이 불가능하며, 나는 단지 외부인으로서 그것에 대해 알 뿐입니다. 여기서 그 주장이 표현하는 바는 나에게 알려지지 않은 세계에 있고, 오직 그 주장만이 나의 세계에 있습니다. 이것이 독단(Dogma)의 성격입니다. 독단에는 두 가지가 있습니다.",
+      "de": "[ 2 ] Fassen wir einmal streng ins Auge, wie eine Behauptung der Wissenschaft zustande kommen kann. Sie verbindet zwei Dinge: entweder einen Begriff mit einer Wahrnehmung oder zwei Begriffe. Von letzterer Art ist zum Beispiel die Behauptung: Keine Wirkung ohne Ursache. Es können nun die sachlichen Gründe, warum die beiden Begriffe zusammenfließen, jenseits dessen liegen, was sie selbst enthalten, was mir daher auch allein gegeben ist. Ich mag dann noch immerhin irgendwelche formelle Gründe haben (Widerspruchslosigkeit, bestimmte Axiome), welche mich auf eine bestimmte Gedankenverbindung leiten. Auf die Sache selbst aber haben diese keinen Einfluß. Die Behauptung stützt sich auf etwas, das ich sachlich nie erreichen kann. Es ist für mich daher eine wirkliche Einsicht in die Sache nicht möglich; ich weiß nur als Außenstehender von derselben, Hier ist das, was die Behauptung ausdrückt, in einer mir unbekannten Welt; die Behauptung allein in der meinigen. Dies ist der Charakter des Dogmas. Es gibt ein zweifaches",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "계시의 독단과 경험의 독단입니다. 전자는 인간의 시야에서 벗어나 있는 사물들에 관한 진리를 어떤 방식으로든 인간에게 전수합니다. 인간은 그 주장들이 비롯되는 세계에 대한 통찰이 없습니다. 그는 그 진리들을 믿어야 하며, 그 근거에 다가갈 수 없습니다. 경험의 독단도 사정은 아주 비슷합니다. 만약 누군가가 단순한 순수 경험에 머물러야 하며 작용하는 힘으로 나아가지 못한 채 경험의 변화만을 관찰할 수 있다고 여긴다면, 그 역시 자신이 근거에 접근할 수 없는 세계에 관한 주장들을 세우는 것입니다. 여기에서도 진리는 사안의 내적 작용에 대한 통찰을 통해 얻어진 것이 아니라, 사안 자체에 외적인 무언가로부터 강요된 것입니다. 이전의 학문을 계시의 독단이 지배했다면, 오늘날의 학문은 경험의 독단으로 고통받고 있습니다.",
+      "de": "[ 3 ] Dogma. Das Dogma der Offenbarung und jenes der Erfahrung. Das erstere überliefert dem Menschen auf irgendwelche Weise Wahrheiten über Dinge, die seinem Gesichtskreise entzogen sind. Er hat keine Einsicht in die Welt, der die Behauptungen entspringen. Er muß an die Wahrheit derselben glauben, er kann an die Gründe nicht herankommen. Ganz ähnlich verhält es sich mit dem Dogma der Erfahrung. Ist jemand der Ansicht, daß man bei der bloßen, reinen Erfahrung stehen bleiben soll und nur deren Veränderungen beobachten kann, ohne zu den bewirkenden Kräften vorzudringen, so stellt er ebenfalls über die Welt Behauptungen auf, zu deren Gründen er keinen Zugang hat. Auch hier ist die Wahrheit nicht durch Einsicht in die innere Wirksamkeit der Sache gewonnen, sondern sie ist von einem der Sache selbst Äußerlichen aufgedrängt. Beherrschte das Dogma der Offenbarung die frühere Wissenschaft, so leidet durch das Dogma der Erfahrung die heutige.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "우리의 견해는 이념 바깥에 놓인 존재 근거에 대한 모든 가정이 불합리함을 보여 주었습니다. 전체 존재 근거는 세계 안으로 쏟아져 들어갔으며 세계 안에 녹아들었습니다. 사유 속에서 존재 근거는 자기 자신 그대로의 가장 완성된 형태로 모습을 드러냅니다. 그러므로 사유가 결합을 수행하고 판단을 내릴 때, 결합되는 것은 사유 안으로 흘러들어 온 세계 근거 자체의 내용입니다. 사유 안에는 어떤 저편의 세계 근거에 관한 주장들이 주어지는 것이 아니라, 그 세계 근거 자체가 실체적으로 사유 안으로 흘러들어 와 있습니다. 우리는 판단이 왜 수행되는지에 대해 단순한 형식적 근거가 아니라 사안적 근거에 대한 직접적 통찰을 지닙니다. 판단은 어떤 낯선 것에 대해서가 아니라 자기 자신의 내용에 대해 규정합니다. 그러므로 우리의 견해는 참된 앎을 정초합니다. 우리의 인식론은 진정으로 비판적입니다. 우리의 견해에 따르면 계시에 대해서만 사유 안에 사안적 근거가 없는 것을 허용하지 말아야 하는 것이 아니라, 경험 역시 사유 안에서 단순히 현상의 측면만이 아니라 작용하는 것으로 인식되어야 합니다. 우리는 사유를 통해 현실을 산물(Produkt)로 직관하는 단계에서 산출하는 것(Produzierendes)으로 직관하는 단계로 올라섭니다.",
+      "de": "[ 4 ] Unsere Ansicht hat gezeigt, daß jede Annahme von einem Seinsgrunde, der außerhalb der Idee liegt, ein Unding ist. Der gesamte Seinsgrund hat sich in die Welt ausgegossen, er ist in sie aufgegangen. Im Denken zeigt er sich in seiner vollendetsten Form, so wie er an und für sich selbst ist. Vollzieht daher das Denken eine Verbindung, fällt es ein Urteil, so ist es der in dasselbe eingeflossene Inhalt des Weltgrundes selbst, der verbunden wird. Im Denken sind uns nicht Behauptungen gegeben über irgendeinen jenseitigen Weltengrund, sondern derselbe ist substantiell in dasselbe eingeflossen. Wir haben eine unmittelbare Einsicht in die sachlichen, nicht bloß in die formellen Gründe, warum sich ein Urteil vollzieht. Nicht über irgend etwas Fremdes, sondern über seinen eigenen Inhalt bestimmt das Urteil. Unsere Ansicht begründet daher ein wahrhaftes Wissen. Unsere Erkenntnistheorie ist wirklich kritisch. Unserer Ansicht gemäß darf nicht nur der Offenbarung gegenüber nichts zugelassen werden, wofür nicht innerhalb des Denkens sachliche Gründe da sind; sondern auch die Erfahrung muß innerhalb des Denkens nicht nur nach der Seite ihrer Erscheinung, sondern als Wirkendes erkannt werden. Durch unser Denken erheben wir uns von der Anschauung der Wirklichkeit als einem Produkte zu der als einem Prodzierenden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이처럼 어떤 사물의 본질은 그 사물이 인간과 관계 지어질 때에만 드러납니다. 왜냐하면 오직 인간 안에서만 모든 사물의 본질이 나타나기 때문입니다. 이는 세계관으로서의 상대주의, 곧 우리가 모든 사물을 인간 자신이 사물들에 부여하는 빛 속에서 본다고 가정하는 사유 방향을 정초합니다. 이 견해는 인간중심주의(Anthropomorphismus)라는 이름으로도 불립니다. 여기에는 많은 대변자들이 있습니다. 그러나 그 대다수는 우리가 우리 인식의 이 고유한 성질 때문에 그 자체로 존재하는 객관성으로부터 멀어진다고 믿습니다. 그들은 우리가 모든 것을 주관성이라는 안경을 통해 지각한다고 믿습니다. 우리의 견해는 이와 정반대를 보여 줍니다. 우리가 사물들의 본질에 도달하고자 한다면 바로 이 안경을 통해 사물들을 고찰해야 합니다. 세계는 우리에게 단지 우리에게 나타나는 대로만 알려진 것이 아니라, 물론 오직 사유하는 고찰 앞에서만, 있는 그대로 나타납니다. 인간이 학문 속에서 그려 내는 현실의 형태야말로 현실의 궁극적이고 참된 형태입니다.",
+      "de": "[ 5 ] So tritt das Wesen eines Dinges nur dann zutage, wenn dasselbe in Beziehung zum Menschen gebracht wird. Denn nur im letzteren erscheint für jedes Ding das Wesen. Das begründet einen Relativismus als Weltansicht, das heißt die Denkrichtung, welche annimmt, daß wir alle Dinge in dem Lichte sehen, das ihnen von Menschen selbst verliehen wird. Diese Ansicht führt auch den Namen Anthropomorphismus. Sie hat viele Vertreter. Die Mehrzahl derselben aber glaubt, daß wir uns durch diese Eigentümlichkeit unseres Erkennens von der Objektivität, wie sie an und für sich ist, entfernen. Wir nehmen, so glauben sie, alles durch die Brille der Subjektivität wahr. Unsere Auffassung zeigt uns das gerade Gegenteil davon. Wir müssen die Dinge durch diese Brille betrachten, wenn wir zu ihrem Wesen kommen wollen. Die Welt ist uns nicht allein so bekannt, wie sie uns erscheint, sondern sie erscheint so, allerdings nur der denkenden Betrachtung, wie sie ist. Die Gestalt von der Wirklichkeit, welche der Mensch in der Wissenschaft entwirft, ist die letzte wahre Gestalt derselben.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "이제 우리에게 남은 과제는 우리가 옳은 것, 곧 현실의 본질로 이끄는 것으로 인식한 인식 방식을 개별 현실 영역들에 확장하는 것입니다. 이제 우리는 경험의 개별 형태들 안에서 어떻게 그 본질을 찾아야 하는지 보여 주겠습니다.",
+      "de": "[ 6] Nunmehr obliegt es uns noch, die Art des Erkennens, die wir als die richtige, das heißt zum Wesen der Wirklichkeit führende, erkannt haben, auf die einzelnen Wirklichkeitsgebiete auszudehnen. Wir werden nun zeigen, wie in den einzelnen Formen der Erfahrung deren Wesen zu suchen ist.",
+      "en": ""
+    }
+  ]
+}

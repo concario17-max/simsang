@@ -1,0 +1,97 @@
+{
+  "ga": "GA001f",
+  "title": {
+    "ko": "괴테 자연과학 저작 서설 부록/단편",
+    "de": "",
+    "en": ""
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "문서",
+        "de": "Dokumente",
+        "en": "Dokumente"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "형태학에 대하여 I",
+        "de": "Zur Morphologie I",
+        "en": "Zur Morphologie I"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "형태학에 대하여 II",
+        "de": "Zur Morphologie II",
+        "en": "Zur Morphologie II"
+      }
+    },
+    {
+      "section_id": "front_04",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "형태학에 대하여 III",
+        "de": "Zur Morphologie III",
+        "en": "Zur Morphologie III"
+      }
+    },
+    {
+      "section_id": "front_05",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "자연과학 일반에 대하여. 광물학과 지질학 I",
+        "de": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie I",
+        "en": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie I"
+      }
+    },
+    {
+      "section_id": "front_06",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "자연과학 일반에 대하여. 광물학과 지질학 II",
+        "de": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie II",
+        "en": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie II"
+      }
+    },
+    {
+      "section_id": "front_07",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "자연과학에 대하여, 일반 자연학 I",
+        "de": "Zur Naturwissenschaft, Allgemeine Naturlehre I",
+        "en": "Zur Naturwissenschaft, Allgemeine Naturlehre I"
+      }
+    },
+    {
+      "section_id": "front_08",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "자연과학에 대하여, 일반 자연학 II",
+        "de": "Zur Naturwissenschaft, Allgemeine Naturlehre II",
+        "en": "Zur Naturwissenschaft, Allgemeine Naturlehre II"
+      }
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "ga": "GA002",
+  "section_id": "front_16",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "16. 유기 자연",
+    "de": "16. Die organische Natur",
+    "en": "16. Die organische Natur"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "16. 유기 자연",
+      "de": "16. Die organische Natur",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "오랜 세월 동안 학문은 유기적인 것 앞에서 발걸음을 멈추었습니다. 학문은 생명과 그 현상들을 파악하기에 자신의 방법이 충분하지 않다고 여겼습니다. 나아가 무기 자연에서 작용하는 것과 같은 모든 법칙성이 여기서는 끝난다고 믿었습니다. 무기 세계에서는 어떤 현상의 자연적 선행 조건을 알면 그 현상이 이해된다는 점을 인정하면서도, 여기서는 이를 단순히 부정했습니다. 사람들은 유기체가 창조주의 특정한 계획에 따라 합목적적으로 설계되었다고 생각했습니다. 모든 기관은 자기 사명이 미리 정해져 있으며, 여기서의 모든 물음은 오직 '이 기관이나 저 기관의 목적은 무엇인가, 이것은 무엇을 위해 존재하는가?'에만 관계할 수 있다고 여겼습니다. 무기 세계에서는 사물의 선행 조건에 주목했던 반면, 생명의 사실들에 대해서는 선행 조건을 전혀 무관한 것으로 여기고 사물의 목적에 가장 큰 비중을 두었습니다. 또한 생명을 동반하는 과정들에서도 물리적 현상에서처럼 자연적 원인을 묻지 않고, 그것을 특별한 생명력(Lebenskraft)의 탓으로 돌려야 한다고 생각했습니다. 유기체 안에서 형성되는 모든 것은 다른 자연법칙들을 그저 무시해 버리는 이 힘의 산물로 여겨졌습니다. 요컨대 학문은 우리 세기 초까지 유기체를 어떻게 다루어야 할지 알지 못했습니다. 학문은 오직 무기 세계의 영역에만 국한되어 있었습니다.",
+      "de": "[ 1 ] Lange Zeit hat die Wissenschaft vor dem Organischen haltgemacht. Sie hielt ihre Methoden nicht für ausreichend, das Leben und seine Erscheinungen zu begreifen. Ja sie glaubte überhaupt, daß jede Gesetzlichkeit, wie eine solche in der unorganischen Natur wirksam ist, hier aufhöre. Was man in der unorganischen Welt zugab, daß uns eine Erscheinung begreiflich wird, wenn wir ihre natürlichen Vorbedingungen kennen, leugnete man hier einfach. Man dachte sich den Organismus nach einem bestimmten Plane des Schöpfers zweckmäßig angelegt. Jedes Organ hätte seine Bestimmung vorgezeichnet; alles Fragen könne sich hier nur darauf beziehen: welches ist der Zweck dieses oder jenes Organes, wozu ist das oder jenes da? Wandte man sich in der unorganischen Welt an die Vorbedingungen einer Sache, so hielt man diese für die Tatsachen des Lebens ganz gleichgültig und legte den Hauptwert auf die Bestimmung eines Dinges. Auch fragte man bei den Prozessen, die das Leben begleiten, nicht so wie bei den physikalischen Erscheinungen nach den natürlichen Ursachen, sondern meinte sie einer besonderen Lebenskraft zuschreiben zu müssen. Was sich da im Organismus bildet, das dachte man sich als das Produkt dieser Kraft, die sich einfach über die sonstigen Naturgesetze hinwegsetzt. Die Wissenschaft wußte eben bis zum Beginne unseres Jahrhunderts mit den Organismen nichts anzufangen. Sie war allein auf das Gebiet der unorganischen Welt beschränkt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이처럼 유기적인 것의 법칙성을 대상들의 본성이 아니라 창조주가 그것들을 형성할 때 따랐던 생각에서 찾음으로써, 사람들은 설명의 모든 가능성마저 스스로 차단해 버렸습니다. 저 생각이 나에게 어떻게 알려질 수 있겠습니까? 나는 내 앞에 놓인 것에 제한되어 있습니다. 이것 자체가 내 사유 안에서 자신의 법칙을 드러내지 않는다면, 나의 학문은 거기서 끝나고 맙니다. 바깥에 서 있는 존재가 지녔던 계획을 추측하는 일은 학문적 의미에서는 전혀 문제 될 수 없습니다.",
+      "de": "[ 2 ] Indem man so die Gesetzmäßigkeit des Organischen nicht in der Natur der Objekte suchte, sondern in dem Gedanken, den der Schöpfer bei ihrer Bildung befolgt, schnitt man sich auch alle Möglichkeit einer Erklärung ab. Wie soll mir jener Gedanke kund werden? Ich bin doch auf das beschränkt, was ich vor mir habe. Enthüllt mir dieses selbst innerhalb meines Denkens seine Gesetze nicht, dann hört meine Wissenschaft eben auf. Von dem Erraten der Pläne, die ein außerhalb stehendes Wesen hatte, kann im wissenschaftlichen Sinne nicht die Rede sein.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "지난 세기 말까지도 예컨대 물리학이 설명하는 학문인 것과 같은 의미에서 생명 현상을 설명하는 학문은 존재하지 않는다는 견해가 일반적으로 지배적이었습니다. 칸트는 심지어 이 견해에 철학적 근거를 부여하려 시도했습니다. 그는 우리의 오성이 오직 특수한 것에서 보편적인 것으로만 나아갈 수 있다고 보았습니다. 특수한 것, 곧 개별 사물들이 오성에 주어지면 오성은 그로부터 보편 법칙을 추상한다는 것입니다. 칸트는 이러한 사유 방식을 '논변적(diskursiv)'이라 부르며, 오직 이것만이 인간에게 속한다고 봅니다. 따라서 그의 견해에 따르면, 특수한 것이 그 자체로 보아 전혀 개념이 없고 오직 추상적 개념 아래 포섭될 뿐인 사물들에 대해서만 학문이 성립합니다. 유기체에서는 이 조건이 충족되지 않는다고 칸트는 보았습니다. 여기서는 개별 현상이 합목적적인, 곧 개념에 부합하는 구조를 드러냅니다. 특수한 것이 개념의 흔적을 스스로 지니고 있는 것입니다. 그런데 쾨니히스베르크의 철학자(칸트)의 견해에 따르면 우리에게는 그러한 존재들을 파악할 소질이 전혀 없습니다. 우리는 오직 개념과 개별 사물이 분리되어 있어 전자가 보편적인 것을, 후자가 특수한 것을 나타내는 곳에서만 이해할 수 있습니다. 그러므로 우리에게 남은 길은 유기체 관찰의 토대에 합목적성의 이념을 놓는 것, 곧 생물들의 현상 바탕에 의도들의 체계가 놓여 있는 것처럼 생물들을 다루는 것뿐입니다. 이처럼 칸트는 여기서 비학문성을 말하자면 학문적으로 정초해 버렸습니다.",
+      "de": "[ 3 ] Am Ende des vorigen Jahrhunderts war die Ansicht wohl allgemein noch die herrschende, daß es eine Wissenschaft als Erklärung der Lebenserscheinungen in dem Sinne, wie zum Beispiel die Physik eine erklärende Wissenschaft ist, nicht gebe. Kant hat sogar derselben eine philosophische Begründung zu geben versucht. Er hielt nämlich unseren Verstand für einen solchen, der nur von dem Besonderen auf das Allgemeine gehen könne. Das Besondere, die Einzeldinge, seien ihm gegeben und daraus abstrahiere er seine allgemeinen Gesetze. Diese Art des Denkens nennt Kant diskursiv und hält sie für die allein dem Menschen zukommende. Daher gibt es nach seiner Ansicht nur von den Dingen eine Wissenschaft, wo das Besondere an und für sich genommen ganz begrifflos ist und nur unter einen abstrakten Begriff subsumiert wird. Bei den Organismen fand Kant diese Bedingung nicht erfüllt. Hier verrät die einzelne Erscheinung eine zweckmäßige, das ist begriffsmäßige Einrichtung. Das Besondere trägt Spuren des Begriffes an sich. Solche Wesen aber zu begreifen fehlt uns, nach der Anschauung des Königsberger Philosophen, jede Anlage. Wir können nur da verstehen, wo Begriff und Einzelding getrennt sind; jener ein Allgemeines, dieses ein Besonderes darstellt. Es bleibt uns also nichts übrig als unseren Beobachtungen der Organismen die Idee der Zweckmäßigkeit zugrunde zu legen; die Lebewesen zu behandeln, als ob ihren Erscheinungen ein System von Absichten zugrunde liege. Kant also hat die Unwissenschaftlichkeit hier gleichsam wissenschaftlich begründet.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "괴테는 이러한 비학문적 태도에 단호히 항의했습니다. 그는 생물의 한 기관을 두고 '무엇에 쓰이는가?' 대신 '어디에서 비롯되는가?'를 묻기에 우리의 사유가 왜 충분하지 않은지 결코 이해할 수 없었습니다. 이는 모든 존재를 그 내적 완전성 속에서 바라보도록 그를 언제나 재촉했던 그의 본성에서 비롯된 것입니다. 한 기관의 외적 합목적성, 곧 다른 것에 대한 유용성에만 신경 쓰는 고찰 방식은 그에게 비학문적으로 보였습니다. 그것이 사물의 내적 본질과 무슨 상관이 있겠습니까? 그에게 중요한 것은 결코 무언가가 무엇에 유용한가가 아니라, 언제나 그것이 어떻게 발전하는가입니다. 그는 대상을 완결된 사물로 고찰하려 하지 않고, 그 생성 속에서 고찰하여 그것이 어떤 기원을 지니는지 인식하고자 합니다. 스피노자에게서 그를 특히 끌어들인 점은 스피노자가 기관과 유기체의 외적 합목적성을 인정하지 않았다는 사실이었습니다. 괴테는 유기 세계의 인식을 위해 우리가 무기 세계에 적용하는 방법과 정확히 같은 의미에서 학문적인 방법을 요구했습니다.",
+      "de": "[ 4 ] Goethe hat nun gegen solch unwissenschaftliches Gebaren entschieden protestiert. Er konnte nie einsehen, warum unser Denken nicht auch ausreichen sollte, bei einem Organe eines Lebewesens zu fragen: woher entspringt es, statt wozu dient es. Das lag in seiner Natur, die ihn stets drängte, jedes Wesen in seiner inneren Vollkommenheit zu erblicken. Es schien ihm eine unwissenschaftliche Betrachtungsweise, welche sich nur um die äußere Zweckmäßigkeit eines Organes, das heißt um dessen Nutzen für ein anderes kümmert. Was soll das mit der inneren Wesenheit eines Dinges zu tun haben? Darauf kommt es ihm nie an, wozu etwas nützt; stets nur darauf, wie es sich entwickelt. Nicht als abgeschlossenes Ding will er ein Objekt betrachten, sondern in seinem Werden, damit er erkenne, welchen Ursprunges es ist. An Spinoza zog ihn besonders an, daß dieser die äußerliche Zweckmäßigkeit der Organe und Organismen nicht gelten ließ. Goethe forderte für das Erkennen der organischen Welt eine Methode, die genau in dem Sinne wissenschaftlich ist, wie es die ist, die wir auf die unorganische Welt anwenden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "비록 괴테만큼 천재적인 방식은 아니더라도, 그에 못지않게 절박하게 그러한 방법에 대한 욕구가 자연과학에서 거듭 나타났습니다. 오늘날에는 그 가능성을 의심하는 연구자가 아주 극소수에 불과할 것입니다. 그러나 여기저기서 그러한 방법을 도입하려 했던 시도들이 성공했는지는 물론 별개의 문제입니다.",
+      "de": "[ 5 ] Zwar nicht in so genialer Weise wie bei ihm, aber nicht minder dringend trat das Bedürfnis nach einer solchen Methode in der Naturwissenschaft immer wieder auf. Heute zweifelt wohl nur mehr ein sehr kleiner Bruchteil der Forscher an der Möglichkeit derselben. Ob aber die Versuche, die man hie und da gemacht, eine solche einzuführen, geglückt sind, das ist allerdings eine andere Frage.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "여기서 사람들은 무엇보다 하나의 큰 오류를 범했습니다. 무기 학문의 방법을 유기체의 영역으로 그대로 가져오면 된다고 믿은 것입니다. 사람들은 무기 자연에서 적용된 방법을 애초에 유일하게 학문적인 방법으로 여겼으며, 유기학이 학문적으로 가능하려면 예컨대 물리학이 학문적인 것과 정확히 같은 의미에서 그래야 한다고 생각했습니다. 그러나 '학문성'의 개념이 '물리적 세계의 법칙에 따른 세계 설명'보다 훨씬 더 넓을 수 있다는 가능성은 잊어버렸습니다. 오늘날에도 사람들은 아직 이 인식에 도달하지 못했습니다. 무기 학문들의 학문성이 실제로 무엇에 근거하는지 탐구한 뒤, 그로부터 나오는 요구들을 유지하면서 생명 세계에 적용할 수 있는 방법을 찾는 대신, 사람들은 단순히 존재의 저 낮은 단계에서 얻어진 법칙들을 보편적인 것으로 선언해 버립니다.",
+      "de": "[ 6 ] Man hat da vor allem einen großen Irrtum begangen. Man glaubte die Methode der unorganischen Wissenschaft in das Organismenreich einfach herübernehmen zu sollen. Man hielt die hier angewendete Methode überhaupt für die einzig wissenschaftliche und dachte, wenn die Organik wissenschaftlich möglich sein soll, dann müsse sie es genau in dem Sinne sein, in dem es die Physik zum Beispiel ist. Die Möglichkeit aber, daß vielleicht der Begriff der Wissenschaftlichkeit ein viel weiterer sei als: «die Erklärung der Welt nach den Gesetzen der physikalischen Welt», vergaß man. Auch heute ist man bis zu dieser Erkenntnis noch nicht durchgedrungen. Statt zu untersuchen, worauf denn eigentlich die Wissenschaftlichkeit der unorganischen Wissenschaften beruht, und dann nach einer Methode zu suchen, die sich unter Festhaltung der sich hieraus ergebenden Anforderungen auf die Lebewelt anwenden läßt, erklärt man einfach die auf jener unteren Stufe des Daseins gewonnenen Gesetze für universell.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "그러나 무엇보다 먼저 학문적 사유 일반이 무엇에 근거하는지 탐구해야 합니다. 우리는 본 논문에서 그렇게 했습니다. 또한 우리는 앞 장에서 무기적 법칙성이 유일무이한 것이 아니라 가능한 모든 법칙성 일반의 한 특수한 경우일 뿐임을 인식했습니다. 물리학의 방법은 단순히 보편적인 학문적 연구 방식의 특수한 사례이며, 거기서는 고려되는 대상들의 본성과 그 학문이 봉사하는 영역이 고려된 것입니다. 이 방법을 유기적인 것에 확장하면, 유기적인 것의 고유한 본성이 지워져 버립니다. 유기적인 것을 그 본성에 따라 탐구하는 대신, 그에게 낯선 법칙성을 강요하는 것입니다. 그러나 이처럼 유기적인 것을 부정하면서는 결코 유기적인 것을 인식할 수 없습니다. 이러한 학문적 태도는 낮은 단계에서 얻은 것을 높은 단계에서 단순히 반복할 뿐이며, 더 높은 존재 형태를 다른 곳에서 미리 만들어 둔 법칙들 아래 끌어넣었다고 믿는 동안, 그 형태를 고유한 성격 속에서 붙잡고 다룰 줄 모르기 때문에 그 노력 사이로 그 형태를 놓쳐 버립니다.",
+      "de": "[ 7 ] Man sollte aber vor allem untersuchen, worauf das wissenschaftliche Denken überhaupt beruht. Wir haben das in unserer Abhandlung getan. Wir haben im vorigen Kapitel auch erkannt, daß die unorganische Gesetzlichkeit nicht ein einzig Dastehendes ist, sondern nur ein Spezialfall von aller möglichen Gesetzmäßigkeit überhaupt. Die Methode der Physik ist einfach ein besonderer Fall einer allgemeinen wissenschaftlichen Forschungsweise, wobei auf die Natur der in Betracht kommenden Gegenstände, auf das Gebiet, dem diese Wissenschaft dient, Rücksicht genommen ist. Wird diese Methode auf das Organische ausgedehnt, dann löscht man die spezifische Natur des letzteren aus. Statt das Organische seiner Natur gemäß zu erforschen, drängt man ihm eine ihm fremde Gesetzmäßigkeit auf. So aber, indem man das Organische leugnet, wird man es nie erkennen. Ein solches wissenschaftliches Gebaren wiederholt einfach das, was es auf einer niederen Stufe gewonnen, auf einer höheren; und während es glaubt, die höhere Daseinsform unter die anderweitig fertiggestellten Gesetze zu bringen, entschlüpft ihm diese Form unter seiner Bemühung, weil es sie in ihrer Eigentümlichkeit nicht festzuhalten und zu behandeln weiß.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "이 모든 것은 학문의 방법이 그 대상들에 외적인 것이며, 대상들이 아니라 우리의 본성에 의해 조건 지어진다고 믿는 잘못된 견해에서 비롯됩니다. 사람들은 대상들에 대해—그것도 모든 대상, 곧 우주 전체에 대해—똑같은 특정 방식으로 사유해야 한다고 믿습니다. 그래서 우리 정신의 본성상 오직 귀납적으로만, 혹은 오직 연역적으로만 사유할 수 있음을 보이려는 탐구들을 수행합니다.",
+      "de": "[ 8 ] Alles das kommt von der irrtümlichen Ansicht, die da glaubt, die Methode einer Wissenschaft sei ein den Gegenständen derselben Äußerliches, nicht von diesen, sondern von unserer Natur Bedingtes. Man glaubt, man müsse in einer bestimmten Weise über die Objekte denken, und zwar über alle - über das ganze Universum - in gleicher Weise. Man stellt Untersuchungen an, die da zeigen sollen: wir könnten vermöge der Natur unseres Geistes nur induktiv, nur deduktiv usw. denken.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "그러나 이때 사람들은 우리가 대상들에 강요하려는 그 고찰 방식을 대상들이 아예 받아들이지 못할 수도 있다는 사실을 간과합니다.",
+      "de": "[ 9 ] Dabei übersieht man aber, daß die Objekte die Betrachtungsweise, die wir ihnen da vindizieren wollen, vielleicht gar nicht vertragen.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "오늘날의 유기 자연과학이 유기 자연에 학문적 고찰 방식 일반의 원리가 아니라 무기 자연의 원리를 옮겨 놓고 있다는 우리의 비판이 전적으로 정당함은, 현재 가장 뛰어난 자연과학 이론가임이 분명한 헤켈의 견해를 일별해 보면 알 수 있습니다.",
+      "de": "[ 10 ] Daß der Vorwurf, den wir der organischen Naturwissenschaft unserer Tage machen: sie übertrage auf die organische Natur nicht das Prinzip wissenschaftlicher Betrachtungsweise überhaupt, sondern das der unorganischen Natur, vollauf berechtigt ist, lehrt uns ein Blick auf die Ansichten des gewiß bedeutendsten der naturforschenden Theoretiker der Gegenwart, Haeckels.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "그가 모든 학문적 추구에 대해 \"현상들의 인과적 연관이 어디서나 관철되어야 한다\"(헤켈, 『다윈, 괴테, 라마르크의 자연관』, 예나 1882, 53쪽)고 요구하고, \"만약 심리적 역학이 그토록 무한히 복잡하지 않다면, 우리가 심리적 기능들의 역사적 발전까지 완전히 조망할 수 있다면, 우리는 그것들 모두를 하나의 수학적 영혼 공식으로 담아낼 수 있을 것이다\"라고 말할 때, 그가 무엇을 원하는지 뚜렷이 보입니다. 곧 세계 전체를 물리학적 방법의 틀에 맞추어 다루려는 것입니다.",
+      "de": "[ 11 ] Wenn er von allem wissenschaftlichen Bestreben fordert, daß «der ursächliche Zusammenhang der Erscheinungen überall zur Geltung komme»,12Haeckel, Die Naturanschauung von Darwin, «Goethe und Lamarck», Jena 1882, Seite 53. wenn er sagt: «Wenn die psychische Mechanik nicht so unendlich zusammengesetzt wäre, wenn wir imstande wären, auch die geschichtliche Entwicklung der psychischen Funktionen vollständig zu übersehen, so würden wir sie alle in eine mathematische Seelenformel bringen können», so sieht man daraus deutlich, was er will: die gesamte Welt nach der Schablone der physikalischen Methode behandeln.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "이러한 요구는 다윈주의의 원래 형태는 아닐지라도 오늘날의 다윈주의 해석의 바탕에도 놓여 있습니다. 우리는 무기 자연에서 어떤 과정을 설명한다는 것이, 그 과정이 다른 감각적 현실들로부터 법칙적으로 생겨남을 보여 주고, 그 과정과 마찬가지로 감각 세계에 속하는 대상들로부터 그것을 도출하는 것임을 보았습니다. 그런데 오늘날의 유기학은 우리가 사실의 표현으로서 결코 의심하지 않는 적응과 생존경쟁의 원리를 어떻게 사용합니까? 사람들은 마치 물체가 데워지는 것을 내리쬐는 햇살로부터 도출하듯, 어떤 특정한 종의 성격을 그 종이 살아온 외적 조건들로부터 그대로 도출할 수 있다고 믿습니다. 사람들은 그 성격의 내용 충만한 규정들을 결코 그러한 조건들의 결과로 입증할 수 없다는 사실을 완전히 잊고 있습니다. 외적 조건들이 규정적 영향을 미칠 수는 있지만, 산출하는 원인은 아닙니다. 우리는 '이러저러한 사실의 영향 아래서 어떤 종은 이러저러한 기관이 특별히 발달하도록 진화해야 했다'고 말할 수는 있습니다. 그러나 내용적인 것, 곧 고유하게 유기적인 것은 외적 조건들로부터 도출될 수 없습니다. 어떤 유기적 존재가 본질적 속성 a, b, c를 지니고 있었는데, 이제 특정한 외적 조건들의 영향 아래서 발전에 이르렀다고 합시다. 그로 인해 그 속성들은 특수한 형태 a', b', c'를 취하게 됩니다. 우리가 이 영향들을 고려하면 a가 a'의 형태로, b가 b'로, c가 c'로 발전했음을 이해할 것입니다. 그러나 a, b, c의 고유한 본성은 결코 외적 조건들의 결과로 우리에게 도출될 수 없습니다.",
+      "de": "[ 12 ] Diese Forderung liegt aber auch dem Darwinismus nicht in seiner ursprünglichen Gestalt, sondern in seiner heutigen Deutung zugrunde. Wir haben gesehen, daß in der unorganischen Natur einen Vorgang erklären heißt: sein gesetzmäßiges Hervorgehen aus anderen sinnenfälligen Wirklichkeiten zu zeigen, ihn von Gegenständen, die wie er der sinnlichen Welt angehören, ableiten. Wie verwendet die heutige Organik aber das Prinzip der Anpassung und des Kampfes ums Dasein, die beide als der Ausdruck eines Tatbestandes von uns gewiß nicht angezweifelt werden sollen? Man glaubt geradezu den Charakter einer bestimmten Art aus den äußeren Verhältnissen, in denen sie gelebt, ebenso ableiten zu können, wie etwa die Erwärmung eines Körpers aus den auffallenden Sonnenstrahlen. Man vergißt vollständig, daß man jenen Charakter seinen inhaltsvollen Bestimmungen nach nie als eine Folge dieser Verhältnisse aufweisen kann, Die Verhältnisse mögen einen bestimmenden Einfluß haben, eine erzeugende Ursache sind sie nicht. Wir sind wohl imstande zu sagen: Unter dem Eindrucke dieses oder jenes Tatbestandes mußte sich eine Art so entwickeln, daß sich dieses oder jenes Organ besonders ausbildete; das Inhaltliche aber, das Spezifisch-Organische läßt sich aus äußeren Verhältnissen nicht ableiten. Ein organisches Wesen hätte die wesentlichen Eigenschaften abc; nun ist es unter dem Einflusse bestimmter äußerer Verhältnisse zur Entwicklung gelangt. Daher haben seine Eigenschaften die besondere Gestalt a' b' c' angenommen. Wenn wir diese Einflüsse in Erwägung ziehen, so werden wir begreifen, daß sich a in der Form von a' entwickelt hat, b in b', c in c'. Aber die spezifische Natur des a, b und c kann sich uns nimmermehr als Ergebnis äußerer Verhältnisse ergeben.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "무엇보다 우리는 우리의 사유를 다음 물음으로 돌려야 합니다. 개별 유기적 존재를 그 특수한 사례로 보는 저 보편적인 것의 내용을 우리는 대체 어디서 취합니까? 우리는 특수화가 외부로부터의 작용에서 온다는 것을 아주 잘 압니다. 그러나 특수화된 형태 자체는 내적 원리로부터 도출해야 합니다. 바로 이 특수한 형태가 왜 발전했는지에 대해서는 한 존재의 환경을 연구하면 해명을 얻을 수 있습니다. 그러나 이 특수한 형태는 그 자체로도 무언가이며, 우리는 그것을 특정한 속성들을 지닌 것으로 바라봅니다. 여기서 관건이 무엇인지 보입니다. 외적 현상 앞에는 저 속성들을 도출하는 데 필요한 것을 우리 손에 쥐여 주는, 그 자체로 형성된 내용이 마주 서 있습니다. 무기 자연에서는 한 사실을 지각하고 그것을 설명하기 위해 두 번째, 세 번째 사실 등을 찾으며, 그 결과 첫 번째 사실이 후자들의 필연적 결과로 나타납니다. 유기 세계에서는 그렇지 않습니다. 여기서는 사실들 외에 또 하나의 요인이 필요합니다. 우리는 외적 상황의 작용들 바탕에, 그것들에 의해 수동적으로 규정되는 것이 아니라 그것들의 영향 아래서 자기 자신으로부터 능동적으로 스스로를 규정하는 무언가를 놓아야 합니다.",
+      "de": "[ 13 ] Man muß vor allem sein Denken darauf richten: woher nehmen wir denn den Inhalt desjenigen Allgemeinen, als dessen Spezialfall wir das einzelne organische Wesen ansehen? Wir wissen ganz gut, daß die Spezialisierung von der Einwirkung von außen kommt, Aber die spezialisierte Gestalt selbst müssen wir aus einem inneren Prinzip ableiten. Daß sich gerade diese besondere Form entwickelt hat, darüber gewinnen wir Aufschluß, wenn wir die Umgebung eines Wesens studieren. Nun aber ist diese besondere Form doch an und für sich etwas; wir erblicken sie mit gewissen Eigenschaften. Wir sehen, worauf es ankommt. Es tritt der äußeren Erscheinung ein in sich gestalteter Inhalt gegenüber, der uns das an die Hand gibt, was wir brauchen, um jene Eigenschaften abzuleiten. In der unorganischen Natur nehmen wir eine Tatsache wahr und suchen behufs ihrer Erklärung eine zweite, eine dritte und so weiter; und das Ergebnis ist, jene erste erscheint uns als die notwendige Folge der letzteren. In der organischen Welt ist es nicht so. Hier bedürfen wir außer den Tatsachen noch eines Faktors. Wir müssen den Einwirkungen der äußeren Umstände etwas zugrunde legen, das sich nicht passiv von jenen bestimmen läßt, sondern sich aktiv aus sich selbst unter dem Einflusse jener bestimmt.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "그러나 이 토대는 무엇입니까? 그것은 특수한 것 속에 나타나는 바로 그것이 보편성의 형태로 있는 것 외에 다른 무엇일 수 없습니다. 그런데 특수한 것 속에 나타나는 것은 언제나 특정한 유기체입니다. 그러므로 저 토대는 보편성의 형태를 띤 하나의 유기체입니다. 곧 유기체의 모든 특수한 형태들을 자기 안에 포괄하는 유기체의 보편적 상(像)입니다.",
+      "de": "[ 14 ] Was ist aber diese Grundlage? Es kann doch nichts sein als das, was im Besonderen erscheint in der Form der Allgemeinheit. Im Besonderen erscheint aber immer ein bestimmter Organismus. Jene Grundlage ist daher ein Organismus in der Form der Allgemeinheit. Ein allgemeines Bild des Organismus, das alle besonderen Formen desselben in sich begreift.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "우리는 괴테의 선례를 따라 이 보편적 유기체를 원형(Typus)이라 부르겠습니다. Typus라는 말이 언어적 발전상 그 밖에 무엇을 뜻하든, 우리는 이를 괴테적 의미로 사용하며 결코 방금 제시한 것 외의 다른 것을 생각하지 않습니다. 이 원형은 어느 개별 유기체 안에도 온전한 완전성으로 구현되어 있지 않습니다. 오직 우리의 이성적 사유만이 현상들로부터 그것을 보편적 상으로 이끌어 냄으로써 그것을 장악할 수 있습니다. 따라서 원형은 유기체의 이념입니다. 곧 동물 안의 동물성, 특수한 식물 안의 보편적 식물입니다.",
+      "de": "[ 15 ] Wir wollen nach dem Vorgange Goethes diesen allgemeinen Organismus Typus nennen. Mag das Wort Typus seiner sprachlichen Entwicklung nach was immer noch bedeuten; wir gebrauchen es in diesem Goetheschen Sinne und denken dabei nie etwas anderes als das Angegebene. Dieser Typus ist in keinem Einzelorganismus in aller seiner Vollkommenheit ausgebildet. Nur unser vernunftgemäßes Denken ist imstande, sich desselben zu bemächtigen, indem es ihn als allgemeines Bild aus den Erscheinungen abzieht. Der Typus ist somit die Idee des Organismus: die Tierheit im Tiere, die allgemeine Pflanze in der speziellen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "이 원형을 어떤 고정된 것으로 표상해서는 안 됩니다. 그것은 다윈의 가장 중요한 반대자였던 아가시가 '신(神)의 육화된 창조 사상'이라 부른 것과는 전혀 상관이 없습니다. 원형은 철저히 유동적인 것이며, 그로부터 하위 원형, 곧 특수화된 원형으로 볼 수 있는 모든 특수한 종과 속이 도출될 수 있습니다. 원형은 계통발생론(진화론)을 배제하지 않습니다. 그것은 유기적 형태들이 서로로부터 발전한다는 사실에 모순되지 않습니다. 원형은 오직 유기적 발전이 잇달아 나타나는 사실적(감각적으로 지각 가능한) 형태들 속에 순수하게 해소된다는 주장에 대한 이성적 항의일 뿐입니다. 원형은 이 전체 발전의 바탕에 놓인 것입니다. 이 무한한 다양성 속에 연관성을 만들어 내는 것이 바로 원형입니다. 그것은 우리가 생물들의 외적 형태로 경험하는 것의 내면입니다. 다윈의 이론은 원형을 전제합니다.",
+      "de": "[ 16 ] Man darf sich unter diesem Typus nichts Festes vorstellen. Er hat ganz und gar nichts zu tun mit dem, was Agassiz, Darwins bedeutendster Bekämpfer, einen «verkörperten Schöpfungsgedanken Gottes» nannte. Der Typus ist etwas durchaus Flüssiges, aus dem sich alle besonderen Arten und Gattungen, die man als Untertypen, spezialisierte Typen ansehen kann, ableiten lassen. Der Typus schließt die Deszendenztheorie nicht aus. Er widerspricht nicht der Tatsache, daß sich die organischen Formen auseinander entwickeln. Er ist nur der vernunftgemäße Protest dagegen, daß die organische Entwicklung rein in den nacheinander auftretenden, tatsächlichen (sinnlich wahrnehmbaren) Formen aufgeht. Er ist dasjenige, was dieser ganzen Entwicklung zugrunde liegt. Er ist es, der den Zusammenhang in dieser unendlichen Mannigfaltigkeit herstellt. Er ist das Innerliche von dem, was wir als äußerliche Formen der Lebewesen erfahren. Die Darwinsche Theorie setzt den Typus voraus.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "원형은 참된 근원 유기체입니다. 이념적으로 어떻게 특수화되느냐에 따라 근원 식물(Urpflanze)이나 근원 동물(Urtier)이 됩니다. 어느 개별적이고 감각적으로 실재하는 생물도 그것일 수 없습니다. 헤켈이나 다른 자연주의자들이 근원 형태로 보는 것은 이미 하나의 특수한 형태, 곧 원형의 가장 단순한 형태일 뿐입니다. 원형이 시간적으로 가장 단순한 형태로 먼저 나타난다고 해서, 시간적으로 뒤따르는 형태들이 시간적으로 앞서는 형태들의 결과로 도출되는 것은 아닙니다. 모든 형태는 원형의 결과로 도출되며, 첫 번째 형태도 마지막 형태도 모두 원형의 현상입니다. 우리는 개별 동물 종과 식물 종을 단순히 서로로부터 도출하려 할 것이 아니라, 이 원형을 참된 유기학의 토대로 삼아야 합니다. 붉은 실처럼 원형은 유기 세계의 모든 발전 단계를 관통합니다. 우리는 원형을 붙잡고 그것과 함께 이 광대하고 다채로운 왕국을 두루 거닐어야 합니다. 그러면 그 왕국이 우리에게 이해됩니다. 그렇지 않으면 그것은 나머지 경험 세계 전체와 마찬가지로 연관 없는 개별 사항들의 무리로 흩어져 버립니다. 심지어 우리가 나중의 더 복잡하고 복합적인 형태를 이전의 더 단순한 형태로 환원하여 후자에서 근원적인 것을 얻었다고 믿을 때조차 우리는 스스로를 속이는 것입니다. 왜냐하면 우리는 단지 특수 형태에서 특수 형태를 도출했을 뿐이기 때문입니다.",
+      "de": "[ 17 ] Der Typus ist der wahre Urorganismus; je nachdem er sich ideell spezialisiert: Urpflanze oder Urtier. Kein einzelnes, sinnlichwirkliches Lebewesen kann es sein. Was Haeckel oder andere Naturalisten als Urform ansehen, ist schon eine besondere Gestalt; ist eben die einfachste Gestalt des Typus. Daß er zeitlich zuerst in einfachster Form auftritt, bedingt nicht, daß die zeitlichfolgenden Formen sich als Folge der zeitlichvorangehenden ergeben. Alle Formen ergeben sich als Folge des Typus, die erste wie die letzte sind Erscheinungen desselben. Ihn müssen wir einer wahren Organik zugrunde legen und nicht einfach die einzelnen Tier- und Pflanzenarten auseinander ableiten wollen. Wie ein roter Faden zieht sich der Typus durch alle Entwicklungsstufen der organischen Welt. Wir müssen ihn festhalten und dann mit ihm dieses große, verschiedengestaltige Reich durchwandern. Dann wird es uns verständlich. Sonst zerfällt es uns wie die ganze übrige Erfahrungswelt in eine zusammenhanglose Menge von Einzelheiten. Ja selbst wenn wir glauben, Späteres, Komplizierteres, Zusammengesetzteres auf eine ehemalige einfachere Form zurückzuführen und in dem letzteren ein Ursprüngliches zu haben, so täuschen wir uns, denn wir haben nur Spezialform von Spezialform abgeleitet.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "프리드리히 테오도어 피셔는 언젠가 다윈의 이론과 관련하여 이 이론이 우리의 시간 개념에 대한 수정을 필요로 한다는 견해를 밝힌 바 있습니다. 우리는 이제 그러한 수정이 어떤 의미에서 이루어져야 하는지 알 수 있는 지점에 도달했습니다. 그 수정은 나중의 것을 이전의 것에서 도출하는 것은 설명이 아니며, 시간적으로 첫 번째인 것이 원리적으로 첫 번째인 것은 아님을 보여 주어야 합니다. 모든 도출은 원리적인 것에서 이루어져야 하며, 기껏해야 한 존재 방식이 다른 존재 방식보다 시간적으로 먼저 발전하도록 어떤 요인들이 작용했는지를 보여 줄 수 있을 뿐입니다.",
+      "de": "[ 18 ] Friedrich Theodor Vischer hat einmal in bezug auf die Darwinsche Theorie die Ansicht ausgesprochen, daß sie eine Revision unseres Zeitbegriffes notwendig mache. Wir sind hier an einem Punkt angekommen, der uns ersichtlich macht, in welchem Sinne eine solche Revision zu geschehen hätte. Sie hätte zu zeigen, daß die Herleitung eines Späteren aus einem Früheren keine Erklärung ist, daß das Zeitlich-Erste kein Prinzipiell-Erstes ist. Alle Ableitung hat aus einem Prinzipiellen zu geschehen und höchstens wäre zu zeigen, welche Faktoren wirksam waren, daß sich die eine Wesensart zeitlich vor der anderen entwickelt hat.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "원형은 유기 세계에서 무기 세계의 자연법칙과 같은 역할을 합니다. 자연법칙이 우리에게 모든 개별 사건을 큰 전체의 한 고리로 인식할 가능성을 쥐여 주듯, 원형은 우리에게 개별 유기체를 근원 형태의 한 특수한 형태로 바라볼 수 있게 해 줍니다.",
+      "de": "[ 19 ] Der Typus spielt in der organischen Welt dieselbe Rolle wie das Naturgesetz in der unorganischen. Wie dieses uns die Möglichkeit an die Hand gibt, jedes einzelne Geschehen als das Glied eines großen Ganzen zu erkennen, so setzt uns der Typus in die Lage, den einzelnen Organismus als eine besondere Form der Urgestalt anzusehen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "우리는 이미 원형이 완결되고 얼어붙은 개념 형태가 아니라 유동적이며 가장 다양한 형상들을 취할 수 있음을 지적했습니다. 이 형상들의 수는 무한합니다. 왜냐하면 근원 형태를 개별적이고 특수한 것으로 만드는 요소는 근원 형태 자체에 대해서는 아무런 의미도 없기 때문입니다. 이는 마치 개별 사례에서 나타나는 특수한 규정들이 법칙 자체와는 아무 상관이 없기 때문에 하나의 자연법칙이 무한히 많은 개별 현상들을 규율하는 것과 똑같습니다.",
+      "de": "[ 20 ] Wir haben bereits darauf hingedeutet, daß der Typus keine abgeschlossene eingefrorene Begriffsform ist, sondern daß er flüssig ist, daß er die mannigfaltigsten Gestaltungen annehmen kann, Die Zahl dieser Gestaltungen ist eine unendliche, weil dasjenige, wodurch die Urform eine einzelne, besondere ist, für die Urform selbst keine Bedeutung hat. Es ist gerade so, wie ein Naturgesetz unendlich viele einzelne Erscheinungen regelt, weil die speziellen Bestimmungen, die in dem einzelnen Falle auftreten, mit dem Gesetze nichts zu tun haben.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "그러나 여기서는 무기 자연에서와는 본질적으로 다른 것이 문제 됩니다. 저기서는 이러저러한 자연법칙이 존재하기 때문에 특정한 감각적 사실이 다른 방식이 아니라 바로 이렇게 일어날 수밖에 없음을 보여 주는 것이 문제였습니다. 그 사실과 법칙은 서로 분리된 두 요인으로 마주 서 있으며, 우리가 어떤 사실을 보았을 때 기준이 되는 법칙을 떠올리는 것 외에는 더 이상의 정신적 작업이 필요하지 않습니다. 생물과 그 현상들에서는 다릅니다. 여기서는 우리 경험에 나타나는 개별 형태를 우리가 반드시 파악해 두어야 할 원형으로부터 전개해 내는 것이 문제입니다. 우리는 본질적으로 다른 종류의 정신적 과정을 수행해야 합니다. 우리는 원형을 자연법칙처럼 이미 완성된 것으로 개별 현상 앞에 단순히 맞세워서는 안 됩니다.",
+      "de": "[ 21 ] Doch.handelt es sich um etwas wesentlich anderes als in der unorganischen Natur. Dort handelte es sich darum, zu zeigen, daß eine bestimmte sinnenfällige Tatsache so und nicht anders erfolgen kann,weil dieses oder jenes Naturgesetz besteht.Jene Tatsache und das Gesetz stehen sich als zweigetrennte Faktoren gegenüber, und es bedarf weiter gar keiner geistigen Arbeit, als daß wir uns, wenn wir eines Faktums ansichtig werden, des Gesetzes erinnern, das maßgebend ist. Bei einem Lebewesen und seinen Erscheinungen ist das anders. Da handelt es sich darum, die einzelne Form, die in unserer Erfahrung auftritt, aus dem Typus heraus, den wir erfaßt haben müssen, zu entwickeln. Wir müssen einen geistigen Prozeß wesentlich anderer Art vollziehen. Wir dürfen den Typus nicht als etwas Fertiges wie das Naturgesetz einfach der einzelnen Erscheinung gegenüberstellen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "모든 물체가 부수적 상황의 방해를 받지 않으면 잇달아 경과하는 시간 동안 지나가는 거리가 1 : 3 : 5 : 7 등의 비율을 이루며 지구로 떨어진다는 것은, 한번 완성되어 확정된 법칙입니다. 그것은 두 질량(지구와 그 위의 물체)이 상호 관계에 들어갈 때 나타나는 근원 현상입니다. 이제 이 법칙이 적용되는 특수한 사례가 우리의 관찰 영역에 들어오면, 우리는 감각적으로 관찰 가능한 사실들을 법칙이 제시하는 그 관계 속에서 고찰하기만 하면 되며, 그러면 그 법칙이 확증되는 것을 보게 됩니다. 우리는 개별 사례를 법칙으로 환원합니다. 자연법칙은 감각 세계에서 분리된 사실들의 연관성을 표현하지만, 법칙 자체로서는 개별 현상과 마주 선 채 그대로 남아 있습니다. 반면 원형에서는 우리 앞에 놓인 저 특수한 사례를 근원 형태로부터 전개해 내야 합니다. 우리는 원형이 개별 형태를 어떻게 규율하는지 보기 위해 원형을 개별 형태와 맞세워서는 안 되며, 개별 형태가 원형으로부터 나오게 해야 합니다. 법칙은 현상 위에 서서 현상을 지배하지만, 원형은 개별 생물 안으로 흘러들어 가며 그 생물과 하나가 됩니다.",
+      "de": "[ 22 ] Daß jeder Körper, wenn er durch keine nebensächlichen Umstände gehindert wird, so zur Erde fällt, daß sich die in den aufeinanderfolgenden Zeiten durchlaufenen Wege verhalten wie 1 :3:5:7 usw., ist ein einmal fertiges, bestimmtes Gesetz. Es ist ein Urphänomen, welches auftritt, wenn zwei Massen (Erde, Körper auf derselben) in gegenseitige Beziehung treten. Tritt nun ein spezieller Fall in das Feld unserer Beobachtung ein, auf den dieses Gesetz Anwendung findet, so brauchen wir nur die sinnlich beobachtbaren Tatsachen in jener Beziehung zu betrachten, die das Gesetz an die Hand gibt, und wir werden es bestätigt finden. Wir führen den einzelnen Fall auf das Gesetz zurück. Das Naturgesetz spricht den Zusammenhang der in der Sinnenwelt getrennten Tatsachen aus; es bleibt aber als solches gegenüber der einzelnen Erscheinung bestehen. Beim Typus müssen wir aus der Urform jenen besonderen Fall, der uns vorliegt, heraus entwickeln. Wir dürfen den Typus der einzelnen Gestalt nicht gegenüberstellen, um zu sehen, wie er die letztere regelt; wir müssen sie aus demselben hervorgehen lassen. Das Gesetz beherrscht die Erscheinung als ein über ihr Stehendes; der Typus fließt in das einzelne Lebewesen ein; er identifiziert sich mit ihm.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "그러므로 유기학이 역학이나 물리학과 같은 의미에서 학문이 되고자 한다면, 원형을 가장 보편적인 형태로 보여 주고 나아가 다양한 이념적 특수 형태들로도 보여 주어야 합니다. 역학 역시 다양한 자연법칙들을 종합한 것이며, 거기서 실재적 조건들은 일관되게 가설적으로 설정됩니다. 유기학에서도 이는 다르지 않아야 합니다. 합리적 학문을 얻고자 한다면 여기에서도 원형이 구현되는 특정한 형태들을 가설적으로 설정해야 합니다. 그런 다음 이 가설적 형상들이 어떻게 언제나 우리의 관찰 앞에 놓인 특정한 형태로 이끌어질 수 있는지 보여 주어야 합니다.",
+      "de": "[ 23 ] Eine Organik muß daher, wenn sie in dem Sinne Wissenschaft sein will, wie es die Mechanik oder die Physik ist, den Typus als allgemeinste Form und dann auch in verschiedenen ideellen Sondergestalten zeigen. Die Mechanik ist ja auch eine Zusammenstellung der verschiedenen Naturgesetze, wobei die realen Bedingungen durchweg hypothetisch angenommen sind. Nicht anders müßte es in der Organik sein. Auch hier müßte man hypothetisch bestimmte Formen, in denen sich der Typus ausbildet, annehmen, wenn man eine rationelle Wissenschaft haben wollte. Man müßte dann zeigen, wie diese hypothetischen Gestaltungen stets auf eine bestimmte, unserer Beobachtung vorliegende Form gebracht werden können.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "우리가 무기 자연에서 현상을 법칙으로 환원하듯, 여기서는 특수 형태를 근원 형태로부터 전개합니다. 유기 학문은 보편적인 것과 특수한 것을 외적으로 맞세움으로써가 아니라, 한 형태를 다른 형태로부터 전개함으로써 성립합니다.",
+      "de": "[ 24 ] Wie wir im Unorganischen eine Erscheinung auf ein Gesetz zurückführen, so entwickeln wir hier eine Spezialform aus der Urform. Nicht durch äußerliche Gegenüberstellung von Allgemeinem und Besonderem kommt die organische Wissenschaft zustande, sondern durch Entwicklung der einen Form aus der andern.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "역학이 자연법칙들의 체계인 것처럼, 유기학은 원형의 발전 형태들의 계열이어야 합니다. 다만 저기서는 개별 법칙들을 모아 하나의 전체로 질서 짓는 반면, 여기서는 개별 형태들이 서로로부터 살아 있게 나오도록 해야 합니다.",
+      "de": "[ 25 ] Wie die Mechanik ein System von Naturgesetzen ist, so soll die Organik eine Folge von Entwicklungsformen des Typus sein. Nur daß wir dort die einzelnen Gesetze zusammenstellen und zu einem Ganzen ordnen, während wir hier die einzelnen Formen lebendig auseinander hervorgehen lassen müssen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "여기서 한 가지 반론이 가능합니다. 원형적 형태가 철저히 유동적인 것이라면, 서로 이어진 특수 원형들의 사슬을 유기학의 내용으로 세우는 것이 도대체 어떻게 가능합니까? 관찰하는 개별 사례마다 원형의 특수한 형태를 인식하는 것은 생각할 수 있지만, 학문을 위해 실제로 관찰된 그러한 사례들만 모아 놓을 수는 없지 않습니까?",
+      "de": "[ 26 ] Da ist ein Einwand möglich. Wenn die typische Form etwas durchaus Flüssiges ist, wie ist es da überhaupt möglich, eine Kette aneinandergereihter besonderer Typen als den Inhalt einer Organik aufzustellen? Man kann sich wohl vorstellen, daß man in jedem besonderen Falle, den man beobachtet, eine spezielle Form des Typus erkennt, aber man kann doch zum Behufe der Wissenschaft nicht bloß solche wirklich beobachtete Fälle zusammentragen.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "그러나 다른 일을 할 수 있습니다. 원형이 자신의 가능성 계열을 두루 거치게 한 다음, 그때마다 이 형태나 저 형태를 (가설적으로) 붙잡아 둘 수 있습니다. 이렇게 해서 원형으로부터 사유적으로 도출된 일련의 형태들을 합리적 유기학의 내용으로 얻게 됩니다.",
+      "de": "[ 27 ] Man kann aber etwas anderes. Man kann den Typus seine Reihe der Möglichkeiten durchlaufen lassen und dann immer diese oder jene Form (hypothetisch) festhalten. So erlangt man eine Reihe von gedanklich aus dem Typus abgeleiteten Formen als den Inhalt einer rationellen Organik.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "역학과 똑같이 가장 엄밀한 의미에서 학문인 유기학이 가능합니다. 다만 그 방법이 다를 뿐입니다. 역학의 방법은 증명하는(beweisend) 방법입니다. 모든 증명은 일정한 규칙에 의지합니다. 언제나 특정한 전제(곧 경험 가능한 조건들이 제시됨)가 있고, 그런 다음 이 전제들이 성립할 때 무엇이 일어나는지가 규정됩니다. 그러면 우리는 법칙을 토대로 개별 현상을 이해합니다. 우리는 '이러한 조건 아래서 어떤 현상이 일어난다. 그 조건들이 존재한다. 그러므로 그 현상이 일어나야 한다'고 사유합니다. 이것이 우리가 무기 세계의 한 사건을 설명하기 위해 다가갈 때의 사유 과정입니다. 이것이 증명하는 방법입니다. 이 방법은 현상을 개념으로 완전히 적셔 주고, 이를 통해 지각과 사유가 겹치기 때문에 학문적입니다.",
+      "de": "[ 28 ] Es ist eine Organik möglich, die ganz in dem strengsten Sinne Wissenschaft ist wie die Mechanik. Ihre Methode ist nur eine andere. Die Methode der Mechanik ist die beweisende. Jeder Beweis stützt sich auf eine gewisse Regel. Es besteht immer eine bestimmte Voraussetzung (d. h. es sind erfahrungsmögliche Bedingungen angegeben) und dann wird bestimmt, was eintritt, wenn diese Voraussetzungen statthaben. Wir begreifen dann eine einzelne Erscheinung unter Zugrundelegung des Gesetzes. Wir denken so: unter diesen Bedingungen tritt eine Erscheinung ein; die Bedingungen sind da, deswegen muß die Erscheinung eintreten. Das ist unser Gedankenprozeß, wenn wir an ein Ereignis der unorganischen Welt herantreten, um es zu erklären. Das ist die beweisende Methode. Sie ist wissenschaftlich, weil sie eine Erscheinung vollständig mit dem Begriffe durchtränkt, weil sich durch sie Wahrnehmung und Denken decken.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "그러나 이 증명하는 방법으로는 유기적인 것의 학문에서 아무것도 할 수 없습니다. 원형은 특정한 조건 아래서 특정한 현상이 일어난다고 규정하지 않으며, 서로 낯설고 외적으로 마주 서 있는 고리들의 관계에 대해 아무것도 확정하지 않습니다. 원형은 오직 자기 자신의 부분들의 법칙성만을 규정합니다. 원형은 자연법칙처럼 자기 바깥을 가리키지 않습니다. 따라서 특수한 유기적 형태들은 오직 보편적 원형 형태로부터만 전개될 수 있으며, 경험 속에 나타나는 유기적 존재들은 원형의 그러한 파생 형태 가운데 어느 하나와 일치해야 합니다. 여기서는 증명하는 방법 대신 전개하는(entwickelnd) 방법이 들어서야 합니다. 여기서는 외적 조건들이 이런 방식으로 서로 작용하여 특정한 결과를 낳는다고 확정하는 것이 아니라, 특정한 외적 조건 아래서 원형으로부터 하나의 특수한 형태가 형성되었다고 확정합니다. 이것이 무기 학문과 유기 학문 사이의 철저한 차이입니다. 괴테의 연구 방식만큼 이 차이가 일관되게 바탕에 놓인 연구 방식은 없습니다. 괴테만큼 어두운 신비주의나 목적론, 혹은 특별한 창조 사상의 가정 없이도 유기 학문이 가능해야 함을 인식한 이는 없습니다. 그러나 또한 그만큼 무기 자연과학의 방법으로 여기서 무언가를 해 보려는 요구를 단호히 물리친 이도 없습니다.[주7: 나의 저작들에서는 '신비주의(Mystizismus)'와 '신비학(Mystik)'에 대해 다양한 방식으로 말하고 있음을 보게 될 것입니다. 사람들이 공상으로 꾸며 내듯 이 다양한 방식들 사이에 모순이 없다는 점은 매번 문맥에서 알 수 있습니다. 우리는 '신비학'의 일반적 개념을 형성할 수 있습니다. 그에 따르면 신비학은 내면적이고 영혼적인 체험을 통해 세계에 관해 경험할 수 있는 것의 범위입니다. 이 개념은 우선 반박될 수 없습니다. 왜냐하면 그러한 경험은 존재하며, 그것은 인간의 내면뿐만 아니라 세계에 관해서도 무언가를 계시하기 때문입니다. 색채의 왕국에 대해 무언가를 경험하려면 그 안에서 과정들이 일어나는 눈을 가져야 하지만, 그로써 눈뿐만 아니라 세계에 대해서도 경험합니다. 세계의 특정한 사물들을 경험하려면 내면의 영혼 기관을 가져야 합니다. 그러나 인식이 성립하려면 신비적 기관의 경험 속에 완전한 개념적 명료성을 가져다주어야 합니다. 그런데 개념적 명료성으로부터 도피하기 위해 '내면'으로 숨어들려는 사람들이 있습니다. 이들은 인식을 이념의 빛에서 감정의 어둠—이념으로 밝혀지지 않은 감정 세계—으로 이끌려는 것을 '신비학'이라 부릅니다. 나의 저작들은 어디서나 이러한 신비주의에 반대하여 말합니다. 반면 이념의 명료성을 사유적으로 붙잡고, 평소에는 어두운 감정들이 지배하는 인간 본질의 바로 그 영역에서 활동하는 신비적 감각을 영혼적 지각 기관으로 만드는 신비학을 위해서 나의 책의 모든 페이지가 쓰였습니다. 이 감각은 정신적인 것에 대해 물리적인 것에 대한 눈이나 귀와 완전히 동등한 지위에 놓아야 합니다.]",
+      "de": "[ 29 ] Mit dieser beweisenden Methode können wir aber in der Wissenschaft des Organischen nichts anfangen. Der Typus bestimmt eben nicht, daß unter gewissen Bedingungen eine bestimmte Erscheinung eintritt; er setzt nichts über ein Verhältnis von Gliedern, die einander fremd, äußerlich gegenüberstehen, fest. Er bestimmt nur die Gesetzmäßigkeit seiner eigenen Teile. Er weist nicht wie das Naturgesetz über sich hinaus. Es können die besonderen organischen Formen also nur aus der allgemeinen Typusgestalt heraus entwickelt werden, und die in der Erfahrung auftretenden organischen Wesen müssen mit irgendeiner solchen Ableitungsform des Typus zusammenfallen. An die Stelle der beweisenden Methode muß hier die entwickelnde treten. Nicht daß die äußeren Bedingungen in dieser Weise aufeinander wirken und daher ein bestimmtes Ergebnis haben, wird hier festgestellt, sondern daß sich unter bestimmten äußeren Verhältnissen eine besondere Gestalt aus dem Typus herausgebildet hat. Das ist der durchgreifende Unterschied zwischen unorganischer und organischer Wissenschaft. Keiner Forschungsweise liegt er in so konsequenter Weise zugrunde wie der Goetheschen. Niemand hat so wie Goethe erkannt, daß eine organische Wissenschaft ohne allen dunklen Mystizismus, ohne Teleologie, ohne Annahme besonderer Schöpfungsgedanken möglich sein muß. Keiner aber auch hat bestimmter die Zumutung von sich gewiesen, mit den Methoden der unorganischen Naturwissenschaft hier etwas anzufangen.a7In meinen Schriften wird man in verschiedener Art über «Mystizismus» und «Mystik» gesprochen finden. Daß zwischen diesen verschiedenen Arten kein Widerspruch ist, wie man ihn hat herausphantasieren wollen, kann man jedesmal aus dom Zusammenhange ersehen. Man kann einen allgemeinen Begriff von «Mystik» bilden. Danach ist sie der Umfang dessen, was man von der Welt durch inneres, seelisches Erleben erfahren kann. Dieser Begriff ist zunächst nicht anzufechten. Denn eine solche Erfahrung gibt es. Und sie offenbart nicht nur etwas über das menschliche Innere, sondern über die Welt. Man muß Augen haben, in denen sieh Vorgänge abspielen, um über das Reich der Farben etwas zu erfahren. Aber man erfährt dadurch nicht nur etwas über das Auge, sondern über die Welt. Man muß ein inneres Seelenorgan haben, um gewisse Dinge der Welt zu erfahren. Aber man muß die volle Begriffsklarheit in die Erfahrungen des mystischen Organes bringen, wenn Erkenntnis entstehen soll. Es gibt aber Leute, die wollen in das «Innere» sich flüchten, um der Begriffsklarheit zu entfliehen. Diese nennen «Mystik», was die Erkenntnis aus dem Lieht der Ideen in das Dunkel der Gefühlswelt - der nicht von Ideen erhellten Gefühlswelt - führen will. Gegen diese Mystik sprechen meine Schriften überall; für die Mystik, welche die Ideenklarheit denkerisch festhält und zu einem seelischen Wahrnehmungsorgan den mystischen Sinn macht, der in derselben Region des Menschenwesens tätig ist, wo sonst die dunklen Gefühle walten, ist jede Seite meiner Bücher geschrieben. Dieser Sinn ist für das Geistige völlig gleichzustellen dem Auge oder Ohr für das Physische.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "원형은 우리가 보았듯 근원 현상보다 더 충만한 학문적 형태입니다. 원형은 근원 현상보다 우리 정신의 더 강렬한 활동을 전제합니다. 무기 자연의 사물들에 대해 숙고할 때는 감각의 지각이 우리 손에 내용을 쥐여 줍니다. 유기적인 것에서는 오직 정신을 통해서만 받아들이는 것을 여기서는 이미 우리의 감각 조직이 제공해 줍니다. 달콤함, 시큼함, 따뜻함, 차가움, 빛, 색채 등을 지각하려면 건강한 감각만 있으면 됩니다. 거기서는 사유 속에서 소재에 대한 형식만 찾으면 됩니다. 그러나 원형에서는 내용과 형식이 서로 긴밀히 묶여 있습니다. 그렇기 때문에 원형은 법칙처럼 순수하게 형식적으로 내용을 규정하는 것이 아니라, 내용을 자기 자신의 것으로서 안으로부터 살아 있게 관통합니다. 우리 정신 앞에는 형식적인 것과 동시에 내용적인 것의 산출에도 생산적으로 참여해야 하는 과제가 놓입니다.",
+      "de": "[ 30 ] Der Typus ist, wie wir gesehen haben, eine vollere wissenschaftliche Form als das Urphänomen. Er setzt auch eine intensivere Tätigkeit unseres Geistes voraus als jenes. Bei dem Nachdenken über die Dinge der unorganischen Natur gibt uns die Wahrnehmung der Sinne den Inhalt an die Hand. Es ist unsere sinnliche Organisation, die uns hier schon das liefert, was wir im Organischen nur durch den Geist empfangen. Um Süß, Sauer, Wärme, Kälte, Licht, Farbe usw. wahrzunehmen, braucht man nur gesunde Sinne. Wir haben da im Denken zu dem Stoffe nur die Form zu finden. Im Typus aber sind Inhalt und Form enge aneinander gebunden. Deshalb bestimmt der Typus ja nicht rein formell wie das Gesetz den Inhalt, sondern er durchdringt ihn lebendig, von innen heraus, als seinen eigenen. An unseren Geist tritt die Aufgabe heran, zugleich mit dem Formellen produktiv an der Erzeugung des Inhaltlichen teilzunehmen.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "예로부터 내용이 형식적인 것과 직접적인 연관 속에서 나타나는 사유 방식을 직관적(intuitiv) 사유라 불러 왔습니다.",
+      "de": "[ 31 ] Man hat von jeher eine Denkungsart, welcher der Inhalt mit dem Formellen in unmittelbarem Zusammenhange erscheint, eine intuitive genannt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "직관(Intuition)은 학문적 원리로서 거듭 등장합니다. 영국의 철학자 리드는 우리가 외적 현상(감각 인상)의 지각으로부터 동시에 그것들의 존재에 대한 확신을 이끌어 내는 것을 직관이라 부릅니다. 야코비는 신에 대한 우리의 감정 속에 그 감정 자체만이 아니라 신이 존재한다는 보증도 함께 주어져 있다고 여겼습니다. 이 판단 역시 직관적이라 불립니다. 보시다시피 특징적인 점은 언제나 내용적인 것 안에 그 자체보다 더 많은 것이 주어져 있고, 어떤 사유적 규정을 증명 없이 오직 직접적 확신만으로 안다는 것입니다. 사람들은 지각 소재에 대해 '존재' 등의 사유 규정을 증명할 필요가 없고, 그것을 내용과 분리되지 않은 통일체로 소유하고 있다고 믿습니다.",
+      "de": "[ 32 ] Wiederholt tritt die Intuition als wissenschaftliches Prinzip auf. Der englische Philosoph Reid nennt eine Intuition, daß wir aus der Wahrnehmung der äußeren Erscheinungen (Sinneseindrücke) zugleich die Überzeugung von dem Sein derselben schöpften. Jacobi vermeinte, in unserem Gefühle von Gott sei uns nicht nur dieses selbst, sondern zugleich die Bürgschaft dafür gegeben, daß Gott ist. Auch dieses Urteil nennt man intuitiv. Das Charakteristische ist, wie man sieht, immer, daß in dem Inhaltlichen stets mehr gegeben sein soll als dieses selbst, daß man von einer gedanklichen Bestimmung weiß, ohne Beweis, bloß durch unmittelbare Überzeugung. Man glaubt, daß man die Gedankenbestimmungen «Sein» usw. von dem Wahrnehmungsstoffe nicht beweisen zu müssen glaubt, sondern daß man sie in ungetrennter Einheit mit dem Inhalte besitzt.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "그런데 원형에서는 실제로 그러합니다. 그렇기 때문에 원형은 증명의 수단을 제공할 수 없고, 오직 모든 특수한 형태를 자기 자신으로부터 전개할 가능성만을 쥐여 줍니다. 따라서 우리 정신은 원형을 파악할 때 자연법칙을 파악할 때보다 훨씬 더 강렬하게 작용해야 합니다. 정신은 형식과 함께 내용을 산출해야 합니다. 정신은 무기 자연과학에서는 감각이 담당하며 우리가 '직관(Anschauung)'이라 부르는 활동을 스스로 떠맡아야 합니다. 그러므로 이 더 높은 단계에서는 정신 자체가 직관하는 것이어야 합니다. 우리의 판단력은 사유하며 직관하고 직관하며 사유해야 합니다. 우리는 여기서 괴테가 처음으로 해명했듯 '직관적 판단력(anschauende Urteilskraft)'을 다루고 있습니다. 이로써 괴테는 칸트가 인간의 전체 소질상 인간에게 속하지 않는다고 증명했다고 여겼던 바로 그것을 인간 정신 안의 필연적인 파악 형식으로 입증했습니다.",
+      "de": "[ 33 ] Das ist aber beim Typus wirklich der Fall. Daher kann er kein Mittel des Beweises liefern, sondern bloß die Möglichkeit an die Hand geben, jede besondere Form aus sich zu entwickeln. Unser Geist muß demnach in dem Erfassen des Typus viel intensiver wirken als beim Erfassen des Naturgesetzes. Er muß mit der Form den Inhalt erzeugen. Er muß eine Tätigkeit auf sich nehmen, die in der unorganischen Naturwissenschaft die Sinne besorgen und die wir Anschauung nennen. Auf dieser höheren Stufe muß also der - Geist selbst anschauend sein. Unsere Urteilskraft muß denkend anschauen und anschauend denken. Wir haben es hier, wie Goethe zum erstenmal auseinandergesetzt, mit einer anschauenden Urteilskraft zu tun. Goethe hat hiermit im menschlichen Geiste das als notwendige Auffassungsform nachgewiesen, wovon Kant bewiesen haben wollte, daß es dem Menschen seiner ganzen Anlage nach nicht zukomme.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "유기 자연에서 원형이 무기 자연의 자연법칙(근원 현상)을 대신한다면, 직관(직관적 판단력)은 증명하는(반성적) 판단력을 대신합니다. 사람들이 낮은 인식 단계에 기준이 되는 법칙들을 유기 자연에도 그대로 적용할 수 있다고 믿었던 것처럼, 여기나 저기나 똑같은 방법이 타당하다고 여겼습니다. 둘 다 오류입니다.",
+      "de": "[ 34] Vertritt der Typus in der organischen Natur das Naturgesetz (Urphänomen) der unorganischen, so vertritt die Intuition (anschauende Urteilskraft) die beweisende (reflektierende) Urteilskraft. Wie man geglaubt hat, dieselben Gesetze auf die organische Natur anwenden zu können, die für eine niedere Erkenntnisstufe maßgebend sind, so vermeinte man auch, dieselbe Methode gelte hier wie dort. Beides ist ein Irrtum.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "학문에서 직관은 종종 매우 경시되어 왔습니다. 괴테가 직관으로 학문적 진리에 도달하려 했다는 점을 괴테 정신의 결함으로 보았습니다. 물론 많은 이들이 과학적 발견의 문제에서는 직관적 길로 얻어지는 것을 매우 중요하게 여깁니다. 거기서는 하나의 착상이 방법적으로 훈련된 사유보다 종종 더 멀리 나아간다고 말합니다. 왜냐하면 누군가 우연히 옳은 것을 맞히고 연구자가 나중에 우회로를 거쳐 그 진리성을 확신하게 될 때 흔히 그것을 직관이라 부르기 때문입니다. 그러나 직관 자체가 학문의 원리가 될 수 있다는 점은 언제나 부정됩니다. 직관에 떠오른 것은 학문적 가치를 지니려면 사후에 먼저 증명되어야 한다고 생각합니다.",
+      "de": "[ 35 ] Man hat die Intuition oft sehr geringschätzend in der Wissenschaft behandelt. Man hat es für einen Mangel des Goetheschen Geistes angesehen, daß er mit der Intuition wissenschaftliche Wahrheiten erreichen wollte. Was auf intuitivem Wege erreicht wird, halten viele zwar für sehr wichtig, wenn es sich um eine wissenschaftliche Entdeckung handelt. Da, sagt man, führt ein Einfall oft weiter als methodisch geschultes Denken. Denn man nennt es ja häufig Intuition, wenn jemand durch Zufall ein Richtiges getroffen, von dessen Wahrheit sich der Forscher erst auf Umwegen überzeugt. Stets wird aber geleugnet, daß die Intuition selbst ein Prinzip der Wissenschaft sein könne. Was der Intuition beigefallen, müsse nachträglich erst erwiesen werden - so denkt man - wenn es wissenschaftlichen Wert haben soll.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "그리하여 사람들은 괴테의 학문적 성과들도 나중에 엄밀한 학문에 의해 비로소 인증을 받은 기발한 착상 정도로 여겼습니다.",
+      "de": "[ 36 ] So hat man auch Goethes wissenschaftliche Errungenschaften für geistreiche Einfälle gehalten, die erst nachher durch die strenge Wissenschaft ihre Beglaubigung erhalten haben.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "그러나 유기 학문에서는 직관이야말로 옳은 방법입니다. 우리의 논의에서 아주 분명히 드러나듯, 괴테의 정신은 바로 직관에 적합하게 타고났기 때문에 유기적인 것에서 옳은 길을 찾았습니다. 유기학에 고유한 방법이 그의 정신 구조와 일치했던 것입니다. 그로 인해 그는 유기학이 무기 자연과학과 어떤 점에서 구별되는지를 더욱 분명히 알게 되었습니다. 하나를 통해 다른 하나가 그에게 명료해졌습니다. 그렇기 때문에 그는 무기적인 것의 본질 역시 날카로운 필치로 그려 냈습니다.",
+      "de": "[ 37 ] Für die organische Wissenschaft ist aber die Intuition die richtige Methode. Aus unseren Ausführungen geht, denken wir, ganz deutlich hervor, daß Goethes Geist gerade deshalb, weil er auf Intuition angelegt war, im Organischen den rechten Weg gefunden hat. Die der Organik eigene Methode fiel zusammen mit der Konstitution seines Geistes. Dadurch wurde ihm nur um so klarer, inwiefern sie sich von der unorganischen Naturwissenschaft unterscheidet. Das eine wurde ihm am andern klar. Er zeichnete daher auch mit scharfen Strichen das Wesen des Unorganischen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "직관을 경시하는 태도에는, 직관의 성과에 증명하는 학문의 성과만큼의 신빙성을 부여할 수 없다고 여기는 생각이 적지 않게 작용합니다. 사람들은 흔히 증명한 것만을 앎이라 부르고, 나머지 모든 것은 신앙이라 부릅니다.",
+      "de": "[ 38 ] Zu der geringschätzenden Art, mit der man die Intuition behandelt, trägt nicht wenig bei, daß man ihren Errungenschaften nicht jenen Grad von Glaubwürdigkeit beilegen zu können meint wie den der beweisenden Wissenschaften. Man nennt oft allein, was man bewiesen hat, Wissen, alles übrige Glaube.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "우리가 사유 속에서 세계의 핵심을 본질적으로 파악한다고 확신하는 우리의 학문적 방향과, 세계의 핵심을 우리가 탐구할 수 없는 저편에 두는 학문적 방향 안에서 직관이 전혀 다른 의미를 지닌다는 점을 생각해야 합니다. 우리가 경험하거나 사유로 관통하는 한에서 우리 앞에 놓인 세계를, 이 껍질 배후에 첫눈에뿐만 아니라 모든 학문적 연구에도 불구하고 감추어져 있는 어떤 저편의 알려지지 않은 작용자의 반영이자 이미지로만 보는 사람은, 물론 사물들의 본질에 대한 통찰이 결여된 자리를 증명하는 방법으로 대체할 수밖에 없습니다. 그는 사유 결합이 생각 안에 주어진 본질적 내용을 통해, 곧 사안 자체를 통해 직접 성립한다는 견해에 이르지 못하므로, 그 사유 결합을 오직 증명이 가능하지도 필요하지도 않을 만큼 단순한 몇몇 근본 확신(공리)들과 일치한다는 점으로만 뒷받침할 수 있다고 믿습니다. 그러다가 그에게 증명 없는 학문적 주장, 아니 그 본성상 증명하는 방법을 배제하는 주장이 주어지면, 그것은 외부로부터 강요된 것으로 보입니다. 그 주장이 타당한 근거를 인식하지 못한 채 하나의 진리가 그에게 다가오는 것입니다. 그는 자신이 앎이나 사안에 대한 통찰을 가진 것이 아니라, 자신의 사유 능력 바깥에 그 타당성의 어떤 근거가 존재한다는 신앙에만 몸을 맡길 수 있다고 믿습니다.",
+      "de": "[ 39 ] Man muß bedenken, daß die Intuition etwas ganz anderes bedeutet innerhalb unserer wissenschaftlichen Richtung, die davon überzeugt ist, daß wir im Denken den Kern der Welt wesenhaft erfassen, und jener, die den letzteren in ein uns unerforschbares Jenseits verlegt. Wer in der uns vorliegenden Welt, soweit wir sie entweder erfahren oder mit unserem Denken durchdringen, nichts weiter sieht als einen Abglanz, ein Bild von einem Jenseitigen, einem Unbekannten, Wirkenden, das hinter dieser Hülle nicht nur für den ersten Blick, sondern aller wissenschaftlichen Forschung zum Trotz verborgen bleibt, der kann allerdings nur in der beweisenden Methode einen Ersatz für die mangelnde Einsicht in das Wesen der Dinge erblicken. Da er nicht bis zu der Ansicht durchdringt, daß eine Gedankenverbindung unmittelbar durch den im Gedanken gegebenen wesenhaften Inhalt, also durch die Sache selbst zustande kommt, so glaubt er sie nur dadurch stützen zu können, daß sie mit einigen Grundüberzeugungen (Axiomen) im Einklange steht, die so einfach sind, daß sie eines Beweises weder fähig sind, noch eines solchen bedürfen. Wird ihm dann eine wissenschaftliche Behauptung ohne Beweis gegeben, ja eine solche, die ihrer ganzen Natur nach die beweisende Methode ausschließt, dann erscheint sie ihm als von außen aufgedrängt; es tritt eine Wahrheit an ihn heran, ohne daß er erkennt, welches die Gründe ihrer Gültigkeit sind. Er glaubt, nicht ein Wissen, nicht eine Einsicht in die Sache zu haben, er glaubt, er könne sich nur einem Glauben hingeben, daß außerhalb seines Denkvermögens irgendwelche Gründe für ihre Gültigkeit bestehen.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "우리의 세계관은 증명하는 방법의 한계를 동시에 학문적 확신의 한계로 보아야 할 위험에 노출되어 있지 않습니다. 우리의 세계관은 세계의 핵심이 우리 사유 안으로 흘러들어 오며, 우리가 단지 세계의 본질에 대해 사유하는 것이 아니라 사유가 현실의 본질과 하나가 되는 것이라는 견해로 우리를 이끌었습니다. 우리에게는 직관을 통해 진리가 외부로부터 강요되지 않습니다. 왜냐하면 방금 특징지은 우리와 대립하는 학문적 방향이 가정하는 그런 방식의 외부와 내부는 우리 입장에 존재하지 않기 때문입니다. 우리에게 직관은 직접적인 내재(Innesein), 곧 그 진리와 관련해 고려되는 모든 것을 우리에게 주는 진리 안으로의 침투입니다. 진리는 우리의 직관적 판단 안에 주어진 바 속에 남김없이 들어 있습니다. 완성된 진리만 주어지고 그 근거는 주어지지 않으며 해당 사안에 대한 관통하는 통찰이 결여되어 있다는, 신앙에서 중요한 그 특징은 여기에는 전혀 없습니다. 직관의 길로 얻어진 통찰은 증명된 통찰과 똑같이 학문적입니다.",
+      "de": "[ 40 ] Unsere Weltansicht ist der Gefahr nicht ausgesetzt, daß sie die Grenzen der beweisenden Methode zugleich als die Grenzen wissenschaftlicher Überzeugung ansehen muß. Sie hat uns zu der Ansicht geführt, daß der Kern der Welt in unser Denken einfließt, daß wir nicht nur über das Wesen der Welt denken, sondern daß das Denken ein Zusammengehen mit dem Wesen der Wirklichkeit ist. Uns wird mit der Intuition nicht eine Wahrheit von außen aufgedrängt, weil es für unseren Standpunkt ein Außen und Innen in jener Weise, wie es die von uns eben gekennzeichnete, der unserigen entgegengesetzte wissenschaftliche Richtung annimmt, nicht gibt. Für uns ist die Intuition ein unmittelbares Innesein, ein Eindringen in die Wahrheit, die uns alles gibt, was überhaupt in Ansehung ihrer in Betracht kommt. Sie geht ganz in dem auf, was uns in unserem intuitiven Urteile gegeben ist. Das Charakteristische, auf das es beim Glauben ankommt, daß uns nur die fertige Wahrheit gegeben ist und nicht die Gründe, und daß uns der durchdringende Einblick in die in Betracht kommende Sache abgeht, fehlt hier gänzlich. Die auf dem Wege der Intuition gewonnene Einsicht ist gerade so wissenschaftlich wie die bewiesene.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "모든 개별 유기체는 원형이 특수한 형태로 구현된 것입니다. 그것은 중심으로부터 스스로를 규율하고 규정하는 개체성입니다. 그것은 무기 자연에서는 우주에 이르러서야 비로소 나타나는, 그 자체로 완결된 전체성입니다.",
+      "de": "[ 41] Jeder Einzelorganismus ist die Ausgestaltung des Typus in einer besonderen Form. Er ist eine Individualität, die sich aus einem Zentrum heraus selbst regelt und bestimmt. Er ist eine in sich geschlossene Ganzheit, was in der unorganischen Natur erst der Kosmos ist.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "무기 학문의 이상은 모든 현상의 총체를 통일된 체계로 파악하여, 우리가 모든 개별 현상을 우주의 한 고리로 인식한다는 의식을 가지고 마주하는 것입니다. 반면 유기 학문의 이상은 우리가 개별 존재들의 계열 속에서 발전하는 것을 보는 바를 원형과 그 현상 형태들 안에서 가능한 한 완전하게 소유하는 것이어야 합니다. 모든 현상을 관통하여 원형을 일관되게 추적하는 것이 여기서 기준이 됩니다. 무기 학문에는 체계가 있고, 유기학에는 (모든 개별 형태와 원형의) 비교가 있습니다.",
+      "de": "[ 42 ] Das Ideal der unorganischen Wissenschaft ist: die Totalität aller Erscheinungen als einheitliches System zu erfassen, damit wir jeder Einzelerscheinung mit dem Bewußtsein gegenübertreten: wir erkennen sie als Glied des Kosmos. In der organischen Wissenschaft muß dagegen Ideal sein, in dem Typus und seinen Erscheinungsformen dasjenige in möglichster Vollkommenheit zu haben, was wir in der Reihe der Einzelwesen sich entwickeln sehen. Die Hindurchführung des Typus durch alle Erscheinungen ist hier das Maßgebende. In der unorganischen Wissenschaft besteht das System, in der Organik die Vergleichung (jeder einzelnen Form mit dem Typus).",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "스펙트럼 분석과 천문학의 완성은 지상이라는 제한된 영역에서 얻어진 진리들을 세계 전체로 확장합니다. 이로써 그것들은 첫 번째 이상에 다가갑니다. 두 번째 이상은 괴테가 적용한 비교 방법의 사정거리가 인식될 때 충족될 것입니다.",
+      "de": "[ 43 ] Die Spektralanalyse und die Vervollkommnung der Astronomie dehnen die auf dem beschränkten Gebiete des Irdischen gewonnenen Wahrheiten auf das Weltganze aus. Damit nähern sie sich dem ersten Ideal. Das zweite wird erfüllt werden, wenn die von Goethe angewendete vergleichende Methode in ihrer Tragweite erkannt wird.",
+      "en": ""
+    }
+  ]
+}

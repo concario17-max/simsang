@@ -1,0 +1,39 @@
+{
+  "ga": "GA003",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "1. 예비 고찰",
+    "de": "1. Vorbemerkungen",
+    "en": "1. Vorbemerkungen"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "1. 예비 고찰",
+      "de": "1. Vorbemerkungen",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 인식론은 다른 모든 학문이 검증 없이 전제하는 것, 즉 인식 그 자체에 대한 학문적 탐구여야 합니다. 이로써 인식론에는 애초부터 철학적 기초 학문이라는 성격이 부여됩니다. 왜냐하면 다른 학문들을 통해 얻은 통찰이 어떠한 가치와 의의를 지니는지 우리는 오직 인식론을 통해서만 알 수 있기 때문입니다. 이러한 점에서 인식론은 모든 학문적 노력의 토대를 이룹니다. 그러나 인식론이 자신의 이러한 과제에 충실할 수 있으려면, 인간의 인식 능력의 본성상 가능한 한 인식론 스스로가 무전제적이어야 한다는 점은 분명합니다. 이는 아마도 일반적으로 인정되는 바일 것입니다. 그럼에도 비교적 잘 알려진 인식론적 체계들을 면밀히 검토해 보면, 탐구의 출발점에서 이미 일련의 전제들이 설정되어 있으며, 그것이 이후 서술의 설득력을 본질적으로 훼손한다는 사실을 발견하게 됩니다. 특히 인식론의 근본 문제를 제기할 때 이미 어떤 숨겨진 가정들이 들어가는 경우가 흔하다는 점을 알아차리게 될 것입니다. 그러나 어떤 학문의 문제 제기가 잘못되었다면, 애초부터 올바른 해결을 기대하기는 어렵습니다. 학문의 역사는 온 시대를 병들게 했던 수많은 오류가 오로지 어떤 문제들이 잘못 제기되었기 때문임을 우리에게 가르쳐 줍니다. 이 명제를 입증하기 위해 아리스토텔레스의 자연학이나 룰루스의 대술(Ars magna Lulliana)까지 거슬러 올라갈 필요도 없이, 근대에서도 충분한 사례를 찾을 수 있습니다. 특정 유기체의 흔적 기관이 지닌 의미에 관한 수많은 물음은 생물발생 기본법칙의 발견을 통해 그 조건이 마련된 뒤에야 비로소 올바르게 제기될 수 있었습니다. 생물학이 목적론적 견해의 영향 아래 놓여 있던 동안에는 만족스러운 해답이 가능한 방식으로 해당 문제들을 제기하는 것이 불가능했습니다. 예컨대 인간의 뇌에 있는 이른바 송과선의 임무에 대해, 그러한 임무를 묻고 있던 동안에 사람들이 얼마나 황당한 표상을 품었는지 생각해 보십시오! 비교해부학의 길로 이 사안을 해명하려 하며 이 기관이 단지 하등한 발달 형태로부터 인간에게 남아 있는 잔재가 아닌지 자문했을 때에야 비로소 하나의 목표에 도달할 수 있었습니다. 또 다른 예를 들자면, 열의 일당량과 에너지 보존 법칙의 발견으로 물리학의 특정 문제 제기들이 얼마나 큰 변화를 겪었는지 보십시오! 요컨대 학문적 탐구의 성패는 문제를 올바르게 제기할 수 있는지에 본질적으로 달려 있습니다. 인식론이 다른 모든 학문의 전제로서 매우 특별한 지위를 차지한다 하더라도, 인식론 역시 근본 물음들이 올바른 형태로 제기될 때에만 탐구의 성공적인 진전이 가능하리라는 점을 예견할 수 있습니다.",
+      "de": "[ 1 ] Die Erkenntnistheorie soll eine wissenschaftliche Untersuchung desjenigen sein, was alle übrigen Wissenschaften ungeprüft voraussetzen: des Erkennens selbst. Damit ist ihr von vornherein der Charakter der philosophischen Fundamentalwissenschaft zugesprochen. Denn erst durch sie können wir erfahren, welchen Wert und welche Bedeutung die durch die anderen Wissenschaften gewonnenen Einsichten haben. Sie bildet in dieser Hinsicht die Grundlage für alles wissenschaftliche Streben. Es ist aber klar, daß sie dieser ihrer Aufgabe nur dann gerecht werden kann, wenn sie selbst, soweit das bei der Natur des menschlichen Erkenntnisvermögens möglich ist, voraussetzungslos ist. Dies wird wohl allgemein zugestanden. Dennoch findet man bei eingehender Prüfung der bekannteren erkenntnistheoretischen Systeme, daß schon in den Ausgangspunkten der Untersuchung eine ganze Reihe von Voraussetzungen gemacht werden, die dann die überzeugende Wirkung der weiteren Darlegungen wesentlich beeinträchtigen. Namentlich wird man bemerken, daß gewöhnlich schon bei Aufstellung der erkenntnistheoretischen Grundprobleme gewisse versteckte Annahmen gemacht werden. Wenn aber die Fragestellungen einer Wissenschaft verfehlte sind, dann muß man wohl an einer richtigen Lösung von vornherein zweifeln. Die Geschichte der Wissenschaften lehrt uns doch, daß unzählige Irrtümer, an denen ganze Zeitalter krankten, einzig und allein darauf zurückzuführen sind, daß gewisse Probleme falsch gestellt worden sind. Wir brauchen nicht bis auf die Physik des Aristoteles oder die Ars magna Lulliana zurückzugehen, um diesen Satz zu erhärten, sondern wir können in der neueren Zeit Beispiele genug finden. Die zahlreichen Fragen nach der Bedeutung rudimentärer Organe bei gewissen Organismen konnten erst dann in richtiger Weise gestellt werden, als durch die Auffindung des biogenetischen Grundgesetzes die Bedingungen hierzu geschaffen waren. Solange die Biologie unter dem Einflusse teleologischer Anschauungen stand, war es unmöglich, die entsprechenden Probleme so aufzuwerfen, daß eine befriedigende Antwort möglich geworden wäre. Welche abenteuerlichen Vorstellungen hatte man z. B. über die Aufgabe der sogenannten Zirbeldrüse im menschlichen Gehirne, solange man nach einer solchen Aufgabe überhaupt fragte! Erst als man auf dem Wege der vergleichenden Anatomie die Klarstellung der Sache suchte und sich fragte, ob dieses Organ nicht bloß ein beim Menschen stehengebliebener Rest aus niederen Entwickelungsformen sei, gelangte man zu einem Ziele. Oder, um noch ein Beispiel anzuführen, welche Modifikationen erfuhren gewisse Fragestellungen in der Physik durch die Entdeckung des mechanischen Wärmeäquivalentes und des Gesetzes von der Erhaltung der Kraft! Kurz, der Erfolg wissenschaftlicher Untersuchungen ist ganz wesentlich davon abhängig, ob man die Probleme richtig zu stellen imstande ist. Wenn auch die Erkenntnistheorie als Voraussetzung aller übrigen Wissenschaften eine ganz besondere Stellung einnimmt, so ist dennoch vorauszusehen, daß auch in ihr ein erfolgreiches Fortschreiten in der Untersuchung nur dann möglich sein wird, wenn die Grundfragen in richtiger Form aufgeworfen werden.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이어지는 논의는 우선 완전히 무전제적인 학문으로서의 인식론의 성격에 엄격히 부합하는 방식으로 인식 문제를 정식화하고자 합니다. 나아가 그러한 철학적 기초 학문에 대한 J. G. 피히테의 지식학의 관계를 조명하고자 합니다. 학문들에 무조건적으로 확실한 토대를 마련하려 한 바로 피히테의 시도를 우리가 이 과제와 밀접하게 연관시키는 까닭은 탐구가 진행되면서 저절로 드러날 것입니다.",
+      "de": "[ 2 ] Die folgenden Auseinandersetzungen streben nun in erster Linie eine solche Formulierung des Erkenntnisproblems an, die dem Charakter der Erkenntnistheorie als vollständig voraussetzungsloser Wissenschaft strenge gerecht wird. Sie wollen dann auch das Verhältnis von J. G. Fichtes Wissenschaftslehre zu einer solchen philosophischen Grundwissenschaft beleuchten. Warum wir gerade Fichtes Versuch, den Wissenschaften eine unbedingt gewisse Grundlage zu schaffen, mit dieser Aufgabe in nähere Verbindung bringen, wird sich im Verlaufe der Untersuchung von selbst ergeben.",
+      "en": ""
+    }
+  ]
+}

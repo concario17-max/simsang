@@ -1,0 +1,102 @@
+{
+  "ga": "GA001f",
+  "section_id": "front_06",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "자연과학 일반에 대하여. 광물학과 지질학 II",
+    "de": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie II",
+    "en": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie II"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "자연과학 일반에 대하여. 광물학과 지질학 II",
+      "de": "Zur Naturwissenschaft überhaupt. Mineralogie und Geologie II",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[이문(異文) 해제 서문, 211–214쪽:]",
+      "de": "[Einleitung zu den Lesarten, S. 211-214:]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "자연과학 저작집 제10권은 식물학에서 제7권이 제6권에 대해 갖는 관계와 유사한 방식으로 앞선 권과 관계 맺습니다. 즉, 보완하고 확장하는 관계입니다. 괴테의 지질학 저작들이 지닌 성격 덕분에, 앞서 따랐던 원칙을 여기서는 한층 더 엄격하게 관철할 수 있었습니다. 한 권에는 괴테의 일반 세계관으로부터 연역적 방식으로 근거 지어져 하나의 유기적 전체로 결합하는 모든 글을 배치하고, 다른 한 권에는 개별 대상들에서 귀납적 경로로 얻어진 글들을 수록하는 원칙입니다. 따라서 이 권은 경험을 직접적인 토대로 삼아, 괴테가 원자론에 맞서 대변한 지질학에서의 역동론(Dynamismus)의 원리와 용어를 정식화하는 데 몰두한 모든 논문을 담고 있습니다. 어떤 논문을 본문에 넣을지 아니면 〈파랄리포메나〉로 보낼지를 결정할 때 기준이 된 것은, 제9권 10–34쪽과 253–258쪽에 대비되는 본 권 32–36쪽, 90–97쪽처럼 그 내용이나 논증을 통해 방법론적 관점에서 독자적인 위상을 차지하는지, 아니면 단순히 전승된 다른 논문을 위한 문체상의 예비 작업으로 보아야 하는지 하는 점이었습니다. 본래의 예비 작업들은 전체 맥락에서 필수적인 고리를 이루는 사상을 담고 있으면서도, 괴테에 의해 최종적인 정교화를 거치지 못했거나 그러한 형태로 우리에게 전해지지 않은 경우에만 본문에 수록하였습니다.",
+      "de": "Der zehnte Band der naturwissenschaftlichen Schriften verhält sich zu seinem Vorgänger in ähnlicher Weise wie, in Bezug auf die Botanik, der siebente zum sechsten: ergänzend und erweiternd. Der Charakter der geologischen Arbeiten Goethes machte es sogar möglich, den früher befolgten Grundsatz hier noch strenger durchzuführen: in den einen Band alles zu verweisen, was aus Goethes allgemeiner Weltanschauung heraus in deductiver Weise begründet erscheint und zu einem organischen Ganzen sich zusammenschliesst, und in den andern das aufzunehmen, was auf inductivem Wege an Einzelobjecten gewonnen ist. Der vorliegende Band enthält daher alle Aufsätze, die sich damit beschäftigen, unmittelbar auf Grund der Erfahrung die Principien und die Terminologie des von Goethe im Gegensatz zum Atomismus vertretenen Dynamismus in der Geologie zu formuliren. Massgebend bei der Entscheidung, ob ein Aufsatz in den Text oder in die «Paralipomena» kommen solle, war der Umstand, ob er in methodischer Hinsicht eine selbständige Stellung durch seinen Inhalt oder durch die Beweisführung einnimmt, wie 32-36, 90-97 gegenüber Bd. 9, 10-34 und 253-258, oder ob er bloss als stilistische Vorarbeit zu einem andern überlieferten Aufsatz zu betrachten ist. Eigentliche Vorarbeiten wurden nur dann in den Text aufgenommen, wenn sie Gedanken enthalten, die ein nothwendiges Glied im Zusammenhange sind, und die eine abschliessende Bearbeitung entweder von Goethe nicht erfahren haben, oder uns in einer solchen nicht überliefert sind.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "자료의 본성에 따라 이 권은 세 개의 주요 부분으로 구분됩니다. 1. 상응하는 자연 대상들에 결부하여 전개된 광물학 및 지질학의 근본 개념들. 이 장에는 괴테가 자신의 지질학 용어를 정당화하기 위해 제시한 모든 내용이 집약되어 있습니다. 2. 결정화에서 시작하여 전체 산악 형태의 형성에 이르기까지 무기적 자연에서 작용하는 근본 법칙들. 3. 특정한 지역적 조건 아래 놓인 지질학적 대상과 현상들에 관한 서술들.",
+      "de": "Der Natur des Stoffes gemäss erscheint der Band in drei Haupttheile gegliedert. 1. Mineralogische und geologische Grundbegriffe, im Anschluss an entsprechende Naturobjecte entwickelt. In diesem Abschnitt ist alles zusammengefasst, was Goethe vorgebracht hat, um seine geologische Terminologie zu rechtfertigen. 2. Grundgesetze des Wirkens in der unorganischen Natur von der Krystallisation angefangen bis zur Bildung ganzer Gebirgsformen. 3. Darstellungen über geologische Objecte und Phänomene unter bestimmten örtlichen Verhältnissen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "제1부는 논문 《‘반암(斑岩) 같은’이라는 표현에 대하여》로 시작합니다. 일기에 따르면 괴테는 폰 라우머의 저서 《지질학적 단편들》을 읽은 뒤 1812년 3월 12일에 이 논문을 구술하기 시작했습니다. 복합 광물이 부분들의 집합(응집)을 통해 생겨난 것이 아니라 근원적 통일체의 분화를 통해 생겨났다는 이 논문의 사상은 제1부의 뒤이은 부분들에서도 지배적입니다. 뒤이은 부분들은 18–19쪽처럼 이에 대한 추가적인 증거를 제시하기도 하고, 물질적 형성이 외부의 교란으로 인해 기질(基質)의 분화를 첫눈에 알아보기 어려운 경과를 밟을 때조차 이 사상을 고수해야 함을 보여 주기도 합니다. 교란된 지층, 각력암 형성, 외견상 역암 등에 관한 비고가 담긴 20–45쪽이 이 계열에 속합니다. 이 글들은 한 구성 성분의 우세함(41쪽), 화산성 또는 수성(水成) 환경에서의 형성 등과 같은 다양한 조건 아래에서 본래 미분화 상태였던 물질들이 분리되는 관점에서 암석 형성을 설명합니다. 논문 《킹 콜》은 앞선 내용에 대한 일종의 요약을 이룹니다. 52–53쪽은 암석 형성에서 산악 형성으로의 이행을 매개합니다. 괴테는 요한 루돌프 마이어와 히에로니무스 마이어의 여행기를 참조하여, 빙하의 후속 현상인 ‘구페를리니엔(Goufferlinien)’을 빙하 이동 시 작용하는 힘들의 자연적 결과로 설명하고자 합니다. 이 단순한 현상에 대한 논의에 이어, 산악 괴체의 층리, 광맥 형성, 그리고 무기적 괴체의 균열 등 이와 관련된 논문들이 54–75쪽에 이어집니다.",
+      "de": "Den ersten Abschnitt beginnt der Aufsatz: «Über den Ausdruck Porphyrartig», den Goethe, nach dem Tagebuche, am 12. März 1812, im Anschluss an die Lectüre von v. Raumers Schrift «Geognostische Fragmente» zu dictiren begann. Der in dem Aufsatz ausgeführte Gedanke, dass ein zusammengesetztes Mineral nicht durch Aggregation der Theile entstanden sei, sondern durch Differenzirung einer ursprünglichen Einheit, ist der herrschende auch in den folgenden Partien des Abschnittes, die zum Theil nur noch weitere Belege dazu beibringen, wie S. 18-19, zum Theil zeigen, dass er auch dann noch festzuhalten ist, wenn die materiellen Bildungen durch äussere Störungen einen Verlauf nehmen, der die Differenzirung der Grundmasse nicht auf den ersten Blick erkennen lässt. In diese Reihe gehören S. 20-45 mit den Bemerkungen über: Gestörte Formation, Breccienbildung, scheinbare Conglomerate u.s.w. Sie erklären die Gesteinbildungen vom Gesichtspuncte der Scheidung ursprünglich ungesonderter Stoffe unter verschiedenen Verhältnissen, wie Vorherrschen des einen Bestandtheiles (S. 41), Bildung in vulkanischer oder neptunischer Umgebung und dergl. Eine Art Zusammenfassung des vorigen bildet der Aufsatz «King Coal». S. 52-53 vermittelt den Übergang von der Gestein- zur Gebirgsbildung. Mit Anlehnung an die Reisebeschreibung von Johann Rudolph Meyer und Hieronymus Meyer sucht Goethe die Folgeerscheinungen der Gletscher, die «Goufferlinien», als natürliche Wirkung der bei der Gletscherbewegung thätigen Kräfte zu erklären. An die Besprechung dieser einfachen Erscheinung wurden die Aufsätze über Schichtung der Gebirgsmassen, über Gangbildung und damit Zusammenhängendes, wie Zerreissen unorganischer Massen und dergl. angeschlossen: S. 54-75.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "제2부는 고체 물질의 무기적 형태 형성에 관한 논의(75–82쪽)로 시작하며, 그 뒤에 반고체·반유동체의 형성(응고)에 관한 사상들(83–84쪽)이 이어집니다. 《보석의 형성》(85–87쪽)에 관한 논문은 괴테가 1816년 3월 지질학자 레온하르트로부터 이 자연 대상들의 기원 문제에 대해 어떤 입장을 취하는지 문의를 받았을 때 집필한 것입니다. 여기서 표명된 사상들은 암석과 산악 형성에 관여하는 화학적 성격의 힘들에 관한 서술로 이어지며, 《산악 형성에서의 화학적 힘》(88–89쪽)에 관한 비고가 이를 다룹니다. 〈빙하기〉 장은 90–97쪽의 초고들에서 괴테의 일관된 고찰을 보여 줍니다. 이 초고들은 괴테가 이 중요한 지질 시대에 관한 자신의 견해에 귀납적 토대를 제공하기 위해 모을 수 있었던 모든 자료를 담고 있는 반면, 논문 《지질학적 문제들과 그 해결 시도》에서는 이에 관한 자신의 이념을 일반 세계관으로부터 순전히 연역적으로 전개합니다. 이 권의 마지막 주요 부분에서는 라이트메리츠 지역, 특히 주석 지층에 관한 글들을 별도의 장(101–126쪽)으로 분리하였습니다. 이 장에 담긴 내용들은 괴테가 서류철로 묶어 1814년 1월 3일 서문 격의 편지와 함께 크네벨에게 검토를 위해 보낸 것입니다. 이 장은 특정 지역 내의 하나의 지층을 다루므로 그 자체로 전체를 이루며, 괴테 자신도 이를 완결된 통일체로 파악했습니다. 129–182쪽은 순수 지형 지질학 영역에 속하는 글들을 담고 있습니다. 이 장에서는 단순한 광물 및 암석 표본 목록은 인쇄하지 않고, 개별 대상들을 열거하는 원리로서 괴테의 지질학적 견해에 뿌리를 둔 사상이 바탕에 깔려 있거나 그러한 사상이 귀결로 연결되는 글들만을 수록하였습니다. 《튀링겐과 인접 지역의 광물학》에 관한 기록들은 여기에 재현된 순서대로 하나의 서류철로 묶여 있는데, 여기에는 괴테 자신이 작성하지 않은 튀링겐 지질 현황에 관한 메모와 논문들도 포함되어 있으며 1780년대 초반에서 비롯된 것입니다. 135–137쪽의 지질학적 비고들은 괴테가 1782년 5월 튀링겐을 여행하며 적은 일기 형식의 기록입니다. 보헤미아 광물에 관한 기록들(142–150쪽)은 1822년 에거에서 집필되었습니다(1822년 《연대기》 참조).",
+      "de": "Der zweite Abschnitt beginnt mit einer Auseinandersetzung über die Bildung unorganischer Formen (S. 7582) der festen Materie; darauf folgen (S. 83-84) Gedanken über Bildung des Fest-Flüssigen (Gerinnen). Den Aufsatz über die «Bildung der Edelsteine» (S. 85-87) hat Goethe geschrieben, als er im März 1816 von dem Geologen Leonhard eine Anfrage bekam, wie er sich zur Frage nach der Entstehung dieser Naturobjecte verhalte. Die hier ausgesprochenen Gedanken leiten hinüber zu den Ausführungen über die bei der Gestein- und Gebirgsbildung in Betracht kommenden Kräfte chemischer Art, denen die Bemerkungen über «Chemische Kräfte bei der Gebirgsbildung» (S. 88-89) gewidmet sind. Das Capitel «Eiszeit» hat eine zusammenhängende Betrachtung von Goethe in den Skizzen S. 90-97 erfahren. Diese enthalten alle Daten, die Goethe zusammenzustellen in der Lage war, um seinen Ansichten über die wichtige geologische Periode die inductive Basis zu geben, während er seine diesbezüglichen Ideen in dem Aufsatz: «Geologische Probleme und Versuche ihrer Auflösung» rein deductiv aus seiner Weltanschauung im Allgemeinen entwickelt. Von dem letzten Haupttheile des Bandes wurde das auf den Leitmeritzer Kreis und besonders auf die Zinnformation Bezügliche als besonderes Capitel (S. 101-126) abgetrennt. Was in diesem sich findet, hat Goethe zu einem Actenfascikel zusammenheften lassen, um am 3. Januar 1814 mit einem einführenden Briefe an Knebel zur Durchsicht übersendet. Dieses Capitel bildet ein Ganzes, weil es eine Formation innerhalb eines bestimmten Gebietes behandelt, und wurde von Goethe selbst als geschlossene Einheit aufgefasst. S. 129-182 enthält das dem Gebiet der rein topographischen Geologie Angehörige. Blosse Verzeichnisse von Mineralien- und Gesteinsammlungen wurden in diesem Capitel nicht abgedruckt, sondern nur dasjenige, dem ein in Goethes geologischen Ansichten wurzelnder Gedanke als Princip der Aufzählung einzelner Objecte zu Grunde liegt, oder an das sich ein solcher als Folgerung knüpft. Die Aufzeichnungen über «Mineralogie von Thüringen und angränzender Länder» sind in der hier wiedergegebenen Folge zu einem Fascikel geheftet, das auch noch Notizen und Aufsätze über thüringische geologische Verhältnisse enthält, die nicht von Goethe selbst verfasst sind, und das aus dem Anfange der achtziger Jahre stammt. Die S. 135-137 enthaltenen geologischen Bemerkungen sind tagebuchartige Aufzeichnungen Goethes auf der im Mai 1782 durch Thüringen gemachten Reise. Die Angaben über böhmische Mineralien (S. 142-150) sind im Jahre 1822 in Eger niedergeschrieben. (Vergl. Tag- und Jahreshefte 1822.)",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "세 부 가운데 어느 곳에도 배치할 수 없었던 글들, 즉 지질학자 폰 에슈베게의 편지와 저서에 관한 사상들(183–185쪽), 고생물학 논문(186–188쪽), 푸추올리 인근 유피테르 세라피스 신전에서 관찰되는 자연 현상에 관한 논문, 그리고 마지막으로 지질학적 방법론에 관한 논의는 부록 형식으로 권말에 배치하였습니다. 지질학적 방법론에 관한 논문이 여기에 자리 잡은 것은 매우 적절합니다. 괴테가 연역적 방법과 귀납적 방법이 더 높은 자연관 속에서 통일적으로 합쳐지는 모습을 어떻게 구상했는지 이 논문이 시사하기 때문입니다. 이로써 이 논문은 제9권과 제10권을 하나의 전체로 묶어 줍니다.",
+      "de": "Was sich in keinem der drei Abschnitte unterbringen liess, wie die Gedanken über einen Brief und ein Buch des Geologen v. Eschwege (S. 183-185), ein paläontologischer Aufsatz (S. 186-188) und die Abhandlung über das am Tempel des Jupiter Serapis bei Puzzuoli zu betrachtende Naturphänomen, endlich eine Auseinandersetzung über geologische Methoden, wurde anhangsweise an den Schluss des Bandes gestellt. Der Aufsatz über geologische Methoden findet hier seine passende Stelle, weil er darauf hindeutet, wie sich Goethe die deductive und inductive Methode einheitlich in einer höheren Naturansicht aufgehend denkt. Er schliesst auf diese Weise auch die Bände neun und zehn zu einem Ganzen zusammen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이 권의 편찬자는 루돌프 슈타이너이며, 편집 주간으로 베른하르트 주판이 참여하였습니다.",
+      "de": "Herausgeber des Bandes ist Rudolf Steiner; als Redactor ist Bernhard Suphan betheiligt.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[이문(異文) 해제 중 선별된 본문:]",
+      "de": "[Ausgewählte Texte in den Lesarten:]",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[231쪽] 보석의 형성에 대하여. [...] 레온하르트는 1816년 2월 15일 괴테에게 보낸 편지에서 보석의 형성에 관한 몇 가지 질문을 던졌습니다. 그는 먼저 보석, 즉 “무기적 세계의 이 꽃들을 원시 시대의 산물로 보아야 하지 않는가?”라고 물었습니다. 그는 다음과 같이 말했습니다. “다양하게 두드러진 특징들로 그토록 명확히 입증되는 저 완성된 현상들 속에서 우리 행성의 젊은 시대에 속하는 시기의 산물을 찾으려는 데에는 무언가 깊은 뜻이 담겨 있습니다. 그렇다면 그 가설을 주장할 증거를 어디서 찾을 수 있을까요? 보석을 품고 있는 암석의 종류들, 그것들을 간직한 광상(鑛床)들, 그것들이 생성된 것으로 보이는 광물들은 어떤 결론을 정당화하며 어떤 단서를 제공합니까? 혼합 성분의 고찰에서 그 견해에 유리한 무엇을 이끌어 낼 수 있습니까? 그것들의 기후적 분포와 지역적 산출은 무엇을 가리킵니까? 다른 점에서는 그토록 아낌없는 자연이 이 사랑스러운 선물을 이토록 드물게 드러내는 까닭을 우리는 어떻게 해석해야 합니까?”",
+      "de": "[5.231] Über die Bildung von Edelsteinen. [...] Leonhard legte am 15. Februar 1816 in einem Briefe an Goethe diesem einige Fragen in Bezug auf die Bildung der Edelsteine vor. Er fragte zunächst, ob die Edelsteine, «diese Blüthen der unorganischen Welt, nicht als Gebilde der primordialen Epoche zu betrachten seien?» Er meinte: «Es liegt etwas tiefes darin, in jenen vollendeten, durch mannigfach vorspringende Merkmale so bestimmt bezeugenden Erscheinungen die Erzeugnisse einer Zeit zu suchen, welche dem jugendlichen Alter unsers Planeten angehört. Und wo finden wir die Beweise zu Behauptung jener Hypothese? Die Gebirgsarten, welche die Edelsteine aufnehmen, die Lagerstätten, welche sie beherbergen, die Fossilien, von denen sie bereitet erscheinen, zu welchen Schlüssen berechtigen sie, und welche Anhaltspuncte bieten sie dar? Was lässt sich aus der Betrachtung der Theile der Mischung zu Gunsten jener Ansicht entnehmen? Worauf deutet ihre klimatische Verbreitung, worauf das örtliche ihres Vorkommens? Wie legen wir das spärliche Erscheinen dieser lieblichen Gaben der sonst so verschwenderischen Natur aus?»",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "괴테는 1816년 4월 29일자 답신에서 “보석을 따로 떼어 다루고 자연 속에서 그것들에 특정한 생성 시기를 할당할 수 있는가” 하는 물음에 주안점을 두었습니다. 그는 보석이 지금도 여전히 형성될 수 있으며, 보석과 비보석 사이에는 고정된 경계가 전혀 존재하지 않고, 보석은 학문적 관점이 아니라 오직 경험적 관점에서만 하나의 전체로 고찰될 수 있다는 견해를 지니고 있습니다. 그는 레온하르트에게 보석의 산출 양상에 결부하여 이를 다룰 것을 권고합니다. 이 편지는 본문에 인쇄된, 미리 집필해 둔 논문을 토대로 작성되었습니다.",
+      "de": "Goethe legte in seiner Antwort vom 29. April 1816 den Hauptwerth auf die Frage: «ob man die Edelsteine für sich behandeln und ihnen in der Natur eine gewisse Entstehungsepoche anweisen könne.» Er ist der Ansicht, dass sich die Edelsteine noch immer bilden können, dass es eine feste Grenze zwischen Edelsteinen und Nicht-Edelsteinen überhaupt nicht gibt, und dass die Edelsteine nur in empirischer Hinsicht als ein Ganzes betrachtet werden können, nicht in wissenschaftlicher. Er räth Leonhard, ihre Behandlung an das Vorkommen anzuschliessen. Dieser Brief ist auf Grund des im Text abgedruckten vorher geschriebenen Aufsatzes verfasst.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[다음 괴테 본문에 대한 서언: WA II 10, 85–87; LA I 11, 171–172]",
+      "de": "[Vorbemerkung zum folgenden Text von Goethe: WA II 10, 85-87; LA 111, 171-172]",
+      "en": ""
+    }
+  ]
+}

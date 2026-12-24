@@ -1,0 +1,186 @@
+{
+  "ga": "GA002",
+  "section_id": "front_12",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "12. 오성과 이성",
+    "de": "12. Verstand und Vernunft",
+    "en": "12. Verstand und Vernunft"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "12. 오성과 이성",
+      "de": "12. Verstand und Vernunft",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "우리의 사유는 두 가지 과제를 수행해야 합니다. 첫째, 날카롭게 윤곽이 잡힌 개념들을 창조하는 일이고, 둘째, 그렇게 창조된 개별 개념들을 하나의 통일된 전체로 종합하는 일입니다. 첫 번째 경우는 구별하는 활동에, 두 번째 경우는 결합하는 활동에 관한 것입니다. 이 두 가지 정신적 경향은 학문들 속에서 결코 동등하게 가꾸어지지 않습니다. 구별함에 있어 가장 사소한 세부 사항까지 내려가는 예리함은, 존재들의 깊이로 파고드는 사유의 종합력보다 훨씬 더 많은 사람들에게 주어져 있습니다.",
+      "de": "[ 1 ] Unser Denken hat eine zweifache Aufgabe ,zu vollbringen: erstens, Begriffe mit scharf umrissenen Konturen zu schaffen; zweitens, die so geschaffenen Einzelbegriffe zu einem einheitlichen Ganzen zusammenzufassen. Im ersten Falle handelt es sich um die unterscheidende Tätigkeit, im zweiten um die verbindende. Diese beiden geistigen Tendenzen erfreuen sich in den Wissenschaften keineswegs der gleichen Pflege. Der Scharfsinn, der bis zu den geringsten Kleinigkeiten in seinen Unterscheidungen herabgeht, ist einer bedeutend größeren Zahl von Menschen gegeben als die zusammenfassende Kraft des Denkens, die in die Tiefe der Wesen dringt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "오랜 세월 동안 사람들은 학문의 과제를 오직 사물들을 정확히 구별하는 데서만 찾았습니다. 괴테가 마주했던 박물학의 상태를 떠올려 보기만 해도 충분합니다. 린네를 통해 박물학의 이상은 개별 식물 개체들의 차이를 정확히 찾아내어 가장 사소한 특징이라도 이용해 새로운 종과 아종을 세우는 일이 되었습니다. 지극히 비본질적인 점에서만 구별되는 두 동물이나 식물 종도 곧바로 서로 다른 종으로 분류되었습니다. 지금까지 어떤 종에 속하는 것으로 보았던 생물에서 자의적으로 설정된 종의 성격에서 벗어나는 뜻밖의 변이가 발견되면, 그러한 변이가 그 성격 자체로부터 어떻게 설명될 수 있는지 사유하지 않고 그저 새로운 종을 세웠습니다.",
+      "de": "[ 2 ] Lange Zeit hat man die Aufgabe der Wissenschaft überhaupt nur in einer genauen Unterscheidung der Dinge gesucht. Wir brauchen nur des Zustandes zu gedenken, in dem Goethe die Naturgeschichte vorfand. Durch Linné war es ihr zum Ideale geworden, genau die Unterschiede der einzelnen Pflanzenindividuen zu suchen, um so die geringfügigsten Merkmale benutzen zu können, neue Arten und Unterarten aufzustellen. Zwei Tier- oder Pflanzenspezies, die sich nur in höchst unwesentlichen Dingen unterscheiden, wurden sogleich verschiedenen Arten zugerechnet. Fand man an irgendeinem Lebewesen, das man bisher irgendeiner Art zugerechnet, eine unerwartete Abweichung von dem willkürlich aufgestellten Artcharakter, so dachte man nicht nach: wie sich eine solche Abweichung aus diesem Charakter selbst erklären lasse, sondern man stellte einfach eine neue Art auf.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이러한 구별은 오성(Verstand)의 일입니다. 오성은 오직 분리하고 개념들을 분리된 상태로 붙잡아 둘 뿐입니다. 오성은 모든 더 높은 학문성의 필수적인 예비 단계입니다. 우리가 개념들의 조화를 찾기 전에 무엇보다 먼저 확고히 규정되고 명료하게 윤곽 잡힌 개념들이 필요하기 때문입니다. 그러나 우리는 분리에 머물러서는 안 됩니다. 오성에게는 조화로운 통일체 속에서 바라보는 것이 인류의 본질적 욕구인 사물들이 분리되어 있습니다. 오성에게는 원인과 결과, 기계와 유기체, 자유와 필연, 이념과 현실, 정신과 자연 등이 분리되어 있습니다. 이 모든 구별은 오성이 불러일으킨 것입니다. 그것들은 반드시 불러일으켜져야 합니다. 그렇지 않으면 세계는 우리에게 흐릿하고 어두운 혼돈으로 나타날 것이며, 그것은 우리에게 전혀 규정되지 않았기 때문에만 통일체를 이루는 것에 불과할 것이기 때문입니다.",
+      "de": "[ 3 ] Diese Unterscheidung ist die Sache des Verstandes. Er hat nur zu trennen und die Begriffe in der Trennung festzuhalten. Er ist eine notwendige Vorstufe jeder höheren Wissenschaftlichkeit. Vor allem bedarf es ja festbestimmter, klar umrissener Begriffe, ehe wir nach einer Harmonie derselben suchen können. Aber wir dürfen bei der Trennung nicht stehen bleiben. Für den Verstand sind Dinge getrennt, die in einer harmonischen Einheit zu sehen, ein wesentliches Bedürfnis der Menschheit ist. Für den Verstand sind getrennt: Ursache und Wirkung, Mechanismus und Organismus, Freiheit und Notwendigkeit, Idee und Wirklichkeit, Geist und Natur und so weiter. Alle diese Unterscheidungen sind durch den Verstand herbeigeführt. Sie müssen herbeigeführt werden, weil uns sonst die Welt als ein verschwommenes, dunkles Chaos erschiene, das nur deshalb eine Einheit bildete, weil es für uns völlig unbestimmt wäre.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "오성 자체는 이 분리를 넘어설 능력이 없습니다. 오성은 분리된 고리들을 붙잡아 둘 뿐입니다.",
+      "de": "[ 4 ] Der Verstand selbst ist nicht in der Lage, über diese Trennung hinauszukommen. Er hält die getrennten Glieder fest.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "이 분리를 넘어서는 것은 이성(Vernunft)의 일입니다. 이성은 오성이 창조한 개념들이 서로 이행하게 해야 합니다. 이성은 오성이 엄격한 분리 속에 붙잡아 두는 것이 실은 내적인 통일체임을 보여 주어야 합니다. 분리는 인위적으로 불러일으킨 것이며, 우리 인식의 필수적인 통과점이지 그 완결이 아닙니다. 현실을 오직 오성적으로만 파악하는 이는 현실로부터 멀어집니다. 그는 참으로는 통일체인 현실의 자리에 인위적인 다수, 곧 현실의 본질과는 아무 상관이 없는 다양성을 놓습니다.",
+      "de": "[ 5 ] Dieses Hinauskommen ist Sache der Vernunft. Sie hat die vom Verstande geschaffenen Begriffe ineinander übergehen zu lassen. Sie hat zu zeigen, daß das, was der Verstand in strenger Trennung festhält, eigentlich eine innerliche Einheit ist. Die Trennung ist etwas künstlich herbeigeführtes, ein notwendiger Durchgangspunkt für unser Erkennen, nicht dessen Abschluß. Wer die Wirklichkeit bloß verstandesmäßig erfaßt, entfernt sich von ihr. Er setzt an ihre Stelle, da sie in Wahrheit eine Einheit ist, eine künstliche Vielheit, eine Mannigfaltigkeit, die mit dem Wesen der Wirklichkeit nichts zu tun hat.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "오성적으로 수행되는 학문이 인간의 마음과 갈등을 빚는 이유가 바로 여기에 있습니다. 자신의 사유가 통일된 세계관을 완전한 개념적 명료성으로 파악할 만큼 발달하지 않은 많은 사람들도, 세계 전체의 내적 조화를 감정으로 관통할 능력은 충분히 지니고 있습니다. 그들에게는 학문적으로 교양 있는 이에게 이성이 제공하는 바를 마음이 제공합니다.",
+      "de": "[ 6 ] Daher rührt der Zwiespalt, in den die verstandesmäßig betriebene Wissenschaft mit dem menschlichen Herzen kommt. Viele Menschen, deren Denken nicht so ausgebildet ist, daß sie es bis zu einer einheitlichen Weltansicht bringen, die sie in voller begrifflicher Klarheit erfassen, sind aber sehr wohl imstande, die innere Harmonie des Weltganzen mit dem Gefühle zu durchdringen. Ihnen gibt das Herz, was dem wissenschaftlich Gebildeten die Vernunft bietet.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "그러한 사람들에게 세계에 대한 오성적 견해가 다가오면, 그들은 그 무한한 다수를 경멸하며 물리치고, 비록 인식하지는 못하더라도 다소간 생생하게 느끼는 통일성에 매달립니다. 그들은 오성이 자연으로부터 멀어지고 있으며, 현실의 부분들을 잇는 정신적 끈을 놓치고 있음을 아주 잘 봅니다.",
+      "de": "[ 7 ] Tritt an solche Menschen die Verstandesansicht der Welt heran, so weisen sie mit Verachtung die unendliche Vielheit zurück und halten sich an die Einheit, die sie wohl nicht erkennen, aber mehr oder minder lebhaft empfinden. Sie sehen sehr wohl, daß der Verstand sich von der Natur entfernt, daß er das geistige Band aus dem Auge verliert, das die Teile der Wirklichkeit verbindet.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "이성은 다시 현실로 되돌려 놓습니다. 이전에는 느껴지거나 심지어 막연히 예감될 뿐이었던 모든 존재의 통일성이 이성에 의해 완전히 꿰뚫어집니다. 오성적 견해는 이성적 견해를 통해 심화되어야 합니다. 만약 전자가 필수적인 통과점이 아니라 자기 목적으로 여겨진다면, 그것은 현실이 아니라 현실의 왜곡된 상을 제공할 뿐입니다.",
+      "de": "[ 8 ] Die Vernunft führt wieder zur Wirklichkeit zurück. Die Einheitlichkeit alles Seins, die früher gefühlt oder gar nur dunkel geahnt wurde, wird von der Vernunft vollkommen durchschaut. Die Verstandesansicht muß durch die Vernunftansicht vertieft werden. Wird die erste statt für einen notwendigen Durchgangspunkt für Selbstzweck angesehen, dann liefert sie nicht die Wirklichkeit, sondern ein Zerrbild derselben.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "오성이 창조한 생각들을 결합하는 일은 때로 어려움을 수반합니다. 학문의 역사는 이에 대한 수많은 증거를 제공합니다. 우리는 인간 정신이 오성이 만들어 낸 차이들에 다리를 놓기 위해 씨름하는 모습을 자주 봅니다.",
+      "de": "[ 9 ] Es macht bisweilen Schwierigkeiten, die durch den Verstand geschaffenen Gedanken zu verbinden. Die Geschichte der Wissenschaften liefert uns vielfache Beweise dafür. Oft sehen wir den Menschengeist ringen, von dem Verstande geschaffene Differenzen zu überbrücken.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "세계에 대한 이성적 견해 속에서 인간은 분리되지 않은 통일체로 세계 안에 녹아듭니다.",
+      "de": "[ 10 ] In der Vernunftansicht von der Welt geht der Mensch in der letzteren in ungetrennter Einheit auf.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "칸트는 이미 오성과 이성의 차이를 지적했습니다. 그는 이성을 이념들을 지각하는 능력으로 규정하는 반면, 오성은 오직 세계를 분리와 고립 속에서만 바라보는 데 국한된다고 봅니다.",
+      "de": "[ 11 ] Kant hat auf den Unterschied von Verstand und Vernunft bereits hingewiesen. Er bezeichnet die Vernunft als das Vermögen, Ideen wahrzunehmen; wogegen der Verstand darauf beschränkt ist, bloß die Welt in ihrer Getrenntheit, Vereinzelung zu schauen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "이성은 실로 이념들을 지각하는 능력입니다. 여기서 우리는 지금까지 도외시해 왔던 개념과 이념의 차이를 확정해야 합니다. 지금까지의 목적에서는 개념과 이념 속에 살아 움직이는 사유적인 것의 성질들을 찾아내는 것만으로 충분했습니다. 개념은 오성에 의해 붙잡혀 있는 개별 생각입니다. 내가 그러한 개별 생각들의 다수를 살아 있는 흐름 속에 넣어 서로 이행하고 결합하게 하면, 오직 이성을 위해서만 존재하고 오성은 도달할 수 없는 사유적 형상들이 생겨납니다. 이성 앞에서는 오성의 피조물들이 각자의 분리된 존재를 포기하고 오직 하나의 전체성의 부분으로만 계속 살아갑니다. 이성에 의해 창조된 이 형상들을 이념이라 부르겠습니다.",
+      "de": "[ 12 ] Die Vernunft ist nun in der Tat das Vermögen, Ideen wahrzunehmen. Wir müssen hier den Unterschied zwischen Begriff und Idee feststellen, den wir bisher außer acht gelassen haben. Für unsere bisherigen Zwecke kam es nur darauf an, jene Qualitäten des Gedankenmäßigen, die sich in Begriff und Idee darleben, zu finden. Begriff ist der Einzelgedanke, wie er vom Verstande festgehalten wird. Bringe ich eine Mehrheit von solchen Einzelgedanken in lebendigen Fluß, so daß sie ineinander übergehen, sich verbinden, so entstehen gedankenmäßige Gebilde, die nur für die Vernunft da sind, die der Verstand nicht erreichen kann. Für die Vernunft geben die Geschöpfe des Verstandes ihre gesonderten Existenzen auf und leben nur mehr als ein Teil einer Totalität weiter. Diese von der Vernunft geschaffenen Gebilde sollen Ideen heißen.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "이념이 오성 개념들의 다수를 하나의 통일성으로 환원한다는 점은 칸트도 이미 말했습니다. 그러나 그는 이성을 통해 현상하는 형상들을 단순한 허상, 곧 인간 정신이 어디에도 주어지지 않은 경험의 통일성을 영원히 추구하기 때문에 스스로에게 영원히 그려 보이는 환상으로 치부했습니다. 칸트에 따르면 이념들 속에서 창조되는 통일성들은 객관적 관계에 근거하지 않으며 사물 자체에서 흘러나오는 것도 아니고, 단지 우리가 우리의 앎에 질서를 부여하는 주관적 규범에 불과합니다. 그러므로 칸트는 이념을 사물 자체의 기준이 되어야 할 구성적 원리가 아니라, 오직 우리 앎의 체계화를 위해서만 의미와 의의를 지니는 규제적 원리라 부릅니다.",
+      "de": "[ 13 ] Daß die Idee eine Vielheit von Verstandesbegriffen auf eine Einheit zurückführt, das hat auch schon Kant ausgesprochen. Er hat jedoch die Gebilde, die durch die Vernunft zur Erscheinung kommen, als bloße Trugbilder hingestellt, als Illusionen, die sich der Menschengeist ewig vorspiegelt, weil er ewig nach einer Einheit der Erfahrung strebt, die ihm nirgend gegeben ist. Die Einheiten, die in den Ideen geschaffen werden, beruhen nach Kant nicht auf objektiven Verhältnissen, sie fließen nicht aus der Sache selbst, sondern sind bloß subjektive Normen, nach denen wir Ordnung in unser Wissen bringen. Kant bezeichnet daher die Ideen nicht als konstitutive Prinzipien, die für die Sache maßgebend sein müßten, sondern als regulative, die allein für die Systematik unseres Wissens Sinn und Bedeutung haben.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "그러나 이념이 성립하는 방식을 살펴보면 이 견해는 곧바로 오류임이 드러납니다. 물론 주관적 이성(인간의 정신 능력으로 파악된 이성)이 통일성에 대한 욕구를 지니고 있다는 것은 옳습니다. 그러나 이 욕구는 아무 내용도 없는 빈 통일성 추구입니다. 만약 그 앞에 통일적 본성이 전혀 결여된 무언가가 마주 선다면, 이성은 그 통일성을 자기 자신으로부터 산출할 수 없습니다. 반면 그 앞에 내적 조화로 환원될 수 있는 다수가 마주 서면, 이성은 그 환원을 수행합니다. 그러한 다수가 바로 오성이 창조한 개념 세계입니다.",
+      "de": "[ 14 ] Sieht man aber auf die Art, wie die Ideen zustande kommen, so erweist sich diese Ansicht sogleich als irrtümlich. Es ist zwar richtig, daß die subjektive Vernunft 10als menschliches Geistesvermögen aufgefaßt. das Bedürfnis nach Einheit hat. Aber dieses Bedürfnis ist ohne allen Inhalt, ein leeres Einheitsbestreben. Tritt ihm etwas entgegen, das absolut jeder einheitlichen Natur entbehrt, so kann es diese Einheit nicht selbst aus sich heraus erzeugen. Tritt ihm hingegen eine Vielheit entgegen, die ein Zurückführen auf eine innere Harmonie gestattet, dann vollbringt sie dasselbe. Eine solche Vielheit ist die vom Verstande geschaffene Begriffswelt.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "이성은 어떤 특정한 통일성을 전제하는 것이 아니라 통일성의 빈 형식을 전제하며, 조화가 대상 자체 안에 놓여 있을 때 그것을 백일하에 끌어내는 능력입니다. 개념들은 이성 안에서 스스로 이념으로 결합합니다. 이성은 오성이 자신의 형상들 안에 지니고는 있으나 볼 수 없는, 오성 개념들의 더 높은 통일성을 드러냅니다. 이 점이 간과되는 것이 학문에서 이성을 적용하는 문제에 관한 수많은 오해의 원인입니다.",
+      "de": "[ 15 ] Die Vernunft setzt nicht eine bestimmte Einheit voraus, sondern die leere Form der Einheitlichkeit, sie ist das Vermögen, die Harmonie an das Tageslicht zu ziehen, wenn sie im Objekte selbst liegt. Die Begriffe setzen sich in der Vernunft selbst zu Ideen zusammen. Die Vernunft bringt die höhere Einheit der Verstandesbgriffe zum Vorschein, die der Verstand in seinen Gebilden zwar hat, aber nicht zu sehen vermag. Daß dies übersehen wird, ist der Grund vieler Mißverständnisse über die Anwendung der Vernunft in den Wissenschaften.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "적은 정도로라도 모든 학문은 이미 그 시작 단계에서, 아니 일상적인 사유조차 이미 이성을 필요로 합니다. 우리가 '모든 물체는 무겁다'라는 판단에서 주어 개념과 술어 개념을 결합할 때, 그 안에는 이미 두 개념의 통합, 곧 이성의 가장 단순한 활동이 들어 있습니다.",
+      "de": "[ 16] In geringem Grade hat jede Wissenschaft schon in den Anfängen, ja das alltägliche Denken schon Vernunft nötig. Wenn wir in dem Urteile: Jeder Körper ist schwer, den Subjektsbegriff mit dem Prädikatsbegriff verbinden, so liegt darinnen schon eine Vereinigung von zwei Begriffen, also die einfachste Tätigkeit der Vernunft.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "이성이 자신의 대상으로 삼는 통일성은 모든 사유와 모든 이성 사용에 앞서 확실히 존재합니다. 다만 그것은 감추어져 있고 가능성으로만 존재할 뿐 사실적 현상으로 존재하지는 않습니다. 그런 다음 인간 정신이 분리를 불러일으키며, 이는 분리된 고리들을 이성에 맞게 통합함으로써 현실을 완전히 꿰뚫어 보기 위함입니다.",
+      "de": "[ 17 ] Die Einheit, welche die Vernunft zu ihrem Gegenstande macht, ist vor allem Denken, vor allem Vernunftgebrauche gewiß; nur ist sie verborgen, ist nur der Möglichkeit nach vorhanden, nicht als faktische Erscheinung. Dann führt der Menschengeist die Trennung herbei, um im vernunftgemäßen Vereinigen der getrennten Glieder die Wirklichkeit vollständig zu durchschauen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "이 점을 전제하지 않는 사람은 모든 사유 결합을 주관적 정신의 자의로 보거나, 아니면 그 통일성이 우리가 체험하는 세계 배후에 서서 우리에게 알려지지 않은 방식으로 우리에게 다양성을 통일성으로 환원하도록 강제한다고 가정해야 합니다. 그렇다면 우리는 우리가 만들어 내는 연관성의 참된 근거에 대한 통찰 없이 생각들을 결합하는 것이 되며, 그때 진리는 우리에 의해 인식된 것이 아니라 외부로부터 우리에게 강요된 것이 됩니다. 이러한 전제에서 출발하는 모든 학문을 우리는 독단적 학문이라 부르고자 합니다. 이에 대해서는 앞으로 다시 다루겠습니다.",
+      "de": "[ 18 ] Wer das nicht voraussetzt, muß entweder alle Gedankenverbindung als eine Willkür des subjektiven Geistes ansehen, oder er muß annehmen, daß die Einheit hinter der von uns erlebten Welt stehe und uns auf eine uns unbekannte Weise zwinge, die Mannigfaltigkeit auf eine Einheit zurückzuführen. Dann verbinden wir Gedanken ohne Einsicht in die wahren Gründe des Zusammenhanges, den wir herstellen; dann ist die Wahrheit nicht von uns erkannt, sondern uns von außen aufgedrängt. Alle Wissenschaft, welche von dieser Voraussetzung ausgeht, möchten wir eine dogmatische nennen. Wir werden noch darauf zurückkommen.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "그러한 모든 학문적 견해는 우리가 왜 이러저러한 사유 결합을 수행하는지 근거를 대야 할 때 어려움에 부딪힙니다. 왜냐하면 객관적 연관성이 우리에게 감추어져 있는 대상들을 종합하는 주관적 근거를 찾아야 하기 때문입니다. 주어 개념과 술어 개념이 서로 속하도록 요구하는 사안 자체가 판단을 내리는 일과 아무 상관이 없다면, 나는 도대체 왜 판단을 수행하는 것입니까?",
+      "de": "[ 19 ] Jede solche wissenschaftliche Ansicht wird auf Schwierigkeiten stoßen, wenn sie Gründe angeben soll, warum wir diese oder jene Gedankenverbindung vollziehen. Sie hat sich nämlich nach subjektiven Gründen der Zusammenfassung von Objekten umzusehen, deren objektiver Zusammenhang uns verborgen bleibt. Warum vollziehe ich ein Urteil, wenn die Sache, die die Zusammengehörigkeit von Subjekt- und Prädikatbegriff fordert, mit dem Fällen desselben nichts zu tun hat?",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "칸트는 이 물음을 자신의 비판적 작업의 출발점으로 삼았습니다. 우리는 그의 『순수이성비판』 서두에서 '선험적 종합 판단은 어떻게 가능한가?'라는 물음을 만납니다. 곧 한 개념의 내용이 이미 다른 개념 안에 포함되어 있지 않고, 그 판단이 단순한 경험 판단(즉 단일한 사실의 확정)도 아닌데, 어떻게 내가 두 개념(주어, 술어)을 결합할 수 있는가 하는 물음입니다. 칸트는 그러한 판단들이 오직 그것들의 타당성을 전제할 때만 경험이 성립할 수 있는 경우에만 가능하다고 봅니다. 따라서 그러한 판단을 수행하는 데 우리에게 기준이 되는 것은 경험의 가능성입니다. 내가 스스로에게 '이러저러한 선험적 종합 판단이 참일 때에만 경험이 가능하다'고 말할 수 있다면, 그 판단은 타당성을 지닙니다. 그러나 이념 자체에는 이를 적용할 수 없습니다. 칸트에 따르면 이념들은 이 정도의 객관성조차 지니지 못합니다.",
+      "de": "[ 20 ] Kant hat diese Frage zum Ausgangspunkte seiner kritischen Arbeit gemacht. Wir finden am Anfange seiner «Kritik der reinen Vernunft» die Frage: Wie sind synthetische Urteile a priori möglich? das heißt, wie ist es möglich, daß ich zwei Begriffe (Subjekt, Prädikat) verbinde, wenn nicht der Inhalt des einen schon in dem andern enthalten ist und wenn das Urteil kein bloßes Erfahrungsurteil, d. i. das Feststellen einer einzigen Tatsache ist? Kant meint, solche Urteile seien nur dann möglich, wenn Erfahrung nur unter der Voraussetzung ihrer Gültigkeit bestehen kann. Die Möglichkeit der Erfahrung ist also für uns maßgebend, um ein solches Urteil zu vollziehen. Wenn ich mir sagen kann: nur dann, wenn dieses oder jenes synthetische Urteil a priori wahr ist, ist Erfahrung möglich, dann hat es Gültigkeit. Auf die Ideen selbst aber ist das nicht anzuwenden. Diese haben nach Kant nicht einmal diesen Grad von Objektivität.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "칸트는 수학의 명제들과 순수 자연과학의 명제들이 그러한 타당한 선험적 종합 명제들이라고 봅니다. 그는 예컨대 \\(7 + 5 = 12\\)라는 명제를 듭니다. 칸트는 \\(7\\)과 \\(5\\) 안에는 합 \\(12\\)가 결코 포함되어 있지 않다고 결론짓습니다. 나는 \\(7\\)과 \\(5\\)를 넘어서 나의 직관에 호소해야 하며, 그럴 때 비로소 \\(12\\)라는 개념을 발견합니다. 나의 직관이 \\(7 + 5 = 12\\)를 표상하도록 필연적으로 만듭니다. 그런데 나의 경험 대상들은 나의 직관이라는 매개를 거쳐 내게 다가와야 하므로 직관의 법칙에 따라야 합니다. 경험이 가능하려면 그러한 명제들이 옳아야 합니다.",
+      "de": "[ 21 ] Kant findet, daß die Sätze der Mathematik und der reinen Naturwissenschaft solche gültige synthetische Sätze a priori sind. Er nimmt da zum Beispiel den Satz \\(7 + 5 = 12\\). In \\(7\\) und \\(5\\) ist die Summe \\(12\\) keineswegs enthalten, so schließt Kant. Ich muß über \\(7\\) und \\(5\\) hinausgehen und an meine Anschauung appellieren, dann finde ich den Begriff \\(12\\). Meine Anschauung macht es notwendig, daß \\(7 + 5 = 12\\) vorgestellt wird. Meine Erfahrungsobjekte müssen aber durch das Medium meiner Anschauung an mich herantreten, sich also deren Gesetzen fügen. Wenn Erfahrung möglich sein soll, müssen solche Sätze richtig sein.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "객관적인 숙고 앞에서 칸트의 이 인위적인 사유 건축물 전체는 버텨내지 못합니다. 주어 개념 안에 나를 술어 개념으로 이끄는 아무런 단서도 없다는 것은 불가능합니다. 왜냐하면 두 개념 모두 나의 오성이 그 자체로 통일적인 하나의 사물에서 얻어낸 것이기 때문입니다. 여기서 착각해서는 안 됩니다. 수의 바탕에 놓인 수학적 단위는 첫 번째 것이 아닙니다. 첫 번째 것은 단위가 몇 차례 반복된 '크기'입니다. 내가 단위에 대해 말하려면 먼저 크기를 전제해야 합니다. 단위는 오성이 원인과 결과를, 실체와 그 특징을 분리하듯 하나의 전체성에서 떼어 낸 오성의 산물입니다. 이제 내가 \\(7 + 5\\)를 생각할 때, 나는 실은 \\(12\\)개의 수학적 단위를 생각 속에 붙잡고 있는 것이며, 다만 한꺼번에가 아니라 두 부분으로 나누어 붙잡고 있을 뿐입니다. 내가 수학적 단위들의 전체를 한꺼번에 생각해도 그것은 완전히 동일한 사안입니다. 그리고 나는 이 동일성을 \\(7 + 5 = 12\\)라는 판단으로 표현합니다. 칸트가 든 기하학적 예도 마찬가지입니다. 끝점 \\(A\\)와 \\(B\\)를 가진 유한 직선은 분리할 수 없는 통일체입니다. 나의 오성은 그로부터 두 개념을 형성할 수 있습니다. 한 번은 직선을 방향으로, 또 한 번은 두 점 \\(A\\)와 \\(B\\) 사이의 경로로 받아들일 수 있습니다. 그로부터 '직선은 두 점 사이의 가장 짧은 경로다'라는 판단이 흘러나옵니다.",
+      "de": "[ 22 ] Vor einer objektiven Erwägung hält dieses ganze künstliche Gedankengebäude Kants nicht stand. Es ist unmöglich, daß ich im Subjektbegriffe gar keinen Anhaltspunkt habe, der mich zum Prädikatbegriffe führt. Denn beide Begriffe sind von meinem Verstande gewonnen und das an einer Sache, die in sich einheitlich ist. Man täusche sich hier nicht. Die mathematische Einheit, welche der Zahl zugrunde liegt, ist nicht das erste. Das erste ist die Größe, welche eine so und so oftmalige Wiederholung der Einheit ist. Ich muß eine Größe voraussetzen, wenn ich von einer Einheit spreche. Die Einheit ist ein Gebilde unseres Verstandes, das er von einer Totalität abtrennt, so wie er die Wirkung von der Ursache, die Substanz von ihren Merkmalen scheidet usw. Indem ich nun \\(7 + 5\\) denke, halte ich in Wahrheit \\(12\\) mathematische Einheiten im Gedanken fest, nur nicht auf einmal, sondern in zwei Teilen. Denke ich die Gesamtheit der mathematischen Einheiten auf einmal, so ist das ganz dieselbe Sache. Und diese Identität spreche ich in dem Urteile \\(7 + 5 = 12\\) aus. Ebenso ist es mit dem geometrischen Beispiele, das Kant anführt. Eine begrenzte Gerade mit den Endpunkten \\(A\\) und \\(B\\) ist eine untrennbare Einheit. Mein Verstand kann sich zwei Begriffe davon bilden. Einmal kann er die Gerade als Richtung annehmen und dann als Weg zwischen den zwei Punkten \\(A\\) und/(B\\). Daraus fließt das Urteil: Die Gerade ist der kürzeste Weg zwischen zwei Punkten.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "판단에 들어가는 고리들이 개념인 한에서, 모든 판단은 오성이 분리해 놓은 것을 다시 통합하는 것 외에 아무것도 아닙니다. 오성 개념들의 내용에 들어가 보면 그 연관성은 즉각 드러납니다.",
+      "de": "[ 23 ] Alles Urteilen, insofern die Glieder, die in das Urteil eingehen, Begriffe sind, ist nichts weiter als eine Wiedervereinigung dessen, was der Verstand getrennt hat. Der Zusammenhang ergibt sich sofort, wenn man auf den Inhalt der Verstandesbegriffe eingeht.",
+      "en": ""
+    }
+  ]
+}
