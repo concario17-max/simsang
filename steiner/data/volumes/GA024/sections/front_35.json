@@ -1,0 +1,277 @@
+{
+  "ga": "GA024",
+  "section_id": "front_35",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "35. 삼지화와 사회적 신뢰(자본과 신용)",
+    "de": "35. Dreigliederung und soziales Vertrauen (Kapital und Kredit)",
+    "en": "35. Dreigliederung und soziales Vertrauen (Kapital und Kredit)"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "35. 삼지화와 사회적 신뢰(자본과 신용)",
+      "de": "35. Dreigliederung und soziales Vertrauen (Kapital und Kredit)",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "여러 측면에서, 예를 들어 영국의 금융 이론가 하틀리 위더스(『화폐와 신용』에 관한 그의 서술에서)에 의해, 화폐와 관련된 모든 문제는 너무나 복잡해서 그것을 명확한 생각으로 날카롭게 파악하는 일이 엄청난 어려움에 부딪힌다는 말이 있었습니다.",
+      "de": "[ 1 ] Es ist von verschiedenen Seiten, zum Beispiel von dem englischen Finanztheoretiker Hartley Withers (in seinen Ausführungen über « Money and Credit »), gesagt worden, daß alle Fragen, die das Geld betreffen, so verwickelt seien, daß ihre scharfe Fassung in bestimmte Gedanken außerordentlichen Schwierigkeiten begegne.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이러한 견해는 사회생활의 많은 문제들에 대해서도 주장할 수 있을 것입니다. 그러나 사람들이 규정할 수 없거나 적어도 규정하기 어려운 생각들에 뿌리를 둔 동력들에 따라 자신들의 협동을 형성할 때, 이 사회생활에서 어떤 결과가 생길 수밖에 없는지도 생각해 보아야 합니다. 그러한 생각들은 단지 인식을 혼란스럽게 하는 통찰의 결함에 그치지 않고, 삶 속에서 작용하는 힘입니다. 그 불명확성은 그 영향 아래 생겨나는 제도들 속에서 계속 살아 움직입니다. 그리고 그러한 제도들로부터는 살아갈 수 없는 사회적 관계들이 생겨납니다.",
+      "de": "[ 2 ] Man wird diese Ansicht für viele Fragen des sozialen Lebens geltend machen können. Aber man sollte auch bedenken, welche Folgen in diesem sozialen Leben es haben muß, wenn die Menschen ihr Zusammenwirken nach Antrieben gestalten, die in unbestimmbaren, oder wenigstens schwer bestimmbaren Gedanken wurzeln. Solche Gedanken sind doch nicht bloß Mängel der Einsicht, die die Erkenntnis verwirren; sie sind wirksame Kräfte im Leben. Ihre Unbestimmtheit lebt in den Einrichtungen weiter, die unter ihrem Einflusse entstehen. Und aus solchen Einrichtungen entspringen lebensunmögliche soziale Verhältnisse.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "‘사회 문제’에 대한 건전한 통찰은 현재의 문명화된 인류가 이러한 혼란스러운 사고 동력들에서 비롯된 관계들 속에 살고 있다는 인정 위에 서야 합니다. 이 문제는 우선 사람들이 처한 곤경을 지각하는 데서 흘러나옵니다. 그리고 사람들은 이 곤경의 지각으로부터 그 원천이 되는 인간의 생각들로 이어지는 길을 진정으로 객관적인 방식으로 추적하려 들지 않습니다. 사람들은 빵에서 생각으로 이어지는 이 길을 추적하는 것을 너무나 쉽게 비실천적 이상주의로 치부합니다. 익숙해져 있기는 하지만 결국 살아갈 수 없는 생각들 위에 놓인 삶의 실천이 얼마나 비실천적인지는 인식하지 못합니다.",
+      "de": "[ 3 ] Auf der Anerkennung, daß die zivilisierte Menschheit der Gegenwart in Verhältnissen lebe, die aus solchen verwirrenden Gedankentrieben hervorgehen, wird eine gesunde Einsicht in die « soziale Frage » beruhen müssen. Diese Frage erfließt ja zunächst aus der Wahrnehmung der Nöte, in denen sich Menschen befinden. Und man ist wenig geneigt, in wirklich sachgemäßer Art den Weg zu verfolgen, der von der Wahrnehmung dieser Nöte zu den Menschengedanken führt, in denen sie ihre Quelle haben. Man sieht nur allzuleicht in dem Verfolgen dieses Weges - vom Brot zu den Gedanken - einen unpraktischen Idealismus. Man erkennt nicht das Unpraktische einer Lebenspraxis, an die man gewöhnt ist, die aber doch auf lebensunmöglichen Gedanken ruht.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "그러한 살아갈 수 없는 생각들이 현재의 사회적 존재 속에 들어 있습니다. ‘사회 문제’의 근본에 진정으로 다가가려 애쓴다면, 오늘날 가장 물질적인 삶의 요구들조차 한 사회 공동체 사람들의 협동이 비롯되는 생각들로 나아갈 때에만 실천적으로 다룰 수 있음을 보게 될 것입니다.",
+      "de": "[ 4 ] Solche lebensunmöglichen Gedanken sind im gegenwärtigen sozialen Dasein enthalten. Bemüht man sich, der « sozialen Frage » wirklich auf den Grund zu kommen, so wird man sehen müssen, wie heute die Forderungen des allermateriellsten Lebens praktisch nur angefaßt werden können, wenn man zu den Gedanken fortschreitet, aus denen das Zusammenarbeiten der Menschen einer sozialen Gemeinschaft hervorgeht.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "물론 개별 생활권들로부터 그러한 생각들을 가리키는 지적이 없는 것은 아닙니다. 활동이 토지의 본질에 묶여 있는 사람들은 근대 국민경제적 동력의 영향 아래 토지가 매매에 있어 ‘상품’처럼 취급되고 있다고 말합니다. 그리고 그들은 이것이 사회생활에 해롭다는 견해를 지닙니다. 이러한 견해들이 실천적 결과로 이어지지 못하는 이유는, 다른 생활권의 사람들이 자신들의 이해관계 때문에 그 정당성을 인정하지 않기 때문입니다.",
+      "de": "[ 5 ] Es fehlt allerdings nicht an Hinweisen auf solche Gedanken aus einzelnen Lebenskreisen heraus. Menschen, deren Betätigung an das Wesen des Grundes und Bodens gebunden ist, sprechen davon, daß unter dem Einflusse neuerer volkswirtschaftlicher Antriebe Grund und Boden in bezug auf Kauf und Verkauf wie « Waren » behandelt werden. Und sie sind der Ansicht, daß dies dem sozialen Leben schädlich ist. Solche Ansichten führen nicht zu praktischen Folgen, weil die Menschen anderer Lebenskreise aus ihren Interessen heraus die Berechtigung nicht zugeben.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "이러한 사실을 현실에 부합하게 관찰하는 일은 ‘사회 문제’의 해결 시도들을 위한 지침으로 이어져야 합니다. 왜냐하면 그러한 관찰은, 자신의 생활권에서 나와 사회생활의 정당한 요구들과 조화를 이루지 못하는 생각들에 동조함으로써 그 요구들에 저항하는 사람이 궁극적으로는 자신의 이해관계가 세워진 토대마저 잠식하고 있음을 보여 줄 수 있기 때문입니다.",
+      "de": "[ 6 ] Die wirklichkeitsgemäße Beobachtung einer solchen Tatsache sollte zur Richtkraft für Lösungsversuche der « sozialen Frage » führen. Denn eine solche Beobachtung kann zeigen, wie derjenige, der berechtigten Forderungen des sozialen Lebens widerstrebt, weil er aus seinem Lebenskreise heraus Gedanken zustimmt, die mit ihnen nicht im Einklang stehen, letzten Endes auch die Grundlagen untergräbt, auf denen seine Interessen aufgebaut sind.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "토지의 사회적 의의에서 그러한 관찰을 할 수 있습니다. 국민경제의 순수 자본주의적 지향이 토지의 가치 평가에 어떻게 작용하는지 주시하면 그것을 관찰하게 됩니다. 이 지향은 자본이 스스로의 증식을 위해 법칙들을 만들어 내는데, 그 법칙들이 특정 생활 영역들에서는 건전한 방식으로 자본 증식을 일으켜야 할 조건들에 더 이상 부합하지 않는 결과를 낳습니다.",
+      "de": "[ 7 ] An der sozialen Bedeutung des Grundes und Bodens kann eine solche Beobachtung gemacht werden. Man wird sie machen, wenn man ins Auge faßt, wie die bloß kapitalistische Orientierung der Volkswirtschaft auf die Wertbemessung des Grundes und Bodens wirkt. Diese Orientierung hat im Gefolge, daß das Kapital sich Gesetze für seine Vermehrung schafft, die in gewissen Lebensgebieten nicht mehr den Bedingungen entsprechen, welche in gesunder Weise eine Vermehrung des Kapitals bewirken dürfen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "토지에서 이 점이 특히 뚜렷하게 드러납니다. 특정한 토지 지역을 일정한 방식으로 비옥하게 만드는 것은 삶의 조건들로부터 전적으로 필요할 수 있습니다. 그러한 조건들은 도덕적 성격일 수도 있고, 정신적 문화 관계에 놓여 있을 수도 있습니다. 그러나 이러한 조건들을 충족시키는 것이 자본을 다른 사업에 투자하는 것보다 더 적은 자본 수익을 낼 수도 있습니다. 그러면 순수 자본주의적 지향은 앞서 지적한 순수 자본주의적이 아닌 관점들에 따른 토지 이용을 포기하고, 그 자본주의적 수익이 다른 사업들의 수익과 같아지도록 토지를 활용하게 만듭니다. 이로써 진정한 문명에 매우 필요할 수 있는 가치들의 산출이 억압됩니다. 그리고 이 지향의 영향 아래, 자연과 정신생활이 인간을 육체적·영혼적으로 만족시키려 할 때 인간이 그것들과 맺어야 하는 자연스러운 연관성에 더 이상 뿌리내릴 수 없는 생활 재화의 가치 평가가 생겨납니다.",
+      "de": "[ 8 ] An Grund und Boden wird das besonders anschaulich. Daß ein bestimmtes Landgebiet in einer gewissen Art fruchtbar gemacht wird, kann aus Lebensbedingungen heraus durchaus notwendig sein. Solche Bedingungen können moralischer Art sein. Sie können in geistigen Kulturverhältnissen liegen. Es kann aber durchaus sein, daß die Erfüllung dieser Bedingungen ein geringeres Kapitalerträgnis liefert als die Anlage des Kapitales in einer anderen Unternehmung. Die bloß kapitalistische Orientierung führt dann dazu, von der Ausnutzung des Bodens nach den gekennzeichneten nicht rein kapitalistischen Gesichtspunkten abzulassen und ihn so zu verwerten, daß sein kapitalistisches Erträgnis dem anderer Unternehmungen sich gleichstelle. Die Hervorbringung von Werten, die der wahren Zivilisation sehr notwendig sein können, wird dadurch unterdrückt. Und es entsteht unter den Einflüssen dieser Orientierung eine Wertbemessung der Lebensgüter, die nicht mehr wurzeln kann in dem naturgemäßen Zusammenhang, den die Menschen mit der Natur und dem geistigen Leben haben müssen, wenn diese sie leiblich und seelisch befriedigen sollen.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "이제 국민경제의 자본주의적 지향이 방금 특징지은 작용을 하므로 그것을 제거해야 한다는 결론에 이르기 쉽습니다. 다만 문제는, 이 제거와 함께 근대 문명이 그것 없이는 존립할 수 없는 토대마저 제거하는 것은 아닌가 하는 점입니다.",
+      "de": "[ 9 ] Es ist nun naheliegend, zu der Schlußfolgerung zu kommen: die kapitalistische Orientierung der Volkswirtschaft hat die gekennzeichneten Wirkungen; also muß sie beseitigt werden. Es fragt sich nur, ob man mit dieser Beseitigung nicht auch die Grundlagen beseitigen würde, ohne welche die neuere Zivilisation nicht bestehen kann.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "자본주의적 지향을 근대 경제생활에 대한 단순한 침입자로 보는 사람은 그 제거를 요구할 것입니다. 그러나 근대의 삶이 사회적 유기체 안에서 분업과 분화를 통해 어떻게 작용하는지 인식하는 사람은, 오직 부수 현상으로 나타나는 이 지향의 어두운 면만을 공동생활에서 배제할 생각밖에 할 수 없습니다. 왜냐하면 그에게는 자본주의적 작업 방식이 이 삶의 결과이며, 생활 재화의 평가에서 배타적으로 자본 관점만이 주장되는 동안에만 그 어두운 면이 나타날 수 있다는 점이 분명하기 때문입니다.",
+      "de": "[ 10 ] Wer die kapitalistische Orientierung als einen bloßen Eindringling in das moderne Wirtschaftsleben ansieht, der wird deren Beseitigung verlangen. Wer aber erkennt, wie das Leben der neueren Zeit durch Arbeitsteilung und Gliederung im sozialen Organismus wirkt, der kann nur daran denken, die als Nebenerscheinung auftretenden Schattenseiten dieser Orientierung aus dem Gemeinschaftsleben auszuschließen. Denn für ihn ist es klar, daß die kapitalistische Arbeitsmethode eine Folge dieses Lebens ist, und daß die Schattenseiten nur so lange auftreten können, als in der Bewertung der Lebensgüter ausschließlich der Kapitalgesichtspunkt geltend gemacht wird.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "중요한 것은 자본 증식에 따른 평가가 경제생활의 생산 부문들을 강제하는 유일한 권력이 아니라, 자본 증식이 인간의 육체성과 정신성의 모든 요구를 고려하는 이 삶의 형성의 표현이 되는 그런 사회적 유기체의 구조를 향해 일하는 것입니다.",
+      "de": "[ 11 ] Es kommt darauf an, nach einer solchen Struktur des sozialen Organismus hinzuarbeiten, durch die die Beurteilung nach der Kapitalvermehrung nicht die alleinige Macht ist, unter welche die Produktionszweige des Wirtschaftslebens gezwungen werden, sondern in der die Kapitalvermehrung der Ausdruck für eine Gestaltung dieses Lebens ist, die allen Anforderungen der menschlichen Leiblichkeit und Geistigkeit Rechnung trägt.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "자신의 사고방식을 자본 증식이라는 일면적 관점이나, 그 필연적 결과인 임금 인상이라는 관점에 맞추는 사람에게는 개별 생산 영역들이 경제 순환에 미치는 작용의 직접적인 모습이 시야에서 사라집니다. 자본을 증식하거나 임금을 인상하는 것이 문제라면, 어느 생산 부문에서 그 일이 일어나는지는 무관해집니다. 인간과 자신이 산출하는 것 사이의 자연스러운 관계가 잠식됩니다. 한 상품 종류 대신 다른 상품 종류를 구입하거나, 한 종류의 노동 대신 다른 종류의 노동을 맞바꾸어도 자본이나 임금 총액의 크기는 동일하게 유지됩니다. 바로 생활 재화의 고유한 특성이 전혀 표현되지 않는 자본량을 통해 그것을 사거나 팔 수 있게 됨으로써 생활 재화가 비로소 ‘상품’이 되는 것입니다.",
+      "de": "[ 12 ] Wer seine Denkungsart nach dem einseitigen Standpunkt der Kapitalvermehrung oder, was eine notwendige Folge davon ist, nach dem der Lohnerhöhung einrichtet, dem entzieht sich der unmittelbare Anblick der Wirkungen einzelner Produktionsgebiete auf den Wirtschafskreislauf. Handelt es sich darum, Kapital zu vermehren oder Lohn zu erhöhen, so wird es gleichgültig, in welchem Produktionszweig dieses geschieht. Das naturgemäße Verhältnis der Menschen zu dem, was sie hervorbringen, wird untergraben. Die Höhe einer Kapital- oder Lohnsumme bleibt dieselbe, wenn man statt einer Warengattung für sie eine andere erwirbt, oder wenn man für eine Art der Arbeit eine andere eintauscht. Dadurch aber werden die Lebensgüter erst « Waren », daß man sie durch die Kapitalmenge, in der ihre besondere Eigenart keinen Ausdruck findet, erwerben oder verkaufen kann.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "그러나 이러한 상품 성격을 견딜 수 있는 것은 인간이 직접 소비하는 생활 재화뿐입니다. 왜냐하면 그 가치에 대해서는 인간이 자신의 육체적 또는 영혼적 필요 속에 직접적인 척도를 가지고 있기 때문입니다. 토지나 인공적으로 제작된 생산수단에 대해서는 그러한 척도가 존재하지 않습니다. 그것들의 가치 평가는 인간 삶의 전체 사회 구조를 주시할 때에만 분명해지는 수많은 요인들에 달려 있습니다.",
+      "de": "[ 13 ] Diesen Warencharakter vertragen aber nur diejenigen Lebensgüter, die vom Menschen unmittelbar verbraucht werden. Denn für deren Wert hat der Mensch einen unmittelbaren Maßstab in seinen leiblichen oder seelischen Bedürfnissen. Ein solcher Maßstab liegt weder für Grund und Boden noch für die künstlich hergestellten Produktionsmittel vor. Deren Wertbemessung ist von vielen Faktoren abhängig, die nur anschaulich werden, wenn man die ganze soziale Struktur des Menschenlebens ins Auge faßt.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "문화적 이해관계 때문에 어떤 토지 지역을 자본 관점에서 볼 때 다른 사업보다 수익이 적게 나오는 방식으로 다루어야 한다면, 이 더 적은 수익은 장기적으로 공동체에 해를 끼칠 수 없습니다. 왜냐하면 한 생산 부문의 더 적은 수익은 얼마간의 시간이 지나면 다른 부문들에도 작용하여 그 생산물들의 가격 역시 낮아지게 만들기 때문입니다. 오직 이기주의적 가치만을 계산에 넣을 수밖에 없는 순간적 관점에만 이 연관성이 보이지 않습니다. 수요와 공급이 단독으로 지배하는 단순한 시장 관계에서는 오직 이 이기주의적 가치로 계산하는 것만 가능합니다. 이 관계는 협회들이 인간의 필요에 대한 이성적 관찰로부터 소비재의 교환과 생산을 규정할 때에만 극복될 수 있습니다. 그러한 협회들은 단순한 공급과 단순한 수요 대신, 한편으로는 소비자 집단과 생산자 집단 사이의, 다른 한편으로는 개별 생산자 집단들 사이의 계약적 협상 결과를 놓을 수 있습니다. 이러한 관찰에서 한 사람이 다른 사람이 어떤 필요를 가져도 되는지에 대한 심판관으로 나서는 일이 배제된다면, 그러한 협상의 토대에서는 오직 경제의 자연 조건과 인간의 노동 가능성으로부터 성립할 수 있는 것만이 발언권을 갖게 될 것입니다.",
+      "de": "[ 14 ] Ist es aus Kulturinteressen heraus notwendig, daß ein Landgebiet in einer Art behandelt wird, die das Erträgnis vom Kapitalgesichtspunkt aus geringer erscheinen läßt als dasjenige einer andern Unternehmung, so wird dieses geringere Erträgnis auf die Dauer der Gemeinschaft nicht Schaden bringen können. Denn das geringere Erträgnis des einen Produktionszweiges muß nach einiger Zeit auf andere so wirken, daß auch bei ihnen die Preise ihrer Erzeugnisse sich erniedrigen. Nur dem Augenblicksstandpunkt, der nicht anders kann als den Egoismuswert in Rechnung zu stellen, entzieht sich dieser Zusammenhang. Bei dem bloßen Marktverhältnis, auf dem Angebot und Nachfrage alleinherrschend sind, ist nur das Rechnen mit diesem Egoismuswert möglich. Dieses Verhältnis ist nur zu überwinden, wenn Assoziationen den Austausch und die Produktion der Verbrauchsgüter aus der vernunftgemäßen Beobachtung der menschlichen Bedürfnisse heraus regeln. Solche Assoziationen können an Stelle des bloßen Angebotes und der bloßen Nachfrage die Ergebnisse vertragsmäßiger Unterhandlungen zwischen Konsumenten- und Produzentenkreisen einerseits und zwischen den einzelnen Produzentenkreisen andererseits setzen. Wenn bei diesen Beobachtungen ausgeschlossen wird, daß sich der eine Mensch zum Richter darüber aufwerfen kann, was ein anderer an Bedürfnissen haben darf, so wird in den Grundlagen solcher Unterhandlungen nur das mitsprechen, was aus den Naturbedingungen der Wirtschaft und aus der menschlichen Arbeitsmöglichkeit heraus zustande kommen kann.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "순수 자본주의적이고 임금 중심적인 지향이 경제 순환을 지배함으로써 그러한 토대 위의 삶은 불가능해집니다. 이 지향을 통해 삶 속에서는 사실상 공통의 비교 척도가 존재하지 않는 것들, 즉 토지, 생산수단, 직접 소비에 봉사하는 재화들이 서로 교환됩니다. 나아가 인간의 노동력과 인간의 정신적 능력의 활용마저도 추상적인 자본과 임금의 척도에 종속되어, 인간의 판단과 활동 속에서 인간과 자신의 활동 분야 사이의 자연스러운 관계가 사라지게 됩니다.",
+      "de": "[ 15 ] Die Beherrschung des Wirtschaftskreislaufes durch die bloße kapitalistische und lohnmäßige Orientierung macht das Leben auf solchen Grundlagen unmöglich. Durch diese Orientierung wird im Leben ausgetauscht, wofür es einen gemeinsamen Vergleichungsmaßstab in Wahrheit nicht gibt: Grund und Boden, Produktionsmittel und Güter, die dem unmittelbaren Verbrauch dienen. Ja, es werden auch die menschliche Arbeitskraft und die Verwertung der geistigen Fähigkeiten der Menschen in Abhängigkeit gebracht von einem abstrakten, dem Kapital- und Lohnmaßstab, der im menschlichen Urteil und in der menschlichen Betätigung die naturgemäßen Beziehungen des Menschen zu seinem Betätigungsfelde verschwinden läßt.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "이제 근대 인류의 삶에서는 자연경제의 지배 아래서나 혹은 더 단순한 화폐경제가 작용할 때 가능했던 인간과 생활 재화의 관계를 복원할 수 없습니다. 근대에 필연적이 된 노동 분화와 사회적 분화는 인간을 자기 노동 생산물의 수요자로부터 분리합니다. 이 사실과 그 결과인 성과에 대한 직접적 관심의 약화는 근대 문명생활을 잠식하지 않고서는 거스를 수 없습니다. 노동에 대한 특정 종류의 관심이 사라지는 것은 이 삶의 결과로 받아들여야 합니다. 그러나 이 관심들은 다른 관심들이 그 자리를 대신하지 않은 채 사라져서는 안 됩니다. 왜냐하면 인간은 사회 공동체 안에서 관심을 가지고 일하고 살아야 하기 때문입니다.",
+      "de": "[ 16 ] Nun ist in dem neueren Leben der Menschheit die Beziehung des Menschen zu den Lebensgütern nicht herzustellen, die unter der Herrschaft der Naturalwirtschaft oder auch nur beim Walten noch einfacherer Geldwirtschaft möglich war. Die Arbeits- und soziale Gliederung, die in der Neuzeit notwendig geworden sind, trennen den Menschen von dem Abnehmer seines Arbeitsproduktes. Dieser Tatsache und ihrer Folge, dem Erlahmen des unmittelbaren Interesses an der Leistung, kann ohne Untergrabung des modernen Zivilisationslebens nicht entgegengearbeitet werden. Das Schwinden einer gewissen Art von Interessen an der Arbeit muß als ein Ergebnis dieses Lebens hingenommen werden. Aber diese Interessen dürfen nicht hinschwinden, ohne daß andere an ihre Stelle treten. Denn der Mensch muß mit Anteil innerhalb der sozialen Gemeinschaft arbeiten und in ihr leben.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "독립하게 되는 정신생활과 법생활로부터 필요한 새로운 관심들이 솟아날 것입니다. 이 독립된 두 영역으로부터 단순한 자본 증식과 임금 수준과는 다른 관점들에 부합하는 동력들이 올 것입니다.",
+      "de": "[ 17 ] Aus dem selbständig werdenden Geistes- und Rechtsleben werden die notwendigen neuen Interessen entspringen. Aus diesen beiden verselbständigten Gebieten werden die Antriebe kommen, welche anderen Gesichtspunkten entsprechen als denen der bloßen Kapitalvermehrung und Lohnhöhe.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "자유로운 정신생활은 인간 본질의 깊이로부터 노동과 모든 활동을 목표와 내용을 갖춘 채 공동체 속에 세우는 관심들을 창조합니다. 그러한 정신생활은 인간의 능력들을 그 자체를 위해 가꾸기 때문에, 사람들 속에 자신들이 능력을 가지고 의미 있게 존재한다는 의식을 만들어 냅니다. 그렇게 가꾸어진 능력들의 영향 아래 공동체는 언제나 그 능력들이 발휘될 수 있는 성격을 띠게 될 것입니다. 법생활과 경제생활은 발전된 능력들에 걸맞은 모습을 띠게 될 것입니다. 정치적·법적 영역에서 규정을 받거나 경제적 효과에 따라 인간의 능력을 가꾸고 이용하는 정신생활에서는 고유한 관심들이 온전히 발전할 수 없습니다.",
+      "de": "[ 18 ] Ein freies Geistesleben schafft aus den Tiefen der Menschenwesenheit heraus Interessen, welche die Arbeit und alles Wirken in die Gemeinschaft ziel- und inhaltbegabt hineinstellen. Ein solches Geistesleben erzeugt in den Menschen das Bewußtsein, daß sie mit ihren Fähigkeiten sinnvoll im Dasein stehen, weil es diese Fähigkeiten um ihrer selbst willen pflegt. Die Gemeinschaft wird unter dem Einfluß so gepflegter Fähigkeiten stets den Charakter annehmen, in dem sich diese auch auswirken können. Das Rechts- und Wirtschaftsleben werden ein Gepräge annehmen, welches den entwickelten Fähigkeiten entsprechend ist. In einem Geistesleben, das seine Regelung aus dem politisch-rechtlichen Gebiet empfängt, oder das die menschlichen Fähigkeiten nach ihrer Wirtschaftswirkung pflegt und in Anspruch nimmt, werden Eigen-Interessen nicht in voller Entwickelung aufkommen können.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "그러한 정신생활은 예술과 인식의 노력에서 ‘이상주의적’ 삶의 부록을 제공하거나, 세계관의 내용 속에서 사회생활을 넘어 다소 삶과 유리된 영역으로 흘러드는 근심에 대한 만족을 제공할 것입니다. 삶을 관통할 수 있는 것은 오직 자유로운 정신생활뿐입니다. 왜냐하면 그것에만 스스로의 힘으로 삶을 형성할 가능성이 주어져 있기 때문입니다. 나는 『사회 문제의 핵심』에서 그러한 정신생활 속에서 자본 관리를 건전한 사회적 토대 위에 세우는 동력들을 어떻게 찾을 수 있는지 보여 주려 했습니다. 자본 덩어리를 풍성하게 관리할 수 있는 것은 오직 그 자본이 투입되는 인간 공동체 봉사의 성과들을 수행할 인간적 능력을 지닌 개인이나 집단뿐입니다. 따라서 그러한 개인이나 집단은 오직 자신의 능력으로부터 스스로 할 수 있는 동안에만 자본 덩어리를 관리해야 합니다. 더 이상 그렇지 못하게 되면, 그 자본 덩어리는 이러한 능력을 지닌 다른 사람들에게 넘어가야 합니다. 이제 자유로운 정신생활에서는 인간 능력의 발전이 남김없이 이 정신생활 자체의 동력으로부터 솟아나므로, 경제 순환에서의 자본 관리는 정신적 힘 전개의 결과물이 됩니다. 그리고 이는 자기 토양에서 싹트는 모든 관심들을 경제생활 속으로 들여놓습니다.",
+      "de": "[ 19 ] Ein solches Geistesleben wird in Kunst- und Erkenntnisbestrebungen « idealistische » Lebenszugaben oder im Weltanschauungsinhalt Befriedigungen für Sorgen liefern, die über das soziale Leben hinaus in ein mehr oder weniger lebensfremdes Gebiet münden. Lebendurchdringend kann nur ein freies Geistesleben sein, weil ihm die Möglichkeit gegeben ist, das Leben von sich aus zu gestalten. In meinen «Kernpunkten der sozialen Frage» habe ich versucht, zu zeigen, wie in einem solchen Geistesleben die Antriebe gefunden werden können, welche die Kapitalverwaltung auf einen gesunden sozialen Boden stellen. Fruchtbar können eine Kapitalmasse nur Personen oder Personengruppen verwalten, welchen die menschlichen Fähigkeiten eigen sind, diejenigen Leistungen im Dienste der menschlichen Gemeinschaft zu verrichten, für die das Kapital in Anspruch genommen wird. Nötig ist daher, daß eine solche Person oder Personengruppe eine Kapitalmasse nur so lange verwalten, als sie aus ihren Fähigkeiten heraus selbst es tun können. Ist dieses nicht mehr der Fall, dann soll die Kapitalmasse auf andere Personen übergehen, welche diese Fähigkeiten besitzen. Da nun bei freiem Geistesleben die Entwickelung der menschlichen Fähigkeiten restlos aus den Antrieben dieses Geisteslebens selbst entspringt, so wird die Kapitalverwaltung im Wirtschaftskreislauf zu einem Ergebnis der geistigen Kraftentfaltung. Und diese trägt in das Wirtschaftsleben alle diejenigen Interessen hinein, die auf ihrem Boden ersprießen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "독립된 법생활은 한 사회 공동체에 사는 사람들 사이에, 개인이 자기 노동 생산물의 제조에 직접적인 관심을 가질 수 없더라도 서로를 위해 일하게 만드는 관계들을 창조합니다. 이 관심은 자신이 그 법적 구축에 참여하고 있는 인간 공동체를 위해 일하는 데 가질 수 있는 관심으로 변모합니다. 독립된 법생활에의 참여는 경제적·정신적 관심과 나란히 특별한 삶과 성과의 동력을 위한 토대가 될 수 있습니다. 인간은 자신의 성과에서 눈을 돌려, 자신이 정신적 능력에 관계없이 그리고 자신이 놓인 경제적 위치가 이 관계에 아무런 영향을 미치지 않은 채, 단지 성년이 된 인간이라는 사실만으로 자신의 인간성에서 흘러나오는 모든 것을 가지고 살아 숨 쉬며 서 있는 인간 공동체로 시선을 향할 수 있습니다. 자신이 그토록 직접적으로 인간적으로 얽혀 있는 인간 공동체에 노동 생산물이 어떻게 봉사하는지를 조망할 때, 그 노동 생산물은 자신의 가치를 노동 위로 비추어 줄 것입니다. 그러나 다른 어떤 것도 독립된 법생활만큼 이러한 얽힘을 일으킬 수 없습니다. 왜냐하면 오직 법생활만이 모든 인간이 모든 인간을 동등하고 나뉘지 않은 관심으로 만날 수 있는 영역이기 때문입니다. 다른 모든 영역은 본성상 개별적 능력이나 노동 내용에 따른 분리를 일으킬 수밖에 없지만, 법생활은 모든 분리를 가로질러 다리를 놓습니다.",
+      "de": "[ 20 ] Ein unabhängiges Rechtsleben schafft Beziehungen zwischen den in einer sozialen Gemeinschaft lebenden Menschen, welche diese füreinander arbeiten lassen, auch wenn der einzelne an der Herstellung seines Arbeitsproduktes das unmittelbare Interesse nicht haben kann. Dieses Interesse verwandelt sich in dasjenige, das er haben kann am Arbeiten für die Menschengemeinschaft, an deren Rechtsaufbau er beteiligt ist. Der Anteil an dem selbständigen Rechtsleben kann neben den wirtschaftlichen und geistigen Interessen die Grundlage für einen besonderen Lebens- und Leistungsantrieb werden. Der Mensch kann den Blick von seinen Leistungen hinweg auf die Menschengemeinschaft richten, in der er lebendig drinnensteht mit allem, was aus seinem Menschentum fließt bloß dadurch, daß er ein mündig gewordener Mensch ist, ohne Rücksicht auf seine geistigen Fähigkeiten, und ohne daß der wirtschaftliche Platz, an dem er sich befindet, eine Wirkung auf dieses Verhältnis hat. Das Arbeitsprodukt wird seinen Wert auf die Arbeit ausstrahlen, wenn man die Art überschaut, wie es der Menschengemeinschaft dient, in die man so unmittelbar menschlich verwoben ist. Nichts anderes aber kann diese Verwobenheit so bewirken wie ein selbständiges Rechtsleben, weil nur dieses ein Gebiet ist, auf dem jeder Mensch jedem Menschen mit dem gleichen ungeteilten Interesse begegnen kann. Jedes andere Gebiet muß, seiner Natur nach, Abtrennungen nach individuellen Fähigkeiten oder nach Arbeitsinhalten bewirken; dieses überbrückt alle Trennungen.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "자본 관리에 대해서는 정신생활의 독립성으로부터, 자본 증식이 직접적인 동력이 아니라 인간의 능력과 성과 영역 사이의 객관적 연관성에서 나오는 다른 동력들의 자연스러운 결과로만 나타날 수 있게 됩니다.",
+      "de": "[ 21 ] Für die Kapitalverwaltung wird aus der Selbständigkeit des Geisteslebens heraus bewirkt, daß die Kapitalvermehrung nicht ein unmittelbarer Antrieb ist, sondern nur auftreten kann als naturgemäße Folge anderer Antriebe, die sich aus dem sachgemäßen Zusammenhange der menschlichen Fähigkeiten mit den Leistungsgebieten ergeben.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "오직 자본주의적 지향 바깥에 놓인 그러한 관점들로부터만, 사회적 유기체는 인간의 성과와 반대급부가 만족스러운 균형을 찾는 구조를 얻을 수 있습니다. 그리고 자본주의적 지향의 영역에서 그러하듯, 근대의 삶이 인간을 삶의 조건들과의 자연스러운 연관성에서 떼어 놓은 다른 영역들에서도 마찬가지입니다.",
+      "de": "[ 22 ] Nur aus solchen Gesichtspunkten, die nicht innerhalb der kapitalistischen Orientierung liegen, kann der soziale Organismus eine Struktur erhalten, in der menschliche Leistung und Gegenleistung einen befriedigenden Ausgleich finden. Und wie auf dem Gebiete der kapitalistischen Orientierung kann es auf anderen Gebieten ergehen, auf denen das moderne Leben den Menschen von dem naturgemäßen Zusammenhang mit den Lebensbedingungen abgebracht hat.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "정신생활과 법생활의 독립화를 통해 인공적 생산수단과 토지, 그리고 인간의 노동력은 상품 성격에서 벗어나게 됩니다. (이것이 일어나는 길은 여기서 다룰 수 있는 것보다 더 자세히 나의 저서 『사회 문제의 핵심』에 서술되어 있습니다.) 독립된 법 영역과 정신 영역에, 생산수단과 토지가 매매 관계 없이 이전되고 인간 노동이 수행되는 동력들이 뿌리를 내리게 될 것입니다.",
+      "de": "[ 23 ] Durch die Verselbständigung des Geistes- und des Rechtslebens werden künstliche Produktionsmittel und wird Grund und Boden sowie auch die menschliche Arbeitskraft des Warencharakters entkleidet. (Die Wege, auf denen dies geschieht, findet man genauer, als es hier geschehen kann, in meinem Buche «Die Kernpunkte der sozialen Frage» geschildert.) Im selbständigen Rechts- und Geistesgebiet werden die Antriebe wurzeln, aus denen heraus Produktionsmittel, aus denen Grund und Boden ohne Kaufverhältnis übertragen werden und aus denen heraus menschliche Arbeit geleistet wird.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "바로 이로써 현재의 문명생활에 걸맞은 인간 힘들의 사회적 협동 형태들이 창조됩니다. 그리고 오직 그러한 형태들로부터만 인간 필요의 최선의 충족이 생겨날 수 있습니다. 순수 자본주의적이고 임금 중심적으로 조직된 공동체에서는 개인이 자신의 능력과 힘을 오직 자본 획득에서 그 등가물을 찾는 정도만큼만 발휘할 수 있습니다. 한 사람이 다른 사람의 성과를 위해 자신의 힘을 내어놓게 하는 신뢰는 거기서는 오직 그 다른 사람이 자본주의적 사고방식에 신뢰를 줄 수 있는 조건 속에 살고 있다는 전망 위에만 근거하게 됩니다. 사회생활에서 다른 사람의 성과를 신뢰하며 일하는 것이 곧 신용 공여입니다. 근대 생활의 복잡성은 옛 문화들에서 자연경제에서 화폐경제로의 이행이 일어났던 것처럼, 근래의 문화들에서는 신용 공여를 토대로 일하는 방식으로의 이행을 점점 더 불러왔습니다. 우리는 한 사람이 자신의 성과 능력에 대한 신뢰 속에서 다른 사람이나 공동체가 맡긴 수단으로 일하는 것을 삶이 필연적으로 만드는 시대에 서 있습니다. 그러나 자본주의적 활동에서는 신용경제를 통해 삶의 조건들과의 인간적으로 만족스러운 연관성이 완전히 상실됩니다. 그에 상응해 보이는 자본 증식의 전망을 가진 신용 공여와, 자신이 받은 신뢰가 자본 면에서 정당화되어 보이도록 하는 관점 아래서의 노동이 신용 거래의 동력이 됩니다. 그러나 이것은 사회적 유기체 속에서 사람들을 삶과 유리된 자본 이동의 권력 아래 놓이게 하는 결과를 낳으며, 사람들은 이를 온전히 의식하게 되는 순간 인간 존엄에 어긋나는 것으로 느낍니다.",
+      "de": "[ 24 ] Damit aber werden die dem gegenwärtigen Zivilisationsleben angemessenen Formen des sozialen Zusammenwirkens von menschlichen Kräften geschaffen. Und nur aus solchen Formen kann die bestmögliche Befriedigung der menschlichen Bedürfnisse erstehen. In einer bloß kapitalistisch und lohnmäßig organisierten Gemeinschaft kann der einzelne seine Fähigkeiten und Kräfte nur in dem Maße geltend machen, als sie im Kapitalerwerb ihren Gegenwert finden. Vertrauen, durch das einer seine Kräfte für die Leistungen des andern zur Verfügung stellt, wird sich da nur begründen auf die Aussicht, daß dieser andere in Bedingungen lebt, die einer kapitalistischen Denkungsart Vertrauen einflößen können. Im sozialen Leben ist Arbeiten im Vertrauen auf die Leistungen anderer Kreditgewährung. Die Kompliziertheit des modernen Lebens hat immer mehr dazu geführt, daß wie für ältere Kulturen ein Übergang stattfand von der Natural- zur Geldwirtschaft, so für jüngere ein solcher zu einem Arbeiten auf der Grundlage von Kreditgewährung. Wir stehen in einem Zeitalter, in dem das Leben notwendig macht, daß der eine mit den Mitteln arbeitet, die ihm ein anderer oder eine Gemeinschaft im Vertrauen auf seine Leistungsfähigkeit überantworten. Für das kapitalistische Wirken geht aber der menschlich befriedigende Zusammenhang mit den Lebensbedingungen durch die Kreditwirtschaft völlig verloren. Kreditgewährung mit der Aussicht auf entsprechend erscheinende Kapitalvermehrung und Arbeiten unter dem Gesichtspunkte, daß das in Anspruch genommene Vertrauen kapitalmäßig gerechtfertigt erscheint, werden die Antriebe des Kreditverkehrs. Das aber liefert Ergebnisse im sozialen Organismus, durch welche die Menschen unter die Macht lebensfremder Kapitalumlagerungen gebracht werden, die sie in dem Augenblicke als menschenunwürdig empfinden, in dem sie sich ihrer in vollem Maße bewußt werden.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "토지에 신용이 공여된다면, 건전한 사회생활에서는 오직 필요한 능력을 갖춘 개인이나 집단에게 고려되는 모든 문화적 조건들로부터 정당화되는 생산 사업체를 전개할 가능성을 부여한다는 관점에서만 이루어질 수 있습니다. 순수 자본주의적 지향으로부터 토지에 신용이 공여되면, 그 토지가 신용 공여에 상응하는 상품 가치를 얻기 위해 본래 바람직한 용도에서 벗어나야 하는 일이 일어날 수 있습니다.",
+      "de": "[ 25 ] Wird auf Grund und Boden Kredit gewährt, so kann im gesunden sozialen Leben dies nur von dem Gesichtspunkte aus geschehen, daß einem mit den notwendigen Fähigkeiten ausgestatteten Menschen oder einer Menschengruppe die Möglichkeit gegeben werde, einen Produktionsbetrieb zu entfalten, der aus allen in Betracht kommenden Kulturbedingungen heraus gerechtfertigt erscheint. Wird aus der rein kapitalistischen Orientierung heraus Kredit auf Grund und Boden gewährt, so kann es geschehen, daß dieser seiner sonst wünschenswerten Bestimmung entzogen werden muß, damit er einen Warenwert erhalte, welcher der Kreditgewährung entspricht.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "건전한 신용 공여는 생활 재화가 인간의 육체적·정신적 필요 충족과의 관계에 뿌리를 둔 평가를 받는 사회 구조를 전제합니다. 독립된 정신생활과 법생활은 사람들을 이 관계에 대한 생명력 있는 인식과 주장으로 이끕니다. 이로써 경제 순환은 생산의 평가가 인간이 필요로 하는 것에 종속되도록 형성되며, 추상적인 자본과 임금의 척도 속에서 구체적인 인간의 필요들이 지워져 버리는 권력들에 의해 지배되지 않게 됩니다.",
+      "de": "[ 26 ] Ein gesundes Kreditgewähren setzt eine soziale Struktur voraus, durch welche die Lebensgüter eine Bewertung finden, die in ihrer Beziehung zur leiblichen und geistigen Bedürfnisbefriedigung der Menschen wurzelt. Ein selbständiges Geistes- und Rechtsleben führt die Menschen zu einem lebensvollen Erkennen und Geltendmachen dieser Beziehung. Dadurch wird der Wirtschaftskreislauf so gestaltet, daß er die Beurteilung der Produktion in Abhängigkeit bringt von dem, was die Menschen bedürfen, und sie nicht beherrscht sein läßt von Mächten, bei denen die konkreten menschlichen Bedürfnisse in der abstrakten Kapital- und Lohnskala ausgelöscht erscheinen.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "삼지화된 사회적 유기체에서의 경제생활은 생산 요구와 소비 이해관계로부터 형성되는 협회들의 협동을 통해 성립합니다. 이 협회들이 신용 공여와 신용 수령에 대한 결정을 내리게 됩니다. 이러한 협회들의 협상에서는 정신 영역과 법 영역으로부터 경제생활 속으로 작용하는 동력들이 결정적인 역할을 할 것입니다. 이 협회들에게는 순수 자본주의적 지향의 필연성이 존재하지 않습니다. 왜냐하면 한 협회는 다른 협회와 상호 교류 관계에 서기 때문입니다. 이를 통해 한 생산 부문의 일면적 이해관계는 다른 생산 부문의 이해관계에 의해 조절됩니다.",
+      "de": "[ 27 ] Das Wirtschaftsleben im dreigliedrigen sozialen Organismus kommt durch das Zusammenwirken der aus den Produktionserfordernissen und Konsumtionsinteressen sich bildenden Assoziationen zustande. Diese werden die Entscheidungen haben über die Kreditgewährung und Kreditentgegennahme. In den Verhandlungen solcher Assoziationen werden die Antriebe eine entscheidende Rolle spielen, die aus dem geistigen und dem Rechtsgebiet heraus in das Wirtschaftsleben hineinwirken. Die Notwendigkeit einer bloß kapitalistischen Orientierung ist für diese Assoziationen nicht vorhanden. Denn die eine Assoziation wird mit der andern im Wechselverkehr stehen. Dadurch werden die einseitigen Interessen des einen Produktionszweiges durch diejenigen des anderen geregelt.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "신용 공여와 신용 수령에 대한 책임은 협회들에 돌아갈 것입니다. 이로써 개별 인물들의 개인적 능력의 의의가 손상되는 것이 아니라 오히려 온전히 발휘됩니다. 개인은 최선의 성과를 낼 책임을 자신의 협회에 대해 지고, 협회는 그 성과들을 목적에 맞게 사용할 책임을 다른 협회들에 대해 집니다. 이러한 책임의 분담 속에, 생산 활동이 서로의 일면성을 교정하는 관점들로부터 이루어지리라는 보장이 놓여 있습니다. 개인들의 영리 동력으로부터 공동체 생활 속으로 생산하는 것이 아니라, 공동체의 객관적으로 작용하는 필요로부터 생산하게 됩니다. 한 협회가 확인하는 수요 속에 다른 협회에 대한 신용 공여의 계기가 놓일 수 있습니다.",
+      "de": "[ 28 ] Die Verantwortung für Kreditgewährung und Kreditentgegennahme wird den Assoziationen zufallen. Dadurch wird die Bedeutung der individuellen Fähigkeiten der Einzelpersönlichkeiten nicht beeinträchtigt, sondern erst zur vollen Geltung gebracht. Der einzelne ist seiner Assoziation gegenüber verantwortlich für die bestmögliche Leistung; und die Assoziation ist anderen Assoziationen gegenüber verantwortlich für die zielgemäße Verwendung der Leistungen. In solcher Teilung der Verantwortlichkeit liegt die Gewähr dafür, daß die Produktionsbetätigung aus einander in ihrer Einseitigkeit korrigierenden Gesichtspunkten vor sich geht. Es wird nicht aus den Erwerbsantrieben der einzelnen in das Gemeinschaftsleben hinein produziert, sondern aus den sachgemäß wirkenden Bedürfnissen der Gemeinschaft heraus. In dem Bedarf, den eine Assoziation feststellt, wird die Veranlassung zur Kreditgewährung für eine andere liegen können.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "익숙한 사고방식에만 매달리는 사람은 이렇게 말할 것입니다. “그것은 ‘아름다운’ 생각입니다. 하지만 현재의 삶에서 어떻게 그런 이념들 위에 선 삶으로 들어갈 수 있겠습니까?” 중요한 것은 여기서 제안된 바가 실제로 즉시 현실로 옮겨질 수 있음을 깨닫는 것입니다. 앞서 특징지은 협회 형성을 시작하기만 하면 됩니다. 삶의 현실에 대한 건전한 감각을 조금이라도 지닌 사람이라면 이것이 아무런 어려움 없이 가능하다는 점을 의심하지 않을 것입니다. 삼지화 이념의 토대 위에 선 그러한 협회들은 낡은 제도들의 의미에서의 컨소시엄, 회사 등과 똑같이 얼마든지 잘 형성할 수 있습니다. 또한 새로운 협회들과 낡은 제도들 사이의 모든 종류의 경제 교류도 가능합니다. 낡은 것을 파괴하고 인위적으로 새로운 것으로 대체해야 한다고 생각할 필요가 전혀 없습니다. 새로운 것은 낡은 것 곁에 나란히 섭니다. 그러면 새로운 것은 자신의 내적 힘과 정당성으로 스스로를 입증하고, 낡은 것은 사회 조직에서 서서히 떨어져 나갑니다. 삼지화 이념은 낡은 것 전체가 중단되고 모든 것이 새로 ‘설치’되어야 한다고 요구하는 사회적 유기체 전체를 위한 강령이 아닙니다. 이 이념은 개별 사회 제도의 형성에서 출발할 수 있습니다. 그러면 전체의 변혁은 개별 사회 구조물들의 확산하는 삶을 통해 이루어질 것입니다. 이 이념은 그러한 방향으로 작용할 수 있기 때문에 유토피아가 아니라 현실에 부합하는 힘입니다.",
+      "de": "[ 29 ] Wer nur an gewohnten Gedankengängen hängt, der wird sagen: das sind « schöne » Gedanken; aber wie soll man aus dem gegenwärtigen Leben in ein solches hineinkommen, das auf dergleichen Ideen ruht? Es handelt sich darum, einzusehen, daß das hier Vorgeschlagene tatsächlich unmittelbar in die Wirklichkeit umgesetzt werden kann. Man hat nur nötig, den Anfang mit den gekennzeichneten Assoziationsbildungen zu machen. Daß dies ohne weiteres möglich ist, sollte eigentlich niemand bezweifeln, der einigen gesunden Sinn für die Wirklichkeiten des Lebens hat. Solche Assoziationen, die auf der Grundlage der Dreigliederungsidee ruhen, sind doch wahrlich ebensogut zu bilden wie Konsortien, Gesellschaften und so weiter im Sinne der alten Einrichtungen. Es ist aber auch jede Art von Wirtschaftsverkehr der neuen Assoziationen mit den alten Einrichtungen möglich. Man braucht durchaus nicht daran zu denken, daß das Alte zerstört und künstlich durch das Neue ersetzt werden müsse. Das Neue stellt sich neben das Alte hin. Jenes hat sich dann durch seine innere Kraft und Berechtigung zu bewähren; dieses bröckelt aus der sozialen Organisation heraus. Die Dreigliederungsidee ist nicht ein Programm für das Ganze des sozialen Organismus, das fordert, daß das ganze Alte aufhöre und alle Dinge neu « eingerichtet » werden. Diese Idee kann von der Bildung sozialer Einzeleinrichtungen ihren Ausgang nehmen. Die Umbildung eines Ganzen wird dann durch das sich verbreitende Leben der einzelnen sozialen Gebilde erfolgen. Weil diese Idee in einer solchen Richtung wirken kann, ist sie keine Utopie, sondern eine der Wirklichkeit angemessene Kraft.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "본질적인 것은 삼지화 이념을 통해 사회적 유기체에 연합된 사람들에게 객관적인 사회적 이해가 다가간다는 점입니다. 독립된 정신생활과 법생활에서 오는 동력들을 통해 경제적 관점들이 객관적인 방식으로 풍요로워집니다. 개인은 어떤 의미에서 전체의 성과에 동참하는 협력자가 됩니다. 자유로운 정신생활에의 참여, 법 토대 위에서 생성되는 관심, 경제 협회들의 상호 관계를 통해 이러한 협력자 관계가 매개됩니다.",
+      "de": "[ 30 ] Das Wesentliche ist, daß durch die Dreigliederungsidee sachgemäßes soziales Verständnis an die im sozialen Organismus vereinigten Menschen herangebracht wird. Durch die Antriebe, die aus dem selbständigen Geistes- und Rechtsleben kommen, werden die wirtschaftlichen Gesichtspunkte in sachgemäßer Weise befruchtet. Der einzelne wird in einem gewissen Sinne zu einem Mitarbeiter an den Leistungen der Gesamtheit. Durch seinen Anteil an dem freien Geistesleben, durch die auf dem Rechtsboden erzeugten Interessen, durch die Wechselbeziehungen der wirtschaftlichen Assoziationen wird diese Mitarbeiterschaft vermittelt.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "사회적 유기체의 작용은 삼지화 이념의 영향 아래 일종의 전환을 겪습니다. 현재 인간은 자본 증식과 임금 수준에서 자신이 사회적 유기체 안에 적절히 자리 잡고 있음을 확인하는 표지를 보아야 합니다. 삼지화된 사회적 유기체에서는 개별 인간들의 개인적 능력들이 법 토대에서 유래한 인간관계, 그리고 협회 활동에 기반한 경제적 생산·유통·소비와 조화를 이루며 공동체 노동의 최선의 결실을 낳을 것입니다. 그리고 자본 증식 혹은 성과와 그에 상응하는 반대급부의 균형은 사회적 활동과 제도들의 자연스러운 귀결처럼 드러날 것입니다.",
+      "de": "[ 31 ] Die Wirksamkeit des sozialen Organismus wird unter dem Einfluß der Dreigliederungsidee gewissermaßen umgestellt. Gegenwärtig muß der Mensch in der Kapitalvermehrung und in der Lohnhöhe die Kennzeichen sehen, durch die er sich in den sozialen Organismus entsprechend hineingestellt findet. Im dreigliedrigen sozialen Organismus werden die individuellen Fähigkeiten der Einzelmenschen im Zusammenklang mit den aus dem Rechtsboden stammenden menschlichen Beziehungen und der auf der Assoziationstätigkeit ruhenden wirtschaftlichen Produktion, der Zirkulation und Konsumtion die bestmögliche Fruchtbarkeit des Gemeinschaftsarbeitens ergeben. Und Kapitalvermehrung beziehungsweise Leistungsausgleich mit entsprechender Gegenleistung werden wie die Konsequenz der sozialen Betätigungen und Einrichtungen zutage treten.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "삼지화 이념은 단지 사회적 결과만이 작용하는 영역에서의 개혁에서 벗어나, 변혁하고 구축하는 활동을 원인의 영역으로 이끌고자 합니다. 이 이념을 받아들이느냐 거부하느냐는 바로 이 원인의 영역까지 파고들 의지를 낼 수 있는가에 달려 있습니다. 그리고 이 의지는 외적 제도의 고찰에서 벗어나 그 제도를 일으키는 인간으로 이어져야 합니다. 근대의 삶은 많은 영역에서 분업을 가져왔습니다. 이것은 외적 제도의 요구입니다. 나누어진 작업 영역들을 통해 일어나는 일은 생명력 있는 인간 상호 관계 속에서 그 균형을 찾아야 합니다. 분업은 인간들을 분리하지만, 사회적 유기체의 독립된 세 지체에서 올 힘들은 인간들을 다시 결합시킬 것입니다. 우리 사회생활은 인간의 분리가 그 발전의 정점에 달했다는 특징을 지닙니다. 이는 삶의 경험을 통해 인식되어야 합니다. 이를 인식하는 사람에게는 결합으로 이끄는 길에 들어설 생각을 하는 것이 필연적인 시대적 요구가 됩니다.",
+      "de": "[ 32 ] Von dem Reformieren im Gebiete, in dem nur die sozialen Wirkungen spielen, hinweg will die Dreigliederungsidee die umwandelnde und aufbauende Tätigkeit auf das Gebiet der Ursachen lenken. Bei Annahme oder Ablehnung dieser Idee kommt in Frage, ob man den Willen aufbringt, bis zu diesem Gebiet der Ursachen sich hindurchzuarbeiten. Und dieser Wille muß von der Betrachtung der äußeren Einrichtungen hinweg zu den die Einrichtungen bewirkenden Menschen führen. Das Leben der neueren Zeit hat die Arbeitsteilung auf vielen Gebieten gebracht. Diese ist ein Erfordernis der äußeren Einrichtungen. Was durch die geteilten Arbeitsgebiete bewirkt wird, muß in den lebensvollen menschlichen Wechselverhältnissen seinen Ausgleich finden. Die Arbeitsteilung trennt die Menschen; die Kräfte, die ihnen kommen werden aus den selbständig gewordenen drei Gliedern des sozialen Organismus, werden sie wieder zusammenschließen. Unser soziales Leben hat sein Gepräge davon, daß die Trennung der Menschen den Höhepunkt ihrer Entwickelung erreicht hat. Das muß durch Lebenserfahrung erkannt werden. Wer es erkennt, für den wird es zur notwendigen Zeitforderung, an das Betreten der Wege zu denken, die zum Zusammenschluß führen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "점점 더 치열해지는 신용 거래와 같은 경제생활의 구체적 현상들이 이 필연적인 시대적 요구를 비추어 줍니다. 자본주의적 지향으로의 경도가 강해질수록, 화폐경제가 발전할수록, 기업가 정신이 활발해질수록 신용 거래는 더욱 전개됩니다. 그런데 이는 건전한 사고라면 신용 거래를 실제 재화 생산과 특정 재화에 대한 인간 수요에 대한 진정한 이해로 관통할 필요를 불러일으켜야 합니다. 신용 거래는 궁극적으로, 신용 공여자가 자신의 신용 공여를 통해 일어나는 일에 책임을 느끼고, 신용 수령자가 자신이 속한 경제적 연관성 — 즉 협회들 — 을 통해 신용 공여자에게 이 책임을 위한 근거를 제공할 때에만 건전하게 작용할 수 있습니다. 건전한 국민경제에서는 단지 신용이 기업가 정신 그 자체를 촉진하는 것이 아니라, 기업가 정신이 사회적으로 유리한 방식으로 발휘되도록 하는 제도들이 존재하는 것이 중요합니다.",
+      "de": "[ 33 ] Solche konkrete Erscheinungen des Wirtschaftslebens wie der intensiver werdende Kreditverkehr beleuchten diese notwendige Zeitforderung. Je stärker die Hinneigung zur kapitalistischen Orientierung, je entwickelter die Geldwirtschaft, je tätiger der Unternehmungsgeist geworden sind, desto mehr entfaltet sich der Kreditverkehr. Der aber müßte für ein gesundes Denken das Bedürfnis hervorrufen, ihn mit einem wirklichen Verständnis der realen Gütererzeugung und des menschlichen Bedarfes nach bestimmten Gütern zu durchdringen. Er wird letzten Endes nur gesund wirken können, wenn der Kreditgewährer sich verantwortlich fühlt für dasjenige, was durch seine Kreditgewährung geschieht; und wenn der Kreditnehmer durch die wirtschaftlichen Zusammenhänge - durch die Assoziationen -, in denen er drinnensteht, dem Kreditgewährer Unterlagen für diese Verantwortlichkeit liefert. Es kann sich für eine gesunde Volkswirtschaft nicht bloß darum handeln, daß der Kredit den Unternehmungsgeist als solchen fördere, sondern darum, daß Einrichtungen vorhanden seien, durch die der Unternehmungsgeist sich in sozial günstiger Art auswirkt.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "이론적으로는 현재의 경제 거래에서 책임감의 증대가 필요하다는 점을 의심하려는 사람은 거의 없을 것입니다. 그러나 이러한 증대는, 그 활동을 통해 개별 인간에게 자신의 행동 방식으로 사회 공동체에서 무슨 일이 일어나는지를 실제로 눈앞에 보여 주는 협회들이 생겨나는가에 달려 있습니다.",
+      "de": "[ 34 ] Theoretisch wird es kaum jemand bezweifeln wollen, daß eine Erhöhung des Verantwortlichkeitsgefühls in dem gegenwärtigen Wirtschaftsverkehr notwendig ist. Diese Erhöhung hängt aber davon ab, daß Assoziationen entstehen, durch deren Tätigkeit dem einzelnen Menschen wirklich vor Augen gestellt wird, was in der sozialen Gemeinschaft durch seine Handlungsweise geschieht.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "삶의 과제가 토지 경작과 연결되어 있어 이 영역에 경험이 있는 인물들은, 토지를 관리하는 사람은 토지를 아무 상품이나 다름없는 것으로 보아서는 안 되며 토지 신용 역시 상품 신용과는 다른 방식으로 공여되어야 한다고 정당하게 주장합니다. 그러나 개인의 등 뒤에, 개별 경제 영역들의 관계로부터 토지 경제에 다른 생산 부문과는 다른 성격을 부여하는 협회들이 서 있지 않다면, 현재의 경제 순환 속에서 그러한 인식들이 실천적 의의를 얻는 것은 불가능합니다.",
+      "de": "[ 35 ] Es wird von Persönlichkeiten, deren Lebensaufgabe mit der Bodenbewirtschaftung zusammenhängt und die daher Erfahrung auf diesem Gebiete haben, mit Recht behauptet, daß, wer Grund und Boden zu verwalten hat, diesen nicht wie eine beliebige Ware betrachten dürfe, und daß auch der Landkredit auf andere Art gewährt werden müsse als der Warenkredit. Aber es ist unmöglich, daß im gegenwärtigen Wirtschaftskreislauf solche Erkenntnisse eine praktische Bedeutung gewinnen, wenn nicht hinter dem einzelnen die Assoziationen stehen, die aus den Beziehungen der einzelnen Wirtschaftsgebiete heraus der Bodenwirtschaft ein anderes Gepräge geben als einem anderen Produktionszweige.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "어떤 사람들이 이러한 서술을 듣고 “결국 인간의 수요가 모든 생산의 주인이며, 예를 들어 어느 구석에서든 수요가 그 일을 정당화하지 않으면 누구도 신용을 주거나 받을 수 없는데, 이 모든 것이 다 무슨 소용인가?”라고 말하는 것은 충분히 이해할 만합니다. 심지어 “결국 사회적 제도에 대해 고안된 모든 것은 ‘수요와 공급’이 자동적으로도 틀림없이 규정하는 것을 의식적으로 형성하는 것에 불과하다”고 말할 수도 있을 것입니다. 그러나 더 자세히 들여다보는 사람에게는, 사회적 유기체의 삼지화 이념에서 출발하는 사회 문제 논의에서 중요한 것은 수요와 공급의 기치 아래 이루어지는 자유로운 거래 대신 강제경제를 놓는 것이 아니라, 본질적으로 한 인간의 생산물 가치가 그 생산자가 생산에 들인 시간 동안 필요로 하는 다른 재화들의 가치와 상응하도록 생활 재화의 상호 가치를 형성하는 것임이 투명하게 보일 것입니다. 자본주의적 지향에서 어떤 재화를 생산할지 여부는 수요가 결정할 수 있습니다. 그러나 어떤 재화가 방금 특징지은 의미에서의 그 가치에 상응하는 가격으로 생산될 수 있는지 여부는 수요만으로 결정할 수 없습니다. 이 결정은 오직 사회적 유기체 전체로부터 개별 생활 재화의 평가가 성립하게 하는 제도들을 통해서만 이루어질 수 있습니다. 그러한 제도들이 추구할 만한 가치가 있음을 의심하는 사람은, 수요와 공급만의 지배 아래서는 그 충족이 사회적 유기체의 문명을 높이는 인간의 필요들이 시들어 버린다는 점을 볼 눈이 없으며, 그러한 필요의 충족을 사회적 유기체의 동력들 속에 편입시키려는 노력에 대한 감각이 결여되어 있습니다. 인간의 필요와 인간 성과의 가치 사이에 균형을 창조하는 데서 사회적 유기체의 삼지화를 향한 노력은 자신의 내용을 봅니다.",
+      "de": "[ 36 ] Es ist durchaus begreiflich, daß manche Menschen zu solchen Ausführungen sagen: wozu das alles, da doch schließlich der menschliche Bedarf der Herr aller Produktion ist und zum Beispiel niemand zur Kreditgewährung oder Kreditentgegennahme kommen kann, wenn nicht aus irgendeiner Ecke heraus ein Bedarf die Sache rechtfertigt. Man könnte sogar sagen: schließlich ist doch alles, was da über soziale Einrichtungen erdacht wird, nichts weiter als ein bewußtes Gestalten dessen, was sicher auch automatisch « Angebot und Nachfrage » regeln. Wer aber genauer zusieht, dem wird durchsichtig werden, daß es bei den Auseinandersetzungen über die soziale Frage, die von der Idee der Dreigliederung des sozialen Organismus ausgehen, nicht darauf ankommt, an die Stelle des freien Verkehrs im Zeichen von Angebot und Nachfrage eine Zwangswirtschaft zu setzen, sondern darauf, die gegenseitigen Werte der Lebensgüter so zu gestalten, daß im wesentlichen der Wert eines Menschenerzeugnisses dem Werte der anderen Güter entspricht, für welche der Erzeuger in der Zeit Bedarf hat, die er auf die Erzeugung verwendet. Ob man bei kapitalistischer Orientierung ein Gut erzeugen will, darüber mag die Nachfrage entscheiden; ob ein Gut erzeugt werden kann zu einem Preise, der seinem Werte im gekennzeichneten Sinne entspricht, darüber kann nicht die Nachfrage allein entscheiden. Diese Entscheidung kann nur durch Einrichtungen bewirkt werden, durch die aus dem ganzen sozialen Organismus heraus die Bewertung der einzelnen Lebensgüter zustande kommt. Wer bezweifeln will, daß solche Einrichtungen erstrebenswert seien, der hat kein Auge dafür, daß bei dem bloßen Walten von Angebot und Nachfrage menschliche Bedürfnisse verkümmern, deren Befriedigung die Zivilisation eines sozialen Organismus erhöht; und ihm fehlt der Sinn für ein Streben, das die Befriedigung solcher Bedürfnisse in die Antriebe des sozialen Organismus einfügen will. In dem Schaffen des Ausgleichs zwischen den menschlichen Bedürfnissen und dem Werte der menschlichen Leistungen sieht das Streben nach der Dreigliederung des sozialen Organismus seinen Inhalt.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "ga": "GA028",
+  "section_id": "front_09",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "제7장",
+    "de": "Chapter VII",
+    "en": "Chapter VII"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "제7장",
+      "de": "Chapter VII",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "저는 『괴테 세계관의 인식론』의 이념들을, 운명이 저를 한 가정으로 이끌어 그 품 안에서 수많은 아름다운 시간과 행복한 생애의 한 시기를 보내게 해주었던 시절에 집필했습니다. 제 친구들 가운데는 오래전부터 밝고 화사한 성품과 삶과 인간에 대한 적확한 통찰, 그리고 솔직하고 진실한 태도 때문에 제가 몹시 좋아하게 된 친구가 하나 있었습니다. 그가 다른 공통의 친구들과 함께 저를 자기 집으로 초대했습니다. 그곳에서 우리는 그 친구 외에 그 집의 두 딸, 곧 그의 누이들과, 곧 큰딸의 약혼자임을 알게 된 한 남자를 만났습니다.",
+      "de": "[ 1 ] Die Ideen einer «Erkenntnistheorie der Goethe'schen Weltanschauung» schrieb ich in einer Zeit nieder, in der mich das Schicksal in eine Familie einführte, die mich viele schöne Stunden und einen glücklichen Lebensabschnitt in ihrem Kreise verleben ließ. Unter meinen Freunden war seit längerer Zeit einer, den ich wegen seines frischen sonnigen Wesens, wegen seiner treffsicheren Bemerkungen über Leben und Menschen, und wegen seiner ganzen offenen, treuen Art sehr lieb gewonnen hatte. Er führte mich mit anderen gemeinsamen Freunden in sein Haus ein. Dort trafen wir außer dem Freunde noch zwei Töchter des Hauses, seine Schwestern, und einen Mann, in dem wir bald den Bräutigam der älteren Tochter anzuerkennen hatten.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이 가정의 배후에는 우리가 결코 보지 못한 어떤 미지의 존재가 감돌고 있었습니다. 바로 그 남매들의 아버지였습니다. 그는 거기에 있으면서도 있지 않았습니다. 우리는 사방에서 그 미지의 인물에 대한 이야기를 조금씩 들었습니다. 들려오는 이야기로 보아 그는 무언가 특이한 사람임에 틀림없었습니다. 남매들은 처음에 분명 옆방에 있을 아버지에 대해 전혀 말하지 않았습니다. 점차 시간이 흐르면서야 그에 대해 한두 마디씩 언급하게 되었습니다. 모든 말에는 진정한 경외심이 배어 있었습니다. 그들이 아버지를 뛰어난 인물로 존경하고 있음을 느낄 수 있었습니다. 그러나 동시에 우리가 우연히라도 아버지의 모습을 보게 될까 봐 몹시 조심스러워한다는 것도 느꼈습니다.",
+      "de": "[ 2 ] Im Hintergrunde dieser Familie schwebte etwas Unbekanntes, das wir nie zu sehen bekamen. Es war der Vater der Geschwister. Er war da und auch nicht da. Wir bekamen von den verschiedensten Seiten etwas über den uns Unbekannten zu hören. Er mußte, nach den Reden, die wir vernahmen, etwas Sonderbares sein. Die Geschwister sprachen anfangs gar nicht über den Vater, der doch im nächsten Zimmer sein mußte. Erst allmählich kam es dazu, daß sie die eine oder die andere Bemerkung über ihn machten. Jedes Wort war eingegeben von echter Ehrfurcht. Man fühlte, daß sie in ihm einen bedeutenden Menschen verehrten. Aber man empfand auch, daß sie eine große Scheu davor hatten, wir könnten ihn doch durch einen Zufall zu Gesicht bekommen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이 가정에서 나눈 우리의 대화는 대개 문학적인 내용이었습니다. 그러면 이런저런 이야기에 이어 남매들이 아버지의 서재에서 여러 책을 가져오곤 했습니다. 그런 사정 덕분에 저는 정작 그분 자신은 한 번도 뵙지 못하면서도, 옆방의 그 남자가 읽던 많은 책을 점차 알게 되었습니다.",
+      "de": "[ 3 ] Unsere Gespräche im Kreise der Familie hatten zumeist literarischen Inhalt. Da wurde denn, um an dies oder jenes anzuknüpfen, von den Geschwistern manches Buch aus der Bibliothek des Vaters herbeigeholt. Und die Umstände brachten es mit sich, daß ich nach und nach mit Vielem bekannt wurde, was der Mann im nächsten Zimmer las, wogegen ich ihn selbst nie zu sehen bekam.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "결국 저는 그 미지의 인물에 관한 많은 일을 묻지 않을 수 없었습니다. 그리하여 남매들의 절제되었으면서도 너무나 많은 것을 드러내는 말들을 통해, 제 영혼 앞에 점차 그 기묘한 인물의 상이 그려졌습니다. 저는 저에게도 뛰어난 인물로 여겨진 그 남자를 사랑하게 되었습니다. 마침내 저는 그를, 삶의 힘겨운 경험들로 인해 오직 자기 내면의 세계에만 몰두하고 사람들과의 모든 교류를 피하게 된 인물로 존경하게 되었습니다.",
+      "de": "[ 4 ] Ich konnte zuletzt nicht mehr anders, als nach vielem zu fragen, was sich auf den Unbekannten bezog. Und so entstand vor meiner Seele allmählich aus den zwar zurückhaltenden, aber doch so vieles verratenden Reden der Geschwister ein Bild der merkwürdigen Persönlichkeit. Ich liebte den Mann, der auch mir als ein bedeutender erschien. Ich verehtte zuletzt in ihm einen Menschen, den das Leben durch schwere Erfahrungen dazu gebracht hatte, sich nur mehr mit der Welt in seinem Innern zu beschäftigen und allen Verkehr mit Menschen zu meiden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "어느 날 방문객인 우리에게 그분이 편찮으시다는 소식이 전해졌고, 얼마 뒤 별세하셨다는 소식을 들어야 했습니다. 남매들은 저에게 추도사를 맡겼습니다. 저는 앞서 말한 방식으로만 알게 된 그 인물에 대해 마음이 이끄는 대로 말했습니다. 가족과 한 딸의 약혼자, 그리고 제 친구들만 참석한 장례식이었습니다. 남매들은 제가 추도사에서 아버지의 모습을 충실히 그려 냈다고 말해 주었습니다. 그들의 말투와 눈물에서 그것이 진심임을 느낄 수 있었습니다. 그리고 저 역시 그분이 마치 자주 교류했던 것처럼 제게 정신적으로 가까이 계셨음을 알고 있었습니다. 작은딸과 저 사이에는 점차 아름다운 우정이 싹텄습니다. 그녀에게는 참으로 독일 소녀의 원형 같은 면모가 있었습니다. 그녀는 영혼 속에 억지로 배운 교양 같은 것은 전혀 지니지 않은 채, 고귀한 절제 속에 순수하고 우아한 자연스러움을 살아냈습니다. 그리고 그녀의 이러한 절제는 저에게도 똑같은 절제를 불러일으켰습니다. 우리는 서로 사랑했고 두 사람 다 그것을 아주 분명히 알고 있었지만, 두 사람 다 서로 사랑한다고 말할 수줍음을 이겨 내지 못했습니다. 그리하여 사랑은 우리가 나눈 말들 속에가 아니라 말들 사이에 살아 있었습니다. 그 관계는 제 느낌으로는 영혼적으로 가장 깊은 것이었으나, 영혼적인 것을 넘어 단 한 걸음도 나아갈 가능성을 찾지 못했습니다.",
+      "de": "[ 5 ] Eines Tages wurde uns Besuchern gesagt, daß der Mann krank sei, und bald darauf mußte man uns seinen Tod berichten. Die Geschwister übertrugen mir die Grabrede. Ich sprach, was mir das Herz eingab über die Persönlichkeit, die ich nur auf die geschilderte Art kennen gelernt hatte. Es war ein Begräbnis, bei dem nur die Familie, der Bräutigam der einen Tochter und meine Freunde anwesend waren. Die Geschwister sagten mir, daß ich ein treues Bild ihres Vaters in meiner Grabrede gegeben habe. Und an ihrer Art zu sprechen, an ihren Tränen konnte ich empfinden, daß dies wirklich ihre Überzeugung war. Und ich wußte ja auch, daß mir der Mann geistig so nahe stand, als ob ich viel mit ihm verkehrt hätte. Zwischen der jüngeren Tochter und mir entstand allmählich ein schönes Freundschaftsverhältnis. Sie hatte wirklich etwas von dem Urbild eines deutschen Mädchens an sich. Sie trug nichts von angelernter Bildung in ihrer Seele, sondern lebte eine ursprüngliche, anmutige Natürlichkeit mit edler Zurückhaltung dar. Und diese ihre Zurückhaltung löste eine gleiche in mir aus. Wir liebten einander und wußten beide das wohl ganz deutlich; aber konnten auch beide nicht die Scheu davor überwinden, uns zu sagen, daß wir uns liebten. Und so lebte die Liebe zwischen den Worten, die wir miteinander sprachen, nicht in denselben. Das Verhältnis war seelisch nach meinem Gefühle das innigste; aber es fand nicht die Möglichkeit, auch nur einen Schritt über das Seelische hinaus zu tun.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "저는 이 우정 속에서 기뻤고, 그 벗을 삶 속의 태양 같은 존재로 느꼈습니다. 그러나 삶은 훗날 우리를 갈라놓았습니다. 기쁜 만남의 시간들 뒤에는 짧은 편지 왕래가 남았고, 그 뒤에는 아름답게 보낸 생애의 한 시기에 대한 애틋한 회상이 남았습니다. 그러나 그 회상은 이어진 평생 동안 제 영혼의 깊은 곳에서 거듭 떠올랐습니다.",
+      "de": "[ 6 ] Ich war froh in dieser Freundschaft; ich fühlte die Freundin als Sonnenhaftes im Leben. Doch dieses Leben hat uns später auseinandergeführt. Von Stunden freudigen Zusammenseins blieb dann noch ein kurzer Briefwechsel, dann noch wehmütiges Gedenken an einen schön verlebten Lebensabschnitt. Ein Gedenken, das aber durch das ganze folgende Leben immer wieder aus den Tiefen meiner Seele herauftauchte.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "같은 시기에 어느 날 제가 슈뢰어를 찾아갔습니다. 그는 방금 받은 한 인상에 온통 사로잡혀 있었습니다. 마리 오이게니 델레 그라치에의 문학 작품을 알게 된 것이었습니다. 당시 그녀의 작품으로는 시집 한 권, 서사시 『헤르만』, 희곡 『사울』, 그리고 소설 『집시 여인』이 나와 있었습니다. 슈뢰어는 열광적으로 이 작품들에 대해 이야기했습니다. \"게다가 이 모든 것을 한 젊은 여성이 열여섯 살이 되기도 전에 썼답니다.\"라고 그는 말했습니다. 그는 로베르트 치머만이 그녀를 두고 자신이 평생 만난 유일한 진정한 천재라고 말했다고 덧붙였습니다.",
+      "de": "[ 7 ] In derselben Zeit war es, daß ich einmal zu Schröer kam. Er war ganz erfüllt von einem Eindruck, den er eben erhalten hatte. Er war mit den Dichtungen Marie Eugenie delle Grazies bekannt geworden. Es lagen von ihr damals vor: ein Bändchen Gedichte, ein Epos «Herman», ein Drama «Saul» und eine Erzählung «Die Zigeunerin». Schröer sprach mit Enthusiasmus von diesen Dichtungen. «Und das alles hat eine junge Persönlichkeit vor Vollendung ihres sechzehnten Jahres geschrieben», sagte er. Er fügte hinzu: Robert Zimmermann habe gesagt, das sei das einzige wirkliche Genie, das er in seinem Leben kennen gelernt habe.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "슈뢰어의 열광에 이끌려 저도 그 작품들을 단숨에 읽었습니다. 저는 그 여류 시인에 관한 문화 칼럼을 썼습니다. 그 덕분에 그녀를 방문할 수 있는 큰 기쁨을 얻었습니다. 그 방문에서 저는 평생 동안 제 영혼 앞에 자주 떠올랐던 대화를 그녀와 나누었습니다. 당시 그녀는 이미 대작인 서사시 『로베스피에르』에 착수해 있었습니다. 그녀는 이 작품의 근본 사상에 대해 이야기했습니다. 그때 이미 그녀의 말에는 염세적인 근본 기조가 울려 퍼졌습니다. 제게 그녀의 감정은 마치 로베스피에르 같은 인물을 통해 모든 이상주의의 비극을 그려 내려는 것처럼 보였습니다. 이상은 인간의 가슴속에서 태어나지만, 이념 없고 잔인하며 파괴적인 자연의 작용 앞에서는 아무런 힘도 쓰지 못합니다. 자연은 모든 이상적인 것을 향해 \"너는 단지 환상일 뿐, 내가 거듭 무(無)로 되던져 버리는 나의 가상 피조물일 뿐이다\"라고 가차 없이 외친다는 것입니다.",
+      "de": "[ 8 ] Schröers Enthusiasmus führte mich dazu, die Dichtungen in einem Zuge nun auch zu lesen. Ich schrieb ein Feuilleton über die Dichterin. Das brachte mir die große Freude, sie besuchen zu können. Bei diesem Besuche konnte ich ein Gespräch mit der Dichterin haben, das mir oft im Leben vor der Seele gestanden hat. Sie hatte sich damals bereits an eine Aufgabe größten Stiles gemacht, an ihr Epos «Robespierre». Sie sprach über die Grundideen dieser Dichtung. Schon damals tönte durch ihre Reden eine pessimistische Grundstimmung durch. Mir erschien ihre Empfindung so, als ob sie in einer Persönlichkeit wie Robespierre die Tragik alles Idealismus darstellen wollte. Ideale entstehen in der Menschenbrust; aber sie haben keine Macht gegenüber dem ideenlosen, grausamen, zerstörenden Wirken der Natur, die allem Idealen ihr unerbittliches «du bist nur Illusion, ein Scheingeschöpf von mir, das ich immer wieder ins Nichts zurückwerfe» entgegenschreit.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "그것이 그녀의 확신이었습니다. 시인은 이어 저에게 또 다른 문학 구상인 『사타니데』에 대해 이야기했습니다. 그녀는 잔인하고 이념 없으며 모든 것을 짓밟는 자연 속에서 인간에게 계시되는 권능, 곧 신의 대극(對極)을 근원적 존재로 묘사하고자 했습니다. 그녀는 존재의 심연에서 솟아올라 이 존재를 지배하는 그 폭력에 대해 참으로 천재적으로 말했습니다. 저는 깊은 충격을 안고 시인의 집을 나섰습니다. 그녀가 말한 위대함이 제 앞에 서 있었으나, 그녀 사상의 내용은 제 정신 앞에 서 있던 세계관의 모든 것과 정반대였습니다. 그러나 저는 내용이 제게 완전히 거슬리더라도 제게 위대하게 보이는 것에 찬탄과 관심을 아끼는 성향이 결코 없었습니다. 오히려 저는 스스로에게 말했습니다. 세계 속의 이러한 대립들도 어딘가에서는 반드시 조화를 찾을 것이다. 그 덕분에 저는 제게 거슬리는 것에도 마치 그것이 제 자신의 영혼 상태와 같은 방향에 있는 것처럼 이해심을 가지고 따라갈 수 있었습니다.",
+      "de": "[ 9 ] Das war ihre Überzeugung. Die Dichterin sprach dann zu mir von einem weiteren dichterischen Plan, einer «Satanide». Sie wollte das Gegenbild Gottes als das Urwesen darstellen, das in der grausamen, ideenlosen, zermalmenden Natur die für den Menschen sich offenbarende Macht ist. Sie sprach mit wahrer Genialität von dieser aus dem Abgrund des Seins herauf dieses Sein beherrschenden Gewalt. Ich ging tief erschüttert von der Dichterin weg. Die Größe, mit der sie gesprochen hatte, stand vor mir; der Inhalt ihrer Ideen war das Gegenbild alles dessen, was mir als Anschauung von der Welt vor dem Geiste stand. Aber ich war niemals geneigt, dem, was mir als groß erschien, meine Bewunderung und mein Interesse zu versagen, auch wenn es mir inhaltlich ganz widerstrebte. Ja, ich sagte mir: solche Gegensätze in der Welt müssen irgendwo doch ihre Harmonie finden. Und das machte mir möglich, verständnisvoll dem Widerstrebenden so zu folgen, als ob es in der Richtung meiner eigenen Seelenverfassung läge.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "얼마 뒤 저는 델레 그라치에의 집에 초대되었습니다. 슈뢰어와 그의 부인, 그리고 슈뢰어 집안의 여자 친구 한 분을 포함한 여러 인사 앞에서 그녀가 자신의 『로베스피에르』를 낭독하기로 되어 있었습니다. 우리는 높은 시적 비상을 지녔으되 염세적 기조와 다채로운 자연주의로 가득한 장면들을 들었습니다. 삶이 가장 충격적인 측면에서 그려져 있었습니다. 운명에 의해 내면적으로 배신당한 위대한 인물들이 떠올랐다가 가슴 아픈 비극 속에 가라앉았습니다. 그것이 제 인상이었습니다. 슈뢰어는 불쾌해했습니다. 그에게 예술은 그런 '끔찍한 것'의 심연으로 내려가서는 안 되는 것이었습니다. 부인들은 자리를 떴습니다. 일종의 경련을 일으킬 지경이었기 때문입니다. 저는 슈뢰어에게 동의할 수 없었습니다. 그는 비록 끔찍한 것이 정직하게 체험된 것이라 하더라도 한 인간의 영혼 속 끔찍한 체험은 결코 문학이 되어서는 안 된다는 감정에 완전히 사로잡혀 있는 것처럼 제게 보였기 때문입니다. 얼마 뒤 델레 그라치에의 시 한 편이 발표되었는데, 거기서 자연은 최고의 권능으로 찬양되되, 오직 인간을 현혹하기 위해서만 모든 이상적인 것을 존재로 불러냈다가 현혹이 이루어지면 무로 되던져 버림으로써 이상을 조롱하는 존재로 그려졌습니다.",
+      "de": "[ 10 ] Kurz darauf wurde ich eingeladen zu delle Grazie. Sie sollte vor einer Anzahl von Persönlichkeiten, zu denen auch Schröer und seine Frau, sowie eine Freundin des Schröer'schen Hauses gehörten, aus ihrem «Robespierre» vorlesen. Wir hörten Szenen von hohem dichterischem Schwung, aber in pessimistischem Grundton, von farbenreichem Naturalismus; das Leben von seinen erschütterndsten Seiten gemalt. Vom Schicksal innerlich betrogene Menschengrößen tauchten auf und sanken hinunter in ergreifender Tragik. Das war mein Eindruck. Schröer wurde unwillig. Für ihn durfte die Kunst nicht in solche Untiefen des «Schrecklichen» hinuntersteigen. Die Damen entfernten sich. Sie hatten eine Art von Krämpfen bekommen. Ich konnte mit Schröer nicht übereinstimmen. Denn er schien mir von dem Gefühle ganz durchdrungen, daß zur Dichtung niemals werden dürfe, was schreckliches Erlebnis in der Seele eines Menschen ist, auch wenn dieses Schreckliche ehrlich erlebt ist. Bald darnach erschien von delle Grazie ein Gedicht, in dem die Natur als höchste Macht besungen wird, aber so, daß sie Hohn spricht allem Idealen, das sie nur ins Dasein ruft, um den Menschen zu betören, und das sie ins Nichts zurückwirft, wenn die Betörung erreicht ist.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "저는 이 시를 계기로 「자연과 우리의 이상」이라는 논문을 썼는데, 공개 출판하지 않고 소량만 인쇄했습니다. 그 글에서 저는 델레 그라치에의 견해가 지닌 일견의 정당성에 대해 말했습니다. 자연 속에 놓여 인간 이상에 적대적인 것에 눈을 감지 않는 견해가, 존재의 심연을 볼 눈이 없는 '천박한 낙관주의'보다 제게는 더 높이 서 있다고 말했습니다. 그러나 동시에 저는 인간의 내면적인 자유로운 본질이 삶에 의미와 내용을 부여하는 것을 스스로 창조하며, 내면에서 생겨나야 할 것이 행복을 베푸는 자연을 통해 밖에서 주어진다면 이 본질은 온전히 전개될 수 없을 것이라고 말했습니다.",
+      "de": "[ 11 ] Ich schrieb in Anknüpfung an dieses Gedicht einen Aufsatz «Die Natur und unsere Ideale», den ich nicht veröffentlichte, sondern in einer geringen Anzahl von Exemplaren drucken ließ. Darin sprach ich von dem Scheine der Berechtigung, welche die Anschauung delle Grazies hat. Ich sagte, daß mir eine Anschauung, die sich nicht verschließt vor dem Feindlichen, das in der Natur gegenüber den menschlichen Idealen liegt, höher stehe als ein «flacher Optimismus», der für die Abgründe des Seins keinen Blick hat. Aber ich sprach auch davon, daß die innere freie Wesenheit des Menschen aus sich erschafft, was dem Leben Sinn und Inhalt gibt, und daß diese Wesenheit sich nicht voll entfalten könnte, wenn ihr von außen, durch eine glückspendende Natur zukäme, was im Innern entstehen soll.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "이 논문 때문에 저는 큰 고통을 겪었습니다. 슈뢰어가 그 글을 받아 보고는 제게 편지를 보내, 내가 염세주의에 대해 그렇게 생각한다면 우리는 서로를 한 번도 이해하지 못한 셈이며, 이 논문에서 내가 말한 것처럼 자연에 대해 말하는 사람은 괴테의 말 \"너 자신을 알고 세계와 평화롭게 살라\"를 충분히 깊이 받아들일 수 없음을 보여 주는 것이라고 했습니다.",
+      "de": "[ 12 ] Durch diesen Aufsatz erlebte ich einen großen Schmerz. Als ihn Schröer empfangen hatte, schrieb er mir, daß, wenn ich so über den Pessimismus denke, wir uns nie verstanden hätten. Und wer von der Natur so spreche wie ich in diesem Aufsatze, der zeige damit, daß er Goethes Worte «Erkenne dich und leb' mit der Welt in Frieden» nicht tief genug nehmen könne.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "가장 강한 애착으로 헌신하던 분으로부터 이런 편지를 받았을 때 저는 영혼 깊은 곳에서 충격을 받았습니다. 슈뢰어는 예술 속에서 아름다움으로 작용하는 조화에 대한 죄악을 감지하면 격정적으로 흥분하곤 했습니다. 그는 자신의 기준으로 그 죄악을 보게 되자 델레 그라치에에게서 등을 돌렸습니다. 그리고 제가 그 여류 시인에 대한 찬탄을 간직하는 것을 자신과 괴테 모두에게서 떨어져 나가는 배반으로 여겼습니다. 그는 제 논문에서 자기 내면으로부터 자연의 장애를 극복하는 인간 정신에 대해 제가 말한 바를 보지 못하고, 제가 자연적 외부 세계는 인간의 참된 내적 만족의 창조자가 될 수 없다고 주장한 데서 상처를 받았습니다. 저는 일정한 한계 내에서의 정당성에도 불구하고 염세주의가 궁극적으로 무의미함을 서술하고자 했으나, 슈뢰어는 염세주의에 대한 그 어떤 경도 속에서도 그가 '타 버린 정신들의 찌꺼기'라고 부른 것만을 보았습니다.",
+      "de": "[ 13 ] Ich war im tiefsten meiner Seele betroffen, als ich diese Zeilen von der Persönlichkeit empfing, an die ich mit stärkster Anhänglichkeit hingegeben war. Schröer konnte in leidenschaftliche Erregung kommen, wenn er eine Versündigung gegen die als Schönheit wirkende Harmonie in der Kunst wahrnahm. Er wandte sich von delle Grazie ab, als er diese Versündigung nach seiner Auffassung bemerken mußte. Und er betrachtete bei mir die Bewunderung, die ich für die Dichterin behielt, als einen Abfall von ihm und von Goethe zugleich. Er sah in meinem Aufsatze nicht, was ich von dem aus dem eigenen Innern die Hemmnisse der Natur überwindenden Menschengeiste sagte; er war davon verletzt, daß ich von der natürlichen Außenwelt behauptete, sie könne nicht die Schöpferin der wahren inneren Befriedigung des Menschen sein. Ich wollte die Bedeutungslosigkeit des Pessimismus trotz seiner Berechtigung innerhalb gewisser Grenzen darstellen; Schröer sah in jeder Hinneigung zum Pessimismus etwas, was er «die Schlacke ausgebrannter Geister» nannte.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "마리 오이게니 델레 그라치에의 집에서 저는 제 삶의 아름다운 시간들을 보냈습니다. 그녀는 매주 토요일 저녁 손님을 맞았습니다. 수많은 정신적 경향의 인물들이 그곳에 모여들었습니다. 시인이 그 중심을 이루었습니다. 그녀는 자신의 작품을 낭독했고, 단호한 어조로 자신의 세계관 정신에 따라 말했으며, 그 세계관의 이념들로 인간 삶을 조명했습니다. 그것은 태양의 조명이 아니었습니다. 실은 언제나 달빛의 음울함이었고, 위협적인 구름 낀 하늘이었습니다. 그러나 인간의 거처에서 그 음울함 속으로 불길이 치솟아 올라, 인간들이 스스로를 태워 버리는 열정과 환상을 실어 나르는 듯했습니다. 그러면서도 모든 것이 인간적으로 감동적이었고 늘 마음을 사로잡았으며, 쓰라림은 완전히 정신화된 인격의 고귀한 마력에 감싸여 있었습니다.",
+      "de": "[ 14 ] Im Hause Marie Eugenie delle Grazies verlebte ich schöne Stunden meines Lebens. Sie hatte jeden Sonnabend Besuchsabend. Es waren Persönlichkeiten vieler Geistesrichtungen, die sich da einfanden. Die Dichterin bildete den Mittelpunkt. Sie las aus ihren Dichtungen vor; sie sprach im Geiste ihrer Weltauffassung mit entschiedener Wortgeberde; sie beleuchtete mit den Ideen dieser Auffassung das Menschenleben. Es war keine Sonnenbeleuchtung. Eigentlich immer Mondendüsterkeit. Drohender Wolkenhimmel. Aber aus den Wohnungen der Menschen stiegen in die Düsternis Feuerflammen hinauf, wie die Leidenschaften und Illusionen tragend, in denen sich die Menschen verzehren. Alles aber auch menschlich ergreifend, stets fesselnd, das Bittere von dem edlen Zauber einer ganz durchgeistigten Persönlichkeit umflossen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "델레 그라치에의 곁에는 시인의 스승이자 훗날 자상하고 고귀한 친구가 된 가톨릭 사제 라우렌츠 뮐너가 있었습니다. 그는 당시 대학교 신학부의 그리스도교 철학 교수였습니다. 그는 얼굴뿐만 아니라 온몸의 모습에서 영혼적-금욕적으로 보낸 정신적 발전의 결실을 드러내고 있었습니다. 철학 문제에서는 회의론자였으나 철학, 예술관, 문학의 모든 방면에 걸쳐 철저히 교양을 쌓은 인물이었습니다. 그는 가톨릭 교권주의 일간지 『조국』에 예술과 문학에 관한 자극적인 기사를 기고했습니다. 시인의 염세적 세계관과 인생관은 늘 그의 입을 통해서도 흘러나왔습니다.",
+      "de": "[ 15 ] An delle Grazies Seite erschien Laurenz Müllner, katholischer Priester, der Lehrer der Dichterin und spätere vorsorgliche edle Freund. Er war damals Professor für christliche Philosophie an der theologischen Fakultät der Universität. Er hatte nicht nur das Gesicht, sondern die ganze Gestalt im Ausdrucke des Ergebnisses einer Seelisch-asketisch verbrachten geistigen Entwickelung. Ein Skeptiker in philosophischen Dingen, gründlich durchgebildet nach allen Seiten der Philosophie, der Kunstanschauung, der Literatur. Er schrieb für das katholisch-klerikale Tagblatt «Vaterland» anregende Artikel über Künstlerisches und Literarisches. Die pessimistische Welt- und Lebensauffassung der Dichterin sprach stets auch aus seinem Munde.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "두 사람을 하나로 묶은 것은 괴테에 대한 격렬한 반감이었습니다. 반면 그들의 관심은 셰익스피어와, 삶의 고통스러운 무게나 인간 본성의 자연주의적 방황에서 태어난 근대 작가들에게 쏠려 있었습니다. 도스토옙스키가 그들의 온전한 사랑을 받았고, 레오폴트 폰 자허-마조흐는 현대의 수렁 같은 삶 속에서 파괴되어 마땅한 너무나 인간적인 것들이 싹트는 모습을 어떤 진실 앞에서도 주저하지 않고 그려 내는 탁월한 작가로 여겨졌습니다. 라우렌츠 뮐너에게 괴테 반감은 가톨릭 신학자 특유의 색채를 띠고 있었습니다. 그는 괴테를 인간적으로 추구할 만한 것의 대척점으로 규정한 바움가르트너의 괴테 평전을 극찬했습니다. 델레 그라치에에게는 괴테에 대한 깊은 개인적 반감 같은 것이 있었습니다.",
+      "de": "[ 16 ] Die Beiden vereinigte eine heftige Abneigung gegen Goethe; dagegen war ihr Interesse Shakespeare und den neueren aus der leidensvollen Schwere des Lebens, oder den naturalistischen Verirrungen der Menschennatur geborenen Dichtern zugewendet. Dostojewskij hatte ihre ganze Liebe; Leopold v. Sacher-Masoch sahen sie als einen glänzenden, vor keiner Wahrheit zurückschreckenden Darsteller dessen an, was im modernen Sumpfleben als zerstörenswurdiges Allzumenschliches hervorsproßt. Bei Laurenz Müllner hatte die Goetheabneigung etwas von der Farbe des katholischen Theologen. Er pries Baumgartners Goethe-Monographie, die Goethe als den Widerpart des Menschlich-Erstrebenswerten charakterisiert. Bei delle Grazie war etwas wie eine tiefe persönliche Antipathie gegen Goethe vorhanden.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "이 두 사람 주위로 신학부 교수들과 지극히 섬세한 학식을 지닌 가톨릭 사제들이 모여들었습니다. 그중에서도 무엇보다 늘 강렬한 자극을 준 분은 하일리겐크로이츠 시토회 수도사제 빌헬름 노이만이었습니다. 뮐너는 그의 방대한 학식 때문에 그를 마땅히 존경했습니다. 언젠가 노이만이 없는 자리에서 제가 그의 원대한 지식에 대해 열광적인 찬탄을 표하자 뮐너는 \"맞소, 노이만 교수는 온 세상과 거기 더해 마을 세 개까지 다 알고 있소\"라고 말했습니다. 저는 델레 그라치에의 집을 나설 때면 기꺼이 이 박식한 분과 동행했습니다. 저는 학문적 인물의 '이상'이면서 동시에 '교회의 충실한 아들'이었던 이분과 아주 많은 대화를 나누었습니다. 여기서는 그중 두 가지만 언급하고자 합니다. 하나는 그리스도의 본질에 관한 것이었습니다. 저는 나사렛 예수가 초지상적 영향을 통해 그리스도를 자기 안에 받아들였으며, 그리스도는 골고타의 신비 이래 정신적 존재로서 인류 발전과 함께 살아 계신다는 저의 견해를 밝혔습니다. 이 대화는 제 영혼에 깊이 각인되어 거듭 떠올랐습니다. 저에게 깊이 의미 있는 대화였기 때문입니다. 사실 그때 대화한 것은 세 사람이었습니다. 노이만 교수와 저, 그리고 보이지 않는 제삼자, 곧 영적인 눈에 보일 듯 노이만 교수 뒤에서 그를 따라다니며 위협하듯 서 있다가 이 학자의 섬세한 논리가 제 말에 너무 멀리 동의할 때마다 꾸짖듯 그의 어깨를 두드리던 가톨릭 교의학의 의인화였습니다. 이분에게는 앞 문장이 뒷문장에서 정반대로 뒤집히는 일이 아주 잦아 기묘했습니다. 그때 저는 가톨릭적 삶의 방식을 그 가장 훌륭한 대표자 중 한 분을 통해 마주했습니다. 저는 바로 그분을 통해 그것을 존중하면서도 참으로 철저히 알게 되었습니다. 또 한 번은 우리가 반복되는 지상 생애(윤회)에 대해 이야기했습니다. 그때 교수는 제 말을 경청하며 그에 관한 내용을 찾을 수 있는 온갖 문헌을 언급했고, 종종 가볍게 고개를 저었지만, 자신에게 기이하게 보인 그 주제의 내용 자체로 들어갈 의도는 전혀 없었던 것 같습니다. 그럼에도 이 대화 역시 제게 중요해졌습니다. 제 진술 앞에서 노이만이 입 밖에 내지 않은 판단을 품으며 느꼈던 그 불편함이 제 기억에 깊이 새겨져 남아 있습니다.",
+      "de": "[ 17 ] Um die beiden sammelten sich Professoren der theologischen Fakultät, katholische Priester von der allerfeinsten Gelehrsamkeit. Da war vor allem immer intensiv anregend der Heiligenkreuzer Gisterzienser Ordenspriester Wilhelm Neumann. Müllner verehrte ihn mit Recht wegen seiner umfassenden Gelehrsamkeit. Er sagte mir, als ich einmal in Abwesenheit Neumanns von dessen weitausschauendem Wissen mit enthusiastischer Bewunderung sprach: ja, der Professor Neumann kennt die ganze Welt und noch drei Dörfer. Ich schloß mich gerne dem gelehrten Manne an, wenn wir von dem Besuche bei delle Grazie weggingen. Ich hatte so viele Gespräche mit diesem «Ideal» eines wissenschaftlichen Mannes, aber zugleich «treuen Sohnes seiner Kirche». Ich möchte nur zweier hier Erwähnung tun. Das eine war über die Wesenheit Christi. Ich sprach meine Anschauung darüber aus, wie Jesus von Nazareth durch außerirdischen Einfluß den Christus in sich aufgenommen habe und wie Christus als eine geistige Wesenheit seit dem Mysterium von Golgatha mit der Menschheitsentwickelung lebt. Dies Gespräch blieb tief in meiner Seele eingepragt; es tauchte immer wieder aus ihr auf. Denn es war für mich tief bedeutsam. Es unterredeten sich damals eigentlich drei. Professor Neumann und ich und ein dritter Unsichtbarer, die Personifikation der katholischen Dogmatik, die sich wie drohend, dem geistigen Auge sichtbar, hinter Professor Neumann, diesen begleitend, zeigte, und die stets ihm verweisend auf die Schulter klopfte, wenn die feinsinnige Logik des Gelehrten mir zu weit zustimmte. Es war bei diesem merkwürdig, wie der Vordersatz gar oft im Nachsatze in sein Gegenteil umschlug. Ich stand damals der katholischen Lebensart in einem ihrer besten Vertreter gegenüber; ich habe sie achtend, aber auch wirklich gründlich gerade durch ihn kennen gelernt. Ein andres Mal sprachen wir über die wiederholten Erdenleben. Da hörte mich der Professor an, sprach von allerlei Literatur, in der man darüber etwas finden könne; er schüttelte oft leise den Kopf, hatte aber wohl gar nicht die Absicht, auf das Inhaltliche des ihm absonderlich scheinenden Themas einzugehen. Und dennoch ist mir auch dieses Gespräch wichtig geworden. Die Unbehaglichkeit Neumanns, mit der er seine nicht ausgesprochenen Urteile gegenüber meinen Aussagen empfanden hat, ist mir tief in das Gedächtnis eingeschrieben geblieben.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "토요일 손님들 중에는 교회사 학자들과 다른 신학자들도 있었습니다. 그 밖에도 이따금 철학자 아돌프 슈퇴어, 깊은 감수성의 소설가 고스비네 폰 베를렙슈, 에밀리에 마타야(필명 에밀 마리오트), 시인이자 작가인 프리츠 레머마이어, 그리고 작곡가 슈트로스가 찾아왔습니다. 훗날 깊은 친구가 된 프리츠 레머마이어는 델레 그라치에의 오후 모임에서 알게 되었습니다. 아주 독특한 사람이었습니다. 그는 자신이 관심을 둔 모든 것에 대해 내면적으로 절제된 품위를 담아 말했습니다. 외모는 음악가 루빈스타인과 배우 레빈스키 둘 다와 닮았습니다. 그는 헤벨을 거의 숭배하다시피 했습니다. 그는 예술과 삶에 대해 지혜로운 마음의 통찰에서 우러나온 확고한 견해를 지니고 있었고, 그 견해는 그의 안에 지극히 굳건히 자리 잡고 있었습니다. 그는 흥미롭고 심오한 소설 『연금술사』를 비롯해 아름답고 사상적 깊이가 있는 여러 작품을 썼습니다. 그는 삶의 아주 작은 일들도 중요한 관점 속에 놓을 줄 알았습니다. 언젠가 다른 친구들과 함께 빈의 한 골목에 있던 그의 아담한 방을 방문했을 때가 떠오릅니다. 그는 마침 스스로 식사를 준비해 놓았는데, 간이 끓임기로 삶은 반숙 달걀 두 개와 빵이었습니다. 물이 부글부글 끓어 우리에게 줄 달걀을 삶는 동안 그는 힘주어 말했습니다. \"이거 정말 기막히게 맛있을 겁니다.\" 훗날 삶의 다른 시기에서도 그에 대해 다시 이야기하게 될 것입니다.",
+      "de": "[ 18 ] Noch waren die Kirchenhistoriker und andere Theologen die Sonnabend-Besucher. Außerdem fanden sich ab und zu der Philosoph Adolf Stöhr, Goswine von Berlepsch, die tiefempfindende Erzählerin, Emilie Mataja (die den Schriftstellernamen Emil Marriot trug), der Dichter und Schriftsteller Fritz Lemmermayer und der Komponist Stroß. Fritz Lemmermayer, mit dem ich später eng befreundet wurde, lernte ich an den delle Grazie-Nachmittagen kennen. Ein ganz merkwürdiger Mensch. Er sprach alles, wofür er sich interessierte, mit innerlich gemessener Würde. In seinem Äußeren war er ebenso dem Musiker Rubinstein wie dem Schauspieler Lewinsky ähnlich. Mit Hebbel trieb er fast einen Kultus. Er hatte über Kunst und Leben bestimmte, aus dem klugen Herzenskennen geborene Anschauungen, die außerordentlich fest in ihm saßen. Er hat den interessanten, tiefgründigen Roman «Der Alchymist» geschrieben und manches Schöne und auch Gedankentiefe. Er wußte die kleinsten Dinge des Lebens in den Gesichtspunkt des Wichtigen zu rücken. Ich denke, wie ich ihn einmal in seinem lieben Stübehen in einer Seitengasse in Wien mit anderen Freunden besuchte. Er hatte sich eben selbst seine Mahlzeit bereitet: zwei kernweiche Eier auf einem Schnellsieder; dazu Brot. Mit Emphase sprach er, während das Wasser wallte, uns die Eier zu sieden: «Das wird köstlich sein. » Ich werde noch in einer späteren Lebensphase von ihm zu sprechen haben.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "작곡가 알프레트 슈트로스는 천재적이면서도 깊이 염세적인 기질의 사람이었습니다. 그가 델레 그라치에의 집에서 피아노 앞에 앉아 자신의 연습곡을 연주할 때면, 안톤 브루크너의 음악이 지상 존재에서 도망치려는 음향 속으로 증발해 버리는 듯한 느낌을 받았습니다. 슈트로스는 세상의 이해를 거의 받지 못했습니다. 프리츠 레머마이어는 그를 이루 말할 수 없이 사랑했습니다.",
+      "de": "[ 19 ] Alfred Stroß, der Komponist, war ein genialisch, aber tief pessimistisch angelegter Mensch. Wenn er sich bei delle Grazie ans Klavier setzte und seine Etuden spielte, so hatte man das Gefühl: Anton Bruckners Musik verdunstet in Tönen, die dem Erdensein entfliehen wollen. Stroß wurde wenig verstanden; Fritz Lemmermayer liebte ihn ganz unsäglich.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "레머마이어와 슈트로스 두 사람 다 로베르트 하멜링과 매우 가까운 친구였습니다. 그리고 그들 덕분에 저도 훗날 하멜링과 짧은 서신 왕래를 하게 되었는데, 이에 대해서는 뒤에서 이야기하겠습니다. 슈트로스는 중병 끝에 정신이 흐려진 채 생을 마감했습니다.",
+      "de": "[ 20 ] Beide, Lemmermayer und Stroß, waren mit Robert Hamerling sehr befreundet. Und ich wurde durch sie später zu einem kurzen Briefwechsel mit Hamerling veranlaßt, von dem ich noch sprechen werde. Stroß endete in schwerer Krankheit, geistig umnachtet.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "조각가 한스 브란트슈테터도 델레 그라치에의 집을 찾았습니다.",
+      "de": "[ 21 ] Auch der Bildhauer Hans Brandstetter fand sich bei delle Grazie ein.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "그러나 이 모임 전체 위에는 보이지 않는 채로 신학사 학자 베르너가 종종 경이로운 묘사 속에 찬가처럼 불리며 감돌고 있었습니다. 델레 그라치에는 그를 무엇보다 사랑했습니다. 제가 토요일 모임에 참석하던 동안 그가 직접 모습을 드러낸 적은 없었습니다. 그러나 그의 숭배자인 그녀는 토마스 아퀴나스 전기 작가의 모습을, 곧 선량하고 사랑스러우며 최고령에도 순수함을 간직한 학자의 모습을 늘 새로운 면모로 보여 주었습니다. 사람들은 그에게서 너무나 사심 없고, 역사가로서 다루는 소재에 그토록 헌신적이며, 그토록 엄밀한 인물을 보며 \"아, 이런 역사가가 참 많았으면 좋으련만\" 하고 말하게 되었습니다.",
+      "de": "[ 22 ] Doch unsichtbar über dieser ganzen Gesellschaft schwebte oftmals in wunderbarer Schilderung und wie hymnisch angeredet der Theologie-Historiker Werner. Delle Grazie liebte ihn über alles. Er erschien, während ich die Sonnabende besuchen durfte, nie selbst. Aber seine Bewunderin zeigte das Bild des Thomas v. Aquin-Biographen von immer neuen Seiten, das Bild des gütigen, liebevollen, im höchsten Alter naiv gebliebenen Gelehrten. Man hatte einen Menschen vor sich: so selbstlos, so hingegeben dem Stoffe, von dem er als Historiker sprach, so exakt, daß man sich sagte: ach, gäbe es doch recht viele solcher Historiker.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "이 토요일 모임들에는 참된 마력이 감돌았습니다. 날이 어두워지면 붉은 천으로 감싼 천장 등이 켜졌고, 우리는 모임 전체를 엄숙하게 만드는 빛의 공간 속에 앉아 있었습니다. 그러면 델레 그라치에는 특히 다소 거리가 있는 손님들이 돌아간 뒤에 유난히 말이 많아졌고, 힘겨운 운명의 날들의 여운 속에서 터져 나오는 삶의 탄식 같은 말들을 종종 들을 수 있었습니다. 그러나 삶의 부조리에 대한 진정한 유머와 언론 및 기타 부패에 대한 분노의 목소리도 들을 수 있었습니다. 그 사이사이로 철학·예술 등 온갖 주제에 대한 뮐너의 냉소적이고 종종 신랄한 논평이 끼어들었습니다.",
+      "de": "[ 23 ] Es waltete ein wahrer Zauber über diesen Sonnabend-Zusammenkünften. Wenn es dunkel geworden war, dann brannte die mit rotem Stoff umhüllte Deckenlampe, und wir saßen in einem die ganze Gesellschaft feierlich machenden Lichtraume. Dann wurde delle Grazie oft, namentlich wenn die etwas ferner Stehenden weggegangen waren, außerordentlich gesprächig, und man bekam manches Wort zu hören, das wie Lebensseufzer im Nachgefühle schwerer Schicksalstage klang. Man konnte aber auch echten Humor über Verkehrtheiten des Lebens und Töne der Entrüstung über Presse- und andere Korruption hören. Dazwischen kamen die sarkastischen, oft ätzenden Bemerkungen Müllners über allerlei Philosophisches, Künstlerisches und anderes.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "델레 그라치에의 집은 염세주의가 직접적인 생명력으로 계시되는 자리이자 반(反)괴테주의의 자리였습니다. 제가 괴테에 대해 말할 때면 늘 귀를 기울여 주었지만, 라우렌츠 뮐너는 제가 카를 아우구스트 대공의 실제 재상이었던 괴테와는 별로 상관없는 것들을 괴테에게 지어 붙이고 있다고 여겼습니다. 그럼에도 이 집을 방문할 때마다―그리고 그곳에서 저를 반겨 준다는 것을 저는 알고 있었습니다―그것은 제가 이루 말할 수 없는 빚을 진 시간이었습니다. 저는 그곳에서 제게 참으로 유익한 정신적 분위기 속에 있음을 느꼈습니다. 저에게는 그것을 위해 사상의 일치가 필요하지 않았습니다. 정신적인 것에 열려 있고 분투하는 인간성이 필요했을 뿐입니다.",
+      "de": "[ 24 ] Delle Grazies Haus war eine Stätte, in der der Pessimismus mit unmittelbarer Lebenskraft sich offenbarte, eine Stätte des Anti-Goetheanismus. Man hörte immer an, wenn ich über Goethe sprach; doch war Laurerz Müllner der Ansicht, daß ich Goethe Dinge andichtete, die eigentlich mit dem wirklichen Minister des Großherzogs Karl August nicht viel zu tun haben. Trotzdem war für mich jeder Besuch in diesem Hause - und ich wußte, daß man mich dort gerne sah - etwas, dem ich Unsägliches verdanke; ich fühlte mich da in einer geistigen Atmosphäre, die mir wahrhaft wohltat. Dazu bedurfte es für mich nicht der Übereinstimmung in den Ideen; dazu bedurfte es der strebsamen, für Geistiges empfänglichen Menschlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "이제 저는 그토록 기꺼이 드나들던 이 집과, 처음 몇 번 방문한 뒤 결코 다시는 델레 그라치에의 집에 나타나지 않은 제 스승이자 아버지 같은 벗 카를 율리우스 슈뢰어 사이에 놓이게 되었습니다. 제 감정 생활은 양쪽 모두에 정직한 사랑과 존경으로 참여하고 있었기에, 이로 말미암아 진정한 균열을 겪었습니다.",
+      "de": "[ 25 ] Ich war nun hineingestellt zwischen dieses Haus, in dem ich so gerne verkehrte, und meinen Lehrer und väterlichen Freund Karl Julius Schröer, der nach den ersten Besuchen niemals wieder bei delle Grazie erschien. Mein Gefühlsleben hatte dadurch, weil es an beiden Seiten mit ehrlicher Liebe und Verehrung beteiligt war, einen wirklichen Riß.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "그러나 바로 이 시기에 훗날 출간된 저의 『자유의 철학』의 첫 사상들이 무르익어 갔습니다. 앞서 언급한 「자연과 우리의 이상」에 관해 델레 그라치에에게 보낸 서한 속 다음 문장들에 바로 이 책의 원세포가 들어 있습니다. \"우리의 이상은 이제 더 이상 그토록 밋밋하고 공허한 현실에 의해 만족될 만큼 천박하지 않습니다. 그럼에도 저는 이 인식에서 비롯되는 깊은 염세주의로부터 벗어날 고양(高揚)이 없다고는 믿을 수 없습니다. 이 고양은 제가 우리 내면의 세계를 바라보고 우리 이상 세계의 본질에 더 가까이 다가갈 때 제게 찾아옵니다. 그것은 자기 안에 완결되고 자기 안에 완전한 세계로서, 외적 사물의 덧없음으로 인해 아무것도 얻을 수 없고 아무것도 잃을 수 없습니다. 우리의 이상이 참으로 살아 있는 개별성이라면, 그것은 자연의 호의나 불호의와 무관한 그 자체의 본질이 아니겠습니까? 사랑스러운 장미가 무자비한 돌풍에 꽃잎이 흩날린다 한들, 그것은 백 사람의 눈을 기쁘게 했으니 이미 자신의 사명을 다한 것입니다. 살인적인 자연이 내일 온 별하늘을 멸망시키기로 마음먹는다 한들, 수천 년 동안 인류가 경외심을 품고 그 하늘을 우러러보았으니 그것으로 충분합니다. 시간적 존재가 아니라 사물의 내적 본질이 사물을 완전하게 만듭니다. 우리 정신의 이상은 그 자체로 하나의 세계이며, 그 자체로 살아내어야 하고, 자비로운 자연의 협력을 통해서는 아무것도 얻을 수 없습니다. 만약 인간이 자기 자신의 이상 세계 안에서 만족을 얻지 못하고 먼저 자연의 협력을 필요로 한다면 얼마나 가련한 피조물이겠습니까? 자연이 우리를 미성년 어린아이처럼 보행기 끈에 매어 이끌며 보살펴 준다면 신적인 자유는 어디에 남겠습니까? 아닙니다, 자연은 우리에게 모든 것을 거부해야만 합니다. 그리하여 우리에게 행복이 찾아올 때 그것이 온전히 우리 자유로운 자아의 산물이 되도록 말입니다. 자연이 우리가 빚어내는 것을 매일 파괴하게 두십시오. 그리하여 우리가 매일 새롭게 창조의 기쁨을 누릴 수 있도록 말입니다! 우리는 자연에게 아무것도 빚지지 않고, 오직 우리 자신에게 모든 것을 빚지고자 합니다!\"",
+      "de": "[ 26 ] Aber gerade in dieser Zeit reiften die ersten Gedanken zu meiner später erschienenen «Philosophie der Freiheit» heran. In dem oben gekennzeichneten Sendschreiben an delle Grazie über «Die Natur und unsere Ideale» liegt in den folgenden Sätzen die Urzelle dieses Buches: «Unsere Ideale sind nicht mehr flach genug, um von der oft so schalen, so leeren Wirklichkeit befriedigt zu werden. - Dennoch kann ich nicht glauben, daß es keine Erhebung aus dem tiefen Pessimismus gibt, der aus dieser Erkenntnis hervorgeht. Diese Erhebung wird mir, wenn ich auf die Welt unseres Innern schaue, wenn ich an die Wesenheit unserer idealen Welt näher herantrete. Sie ist eine in sich abgeschlossene, in sich vollkommene Welt, die nichts gewinnen, nichts verlieren kann durch die Vergänglichkeit der Außendinge. Sind unsere Ideale, wenn sie wirklich lebendige Individualitäten sind, nicht Wesenheiten für sich, unabhängig von der Gunst oder Ungunst der Natur? Mag immerhin die liebliche Rose vom unbarmherzigen Windstoße zerblättert werden, sie hat ihre Sendung erfüllt, denn sie hat hundert menschliche Augen erfreut; mag es der mörderischen Natur morgen gefallen, den ganzen Sternenhimmel zu vernichten: durch Jahrtausende haben Menschen verehrungsvoll zu ihm emporgeschaut, und damit ist es genug. Nicht das Zeitendasein, nein, das innere Wesen der Dinge macht sie vollkommen. Die Ideale unseres Geistes sind eine Welt für sich, die sich auch für sich ausleben muß, und die nichts gewinnen kann durch die Mitwirkung einer gütigen Natur. - Welch erbarmungswürdiges Geschöpf wäre der Mensch, wenn er nicht innerhalb seiner eigenen Idealwelt Befriedigung gewinnen könnte, sondern dazu erst der Mitwirkung der Natur bedürfte? Wo bliebe die göttliche Freiheit, wenn die Natur uns, gleich unmündigen Kindern, am Gängelbande führend, hegte und pflegte? Nein, sie muß uns alles versagen, damit, wenn uns Glück wird, dies ganz das Erzeugnis unseres freien Selbstes ist. Zerstöre die Natur täglich, was wir bilden, auf daß wir uns täglich aufs neue des Schaffens freuen können! Wir wollen nichts der Natur, uns selbst alles verdanken!",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "\"이 자유는―누군가 이렇게 말할 수도 있겠습니다―결국 꿈에 불과하지 않은가! 우리가 스스로 자유롭다고 여길 때조차 우리는 자연의 철칙 같은 필연성에 복종하고 있다. 우리가 품는 가장 숭고한 생각조차 우리 안에서 맹목적으로 작용하는 자연의 결과일 뿐이다. 오, 우리는 이제 마침내 자기 자신을 인식하는 존재는 부자유할 수 없다는 사실을 인정해야 합니다! 우리는 법칙의 그물망이 사물 위를 지배하는 것을 보며, 그것이 필연성을 낳습니다. 우리는 우리의 인식 속에 자연 사물의 법칙성을 사물로부터 떼어낼 힘을 지니고 있는데, 그럼에도 이 법칙들의 의지 없는 노예여야 한단 말입니까?\" 저는 반항심에서 이러한 생각들을 전개한 것이 아니라, 정신세계의 직관이 제게 말해 주는 바를, 제 인생관의 대극으로 보아야 했지만 진정한 영혼적 심화 속에서 계시되었기에 이루 말할 수 없이 존경했던 그 다른 극에 맞세우고 싶은 충동에 이끌렸습니다.",
+      "de": "[ 27 ] Diese Freiheit, könnte man sagen, sie ist doch nur ein Traum! Indem wir uns frei dünken, gehorchen wir der ehernen Notwendigkeit der Natur. Die erhabensten Gedanken, die wir fassen, sind ja nur das Ergebnis der in uns blind waltenden Natur.—O, wir sollten doch endlich zugeben, daß ein Wesen, das sich selbst erkennt, nicht unfrei sein kann!... Wir sehen das Gewebe der Gesetze über den Dingen walten, und das bewirkt die Notwendigkeit. Wir besitzen in unserem Erkennen die Macht, die Gesetzlichkeit der Naturdinge aus ihnen loszulösen und sollten dennoch die willenlosen Sklaven dieser Gesetze sein?» - Diese Gedanken entwickelte ich nicht aus Widerspruchsgeist, sondern es drängte mich, was mir die Anschauung der geistigen Welt sagte, dem entgegenzusetzen, was ich als den andern Pol einer Lebensauffassung gegenüber der meinigen ansehen mußte, den ich aber auch, weil er mir in wahrhaft seelischer Vertiefung sich offenbarte, ganz unsäglich verehrte.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "델레 그라치에의 집에서 그토록 많은 자극을 체험하던 바로 그 시기에, 저는 젊은 오스트리아 시인들의 모임에도 들어갈 수 있었습니다. 매주 모여 자유롭게 대화하고 각자가 창작한 작품을 서로 나누었습니다. 지극히 다양한 성격의 인물들이 그곳에 모였습니다. 낙관적이고 소박한 삶의 묘사가로부터 납덩이처럼 무거운 염세주의자에 이르기까지 온갖 인생관과 영혼 상태가 다 있었습니다. 프리츠 레머마이어가 그 모임의 중심(영혼)이었습니다. 그곳에는 '바깥' 독일 제국에서 하르트 형제, 카를 헹켈 등이 일으킨 당대 정신생활의 '구시대'에 대한 돌격 기운이 어느 정도 서려 있었습니다. 그러나 모든 것이 오스트리아 특유의 '다정함' 속에 잠겨 있었습니다. 삶의 모든 영역에서 새로운 음조가 울려 퍼져야 할 때가 왔다는 이야기를 많이 나누었지만, 오스트리아인 특유의 급진주의에 대한 거부감을 지닌 채 그리했습니다.",
+      "de": "[ 28 ] In derselben Zeit, in der ich so viele Anregungen im Hause delle Grazies erleben durfte, konnte ich auch in einen Kreis junger österreichischer Dichter eintreten. Man traf sich in jeder Woche zu einer freien Aussprache und zur gegenseitigen Mitteilung dessen, was der eine oder der andere hervorgebracht hatte. Die verschiedensten Charaktere versammelten sich da. Vom optimistischen, naiven Lebensdarsteller bis zu dem bleischweren Pessimisten war jede Lebensauffassung und Seelenstimmung vorhanden. Fritz Lemmermayer war die Seele des Kreises. Es war etwas da von dem Ansturm gegen «das Alte» im Geistesleben der Zeit, den im deutschen Reiche «draußen» die Brüder Hart, Karl Henckel und andere entfesselt hatten. Aber es war alles in die österreichische «Liebenswürdigkeit» getaucht. Man sprach viel davon, wie die Zeit gekommen sei, in der neue Töne auf allen Lebensgebieten erklingen müssen; aber man tat es mit der Abneigung gegenüber dem Radikalismus, die dem Österreicher eigen ist.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "이 모임의 가장 젊은 구성원 중 한 명이 요제프 키티르였습니다. 그는 마르틴 그라이프에게서 자극을 얻은 일종의 서정시를 추구했습니다. 그는 주관적 감정을 표현하려 하지 않고, 어떤 사건이나 상황을 '객관적으로' 제시하되 마치 그것이 감각이 아니라 감정에 의해 관찰된 것처럼 보여 주고자 했습니다. 그는 자신이 황홀하다고 말하지 않고, 황홀한 광경을 그려 내어 시인이 말하지 않아도 청자나 독자에게 황홀감이 저절로 일어나게 하고자 했습니다. 키티르는 이 방향에서 참으로 아름다운 작품을 창조했습니다. 그는 순수한 성품이었습니다. 짧은 기간 동안 그는 저와 아주 가까이 지냈습니다.",
+      "de": "[ 29 ] Einer der Jüngsten dieses Kreises war Joseph Kitir. Er strebte eine Art Lyrik an, zu der er sich bei Martin Greif die Anregung geholt hatte. Er wollte nicht subjektive Gefühle zum Ausdruck bringen; er wollte einen Vorgang, eine Situation «objektiv» hinstellen, doch so, als ob diese nicht von den Sinnen, sondern vom Gefühle beobachtet werden. Er wollte nicht sagen: er sei entzückt, sondern es sollte der entzückende Vorgang hingemalt werden, und das Entzücken sollte sich bei dem Zuhörer oder Leser einstellen, ohne daß der Dichter es ausspricht. Kitir hat wahrhaft Schönes in dieser Richtung geschaffen. Er war eine naive Natur. Eine kurze Zeit hindurch hat er sich enger an mich angeschlossen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "이 모임에서 저는 한 독일계 오스트리아 시인에 대해 큰 열광으로 이야기하는 것을 들었고, 우선 그의 시 몇 편을 알게 되었습니다. 그 시들은 제게 강한 인상을 남겼습니다. 저는 그를 만나고 싶었습니다. 그를 잘 알던 프리츠 레머마이어와 몇몇 사람에게 그 시인을 우리 모임에 초대할 수 없겠느냐고 물었습니다. 그러나 사람들은 말 네 필을 매달아 끌어와도 그분은 여기 모실 수 없다고 했습니다. 그는 괴짜여서 사람들 사이에 어울리려 하지 않는다는 것이었습니다. 하지만 저는 기어이 그를 만나고 싶었습니다. 그래서 어느 날 저녁 모임 전체가 일어나 '아는 사람들'이 그를 찾을 수 있는 곳으로 걸어갔습니다. 케른트너 거리와 나란한 골목에 있는 작은 선술집이었습니다. 거기 한구석에 그가 꽤 큰 적포도주 잔을 앞에 두고 앉아 있었습니다. 마치 한없이 오랜 시간 앉아 있었고 앞으로도 한없이 오래 앉아 있을 것처럼 앉아 있었습니다. 이미 꽤 연로한 신사였지만 청년처럼 빛나는 눈을 지녔고, 지극히 섬세하고 말 건네는 듯한 이목구비로 시인이자 이상주의자임을 드러내는 얼굴이었습니다. 그는 우리가 들어서는 것을 처음에는 보지 못했습니다. 고귀하게 빚어진 그의 머리 속으로 막 태어나는 시 한 편이 지나가고 있음이 분명했기 때문입니다. 프리츠 레머마이어가 그의 팔을 잡아야만 비로소 그는 우리 쪽으로 얼굴을 돌려 우리를 바라보았습니다. 우리가 그를 방해했던 것입니다. 놀란 그의 눈빛은 그것을 감추지 못했지만, 그는 그것을 더할 나위 없이 다정한 방식으로 드러냈습니다. 우리는 그를 둘러싸고 섰습니다. 좁은 방에 그 많은 사람이 앉을 자리가 없었기 때문입니다. 그런데 '괴짜'로 묘사되었던 그분이 아주 짧은 시간 만에 재치 있고 말수가 많은 분으로 드러난 것은 참으로 놀라웠습니다. 우리 모두는 대화 속에서 영혼들 사이에 펼쳐지는 이 교감을 이 답답하고 좁은 방에 가두어 둘 수 없다고 느꼈습니다. 그리고 그 '괴짜'를 우리와 함께 다른 '가게'로 모시고 가는 데는 그리 큰 노력이 들지 않았습니다. 그분과 이미 오래전부터 우리 모임에 드나들던 그의 지인 한 분을 제외한 우리 나머지는 모두 젊었지만, 곧 우리는 이 연로한 신사께서 우리와 함께 계신 이날 저녁만큼 젊었던 적이 한 번도 없었음을 알게 되었습니다. 사실 그분이야말로 가장 젊은 분이셨기 때문입니다.",
+      "de": "[ 30 ] In diesem Kreise hörte ich nun mit großer Begeisterung von einem deutsch-österreichischen Dichter sprechen und lernte auch zunächst einige seiner Dichtungen kennen. Diese machten auf mich einen starken Eindruck. Ich strebte danach, ihn kennen zu lernen. Ich fragte Fritz Lemmermayer, der ihn gut kannte, und einige andere, ob der Dichter nicht zu unseren Versammlungen eingeladen werden könnte. Aber man sagte mir, der ist nicht herzukriegen, wenn man vier Pferde anspannte. Der sei ein Sonderling und wolle nicht unter Leute gehen. Ich wollte aber durchaus ihn kennen lernen. Da machte sich denn die ganze Gesellschaft eines Abends auf und wanderte nach dem Orte, wo ihn die «Wissenden» finden konnten. Es war eine kleine Weinstube in einer Parallelgasse zur Kärtnerstraße. Da saß er in einer Ecke, sein nicht kleines Glas Rotwein vor sich. Er saß, wie wenn er seit unbegrenzt langer Zeit gesessen hätte und noch unbegrenzte Zeit sitzen bleiben wollte. Ein schon recht alter Herr, aber mit jugendlich leuchtenden Augen und einem Antlitz, das in den feinsten, sprechendsten Zügen den Dichter und Idealisten offenbarte. Er sah uns Eintretende zunächst nicht. Denn durch den edelgeformten Kopf zog sichtlich eine entstehende Dichtung. Fritz Lemmermayer mußte ihn erst am Arm fassen; da wendete er das Gesicht zu uns und blickte uns an. Wir hatten ihn gestört. Das konnte sein betroffener Blick nicht verbergen; aber er offenbarte es auf die allerliebenswürdigste Weise. Wir stellten uns um ihn. Zum Sitzen war für so viele kein Platz in der engen Stube. Es war nun merkwürdig, wie der Mann, der als ein «Sonderling» geschildert worden war, sich nach ganz kurzer Zeit als geistvoll-gesprächig erwies. Wir empfanden alle, mit dem, was sich da zwischen Seelen im Gespräche abspielte, können wir in der dumpfen Enge dieser Stube nicht bleiben. Und es gehörte nun gar nicht viel dazu, um den «Sonderling» mit uns in ein anderes «Lokal» zu bringen. Wir andern außer ihm und einem Bekannten von ihm, der schon lange in unserem Kreise verkehrte, waren alle jung; doch bald zeigte es sich, daß wir noch nie so jung waren, als an diesem Abend, da der alte Herr unter uns war, denn der war eigentlich der allerjüngste.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "저는 이 인격의 마력에 영혼 깊은 곳에서 사로잡혔습니다. 이분이 지금까지 출판한 것보다 훨씬 더 뛰어난 작품을 창조했음에 틀림없다는 사실이 제게는 단번에 명백했고, 저는 대담하게 그에 대해 물었습니다. 그러자 그는 거의 수줍어하며 대답했습니다. \"예, 집에 아직 우주적인 작품들이 몇 편 더 있습니다.\" 그리고 저는 다음에 그분을 뵐 수 있을 때 그 작품들을 가져오시겠다는 약속을 받아 낼 수 있었습니다.",
+      "de": "[ 31 ] Ich war in tiefster Seele ergriffen von dem Zauber dieser Persönlichkeit. Es war mir ohne weiteres klar, daß dieser Mann noch viel Bedeutenderes geschaffen haben müsse, als er veröffentlicht hatte, und ich fragte ihn kühnlich danach. Da antwortete er fast scheu: ja, ich habe zu Hause noch einige kosmische Sachen. Und ich konnte ihn dahin bringen, daß er versprach, diese das nächste Mal, wenn wir ihn sehen dürfen, mitzubringen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "그렇게 저는 페르허 폰 슈타인반트를 알게 되었습니다. 케른텐 지방 출신의 강직하고 사상이 풍부하며 이상주의적 감수성을 지닌 시인이었습니다. 그는 가난한 부모의 자식으로 태어나 큰 궁핍 속에서 젊은 시절을 보냈습니다. 뛰어난 해부학자 히르틀이 그의 가치를 알아보고, 그가 온전히 자신의 시작(詩作)과 사유와 사색에 전념할 수 있는 생계를 마련해 주었습니다. 세상은 아주 오랫동안 그에 대해 거의 알지 못했습니다. 로베르트 하멜링은 그의 첫 작품 『제렌브란트 백작부인』이 나온 이래 그에게 전폭적인 인정을 보냈습니다. 이제 우리는 더 이상 그 '괴짜'를 모시러 갈 필요가 없었습니다. 그는 우리 저녁 모임에 거의 정기적으로 나왔습니다. 어느 날 저녁 그가 자신의 '우주적인 작품들'을 가져왔을 때 저는 큰 기쁨을 누렸습니다. 「근원 충동의 합창」과 「근원 꿈의 합창」이었는데, 힘찬 리듬 속에 세계의 창조력에 다가가려는 듯한 감정들이 살아 숨 쉬는 시들이었습니다. 거기에는 세계의 맹아력(萌芽力)의 영상으로 작용하는 이념들이 장엄한 화음 속에 실재처럼 엮이고 있었습니다. 젊은 나이에 페르허 폰 슈타인반트를 알게 된 사실을 저는 제게 찾아온 중요한 일들 중 하나로 여깁니다. 그의 인격은 진정한 시 속에서 자신의 지혜를 계시하는 현자처럼 작용했기 때문입니다.",
+      "de": "[ 32 ] So lernte ich Fercher von Steinwand kennen. Ein kerniger, ideenvoller, idealistisch fühlender Dichter aus dem Kärntnerland. Er war das Kind armer Leute und hat seine Jugend unter großen Entbehrungen verlebt. Der bedeutende Anatom Hyrtl hat ihn schätzen gelernt und ihm ein Dasein ermöglicht, in dem er ganz seinem Dichten, Denken und Sinnen leben konnte. Die Welt wußte recht lange wenig von ihm. Robert Hamerling brachte ihm von dem Erscheinen seiner ersten Dichtung, der «Gräfin Seelenbrand», an die vollste Anerkennung entgegen. Wir brauchten nunmehr den «Sonderling» nicht mehr zu holen. Er erschien fast regelmäßig an unseren Abenden. Mir wurde die große Freude, daß er an einem derselben seine «kosmischen Sachen» mitbrachte. Es waren der «Chor der Urtriebe» und der «Chor der Urträume», Dichtungen, in denen in schwungvollen Rhythmen Empfindungen leben, die an die Schöpferkräfte der Welt heranzudringen scheinen. Da weben wie wesenhaft Ideen in herrlichem Wohlklang, die als Bilder der Weltkeimesmächte wirken. Ich betrachte die Tatsache, daß ich Fercher von Steinwand habe kennen lernen dürfen, als eine der wichtigen, die in jungen Jahren an mich herangetreten sind. Denn seine Persönlichkeit wirkte wie die eines Weisen, der seine Weisheit in echter Dichtung offenbart.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "저는 인간의 반복되는 지상 생애라는 수수께끼와 씨름하고 있었습니다. 삶의 태도와 인격의 각인 속에서 출생을 통해 유전받거나 그 이후 경험한 것에서는 찾을 수 없는 본질적 내용의 흔적을 쉽게 드러내는 사람들에게 가까이 다가갈 때면, 이 방향에서 여러 직관이 제게 열리곤 했습니다. 그런데 페르허의 표정과 모든 몸짓에서는, 그리스도교 발전의 초기에 아직 그리스 이교(異敎)가 그 발전 속에 여운을 남기고 있던 시대에만 형성될 수 있었던 영혼 본질이 제게 드러났습니다. 이러한 직관은 한 인격이 당장 드러내는 표현들에 대해 사색한다고 해서 얻어지는 것이 아닙니다. 그것은 그러한 표현들을 겉으로는 동반하는 듯하지만 실제로는 한없이 심화시키며 인투이치온(직관) 속으로 들어오는 개별성의 특징들에 의해 불러일으켜집니다. 또한 그 인물과 함께 있는 동안 그것을 찾는다고 해서 얻어지는 것도 아니며, 강한 인상이 여운을 남겨 마치 살아 움직이는 기억처럼 되어 외적 삶에서 본질적이던 것은 지워지고 평소 '비본질적'이던 것이 아주 명료한 언어로 말하기 시작할 때 비로소 얻어집니다. 사람들의 이전 지상 생애를 풀어내려고 사람들을 '관찰'하는 사람은 결코 목표에 도달하지 못합니다. 그러한 관찰은 관찰 대상에게 가하는 모욕으로 느껴야 합니다. 그래야 비로소 정신적 외부 세계에서 오는 운명의 이끎처럼, 그 사람의 아득한 과거가 현재 속에서 스스로를 드러내기를 기대할 수 있습니다.",
+      "de": "[ 33 ] Ich hatte gerungen mit dem Rätsel der wiederholten Erdenleben des Menschen. Manche Anschauung in dieser Richtung war mir aufgegangen, wenn ich Menschen nahegetreten war, die in dem Habitus ihres Lebens, in dem Gepräge ihrer Persönlichkeit unschwer die Spuren eines Wesensinhaltes offenbaren, den man nicht in dem suchen darf, was sie durch die Geburt ererbt und seit dieser erfahren haben. Aber in dem Mienenspiel, in jeder Geberde Ferchers zeigte sich mir die Seelenwesenheit, die nur gebildet sein konnte in der Zeit vom Anfange der christlichen Entwickelung, da noch griechisches Heidentum nachwirkte in dieser Entwickelung. Eine solche Anschauung gewinnt man nicht, wenn man über die zunächst sich aufdrängenden Äußerungen einer Persönlichkeit sinnt; man fühlt sie erregt durch die solche Äußerungen scheinbar begleitenden, in Wirklichkeit aber sie unbegrenzt vertiefenden, in die Intuition eintretenden Züge der Individualität. Man gewinnt sie auch nicht, wenn man sie sucht, während man mit der Persönlichkeit zusammen ist, sondern erst dann, wenn der starke Eindruck nachwirkt und wie eine belebte Erinnerung wird, in der das im äußeren Leben Wesentliche sich auslöscht und das sonst «Unwesentliche» beginnt eine ganz deutliche Sprache zu reden. Wer Menschen «beobachtet», um ihre vorangegangenen Erdenleben zu enträtseln, der kommt ganz gewiß nicht zum Ziele. Solche Beobachtung muß man wie eine Beleidigung empfinden, die man den Beobachteten zufügt; dann erst kann man hoffen, daß wie durch eine von der geistigen Außenwelt kommende Schicksalsfügung sich das Langvergangene des Menschen in dem Gegenwärtigen enthüllt.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "바로 여기서 서술하고 있는 생애의 시기에 저는 인간의 반복되는 지상 생애에 관한 확고한 직관을 쟁취했습니다. 그전에도 그것이 제게 멀리 떨어져 있던 것은 아니지만, 막연한 윤곽에서 벗어나 날카로운 인상으로 다듬어지지는 않았었습니다. 그러나 반복되는 지상 생애 같은 문제에 대해 저는 제 자신의 생각으로 이론을 만들어 내지는 않았습니다. 문헌이나 다른 전달을 통해 그것이 설득력 있는 것으로 이해에 들어오기는 했지만, 저 스스로 그에 대해 이론화하지는 않았습니다. 그리고 오직 이 분야에서 참된 직관을 의식하고 있었기에 저는 앞서 말한 노이만 교수와의 대화를 나눌 수 있었습니다. 사람들이 반복되는 지상 생애나 오직 초감각적인 길로만 얻을 수 있는 다른 통찰들을 확신하는 것은 결코 비난받을 일이 아닙니다. 이 분야에서 온전히 타당한 확신은, 설령 인간이 직관에까지 이르지 못했더라도 편견 없는 건전한 상식에게도 가능하기 때문입니다. 다만 이 분야에서 이론화하는 길은 저의 길이 아니었습니다.",
+      "de": "[ 34 ] Gerade in der hier dargestellten Zeit meines Lebens errang ich mir die bestimmten Anschauungen über die wiederholten Erdenleben des Menschen. Vorher lagen sie mir zwar nicht ferne; aber sie rundeten sich nicht aus den unbestimmten Zügen heraus zu scharfen Eindrücken. Theorien aber über solche Dinge wie wiederholte Erdenleben bildete ich nicht in eigenen Gedanken aus; ich nahm sie zwar in das Verständnis aus der Literatur oder andern Mitteilungen auf als etwas Einleuchtendes; aber ich theoretisierte selbst nicht darüber. Und nur, weil ich mir wirklicher Anschauung auf diesem Gebiete bewußt war, konnte ich das erwähnte Gespräch mit Professor Neumann führen. Es ist ganz gewiß nicht zu tadeln, wenn sich Menschen von den wiederholten Erdenleben und andern nur auf übersinnlichem Wege zu erlangenden Einsichten überzeugen; denn eine vollgeltende Überzeugung auf diesem Gebiete ist auch dem unbefangenen gesunden Menschenverstande möglich, auch dann, wenn der Mensch es nicht zur Anschauung gebracht hat. Nur war der Weg des Theoretisierens auf diesem Gebiete nicht mein Weg.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "반복되는 지상 생애에 관한 구체적인 직관이 제 안에서 점점 더 형성되던 시기에, 저는 H. P. 블라바츠키로부터 시작된 신지학 운동을 알게 되었습니다. 제가 이런 문제들에 대해 이야기를 나누던 한 친구를 통해 시넷의 『밀교 불교』가 제 손에 들어왔습니다. 신지학 운동에서 제가 처음으로 접한 이 책은 제게 아무런 인상도 남기지 못했습니다. 그리고 저는 제 자신의 영혼 생활로부터 직관을 얻기 전에 이 책을 읽지 않은 것을 다행으로 여겼습니다. 그 내용이 제게 반감을 주었기 때문이며, 초감각적인 것을 서술하는 이러한 방식에 대한 반감이 아마도 제게 예정된 길 위에서 우선 앞으로 나아가는 것을 가로막았을 것이기 때문입니다.",
+      "de": "[ 35 ] In der Zeit, in der sich mir über die wiederholten Erdenleben konkrete Anschauungen immer mehr herausbildeten, lernte ich die theosophische Bewegung kennen, die von H. P. Blavatsky ausgegangen ist. Sinnetts «Esoterischer Buddhismus» kam mir durch einen Freund in die Hände, zu dem ich über diese Dinge sprach. Dieses Buch, das erste, das ich aus der theosophischen Bewegung kennen lernte, machte auf mich gar keinen Eindruck. Und ich war froh darüber, dieses Buch nicht gelesen zu haben, bevor ich Anschauungen aus dem eigenen Seelenleben heraus hatte. Denn sein Inhalt war für mich abstoßend; und die Antipathie gegen diese Art, das Übersinnliche darzustellen, hätte mich wohl verhindert, auf dem Wege, der mir vorgezeichnet war, zunächst weiter fortzuschreiten.",
+      "en": ""
+    }
+  ]
+}

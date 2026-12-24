@@ -425,6 +425,82 @@
       "cover": "data/volumes/GA021/cover.jpg"
     },
     {
+      "ga": "GA022",
+      "theme": "foundations",
+      "title": {
+        "ko": "'파우스트'와 '초록뱀과 아름다운 백합'을 통해 드러나는 괴테 정신성",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 3,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA022/cover.jpg"
+    },
+    {
+      "ga": "GA023",
+      "theme": "foundations",
+      "title": {
+        "ko": "현재와 미래 생활의 불가피한 사항에 있어서 사회 문제의 핵심",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 7,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA023/cover.jpg"
+    },
+    {
+      "ga": "GA024",
+      "theme": "foundations",
+      "title": {
+        "ko": "사회 유기체의 삼지성과 시대 상황에 대한 논설, 1915-1921",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 54,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA024/cover.jpg"
+    },
+    {
+      "ga": "GA025",
+      "theme": "foundations",
+      "title": {
+        "ko": "우주론, 종교 그리고 철학",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 10,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA025/cover.jpg"
+    },
+    {
       "ga": "GA026",
       "theme": "foundations",
       "title": {
@@ -465,6 +541,25 @@
         "pdf": "data/volumes/GA027/exports/GA027_치료예술의_확장을_위한_기초_완역본.pdf"
       },
       "cover": "data/volumes/GA027/cover.jpg"
+    },
+    {
+      "ga": "GA028",
+      "theme": "foundations",
+      "title": {
+        "ko": "내 삶의 발자취",
+        "de": "",
+        "en": ""
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 40,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA028/cover.jpg"
     },
     {
       "ga": "GA029",

@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 191,
+  "total_done": 196,
   "sections": [
     {
       "num": 1,
@@ -156,25 +156,25 @@
           "ga": "GA022",
           "raw_id": "GA022",
           "label": "'파우스트'와 '초록뱀과 아름다운 백합'을 통해 드러나는 괴테 정신성",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA023",
           "raw_id": "GA023",
           "label": "현재와 미래 생활의 불가피한 사항에 있어서 사회 문제의 핵심",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA024",
           "raw_id": "GA024",
           "label": "사회 유기체의 삼지성과 시대 상황에 대한 논설, 1915-1921",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA025",
           "raw_id": "GA025",
           "label": "우주론, 종교 그리고 철학",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA026",
@@ -192,11 +192,11 @@
           "ga": "GA028",
           "raw_id": "GA028",
           "label": "내 삶의 발자취",
-          "done": false
+          "done": true
         }
       ],
       "total": 31,
-      "done_count": 24
+      "done_count": 29
     },
     {
       "num": 2,

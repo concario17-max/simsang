@@ -1,0 +1,130 @@
+{
+  "ga": "GA025",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "I. 인지학의 세 걸음",
+    "de": "I. Die drei Schritte der Anthroposophie",
+    "en": "I. Die drei Schritte der Anthroposophie"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "I. 인지학의 세 걸음",
+      "de": "I. Die drei Schritte der Anthroposophie",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "괴테아눔에서 이 강연 주기를 개최할 수 있게 되어 큰 기쁨을 느낍니다. 이 기관은 정신과학을 가꾸는 데 이바지하고자 합니다. 여기서 말하는 정신과학은 오늘날 흔히 오컬티즘이나 신비주의 등으로 나타나는 것들과 혼동해서는 안 됩니다. 그러한 시도들은 더 이상 올바르게 이해되지 않는 오래된 영적 전통에 기대어 초감각적 세계에 관한 온갖 근거 없는 인식을 비전문적으로 제시하거나, 감각 세계를 고찰하기 위해 모범적으로 형성된 연구 방법이 결코 초감각적 세계로 인도할 수 없다는 사실을 알지 못한 채 기존의 과학적 방법을 피상적으로 모방할 뿐입니다. 또한 신비주의라는 이름으로 나타나는 것 역시 오래된 영혼 체험의 단순한 재현이거나, 모호하고 종종 매우 공상적이며 환상적인 자기 고찰에 지나지 않습니다.",
+      "de": "[ 1 ] Es ist mir zur großen Befriedigung, diesen Vortragszyklus im Goetheanum abhalten zu können. Diese Institution soll der Pflege der spirituellen Wissenschaft dienen. Was hier spirituelle Wissenschaft genannt wird, sollte nicht verwechselt werden mit dem, was oftmals gerade in der Gegenwart als Okkultismus, Mystik usw. auftritt. Diese Bestrebungen lehnen sich entweder an alte, nicht mehr richtig verstandene spirituelle Traditionen an und geben in laienhafter Weise allerlei vermeintliche Erkenntnisse über übersinnliche Welten; oder sie ahmen in äußerlicher Weise die gewohnten wissenschaftlichen Methoden nach, ohne Kenntnis davon, daß Forschungswege, die musterhaft ausgebildet sind für die Betrachtung der Sinnenwelt, niemals in die übersinnlichen Welten führen können. Und was an Mystik auftritt, ist entweder auch bloße Erneuerung alter Seelenerlebnisse, oder unklare, oft sehr phantastische und illusionäre Selbstbetrachtung.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이에 반해 괴테아눔의 직관 방식은 현대 자연과학 연구의 관점을 온전한 의미에서 긍정하며, 그것이 정당한 영역에서는 이를 인정합니다. 그러면서 순수한 영혼적 직관의 엄격하고 규율 있는 수련을 통해 초감각적 세계에 대한 객관적이고 정확한 결과를 얻고자 합니다. 괴테아눔은 영혼과 정신의 조직이 마치 수학 문제처럼 정확하게 조망될 수 있는 영혼의 직관을 통해 얻은 것만을 그러한 결과로 인정합니다. 중요한 것은 무엇보다 이 조직이 과학적으로 흠잡을 데 없는 직관 앞에 서 있어야 한다는 점입니다. 이 조직을 '정신의 눈'이라 부른다면, 수학자가 자신의 문제를 눈앞에 두듯 정신 연구자는 자신의 '정신의 눈'을 눈앞에 둔다고 말해야 합니다. 따라서 그에게 과학적 방법은 우선 자신의 '정신 기관'을 마련하는 예비 작업에 적용됩니다. 이 기관들 안에 '그의 과학'이 작용하게 되면, 그는 비로소 그 기관을 사용할 수 있으며 초감각적 세계가 그의 눈앞에 펼쳐집니다. 감각 세계의 연구자는 자신의 과학을 밖으로, 곧 결과들을 향해 돌립니다. 반면 정신의 연구자는 봄을 준비하기 위해 과학을 수행합니다. 봄이 시작될 때에는 과학이 이미 자신의 사명을 온전히 완수한 상태여야 합니다. 그때 그의 '봄'을 투시라 부르고자 한다면, 그것은 '정확한 투시'입니다. 감각적인 것의 과학이 끝나는 곳에서 정신의 과학이 시작됩니다. 정신 연구자는 무엇보다 먼저 근대 감각 과학을 통해 자신의 사고방식 전체를 단련해야 합니다.",
+      "de": "[ 2 ] Demgegenüber stellt sich die Anschauungsart des Goetheanums als eine solche, die im vollen Sinne den gegenwärtigen Gesichtspunkt der naturwissenschaftlichen Forschung bejaht und da anerkennt, wo er berechtigt ist. Dagegen strebt sie, durch die streng geregelte Ausbildung des rein seelischen Anschauens, über die übersinnliche Welt objektive, exakte Ergebnisse zu gewinnen. Sie läßt als solche Ergebnisse nur das gelten, was durch ein solches Anschauen der Seele gewonnen ist, bei der die seelisch-geistige Organisation ebenso exakt überschaubar ist wie ein mathematisches Problem. Es kommt darauf an, daß zunächst diese Organisation in wissenschaftlich einwandfreier Anschauung dasteht. Nennt man diese Organisation «Geistesauge», so muß man sagen: wie der Mathematiker seine Probleme vor sich hat, so der Geistesforscher sein eigenes «Geistesauge». Für ihn wird also die wissenschaftliche Methode zuerst auf jene Vorbereitung verwendet, die in seinen «Geist-Organen» liegt. Waltet in diesen Organen «seine Wissenschaft», so kann er sich dann derselben bedienen, und die übersinnliche Welt liegt vor ihm. Der Forscher der Sinneswelt lenkt seine Wissenschaft nach außen, nach den Ergebnissen. Der Forscher des Geistes betreibt Wissenschaft als Vorbereitung des Schauens. Beginnt das Schauen, dann muß die Wissenschaft bereits ihren vollen Beruf erfüllt haben. Will man dann sein «Schauen» Hellsehen nennen, so ist es «exaktes Hellsehen». Wo die Wissenschaft des Sinnlichen endet, da beginnt diejenige des Geistes. Der Geistesforscher muß vor allem seine ganze Denkweise an der neueren Wissenschaft vom Sinnlichen herangebildet haben.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "그렇기 때문에 오늘날 수행되는 학문들은 현대적 의미의 정신과학이 열어 보이는 영역으로 합류하게 됩니다. 이는 자연과학과 역사학의 개별 분야들에서만 일어나는 일이 아닙니다. 예를 들어 의학에서도 그러합니다. 또한 실천적 삶의 모든 영역, 곧 예술과 도덕, 그리고 사회생활에서도 그러합니다. 종교적 체험에서도 마찬가지입니다.",
+      "de": "[ 3 ] Daher ist es, daß die heute getriebenen Wissenschaften in das Gebiet einmünden, das die spirituelle Wissenschaft im modernen Sinne eröffnet. Das geschieht nicht nur für die einzelnen Gebiete der Naturwissenschaft und der Geschichte. Das geschieht auch z. B. für Medizin. Und es geschieht für alle Gebiete des praktischen Lebens, für die Kunst, die Moral und für das soziale Leben. Es geschieht auch für die religiösen Erfahrungen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이 강연들에서는 그중 세 영역, 곧 철학, 우주론, 종교를 다루며, 이들이 어떻게 현대적 정신 직관으로 합류하는지 보이고자 합니다.",
+      "de": "[ 4 ] In diesen Vorträgen sollen drei dieser Gebiete behandelt und von ihnen gezeigt werden, wie sie in die moderne spirituelle Anschauung einmünden: Philosophie, Kosmologie und Religion.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "철학은 한때 인간 인식 전체의 매개자였습니다. 인간은 철학의 로고스 안에서 세계 현실의 개별 영역들에 대한 인식을 얻었습니다. 개별 학문들은 철학의 실체로부터 탄생했습니다. 그러나 철학 자체에는 무엇이 남았습니까? 다른 학문들이 감각 관찰과 실험에서 자신의 정당성을 찾는 동안, 그 학문들에 맞서 자신의 존재를 정당화해야 하는 다소의 추상적 이념들의 총합만이 남았습니다. 철학의 이념들은 무엇을 가리키는가? 이것이 오늘날 하나의 물음이 되었습니다. 사람들은 더 이상 이 이념들 속에서 직접적인 현실을 체험하지 못하며, 그렇기 때문에 이 현실을 이론적으로 정초하고자 애쓰는 것입니다.",
+      "de": "[ 5 ] Philosophie war einst die Vermittlerin der gesamten menschlichen Erkenntnis. In ihrem Logos erwarb sich der Mensch die Erkenntnis der einzelnen Gebiete der Weltwirklichkeit. Die einzelnen Wissenschaften sind aus ihrer Substanz heraus geboren. Aber was ist von ihr selbst zurückgeblieben? Eine Summe von mehr oder weniger abstrakten Ideen, die ihr Dasein zu rechtfertigen haben gegenüber den anderen Wissenschaften, während diese ihre Rechtfertigung in der Sinnesbeobachtung und in dem Experimente finden. Auf was beziehen sich die Ideen der Philosophie? Das ist heute eine Frage geworden. Man erlebt in diesen Ideen nicht mehr eine unmittelbare Wirklichkeit; daher ist man bestrebt, diese Wirklichkeit theoretisch zu begründen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "더 나아가 철학은 '지혜에 대한 사랑'이라는 그 이름 자체에, 그것이 단순한 오성의 문제가 아니라 온 인간 영혼의 문제임을 담고 있습니다. 사람이 '사랑할' 수 있는 것은 바로 그러한 것입니다. 그리고 지혜는 한때 실재하는 무엇으로 감득되었습니다. 그러나 단순히 이성과 오성만을 작동시키는 '이념들'에서는 그렇지 않습니다. 철학은 한때 영혼의 온기 속에서 체험되던 인류의 사안에서 메마르고 차가운 지식으로 변해 버렸습니다. 이제 사람들은 철학하는 활동 속에서 자신이 어떤 현실 안에 있다고 느끼지 못합니다.",
+      "de": "[ 6 ] Und was noch mehr ist: Philosophie hat es schon in ihrem Namen, als Liebe zur Weisheit, daß sie nicht bloß eine Verstandessache, sondern eine Sache der ganzen menschlichen Seele ist. Was man «lieben» kann, das ist eine solche Sache. Und Weisheit wurde einst als etwas Wirkliches empfunden; das ist bei den «Ideen», die bloß Vernunft und Verstand beschäftigen, nicht der Fall. Philosophie ist aus einer Menschheitssache, die in Seelenwärme einst erlebt worden ist, zu einem trockenen, kalten Wissen geworden. Und man fühlt sich nicht mehr in einer Wirklichkeit darinnen, wenn man in der Tätigkeit des Philosophierens ist.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "사람들은 한때 철학을 진정한 체험으로 만들었던 것을 인간 자신 안에서 상실했습니다. 감각 과학은 감각을 통해 매개되며, 감각의 관찰에 대해 오성이 사유하는 것은 감각이 매개한 내용의 요약에 불과합니다. 이 사유에는 고유한 내용이 없습니다. 인간은 이러한 인식 속에 살면서 자기 자신을 오직 육체로만 인식합니다. 그러나 철학은 본래 육체로 체험되는 것이 아닌 영혼의 내용이었습니다. 그것은 감각으로는 지각할 수 없는 인간의 유기체로 체험되었습니다. 이것이 곧 육체의 바탕에 놓여 있으며 육체에 형태와 생명을 부여하는 초감각적 힘을 품고 있는 에테르체입니다. 인간은 자신의 육체를 다루듯 이 에테르체의 조직도 사용할 수 있습니다. 그렇게 하면 육체가 감각을 통해 감각적인 것에 대한 이념을 형성하듯, 이 에테르체는 초감각적인 것에 대한 이념을 형성합니다. 고대 철학자들은 에테르체를 통해 자신의 이념을 전개했습니다. 인류의 정신생활이 인식을 위한 이 에테르체를 상실함과 동시에, 철학의 현실성 또한 상실했습니다. 철학은 단순한 이념의 건축물이 되고 말았습니다. 먼저 에테르적 인간에 대한 인식을 다시 획득해야 합니다. 그러면 철학도 다시 현실성을 얻을 수 있을 것입니다. 이것이 인지학이 내디뎌야 할 첫 번째 걸음을 특징짓습니다.",
+      "de": "[ 7 ] Man hat im Menschen selbst dasjenige verloren, was einstmals die Philosophie zu einem wirklichen Erlebnis machte. Die Sinneswissenschaft wird durch die Sinne vermittelt, und was der Verstand über die Beobachtungen der Sinne denkt, das ist Zusammenfassung des durch die Sinne vermittelten Inhaltes. Dieses Denken hat keinen eigenen Inhalt. Indem der Mensch in einer solchen Erkenntnis lebt, erkennt er sich selbst nur als physischen Körper. Philosophie war aber zuerst ein Seeleninhalt, der nicht mit dem physischen Körper erlebt wurde. Er wurde erlebt mit einem menschlichen Organismus, der nicht mit den Sinnen wahrgenommen werden kann. Es ist dies ein ätherischer Körper, der dem physischen Körper zugrunde liegt, und der die übersinnlichen Kräfte enthält, die dem physischen Körper Form und Leben geben. Der Mensch kann sich der Organisation dieses ätherischen Körpers geradeso bedienen wie seines physischen. Dann aber bildet dieser ätherische Körper Ideen von einem Übersinnlichen aus wie der physische Körper durch die Sinne Ideen von dem Sinnlichen. Die alten Philosophen entwickelten ihre Ideen durch den ätherischen Körper. Indem das Geistesleben der Menschheit diesen ätherischen Körper für die Erkenntnis verloren hat, hat es zugleich den Wirklichkeitscharakter der Philosophie verloren. Philosophie ist ein bloßes Ideengebäude geworden. Es muß erst wieder die Erkenntnis des ätherischen Menschen erworben werden: dann wird auch Philosophie wieder einen Wirklichkeitscharakter gewinnen können. Das soll den ersten der Schritte kennzeichnen, die durch Anthroposophie getan werden sollen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "우주론은 한때 인간에게 그가 어떻게 보편적 세계의 한 구성원인지를 보여 주었습니다. 이를 위해서는 인간의 육체뿐만 아니라 영혼과 정신도 우주의 구성원으로 볼 수 있어야 했습니다. 그것은 우주 안에서 영혼적인 것과 정신적인 것이 직관되었기 때문에 가능했습니다. 그러나 근대에 들어 우주론은 자연과학이 수학, 관찰, 실험을 통해 인식한 것 위에 세운 상부 구조에 불과하게 되었습니다. 이런 방식으로 연구된 것들이 조합되어 우주 생성의 한 상을 이룹니다. 이 상을 통해서는 인간의 육체를 이해할 수는 있습니다. 그러나 이미 에테르체는 이해할 수 없는 것으로 남으며, 더욱 높은 의미에서 인간의 영혼적인 것과 정신적인 것도 그러합니다. 에테르체는 우주의 에테르적 본질을 꿰뚫어 볼 때에만 우주의 구성원으로 인식될 수 있습니다. 하지만 우주의 이 에테르적인 것 역시 인간에게 오직 에테르적 조직만을 부여할 수 있습니다. 반면 영혼 안에는 내면생활이 있습니다. 따라서 우주의 내면생활 또한 꿰뚫어 보아야 합니다. 고대 우주론은 바로 우주의 내면생활에 대한 직관이었습니다. 이 직관을 통해 에테르적인 것을 넘어서는 인간의 영혼적 본질도 우주 안에 편입되었습니다. 그러나 현대의 정신생활에는 영혼 내면생활의 현실성에 대한 직관이 결여되어 있습니다. 오늘날 영혼의 내면생활이 체험되는 방식 안에는 그것이 탄생과 죽음을 넘어 존재한다는 어떤 보장도 들어 있지 않습니다. 오늘날 영혼적인 것에 대해 알려진 바는 배아 시절의 삶과 어린 시절의 발달을 거쳐 육체 안에서 육체와 함께 생겨나 죽음과 함께 끝날 수도 있는 것입니다. 과거의 인간 인식에는 인간의 영혼적 본질과 관련해 오늘날 알려진 바가 그저 반영에 불과한 어떤 것이 담겨 있었습니다. 이는 인간의 아스트랄적 본질로 간주되었습니다. 그것은 영혼의 사고, 감정, 의지 속에서 체험되는 것 자체가 아니라, 사고와 감정과 의지 속에 자신의 반영을 드리우는 무엇이었습니다. 우리는 사고, 감정, 의지가 우주에 편입되어 있다고 생각할 수는 없습니다. 그것들은 오직 인간의 물리적 본질 안에서만 살아가기 때문입니다. 반면 아스트랄적 본질은 우주의 한 구성원으로 파악할 수 있습니다. 그것은 탄생과 함께 육체적 본질 안으로 들어가고 죽음과 함께 그로부터 빠져나오기 때문입니다. 탄생과 죽음 사이의 삶 동안 사고, 감정, 의지의 배후에 숨어 있는 것, 곧 아스트랄체가 바로 인간의 우주적 본질입니다.",
+      "de": "[ 8 ] Kosmologie hat einstmals dem Menschen gezeigt, wie er ein Glied der universellen Welt ist. Dazu war notwendig, daß nicht nur sein Körper, sondern auch seine Seele und sein Geist als Glieder des Kosmos angesehen werden konnten. Das war dadurch der Fall, daß im Kosmos Seelisches und Geistiges geschaut wurden. In der neueren Zeit ist Kosmologie nur ein Überbau dessen geworden, was die Naturwissenschaft durch Mathematik, Beobachtung und Experiment erkennt. Was auf diese Weise erforscht wird, das wird zu einem Bilde des kosmischen Werdens zusammengestellt. Aus diesem Bilde heraus kann man wohl den physischen Körper des Menschen verstehen. Es bleibt aber schon der ätherische Körper unverständlich, und in einem noch höheren Sinne das Seelische und Geistige am Menschen. Der ätherische Leib kann nur als ein Glied des Kosmos erkannt werden, wenn die ätherische Wesenheit des Kosmos durchschaut wird. Aber dieses Ätherische des Kosmos kann dem Menschen auch nur eine ätherische Organisation geben. In der Seele aber ist Innenleben. Es muß auch das Innenleben des Kosmos durchschaut werden. Eine Anschauung des Innenlebens des Kosmos war die alte Kosmologie. Durch diese Anschauung wurde auch die über das Ätherische hinausgehende seelische Wesenheit des Menschen in den Kosmos eingegliedert. Aber dem modernen Geistesleben fehlt eine Anschauung von der Wirklichkeit des Seelen-Innen-Lebens. Wie dieses erlebt wird, so liegt in dem erlebten Inhalte keine Garantie dafür, daß es über Geburt und Tod hinaus ein Dasein hat. Was man heute von dem Seelischen weiß, kann in und mit dem physischen Körper durch das Keimesleben und die weitere Entwickelung in der Kindheit entstanden sein und kann mit dem Tode enden. In der älteren Menschenerkenntnis war für das seelische Wesen des Menschen etwas enthalten, von dem das heute Gewußte nur ein Abglanz ist. Es war dies als die astralische Wesenheit des Menschen angesehen. Es war nicht das, was in Denken, Fühlen und Wollen der Seele erlebt wird, sondern etwas, das seinen Abglanz in Denken, Fühlen und Wollen hat. Man kann nun nicht das Denken, Fühlen und Wollen in den Kosmos eingegliedert denken. Denn diese leben nur in der physischen Wesenheit des Menschen. Dagegen kann die astralische Wesenheit als ein Glied des Kosmos aufgefaßt werden. Denn diese tritt mit der Geburt in die physische Wesenheit ein und tritt mit dem Tode aus dieser aus. Dasjenige, was sich während des Lebens zwischen Geburt und Tod hinter Denken, Fühlen und Wollen verbirgt - eben der astralische Leib -, ist die kosmische Wesenheit des Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "현대 인식이 인간의 아스트랄적 본질을 상실함으로써, 인간을 포괄할 수 있는 우주론 또한 잃어버렸습니다. 현대 인식에는 오직 물리적 우주론만 있을 뿐입니다. 그러나 여기에는 물리적 인간의 토대만 담겨 있습니다. 아스트랄적 인간에 대한 인식을 다시 획득하는 일이 필요합니다. 그래야만 인간까지 함께 포괄하는 우주론이 다시 존재할 수 있을 것입니다.",
+      "de": "[ 9 ] Indem die moderne Erkenntnis die astralische Wesenheit des Menschen verloren hat, ist ihr auch eine Kosmologie abhanden gekommen, die den Menschen umfassen könnte. Sie hat nur eine physische Kosmologie. In dieser aber sind nur die Grundlagen des physischen Menschen enthalten. Es ist notwendig, daß wieder eine Erkenntnis des astralischen Menschen erworben werde. Dann wird es auch wieder eine Kosmologie geben können, die den Menschen mit umfaßt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "이로써 인지학의 두 번째 걸음이 특징지어집니다.",
+      "de": "[ 10 ] Damit ist der zweite Schritt der Anthroposophie gekennzeichnet.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "본래적 의미의 종교는 인간이 탄생과 죽음 사이의 현존을 영위하게 하는 자신의 육체적·에테르적 본질로부터도, 또한 그러한 현존에 함께 작용하는 우주로부터도 스스로 독립해 있음을 아는 체험 위에 세워집니다. 이 체험의 내용이 본래의 영인(靈人), 곧 우리의 '자아(Ich)'라는 말이 이제 겨우 가리키고 있을 뿐인 그것을 이룹니다. 인간에게 이 '자아(Ich)'는 한때 모든 신체성으로부터 독립해 있으며 아스트랄적 본질로부터도 독립해 있음을 스스로 아는 무엇을 뜻했습니다. 이러한 체험을 통해 인간은 자신에게 몸과 영혼을 부여하는 세계가 그저 모상에 불과한 또 다른 세계 안에 자신이 있음을 느꼈습니다. 그는 신적인 세계와 연결되어 있음을 느꼈습니다. 이 세계에 대한 인식은 감각에 따른 관찰에는 감추어져 있습니다. 에테르적 인간과 아스트랄적 인간에 대한 인식은 점차 이 세계의 직관으로 이어집니다. 감각적 직관 속에서 인간은 자신의 가장 내밀한 본질이 속한 신적 세계로부터 분리되어 있다고 느낄 수밖에 없습니다. 그러나 초감각적 인식을 통해 그는 이 세계와 다시 결합합니다. 이로써 초감각적 인식은 종교로 합류합니다.",
+      "de": "[ 11 ] Religion im ursprünglichen Sinne ist auf dasjenige Erlebnis gebaut, durch das sich der Mensch sowohl unabhängig weiß von seiner physischen und ätherischen Wesenheit, durch die er sein Dasein zwischen Geburt und Tod hat, wie auch von dem Kosmos, insofern dieser an einem solchen Dasein mitwirkt. Der Inhalt dieses Erlebnisses bildet den eigentlichen Geistmenschen, dasjenige, worauf unser Wort «Ich» nur noch hindeutet. Dem Menschen bedeutete einst dieses «Ich» etwas, das sich unabhängig von aller Körperlichkeit und auch unabhängig von der astralischen Wesenheit wußte. Durch ein solches Erleben fühlte sich der Mensch in einer Welt, von der diejenige nur ein Abbild ist, die ihm Körper und Seele gibt. Er fühlte sich im Zusammenhange mit einer göttlichen Welt. Die Erkenntnis von dieser Welt bleibt der sinnengemäßen Beobachtung verborgen. Die Erkenntnis des ätherischen und des astralischen Menschen führt allmählich zu einer Anschauung dieser Welt hinüber. In der Sinnesanschauung muß sich der Mensch getrennt fühlen von der göttlichen Welt, der sein innerstes Wesen angehört. Durch die übersinnliche Erkenntnis verbindet er sich wieder mit dieser Welt. Dadurch mündet übersinnliche Erkenntnis in Religion ein.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "이것이 가능하려면 '자아(Ich)'의 참된 본질을 직관할 수 있어야 합니다. 그러나 현대 인식은 바로 그것을 상실했습니다. 철학자들조차 '자아(Ich)'를 영혼 체험들의 종합으로만 봅니다. 그러나 그들이 이를 통해 영인(靈人)인 '자아(Ich)'에 대해 얻는 이념은 매번의 수면에 의해 반박됩니다. 수면 중에는 이 '자아(Ich)'의 내용이 소멸하기 때문입니다. 이러한 자아만을 아는 의식은 인식적으로 종교에 합류할 수 없습니다. 수면의 소멸에 맞서 버틸 수 있는 것을 아무것도 지니지 못하기 때문입니다. 이처럼 현대 정신생활은 참된 자아에 대한 인식을 잃어버렸으며, 그와 함께 지식으로부터 종교에 도달할 가능성도 상실했습니다. 한때 존재했던 종교는 이제 인간의 인식이 더 이상 도달할 수 없는 것으로서 전통으로부터 받아들여질 뿐입니다. 이런 방식으로 종교는 과학적 체험 바깥에서 얻어야 하는 신앙의 내용이 됩니다. 지식과 신앙은 한때 하나였던 것에 대한 두 가지 체험 방식으로 갈라지게 됩니다.",
+      "de": "[ 12 ] Damit dies der Fall sein kann, muß das wahre Wesen des «Ich» erschaut werden können. Das aber ist der modernen Erkenntnis verlorengegangen. Selbst Philosophen sehen in dem «Ich» nur die Zusammenfassung der Seelen-erlebnisse. Die Idee, die sie dadurch von dem «Ich», dem Geistesmenschen, erhalten, wird aber durch jeden Schlaf widerlegt. Denn im Schlafe wird der Inhalt dieses «Ich» ausgelöscht. Ein Bewußtsein, das nur ein solches Ich kennt, kann nicht erkenntnismäßig in Religion einmünden. Denn es hat nichts, was dem Auslöschen des Schlafes widersteht. Aber eine Erkenntnis des wahren Ich ist dem modernen Geistesleben verlorengegangen; damit aber auch die Möglichkeit, von dem Wissen aus zur Religion zu kommen. Es wird, was von Religion einstmals vorhanden war, aus der Tradition als etwas hingenommen, wozu menschliche Erkenntnis nicht mehr kommen kann. Religion wird auf diese Art Inhalt eines Glaubens, der außerhalb der wissenschaftlichen Erlebnisse errungen werden soll. Wissen und Glaube werden zwei Erlebnisweisen für etwas, das einst eine Einheit war.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "종교가 인류의 삶에서 올바른 자리를 차지하려면, 먼저 참된 '자아(Ich)'에 대한 직관적 인식이 다시 생겨나야 합니다. 현대 과학은 오직 인간의 물리적 본질에 관해서만 그를 참된 현실로 이해합니다. 나아가 인간은 에테르적 인간, 아스트랄적 인간, 그리고 영인(靈人) 곧 '자아 인간'으로 인식되어야 합니다. 그럴 때 과학은 종교적 삶의 토대가 될 것입니다.",
+      "de": "[ 13 ] Es muß erst wieder eine anschauliche Erkenntnis des wahren «Ich» entstehen, wenn Religion die rechte Stellung im Leben der Menschheit haben soll. Der Mensch wird von der modernen Wissenschaft nur hinsichtlich seiner physischen Wesenheit als wahre Wirklichkeit verstanden. Er muß im weiteren erkannt werden als ätherischer, astralischer und Geistes- Mensch oder «Ich- Mensch», dann wird Wissenschaft die Grundlage des religiösen Lebens werden.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "이로써 인지학의 세 번째 걸음이 특징지어집니다.",
+      "de": "[ 14 ] Damit ist der dritte Schritt der Anthroposophie gekennzeichnet.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "이제 이어지는 강연들의 과제는 에테르적 인간이 인식될 수 있다는 가능성, 곧 철학에 현실성을 부여할 수 있음을 보이는 것입니다. 다음 과제는 아스트랄적 인간의 인식을 입증하는 것, 곧 인간까지 함께 포괄하는 우주론이 가능함을 보이는 것입니다. 그리고 마지막 과제는 '참된 자아(Ich)'의 인식으로 인도함으로써 인식의 토대 위에 놓인 종교적 삶의 가능성을 밝히는 것입니다.",
+      "de": "[ 15 ] Es wird nun für die folgenden Vorträge die Aufgabe sein, die Möglichkeit zu zeigen, daß der ätherische Mensch erkannt werden kann, das heißt, daß der Philosophie eine Wirklichkeit verliehen werden kann; es wird die weitere Aufgabe sein, die Erkenntnis des astralischen Menschen nachzuweisen, das heißt zu zeigen, daß eine Kosmologie möglich ist, die den Menschen mitumfaßt; und zuletzt wird noch die Aufgabe sich ergeben, zur Erkenntnis des «wahren Ich» zu führen, um die Möglichkeit eines religiösen Lebens darzulegen, das auf einer Erkenntnisgrundlage ruht.",
+      "en": ""
+    }
+  ]
+}
