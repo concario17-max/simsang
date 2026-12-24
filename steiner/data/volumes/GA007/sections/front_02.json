@@ -1,0 +1,67 @@
+{
+  "ga": "GA007",
+  "section_id": "front_02",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "초판 서문",
+    "de": "",
+    "en": "VORWORT ZUR ERSTEN AUFLAGE"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "초판 서문",
+      "de": "VORWORT ZUR ERSTEN AUFLAGE",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "제가 이 저술에서 서술하는 내용은 앞서 지난겨울 베를린의 신지학 도서관에서 행한 강연들의 내용을 이루었던 것입니다. 저는 브로크도르프 백작 부부로부터, 신비학에서 다루는 사안들을 중요한 삶의 문제로 여기는 청중 앞에서 신비학에 관해 강연해 달라는 요청을 받았습니다. — 10년 전이었다면 저는 아직 그러한 바람을 감히 들어주지 못했을 것입니다. 오늘날 제가 표현하는 이념의 세계가 그 당시에 제 안에 아직 살아 있지 않았기 때문이 아닙니다. 이 이념의 세계는 이미 저의 «자유의 철학» 안에 온전히 담겨 있습니다. 그러나 이 이념의 세계를 오늘날 제가 하는 방식으로 말하고, 이 저술에서 이루어지는 것처럼 어떤 고찰의 토대로 삼기 위해서는, 그것의 사상적 진리를 반석처럼 굳게 확신하는 것과는 전혀 다른 무언가가 더 필요합니다. 거기에는 오직 오랜 세월의 삶만이 가져다줄 수 있는, 이 이념의 세계와의 친밀한 교류가 필요합니다. 이제야 비로소 이러한 교류를 누린 뒤에, 저는 이 저술에서 보시게 될 방식으로 감히 말하고자 합니다.",
+      "de": "Was ich in dieser Schrift darstelle, bildete vorher den Inhalt von Vorträgen, die ich im verflossenen Winter in der theo­sophischen Bibliothek zu Berlin gehalten habe. Ich wurde von Gräfin und Grafen Brockdorff aufgefordert, über die Mystik vor einer Zuhörerschaft zu sprechen, der die Dinge eine wichtige Lebensfrage sind, um die es sich dabei han­delt. - Vor zehn Jahren hätte ich es noch nicht wagen dür­fen, einen solchen Wunsch zu erfüllen. Nicht als ob damals die Ideenwelt, die ich heute zum Ausdruck bringe, noch nicht in mir gelebt hätte. Diese Ideenwelt ist schon ganz in meiner «Philosophie der Freiheit» enthalten. Um aber diese Ideenwelt so auszusprechen, wie ich es heute tue, und sie so zur Grundlage einer Betrachtung zu machen, wie es in dieser Schrift geschieht, dazu gehört noch etwas ganz ande­res, als von ihrer gedanklichen Wahrheit felsenfest über­zeugt sein. Dazu gehört ein intimer Umgang mit dieser Ideenwelt, wie ihn nur viele Jahre des Lebens bringen können. Erst jetzt, nachdem ich diesen Umgang genossen habe, wage ich, so zu sprechen, wie man es in dieser Schrift wahrnehmen wird.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "편견 없이 저의 이념의 세계에 다가가지 않는 사람은 그 안에서 모순에 모순을 거듭 발견할 것입니다. 저는 바로 최근에 19세기의 세계관에 관한 책(베를린, 1900년)을 위대한 자연탐구자 에른스트 헤켈에게 헌정하였고, 그의 사상 세계를 옹호하는 것으로 그 책을 마무리하였습니다. 이어지는 서술에서 저는 마이스터 에크하르트부터 앙겔루스 실레시우스에 이르는 신비학자들에 대해 전적인 동의와 헌신을 담아 이야기합니다. 이 사람 저 사람이 제게 열거하는 다른 «모순들»에 대해서는 아예 말하지 않겠습니다. — 제가 한쪽에서는 «신비주의자»로, 다른 쪽에서는 «유물론자»로 단죄받는다 해도 저는 놀라지 않습니다. — 만약 제가 예수회 뮐러 신부가 어려운 화학적 과제를 해결했음을 발견하고, 그 때문에 이 문제에서 그에게 아낌없이 동의한다면, 식견 있는 이들 앞에서 어리석은 자로 여겨지지 않고서는 저를 예수회주의의 추종자로 단죄할 수 없을 것입니다.",
+      "de": "Wer nicht unbefangen auf meine Ideenwelt eingeht, ent­deckt in ihr Widerspruch über Widerspruch. Ich habe erst kürzlich ein Buch über die Weltanschauungen des neun­zehnten Jahrhunderts Berlin 1900) dem großen Natur­forscher Ernst Haeckel gewidmet, und es in eine Rechtfer­tigung seiner Gedankenwelt ausklingen lassen. Ich spreche in den folgenden Ausführungen voll zustimmender Hin­gebung über die Mystiker vom Meister Eckhart bis Angelus Silesius. Von anderen «Widersprüchen», die mir der oder jener noch vorzählt, will ich gar nicht sprechen. - Ich bin nicht verwundert darüber, wenn ich von der einen Seite als «Mystiker», von der anderen als «Materialist» verurteilt werde. - Wenn ich finde, daß der Jesuitenpater Müller eine schwierige chemische Aufgabe gelöst hat, und ich ihm des­halb rückhaltlos in dieser Sache zustimme, so darf man mich wohl nicht als Anhänger des Jesuitismus verurteilen, ohne bei Einsichtigen als Tor zu gelten.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "저와 같이 자기 자신의 길을 걷는 사람은 수많은 오해를 감수해야 합니다. 그러나 그는 근본적으로 그것을 쉽게 견뎌낼 수 있습니다. 자신을 평가하는 이들의 정신적 기질을 떠올려 보면 그러한 오해들은 대개 그에게 당연한 것이기 때문입니다. 저는 저의 저술가 경력 동안 겪었던 여러 «비판적» 판단들을 유머러스한 감정을 품지 않고는 돌아볼 수 없습니다. 처음에는 일이 잘 풀렸습니다. 저는 괴테에 관해, 그리고 괴테와 연관 지어 글을 썼습니다. 제가 거기서 말한 바는 많은 이들에게 자신들의 사유 틀 속에 집어넣을 수 있는 것처럼 들렸습니다. 사람들은 다음과 같이 말하며 그렇게 하였습니다. «괴테의 자연과학 저술에 대한 루돌프 슈타이너의 서문 같은 작업은 이 문제에 관해 지금까지 쓰인 것 중 단연 최고라고 일컬어질 만하다.» 나중에 제가 독자적인 저술을 발표했을 때, 저는 이미 훨씬 더 어리석어져 있었습니다. 왜냐하면 이제 한 선의의 비평가가 다음과 같은 충고를 주었기 때문입니다. «그가 계속 개혁을 시도하고 자신의 <자유의 철학>을 세상에 내놓기 전에, 먼저 저 두 철학자(흄과 칸트)에 대한 이해에 도달하도록 노력할 것을 그에게 간곡히 권고하는 바이다.» 유감스럽게도 그 비평가는 자신이 칸트와 흄에게서 읽을 줄 아는 것만을 알고 있습니다. 그러므로 그는 근본적으로 제게 이 사상가들에 대해 자신과 똑같은 것 외에는 아무것도 더 표상하지 말라고 충고하는 셈입니다. 제가 거기에 도달하게 되면 그는 저에게 만족할 것입니다. — 이제 저의 «자유의 철학»이 출간되자, 저는 가장 무지한 초심자와 같은 평가를 받아야 할 처지가 되었습니다. 그 평가는 아마도 자신이 수많은 남의 책들을 이해하지 못했다는 사실 외에는 책을 쓰도록 강요하는 것이 거의 없는 어떤 신사가 제게 베풀어 준 것이었습니다. 그는 제가 «더 깊은 심리학적, 논리학적, 인식론적 연구를 했더라면» 저의 오류를 알아차렸을 것이라고 심오하게 가르쳐 주며, 제가 자신만큼 똑똑해지기 위해 읽어야 할 책들을 곧바로 열거해 주었습니다. «밀, 지그바르트, 분트, 릴, 파울젠, B. 에르트만». — 제게 특히 유쾌했던 것은, 자신이 칸트를 «이해하는» 방식에 너무나 감탄한 나머지, 누군가가 칸트를 읽고도 자신과 다르게 판단할 수 있다는 것을 도무지 생각조차 하지 못하는 한 남자의 충고였습니다. 그는 그러면서 제가 자신만큼이나 심오한 칸트 이해를 길어 올릴 수 있는 칸트 저술의 해당 장(章)들까지 친절히 알려주었습니다.",
+      "de": "Wer gleich mir seine eigenen Wege wandelt, muß man­ches Mißverständnis über sich ergehen lassen. Er kann das aber im Grunde leicht ertragen. Sind ihm solche Mißver­ständnisse Zumeist doch selbstverständlich, wenn er sich die Geistesart seiner Beurteiler vergegenwärtigt. Ich sehe nicht ohne humoristische Empfindungen auf manche «kri­tische» Urteile zurück, die ich im Laufe meiner Schrift­stellerlaufbahn erfahren habe. Im Anfange ging die Sache. Ich schrieb über Goethe und in Anknüpfung an diesen. Was ich da sagte, klang manchem so, daß er es in seine Denkschablonen unterbringen konnte. Man tat das, indem man sagte: Es «darf eine Arbeit wie Rudolf Steiners Einleitungen zu den naturwissenschaftlichen Schriften Goe­thes geradezu als das beste bezeichnet werden, was in die­ser Frage überhaupt geschrieben worden ist». Als ich spä­ter eine selbständige Schrift veröffentlichte, war ich schon um ein gut Teil dümmer geworden. Denn nun gab ein wohlmeinender Kritiker den Rat: «Bevor er weiter fort­fährt, zu reformieren und seine ,Philosophie der Freiheit' in die Welt setzt, ist ihm dringend anzuraten, sich erst zu einem Verständnisse jener beiden Philosophen (Hume und Kant) hindurchzuarbeiten.» Der Kritiker kennt leider bloß, was er in Kant und Hume zu lesen versteht; er rät mir also im Grunde nur, mir bei diesen Denkern auch nichts weiter vorzustellen wie er: Wenn ich das erreicht haben werde, wird er mit mir zufrieden sein. - Als nun meine «Philosophie der Freiheit» erschien, war ich einer Beurteilung wie der unwissendste Anfänger bedürftig. Sie ließ mir ein Herr zuteil werden, den wohl kaum etwas anderes zum Bücherschreiben nötigt, als die Tatsache, daß er unzählige fremde - nicht verstanden hat. Er belehrt mich tiefsinnig, daß ich meine Fehler bemerkt hätte, wenn ich «tiefere psychologische, logische und erkenntnistheo­retische Studien gemacht hätte»; und er zählt mir gleich die Bücher auf, die ich lesen soll, damit ich so klug werde wie er: «Mill, Sigwart, Wundt, Riehl, Paulsen, B. Erd­mann». - Besonders ergötzlich war mir der Rat eines Man­nes, dem es so sehr imponiert, wie er Kant «versteht», daß er sich gar nicht denken kann, jemand habe Kant gelesen und urteile doch anders als er. Er gibt mir dabei gleich die betreffenden Kapitel in Kants Schriften an, aus denen ich ein ebenso tiefgründiges Kantverständnis schöp­fen könne, wie er es hat.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "저는 저의 이념의 세계에 대한 몇 가지 전형적인 평가들을 여기에 적어 두었습니다. 그것들은 그 자체로는 하찮은 것이지만, 오늘날 더 높은 인식의 문제들에 관해 저술 활동을 하는 이의 앞길을 가로막는 무거운 장애물로서의 사실들을 가리키는 징후로서는 적합해 보입니다. 어떤 이가 제게 칸트를 읽으라는 좋은 충고를 주든, 다른 이가 제가 헤켈에 동의한다는 이유로 저를 이단시하든 상관없이 저는 그저 저의 길을 가야만 합니다. 그리하여 저는 독실한 유물론자가 어떤 판단을 내리든 상관없이 신비학에 관해서도 글을 썼습니다. 저는 단지 — 인쇄 잉크가 전혀 불필요하게 낭비되지 않도록 — 아마도 지금 제게 헤켈의 «우주의 수수께끼»를 읽어보라고 충고할지 모르는 이들에게, 제가 지난 몇 달 동안 이 책에 관해 약 30회의 강연을 했다는 사실을 알려드리고 싶을 뿐입니다.",
+      "de": "Ich habe ein paar typische Beurteilungen meiner Ideen­welt hieher gesetzt. Obwohl sie an sich unbedeutend sind. scheinen sie mir doch geeignet zu sein, als Symptome auf Tatsachen Zu weisen, die heute als schwere Hindernisse sich dem in den Weg stellen, der sich in den höherer Erkenntnisfragen schriftstellerisch betätigt. Ich muß schor meinen Weg gehen, gleichgültig, ob der eine mir der guten Rat gibt, Kant zu lesen; oder ob der andere mich verketzert, weil ich Haeckel Zustimme. Und so habe ich denn auch über die Mystik geschrieben, gleichgültig dar über, was ein gläubiger Materialist auch urteilen mag. ich möchte bloß - damit nicht ganz unnötig Druckerschwärze verschwendet werde - denjenigen, die mir vielleicht jetzt raten, Haeckels «Welträtsel» zu lesen, mitteilen, daß ich in den letzten Monaten etwa dreißig Vorträge über dieses Buch gehalten habe.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "저는 저의 저술에서, 사람이 자연과학적 세계관의 충실한 신봉자이면서도 동시에 올바르게 이해된 신비학이 이끄는 영혼으로 향하는 길들을 찾아 나설 수 있음을 보여주었기를 바랍니다. 저는 더 나아가 이렇게까지 말합니다. 오직 참된 신비학의 의미에서 정신을 인식하는 사람만이 자연 속의 사실들에 대한 온전한 이해를 얻을 수 있습니다. 다만 참된 신비학을 혼란스러운 머리들의 «신비주의(Mystizismus)»와 혼동해서는 안 됩니다. 신비학이 어떻게 오류에 빠질 수 있는지는 저의 «자유의 철학» 141쪽 이하에서 보여준 바 있습니다.",
+      "de": "Ich hoffe in meiner Schrift gezeigt zu haben, daß man ein treuer Bekenner der naturwissenschaftlichen Weltan­schauung sein und doch die Wege nach der Seele aufsuchen kann, welche die richtig verstandene Mystik führt. Ich gehe sogar noch weiter und sage: Nur wer den Geist im Sinne der wahren Mystik erkennt, kann ein volles Verständnis der Tatsachen in der Natur gewinnen. Man darf wahre Mystik nur nicht verwechseln mit dem «Mystizismus» verworre­ner Köpfe. Wie die Mystik irren kann, habe ich in meiner «Philosophie der Freiheit» 5. 141 ff. gezeigt.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "베를린, 1901년 9월 루돌프 슈타이너",
+      "de": "Berlin, September 1901 Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

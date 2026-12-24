@@ -1,6 +1,6 @@
 {
   "total_volumes": 387,
-  "total_done": 196,
+  "total_done": 197,
   "sections": [
     {
       "num": 1,
@@ -60,7 +60,7 @@
           "ga": "GA007",
           "raw_id": "GA007",
           "label": "근대 정신생활 여명기의 신비학, 그리고 현대 세계관에 대한 그 관계",
-          "done": false
+          "done": true
         },
         {
           "ga": "GA008",
@@ -196,7 +196,7 @@
         }
       ],
       "total": 31,
-      "done_count": 29
+      "done_count": 30
     },
     {
       "num": 2,

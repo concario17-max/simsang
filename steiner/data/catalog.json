@@ -138,6 +138,25 @@
       "cover": "data/volumes/GA006/cover.jpg"
     },
     {
+      "ga": "GA007",
+      "theme": "foundations",
+      "title": {
+        "ko": "근대 정신생활 여명기의 신비학, 그리고 현대 세계관에 대한 그 관계",
+        "de": "Die Mystik im Aufgange des neuzeitlichen Geisteslebens und ihr Verhältnis zur modernen Weltanschauung",
+        "en": "Mysticism at the Dawn of the Modern Age"
+      },
+      "date_range": "1901",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 11,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA007/cover.jpg"
+    },
+    {
       "ga": "GA008",
       "theme": "foundations",
       "title": {
