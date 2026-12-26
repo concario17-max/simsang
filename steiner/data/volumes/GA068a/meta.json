@@ -1,0 +1,577 @@
+{
+  "ga": "GA068a",
+  "title": {
+    "ko": "그리스도교의 본질",
+    "de": "Das Wesen des Christentums",
+    "en": "The Essence of Christianity"
+  },
+  "date_range": "1903–1910",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1903-04-15",
+      "title": {
+        "ko": "제1강. 신지학과 종교들의 발전 (성서-바벨 문제)",
+        "de": "",
+        "en": "Theosophy and the Further Development of Religions (The Bible-Babel Question)"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1903-04-17",
+      "title": {
+        "ko": "제2강. 신지학의 주요 가르침",
+        "de": "",
+        "en": "The Major Theosophical Teachings"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1903-04-20",
+      "title": {
+        "ko": "제3강. 신지학과 현대의 과학적 정신",
+        "de": "",
+        "en": "Theosophy and the Scientific Spirit of the Present"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1903-10-23",
+      "title": {
+        "ko": "제4강. 인간의 본질 또는 정신적 화학",
+        "de": "",
+        "en": "The Essence of Man or The Spiritual Chemistry"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1903-11-20",
+      "title": {
+        "ko": "제5강. 영혼의 순례",
+        "de": "",
+        "en": "The Pilgrimage of the Soul"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1903-12-11",
+      "title": {
+        "ko": "제6강. 세계 법칙과 인간의 운명 — 성탄절 고찰",
+        "de": "",
+        "en": "World Law and Human Destiny: A Christmas Reflection"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1904-02-26",
+      "title": {
+        "ko": "제7강. 신지학, 불교, 강신술",
+        "de": "",
+        "en": "Theosophy, Buddhism, Spiritism"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1904-03-25",
+      "title": {
+        "ko": "제8강. 복음서 속의 신지학 — 부활절 고찰",
+        "de": "",
+        "en": "Theosophy in the Gospels — An Easter Reflection"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1904-07-26",
+      "title": {
+        "ko": "제9강. 게르만 민족들과 그리스도교의 관계",
+        "de": "",
+        "en": "The Relationship of the Germanic Peoples to Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1904-11-28",
+      "title": {
+        "ko": "제10강. 그리스도교 신비주의 — 쾰른의 스승들: 에크하르트, 알베르투스 마그누스",
+        "de": "",
+        "en": "Christian Mysticism — The Masters of Cologne: Eckhart, Albertus Magnus"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1905-01-23",
+      "title": {
+        "ko": "제11강. 그리스도교의 본질에 대하여",
+        "de": "",
+        "en": "On the Essence of Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1905-04-17",
+      "title": {
+        "ko": "제12강. 그리스도교의 지혜 가르침",
+        "de": "",
+        "en": "The Wisdom Teachings of Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1905-12-03",
+      "title": {
+        "ko": "제13강. 종교들 속의 지혜의 핵심",
+        "de": "",
+        "en": "The Kernel of Wisdom in Religions"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1905-12-17",
+      "title": {
+        "ko": "제14강. 질의응답",
+        "de": "",
+        "en": "Question and Answer"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1906-01-19",
+      "title": {
+        "ko": "제15강. 종교들 속의 지혜의 핵심",
+        "de": "",
+        "en": "The Kernel of Wisdom in Religions"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1906-02-11",
+      "title": {
+        "ko": "제16강. 인간의 자유",
+        "de": "",
+        "en": "Human Freedom"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1906-02-21",
+      "title": {
+        "ko": "제17강. 그리스도교의 지혜 가르침",
+        "de": "",
+        "en": "The Wisdom Teachings of Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1906-04-22",
+      "title": {
+        "ko": "제18강. 게르만과 인도의 비전(秘傳) 가르침",
+        "de": "",
+        "en": "Germanic and Indian Secret Doctrine"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1906-04-23",
+      "title": {
+        "ko": "제19강. 내적 발전",
+        "de": "",
+        "en": "Internal Development"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1906-04-24",
+      "title": {
+        "ko": "제20강. 게르만과 인도의 비의 가르침",
+        "de": "",
+        "en": "Germanic and Indian Secret Doctrine"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1906-11-09",
+      "title": {
+        "ko": "제21강. 루시퍼에 관하여",
+        "de": "",
+        "en": "On Lucifer"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1906-11-27",
+      "title": {
+        "ko": "제22강. 비의적 그리스도교",
+        "de": "",
+        "en": "Esoteric Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1906-12-14",
+      "title": {
+        "ko": "제23강. 루시퍼의 자녀들",
+        "de": "",
+        "en": "The Children of Lucifer"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1907-01-14",
+      "title": {
+        "ko": "제24강. 성서와 지혜 - 질의응답",
+        "de": "",
+        "en": "The Bible and Wisdom"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1907-01-17",
+      "title": {
+        "ko": "제25강. 성서와 지혜",
+        "de": "",
+        "en": "The Bible and Wisdom"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1907-01-18",
+      "title": {
+        "ko": "제26강. 악의 기원",
+        "de": "",
+        "en": "The Origin of Evil"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1907-03-06",
+      "title": {
+        "ko": "제27강. 비의적 그리스도교",
+        "de": "",
+        "en": "Esoteric Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1907-03-07",
+      "title": {
+        "ko": "제28강. 신지학, 불교 그리고 그리스도교",
+        "de": "",
+        "en": "Theosophy, Buddhism and Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1907-04-09",
+      "title": {
+        "ko": "제29강. 불의한 청지기의 비유 — 누가복음 16장 1-18절",
+        "de": "",
+        "en": "The Parable of the Unjust Steward. Luke 16"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1907-04-25",
+      "title": {
+        "ko": "제30강. 성서와 지혜",
+        "de": "",
+        "en": "The Bible and Wisdom"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1907-05-23",
+      "title": {
+        "ko": "제31강. 성서와 지혜 I",
+        "de": "",
+        "en": "The Bible and Wisdom I"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1907-05-24",
+      "title": {
+        "ko": "제32강. 성서와 지혜 II",
+        "de": "",
+        "en": "The Bible and Wisdom II"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1907-06-08",
+      "title": {
+        "ko": "제33강. 성서와 지혜 I",
+        "de": "",
+        "en": "The Bible and Wisdom I"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1907-06-09",
+      "title": {
+        "ko": "제34강. 성서와 지혜 II",
+        "de": "",
+        "en": "The Bible and Wisdom II"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1907-12-14",
+      "title": {
+        "ko": "제35강. 요한복음과 그리스도교의 미래",
+        "de": "",
+        "en": "The Gospel of St. John and the Future of Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1907-12-18",
+      "title": {
+        "ko": "제36강. 입문",
+        "de": "",
+        "en": "Initiation"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1907-12-19",
+      "title": {
+        "ko": "제37강. 입문의 위험",
+        "de": "",
+        "en": "The Dangers of Initiation"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1908-01-31",
+      "title": {
+        "ko": "제38강. 종교, 과학 그리고 신지학",
+        "de": "",
+        "en": "Religion, Science and Theosophy"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1908-02-20",
+      "title": {
+        "ko": "제39강. 악의 기원",
+        "de": "",
+        "en": "The Origin of Evil"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1908-02-21",
+      "title": {
+        "ko": "제40강. 그리스도교적 관점에서 본 진리의 영",
+        "de": "",
+        "en": "The Spirit of Truth from a Christian Perspective"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1908-04-04",
+      "title": {
+        "ko": "제41강. 신지학적 관점에서 본 요한복음",
+        "de": "",
+        "en": "The Gospel of John from a Theosophical Perspective"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1908-11-03",
+      "title": {
+        "ko": "제42강. 성서와 지혜",
+        "de": "",
+        "en": "The Bible and Wisdom"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1908-12-05",
+      "title": {
+        "ko": "제43강. 성서와 지혜",
+        "de": "",
+        "en": "The Bible and Wisdom"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "1908-12-07",
+      "title": {
+        "ko": "제44강. 사도 바울과 신지학",
+        "de": "",
+        "en": "The Apostle Paul and Theosophy"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "1909-02-03",
+      "title": {
+        "ko": "제45강. 종교들 속의 지혜의 핵심",
+        "de": "",
+        "en": "The Kernels of Wisdom in Religions"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "1909-02-04",
+      "title": {
+        "ko": "제46강. 미래를 위한 그리스도교의 의미",
+        "de": "",
+        "en": "The Significance of Christianity for the Future"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "1909-02-26",
+      "title": {
+        "ko": "제47강. 십계명",
+        "de": "",
+        "en": "The Ten Commandments"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "1909-02-28",
+      "title": {
+        "ko": "제48강. 요한복음의 오컬트적 의미",
+        "de": "",
+        "en": "The Occult Significance of the Gospel of St. John"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "1909-05-12",
+      "title": {
+        "ko": "제49강. 서구 세계로의 그리스도의 진입",
+        "de": "",
+        "en": "The Entry of Christianity in the Western World"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "1909-11-06",
+      "title": {
+        "ko": "제50강. 요한복음의 더 높은 의미",
+        "de": "",
+        "en": "The Deeper Meaning of the Gospel of John"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "1909-11-17",
+      "title": {
+        "ko": "제51강. 복음서들에 대하여",
+        "de": "",
+        "en": "The Gospels"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "1909-11-30",
+      "title": {
+        "ko": "제52강. 그리스도와 정신과학",
+        "de": "",
+        "en": "Christ and Spiritual Science"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "1910-02-23",
+      "title": {
+        "ko": "제53강. 그리스도교 이전의 3천 년과 이후의 3천 년",
+        "de": "",
+        "en": "The Three Millenia Before and After Christ"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "1910-09-13",
+      "title": {
+        "ko": "제54강. 인간 운명의 본질",
+        "de": "",
+        "en": "The Nature of Human Destiny"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "1910-09-14",
+      "title": {
+        "ko": "제55강. 신지학과 성서",
+        "de": "",
+        "en": "Theosophy and the Bible"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "1910-11-29",
+      "title": {
+        "ko": "제56강. 신지학과 성서",
+        "de": "",
+        "en": "Theosophy and the Bible"
+      }
+    }
+  ]
+}

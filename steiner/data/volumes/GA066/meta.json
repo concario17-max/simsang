@@ -1,0 +1,87 @@
+{
+  "ga": "GA066",
+  "title": {
+    "ko": "정신과 물질, 삶과 죽음",
+    "de": "Geist und Stoff, Leben und Tod",
+    "en": "Mind and Matter, Life and Death"
+  },
+  "date_range": "1917",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1917-02-15",
+      "title": {
+        "ko": "제1강. 정신과 물질, 삶과 죽음",
+        "de": "",
+        "en": "1. Geist und Stoff, Leben und Tod"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1917-02-17",
+      "title": {
+        "ko": "제2강. 운명과 영혼",
+        "de": "",
+        "en": "2. Schicksal und Seele"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1917-03-01",
+      "title": {
+        "ko": "제3강. 영혼의 불멸, 운명의 힘과 인간의 생애",
+        "de": "",
+        "en": "3. Seelenunsterblichkeit, Schicksalskrafte und menschlicher Lebenslauf"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1917-03-15",
+      "title": {
+        "ko": "제4강. 자연인식과 정신인식에서의 인간 영혼과 인간 육체",
+        "de": "",
+        "en": "The Human Soul and the Human Body"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1917-03-17",
+      "title": {
+        "ko": "제5강. 영혼의 수수께끼와 세계의 수수께끼: 독일 정신생활에서의 연구와 직관",
+        "de": "",
+        "en": "Riddles of the Soul and Riddles of the Universe"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1917-03-22",
+      "title": {
+        "ko": "제6강. 우주에서의 삶, 죽음 및 영혼의 불멸성",
+        "de": "",
+        "en": "6. Leben, Tod und Seelenunsterblichkeit im Weltenall"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1917-03-31",
+      "title": {
+        "ko": "제7강. 감각 너머와 영혼 너머",
+        "de": "",
+        "en": "7. Das Jenseits der Sinne und das Jenseits der Seele"
+      }
+    }
+  ]
+}

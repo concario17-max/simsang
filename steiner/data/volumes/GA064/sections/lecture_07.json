@@ -1,0 +1,592 @@
+{
+  "ga": "GA064",
+  "section_id": "lecture_07",
+  "group": "lecture",
+  "date": "1915-02-25",
+  "location": "",
+  "title": {
+    "ko": "제7강. 독일 정신의 지탱하는 힘",
+    "de": "",
+    "en": "The Supporting Power of the German Spirit"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "7. 독일 정신의 지탱하는 힘",
+      "de": "7. Die tragende Kraft des Deutschen Geistes",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 오늘 저녁에도 저는 이 강연 연속물 안에서 독일 본질의 보다 일반적인 관계들에 대해 서술의 시선을 던지고자 합니다. 왜냐하면 우리 시대의 위대하면서도 고통스럽고 비통한 상황 속에서 정신과학적 고찰이 어떤 면에서는 일종의 윤리적 의무를 지니고 있다고 보이기 때문이며, 또한 진실한 인간적 감정이야말로 바로 정신과학적 관점에서 우리가 처해 있는 운명적 사건들의 지평을 비추어 보기를 바라고 있기 때문입니다. 다만 오늘 저녁에는 어느 정도 정신과학이 부여하는 ‘감정의 빛’을 독일 정신생활 내부의 특정한 과정들과, 이 정신생활에 대해 주어지는 이해 위에 비추어 보는 일이 주된 과제가 될 것입니다. 내일은 다시 보다 특수한 정신과학적 주제로 들어가도록 하겠습니다.",
+      "de": "[ 1 ] Auch an diesem Abend möchte ich innerhalb dieses Vortragszyklus auf allgemeinere Verhältnisse der deutschen Wesenheit einen Blick der Darstellung werfen, weil es mir scheint, daß in unserer großen, aber auch schmerzlichen und leidvollen Zeit geisteswissenschaftliche Betrachtungen in einer gewissen Beziehung eine Art ethischer Verpflichtung haben, und weil außerdem das wahrhaftige menschliche Empfinden danach steht, gerade vom geisteswissenschaftlichen Gesichtspunkte aus den Horizont der Schicksalsereignisse, innerhalb welcher wir stehen, zu beleuchten. Es wird sich allerdings am heutigen Abend mehr darum handeln, gewissermaßen das durch die Geisteswissenschaft gegebene «Empfindungslicht» auf gewisse Vorgänge im deutschen Geistesleben und auf das Verständnis, das diesem Geistesleben entgegengebracht wird, fallen zu lassen. Morgen werde ich mir dann wieder erlauben auf ein spezielleres geisteswissenschaftliches Thema einzugehen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 독일 정신생활에서 특히 최근 시대에 이 정신생활의 전체 성격을 참으로 잘 드러내는 듯이 우리 앞에 서 있을 수 있는 현상들을 바라보고자 한다면, 그중 하나는 이미 이 강연들에서 여러 차례 언급된 바 있는 인물입니다. 바로 독일의 위대한 미술사가 헤르만 그림(Herman Grimm)입니다. 그는 독일 정신생활이 그 모든 충동과 함께 자신의 영혼 속에 부어 넣은 가장 깊은 원천으로부터 예술을 고찰한 인물입니다. 이번 겨울의 어느 강연에서 저는 헤르만 그림을 어느 정도 ‘19세기 후반 괴테의 대리인’이라고 부른 바 있습니다. 그가 산출한 모든 것을 통해 괴테 안에 응축되어 있던 독일적 본질, 곧 독일 민족혼 속에 담겨 있다가 독일 정신생활의 흐름 속으로 흘러들어 간 그 본질 안에서 살았던 것처럼, 헤르만 그림은 어떤 면에서 19세기 후반 독일 정신생활을 대표하는 인물입니다.",
+      "de": "[ 2 ] Wenn man auf diejenigen Erscheinungen im deutschen Geistesleben hinblicken will, die insbesondere in der letzten Zeit, wie so recht den ganzen Charakter dieses Geisteslebens ausdrückend, vor uns stehen können, so ist eine derselben diejenige, auf die schon in diesen Vorträgen öfter hingedeutet worden ist: Herman Grimm, der große deutsche Kunsthistoriker, der die Kunst aus den tiefsten Quellen dessen heraus betrachtet hat, was deutsches Geistesleben mit allen seinen Impulsen in seiner Seele gegossen hat. In einem der Vorträge dieses Winters erlaubte ich mir, gewissermaßen Herman Grimm «den Statthalter Goethes in der zweiten Hälfte des neunzehnten Jahrhunderts» zu nennen. Wie er mit allem, was er hervorbrachte, in dem lebte, was — in Goethe sich konzentrierend — als deutsches Wesen, als Wesen in der deutschen Volksseele enthalten war, was sich dann hineinergossen hat in den Strom deutschen Geisteslebens — so ist Herman Grimm in gewisser Beziehung eine repräsentative Persönlichkeit des deutschen Geisteslebens von der zweiten Hälfte des neunzehnten Jahrhunderts.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그런데 헤르만 그림이 세상을 떠나기 채 2년이 되지 않았을 때, 그의 말년에 쓰인 논문들이 ‘단편들(Fragmente)’이라는 포괄적인 제목으로 출간되었습니다. 이 ‘단편들’의 서문에서 그는 매우 특징적인 말을 합니다. 그는 독일 문화나 외국 문화의 이러저러한 문제들을 다룬 이 개별적이고 때로는 매우 짧은 논문들이 자신의 정신적 세계관이라는 하나의 전체에서 비롯된 것임을 지적합니다. 그리고 헤르만 그림은 자신이 베를린 대학교에서 50년 동안 이 주제에 관해 행한 강의들을 한 권의 책으로 묶어, 정신적 측면에서 독일 본질의 성장과 전체 생성 과정을 서술하려는 의도를 품고 있었다고 언급합니다. 그러나 그는 동시에 자신이 개별 강의에 임할 때마다 이미 작업해 둔 내용을 다시 고쳐 써야 할 필요를 느꼈다는 점도 주지시킵니다. 그리고 이제 그는 이 강의들을 전체 독일 정신생활에 관한 한 권의 책으로 묶으려면 마지막으로 한 번 더 그런 개작이 이루어져야 할 텐데, 이 개작에는 많은 수고와 시간이 필요하므로 생전에 그 일을 해낼 수 있을지 모르겠다고 말합니다. 그러나 — 바로 여기서 특징적인 점이 나타납니다 — 이 독일 정신생활의 전체가 자신의 영혼 앞에 서 있으며, 자신이 발표하는 개별 논문들은 자신의 영혼 앞에 하나의 전체로서 서 있는 것에서 떼어낸 개별 부분들처럼 이해되기를 바란다고 그는 말합니다.",
+      "de": "[ 3 ] Nun sind nicht ganz zwei Jahre, bevor Herman Grimm gestorben ist, Aufsätze aus seiner letzten Lebenszeit erschienen, denen er den zusammenfassenden Titel «Fragmente» gegeben hat. In der Vorrede zu diesen Fragmenten sagt er ein außerordentlich charakteristisches Wort. Er weist darauf hin, daß diese einzelnen, manchmal sehr kurzen Aufsätze über diese oder jene Fragen der deutschen oder der auswärtigen Kultur einem Ganzen seiner geistigen Weltauffassung entspringe. Und. Herman Grimm erwähnt, daß er die Absicht gehabt habe, diejenigen Vorlesungen, die er über diesen Gegenstand fünfzig Jahre hindurch an der Berliner Universität gehalten, zu einem Buche zusammenzufassen, welches das Wachstum und das ganze Werden des deutschen Wesens in geistiger Beziehung darstellen sollte. Er macht aber zugleich darauf aufmerksam, wie er jedesmal, wenn er zu der einzelnen Vorlesung schritt, sich genötigt fand, das, was er sich erarbeitet hatte, wieder umzuarbeiten. Und nun sagt er, das müßte ein letztes Mal geschehen, wenn diese Vorlesungen zu einem Buche über das gesamte deutsche Geistesleben zusammengefaßt werden sollten; er wisse nicht, ob er noch dazu kommen würde in seinem Leben, denn dieses Umarbeiten erfordere viele Mühe und viele Zeit. Aber — und nun kommt das Charakteristische — dieses Ganze des deutschen Geisteslebens stehe vor seiner Seele, und die einzelnen Aufsätze, die er veröffentliche, will er so aufgefaßt wissen, wie wenn sie herausgegriffene einzelne Teile desjenigen wären, was als ein Ganzes vor seiner Seele steht.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 헤르만 그림은 그가 암시했던 그 책을 끝내 쓰지 못했습니다. 그는 이 ‘단편들’을 출간한 지 채 2년이 되지 않은 1901년에 세상을 떠났습니다. 그는 사실 이미 젊은 시절부터 유럽 민족들의 전체 정신적 발전사를 쓰고자 했습니다. 그리고 그가 이 유럽 정신생활의 전체 서술로부터 자신이 제시한 주요 부분들 — 호메로스에 관한 그의 대저, 미켈란젤로와 라파엘로에 관한 전기 혹은 단행본들, 그리고 마지막으로 괴테에 관한 그의 저작 — 이 이해되기를 바랐다는 점(이는 그가 여러 차례 강조한 바입니다)을 고려해 보면, 매우 특징적인 무언가가 우리 앞에 다가옵니다. 우리는 사실 헤르만 그림의 영혼 속에 살아 있었지만, 그의 영혼 속에 살아 있던 그 모습 그대로는 결코 실제로 그에 의해 서술되지 않았으나, 그럼에도 그가 쓴 모든 한 줄, 평생 그가 말한 모든 한 마디가 그로부터 흘러나왔다고 말할 수 있는 무언가를 대하고 있는 것입니다. 그리고 헤르만 그림이 예술과 독일 문화생활에 대해 말하는 전체 방식을 눈여겨보면, 방금 말한 것에 또 다른 특별한 점이 덧붙여집니다. 헤르만 그림은 언제나 자신이 말하는 바를 위해 자신의 온 영혼으로, 나누어지지 않은 온전한 인격으로 나서고자 합니다. 따라서 모든 사물이 명백히 ‘증명’되기를 바라는 욕구를 지닌 사람, 판단에서 판단으로 증명하며 나아가는 서술 방식을 좋아하는 사람은 헤르만 그림의 서술에서 만족을 얻지 못합니다. 말하자면, 그가 쓴 모든 것은 그의 전체 영혼으로부터 직접 솟아나오며, 진리에 대한 증거로서 우리가 지니는 것은 사실 우리를 사로잡는 한 가지 감정뿐입니다. 곧 이 사람, 이 인격은 자신이 서술하는 사물들에 대해 가장 폭넓은 범위에서 많은 것을 체험했으며, 바로 자신의 체험을 전해주고 있다는 감정입니다. 이처럼 그가 서술하는 개별적인 것은 근본적으로 거기에는 아예 드러나 있지 않은 하나의 전체로부터 솟아나옵니다.",
+      "de": "[ 4 ] Herman Grimm ist nicht mehr dazu gekommen, das angedeutete Buch zu schreiben. Er ist ja nicht ganz zwei Jahre, nachdem er diese «Fragmente» herausgegeben hat, im Jahre 1901 gestorben. Er hatte eigentlich schon in seiner Jugendzeit vor, eine gesamte geistige Entwickelungsgeschichte der europäischen Völker zu schreiben. Und wenn wir nun in Betracht ziehen, wie er wiederum — das hat er öfter betont — aus dieser Gesamtdarstellung des europäischen Geisteslebens heraus die einzelnen Hauptglieder, die er gegeben hat, verstanden wissen wollte — seine große Schrift über Homer, seine Biographien oder Monographien über Michelangelo und Raffael und endlich sein Werk über Goethe —, wenn wir dies berücksichtigen, so tritt uns etwas außerordentlich Charakteristisches entgegen. Wir haben es eigentlich zu tun mit etwas, was in Herman. . Grimms Seele lebte, was niemals in der Gestalt, wie es in seiner Seele lebte, wirklich von ihm dargestellt worden ist, aus dem aber — man kann sagen — jede einzelne Zeile, die er geschrieben hat, jedes einzelne Wort, das er in seinem Leben gesprochen hat, hervorgegangen ist. Und wenn man nun die ganze Art, wie Herman Grimm über Kunst, über das deutsche Kulturleben spricht, ins Auge faßt, dann tritt noch etwas Besonderes zu dem eben Gesagten hinzu. Herman Grimm ist immer bestrebt, für das, was er ausspricht, mit seiner ganzen Seele, mit seiner ganzen ungeteilten Persönlichkeit einzutreten; und wer den Drang hat, alle Dinge klar «bewiesen» zu haben, wer einen Darstellungsgang liebt, welcher von Urteil zu Urteil beweisend vorschreitet, der kommt bei Herman Grimms Darstellung nicht zu seinem Recht. Man möchte sagen: Alles, was er geschrieben hat, quillt unmittelbar aus seiner gesamten Seele hervor, und man hat eigentlich als Beweis für die Wahrheit nichts anderes als das Gefühl, das einen überkommt: der Mann, diese Persönlichkeit hat im weitesten Umfange viel erlebt bei den Dingen, die er darstellt; und sein Erleben gibt er. So quillt das Einzelne, was er darstellt, aus einem Ganzen heraus, das im Grunde gar nicht da ist.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 그렇다면 헤르만 그림 안에 살아 있는 것은 무엇입니까? 모든 개별적인 것이 하나의 전체로부터 솟아나온다는 확신을 우리에게 주는 것은 무엇입니까? 헤르만 그림이 서술하고 세상에 내놓은 그 모든 개별적인 것들 뒤에서 우리가 일종의 정신의 그림자처럼 예감하는 것은 무엇입니까?",
+      "de": "[ 5 ] Was ist es nun, was in Herman Grimm lebt? Was ist es, was uns die Überzeugung beibringt: alles Einzelne quillt aus einem Ganzen hervor? Was ahnen wir gleichsam als einen Geistesschatten hinter all den Einzelheiten, die Herman Grimm darstellt, die er der Welt gegeben hat?",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 거기서 우리가 예감하는 것, 그의 책들의 쪽에서 쪽으로 이어지는 내용 속에서 우리를 관통하는 것을 저는 이렇게 부르고자 합니다. 그것은 독일 정신의 지탱하는 힘(die tragende Kraft des deutschen Geistes)입니다. 이 독일 정신은 그것을 온전히 이해하는 이들에게는 단순히 개념이나 이념으로 요약하고 표상으로 표현할 수 있는 어떤 추상적인 것으로 서 있는 것이 아니라, 독일 역사 전체를 관통하는 하나의 살아 있는 존재로서 실제로 느껴집니다. 마치 자신의 영혼 속에서 이 존재와 대화를 나누고, 자신이 말해야 할 모든 개별적인 것에 대해 이 존재로부터 영감을 받는 것처럼 느껴지는 그런 존재입니다. 그리하여 근본적으로 이러한 체험을 한 사람은 이 정신이 영감의 원천으로서 그 뒤에 서 있다는 확신 외에는 아무것도 필요로 하지 않으며, 그럼에도 충분한 ‘증명된’ 근거를 지닌 무언가를 제시하게 됩니다. 살아 있는 독일 정신이라고 말할 수 있는 이 존재는 서서히 그리고 점차적으로 독일의 발전에 다가서지만, 가장 뛰어난 정신들의 의식 속에는 가장 명확한 방식으로 들어옵니다.",
+      "de": "[ 6 ] Was man da ahnt, was einen durchdringt in dem, was von Seite zu Seite seiner Bücher schreitet, ich möchte es bezeichnen: es ist die tragende Kraft des deutschen Geistes, jenes deutschen Geistes, der wirklich für diejenigen, die ihn voll verstehen, nicht nur wie irgendein Abstraktes dasteht, das man mit Begriffen, mit Ideen zusammenfaßt, das man in Vorstellungen ausdrückt, sondern der wie ein lebendiges Wesen durch die ganze deutsche Geschichte wirklich empfunden wird; wie ein Wesen, das man so empfindet, wie wenn man Zwiesprache hielte in seiner Seele mit diesem Wesen und sich von ihm inspirieren ließe für alles einzelne, was man zu sagen hat. So daß man im Grunde genommen, sobald man ein solches Erlebnis hat, nichts anderes braucht als die Gewißheit, daß dieser Geist als Inspirator dahintersteht — und man hat etwas gegeben, was seinen guten «bewiesenen» Grund hat. Dieses Wesen, von dem man sagen kann, es sei der lebendige deutsche Geist, tritt langsam und allmählich an die deutsche Entwickelung heran; aber es tritt in der bestimmtesten Weise in das Bewußtsein der besten Geister ein.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 우리는 한 주목할 만한 곳에서 이 독일 정신, 이 지탱하는 독일 정신을 특히 특징적으로 발견할 수 있습니다. 그것은 가장 뛰어나고 가장 정신이 충만한 독일인 가운데 한 사람인 요한 고트프리트 헤르더(Johann Gottfried Herder)가 인류의 전체 삶을 그 발전 과정에서 서술하고자 시도한 곳입니다. 괴테의 이 위대한 선구자인 헤르더는 사실 일찍부터 민족들의 모든 발전 위로 시선을 넓혀, 이 민족들의 발전 속에 살아 있는 힘들과 존재들에 대한 전체적인 상을 얻고자 했습니다. 그리고 그가 이 발전 과정에 대한 자신의 사상을 서술하여 이루어 낸 바를 그는 ‘인류 역사 철학에 관한 사상들(Ideen zu einer Philosophie der Geschichte der Menschheit)’에 집약했습니다. 이 ‘사상들’에서 우리 앞에는 인류 발전의 한 폭의 그림과 행로가 펼쳐지는데, 우리는 그 안에서 모든 개별 현상과 사건 속에 존재들과 힘들이 살아 있으며, 그것들이 모두 온전히 생생하게 헤르더의 영혼에 작용하고 있음을 느낍니다. 헤르더는 이미 꽤 이른 젊은 시절에 볼테르의 역사 고찰 방식에 맞섰습니다. 그는 볼테르가 가장 재기 넘치는 인물 가운데 한 사람임을 충분히 인정할 수 있었습니다. 그러나 그가 볼테르의 역사 고찰에서 발견한 것은, 그 전체 고찰이 결국 역사 전체를 관통하여 작용하는 듯한 일련의 이념들의 총합으로 귀결된다는 점이었습니다. 이에 대해 헤르더는 이념들은 언제나 다시 이념들만을 불러일으킬 뿐이라고 반박했습니다. 헤르더가 원한 것은 역사 속에서 작용하는 ‘이념들’에 대해서만 말하는 것이 아니었습니다. 그는 역사 이념들보다 덜 추상적이고, 더 살아 있고, 더 구체적인 것에 대해 말하고자 했습니다. 그는 보이지 않는 살아 있는 존재들이 모든 역사적 사건 뒤에 어떻게 서 있는지에 대해 말하고자 했습니다. 그래서 그는 언젠가 대략 이렇게 말합니다. 외적인 역사적 사건들이란 인간을 고찰하는 자에게 근본적으로 그 뒤에서 작용하는 정신들, 곧 감각으로 지각할 수 있는 것이 비로소 명료하게 흘러나오는 원천인 정신적 힘들을 고려할 때에만 가치가 있습니다. 왜냐하면 외적으로 펼쳐지는 것은 생겨났다가 사라지는 구름과 같을 뿐이며, 그 뒤에는 인류 역사를 관통해 나아가는 정신의 전체 작용이 놓여 있어서, 바로 그것을 고찰해야 하기 때문입니다.",
+      "de": "[ 7 ] An einer bemerkenswerten Stelle können wir diesen deutschen Geist, diesen tragenden deutschen Geist besonders charakteristisch finden. Das ist da, wo einer der besten, einer der geistvollsten Deutschen, Johann Gottfried Herder, versucht hat das Gesamtleben der Menschheit in seiner Entwickelung darzustellen. Herder, dieser große Vorgänger Goethes, ging im Grunde genommen früh daran, den Blick hinschweifen zu lassen über alle Entwickelung der Völker, um ein Gesamtbild zu bekommen von den Kräften, von den Wesenheiten, die in dieser Entwickelung der Völker leben. Und was er dann hat zustande bringen können als eine Darstellung seiner Ideen über diesen Entwickelungsgang, er hat es ja zusammengefaßt in seinen «Ideen zu einer Philosophie der Geschichte der Menschheit». In diesen «Ideen» tritt uns ein Tableau, ein Gang durch die Entwickelung der Menschheit in der Weise entgegen, daß wir verspüren, daß in allen einzelnen Erscheinungen und Geschehnissen Wesenheiten, Kräfte leben, die alle voll lebendig auf Herders Seele wirken. Schon in ziemlich früher Jugend wandte sich Herder gegen die geschichtliche Betrachtungsweise Voltaires. Er konnte voll anerkennen, daß Voltaire einer der geistreichsten Männer war; aber was er in dessen Geschichtsbetrachtung fand, war, daß diese ganze Betrachtung zuletzt ausmündete in eine Summe von Ideen, die gleichsam durch die ganze Geschichte hindurch walten.\"Demgegenüber wandte Herder ein, daß Ideen nur immer wieder Ideen bewirken. Das wollte Herder nicht, daß man nur von den in der Geschichte wirksamen «Ideen» sprechen solle. Er wollte von dem sprechen, was weniger abstrakt, was lebendiger, konkreter ist als die Geschichtsideen. Davon wollte er sprechen, wie unsichtbare lebendige Wesen hinter allem geschichtlichen Geschehen stehen. So sagt er einmal etwa: Was die äußeren geschichtlichen Ereignisse sind, das hat eigentlich im Grunde für den Menschenbetrachter nur einen Wert, wenn man die dahinter wirksamen Geister, geistigen Kräfte in Betracht zieht, aus denen das durch die Sinne Wahrnehmbare erst klar hervorgeht; denn was sich äußerlich abspielt, ist nur wie eine Wolke, die entsteht und vergeht, hinter der aber das ganze Walten des durch die Menschheitsgeschichte gehenden Geistes liegt, das man zu betrachten hat.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 서서히 그리고 점차적으로 독일의 발전은 이처럼 웅대한 역사 고찰로 올라섰습니다. 이러한 역사 고찰은 이미 고대 그리스에서 싹트고 있었다고 말할 수 있습니다. 우리는 거기서 이미 그러한 울림과, 인간 발전의 전체적인 상을 제시하고자 하는 동경을 발견합니다. 그러나 그러한 노력들은 다시 물러났고, 훨씬 뒤에야 15세기 이탈리아에서, 그리고 서유럽의 프랑스와 영국에서 이 방향으로의 새로운 시도들이 나타나는 것을 보게 됩니다. 사람들은 인류의 역사적 생성 속에서 연관성들을 찾기 시작합니다. 그러나 이 연관성들은 어떤 유물론적인 의미로 파악됩니다. 역사의 경과 속에서 일어나는 일들을 기후나 지리적 조건 및 그 밖의 여러 요인에 종속시키는 것입니다. 독일 정신이 이 포괄적인 역사 고찰을 자기 것으로 삼았을 때에야 비로소 — 말하자면 — 참으로 살아 있는 정신이 그 안으로 들어오게 되었습니다. 그리고 헤르더의 영혼 속에는 자연의 사건과 이 자연의 사건을 최고봉으로 장식하는 인간의 사건을 하나로 아우르는 상이 생겨났습니다. 헤르더는 먼저 자연 존재들이 어떻게 발전하는지, 그리고 자연 속에서 하위 단계로 작용하는 정신이 인간 안에서 어떻게 보다 특징적인 효력을 발휘하는지에 시선을 돌렸습니다. 헤르더가 — 자신에게 의식적으로 — 만유의 신성(Allgottheit)의 본질로부터 흘러나오는 것으로 보는 이 정신은 자연 속에서 작용할 뿐만 아니라 인간의 영혼도 관통하여 작용합니다. 그리고 인간이 역사 속에서 성취하는 것은 그에게 단순히 잇따라 일어나는 사건들의 총합이 아니라, 인간이 자신의 행위를 통해 지상에서 신적-정신적 존재들의 일관된 계획을 스스로 이어 나간다는 점에서 의미를 지닙니다.",
+      "de": "[ 8 ] Langsam und allmählich stieg die deutsche Entwickelung zu einer solchen grandiosen Geschichtsbetrachtung auf. Man kann sagen, daß eine solche Geschichtsbetrachtung schon im alten Griechenland veranlagt war. Wir finden dort schon Anklänge daran, Sehnsuchten, ein solches Gesamtbild der menschlichen Entwickelung zu geben. Solche Bestrebungen treten dann aber wieder zurück; und erst später finden wir dann, wie in Italien im fünfzehnten Jahrhundert neue Ansätze nach dieser Richtung kommen, wie auch im Westen Europas, in Frankreich, in England. Man beginnt Zusammenhänge im geschichtlichen Werden der Menschheit zu suchen. Aber diese Zusammenhänge werden in einem gewissen materialistischen Sinn gefaßt. Man macht das, was im Ablauf der Geschichte geschieht, vom Klima, von geographischen Verhältnissen und allerlei anderem abhängig. Erst als der deutsche Geist sich dieser umfassenden Geschichtsbetrachtung bemächtigte, kam — man möchte sagen — wirklich lebendiger Geist in sie hinein. Und in Herders Seele entstand ein Bild, welches zusammenfaßt das Naturgeschehen und das dieses Naturgeschehen als Höchstes krönende Menschengeschehen. Herder wandte zuerst den Blick darauf hin, wie sich die Naturwesen entwickeln und wie dann der Geist, der auf untergeordneter Stufe in der Natur wirkt, sich im Menschen zu einer charakteristischeren Geltung bringt. Dieser Geist, den Herder — für ihn bewußt — aus dem Wesen der Allgottheit hervorgehen läßt, er wirkt in der Natur, aber er durchwirkt auch die menschliche Seele. Und was der Mensch in der Geschichte vollbringt, ist für ihn nicht bloß eine Summe von aufeinanderfolgenden Geschehnissen, sondern es hat Bedeutung dadurch, daß der Mensch auf der Erde den zusammenhängenden Plan der göttlich geistigen Wesenheiten durch das, was er tut, selber fortsetzt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 헤르더가 지상의 활동을 하는 인간을 ‘신성의 조력자(Gehilfe der Gottheit)’라고 부를 때, 거기에는 위대함이 깃들어 있습니다. 여기에는 다시금 신을 인간의 영혼 자체 안에서 직접 작용하는 존재로 찾는 독일 신비주의의 사상과 감정과 느낌이 담겨 있습니다. 헤르더는 역사적 발전 속에서 펼쳐지는 행위들 안에 자신을 드러내는 신을 역사 속에서 찾습니다. 역사적 발전 그 자체를 행하는 분이 신 자신이며, 인간은 신으로 관통되어 있는 한에서 신의 조력자입니다. 헤르더에게는 먼저 전체 자연이 세워지고, 그다음 인간 왕국이, 그리고 그 위에 더 높은 정신들의 왕국이 세워집니다. 그리하여 그는 의미심장한 말을 남깁니다. “인간은 동물과 천사 사이의 중간 피조물이다.” 이처럼 헤르더는 인간을 전체 발전 속에 자리매김하여, 인간이 신적 정신성의 직접적인 표현이자 계시로 나타나게 합니다. 그리고 체계화하는 철학자가 아니었고 어떤 추상적 이념들을 구축하는 것과는 거리가 멀었던 헤르더에게서, 그가 어떻게 형언할 수 없는 근면함과 참으로 천재적인 조망을 통해 인간의 행위들과 자연 속의 행위들을 하나로 아우르는 발전의 전체상을 그려낼 수 있었는지를 탐구해 보면, 우리는 이렇게 말할 수밖에 없습니다. 헤르더 자신에게 생명을 불어넣고 있는 것은 신의 힘입니다. 그는 역사 속에서 작용하는 신적 권능들이 자기 자신 안에 살아 있음을 의식하고 있습니다. 인간의 발전과 자연의 발전에 대한 전체상을 그려내는 것은 바로 헤르더 안에 있는 독일 정신의 지탱하는 힘입니다.",
+      "de": "[ 9 ] Es liegt Größe darin, wenn Herder den Menschen in seinem Erdenwirken einen «Gehilfen der Gottheit» nennt. Darin ist wieder etwas von den Ideen und Empfindungen und Gefühlen der deutschen Mystik, die den Gott unmittelbar in der menschlichen Seele selber wirksam sucht. Herder sucht den Gott in der Geschichte, wie er sich darstellt in den Taten, die in der geschichtlichen Entwickelung sich abspielen. Gott selber tut, was die geschichtliche Entwickelung ist; und der Mensch, insofern er von dem Gotte durchdrungen ist, ist der Gehilfe Gottes. Es baut sich für Herder zunächst die ganze Natur auf, dann das Menschenreich und darauf das Reich höherer Geister; und er tut den bedeutsamen Ausspruch: Der Mensch ist ein Mittelgeschöpf zwischen Tier und Engel. Herder stellt also den Menschen in die Gesamtentwickelung so hinein, daß der Mensch als ein unmittelbarer Ausdruck, als eine Offenbarung der göttlichen Geistigkeit erscheint. Und wenn man bei Herder, der kein systematisierender Philosoph war, dem es fern lag, irgendwelche abstrakten Ideen aufzubauen, wenn man bei ihm nachforscht, wie er dazu gekommen ist, mit unsäglichem Fleiß und mit wahrhaft genialischer Umschau ein Gesamtbild der Entwickelung zu entwerfen, durch das sich die Taten der Menschen zusammenfassen lassen mit den Taten in der Natur, so muß man sagen: Es ist eine Gotteskraft, die Herder selbst beseelt. Er ist sich bewußt, daß die göttlichen Gewalten, die in der Geschichte walten, in ihm selber leben. Es ist die tragende Kraft des deutschen Geistes in Herder, die ein Gesamtbild der menschlichen Entwickelung und auch der Naturentwickelung entwirft.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] ‘발전(Entwickelung)’은 오늘날 우리 시대의 세계관에 매우 의미심장하게 여겨지는 마법의 단어가 되었습니다. 헤르더가 살았고, 괴테가 젊은 시절을 보내며 헤르더와 다른 이들을 통해 독일 정신이 지탱하는 세계관으로 스스로를 끌어올리던 바로 그 시절에, 발전이라는 이념과 표상이 독일 정신생활 안으로 들어왔습니다. 이 발전의 이념은 유물론적 세계관이 받아들이는 것보다 훨씬 더 무한하고 깊었습니다. 왜냐하면 ‘발전하는 것’으로 여겨지는 것 속에서 독일 정신은 바로 정신이 작용하고 있음을 보았고, 발전이 문제 되는 한 모든 개별 자연 산물 속에서 정신을 발전의 건축가이자 담지자이며 완성자로 보았기 때문입니다. 그러므로 독일 정신은 인간의 생성 속에서 정신이 스스로 발전하는 모습을 보여주는 이념을 무엇보다도 풍요롭게 정신사 전체, 곧 전체 발전사 안으로 도입할 수 있었습니다.",
+      "de": "[ 10 ] «Entwickelung» ist ja das Zauberwort geworden, das für die Weltanschauung unserer Tage so bedeutungsvoll erscheint. In jenen Tagen, da Herder lebte, da Goethe seine Jugend verbrachte, um sich durch Herder und andere hinaufzuranken zu der vom deutschen Geiste getragenen Weltanschauung, da trat die Idee, die Vorstellung von der Entwickelung in das deutsche Geistesleben ein. Unendlicher, tiefer war diese Idee der Entwickelung, als sie von der materialistischen Weltanschauung genommen wird. Denn in dem, was als «sich entwickelnd» angesehen wird, sah der deutsche Geist eben den Geist wirksam; und in jedem einzelnen Naturprodukt sah er, insofern die Entwickelung in Betracht kommt, Geist als den Architekten, den Träger, den Vollbringer der Entwickelung. Daher konnte er die Idee, die den Geist als sich entwickelnd zeigt im Menschenwerden, vor allen Dingen fruchtbar in die Geistesgeschichte, in die ganze Entwickelungsgeschichte einführen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 그리고 헤르더 곁에는 정신생활의 위대한 길잡이 가운데 한 사람으로서 빙켈만(Winckelmann)이 서 있습니다. 그는 처음으로 미술사를 독일 정신이 지탱하는 발전사적 세계 고찰이라 부를 수 있는 그 흐름 속으로 이끌어 들였습니다. 괴테는 최초의 독일 미술 고찰자인 빙켈만에 대해 이렇게 말합니다. “제2의 콜럼버스인 빙켈만은 예술의 발전과 운명이 일반적인 발전 법칙에 묶여 있으며, 민족의 문화 및 운명과 보조를 맞추어 흥망성쇠한다는 사실을 발견하였다.”",
+      "de": "[ 11 ] Und da steht neben Herder als einer der großen Wegweiser im geistigen Leben Winckelmann da, der zuerst die Kunstgeschichte in jene Strömung brachte, welche man nennen kann: die von dem deutschen Geiste getragene entwickelungsgeschichtliche Weltbetrachtung. Goethe sagt über Winckelmann, den ersten deutschen .Kunstbetrachter: Winckelmann, ein zweiter Kolumbus, hat die Entwickelung und das Schicksal der Kunst, als an die allgemeinen Gesetze der EntwickeJung gebunden, in ihrem Sinken und Steigen mit der Kultur und den Schicksalen des Volkes gleichen Schritt haltend, entdeckt.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 이처럼 우리는 이 정신들을 통해 — 이미 레싱을 통해서도 그러하였듯이 — 모든 생성 속에서 정신이 발전의 본래적 담지자이자 본래적 실체로 직관되는 모습을 봅니다. 그리고 이러한 세계관은 곧바로 정신에 의해 지탱되고 있다는 앎, 곧 정신에 의해 지탱됨으로 이어집니다. 그런데 이는 영혼을 확신과 내적 힘으로 관통합니다. 말하자면 이 모든 것 속에는 이미 이 독일 정신이 그 모든 이상주의와 함께, 인류가 나아가야 할 참으로 학문적인 영적 세계 고찰의 씨앗들을 품고 있다는 예감이 살아 있었습니다. 왜냐하면 정신과학은 영혼이 자신의 깊은 곳에 잠들어 있는 내적 힘들을 계발함으로써, 정신의 기관들로 — 혹은 괴테의 말을 빌리자면 정신의 눈과 정신의 귀로 — 보이는 것 뒤에서 보이지 않는 것으로서 작용하고 직조하는 것을 직관하게 되어 얻어지는 세계에 대한 앎을 추구한다는 점을 생각하고, 이어서 헤르더의 어느 격언을 떠올려 보면, 인류가 언젠가 정신적 세계 고찰에 참여하게 되리라는 확신이 영혼에 찾아오기 때문입니다. 헤르더의 말은 얼마나 아름답게 울려 퍼집니까! “깨달음의 수호령(Genius der Erleuchtung)이 지구를 두루 지나기 전에는 인류는 멸망하지 않을 것이다.” 헤르더의 시선은 언제나 모든 감각적인 것 속에서 작용하는 정신적인 것의 친밀한 직조와 본질에 향해 있었습니다. 헤르더는 위대한 역사적 인물들뿐만 아니라 모든 인간을 바라볼 때, 생각이 단순히 우리 뇌에 의해 파악된 생각이 아니라 살아 있고 존재하며 직조하는 무언가라고 봅니다. 그리고 그 생각들이 시대정신에 의해 붙잡혀 사건의 흐름 속에 편입되기에 적합할 때, 헤르더는 그러한 생각을 통해 한 시대 전체에 형성적인 작용을 미치는 사람들에 대해 이렇게 말합니다. “이들 — 천재들 — 은 종종 가장 깊은 고요 속에서 살고 활동한다. 그러나 시대정신이 포착한 그들의 생각 하나가 사물들의 온전한 혼돈을 아름다운 형태와 질서로 이끌어 낸다.”",
+      "de": "[ 12 ] So sehen wir, wie durch diese Geister — schon durch Lessing ist es ja geschehen — Geist in allem Werden geschaut wird als der eigentliche Träger, als die eigentliche Substanz der Entwickelung. Und diese Weltanschauung führt unmittelbar zu einem Sich-getragen-Wissen vom Geiste, zu einem Getragenwerden vom Geiste. Das aber durchdringt die Seele mit Zuversicht, mit innerer Kraft. Man möchte sagen: in alledem lebte schon eine Ahnung davon, daß dieser deutsche Geist mit all seinem Idealismus die Keime enthält zu einer wirklich wissen schaftlichen spirituellen Weltbetrachtung, der die Menschheit entgegengehen muß. Denn wenn man bedenkt, daß die Geisteswissenschaft ein Wissen von der Welt anstrebt, das dadurch erreicht wird, daß die Seele ihre inneren, in ihren Tiefen schlummernden Kräfte entwickelt, so daß sie dazu kommt, mit den Organen des Geistes oder — um die Worte Goethes zu gebrauchen — mit den Geistesaugen und Geistesohren das zu schauen, was als Unsichtbares hinter dem Sichtbaren wirkt und webt, — wenn man das bedenkt und sich dann eines gewissen Ausspruches Herders erinnert, dann kommt die Zuversicht über die Seele: die Menschheit wird einmal der geistigen Weltbetrachtung teilhaftig werden. Denn wie schön erklingt Herders Ausspruch: Das Menschengeschlecht wird nicht vergehen, bis der Genius der Erleuchtung die Erde durchzogen. Immerzu war Herders Blick gerichtet auf das in allem Sinnlichen waltende intime Weben und Wesen des Geistigen. Jeden Menschen — nicht bloß die großen geschichtlichen Persönlichkeiten — betrachtet Herder so, daß die Gedanken nicht bloß von unserm Gehirn erfaßte Gedanken sind, sondern etwas Lebendiges, Wesendes und Webendes. Und wenn sie dazu geeignet sind, von dem Zeitengeiste ergriffen zu werden, um dem Strom des Geschehens einverleibt zu werden, dann redet Herder von denjenigen Menschen, die durch solche Gedanken auf ein ganzes Zeitalter gestaltend wirken: Oft leben und wirken diese — die Genies — in der größten Stille; aber einer ihrer Gedanken, den der Geist der Zeiten auffaßt, bringt ein ganzes Chaos der Dinge zur Wohlgestaltung und Ordnung.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 이러한 점들을 눈여겨볼 때, 우리는 그것들이 단순히 추상적인 철학적 숙고에서 비롯되었다고 결코 말할 수 없습니다. 왜냐하면 그것들은 한 개인의 인상으로서 고립되어 서 있는 것이 아니라, 독일 정신생활의 이어지는 흐름과 유기적으로 결합되어 서 있으며, 언제나 그것들을 말하고 그럼으로써 자신의 신념을 드러내는 인물들을 독일 정신의 지탱하는 힘으로부터 영감을 받은 존재로 보아야 하기 때문입니다. 그리고 이 독일 정신의 지탱하는 힘은 가장 최근 시대에도 그것을 예감하는 이들에 의해 깊이 느껴집니다. 이처럼 독일 정신의 지탱하는 힘으로 느껴지는 바는 단순히 추상적인 철학 속에 받아들여지는 것이 아니라, 영혼들의 가장 깊은 느낌 속에 받아들여집니다.",
+      "de": "[ 13 ] Man kann niemals, wenn man diese Dinge ins Auge faßt, sagen, sie seien einem bloß abstrakten philosophischen Nachdenken entsprungen; denn sie stehen nicht isoliert da als die Eindrücke einer Persönlichkeit, sondern sie stehen da wie organisch verbunden mit dem fortlaufenden Strom des deutschen Geisteslebens, und zwar immer so, daß man die Persönlichkeiten, die sie aussprechen, die dadurch ihre Gesinnung offenbaren, als inspiriert ansehen muß von der tragenden Kraft des deutschen Geistes. Und diese tragende Kraft des deutschen Geistes wird wohl tief empfunden von denjenigen auch in der neuesten Zeit, die von ihr eine Ahnung haben. Aufgenommen wird das, was so als diese tragende Kraft des deutschen Geistes gefühlt wird, nicht bloß in einer abstrakten Philosophie; aufgenommen wird es in das tiefste Fühlen der Seelen.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 예를 들어, 1891년에 세상을 떠난 파울 데 라가르드(Paul de Lagarde) — 역시 가장 독일적인 정신 가운데 한 사람 — 가 언젠가 다음과 같이 말한 적이 있는데, 이는 그가 독일 정신의 이 지탱하는 힘에 대해 취하는 태도 전체를 매우 특징적으로 보여줍니다. “한번은 내가 무덤까지 배웅하던 한 친구의 유족으로부터, 그것도 묘지에 이르러서야 추도사를 해달라는 부탁을 받았다.” 분명 라가르드는 그때 인간의 영혼을 영원한 것, 정신적인 것과 결합시키는 것, 죽음의 문을 통과하여 살아 있는 것으로 나아가는 것에 대해 말했을 것입니다. 왜냐하면 그는 이어서 이렇게 말하기 때문입니다. “그런데 나는 사실 부끄러움을 느꼈다. 도대체 내가 무엇이란 말인가? 내가 무엇이기에 영원히 정신적인 것과 연관된 것에 대해 감히 말하려 드는가? 나는 부끄러웠다. 그러나 내가 말한 것이 고인을 무덤까지 배웅한 이들의 마음속에서 비옥한 토양을 찾았음을 알게 되었다.” 그리고 이제 라가르드는 마치 그 교훈을 이끌어 내듯 이렇게 말합니다. “독일인이 조국애에 대해 말할 때도 이와 같다. 그는 조국애에 대해 말하는 것이 근본적으로 너무나 친밀하고 성스러운 일이어서 그것에 대해 말하기가 부끄럽다고 느낀다. 그러나 동시에 그는 자신이 그것에 대해 말한다면 수용적인 마음들 속에 떨어질 수 있다는 것도 느낀다.”",
+      "de": "[ 14 ] So zum Beispiel, wenn der im Jahre 1891 verstorbene Paz! de Lagarde — wieder einer der deutschesten Geister — einmal folgendes gesagt hat — ganz charakteristisch für die ganze Art und Weise, wie er zu dieser tragenden Kraft des deutschen Geistes steht: «Einmal wurde ich von einem Angehörigen eines Freundes, den ich zu Grabe geleitete, aufgefordert, die Grabrede zu halten, und zwar erst auf dem Friedhofe.» Offenbar hat dann Lagarde von dem gesprochen, was die Menschenseele mit dem Ewigen, mit dem Geistigen verbindet, was durch die Pforte des Todes als ein Lebendiges geht, denn nun sagt er weiter: «Nun fühlte ich mich eigentlich beschämt. Was war ich denn eigentlich? Was bin ich denn eigentlich, daß ich mich vermesse, von dem zu sprechen, was mit dem EwigGeistigen zusammenhängt? Ich schämte mich, aber ich fand, daß das, was ich gesagt hatte, einen fruchtbaren Boden fand in den Gemütern, die den Toten zu Grabe geleitet hatten.» Und jetzt sagt Lagarde, gleichsam die Nutzanwendung ziehend: «So ist es dem Deutschen, wenn er von Vaterlandsliebe spricht: er fühlt, daß dieses Sprechen von Vaterlandsliebe im Grunde genommen eine so intime, heilige Sache ist, daß er sich beschämt fühlt, davon zu sprechen; aber er fühlt auch: spricht er davon, so kann es in empfängliche Gemüter fallen.»",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 독일의 성격을 가장 탁월한 의미에서 그려내는 이러한 말 하나만 영혼 앞에 떠올려 보아도, 우리는 독일인이 독일 민족 본질 안에 참으로 깊이 자리 잡고 있다고 느낄 때, 세계의 신적 정신성 전반이 자신을 위해 표명되는 자신의 민족정신과의 관계를 어떻게 사유하고 느껴야 하는지, 그리고 그가 민족정신을 어떻게 — 인식에 있어서도 — 오직 경외심을 품고서만 다가가는 살아 있는 존재로 느끼는지를 알 수 있습니다. 라가르드는 19세기 후반에 깊은 학식뿐만 아니라 깊고 영혼이 충만한 감정을 바탕으로 독일성(Deutschtum)에 대해, 독일성의 원천과 전망에 대해 다방면으로 말한 인물입니다. 그는 독일성의 본질이 정신적인 것에, 곧 모든 것에 공통된 정신으로서 독일 발전 전체를 관통하는 것에 놓여 있음을 거듭거듭 지적하기를 마다하지 않는 사람들 가운데 한 사람입니다. 민족 본질에서 유물론적 견해가 ‘혈통’이나 ‘인종’이라 부르는 것으로는 독일성의 본질을 그 뿌리에서 붙잡으려는 사람이 만족할 수 없습니다. 라가르드 역시 그것으로 만족하지 않았습니다. 그는 독일성의 본질이 오직 정신적 이념들과 정신적 감정을 통해서만 표현될 수 있다고 느꼈기 때문입니다. 그래서 라가르드는 말합니다. “독일성은 혈통(Geblüt)에 있지 않고 심성(Gemüt)에 있다. 우리의 위대한 인물들 가운데 라이프니츠와 레싱은 분명 슬라브인이고, 할로렌(Halloren)의 아들인 헨델은 켈트인이며, 칸트의 아버지는 스코틀랜드인이었다. 그럼에도 누가 이들을 비독일적이라고 비난하겠는가?” — 독일인 가운데 가장 독일적인 인물 중 하나인 라가르드가 독일 본질을 찾는 곳은 바로 독일 정신의 지탱하는 힘이며, 독일 본질을 자신 안에서 느끼고 실현할 줄 아는 사람은 그 힘 속에 침잠할 수 있습니다. 가장 뛰어난 독일인들은 거듭거듭 독일인의 본질이 오직 정신적인 것을 통해서만 표현되고 계시될 수 있음을 설명하기를 멈추지 않습니다.",
+      "de": "[ 15 ] Man braucht nur einen solchen Ausspruch, der wirklich das deutsche Charakterwesen im eminentesten Sinne zeichnet, sich vor die Seele zu führen, und man kann daraus entnehmen, wie der Deutsche, wenn er sich innerhalb des deutschen Volkswesens so recht darinnen fühlt, sein Verhältnis denken und empfinden muß zu seinem Volksgeist, in dem sich für ihn die göttliche Geistigkeit der Welt überhaupt ausspricht, wie er ihn empfindet als ein lebendiges Wesen, dem er sich nähert — auch mit der Erkenntnis — nur in Ehrfurcht. Lagarde ist einer, der in der zweiten Hälfte des neunzehnten Jahrhunderts aus tiefer Gelehrsamkeit, aber auch aus tiefem, seelenvollem Empfinden heraus über Deutschtum Mannigfaltiges gesprochen hat, über Quellen des Deutschtums, über Aussichten des Deutschtums. Er ist einer derjenigen, die nicht müde werden, immer wieder und wieder darauf hinzuweisen, daß das Wesen der Deutschheit in dem Geistigen ruht, in dem, was als der allem gemeinsame Geist durch die ganze deutsche Entwickelung geht. Mit dem, was eine materialistische Ansicht beim Volkswesen als «Blut», als «Rasse» bezeichnet, ist der nicht zufrieden, der das Wesen der Deutschheit an seiner Wurzel anfassen will. Lagarde war nicht damit zufrieden; denn er fühlte, daß das Wesen der Deutschheit nur durch geistige Ideen, durch geistige Empfindungen ausgedrückt werden kann. So sagt Lagarde: «Das Deutschtum liegt nicht im Geblüte, sondern im Gemüte. Von unsern großen Männern sind Leibniz und Lessing sicher Slawen, Händel als ein Sohn eines Halloren ist ein Kelte, Kants Vater war ein Schotte: und doch, wer wird diese undeutsch schelten?» — Worin Lagarde, einer der deutschesten der Deutschen, das deutsche Wesen sucht, das ist die tragende Kraft des deutschen Geistes, in die sich derjenige versenken kann, der deutsches Wesen in sich zu empfinden und zu verwirklichen versteht. Immer wieder und wieder werden die besten Deutschen nicht müde, zu erklären, wie man das Wesen des Deutschen nur durch Geistiges ausdrücken und offenbaren kann.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이러한 고찰을 해나가다 보면, 독일 정신은 우리에게 점점 더 구체적이고 점점 더 현실적인 존재가 됩니다. 우리는 그것이 독일 삶의 흐름을 통해, 특히 독일 정신생활의 흐름을 통해 흐르고 있음을 느끼게 됩니다. 그리고 우리는 독일인이 자신의 발전 과정에서, 옛 시대에 독일 정신이 이미 자신의 원천으로부터 독일 민족성 속으로 흘려보낸 것들을 통해 현재의 자기 본질을 점점 더 풍요롭게 하고자 하는 욕구를 어떻게 느꼈는지를 이해하게 됩니다.",
+      "de": "[ 16 ] Wenn man solche Betrachtungen anstellt, wird einem der deutsche Geist zu einem immer konkreteren, immer wirklicheren Wesen. Man fühlt ihn fließen durch den Strom des deutschen Lebens, insbesondere durch den Strom des deutschen Geisteslebens; und man versteht dann, wie der Deutsche im Laufe seiner Entwickelung das Bedürfnis empfand, sein eigenes Wesen in der Gegenwart immer mehr und mehr zu bereichern an dem, was in älteren Zeiten der deutsche Geist schon hat aus seinen Quellen hereinströmen lassen in das deutsche Volkstum.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 17 ] 그리하여 우리는 괴테에 기대어 독일 낭만주의자들이 마치 옛 독일 본질을 새롭게 하듯, 민요뿐만 아니라 독일 정신 본질 전체에 깊이 침잠하여 그것을 자신 안에 받아들이고 자신의 영혼 속에서 생명을 불어넣음으로써, 독일성 전체에 고유한 것이 자기 영혼 안에서 작용하도록 하는 모습을 봅니다. 그리고 다시 우리는 독일의 발전이 그림 형제(Gebrüder Grimm) 안에서 독일 본질이 옛 시대에 산출한 것들로부터 어떻게 영감을 받는지 봅니다. 우리는 그림 형제가 민중 속으로 내려가 옛 동화들을 들려달라고 하여 그것들을 수집하는 모습을 봅니다. 그리고 민중의 심성으로부터 직접 길어 올린 수백 가지 인상을 참으로 전승해 주는 이 독일 동화 모음집 속에 담겨 있는 것은 무엇입니까? 그 안에 담겨 있는 것은 다름 아닌 독일 정신의 지탱하는 힘입니다!",
+      "de": "[ 17 ] So finden wir, wie, an Goethe sich anlehnend, die deutschen Romantiker, gleichsam das alte deutsche Wesen erneuernd, sich vertiefend nicht nur ins Volkslied, sondern in das gesamte deutsche Geisteswesen, um es in sich aufzunehmen und in ihrer Seele zu beleben, um so das, was dem Deutschtum als Ganzes eigen ist, in der eigenen Seele wirken zu lassen. Und dann sehen wir wieder, wie sich die deutsche Entwickelung in den Gebrüdern Grimm inspirieren läßt von dem, was deutsches Wesen in alten Zeiten hervorgebracht hat. Wir sehen, wie die Brüder Grimm zum Volke hinabsteigen und sich die alten Märchen erzählen lassen, um sie zu sammeln. Und was liegt in dieser Sammlung deutscher Märchen, die wirklich so hundertfältige Eindrücke überliefern, die unmittelbar aus dem Volksgemüt herausgenommen sind? Nichts anderes liegt in ihnen als die tragende Kraft des deutschen Geistes!",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 18 ] 그렇다면 이 독일 정신의 지탱하는 힘은 어떻게 계속 작용해 나갑니까?",
+      "de": "[ 18 ] Und wie wirkt sie fort, diese tragende Kraft des deutschen Geistes?",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 19 ] 우리는 그것을 이미 언급한 헤르만 그림의 업적에서 특히 잘 볼 수 있었습니다. 헤르만 그림의 이 섬세하고 고귀하며 포괄적인 예술 성격 묘사를 영혼에 받아들일 때, 특히 이 저작들 속에 담긴 매우 친밀한 섬세함들을 정신의 눈으로 바라볼 때, 우리는 종종 이렇게 묻지 않을 수 없습니다. 이 인격은 도대체 어떻게 자신의 영혼을 이토록 탄력 있고 유연하게 만들어, 예술적 작용과 예술적 창조의 가장 깊은 비밀 속으로 잠수해 들어갈 수 있었을까? 그리고 저는 헤르만 그림이 인류 예술의 고찰에 나서기 전에 먼저 스스로 시적으로, 예술적으로 자신을 표현했다는 사실을 가리키는 데서 나오는 대답 외에 다른 대답은 있을 수 없다고 믿습니다. 왜냐하면 이러한 표현이야말로 독일 정신의 지탱하는 힘에 매우 특징적이기 때문입니다. 저는 아주 적은 부분만을 지적하고자 합니다.",
+      "de": "[ 19 ] Wir haben es ja insbesondere sehen können an den Leistungen des schon genannten Herman Grimm. Oftmals, wenn man diese feinen, vornehmen, diese umfassenden Kunstcharakteristiken Herman Grimms auf die Seele wirken läßt, wenn man namentlich manche ungemein intime Feinheiten, die in diesen Schriften liegen, ins geistige Auge faßt, muß man sich fragen: Wie kam denn diese Persönlichkeit dazu, die Seele so elastisch, so geschmeidig zu machen, daß sie untertauchen konnte in die tiefsten Geheimnisse künstlerischen Wirkens und künstlerischen Schaffens? Und ich glaube, es kann eine andere Antwort nicht geben, als die, welche aus den Hinweisen folgt, wie Herman Grimm, bevor er an die Betrachtung der Menschheitskunst gegangen ist, sich selber dichterisch, künstlerisch ausgesprochen hat. Denn dieses Aussprechen ist für die tragende Kraft des deutschen Geistes ganz besonders charakteristisch. Ich möchte nur auf ganz weniges hinweisen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 20 ] 헤르만 그림의 이야기와 시들을 모은 ‘단편소설집(Novellen)’의 첫 번째 작품으로 ‘가수(Die Sängerin)’라는 이야기가 있습니다. 보통 단편소설을 서술할 때처럼, 사람들의 눈앞에서 펼쳐지고 육체에 묶인 표상 능력으로 직접 파악할 수 있는 과정들만을 눈여겨보는 방식으로 쓰이는 듯한 이야기입니다. 헤르만 그림은 먼저 외적 세계에서 일어나는 일들도 거장답게 서술합니다. 한 여성 인물을 묘사하는데, 한 남성 인물이 그녀에게 깊이 이끌립니다. 그러나 이 여성 인물은 자신의 성격적 기질과 전체 본성으로 인해 그 남성 인물을 밀어냅니다. 세부 사항을 다 이야기하면 지금 너무 길어질 것입니다. 어쨌든 결국 그 남성 인물은 자살을 하게 됩니다. 여성 인물은 홀로 남습니다. 그런데 그녀는 자신을 사랑했던 남자의 죽음 이후 단순히 고통과 슬픔만 느끼는 것이 아닙니다. 아니, 그녀의 영혼생활 속으로 직접 초감각적인 성격의 무언가가 개입해 들어옵니다. 그녀는 한 친구의 집에서 하룻밤을 보내게 되는데, 바로 그 친구의 집은 그녀의 연인이 자살을 감행한 곳이었습니다. 그녀는 불안감을 느낍니다. 처음에는 그 이유를 알지 못합니다. 그러다 그녀는 방에서 혼자 잘 수 없으니 친구가 자신을 지켜봐 달라고 말합니다. 그리고 친구가 그녀를 지켜보고 있을 때, 그녀가 하나의 환영(Vision)을 보게 됨이 드러나는데, 작가는 그것이 단순한 상상의 유희 이상을 표현하고자 함을 분명히 보여줍니다. 침실 문으로 고인의 정신 형상(Geistgestalt)이 들어오는 것입니다. 그리고 헤르만 그림이 이 현상을 통해 실제로 무엇을 표현하고자 하는지 탐구해 보면, 그것은 그가 이렇게 말하고자 한다는 점입니다. 여기 사람들의 지상 눈앞에서 펼쳐지는 것으로 사건이 다 끝나는 것이 아니라, 정신적 요인들과 정신적 존재들이 물리적 사건 속으로 개입해 들어오며, 죽음이 찾아왔을 때 죽음의 문을 통과해 간 존재는 저 정신계에 현존하면서 그것을 받아들일 수 있는 이에게 작용한다는 것입니다.",
+      "de": "[ 20 ] Da haben wir gleich als erste der in dem Bande «Novellen» _ vereinigten Geschichten und Dichtungen Herman Grimms eine, die da heißt «Die Sängerin»; eine Geschichte, die wie gewöhnlich, wenn man novellistisch darstellt, nur so gebraucht wird, daß diejenigen Vorgänge ins Auge gefaßt werden, die sich vor den Augen der Menschen abspielen, die man unmittelbar auffassen kann mit dem Vorstellungsvermögen, das an den Leib gebunden ist. Herman Grimm stellt zunächst meisterhaft auch das dar, was sich in der äußeren Welt vollzieht: stellt dar eine weibliche Persönlichkeit, von der tief angezogen wird eine männliche Persönlichkeit; aber durch ihre Charakteranlage und ihr ganzes Wesen stößt diese _weibliche Persönlichkeit die männliche zurück. Die Einzelheiten auszuführen, würde jetzt zu weit gehen. Es kommt also dazu, daß die männliche Persönlichkeit Selbstmord begeht. Die weibliche Persönlichkeit bleibt zurück. Und sie fühlt nun nach dem Tode des Mannes, der sie geliebt hat, nicht bloß Schmerz, Leid; nein, es greift etwas ein in ihr Seelenleben, das unmittelbar übersinnlicher Art ist. Bei einem Freunde bringt sie eine Nacht zu, bei jenem Freunde, bei dem der Selbstmord ihres Geliebten vorgegangen war. Sie fühlt sich beunruhigt. Sie ahnt zunächst nicht den Grund dafür. Dann aber sagt sie, daß sie nicht allein im Zimmer schlafen könne; der Freund solle sie überwachen. Und als er sie überwacht, zeigt es sich, daß sie eine Vision hat, von der der Dichter deutlich zeigt, daß er damit mehr ausdrücken will als ein bloßes Spiel der Phantasie. Zur Tür des Schlafzimmers kommt herein die Geistgestalt des Verstorbenen. Und wenn man nachforscht, was Herman Grimm mit dieser Erscheinung eigentlich zum Ausdruck bringen will, so ist es das, daß er sagen will: Mit dem, was sich hier vor der Menschen Erdenaugen abspielt, ist das Geschehen noch nicht erschöpft; sondern geistige Faktoren, geistige Wesenheiten greifen ein ins physische Geschehen; und wenn der Tod eingetreten ist, so ist dort in der geistigen Welt und wirksam für den, der dafür empfänglich ist, dasjenige vorhanden, was durch die Pforte des Todes gegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 21 ] 이로써 헤르만 그림은 자신의 단편소설적, 예술적 서술 속으로 정신계가 직접 비추어 들어오게 하는 단편소설가입니다. 홀로 남은 이 연인에게 나타나는 그것이 실제로 무엇인지는 여기 이 강연들에서 여러 차례 서술된 바 있습니다. 그것은 해당 고인의 에테르체라 불릴 수 있는 것으로, 그것을 받아들일 수 있는 이에게는 고인의 형상으로 나타날 수 있습니다. 물론 모든 사람이 그것을 받아들일 수 있는 것은 아닙니다.",
+      "de": "[ 21 ] Herman Grimm ist damit ein Novellist, der unmittelbar in seine novellistische, in seine künstlerische Darstellung die geistige Welt hereinscheinen läßt. Oftmals ist es hier in diesen Vorträgen dargestellt worden, was das eigentlich ist, was da dieser zurückgebliebenen Geliebten erscheint. Es ist das, was der Ätherleib des betreffenden’ Verstorbenen genannt werden kann, was sich zeigen kann in der Gestalt des Verstorbenen für den, der dafür empfänglich ist. Doch nicht alle Menschen sind dafür empfänglich.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 22 ] 헤르만 그림은 나아가 ‘극복할 수 없는 힘(Unüberwindliche Mächte)’이라는 장편소설도 썼습니다. 이 작품은 문화사적 소설로서도, 또한 그 밖에도 인류의 정신사에서 큰 의의를 지니지만, 안타깝게도 지나치게 주목받지 못했습니다. 여기서도 연인이 여주인공을 두고 세상을 떠납니다. 그리고 그녀는 남쪽의 한 고장에서 치유를 구하다가 연인을 그리워하며 점점 쇠약해져 결국 죽음을 맞습니다. 이제 헤르만 그림은 ‘극복할 수 없는 힘’의 마지막 장에서 그녀의 죽음을 매우 독보적인 방식으로 묘사합니다. 그는 그녀의 육체로부터 하나의 정신 형상이 솟아올라 연인을 향해 달려가는 모습을 묘사합니다. 여기서도 헤르만 그림은 지상에서 눈에 보이는 사건들로 서술을 마무리하지 않고, 외적으로 감각과 오성에 보이는 것을 죽음을 넘어 계속 이어지는 초감각적인 것과 결합시킵니다.",
+      "de": "[ 22 ] Herman Grimm hat ferner einen Roman geschrieben, «Unüberwindliche Mächte», der als kulturhistorischer Roman und auch sonst in der Geistesgeschichte der Menschheit große Bedeutung hat, aber leider viel zu wenig beachtet ist. Auch hier stirbt der Geliebten hin der Geliebte. Und als sie Heilung sucht in einem Orte des Südens, siecht sie in dem Gedenken an den Geliebten immer mehr dahin und stirbt zuletzt. Ihren Tod beschreibt nun Herman Grimm in einem Schlußkapitel der «Unüberwindlichen Mächte» in einer ganz einzigen Weise. Er beschreibt, wie sich aus ihrem Leibe heraushebt eine Geistgestalt, die entgegeneilt dem Geliebten. Wiederum schließt Herman Grimm die Darstellung nicht ab mit den auf der Erde sichtbaren Ereignissen, sondern er bringt zusammen, was äußerlich den Sinnen, was dem Verstande sichtbar ist, mit dem Übersinnlichen, das sich über den Tod hinaus fortsetzt.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 23 ] 저는 이러한 예들이 정신과학이 이 사물들에 대해 말해야 하는 바와 전적으로 일치하지 않는다면 굳이 들지 않았을 것입니다. 물론 예술가들을 정신과학의 증거로 들 수는 없습니다. 그러나 정신과학이 인류에게 가져다주어야 할 바에 대한 사례로서 이러한 예들을 든다면, 그것은 19세기 후반에 예술적으로 활동한 헤르만 그림 같은 정신 안에 생성 중인 정신과학이 놓여 있다는 점에서 가능합니다. 그는 아직 정신과학을 그 자체로 말할 수 있는 위치에 있지는 않지만, 예술적으로 사물들을 서술함으로써 정신과학이 독일 정신의 지탱하는 힘으로부터 인류의 정신문화 속으로 진입하고자 한다는 사실을 지각하게 만듭니다.",
+      "de": "[ 23 ] Ich würde solche Beispiele nicht anführen, wenn sie nicht durchaus dem entsprächen, was die Geisteswissenschaft über diese Dinge zu sagen hat. Selbstverständlich kann man nicht Künstler als Belege für die Geisteswissenschaft anführen. Aber wenn man solche Beispiele als Belege für das anführt, was die Geisteswissenschaft der Menschheit zu bringen hat, so kann es insofern geschehen, als in einem solchen Geiste wie Herman Grimm, der sich in der zweiten Hälfte des neunzehnten Jahrhunderts künstlerisch betätigte, die werdende Geisteswissenschaft liegt. Er ist zwar noch nicht in der Lage, die Geisteswissenschaft als solche auszusprechen, aber künstlerisch stellt er die Dinge so dar, daß man wahrnimmt: die Geisteswissenschaft will aus der tragenden Kraft des deutschen Geistes heraus ihren Einzug halten in die geistige Kultur der Menschheit.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 24 ] 헤르만 그림은 — 그의 전체 저술 활동에서 드러나듯이 — 자신이 그러한 서술을 하게 된 근본적 이유가 무엇인지 스스로에게 결코 시인하려 하지 않았습니다. 그는 오직 가장 친밀하고 예술적-정신적인 방식으로만 다루고자 했던 이 사물들을 평범한 개념들 속으로 끌어들이는 데 대해 일종의 수줍음을 지니고 있었습니다. 그러나 그가 오늘날 정신과학이 이 사물들에 대해 말할 수 있는 방식으로는 그것들을 다룰 수 없었음에도 불구하고, 이 사물들이 그에 의해 사실에 맞게 — 말하자면 ‘전문가답게’ — 서술되었다면, 그 안에 살아 있던 것은 무엇이었습니까? 바로 독일 정신의 지탱하는 힘, 그것이 그의 영감의 원천이었습니다! 이처럼 우리는 지탱하는 힘을 지닌 이 독일 정신을 참으로 실재하는 존재로 발견하며, 우리가 독일 본질 전반을 알고자 한다면 우리의 정신적 시선을 이 존재에게로 향해야 합니다.",
+      "de": "[ 24 ] Herman Grimm — das geht aus seiner ganzen schriftstellerischen Tätigkeit hervor — hat sich selber im Grunde genommen nie gestehen wollen, worauf es eigentlich beruht, daß er solche Darstellungen gab. Er hatte eine gewisse Scheu, diese Dinge, die er nur in der intimsten, künstlerisch-geistigsten Weise anfassen wollte, in gewöhnliche Begriffe hineinzubringen. Aber wenn er nicht in der Lage war, diese Dinge so anzufassen, wie die Geisteswissenschaft heute über sie sprechen kann, und diese Dinge doch von ihm sachgemäß — man möchte sagen «fachmännisch» — dargestellt werden, was lebte dann in ihm? Die tragende Kraft des deutschen Geistes — die war sein Inspirator! Und so finden wir als ein recht reales Wesen diesen deutschen Geist mit seiner tragenden Kraft, und wir müssen unsern geistigen Blick auf ihn hinlenken, wenn wir deutsches Wesen überhaupt kennenlernen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 25 ] 이제 괴테는 언젠가 매우 의미심장한 말을 남겼는데, 독일 정신과 개별 독일인의 관계가 논의될 때, 그리고 독일 본질이 독일 땅 안에서 — 말하자면 — 사람들의 눈앞에, 곧 독일 땅 안의 어떤 인물들이나 어떤 사람들을 향해 시선이 돌려질 때 어떻게 직접 살아 있는지가 논의될 때, 이 말은 반드시 고려되어야 합니다. 말년의 사적인 대화에서 괴테는 자신의 비서 에커만에게 이렇게 말했습니다. “나의 작품들은 대중화될 수 없네. 그것을 생각하고 그것을 위해 애쓰는 사람은 착각 속에 있는 것이네. 그것들은 대중을 위해 쓰인 것이 아니라, 오직 비슷한 것을 원하고 찾으며 비슷한 방향에 서 있는 개별 인간들을 위해 쓰인 것일세.”",
+      "de": "[ 25 ] Nun hat Goethe einmal ein sehr bedeutsames Wort gesprochen, welches berücksichtigt werden müßte, wenn von dem Verhältnis des deutschen Geistes zu dem einzelnen Deutschen die Rede ist, wenn von dem die Rede ist, wie deutsches Wesen unmittelbar in deutschen Landen — man möchte sagen — lebt, lebt vor den Augen der Menschen, wenn diese ihre Augen hingerichtet sind auf irgendwelche Persönlichkeiten und irgendwelche Menschen innerhalb der deutschen Lande. In einem vertraulichen Gespräche der letzten Jahre hat Goethe zu seinem Sekretär Eckermann gesagt: «Meine Sachen können nicht populär werden; wer daran denkt und dafür strebt, ist in einem Irrtum. Sie sind nicht für die Masse geschrieben, sondern nur für einzelne Menschen, die etwas Ähnliches wollen und suchen und die in ähnlichen Richtungen begriffen sind.»",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 26 ] 여기에는 의미심장한 바가 표명되어 있습니다. 말하자면 — 피히테의 이 말을 사용하자면 — 독일성(Deutschheit)의 본질 속에는 독일 정신을 참으로 살아 있는 것으로 느끼고, 외적으로 독일인의 삶으로 나타나는 것 곁에서 독일 본질의 전체성과 독일 정신의 통일성을 또 하나의 특별한 것으로 체험하는 성향이 놓여 있습니다. 그렇다고 해서 독일 본질의 전체성이 덜 실재적인 것은 아닙니다. 그것은 적어도 모든 사람에게 현존할 수 있습니다. 바로 여기서 세계의 개별 현상들을 전체 세계 발전 및 인류 발전과의 연관 속에서 고찰하려는 독일인의 충동이 비롯됩니다. 실제로 우리는 19세기 후반에 오스트리아의 독일 지역에 살았던 한 시인을 알고 있는데, 그는 — 말하자면 — 가장 다양한 문화정신들로부터 개별 인간을 전체 정신 안에서 파악하기 위해 온 세계를 두루 돌아다녔습니다. 제가 말하는 인물은 로베르트 하멜링(Robert Hamerling)입니다. 그는 자신의 시 작품 ‘아스파시아(Aspasia)’에서 그리스의 전체 정신이 개별 인간을 통해 말하게 하려 시도하고, 이어서 ‘시온의 왕(König von Sion)’에서는 직접적이고 개인적인 독일 본질을 서술하려 시도하며, 나아가 희곡 ‘당통과 로베스피에르(Danton und Robespierre)’에서는 프랑스 혁명의 진원지가 지닌 본래의 정신을 표현하려 하고, 마침내 ‘호문쿨루스(Homunkulus)’에서는 우리 시대의 정신을 웅대하고 포괄적으로 시를 통해 재현하고자 합니다. 개별 인간을 정신적 직조와 생성, 그리고 인간 사건의 흐름에 생명을 불어넣고 관통하는 정신적 존재들의 총합과의 연관 속에서 서술하려는 것이 언제나 하멜링의 욕구입니다. 개별 현상들 너머의 하나의 전체, 살아 있는 정신적인 것을 향한 시선이 독일 정신작업이 가장 강렬한 모습으로 나타나는 곳마다 그것을 관통하고 있습니다.",
+      "de": "[ 26 ] Damit ist etwas Bedeutsames ausgesprochen. Man möchte sagen: es ist im Wesen der Deutschheit gelegen — um dieses Wort Fichtes zu gebrauchen —, den deutschen Geist wirklich als ein Lebendiges zu empfinden und die Gesamtheit des deutschen Wesens, die Einheit des deutschen Geistes als ein Besonderes noch zu erleben neben demjenigen, was sich äußerlich als deutsches Leben zeigt. Die Gesamtheit des deutschen Wesens ist deshalb nicht minder real; sie kann wenigstens für einen jeden vorhanden sein. Daher der Drang des Deutschen, die einzelnen Erscheinungen der Welt im Zusammenhange mit der ganzen Welt- und Menschheitsentwickelung zu betrachten. Haben wir doch in der zweiten Hälfte des neunzehnten Jahrhunderts einen innerhalb der deutschen Gaue Österreichs lebenden Dichter, der — man möchte sagen — durch die ganze Welt gegangen ist, um aus den verschiedensten Kulturgeistern heraus den einzelnen Menschen aus dem Gesamtgeiste zu begreifen. Ich meine Robert Hamerling, der in seiner Dichtung «Aspasia» versucht, den griechischen Gesamtgeist durch den einzelnen Menschen sprechen zu lassen; der dann versucht, das unmittelbar persönliche deutsche Wesen in seinem «König von Sion» darzustellen; der weiter versucht, den eigentlichen Geist des französischen Revolutionsherdes in seinem Drama «Danton und Robespierre» zum Ausdruck zu bringen und schließlich den Geist unserer Zeit in seinem «Homunkulus» grandios, umfassend durch eine Dichtung wiedergeben will. Immer ist es das Bedürfnis Hamerlings, den einzelnen Menschen im Zusammenhange mit dem darzustellen, was als geistiges Weben und Werden und als eine Summe geistiger Wesenheiten den Strom des menschlichen Geschehens belebt und durchzieht. Der Blick auf ein Ganzes, auf ein lebendiges Geistiges über den einzelnen Erscheinungen durchwebt die deutsche Geistesarbeit da, wo sie in ihren allerintensivsten Erscheinungen auftritt.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그러므로 — 말하자면 — 자기 코앞에서 몇 미터 이상 멀리 내다보지 못하고 제한된 영역에서의 어떤 독일성만을 바라보는 사람에게는 독일 본질을 파악하는 일이 이토록 엄청나게 어려운 것입니다. 왜냐하면 독일 영혼이 독일 정신 안에서 자신을 계시하는, 세계를 관통해 직조하는 정신적 존재들과 맺고 있는 연관을 실제로 고찰할 때에야 비로소 그것을 파악할 수 있기 때문입니다. 그리고 이것이 이미 이 강연들에서 언급된 여러 이유와 더불어, 이 독일 정신, 이 지탱하는 독일 정신이 그토록 오해받을 수 있는 이유이며, 지금 이토록 비방받고 모욕당하는 이유입니다. 여기서 우리는 이렇게 물어보아야 합니다. 이 독일 정신생활은 다른 민족들의 정신생활과 어떤 관계에 서 있는가?",
+      "de": "[ 27 ] Daher ist es aber für den, der — man möchte sagen — nicht viel weiter als ein paar Meter über seine Nase hinaussieht und irgend etwas betrachtet, was Deutschheit auf einem beschränkten Gebiete ist, für ihn ist es so ungeheuer schwierig, das deutsche Wesen zu begreifen; denn man begreift es nur, wenn man den Zusammenhang der deutschen Seele mit den durch die Welt webenden geistigen Wesenheiten, die sich im deutschen Geiste zur Offenbarung bringen, wirklich betrachtet. Und das ist neben manchem, was schon in diesen Vorträgen erwähnt wurde, der Grund, warum dieser deutsche Geist, warum dieser tragende deutsche Geist so mißverstanden werden kann, warum er jetzt so geschmäht und so beschimpft wird. Man muß sich da fragen: Wie steht dieses deutsche Geistesleben zu dem Geistesleben anderer Völker?",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 28 ] 저는 오늘 하나의 특징적인 사례를 들어, 바로 구체적인 계기와 연결하여, 독일 정신과 결합되어 있다고 느끼는 독일인이 독일 정신으로부터 느끼는 바를 어떤 개별 현상에 적용하려 할 때 스스로를 온전히 이해시키기가 얼마나 어려운지 논하고자 합니다. 최근에는 늙어 버리고 이미 다소 퇴폐적이 된 프랑스 정신생활이 일종의 회춘을 겪었으며, 젊은 프랑스인들 가운데는 더 이상 공식적인 프랑스성(Franzosentum)과 보조를 맞추지 않는 사람들이 있다는 이야기가 많이 나왔습니다. 그리고 이 전쟁이 이전보다 눈을 더 크게 뜨게 해주기를 바라는 많은 서클들에서는, 이 젊은 프랑스성 안에서 이제 공식적인 파리와 공식적인 프랑스성보다 독일 정신을 훨씬 더 잘 이해할 무언가를 보기 시작했습니다. 사람들은 젊은 프랑스성 내부의 특징적인 현상들을 지적했습니다. 거기에는 실제로 — 말하자면 — 매우 의미심장한 것들이 적지 않게 있습니다. 현재 독일과 전쟁 중인 바로 그 프랑스인 공식적인 프랑스에 만족하지 않는 젊은 프랑스 정신 사조들이 존재합니다.",
+      "de": "[ 28 ] An einem charakteristischen Beispiele möchte ich heute erörtern, anknüpfend gerade an eine ausgesprochene Gelegenheit, wie schwierig es dem Deutschen ist, der sich verbunden fühlt mit dem deutschen Geist, sich voll verständlich zu machen, wenn die Anwendung dessen, was er aus dem deutschen Geiste fühlt, an einer einzelnen Erscheinung geltend gemacht werden soll. Man hat in der letzteren Zeit vielfach davon gesprochen, daß das altgewordene, das schon etwas dekadent gewordene französische Geistesleben eine Art Verjüngung erfahren hat, daß es unter den jungen Franzosen Menschen gibt, welche nicht mehr mitgehen mit dem offiziellen Franzosentum. Und in vielen Kreisen, denen hoffentlich dieser Krieg die Augen mehr öffnen wird, als sie sie früher offen gehabt haben, hatte man angefangen in diesem jungen Franzosentum etwas zu sehen, was nun den deutschen Geist viel besser verstehen werde als das offizielle Paris und das offizielle Franzosentum. Man hatte hingewiesen auf charakteristische Erscheinungen innerhalb des Jungfranzosentums. Da ist in der Tat gar manches zu finden, was — man möchte sagen — ganz bedeutsam ist. .Es gibt junge französische Geistesrichtungen, die nicht zufrieden sind mit dem eigentlichen offiziellen Frankreich — das aber das Frankreich ist, welches gegenwärtig mit Deutschland im Kriege liegt.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 29 ] 그러한 젊은 프랑스인들은 무엇을 말합니까? — 저는 레옹 바잘제트(Léon Bazalgette)가 표명한 바를 인용하여 그 짧은 예 하나만을 들고자 합니다.",
+      "de": "[ 29 ] Was sagen solche jungen Franzosen? — Nur ein kurzes Beispiel möchte ich dafür bringen, indem ich anführe, was Leon Bazalgette geäußert hat:",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 30 ] “민족주의적 약장수 천막들이 우리에게 선사하는 기쁨 가운데 하나는, 그곳으로 몰려드는 젊은 추종자들과 늙은 추종자들에 의해 고조되는 아름다운 솔직함에 있다. 그것은 우리의 솔직함을 북돋우고, 구경꾼인 우리에게 몇 마디 적절한 응수를 요구하는 솔직함이다.",
+      "de": "[ 30 ] «Eine der Freuden, die uns die nationalistischen Marktschreierbuden spenden, besteht in der schönen Offenheit, die durch die jungen und alten Anhänger, die sich zu ihnen drängen, gesteigert wird. Eine Offenheit, die die unsrige ermutigt und von uns, den Zuschauern, einige angemessene Erwiderungen fordert.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 31 ] 그들이 ‘프랑스 르네상스’(존재한 지 3년 — 그들은 그렇게 선포한다 — 그 아이는 볼이 통통하며 벌써 작은 병정 놀이를 하고 있다), ‘민족적 자부심의 각성’이라는 말을 내뱉을 때 만족감으로 어떻게 부풀어 오르는지 보라.",
+      "de": "[ 31 ] Man sehe, wie sie sich vor Befriedigung aufblähen, wenn sie die Worte aussprechen: «Französische Renaissance» (drei Jahre des Bestehens — verkünden sie — das Kind ist pausbäckig und spielt schon mit kleinen Soldaten), «Erwachen des nationalen Stolzes»,",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 32 ] 그들은 한 민족의 모든 활동력을 딴 데로 돌려, 아직 알려지지 않은 저 미덕, 곧 증오에 대한 열광 속으로 쏟아붓고자 하는 자들이다. 온 세계가 국경을 넘어서는 활동과 야심 찬 노력과 꿈과 새로운 소망들로 전율하고 있는 이 시대에, 그들이 자랑스러워하는 유일한 생각과 추구란 주먹질로 오래된 이웃 간의 다툼을 해결하는 것이다. 오, ‘복수(Revanche)’ 외에는 다른 어떤 형태의 영웅주의도 불러낼 줄 모르는 가련한 자만심 덩어리들이여. 너희의 활동 굶주림을 채울 더 적절한 소망을 품지 못하는 가련한 작은 정념의 바보들이여...",
+      "de": "[ 32 ] Das sind die Männer, die die ganzen Tatkräfte eines Volkes ablenken möchten, um sie in die Begeisterung jener noch unbekannten Tugend zu ergießen: in den Haß. In einem Zeitalter, wo die ganze Welt bebt von Tätigkeiten, ehrgeizigen Bestrebungen, Träumen und neuen Wünschen, die die Grenzen überschreiten, da besteht ihr einziges Sinnen und Trachten, auf das sie stolz sind, darin, mit Faustschlägen einen alten Nachbarschaftsstreit zu schlichten. Oh, arme Eingebildete, die ihr außerstande seid, andere Formen des Heldentums heraufzubeschwören als die «Revanche». Arme kleine Leidenschaftsnarren, die ihr keine geeigneteren Wünsche hegt, um euren Tätigkeits-Heißhunger zu stillen...",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 33 ] ... 어느 시대나 거의 모든 사람이 목숨을 바치기를 주저하지 않았던 그런 위대한 이념들 가운데 대체 어떤 이념의 이름으로 우리가 독일과 전쟁을 치른단 말인가? 우리의 자유가 위태로운가? 우리가 멍에 아래 살고 있거나 멍에의 위협을 받고 있는가? 병합함으로써 문명화해야 할 나라들이나 노예 상태에서 구해내야 할 민족들이 문제인가? 아니다. 그것은 오직 우리에게 속했다가 전쟁에서 잃어버린 영토, 그 절반 이상이 프랑스적이라기보다 독일적인 영토를 다시 정복하려는 시도일 뿐이다... 그리고 더 나아가 이 영토의 재정복 그 자체보다도 오래된 복수심을 채우려는 것일 뿐이다. 이것이 바로 스스로에게 ‘고귀한 목적을 위한 투사’(익숙한 곡조다)라는 칭호를 붙이기를 너무나 좋아하는 이 나라가 전쟁을 시작하려는 ‘이념’이다.”",
+      "de": "[ 33 ] ... Im Namen welcher großen Idee — einer dieser Ideen, für welche zu allen Zeiten fast kein Mensch gezögert hat, sein Leben hinzugeben, — würden wir mit Deutschland Krieg führen? Steht etwa unsere Freiheit auf dem Spiel? Leben wir unter dem Joch oder werden von ihm bedroht? Handelt es sich um Länder, die zu zivilisieren sind, indem man sie annektiert, oder um Völker, die man der Sklaverei entreißen muß? Nein, es handelt sich einzig und allein um den Versuch, Gebiete wieder zu erobern, die uns gehörten und die wir in einem Kriege verloren haben, Gebiete, von denen die gute Hälfte nicht französischer als deutsch ist...; und noch weniger handelt es sich um die Wiedereroberung dieser Gebiete an sich als darum, eine alte Rachsucht zu stillen. Das ist die «Idee, in deren Namen dieses Land, das sich nur zu gern den Titel eines «Kämpen für edle Zwecke, (bekannte Melodie) beilegt, Krieg anfangen würde.»",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 34 ] 어떤 서클들에서는 새로운 프랑스를 세우고자 한다고들 말하는 저 젊은 프랑스인들로부터 건너오는 몇몇 목소리에 대해 — 말하자면 — 다소 기분 좋은 감동을 받았습니다. 그리고 전쟁 전에 어떤 독일인들에 의해서도 새로운 프랑스를 낳을 이 젊은 프랑스인들 가운데 우선적으로 꼽혔던 인물 중 하나가 로맹 롤랑(Romain Rolland)입니다. 그는 커다란 소설을 썼는데, 공간적 부피라는 의미에서 ‘크다’고 할 수 있습니다. 권수가 아주 많기 때문입니다. 우선 우리 가운데 어떤 서클들에서 — 비록 그것이 어쩌면 아직 작은 서클들이었을지라도 — 바로 로맹 롤랑의 이 소설에 대해 어떻게 생각했는지 살펴보는 것은 흥미로운 일입니다.",
+      "de": "[ 34 ] Man war — man möchte sagen — etwas wohltätig berührt in gewissen Kreisen über manche Stimmen, die von den jungen Franzosen herübertönten, von jenen jungen Franzosen, von denen man sagte, daß sie ein neues Frankreich begründen wollten. Und einer derjenigen, die vorzugsweise auch von gewissen Deutschen vor dem Kriege zu diesen jungen Franzosen gerechnet wurden, die ein neues Frankreich hervorbringen werden, ist Romain Rolland, der einen großen Roman geschrieben hat, «groß» im Sinne der räumlichen Ausdehnung, denn er hat sehr viele Bände. Es ist zunächst interessant, den Blick darauf zu werfen, wie man bei uns in gewissen Kreisen, wenn das auch vielleicht noch kleinere Kreise waren, gerade über diesen Roman des Romain Rolland gedacht hat.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 35 ] 한 비평가는 이 소설 ‘장 크리스토프(Jean-Christophe)’ — 독일어 이름은 요한 크리스토프 크라프트(Johann Christof Kraft)입니다 — 가 1871년 이래 독일과 프랑스의 화해를 위해 이루어진 가장 중대한 행위라고 말하지 않을 수 없었습니다. 이 소설 ‘장 크리스토프’를 보면 바로 저 젊은 프랑스인들 가운데 한 사람이 얼마나 깊은 사랑으로 독일적인 것을 바라보는지 알 수 있으며, 그가 앞으로 이 두 민족이 불화 속에 사는 것을 불가능하게 만들 사람들 가운데 속한다고 말한 이들의 수도 사실 결코 적지 않았습니다.",
+      "de": "[ 35 ] Ein Kritiker hat sich nicht entbrechen können, zu sagen, dieser Roman «Jean Christophe» — der deutsche Name ist Johann Christof Kraft — sei die bedeutendste Tat, die seit dem Jahre 1871 zur Aussöhnung von Deutschland und Frankreich geschehen ist. Die Zahl derjenigen war eigentlich gar nicht gering, die da sagten: Man sehe an diesem Roman «Jean Christophe», wie gerade einer jener jungen Franzosen mit Liebe, mit inniger Liebe das Deutsche anschaut, wie er zu denjenigen gehöre, die unmöglich machen werden, daß in Zukunft diese beiden Völker in Unfrieden leben werden.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 36 ] 이것이 헛된 희망으로 드러났을 뿐만 아니라, 또 다른 점도 드러났습니다. 바로 그 로맹 롤랑이 전쟁이 시작되자마자 마테를링크, 베르하렌 등과 함께 매우 겸손하지 못한 방식으로 독일과 독일 본질에 대해 발언한 사람들 가운데 속한다는 사실입니다. 그런데 우리 가운데 그토록 많은 이들이 독일 본질을 너무나 잘 이해할 수 있으며, 독일 민족혼과 독일 정신의 가장 깊은 핵심으로부터 독일 정신의 지탱하는 힘을 참으로 파악했다고 말했던 이 인물, 로맹 롤랑이 실제로 독일 본질을 어떻게 파악했는지 조금 들여다보는 것은 흥미로운 일입니다. 저는 이제 제가 할 말 속에서 프랑스인들뿐만 아니라 다른 이들도 어떤 ‘야만적인’ 것 — 이 단어는 오늘날 흔히 쓰입니다 — 을 발견하리라는 것을 잘 알고 있습니다. 그러나 저는 이 소설에 대해 방금 암시한 방향으로 내려진 여러 판단들에 영향받지 않고 제가 말해야 할 바를 말함으로써 어떠한 참된 미적 감정도 해치지 않는다는 점을 분명히 의식하고 있습니다.",
+      "de": "[ 36 ] Es hat sich ja nicht nur dieses als eine trügerische Hoffnung gezeigt, sondern noch etwas anderes: Jener Romain Rolland gehört zu denjenigen, die mit Maeterlinck, Verhaeren und so weiter sogleich, als der Krieg begonnen hat, in einer recht wenig bescheidenen Weise über Deutschland und deutsches Wesen sich ausgesprochen haben. Nun ist es aber doch interessant, ein wenig hinzuschauen, wie eigentlich dieser Mann, Romain Rolland, von dem so viele von uns sagten, daß er deutsches Wesen so gut verstehen könnte, daß er wirklich aus dem innersten Kern der deutschen Volksseele und des deutschen Geistes heraus dasjenige erfaßt habe, was tragende Kraft des deutschen Geistes ist —, wie dieser Mann deutsches Wesen aufgefaßt hat. Ich weiß sehr wohl, daß nicht nur Franzosen etwas «Barbarisches» — das Wort ist ja heute gebräuchlich — in dem finden werden, was ich nun zu sagen habe; aber ich bin mir wohlbewußt, daß ich keine wahren ästhetischen Empfindungen verletze, indem ich das sage, was ich sagen muß, unbeeinflußt von mancherlei Urteilen, die gerade in der angedeuteten Richtung über diesen Roman gefallen sind.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 37 ] 사람들을 특히 열광시킨 것은, 그 프랑스인이 독일 본질로부터 — 어떻게인지는 곧 보게 될 것입니다 — 자라나 독일에서 젊은 시절을 보낸 뒤, 자신의 추가적인 발전을 찾기 위해 프랑스로 가는 한 독일인, 요한 크리스토프 크라프트를 묘사했다는 점입니다. 사람들은 거기서 독일 본질과 프랑스 본질 사이의 대립을 잇는 매우 특별한 가교를 봅니다. — 이제 우리가 해야 할 말을 온전히 이해하기 위해서는, 먼저 이 ‘장 크리스토프’의 기본 골격을 영혼 앞에 떠올려 보아야 합니다.",
+      "de": "[ 37 ] Was die Leute ganz besonders begeistert hat, ist, daß der Franzose einen Deutschen darstellt, Johann Christof Kraft, der aus deutschem Wesen — wir werden gleich sehen: wie — herausgewachsen ist und der, nachdem er seine Jugendzeit in Deutschland zugebracht hat, nach Frankreich geht, um dort seine weitere Entwickelung zu finden. Man sieht darin eine ganz besondere Überbrückung des Gegensatzes zwischen deutschem und französischem Wesen. — Nun müssen wir uns, um das, was zu sagen ist, voll zu verstehen, allerdings erst das Grundgerüst dieses «Jean Christophe» vor die Seele führen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 38 ] 저는 이 소설에 대해 “이 장 크리스토프라는 인물은 삶에서 직접 뽑아낸 듯한 인물이며, 이 묘사에서는 어떤 특징도 달라질 수 없을 것처럼 느껴진다”라고 의견을 표명한 비평가들이 어떤 명성을 지니고 있는지 잘 압니다. 그러나 저는 이렇게 말하지 않을 수 없습니다. 이 장 크리스토프는 제게 매우 소화하기 어려운 잡탕(Ragout)처럼 보이며, 그 성격은 젊은 베토벤, 바그너, 리하르트 슈트라우스, 그리고 카를 마르크스의 성격적 특징들을 매우 부조화스럽게 용접해 놓은 것 같습니다. 장 크리스토프의 숭배자들께서는 저를 용서해 주시기 바랍니다만, 인상이 그러합니다. 이 장 크리스토프는 — 단지 현재로 옮겨 놓았을 뿐 — 베토벤이 자라난 것과 매우 비슷하게 자라납니다. 젊은 베토벤의 모든 특징이 — 그러나 캐리커처로 왜곡되어 — 세세한 부분까지 그대로 알아볼 수 있게 나타나는데, 젊은 베토벤의 삶이 어디서나 웅대한 예술작품으로 보이는 반면, 장 크리스토프의 삶은 캐리커처로 보입니다. 물론 작가가 역사적인 것을 연상시키는 내용을 담을 때 그 역사적 사실에 충실해야 할 의무는 없습니다. 이 점과 관련해 비평가들이 제기할 수 있는 모든 반론은 저 스스로도 제기할 수 있습니다. 그럼에도 저는 이렇게 말해야 합니다. 장 크리스토프는 — 많은 사람들의 견해에 따르면 — 독일 본질의 상을 제시하는 환경 속에서 자라납니다. 거기에는 할아버지, 할머니, 삼촌, 그리고 그의 친구들인 다른 인물들이 등장합니다. 그는 자신이 자라나는 그 독일 본질이 자신의 발전하는 천재성에 가장 큰 장애물로 느껴지는 방식으로 자라납니다. 독일 본질은 예를 들어 다음과 같이 묘사됩니다. 베토벤과 마찬가지로 어린 장 크리스토프는 일종의 조숙한 작곡가여서 어린 나이에 이미 작곡을 합니다. 술주정뱅이인 아버지는 이 조숙한 재능을 세상에 선보여야 한다는 충동을 느낍니다. 이 아버지는 어느 작은 독일 제후의 비서이자 하인입니다. 이 아버지의 특별한 독일성은 문화사적으로 다음과 같이 묘사됩니다. 그가 7~8세 된 어린 장 크리스토프와 함께 제후도 참석할 연주회를 계획하면서 소년에게 어떤 옷을 입힐지 고민합니다. 그러다 마침내 아주 영리한 생각을 떠올리는데, 이것이 ‘진정하고 참된 독일성의 문화사적 이념’으로부터 묘사됩니다. 그는 소년에게 긴 바지와 연미복을 입히고 흰 넥타이를 매게 하여, 소년이 여덟 살짜리 작은 어른이 되게 합니다. 이 독일적 행사가 나중에 어떻게 전개되는지는 너무 길어질 테니 이야기하지 않겠습니다. 또한 어떤 사람들의 견해에 따르면 ‘사랑’으로 그려졌고 독일 본질의 충실한 상을 제시한다는 이 전체 독일 환경이 제공하는 모든 것에 대해 그가 어떻게 혐오감을 느끼는지도 세세히 묘사하지 않겠습니다. 어쨌든 그가 이 환경에서 더는 견딜 수 없게 되자, 책에 쓰여 있는 대로 라틴 정신으로부터 영감을 받아야겠다는 충동을 느낍니다. 그래서 그는 파리로 갑니다. 거기서 그는 여러모로 로맹 롤랑 자신의 분명한 분신인 한 친구를 만납니다. 이 친구가 바로 새롭게 태어나는 젊은 프랑스성이 미래에 약속하는 바를 표현하는 인물이며, 젊은 베토벤, 바그너, 리하르트 슈트라우스 등으로 용접된 이 혼란스러운 머리, 이 꼭두각시의 심성에 약간의 질서를 부여해 주는 인물입니다. 이것이 바로 어떤 사람들의 견해에 따르면 독일인 성격인 장 크리스토프가 그려진 그 ‘사랑’입니다. 그다음 장 크리스토프는 파리에서 — 이제 리하르트 바그너의 몇몇 특징이 보입니다 — 여러 가지 일을 겪습니다. 그리고 친구를 잃자 그는 더 남쪽으로 향하여, 범죄에 가까운 여러 체험을 겪고 심지어 자살에까지 이르지만 실패합니다. 그리고 자신의 독일 환경에서는 성장할 수 없었던 이 장 크리스토프는 라틴적 본질을 거친 뒤에야 한 외딴 옛 마을에서 비로소 자기 자신에게 도달하여 자기 자신의 정신을 쟁취합니다. 영원이 그에게 열리는 것입니다.",
+      "de": "[ 38 ] Ich weiß, welches Ansehen die Kritiker haben, die ihre Meinung über diesen Roman dahin ausgesprochen haben: die Gestalt dieses Jean Christophe sei eine solche, wie sie unmittelbar aus dem Leben herausgegriffen ist; kein Zug — so empfände man — könnte in dieser Zeichnung anders sein. Aber ich muß doch sagen: Dieser Jean Christophe erscheint mir als ein recht unverdauliches Ragout, in seinem Charakter recht unharmonisch zusammengeschweißt aus Charakterzügen des jungen Beethoven, Wagner, Richard Strauß und Karl Marx. Die Verehrer des Jean Christophe mögen es mir verzeihen, aber der Eindruck ist so. Dieser Jean Christophe wächst auf — er ist nur in die Gegenwart versetzt — so ähnlich, wie Beethoven aufgewachsen ist. Man erkennt alle Züge des jungen Beethoven wieder — aber zur Karikatur verzerrt — bis in alle Einzelheiten, aber so, daß überall das Leben des jungen Beethoven als ein grandioses Kunstwerk erscheint, das Leben des Jean Christophe dagegen als eine Karikatur. Nun hat ja der Dichter nicht die Aufgabe, wenn er Anklänge an Historisches gibt, diesem Historischen treu zu sein. Alle Einwände, die in dieser Beziehung von Kritikern etwa gemacht werden, kann ich mir selber machen; dennoch muß ich dies sagen: Der Jean Christophe wächst auf in einer Umgebung, die — nach der Ansicht vieler Leute — ein Bild des deutschen Wesens gibt. Da werden vorgeführt der Großvater, die Großmutter, der Onkel und andere, die seine Freunde sind. Er wächst so auf, daß das deutsche Wesen, aus dem er herauswächst, als das größte Hindernis seiner sich entwickelnden Genialität empfunden wird. Deutsches Wesen wird ja zum Beispiel folgendermaßen dargestellt. Wie auch Beethoven ist der junge Jean Christophe eine Art früher Komponist; er macht schon in jungen Jahren Kompositionen. Der Vater, der ein Trunkenbold ist, fühlt sich gedrängt, dieses frühreife Talent der Welt vorzuführen. Dieser Vater ist ein Sekretär, Diener eines kleinen deutschen Fürsten. Die besondere Deutschheit dieses Vaters wird kulturhistorisch nun dadurch dargestellt, daß er, als er ein Konzert mit dem jungen, sieben- bis achtjährigen Jean Christophe plant, wobei auch der Fürst anwesend sein soll, darüber nachdenkt, wie er den Knaben anziehen soll. Da kommt er zuletzt auf eine ganz schlaue Idee; aus der «kulturhistorischen Idee echten wahren Deutschrums» heraus ist das geschildert: Er läßt ihn lange Hosen und einen Frack anziehen, dazu eine weiße Binde, so daß der Knabe ein achtjähriger kleiner Mann ist. Ich will nun nicht erzählen, weil es ja zu weit führen würde, wie sich diese deutsche Unternehmung später abspielt. Ich will auch nicht im einzelnen schildern, wie er an allem Ekel empfindet, was die ganze deutsche Umgebung bietet, diese Umgebung, die mit «Liebe» — nach der Ansicht mancher Leute — gezeichnet ist und die ein getreues Bild des deutschen Wesens geben soll. Als er es aber gar nicht mehr in dieser Umgebung aushalten kann, fühlt er sich gedrängt — wie es in dem Buche heißt sich inspirieren zu lassen von dem lateinischen Geist. Er geht also nach Paris. Dort findet er einen Freund, der in vielem ein deutliches Abbild von Romain Rolland selber ist. Das ist derjenige, der zum Ausdruck bringt, was das junge, sich neu gebärende Franzosentum für die Zukunft verspricht; er ist es, der diesem wirren Kopf, dieser Puppe, die zusammengeschweißt ist aus dem jungen Beethoven, Wagner, Richard Strauß und anderen, einige Ordnung im Gemüte beibringt. Das ist die «Liebe», mit der ein deutscher Charakter, Jean Christophe, nach der Ansicht gewisser Leute gezeichnet ist. Es macht dann auch Jean Christophe in Paris — wir merken jetzt einige Züge von Richard Wagner — Verschiedenes durch. Und als er den Freund verliert, wendet er sich weiter nach dem Süden, macht manche Erlebnisse durch, die hart ans Verbrecherische grenzen, die ihn sogar zum Selbstmord führen, der dann nur mißglückt. Und nachdem nun dieser Jean Christophe, der in seiner deutschen Umgebung nicht hat gedeihen können, durch lateinisches Wesen durchgegangen ist, kommt er in einem einsamen alten Dorf gleichsam zu sich selbst; er erobert sich den eigenen Geist. Die Ewigkeit geht ihm auf.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 39 ] 이제 이 소설에서 뽑아낸, 독일 본질에 대한 그토록 사랑 어린 침잠의 몇 가지 표본만을 우리 자신에게 작용시켜 봅시다. 예를 들어 베토벤의 아버지를 본떠 그려진 아버지 멜히오르(Melchior)가 성격 묘사됩니다. 물론 누군가는 “당신은 소설에서 반드시 작가의 의견을 대변하지는 않는 말들을 뽑아내고 있다”라고 말할 수 있음을 저는 잘 압니다. 그러나 이 소설의 예술적 구성은 이미 실러가 ‘빌헬름 마이스터’에 대해 쓴 아름다운 말에서 요구했던 바, 그리고 참으로 소설의 예술적 구성에 속하는 바에 전혀 부합하지 않습니다. 괴테가 자신의 소설 속 인물들의 특정 성질들이 완전히 도덕적으로 보이지 않는다는 비난을 받았을 때, 실러는 이렇게 말했습니다. “사람들이 그 비도덕적인 것이 당신 자신의 영혼에서 나왔음을 입증할 수 있다면, 당신은 미학적 오류를 범한 것입니다. 그러나 그것이 인물들에게서 나온 것이라면, 당신은 모든 면에서 정당화됩니다.” — 이 황금 같은 예술 규칙 역시 독일 정신의 지탱하는 힘 속으로 들어간 것입니다. 우리가 독일에서 발견하는 최고의 예술작품들은 참으로 이러한 실러-괴테적 신념의 영향 아래 쓰였습니다. 그러나 로맹 롤랑에게서는 끊임없이, 거의 세 쪽마다 한 번씩, 거기서 말하는 것이 인물들이 아니라 작가 자신임을 알아차릴 수 있는 서술들과 마주치게 됩니다. 따라서 이 경우에는 인물들이 말하는 것 — 사실 인물들이 말한다고조차 할 수 없습니다 — 이 아니라 인물 성격 묘사에 곁들여 작가가 말하는 것을, 작가가 독일 본질에 침잠한 방식의 특징으로 삼아서는 안 된다고 반박하는 것은 변명에 불과합니다. 예를 들어 아버지 멜히오르는 다음과 같이 그려집니다.",
+      "de": "[ 39 ] Nun wollen wir nur ein paar Proben der gar liebevollen Versenkung in das deutsche Wesen einmal auf uns wirken lassen, die dem Roman entnommen sind. Da wird zum Beispiel der Vater, der nachgezeichnet ist dem Vater Beethovens, Melchior, charakterisiert. Ich weiß selbstverständlich, daß jemand sagen kann: Du nimmst aus einem Roman Worte heraus, die ja nicht eigentlich die Meinung des Autors wiedergeben müssen. Allein die künstlerische Komposition dieses Romanes entspricht durchaus nicht dem, was schon Schiller gefordert hat in den wunderschönen Worten, die er über den «Wilhelm Meister» geschrieben hat, und was wirklich zu der künstlerischen Komposition eines Romanes zugehört. Als Goethe deswegen getadelt worden ist, daß gewisse Eigenschaften der Persönlichkeiten in seinem Roman nicht ganz moralisch vorkämen, sagte Schiller: «Wenn die Leute Ihnen nachweisen können, daß das Unmoralische aus Ihrer eigenen Seele kommt, dann haben Sie einen ästhetischen Fehler gemacht; wenn es aber aus den Personen kommt, dann sind Sie in jeder Beziehung gerechtfertigt.» — Diese goldene Kunstregel ist auch etwas, was dann in die tragende Kraft des deutschen Geistes übergegangen ist. Die besten Kunstwerke, die wir in Deutschland finden, sind wirklich unter dem Einflusse dieser SchillerGoetheschen Gesinnung geschrieben. Bei Romain Rolland aber trifft man fortwährend, fast auf jeder dritten Seite, auf Ausführungen, denen man es anmerken kann, daß es der Autor ist, der da spricht, und nicht die Personen. Daher ist es in diesem Falle nur eine Ausrede, wenn eingewendet wird, man dürfe nicht das, was gelegentlich — man kann nicht einmal sagen, daß es die Personen aussprechen —, sondern was gelegentlich der Personencharakteristiken der Autor sagt, charakteristisch finden für die Art, wie sich der Autor in das deutsche Wesen versenkt hat. Der Vater Melchior wird zum Beispiel in der folgenden Weise gezeichnet:",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 40 ] “그는 미사여구를 늘어놓는 사람이었고, 다소 둔해 보이긴 해도 체격이 좋았으며, 독일에서 고전적 아름다움으로 통하는 것의 전형이었다. 넓고 무표정한 이마, 굵고 반듯한 이목구비, 곱슬거리는 수염 — 라인 강변의 유피테르였다.”",
+      "de": "[ 40 ] «Er war ein Schönredner, gut gebaut, wenn auch ein wenig plump, und der Typus dessen, was in Deutschland als klassische Schönheit gilt: eine breite ausdrucklose Stirn, starke regelmäßige Züge und ein lockiger Bart: ein Jupiter vom Rheinufer.»",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 41 ] 그다음 멜히오르의 친구들이 아버지 집에 모여 함께 연주하고 노래하는 모습을 묘사하면서는 이렇게 말합니다.",
+      "de": "[ 41 ] Dann zur Charakterisierung von Melchiors Freunden, wie sie sich bei dem Vater versammelten und dort miteinander spielten und sangen:",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 42 ] “때때로 그들은 남성 4부 합창으로 저 독일식(teutsch) 노래들 가운데 하나를 함께 불렀는데, 그 노래들은 하나같이 엄숙한 단순함과 진부한 화성 속에서 묵직하게 — 말하자면 네 발로 — 나아갔다.”",
+      "de": "[ 42 ] «Zuweilen sangen sie gemeinsam im vierstimmigen Männerchor eins jener teutschen Lieder, die, eins wie das andere, mit feierlicher Einfalt und in platten Harmonien sich schwerfällig — gewissermaßen vierfüßig — fortbewegen.»",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 43 ] 독일 본질에 대한 사랑 어린 묘사입니다! 저는 단지 성격 파악을 위해 인용할 뿐입니다. 그다음 소설에는 할아버지의 의붓아들인 테오도르 삼촌이 등장하는데, 그는 다음과 같이 묘사됩니다. 저는 개별 인물들이 이런 식으로 묘사되는 것에 대해 반대하려는 것이 아니라, 이러한 묘사가 독일 본질의 문화적 초상이어야 한다는 점에 반대할 뿐입니다. 왜냐하면 로맹 롤랑이 독일 본질에 대해 말하고 싶어서 근질거리는 바를 끊임없이 거기에 섞어 넣고 있음이 드러나기 때문입니다. 이 테오도르 삼촌에 대해서는 이렇게 말합니다.",
+      "de": "[ 43 ] Liebevolle Schilderung des deutschen Wesens! Ich will es nur zur Charakteristik anführen. Dann kommt ein Onkel Theodor in dem Roman vor, der allerdings des Großvaters Stiefsohn ist; der wird in der folgenden Weise geschildert. Ich will nichts dagegen sagen, daß einzelne Personen in dieser Weise dargestellt werden, sondern wende mich nur dagegen, daß diese Schilderung ein Kulturbild des deutschen Wesens sein soll; denn man merkt heraus: Romain Rolland mischt fortwährend das hinein, was ihn juckt, damit er es über das deutsche Wesen sagen kann. Von diesem Onkel Theodor wird gesagt:",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 44 ] “그는 아프리카 및 극동과 거래하는 큰 무역상사의 동업자였다. 그는 인종의 옛 이상주의를 조롱하며 경멸하기를 즐기고, 승리에 도취하여 힘과 성공에 대한 숭배를 벌이는 — 그럼으로써 자신이 이런 표징 아래 사는 데 익숙하지 않음을 드러내는 — 저 신식 독일인들의 전형을 온전히 보여주었다. 그러나 한 민족의 수백 년 된 본성을 갑자기 바꾸는 것은 불가능하므로, 억눌렸던 이상주의가 언어에서, 태도에서, 도덕관념에서, 사소한 가정사마다 튀어나오는 괴테 인용구에서 거듭 모습을 드러냈다. 그리하여 옛 독일 시민계급의 명예로운 원칙들을 이 새로운 상점 용병대장(Laden-Condottieri)들의 냉소주의와 조화시키려는 기괴한 노력 속에서, 양심과 이기심의 기묘한 혼합물이 생겨났다. 그것은 매우 역겨운 위선의 냄새를 풍기는 혼합물로, 독일의 힘과 물욕과 이권 추구로부터 모든 법과 정의와 진리의 상징을 만들어 내려는 것이었다.”",
+      "de": "[ 44 ] «Er war Teilhaber eines großen Handelshauses, das geschäftliche Verbindungen mit Afrika und dem äußersten Osten unterhielt. Er stellte ganz den Typus eines jener Deutschen neuen Stils dar, die mit Vorliebe den alten Idealismus der Rasse spöttisch verschmähen und siegestrunken mit Kraft und Erfolg einen Kultus treiben, der beweist, daß sie nicht gewohnt sind, unter diesem Zeichen zu leben. Da es aber unmöglich ist, die jahrhundertalte Natur eines Volkes plötzlich zu ändern, kam der zurückgedrängte Idealismus immer wieder in der Sprache, im Benehmen, in den moralischen Anschauungen, in den Goethezitaten anläßlich der geringsten häuslichen Begebenheiten wieder zutage; und so entstand durch das bizarre Bemühen, die ehrbaren Prinzipien des alten deutschen Bürgertums mit dem Zynismus dieser neuen Laden-Condottieri in Einklang zu bringen, ein sonderbares Gemisch von Gewissenhaftigkeit und Eigennutz, ein Gemisch, das einen recht widerlichen Geruch von Heuchelei an sich hat, — die darauf hinausläuft, aus deutscher Kraft, Geldgier und Interessensucht das Symbol alles Rechtes, aller Gerechtigkeit und aller Wahrheit zu gestalten.»",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 45 ] 사랑 어린 묘사입니다! 그다음에는 장 크리스토프가 사랑에 빠지는 한 젊은 귀족 여성이 젊은 독일 소녀의 전형으로 묘사됩니다. 그녀의 이름은 민나(Minna)입니다.",
+      "de": "[ 45 ] Liebevolle Schilderung! Es wird dann eine junge Adlige, in die sich Jean Christophe verliebt, als ein Typus eines jungen deutschen Mädchens geschildert. Minna heißt sie:",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 46 ] “그런데 민나는 온갖 감상주의와 낭만주의에도 불구하고 차분하고 냉정했다. 귀족적인 이름과 ‘폰(von)’이라는 작은 단어가 그녀에게 불어넣은 자부심에도 불구하고, 그녀는 작은 독일 가정주부의 심성을 지니고 있었다 —” 그리고 이어서 이렇게 나옵니다.",
+      "de": "[ 46 ] «Übrigens war Minna bei aller Sentimentalität und Romantik ruhig und kühl. Trotz ihres aristokratischen Namens und des Stolzes, den ihr das Wörtchen «von» einflößte, hatte sie das Gemüt einer kleinen deutschen Hausfrau —» und dann heißt es weiter:",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 47 ] “순진하면서도 관능적인 이 작은 독일 소녀 민나는 기묘한 놀이를 알고 있었다.”",
+      "de": "[ 47 ] «Minna, dies naiv-sinnliche deutsche kleine Mädchen, kannte sonderbare Spiele.»",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 48 ] 그리고 이제 문화사적으로 독일 본질에 특히 특징적이라는 것을 보여주기 위해, 그녀가 식탁 위에 밀가루를 펴고 그 안에 어떤 물건들을 넣어 둔 뒤 입으로 찾게 하는 놀이도 할 줄 알았다고 서술합니다.",
+      "de": "[ 48 ] Und um jetzt auszuführen, kulturhistorisch, was besonders charakteristisch für das deutsche Wesen sein soll, wird angeführt, daß sie auch das verstand: Mehl auf den Tisch auszubreiten, gewisse Gegenstände hineinzubringen, die man dann mit dem Munde zu suchen hatte.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이제 왜 독일 본질이 크리스토프에게 그토록 견딜 수 없는 것이 되는지를 보여주려 합니다. 이에 대해서도 우리는 다시금 작가가 독일인들에 대해 스스로 느끼는 바를 표현하고 싶어서 근질거리고 있다고 말할 수밖에 없습니다. 묘사하려는 것은 독일 이상주의 속에 담긴 비진실성, 바리새인 같은 위선입니다. 로맹 롤랑은 이 이상주의가 사람들이 진실을 불편해하기 때문에 이상을 바라보려고 만들어 낸 것에 불과하다고 여깁니다. 진실에 대해 거짓말을 하고는 그것을 이상주의라 부른다는 것입니다. 그래서 독일인들은 사람들을 차분히 바라보지 않고 그들을 ‘이상화’하여, 그들의 참된 성질에 대해 스스로를 속이는 성향을 지녔다고 합니다. 크리스토프 역시 이 성향을 익혔지만, 그것이 그에게 점점 더 역겨워졌다는 것입니다.",
+      "de": "[ 49 ] Nun soll gezeigt werden, warum das deutsche Wesen so unleidlich für Christof wird; und man kann dazu wieder nur sagen: es juckt den Verfasser, was er selbst über die Deutschen empfindet, zum Ausdruck zu bringen. Es soll geschildert werden die Unwahrhaftigkeit, das Pharisäerhafte in dem deutschen Idealismus, in jenem Idealismus, von dem Romain Rolland meint, daß er nur erfunden sei, weil man die Wahrheit unbequem findet und deshalb zum Ideal hinsehe; man lügt über die Wahrheit und nennt es Idealismus. So hätten die Deutschen die Eigenschaft, die Menschen nicht ruhig anzuschauen, sondern sie zu «idealisieren», sich über ihre wahren Eigenschaften hinwegzulügen. Diese Eigenschaft hätte sich auch Christof angeeignet, aber sie sei ihm immer ekelhafter geworden:",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 50 ] “그가 일단 그들이” — 특정한 사람들입니다 — “훌륭하며 자기 마음에 들어야 한다고 스스로 확신하자, 그는 진정한 독일인답게 그들이 정말로 자기 마음에 든다고 믿기 위해 온갖 애를 썼다. 그러나 그는 전혀 성공하지 못했다. 그에게는 자신들의 편안한 판단의 평온함과 삶의 안락함을 방해받을까 두려워, 발견하기에 거북한 것은 보려 하지 않고 실제로도 보지 않는 저 유순한 게르만적 이상주의가 결여되어 있었다.” 삶의 안락함을 방해받지 않으려고 만들어 낸 ‘독일 이상주의’라니요! 이제 다시 장 크리스토프가 물론 사랑에 빠지는 또 한 명의 젊은 소녀가 묘사되는데, 추함의 원형인 ‘작은 로자(die kleine Rosa)’입니다. 소설을 읽다 보면 그녀의 코가 얼굴에 제대로 붙어 있지도 않은 듯한 느낌 등이 절로 듭니다. 그런데 사랑 어린 문화 묘사 속에서 그녀에 대해 이렇게 말합니다.",
+      "de": "[ 50 ] «Nachdem er sich nun einmal zur Überzeugung gebracht hatte, daß sie» — gewisse Menschen — «ausgezeichnet seien und ihm gefallen müßten, gab er sich als echter Deutscher alle Mühe, zu glauben, daß sie ihm wirklich gefielen. Aber es gelang ihm durchaus nicht: ihm fehlte jener willfährige germanische Idealismus, der nicht sehen will und auch nicht sieht, was ihm zu entdecken peinlich wäre, aus Furcht, die bequeme Ruhe ihres Urteilens und das Behagen ihres Lebens zu stören.» «Deutscher Idealismus» aus dem Grunde erfunden, um sich das Behagen des Lebens nicht zu stören! Nun wird wiederum ein junges Mädchen, in das sich Jean Christophe selbstverständlich auch verliebt, geschildert, ein Urbild von Häßlichkeit, «die kleine Rosa». Man fühlt förmlich aus dem Roman heraus, wie ihr die Nase kaum richtig im Gesichte steht und anderes mehr; aber es wird aus einer liebevollen Kulturschilderung über sie gesagt:",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 51 ] “독일인들은 육체적 불완전함에 대해 행복한 관대함을 지니고 있다. 그들은 그것을 보지 않을 줄 안다. 심지어 호의적인 상상력으로 그것을 미화하여, 자신들이 보고 싶어 하는 얼굴과 인간 아름다움의 가장 찬란한 표본들 사이에 뜻밖의 연관성을 찾아내기까지 한다. 늙은 오일러(Euler)” — 로자의 할아버지입니다 — “에게 자기 손녀가 유노 루도비시(Juno Ludovisi)의 코를 가졌다고 선언하게 만드는 데는 그리 큰 설득력이 필요하지 않았을 것이다.”",
+      "de": "[ 51 ] «Die Deutschen sind in bezug auf physische Unvollkommenheiten von einer glücklichen Nachsicht: sie bringen es fertig, sie nicht zu sehen; sie können sogar dahin kommen, sie mit wohlwollender Phantasie zu verschönen, indem sie unerwartete Beziehungen zwischen dem Gesicht, das sie sehen wollen, und den herrlichsten Exemplaren menschlicher Schönheit herausfinden. Es hätte nicht allzu großer Überredungsgabe bedurft, um den alten Euler» — den Großvater der Rosa — «zu der Erklärung zu veranlassen, daß seine Enkelin die Nase der Juno Ludovisi habe.»",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 52 ] 그런데 그가 이렇게 자기 자신의 몸으로 독일 이상주의의 거짓됨을 시험해 본 뒤 — 사실 그런 일은 알려진 ‘천재들’에게서 거듭 겪어 온 바입니다만, 사람들을 ‘이상화’하는 것이 독일 본질의 특징이고 독일인의 특별한 성질이라고는 예전에 아무도 믿지 않았습니다 — 이제 그는 근본적으로 모든 독일 음악가들에게는 어딘가 흠이 있고 무언가 맞지 않는 구석이 있으며, 그것 역시 독일 이상주의와 연관되어 있다는 결론에 이릅니다! 그리고 이제 그는 자신이 다른 모든 이들보다 더 중요해야 한다고 생각하게 됩니다. 이를 특징짓기 위해 슈만에 관한 몇 마디를 들어 보겠습니다.",
+      "de": "[ 52 ] Aber nachdem er so an seiner eigenen Person die Lügenhaftigkeit des deutschen Idealismus erprobt hat — man hat das ja bei bekannten «Genies» immer wieder erlebt; aber daß es charakteristisch für deutsches Wesen sein sollte, daß es eine besondere Eigenschaft des Deutschen sein soll, die Menschen zu «idealisieren», hat man früher nicht geglaubt —, kommt er nun auch dazu, daß im Grunde genommen alle deutschen Musiker einen Haken hätten, irgendwo stimmte etwas nicht; das hinge auch mit dem deutschen Idealismus zusammen! Und nun kommt er darauf, daß er bedeutsamer sein muß als alle übrigen. Zur Charakteristik darüber einige Worte über Schumann:",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 53 ] “그러나 바로 그의 사례가 크리스토프를 다음과 같은 인식으로 이끌었다. 독일 예술의 최악의 거짓은 예술가들이 느끼지도 않는 감정을 표현하려 한 곳에 있는 것이 아니라, 오히려 자신들이 느끼는 감정을 표현하긴 했으되 그 감정 자체가 내적으로 변조되어 있는 곳에 있다는 것이다. 음악은 영혼의 가차 없는 거울이다. 독일 음악가가 순진하고 신뢰심이 깊을수록, 그는 독일 영혼의 약점들, 곧 그 불안정한 토대, 부드러운 감상성, 솔직함의 결여, 다소 음흉한 이상주의, 자기 자신을 볼 줄 모르고 감히 자기 얼굴을 들여다보지 못하는 무능력을 더욱더 드러낸다.”",
+      "de": "[ 53 ] «Aber gerade sein Beispiel führte Christophe zu der Erkenntnis, daß die schlimmste Falschheit der deutschen Kunst nicht dort lag, wo die Künstler Empfindungen ausdrücken wollten, die sie nicht fühlten, sondern vielmehr dort, wo sie zwar Gefühle ausdrückten, die sie empfanden — die aber in sich gefälscht waren. Die Musik ist ein unerbittlicher Spiegel der Seele. Je naiver und vertrauensvoller ein deutscher Musiker ist, um so mehr zeigt er die Schwächen der deutschen Seele, ihren unsicheren Grund, ihre weiche Empfindsamkeit, ihren Mangel an Freimut, ihren ein wenig hinterhältigen Idealismus, ihre Unfähigkeit, sich selbst zu sehen, zu wagen, sich ins Gesicht zu schauen.»",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 54 ] 이제 그는 단지 다시 태어난 베토벤일 뿐이고 — 물론 바그너 이후에 살고 있습니다 — 전례 없는 천재가 되어야 하므로, 자신의 분노를 바그너에게까지 확장해야 합니다. 그리고 거기서 온갖 사랑 어린 말들이 — 정말이지 요한 크리스토프의 입에 담아 놓은 것이라고 말할 수 없는데, 그랬다면 용서할 수 있었을 것입니다. 오히려 그 말들은 언제나 요한 크리스토프라는 인물로부터 분리되어 작가 자신에 의해 절대적인 색채를 띠는 무언가가 되어 버립니다 — 쏟아져 나옵니다. 그리하여 리하르트 바그너에 대해, 로엔그린과 지크프리트를 가리켜 이렇게 말합니다.",
+      "de": "[ 54 ] Nun, da er ja nur ein: wiedergekommener Beethoven ist — der natürlich nach Wagner lebt — und ein Genie werden soll, wie es noch nicht dagewesen ist, so muß er seinen Ärger auch über Wagner ausdehnen. Und da werden dann allerlei liebevolle Dinge — man kann wirklich nicht sagen: Johann Christof in den Mund gelegt, was verzeihlich wäre; sondern sie werden immer so ausgedrückt, daß sie sich von der Person des Johann Christof absondern und zu etwas werden, was von dem Autor selber die absolute Färbung erhält. So wird über Richard Wagner, mit Bezug auf Lohengrin und Siegfried, gesagt:",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 55 ] “독일은 이 늙수그레하고 유치한 예술, 풀려난 야수들과 신비롭게 꽥꽥거리는 계집애들의 이 예술을 보고 즐거워했다.”",
+      "de": "[ 55 ] «Deutschland ergötzte sich an dieser ältlich-kindlichen Kunst, dieser Kunst losgelassener Bestien und mystisch-quakelnder Mädelchen.»",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 56 ] 자, 말하자면 더욱 상세하게, 이토록 사랑 어린 방식으로 독일 본질이 성격 묘사됩니다. 그 표본도 하나 들어 보겠습니다.",
+      "de": "[ 56 ] Nun, ich möchte sagen, noch eingehender wird in so liebevoller Weise das deutsche Wesen charakterisiert. Davon auch eine Probe:",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 57 ] “특히 독일의 승리 이후 그들은 타협을 맺고 새로운 권력과 옛 원칙들로 이루어진 역겨운 뒤범벅을 만들어 내기 위해 온갖 일을 다 했다. 옛 이상주의를 포기하려 하지는 않았다. 그것은 그들이 해낼 수 없는 솔직함의 행위였을 것이기 때문이다. 그들은 그것을 독일의 이익에 봉사하도록 만들기 위해 그것을 변조하는 것으로 만족했다. 그들은 라이프치히와 워털루를 기다렸다가 자신의 철학의 근본 사상을 프로이센 국가에 맞춘 쾌활하게 이중적인 슈바벤인 헤겔의 본보기를 따랐다.” — 여기서 아마 이렇게 말해도 될 것입니다. 헤겔의 근본 저작인 ‘정신현상학’은 — 로맹 롤랑은 헤겔 철학이 라이프치히와 워털루 이후에 생겨났다고 말할 정도이니 이에 대해 아마 거의 아는 바가 없을 것입니다 — 예나 전투의 대포 소리가 울려 퍼지던 때, 곧 1806년에 쓰였으며 이미 헤겔의 전체 철학을 담고 있습니다 —",
+      "de": "[ 57 ] «Besonders seit den deutschen Siegen taten sie alles, um Kompromisse zu schließen, einen widerlichen Mischmasch aus neuer Macht und alten Grundsätzen zustande zu bringen. Auf den alten Idealismus wollte man nicht verzichten: das wäre eine Tat des Freimuts gewesen, zu der man nicht fähig war; man hatte sich, um ihn den deutschen Interessen dienstbar zu machen, damit begnügst, ihn zu verfälschen. Man folgte dem Beispiel Hegels, des heiter doppelzüngigen Schwaben, der Leipzig und Waterloo abgewartet hatte, um den Grundgedanken seiner Philosophie dem preußischen Staat anzupassen,» — es darf vielleicht doch gesagt werden, daß das grundlegende Werk Hegels, «Die Phänomenologie des Geistes» — davon versteht aber Romain Rolland wahrscheinlich sehr wenig, wenn er sagt, daß die Hegelsche Philosophie nach Leipzig und Waterloo entstanden ist — während des Kanonendonners der Schlacht von Jena, also im Jahre 1806, geschrieben ist und schon die gesamte Philosophie Hegels enthält —",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 58 ] “그리고 이제 이해관계가 달라지자 원칙들도 바꾸었다. 패배했을 때는 독일의 이상이 인류라고 말했다. 이제 남들을 쳐부수자 독일이 인류의 이상이라고 했다. 다른 나라들이 더 강대했을 때는 레싱과 함께 조국애란 없어도 그만인 영웅적 약점이라고 말하며 스스로를 세계시민이라 불렀다. 이제 승리를 거두자 ‘프랑스적’ 유토피아들, 곧 세계 평화, 형제애, 평화적 진보, 인권, 자연적 평등에 대해 경멸을 아끼지 않았다. 가장 강한 민족이 다른 민족들에 대해 절대적 권리를 지니며, 더 약한 다른 민족들은 그 앞에서 무권리하다고 말했다. 전쟁과 폭력과 억압을 통해 진보를 이루는 살아 있는 신이자 육화된 정신인 양 보였다. 권력이 이제 자기 편에 서게 되자 권력은 신성시되었다. 권력은 이제 모든 이상주의와 모든 이성의 정수가 되었다. 진실에 경의를 표하기 위해 말하자면, 독일은 수세기 동안...”",
+      "de": "[ 58 ] «und änderte jetzt, nachdem die Interessen andere geworden waren, auch die Prinzipien. War man geschlagen, so sagte man, Deutschlands Ideal sei die Menschheit. Jetzt, da man die andern schlug, hieß es, Deutschland sei das Ideal der Menschheit. Solange die andern Länder die mächtigeren waren, sagte man mit Lessing, daß die Vaterlandsliebe eine heroische Schwäche sei, die man sehr gut entbehren könne, und man nannte sich Weltbürger. Jetzt, da man den Sieg davontrug, konnte man nicht genug Verachtung für die «französischen» Utopien aufbringen: als da sind Weltfrieden, Brüderlichkeit, friedlicher Fortschritt, Menschenrechte, natürliche Gleichheit; man sagte, das stärkste Volk habe den andern gegenüber ein absolutes Recht, während die andern als die Schwächeren ihm gegenüber rechtlos seien. Es schien der lebendige Gott und der fleischgewordene Geist zu sein, dessen Fortschritt sich durch Krieg, Gewalttat und Unterdrückung vollzog. Die Macht war jetzt, da man sie auf seiner Seite hatte, heilig gesprochen. Macht war jetzt der Inbegriff alles Idealismus und aller Vernunft geworden. Um der Wahrheit die Ehre zu geben, muß man sagen, daß Deutschland Jahrhunderte lang...»",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 59 ] 이것이 아마 사람들이 진실에 경의를 표하겠다며 독일에서 찾는 유일한 것일 겁니다! — “권력 없는 이상주의를 소유한 것 때문에 너무나 고통받았기에, 그토록 많은 시련 끝에 이제 무엇보다도 어떤 형태이든 권력이 필요하다는 슬픈 고백을 하게 된 것은 충분히 용서될 만한 일이었다. 그러나 헤르더와 괴테의 민족이 내놓은 그러한 고백 속에 얼마나 많은 숨겨진 씁쓸함이 담겨 있었던가! 그리고 이 독일의 승리 속에 독일 이상에 대한 얼마나 큰 포기와 굴욕이 담겨 있었던가! — 그리고 아, 이 포기는 모든 가장 뛰어난 독일인들에게 있는 개탄스러운 복종 성향 속에서 너무나 많은 호응을 얻었다.",
+      "de": "[ 59 ] das ist vielleicht das einzige, was die Leute an Deutschland suchen, um der Wahrheit die Ehre geben zu wollen! — «so sehr darunter gelitten hatte, Idealismus ohne Macht zu besitzen, daß es nach soviel Prüfungen wohl entschuldbar war, wenn es jetzt das traurige Geständnis ablegte, es bedürfe vor allem der Macht, wie immer sie beschaffen sein möge. Wieviel verborgene Bitternis aber lag in solchem Bekenntnis des Volkes eines Herder und Goethe! Und welcher Verzicht, welche Erniedrigung des deutschen Ideals lag in diesem deutschen Sieg! — Und, ach, dieser Verzicht fand nur allzu viel Entgegenkommen in der beklagenswerten Neigung aller besten Deutschen, sich unterzuordnen.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 60 ] ‘독일인을 특징짓는 것은 복종이다’라고 뫼저(Möser)는 이미 한 세기 이상 전에 말했다.",
+      "de": "[ 60 ] «Was den Deutschen charakterisiert», sagte Möser schon vor mehr als einem Jahrhundert, «ist der Gehorsam.»",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 61 ] 그리고 스탈 부인(Frau von Staël)은 이렇게 말했다.",
+      "de": "[ 61 ] Und Frau von Stael:",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 62 ] ‘그들은 질서정연하게 복종한다. 그들은 세상에서 가장 비철학적인 것, 곧 권력에 대한 존중과 그 존중을 찬탄으로 바꾸어 놓는 공포에의 길들여짐을 설명하기 위해 철학적 이성 근거들을 동원한다.’ 크리스토프는 이러한 감정을 독일의 가장 위대한 자에게서도 가장 작은 자에게서도 다시 발견했다 — 자유로운 유대인 뵈르네(Börne)가 말하듯, 명예와 두려움을 조화시키기 위해 모자를 보지 못한 자는 불복종한 것이 아니라고 변명할 수 있도록 ‘친애하는 게슬러 나리’의 장대 앞을 눈을 내리깔고 지나가는, 짐꾼 근육을 가진 신중한 소시민 빌헬름 텔로부터 시작하여 — ‘장교 나리가 자기 앞을 지나가면 서둘러 인도를 양보하고 차도로 내려서는, 도시에서 가장 존경받는 학자 가운데 한 사람인 존경스러운 70세의 바이세(Weiße) 교수에 이르기까지’.”",
+      "de": "[ 62 ] «Sie parieren ordentlich. Sie nehmen philosophische Vernunftgründe zu Hilfe, um das Unphilosophischeste auf der Welt zu erklären: den Respekt vor der Macht und die Gewöhnung an Furcht, die den Respekt in Bewunderung verwandelt.» Christof fand dies Gefühl beim Größten und beim Kleinsten in Deutschland wieder — vom Wilhelm Tell an, dem bedächtigen, kleinen Spießbürger mit den Lastträgermuskeln, der, wie der freie Jude Börne sagt, um Ehre und Angst miteinander in Einklang zu bringen, vor dem Pfahl des «lieben Herrn Geßler» mit gesenkten Augen vorbeigeht, damit er sich darauf berufen könne, daß der nicht ungehorsam ist, welcher den Hut nicht sah —, «bis hinauf zu dem ehrenwerten siebzigjährigen Professor Weiße, einem der meistgeachteten Gelehrten der Stadt, der, wenn ein Herr Leutnant an ihm vorüber kam, ihm eilfertig den Fußsteig überließ und auf den Fahrdamm hinunterging».",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 63 ] 그리고 이어서 이렇게 나옵니다.",
+      "de": "[ 63 ] Und weiter heißt es:",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 64 ] “그 밖에도 독일은 실제로 유럽에서 가장 무거운 죄의 짐을 지고 있었다. 승리를 거두었으면 그에 대한 책임을 져야 한다. 패배자들의 채무자가 된 것이다. 그들보다 앞서 나아가 그들에게 길을 가리켜 주어야 할 의무를 암묵적으로 떠맡게 된다. 승리한 루이 14세는 유럽에 프랑스 이성의 광채를 가져다주었다. 스당(Sedan)의 독일은 세상에 어떤 빛을 가져다주었는가?” —",
+      "de": "[ 64 ] «Im übrigen trug Deutschland in der Tat die schwerste Sündenlast Europas. Wenn man den Sieg errungen hat, ist man dafür verantwortlich; man ist der Schuldner der Besiegten geworden. Man übernimmt stillschweigend die Verpflichtung, ihnen vorauszuschreiten, ihnen den Weg zu weisen. Der siegreiche Ludwig XIV. brachte Europa den Glanz der französischen Vernunft. Welches Licht hat das Deutschland von Sedan der Welt gebracht?» —",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 65 ] 이것이 바로 그 사랑 어린 묘사입니다. 그러나 저는 아무것도 빠뜨려서는 안 되며, 불공정하지 않기 위해 이 소설의 어느 한 대목에서는 독일 본질에 대한 사랑 어린 묘사가 분명하고 뚜렷하게 빛나고 있다는 사실도 숨기지 않겠습니다. 그것은 어느 작은 도시의 한 독일 교수 — 물론 그의 이름은 ‘슐츠(Schulz)’입니다 — 가 다른 모든 이들에게 외면받는 요한 크리스토프의 젊은 시절 작품들에 열광하는 대목입니다. 요한 크리스토프는 언젠가 그 늙은 교수를 방문할 기회를 갖습니다. 거기에 다른 지인 두 사람도 모여드는데, 요한 크리스토프가 세 사람을 황홀하게 만들며 자신의 작품을 연주하는 것 곁에서 하나의 연회, 거대한 오찬 연회가 벌어집니다. 이때 오래전에 홀아비가 된 늙은 교수의 요리사 살로메(!)는 모두가 얼마나 잘 먹는지 보며 특별한 기쁨을 느낍니다. 그리고 이제 참으로 ‘문화사적으로 충실하게’ 그리고 ‘사랑스럽게’ 독일 본질의 한 조각이 묘사됩니다.",
+      "de": "[ 65 ] Dies also ist die liebevolle Schilderung. Doch ich darf nichts vergessen und darf, um nicht ungerecht zu sein, nicht verschweigen, daß doch auch an einer Stelle etwas von liebevoller Schilderung des deutschen Wesens aus diesem Roman klar und deutlich entgegenleuchtet. Das ist da, wo sich einmal ein deutscher Professor einer kleinen Stadt — selbstverständlich heißt er «Schulz» — für die Jugendwerke des Johann Christof begeistert, die von allen andern verkannt werden. Johann Christof ist einmal in der Lage, den alten Professor zu besuchen. Da finden sich noch zwei andere Bekannte ein, und da gibt es dann — neben dem, daß Johann Christof zum Entzücken der drei Leute seine Werke vorführt — ein Gelage, ein riesiges Mittagsgelage. Dabei hat dann Salome (!), die Köchin des alten Professors, der längst Witwer ist, ihre besondere Freude, wie alle essen können. Und es wird nun wirklich «kulturhistorisch-treu» und «liebevoll» ein Stück deutschen Wesens geschildert.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 66 ] 살로메는 안의 사람들이 독일 문화 본질의 한 조각을 어떻게 즐기고 있는지 보려고 문틈으로 들여다보았습니다. 그리고 그녀가 본 것에 대해 이렇게 쓰여 있습니다.",
+      "de": "[ 66 ] Salome, um zu sehen, wie die da drinnen ein Stück deutschen Kulturwesens genießen, schaute durch die Türritze; und was sie sah, darüber heißt es:",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 67 ] “그것은 온갖 허브의 향기, 걸쭉한 소스, 영양가 있는 수프, 모범적인 고기 요리, 기념비적인 잉어 요리, 자우어크라우트, 거위 요리, 수제 케이크, 아니스빵과 캐러웨이빵이 어우러진, 잊을 수 없고 정직하며 변조되지 않은 독일 요리의 전시장 같았다.”",
+      "de": "[ 67 ] «Es war wie eine Ausstellung der unvergeßlichen, ehrlichen, unverfälschten deutschen Küche mit ihren Düften aller Kräuter, ihren dicken Saucen, ihren nahrhaften Suppen, ihren vorbildlichen Fleischgerichten, ihren monumentalen Karpfen, ihrem Sauerkraut, ihren Gänsen, ihren Haustorten, ihren Anis- und Kümmelbroten.»",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 68 ] 요한 크리스토프가 이 모든 것을 겪은 뒤에 자신의 천재성이 도저히 이런 환경에서는 자라날 수 없으므로 이 환경에서 ‘벗어나고 싶어 한다’고 해도 놀랄 일은 아닙니다. 그러나 이 요한 크리스토프는 사실 프랑스에 대해 아무것도 모릅니다. 그는 전혀 교양이 없고, 그저 위대한 음악가일 뿐입니다. 그런데 그가 아무것도 모르기 때문에, 그가 프랑스로 가는 일은 다음과 같이 성격 묘사됩니다.",
+      "de": "[ 68 ] Man braucht sich nicht zu verwundern, wenn Johann Christof, nachdem er das alles durchgemacht hat, «heraus will» aus dieser Umgebung, da seine Genialität eben in diesem Milieu nicht gedeihen kann. Aber von Frankreich weiß er eigentlich nichts, dieser Johann Christof. Er ist ganz ungebildet, eben nur ein großer Musiker. Da er aber nichts weiß, wird sein Gehen nach Frankreich in folgender Weise charakterisiert:",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 69 ] “본능적으로(그는 프랑스를 알지 못했으므로!) 그의 눈은 라틴의 남쪽을 향했다. 그리고 무엇보다 먼저 프랑스를 향했다. 독일의 혼란으로부터 벗어나는 영원한 피난처인 프랑스를 향해.”",
+      "de": "[ 69 ] «Instinktiv (da er Frankreich nicht kannte!) aber schauten seine Augen nach dem lateinischen Süden. Und zu allererst nach Frankreich. Nach Frankreich, der ewigen Zuflucht aus deutscher Wirrnis.»",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 70 ] 프랑스에서 그는 친구 올리비에(Olivier)를 얻습니다. 올리비에는 그에게 젊은 프랑스성에 대해 눈을 뜨게 해줍니다. 그리고 어쩌면 라인강 이쪽 편을 그토록 매료시킨 것은 이 젊은 프랑스인들이 독일인들에 대해 말하는 바였을지도 모릅니다. 올리비에는 요한 크리스토프에게 공식적인 파리의 본질에 대한 젊은 프랑스성의 특별한 견해와, 그가 이전에 다른 이들과 마찬가지로 논박해 왔던 바를 일러줍니다.",
+      "de": "[ 70 ] In Frankreich bekommt er seinen Freund Olivier. Der setzt ihm ein Licht auf über das junge Franzosentum. Und vielleicht hat das diesseits des Rheins so entzückt, was diese jungen Franzosen über die Deutschen sagen. Olivier unterrichtet Johann Christof über die besondere Auffassung des jungen Franzosentums über das Wesen des offiziellen Paris und über das, wogegen er früher ebenso polemisiert hat wie die andern:",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 71 ] “우리 가운데 가장 뛰어난 이들은 갇혀 있고, 우리 자신의 땅에서 포로가 되어 있다... 우리 인종의 수호령(Genius)에 매달려, 그로부터 받은 빛을 성스럽게 맡겨진 보물처럼 간직하며 그것을 끄려는 적대적인 숨결에 맞서 필사적으로 방어하는 우리가 얼마나 고통받았는지 사람들은 결코 알지 못할 것이다. 그러면서 우리는 홀로 서 있으며, 모기 떼처럼 우리의 사유에 달려들어 그 역겨운 유충들이 우리의 이성을 갉아먹고 우리의 심장을 더럽히는 저 이방인(Metöken)들의 오염된 공기를 사방에서 느낀다. 우리를 방어하는 것이 사명이어야 할 자들, 곧 우리의 상관들과 어리석거나 비겁한 비평가들에게 우리는 배신당했다. 그들은 우리와 같은 족속이라는 점에 대해 용서를 구하려고 적에게 아첨한다. 우리에게 관심조차 없고 우리를 알지도 못하는 우리 민족에게 우리는 버림받았다... 그들에게 우리 자신을 이해시킬 무슨 수단이 우리에게 있는가? 우리는 그들에게 다다를 수 없다... 그리고 그것이 가장 힘든 점이다. 우리는 프랑스 안에 우리와 똑같이 생각하는 이들이 수천 명이나 있음을 알고, 우리가 그들의 이름으로 말하고 있음을 알지만, 우리의 목소리가 들리게 하기 위해 할 수 있는 일이 아무것도 없다! 적이 모든 것을 점령하고 있다. 신문, 잡지, 극장... 언론은 모든 생각을 회피하거나, 그것이 오락 도구나 당파의 무기일 때에만 허용한다. 음모와 문인 파벌들은 스스로를 내던지는 자에게만 통로를 열어준다. 빈곤과 과로가 우리를 짓누른다. 오직 치부에만 골몰하는 정치인들은 매수할 수 있는 프롤레타리아에게만 관심을 둔다. 무관심하고 이기적인 시민계급은 우리가 죽어가는 것을 지켜본다. 우리 민족은 우리를 알지 못한다. 우리와 마찬가지로 싸우고 우리와 마찬가지로 침묵에 싸여 있는 이들조차 우리의 존재를 알지 못하고, 우리도 그들의 존재를 알지 못한다... 불행한 파리여! 물론 파리는 프랑스 사유의 모든 힘을 집단으로 조직함으로써 좋은 일도 이루었다. 그러나 파리가 만들어 낸 해악은 적어도 선과 맞먹으며, 우리와 같은 시대에는 선 자체도 악으로 변한다. 사이비 엘리트가 파리를 장악하고 여론이라는 거대한 종을 울리는 것만으로 나머지 프랑스의 목소리를 질식시키기에 충분하다. 그보다 훨씬 더 심한 것은, 프랑스가 스스로 혼란에 빠져 놀라 침묵하며 자신의 생각들을 불안하게 자기 안으로 밀어 넣고 있다는 점이다... 예전에 나는 이 모든 것 때문에 매우 고통받았다. 그러나 이제 크리스토프, 나는 평온하다. 나는 나의 힘을, 내 민족의 힘을 이해했다. 우리는 그저 홍수가 지나가기를 기다리기만 하면 된다. 홍수는 프랑스의 단단한 화강암을 갉아먹지 못할 것이다. 홍수가 몰고 오는 진흙 아래에서 나는 네가 그 화강암을 느끼게 해주고 싶다. 그리고 벌써 여기저기서 높은 봉우리들이 모습을 드러내고 있다...”",
+      "de": "[ 71 ] «Die Besten unter uns sind abgesperrt, sind Gefangene auf unserm eigenen Boden... Niemals wird man wissen, was wir gelitten haben, wir, die am Genius unserer Rasse hängen, die wie ein heilig anvertrautes Gut das Licht, welches wir von ihm empfingen, bewahren und es gegen den feindlichen Atem, der es verlöschen möchte, verzweifelt verteidigen; und dabei stehen wir allein, fühlen rings um uns die verpestete Luft jener Metöken, die sich gleich einem Mückenschwarm auf unser Denken gestürzt haben und deren widerliche Larven unsere Vernunft benagen und unser Herz beschmutzen; von denen, deren Mission es wäre, uns zu verteidigen, unsern Vorgesetzten, unsern blöden oder feigen Kritikern, sind wir verraten; sie umschmeicheln den Feind, um sich Verzeihung dafür zu erwirken, daß sie unseres Geschlechtes sind; von unserm Volk, das sich nicht um uns kümmert, das uns nicht einmal kennt, sind wir verlassen... Welche Mittel haben wir, um uns ihnen verständlich zu machen? Wir können nicht bis zu ihnen gelangen... Und das ist das Schwerste. Wir wissen, daß wir unserer Tausende in Frankreich sind, die dasselbe denken; wir wissen, daß wir in deren Namen sprechen, und wir können nichts tun, um gehört zu werden! Der Feind besetzt alles: Zeitungen, Zeitschriften, Theater... Die Presse flieht jeden Gedanken oder läßt ihn nur zu, wenn er Vergnügungsinstrument oder Parteiwaffe ist. Intrigen und Literatencliquen lassen den Durchgang nur dem frei, der sich wegwirft. Elend und Überarbeitung drücken uns zu Boden. Die Politiker, die einzig darauf bedacht sind, sich zu bereichern, interessieren sich nur für das käufliche Proletariat. Die gleichgültige und eigennützige Bürgerschaft schaut unserem Sterben zu. Unser Volk kennt uns nicht; selbst die, welche gleich uns kämpfen, gleich uns von Schweigen umhüllt sind, wissen nichts von unserem Dasein, und wir wissen nichts von dem ihren... Unseliges Paris! Gewiß, es hat auch Gutes gewirkt, indem es alle Kräfte französischen Denkens in Gruppen ordnete. Aber das Übel, das es geschaffen hat, steht dem Guten mindestens gleich; und das Gute selbst wandelt sich in einer Epoche gleich der unseren in Böses. Es genügt, daß eine Pseudo-Elite Paris an sich reißt und die ungeheure Glocke der Öffentlichkeit läutet, um die Stimme des übrigen Frankreichs zu ersticken. Weit mehr noch: Frankreich verwirrt sich selbst; es schweigt bestürzt und drängt seine Gedanken ängstlich in sich selbst zurück... Früher habe ich unter all dem sehr gelitten. Jetzt aber, Christof, bin ich ruhig. Ich habe meine Kraft, habe die Kraft meines Volkes verstanden. Wir müssen nur warten, bis die Überschwemmung vorüberzieht. Frankreichs feinen Granit wird sie nicht benagen. Unter dem Schlamm, den sie mit sich treibt, will ich ihn dich fühlen lassen. Und schon treten hier und dort hohe Gipfel zutage...»",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 72 ] 사실 지금 독일에 맞서 전쟁을 벌이고 있는 그 프랑스성을 특징짓기 위해 이 이상 더 필요한 것은 없습니다. 그런데 이제 — 말하자면 — 더 멋진 것이 있습니다. 이 소설이 그렇게 출간되었습니다. 그리고 독일어로도 번역되었습니다. 이제 저는 한 베를린 신문에 편지 형식으로 실렸던, 이 소설에 대한 한 독일 비평가의 로맹 롤랑에게 보낸 몇 마디를 여러분께 읽어 드리고자 합니다.",
+      "de": "[ 72 ] Mehr braucht man ja eigentlich nicht, um dasjenige Franzosentum zu charakterisieren, welches jetzt den Krieg gegen Deutschland führt. Nun aber — ich möchte sagen — gibt es noch Schöneres. Dieser Roman ist also erschienen. Er ist ja auch ins Deutsche übersetzt worden. Ich möchte Ihnen nun noch ein paar Worte eines deutschen Kritikers dieses Romanes vorlesen, die in Form eines Briefes, der in einer Berliner Zeitung abgedruckt war, an Romain Rolland gerichtet waren.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 73 ] “귀하의 ‘장 크리스토프’의 완성은 저에게 문학적 사건 이상으로 윤리적 사건입니다... 고비노, 마테를링크, 베르하렌, 심지어 베를렌조차 프랑스보다 독일에서 먼저 살아 있는 명성과 참된 영향을 얻었으며, 귀하 역시 고국보다 우리에게서 먼저 온전한 평가를 받으시는 것보다 더 정당한 일은 없을 것입니다. 왜냐하면 그 어떤 책보다도 귀하의 책은 음악의 나라인 독일에 속하기 때문입니다. 그것은 여러 면에서 독일의 책이며, ‘녹색의 하인리히’나 ‘빌헬름 마이스터’ 같은 교양소설입니다... 독일을 위해 세계를 얻어 낸 독일 음악이 귀하 역시 대변자로 선택했습니다. 귀하를 독일어로 이끌고, 귀하가 작품 속에서 여러 차례 사랑과 존경의 기념비를 세워 바친 괴테를 사랑하게 만든 것도 바로 독일 음악이었습니다...",
+      "de": "[ 73 ] «Die Vollendung Ihres «Jean Christo ist für mich noch mehr ein ethisches Ereignis als ein literarisches... Gobineau, Maeterlinck, Verhaeren und selbst Verlaine haben in Deutschland ihren lebendigen Ruhm, ihre wahrhafte Wirkung eher gehabt als in Frankreich, und nichts wäre gerechter, als daß auch Sie bei uns früher voll gewürdigt würden als in Ihrer Heimat, denn wie keines gehört Ihr Buch nach Deutschland, in das Land der Musik. Es ist in vielem ein deutsches Buch, ein Entwickelungroman wie der «Grüne Heinrich», wie der «Wilhelm Meisten... Die deutsche Musik, die Deutschland die Welt gewonnen hat, hat auch Sie zum Fürsprecher erkürt, sie war es, die Sie zur deutschen Sprache führte und Sie Goethe lieben ließ, dem Sie in Ihrem Werke vielfach ein Denkmal der Liebe und Verehrung gesetzt haben ...",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 74 ] 저는 귀하께 얼마나 여러모로 감사드려야 할지 스스로 혼란스러울 지경입니다. 제 안의 인간, 향유자, 예술가, 독일인, 세계를 기뻐하는 자 모두가 앞다투어 나서서 귀하께 한마디 드리고 싶어 합니다. 그러나 예술가가 이 소설에 대해 말하는 것은 다음 기회에, 향유자도 다음 기회에 말하도록 하고, 인간은 다시 귀하의 손을 잡을 수 있을 때까지 기다리겠습니다. 오늘은 오직 독일인만이 감사드리겠습니다. 왜냐하면 모든 외교관과 연회와 협회들이 한 것보다 더 많은 일을 해낸 이 책을 통해 프랑스의 젊은이들이 우리에게 더 가까워졌다는 느낌이 들기 때문입니다.”",
+      "de": "[ 74 ] Ich finde mich selbst verwirrt, wie vielfach ich Ihnen eigentlich danken muß. Der Mensch, der Genießer, der Künstler, der Deutsche, der Weltfrohe in mir, jeder drängt sich vor und will Ihnen ein Wort sagen. Aber ein andermal ein Wort soll der Künstler über diesen Roman sprechen, ein andermal der Genießer, und der Mensch will warten, bis er Ihnen wieder die Hand drücken darf. Heute soll nur der Deutsche danken; denn ich habe das Gefühl, die französische Jugend ist uns näher geworden durch dieses Buch, das mehr getan hat als alle Diplomaten, Bankette und Vereine.»",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 75 ] 이는 무엇보다도 독일 정신의 지탱하는 힘이 얼마나 오해받을 수 있는지를 보여주는 하나의 표본이며, 우리가 겪어내야 하는 고통스럽고 위대한 사건들이 여러 방면에서 눈을 뜨게 하는 작용을 해야 함을, 참으로 눈을 뜨게 하는 작용을 해야 함을 보여줍니다. 그리고 맨 마지막에 개인적인 것처럼 보이지만 제가 바로 오늘 알게 되었기에 단지 개인적인 일과 연결 지어 말씀드리는 한 가지를 꺼내더라도 용서해 주시기 바랍니다.",
+      "de": "[ 75 ] Dies als eine Probe vor allen Dingen dafür, wie die tragende Kraft des deutschen Geistes mißverstanden werden kann, und wie die schmerzlich großen Ereignisse, die wir durchleben müssen, nach vielen Seiten hin augenöffnend wirken müssen, wahrhaftig: augenöffnend wirken müssen. Und verzeihen Sie, wenn ich ganz zum Schluß etwas vorbringe, was wie persönlich aussieht, was aber nur an Persönliches anknüpft, weil ich es heute gerade erfahren habe.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 76 ] 우리가 속한 정신과학적 사조는 수년 전에 영국과 인도에 본부를 둔 한 신지학 운동과 일정한 관계에 있었습니다. 이 운동은 점차 너무나 터무니없어져서, 이 영국-인도 신지학 운동의 많은 부분과 어떠한 공동체라도 유지하는 것은 참된 진리감과 더 이상 양립할 수 없게 되었습니다. 따라서 이 전쟁보다 여러 해 전에 그로부터의 완전한 분리가 이루어졌습니다. 당시 우리는 바로 그 운동의 독일 추종자들에게서도 충분히 비방당했습니다. 어쩌면 더 강한 표현을 쓸 수도 있을 것입니다. 그러나 사람들은 그 일이 이제 지나갔으며 바로 지금 다시 그 일을 꺼낼 계기는 없으리라 생각했을 것입니다. 그런데 이 영국-인도 운동의 회장이 바로 지금 다시 이 일을 끄집어내어 우리 독일인들을 성격 묘사해야겠다고 여긴 것입니다. 그녀는 다음과 같은 말로 그렇게 하는데, 이는 개인적인 고려에서 여기서 인용하는 것이 아니라, 우리가 독일인으로서 우리의 진리감으로부터 행할 수밖에 없었던 일을 어떤 측에서는 어떻게 성격 묘사할 수 있는지를 보여주기 위함입니다.",
+      "de": "[ 76 ] Die geisteswissenschaftliche Richtung, der wir angehören, stand vor Jahren in einem gewissen Verhältnis zu einer theosophischen Bewegung, welche in England und in Indien ihren Sitz hat. Es wurde diese Bewegung nach und nach so absurd, daß es mit wirklichem Wahrheitsgefühl nicht mehr vereinbar war, irgendwelche Gemeinschaft mit vielem dieser englischindischen theosophischen Bewegung zu haben. Viele Jahre vor diesem Krieg erfolgte daher eine absolute Trennung von ihr. Wir wurden damals genügend auch gerade von deutschen Anhängern jener Bewegung geschmäht; man kann vielleicht auch stärkere Worte gebrauchen. Aber man hätte gedacht, daß die Sache jetzt vorüber sei und daß nicht gerade jetzt ein Anlaß sei, darauf wieder zurückzukommen. Aber die Präsidentin dieser englisch-indischen Bewegung hat sich bemüßigt gefunden, gerade jetzt wieder auf diese Sache zurückzugreifen und uns Deutsche zu charakterisieren. Und sie tut es mit den folgenden Worten, die nicht aus persönlichen Rücksichten hier vorgebracht werden, sondern um zu zeigen, wie man von einer gewissen Seite her fähig ist, das, was wir als Deutsche aus unserem Wahrheitsgefühl heraus tun mußten, nun auf solche Weise zu charakterisieren:",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 77 ] “... 이제 전쟁이 우리에게 드러내 보여주는 독일적 방법들의 빛 속에서 뒤돌아볼 때, 나는 신지학 협회를 포섭하여 독일인을 그 수장에 앉히려 했던 오랜 노력들, 내가 이러한 노력들을 좌절시켰을 때 나를 향했던 분노, 내가 독일 황제에게 영예를 돌리는 대신 고(故) 에드워드 7세 국왕을 유럽 평화의 수호자로 말했다는 불만, 이 모든 것이 영국에 맞선 광범위한 캠페인의 일부였으며, 선교사들은 여기” — 인도입니다 — “독일 요원들이 자신들의 계획을 관철하기 위해 교묘히 이용한 도구들이었음을 깨닫는다. 만약 그들이 수많은 행정 관료들을 거느린 인도의 신지학 협회를 영국 정부에 맞서는 무기로 변모시키고, 협회가 언제나 그래 왔듯이 두 자유 민족의 대등한 동맹을 옹호하는 대신 독일을 자신들의 정신적 지도자로 우러러보도록 교육할 수 있었다면, 협회는 점차 인도에서 독극물의 통로가 될 수 있었을 것이다.”",
+      "de": "[ 77 ] «... Jetzt wenn ich rückwärts blicke, im Lichte der deutschen Methoden, wie der Krieg sie uns offenbart, erkenne ich, daß die langandauernden Bemühungen, die theosophische Organisation einzufangen und einen Deutschen an ihre Spitze zu setzen —, der Zorn gegen mich, als ich diese Bemühungen vereitelte —, die Klage, daß ich über den verstorbenen König Eduard VII. als den Beschützer des europäischen Friedens gesprochen hatte, statt dem Kaiser die Ehre zu geben -, daß alles das ein Teil war der weit ausgebreiteten Kampagne gegen England, und daß die Missionare Werkzeuge waren, geschickt gebraucht durch die deutschen Agenten hier» — in Indien —, «um ihre Pläne durchzusetzen. Wenn sie hätten verwandeln können die Theosophische Gesellschaft in Indien mit ihrer großen Anzahl von Verwaltungsbeamten in eine Waffe gegen die britische Regierung und sie dazu hätten erziehen können, emporzuschauen zu Deutschland als zu ihrer geistigen Führerin — statt einzustehen, wie sie es immer getan hat, für den gleichwertigen Bund zweier freier Nationen: so hätte sie allmählich ein Kanal für Gift in Indien werden können.»",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 78 ] 이것이 바로 영국-신지학의 눈으로 바라본 우리 정신과학 운동의 모습입니다. 그러나 저는 이렇게 말씀드릴 수 있습니다 — 이 언급을 용서해 주십시오. 제가 개인적인 언급을 즐겨 하지 않는다는 것은 여러분도 아실 것입니다 — 저는 결코 그 모든 일을 할 의도가 없었으며, 무엇보다도 독일 정신과학 운동을 떠날 의도가 없었다고 확언할 수 있습니다. 왜냐하면 본능에 의해 독일 밖으로 내몰린 요한 크리스토프 안에 살아 있던 그러한 것은 제 안에 살아 있지 않았고, 제가 믿기로는 독일 정신 및 그 지탱하는 힘과 결합되어 있음을 아는 다른 많은 이들 안에도 살아 있지 않았기 때문입니다. 왜냐하면 여행자 롤랑의 몰이해한 눈이 바로 향하고 있는 직접적인 현상들을 독일 정신의 지탱하는 힘과 연관 지어 발견하기는 어렵더라도, 우리는 이렇게 말해야 하기 때문입니다. 독일 본질의 진실성은 — 바로 우리 운명을 짊어진 시대의 경험들을 통해 — 우리가 일상생활에서 체험하는 것과 독일 정신의 지탱하는 힘 사이에 다리를 놓는 일을 점점 더 가능하게 할 것입니다. 그리고 요한 크리스토프의 ‘천재성’을 밖으로 내모는 그의 주변 인물들이 모두 우리에게 묘사된다면, 이제 마지막으로 — 물론 자만심 없이 — 한마디를 덧붙여도 좋을 것입니다.",
+      "de": "[ 78 ] Das also sind wir, mit englisch-theosophischen Augen angesehen, in unserer geisteswissenschaftlichen Bewegung. Aber ich darf sagen — verzeihen Sie diese Bemerkung; Sie wissen ja, daß ich nicht gern persönliche Bemerkungen mache —, ich kann die Versicherung geben, daß ich keineswegs die Absicht gehabt habe, das alles zu tun, und vor allem nicht die Absicht hatte, die deutsche geisteswissenschaftliche Bewegung zu verlassen. Denn solches lebte nicht in mir und lebte, wie ich glaube, auch nicht in vielen anderen, die sich mit dem deutschen Geiste und seiner tragenden Kraft verbunden wissen, — was in Johann Christof gelebt hat, der durch seinen Instinkt aus Deutschland hinausgetrieben worden ist. Denn wenn es auch schwierig ist, die unmittelbaren Erscheinungen, auf die gerade das unverständige Auge des Reisenden Rolland gerichtet ist, in Zusammenhang mit der tragenden Kraft des deutschen Geistes zu finden, so muß man doch sagen: Die Wahrhaftigkeit des deutschen Wesens wird es immer mehr und mehr — gerade durch die Erfahrungen unserer schicksaltragenden Zeit — möglich machen, die Brücke zu schlagen zwischen dem, was wir im Alltagsleben erleben, und dem, was die tragende Kraft des deutschen Geistes ist. Und wenn uns geschildert werden all die Gestalten in Johann Christofs Umgebung, aus der ihn sein «Genie» heraustreibt, dann darf vielleicht zum Schlusse jetzt — ohne Überhebung selbstverständlich — etwas gesagt werden.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 79 ] 저는 지금 외국인을 인용하려는 것이 아닙니다. 그러나 오래전에 세상을 떠난, 1230년에 세상을 떠난 한 사람을 불러올 수는 있습니다. 그 역시 독일의 천재가 독일 이상주의가 유노 루도비시의 코로 여기는 삐뚤어진 코를 가진 민나들과 로자들로 가득한 자신의 환경에 의해 과연 반드시 밖으로 내몰려야만 하는지에 대해 자신의 견해를 밝힌 바 있습니다. 어쩌면 요한 크리스토프 같은 천재는 아닐지라도, 독일 정신의 지탱하는 힘과의 연관 속에서 우리가 독일의 천재였음을 아는 그런 천재와 함께 말입니다. 그러한 독일의 천재와 함께 우리는 — 자만심 없이 — 잠시 생각해 볼 수 있을 것입니다. 바로 발터 폰 데어 포겔바이데(Walther von der Vogelweide)입니다. 그리고 우리는 스스로에게 이렇게 인정해도 좋습니다. 독일 남성과 독일 여성이 한 천재에게 어떻게 작용하는지는 로맹 롤랑이 그려낸 주인공 요한 크리스토프가 아니라, 바로 발터 폰 데어 포겔바이데 같은 정신으로 판단해야 한다고 말입니다. 내일은 특수한 정신과학적 강연이 이어질 것이며, 그의 말로써 이 고찰들을 마무리하고자 합니다.",
+      "de": "[ 79 ] Ich will ja jetzt nicht einen Ausländer zitieren. Aber ich darf einen heranziehen, der schon längst tot ist, der im Jahre 1230 gestorben ist und der sich seinerseits auch darüber ausgesprochen hat, ob denn ein deutsches Genie durchaus durch seine Umgebung herausgetrieben werden müsse aus alle dem, was da in ihr lebt an Minnas und Rosas mit schiefen Nasen, die der deutsche Idealismus als die Nase der Juno Ludovisi kennt. Vielleicht nicht mit einem Genie wie Johann Christof, aber mit einem, von dem wir aus dem Zusammenhange mit der tragenden Kraft des deutschen Geistes wissen, daß es ein deutsches Genie war. Mit einem solchen deutschen Genie dürfen wir vielleicht doch — ohne Überhebung — einen Augenblick zusammen denken: mit Walther von der Vogelweide. Und wir dürfen es uns zugestehen: nicht mit Johann Christof, dem Helden, den Romain Rolland gezeichnet hat, ist zu beurteilen, wie deutsche Männer und deutsche Frauen auf ein Genie wirken, sondern eben mit einem Geiste wie Walther von der Vogelweide. Mit seinen Worten seien denn diese Betrachtungen geschlossen, an die sich morgen ein spezieller geisteswissenschaftlicher Vortrag anschließen soll.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[ 80 ] 발터 폰 데어 포겔바이데는 자신의 본능에 의해 독일 밖으로 내몰리지 않습니다. 그는 자신이 함께 사는 이들에 대해 다르게 생각합니다. 그들이 로맹 롤랑의 손에 들어갔다면 어떻게 묘사되었을지 저는 모릅니다. 그러나 발터 폰 데어 포겔바이데는 그들에 대해 — 그리고 이는 로맹 롤랑이 드러내는 것보다 더 나은 이해를 가리키는 듯합니다 — 이렇게 말합니다.",
+      "de": "[ 80 ] Walther von der Vogelweide wird nicht durch seinen Instinkt aus Deutschland fortgetrieben; er muß anders denken über die, unter denen er lebt. Ich weiß ja nicht, wie diese, wenn sie unter Romain Rollands Finger gerieten, geschildert würden; aber Walther von der Vogelweide sagt von ihnen — und das scheint mir auf besseres Verständnis zu deuten, als Romain Rolland es verrät —:",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "quote",
+      "ko": "독일 남자는 예의 바르고,\n독일 여인은 천사와 같도다.\n그들을 비난하는 자는 속고 있는 것이니,\n달리는 결코 이해할 수 없으리라.\n미덕과 순수한 사랑(Minne),\n그것을 찾고자 하는 자는\n우리 땅으로 오라, 거기에는 기쁨이 가득하니.\n오래도록 나 그 안에 살고 싶구나!",
+      "de": "Deutsche Mann sind wohlgezogen, Gleich den Engeln sind die Weib getan, Wer sie schilt, der ist betrogen, Anders könnt ich nimmer sein verstahn. Tugend und reine Minne, Wer die suchen will, Der soll kommen in unser Land, da ist Wonne viel. Lange möge ich leben darinne!",
+      "en": ""
+    }
+  ]
+}
