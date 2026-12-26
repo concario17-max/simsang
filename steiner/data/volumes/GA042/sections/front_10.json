@@ -1,0 +1,809 @@
+{
+  "ga": "GA042",
+  "section_id": "front_10",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "엘레우시스의 신성한 드라마 — 제1막: 데메테르의 고통",
+    "de": "The_Sacred_Children_of_Eleusis_Act_1",
+    "en": "The_Sacred_Children_of_Eleusis_Act_1"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "엘레우시스의 신성한 드라마 — 제1막: 데메테르의 고통",
+      "de": "Das Heilige Drama von Eleusis Erster Aufzug: Der Schmerz der Demeter",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "무대는 헤카테의 동굴을 나타낸다. 크고 어두운 바위들이 뒤쪽에서 스며드는 창백한 빛에 겨우 비치고 있다.",
+      "de": "Die Bühne stellt dar die Höhle Hekates. Große, finstere Felsen, kaum beleuchtet durch fahles Licht, das aus dem Hintergrunde sickert.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "heading",
+      "ko": "제1장",
+      "de": "1. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "데메테르, 곧이어 헤카테. 데메테르는 흰 페플로스를 입고 있으며, 어깨에서는 은빛 별들이 수놓인 푸른 망토가 물결치고 있다. 그녀는 왕관을 쓰고 황금 홀을 들고 있으며, 붉은빛이 감도는 금발 머리는 하늘색 머리띠로 묶여 있다. 그녀는 양손에 횃불을 하나씩 들고 급히 들어와 동굴 안쪽을 살핀다.",
+      "de": "Demeter, bald danach Hekate. Demeter in weißem Peplos. Von ihren Schultern wogt ein blauer, mit silbernen Sternen besäter Mantel. Sie trägt ein Diadem und goldenes Zepter. Ihre rotblonden Haare sind durch himmelblaue Stirnbänder zurückgehalten. Sie tritt eilends ein, eine Fackel in jeder Hand haltend, und späht in den Hintergrund der Höhle.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "데메테르: 헤카테, 헤카테여, 어디 있느냐? 그녀마저 숨어 버린 듯하구나. 내가 물었던 다른 이들처럼 그녀도 내게 대답을 거절할 것인가? 나타나거라, 오 헤카테여! 신들의 어머니가 부르는 애타는 부름을 가벼이 여기지 말라.",
+      "de": "DEMETER: Hekate, Hekate, Wo bist du? Verborgen scheint auch sie. Wird Antwort sie mir weigern Den andern gleich, die ich frug? Erscheine, o Hekate! Der Göttermutter banger Ruf Nicht sei er wertlos dir.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "헤카테 [동굴 안쪽에서 천천히 걸어 나온다. 황금 용들이 가장자리에 수놓인 페플로스와 붉은 망토를 걸치고 있다. 그녀의 검은 머리카락은 풀리지 않을 듯한 고리 모양으로 목 위로 흘러내린다. 손에는 서로 얽혀 마주 보고 있는 두 마리의 뱀이 불꽃으로 빚어진 듯한 카두케우스(지팡이)를 들고 있다. 그녀는 아름답지만, 눈빛에는 섬뜩한 호기심이 번뜩이고 입가에는 고대 조각상 특유의 수수께끼 같은 미소가 감돈다]: 탄식하며 나를 부르는 이는 바로 세상의 여왕이시로군요. 서둘러 그 목소리에 응해 나왔습니다. 데메테르께서 제 동굴에 몸소 나타나신 것은 처음이군요. 높으신 여신께서 제게 어떤 명을 내리시려는 것입니까?",
+      "de": "HEKATE tritt langsam aus dem Hintergrund der Höhle. Sie trägt einen mit goldenen Drachen besäumten Peplos und einen roten Mantel. Ihre schwarzen Haare fallen in unentwirrbaren Ringen auf ihren Hals. Sie hält in der Hand einen Caduceus, dessen beide ineinander geschlungene und sich anstarrende Schlangen wie aus Feuer gebildet scheinen. Sie ist schön, aber in ihren Augen strahlt eine beängstigende Neugierde, und das rätselhafte Lächeln der alten Statuen irrt auf ihrem Munde : Es ist die Königin der Welt, Die klagend mich ruft. In Eile folg ich der Stimme. Zum ersten Mal erscheint In meiner Höhle Demeter. Welch einen Befehl erteilt Die hohe Göttin mir?",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "데메테르: 황혼과 밤의 딸이여, 오늘까지 나는 황량한 곳에서만 길을 찾는 너의 엿보는 눈길을 피해 왔다. 그러나 버림받은 오늘, 나는 늘 피해 오던 자에게 도움을 청해야만 하는구나. 오케아노스의 아이들과 함께 히아신스와 붓꽃을 꺾도록 내 딸 페르세포네가 님프들과 노는 것을 허락했었지. 그녀가 행복하리라 여기며 나는 다시 최고천으로 올라가, 계절의 변화에 매이지 않는 저 빛의 물결 속에서 기쁨에 잠겨 있었다. 그런데 갑자기 에테르의 영역을 뚫고 처절한 비명 소리가 울려 퍼져 어머니인 내 가슴에 메아리쳤다. 그것은 페르세포네의 목소리였다. 마치 폭력을 당하는 듯한 끔찍한 부르짖음이었다. 그 무서운 고통의 비명이 세 번이나 되풀이되어 내 가장 깊은 곳을 뒤흔들더니, 이내 심연 속으로 사라져 버렸다. 나는 이 두 횃불을 움켜쥐고 서둘러 땅으로 내려와 사방을 헤매며 넓은 산들을 내 부르짖음으로 채웠다. 내 입에서 터져 나온 맹세를 모든 신들이 듣도록 외쳤건만, 모두들 내게 침묵할 뿐이었다. 숨겨진 것이 하나도 없는 헬리오스마저 내게 대답을 주지 않았다. 아무도 이 애타는 물음에 감히 대답하지 못할 만큼 끔찍한 비밀이 내 눈을 피해 숨겨져 있단 말인가? 그러니 오 헤카테여, 무슨 일이 일어났는지 네가 말해 다오. 교활한 엿보기꾼인 너는 제우스의 숨겨진 의도 속에서 굽이진 길들을 낱낱이 꿰뚫어 보고 있지 않느냐. 네 얼굴에 떠오른 그 수수께끼 같은 미소를 보니, 네가 해답을 알고 있음이 분명하구나.",
+      "de": "DEMETER: Der Dämmerung Tochter und der Nacht, Bis heute mied ich deinen lauernden Blick, Der durch die Öde nur den Weg Vermag zu finden. Doch muss ich heute in Verlassenheit Die Hilfe der stets Geflohenen Erbitten. Mit den Nymphen Zu spielen hab’ ich erlaubt Persephone, meiner Tochter, Auf dass mit Okeanos Kindern Sie pflücke Hyazinthen und Schwerteln. Sie glücklich wähnend, stieg zum Empyreum Ich wieder auf, der Freude überlassend mich An jenen Strahlenfluten, Die keinem Wechsel des Jahres unterliegen. Doch plötzlich drang durch Äthersphären Ein Jammerschrei, der widerhallte Im mütterlichen Herzen mir. Persephones Stimme war's. Als ob Gewalt sie erleide, So klang der schreckliche Ruf. Und dreimal wiederholte Der furchtbare Schmerzensschrei sich, Im Innersten mich durchbebend, Im Abgrund sich verlierend dann. Ergreifend diese beiden Fackeln Zur Erde stieg ich eilends nieder, Nach allen Seiten forschend und, Erfüllend mit meinem Schrei Die weiten Berge. Die Götter alle sollten hören Den Schwur, der sich mir entrang! Doch stumm mir blieben alle. Selbst Helios, dem nichts verborgen, Die Antwort blieb auch er mir schuldig. Verbirgt solch grässlich Geheimnis Sich meinem Wissen, dass keiner Zu antworten wagt der bangen Frage? So sage du, o Hekate, was geschehen. Dir sind bekannt Die krummen Wege, die erlauernd Als listige Späherin du erschaust In Zeus’ verborgnen Absichten. Dem rätselvollen Lächeln In deinem Antlitz Entnehmen kann ich, dass Dir kund ist die Lösung.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "헤카테: 저는 그것을 알고 있으며, 당신께 알려 드리겠습니다. 그러나 그 전에 한 가지만 제게 맹세해 주십시오. 당신에게 닥친 불행을 전하는 자에게 저주를 내리지 않겠다고 말입니다.",
+      "de": "HEKATE: Bekannt ist es mir Und auch erfahren sollst du es. Doch eins gelobe mir vorher: Zu fluchen nicht der Künderin Des Unglücks, das dich betroffen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "데메테르: 빛의 가장 아름다운 선물들을 너에게 약속하마, 스틱스 강에 걸고 신실히 맹세하노라. 이 애타고 무거운 의문을 풀어 주는 자에게 데메테르는 벗이 되어 주리라. 페르세포네가 어디 있는지 알기만 한다면, 그녀를 찾아 데려오는 일은 어머니의 마음이 반드시 해낼 것이니라.",
+      "de": "DEMETER: Versprechen will ich dir Des Lichtes schönste Gaben, Beim Styx gelob ich’s treulich. Und Freundin werden Soll Demeter der Löserin Des bangen, schweren Zweifels. Denn weiß ich erst, wo Persephone ist, Zu finden sie und zurückzubringen Versteht der Mutter Herz gewiss.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "헤카테: 플루토가 당신의 딸을 납치했습니다. 하늘과 땅의 주인이신 제우스와의 합의 아래 말입니다. 당신의 남편께서 친히 그녀를 그에게 아내로 주셨습니다.",
+      "de": "HEKATE: Geraubt hat Pluto deine Tochter, Im Einverständnis mit Zeus, Dem Herrn des Himmels und der Erde. Dein Gatte selbst hat zur Gemahlin ihm sie geschenkt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "데메테르 [들고 있던 두 횃불을 떨어뜨리자 불이 꺼진다]: 지옥의 왕 플루토에게 납치당했다니! 그곳이야말로 내가 결코 발을 들일 수 없는 유일한 곳이거늘. [그녀는 바위 위에 주저앉으며 고개를 가슴으로 떨군다.]",
+      "de": "DEMETER lässt ihre zwei Fackeln fallen, welche verlöschen : Entführt von Pluto, Dem König der Hölle. Der einzige Ort ist das, In den zu dringen Verwehrt mir bleiben muss. Sie lässt sich auf einen Felsen nieder; ihr Kopf sinkt auf die Brust.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "헤카테: 하데스가 당신 딸의 배필로서 결코 부끄럽지 않은 존재임을 헤아려 보십시오. 그는 제우스의 숭고한 형제이자 무수한 보물의 왕입니다! 확신컨대, 사람들이 심연을 기쁨 없는 곳이라 부르는 것은 부당한 일입니다. 죽은 자들의 여왕이 되는 것이 신들의 시녀로 있는 것보다 나은 법입니다.",
+      "de": "HEKATE: Bedenken sollst du, dass Unwürdig nicht ist Hades Als deiner Tochter Ehgenoss, Des Zeus erhabner Bruder Und zahlloser Güter König! Mit sicherm Blick kann ich Vertrauen dir, dass freudelos Den Abgrund mit Unrecht Man nur nennt. Der Toten Königin zu sein Ist besser als der Götter Dienerin.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "데메테르 [자세를 바꾸지 않은 채]: 불멸의 존재가 죽은 자들의 나라에 갇혀 저주받고, 순결한 처녀가 플루토의 불타는 품 안에서 더럽혀지다니! 그녀의 눈에서는 하늘의 기쁨에 대한 기억이 지워져 버렸으리라. 내 입맞춤 아래 감겼다가 다시 뜨며 온 밤하늘의 별들을 비추던, 별 같은 수선화처럼 맑던 그 눈에서 말이다! 내 딸과 갈라지다니! 오 결코 꺼지지 않을 고통이여, 오 결코 사그라들지 않을 공포여! 이제 높은 올림포스를 찾는 일은 내게 영원히 금지되었다. 저곳이 양식으로 삼는 심연의 공포가 나를 가득 채우는구나. 내 손으로 남편의 번개를 다룰 수만 있다면, 우주의 저 거대한 구조를 산산조각 내어 딸의 귀환을 강제로라도 이루어 낼 텐데! 이 하늘의 증표를 내던져 버리리라! 절망한 어머니로 사는 것이 이제부터 나의 운명이로다. [그녀는 머리에서 하늘색 머리띠를 뜯어내어 땅에 내던진다.]",
+      "de": "DEMETER ohne ihre Haltung zu verändern : Im Totenreich die Unsterbliche Verdammt, entweiht Die reine Jungfrau In Plutos verzehrenden Armen! Im Auge ihr getilgt Erinnerung an Himmelsfreuden; In ihren Augen, licht wie Die sternengleiche Narzisse, Die unter meinen Küssen Sich schlossen und sich öffneten wieder, Den vollen Sternenhimmel spiegelnd. Getrennt von meiner Tochter! O Schmerz, der nie verlöscht, O Schrecken, der nie verglimmt! Den hohen Olymp zu besuchen Ist ewig mir nun versagt. Des Abgrunds Grauen erfüllt mich, Aus welchem jener sich nährt. Zerbrechen wollt’ ich des Weltenalls Gewaltigen Bau, könnt’ Die Blitze meines Gemahls Mit meiner Hand ich lenken, Erzwingend so der Tochter Wiederkehr. Von mir werfen will ich Dies himmlische Zeichen! Verzweifelte Mutter zu sein Ist ferner mein Geschick. Sie reißt das himmelblaue Stirnband von ihrem Haupte und wirft es zur Erde.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "헤카테: 숭고한 데메테르여, 앞으로 어디서 지내시렵니까?",
+      "de": "HEKATE: Erhabne Demeter, Wo wirst du weiter leben?",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "데메테르: 비참한 인간들이 나의 벗이 될 것이다.",
+      "de": "DEMETER: Die elenden Menschen sollen Gefährten mir sein.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "헤카테: 어느 땅에서 말입니까?",
+      "de": "HEKATE: [In] welchem Lande?",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "데메테르: 자유가 깃드는 곳에서.",
+      "de": "DEMETER: Wo Freiheit wohnt.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "헤카테: 어떤 백성이 당신을 맞이하게 됩니까?",
+      "de": "HEKATE: Und welches Volk Soll aufnehmen dich?",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "데메테르: 끝없는 자부심을 지닌 백성이다.",
+      "de": "DEMETER: Das grenzenlosen Stolz Sein eigen nennt.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "헤카테: 어느 집에서 지내시렵니까?",
+      "de": "HEKATE: In welchem Heime?",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "데메테르: 가장 불행한 집에서다. 나는 그곳에서 불멸의 눈물을 흘리며, 파렴치한 형제의 비겁한 조력자가 된 번개의 주인에게 맞설 것이다. 가장 자유로운 땅과 가장 자부심 강한 백성, 그리고 가장 슬픈 집을 찾으려면 어디로 발길을 돌려야 하는지 네게 묻고 싶구나.",
+      "de": "DEMETER: Wo am unseligsten es ist. Unsterbliche Tränen will Ich weinen dort und trotzen Dem Herrn des Blitzes, Der feiger Helfer geworden ist Dem ruchlosen Bruder. Erfahren möcht ich von dir, Wohin ich wenden mich muss, Zu finden das frei’ste Land, Das stolzeste Volk und traurigste Haus.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "헤카테: 아티카 땅에, 팔라스의 바위에서 멀지 않은 곳에 메가라의 산들과 오케아노스의 하얀 띠로 보호받는 고요하고 정겨운 해안이 있으니, 그곳에서 당신이 찾는 것을 발견하실 것입니다. 그곳을 엘레우시스라 부릅니다. 거친 파도도 하늘빛 네레이데스들의 부드러운 속삭임과 제피로스 바람의 명랑한 숨결 속에서만 그곳에 밀려듭니다. 그곳에는 정의로운 마음을 품고 농사일에 부지런히 힘쓰는 자유로운 백성이 살고 있습니다. 그들은 당신을 우러러보며 양육하는 대지라 부릅니다. 헬리오스의 타는 듯한 눈길로부터 지켜 주는 황금빛 이삭과 풍성한 수확을 그들은 소중히 여깁니다. 그곳에 슬픔에 잠긴 한 가문이 있습니다. 켈레오스 왕이 그 가문의 주인이었으나, 방금 죽음의 나라로 떠났습니다. 그의 미망인 메타니라와 세 딸, 그리고 오직 말과 쟁기만을 사랑하는 아들 트립톨레모스가 그를 위해 울고 있습니다. 위대한 왕의 후계자는 아직 너무 여려 남겨진 가족들을 지켜 주기 어렵습니다. 마치 통치자의 자랑스러운 집이 무덤으로 변한 듯 슬픔과 침묵과 두려움이 그곳을 지배하고 있습니다.",
+      "de": "HEKATE: Im attischen Land, Nicht weit vom Felsen der Pallas, Ein suilles, gastliches Ufer, Beschützi von Megaras Bergen Und von des Okeanos’ weißem Gürtel, Da findest du, was du suchst. Eleusis nennt man es. Die rauen Fluten dringen Beim sanften Murmeln Der himmelblauen Nereiden, Beim fröhlichen Hauch Des Zephyrs nur dahin. Ein freies Volk ist dort, Vom Sinn erfüllt des Rechten, Der Ackerarbeit fleißig ergeben. Verehrend blickt es auf zu dir Und nennt die nährende Erde dich. Die goldenen Ähren und klingenden Ernten Erkoren sie als Schutz gegen Des Helios versengende Blicke. In Trauer lebt da eine Familie. Der König Keleos war deren Haupt, Ins Reich des Todes eben ging er. Es weinen um ihn Metanira, Die Witwe, mit dreien Töchtern Und Triptolem, dem Sohne, Der seine Pferde und den Pflug Nur liebt. Zu schwach noch ist Der Erbe des großen Königs, Zu schützen die Verwaisten. Es herrschen Trauer, Schweigen, Angst, Als sei zum Grabe gewandelt Des Herrschers stolzes Heim.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "데메테르: 데메테르는 바로 그 문에서 받아들여지기를 청하리라. 그 화덕이 슬퍼하는 자에게 피난처를 내어 줄 것이다. 다만 내가 모습을 바꾸어 떠도는 쇠약한 노파의 가면을 쓸 수 있도록 너의 도움이 필요하구나.",
+      "de": "DEMETER: An diesem Tor will Einlass Erbitten Demeter; dieser Herd Soll Zuflucht gewähren der Trauernden. Nur brauch ich deinen Beistand, Auf dass ich wandle meine Gestalt Und trage einer irrenden, Verfallenen Greisin Maske.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "헤카테 [미소 지으며]: 오 존귀하신 여신이여, 그 일이 이루어지도록 헤카테의 능숙한 손이 기꺼이 봉사하겠습니다. 다채로운 가면을 짜고 형상을 다른 형상으로 바꾸는 일은 언제나 저의 소임이었습니다. 달에서 땅으로 내려오는 존재들에게 고운 옷을 짜 입히고, 그들이 우라노스로 돌아가는 길을 찾을 때 다시 그 옷을 벗겨 주는 것, 이 모든 일이 변형의 여왕인 저의 몫입니다. 위대한 여신께서도 제가 자주 갈고닦은 그 기예의 열매를 부족함 없이 누리실 것입니다. 제 동굴 깊은 곳으로 따라오십시오. 뱀 지팡이의 힘으로 당신의 신성한 영광이 사라지게 해 드리겠습니다. 젊고 아름다운 이 신의 얼굴이 깊은 주름으로 파여, 신들에게도 인간들에게도 누구에게나 알아보지 못할 모습이 될 것입니다.",
+      "de": "HEKATE lächelnd : Dass dieses, o ehrwürdige Göttin Gelingen möge, sollen Hekates Geschickte Hände willig dienen. Zu weben wechselreiche Masken, Zu wandeln Form in Form, Beruf ist’s immer mir gewesen. Ein feines Gewand zu weben Den Wesen, die vom Monde Zur Erde niedersteigen, und ihnen Es zu nehmen wieder, wenn Zu Uranos sie finden sollen Die Rückkehr, alles dies obliegt Der Königin der Umgestaltung. Der großen Göttin soll Es fehlen nicht an Früchten Der oft geübten Kunst. In meiner Höhle Tiefe folge mir, Und durch des Schlangenstabes Kraft Soll schwinden deine Göuterherrlichkeit. Dies jugendschöne Götterantlitz Von tiefen Furchen durchwühlt Erscheinen soll es, den Göttern Und Menschen, keinem kenntlich.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "데메테르: 이처럼 불멸의 존재가 치욕스러운 가면으로 자신을 일그러뜨리고, 여신이 스스로를 낮추어야만 하는구나. 그러나 오직 그렇게 함으로써만 이 찢어진 가슴에서 눈물이 흘러내릴 수 있느니라.",
+      "de": "DEMETER: So muss mit schmachvoller Maske Entstellen sich die Unsterbliche, Erniedrigen sich die Göttin. Doch so nur darf die Träne Entfließen diesem zerbrochnen Herzen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "헤카테와 데메테르가 뒤쪽으로 사라진다.",
+      "de": "Hekate und Demeter entschwinden im Hintergrunde.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "heading",
+      "ko": "제2장",
+      "de": "2. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "무대는 엘레우시스에 있는 켈레오스 궁전의 내부를 나타낸다. 오른쪽과 왼쪽에 도리아식 기둥이 하나씩 서 있다. 뒤쪽에는 신전의 내진(켈라)과 비슷한 벽감이 있고, 그곳에 가문의 제단이 놓여 있으며 재 밑으로 거의 꺼져 가는 불씨가 희미하게 타오르고 있다. 상복을 입은 메타니라가 의자에 앉아 있고, 상복을 입은 세 딸이 제단 계단에 모여 있다. 오른쪽과 왼쪽에서 파이노와 칼리로에가 제주(祭酒) 항아리를 땅에 내려놓고 그 옆에 반쯤 기대어 팔과 풀어헤친 머리카락으로 항아리를 감싸 안고 있다. 가운데 앉은 로도페는 항아리를 무릎 위에 올려놓고 깊은 생각에 잠겨 있다.",
+      "de": "Die Szene stellt das Innere des Palastes von Keleos in Eleusis dar. Rechts und links eine dorische Säule. Im Hintergrund eine Nische, ähnlich der Cella eines Tempels, mit dem Hausaltar, auf welchem ein beinah verloschenes Feuer unter der Asche glimmt. Metanira in Trauer auf einem Sessel. Ihre drei Töchter in Tranergewändern sind auf den Stufen des Altars gruppiert. Rechts und links haben Phaino und Kallirhoe ihre Libationsurnen auf die Erde gestellt; halbliegend neben ihnen umschlingen sie sie mit ihren Armen und ihrem aufgelösten Haar. Rhodope, in der Mitte sitzend, hält ihre Urne auf ihren Knien und sinnt.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "칼리로에: 오 아버지, 켈레오스 왕이시여! 어두운 죽음이 당신을 이 집에서 앗아 가기 전에는 이 성벽 안에 축제의 기쁨이 빛났습니다. 아르테미스와 미의 여신들을 기리며 성스러운 올리브 나무 아래서 딸들이 명랑하게 춤추곤 했지요. 그러나 당신은 우리를 떠나셨습니다. 우리가 당신의 무덤에 성스러운 물을 붓고 당신의 이름을 불렀을 때, 어두운 그곳에서는 아무런 대답도 우리에게 들려오지 않았습니다.",
+      "de": "KALLIRHÖE: O Vater, König Keleos, Bevor der finstere Tod Dich raubte diesem Haus, Erstrahlte Festesfröhlichkeit In seinen Mauern. Munter Bewegten unter dem heiligen Ölbaum, Der Artemis und den Grazien Zu Ehren, sich die Töchter. Verlassen hast du uns. Und als geweihtes Wasser Auf dein Grab wir gegossen Und deinen Namen gerufen haben, Ertönte keine Antwort zu uns Herauf aus dem finstern Ort.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "파이노: 오 지극히 사랑하는 아버지! 명랑한 잔치가 열리는 저녁이면, 제가 곱게 단장하고 포도덩굴로 감싼 잔에 맑은 포도주를 가득 담아 당신께 올리곤 했지요. 그러면 당신께서 저를 당신 눈의 빛이라 부르시며, 낮의 기적을 낳는 부드러운 여명처럼 온화하다고 말씀해 주시는 소리를 듣곤 했습니다. 이제 우리는 풀과 꽃으로 엮은 덮개를 당신의 무덤 위에 올려놓았고, 추모의 제사를 위해 과일과 과자를 차려 놓았습니다. 늘 우리를 기쁘게 해 주던 당신의 미소가 없군요. 지금 제 눈에서 흐르는 이 눈물이 당신께 닿고 있을까요?",
+      "de": "PHAINO: O innig geliebter Vater, Des Abends beim heitern Fest War so oft mir vergönnt Im Schmuck zu bringen dir Den rebenumkränzten Becher, Gefüllt mit lauterem Wein. Und hören durfte ich dann, Wie du das Licht deiner Augen Mich nanntest, das an Sanftheit Der milden Morgenröte gleiche, Aus der des Tages Wunder geboren. Nun haben wir die Decke Aus Gras und Blumen Dir aufs Grab gelegt, Und Früchte und Kuchen Bereitet für das Trauermahl. Es fehlte dein Lächeln, An dem wir sonst uns labten. Die Tränen, die nun vergießt Mein Auge, erreichen sie dich?",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "로도페: 오 아버지, 지금 당신은 어떤 모습으로 존재하고 계십니까? 우리는 당신을 무기와 옷가지와 함께 불길에 맡겼고, 당신의 재는 무덤 깊은 곳에 놓인 항아리 안에 잠들어 있습니다. 당신의 지친 그림자는 어디에 있습니까? 무덤 속에 머물고 있습니까, 아니면 땅 위를 떠돌고 있습니까? 그것은 오직 그림자 나라의 섬뜩한 존재들만이 알 것입니다. 그러나 사랑하는 죽은 이를 기리기 위해 정해진 성스러운 예식을 우리는 결코 소홀히 하지 않을 것입니다.",
+      "de": "RHODOPE: O Vater, welches Daseins Weise Ist jetzt die deine? Dem Feuer haben wir dich Gegeben mit Waffen und Kleidern, Und deine Asche ist in der Urne, Die in des Grabes Tiefe ruht. Dein müder Schatten, wo ist er? Ob er im Grabe weilt, Ob umher er irrt auf Erden? Das wissen des Schattenreichs Unheimliche Wesen allein. Versäumen aber wollen wir Die heiligen Bräuche nicht, Die man vorgezeichnet, Zu ehren die teuren Toten.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "메타니라: 딸들의 눈에는 눈물이 고여 있으나, 내 마음속에는 분노가 타오른다. 아이들은 헛된 그림자에게 빌고 있으나, 나는 살아 있는 자에게 힘을 불어넣고 싶은 갈망으로 타오른다.",
+      "de": "METANIRA: Die Tränen sind in ihren Augen, In meinem Herzen aber Zorn. Zu eitlen Schatten flehen sie, Doch mich verzehrt der Wunsch, Lebendigen Kraft zu leihen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "heading",
+      "ko": "제3장",
+      "de": "3. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "같은 인물들. 열여덟 살의 청년(에페보스) 트립톨레모스가 들어온다. 그는 한 손에 말굴레를, 다른 손에는 창 모양의 몰이 막대를 들고 있다. 그의 태도는 진지하고 겸손하다.",
+      "de": "Dieselben, Triptolem, ein achtzehnjähriger Ephebe; er halt in der einen Hand einen Pferdezaum und in der andern einen lanzenförmigen Stachel. Seine Haltung ist ernst und bescheiden.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "메타니라: 어디에 있었느냐?",
+      "de": "METANIRA: Wo weiltest du?",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 아버지의 무덤에 있었습니다.",
+      "de": "TRIPTOLEM: An meines Vaters Grabe.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "메타니라: 그동안 무엇을 하며 시간을 보냈느냐?",
+      "de": "METANIRA: Wie brachtest deine Zeit du zu?",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 말 한 필을 길들이고, 제 밭을 갈았습니다.",
+      "de": "TRIPTOLEM: Ein Pferd gebändigt hab’ ich Und mein Feld geackert.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "메타니라: 오늘 아고라에서 민회가 열려 엘레우시스의 새 왕을 뽑는다는 것을 정말 모르고 있느냐? 백성들의 뜻에 따라 아들이 아버지의 뒤를 이어야 마땅하다. 그러나 네가 사람들 앞에 나가 연설하고 네 젊음에 걸맞은 힘을 증명하며, 그들이 바라는 목표로 이끌어 주겠다고 약속하지 않는다면, 아무도 너를 뽑지 않을 것이다.",
+      "de": "METANIRA: Bekannt ist dir also nicht, dass heute Volksversammlung in der Agora Und dass ein neuer König Gewählt soll werden in Eleusis? Des Vaters Nachfolger müsste Der Sohn durch Volkeswillen werden. Doch niemand wird dich wählen, Erscheinst vor den Menschen Du nicht, zu sprechen und zu erweisen Die Kraft, die eignet deiner Jugend, Versprechend ihnen, zu bringen sie An ihrer Wünsche Ziel.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 저는 백성들의 호의와 표를 구걸하지 않겠습니다. 저는 이미 싸움에서 말과 행동으로 저의 힘과 정의로움을 증명했습니다. 지도자를 뽑아야 할 사람들은 이미 저를 알고 있습니다. 아무런 영향도 받지 않은 채 그들이 저를 적임자라 여긴다면, 그때 아버지의 직분을 맡겠습니다. 그렇지 않다면 다른 이가 왕관의 영예와 무거운 짐을 짊어지게 두십시오.",
+      "de": "TRIPTOLEM: Nicht betteln will ich Um Volkes Gunst und Stimme. Bewiesen hab’ ich meine Kraft Und meine Gerechtigkeit im Kampf Durch Wort und Tat. Bekannt bin ich denen, Die wählen sollen ihren Führer. Wenn unbeeinflusst sie finden Geeignet mich, dann will Des Vaters Amt ich bekleiden. Ein andrer möge sonst Der Krone Zier und Last ergreifen.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "메타니라: 그렇게 되면 백성들은 숙부를 뽑을 것이다. 돌리코스가 왕으로 선출되면, 그는 우리의 재산을 빼앗고 아버지가 오랜 세월 성스러운 직분을 수행해 온 이 집에서 우리를 쫓아낼 것이다.",
+      "de": "METANIRA: Den Oheim werden so sie wählen, Und wenn Dolikos erst gewählt Zum König ist - wird er Berauben unserer Güter uns Und jagen aus dem Haus, Des heiligen Dienst der Vater Durch lange Zeiten hat verrichtet.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 그가 도시와 왕좌를 차지하고, 아버지가 서 계시던 자리를 내게서 빼앗아 가도 좋습니다. 그러나 내게서 쟁기를 빼앗지는 못할 것입니다. 그 쟁기가 일구는 흙덩이 또한 내게 남겨 두어야 할 것입니다. 오직 신께서 나를 부르실 때에만 나는 엘레우시스의 왕이 되겠습니다. 이것을 거듭 맹세합니다.",
+      "de": "TRIPTOLEM: Er soll bemächtigen sich Der Stadt, des Thrones, soll Berauben mich des Platzes, An dem mein Vater stand; Den Pflug mir zu entreißen Vermag er nicht. Und auch Die Scholle muss er lassen mir, Auf welcher arbeitet der Pflug. Nur, wenn ein Gott mich ruft, Will König ich sein von Eleusis, Geloben zwiefach will ich dies.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "메타니라: 오 어리석은 아이야! 너는 은혜가 무엇인지도 모르는구나. 오, 애통하도다!",
+      "de": "METANIRA: O Unsinniger! Unbekannt Ist dir, was Dank man nennt. O wehe, wehe!",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "heading",
+      "ko": "제4장",
+      "de": "4. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "같은 인물들. 노파로 변장한 데메테르가 허리를 굽히고 회색 망토를 두른 채 지팡이를 짚고 나타난다. 그녀는 문가에 멈춰 서서 화덕을 향해 애원하듯 손을 내민다. 트립톨레모스는 창에 기댄 채 미동도 없이 서 있고, 세 소녀가 자리에서 일어난다.",
+      "de": "Dieselben. Demeter erscheint in der Verkleidung einer alten Frau, gebückt und in einen grauen Mantel gehüllt, einen Stab in der Hand. Sie bleibt an der Tür stehen und streckt flehend die Hand gegen den Herd. Triptolem bleibt unbeweglich auf seine Lanze gestützt. Die drei jungen Mädchen erheben sich.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "메타니라 [앉은 채로]: 저 낯선 이는 누구냐? 파이노: 나이에 눌려 허리가 굽은 노파입니다.",
+      "de": "METANIRA immer sitzend : Die Unbekannte, wer ist sie? Phaino: Gebeugt vom Alter, eine Greisin.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "칼리로에: 하지만 고귀한 풍채를 지니셨어요.",
+      "de": "KALLIRHÖE: Von edlem Wuchse doch.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "로도페: 낯선 땅에서 온 듯해요, 그녀가 입고 있는 옷이 이곳에서는 알지 못하는 차림이니.",
+      "de": "RHODOPE: Aus fremdem Land, denn unbekannt Ist hier das Kleid, in dem sie erscheint.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "메타니라: 구걸하러 온 모양이로구나. 파이노: 걸을 기력조차 없으신 것 같아요! 어머니, 이 가엾은 분을 집 안으로 모셔 들이게 허락해 주세요.",
+      "de": "METANIRA: Zu betteln scheint gekommen sie. Praino: An Kraft zu gehen, fehlt es ihr! Ins Haus zu führen die Arme Erlaube uns, o Mutter.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "칼리로에: 굶주림과 갈증에 지치신 게 틀림없어요.",
+      "de": "KALLIRHÖE: Von Hunger und Durst Erschöpft ist sie gewiss.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "로도페: 그리고 이 불행한 분은 몸의 고단함보다 마음의 슬픔을 더 무겁게 지고 계신 듯해요.",
+      "de": "RHODOPE: Und schwerer noch zu tragen An ihres Herzens Leid scheint Die Unselige als an ihren Gliedern.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "메타니라: 불순한 의도를 숨긴 채 말없이 우리 화덕으로 스며드는 낯선 자들은 달갑지 않다. 어떤 적이 우리를 해치려 보냈는지, 그 망토 주름 속에 어떤 불행이 숨어 있는지 알 수 없는 법이다. 낯선 여인이여, 네게 묻노니 전할 소식이 있어 왔느냐, 아니면 자비를 구하러 왔느냐? 너를 보낸 이들에 대해 말하겠다면 머무는 것을 허락하겠지만, 그것을 거절한다면 내 집에 발을 들이지 말라.",
+      "de": "METANIRA: Nicht lieben kann ich Die Unbekannten, die schweigend n unseren Herd sich schleichen, Verbergend unlautre Absicht. Man kann nicht wissen, welcher Feind Geschickt sie, uns zu schaden, Und welches Unglück sich birgt In ihres Mantels Falten. Ich frage dich, du fremdes Weib, Ob eine Botschaft zu bringen Du hast oder eine Gnade zu erbitten. Zu bleiben nur erlaub ich dir, Wenn reden du willst Von jenen, die gesandt dich. Verweigerst du dieses, dann Betritt das Haus mir nicht.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "데메테르가 두 손을 화덕 쪽으로 내밀었다가 얼굴로 가져가며 소리 없이 흐느끼는 듯하다.",
+      "de": "Demeter streckt beide Hände zum Herd ans, dann führt sie sie zum Antlitz zurück und scheint schweigend zu schluchzen.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "파이노: 머물 곳을 청하고 계세요.",
+      "de": "PHAINO: Um Obdach bittet sie.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "칼리로에: 그녀의 눈물이 그녀를 대신해 말하고 있어요.",
+      "de": "KALLIRHÖE: Die Tränen sprechen für sie.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "로도페: 저분의 불행이 스스로를 대변하고 있어요.",
+      "de": "RHODOPE: Es spricht ihr Unglück für sie.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "세 딸 모두: 어머니, 자비를 베풀어 저분을 받아들여 주세요!",
+      "de": "ALLE DREI: Lass Gnade walten, Mutter, Und nimm sie auf!",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "메타니라는 미동도 없이 침묵한다.",
+      "de": "Metanira bleibt unbeweglich und schweigt.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 모든 추방자들에게 환대를 베푸시는 위대한 제우스의 이름으로, 오 낯선 분이여, 당신의 이름이 알려져 있든 알려져 있지 않든 이 집에 들어오십시오.",
+      "de": "TRIPTOLEM: Im Namen des großen Zeus, Der gastlich allen Verbannten ist, Sollst aufgenommen sein, o Fremde, In dieses Haus, ob bekannt, Ob unbekannt dein Name auch ist.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "세 자매가 데메테르를 정성껏 부축하여 화덕 곁 의자로 안내한다. 그녀는 고개를 숙인 채 절망적인 슬픔에 잠긴 모습으로 천천히 자리에 앉는다. 트립톨레모스는 굴레와 창을 내려놓고 포도주 잔을 들어 데메테르에게 건넨다.",
+      "de": "Die drei Schwestern bemühen sich, Demeter zu stützen, und führen sie an den Herd zu einem Sessel, auf den sie sich langsam niederlässt, mit gesenktem Haupte, in der Haltung eines hoffnungslosen Schmerzes. Triptolem legt seinen Zaum und seine Lanze beiseite, nimmt einen Becher mit Wein und reicht ihn Demeter.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 제 눈에 고귀하고 존경스럽게 보이는 낯선 분께 이 잔을 올립니다. 갈증을 푸시고 우리의 손님이 되어 주십시오. 나중에 말씀하고 싶으시면 저희가 경청하겠습니다. 그러나 당신의 불행이 침묵 속에 감추어진다 해도, 말하지 않은 고통이 저희에게 덜 성스럽게 여겨지지는 않을 것입니다.",
+      "de": "TRIPTOLEM: Den Becher reich ich der Fremden, Die edel und ehrwürdig mir ist. Den Durst sollst löschen und Gast uns sein. Gefällt hernach zu reden dir, So wollen hören wir dein Wort. Doch auch wenn schweigsam bleibt und Verborgen dein Unheil, Nicht weniger heilig sollen Verhaltene Schmerzen uns sein.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "데메테르가 잔을 받아 베일 아래로 한 모금 마신 뒤 트립톨레모스에게 돌려주고, 감사의 뜻으로 두 손을 모았다가 다시 깊은 상념에 잠긴다.",
+      "de": "Demeter nimmt den Becher und trinkt einen Schluck unter ihrem Schleier; dann reicht sie ihn dem Triptolem, faltet die Hände zum Zeichen der Dankbarkeit und sinkt wieder in sich zurück.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "메타니라: 이제 우리의 손님이 되어 이 지붕 아래 보호를 받게 되었으니, 네가 어디서 왔고 누구인지, 어느 땅에 살았으며 어떤 운명에 쫓겨 이 해안으로 도망쳐 왔는지 우리에게 말해 주는 것이 마땅한 도리일 것이다.",
+      "de": "METANIRA: Da Gast du uns geworden, Und schützend dieses Dach Dich deckt, ist’s recht nur und billig Von dir, zu sagen uns, Woher du kommst und wer du bist, In welchem Lande du heimisch Und durch welch Geschick gezwungen, An dieses Ufer entflohn du bist.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "데메테르 [고개를 약간 들고 자신의 누더기와는 어울리지 않는 장엄한 목소리로 말한다]: 저는 크레타에서 왔습니다. 그곳에서 대리석으로 짓고 귀한 황금으로 장식된 집에 살았지요. 어느 왕의 자녀들을 돌보는 일이 제게 맡겨져 있었기 때문입니다. 신들의 은총으로 저 자신도 딸 하나를 얻었는데, 어린 사슴처럼 어여쁘고 숲속의 님프처럼 온화한 아이였습니다. 그런데 어떤 약탈자가 그 소중한 아이를 훔쳐 갔습니다. 그 뒤로 잃어버린 아이의 흔적을 헛되이 찾아 이 해안에서 저 해안으로 떠도는 것이 제 운명이 되었습니다. 이 정처 없는 삶 속에서 많은 세월이 흘렀고, 위로받지 못한 채 뛰는 이 심장은 이제 늙고 기력을 잃었습니다. 오 메타니라여, 저를 이 집에 받아 주신다면 당신의 딸들을 정성껏 돌보며 상아 베틀로 아름다운 천을 짜는 법과 값진 여러 기예들을 가르쳐 드리겠습니다. 왕궁의 비밀들은 모두 제게 친숙합니다. 어두운 고통을 치유하는 향유들도 알고 있습니다. 제우스께서 내려오셨던 이다 산의 신비한 약초들도 —",
+      "de": "DEMETER hebt etwas das Haupt und spricht mit majestätischer Stimme, die zu ihren Lumpen in Widerspruch steht : Aus Kreta komme ich. Dort wohnte ich in einem Haus Aus Marmor gebaut und Geziert mit edlem Golde. Denn eines Königs Kinder waren Zur Pflege mir vertraut. Beschenkt von Götter Gnade Ward selbst mit einer Tochter ich, Die zart wie ein Reh war Und sanft, einer Nymphe Im Walde gleich. Ein Räuber stahl die Teure. Von Ufer zu Ufer irren Ist seither mein Schicksal, Vergebens zu suchen Nach einer Spur der Verlorenen. Es sind der Jahre viele hingegangen In diesem heimatlosen Leben, Und alt und kraftlos ist Das Herz, das ohne Trost mir schlägt. Willst nehmen mich ins Haus, O Meuanira: die Töchter will ich Getreulich dir pflegen, sie lehrend Zu weben schöne Stoffe Auf elfenbeinenem Webstuhl, Und andere Künste von Wert. Der königlichen Paläste Rätsel Vertraut sind sie mir alle. Die Balsame auch sind mir bekannt, Die schwarze Schmerzen heilen. Die Zauberkräuter am Ida-Berg, Zu denen Zeus hinabgestiegen,",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "(제우스의 이름이 불리자 화덕에서 가벼운 불꽃이 타오른다.)",
+      "de": "bei dem Namen des Zeus lodert eine leichte Flamme auf",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "제 지식에 숨겨져 있지 않습니다. 그 약초들은 모든 이에게 치유를 가져다줄 수 있으나, 치유하는 자인 저 자신만은 낫게 해 주지 못합니다.",
+      "de": "Sind meiner Kenntnis nicht verborgen. Die Heilung bringen können sie allen, Nur mir nicht, der Heilenden.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "파이노: 고통받는 저분의 목소리가 어찌 이리 부드럽고 신비로운가요.",
+      "de": "PHAINO: Wie sanft erklingt die Stimme der Dulderin, wie rätselhaft.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "칼리로에: 신전에서 애절하게 울려 퍼지는 리라 소리 같아요.",
+      "de": "KALLIRHÖE: Sie gleicht der Lyra, Die klagend ertönt im Tempel.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "로도페: 저분이 하시는 말씀은 마치 여왕의 입에서 나오는 것 같아요.",
+      "de": "RHODOPE: Die Worte, die sie spricht, Sind wie von einer Königin Munde.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "메타니라: 낯선 이여, 그대의 말은 마치 공주의 전갈처럼 들리는구나. 그러니 이제 오래도록 우리 것이라 부르지 못할지도 모르는 이 고귀한 집에 그대를 받아들이겠다. 알아 두어야 할 것은, 돌리코스가 존경받던 아버지가 오랜 세월 맡아 온 성스러운 직분을 내 아들에게서 빼앗으려 한다는 사실이다. 오 세월의 연륜을 지닌 지혜로운 여인이여, 말의 예술가여, 잠시 내 아들과 단둘이 남아 그에게 신중함의 가르침을 주어라. 그가 온 백성 앞에서 아버지의 왕관을 요구하도록 말이다.",
+      "de": "METANIRA: Wie einer Königstochter Botschaft Erklangen deine Worte, Fremde, Und aufgenommen sollst deshalb Du sein in diesem edlen Hause, Das vielleicht nicht lange mehr Wir unser nennen dürfen. Denn wissen musst du, dass Dolikos Entreißen will dem Sohne Das heilige Amt, das so viele Jahre Bekleidet hat der würdige Vater. O Frau, erfahren durch das Alter, Und weise, du Künstlerin Der Rede, bleibe allein Mit meinem Sohne eine Weile, Zu geben ihm der Vorsicht Lehre, Auf dass vor allem Volke Die Krone des Vaters er begehre.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "데메테르: 예, 그와 이야기를 나누겠습니다.",
+      "de": "DEMETER Ja, sprechen will ich ihn.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "메타니라 [딸들에게]: 손님께 드릴 식사를 준비하여라. 트립톨레모스는 이분 곁에 남아 있거라. 그사이 나는 원로회의 노인들을 만나 그들의 귀를 기울이게 해 보겠다. [그녀는 세 딸과 함께 퇴장한다.]",
+      "de": "METANIRA zu ihren Töchtern : Ein Mahl bereitet werde Der Fremden, bei ihr Soll weilen Triptolem. Bestreben will inzwischen Ich selbst mich, das Ohr zu finden Der greisen Männer des Rates. Sie geht ab mit ihren drei Töchtern.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "heading",
+      "ko": "제5장",
+      "de": "5. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "데메테르. 트립톨레모스.",
+      "de": "Demeter. Triptolem.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "데메테르: 나의 트립톨레모스여, 무슨 어두운 근심이 너의 젊은 이마를 짓누르고 있느냐?",
+      "de": "DEMETER: Welch schwarze Sorge lastet Auf deiner jungen Stirne, Mein Triptolem?",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 저의 아버지께서 돌아가셨습니다.",
+      "de": "TRIPTOLEM: Mein Vater ist gestorben.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "데메테르: 아들이 아버지를 잃는 슬픔은 어머니가 딸을 잃는 슬픔보다는 덜하다는 것을 생각해 보아라. 너의 원망은 인간들을 향하고 있느냐, 아니면 신들을 향하고 있느냐?",
+      "de": "DEMETER Bedenk, dass weniger schmerzlich Für einen Sohn es ist, Den Vater zu verlieren, Als einer Mutter die Tochter. Und richtet an die Menschen Sich deine Klage oder an die Götter?",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 저는 아무도 원망하지 않습니다. 저 역시 모든 이들과 다름없는 운명을 겪고 있을 뿐이니까요. 죽음은 뒤에 남겨진 자들보다 떠나간 이들에게 더욱 잔혹한 법입니다.",
+      "de": "TRIPTOLEM: Ich klage niemand an, Kein anderes Schicksal ja Erleide ich als alle. Noch grausamer ist der Tod Den Hingegangenen als jenen, Die zurück müssen bleiben.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "데메테르: 너는 그것을 어떻게 알고 있느냐?",
+      "de": "DEMETER Wie weißt du dieses?",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "트립톨레모스 [낮은 목소리로]: 어느 날 저녁, 플루토가 좋아하는 예식을 떠올리며 켈레오스 아버지의 무덤 위에서 어린 양을 제물로 바쳐 아버지의 영혼을 불러냈습니다. 검은 피의 연기 속에서 창백하고 끔찍한 모습의 그림자가 솟아오르는 것을 보았습니다. 짙은 안개를 뚫고 아버지가 제게 하신 말씀이 울려 퍼졌습니다. '이리저리 쫓겨 다니는 한낱 그림자일 뿐, 불행하고 공포의 환영들에 시달리고 있구나... 플루토의 마음은 가차 없느니라. 그는 살아생전 쾌락과 어리석은 향락에 빠져 살았던 자들을 깊은 어둠 속에 가두어 둔다. 불멸의 수호령이 죽은 자들을 보호해 주지 않는다면, 그들은 오직 산 자들이 보내 주는 사랑만으로 겨우 연명할 수 있을 뿐이다. 산 자들이 우리를 버리면, 우리는 이곳 아래에서 헛된 연기처럼 흩어져 사라져야 한다. 밤과 공포 속에서 나는 다른 그림자들에게 쫓기는 그림자, 다른 공포의 환영들 앞에서 떨며 두려워하는 공포의 환영이 되어 떠돌아야 한다... 오직 너, 나의 아들 트립톨레모스만이 내게 엘리시움의 평화를 선사할 수 있느니라.' '그럴 준비가 되어 있습니다' 하고 제가 대답했습니다. '하지만 제가 어떻게 아버지께 갈 수 있습니까?' 그러자 그림자가 더욱 창백해지며 탄식했습니다. '오 나의 아들아, 나를 잊지 말라. 나는 고통받고 있노라, 고통받고 있노라.' 그러고는 그 그림자가 사라졌습니다.",
+      "de": "TRIPTOLEM mit leiser Stimme : Als eines Abends ich des Ritus Gedenkend ich war, den Pluto liebt, Da schlachtete ich ein Lamm Auf Keleos Grabe, Beschwörend seine Seele. Im Rauch des schwarzen Blutes Aufsteigen sah ich da den Schatten, Der blass und schreckensvoll erschien. Durch schweren Dunst erklangen Die Worte, die zu mir er sprach: «Ein Schatten nur, umhergetrieben, Unglücksvoll und bedrängt Von Bildern des Schreckens ... Denn Plutos Herz ist unerbittlich. In tiefe Finsternis hüllt er Die Menschen, die im Leben Sich hingegeben haben Der Lust und unsinnigem Vergnügen. Beschützt nicht ein unsterblicher Genius Die Toten, so können sie leben Nur noch von jener Liebe, Die ihnen Lebende senden. Zerstieben müssen wir Wie eitler Rauch hier unten, Verlassen jene uns. In Nacht und Schrecken muss Umher ich irren, ein Schatten, Gejagt von andern Schatten, Ein Schreckensbild, das Entsetzen sich muss Vor andern Schreckensbildern ... Allein du, Triptolem, mein Sohn, Du könntest schenken mir Den Frieden des Elysiums.» «Bereit dazu bin ich», so sprach ich zu ihm, «Wie aber kann zu dir Gelangen ich?» Bleicher Erschien der Schatten dann, Und seufzte: «O vergiss, Mein Sohn, mich nicht, Denn leiden muss ich, leiden.» Darauf verschwand das Schattenbild.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "데메테르 [방백]: 오 페르세포네가 유배된 플루토의 끔찍한 나라여!",
+      "de": "DEMETER beiseite : O schrecklich Reich des Pluto. In das Persephone verbannt.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 크게 동요하신 듯 보입니다. 지팡이를 잡은 손이 떨리고 계시고, 베일 너머로 눈물이 비칩니다. 오 슬픔에 잠긴 부인이여, 무슨 일이 있으신 겁니까?",
+      "de": "TRIPTOLEM: Bewegt erscheinst du mir. Es zittern deine Hände Auf deinem Stab. Durch deinen Schleier sichtbar Sind deine Tränen mir. Was geht doch vor mit dir, O schmerzbewegte Frau?",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "데메테르 [낮고 무거운 목소리로]: 오 내게 말해 다오, 저주받은 아버지의 그림자를 위해 네가 무엇을 할 수 있었느냐?",
+      "de": "DEMETER mit dumpfer Stimme : O sag mir, was gelang dir Zu tun für deines Vaters Verdammten Schatten?",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 아버지의 무덤을 꽃으로 장식한 뒤 다시 쟁기로 돌아갔습니다. 위대한 데메테르를 부르며 밭을 갈고 씨앗을 뿌렸습니다.",
+      "de": "TRIPTOLEM: Sein Grab mit Blumen Bekränzte ich und dann wandte Dem Pfluge ich mich wieder zu. Anrufend die große Demeter, Bestellte ich den Acker Und streute die Saat.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "데메테르: 어찌하여 데메테르에게 부름을 올렸느냐?",
+      "de": "DEMETER: Weshalb richtetest An Demeter du den Ruf?",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 비록 그분을 알지는 못하지만, 그분은 여신들 가운데 가장 위대한 분이자 신들의 어머니로 불립니다. 하늘에 거하시며 대지를 다스리는 분이 바로 그분이 아니십니까? 곡식과 꽃들이 그분의 힘으로 자라나는 것이 아닙니까?",
+      "de": "TRIPTOLEM: Zwar kenne ich sie nicht, Doch wird die größte Der Göttinnen sie genannt Und Mutter der Götter. Ist sie es nicht, die wohnet Im Himmel und beherrscht die Erde? Und Korn und Blumen, Gedeihen nicht durch ihre Kräfte sie?",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "데메테르: 그러나 그분이 네 아버지의 영혼을 구원할 수 있다는 생각은 무엇에 근거한 것이냐?",
+      "de": "DEMETER: Worauf aber kannst du gründen Die Meinung, dass erlösen Sie kann die Seele deines Vaters?",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 대지의 어머니가 인간의 손에서 씨앗을 받아들이고 나면, 그 위로 덮개를 펼쳐 주시는 분이 바로 그분이십니다. 그러다 봄의 따스한 숨결이 불어오면 푸른 새싹이 돋아나고, 그것이 익어 황금빛 이삭이 됩니다! 황금 열매를 존재로 일깨울 수 있는 분이라면, 죽은 자들의 나라로 내려간 영혼들 또한 새로운 생명으로 불러 일으키실 수 있을 것입니다. 밭고랑 위에서 노래하는 종달새처럼 내 머리 위에서 노래하던 희망이 그것을 내게 알려 주었습니다.",
+      "de": "TRIPTOLEM: Sie ist’s, die eine Decke Ausbreitet über die Erdenmutter, Hat aufgenommen diese Die Saaten aus der Menschen Hand. Doch bei dem lauen Hauch Des Frühlings erscheint Die grüne Spitze, Die reifend dann Zur goldnen Ähre wird! Wer aber kann erwecken Ins Dasein die Goldesfrucht, Vermag zu neuem Leben Zu rufen auch die Seelen, die Hinabgestiegen ins Totenreich. Das hat verkündet die Hoffnung, Die sang über meinem Haupte, Wie über der Furche die Lerche.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "데메테르 [전율하며 감동 어린 눈으로 트립톨레모스를 바라본다. 방백]: 저 자부심 넘치는 청년이 어찌 이리도 아름다운가! 그의 담대한 희망 속에서 그는 평온한 안식에 잠긴 모든 올림포스의 신들보다 더 찬란해 보이는구나. 그의 가슴속에는 영웅의 영혼이 깃들어 있으니, 의심할 여지 없이 신이 될 자격이 있다. 유피테르가 나의 도움 없이 지혜로운 아테나를 낳았다면, 나 역시 순결한 청년으로부터 한 신을 빚어낼 수 있으리라! [그녀가 갑자기 벌떡 일어난다.] 그가 불멸의 존재가 되기를 내가 원하노니, 오직 그만이 내게 딸을 되돌려 줄 수 있기 때문이라.",
+      "de": "DEMETER erbebt und blickt bewegt auf Triptolem. Beiseite : Wie schön doch ist Der stolze Jüngling! In seiner kühnen Hoffnung Erscheint er herrlicher mir Als alle olympischen Götter In ihrer heitren Ruhe. Es ist eines Helden Seele In seiner Brust, und würdig Ist ohne Zweifel er Zu sein ein Gott. Hat Jupiter ohne meine Hilfe Erzeugt Athene, die weise: Gelingen muss auch mir es, Aus einem jungfräulichen Epheben zu bilden einen Gott! [Sie richtet sich jählings auf.] Mein Wille ist, dass unsterblich Er werde, denn wiedergeben Kann er nur mir die Tochter.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 오 낯선 추방자여, 무슨 일이 일어나신 겁니까? 깊은 생각에 잠기시더니 늙음이 당신에게서 떨어져 나가고, 페플로스에서 불꽃이 튀며 베일 뒤에서 횃불이 타오르고 있습니다!",
+      "de": "TRIPTOLEM: O fremde Verbannte, was Befällt dich, dass im Sinnen Dein Alter von dir fällt, Und Funken deinem Peplos Entsprühen, und Fackeln Entzünden sich hinter deinem Schleier?",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "데메테르 [다시 자리에 앉아 노파의 자세를 취하며]: 그저 화덕의 불빛이 내 옷에 비친 것뿐이고, 어머니의 고통 속에서 흘린 눈물이 네 눈에 불꽃처럼 보였을 뿐이다. 자, 내 곁으로 더 가까이 다가와 내가 하는 말을 들어 보아라. 나는 많은 것을 배웠고 비밀들을 알고 있으며, 세월이 네 앞에 선 이 선한 마법사에게 수많은 치유의 비법을 알려 주었느니라. 너는 저주받은 아버지의 영혼을 위해 울고 있고, 나는 잃어버린 딸을 위해 울고 있다. 너의 강한 힘으로 내 딸을 먹잇감으로 삼은 약탈자에게서 그녀를 빼앗아 와 준다면, 네 아버지의 영혼이 심연의 어두운 나라에서 해방되도록 내가 맹세하마.",
+      "de": "DEMETER setzt sich nieder und nimmi wieder die Haltung eines alten Weibes an : Des Herdes Widerschein nur ist’s, Bespiegelnd sich in meinem Kleide, Und feurig erscheinen Die Tränen dir, vergossen Im Schmerzgefühl der Mutter. Doch näher tritt zu mir. Und höre, was ich sagen will. Gelernt hab’ vieles ich, und Geheimnisse sind mir kund, Und manches Heilmittel Enthüllte das Alter Der guten Zauberin, Die vor dir nun steht. Du weinest über deines Vaters Verdammite Seele, ich jedoch Beweine die verlorne Tochter. Geloben will ich dir, dass deines Vaters Seele Befreit soll werden aus Des Abgrunds dunklem Reich, Wenn deine starke Kraft Entreißen will die Tochter Dem Räuber, der sie Zur Beute sich erkoren.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 당신께 그토록 끔찍한 일을 저지른 약탈자가 누구인지 알기만 한다면, 저는 결코 주저하지 않겠습니다.",
+      "de": "TRIPTOLEM: Nicht zaudern will ich, Wenn ich erst erkenne Den Räuber, der solch Enisetzliches dir zugefügt.",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "데메테르: 그가 누구인지 알게 되면, 네 영혼의 용기로는 감당하지 못할지도 모른다.",
+      "de": "DEMETER Erkenntest du ihn, Es reichte wohl nicht aus Der Mut in deiner Seele.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 저처럼 야생마를 길들이고 창으로 산의 사나운 맹수들을 제압할 수 있는 자는 그런 약탈자 앞에서도 결코 물러서지 않을 것입니다.",
+      "de": "TRIPTOLEM: Wer gleich mir wilde Pferde Vermag zu zähmen und Zu bändigen die reißenden Tiere Der Berge mit seiner Lanze, Er wird zurückschrecken auch Vor solchem Räuber nicht.",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "데메테르: 그렇다면 알라, 내 딸은 죽었고 그 약탈자는 바로 플루토다. 그러니 너는 어두운 타르타로스의 나라로 내려가는 모험을 감행해야만 한다.",
+      "de": "DEMETER: So wisse, dass gestorben Die Tochter mir ist und Dass Pluto der Räuber ist. ollbringen also müsstest du Das Wagnis, hinabzusteigen Ins finstre Reich des Tartaros.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 빛의 나라를 사랑하는 자에게 그림자들의 영역은 결코 두려운 곳이 아닙니다. 당신께서 저에게 문을 열어 주신다면, 저는 지옥으로 내려가겠습니다.",
+      "de": "TRIPTOLEM: Nicht schreckhaft kann Erscheinen der Schatten ebiet für jenen, Der liebt des Lichtes Reich. Hinabsteigen werde ich Zur Hölle, öffnest du Die Tore mir.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "데메테르: 돌아올 수 있을지 없을지도 알지 못한 채 감히 가겠다는 것이냐?",
+      "de": "DEMETER: Du wagst es, ohne Zu wissen, ob Wiederkehr Verstattet dir ist?",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "트립톨레모스 [엄숙하고 차분하게]: 그것이 무슨 대수입니까? 곡식이 자라나는 아버지의 성스러운 밭에서 저는 위대한 데메테르를 부르겠습니다. 제 부름이 우라노스의 깊은 곳까지 그분께 닿으리라는 것을 저는 압니다.",
+      "de": "TRIPTOLEM feierlich und ruhig : Was tut es? Anrufen will ich Die große Demeter Auf meines Vaters Geweihtem Acker, auf dem Das Korn ersprießt. Ich weiß, dass dringen wird Zu ihr mein Ruf In Uranos’ Tiefen selbst.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "데메테르: 오 고귀한 혈통이여, 여인의 젖을 먹고 자란 어린 사자여! 어린아이의 경건함이 네 마음속에 살아 있고, 네 입술에서는 현자들의 꿀이 흐르며, 네 눈에서는 영웅들의 불꽃이 뿜어져 나오는구나. 어머니처럼 내가 너를 사랑하지 않을 수 없구나. 인간 이상으로 너를 부르고 싶고, 네 안에서 나의 아들을 알아보고 싶구나. 지금까지 인간의 정신에 엄격히 감추어져 있던 비밀들을 네게 열어 보이리라. 높은 곳이 숨기고 있는 것과 깊은 곳이 숨기고 있는 것을 네게 알리고, 네 눈에서 눈가리개를 벗겨 주리라. 너의 힘에 비하면 지상의 왕들과 통치자들의 힘은 보잘것없을 것이다. 신성한 에우몰포스 찬가를 노래하는 법을 네게 가르쳐 주고, 이 세계들 너머로 이끌어 주는 길들을 네가 그려 내게 하리라. 타르타로스와 교활한 인간들, 심지어 전능한 제우스에게도 맞서, 네가 헤카테의 불타는 뱀 수레를 타고 내 딸을 천상의 빛으로 데려올 그날이 반드시 오리라. 운명이 트립톨레모스를 인간들의 성별된 농부이자 신들의 가장 신성한 영웅으로 세우기를!",
+      "de": "DEMETER: O edles Blut, du junger Löwe, Genährt von der Milch einer Frau! Die Frömmigkeit des Kindes, Sie lebt in deinem Herzen; Von deinen Lippen fließt Der Honig der Weisen, Aus deinen Augen sprüht Der Helden Flamme. Wie eine Mutter muss Ich lieben dich. Mehr als Einen Menschen möcht ich Dich nennen, meinen Sohn Erkennen will ich in dir. Und offenbaren will ich dir Geheimnisse, bisher dem Geiste Der Menschen streng verborgen. Ich will dir künden, was Verbirgt die Höhe und was Die Tiefe, reißen will ich Von deinen Augen die Binden. Gering an Kraft sollen sein Mit dir verglichen in der Kraft Die Könige und Erdenherrscher. Die göttlichen Eumolpäen Zu singen lehr’ ich dir. Und zeichnen sollst du Die Bahnen, die hinaus Aus diesen Welten führen. Und trotz des Tartaros, Den arglistigen Menschen zum Trotz Und selbst dem allmächt’gen Zeus, Wird kommen der Tag, An dem du meine Tochter Wirst bringen in das himmlische Licht Auf Hekates feurigem Schlangenwagen. Das Schicksal möge Triptolem Bestimmen zu der Menschen Geweihten Ackerbauer und zu Der Götter göttlichstem Helden.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "트립톨레모스: 저의 친어머니보다 더 큰 경외를 저에게서 이끌어 내시는 위대한 어머니여, 당신은 누구십니까?",
+      "de": "TRIPTOLEM: Wer bist du, mächtige Mutter, Verehrung heischend mehr von mir Als meine eigne Mutter?",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "데메테르: 때가 되면 알게 될 것이다. 그러나 지금 나의 기예로 너를 불사신으로 만들어, 내게 헤아릴 수 없는 구원을 가져다줄 그 무서운 과업을 감당하게 하리라. 내 두 손으로 너를 위해 에테르처럼 섬세하면서도 결코 부서지지 않는 갑옷을 벼려 주리니, 지옥과 하늘의 문을 통과할 수 있게 하고 저 어두운 곳에서 탐욕스럽게 도사리는 사나운 악령들도 너를 해치지 못하게 하리라.",
+      "de": "DEMETER Erfahren wirst du’s zur Zeit. Jetzt aber soll meine Kunst Dich unverwundbar machen Für deine furchtbare Arbeit, Die unermesslich Heil Mir bringen soll. Mit meinen Händen Will schmieden ich für dich Die Rüstung, die, ätherfein Und unzerbrechlich zugleich, Dich fähig macht zu durchschreiten Der Hölle und des Himmels Tore, Und schaden dir nicht können Die wilden Dämonen, die lauern Begierdevoll an dem finstern Ort.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "그녀가 두 손으로 트립톨레모스의 팔과 가슴을 어루만진다. 데메테르의 손길 아래 눈부신 빛이 뿜어져 나오고, 트립톨레모스는 하얗게 빛나며 황홀한 눈빛으로 여신의 눈을 바라본다. 불꽃과 번개가 그들 주위로 튀어 오른다.",
+      "de": "Sie berührt mit ihren Händen die Arme und die Brust Triptolems. Ein lebhaftes Licht strahlt aus unter den Liebkosungen Demeters, und Triptolem erscheint weiß strahlend, mit verzückten Augen in die Augen der Göttin blickend. Flammen und Blitze sprühen um sie herum.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "heading",
+      "ko": "제6장",
+      "de": "6. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "같은 인물들. 메타니라, 파이노, 로도페, 칼리로에.",
+      "de": "Dieselben. Metanira, Phaino, Rhodope, Kallirhöe.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "메타니라: 살려 주세요! 궁전에 불이 났습니다! 저주받을 사악한 마법사여! 내 화덕에 너를 받아 준 은혜를 이렇게 갚는단 말이냐! 삼중의 헤카테가 너와 네가 피워 올린 이 불을 멸망시키기를! 내 아들의 눈을 멀게 하고 백성들의 저주를 우리 머리 위에 불러들이려고 우리의 원수 돌리코스가 너를 보낸 것이로구나. 썩 물러가라, 이 가증스러운 마녀야!",
+      "de": "METANIRA: Zu Hilfe! Feuer dringt aus dem Palast! Verfluchte schlimme Zauberin! So dankst du, dass an meinen Herd Ich dich gelassen habe! Möge vernichten Die dreifache Hekate dich Und das Feuer, von dir entfacht. Von unseren Feinden, von Dolikos Gesandt bist du, zu schlagen Den Sohn mit Blindheit, Und auf das Haupt uns laden Die Flüche des Volkes. Hinweg, abscheuliche Hexe!",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "메타니라의 마지막 말과 함께 불꽃이 갑자기 사라지고, 방은 어두워지며 화덕의 불도 꺼진다. 그러나 베일과 노파의 망토를 뒤로 던져 버린 데메테르가 신성한 얼굴로 갑자기 찬란하게 모습을 드러낸다. 그녀가 손에 쥐고 있던 지팡이는 타오르는 횃불로 변한다.",
+      "de": "Beim letzten Wort Metaniras verschwinden die Flammen plötzlich, der Saal wird dunkel und der Herd erlischt. Aber Demeter, ihren Schleier und ihren Greisinnenmantel zurückwerfend, erscheint plötzlich strahlend mit ihrem Götterantlitz. Der Stab, den sie in der Hand hielt, verwandelt sich in eine brennende Fackel.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "메타니라: 우리를 희롱하는 이분은 불멸자들 가운데 어느 분이신가? 내 힘이 다 꺾여 버렸구나.",
+      "de": "METANIRA: Wer ist’s aus der Unsterblichen Bereich, der treibt sein Spiel Mit uns? Gebrochen Sind meine Kräfte.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "그녀는 마치 산산이 부서진 듯 바닥에 쓰러져 의자에 머리를 기대고 두 손으로 얼굴을 감싼다.",
+      "de": "Sie fällt zu Boden wie zerschmettert, das Haupt auf den Sessel gestützt, das Gesicht in die Hände bergend.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "세 딸들 [무릎을 꿇으며]: 위대한 제우스여, 저희에게 자비를 베푸소서!",
+      "de": "DIE DREI TÖCHTER auf die Knie sinkend : Erbarm dich unser, großer Zeus!",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "트립톨레모스 [여전히 곧게 선 채 황홀경에 잠긴 듯]: 오 여신이여, 제 앞에 서 계신 분은 누구십니까?",
+      "de": "TRIPTOLEM immer noch aufrecht und wie verloren in seiner Verzückung : Wer steht vor mir, o Göttin?",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "데메테르: 내가 바로 데메테르, 여신 자신이다. [메타니라를 향해 차분하고 장엄한 목소리로] 너는 낯선 추방자에게 호의적으로 대하지 않았다. 오 여인이여, 그 순간 네 정신은 알지 못했던 것이다. 알려지지 않은 신들이 비참한 모습과 누더기의 가면을 쓰고 눈물 속에 자신을 감춘 채 나타난다는 것을. 그러나 너와는 달리 네 딸들이 나를 온화하게 맞이해 주었고, 네가 이 아들의 어머니이기에 데메테르는 너를 용서하노라. 다만 네가 내게 보인 냉정한 인사의 열매로, 엘레우시스의 아이들과 너와 닮은 자들 사이에 타오를 투쟁만은 내가 막을 수 없느니라. 그러나 오 켈레오스의 아들이여, 네가 어두운 지옥의 권세로부터 빼앗아 내게 돌려줄 내 딸을 사랑하듯 내가 너를 사랑하리라. 이제 아고라로 가서 백성들에게 말하여라. 여신 데메테르께서 엘레우시스의 칼리코로스 언덕이 솟아 있는 곳에 신전을 세우라 명하신다고 말이다. 내가 너를 나의 대사제로 삼으리니, 너는 네 선조였던 왕들을 영광에 있어 능가하게 될 것이다. 그곳에서 내가 너를 나의 비의에 입문시키고, 엘레우시스의 성소에서 인간들에게 천상의 샘을 열어 줄 그 과업을 가르쳐 주리라. 그 신전은 데메테르와 애타게 그리워하는 페르세포네에게 바쳐질 것이다. [그녀가 사라진다.]",
+      "de": "DEMETER: Ich bin Demeter, bin’s selbst, Die Göttin. Zu Metanira gewendet, mit ruhiger und majestätischer Stimme)!: Nicht wohlwollend Der Fremden und Verbannten Begegnetest du. Unbewusst In diesem Augenblick War deinem Geiste, o Weib, Dass in des Elends Gestalt Und in der Lumpen Maske Erscheinen die unbekannten Götter, Verbergend sich so unter Tränen. Weil aber, ungleich dir selbst, Mit Milde deine Töchter Empfingen mich, und weil Du Mutter bist dieses Sohnes, Verzeiht Demeter dir. Verhindern aber kann ich nicht Den Kampf, der zwischen Eleusis’ Kindern und denen, Die ähnlich sind dir selbst, Entbrennen wird, als Frucht Des lieblosen Grußes, Der mir geworden durch dich. Doch dich, o Sohn des Keleos, Dich will ich lieben, Wie meine Tochter ich liebe, Die du entreißen mir wirst Der finstern Höllenmacht. Und nun begib zur Agora dich, Dem Volk zu sagen: Demeter, Die Göttin, sendet Befehl, Zu bauen einen Tempel Da, wo der Hügel des Kallikoros Zu Eleusis sich erhebt. Ernennen will ich dich Zu meinem Oberpriester Und überragen sollst du An Ruhm die Könige, Die deine Vorfahren waren. Einweihen will dort ich Dich in meine Mysterien, Dich unterrichten für das Werk, Das himmlische Quellen soll Erschließen den Menschen Im Heiligtum zu Eleusis. Geweiht soll sein jener Tempel Der Demeter und Persephone, Der schmerzlich Entbehrten. Sie verschwindet.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "메타니라 [격분하여 일어서서 트립톨레모스에게]: 너 때문에 나는 왕의 망토와 노년의 명예를 잃고 말았다. 그러므로 너를 저주하노라. 나를 어머니라 부르는 것을 네게 금하노라. [무릎을 꿇고 있던 세 자매가 일어나 호기심 어린 모습으로 오빠에게 다가간다. 그들은 그의 어깨에 손을 얹고 떨리는 목소리로 속삭인다.] 페르세포네, 그분은 누구십니까?",
+      "de": "METANIRA steht wütend auf; zu Triptolem : Verlustig bin durch dich Geworden ich des Königsmantels Und meines Alters Ehre. Verfluchen will ich darum dich. Mich Mutter zu nennen, Verwehrt soll es dir sein. Die drei knienden Schwestern erheben sich und nähern sich neugierig ihrem Bruder. Sie legen ihre Hände auf seine Schultern und murmeln mit bebender Stimme : Persephone, wer ist sie?",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "트립톨레모스 [데메테르가 사라진 뒤부터 두 팔을 가슴에 교차한 채 깊은 생각에 잠겨 서 있다. 누이들의 물음에 그는 엄숙히 오른손을 높이 들어 올리며 대답한다]: 우리가 우리 자신의 자유를 쟁취하기 위해 반드시 해방시켜야 할 여신이시니라.",
+      "de": "TRIPTOLEM steht sinnend, die Hände über die Brust gekreuzt, seit dem Entschwinden Demeters. Bei der Frage seiner Schwestern hebt er feierlich die rechte Hand empor und antwortet : Die Göttin ist [es], die Befreien wir müssen, Auf dass erringen Die eigne Freiheit wir.",
+      "en": ""
+    }
+  ]
+}

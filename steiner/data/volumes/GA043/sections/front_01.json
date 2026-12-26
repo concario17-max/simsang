@@ -1,0 +1,1033 @@
+{
+  "ga": "GA043",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "목자들의 성탄극",
+    "de": "Nativity_Play",
+    "en": "Nativity_Play"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "오베르우퍼 성탄극",
+      "de": "Oberuferer Christgeburtspiel",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "별의 노래",
+      "de": "Das Sterngsang",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "사랑하는 나의 노래꾼들이여, 프라이팬 속 도넛처럼 옹기종기 모여라. 사랑하는 나의 노래꾼들이여, 둥글게 원을 그리며 서라. 노래로 우리의 시름을 달래 보자꾸나. 사랑하는 나의 노래꾼들이여, 씩씩하게 시작하자. 이제 인사의 노래를 불러 보자꾸나. 가장 높은 보좌에 계신 하나님 아버지께 인사드리고, 그분의 외아드님께도 인사드리자. 유일하신 성령님의 이름을 부르며 인사드리고, 세 분 모두에게 함께 인사드리자. 요셉과 정결한 마리아께 인사드리고, 어린 아기께도 인사드리자. 구유 곁에 서 있는 소와 작은 나귀에게도 인사하자. 바다와 라인강 너머까지 비추는 해와 달빛을 통해 인사드리고, 우리와 여러분 모두를 적셔 주는 거룩한 비와 나뭇잎과 풀을 통해 인사드리자. 왕관을 쓰신 황제께 인사드리고, 그 왕관을 만들 수 있는 장인에게도 인사드리자. 이 연극을 배우도록 허락해 주신 성직자 어른들께 인사드리고, 무거운 직책을 맡으신 재판관 어른께도 인사드리자. 그분들은 마땅히 존경받으실 분들이기 때문이다. 여기 모이신 존경하올 온 마을 공동체 여러분께 인사드리고, 하나님께서 세우신 존경하올 온 의회 어른들께도 인사드리자.",
+      "de": "Ir lieben meine singer samlet euch zusam gleichwie die krapfen in der pfann. Ir lieben meine singer trett zusam in eine scheibn, wir wollen uns die weile mit singen vertreibn. Ir lieben meine singer fangts tapfer an, zu grüeßn wolln wir’s heben an. Grüeßen wir Got vater in’ höchsten thron und grücßen wir auch sein einigen son. Grüeßen wir den einigen geist mit namen und grücßen wir s’ alle drei zusamen. Grüeßen wir Joseph und Maria rein und grücßen wir das kleine kindalein. Grüeßen wir auch ochs und esalein welche stehn bei dem krippalein. Grüeßen wir sie durch sonn und mandenschein, der leucht’t übers meer und über den Rhein. Grüeßen wir sie durch laub und gras, der heilige regen macht uns und euch alle naß. Grüeßen wir den kaiser mit der kron, grüeßen wir den maister ders’ machen kan. Grüeßen wir unsere geistliche herrn weils’ uns erlaubt habn das gspil zu lern. Grüeßen wir den herrn richter mit seiner beschwörd, denn sie sind der eren wert. Und grüeßen wir die ganze ersame gemeind alle wie sie hier versamelt seint. Grüeßen wir den ganzen ersamen rät wie sie Got dazu verordnet hât.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "땅속에 있는 모든 작은 뿌리들을 통해서도 그분들께 인사드리자. — 사랑하는 나의 노래꾼들이여, 이제 다른 노래를 시작하자. 별에게 인사하는 노래를 불러 보자꾸나. 우리 별이 매달려 있는 별 장대에게 인사하고, 우리 별이 빙글빙글 돌아가는 별 가위에게도 인사하자. 별 속에 들어 있는 모든 작은 나무 조각들에게도 인사하자. — 사랑하는 나의 노래꾼들이여, 우리가 별을 향해 노래했음을 잘 들었으리라. 우리의 훌륭한 선창자 스승님께 인사드리고, 선창자 스승님의 모자에도 인사하자. 하나님의 도우심으로 우리를 가르쳐 주신 지도 스승님께도 진심으로 인사드리자. 사랑하는 나의 노래꾼들이여, 우리가 이 모든 것을 향해 노래했음을 잘 들었으리라.",
+      "de": "Grüeßen wir sie durch alle würzalein, sovil als in der erden sein. — Ir lieben meine singer fangts anders an, den stern zu grüeßen wolln wirs heben an. Grüeßen wir unser sternstangen daran unser stern tut hangen. Grüeßen wir unser sternscher daran unser stern herum färt. Grüeßen wir auch alle hölzalein sovil als in dem sterne sein. — Ir lieben meine singer habt mich wol vernomen daß wir den stern habn angesungen. Grüeßen wir unsern maistersinger gut und grüeßen den maistersinger sein hut. Grüeßen wir unsern lermaister in der tat weil er uns mit der hilf Gottes geleret hât. Ir lieben meine singer habt mich wol vernomen, daß wir dies alles habn angesungen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "회당에 입장할 때 부르는 노래: 하나님께서 우리의 들어옴을 축복하소서 [우리의 나감도 마찬가지로 축복하소서. 우리의 일용할 양식을 축복하시고, 우리의 모든 행실을 축복하소서. 복된 죽음으로 우리를 축복하시어 하늘의 상속자가 되게 하소서.]",
+      "de": "Beim Eintritt in den Sal wird gesungen: Unsern eingang segne Gott [Unsern Ausgang gleichermaßen, Segne unser täglich Brot, Segne unser Tun und Lassen. Segne uns mit sel’gem Sterben und mach’ uns zu Himmelserben.]",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "heading",
+      "ko": "오버우퍼 그리스도 탄생극",
+      "de": "Das Oberuferer Christi Geburt Spil",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "극단이 행진하며 노래한다: 자비로우신 하나님께서 당신의 말씀을 이루려 하실 때, 가브리엘이라 불리는 천사를 재빨리 갈릴래아 땅 나자렛 고을로 보내셨네. 거기에 마리아라 불리는 처녀가 있었으니, 그녀와 약혼한 요셉은 그녀를 알지 못하였네.",
+      "de": "DIE COMPANIE HÄLT IHREN UMZUG UND SINGT: Als der gütige Got, vollenden wollt sein wort sant er ein engel schnel, mit namen Gabriel ins galiläische land in die stadt Nazaret, da er ein jungfrau het, wird Maria genannt, Joseph nie hat erkannt dem sie vertrauet war.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "극단이 퇴장하고, 오직 마리아만 남는다.",
+      "de": "DIE COMPANIE ZIEHT AB, NUR MARIA BLEIBT ZURÜCK.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "천사 가브리엘이 등장하여 처녀 앞에 서서 말한다: 은총이 가득한 이여, 평안하소서! 주 하나님께서 그대와 함께 계시나이다! 그대는 여인들 가운데 복을 받았나이다! 그대가 잉태하여 아들을 낳으리니 그 이름을 예수라 하라! 그분은 영원토록 당신 백성의 주님이 되시리이다.",
+      "de": "DER ENGEL GABRIEL TRITT AUF, BLEIBT VOR DER JUNGFRAU STEHN UND SPRICHT: Gegrüeßet seist du holdselige! Gott der herr ist mit dir! denn du bist gebenedeit unter den Weibern! denn du wirst schwanger werden und einen son geberen, des namen sollst du Jesus heißen! und er wird ein herr sein über sein volk ewiglich.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "마리아가 말한다: 어찌 그런 일이 있을 수 있나이까? 저는 남자를 알지 못하나이다.",
+      "de": "MARIA SPRICHT: Wie soll das zugehn? sintemal ich von keinem manne weiß.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "천사가 말한다: 보소서, 저는 그대에게 소식을 전하는 천사 가브리엘이옵니다. 지극히 높으신 분의 권능이 그대를 덮으리니, 그러므로 그대에게서 태어나실 거룩한 분은 하나님의 아들이라 불리실 것이옵니다. 그리고 보소서, 그대의 친족 엘리사벳도 늙은 나이에 아들을 잉태하여, 아이를 낳지 못한다고 소문났던 이가 벌써 여섯 달째에 접어들었나이다. 하나님께는 불가능한 일이 없기 때문이옵니다.",
+      "de": "DER ENGEL SPRICHT: Sih, ich bin der engel Gabriel, der dir verkündet: die kraft des allerhöchsten wird dich überschatten, darum auch das heilige, das von dir geborn wird, wird Gottes son genennet werden. Und sieh, Elisabethe, deine freundin ist auch schwanger mit einem son in irem alter und geht schon im sechsten monat, die im geschrei ist daß sie unfruchtbar sei, denn bei Gott sind alle dinge möglich.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "마리아가 말한다: 보소서, 저는 주님의 여종이오니, 말씀하신 대로 저에게 이루어지소서.",
+      "de": "MARIA SPRICHT: sieh ich bin des herrn magd, mir geschehe wie du gesagt hast.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "천사 퇴장. 마리아는 남는다. 극단이 행진한다. 마리아가 그 뒤를 따른다. 모두 함께 노래한다: 마리아가 잉태하였을 때, 아우구스투스 황제 시절에 예언이 이루어지니 아무도 거역할 수 없었네. 황제께서 칙령을 내려 모든 이가 호적에 오르게 하셨으니, 그리 명하셨네. 이에 모든 이가 순종하여 저마다 태어난 고을과 성읍으로 갔네.",
+      "de": "DER ENGER AB. MARIA BLEIBT. DIE COMPANIE HÄLT IHREN UMZUG. Maria schliesst sich an. Alle singen: Weil Maria schwanger gieng zu Augusti Zeiten, da die prophezeiung gieng niemand dorfte streiten: ward vom kaiser ausgesatzt daß ein jeder werd geschatzt, das ward inn geboten. Da gieng jedermann zum ort und zur stadt seiner geburt ward gehorsam funden.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "극단이 퇴장한다. 천사 가브리엘이 돌아온다.",
+      "de": "DIE COMMPANIE ZIEHT AB. ENGEL GABRIEL KOMMT ZURÜCK.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "천사가 말한다: 비웃음 없이 이 자리에 나서며, 하나님께서 여러분께 아름답고 평안한 저녁과 복된 시간을 내려 주시기를 비옵니다. 이는 하늘의 주님께서 우리에게 주시는 은혜입니다. 존경하올 현명하고 너그러우신 신사 숙녀 여러분, 모든 영예 가운데 계신 덕망 높은 부인들과 아가씨들이여, 부디 언짢아 마시고 잠시만 저희 이야기에 귀 기울여 주소서. 이제 여러분 앞에 선보일 이야기는 저희가 지어낸 것도 아니요 이방인들이 꾸며낸 것도 아니며, 오직 성경에서 비롯된 것입니다. 곧 우리에게 위로가 되어 주신 우리 주 예수 그리스도의 탄생 이야기입니다. 그러니 평온한 마음으로 들으시려거든 조용히 침묵하시어 정성껏 귀 기울여 주소서. 퇴장.",
+      "de": "ENGEL SPRICHT: Ich trit herein ân’ allen spot, ein schön gutn abend geb euch Got, ein schön gutn abend, ein glückselige zeit, die uns der herr von himel geit. Ersame, wolweise, großgünstige herrn, auch tugendsame fraun und jungfraun in alln ern bitt wollt euch nit verdrießen län, ein kleine weil zu hören an. Was man euch jetzt wird bringen vor ist nicht von uns erdichtet nur, ist auch von heiden nit erdächt, sonder aus der heiling schrift vollbrächt, nämlich von der geburt unseres herrn Jesus Christ, die uns zum trost geschechen ist, Drum wann irs wollt hörn in guter ruh, so schweiget still und hört uns fleißig zu. AB.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "극단. 곡조: '높은 하늘에서 내가 내려왔노라' 등. 아우구스투스 황제께서 모든 이에게 첫 번째 호적 등록을 명하시니, 요셉이 어여쁜 처녀 마리아와 함께 길을 떠났네. 나자렛에서 유다 땅 베들레헴이라 불리는 그의 고을로 갔네. 그들이 베들레헴에 이르렀을 때 마리아가 아들을 낳았네.",
+      "de": "DIE COMPRANIE. MEL. VON HIMEL HOCH DA ETC. Kaiser Augustus leget an die erst schatzung auf jederman, da macht sich Josef auf die fart mit Maria der jungfrau zart. Von Nazaret ins jüdisch land in sein stadt Bethlahem genannt. Wie sie nun komen gen Bethlahem dar Maria ir sönalein gebar.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "모두 퇴장하고 오직 마리아와 요셉만 남는다. 요셉이 말한다: 아우구스투스 황제께서 칙령을 내리시어, 벌을 면하려면 모든 이가 한 사람도 빠짐없이 세금을 바칠 준비를 갖추고 호적에 오르라 하셨소. 그런데 내 수중에 있던 돈은 모두 우리 살림에 써 버려 지금 동전 한 닢도 없으니, 이런 곤궁함을 하나님께 하소연할 뿐이오. 돈을 구할 방도도 알지 못하고 내 기력도 쇠하여 더 이상 목수 일도 할 수 없으니 마음이 몹시 쓰리구려. 그래도 아우구스투스의 뜻에 따라 세금은 꼭 바쳐야 하오.",
+      "de": "ALLE AB, ZURÜCK BLEIBT NUR MARIA UND JOSEF, WELCHER SPRICHT: Kaiser Augustus hat ein gebot getan es sol schatzen sich laßen ein jederman bei straff all? häupter insgemein zur zalung des tributs bereit soln sein. Weil nun all geld in meiner hand zu unsrer notdurft ward angwant, kein grosch zur zeit in meiner macht solchs ellend sei leider Gott geklagt. Weiß auch kein mittel geld zu bekomen meine kräften haben abgenomen, das hantwerk ich weiter nicht weiß zu üeben welchs mich schmerzlich tut betrüeben, doch will ich den tribut entrichten mit des Augustus willen schlichten.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 오 요셉, 잠시 마음을 놓으세요. 내일 아침 일찍 친구에게 부탁해 볼게요. 세금 낼 돈을 빌릴 테니 이 일로 걱정하지 마세요.",
+      "de": "MARIA SINGT: O Josef gebt euch ein wenig zur ru ein freund wil ich ansprechen morgen fru; das geld zur schatzung borgen seit diesfalls äne sorgen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 마리아, 그만한 돈을 빌려줄 만큼 넉넉한 사람이 누가 있겠소? 어디를 가나 돈이 귀하니, 하나님께서 우리 일을 가장 좋은 쪽으로 이끌어 주시기를 빌 뿐이오.",
+      "de": "JOSEF SPRICHT: Maria, wer hat das geld so vil, der dir die summ vorstrecken wil? ’s geld mangelt an allen enden Gott woll’s unser sach zum besten wenden.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 다른 방도가 없다면 우리 작은 소를 묶어 아우구스투스께서 명하신 베들레헴 성읍으로 데려가서 제값을 받고 팔도록 해요. 그러면 일이 잘 풀릴 거예요.",
+      "de": "MARIA SINGT: Andre mittel sind nicht zu finten laß das öchslein uns anbinten und mitfürn nach Bethlahem in die stat, wohin uns Augustus beschieden hat, es um billige bezalung verkaufen so mag’s noch gut ablaufen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 작은 소를 팔아 세금을 낸다면 앞으로 우리가 무엇으로 살아간단 말이오? 내 모든 희망과 생계가 달린 것을 내다 팔아야 한단 말이오? 하지만 세금을 내기 위해 둘 중 하나를 내놓아야 한다면 더 작은 것을 생각해야겠지. 마리아, 작은 나귀를 데려오시오. 나는 작은 소를 데리고 당신 곁을 멀리 떠나지 않겠소.",
+      "de": "JOSEF SPRICHT: So wir das öchslein zur schatzung gebn, wovon erhalten wir weiter das lebn? woran ich gesetzt all hoffnung und heil sol ich sollichs ausbieten feil? Doch wo zwei zur schatzung sind zu gebn ist das kleinste davon zu erwegn. Maria das eslein bring herbei, ich will mit dem öchslein nicht weit von dir sein.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "마리아: 우리가 성읍 안으로 들어가면 소와 작은 나귀는 어디에 매어 둘까요?",
+      "de": "MARIA: So wir nun komen in die stadt hinein wo binten wir hin ochs und esalein?",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "요셉: 거기에 내가 잘 아는 루피누스라는 여관 주인이 있소. 그 집에 들러 소와 작은 나귀를 맡기면 되오.",
+      "de": "JOSEF: Ein wirt allda, mir wolbekannt, mit namen Rufinus genannt, bei dem wir wollen keren ein und einstelln ochs und esalein.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "마리아: 다른 사람들이 우리보다 먼저 와서 그 숙소를 다 차지해 버렸으면 어쩌지요? 지금 수많은 사람들이 끝도 없이 베들레헴으로 몰려들고 있는데요.",
+      "de": "MARIA: So uns andre möchten vorkomen und dies losament häten eingenomen? dieweil vil volk sonder zal, maß und weis jetzund nach Bethlahem zureist.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "요셉: 보시오, 성읍이 벌써 가까이 다가왔소. 성문이 닫혀서 우리가 밤새 성 밖에서 떨지 않도록 짐승들을 조금 재촉합시다.",
+      "de": "JOSEF: Schau an, die stadt tut sich fast nahn, laß uns das vich ein wenig jagn, daß nicht gespirret wird das tor und wir über nacht müeßn bleibn darvor.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "마리아: 오 요셉, 너무 서두르지 마세요. 걷기가 너무 힘겨워요. 길은 얼어붙어 너무 미끄러워 자꾸 넘어질까 봐 두렵답니다. 온몸이 추위에 굳어 버려 큰 탈이 날까 봐 걱정이에요.",
+      "de": "MARIA: O Josef, eilet doch nicht so ser, der gang der kommt mir an zu schwer, vom eis ist vil zu glatt die ban, ein beständing fall zu besoring han. Meine glider sind von der kältn eingenomen ich fürcht es möcht mir ser übel ankomen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "요셉: 저녁이 되면 따뜻한 천으로 몸을 감싸 녹여 드리리다. 마리아, 내가 당신을 데려가겠다고 약속한 여관에 이제 다 왔소.",
+      "de": "JOSEF: Abnds welln wir die glider erweichen und mit warmen tüchern bestreichen. Maria jetzo ich bei dem wirtshaus bin, da ich verhieß dich zu füren hin.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "여관 주인이 나온다. 하나님께서 평안을 주시길, 나의 좋은 벗 루핀! 오늘 밤 우리를 재워 줄 수 있겠소? 긴 여행길에 몹시 지쳤소, 나그네라면 누구나 알듯이 말이오. 찬 바람이 매섭게 몰아쳐 얼굴이 다 얼어붙었소.",
+      "de": "WIRT KOMMT. Grüeß Got, Rufin, mein guter freund, könnt ir uns nicht beherbergn heunt? wir sind ser matt von langer reis, wie auch ein jeder wandersmann wol weiß. Die luft uns heftig hat zugesetzt mit schärfen die gsichter abgewetzt.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "여관 주인이 말한다: 여보시오 친구, 다른 데로 가 보시오. 내 숙소는 이미 꽉 찼소. 모든 방과 침실이 다 찼으니 내 말이 참말인 줄 아시오. 나도 나름대로 체면이 있는 여관 주인이라 내 집과 숙소는 내 뜻대로 하는 법이오. 퇴장.",
+      "de": "WIRT SPRICHT: Mein freund, wo anders euch hinwent, besetzt ist schon mein losament besetzt all zimmer und gemach solchs glaubt wie ich euch in warheit sag. Ich als ein wirt von meiner gstalt hab in mein’ haus und losament gewalt. AB.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 이제 우리에게 도움의 손길을 내밀어 줄 만한 아는 사람이 더는 없구려. 그래도 도움 없이 절망하지 말고 다시 한번 운을 시험해 봅시다. 예의 바르게 이웃집에 인사하여 혹시 우리를 들여보내 줄지 물어봅시다.",
+      "de": "JOSEF SPRICHT: Nun kein mensch weiter mir ist bekannt, der uns möcht reichn ein hilfliche hand, doch well wir nicht an’ hilf verzagn und unser glück noch weiter wagn. Den nachbar grüeßen üblicher mäßen ob er etwann uns möcht in sein haus einlaßen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "다른 여관 주인 '세르빌루스'가 나온다. 여보시오 친구, 우리가 잠시 쉴 만한 방이 댁에 없겠소?",
+      "de": "EIN ANDRER WIRT «SERVILUS» KOMMT. Mein freund, habt ihr kein’ raum im haus, daß wir ein wenig ruhen aus.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "여관 주인이 말한다! 내가 당신이나 당신 아내와 무슨 상관이 있단 말이오? 어디서 굴러들어 온 사람인지 누가 아오? 너 같은 떠돌이 거지보다는 다른 손님들에게서 훨씬 더 많이 벌 수 있소! 당장 내 문 앞에서 꺼지시오, 여기서 더 이상 소란 피우지 말고! 퇴장.",
+      "de": "WIRT SPRICHT! Was hab ich mit euch und euerm weib zu schaffen wer weiß wo ir seit her geloffen? Ich kann von anderm leut mer han als von dir, du loser bettelmann! Packt euch an’ verzug von meiner tür, macht weiter mir kein unru hier. AB.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "마리아: 지극히 높으신 하나님께서 불쌍히 여기소서. 이런 수모를 당하고 물러나야 하다니, 묵을 곳 하나 얻지 못해 추위와 두려움 속에 죽게 생겼군요.",
+      "de": "MARIA: Erbarmen well sich der höchste Got, daß wir abziehn müeßn mit solchem spot, vor kältn und angst müeßn sterben, kein Herberg können erwerben.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "여관 주인 티루스: 부인, 어찌하여 그리 탄식하시며 완전히 절망하십니까? 지금 제 집이 외지인들로 가득 찬 것을 직접 보시지 않습니까. 하지만 마구간이라도 괜찮으시다면 기꺼이 편히 쉬실 수 있게 해 드리겠습니다.",
+      "de": "WIRT TIRUS: Mein frau, was erhebt ir für ein klagn, wellt ir allhier gänzlich verzagn? ir seht zur zeit doch selber wol daß mein haus mit fremdlingen ist vol. Wellt ir aber nehmen \"en stall für gut So will ich euch schaffen guten Mut.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "마리아: 친절하신 주인님, 딱딱한 자리든 부드러운 자리든 저희는 아무래도 좋습니다. 그저 눈발이 얼굴을 때리지 않고 목숨을 앗아갈 듯한 찬 바람만 피할 수 있다면요.",
+      "de": "MARIA: Mein lieber wirt es gilt uns alles gleich wir lign über nacht hart oder weich, daß nur uns das antlitz bestreich kein schnee uns kein wind tötlicher maßen durchweh.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "여관 주인: 그럼 어서 마구간으로 들어가십시오. 제 집에 빈방이 생길 때까지 거기 계십시오.",
+      "de": "WIRT: So tretet ein in allen fall, bis leer mein haus wird, in den stall.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "요셉이 노래한다: 오 정결한 처녀여, 오 정결한 처녀여, 여기 작은 구유가 있구려. 우리를 지으신 하나님과 함께 여기서 잠을 청해야 하오. 오 정결한 처녀여, [오 정결한 처녀여.]",
+      "de": "JOSEF SINGT: O jungfrau rein, o jungfrau rein, hier ist ein kleines krippalein, darin wir müeßn schlaffen mit Gott, der uns erschaffen. O jungfrau rein, [o jungfrau rein.]",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "두 사람이 작은 의자에 앉는다.",
+      "de": "SIE SETZEN SICH AUF EINEN SCHÄMEL.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "마리아: 아, 나의 요셉, 이제 당신만이 제 위로자가 되어 주셔야 해요! 제 때가 가까이 왔어요. 해산의 고통 속에 어린 아기, 아기 예수님을 낳게 될 거예요.",
+      "de": "MARIA: Ach Josef mein, ir müeßt allein der tröster sein! Meine zeit ist herzu komen, mit schmerzen werde ich bekomen das kindalein, das Jesulein.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "요셉: 내일 아침 일찍 일어나 가나의 푸줏간으로 가서 이 짐승을 팔겠다고 말해 보리다. 얼마를 줄지 들어 보고, 그 돈으로 아우구스투스의 뜻대로 세금을 내야지.",
+      "de": "JOSEF: Morgen fru will ich aufstan und nach Kana zum metzger gan, anbieten will ich im dies tier will hörn was er wird gebn dafür, dann will ich den tribut entrichten nach des Augustus willen schlichten.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "마리아: 이 작은 짐승이 우리가 바라는 만큼의 값을 받을 수 있을까요?",
+      "de": "MARIA: Ob auch das tierlein mag gelten sovil daß wir dadurch erlangen unser zil?",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "요셉: 그 일은 조금도 의심치 마시오. 아직 뭔가 마련해 둔 것이 있기를 바라오.",
+      "de": "JOSEF: Nun zweifle mir nur nicht daran ich hoffe noch etwas bereit zu han.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "마리아: 아, 요셉, 이제 제가 아이를 낳을 때가 정말로 다 되었어요. 가브리엘 천사가 일러 준 대로 해산이 임박했답니다. 주인님께 청하여 저희를 집 안으로 들여보내 달라고 부탁해 주세요.",
+      "de": "MARIA: Ach Josef, die zeit ist schon vorhanden daß ich erlöst wird von fruchtes-banden, die geburt sich nahen tut herbei, wie mir Gabriel verkündigt frei. Den wirt bitt daß er’s uns möcht verleichn uns läße in sein haus einsteign.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "요셉: 마리아, 한꺼번에 너무 많은 것을 청하는 셈이라 주인이 선뜻 들어주기는 어려울 거요. 그래도 용기를 내어 주인에게 가서 집 안에 혹시 빈자리가 있는지 살펴보고 오리다.",
+      "de": "JOSEF: Maria unser bitt wird er schwerlich gewern dieweil wir zuvil auf einmal begern, doch will ich zu dem wirt getrost hingehn und mich in seiner behausung umsehn ob etwa ein platz möcht gefunden wer’n",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "여관 주인이 나온다.",
+      "de": "WIRT KOMT.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "요셉: 티투스 주인님, 오늘 밤 저희에게 아기가 태어났는데 이 추운 밤에 거의 얼어 죽을 뻔했습니다. 그러니 부디 저희를 어서 댁의 숙소로 들여보내 주십시오.",
+      "de": "JOSEF: Herr Titus uns ist heunt ein Kind geborn wär uns in der nacht fast gar erfrorn. Drum seit gebeten laßt uns behend einsteign in euer losament.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "여관 주인이 말한다: 참으로 당신의 청을 들어주고 싶소만, 방금 스물네 명이나 더 들이닥쳐 모든 방과 빈자리를 다 차지해 버렸소. 아기를 데리고 다른 데로 갈 곳이 있는지 알아 보시오. 나도 나름대로 체면이 있는 여관 주인이라 내 집과 숙소는 내 뜻대로 하는 법이오.",
+      "de": "WIRT SPRICHT: Warlich eurer bitt wollt gern platz gebn, es sind nur jetzt 24 komen eben, die besitzen alle zimmer und läre stät, schaut wo ir mit dem Kind weiter eingeht. Ich als ein wirt von meiner gstalt hab in mein’ haus und losament gewalt.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "요셉: 마리아, 우리의 청이 모두 허사가 되었소. 아까처럼 마구간에 머물러야 하오. 아기가 추위에 떨지 않도록 소와 작은 나귀 사이의 구유에 눕히시오.",
+      "de": "JOSEF: Maria unser bitt ist all vergebn, wir müeßn im stall bleibn wie vorebn, daß das kind von der kälten frei mag sein legs in d’ kripp zwischen ochs und esalein.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "마리아: 아, 나의 요셉! 세상이 어찌 이리도 야박할까요! 우리를 야멸차게 내쫓아 마구간에 머물게 하다니요. 오 나의 요셉! 오 나의 요셉! 아기에게 잠자리를 깔아 줄 수 있게 건초 한 줌만 가져다주세요.",
+      "de": "MARIA: Ach Jôsêf mein! Wie mag die welt so untreu sein! mit schand uns auszuschließen daß wir im stall bleibn müeßen. O Josef mein! O Josef mein! O Josef bring ein büschlein heu daß ich dem kind ein bettlein streu.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "요셉: 나의 마음과 나의 뜻과 나의 온 정성을 다해 받으렴, 사랑스러운 어린 아들아.",
+      "de": "JOSEF: Mein herz, mein will und all mein sinn nimm hin du liebes sönalein.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "마리아: 오 나의 요셉, 아기를 어르는 것을 도와주세요. 하나님께서 반드시 당신에게 상을 주실 거예요. 오 나의 요셉, 오 나의 요셉.",
+      "de": "MARIA: O Josef mein, hilf mir wiegn das kindalein, Gott wird schon dein belohner sein. O Josef mein, o Josef mein.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "요셉이 노래한다: 오, 나의 사랑스러운 마리아여! 기꺼이, 기꺼이, 내가 여기 있소. 당신의 아기를 어르는 것을 도와주리다. 하나님께서 반드시 내게 상을 주시겠지. 마리아여, 마리아여!",
+      "de": "JOSEF SINGT: O’ du mein líabi Mérieó! gar gern, gar gern, i bin scho do, i hilf dir wiagn dei kindalein, Got wird schon mein beloner sein. Marieo, Marieo!",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "마리아: 오 요셉, 마리아의 아기 천사가 영광송(글로리아)을 노래하네요. 바로 이곳으로 사랑이 스며들어 우리가 아기 예수님을 얻었답니다.",
+      "de": "MARRIA: O Josef, Marias engelein das gloria singt, Allda herein die lieb ist eingedrungen daß wir habn gewunnen das kindalein das Jesulein.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "두 사람은 한쪽 의자에 그대로 앉아 있고, 그동안 극단이 행진하며 노래한다: 올해 베들레헴에서 한 아기가 태어나셨으니, 예루살렘이 이를 기뻐하네. 올해 우리가 기뻐 뛰며 주님의 어머니를 찬양하네, 어여쁜 아기와 함께, 어여쁜 아기와 함께. 주 그리스도께 찬양의 노래로 영광을 돌리네, 찬양의 노래로.",
+      "de": "BEIDE BLEIBEN ABSEITS AUF IHREM SCHÄMEL, WÄHREND DEM DIE COMPANIE IHREN UMZUG MACHT UND SINGT: Ein kind geborn zu Bethlahem in diesem jar, des freuet sich Jerusalem. In diesem jar frolocken wir die mutter des herrn preisen wir mit irem kindalein zart mit irem kindalein zart Christus den herrn den eren wir mit einem lobgesang mit einem lobgesang.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "2. 올해 그분께서 구유에 누워 계시나, 그분의 다스림은 끝이 없으리라! — 올해 우리가 기뻐 뛰며 [올해 우리가 기뻐 뛰며 주님의 어머니를 찬양하네, 어여쁜 아기와 함께, 어여쁜 아기와 함께.] 퇴장.",
+      "de": "2. Hier ligt es in dem krippalein in diesem jar, ân’ ende wärt die herrschaft sein!— In diesem jar frolocken wir [In diesem jar frolocken wir die mutter des herrn preisen wir mit irem kindalein zart mit irem kindalein zart.) AB.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "갈루스가 등장하여 말한다: 에헤야 헤헤! 내가 꼴찌일 줄 알았는데 오히려 맨 먼저 들어왔구나. 아이고 추워라! 오늘 어찌 이리 추운지! 얼굴이 너무 얼어서 내 코가 감각조차 없네. — 슈티흘에게 내 장갑을 빌려주었지! 이래저래 다 빌려주었단 말이야. 그런데 내 동생 슈티흘은 어디를 돌아다니는 거지? 무심코 뒤돌아보니 바로 내 동생 슈티흘이 저기 오는구나.",
+      "de": "GALLUS GEHT HINEIN UND SPRICHT: Heschka he he! Ich hab vermeint ich wer der letzte sein derweil komm ich gar auf die erst herein. Husch husch! wie ist es heunt so kalt! Es frört mich so ser in mein gesicht daß mein Nasn empfind gar nicht. — Ich hab dem Stichl meine handschuch glichn! ich hab ims glichn um und um. Wo lauft denn mein bruder Stichel herum? ich siech mich um an’ alls gefär komt gleich mein bruder Stichel auch daher.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "슈티흘: 에헤야 헤헤! 내가 제일 먼저 온 줄 알았는데 형님 갈루스가 벌써 와 있네.",
+      "de": "STICHL: Heschka he he! ich hab vermeint ich wär der erste da derweil ist mein bruder Gallus auch schon da.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "갈루스: 슈티흘, 우리 양 떼는 잘 있느냐?",
+      "de": "GALLUS: Stichl, wie stehts mit unserer herd und schafen?",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "슈티흘: 아이고, 갈루스 형님, 형님 옆에 있다가 나도 곧 얼어 죽겠소.",
+      "de": "STICHL: Ei, Gallus bei dir hab ich mich bald gefrört,",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "갈루스: 어이 슈티흘, 곧 얼어 죽겠다고? 여기 내 두 손을 좀 보아라!",
+      "de": "GALLUS: Ei Stichl, hast du dich bald gfrört? siech hier meine beden hände!",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "슈티흘: 아니, 두 개뿐이오? 백 번 천 번을 속이려 드는구려! 그런데 우리 비톡은 어디를 돌아다니지? 무심코 뒤돌아보니 바로 우리 동생 비톡이 저기 오는구나!",
+      "de": "STICHL: Ei hast du nur zwo? alle 100 und 1000 mal lügst du mir vor! ei wo lauft denn unser Widok herum? Ich siech mich um an’ alls gefär kommt gleich mein bruder Wüdok daher!",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "비톡: 에헤야 헤헤! 내가 양 떼 곁에 제일 먼저 올 줄 알았는데 오히려 맨 꼴찌로 들어왔구나!",
+      "de": "WÜDOK: Heschka he he! ich hab vermeint ich wer’ der erste bei den herden und bei den schafen sein, der weil komm ich gar auf die letzt herein!",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "슈티흘: 넌 백 번 천 번 언제나 그렇게 늑장을 부리더라.",
+      "de": "STICHL: Du machst alle 100 und 1000 mal ein so spatn Gang.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "비톡: 아, 마누라가 나를 일찍 보내 주질 않았어. 먼저 마누라 신발을 깁고 꿰매 주어야 했거든. 하지만 추위가 계속 이렇게 매서우면 정말이지 우리 몸을 더 잘 챙겨야겠어.",
+      "de": "WITOK: Ja mein weib hät mich nit läßen ch gehn, ich hab ihr zuvor müeßn die schuch flicken und nähn. Aber wenn uns die kälten will so fort farn so mücßn wir uns meiner treu besser bewarn.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "갈루스: 슈티흘, 황제의 총독 퀴리누스가 엄청난 세금을 매겨서 모든 사람이 자기 전 재산을 걸고 몸값을 치러야 한다는 소식을 들었느냐? 이러고서 누가 마음 편히 지낼 수 있겠느냐?",
+      "de": "GALLUS: Stichl, ist dir die zeitung bekannt wie des kaisers pfleger, Cyrinus genannt, satzt eine schatzung überaus groß, daß sich ein jedes Haupt soll kaufen los, bei straf all seines hab und guts! wer kann dabei sein gutes muts?",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "슈티흘: 어이 갈루스 형님, 도대체 무슨 말을 하는 거요? 형님이 하는 말이 정말 사실이오? 백성들이 좀 편히 먹고살 수 있게 해 달라는 바람도 안 들어준단 말이오?",
+      "de": "STICHL: Ei Gallus, was sagst du immer dar? ist was du erzälst eigentlich war? gestattet kann nicht werden das begern, daß sich das volk möcht leichter ernern!",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "비톡: 아 하나님, 이 고달픈 요구에는 끝이 없나이까! 아, 우리의 큰 슬픔과 비참함이여! 이제 좀 나아져서 우리가 편히 먹고살 수 있으려나 했더니, 불행이 산더미처럼 몰려오니 이 비참함에서 벗어날 사람이 아무도 없구나.",
+      "de": "WITOK: Ach Gott, hat das begern noch kein ent! weh unser groß jämer und ellent! ich hab gedächt es soll sich bekern, daß wir uns möchten leichter ernern. Unglück haufenweis kommt herbei, niemand mag sein von diesem jämer frei.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "갈루스: 아, 내 동생 비톡, 넌 아직 불평할 때가 아니야. 내 가난 이야기부터 제대로 들어 보아라. 죄 없는 내게 무슨 일이 벌어졌는지! 나는 밤낮으로 쉴 틈이 없어. 늘 내 양 떼를 돌보느라 잠이라는 걸 모르고 산다네. 어제도 들판에서 일꾼들과 함께 내 양들을 꼼꼼히 세어 보았더니, 수가 영 모자라지 뭐냐. 그 까닭을 내가 짧게 말해 주마.",
+      "de": "GALLUS: Ach mein Witok, du hast noch nicht zu klagn, laß mich erst recht vom armut sagn. Bei mir unschuldigem da geht es zu! ich hab weder tag noch nacht ein ru. Ich tracht stäts zu meiner herde schaff, bei mir ist unbekannt aller schlaff. Gestrigs tags war ich bei meinem gsind aufn feld, allda mein’ schäflein fleißig zält, befinden sich aber in der zal nicht gar so viel: die ursach ich dir kürzlich sagen will.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "슈티흘: 어서 말해 보시오, 이 늙은 투덜이 양반!",
+      "de": "STICHL: Erzäl es, du alter kauderer!",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "갈루스: 일부는 그 지긋지긋한 늑대가 물어 뜯어 갔지 뭐냐.",
+      "de": "GALLUS: Ein teil hat mirs der leidige wolf zurissen.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "슈티흘: 아마 푸줏간 개들이 물어 죽였겠지. 어쩌다 보니 그렇게 된 거지, 뭐든지 다 늑대 탓으로 돌려야 쓰겠소?",
+      "de": "STICHL: Villeicht haben dirs die metzgerhund erbissen; dann ist es unverschner weis geschehn; muß denn alles mit dem wolf dahin gen?",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "갈루스: 정말이지 슈티흘, 입 좀 다물어라. 늑대가 무는 것이나 개가 무는 것이나 똑같이 아픈 법이야.",
+      "de": "GALLUS: Warlich Stichl, halt still dein’ mund, es beißt der wolf gleich so hart als der hund.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "슈티흘: 암, 늑대가 더 세게 물지.",
+      "de": "STICHL: Ja wol noch härter.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "갈루스: 네가 뭐라 하든 양 떼 곁에서는 서로 잘 지내야 하는 법이야. —",
+      "de": "GALLUS: Was du auch weiter willst davon sagn must du dich gleich bei der herde vertragn. —",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "비톡: 마누라한테서 말린 배랑 국수를 챙겨 왔어. 자, 맛있는 저녁을 먹자고.",
+      "de": "WITOK: Von main Wei hob i Kletz’n und Null’n mitbrocht Na sei a guat’s Nachmal g’macht",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "슈티흘: 번듯한 돼지기름 덩어리도 하나 들어 있나?",
+      "de": "STICHL: Is a urntlig’s Stückl Schmolz a dabei",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "비톡: 주먹만 한 걸로 세 덩이나 들어 있지.",
+      "de": "WITOK: Wie a Faust so gross Stück a drei",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "비톡: 얼마 전에 들은 긴 이야기가 있는데, 하나님께서 영원 전부터 택하신 바대로 우리가 고대하던 메시아가 세상에 오시어 모든 경건한 이들을 위로하고 구원하신다더군. 그러면 우리도 이 땅에서 모든 무거운 짐과 고통에서 벗어나게 될 거래.",
+      "de": "WITOK: Neulich mir weitläufig ward erzält, wie’ s Gott von ewigkeit hat auserwält; dass der begerte messias in die welt soll kommen zu trost und erlösung aller frommen. Alldann werden wir auf erden aller bürd und last enthaber werden.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "갈루스: 아, 오늘 당장 그 모든 일이 이루어져 메시아가 우리 곁에 계신다면 얼마나 좋을까! 그러면 우리가 기뻐 뛰며 춤추고 하나님께 기쁨으로 감사 찬송을 부를 텐데.",
+      "de": "GALLUS: Ach wär dies alles heunt so bewant daß der messias wär bei der hand, alsdann wollten wir frolocken und springen und Gott mit freuden das gratias singen.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "그들은 여기서 긴 지팡이를 짚고 삼각형 모양으로 서로 마주 선다. 이 말이 떨어지자 세 사람 모두가 기쁨의 표시로 동시에 높이 뛰어오른다.",
+      "de": "SIE STELLEN SICH HIER IM DREIECK EINANDER GEGENÜBER AUF DIE LANGEN STÄBE GESTÜTZT. AUF DIESE WORTE SPRINGEN LLE DREI ZUGLEICH IN DIE HÖHE ZUM ZEICHEN DER FREUDE.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "슈티흘: 우리가 가난한 이들의 위로자를 뵈올 그 일이 도대체 언제 어디서 일어난단 말이오?",
+      "de": "STICHL: Zu welcher zeit und ort soll das geschehn, daß wir der armen trost möchten schn?",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "비톡: 때는 우리에게 알려지지 않았지만, 장소는 아주 잘 알려져 있지. 택함 받은 처녀에게서 베들레헴에 태어나실 거래. —",
+      "de": "WITOK: Die zeit ist uns zwar nicht genannt, das ort ist uns gar wolbekannt zu Bethlahem soll er werden geborn von einer jungfrau auserkorn. —",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "갈루스: 자, 들어 보게, 나의 사랑하는 형제들이여. 이제 우리 셋이 모두 모였으니 잠시 바닥에 누워 잠깐 눈을 붙이자꾸나.",
+      "de": "GALLUS: Nun hört, ihr lieben brüeder mein, weil wir nun alle drei beisammen sein, jetzt welln wir uns ein klein bißl niderlegn und ein kleine weil schlaffen danebn.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "목자들이 줄을 지어 요셉과 마리아 쪽을 향해 눕고 잠이 든다.",
+      "de": "DIE HIRTEN STELLEN SICH IN REIH UND FALLN NIEDER GEGEN JOSEF UND MARIA UND SCHLAFFEN.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "천사가 와서 노래한다: 글로리아, 글로리아 인 엑첼시스! — 내가 너희와 온 땅의 백성들에게 큰 기쁨의 소식을 전하노라! 오 그리스도인이여, 깨어나라, 일어나 달려가라! 아기께로, 구유로, 아기 예수께로 달려가라, 달려가라, 달려가라! 달려가라 목자들아, 모두 함께 달려가라! 피리와 퉁소를 들고 베들레헴 마구간으로 달려가 모두 함께 아기께 인사하라, 모두 함께, 모두 함께! 오 목자들이여, 오 목자들이여, 두려워하지 말라. 내가 너희에게 새 소식을 전하노라.",
+      "de": "ENGEL KOMMT UND SINGT: Gloria, gloria in excelsis! — ein große freud verkünd ich euch und allen Völkern auf erdenreich o Christ wach auf, steh auf und lauf zum kindlein zum kripplein zum Jesulein lauf lauf lauf lauf lauf. Laufet ihr hirten, laufet alle zugleich, nemet schalmeien und Pfeifen mit euch laufet nach Bethlahem in den stall grücßet das kindalein allezumal allezumal, allezumal! O ir hirten, o ir hirten, laßt dies euch nicht verzagn, ein neue mär will ich euch sagn.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "갈루스가 잠결에 말한다: 슈티흘, 저게 무슨 노랫소리고 환호 소리냐? 유령이 우리를 놀리며 단잠을 방해하는구나.",
+      "de": "GALLUS SPRICHT IM TRAUM: Stichl, was ist das für ein singen und jubiliern? ein gespenst will uns vexieren, unsern schlaf tut es turbiern.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "슈티흘이 말한다: 어이쿠, 크나큰 기적이로다! 모자 너머로 살짝 내다보니 금세 크고 환한 빛이 보이네. 저기서 빛나는 저 광경은 도대체 무엇인가?",
+      "de": "STICHL SPRICHT: I, wunder groß und wunder überaus, ich schau nur ein wenig für den hut hinaus, allbehend siech ich ein großs und helles liecht, was scheinet dort vor ein gesicht?",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "비톡이 말한다: 너무나 맑고 청아한 목소리가 들리네. 마치 천사들의 무리인 것 같아.",
+      "de": "WITOK SPRICHT: Ein stimm ich hör so hell und klar, scheint mir es wär ein englische schar.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "천사가 노래한다: 높은 하늘에서 내가 내려왔노라, 너희에게 기쁜 새 소식을 가져왔노라. 내가 가져온 기쁜 소식이 너무나 많아 너희에게 노래하고 말하려 하노라.",
+      "de": "ENGEL SINGT: Vom himel hoch da kom ich her, ich bringe euch gute neue mär, der guten mär bring ich euch soviel, davon ich euch singen und sagen will.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "갈루스가 일어나 비톡에게 말한다: 조심해라, 길이 빙판이다.",
+      "de": "GALLUS STEHT AUF UND SPRICHT ZU DEM WITOK: Gib obacht ’s hât glatteist.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "비톡: 아이고 깜깜해라! 거울처럼 반질반질 얼어붙었네! 비가 와서 온통 질퍽거리고 내 수염은 얼음으로 꽁꽁 얼어붙었어!",
+      "de": "WITOK: Ei dumper! spiegelkartenhäl iss; ’s regnt daß alls totschelt! mei bart is starr voll eis!",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "갈루스: 슈티흘, 일어나라, 하늘이 벌써 우르릉거린다!",
+      "de": "GALLUS: Stichl, steh auf, der himel kracht scho!",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "슈티흘: 에이, 그냥 우르릉거리게 내버려 두시오, 그럴 만큼 늙었으니.",
+      "de": "STICHL: Ei lâßn nur kracha, er is scho alt gnua dazua.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "갈루스: 슈티흘, 일어나라, 숲속 작은 새들이 벌써 지저귄다!",
+      "de": "GALLUS: Stichl, steh auf, die waldvögelein piewen scho!",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "슈티흘: 에이, 그냥 지저귀게 내버려 두시오! 머리가 작아서 잠을 금방 다 잤나 보지.",
+      "de": "STICHL: Ei laß s’ nur piewen! ham klani köpf, ham bald ausg’schlaffn.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "갈루스: 슈티흘, 일어나라! 마부들이 길에서 채찍을 휘두른다.",
+      "de": "GALLUS: Stichl, steh auf! die furleut kleschen auf der straßn.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "슈티흘: 에이, 그냥 채찍질하게 내버려 두시오, 아직 갈 길이 머니까.",
+      "de": "STICHL: Ei laßs’ nur klescha, habn noch gar weit z’farn.",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "갈루스: 어이, 그래도 일어나야지! 조심해라, 길이 빙판이다.",
+      "de": "GALLUS: Ei du must doch aufstehn! gib obacht, ’s hat glatteist.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "슈티흘: 아이고 백 번 천 번! 내가 배때기를 바닥에 찧고 나서야 입을 열어 주는 거요?!",
+      "de": "STICHL: Ei alle 100 und 1000! machst du mir das maul erst auf wenn ich mir den ranzen aufgeschlagn?!",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "슈티흘: 하, 갈루스 형님! 도대체 무슨 꿈을 꾸었길래 내 옆에서 그렇게 데굴데굴 구르고 뒤척였소? 도대체 무슨 꿈을 꾸었소?",
+      "de": "STICHL: Ha, mein Gallus! was hat denn dir getraumbt? daß d’ dich neben meiner umerkugelt und umergwalzt hast? was hat denn dir traumbt?",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "갈루스: 내가 무슨 꿈을 꾸었냐고? 그야 얼마든지 말해 줄 수 있지.",
+      "de": "GALLUS: Was mir getraumbt hat? das kan ich gar wol sagen.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "세 사람 모두 삼각형으로 선 채 서로 등을 돌리고 목자의 지팡이에 기댄다. 갈루스가 노래한다: 내가 어느 마구간에 들어갔는데, 그 안에서 소와 작은 나귀가 구유 곁에서 먹이를 먹고 있었지. 오 고귀한 보배여, 오 어여쁜 처녀여, 그분 곁에 환히 앉아 계셨네! 이제 막 잠에서 깨어났지만, 하나님, 이런 꿈을 매일 밤 꾸게 해 주소서. 일곱 시까지라도 기꺼이 자고 싶구려.",
+      "de": "ALLE DREI WENDEN, IM DREIECK STEHEND, EINAN DER DEN RÜCKEN UND STÜTZEN SICH AUF IHRE HIRTENSTÄBE; GALLUS SINGT: In einen stal gieng ich hinein, darin ein ochs und esalein, an einem kripplein fraßn: o edler hort, o jungfrau zart die klärlich bei im saßn!? Jetz bin ich gleich von schlaf erwacht, wolt Gott der traum käm mir all nacht wolt gern bis sibene schlaffen.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "그들은 다시 서로를 향해 몸을 돌린다.",
+      "de": "SIE DREHEN SICH WIEDER EINANDER ZU.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "슈티흘: 하, 비톡! 넌 도대체 무슨 꿈을 꾸었길래 내 옆에서 그렇게 데굴데굴 구르고 뒤척였느냐? 무슨 꿈을 꾸었느냐?",
+      "de": "STICHL: Ha, mein Witok, was hat denn dir getraumbt? daß d’ dich nebn meiner so umerkugelt und umergwalzt hast? was hat denn dir getraumbt?",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "비톡: 내가 무슨 꿈을 꾸었냐고? 그야 얼마든지 말해 줄 수 있지.",
+      "de": "WITOK: Was mir getraumbt hat? das kann ich dir gar wol sagen.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "그들이 서로 등을 돌린다.",
+      "de": "SIE WENDEN SICH DEN RÜCKEN.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "비톡이 노래한다: 성탄의 고요한 날에 깊은 잠이 나를 덮쳐 기쁨이 온몸에 쏟아졌네. 내 영혼이 수많은 달콤함과 꿀과 장미를 받아 안았네.",
+      "de": "WITOK SINGT: In weihnachttagen in der still ein tiefer schlaf mich überfiel, mit freud ward ganz begossen; ein seel empfieng vil süeßigkeit, vil honig und vil rosen.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "그들이 다시 서로를 향해 돌아선다.",
+      "de": "SIE DREHEN SICH WIE DER EINAN DER ZU.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 하, 슈티흘! 넌 도대체 무슨 꿈을 꾸었길래 내 옆에서 그렇게 데굴데굴 구르고 뒤척였느냐? 무슨 꿈을 꾸었느냐?",
+      "de": "GALLUS SPRICHT: Ha, mein Stichl, was hat denn dir getraumbt? daß d’ dich nebn meiner so umerkugelt und umergwalzt hast? was hat denn dir getraumbt?",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "[슈티흘:] 내가 무슨 [꿈을 꾸었냐고? 그야 얼마든지 말해 줄 수 있지.]",
+      "de": "[STICHL:] wos mir [getraumbt hat? das kann ich dir gar wol sagen].",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "그들이 다시 서로 등을 돌린다.",
+      "de": "SIE KEHREN EINANDER WIEDER DEN RÜCKEN ZU.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "슈티흘이 노래한다: 꿈에 한 천사가 와서 우리를 머나먼 유다 땅 베들레헴으로 인도했네. 거기서 놀라운 일이 일어나 새 소식을 들었다네.",
+      "de": "STICHL SINGT: Mir traumbt’ als wenn ein engel käm und füret uns nach Bethlahem ins jüdisch land so ferre: ein wunderding allda geschehn, erfuren neue märe.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "목자들이 원을 그리며 서로 뒤따라 행진하면서 노래한다: 즐거운 목자들, 기쁜 젊은이들, 노래하기를 좋아하는 이들아! 헤야, 어서 일어나 즐겁게 노래하고 신나게 뛰어놀자! 용감한 목동 다윗이 우리의 마음과 혀를 기쁘게 하네. 잠들기 싫을 때 양 떼 곁에서 부르는 즐거운 노래, 하나님께 영광 돌리며 부르는 노래를 누가 감히 막으랴, 누가 입을 삐죽이랴! 에야, 다윗도 즐겨 부르던 노래를 누가 나쁘게 보랴! 전투와 용감한 행적 끝에 군주로 택함 받아 홀을 쥐고 세상을 다스리며 유다를 빛냈네. 모두가 다윗을 가리켜 말하네: 목자들이야말로 씩씩한 사람들이 아니냐!",
+      "de": "DIE HIRTEN SINGEN INDEM SIE IM KREISE HERUM HINTEREINAN DER EIN HERZIEHN: Lustige hirten, freidige knaben, die guten lust zum singen haben: heja, wol auf! und laßt uns singen guter dingen lustig springen. David ein tapfrer hirtenjung David erfreuet uns herz und zung. Lustiges gsänglein bei den schaffen, wenn es uns nit gliebt zu schlaffen, so singen wir das Gott zu eren, wer wils weren, maul drob beren eia, wer ist der’s übel auslegt, seitemals auch der David pflegt. Nach einer schlacht und künen taten auserwält zum potentaten, mueß er auch den szepter füren, die welt regiern, die Juden zieren. Jedermann auf den David deutt: seint die hirten nicht wackere leut?",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "갈루스: 자, 어서 베들레헴으로 가서 그 기적의 골짜기를 보자꾸나. 어떤 예물을 바칠까? 아기께 어떤 선물을 드릴까?",
+      "de": "GALLUS: Nun wolan, laßt uns gen Bethlahem gen das wundertal allda zu ersehn. Was für gabn welln wir offeriern? Was für ein geschank welln wir dem kind präsentieren?",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "슈티흘: 나는 어머니가 아기를 잘 먹일 수 있도록 우유 한 병을 아기께 바치겠소.",
+      "de": "STICHL: Ein flaschen voll milch will ich dem kind verern damit in seine mutter möcht weiter ernern.",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "비톡이 말한다: 내 양 떼 중에 아기께 드릴 만한 예쁜 어린 양이 한 마리 있어. 어서 지팡이로 붙잡아 내 두 어깨에 메고 가야지.",
+      "de": "WITOK SPRICHT: Ein schönes lamm hab ich unter meiner herd, welches das kind gar wol ist wert das wil ich behend mit mein stab umbfangen und über meine beede schultern hangen.",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 나는 어머니가 아기를 포근히 눕힐 수 있도록 양털을 조금 가져가겠네.",
+      "de": "GALLUS SPRICHT: Ich wil mitnemen ein wenig woll damit in seine mutter fein drein legen soll.",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "슈티흘이 말한다: 밤이 너무 어두워서 우리가 성읍으로 제대로 가고 있는지 아닌지 도무지 보이지가 않네. 어이, 우리 모두 어디로 가야 하지?",
+      "de": "STICHL SPRICHT: Die nacht ist mir zu finster, ich kann nicht mer sehn, ob wir recht oder unrecht zur stadt ein gehn Ei, wo sollen wir allesambt weiter aus?",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 슈티흘, 저기 초가집이 하나 보이는구나. 저기 가서 하나님의 아기께 대해 물어보자. 아기를 만나려면 어디로 가야 하는지 잘 일러 줄 거야. 여보세요, 여보세요! 문 앞에 아무도 안 계시오? 우리가 찾는 곳으로 안내해 주실 분 없소?",
+      "de": "GALLUS SPRICHT: Stichl, ich siech allbereits ein strohaus, allda werd’n wir nach dem kindlein Gottes frag’n, sie werden es uns auch wol sagn wo wir sollen hin gän, daß wir das kindlein möchten treffen an. Holla holla! ist niemand vor der tür, der uns an das begerte ort hinfür?",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 여보시오 친구들, 여기서 누구를 찾으시오? 길을 안내할 사람을 찾으시오? 부디 말해 보시오. 여러분의 마음과 간절한 뜻이 어디로 향하고 있소?",
+      "de": "JOSEPH SPRICHT: Mein freund wen suchet ir allhier einen der euch wol weiter für? seit gebeten, sagt mir, wo steht hin eur gedanken und eifriger sinn?",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "슈티흘이 말한다: 어르신, 우리는 바로 이곳에서 태어나셨다는 하나님의 아기를 찾고 있소. 우리에게 전해진 그 이야기가 정말 사실인지 확인하고 싶소.",
+      "de": "STICHL SPRICHT: Alvater, wir suchen Gottes kindalein so uns allhier sollte geboren sein, wir begereten ob es werde gewiß so uns die geschicht verkündiget ist.",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 그것을 원하신다면 이리 들어오시오. 여기 여러분이 찾으시는 아기가 누워 계시오.",
+      "de": "JOSEPH SPRICHT: So ir das wellt so trettet herein hier ligt das gewünschte kindalein.",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "세 목자가 요셉과 마리아 앞에 서서 노래한다! 내 마음아, 정신 차려 저기를 보아라. 저 구유 안에 무엇이 누워 있는가? 사랑스러운 아기 예수님, 아름다운 아기님이시네.",
+      "de": "DIE 3 HIRTEN STELLEN SICH VOR JOSEPH UND MARIA UND SINGEN! Merk auf mein herz, und sieh dorthin, was ligt dort in der krippen drin? es ist das liebe Jesulein, es ist das schöne kindalein.",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "갈루스가 무릎을 꿇고 예물을 바치며 말한다: 평안하소서, 어여쁜 아기여! 어찌하여 이리 초라하고 딱딱한 곳에 누워 계시나이까. 부드러운 깃털 이불이 아니라 짚으로 만든 잠자리, 거친 건초 위에 누워 계시구려. 탄생하신 날도 여름이 아니라 매서운 겨울이로다. 하얀 백합과 장미 대신 혹독한 서리와 얼음을 택하셨구려. 하얀 작은 볼과 어여쁜 작은 코가 어찌 이리 꽁꽁 얼어 버렸나이까. 사랑스러운 황금빛 작은 눈에는 서러운 눈물이 고여 있구려. 오 아기 예수여, 어머니께서 아기를 포근히 눕히시도록 양털을 조금 가져왔나이다. 어머니께서 죽을 쑤어 주시도록 밀가루도 조금 드리나이다. 자주 찾아뵐 수 있다면 더 많은 것을 가져오고 싶사옵니다.",
+      "de": "GALLUS KNIET NIE DER UND SPRICHT BEI DER OBFERUNG: Sei gegrüeßt, du Kindlein zart! wie ligst du da so ellend und hart. Ein bett von stro, von keiner federn zart, sondern von spissigem Heu so hart. Dein geburtstag nicht zur sommerszeit, sondern zu des winters bitterkeit. Für dein liling und rosen weiß erwälst du großen frost und eis. Dein wangelein weiß, dein naselein zart wie sind sie dir so gar erstarrt, und deine lieben gülden’ äugelein, die mit bittern trähnen begossen sein. Da bring ich dir, o Jesulein, ein wenig woll daß dich dein muter fein drein legen soll. gib ich dir ein wenig mel noch, daß dir dein muter macht ein koch, und wann ich öfter möcht zu dir kemen wollt ich etwas meres mit mir nemen.",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "슈티흘이 예물을 바치며 말한다: 평안하소서, 어여쁜 아기여, 어찌 이리 꽁꽁 얼어 누워 계시나이까. 하늘의 궁전은 그리도 드넓으련만 가난하고 벌거벗은 몸으로 세상에 오셨구려. 여기 우유 한 병을 바치오니, 이로써 제 몸을 당신의 보호 아래 맡기나이다.",
+      "de": "STICHL SPRICHT BEI DER ÖBFERUNG: Sei gegrüeßt du kindlein zart, wie ligst du da so gar erstarrt, dein sal des himels ist ser groß und kombst auf die welt arm, nacket und bloß: da bring ich dir ein flaschel vol milch, hiermit ich mich in deinen schutz befilch.",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "비톡이 예물을 바치며 말한다: 하나님께서 평안을 주시길, 사랑스러운 아기여! 평안하소서, 사랑스러운 아기 예수여! 왕이신 당신께서 마구간에서 태어나시어 어머니의 젖으로 자라셔야 하다니요. 왕이시여, 작은 어린 양 한 마리를 바치오니 부디 기쁘게 받아 주소서.",
+      "de": "WITOK SPRICHT BEI DER ÖBFERUNG: Got grüeß dich du liebes kindalein gegrüeßt seist du, liebes Jesulein! In’ stal du, ein könig, geborn bist, müeßen dich ernern deiner mutter brüst: bring ich, könig, ein lammlein klein, ich bit, du welst damit zufrieden sein.",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 목자들이여, 여러분의 귀한 예물과 선물에 깊이 감사드리오.",
+      "de": "JOSEPH SPRICHT: Ir hirten, ich sag euch fleißig dank vor eur wertes opfer und geschank.",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 목자들이여, 여러분의 귀한 예물과 선물에 깊이 감사드려요. 하나님께서 여러분의 양식이 풍성해지게 하시고 양 떼에 복을 내리시기를.",
+      "de": "MARIA SINGT: Ir hirten ich sag euch fleißig dank, vor eur wertes opfer und geschank. Gott laß eur narung wol gedeihen und eur herd und schaf benedeien.",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "paragraph",
+      "ko": "목자들이 여전히 무릎을 꿇은 채 노래한다: 아기를 어르고 구유로 몸을 숙여 아기 예수님을 찬양하자. 아기께서 반드시 구원하시리라. 오 감미로운 아기 예수여, 오 감미로운 아기 예수여!",
+      "de": "DIE HiRTEN SINGEN NOCH IMMER AUF DEN KNIEN: Laszt uns das kindalein wiegen, und uns zum krippalein biegen das Jesulein gebenedeien, das kindalein muß ja heilen. O Jesulein süeß, o Jesulein süeß!",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다! 어이, 어찌하여 온 세상을 다스리시는 분이 이토록 아무도 모르게 태어나시어 궁핍과 서리와 추위를 겪으시는 걸까?",
+      "de": "GALLUS SPRICHT! Ei, wie ist nur das bewant daß er geborn ist so unbekant und leidt solch mangel, frost und kält und doch regiert die ganze welt?",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "paragraph",
+      "ko": "비톡이 말한다: 우리를 불쌍히 여기시고 하늘에서 사랑하는 천사들과 같이 부유하게 하시려고 이 땅에 가난하게 오신 걸세. 인간이 교만에서 돌이켜 화려한 사치와 치장을 버리고 겸손한 삶을 살도록 우리를 위해 그렇게 하신 것이지.",
+      "de": "WITOK SPRICHT: Hier auf erden ist er komen arm auf daß er unser sich erbarm und in dem himel mache reich sam seinen lieben engeln gleich. Das hat er uns getan zu dem end damit sich der mensch von der hohfart abwend und nicht ein’ solchen pracht und zier, sondern ein demüetigs leben für’.",
+      "en": ""
+    },
+    {
+      "id": "b131",
+      "type": "paragraph",
+      "ko": "슈티흘이 말한다: 그분께서 왕가의 혈통에서 태어나셨으니 우리도 용기를 낼 수 있네! 다윗 왕도 양치기 목자였다고 성경에서 읽었거든. 그분이 왕다운 용맹으로 거대한 골리앗을 쓰러뜨리지 않았는가.",
+      "de": "STICHL SPRICHT: Uns kann wol wachsen der mut weil er ist geborn aus königlichem blut könig David ist auch ein schafhirt gewesen dessen hab ich in der schrift gelesen, der durch sein küenigliche tat den mächtigen Goliat getötigt hat.",
+      "en": ""
+    },
+    {
+      "id": "b132",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 하지만 여기서 일어난 일을 우리 동료들에게 말해도 믿어 주지 않고 크게 비웃기만 할 걸세. 이 일은 인간의 이성을 훨씬 뛰어넘는 일이니까 말이야.",
+      "de": "GALLUS SPRICHT: Aber wann wir das unsern g’selln wern sagn was sich alhier hat zugetragen, kein’ glaubn werden sie uns gebn sondern ein großes glachter erhebn. denn es ist mit der sach so bewant, daß es übertrifft allen menschen verstand.",
+      "en": ""
+    },
+    {
+      "id": "b133",
+      "type": "paragraph",
+      "ko": "비톡이 말한다: 아무리 두려워도 나는 잠자코 있을 수 없네. 가서 주인님께 알리고, 내일은 예루살렘으로 가서 총독에게도 곧장 알려야겠어.",
+      "de": "WITOK SPRICHT: Ane gfar kan ichs nit verschweign ich muß gen es dem herrn anzeig’n und morgen gen Jerusalem gahn und gleich es dem stathalter zeigen an.",
+      "en": ""
+    },
+    {
+      "id": "b134",
+      "type": "paragraph",
+      "ko": "슈티흘이 말한다: 보아라, 우리 크리스푸스도 이리 오는구나. 들판에서 우리를 찾고 있었나 봐. 하나님께서 평안을 주시길, 사랑하는 크리스푸스!",
+      "de": "STICHL SPRICHT: Sich unser Crispus kombt auch herbei der uns wird g’sucht habn auf der frei. Grüeß dich Got, lieber Crispus!",
+      "en": ""
+    },
+    {
+      "id": "b135",
+      "type": "paragraph",
+      "ko": "크리스푸스가 말한다: 하나님께 감사하네, 나의 오랜 벗 슈티흘.",
+      "de": "CRISPUS SPRICHT: Dank dir Got, mein alter Stichl,",
+      "en": ""
+    },
+    {
+      "id": "b136",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 우리 양 떼는 잘 있는가?",
+      "de": "GALLUS SPRICHT: Wie mags mit unser’ herde schaffe stehn?",
+      "en": ""
+    },
+    {
+      "id": "b137",
+      "type": "paragraph",
+      "ko": "크리스푸스가 말한다! 참으로 양들은 큰 놈부터 작은 놈까지 모두 안전하게 모여 있네. 그런데 자네들은 무슨 새 소식을 가져왔는가? 사람들이 떠들어 대는 이야기가 정말 사실인가?",
+      "de": "CRISPUS SPRICHT! Warlich die schaff in der hut noch beisamen sein, wol von dem großen bis auf den klein’. Was bringt ir den für zeitung neu, ist war was das volk macht für ein geschrei?",
+      "en": ""
+    },
+    {
+      "id": "b138",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 참으로 베들레헴의 구유 안에, 소와 작은 나귀 사이에 아기가 누워 계시네. 그 기적을 보고 싶거든 내일 아침 일찍 일어나 우리와 함께 베들레헴으로 가세나.",
+      "de": "GALLUS SPRICHT: Warlich zu Bethlahem ligt das kindalein in einem krippalein, zwischen ochs und esalein. wann du das wunder begerst zu sehn, kanst auch morgen fru aufstehn und kanst mit uns nach Bethlahem gehn.",
+      "en": ""
+    },
+    {
+      "id": "b139",
+      "type": "paragraph",
+      "ko": "크리스푸스가 말한다: 거기까지 먼가?",
+      "de": "CRISPUS SPRICHT: Ist es weit dahin?",
+      "en": ""
+    },
+    {
+      "id": "b140",
+      "type": "paragraph",
+      "ko": "갈루스가 말한다: 가서 닿을 만큼이지!",
+      "de": "GALLUS SPRICHT: Bis d’ hinkombst!",
+      "en": ""
+    },
+    {
+      "id": "b141",
+      "type": "paragraph",
+      "ko": "크리스푸스가 말한다: 그래, 그래, 나도 잘 생각해 보고 아기께 내 모피 옷자락이라도 하나 선물로 드려야겠네.",
+      "de": "CRISPUS SPRICHT: Ja, ja ich wil mich irgend bedenken und wil dem Kind ein ziffel von mein’ pelzwerk schenken.",
+      "en": ""
+    },
+    {
+      "id": "b142",
+      "type": "paragraph",
+      "ko": "목자들이 원을 그리며 서로 뒤따라 돌면서 노래한다: 선량한 목자들이 양 떼를 지키며 정성껏 돌보다가 잠자리에 들었네. 한 천사가 재빨리 그들에게 나타나고 하나님의 빛이 환히 비추니 그들이 몹시 놀랐네. 천사가 말하길: 두려워하지 말라, 내가 너희에게 새 소식을 가져왔으니 너희에게 기쁨을 일깨워 주리라. 퇴장.",
+      "de": "DIE HIRTEN HINTEREINAN DER IM KREISE HERUMGEHEND: Und die Hirten wolgemut waren bei den schaffen, taeten fleiß bei irer hut und legten sich schlaffen. Zu in’ trat ein engel schnel und Got leuchtet um sie hel, daß sie ser erschrecken. Der engel sprach: fürchtet euch nicht ich bring euch eine neue geschicht will euch freud erwecken. AB.",
+      "en": ""
+    },
+    {
+      "id": "b143",
+      "type": "paragraph",
+      "ko": "극단이 입장하며 노래한다: 부자도 가난한 이도 오늘 이 날에 기뻐하라. 만물을 다스리시는 한 아기가 우리에게 태어나셨네. 그 거룩하신 이름은 예수 그리스도시니, 우리 모두의 죄를 위해 하늘에서 내려오셨네. — 오 인간이여, 생각하라. 예수 그리스도께서 어찌 아무 거리낌 없이 베들레헴의 낡은 마구간에서 태어나시어 성경이 일러 주는 대로 구유에 뉘이셨는지를. 그분은 온 땅에서 가장 높으신 왕이시라네. 극단 퇴장.",
+      "de": "KUMPAGNIE SINGT HINEIN: Reich und arm sollen frölich sein an diesem heutigen tag, uns ist geborn ein kindalein das alle ding vermag. dazu auch heilig ist sein nam heißt Jesus Christ um unser aller missetat vom himel komen ist. — O mensch bedenk wie Jesus Christ so gar an alle scheu zu Bethlahem geboren ist in einer alten scheun’ wird in ein kripp geleit, wie uns die schrift anzeigt, welch’s doch der höchste könig ist auf erden weit und breit. COMPANIE AB.",
+      "en": ""
+    },
+    {
+      "id": "b144",
+      "type": "paragraph",
+      "ko": "천사가 끝맺으며 말한다: 존경하올 현명하고 너그러우신 신사 숙녀 여러분, 모든 영예 가운데 계신 덕망 높은 부인들과 아가씨들이여, 저희의 연극을 끝까지 들어 주셨으니 부디 허물치 말아 주소서. 저희가 여기서 다소 실수하거나 격식을 제대로 갖추지 못했더라도 나쁘게 여기지 마시고 저희의 미숙함 탓으로 돌리시어, 각자 가장 좋은 뜻으로 새겨 주소서. 이제 전능하신 하나님께서 여러분께 평안한 밤을 내려 주시기를 비옵니다.",
+      "de": "ENGEL SPRICHT ZU ENDE: Ersame, wolweise, großgünstige herrn, auch tugendsame fraun und jungfraun in alln ern dieweil ir unser gspil habt gehört an, bit wolt uns nichts vor übel han. Sie möchtens uns zum argen nicht auslegn sondern unserm unverstand die ursach gebn: wenn wir etwas gefehlet hier und nicht gehalten die rechte zier sondern ein jedweder das beste betracht, so wünschen wir von Got dem almächtigen ein gute nacht.",
+      "en": ""
+    }
+  ]
+}

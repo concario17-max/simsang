@@ -1,0 +1,47 @@
+{
+  "ga": "GA043",
+  "title": {
+    "ko": "희곡화 II: 오베르우퍼 성탄극",
+    "de": "Dramatisierungen II: Die Oberuferer Weihnachtsspiele",
+    "en": "Dramatizations II: The Oberuferer Christmas Plays"
+  },
+  "date_range": "1914–1924",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "front_01",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "목자들의 성탄극",
+        "de": "Nativity_Play",
+        "en": "Nativity_Play"
+      }
+    },
+    {
+      "section_id": "front_02",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "낙원극",
+        "de": "Paradise_Play",
+        "en": "Paradise_Play"
+      }
+    },
+    {
+      "section_id": "front_03",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "동방박사극",
+        "de": "Three_Kings_Play",
+        "en": "Three_Kings_Play"
+      }
+    }
+  ]
+}

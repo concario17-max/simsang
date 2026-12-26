@@ -1,0 +1,1110 @@
+{
+  "ga": "GA042",
+  "section_id": "front_06",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "루치퍼의 아이들: 제3막",
+    "de": "The_Children_of_Lucifer_Act_3",
+    "en": "The_Children_of_Lucifer_Act_3"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "루치퍼의 아이들: 제3막",
+      "de": "Die Kinder des Lucifer: Dritter Aufzug",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "제1막과 같은 무대 장치. 디오니시아의 큰 광장. 왼쪽에는 바쿠스 신전, 오른쪽에는 그리스도교 바실리카 성당, 뒤편에는 이제 총독의 프라이토리움(관저 겸 법정)이 된 프리타네움이 있다. 주랑 아래에는 대리석으로 만든 집정관 의자가 놓여 있다.",
+      "de": "Dieselbe Ausstattung wie im ersten Akt. Der große Platz in Dionysia. Links der Tempel des Bacchus, rechts die christliche Basilika, im Hintergrunde das Prytaneum, das nun Priitorium des Prokonsuls ist. Unter dem Portikies ein kurulischer Sessel aus Marmor.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "heading",
+      "ko": "제1장",
+      "de": "1. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "회색 망토를 걸치고 베일을 쓴 클레오니스, 곧이어 테살루스. 상복을 입은 젊은 처녀들. 리코프론, 군중 몇 명과 디오니소스의 대사제, 한 여인, 한 청년, 그리고 한 노인.",
+      "de": "Kleonis, verschleiert in grauem Mantel, bald danach Thessalus. Junge Mädchen in Trauer. Lykophron, einiges Volk und der Pontifex des Dionysies; eine Frau, ein junger Mann und ein Greis.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "클레오니스 [베일을 뒤로 젖히며]: 이곳의 무더위는 어찌 이리 음산한가! 신과 인간을 떨게 하는 운명의 창백한 그림자로구나. 집들 위에도, 모든 사람들의 이마 위에도 그것이 드리워져 있어. — 누가 이 무거운 짐에서 벗어날 수 있을까? [테살루스에게] 그런데 포스포로스는 어디서 찾을 수 있소?",
+      "de": "KLEONIS [ihren Schleier zurückwerfend]: Unheimlich ist die Schwüle hier, Der fahle Widerschein ist's eines Schicksals, Der Gott und Menschen erzittern lässt; Man sieht es auf den Häusern Und auf aller Menschen Stirnen. — Wer kann befreien sich von solcher Last? [zu Thessalus] Wo aber find' ich Phosphoros?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "테살루스: 저기 저 감옥 안에 계십니다. 스스로 재판관들에게 몸을 내맡기셨답니다. 도대체 그런 어리석음을 이해할 수가 없어요.",
+      "de": "THESSALUS: Er ist in jenem Kerker dort. Er hat sich selbst den Richtern überliefert. Man kann die Torheit nicht verstehn.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "클레오니스: 나는 그가 왜 그랬는지 알아요. 자신의 운명에 도전하려 한 것이오. 부름을 회피하느니 차라리 치욕과 죽음을 견디려는 것이지. 판결은 언제 내려지오?",
+      "de": "KLEONIS: Ich weiß, warum er's tat. Herausfordern wollte er sein Schicksal. Er duldet lieber Schmach und Tod, Als dass er sich dem Ruf entzöge. Wann ist das Urteil zu erwarten?",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "테살루스: 그것은 말씀드리기 어렵습니다 — 애도 행렬이 오는군요. [클레오니스가 두건 아래로 얼굴을 숨긴다.]",
+      "de": "THESSALLIS: Ich kann es dir nicht sagen, — Es kommt ein Trauerzug. [Kleonis verbirgt ihr Gesicht unter der Kappe.]",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[검은 베일을 쓰고 올리브 가지를 든 여섯 명의 젊은 처녀가 리코프론을 포함한 몇몇 군중의 뒤따름을 받으며 바쿠스 신전으로 다가가 제단 앞에 무릎을 꿇는다.]",
+      "de": "[Sechs junge Mädchen in schwarzen Schleiern Olivenzweige tragend, von einigem Volk dahinter begleitet, darunter Lykophron, nähern sich dem Tempel des Bacchus und sinken vor dem Altar auf die Knie]",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "합창장: 오, 이 도시의 수호자 디오니소스여! 우리가 비탄과 궁핍 속에 왔나이다! 우리의 간구와 탄식을 들어 주소서! 이 도시의 고귀한 아들이 카이사르의 진노에 넘겨지려 하나이다. 죽음의 공포가 그를 위협하고 있나이다. 두려움 속에 우리의 영혼이 떨고, 쓰디쓴 눈물이 당신의 발아래 떨어지나이다! — 당신의 자녀들이 간구하오니 — 도우소서!",
+      "de": "DIE CHORFÜHRERIN: O Dionysos, Beschützer dieser Stadt Wir kommen in Jammer und Not! Erhöre unser Flehen, unser Klagen! Ein edler Sohn der Stadt Er soll verfallen Cäsars Zorn. Ihm droht des Todes Schrecken. In Angst erzittern unsere Seelen, Es fallen unsere bittren Tränen Zu deinen Füßen nieder! — Es bitten deine Kinder— hilf!",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "젊은 처녀들 [일제히]: 당신의 자녀들이 간구하오니 — 도우소서!",
+      "de": "DIE JUNGEN MÄDCHEN [einstimmig] : Es bitten deine Kinder — hilf!",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "바쿠스의 대사제 [신전에서 나오며]: 우리 도시의 처녀들이여, 나는 너희의 고통을 아노라. 그러나 너희에게 위로와 희망이 주어지리라. 나는 너희에게 신의 말씀을 선포할 수 있노니, 그분께서 예지자의 입을 통해 너희에게 말씀하셨느니라.",
+      "de": "DER PONTIFEX [aus dem Tempel tretend] Ihr Mädchen unserer Stadt, Ich kenne euren Schmerz. Doch soll euch Trost und Hoffnung werden. Verkünden kann ich euch des Gottes Wort: Er sprach zu euch durch Sehermund.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "군중: 오! 신탁의 말씀이다 — 들어 보자!",
+      "de": "DAS VOLK: O! Ein Orakelwort — hört!",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "바쿠스의 대사제: 한 불경한 자가 도시를 더럽혔으니, 오직 한 영웅만이 우리를 해방할 수 있으리라. 우리 신께서는 당신의 자녀들에게 그 영웅을 보내 주시마 약속하셨느니라. 그러나 그 은총은 오직 태양처럼 찬란하고 별들보다 밝게 빛나는 기적이 일어날 때에만 우리에게 주어질 것이니라. [여인, 청년, 노인이 한 무리를 이룬다.]",
+      "de": "DER PONTIFEX: Ein Frevler hat entweiht die Stadt, Befreien kann uns nur ein Held. Es hat versprochen unser Gott Zu senden diesen Helden seinen Kindern. Doch kann uns werden diese Gnade Nur, wenn ein Wunder sich vollzieht, So strahlend wie die Sonne, Und heller leuchtend als die Sterne. [Die Frau, der junge Mann und der Greis- bilden eine Gruppe.]",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "여인: 그 불경한 자가 누구오?",
+      "de": "DIE FRAU: Wer ist der Frevler?",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "노인: 포스포로스 말고 누구겠소!",
+      "de": "DER GREIS: Kein anderer ist's als Phosphoros!",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "청년: 포스포로스야말로 그 영웅이오!",
+      "de": "DER JUNGE MANN: Den Helden seht in Phosphoros!",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "노인 [고개를 저으며]: 그는 심판을 받게 될 것이오.",
+      "de": "DER GREIS [den Kopf schüttelnd] Er wird gerichtet werden.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "청년 [리코프론에게]: 예지자여, 당신은 무슨 할 말이 있소?",
+      "de": "DER JUNGE MANN [zu Lykophron] : Und was hast du zu sagen, Seher?",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "리코프론: 참된 영웅은 이마의 별을 통해 드러나느니라. 너희 눈에서 안대를 벗겨 버려라! 그러면 그 영웅이 보이리라!",
+      "de": "LYKOPHRON: Der wahre Held wird offenbar Durch einen Stern an seiner Stirn. Die Binde reist von euren Augen: Und sichtbar wird der Held!",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "합창장: 오, 영원한 생성의 환희이신 신이여, 영혼의 생명수여, 대지의 모든 충동을 일깨우시는 이여! 당신의 눈물에서 인간이 싹트고, 당신의 웃음에서 신들이 태어나나이다! 그러니 우리에게 구원자를 주소서 — 우리의 영웅, 우리의 신을 주소서! 젊은 처녀들 [일제히]: 우리의 영웅, 우리의 신을 주소서!",
+      "de": "DIE CHORFÜHRERIN: O Gott der ewigen Werdelust, Du Lebensquelle der Seele, Erreger aller Erdentriebe, Aus deinen Tränen keimen Menschen; Aus deinem Lachen werden Götter! So gib den Retter uns — So gib uns unsern Helden, unsern Gott! DIE JUNGEN MÄDCHEN ((einstimmig] . So gib uns unsern Helden, unsern Gott!",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "바쿠스의 대사제: 처녀들이여, 나를 따라 신전 안으로 들어가자. 이 시간에 한 인간이 심판을 받고 있으니, 그를 위해 기도해야 하느니라.",
+      "de": "DER PONTIFEX: Ihr Mädchen, folgt mir in den Tempel. ln dieser Stunde wird ein Mensch gerichtet. Da sollt ihr für ihn beten.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[젊은 처녀들과 합창장이 대사제를 따라 신전 안으로 들어간다.]",
+      "de": "[Die jungen Mädchen leid die Chorführerin folgen dem Pontifex in den Tempel.]",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "클레오니스 [옆에 떨어져 서서]: 무거운 시간이 다가오고 있어. 내가 무엇을 해야 할까?",
+      "de": "KLEONIS [die abseits steht] : Es naht die schwere Stunde, Was soll ich um?",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "청년: 신탁은 도대체 어떤 신을 말하는 걸까?",
+      "de": "DER JUNGE MANN: Von welchem Gotte spricht, wohl das Orakel?",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "노인: 카이사르를 말하는 것이오!",
+      "de": "DER GREIS: Es spricht von Cäsar!",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "여인: 그리스도를 말하는 것이오!",
+      "de": "DIE FRAU: Von Christus spricht es!",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "리코프론: 새로운 신을 알리고 있느니라!",
+      "de": "LYKOPHRON; Es kündet einen neuen Gott!",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "노인: 그 이름이 무엇이오?",
+      "de": "DER GREIS; Wie heißt er denn?",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "리코프론: 그 이름은 행위가 그것을 증명할 때에야 비로소 드러나느니라. — 예언자의 입이 그토록 기이하게 말하였으나, 그 말씀이 이루어질 때는 더욱 기이하리라.",
+      "de": "LYKOPHRON: Der Name wird erst offenbart, Wenn ihn die Tat erweist. — So seltsam sprach Prophetenmund, Seltsamer noch wird sein, Wenn das Gesprochne sich erfüllt.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "노인: 저 예지자가 하는 말은 언제나 아리송하군.",
+      "de": "DER GREIS: Es wird stets dunkel sein, Was dieser Seher spricht.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "여인: 주교님께 여쭈어 봅시다. 그분은 틀림없이 옳은 답을 아실 것이오.",
+      "de": "DIE FRAU: Wir wollen den Bischof fragen; Er weiß gewiss das Rechte.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "노인: 그분께로 갑시다. 어쨌든 우리는 그리스도교도니까.",
+      "de": "DER GREIS: Zu ihm lasst uns gehen. Da Christen wir doch sind.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[세 사람이 몇몇 군중과 함께 바실리카 성당으로 다가간다.]",
+      "de": "[Die drei, gefolgt von einigem Volk, nähern sich der Basilika.]",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "heading",
+      "ko": "제2장",
+      "de": "2. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "클레오니스, 테살루스, 리코프론, 노인, 여인, 청년, 군중.",
+      "de": "Kleonis, Thessalus, Lykophron, der Greis, die Frau, der junge Mann, Volk.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "노인: 충실한 양 떼의 목자여, 그리스도의 이름으로 당신을 부르나이다. 도시가 비탄에 잠겼으니 우리에게 말씀해 주소서. [바실리카 안에서 종이 한 번 울린다.]",
+      "de": "DER GREIS; Du Hirte deiner treuen Herde, Im Namen Christi rufen wir dich Die Stadt ist in Jammer, sprich zu uns. [Glockenschlag im Innern der Basilika]",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "군중: 그리스도의 이름으로 당신을 부르나이다! [두 번째 종소리가 울린다.]",
+      "de": "DAS VOLK: Im Namen Christi rufen wir dich! [Zweiter Glockenschlag]",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "주교 [문에서 나오며]: 무엇을 청하느냐?",
+      "de": "DER BISCHOF [aus dem Tor tretend] : Was bittet ihr?",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "노인: 고귀하신 주교님, 저희 말을 들어 주소서! 포스포로스가 심판을 받게 되었습니다. 그에게는 무거운 죄가 씌워졌고, 사람들은 그를 카이사르의 적으로 여깁니다. 가장 끔찍한 치욕이 그를 기다리고 있습니다. 그런데 디오니소스의 목소리가 우리에게 기적과, 우리를 궁핍에서 이끌어 낼 영웅을 예고했습니다. 지혜로운 목자시여, 당신께서는 그를 아실 터이니 그가 누구인지 말씀해 주소서!",
+      "de": "DER GREIS: Erhabener Bischof, höre uns! Es soll gerichtet werden Phosphoros. Man zeiht ihn schwerer Schuld; Man sieht des Cäsars Feind in ihm. Die schlimmste Schmach erwartet ihn Die Stimme des Dionysos jedoch Sie kündet uns ein Wunder und den Helden Der aus der Not uns führt. Du musst ihn kennen, weiser Hirte. So sag uns, wer es ist!",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "주교: 이교도 신의 거짓말을 떠들면서 그리스도교도라 자처하다니! 너희는 저 사탄의 집에 발을 들여놓는 것이 부끄럽지도 않느냐? 저 악덕의 소굴이 서 있는 한, 이 백성에게는 오직 음란과 악마의 짓거리만 지배할 뿐이다. — 너희에게 자유를 가져다줄 이교도에 대해 말하고 있느냐? 참된 자유는 오직 한 분, 그리스도 예수를 통해서만 찾을 수 있느니라! 그리고 기적을 기다린다고? 그리스도의 이름으로 교회와 그 종들이 행하는 기적 외에 다른 기적은 없다. 이 도시에는 오직 하나의 기적의 샘만 있으니, 바로 이 목자의 지팡이에 있느니라! 너희는 이교도 신들의 악덕에 더럽혀진 부정한 몸으로 내게 왔다. 그러므로 너희가 우리의 성사에 참여하는 것을 금하노라! 물러가라 —",
+      "de": "DER BISCHOF: Ihr redet von des Heidengottes Lügen Und wollet Christen sein! Ihr schämt euch nicht, zu treten In jenes Haus des Satans? So lange diese Lasterhöhle stehen wird, Wird Unzucht nur und Teufelei Bei diesem Volke herrschen. — Von einem Heiden sprecht: ihr, Der euch Freiheit bringen soll? Die wahre Freiheit ist zu finden Durch Einen nur, durch Christus-Jesus! Und auf ein Wunder wartet ihr? Es gibt nicht andre Wunder, Als jene, die in Christi Namen Verrichten die Kirche und ihre Diener. In dieser Stadt ist eine Wunderquelle nur, Sie ist bei diesem Hirtenstab! Ihr kommt unrein zu mir, Befleckt von Lastern der Heidengötter. Ich verbiete Euch deshalb, teilzunehmen An unsern Sakramenten! Geht —",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "군중 [경악하여]: 그분이 우리에게 저주를 내리셨다!",
+      "de": "DAS VOLK [bestürzt] Den Fluch hat er gesprochen über uns!",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "주교: 오직 너희가 회개할 때에만 벌을 면해 주겠노라.",
+      "de": "DER BISCHOF: Nur wenn ihr Reue übt, Erlass' ich euch die Strafe.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "군중: 회개하겠습니다!",
+      "de": "DAS VOLK: Wir wollen Reue üben!",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "주교: 그럼 들어라! [바실리카 계단을 내려온다.] ...이리 오너라! 그러나 건방진 이마를 드러내지 말라. [위협적으로 주교 지팡이를 들어 올린다.] 죄인으로서 땅에 엎드리거라.",
+      "de": "DER BISCHOF: So hört! [Er steigt die Stufen der Basilika hinunter.] ...Hierher kommt! Doch keine dreisten Stirnen zeigt [Er hebt drohend den Krummstab.] Als Sünder bückt zur Erde euch.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[남녀들이 등을 굽히고 목을 뺀 채 주교 둘레에 원을 이룬다. 주교가 낮고 쉭쉭거리는 목소리로 한 사람씩 귀에 대고 속삭인다.]",
+      "de": "[Männer und Frauen bilden um den Bischof einen Kreis von gekrümmten Rücken und ausgestreckten Hälsen. Der Bischof spricht einem nach dem andern ins Ohr in gedämpften und zischendem Ton.]",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "포스포로스는 카이사르의 적일 뿐만 아니라 악한 세력과 결탁한 자니라. 그는 타우루스 산맥의 흑마술 산에 감히 올라가 사탄을 불러냈느니라. 오직 루치퍼의 아이가 된 자만이 산 채로 그곳을 떠날 수 있고, 나머지는 심연에 빠진다. — 그리하여 죄악의 정욕으로 가득 찬 그는 사막의 성소에서 처녀 한 명을 납치하는 데 성공했느니라. 그녀가 어디로 갔는지 아무도 모른다.",
+      "de": "Des Cäsars Feind nicht nur Ist Phosphoros; er ist sogar Im Bündnis mit den bösen Kräften. Den Berg der schwarzen Zauberei Im Taurus hat frech er bestiegen; Beschworen hat er Satanas. Nur wer ein Kind des Lucifer geworden, Kann lebend diesen Ort verlassen; Die andern sinken in den Abgrund. -Also der Sünden Lüste voll, Gelang es ihm, dem Wüstenheiligtum Der Jungfraun eine zu entführen. Man weiß nicht, wo sie hingekommen.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[군중이 놀람과 공포의 몸짓으로 이의를 제기하려 한다.]",
+      "de": "[Das Volk will Einspruch erheben durch Gebärden des Staunens und des Schreckens.]",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "너희의 영웅이라는 자의 실상이 이러하니라. 지옥의 사자로 드러난 것이다! 그의 모든 악행이 재판관 앞에서 낱낱이 밝혀질 것이다. 그는 겸손히 이 교회의 십자가 앞까지 기어오도록 강요받을 것이며, 바로 이곳에서 기적이 일어날 것이다 — 나의 축복을 통해 카이사르께서도 그를 용서하실 것이니라. 그러나 만약 포스포로스가 다시 한번 카이사르와 우리 하느님의 교회에 맞선다면, 그때 너희는 이렇게 외쳐야 하느니라. 「죄인에게 죽음을! 그에게 죽음을!」 오직 그러한 행동만이 너희를 구원하리라!",
+      "de": "So steht's mit eurem Helden. Als Höllenbote zeigt er sich! Es werden alle seine Missetaten Erwiesen ihm werden vor dem Richter. Er wird gezwungen werden, In Demut hierher zu schleppen sich Bis zu dem Kreuze dieser Kirche; Und hier wird geschehen das Wunder — Es wird durch meinen Segen Verziehen ihm werden auch von Cäsar. Wenn aber je wieder Phosphoras Erzeigen sollte Trotz dem Cäsar Und unseres Gottes Kirche, Dann habt zu rufen ihr «Den Tod dem Sünder! Über ihn der Tod!] Nur solch' Verhalten rettet euch!",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[군중이 공포에 질려 뒤로 물러난다. 주교는 엄숙하게 교회 계단을 올라가 문 앞에서 돌아선다. 주교 지팡이를 내밀고 장엄한 어조로 말한다.]",
+      "de": "[Das Volk weicht mit Schrecken zurück. Der Bischof steigt feierlich die Stufen der Kirche hinauf und wendet sich im Tore um. Mit ausgestrecktem Krummstab spricht er in weihevollem Ton.]",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "너희가 그리 행한다면, 죄의 용서와 나의 사제적 축복을 너희에게 약속하노라.",
+      "de": "Vergebung eurer Sünden Und meinen Priestersegen Versprech' ich euch, wenn so ihr handelt,",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[당황한 군중이 절망적인 몸짓으로 천천히 흩어진다. 여인과 청년과 노인이 맨 마지막으로 퇴장하며, 몇 번이나 뒤돌아보면서 공포의 표정으로 교회 문을 가리킨다.]",
+      "de": "[Die bestürzte Menge verstreut sich langsam mit Gebärden der Verzweiflung Die Frau, der junge Mann und der Greis gehen zuletzt ab, und zeigen, mehrmals sich umwendend, mit Zeichen des Schreckens auf das Kirchentor.]",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "리코프론 [방백]: 저런 인간들이 성사를 지킬 때, 성사는 오직 영혼을 노예화하는 데 쓰일 뿐이로군. [퇴장한다.]",
+      "de": "LYKOPHRON [beiseite] : Es dienen die Sakramente Zur Seelenknechtung nur, Wenn solche Menschen sie behüten. [Er geht ab.]",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "클레오니스: 모두가 그를 대적하고 있어. 카이사르와 온 제국, 주교와 그리스도교도 무리까지. 고통 가득한 이마에 별이 빛나는 그를 그들이 산산조각 내려 하고 있어. — 재판관이 다가오고, 그 뒤로 셀 수 없는 무리가 따르는구나.",
+      "de": "KLEONIS: Er hat sie alle gegen sich, Den Cäsar und das ganze Reich, Den Bischof und die Christenschar. Sie werden ihn zerschmettern, Ihn, dem der Stern erglänzt An seiner schmerzensreichen Stirn. — Der Richter naht und hinter ihm Ein Heer von Menschen ohne Zahl.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[병사들이 들어온다.]",
+      "de": "[Die Soldaten kommen.]",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "이 군중 속에 테오클레스의 가슴에 무기를 꽂을 준비가 되어 있지 않은 자가 하나도 없구나. 이 모든 증오를 쓸어버릴 그대의 불꽃, 그대의 번개는 어디에 있는가? 이 순간 나는 무엇을 해야 하는가? 한 신이 무덤에서 일어나셨고, 그리스도께서는 저주받은 자들을 구원하려고 지옥으로 내려가셨다. 그런데 사랑 속에서 부활한 나에게 사랑하는 영웅을 해방시킬 힘이 없단 말인가? 하늘의 권능들이여, 영혼의 창조자들이여, 지금 자유로운 인간들을 창조하소서! 사랑의 신이여, 나를 도우소서! 어떤 매질도 견딜 수 있도록 내 심장을 금강석처럼 단단하게 하소서! 나의 포스포로스를 구원하고 모든 사슬을 끊어 버릴 불꽃으로 내 팔을 만들어 주소서! — [황홀경에 빠진 듯 두 팔을 펼친다.]",
+      "de": "Und keiner ist in dieser Menge, Der nicht bereit sich zeigt zu stoßen Die Waffe in des Theokles Brust. Wo ist dein Feuer, wo dein Blitz, Hinwegzufegen all den Ilass? Was soll ich tun in diesem Augenblick? Dem Grab entstiegen ist ein Gott, Zur Hölle fuhr der Christus nieder, Verdammte zu erretten. Und ich, in Liebe Auferstandene, Ich soll die Kraft nicht haben, Den geliebten Helden zu befrein? Ihr Himmelsmächte, Seelenschöpfer Erschaffet freie Menschen jetzt! Du Gott der Liebe, hilf mir! härte zum Demant mein Herz, Dass ich ertrage alle Schläge! Zu Flammen lasse meine Arme werden Die alle Ketten sprengen, Die meinen Phosphoros erlösen! — [Sie breitet die Arme JUS wie in Ekstase.]",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "테살루스: 무장한 병사들이 옵니다! 여기서 들킬 수 있어요. 아가씨의 언니 집으로 숨으십시다. [그녀를 이끌고 간다.]",
+      "de": "THESSALUS: Da kommen Waffenträger! Man kann hier uns entdecken. Verbergen wir uns Bei deiner Schwester. [Er zieht sie mit sich.]",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "heading",
+      "ko": "제3장",
+      "de": "3. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "다미스, 프리기우스, 안드로클레스가 급히 들어와 빠른 호흡으로 낮게 이야기한다.",
+      "de": "Damis, Phrygius, Androkles kommen in Eile und sprechen gedämpft in schnellem Rhythmus.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "안드로클레스 [다미스에게]: 내가 지시한 대로 다 실행되었는가?",
+      "de": "ANDROKLES [zu Damis] : Ist ausgeführt, was ich angeordnet?",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "다미스: 도시의 각 성문마다 집 한 채씩에 스무 명씩 숨어 있네. 믿을 만한 자들의 지휘 아래 로마 군단병 수비대를 습격할 신호를 기다리고 있지. 자네도 맡은 일을 준비했는가? 아크로폴리스 기습이 완벽하게 성공할 수 있도록 말이야?",
+      "de": "DAMIS: An jedem Tor der Stadt verbergen sich Je zwanzig Mann in einem Hause; Von sichern Männern angeführt, Erwarten sie das Zeichen, Die Wache der Legionäre anzugreifen. Und auch du hast das deine vorbereitet? Auf dass der Überfall auf die Akropolis In bester Art gelingen kann?",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "안드로클레스: 팔랑크스가 공격 준비를 마쳤네. 야만인들이 세워 둔 경비병들을 덮칠 걸세. — 첫 타격만 성공하면 그다음은 저절로 풀릴 거야. 총독만 먼저 제거하면 백성들도 공격에 가담할 테지. 야만인들은 공포에 질릴 것이고, 봉기는 사방으로 번져 나갈 걸세.",
+      "de": "ANDROKLES: Die Phalanx steht bereit zum Angriff. Sie wird die Wachen überfallen, Die aufgestellt von den Barbaren. — Gelingt uns nur der erste Schlag, So wird sich alles Weitere finden. Ist erst beseitigt der Prokonsul, Dann geht das Volk zum Angriff über. Erschrecken werden die Barbaren, Und die Empörung greift um sich.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "다미스: 신호는 언제 주기로 했지?",
+      "de": "DAMIS: Wann soll das Zeichen gegeben werden?",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "안드로클레스: 사형 선고가 내려지자마자 바로 뒤따를 걸세.",
+      "de": "ANDROKLES: Dem Todesurteil soll es sogleich folgen.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "프리기우스: 하르팔루스를 확실히 죽일 수 있다는 보장이 있는가? 그는 아르고스의 눈처럼 삼엄한 경호를 받고 있어. 백성들은 기적을 기다리고 있는데, 그 기적이 일어나지 않으면 결정적인 순간에 주저앉고 말 걸세.",
+      "de": "PHRYGIUS: Und es besteht kein Zweifel, Dass Harpalus getötet werde? Er wird bewacht mit Argusaugen. Das Volk es wartet auf ein Wunder Und wird, erfolgt dies Wunder nicht, Im rechten Augenblick versagen.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "안드로클레스: 우리가 마땅한 일을 해낸다면, 바로 그것이 기적이 아니겠는가!",
+      "de": "ANDROKLES: Geschieht durch uns das Rechte, So ist das Wunder ja getan!",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "프리기우스: 우리가 치명타를 가하기도 전에 수백 개의 창이 우리 몸을 꿰뚫을 수도 있어. 그리고 우리가 먼저 제압당하고 나면 누가 봉기를 이끌고 싸움의 지휘자가 되겠는가?",
+      "de": "PHRYGIUS: Es können hundert Speere Getroffen haben unsere Leiber, Bevor wir den Todesstoß geführt. Und hat man uns erst überwunden, Wer wird den Aufruhr leiten Und Führer sein im Kampf?",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "다미스: 지금 대의를 망치려는 건가?",
+      "de": "DAMIS: So willst du stören die gute Sache?",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "안드로클레스: 모든 계획이 수포로 돌아가지 않게 하려면 지금 흔들려서는 안 되네.",
+      "de": "ANDROKLES: Wir dürfen jetzt nicht wanken, Soll nicht die ganze Sache scheitern.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "프리기우스: 나는 신들이 보내 주실 징표를 기다리겠네. 그런 징표가 없다면 손가락 하나 까딱하지 않을 걸세. [프리타네움에서 나팔 소리가 울린다.]",
+      "de": "PHRYGIUS: ich warte auf ein Zeichen, Das uns die Götter senden. Und rühren will ich keine Hand, Erfolgt ein solches nicht. [Fanfarenstoß im Prytaneum]",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "안드로클레스: 총독이 다가온다. 조용히 하게!",
+      "de": "ANDROKLES: Es naht der Prokonsul. Schweigt!",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "heading",
+      "ko": "제4장",
+      "de": "4. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "총독 하르팔루스가 릭토르들과 전령을 앞세우고 프리타네움에서 나온다. 그는 계단 위 집정관 의자에 앉는다. 그 뒤, 무대 뒤편 주랑에는 군단병들이 도열한다. 사방에서 군중이 몰려들어 아고라를 가득 메운다. 청년, 여인, 노인이 한 무리를 이룬다. 알케타스가 바쿠스 여사제 차림의 세 헤타이라 아글라에, 키테리스, 미말로네와 함께 들어와 왼쪽 바쿠스 신전 계단에 앉는다. 마디 진 지팡이에 기댄 예지자 리코프론이 그들 발치에 앉는다. — 오른쪽 바실리카 성당 문 아래에는 망토 두건으로 머리를 가린 클레오니스가 나타난다. — 세 음모자 다미스, 안드로클레스, 프리기우스가 무대 중앙을 차지한다.",
+      "de": "Der Prokonsul Harpalus- tritt aus dem Prytaneum, ihm voran schreiten die Liktoren und der Herold. Er nimmt auf dem ku-rulischen Stuhle Platz, oberhalb der Treppe Hinter ihm, im Portikus des Hintergrundesreihen sich die Legionäre auf Das Volk strömt von allen Seiten und füllt die Agora. Der junge Mann, die Frau und der Greis bilden eine besondere Gruppe. Alcetas kommt mit den drei Hetären: Agiere, Cytheres, Mirna-Ione, in Bacchantinnentracht. Sie lassen sich links auf die Stufen des Baz.-chusternpels nieder. Der Seher Lykophron, auf einen knotigen Stock gestützt, setzt sich zu ihren Füßen. — Rechts, unter dem Tor der Basilika, erscheint Kleonis, den Kopf in der Kappe des Mantels verborgen. — Die drei Verschworenen Da-mis, Androkles, Phrygius nehmen die Mitte der Bühne ein.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "알케타스: 판결이 집행되는군. 볼거리가 생겼어. 그 재미를 즐겨 보자고.",
+      "de": "ALCETAS: Ein Urteil wird vollstreckt. Da gibt es was zu sehen. Wir wollen den Reiz genießen.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "아글라에 [빈정대며]: 디오니소스의 아들이 지금 이 순간까지도 그 아름다움을 간직하고 있을까 — ?",
+      "de": "AGLAË [ironisch] : Obwohl Dionysos Sohn Bewahrt sich hat seine Schönheit Noch bis zu dieser Stunde — ?",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "키테리스 [경멸하며]: 그토록 순수하고...",
+      "de": "CYTHERIS [verächtlich] : So rein...",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "미말로네 [씁쓸하게]: 그토록 강인하게!",
+      "de": "MIMALONE [bitter] So stark!",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "아글라에: 회초리 매질을 당하면서도 내 술잔을 떠올릴까?",
+      "de": "AGLAE: Ob unter Rutenstreichen Er meines Bechers wohl gedenkt?",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "키테리스: 그가 거절했던 내 장미꽃들도?",
+      "de": "CYTHERES: Und meiner Rosen, die verschmäht er hat?",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "미말로네: 그리고 내 마법의 지팡이도? —",
+      "de": "MINIALONE: Und meines Zauberstabes? —",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[세 명의 릭토르가 맨머리에 옆구리에 칼을 찬 포스포로스를 끌고 들어와 총독 오른쪽에 세운다.]",
+      "de": "[Drei Liletoren führen Phosphoros hinein, barhaupt, das Schwert an der Seite und stellen sich zur Rechten des Prokonsuls auf]",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "다미스: 저기 있구나... 어쩌면 저리 창백할까!",
+      "de": "DAMIS: Da ist er ... Wie blass er ist!",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "알케타스: 마음이 변한 것 같지는 않은데!",
+      "de": "ALCETAS: Er scheint nicht anderen Sinnes!",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "프리기우스: 완전히 짓밟혔군.",
+      "de": "PHRYGIUS: Er ist zermalmt.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "클레오니스 [기둥에 기대며]: 정신이 아득해져 와.",
+      "de": "KLEONIS [an einen Pfeiler gelehnt] : Die Sinne schwinden mir,",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[광장에 동요의 웅성거림이 퍼진다.]",
+      "de": "[Ein Murmeln der Aufregung geht durch den Saal.]",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "전령: 모두 침묵하라. 총독께서 말씀하신다. —",
+      "de": "DER HEROLD: Zu schweigen haben alle. Der Prokonsul redet. —",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "하르팔루스 [집정관 의자에 앉아]: 이 도시의 자녀들은 아가톤의 아들 테오클레스, 그대에게서 가장 뛰어난 인물 중 하나를 보았다. 정신과 행운의 가장 높은 선물들이 그대에게 아낌없이 주어졌지. 그대가 이 땅을 다스리는 권능인 황제와 교회를 존중했더라면, 그대는 진정 디오니시아 시민들 가운데 으뜸이 되었을 것이고, 나아가 제국 전체의 거물이 되었을 것이다. 그대의 아버지는 고귀한 고관이었고 어머니는 경건한 여인이었다. 그러나 그대의 영혼은 마치 사나운 악령을 아버지로, 바쿠스 여사제를 어머니로 둔 듯하구나. 어린 시절부터 거침없는 그대 심장에는 오만이 깃들어 있었고, 겸손은 늘 그대에게 낯선 것이었다. 그리스도의 십자가 앞에서도, 황제의 초상 앞에서도 그대는 겸손을 느끼지 못했다. 그대는 궁정과 제국의 축제를 멀리했고, 이교도 신전을 찾은 것도 오직 우리와 싸울 무기를 그대 정신을 위해 얻으려는 것뿐이었다. 그대에게는 어떤 신에 대한 참된 경외와 경배도 없었다. 오직 자기 자신 안에서만 신과 세상의 주인을 찾았지. 그대의 여행은 음모를 위한 것이었다. 7년 동안 온 나라를 떠돌아다닌 그대의 의도는 수상하기 짝이 없었다. 이집트와 칼데아에 가서 흑마술을 탐구하려 했고, 알렉산드리아와 아테네에도 불순한 목적으로 발을 들였으며, 카이사르의 도시 로마에까지 적대적인 마음을 품고 들어갔다. 발길이 닿는 곳마다 그대는 의심과 투쟁과 거친 반역의 영을 키웠다. 모든 것을 보시는 카이사르의 눈이 끊임없이 그대를 주시하고 있었으나, 그대가 고향으로 돌아올 때까지 폐하께서는 관용으로 그대를 지켜보셨다. 그런데 그대의 첫 행동이 무엇이었던가? 어두운 밤에 황제의 초상에 자신의 피로 불경한 글귀를 적는 것이 목격되었다. 황제의 대리인이자 임명된 재판관으로서, 나는 그대에게 우리 황제를 모독한 유죄를 선고한다. — 어떻게 변론하겠느냐? 그대가 바랄 수 있는 것은 오직 황제의 자비뿐이다. 그대의 목숨은 내 손안에 있다. 그대는 위협적인 창들과, 그대의 건방진 오만이 신들의 진노를 불러들일까 두려워하는 동포들에게 둘러싸여 있다. 교회와 제국이 그대의 검은 죄악을 고발하고 있다. 무엇으로 자신을 변론하겠느냐?",
+      "de": "HARPALUS [auf dem Prätorstuhle sitzend] : Die Kinder dieser Stadt Erblickten einen ihrer Besten In dir, Theokles, Sohn des Agathon. Die höchsten Gaben des Geistes und des Glücks Sie sind in vollem Maße dir geworden. Du hättest unter Dionysias Bürgern Der erste wahrlich werden können. Ja mehr noch, ein Großer im Reiche selbst, Wenn du geachtet hättest Kaiser und Kirche, Die Mächte, welche herrschen auf der Erde. Dein Vater war ein hoher Würdenträger Und deine Mutter eine fromme Frau. Doch scheint es, als ob deine Seele Zum Vater hätte einen wilden Dämon Und eine Bacchantin zur Mutter. Der Hochmut lebte seit der Kindheit In deinem ungestümen Herzen, Und Demut war stets dir fremd, Empfinden konntest du sie nicht, Im Anblick des Kreuzes Christi, Noch vor des Kaisers Bildnis. Du hast dich ferngehalten Von Festen des Hofes und des Reichs, Besuchtest du die Heidentempel, Es war nur, um zu finden dort Für deinen Geist die Waffen, Die uns bekämpfen sollten. Die echte Achtung und Anbetung, Sie fehlten dir gegen jeden Gott. In dir allein suchtest du Den Gott und Herrn der Welt. Deine Reisen galten der Verschwörung, Du hast durch sieben Jahre Durchwandert alle Länder; Geheimnisvoll war deine Absicht. Du warst in Ägypten und Chaldäa. Erforschen wolltest du daselbst Die schwarzen Zauberkünste. Es führten keine guten Ziele dich Nach Alexandrien und nach Athen. Und auch die Stadt des Cäsars, Rom, Betratest du mit Feindessinn. Wohin du auch die Schritte lenktest, Du)u nährtest den Geist des Zweifels, Des Kampfes und wilder Empörung. Es war des Cäsars Auge, des allsehenden, Auf dich gerichtet, unablässig; Er sah mit Milde auf dich, Bis du zurück in deine Heimat kamst. Und weiches war nun deine erste Tat? Man konnte dich belauschen, Wie du in finstrer Nacht An Cäsars Bildnis schriebst Die frevelhaften Worte Mit deinem eignen Blut. Als Kaisers Stellvertreter Und als dein bestellter Richter Erkenne ich dich schuldig Der Schmähung unseres Kaisers. — Wie kannst du dich verteidigen? Auf nichts zu hoffen hast du, Als auf des Kaisers Gnade. Dein Leben ist in meiner Hand. Du stehst umringt von drohenden Speeren Und von erschreckten Volksgenossen, Auf welche dein frecher Übermut Den Zorn der Götter lenken wollte. Die Kirche und das Reich, Sie klagen schwarzer Tat dich an. Womit verteidigst du dich",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "포스포로스: 나는 변론하지 않겠소. 당신의 말 한마디로 끝날 수 있는 내 목숨을 변론하는 것은 내게 어울리지 않소. 나는 스스로 자유롭게 출두했소. 나의 마지막 말은 재판관들을 향한 것이 아니라, 나의 디오니시아, 그대를 향한 것이오. 그대는 영웅들이 살던 옛적부터 오늘날까지 자유 도시였소. 왕의 백성들의 동맹이었을 뿐, 결코 로마의 신민이었던 적은 없소. 그대의 아들들이 위대한 알렉산드로스 대왕을 위해 싸운 것은 자유 의지였으며, 오늘날까지 로마인들에게 맞서 왔소. 스스로 그리스도교도라 칭하는 자가 나타나기 전까지는 모든 황제가 그대의 자유를 존중했소. 그는 교회를 보호한다고 내세우지만, 실은 이 도시를 노예로 삼으려 할 뿐이오. 그는 우리에게서 아르콘들과 프라트리아들, 그리고 우리의 자랑스러운 팔랑크스를 빼앗으려 하오. 우리는 도시가 지닌 외적 재산을 넘겨주는 것을 거부하지 않았고, 그만큼 거친 힘에 굴복했소. 그러나 그 모든 것에도 불구하고 우리에게 단 하나 남아 있던 것이 있었으니, 우리에게 거룩한 장소, 늘 꽃과 청춘의 첫 열매로 장식되어 우리의 마음을 우리의 영, 「신들의 혈통 중 마지막으로 태어난 분」께로 이끌던 바로 그 제단이었소. 그 신 앞에 설 때 우리의 자유로운 심장은 스스로에게 말했소. 「우리는 다른 보물들과 전사의 영광과 지배권을 포기할 수 있다. 우리에게는 희망이 있으므로.」 그러나 너희의 카이사르는 우리 영혼의 성소, 재생의 희망마저 빼앗으려 했소. 그래서 우리의 제단 자리에 자기 자신의 초상을 세우게 한 것이오. 그런 모독이 디오니시아의 영혼을 죽이려 할 때 고통의 외침 한마디 없이 죽는다면, 그것은 디오니시아의 영혼에 걸맞지 않은 일이오. 그 마지막 아들인 내가 바로 그 외침을 목구멍에서 토해 낸 것이오. 「하르모디오스」라고 서명된 그 글귀를 피로 적은 것은 바로 나요. 다른 이름들은 내게 의미가 없소. 다만 이 이름으로 나는 죽고 싶소. —",
+      "de": "PHOSPHOROS: Ich will mich nicht verteidigen. Unwürdig scheint es mir, Mein Leben zu verteidigen, Das eines deiner Worte enden kann. Ich habe frei mich ausgeliefert. Nicht meinen Richtern gelten meine letzten Worte. Sie gelten dir, mein Dionysia. Du warst bis heute eine freie Stadt, Seit jenen Zeiten, da deine Helden lebten. Verbündete warst du des Königsvolkes, Doch niemals Untertanin Roms. Es war der freie Wille deiner Söhne, Zu kämpfen für den großen Alexander. Den Römern widerstanden sie bis heute. Geachtet haben ihre Freiheit alle Kaiser, Bis jener kam, der Christ sich nennt. Die Kirche gibt er vor zu schützen, Doch knechten will er nur die Stadt. Er will uns die Archonten und Phratrien Und unsere stolze Phalanx rauben. Geweigert haben wir uns nicht, Zu überliefern, was an äußern Gütern Die Stadt ihr eigen nannte, Soweit ergaben wir uns roher Kraft. Doch eines war trotz allem uns geblieben Die Stätte, die uns heilig- war, Die stets geschmückt mit Blumen Und mit der Jugend Erstlingsgaben, Den Sinn uns lenkt zu unserm Geist, Zum Letztgebornen aus dem Götterstamme. Wenn wir vor diesem Gotte standen, Da sagten sich unsere freien Herzen: Verzichten können wir auf andere Schätze, Auf Kriegerruhm und Herrschaft; Denn unser ist die Hoffnung. Doch euer Cäsar hat uns rauben wollen Das Heiligtum unserer Seelen, Die Hoffnung einer Wiedergeburt. Er ließ deshalb sein eigenes Bild An unsere Opferstätte setzen. Unwürdig wär's für die Seele Dionysias, Zu sterben ohne Schrei des Schmerzes, Wenn solcher Frevel sie ertötet. Ich war's, der letzte ihrer Söhne, Dem dieser Schrei sich aus der Kehle presste. Ich habe die Worte mit Blut gezeichnet, Die mit Harmodius unterschrieben. Die andern Namen gelten mir nicht; Mit diesem aber möcht' ich sterben. —",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "하르팔루스: 내가 인내심을 갖고 들어 준 것으로 충분하다. 그런 말은 더 이상 필요 없다. 이제 네 공범들이 누구인지 말해야 할 것이다.",
+      "de": "HARPALLTS: Es ist genug, was in Geduld Ich angehört. Nichts weiter von alledem. Du hast uns noch zu sagen, Wer deine Mitverschwornen sind,",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "포스포로스: 오, 내게 공범들이 있기만 했더라도! 이 침묵하는 도시와 공포에 질린 사람들을 보고도 내가 얼마나 홀로 서 있는지 모르겠소? 승리를 즐기시오. 당신에게 맞선 자는 오직 나 하나뿐이니.",
+      "de": "PHOSPHOROS: O, wenn ich sie doch hätte! Erkennst an dieser stummen Stadt, An diesen angsterfüllten Menschen Du nicht, wie allein ich stehe. Du magst den Sieg genießen; Denn Einer nur hat dir getrotzt.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "하르팔루스: 공범이 분명히 있다! 그자들을 알아내겠다. 이것이 판결이다.",
+      "de": "HARPALUS: Du hast sie doch! Ich will sie kennen. Dies ist das Urteil.",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "군중 속의 목소리들: 오, 자비를, 자비를! 전령: 침묵하라! 판결을 들어라!",
+      "de": "STIMMEN IM VOLK: O Gnade, Gnade! DER HEROLD; Ihr habt zu schweigen. Das Urteil hört euch an!",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "하르팔루스: 위대한 카이사르를 모독한 죄로 너는 백 번 죽어 마땅하다! 너는 황제의 초상 앞에서 죽게 될 것이다. 그러나 죽기 전에 너의 모든 동료 시민들 앞에서 채찍질의 형벌을 받으리라. [군중 속에서 분노의 웅성거림이 인다.] 다만 한 가지 경우에 한해 황제께서는 네 형벌을 감면해 주려 하신다 — 만약 이 형벌을 함께 감내할 친구가 네 곁에 나선다면, 사형을 면해 주고 그 대신 종신 추방에 처할 것이다. 오레스테스여, 너를 위해 필라데스가 나타나는지 어디 한번 보자.",
+      "de": "HARPALUS: Den Tod verdienst du hundertfach Durch deine Lästerung des großen Cäsar! Vor seinem Bildnis sollst du sterben. Doch wirst du vor dem Tode Erleiden die Strafe der Auspeitschung Vor allen deinen Mitbürgern. [Murmeln der Entrüstung im Volk] Doch will in einem Falle der Kaiser Gemildert wissen deine Strafe — Die Todesstrafe soll dir erlassen werden Dafür aber wirst du lebenslang In die Verbannung gehen, Wenn dir ein Freund zur Seite steht, Der diese Strafe mit erdulden will. Wir wollen sehen, ob ein Pylades Sich finden wird für dich, Orestes.",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "다미스 [안드로클레스와 프리기우스에게]: 나는 그에게 신의를 지키겠네! 자네들이 하르팔루스를 처단하지 않는다면, 나는 친구를 따르겠어.",
+      "de": "DAMIS [zu Androkles und Phlygius] : Ich werde treu ihm bleiben! Wenn ihr nicht Harpalus ermordet, So folge ich dem Freunde.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "프리기우스: 스스로 파멸로 뛰어드는 짓이야! 하르팔루스가 이런 계략으로 음모자들을 색출하려는 게 보이지 않는가!",
+      "de": "PHRYGIUS: Du läufst in dein Verderben, Erkennen müsstest du doch, Dass Harpalus durch solche List Die Verschworenen finden will!",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "안드로클레스: 치명타를 날릴 순간이 왔네.",
+      "de": "ANDROKLES: Der Augenblick ist da, Den Todesstoß zu führen.",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "프리기우스: 군단병들이 얼마나 날카롭게 우리를 주시하고 있는지, 백성들이 얼마나 공포에 질려 있는지 보지 못하다니 어리석군. 지금은 아무것도 할 수 없어.",
+      "de": "PHRYGIUS: Es ist töricht, nicht zu sehen, Wie scharf die Legionäre Die Augen auf uns richten, Und das Volk ist angsterfüllt. Wir können jetzt nichts tun.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "전령: 테오클레스를 따라 추방길에 오를 자 누구인가? 모습을 드러내라!",
+      "de": "DER HEROLD: Wer will Theokles folgen In die Verbannung? Er zeige sich!",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "[세 음모자가 의논하듯 바짝 붙어 서 있다. 프리기우스가 칼자루에 손을 얹고 뛰쳐나가려는 다미스와 안드로클레스를 붙잡아 말린다.]",
+      "de": "[Die drei Verschworenen stehen dicht beieinander, wie um zu beraten. Phrygius hält Damis und Androkles zurück, welche, die Hand am Schwertgriff, bereit sind vorzustürzen.]",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "하르팔루스: 디오니시아의 시민들이여, 너희를 증인으로 부르노라! 우리 주군 카이사르의 적을 친구로서 따르려는 자는 단 한 명도 나타나지 않았다. — 하르모디오스여, 네게 용기를 줄 영을 불러 보아라. 릭토르들아, 저자를 묶고 채찍질하라!",
+      "de": "HARPALUS: Ihr Bürger Dionysias, Ich rufe euch, zum Zeugnis auf: Es hat sich keiner gefunden, Der folgen will als Freund Dem Feinde Cäsars unseres Herrn. — Harmodius, so rufe an Den Geist, der Mut dir geben kann. Liktoren, bindet ihn und peitscht ihn!",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "[릭토르들이 포스포로스의 두 손을 등 뒤로 묶고 무릎 꿇린 뒤 회초리를 치켜든다. 군중 사이로 전율이 흐른다.]",
+      "de": "[Die Liktoren binden Phosphoros die Hände auf den Rücken, zwingen ihn niederzuknien und heben die Ruten. Ein Erschauern geht durch die Massen.]",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "클레오니스 [두건과 망토를 벗어 던지고 릭토르들에게 달려들어 회초리를 빼앗으며 외친다]: 오, 멈춰라, 이 비열한 자들아! [총독과 군중을 향해 돌아선다.] 디오니시아가 낳은 마지막 자유인의 곁에 서는 친구가 하나도 없구나. 그렇다면 내가 그와 함께 추방이든 죽음이든 겪겠소! [그녀는 두 손으로 포스포로스의 머리를 감싸 안고 그의 이마에 입을 맞춘다. 그리고 단검으로 그의 포박을 끊어 버린다. 모두가 경악한다.]",
+      "de": "KLEONIS [wirft Kappe und Mantel zurück, stürzt sich auf die Liktoren, entreißt ihnen die Ruten und ruft] : O haket ein, ihr Elenden! [Sie wendet sich zum Prokonsul und zum Volk.] Es steht kein Freund zur Seite Dem letzten freien Mann, Den Dionysia geboren. Ich aber will mit ihm erleiden Verbannung oder Tod! [Sie nimmt Phosphoros' Kopf in beide Hände und küsst ihm die Stirn. Mit einem Dolch durchschneidet sie seine Fesseln. Alle sind verwirrt.]",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "포스포로스 [몸을 일으키고 놀라움에 잠시 넋을 잃고 서 있다]: 클레오니스, 오 클레오니스여! 죽음처럼 차가운 내 이마에 내린 불의 세례였구려. 나를 깨울 수 있는 것은 오직 그대의 입술뿐이었소!",
+      "de": "PHOSPHOROS [richtet sich auf und bleibt einen Augenblick starr vor Staunen] : Kleonis, o Kleonis! Das war die Feuertaufe Auf meine todeskalte Stirn. Erweckung konnte mir allein Von deinen Lippen kommen,",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "[군중 속에서 큰 동요가 일고 소란이 커진다.]",
+      "de": "[Große Bewegung im Volke und wachsender Tumult]",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "여인: 기적이 일어났다, 기적이야!",
+      "de": "DIE FRAU: Ein Wunder ist geschehn, ein Wunder!",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "노인과 청년: 우리에게 예고된 바로 그 영웅이다!",
+      "de": "DER GREIS UND DER JUNGE MANN: Der Held, der uns verkündet!",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "군중의 일부: 사막에서 온 처녀다!",
+      "de": "EIN TEIL DES VOLKES: Die Jungfrau aus der Wüste!",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "군중의 다른 일부: 포스포로스, 클레오니스! 클레오니스, 포스포로스!",
+      "de": "EIN ANDERER TEIL DES VOLKES: Phosphoras Kleonis! Kleonis Phosphoros!",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "모두: 이건 기적이다! 그들을 구하자!",
+      "de": "ALLE: Ein Wunder ist das! Wir wollen sie erretten!",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "포스포로스 [칼을 뽑으며]: 하르모디오스는 살아 있다! 나를 따르라, 형제들이여!",
+      "de": "PHOSPHOROS [sein Schwert ziehend] : I Iarmodius, er lebt! Mir nach, ihr Brüder!",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "하르팔루스 [일어서며 릭토르들과 군단병들에게]: 저 불경한 자들을 체포하라!",
+      "de": "HARPALUS [aufstehend zu den Liktoren und Legionären] : Ergreift die Frevler!",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "다미스, 안드로클레스, 프리기우스 [칼을 뽑아 들고 하르팔루스에게 달려들며 일제히 외친다]: 총독에게 죽음을!...",
+      "de": "DAMIS, ANDROKLES UND PHRYGIUS [stürzen mit gezücktem Schwert auf Harpalus, ein Schrei] : Der Tod dem Prokonsul! ...",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "[치명상을 입은 하르팔루스가 집정관 의자 위로 쓰러진다.]",
+      "de": "[Harpalus, zu Tode getroffen, sinkt auf den kurulischen Stuhl.]",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "포스포로스 [칼을 하늘로 향한 채 하르팔루스 앞에 미동도 없이 서서]: 디오니시아의 영혼이 복수하노라! 이 도시 위를 다스리는 영께 너의 영혼을 올려 보내라.",
+      "de": "PHOSPHOROS [der unbeweglich vor Harpalus dastand, das Schwert zum Himmel gerichtet] : Die Seele Dionysias rächt sich! Erhebe die deine zu dem Geiste, Der waltet über dieser Stadt,",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "하르팔루스: 신들의 혈통 중 마지막으로 태어난 분이여! 포스포로스! — [숨을 거둔다.]",
+      "de": "HARPALUS: Der Letztgeborne aus dem Götterstamme! Phosphoros! — [Er stirbt]",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "[군단병들이 음모자들에게 달려들려 하지만, 군중이 그들을 가로막아 무장을 해제시키고 밀어낸다. 하르팔루스의 시신이 옮겨진다. — 클레오니스가 포스포로스의 품에 안긴다. 두 사람은 프라이토리움 위에서 서로 끌어안고 서 있다... 무대 뒤 왼쪽에서 강렬한 심벌즈 소리가 울린다. 연인은 서로를 바라보는 데 몰두한 채 미동도 하지 않는다.]",
+      "de": "[Die Legionäre haben den Versuch gemacht, sich auf die Verschworenen zu stürzen. Sie werden von den Volksmassen aufgehalten, die sie entwaffnen und zurückdrängen. Die Leiche des Harpalus wird fortgetragen. — Kleonis wirft sich in Phosphoros' Arme. Sie stehen umschlungen, oben auf dem Prätorium ... Ein starker Zimbelschlag ertönt links hinter der Bühne. Die Liebenden bleiben unbeweglich, in gegenseitigem Anblick versunken.]",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "다미스 [무대 앞쪽으로 달려 나오며]: 심벌즈가 울린다! 우리 도시의 성문이 해방되었다!",
+      "de": "DAMIS [stürzt in den Vordergrund der Bühne] : Die Zimbeln tönen, Die Tore unserer Stadt sind frei!",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "[오른쪽에서 나팔 소리가 울린다.]",
+      "de": "[Fanfarenstoß rechts]",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "안드로클레스 [마찬가지로]: 나팔 소리가 울린다! 아크로폴리스가 다시 우리 손에 들어왔다는 신호다!",
+      "de": "ANDROKLES [ebenso] : Die Fanfare tönt, Das Zeichen ist's, dass die Akropolis In unseren Händen wieder ist!",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "프리기우스 [마찬가지로]: 저 소리가 멀리까지 울려 퍼지는구나! 내일이면 디라폴리스도 자유로워질 것이다. 로마의 멍에를 부숴 버릴 것이다. 왕의 아들인 내가 감히 그리 말하노라!",
+      "de": "PERYGIUS [ebenso] : Die Töne klingen wieder in der Ferne! Dyrapolis wird morgen frei sein. Das Joch der Römer wird es brechen. Ich wage, dies zu sagen, ich, der Königssohn.",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "포스포로스 [클레오니스의 품에서 벗어나며]: 오 디오니시아여, 이로써 그대는 자유로워졌도다! 그대 기쁨의 소리와 희망의 횃불이 도시에서 도시로 날아가 온 세상에 선포하게 하라. 낡은 사슬은 부서졌으며, 인간의 심장 속에 신이 살아 계시고, 대지로부터 불멸의 기쁨이 솟아오른다고! [군중이 아고라 둘레에 큰 원을 이룬다. 세 음모자가 한가운데에 선다.]",
+      "de": "PHOSPHORAS [Kleonis' Armen sich entreißend]: So bist du frei, o Dionysia. Die Klänge deiner Freude, Die Fackeln deiner Hoffnung, Sie mögen fliegen von Stadt zu Stadt; Verkündigen sollen sie der Welt: Gebrochen sind die alten Ketten; Es ist ein Gott in Menschenherzen Und aus der Erde strömt Die Freude, die unsterblich ist. [Das Volk bildet einen großen Kreis um die Agora. Die drei Verschworenen stehen in der Mitte.]",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "모두: 클레오니스 만세, 포스포로스 만세! 그대가 디오니시아의 아르콘이다!",
+      "de": "ALLE: Kleonis Heil und Phosphoros — Heil! Du bist Archont von Dionysia!",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "포스포로스 [클레오니스의 손을 잡고 프라이토리움에서 내려오며]: 오 나의 디오니시아 형제들이여, 너희 영혼 속에 살아 있는 감사는 내가 아니라 이 영웅적인 처녀에게 바쳐져야 마땅하오. 그녀가 너희에게 자유를 가져다주었소. 그녀의 팔은 적들의 모든 창보다 강했고, 그녀 눈의 불꽃은 너희 사제들의 횃불보다 밝게 빛났소. 그녀 가슴속의 힘은 내 포박을 끊고, 너희의 칼을 뽑게 하며, 우리 도시의 대지로부터 승리를 일구어 내기에 충분했소. 클레오니스여, 그대가 나를 사랑하는지 내가 어찌 물을 수 있겠소? 그대가 해방의 팔로 나를 감싸 안은 순간부터 그대 사랑의 힘이 내 혈관 속에 흐르는 것을 느끼고 있는데. 그러니 내 아내가 되어 나의 운명을 함께 나누어 주겠소?",
+      "de": "PHOSPHOROS [steigt vorn Priitorium hinab, Kleonis an der Hand haltend] : O meine Brüder Dionysias, Nicht mir, dieser Heldenjungfrau Gebührt der Dank, der in euren Seelen lebt. Sie hat die Freiheit euch gebracht. Es waren ihre Arme stärker Als alle Speere der Feinde. Das Feuer ihrer Augen überstrahlte Die Fackeln eurer Priester, Die Kraft in ihrer Brust war stark genug Zu sprengen meine Fesseln, Zu ziehen eure Schwerter, Und aus dem Boden unserer Stadt Den Sieg erstehn zu lassen. Kleonis, ob du mich liebst Wie könnt ich dieses fragen, Da ich die Kraft aus deiner Liebe in meinen Adern strömen fühle. Seit du befreiend die Arme Um mich geschlungen hast. So willst du Gattin mir sein Und teilen mein Geschick?",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "클레오니스: 나의 영웅이요 나의 지아비여, 나의 신이요 내 삶의 꿈이여! 그대와 함께 죽음과 삶을, 천국과 지옥을, 영원과 무(無)를 나누는 것보다 더 고귀한 운명이 내게 어찌 있을 수 있겠소. 그대가 아직 스스로를 찾지 못했을 때부터 그대의 본질은 내 생각 속에 살아 있었소. 그리고 이제 그대가 영웅이요 승리자가 되었으니, 나는 오직 그대 안에서만 존재하겠소. —",
+      "de": "KLEONIS: Mein Held und mein Gemahl. Mein Gott und meines Lebens Traum, Mit dir zu teilen Tod und Leben, Den Himmel und die Hölle, Die Ewigkeit so wie das Nichts: Es kann kein edler Los mir fallen. Dein Wesen lebte einst in meinem Denken, Da du noch nicht gefunden dich selbst. Und jetzt will ich in dir nur sein, Da Held du bist und Sieger. —",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "[두 사람은 황홀한 듯 여러 차례 입을 맞추고 서로를 바라보는 데 깊이 잠긴다. — 세 명의 바쿠스 여사제가 연인의 모습에 매혹된 듯 바쿠스 신전 계단을 내려와 긴장된 호기심으로 그들을 바라보다가 문득 멈춰 선다.]",
+      "de": "[Sie küssen sich mehrmals wie begeistert und bleiben in gegenseitiger Betrachtung versunken. — Die drei Bacchantinnen sind von den Stufen des Bacchustempels hinuntergestiegen, wie gebannt durch den Anblick der Liebenden, die sie mit gespannter Neugierde betrachten. Plötzlich bleiben sie stehen.]",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "아글라에: 그녀의 입술이 그의 갈증을 풀어 주는데 내 술잔이 무슨 소용이람? [시선을 돌리고 고개를 숙인다.]",
+      "de": "AGLAË: Was soll noch mein Becher Wenn ihre Lippen den Durst ihm löschen? [Sie wendet die Augen ah und senkt das Haupt.]",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "키테리스: 그녀의 미소 앞에 내 꽃들이 시들어 버렸어. [기절하듯 신전 계단에 주저앉는다.]",
+      "de": "CYTHERES: Vor ihrem Lächeln welken meine Blumen. [Sie sinkt wie ohnmächtig auf die Stufen des Tempels nieder.]",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "paragraph",
+      "ko": "미말로네: 그렇다면 이 사랑 앞에 이 티르소스도 부러져 버려라!... [티르소스를 두 동강 내어 계단에 던지고 절망에 몸을 웅크린다.]",
+      "de": "MIMALONE: So breche dieser Thyrsus Vor dieser Liebe! ... [Sie bricht ihren Thyrsus in zwei Teile und wirft sich auf die Treppe, indem sie sich vor Verzweiflung krzimmt.]",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "알케타스 [두 사람에게 시선을 고정한 채]: 그들의 아름다움이 나를 굴복시켰군.",
+      "de": "ALCETAS [die Augen auf das Paar gerichtet] : Ihre Schönheit hat mich besiegt.",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "paragraph",
+      "ko": "리코프론: 영혼의 폭군들이여, 떨어라! 영원한 신들이여, 굽어보소서! 이러한 인간들의 심장 속에 살아 있는 사랑의 힘을 기뻐하소서! 이러한 도시의 심장부에서 활동하는 저 영웅의 쌍을 보며 환희하소서! —",
+      "de": "LYKÖPHRON: Erzittert, Tyrannen der Seele, Ihr ewigen Götter schaut herab. Erfreut euch an der Liebe Macht, Die lebt. im Ilerzen solcher Menschen. Ergötzt euch an dem Heldenpaar, Das wirkt im Herzen solcher Stadt. —",
+      "en": ""
+    },
+    {
+      "id": "b131",
+      "type": "heading",
+      "ko": "제6장",
+      "de": "6. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b132",
+      "type": "paragraph",
+      "ko": "같은 인물들, 주교.",
+      "de": "Dieselben, der Bischof",
+      "en": ""
+    },
+    {
+      "id": "b133",
+      "type": "paragraph",
+      "ko": "주교 [바실리카에서 격렬하게 나오며]: 천인공노할 일이 벌어졌구나! 자신의 재판관을 살해하고 백성을 현혹하며, 우리 하느님께 바쳐진 처녀를 약탈한 자여! 네 죄악의 희생자들이 너를 수장으로 추대하려 하는구나. 그러나 우리 교회의 종인 내가 요구하노니, 대답하라! 너는 누구의 이름으로 그 지옥의 흑마술을 행하였느냐? 네가 그 마력을 어디서 얻었는지 드러나는 순간 하늘의 진노가 너를 칠 것이다. 이 목자의 지팡이에 걸고 명하노니, 카이사르와 교회의 적으로서 네가 섬기는 신이 누구인지 고백하라! 순종하지 않으면 너를 저주하겠노라.",
+      "de": "DER BISCHOF [tritt heftig aus der Basilika] : Ein Unerhörtes ist geschehn! Du Mörder deines Richters, Der du das Volk verführtest Und Räuber einer Jungfrau wurdest, Die unserm Gott geweiht. Sie wollen dich zum Oberhaupt, Die deiner Sünde Opfer sind. Ich aber, der Diener unserer Kirche, Ich fordere, dass du Rede stehst. In wessen Namen du verrichtest Die schwarze Kunst der Hölle. Denn wird erst offenbar, woher Du holtest deine Zaubermacht, So wird des Himmels Zorn dich treffen. Bei diesem Hirtenstab befehle ich, Bekenne, welchem Gott du dienst, Als Feind des Cäsars und der Kirche. Gehorchst du nicht, verfluch ich dich.",
+      "en": ""
+    },
+    {
+      "id": "b134",
+      "type": "paragraph",
+      "ko": "포스포로스: 스스로 목자요 사제라 칭하는 자여, 나는 당신을 조금도 두려워하지 않소. 당신의 저주야말로 악한 권세에 굴복한 자가 바로 당신임을 보여 줄 뿐이오. 이 고귀한 처녀는 자유 의지로 나를 따르고 있소. 내 안에 살아 있는 영을 나는 당당히 고백하겠소. 그분은 그리스도 곁에 나란히 설 자격이 있는 분이오. — 만약 그리스도가 신의 힘이 인간 영혼 속으로 흘러드는 첫 번째 말씀이라면, 두 번째 말씀은 내 심장을 통해 계시되는 저 불꽃의 존재요! 오 나의 형제들, 나의 친구들이여, 너희 안에 신의 불꽃이 살아 있음을 깨달으라! 모든 영혼 속에는 저 빛의 영이 내려 준 불의 조각이 작용하고 있소. 나는 이 불을 세상에 전하겠소. 이 불은 자유로운 인간들에게 사슬을 채우는 저 어두운 지상의 권력들로부터, 그리고 영혼들을 어둠 속에 길들이는 사제들로부터 너희의 정신을 해방시킬 것이오. 디오니시아의 팔랑크스여, 카이사르의 초상을 파괴하라! 이제부터 「신들의 혈통 중 마지막으로 태어난 분」의 제단 위에서 빛의 영이 찬란히 빛나게 하라! 자유의 수호자 루치퍼 만세!",
+      "de": "PHOSPHOROS: Ich habe keine Furcht vor dir, Der du dich Hirte nennst und Priester. Dein Fluchen zeigt, dass du es bist, Der schlimmen Mächten huldigt. Die edle Jungfrau folgt mir frei. Bekennen will ich offen Den Geist, der in mir lebt. Er darf sich neben Christus stellen. — Ist dieser das eine der Worte, Durch welche Gotteskraft In Menschenseelen strömt, So ist das zweite jenes Flammenwesen, Das durch mein Herz sich offenbart! O meine Brüder, meine Freunde, Erkennt, dass in euch lebt ein Gottesfunke; In jeder Seele wirkt ein Stück des Feuers, Das jener Geist des Lichts ihr gibt. Ich will dies Feuer tragen in die Welt. Befreien soll es eure Geister Von jenen dunklen Erdenmächten, Die freien Menschen Ketten schmieden, Befreien auch von den Priestern, Die Seelen für die Finsternis erziehen. Die Phalanx Dionysias Zerstöre Cäsars Bildnis! Es soll der Geist des Lichtes Fortan strahlen von dem Altar Des Letztgeborenen aus dem Götterstamm, Es lebe Lucifer, der Freiheit Hort!",
+      "en": ""
+    },
+    {
+      "id": "b135",
+      "type": "paragraph",
+      "ko": "군중 [외치며 퇴장한다]: 자유의 수호자 루치퍼 만세!",
+      "de": "DAS VOLK [geht ab mit den Rufen] : Es lebe Lucifer, der Freiheit Hort!",
+      "en": ""
+    },
+    {
+      "id": "b136",
+      "type": "paragraph",
+      "ko": "주교 [방백]: 지옥을 풀어 저자를 치게 하리라! 클레오니스를 저자에게서 떼어 놓아야 해. 그녀가 저자에게 힘과 용기를 주고 있으니. [격렬하게 바실리카 안으로 들어간다.]",
+      "de": "DER BISCHOF [beiseite]: Die Hölle will ich hetzen auf ihn; Man muss Kleonis von ihm trennen, Sie gibt ihm Kraft und Stärke. [Er tritt heftig in die Basilika.]",
+      "en": ""
+    },
+    {
+      "id": "b137",
+      "type": "paragraph",
+      "ko": "[디오니소스 신전 안에서 신비로운 심벌즈 소리가 피리와 리라 소리에 어우러진 장엄한 혼례 음악이 울려 퍼진다. 대사제가 주랑 아래에 나타나고, 그 앞에는 상복을 벗고 축제 의상을 입은 젊은 처녀들이 걸어 나온다. 합창장은 별이 수놓인 자줏빛 베일(플람메움)을 들고 있고, 두 번째 처녀는 혼례 화관을 들고 있다. 그들이 클레오니스를 단장해 준다. 젊은 처녀들은 왼쪽에, 디오니소스 팔랑크스는 오른쪽에 도열하여 프리타네움으로 이어지는 두 줄을 이룬다. — 황혼.]",
+      "de": "[Die feierlichen Klänge einer hochzeitlichen Musik, wo geheimnisvolle Zimbeln sich mit der Flöte und Lyra vermischen, ertönen im Innern des Dionysos-Tempels. Der Pontifex erscheint unter dem Portikus; ihm voran schreiten junge Mädchen, die ihre Trauerkleider abgelegt haben, in festlichen Gewändern. Die Chorführerin trägt das Flammeum, einen mit Sternen bedeckten Purpurschleier, die zweite hält den Hochzeitskranz. Sie schmücken Kleonis. Die jungen Mädchen reihen sich links auf, die dionysische Phalanx rechts, sodass sie eine Doppelreihe bilden, die zum Prytaneum führt. - Dämmerung.]",
+      "en": ""
+    },
+    {
+      "id": "b138",
+      "type": "paragraph",
+      "ko": "포스포로스 [갑자기 뒤돌아보며 프리타네움 뜰에 켜지는 횃불들을 바라본다]: 온 세상이 변모한 듯하구나. 내가 여전히 포스포로스인가? 눈에서 불꽃이 빛나며 당당히 자신을 드러내는 저 여인이 여전히 사막의 그 처녀인가? 혼례 축제라니... 마치 꿈만 같구나! 차마 생각조차 하지 못하겠어...",
+      "de": "PHOSPHOROS [wendet sich plötzlich um und erblickt die Fackeln, die sich im Hofe des Prytaneum entzünden] : Verwandelt scheint mir die Welt. Bin Phosphoros ich denn noch? Ist's noch die Jungfrau aus der Wüste, Aus deren Augen Feuer strahlt, Und stolz sich offenbart? Ein Hochzeitsfest ... Wie ein Traum! Ich wage nicht zu denken ...",
+      "en": ""
+    },
+    {
+      "id": "b139",
+      "type": "paragraph",
+      "ko": "클레오니스 [빛나는 모습으로]: 나의 자랑스러운 영웅이여, 왜 넋을 잃고 계시오? 나는 그대의 정신의 빛을 따르기 위해 나의 그리스도를 떠나야 했소. 그런 일을 해내려면 얼마나 큰 용기가 필요한지 그대는 아시오? 그대가 나의 메시아가 되었소. 나는 나의 행복 앞에서 떨지 않고, 그것을 가득 들이마시겠소. 이 횃불들은 너무 희미하고, 이 향기는 너무 가볍구려. 내 심장의 불꽃이 넘쳐흐르고, 내 피는 용암의 강이 되었소! 그대와 함께 죽고 싶은 갈증이 나를 불태우는구려.",
+      "de": "KLEONIS [strahlend] : Warum verlierst du dich, mein stolzer Held? Ich habe meinen Christus lassen müssen, Zu folgen deinem Geisteslicht. Ist dir bekannt, wie groß der Mut Muss sein, der solche Tat vollführt? Messias bist du mir geworden; Ich zittre nicht vor meinem Glück, In vollen Zügen trink ich's aus. Zu mau sind diese Fackeln, Zu leicht sind diese Düfte. Es strömt das Feuer meines Herzens; Mein Blut, es wird zum Lavastrom! Mit dir zu sterben dürstet mich.",
+      "en": ""
+    },
+    {
+      "id": "b140",
+      "type": "paragraph",
+      "ko": "포스포로스 [취한 듯 그녀를 바라보며]: 오, 이토록 위대한 우리 행복의 대가로 우리는 어떤 속죄를 치르게 될까?",
+      "de": "PHOSPHOROS [sieht sie wie trunken an] : O welche Sühne bringen wir Für diese Größe unsers Glückes?",
+      "en": ""
+    },
+    {
+      "id": "b141",
+      "type": "paragraph",
+      "ko": "클레오니스: 그런 생각은 하지 말아요! 내게는 이 혼례의 밤이 영원의 가치에 조금도 뒤지지 않는 것만 같소. 하늘조차 우리를 시샘하고, 온 에테르가 우리에게 빛을 보내고 있소!... 그대는 정점에 오른 사랑을 아직 모르오! 사랑이 우리 안에 살아 숨 쉬는 곳에서는 고통도 기쁨도 아무 의미가 없소... 사랑 앞에서는 치욕도 영광도 사라지오. 사랑이 스스로에게 충실할 수만 있다면 그것은 모든 것을 이기오! 사랑으로 불타오르는 영혼은 모든 세계의 왕국을 지배하오! 클레오니스는 자랑스러운 기쁨으로 그대를 위해 어떤 고통도 견딜 것이오, 설령 그대 곁에서 가장 깊은 심연으로 떨어져야 한다 할지라도. —",
+      "de": "KLEONIS: So wollen wir nicht. denken! Es scheint mir diese Hochzeitsnacht Der Ewigkeit an Wert nicht nach zu stehn. Der Himmel selbst beneidet uns, Der ganze Äther sendet uns sein Licht! ... Du kennst die Liebe nicht auf ihrer Höhe! Wo sie uns lebt, bedeutet nichts Das Leid und nichts die Freude ... Vor ihr verschwinden Schmach und Ruhm. Sie überwindet alles, wenn treu Nur sie sich selbst vermag zu sein! Die Seele, die in Liebe erglüht, Beherrscht die Reiche aller Welten! Mit stolzer Freude wird Kleonis Für dich erdulden jedes Leid, Und müsste sie an deiner Seite In tiefste Tiefen fallen. —",
+      "en": ""
+    },
+    {
+      "id": "b142",
+      "type": "paragraph",
+      "ko": "포스포로스: 그대의 눈 속에 온 우주가 살아 있구려. 오, 갑시다.",
+      "de": "PHOSPHOROS: In deinen Augen lebt ein Weltenall. O gehen wir.",
+      "en": ""
+    },
+    {
+      "id": "b143",
+      "type": "paragraph",
+      "ko": "[두 사람은 프리타네움 계단을 올라간다. 주랑 아래에서 뒤돌아보며 포스포로스는 친근한 몸짓으로 디오니소스 팔랑크스에게, 클레오니스는 젊은 처녀들의 행렬에게 인사한다. 동시에 변화된 바쿠스 여사제들이 신전 계단 앞까지 나아온다.]",
+      "de": "[Sie steigen die Stufen des Prytaneums hinauf. Unter dem Portikus wenden sie sich um. Mit freundlicher Gebärde grüßt Phosphoros die dionysische Phalanx, Kleonis die Prozession der jungen Mädchen. Zu gleicher Zeit treten die verklärten Bacchantinnen bis an die Stufen des Tempels.]",
+      "en": ""
+    },
+    {
+      "id": "b144",
+      "type": "paragraph",
+      "ko": "아글라에 [잔에서 제주를 부으며]: 영혼의 동경에 이 잔의 술을 바치나이다.",
+      "de": "AGLAË [aus ihrem Becher Trankopfer gießend] Der Seelen Sehnsucht Den Trunk aus diesem Becher.",
+      "en": ""
+    },
+    {
+      "id": "b145",
+      "type": "paragraph",
+      "ko": "키테리스 [바구니에서 꽃을 뿌리며]: 심장의 순결에 이 꽃의 향기를 바치나이다!",
+      "de": "CYTHERES [aus ihrem Korbe Blumen streuend] : Der Herzensreinheit Der Blumen Duft!",
+      "en": ""
+    },
+    {
+      "id": "b146",
+      "type": "paragraph",
+      "ko": "미말로네 [두 개의 종려나무 가지를 양손에 높이 들며]: 사랑의 힘에 승리의 표징을 바치나이다.",
+      "de": "MIMALONE [zwei Palmenzweige hoch in ihren Händen hebend] : Der Kraft der Liebe, Des Sieges Sinnbild.",
+      "en": ""
+    },
+    {
+      "id": "b147",
+      "type": "paragraph",
+      "ko": "다미스 [팔랑크스의 합창장으로 나서서 혼례 찬가의 첫째 연을 읊는다]: 만세, 만세! 꽃피는 신부여, 타오르는 횃불 아래 기다림 속에 나타났도다. 그대의 아침이 밝아 오고, 그대의 행복은 지켜졌도다. 온 세상이 승리로 빛나고, 그대의 영웅이 승리하였도다!",
+      "de": "DAMIS [tritt vor als Chorführer der Phalanx und spricht die erste Strophe des bräutlichen Hymnus] : Heil dir, Heil! Blühende Braut, Unter lodernden Fackeln Harrend erschaut; Aufleuchtet dein Morgen, Dein Glück ist geborgen. Sieg strahlet die Welt, Und Sieger dein Held!",
+      "en": ""
+    },
+    {
+      "id": "b148",
+      "type": "paragraph",
+      "ko": "모두: 에비오스! 에비오스! 히메나이오스!",
+      "de": "ALLE: Evios! Evios! Hyrneneios!",
+      "en": ""
+    },
+    {
+      "id": "b149",
+      "type": "paragraph",
+      "ko": "젊은 처녀들의 합창장: 도금양 화환 속에 칼날이 번쩍이고, 폭군은 쓰러졌도다! 칼과 도금양을 통해 구원이 다가왔으니, 신이 태어났고 영웅이 여기 있도다!",
+      "de": "DIE CHORFÜHRERIN DER JUNGEN MÄDCHEN: In Myrthenkränzen Die Schwerter glänzen, Und tot der Tyrann! Durch Schwerter und Myrthen War Hilf uns nah, Ein Gott ist geboren, Der Held, er ist. da!",
+      "en": ""
+    },
+    {
+      "id": "b150",
+      "type": "paragraph",
+      "ko": "모두: 에비오스! 에비오스! 히메나이오스!",
+      "de": "ALLE: Evios! Evios! Hyrneneios!",
+      "en": ""
+    },
+    {
+      "id": "b151",
+      "type": "paragraph",
+      "ko": "[두 사람이 천천히 프리타네움 뒤편으로 사라지는 동안, 청년들과 젊은 처녀들이 횃불과 칼을 교차시키며 번갈아 종곡(에포데)을 읊는다.]",
+      "de": "[Während das Paar langsam im Hintergrund des Prytaneums verschwindet, kreuzen die jungen Leute und die jungen Mädchen ihre Fackeln und Schwerter und sprechen abwechselnd die Epode.]",
+      "en": ""
+    },
+    {
+      "id": "b152",
+      "type": "paragraph",
+      "ko": "다미스: 오늘 우리는 도금양과 칼을 타오르는 불빛과 맺어 주노라.",
+      "de": "DAMIs: Vermählen wir heute Myrthen und Schwerter Den lodernden Lichten.",
+      "en": ""
+    },
+    {
+      "id": "b153",
+      "type": "paragraph",
+      "ko": "합창장: 신방의 꿈을 간직하라, 사랑의 신성한 씨앗을 지켜라.",
+      "de": "DIE CHORFÜHRERIN: Bewahre den Traum Im bräutlichen Heim, Bewache der Liebe Göttlichen Keim.",
+      "en": ""
+    },
+    {
+      "id": "b154",
+      "type": "paragraph",
+      "ko": "모두: 에비오스! 에비오스! 히메나이오스!",
+      "de": "ALLE: Evios! Evios! Hymeneios!",
+      "en": ""
+    },
+    {
+      "id": "b155",
+      "type": "paragraph",
+      "ko": "[막]",
+      "de": "[Vorhang]",
+      "en": ""
+    }
+  ]
+}

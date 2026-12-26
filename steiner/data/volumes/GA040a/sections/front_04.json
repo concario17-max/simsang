@@ -1,0 +1,140 @@
+{
+  "ga": "GA040a",
+  "section_id": "front_04",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "4. 인지학적 영혼의 달력",
+    "de": "",
+    "en": "4. Anthroposophischer Seelenkalender"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "4. 인지학적 영혼의 달력",
+      "de": "4. Anthroposophischer Seelenkalender",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[영인본 수록 안내: 본 장은 《인지학적 영혼의 달력》(Anthroposophischer Seelenkalender) 제1~52주 주간 시편의 원판 영인 도판 18매를 수록한 영인 전용 장입니다. 제1~52주 전체의 독일어 원문과 한국어 대역은 전집 제40권(GA 40, 《잠언·시·만트라》 내 〈인지학적 영혼의 달력〉)에서 열람하실 수 있습니다.]",
+      "de": "[Hinweis zur Faksimile-Ausgabe: Dieser Abschnitt enthält die 18 Faksimile-Tafeln der Wochenverse 1–52 des «Anthroposophischen Seelenkalenders» in der Originalgestaltung. Der vollständige deutsche Text sowie die koreanische Übersetzung aller 52 Wochenverse finden sich in GA 40 («Wahrspruchworte» — Anthroposophischer Seelenkalender).]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Verses_1-3.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제1~3주 영인 도판"
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Verses_4-6.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제4~6주 영인 도판"
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_7-9.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제7~9주 영인 도판"
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_10-12.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제10~12주 영인 도판"
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_13-15.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제13~15주 영인 도판"
+    },
+    {
+      "id": "b007",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_16-18.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제16~18주 영인 도판"
+    },
+    {
+      "id": "b008",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_19-21.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제19~21주 영인 도판"
+    },
+    {
+      "id": "b009",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_22-23.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제22~23주 영인 도판"
+    },
+    {
+      "id": "b010",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_24-26.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제24~26주 영인 도판"
+    },
+    {
+      "id": "b011",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_27-29.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제27~29주 영인 도판"
+    },
+    {
+      "id": "b012",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_30-32.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제30~32주 영인 도판"
+    },
+    {
+      "id": "b013",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_33-35.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제33~35주 영인 도판"
+    },
+    {
+      "id": "b014",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_36-38.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제36~38주 영인 도판"
+    },
+    {
+      "id": "b015",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_39-41.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제39~41주 영인 도판"
+    },
+    {
+      "id": "b016",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_42-44.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제42~44주 영인 도판"
+    },
+    {
+      "id": "b017",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_45-46.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제45~46주 영인 도판"
+    },
+    {
+      "id": "b018",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_47-49.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제47~49주 영인 도판"
+    },
+    {
+      "id": "b019",
+      "type": "image",
+      "src": "data/volumes/GA040a/images/Versus_50-52.webp",
+      "alt": "인지학적 영혼의 달력(Anthroposophischer Seelenkalender) 제50~52주 영인 도판"
+    }
+  ]
+}

@@ -1,0 +1,1460 @@
+{
+  "ga": "GA042",
+  "section_id": "front_16",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "영혼의 수호녀: 제3막",
+    "de": "The_Soul_Keeper_Act_3",
+    "en": "The_Soul_Keeper_Act_3"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "영혼의 수호녀: 제3막",
+      "de": "Die Seelenhüterin: III. Akt",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "모르간의 샘.",
+      "de": "Die Quelle der Morgane.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "브르타뉴, 케르노에 성 부근. — 무대 중앙에는 몇 그루의 오리나무가 그늘을 드리운 드루이드 양식의 바위들로 둘러싸인 연못이 있다. 바위 뒤로는 땅이 언덕을 이루며 솟아 있고, 그곳에서 늙은 참나무 한 그루가 울퉁불퉁한 가지를 샘 위로 뻗고 있다. 이끼 낀 바위 덩어리 발치에 고요한 수면이 펼쳐져 있다. 샘 옆 바위 속에는 침상 모양의 오목한 굴이 파여 있다.",
+      "de": "In der Bretagne, Umgebung des Schlosses von Kernoët. - In der Mitte der Bühne ein Wasserbassin, umgeben von Felsen in druidischen Formen, die von einigen Erlen beschattet werden. Hinter den Felsen wölbt sich der Boden zu einem Hügel; von dort breitet eine alte Eiche ihre knorrigen Äste über die Quelle aus. Diese bietet eine ruhige Wasserfläche zu Füßen eines moosbedeckten Felsblocks. Im Felsen neben der Quelle eine Nische in Form einer Lagerstätte.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "왼쪽에는 수녀원의 커다란 담장이 있다. 담쟁이덩굴과 인동덩굴이 빽빽하게 드리워진 작은 문이 반쯤 가려져 있으며, 수녀원 정원으로 이어진다.",
+      "de": "Links die große Mauer eines Klosters. Ein kleines Tor, halb bedeckt durch einen dichten Vorhang von Efeu und Geißblatt. Sie führt in den Klostergarten.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "오른쪽에는 황량한 해변으로 내려가는 가파른 협곡이 있다. 두 개의 깎아지른 듯한 바위 절벽 사이로 망망대해가 보이고, 멀리 돛대 세 개짜리 범선 한 척이 닻을 내리고 있다. 아름다운 여름 저녁.",
+      "de": "Rechts eine steile Schlucht zum öden Strand sich absenkend. Zwischen zwei schroffen Felsabhängen ist das hohe Meer zu sehen; in der Ferne ein Dreimaster auf Anker. Schöner Sommerabend.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "heading",
+      "ko": "제1장",
+      "de": "Erste Szene",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "에르보아니크. 뤼실.",
+      "de": "Ervoanik. Lucile.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "에르보아니크를 뒤따르게 한 뤼실이 뒤편에서 나타난다. 두 사람은 참나무 아래 바위를 돌아 내려온다. 뤼실은 급한 걸음으로 앞장서며 불안한 듯 주위를 둘러본다.",
+      "de": "Lucile, gefolgt von Evoanik, kommt aus dem Hintergrund. Man sieht sie unter der Eiche um die Felsen gehen und heruntersteigen. Lucile vorne mit eiligen Schritten; sieht sich ängstlich um.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "에르보아니크 (목동 지팡이에 의지하며 — 숨 가쁘게): 어디 계십니까, 여주인님? 뤼실: 여기야. (그의 팔에 매달린다.) : 아무도 우리를 뒤쫓아 오지 않았지?",
+      "de": "ERVOANIK (sich auf seinen Hirtenstab stützend - atemlos): Wo bist du Herrin? Lucite: Hier. (Sie klammert sich an seinen Arm.) : Ist niemand uns gefolgt?",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "에르보아니크: 아무도 없습니다.",
+      "de": "ERVOANIK: Niemand.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "뤼실: 누군가의 목소리가 들리는 것만 같아...",
+      "de": "LUCILE: Mir ist, als ob ich Stimmen hörte ...",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "에르보아니크: 꽃들 사이로 벌들이 윙윙거리는 소리입니다. 황야는 아주 평온합니다. 양 떼는 집으로 돌아가고 있고 해는 바다로 가라앉고 있습니다.",
+      "de": "ERVOANIK: Das ist das Summen der Bienen in den Blumen. Die Heide isi ganz friedlich; die Herde geht nach Hause und die Sonne versinkt in das Meer.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "뤼실: 우리가 어디에 있는 거지?",
+      "de": "LUCILE: Wo sind wir?",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "에르보아니크: 아가씨께서 들어가려 하신 수녀원 앞입니다. 여기가 우르술라회 수녀원으로 통하는 문입니다.",
+      "de": "ERVOANIK: An dem Kloster, in das du gehen wolltest. Hier ist das Tor zu den Ursulinerinnen.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "뤼실 (문을 바라보며 고개를 숙인다): 벌써 왔구나. 무덤으로 가는 문. 용기를 잃지 마라, 내 마음아. (돌 위에 앉는다.) :",
+      "de": "LUCILE (sieht das Tor an und senkt den Kopf): Schon da. Das Tor zum Grabe. Bleibe mutig, mein Herz (setzt sich auf einen Stein) :.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "에르보아니크: 여주인님, 아가씨께서는 제가 아주 어렸던 아가씨를 품에 안고 어머니를 뵈러 수녀원 접견실로 데려갔던 그날을 기념하여, 이 가난한 목동이 케르노에의 고귀한 여주인님께 반말을 쓰도록 허락하셨지요. 아가씨는 황야의 온화한 여왕이십니다. 그런데 어째서 부모님의 늙은 하인을 이토록 슬프게 하십니까? 팔 일 동안이나 제 오두막에 숨어 지내시면서 성의 누구에게도 모습을 보이지 않으셨고, 입도 열지 않으셨습니다. 저는 떨리는 손으로 숲속 요정의 탑에 아가씨가 쉴 곳을 마련해 드렸습니다. 언제까지나 그곳에 모시고 싶었지요. 그런데 이제는 불행한 사람처럼 여기까지 몸을 끌고 오셨군요. 무슨 일이 있으셨습니까? 어떤 고통이 아가씨의 마음을 짓누르고 있습니까? 이 늙은 에르보아니크에게 말씀해 주십시오.",
+      "de": "ERVOANIK: Herrin, du hast gewollt, dass der arme Hirte zur hohen Herrin von Kernoät du sagt, zur Erinnerung an den Tag, wo ich dich als kleines Mädchen auf meinen Armen in den Klostersaal gebracht habe, dass du deine Mutter sehen solltest. Du bist die sanfte Königin der Heide. Doch warum betrübst du den Diener deiner Eltern. Seit acht Tagen hältst du dich in meiner Hütte verborgen; niemand vom Schlosse hat dich gesehen; und du hast nicht den Mund geöffnet. Ich habe dir mit meinen zitternden Händen eine Ruhestätte im Feenturme bereitet, inmitten des Waldes; ich möchte dich immer dortbehalten. Aber jetzt hast du dich hierhergeschleppt, wie eine Unglückliche. Was ist dir geschehen? Welcher Schmerz bedrückt dein Herz? Sag es deinem alten Ervoanik.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "뤼실: 고통이 너무 깊어, 캐내려 하지 마. 소용없는 일이야.",
+      "de": "LUCILE: Der Schmerz ist zu tief, suche ihn nicht zu erforschen. Es wäre vergebens.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "에르보아니크: 그럼 정말로 수녀가 되시려는 겁니까?",
+      "de": "ERVONAIK: So ist es wahr, dass du Nonne werden willst?",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "뤼실: 그래, 오직 수녀원에서만 평화를 찾을 수 있을 거야. (일어난다. 방백:) : 그이와 나 사이의 이 넘을 수 없는 장벽, 그것이 필요해. — (협곡 쪽으로 몇 걸음 걸어가 바다를 바라보다가 깜짝 놀라 되돌아와 다시 목동에게 매달린다.) : 저기 저건 뭐지, 에르보아니크? 모리스의 세 돛대 배인가? 내가 보았어.",
+      "de": "LUCILE: Ja, nur im Kloster werde ich den Frieden finden. (Sie steht auf. Beiseite:) : Diese unübersteigliche Schranke zwischen ihm und mir; sie ist notwendig. — (Sie geht einige Schritte gegen die Schlucht hin, richtet den Blick auf das Meer, kehrt erschreckt zurück; klammert sich wieder an den Hirten.) : Was ist dort, Ervoanik? Der Dreimaster Maurices? Ich habe ihn gesehn.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "에르보아니크 (그녀를 보호하듯 두 팔을 벌리며): 안심하십시오, 제가 지켜 드리겠습니다. (눈 위에 손을 얹고 수평선을 바라본다.) : 예, 저기 있군요, 그 범선! 또다시 나타났군, 저 오래된 원수, 저 유혹자가. 모두가 그리운 눈길로 저 배를 바라보며 함께 떠나려 하지요. — 윌리아크의 배입니다. 내 딸 가이드를 데려가려는 거지요. 설마 모리스 백작님께서도 저 선원이 내 아이를 데려가듯 아가씨를 바다 건너로 데려가려는 겁니까? 오래전부터 저는 성주님께서 누이동생에게 나쁜 마법을 걸었다고 생각할 수밖에 없었습니다. 하지만 안심하십시오 — 제가 여기 있습니다!",
+      "de": "ERVOANIK (wie zum Schutz die Arme über sie breitend): Sei ruhig; ich schütze dich. (Er legt die Hand über die Augen und blickt über den Horizont.) : Ja, dort ist es, das Segelschiff! Er ist wieder da, der alte Feind, der Verführer. Alle richten sehnsüchtig die Blicke nach ihm, und wollen mit ihm gehen. - Es ist das Schiff Ulliacs. Es will mir Gaïd entführen. Will etwa der Graf Maurice dich auch über das Meer bringen, wie der Matrose mein Kind? Schon lange muss ich denken, dass der Schlossherr einen bösen Zauber auf seine Schwester geworfen hat. Aber bleibe ruhig -ich bin da!",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "뤼실: 아, 착한 에르보아니크, 나쁜 마법이 아니야. 만약 모리스가 여기 있다면, 네가 윌리아크가 가이드를 데려가는 것을 막을 수 없듯, 그가 나를 자기 배에 태우는 것도 너는 막지 못할 거야 — 하느님께서 원하지 않으시지 않는 한.",
+      "de": "LUCILE: Ach, mein guter Ervoanik; kein böser Zauber. Wenn Maurice hier wäre, könntest du ihn so wenig hindern, mich auf sein Schiff zu nehmen, wie du Ulliac verhindern könntest, Gaïd mit sich zu nehmen - außer wenn Gott nicht will.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "에르보아니크 (목동 지팡이를 휘두르며): 저는 황야에서 늙어 왔습니다. 마법이라면 저도 잘 압니다. 이 돌들 속에 잠든 영령들은 제 말에 복종합니다. 원수 녀석, 오기만 해 보라지. 여기 모르간의 샘을 두고 맹세컨대 제가 아가씨를 지켜 드리겠습니다.",
+      "de": "ERVOANIK (schwingt den Hirtenstab): Ich bin auf der Heide alt geworden. Auf Zauber versteh ich mich. Die Geister, die in diesen Steinen schlummern, sie gehorchen mir. Er komme nur, der Feind; ich schwöre, dass ich dich schützen werde, so wahr, als hier die Quelle der Morgane ist.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "뤼실: 모르간의 샘. (그녀는 처음으로 샘 쪽을 바라본다.) : 그래, 바로 이곳이야. 드루이드 바위 곁의 신비로운 샘. — 고사리들! 그리고 가장자리에 핀 푸른 작은 꽃들, 그때와 똑같아. 여리고 슬픈 꽃들. 알 수 없는 곳에서 솟아나는 이 물이 수면 위에 잔잔한 파문을 그리지만, 맑은 거울을 흐리지는 않는구나. (혼잣말로:) : 우리가 이곳에 온 건 어린 시절 딱 한 번뿐이었지. 나는 이 물을 마시고 샘가에서 잠이 들었어. 경이로운 꿈을 꾸었지. 그 꿈의 내용은 더 이상 기억나지 않지만, 꺼지지 않는 빛처럼 내 마음속에 살아 숨 쉬고 있어. 그때부터 나는 영혼들의 속마음을 읽고 미래를 볼 수 있게 되었지. — 그런데 모리스는? 그는 잠들지 않았어. 내 눈꺼풀에 입맞춤을 했지. 내 영혼이 영원의 손길을 느꼈던 바로 그 샘가에서, 그에게는 거친 열정이 깃들었던 거야. — 너는 누구냐, 모르간? 모르간! (에르보아니크에게) : 돌과 샘의 비밀을 아는 너여, 내게 말해 다오. 요정 모르간의 비밀은 무엇이냐?",
+      "de": "LUCILE: Die Quelle der Morgane. (Sie blickt zum ersten Male nach der Quelle.) : Ja, das ist sie. Die geheimnisvolle Quelle an dem Druidenfelsen. - Das Farnkraut! Und an ihrem Rande die blauen Blümlein, wie damals. Zart und traurig. Dies Wasser, das von unbekanntem Orte kommt, bildet an der Oberfläche leichte Kreise, die den klaren Spiegel nicht trüben. (Zu sich:) : Da waren wir, einmal nur, in unsrer frühen Jugend. Ich trank von diesem Wasser, dann schlief ich am Rande der Quelle ein. Ich träumte einen wunderbaren Traum. Ich weiß nichts mehr von ihm. Doch lebt er mir im Herzen fort wie ein unerlöschliches Licht. Seit dieser Zeit kann ich in den Seelen lesen und schaue die Zukunft. - Doch Maurice? Er schlief nicht. Er drückte auf meine Augenlider einen Kuss. An derselben Quelle, an der ich meine Seele von der Ewigkeit berührt fand, erfasste ihn die wilde Leidenschaft. - Wer bist du, Morgane? Morgane! (Zu Ervoanik) : Sage mir, der du die Geheimnisse der Steine und der Quellen kennst; welches ist das Geheimnis der Fee Morgane?",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "에르보아니크 (뤼실에게 다가가 목동 지팡이에 몸을 기대며): 쉿, 조용히 하십시오. — 수녀들이 들으면 안 됩니다. 사제들은 이 샘이 저주받았다고 말합니다. 성탄절 아침 기도 시간이면 수녀원장이 수녀원에서 나와 주문으로 저주를 풀려 하지요. (몸을 돌려 뤼실의 귓가에 낮게 속삭인다.) : 하지만 그들은 못 합니다. 모르간은 떠나지 않거든요.",
+      "de": "ERVOANIK (nähert sich Lucile, beugt sich über den Hirten stab): Bst, leise. — Es dürfen uns die Nonnen nicht hören. Die Priester sagen, die Quelle sei verflucht. Um Weihnacht, zur Mettenzeit tritt die Äbtissin aus dem Kloster, um mit Zauberformeln den Fluch zu bannen. (Er dreht sich um, spricht Lucile leise ins Ohr.) : Aber sie können’s nicht. Morgane geht nicht fort.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "뤼실: 너는 그녀를 본 적이 있느냐?",
+      "de": "LUCILE: Hast du sie schon gesehn?",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "에르보아니크: 본 적은 — 물론 없습니다. 하지만 가끔 목소리는 들을 수 있지요. 봄에 샘물이 넘쳐흐를 때 제가 드루이드의 바위에 물을 세 번 뿌립니다. 그러면 샘이 흐려지며 울기 시작하지요. 그리고 그 깊은 심장으로부터 깊은 탄식이 흘러나옵니다... 하프 줄의 떨림보다도 더 부드러운 탄식이... 멀리 사라져 가지요... 마치 영혼이 숨을 거둘 때처럼 들립니다. 그것이 바로 요정입니다... — 그러면 저는 일 년 내내 그녀를 느낄 수 있습니다. 잠이 오지 않을 때면 작은 종소리처럼 맑은 그녀의 목소리가 들려오고, 그 소리에 저는 덤불 아래서 잠이 들지요. 병자에게 갈 때 그 목소리가 들리면, 제 방문으로 병자가 나으리라는 걸 압니다. 악당이 저를 부를 때 그 목소리가 들리면 저는 발길을 돌리지요. — 그것은 언제나 모르간입니다.",
+      "de": "ERVOANIK: Gesehen - das wohl nicht; aber hören kann ich sie manchmal. Wenn im Frühling die Quelle übersprudelt, besprenge ich dreimal den Felsen der Druiden mit Wasser. Dann trübt sich die Quelle und weint. Dann kommt aus ihrem tiefen Herzen ein tiefer Seufzer ... sanfter als das Erzittern einer Harfe ... Der stirbt in der Ferne ... wie wenn eine Seele stirbt, so hört sich’s an, das ist die Fee ... - Dann fühle ich sie das ganze Jahr. Wenn ich nicht schlafen kann; dann kommt ihre Stimme, hell wie ein Glöckchen; ich schlafe davon unter den Büschen ein. Gehe ich zu einem Kranken, und ich höre die Stimme, dann weiß ich, dass der Kranke durch meinen Besuch gesund wird. Ruft mich ein Schurke zu sich, und ich höre die Stimme, so kehre ich um. — Das ist immer Morgane.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "뤼실: 어째서 이 샘이 저주받았다는 거지?",
+      "de": "LUCILE: Warum ist die Quelle verflucht?",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "에르보아니크: 저주받은 게 아닙니다. 그저 마법에 걸렸을 뿐이지요. 저 말고는 아무도 그 이유를 모릅니다. 제가 열다섯 살 때, 그 일을 아는 마지막 사람에게서 그 이야기를 들었습니다. 아주 먼 옛날, 온 세상으로부터 저주받은 두 연인이 이 샘으로 도망쳐 왔습니다. 그때는 이곳이 온통 울창한 숲으로 둘러싸여 있었지요. 두 사람은 거기서 꼬박 하루를 머물렀습니다. 그리고 밤이 되자 사라져 버렸지요. 요정 모르간이 그들을 데려간 것입니다. 그 뒤로 희망 없는 사랑을 하는 이들이 종종 이 샘을 찾아옵니다. 밤이 되면 모르간이 나타나 그에게 어느 천국에서, 혹은 어느 지옥에서 연인을 찾을 수 있는지 알려 준다고 합니다. 그 이상은 아무도 모릅니다. 다만 그렇게 한 남자나 여자는 언제나 아침이 되면 죽은 채 발견될 뿐이지요.",
+      "de": "ERVOANIK: Das ist sie gar nicht. Verzaubert ist sie nur. Kein Mensch, außer mir, weiß warum. Ich war fünfzehn Jahre alt. Da hörte ich von dem letzten Menschen, der noch etwas davon wusste, die Geschichte. In uralten Zeiten flüchteten zwei von der ganzen Welt verfluchte Liebende an die Quelle. Die war damals ganz vom dichten Walde; umgeben. Sie blieben da einen ganzen Tag. In der Nacht sind sie verschwunden. Die Fee, Morgane, hat sie geholt. Seit dieser Zeit geht mancher, der hoffnungslos liebt, zu der Quelle. In der Nacht erscheint ihm Morgane und sagt ihm, in welchem Himmel oder in welcher Hölle er die Geliebte finden kann. Kein Mensch weiß mehr; nur jedes Mal, wenn ein Mann oder eine Frau dies tut, findet man sie am Morgen tot.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "뤼실 (격렬하게): 정말 그러냐?",
+      "de": "LUCILE (leidenschaftlich): Ist das so?",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "에르보아니크 (신비롭게): 저 스스로 세 번이나 보았습니다. 그리고 알 만한 사람들은 모르간의 샘이 죽음의 문이자 영원한 사랑으로 이끄는 길이라고 말합니다.",
+      "de": "ERVOANIK (geheimnisvoll): Ich habe es selbst dreimal gesehn. Und die es wissen können, sagen die Quelle der Morgana isi das Tor des Todes und führe zur ewigen Liebe.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "뤼실 (깊이 감동하여): 나를 혼자 두어라!",
+      "de": "LUCILE (ergriffen): Lass mich allein!",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "에르보아니크: 여기서 결코 잠들지 않으시겠지요?",
+      "de": "LUCILE: Wirst du hier ganz sicher nicht einschlafen?",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "뤼실: 내 생각을 잘 붙들고 있을게. 네 오두막으로 돌아가. 나는 혼자 요정의 탑으로 갈 거야. (그녀는 그를 보지도 않고 손짓으로 떠나보낸다.)",
+      "de": "Lucite: Ich werde meine Gedanken zusammenhalten. Geh in deine Hütte; ich werde allein zum Feenturm gehen. (Sie schickt ihn durch eine Gebärde weg, ohne ihn anzusehn.)",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "에르보아니크 (고개를 저으며 망설이듯 바위길을 올라간다. 위에서 멈춰 서서 지팡이를 뻗으며): 저 배에 탄 자들을 조심하십시오. 결코 이 샘가에서 잠들지 마십시오.",
+      "de": "ERVOANIK (schüttelt den Kopf; steigt dann zögernd den Felsenpfad hinan. Oben bleibt er stehen - streckt den Stab ans): Hüte dich vor denen auf dem Schiff. Schlafe sicher nicht ein an dieser Quelle.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "heading",
+      "ko": "제2장",
+      "de": "Zweite Szene",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "샘가의 뤼실, 이어서 수녀원장.",
+      "de": "Lucile am Rande der Quelle, dann die Äbtissin.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "뤼실 (돌 위에 앉아):",
+      "de": "LUCILE (an einem Steine sitzend):",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "모리스가 나를 찾고 있어. 가까이 와 있을 거야. 시간은 흘러가고 매 순간이 소중해! 그런데도 마치 쇠사슬에 묶인 듯 나는 이 바위에 붙들려 있는 기분이야. 체념, 저주받은 행복, 신비로운 저승 — 너희 셋 모두가 영원의 심연을 향해 나를 부르고 있지 않은가? 셋 중 어느 것이 나를 더 강하게 부르는가...",
+      "de": "Maurice sucht mich; er muss nahe sein; die Zeit enteilt; jeder Augenblick ist kostbar! Und doch, wie mit einer eisernen Hand fühle ich mich an diesem Felsen festgehalten. Entsagung, Fluch beladenes Glück, geheimnisvolles Jenseits: ruft ihr nicht alle drei nach dem Abgrund der Ewigkeit. Welches von den dreien ruft mich stärker ...",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "(수녀원 문이 열리고, 지는 해의 빛줄기를 받으며 수녀원장이 문지방에 나타난다. 늘어진 담쟁이덩굴과 인동덩굴 잎사귀들이 그녀의 머리 위로 자연의 천개를 이루고 있다. 손에는 상아 지팡이를 들고 있다.) :",
+      "de": "(Es öffnet sich das Klostertor; die Äbtissin erscheint an der Schwelle, von einem Strahl der untergehenden Sonne beleuchtet. Das herabhängende Laub des Efeus und des Geißblattes bilden über ihrem Kopf einen Naturbaldachin. In der Hand einen Krummstab aus Elfenbein.) :",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "수녀원장: 무엇이 너를 이곳으로 이끌었느냐, 내 딸아?",
+      "de": "DIE ÄBTISSIN: Was führt dich hierher meine Tochter?",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "뤼실 (고개를 숙인 채 그녀에게 다가가 손에 입을 맞춘다): 평화를 청하러 왔습니다, 원장님.",
+      "de": "LUCILE (nähert sich ihr, gesenkten Hauptes, küsst die Hand): Um Frieden dich zu bitten, Mutter.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "수녀원장: 오늘 저녁 너를 기다리고 있었다. 네가 도망자처럼 목동 집에 숨어 있다는 말을 들었지. 어째서 내게 오지 않고, 왜 내가 너를 낯선 사람처럼 이 저주받은 샘가에서 만나야 하느냐?",
+      "de": "ÄBTISSIN: Ich erwartete dich heute Abend. Man sagte mir, du seiest versteckt, als Flüchtling, beim Hirten. Warum bist du nicht zu mir gekommen; warum muss ich dich wie eine Fremde hier an der verfluchten Quelle finden?",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "뤼실: 수녀원 문을 두드릴 용기가 나지 않았습니다.",
+      "de": "LUCILE: Ich wagt’ es nicht, an euer Tor zu klopfen.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "수녀원장: 그렇다면 네 마음이 자책감으로 무겁구나.",
+      "de": "DIE ÄBTISSIN: So ist dein Herz belastet mit Selbstvorwürfen.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "뤼실: 아닙니다, 원장님. 다만 폭풍에 시달린 배처럼 흔들리고 있을 뿐입니다. 제 오빠 모리스가, 혈육으로는 제 오빠가 아닌 그가... 오, 원장님께서는 제 삶의 비밀을 아시지 않습니까 — 그가 저를 데려가려고 쫓아오고 있고, 저는 (낮게) : ... 저는 그를 사랑합니다.",
+      "de": "LUCILE: Nein, Mutter. Doch durchrüttelt ist es wie ein Schiff, das der Sturm gepeitscht hat. Maurice, mein Bruder, er, der nicht mein Bruder nach dem Blure ist ... O, ihr kennt ja das Geheimnis meines Lebens - er verfolgt mich, um mich zu entführen, und ich (leise) : ... ich liebe ihn.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "수녀원장: 불행하고 길 잃은 아이여!",
+      "de": "DIE ÄBTISSIN: Unglückliche; Verirrte!",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "뤼실: 저는 그와 저 사이에 넘을 수 없는 담장을 세우고 싶습니다. 오, 하느님 안에서 평화를 찾을 수 있도록 저를 보호해 주소서.",
+      "de": "LUCILE: Ich will eine unübersteigliche Mauer zwischen ihm und mir aufrichten; o lasst mir euren Schutz angedeihen, dass ich Frieden in Gott finde.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "수녀원장: 보호를 받을 것이고, 평화도 주어질 것이다. 그러나 네 마음은 세상과 삶과 너 자신을 포기할 준비가 되어 있어야 한다 — 주님께 너 자신을 바치고 우리의 엄격한 규율에 복종해야 한다.",
+      "de": "ÄBTISSIN: Den Schutz wirst du finden; der Friede wird dir gewährt sein; doch muss dein Herz bereit sein, zu entsagen der Welt, dem Leben, dem eignen Selbst - dem Herrn musst du dich ergeben und unserer strengen Regel unterwerfen.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "뤼실: 그리하겠습니다.",
+      "de": "LUCILE: Das will ich.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "수녀원장: 가엾은 내 아이야, 너를 유혹한 악마는 이미 강하구나. 네 불행한 오빠가 네 안의 악령을 불러낸 것이다.",
+      "de": "DIE ÄBTISSIN: Mein armes Kind, stark schon ist der Dämon, der dich versucht hat. Dein unglücklicher Bruder hat deinen bösen Geist herbeigelockt.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "뤼실 (애원하며): 그는 제 오빠가 아닙니다.",
+      "de": "LUCILE (flehend): Er ist nicht mein Bruder.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "수녀원장: 그는 자기 아내에게 속해야 할 사랑을 네가 받아들이도록 유혹했다. 나는 엄격한 시험을 거친 뒤에야 너를 받아들일 수 있다.",
+      "de": "ÄBTISSIN: Er hat dich verführt, die Liebe entgegenzunehmen, die seinem Weibe gehört. Ich kann dich nur nach einer strengen Prüfung aufnehmen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "(무대 뒤에서 오르간 소리가 울린다) :",
+      "de": "(Orgelton hinter der Bühne) :",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "이것은 거룩한 성소의 부름이다. 바로 이 순간, 수녀원에서 네 벗이었던 뤼실이 베로니카 수녀로 서원하고 있다. 환하게 빛나는 면사포를 쓴 신부처럼 그녀가 예배당에 나타난다. 오르간이 승리의 찬가를 울린다. 등불을 꺼뜨리지 않은 슬기로운 처녀들이 새 자매를 맞이한다. 단 한 번도 불순한 생각이 뤼실의 마음을 스친 적이 없기에 그들은 그리할 수 있는 것이다.",
+      "de": "Dies ist der Ruf der heiligen Stätte. In diesem Augenblick wird Lucile, deine Gefährtin im Kloster, zur Schwester Veronika geweiht. Wie eine Braut im hell leuchtenden Schleier erscheint sie in der Kapelle. Die Orgel tönt den Triumphgesang. Die weisen Jungfrauen, die ihr Licht nicht erlöschen ließen, begrüßen ihre neue Schwester. Sie dürfen es, weil nie ein unreiner Gedanke das Herz Luciles berührt hat.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "(예배의 찬가가 이어지는 동안 오르간 연주는 멈추었다가, 대화 도중에 계속 다시 울려 퍼진다.) :",
+      "de": "(Das Orgelspiel hört auf, während der Hymnen des Gottesdienstes - setzt aber immer wieder ein während des Dialogs.) :",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "수녀들의 합창: Haec est virgo sapiens Quam Dominus vigilantem invenit. (주님께서 깨어 있는 것을 보신 슬기로운 동정녀가 바로 이 여인이로다.)",
+      "de": "CHOR DER NONNEN: Haec est virgo sapiens Quam Dominus vigilantem invenit.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "뤼실 (성가와 오르간 소리에 맞춰 커져 가는 슬픈 기쁨으로): 그리고 내게는 그가 나의 주인이었습니다. 아직 어린아이였을 때부터 저는 신부처럼 그를 위해 저를 단장했습니다. 제 가슴에는 사랑의 장미를 달았고, 그를 향한 믿음은 빛나는 왕관처럼 제 이마에서 빛났습니다.",
+      "de": "LUCILE (mit einer traurigen Freude, die an dem Gesang und dem Orgelspiel größer wird): Und mir war er mein Herr. Da ich ein Kind noch war, schmückte ich mich für ihn wie eine Braut; an meinem Herzen trug ich die Rosen der Liebe, mein Glaube an ihn leuchtete mir von der Stirne wie ein strahlendes Diadem.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "수녀원장 (엄격하게): 피 흘리시는 그리스도께 네 마음이 속해야 한다.",
+      "de": "DIE ÄBTISSIN (streng): Dem blutenden Christus soll dein Herz gehören.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "수녀들의 합창: Veni, electa mea, et ponam In te thronum meum - Alleluia! (오라, 나의 택한 자여, 내가 네 안에 나의 보좌를 두리라 — 알렐루야!)",
+      "de": "CHOR DER NONNEN: Veni, electa mea, et ponam In te thronum meum - Alleluia!",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "수녀원장: 그녀는 지금 사제로부터 정결의 면사포와 겸손의 띠를 받아 그리스도의 선택받은 신부가 되고 있다. 너도 그리할 준비가 되었느냐?",
+      "de": "DIE ÄBTISSIN: Sie empfängt jetzt von dem Priester den Schleier der Keuschheit, den Gürtel der Demut, auf dass sie sei des Christus Erwählte. Bist du bereit, also zu tun?",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "뤼실 (수녀원장의 말을 듣지 못한 채, 점점 커지는 황홀경 속에서): 저 또한 선택받았습니다 — 그를 위해 선택받았습니다... 저는 그가 숨 쉬는 공기가 되고 싶었고, 그를 감싸는 하늘이, 그에게 온기를 주는 태양이 되고 싶었습니다. 제 마음은 하늘의 세계로 오르는 사다리가 되어야 했습니다...",
+      "de": "Lucite (hört nicht, was die Äbtissin spricht, mit wachsender Ekstase): Auch ich war erwählt - erwählt für ihn ... Ich wollte sein die Luft, die er atmet, der Himmel, der ihn umgibt, die Sonne, die ihm Wärme spendet. Mein Herz sollte sein die Leiter zur Welt des Himmels ...",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "수녀원장 (위엄 있게): 십자가에 못 박히신 그리스도께 너 자신을 제물로 바쳐야 한다!",
+      "de": "DIE ÄBTISSIN (gebieterisch): Dem gekreuzigten Christus musst du dich selber opfern!",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "(장례식 때와 같은 조종 소리가 들린다. 뤼실이 전율하고, 오르간은 위령 미사곡으로 바뀐다. 무대가 어두워진다.) :",
+      "de": "(Man hört Totengeläute wie bei einem Begräbnis. Lucile erschauert, die Orgel geht über zur Totenmesse; die Bühne wird dunkel.) :",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "(수련녀가 묘석 위에 두 팔을 십자가 모양으로 벌리고 누워 있고, 그 위로 수의가 덮인다. 그녀를 위해 위령 미사곡이 불린다. 그녀는 세상에 대하여 죽는 것이다.) :",
+      "de": "(Die Novize liegt auf dem Grabstein; die Arme im Kreuz gebreitet, über sie fällt das Leichentuch. Die Totenmesse wird ihr gesungen; sie erstirbt der Welt.) :",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "사제들의 성가: Dies Irae, dies Illa Solvet saeculum in favilla, Teste David cum Sybilla. (진노의 날, 그날에 다윗과 시빌라의 증언대로 세상은 재로 녹아내리리라.)",
+      "de": "GESANG DER PRIESTER: Dies Irae, dies Illa Solvet saeculum in favilla, Teste David cum Sybilla.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "수녀원장: 들어라. 너의 지상의 껍질은 죽어야 한다. 스스로 티끌과 재임을 느껴야 한다.",
+      "de": "ÄBTISSIN: Höre. Sterben muss deine Erdenhülle; erfühlen sich als Staub und Asche.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "뤼실: 오, 두려우신 하느님, 제 지상의 껍질을 요구하시나이까? 그것을 당신께 드리겠나이다! 티끌이 되게 하소서! 심판이 오게 하소서! 평화를 얻기 위해 제가 수의 아래 누워... 죽음을 끔찍하게 느껴야 합니까... 아니요, 저는 진정한 죽음을 원합니다... 그를 위해서.",
+      "de": "LUCILE: O furchtbarer Gott, verlangst du meine Erdenhülle; die geb ich dir! Werde sie Staub! Komme das Gericht! Soll ich um Frieden zu finden, unter dem Leichentuch liegen ... den Tod schrecklich fühlen ... nein, ich will den wirklichen Tod ... für ihn.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "수녀원장: 그것이 전부가 아니다. 들어라 — 더 많은 것을 바쳐야 한다!",
+      "de": "ÄBTISSIN: Das ist nicht alles; höre - mehr noch musst du geben!",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "사제들의 성가: Judex ergo cum sedebit Nil inultum remanebit, Quidquid latet apparebit. (그러므로 심판관이 자리에 앉으실 때, 숨겨진 모든 것이 드러나고 벌받지 않고 남을 것은 아무것도 없으리라.)",
+      "de": "GESANG DER PRIESTER: Judex ergo cum sedebit Nil inultum remanebit, Quidquid latet apparebit.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "수녀원장: 들어라. 네 심판관이 너를 부르신다 — 네가 바쳐야 할 모든 것을 보시는 분, 네 생각과 기억, 불순한 소망들 — 저주받은 네 행복까지도 — 그것을 바치지 않으면 그분은 너를 받아들이지 않으신다.",
+      "de": "ÄBTISSIN: Höre. Dein Richter ruft dich - er, der alles sieht, was du ihm geben musst, deine Gedanken, deine Erinnerungen, deine unreinen Wünsche - dein Fluch beladenes Glück - bringst du es nicht, nimmt er dich nicht auf.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "뤼실 (낮고 점점 깊어지는 격정으로): 제 마음보다 더한 것, 제 생명보다 더한 것 — 그와 함께 꾸었던 천상의 꿈의 행복을 원하십니까! — 오, 그것을 가져가소서, 그가 행복해질 수 있도록.",
+      "de": "LUCILE (in dumpfer, wachsender Leidenschaft): Mehr als mein Herz; mehr als mein Leben - das Glück meines himmlischen Traumes mit ihm willst du! - O nimm es, auf dass er glücklich werde.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "수녀원장: 아직 전부가 아니다. 들어라 — 계속 들어라:",
+      "de": "ÄBTISSIN: Es ist noch nicht alles. Höre - weiter:",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "사제들의 성가: Quid sum miser tunc dicturus? Quem patronum rogaturus? Quum vix justus sit securus? (가련한 나 그때 무슨 말을 하리오? 의인조차 겨우 안전할진대 어느 수호자에게 청하리오?)",
+      "de": "GESANG DER PRIESTER: Quid sum miser tune dicturus? Quem patronum rogaturus? Quum vix justus sit securus?",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "수녀원장: 들리느냐? 유혹자인 그를 향한 너의 사랑 그 자체를 네 심장에서 찢어 내야 한다.",
+      "de": "ÄBTISSIN: Hörst du? Deine Liebe selbst zu ihm, zu dem Versucher, du musst sie aus deinem Herzen reißen.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "뤼실 (극도의 공포 속에서): 오, 그것만은 안 됩니다, 간청합니다! 그 사랑은 제 생명의 생명이며 제 심장의 닻입니다 — 온 뿌리로 바위를 휘감고 있는 참나무를 바위와 함께가 아니면 뽑아낼 수 없듯, 제 사랑은 제 심장과 함께가 아니면 뽑아낼 수 없습니다.",
+      "de": "LUCILE (in äußerster Angst): O, nicht das, ich flehe dich an! Diese Liebe ist meines Lebens Leben, ist der Anker meines Herzens -, wie die Eiche am Felsen, den sie mit all ihren Wurzeln umklammert, du nur mit dem Felsen ausreißen kannst, so kannst du meine Liebe nur mit meinem Herzen ausreißen.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "수녀원장 (단호하고 차갑게): 그렇다면 네 사랑과 함께 네 심장을 찢어 내야 한다 — 그 밖에는 네 오빠를 지옥에서 구할 길이 없다.",
+      "de": "ÄBTISSIN (hart, kalt): So musst du dein Herz mit deiner Liebe aus dir reißen - nicht anders kannst du deinen Bruder vor der Hölle retten.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "뤼실 (넋이 나간 듯 비틀거리며): 제 사랑을 요구하십니까? 그렇다면 그것과 함께 제 영혼도 가져가소서. 모리스가 살 수 있도록 영혼이여 떠나가라.",
+      "de": "LUCILE (betäubt, taumelnd): Du verlangst meine Liebe? So nimm meine Seele mit ihr. Gehe sie dahin, dass Maurice lebe.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "(그녀는 수녀원장의 발아래 쓰러진다. — 가이드가 뒤편에서 나타나 엿듣고 지켜본다.) :",
+      "de": "(Sie fällt zu Füßen der Äbtissin nieder. - Gaïd kommt aus dem Hintergrund; sie horcht und beobachtet.) :",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "수녀원장 (엄숙하면서도 달래듯): 이제 너는 그리스도의 종이 될 준비가 되었다, 내 딸아. 이제 베로니카 수녀가 서원을 할 것이다. 나는 거룩한 성궤 안의 비둘기 등불을 켜고 오마. 여기 무릎 꿇고 기도에 머물러라 (목소리를 높여) : 그리고 준비가 되면 문에 달린 망치로 문을 두드려라. 그러나 알아 두어라, 수녀원은 너에게 열리겠지만 — 너는 다시는 이곳을 떠나지 못할 것이다. 너를 맞이하기 위해 우리가 ‘글로리아(대영광송)’를 부를 것이다.",
+      "de": "ÄBTISSIN (ernst, doch besänftigend): Jetzt bist du bereit, meine Tochter, die Dienerin Christi zu werden. Es wird jetzt Schwester Veronica das Gelübde ablegen. Ich werde die Taube in der heiligen Arche anzünden. Verharre hier kniend im Gebet (mit erhobener Stimme) : und wenn du bereit bist, so klopfe mit dem Hammer an der Türe. Wisse aber, das Kloster öffnet sich dir - aber du wirst es nicht mehr verlassen. Um dich zu empfangen, werden wir das Gloria anstimmen.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "(수녀원장이 수녀원 안으로 들어간다. 가이드가 사라진다. 짙은 밤의 어둠) :",
+      "de": "(Die Äbtissin geht in das Kloster. Gaïd verschwindet. Nachtdunkel) :",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "heading",
+      "ko": "제3장",
+      "de": "Dritte Szene",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "뤼실, 나중에 모리스와 가이드.",
+      "de": "Lucile, später Maurice und Gaïd.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "뤼실 (혼자, 몸을 일으키지만 여전히 무릎을 꿇은 채): 이렇게 되었구나. 나는 이제 영혼 없는 그림자일 뿐이야. 하느님의 영이 내게서 떠났어. 그 영은 머나먼 하늘을 헤매며 잃어버린 형제를 찾고 있겠지. 나 — 나는 이제 아무것도 아니야...",
+      "de": "Lucie (allein, richtet sich auf, bleibt aber kniend): So ist es geworden. Ich bin nur noch ein Schatten ohne Seele. Der Gottesgeist ist von mir gewichen. Er irrt in fernen Himmeln und sucht seinen verlorenen Bruder. Ich - ich bin nichts mehr ...",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "수녀원 안 사제들의 성가: In inferno nulla est redemptio, Miserere, Deus, et salve me. Miserere nobis! (지옥에는 구원이 없나니, 하느님, 자비를 베푸시어 나를 구하소서. 우리에게 자비를 베푸소서!)",
+      "de": "GESANG DER PRIESTER IM KLOSTER: In inferno nulla est redemptio, Miserere, Deus, et salve me. Miserere nobis!",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "(조종이 천천히 세 번 울린다. 뤼실은 몸을 끌어 문 계단까지 기어간다. 종이 한 번 울릴 때마다 한 계단씩 오른다. 세 번째 종소리에 그녀는 망치를 잡으려고 손을 들어 올린다.) :",
+      "de": "(Drei langsame Schläge der Totenglocke. Lucile schleppt sich bis zu den Stufen des Tores. Steigt mit jedem Schlage eine Stufe hinauf. Beim dritten Schlag hebt sie die Hände, um den Hammer zu ergreifen.) :",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "어떤 목소리 (협곡에서): 뤼실, 거기 있느냐?",
+      "de": "EINE STIMME (aus der Schlucht): Lucile, bist du hier?",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "뤼실 (벌떡 일어나며): 모리스! (그녀는 샘 왼쪽 바위 뒤로 몸을 숨긴다.)",
+      "de": "LUCILE (springt auf): Maurice! (Sie flüchtet hinter den Felsen, links von der Quelle.)",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "가이드 (실패를 흔들며 달려온다): 백작님, 방금 여기 계셨어요.",
+      "de": "GAÏD (läuft herbei, ihre Spindel schwingend): Gnädiger Herr, hier war sie eben.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "모리스 (가이드를 뒤따르며): 어디에?",
+      "de": "MAURICE (der Gaïd folgt): Wo?",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "가이드: 수녀원장님 앞에 무릎을 꿇고 고해하고 계셨어요. 오, 우리 가엾은 아가씨가 얼마나 불행해 보이셨는지.",
+      "de": "GAÏD: Sie kniete vor der Äbtissin, und beichtete; o, wie unglücklich sie aussah, unsere arme Frau.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "모리스: 두 사람이 무슨 말을 하는지 들었느냐?",
+      "de": "MAURICE: Konntest du hören, was sie sprachen?",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "가이드: 아니요, 맨 마지막 말만 들었어요. 수녀원장님이 이렇게 말씀하셨어요. ‘준비가 되면 문에 달린 망치로 문을 두드려라. 그러나 알아 두어라, 수녀원은 너에게 열리겠지만 다시는 이곳을 떠나지 못할 것이다. 너를 맞이하기 위해 우리가 글로리아를 부를 것이다.’ 그러고는 안젤리카 원장님이 수녀원 안으로 들어가셨고 아가씨는 계단에 엎드려 계셨어요. — 오, 저 같았으면 당장 도망쳤을 텐데 — 아가씨는 울고 계셨어요 — 너무나 서럽게 눈물을 흘리셨어요. —",
+      "de": "GAÏD: Nein, nur das Letzte. Da hat die Äbtissin gesagt: «Wenn du bereit bist, so klopfe mit dem Hammer an die Türe. Wisse aber, das Kloster öffnet sich dir; du wirst es aber nicht mehr verlassen. Um dich zu empfangen, werden wir das Gloria anstimmen.» Dann ist Mutter Angelica in das Kloster eingetreten und Ihre Schwester ist auf den Stufen liegen geblieben. - O, ich wäre an ihrer Stelle davongelaufen - aber sie weinte — weinte so bittere Tränen. —",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "모리스: 이 문을 통해 — 그녀가 — 들어갔단 말인가.",
+      "de": "MAURICE: Durch dieses Tor - sie - gegangen.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "가이드 [(어둠 속을 눈으로 살피며) :]: 아니에요, 여기 어딘가에 숨어 계실 거예요. 다시 나오실 거예요. 우리 사랑스러운 케르노에 아가씨가 수녀가 된다니 얼마나 아까운 일이에요. 젊고 아름답고 부유하신 뤼실 아가씨가요. — 꽃 핀 황야에서 저와 함께 그런 사랑 노래를 부르시던 분이 평생 미사와 저녁 기도만 들으며 살 수는 없어요. 장담컨대 수녀원에서는 도저히 못 견디실 거예요. — 설령 이미 안에 들어가 계신다 해도, 백작님과 윌리아크가 담을 뛰어넘어 아가씨를 데려오시면 되잖아요. (속삭이며) : 수련녀로 있는 동안에는 아직 서원을 하지 않았으니 언제든 나올 수 있어요 (어깨를 으쓱하며) : 그리고 백작님이 아주 크게 부르시면 닫힌 문을 뚫고서라도 나오실 거예요. 아가씨는 백작님께 이런 고통을 주실 수 없어요. (친근하게) : 아가씨가 머무시던 요정의 탑에서, 아가씨는 꼬박 하룻밤을 제 무릎에 누워 뜬눈으로 지새우셨어요. 제가 아가씨의 아름다운 검은 머리카락을 풀어 드렸지요. 제 손이 열을 식혀 준다고 하셨어요. 가끔 고개를 들어 백작님 이름을 부르셨어요.",
+      "de": "GAÏD [ (in der Finsternis mit dem Blicke spähend) :]: Nein, sie muss hier irgendwo versteckt sein. Sie wird wieder kommen. Wie schade wäre es, wenn unsre liebe Frau von Kernoët Nonne würde. Frau Lucile, die junge, schöne, reiche Frau. - Wer solche Liebeslieder in der blumigen Heide singt wie sie mit mir, der kann nicht sein ganzes Leben nur Messe und Vesper hören. Ich wette, sie könnte es auch im Kloster gar nicht aushalten. — Und selbst, wenn sie schon drinnen wäre, Sie und Ulliac würden über die Mauern springen, und sie entführen; (flüsternd) : so lange man nur Novize ist, und die Gelübde nicht abgelegi hat, kann man noch immer herauskommen (zuckt mit den Schultern) : und, wenn Sie recht stark riefen, käm sie auch durch verschlossene Türen. Sie kann Ihnen diesen Schmerz nicht antun. (Vertraulich) : Im Feenturm, wo sie wohnt, hat sie eine ganze Nacht wachend auf meinen Knien gelegen. Ich hatte ihr schönes schwarzes Haar gelöst. Sie sagte, dass meine Hand ihr das Fieber kühle. Manchmal hob sie den Kopf und sprach Ihren Namen.",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "모리스: 울었느냐?",
+      "de": "MAURICE: Weinte sie?",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "가이드: 아니요, 눈은 말라 있었어요. 하지만 아가씨의 눈에서 불꽃이 튀는 것 같았어요. 밤새도록 응시하시던 화덕의 불길처럼요.",
+      "de": "GAÏD: Nein, die Augen waren trocken; aber wie Feuerfunken kam es aus ihren Augen, wie die Flammen des Feuers auf dem Herde, auf das sie hinstarrte die ganze Nacht hindurch.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "모리스 (가이드를 병적으로 세게 품에 안으며): 가이드, 착한 아이야, 우리가 그녀를 구해 낸다면 언젠가 너를 부자로 만들어 주마.",
+      "de": "MAURICE (drückt Gaïd krankhaft in seine Arme): Gaïd, du bist brav, ich werde dich reich machen eines Tages, wenn wir sie retten.",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "가이드: 분명 구해 낼 수 있어요. 우리 셋이서요. 백작님과 윌리아크와 제가요. (애원하며) : 하지만 제발 아버지께는 제가 뤼실 아가씨가 어디 계신지 알려 드렸다고 말씀하지 마세요. 성녀 우르술라께 맹세하고 말하지 않겠다고 약속해야 했거든요. (슬프게) : 성녀 우르술라께는 아무 말도 하지 않겠다고 아주 큰 소리로 맹세했고, 사랑하는 케르노에 아가씨께는 백작님께 모든 걸 말씀드리겠다고 아주 작은 소리로 맹세했어요.",
+      "de": "Gain: Gewiss retten wir sie. Wir drei: Sie, Ulliac und ich, (bittend) : aber ich bitte Sie, sagen Sie Vater nicht, dass ich Ihnen verraten habe, wo Frau Lucile ist. Ich musste ihm bei der heiligen Ursula schwören, dass ich es nicht sagen werde, (traurig) : ich schwor ganz laut bei der heiligen Ursula, dass ich nichts sagen werde, und ganz leise bei der lieben Frau von Kernoät, dass ich Ihnen alles sagen werde.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "모리스: 안심해라. 네 아버지는 아무것도 모를 것이다.",
+      "de": "MAURICE: Sei ruhig; dein Vater wird nichts erfahren.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "가이드 (아양 떨듯 수줍게): 백작님, 우리가 배를 타고 떠날 때 저도 데려가 주실 거지요? 그렇지요?",
+      "de": "GAÏD (schmeichelnd, verschämt): Herr Graf, wenn wir mit dem Schiffe wegfahren, so werden Sie mich mitnehmen; nicht wahr?",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "모리스: 약속하마.",
+      "de": "MAURICE: Ich versprech’ es dir.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "가이드: 미국에도 결혼할 수 있게 해 주는 사제들이 있겠지요?",
+      "de": "GAÏD: Es gibt doch auch in Amerika Priester, dass man heiraten kann?",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "모리스 (놀라며): 결혼? 누가?",
+      "de": "MAURICE (erschrocken): Heiraten? Wer?",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "가이드 (웃으며): 윌리아크하고 저요.",
+      "de": "GAÏD (lachend): Ulliac und ich.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "모리스: 그래, 물론이지. 마음 놓아도 좋다.",
+      "de": "MAURICE: Ja, gewiss, Du kannst ganz ruhig sein.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "가이드: 그럼 이제 윌리아크에게 가 볼게요. 팔루에 바위 동굴에 작은 배를 준비해 두라고 해야겠어요.",
+      "de": "GAÏD: Und jetzt will ich zu Ulliac gehen. Dass er die Barke zubereitet in der Felsenhöhle von Falhouät.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "모리스: 하지만 지금 밀물이 들어오고 있어. 절벽 아래를 무사히 지나갈 수 있겠느냐?",
+      "de": "MAURICE: Es steigt aber jetzt das Meer. Wirst du unter den Klippen durchkommen?",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "가이드: 파도가 닿으면 뛰어오르면 돼요. 큰 파도가 갈매기처럼 제게 날개를 달아 줄 거예요. (노래하며 퇴장한다.) :",
+      "de": "GAÏD: Wenn die Wellen mich berühren, so spring ich. Die große Woge gibt mir Flügel, wie sie die Möwe hat (geht singend ab) :.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "heading",
+      "ko": "제4장",
+      "de": "Vierte Szene",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "모리스, 뤼실. 뤼실은 바위 뒤에 반쯤 숨어 있어 모리스에게는 보이지 않는다.",
+      "de": "Maurice, Lucie, diese halb verborgen hinter einem Felsen und für Maurice unsichtbar.",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "모리스 (지친 채 돌 위에 앉는다): 내가 뤼실을 기다리던 마차로 윌리아크가 이 끔찍한 편지를 가져다주었지. (주머니에서 편지를 꺼낸다.) : 나는 이 편지를 통째로 외우고 있다. ‘하느님께서는 내가 이 세상에서 오빠 곁에 있기를 원하지 않으셨어. 영원한 세계에서 함께할 거야. 내가 지금 어디로 가는지 찾지 마. 오빠의 뤼실이.’ 이 편지가 전부였고 그 뒤로는 아무 소식도 없어! 사라져 버렸어! 도망친 걸까? 수녀원으로... 편지가 그것을 말해 주고 있어. 그녀는 나와 함께 사랑하며 사는 것을 두려워해 물러선 거야. 그녀에게는 그것이... 죄악인 거지. 하지만 그 죄악이 우리의 유일한 진실이자 우리의 삶이며 유일한 승리라면! 사람들 앞에서는 어쩌면 죄악일지 모른다. 그러나 자유로운 인간이 자신의 삶의 꿈에 현실을 부여해서는 안 된단 말인가? 사랑하는 여인을 자기 배에 태우고 대양 너머의 세계로 데려갈 권리가 없단 말인가? 그런데도 — 뤼실은 죄악에 대한 두려움 때문에 이 수녀원에 숨으려 하는구나. — 오, 이미 안에 들어가 있는 걸까? — 아니야, 아니야, 불가능해. 뤼실이 그럴 리가 없어.",
+      "de": "MAURICE (setzt sich erschöpft auf einen Stein): Nach dem Wagen, in dem ich Lucile erwartete, brachte mir Ulliac diesen schrecklichen Brief. (Er zieht einen Brief aus der Tasche.) : Ich kenne ihn auswendig. «Gott hat es nicht gewollt, dass ich bei dir sei in dieser Welt; ich werde es sein in der ewigen. Forsche nicht, wohin ich jetzt mich begebe. Deine Lucile.» Dies und seitdem nichts! Verschwunden! Entflohn? Ins Kloster, ... Der Brief zeigt es. Sie ist davor zurückgewichen, mit mir in Liebe zu leben. Es ist ihr ... die Schuld. Doch wenn diese Schuld unsere einzige Wahrheit, unser Leben, der einzige Sieg wäre! Vor den Menschen ist es vielleicht Schuld. Aber darf denn der freie Mensch seinem Traum vom Leben nicht Wirklichkeit leihn. Hat er nicht das Recht, die geliebte Frau auf seinem Schiffe hinwegzuführen in die Welt jenseits des Ozeans. Und doch - Lucile will sich in diesem Kloster verbergen, aus Furcht vor der Schuld. - O, ist sie schon darin? - Nein, nein, unmöglich, das kann Lucile doch nicht getan haben.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "수녀들의 합창 (예배당 안에서): Gloria in excelsis Deo! Laudamus te! Benedicamus te! Glorificamus te! Hosanna! Hosanna! (지극히 높은 곳에서는 하느님께 영광! 주님을 찬미하나이다! 주님을 찬송하나이다! 주님을 경배하나이다! 호산나! 호산나!)",
+      "de": "GESANG DER NONNEN (in der Kapelle): Gloria in exelsis Deo! Laudamus te! Benedicamus te! Glorificamus te! Hosanna! Hosanna!",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "모리스: 글로리아다. 가이드가 뭐라고 했지? 그녀가 들어가면 글로리아를 부른다고... 그렇다면... 그렇다면 그녀는 이미 안에 있는 거야! 오... 모리스에게 이런 짓을 할 수 있단 말이냐. 나 없이 천국을 찾겠다고... 그렇다면 나는 지옥을 택하겠다... 뤼실에게 배신당했어... 그녀는 더 이상 내 영혼의 수호녀가 아니야... 산 채로 매장되었구나, 나의 영원한 신부여... 그녀 없는 삶... 아니, 그런 삶은 원치 않아... 저기 내가 내 영혼을 처음으로 이해했던 바위 절벽이 있구나... 심연은 깊다... 이 바다가 나를 삼켜 주기를. (그는 협곡으로 몸을 던지려 한다.)",
+      "de": "MAURICE: Das Gloria. Was sagte Gaïd? Wenn sie eintritt wird das Gloria gesungen ... Dann ... dann ist sie darin! O ... das konntest du Maurice antun. Du suchst den Himmel ohne mich ... So will ich die Hölle wählen ... Von Lucile verraten ... sie ist nicht mehr meine Seelenhüterin ... Lebendig begraben, meine ewige Braut ... Das Leben ohne sie ... Nein, das will ich nicht ... Dort ist die Felsklippe, auf der ich meine Seele zuerst verstanden habe ... tief ist der Abgrund ... dies Meer möge mich in sich aufnehmen (er wirft sich in die Schlucht)",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "뤼실 (숨어 있던 곳에서 뛰쳐나오며): 모리스... 오, 모리스, 저도 오빠와 함께 죽게 해 주세요!",
+      "de": "LUCILE (kommt aus ihrem Versteck hervor): Maurice ... O, Maurice, lass mich mit dir sterben!",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "모리스 (되돌아오며): 정말 너냐... 유령이 아니냐?",
+      "de": "MAURICE (zurückkehrend): Bist du es, ... ist es kein Gespenst?",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "뤼실: 그래, 나야. 살아서는 오빠 곁에 있을 수 없지만, 죽음 속에서는 함께할 수 있어.",
+      "de": "LUCILE: Ja, ich bin es, im Leben darf ich nicht bei dir sein; im Tode darf ich’s.",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "모리스: 그렇게 나를 네 하느님께 제물로 바치려 했느냐?",
+      "de": "MAURICE: So wolltest du mich deinem Goute opfern?",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "뤼실: 아니야, 나는 그분 안에서 오빠를 다시 찾았어. 하느님 없이는 오빠도 없지만, 오빠 없이는 하느님도 없어. 나는 내 영혼을 죽이려 했지만, 영혼은 본래의 모습 그대로 남아 있었어. 다른 것이 될 수 없었지. 오, 이제야 깨달았어. 모든 영혼은 사랑함으로써 빛나는 하느님의 생각이라는 것을. 사랑을 지워 버리는 것은 영혼을 지워 버리는 것이야. — 자, 이제 수녀원은 아니야. 오빠와 함께 죽음의 문을 통과하겠어.",
+      "de": "LUCILE: Nein, ich hab in Ihm dich wiedergefunden. Ohne Gott nicht du; aber ohne dich nicht Gott. Ich habe meine Seele töten wollen; aber sie blieb, die sie war; sie konnte keine andre werden. O, ich erkenne es jetzt: Jede Seele ist ein Gedanke Gottes, der da leuchtet, indem er liebt. Die Liebe vertilgen; es heißt die Seele vertilgen. - Nun, nicht mehr das Kloster; mit dir zusammen durchschreite ich das Tor des Todes.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "(모리스에게 안긴다. 달빛 한 줄기가 두 사람 위로 쏟아진다.) :",
+      "de": "(Schmiegt sich an Maurice. Ein Mondstrahl fallt auf die beiden.) :",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "수녀들의 합창: Gloria in excelsis! Hosanna, Hosanna!",
+      "de": "GESANG DER NONNEN: Gloria in excelsis! Hosanna, Hosanna!",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "모리스: 정말로 너 맞느냐, 뤼실? 내 눈이 제대로 보고 있는 거냐? 그런데도 너는 어딘가 다른 사람이 되었구나! 다른 사람. 왜 이 삶을 다시 시작하지 않으려 하느냐? 배는 준비되어 있어. 우리를 신세계로 데려다줄 것이다.",
+      "de": "MAURICE: Bist du es auch wirklich, Lucile. Schen meine Augen richtig. Doch du bist dennoch eine andre! Eine andre. Warum dieses Leben nicht wieder beginnen. Das Schiff ist bereit. Es trägt uns in die Neue Welt.",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "(달빛이 사라진다.)",
+      "de": "(Mondstrahl hört auf.)",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "뤼실 (고개를 저으며): 오, 나는 더 이상 되돌아갈 수 없어!... 나는 오빠의 누이동생이야.",
+      "de": "LUCILE (schüttelt den Kopf): O, ich kann nicht mehr zurück! ... Ich bin deine Schwester.",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "모리스: 우리가 비밀을 알게 된 뒤로 너는 더 이상 내 누이동생이 아니야. 어떤 피의 유대도 우리를 묶고 있지 않아. 오직 세상의 편견뿐이야.",
+      "de": "MAURICE: Die bist du nicht mehr, seit wir das Geheimnis kennen. Kein Band des Blutes bindet uns. Nichts als die Vorurteile der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "뤼실: 모리스, 영혼으로 나는 오빠의 누이동생이야. 그리고 언제까지나 그렇게 남고 싶어. 이 세상에서 그럴 수 없다면, 다른 세상을 찾아가자... 죽음의 문을 통과하자. 오빠는 결코 뤼실을 의심해서는 안 돼. 하늘이 우리를 갈라놓아서는 안 돼. 차라리 오빠와 함께 지옥을 나누겠어.",
+      "de": "LUCILE: Maurice; durch die Seele bin ich deine Schwester. Und die will ich bleiben. Kann es nicht in dieser Welt sein, so lass uns eine andre aufsuchen ... Lass uns das Tor des Todes durchschreiten. Du sollst niemals an Lucile zweifeln. Der Himmel darf uns nicht trennen; ich will die Hölle lieber mit dir teilen.",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "모리스: 너 없는 삶 — 그것은 불가능해. 죽음이 우리를 하나로 맺어 주기를.",
+      "de": "MAURICE: Das Leben ohne dich - es ist unmöglich. Möge uns der Tod vereinen.",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "(두 사람은 협곡 쪽으로 걸어간다.) :",
+      "de": "(Sie gehen gegen die Schlucht zu.) :",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "heading",
+      "ko": "제5장",
+      "de": "Fünfte Szene",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "paragraph",
+      "ko": "같은 인물들, 윌리아크",
+      "de": "Dieselben, Ulliac",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "윌리아크 (협곡 쪽에서 급히 달려오며): 백작님, 가이드가 여기 계신다고 했습니다.",
+      "de": "ULLIAC (kommt eilig von der Schlucht her): Herr Graf, Gaïd hat gesagt, dass Ihr hier seid.",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "paragraph",
+      "ko": "모리스: 무슨 일이냐?",
+      "de": "MAURICE: Was gibt es?",
+      "en": ""
+    },
+    {
+      "id": "b131",
+      "type": "paragraph",
+      "ko": "윌리아크 (당황하며): 기이한 일입니다, 백작님... 제가 우리 배를 지키고 있는 바위 동굴 근처 풍차 옆에서 가이드가 해초를 엮는 걸 아시지요. 어제 가이드가 맞은편 바위 비탈에 어떤 여인이 앉아 있는 것을 보았답니다... 커다란 숄로 온몸을 감싼 채... 사랑하는 이들을 싣고 떠나는 배를 바라보는 시골 여인처럼 보였답니다. 돛대가 바다 너머로 사라질 때까지 꼼짝도 않고 앉아 있는 그런 여인들처럼 굳어 앉아 있었지요. 그런데 그 여인은 무언가 바라는 듯 끊임없이 우리의 세 돛대 배를 바라보고 있었습니다. 오늘 저녁에도 그녀가 또 거기 앉아 있었습니다. 밀물 때문에 스마라그드 호가 닻을 올리고 반대편으로 옮겨야 했지요. 그녀는 아마 배가 떠나려는 줄 알았던 모양입니다. 그래서 배를 바라보려고 자갈밭으로 내려왔습니다. 이미 파도가 바위를 치고 있었지요. 그때 가이드와 제가 산양처럼 달려가 보니, 벌써 물이 차오르는 바위 틈에 그 가엾은 여인이 있었습니다. 정말이지 죽으려 했던 것 같습니다, 스마라그드 호를 그렇게 응시하고 있었으니. 그때 제가 백작부인을 알아보았습니다... 백작님의 부인이셨습니다!... 성모 마리아여, 누가 그걸 상상이나 했겠습니까!",
+      "de": "ULLIAC (verlegen): Sonderbar, Herr Graf ... Ihr wisst, dass Gaïd das Meergras windet, dort an der Windmühle, bei der Felsenhöhle, wo ich unser Schiff behüte. Gestern hatte sie eine Frau, gegenüber am Felsabhang sitzen sehen ... ganz gehüllt in ein großes Tuch ... Wie eine Dorffrau sah sie aus, so eine die den Schiffen nachsehen, welche ihre Geliebten davontragen; so starr saß sie wie diese, die sich auch nicht rühren, bis der Mast im Meer versunken ist. Diese aber blickt unaufhörlich unsren Dreimaster an, als ob sie von ihm etwas wolle. Heute Abend sitzt sie wieder da. Wegen der Flut musste der Smaragd den Anker lösen und auf die andre Seite gehen. Sie glaubte wohl, dass das Schiff wegfahren würde; da stieg sie herab auf das Steingeröll, um dem Schiffe nachzusehn. Die Welle schlug schon an die Felsen an. Da liefen Gaïd und ich wie Gemsen, wir fanden die arme Frau im Felsen, in den schon Wasser eindrang. Ich glaube wirklich, sie wollte umkommen, so starrte sie auf den Smaragd hin. Da erkannte ich die Frau Gräfin ... Ihre Frau, Herr Graf ...! Heilige Jungfrau; wer konnte das ahnen!",
+      "en": ""
+    },
+    {
+      "id": "b132",
+      "type": "paragraph",
+      "ko": "모리스: 그래서 어떻게 했느냐!",
+      "de": "MAURICE: Was habt ihr getan!",
+      "en": ""
+    },
+    {
+      "id": "b133",
+      "type": "paragraph",
+      "ko": "윌리아크: 오늘 밤 스마라그드 호는 떠나지 않는다고 말씀드리자, 풍차 안으로 안내를 받으셨습니다. 거기 계십니다 — 온몸이 흠뻑 젖은 채로요.",
+      "de": "ULLIAC: Als wir ihr sagten, der Smaragd würde diese Nacht nicht abfahren, ließ sie sich in die Windmühle führen. Dort ist sie - ganz durchnässt.",
+      "en": ""
+    },
+    {
+      "id": "b134",
+      "type": "paragraph",
+      "ko": "뤼실: 내 이야기를 하더냐?",
+      "de": "LUCILE: Hat sie von mir gesprochen?",
+      "en": ""
+    },
+    {
+      "id": "b135",
+      "type": "paragraph",
+      "ko": "윌리아크: 아니요, 뤼실 아가씨, 다른 귀부인, 공작부인 이야기를 하셨습니다.",
+      "de": "ULLIAC: Nein, Frau Lucile, von einer andern Dame, von der Herzogin hat sie gesprochen.",
+      "en": ""
+    },
+    {
+      "id": "b136",
+      "type": "paragraph",
+      "ko": "모리스: 백작부인을 성으로 모셔라 — 그리고 앞으로 팔 일 동안 스마라그드 호는 출항하지 않는다고 전해라.",
+      "de": "MAURICE: Führe die Gräfin in das Schloss - und sage ihr, in den nächsten acht Tagen fährt der Smaragd nicht ab.",
+      "en": ""
+    },
+    {
+      "id": "b137",
+      "type": "paragraph",
+      "ko": "윌리아크: 알겠습니다, 백작님. (물러가며) : 일이 영 꼬였군 — 출항은 글렀다는 게 눈에 훤하네. 그래도 가이드는 내 차지로 만들 테야. — 그런데 스마라그드 호의 수호자이신 뤼실 아가씨는 어찌 되시려나... 육지란 참으로 비참한 곳이야... 오직 바다 위에서만 사람이 참된 인간이 되는 법이지.",
+      "de": "ULLIAC: Sehr wohl, Herr Graf; (abgehend) : es geht recht schlecht - das sehe ich schon, dass aus dem Abfahren nichts wird. Ich werde aber Gaïd doch haben. — Was aber soll aus Frau Lucile werden, der Beschützerin des Smaragds ... Auf dem Lande ist es doch Elend ... Nur auf dem Meere ist man ein wahrer Mensch.",
+      "en": ""
+    },
+    {
+      "id": "b138",
+      "type": "paragraph",
+      "ko": "[슈타이너의 텍스트는 여기서 중단된다. 이하는 마리 폰 지버스의 번역이다.]",
+      "de": "[Steiners Text bricht hier ab. Im Folgenden die Übersetzung von Marie von Sivers]",
+      "en": ""
+    },
+    {
+      "id": "b139",
+      "type": "heading",
+      "ko": "제6장",
+      "de": "6. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b140",
+      "type": "paragraph",
+      "ko": "모리스. 뤼실.",
+      "de": "Maurice. Lucile.",
+      "en": ""
+    },
+    {
+      "id": "b141",
+      "type": "paragraph",
+      "ko": "모리스 (오른쪽 바위에 앉아, 방백): 풀장스가 나를 이토록 사랑하고 있었다니!... 내가 모든 것으로부터 자유로워진 바로 그 순간에, 그녀가 옛 사슬을 내게 다시 씌우려 하는가?",
+      "de": "MAURICE (setzt sich auf den Felsen rechts, beiseite): Fulgence sollte mich in diesem Maße lieben! ... In dem Augenblick, wo ich mich von allem befreit hatte, will sie alte Ketten auf mich werfen?",
+      "en": ""
+    },
+    {
+      "id": "b142",
+      "type": "paragraph",
+      "ko": "뤼실 (왼쪽 바위 위에서): 풀장스가 홀로 죽으려 했다니... 내 연적이 나를 앞질렀단 말인가? (일어나 모리스에게 다가간다.) : 보았지, 모리스, 우리는 함께 죽을 수 없어.",
+      "de": "LUCILE (auf dem Felsen links): Fulgence wollte allein sterben ... Meine Rivalin hätte mich überboten? (Sie erhebt sich und tritt zu Maurice heran.) : Du siehst Maurice, dass wir nicht gemeinsam sterben können.",
+      "en": ""
+    },
+    {
+      "id": "b143",
+      "type": "paragraph",
+      "ko": "모리스: 왜?",
+      "de": "MAURICE: Warum?",
+      "en": ""
+    },
+    {
+      "id": "b144",
+      "type": "paragraph",
+      "ko": "뤼실: 오빠는 풀장스를 위해, 그리고 오빠의 조국을 위해 살아야 해.",
+      "de": "LUCILE: Du musst für Fulgence leben und für dein Land.",
+      "en": ""
+    },
+    {
+      "id": "b145",
+      "type": "paragraph",
+      "ko": "모리스: 죽음의 문이 닫혔어. 우리는 다시 삶의 길을 걸어야 해... 하지만 둘이 함께하는 삶의 길을. 배는 여전히 저기 있고, 첫 햇살이 비추면 닻을 올리고 돛을 펼 준비가 되어 있어. 떠나자!",
+      "de": "MAURICE: Das Tor des Todes hat sich geschlossen; wir müssen den Weg des Lebens wieder nehmen ... aber des Lebens zu Zweien. Das Schiff ist immer dort, es ist bereit, den Anker zu lichten und die Segel zu spannen beim ersten Strahl des \"Tages. Lass uns fahren!",
+      "en": ""
+    },
+    {
+      "id": "b146",
+      "type": "paragraph",
+      "ko": "(협곡 너머 해변에서 파도 소리가 들려온다.) :",
+      "de": "(Man hört das Rauschen der Wellen auf dem Strande hinter der Schlucht.) :",
+      "en": ""
+    },
+    {
+      "id": "b147",
+      "type": "paragraph",
+      "ko": "뤼실: 모리스, 하느님을 두 번 시험해서는 안 돼. 영원한 밀물과 썰물의 리듬이 인간의 운명과 닮은 저 장엄한 파도의 목소리가 들리니? 지금 파도가 거센 강물처럼 밀려오고 있어. 되돌아오는 대양이야. 밀물은 우리를 데려가려 했지만, 그 밀물이 오빠에게 다시 데려다준 것은 — 오빠를 사랑하는 여인이야. — 그녀를 밀쳐 낼 수 있겠니?",
+      "de": "LUCILE: Maurice, man versucht Gott nicht zweimal. Hörst du die mächtige Stimme der Wogen, deren Rhythmus in seinem ewigen Wechselschlage dem Schicksal der Menschen gleicht! Jetzt brausen sie dahin wie ein rauschender Strom; es ist der Ozean, der wiederkehrt. Die Flut wollte uns hinwegtragen, und die Flut bringt dir wieder - eine Frau, die dich liebt. - Kannst du sie zurückstoßen?",
+      "en": ""
+    },
+    {
+      "id": "b148",
+      "type": "paragraph",
+      "ko": "모리스: 너는 가장 신성한 누이이면서도 가장 잔인한 연인이구나. 나는 풀장스를 잊었는데, 왜 나를 다시 그녀의 품으로 밀어 넣느냐? 네 품 안에서 나는 바다를 가로지르고 싶었고, 네 보호 아래 폭풍과 난파에 맞서며 새로운 땅에서 승리를 거두고 싶었다 — 그러고 나서 모든 밀물과 썰물을 다스리는 위대한 세계의 심장 같은 네 가슴에 기대어 쉬고 싶었어.",
+      "de": "MAURICE: Du bist die göttlichste der Schwestern, aber die grausamste der Geliebten. Ich hatte Fulgence vergessen, warum wirfst du mich in ihre Arme zurück? In deinen Armen wollte ich die Meere durchkreuzen, unter deinem Schutz wollte ich Stürmen und Schiffbrüchen trotzen und auf neuen Erden Siege erringen - um dann auf deinem Herzen zu ruhen, wie auf dem machtvollen Herzen der Welt, das jeder Flut und Ebbe gebietet.",
+      "en": ""
+    },
+    {
+      "id": "b149",
+      "type": "paragraph",
+      "ko": "뤼실: 그렇다면 오빠를 사랑하고 이해하는 이 가슴의 말에 귀를 기울여 줘. 이 순간 이 가슴을 통해 하느님의 목소리가 오빠에게 말씀하고 있어. 풀장스도 고통을 통해 성장했어. 풀장스는 다른 사람이 되어 오빠에게 돌아오는 거야. 프랑스가 그녀의 목소리를 통해 오빠를 부르고 있어!... 오빠에게는 조국에서 이루어야 할 과업이 있고, 하느님께서 그리 원하시니 그녀와 함께 그것을 이룰 거야.",
+      "de": "LUCILE: So höre auf dies Herz, das dich liebt und dich versteht. In dieser Stunde spricht aus ihm die Stimme Gottes zu dir. Auch Fulgence ist durch den Schmerz gewachsen; Fulgence kehrt dir zurück als eine andre. Frankreich ruft dich durch ihre Stimme! ... Du hast ein Werk zu verrichten in deinem Vaterlande, du wirst es erfüllen mit ihr, da Gott es so will.",
+      "en": ""
+    },
+    {
+      "id": "b150",
+      "type": "paragraph",
+      "ko": "모리스: 그녀가 내 길을 따라올 수 있을까?",
+      "de": "MAURICE: Wird sie mir auf meinen Wegen folgen können?",
+      "en": ""
+    },
+    {
+      "id": "b151",
+      "type": "paragraph",
+      "ko": "뤼실: 그녀는 죽으려 했어. 그러니 오빠를 사랑하는 거야.",
+      "de": "LUCILE: Sie hat sterben wollen, also liebt sie dich.",
+      "en": ""
+    },
+    {
+      "id": "b152",
+      "type": "paragraph",
+      "ko": "모리스: 야심 많은 풀장스가 나를 이해할 수 있을까?",
+      "de": "MAURICE: Fulgence, die ehrgeizige, wird sie mich verstehen können?",
+      "en": ""
+    },
+    {
+      "id": "b153",
+      "type": "paragraph",
+      "ko": "뤼실: 이제 오빠를 사랑하게 되었으니 오빠에게 순종할 거야.",
+      "de": "LUCILE: Jetzt, wo sie dich liebt, wird sie dir gehorchen.",
+      "en": ""
+    },
+    {
+      "id": "b154",
+      "type": "paragraph",
+      "ko": "모리스: 너 없이 살라고? 심연이요, 광기다! 네 영혼의 빛 없이 내가 무엇이 되겠느냐?",
+      "de": "MAURICE: Leben ohne dich? Abgrund, Torheit! Was soll ich werden ohne das Licht deiner Seele?",
+      "en": ""
+    },
+    {
+      "id": "b155",
+      "type": "paragraph",
+      "ko": "뤼실: 우리를 하나로 맺어 주는 이 경이로운 사랑이 멀리 떨어져 있다고 해서 끝날 수 있으리라 믿니? 이제야말로 나는 진정으로 영혼의 수호녀가 될 거야.",
+      "de": "LUCILE: Glaubst du denn, dass die wunderbare Liebe, die uns eint, jemals trotz der Entfernung enden könnte? Jetzt erst werde ich in Wahrheit die Hüterin der Seele sein.",
+      "en": ""
+    },
+    {
+      "id": "b156",
+      "type": "paragraph",
+      "ko": "모리스: 오 뤼실! 옛날 우리가 돌투성이 해변을 거닐 때, 바다는 사랑의 탄식처럼 침묵이 사이사이 스며드는 그리움의 리듬을 지니고 있었지... 너와 함께 파도의 음악을 듣는 것은 거의 천국이었다. 이제 밀물이 차오르며 폭풍의 고통 속에 울부짖고 있어. 너 없이 어둠 속에서 그 절망적인 목소리를 듣는 것은... 그것은 [지옥]일 거야!",
+      "de": "MAURICE: O Lucile! Einst als wir auf steinigem [Strande] wandelten, hatte das Meer einen sehnsüchtigen Rhythmus, von Schweigen unterbrochen wie eine Liebesklage ... Mit dir die Musik der Wogen hören, das war beinahe der Himmel. Nun steigt die Flut und heult in Sturmesnot. Ohne dich ihre verzweifelte Summe in der Finsternis hören ... das wird die [Hölle] sein!",
+      "en": ""
+    },
+    {
+      "id": "b157",
+      "type": "paragraph",
+      "ko": "뤼실: 아니야, 우리가 사랑하는 이 대양이 그 모든 교향곡과 모든 반영으로 우리를 하나로 이어 줄 거야. — 어제 나는 해변에 앉아 있었어. 태양이 붉은 공처럼 바다로 가라앉으며 물거품에 젖은 내 발끝까지 수면 위로 핏빛 길을 그려 놓았지. 해가 사라지는 것을 보며 마치 영원한 작별을 고하는 듯 눈물이 흐르는 것을 느꼈어. 그런데도 내 영혼은 그 불의 길을 따라 파도의 봉우리 위로 해를 향해 날아올랐지. 마치 그리스도처럼 파도 위를 걸을 수 있는 힘이 내게 있는 것만 같았어. — 모리스, 내가 더 이상 오빠 곁에 없을 때, 진리의 별인 지는 해를 바라봐. 그러면 두 팔을 벌리고 오빠를 향해 날아가는 나를 보게 될 거야.",
+      "de": "LUCILE: Nein, dieser Ozean, den wir lieben, mit all seinen Symphonien und all seinen Spiegelungen, er wird uns vereinigen. — Gestern saß ich auf dem Strande. Die Sonne sank wie eine rote Kugel in das Meer und malte auf seiner Oberfläche bis zu meinen vom Schaum benetzten Füßen einen blutroten Pfad. Ich fühlte, dass meine Tränen flossen, als ich sie verschwinden sah, wie wenn ich ihr ein ewiges Lebewohl sagte. Und dennoch schwang sich meine Seele ihr entgegen längst diesem Feuerpfade, auf den Spitzen der Wellen. Es schien mir, dass ich, wie Christus, die Macht hatte auf den Fluten zu schreiten. - Maurice, wenn ich nicht mehr mit dir sein werde, blick auf die niedergehende Sonne, den Stern der Wahrheit, und du wirst mich sehen dir entgegenfliehend mit geöffneten Armen.",
+      "en": ""
+    },
+    {
+      "id": "b158",
+      "type": "paragraph",
+      "ko": "모리스: 그럼 수녀원으로 돌아가려는 거냐?",
+      "de": "MAURICE: So willst du ins Kloster zurückkehren?",
+      "en": ""
+    },
+    {
+      "id": "b159",
+      "type": "paragraph",
+      "ko": "뤼실 (슬프게 미소 지으며): 이제 어찌 그럴 수 있겠어? 나는 인간 고통의 심연을 보았고, 해방된 존재가 되었어. 나의 방패는 내 안에 있어.",
+      "de": "LUCILE (traurig lächelnd): Wie könnte ich es jetzt? Ich habe die Tiefe des menschlichen Leides gesehen, ich bin eine Befreite. Meine Verteidigung ist in mir selbst.",
+      "en": ""
+    },
+    {
+      "id": "b160",
+      "type": "paragraph",
+      "ko": "모리스: 그럼 너는 어떻게 할 셈이냐?",
+      "de": "MAURICE: Was soll aus dir werden?",
+      "en": ""
+    },
+    {
+      "id": "b161",
+      "type": "paragraph",
+      "ko": "뤼실 (두 팔로 오빠를 부드럽게 감싸 안고 자기 옆 바위 위로 이끈다. 바다의 굉음이 서서히 잦아들고, 다시 비추는 달빛이 장면이 끝날 때까지 두 사람을 비춘다. 뤼실이 신비로운 목소리로 말한다.): 들어 봐! 우리는 지금 모르간의 샘가에 있어... 옛날 첫 청춘의 순수한 잠을 잤고, 처음으로 무한한 그리움이 우리를 채웠던 바로 이곳에. 이제부터 나는 오빠에게 아름다운 모르간이 될 거야... 오빠가 옛날에 꿈꾸었고 내가 질투했던 바로 그 존재. 보이지 않게 흐느끼는 샘물 소리 속에서, 갈대숲을 스치는 산들바람과 숲 깊은 곳의 탄식 속에서 오빠는 내 목소리를 듣게 될 거야. 저녁이면 오빠의 난롯가에서 어떤 목소리가 오빠의 귓가에 내 이름을 속삭일 것이고... 경이로운 생각들이 오빠의 가슴속에 떠오를 거야... 장미와 백합의 향기를 맡게 될 것이고... 그러면 오빠는 말하겠지. ‘그녀로구나.’",
+      "de": "LUCILE (umschlingt ihren Bruder sanft mit ihren Armen und zieht ihn neben sich auf einen Felsen. Das Brausen des Meeres besänftigt sich allmählich und das wiederaufstrahlende Mondeslicht beleuchtet die Gruppe bis zu Ende der Szene. Lucile spricht mit geheimnisvoller Stimme.): Höre! Wir sind hier bei der Quelle Morganes ... wo wir einst den reinen Schlaf der ersten Jugend schliefen, wo uns zuerst unendliches Sehnen erfüllte. Ich werde für dich sein - von nun an - die schöne Morgang, ... diejenige, von welcher du einst träumtest und auf die ich eifersüchtig war. Du wirst meine Stimme hören in der unsichtbar weinenden Quelle, in dem leichten Winde, der im Schilfe säuselt und in der Tiefe der Wälder seufzt. Abends an deinem Herde wird eine Summe meinen Namen an dein Ohr raunen ... Wundersame Gedanken werden in deinem Herzen aufsteigen ... du wirst einen Duft wahrnehmen von Rosen und Lilien ... und wirst sagen: Sie ist es.",
+      "en": ""
+    },
+    {
+      "id": "b162",
+      "type": "paragraph",
+      "ko": "모리스: 하지만 내 영혼의 수호녀와 어디서 의논하면 되느냐?",
+      "de": "MAURICE: Wo aber werde ich mich mit meiner Seelenhüterin beraten?",
+      "en": ""
+    },
+    {
+      "id": "b163",
+      "type": "paragraph",
+      "ko": "뤼실: 여기, 모르간의 샘가에서. 나는 목동이 내게 피난처를 마련해 주고 가이드가 시중을 드는 요정의 탑에서 지낼 거야. 오빠가 모르간의 샘가로 오면, 오빠의 기척에 내 심장이 살며시 떨릴 것이고... 그러면 내가 올 거야...",
+      "de": "LUCILE: Hier, an der Quelle Morganes. Ich werden den Feenturm bewohnen, wo der Hirte mir eine Zufluchtsstätte bereitet hat, wo Gaïd mich bedient. Wenn du zur Quelle Morganes kommen wirst, dann wird von deiner Gegenwart mein Herz sanft erbeben ... und ich werde kommen ...",
+      "en": ""
+    },
+    {
+      "id": "b164",
+      "type": "paragraph",
+      "ko": "모리스: 하지만 나는 내 난롯가에서 너를 보고 싶어.",
+      "de": "MAURICE: Aber ich will dich an meinem Herde sehen.",
+      "en": ""
+    },
+    {
+      "id": "b165",
+      "type": "paragraph",
+      "ko": "뤼실: 내일 성으로 갈게, 약속해. 그리고 내 가슴 위에서 오빠는 불꽃을 보게 될 거야 — 승리한 사랑의 증표를.",
+      "de": "LUCILE: Ich werde morgen in das Schloss kommen, ich verspreche es dir, und auf meiner Brust wirst du Flammen sehen - das Zeichen der siegreichen Liebe.",
+      "en": ""
+    },
+    {
+      "id": "b166",
+      "type": "paragraph",
+      "ko": "모리스: 네 안에는 나를 굴복시키고 확신시키는 초자연적인 힘이 있어. 너는 마치 다이아몬드 갑옷을 두른 것 같고, 네 손에서 흘러나오는 따뜻한 기운이 새로운 지복으로 나를 관통하는구나...",
+      "de": "MAURICE: In dir ist eine übernatürliche Macht, die mich bezwingt und mich überzeugt. Du bist wie bedeckt von einer diamantenen Rüstung, und es durchdringt mich das warme Fluidum, das aus deinen Händen strömt, mit einer neuen Seligkeit ...",
+      "en": ""
+    },
+    {
+      "id": "b167",
+      "type": "paragraph",
+      "ko": "뤼실: 모르간의 숨결이야... (일어난다) : 자, 이제 가서 풀장스를 위로해 줘... 그녀는 오빠가 필요해. 나는 요정의 탑으로 돌아갈게.",
+      "de": "LUCILE: Es ist der Hauch Morganes ... (sie erhebt sich) : Und jetzt gehe hin und tröste Fulgence ... sie braucht dich. Ich aber kehre heim zum Feenturme.",
+      "en": ""
+    },
+    {
+      "id": "b168",
+      "type": "paragraph",
+      "ko": "모리스 (마찬가지로 일어나며): 헤어진다고? 끔찍한 말이야!",
+      "de": "Maurice (erhebt sich gleichfalls): Uns trennen? Schreckliches Wort!",
+      "en": ""
+    },
+    {
+      "id": "b169",
+      "type": "paragraph",
+      "ko": "뤼실: 헤어짐은 없어. 우리의 사랑은 불멸의 길이야! 풀리지 않는 결합이 있는 곳에 저승이 시작되는 법이야. 오빠의 과업을 위해 살겠다고 약속해 줘.",
+      "de": "LUCILE: Es gibt keine Trennung. Unsere Liebe ist der Weg der Unsterblichkeit! Da, wo es unlösbare Einigung gibt, da beginnt das Jenseits. Versprich mir für dein Werk zu leben.",
+      "en": ""
+    },
+    {
+      "id": "b170",
+      "type": "paragraph",
+      "ko": "모리스: 약속할게. 그리고 너는, 내일 오겠다고 약속하느냐?",
+      "de": "MAURICE: Ich verspreche es. Und du, versprichst du mir, morgen zu kommen?",
+      "en": ""
+    },
+    {
+      "id": "b171",
+      "type": "paragraph",
+      "ko": "뤼실: 맹세해.",
+      "de": "LUCILE: Ich gelobe es.",
+      "en": ""
+    },
+    {
+      "id": "b172",
+      "type": "paragraph",
+      "ko": "모리스: 네 말에 따르마. 그리고 이제, 네 눈 위에 입 맞추게 해 다오... 옛날의 그 입맞춤을...",
+      "de": "MAURICE: Ich gehorche. Und jetzt, lass mich auf deine Augen drücken ... den Kuss von ehemals ...",
+      "en": ""
+    },
+    {
+      "id": "b173",
+      "type": "paragraph",
+      "ko": "뤼실: 나를 눈멀게 한 뒤 다시 보게 만들어 준 그 입맞춤... 자, 해 줘...",
+      "de": "LUCILE: Der mich, sehend gemacht hat, nachdem er mich geblendet ... Nimm ihn ...",
+      "en": ""
+    },
+    {
+      "id": "b174",
+      "type": "paragraph",
+      "ko": "모리스 (그녀에게 입 맞춘 뒤): 네가 눈을 떴을 때 내게 불멸의 사랑을 계시해 준 그 입맞춤.",
+      "de": "MAURICE (nachdem er sie geküsst): Der mir die unsterbliche Liebe offenbart hat, ... als du die Augen öffnetest.",
+      "en": ""
+    },
+    {
+      "id": "b175",
+      "type": "paragraph",
+      "ko": "뤼실 (위엄 있는 몸짓으로): 안녕!",
+      "de": "LUCILE (mit einer gebieterischen Bewegung): Lebe wohl!",
+      "en": ""
+    },
+    {
+      "id": "b176",
+      "type": "paragraph",
+      "ko": "모리스: 내일 보자?",
+      "de": "MAURICE: Auf morgen?",
+      "en": ""
+    },
+    {
+      "id": "b177",
+      "type": "paragraph",
+      "ko": "뤼실: 그래, 내일!",
+      "de": "LUCILE: Ja, auf morgen!",
+      "en": ""
+    },
+    {
+      "id": "b178",
+      "type": "paragraph",
+      "ko": "(모리스가 샘 뒤쪽 길로 들어서 사라진다. 바로 그 순간 달빛이 사라진다. 다시 캄캄한 밤이 된다.) :",
+      "de": "(Maurice betritt den Pfad hinter der Quelle und verschwindet. In demselben Augenblick schwindet der Mondschein. Es ist wieder finstere Nacht.) :",
+      "en": ""
+    },
+    {
+      "id": "b179",
+      "type": "heading",
+      "ko": "제7장",
+      "de": "7. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b180",
+      "type": "paragraph",
+      "ko": "뤼실, 처음에는 혼자, 장면 끝 무렵에 샘의 현현. 뤼실은 오랜 애씀에 지쳐 무너진 듯 두 손으로 얼굴을 감싸고 바위 위에 주저앉았다가, 잠시 후 일어나 단호한 자세를 취한다.",
+      "de": "Lucile, zunächst allein, gegen Ende der Szene die Erscheinung der Quelle. Lucile sinkt auf einen Felsen nieder, das Gesicht mit den Händen bedeckend, wie vernichtet von einer langen Anstrengung, nach einem Augenblick erhebt sie sich und nimmt eine entschlossene Haltung an.",
+      "en": ""
+    },
+    {
+      "id": "b181",
+      "type": "paragraph",
+      "ko": "뤼실: 나는 모든 것을 이루었어, 모리스. 모든 눈물과 빛이 오직 오빠만을 향했던 이 눈으로 이제 다시는 오빠를 보지 못하겠지! — 오빠도 고통받겠지만, 나를 통해 더 강해질 거야!... 아니, 내 영혼은 더 이상 오빠의 영혼을 떠나지 않을 거야! (방금 달빛이 비추는 샘가로 다가가 꽃 한 송이를 꺾는다.) : 붓꽃, 붉은 백합! 이것이 약속한 증표가 될 거야... 내 마지막 인사... (가슴에 붓꽃을 꽂는다.) : 자 이제, 영원한 잠과 영원한 사랑의 샘 모르간이여, 나는 당신의 것입니다. 죽음의 문턱을 다스리는 당신을 불러 나의 해방을 청합니다. 나는 지상의 잔을 바닥까지 다 마셨습니다. 내게는 다른 음료가 필요합니다. 당신의 왕국을 열어 주소서. 그리하여 내가 자유롭고 흠 없는 몸으로 당신의 광활한 공간에 들어가, 그곳에서 내 영혼의 형제를 돌보며 영원히 그의 영혼의 수호녀로 남게 하소서. (무릎을 꿇고 손바닥에 물을 떠서 마신다.) : 모리스의 승리를 위하여! 영원한 사랑을 위하여! (샘물로 선돌에 세 번 물을 뿌린다.) : 자 이제, 모르간이여, 내게로 오소서! (연못 옆 바위 굴에 몸을 웅크린다. 달빛 아래 반쯤 잠든 그녀의 모습이 보인다.) : 마침내 잠들겠구나!",
+      "de": "LUCILE: Ich habe alles erfüllt, Maurice, ich werde dich nicht mehr sehen mit diesen Augen, deren Tränen und Strahlen alle für dich waren! - Auch du wirst leiden, aber du wirst stärker sein ... durch mich! ... Nein, meine Seele wird die deine nicht mehr verlassen! (Sie nähert sich dem Rande der Quelle, die ein Mondstrahl eben erhellt, und pflückt dort eine Blume.) : Eine Schwertlilie, eine rote Lilie! Es wird das versprochene Zeichen sein ... mein letzter Gruß ... (Sie befestigt die Schwertlilie an ihre Brust.) : Und jetzt, Morgane, Quelle des ewigen Schlummers und der ewigen Liebe, dein bin ich. Ich rufe dich an zu meiner Befreiung, dich, die an der Schwelle des Todes gebietet. Ich habe den Kelch der Erde getrunken bis zur Neige; ich brauche einen andren \"Trank, öffne mir dein Königreich, auf dass ich frei und unberührt eintrete in deine Raumesweiten, um dort zu walten über meinem Seelenbruder, um auf immer seine Seelenhüterin zu bleiben. (Sie kniet nieder, nimmt Wasser in ihre flache Hand und trinkt es.) : Den Siegen Maurices! Der ewigen Liebe! (Sie besprengt dreimal den Menhir mit dem Quellwasser.) : Und jetzt, Morgane, zu mir! (Sie kauert nieder in der Felsennische neben dem Wasserbassin. Man erblickt sie halb schlummernd unter einem Mondstrahl.) : Endlich werde ich schlafen!",
+      "en": ""
+    },
+    {
+      "id": "b182",
+      "type": "paragraph",
+      "ko": "(깊은 밤.) :",
+      "de": "(Tiefe Nacht.) :",
+      "en": ""
+    },
+    {
+      "id": "b183",
+      "type": "paragraph",
+      "ko": "가이드의 목소리 (황야에서 자장가를 부른다): 가엾은 젊은이, 마음은 무거워 — 꿈속에 잠겨 걸어갔네, 한 요정을 꿈꾸며 걸어갔네. ‘모르간, 모르간, 그대를 보네. 흐르는 황금빛 그대 머릿결, 크고도 어여쁜 그대 두 눈동자. — 아, 이토록 애달파라 —’ 오 달콤한 여주인님, 오 나의 여주인님, 잠들지 마오, 샘가에서 잠들지 마오. 오두막으로 오오, 어서 들어오오, 여기 즐거운 모닥불 빛을 보오, 보오 — 양들도 저리 고요히 잠들었네, 그대도 내가 지키고 덮어 주리. 오 달콤한 여주인님, 오 나의 여주인님, 목동의 오두막으로, 어린 목동 처녀에게로, 리렐라라인, 오 오두막으로 — 어서 들어오오!",
+      "de": "STIMME GAÏDS (die ihr Wiegenlied in der Heide singt): Ein armer Bursch, das Herz war ihm schwer — Er ging in Träumen so vor sich her, Er träumte von einer Fee. «Morgane, Morgane, wie ich dich sch: Ich seh deiner Haare fließendes Gold, Ich seh deine Augen, so groß und hold; - So weh -» O Herrin süß, o Herrin mein, Schlaf nicht, schlaf nicht am Brunnen ein. Komm zur Hütte, o komm herein, Sieh hier den lustigen Feuerschein, Sieh - die Schafe schlafen so still, Dich auch ich hüten und decken will. O Herrin süß, o Herrin mein, Zur Schäferhütte, zur Schäferin klein, Lirelalein, O komm zur Hütte - komm herein!",
+      "en": ""
+    },
+    {
+      "id": "b184",
+      "type": "paragraph",
+      "ko": "뤼실 (잠결에 반쯤 몸을 일으키며): 배다! 배가 떠난다! 파도 위에서 흔들리고 있어! 모든 돛을 펼친 모습이 얼마나 아름다운지!",
+      "de": "Lucie (erhebt sich halb in ihrem Schlummer): Das Schiff! Das Schiff! Es stößt ab! Es schaukelt auf der Flut! Wie schön ist es mit all seinen Segeln!",
+      "en": ""
+    },
+    {
+      "id": "b185",
+      "type": "paragraph",
+      "ko": "가이드의 목소리 (멀리서): 들어 보오, 깊고 애달픈 샘 속에서 아름다운 요정이 낮게 탄식하네. 그러나 찬란한 장난처럼 그녀가 떠오를 때, 젊은이의 뛰던 심장은 부서져 내리네.",
+      "de": "STIMME GAÏDS (in der Ferne): Horch, im Brunnen tief und weh, Seufzet leis die schöne Fee. Doch wie sie auftaucht zu schimmerndem Scherz Da bricht dem Burschen das klopfende Herz.",
+      "en": ""
+    },
+    {
+      "id": "b186",
+      "type": "paragraph",
+      "ko": "오 달콤한 여주인님, 오 나의 여주인님, 잠들지 마오, 샘가에서 잠들지 마오! 내가 그대를 지키고 덮어 주리, 그대의 하얀 심장을 어루만져 재우리, 오두막으로 오오, 어서 들어오오, 리렐라라인, 오두막으로 오오, 나의 여주인님.",
+      "de": "O Herrin süß, o Herrin mein, Schlaf nicht, schlaf nicht am Brunnen ein! Ich will dich hüten und decken zu, Will wiegen dein weißes Herz zur Ruh, Komm zur Hütte, o komm herein, Lirelalein, Komm zur Hütte, du Herrin mein.",
+      "en": ""
+    },
+    {
+      "id": "b187",
+      "type": "paragraph",
+      "ko": "뤼실 (흥분된 잠결에): 닻이 올라갔다! 돛이 부풀어 오른다! 넓은 바다로 나아가고 있어! 모리스, 나 없이 가지 마!... (그녀는 뒤로 쓰러진다.) :",
+      "de": "Luciite (in erregtem Schlummer): Der Anker ist gelichtet! Die Segel schwellen! Er fährt in die weite See! Maurice, geh nicht ohne mich! ... (Sie fällt zurück.) :",
+      "en": ""
+    },
+    {
+      "id": "b188",
+      "type": "paragraph",
+      "ko": "(깊고 신비로운 음악. 현현이 샘에서 천천히 솟아올라 샘 위에 우뚝 선다. 샘에서 솟아나는 듯한 초자연적인 빛이 그녀를 비춘다. 가볍고 흰 옷을 두른 여인의 형상이다. 얇은 베일이 얼굴을 가리고 있다. 그녀는 마편초 화관을 쓰고 있으며, 오른손에는 겨우살이 가지를, 왼손에는 잔을 들고 있다.) :",
+      "de": "(Tiefe und geheimnisvolle Musik. Die Erscheinung steigt langsam aus der Quelle und richtet sich über derselben auf, beleuchtet von einem übernatürlichen Licht, das aus der Quelle zu steigen scheint. Es ist eine Frauengestalt, drapiert in einem weißen luftigen Gewande. Ein leichter Schleier bedeckt ihr Antlitz. Sie trägt einen Kranz von Verbenen und hält in ihrer Rechten einen Mistelzweig; in ihrer Linken einen Kelch.) :",
+      "en": ""
+    },
+    {
+      "id": "b189",
+      "type": "paragraph",
+      "ko": "뤼실 (반쯤 몸을 일으키며): 당신은 누구십니까?",
+      "de": "LUCILE (sich halb aufrichtend): Wer bist du?",
+      "en": ""
+    },
+    {
+      "id": "b190",
+      "type": "paragraph",
+      "ko": "현현: 네가 부른 존재다. 나는 모르간, 너의 수호령... 너의 더 나은 자아다.",
+      "de": "DIE ERSCHEINUNG: Diejenige, die du angerufen hast. Ich bin Morgane, dein Genius ... ich bin dein besseres Selbst.",
+      "en": ""
+    },
+    {
+      "id": "b191",
+      "type": "paragraph",
+      "ko": "뤼실: 무엇을 가져오셨습니까?",
+      "de": "LUCILE: Was bringst du!",
+      "en": ""
+    },
+    {
+      "id": "b192",
+      "type": "paragraph",
+      "ko": "현현: 해방이다. 이 잔을 받아라.",
+      "de": "DIE ERSCHEINUNG: Die Befreiung. Nimm diesen Kelch.",
+      "en": ""
+    },
+    {
+      "id": "b193",
+      "type": "paragraph",
+      "ko": "뤼실 (천천히 일어나 몽유병자 같은 동작으로 잔을 받아 단숨에 비운다. 그런 다음 잔을 샘에 떨어뜨리고, 억눌린 비명과 함께 고통스럽게 가슴에 손을 댄다.): 아! 죽음이로구나!",
+      "de": "LUCILE (erhebt sich langsam, nimmt den Kelch mit einer somnambulen Bewegung und leert ihn mit einem Zuge. Dann lässt sie ihn in die Quelle fallen und führt schmerzhaft die Hand ans Herz, mit ersticktem Aufschrei.): Ah! Es ist der Tod!",
+      "en": ""
+    },
+    {
+      "id": "b194",
+      "type": "paragraph",
+      "ko": "현현: 네게 삶으로 보이는 것이 죽음이고, 네게 죽음으로 보이는 것이 영원한 삶이다. 나를 보아라! (그녀가 얼굴의 베일을 걷는다.) :",
+      "de": "DIE ERSCHEINUNG: Was dir Leben scheint, ist Tod, und was dir Tod scheint, ist das ewige Leben. Siehe auf mich! (Sie enthüllt ihr Antlitz.) :",
+      "en": ""
+    },
+    {
+      "id": "b195",
+      "type": "paragraph",
+      "ko": "뤼실: 오, 신성한 자매여! 당신은 나를 닮았군요... 하지만 얼마나 더 아름다운지!",
+      "de": "LUCILE: O göttliche Schwester! Du siehst mir ähnlich ... doch wieviel schöner!",
+      "en": ""
+    },
+    {
+      "id": "b196",
+      "type": "paragraph",
+      "ko": "현현: 나는 너의 불멸의 영혼이다!",
+      "de": "DIE ERSCHEINUNG: Ich bin deine unsterbliche Seele!",
+      "en": ""
+    },
+    {
+      "id": "b197",
+      "type": "paragraph",
+      "ko": "(뤼실은 숨이 멎은 채 바위 굴 속으로 쓰러진다. 현현이 사라진다.) :",
+      "de": "(Lucile fällt leblos in ihre Nische zurück. Die Erscheinung verschwindet.) :",
+      "en": ""
+    },
+    {
+      "id": "b198",
+      "type": "heading",
+      "ko": "제8장",
+      "de": "8. Auftritt",
+      "en": ""
+    },
+    {
+      "id": "b199",
+      "type": "paragraph",
+      "ko": "목동. 여명의 창백한 빛줄기가 풍경을 비춘다.",
+      "de": "Der Hirte Ein fahler Strahl der Morgenröte beleuchtet die Landschaft.",
+      "en": ""
+    },
+    {
+      "id": "b200",
+      "type": "paragraph",
+      "ko": "수녀들의 목소리 (예배당에서 아침 기도를 노래한다): Ave, stella maris matutina, Ave Maria! (만복을 누리소서, 새벽의 바다의 별이여, 아베 마리아!)",
+      "de": "STIMMEN DER NONNEN (die in der Kapelle Matine singen): Ave, stella maris matutina, Ave Maria!",
+      "en": ""
+    },
+    {
+      "id": "b201",
+      "type": "paragraph",
+      "ko": "에르보아니크 (참나무 아래 길을 내려오며): 맙소사, 뤼실 아가씨가 어디 계신가? 우리 여주인님이 어디 계신가? (바위 굴 속에 있는 뤼실의 시신을 발견한다.) : 가엾은 분! 모르간의 샘가에서 잠드셨구나! (가까이 다가간다.) : 여기 계시는구나, 대리석처럼 하얗고 (그녀를 만져 본다) : 돌처럼 차갑구나... 더 이상 숨결이 없어... 돌아가셨구나! (그는 그녀 옆에 무릎을 꿇고 흐느껴 울기 시작한다.) :",
+      "de": "ERVOANIK (steigt den Pfad unter der Eiche hinab): Mein Gott, wo ist Frau Lucile? Wo ist unsere Herrin? (Er erblickt die Leiche Luciles in der Nische.) : Die Unglückliche! Sie ist bei der Quelle Morganes eingeschlafen! (Er nähert sich.) : Da ist sie, weiß wie Marmor (er berührt sie) : und kalt wie ein Stein ... Kein Hauch mehr ... tot! (Er fällt auf die Knie neben sie und beginnt zu schluchzen.) :",
+      "en": ""
+    },
+    {
+      "id": "b202",
+      "type": "paragraph",
+      "ko": "(바다 수평선의 안개를 뚫고 분홍빛 줄기가 스며든다. 맑은 하늘빛 속에 샛별이 반짝인다.) :",
+      "de": "(Ein rosa Streifen dringt durch den Nebel am Horizont des Ozeans. In dem lichten Azur funkelt der Morgenstern.) :",
+      "en": ""
+    },
+    {
+      "id": "b203",
+      "type": "paragraph",
+      "ko": "멀리서 들리는 목소리: Ave, Matutina! Ave, stella maris! (만복을 누리소서, 새벽의 별이여! 만복을 누리소서, 바다의 별이여!)",
+      "de": "FERNE STIMMEN: Ave, Matutina! Ave, stella maris!",
+      "en": ""
+    },
+    {
+      "id": "b204",
+      "type": "paragraph",
+      "ko": "(막)",
+      "de": "(Vorhang)",
+      "en": ""
+    },
+    {
+      "id": "b205",
+      "type": "paragraph",
+      "ko": "[마리 폰 지버스의 번역은 여기서 중단된다. 이하는 세실 콘라트-발노르의 번역이다.]",
+      "de": "[Marie von Sivers’ Übersetzung bricht hier ab. Im Folgenden die Übersetzung von Cécile Conrad-Valnor]",
+      "en": ""
+    }
+  ]
+}

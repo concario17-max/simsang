@@ -1,0 +1,823 @@
+{
+  "ga": "GA041a",
+  "section_id": "lecture_05",
+  "group": "lecture",
+  "date": "05--",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제5강. 마태복음",
+    "de": "",
+    "en": "5. Matthäus"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "5. 마태복음",
+      "de": "5. Matthäus",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "마태복음 5,1; 5,3-10 (GA 90b 참조)",
+      "de": "Matthäus 5,1; 5,3-10 See GA 90b",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "마태복음 5,1; 5,3-10 (GA 90b 참조)",
+      "de": "Matthäus 5,1; 5,3-10 See GA 90b",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "마태복음 5,1; 5,3-12 (GA 97 참조)",
+      "de": "Matthäus 5,1; 5,3-12 See GA 97",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "마태복음 5,3 및 5,10 (GA 91 참조)",
+      "de": "Matthäus 5,3 and 5,10 See GA 91",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "마태복음 5,3-4 (GA 90b 참조)",
+      "de": "Matthäus 5,3-4 See GA 90b",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "마태복음 5,3-10 노트북 124 (1905년)",
+      "de": "Matthäus 5,3-10 NB 124 (1905)",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "의를 위하여 박해를 받는 이들은 복이 있습니다. 그들 자신 안에 하늘의 나라가 있을 것이기 때문입니다.",
+      "de": "Selig sind die man um der Gerechtigkeit willen verfolgt, denn in ihnen selbst wird das Reich des Himmels sein.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "마태복음 5,3-9 노트북 534 (1910년)",
+      "de": "Matthäus 5,3-9 NB 534 (1910)",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "1. 영을 구걸하는 이들은 신으로 충만합니다. 그들 자신 안에 하늘들의 나라가 있기 때문입니다.",
+      "de": "1. Von Gott erfüllt sind die, welche Bettler sind um Geist, denn in ihnen selbst ist das Reich der Himmel.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "2. 고통이 제거되지 않은 이들[고통에 놓여 있는 이들]은 신으로 충만합니다. 그들은 스스로를 통해 도움을 구하게 될 것이기 때문입니다.",
+      "de": "2. Von Gott erfüllt sind die, welchen das Leid nicht abgenommen wird, [welche dem Leiden unterworfen sind], denn sie werden durch sich selbst sich Beistand suchen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "3. 자신의 정념을 다스리는 이들은 신으로 충만합니다. 땅이 그들에게 몫으로 주어질 것이기 때문입니다.",
+      "de": "3. Von Gott erfüllt sind die, welche ihre Leidenschaften zügeln, denn ihnen wird die Erde als Loos zufallen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "4. 의에 주리고 목마름을 느끼는 이들은 신으로 충만합니다. 그들은 스스로를 통해 배부르게 될 것이기 때문입니다.",
+      "de": "4. Von Gott erfüllt sind die, welche Hunger und Durst nach der Gerechtigkeit empfinden, denn sie werden durch sich selbst gesättigt werden.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "5. 사랑하는 이들은 신으로 충만합니다. 그들은 사랑을 일깨울 것이기 때문입니다.",
+      "de": "5. Von Gott erfüllt ind die Liebenden, denn sie werden Liebe erwecken.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "6. 마음이 순결한 이들은 복이 있으며(신으로 충만합니다). 그들은 자신 안에서 신을 보게 될 것이기 때문입니다.",
+      "de": "6. Selig sind Von Gott erfüllt sind die im Herzen Reinen, denn sie werden Gott in sich schauen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "7. 평화를 가져오는 이들은 신으로 충만합니다. 그들은 신의 아들들이라 불릴 것이기 때문입니다.",
+      "de": "7. Von Gott erfüllt sind die. Friedenbringer, denn Söhne Gottes werden sie heißen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "마태복음 5,3-10 (산상수훈의 팔복) 마리 슈타이너 노트북 제7호 (1905-1910년?)",
+      "de": "Matthäus 5,3-10 (Seligpreisungen der Bergpredigt) NB Marie Steiner Nr. 7 (1905-1910?)",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "1. 영을 구걸하는 이들은 복이 있습니다(육체). 그들은 자신 안에서 하늘들의 나라들을 발견할 것이기 때문입니다.",
+      "de": "1. Selig sind die Bettler um Geist (Physischer Leib), denn sie werden in sich finden die Reiche der Himmel.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "2. 그리스도를 향해 살아가는 슬퍼하는 이들은 복이 있습니다. 그들은 자신 안에서 모든 고통에 대한 위로를 체험할 것이기 때문입니다(에테르체).",
+      "de": "2. Selig sind die Leidtragenden, die sich zum Christus hinleben, denn sie werden in sich erleben den Trost für alles Leid. (Ätherleib)",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "3. 스스로를 통해, 자아의 힘을 통해 온유한 이들은 복이 있습니다. 그들이 땅을 물려받을 이들이 될 것이기 때문입니다(아스트랄체).",
+      "de": "3. Selig sind, die sanftmütig sind durch sich selber, durch die Kraft des Ich; denn sie werden die jenigen sein, die das Erdreich erben. (Astralleib).",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "4. 의에 주리고 목마른 이는 복이 있습니다. 그가 그리스도의 힘으로 자신을 채우면, 자신 안에서 의에 대한 갈증을 채울 가능성을 발견할 것입니다(감각혼).",
+      "de": "4. Selig ist, wer hungert u. dürstet nach der Gerechtigkeit; wenn er sich mit der Christus-Kraft erfüllt, wird er in sich selbst die Möglichkeit finden, sich zu sättigen seinen Durst nach Ge rechtigkeit. (Empfindungsseele)",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "5. 자비로운 이들은 복이 있습니다. 그들은 자비를 얻을 수 있기 때문입니다(오성혼 및 심정혼).",
+      "de": "5. Selig sind die Barmherzigen, denn sie können Barmherzigkeit erlangen (Verstandes= u. Gemütsseele)",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "6. 마음이 순결한 이들은 복이 있습니다. 그들은 신을 보게 될 것이기 때문입니다(의식혼).",
+      "de": "6. Selig sind die, welche reinen Herzens sind, denn sie werden Gott schauen. (Bewußtseele).",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "7. 첫 번째 영적 구성체로서 영자아(Geistselbst)를 자신에게 끌어내리는 이들은 복이 있습니다. 그들은 신의 자녀들이라 불릴 것이기 때문입니다.",
+      "de": "7. Selig sind die, welche das Geistselbst als erstes geistiges Glied zu sich herunterholen, denn sie werden Gottes Kinder heissen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "8. 의를 위하여 박해를 받는 이들은 복이 있습니다. 그들은 자신 안에서 하늘들의 나라들을 발견하기 때문입니다(생명영).",
+      "de": "8. Selig sind die, die um der Gerechtigkeit willen verfolgt werden, denn in sich finden sie die Reiche der Himmel (Lebensgeist)",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "9. 사람들이 나 때문에 여러분을 모욕하고 박해할 때 여러분은 복이 있습니다.",
+      "de": "9. Selig seid Ihr, wenn euch die Menschen um meinetwillen schmähen u. verfolgen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "마태복음 5,3-10 (산상수훈의 팔복) 마리 슈타이너 노트북 제11호 (1905-1910년?)",
+      "de": "Matthäus 5,3-10 (Seligpreisungen der Bergpredigt) NB Marie Steiner Nr. 11 (1905-1910?)",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "영을 구걸하는 이들은 복이 있습니다. 그들은 자신 안에서 하늘들의 나라들을 발견할 것이기 때문입니다.",
+      "de": "Selig sind die Bettler um Geist, denn sie werden in sich finden die Reiche der Himmel",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "슬퍼하는 이들은 이제 더 이상 영적 세계 안으로 들어가 살아가며 투시적 상태에서 영적 세계의 흐름이 자신에게 다가오게 하는 것만으로는 복을 누릴 수 없습니다. 오히려 이제 그리스도를 향해 살아가면서 새로운 진리로 자신을 채울 때, 그들은 자신 안에서 모든 고통에 대한 위로를 체험합니다.",
+      "de": "Die Leidtragenden können jetzt nicht mehr bloss dadurch beseligt werden, dass sie sich hineinleben in eine geistige Welt u. die Ströme der geist. Welt in hellseherischem Zustande auf sich zukommen lassen; sondern wenn sie jetzt, sich hinlebend zu dem Christus sich mit der neuen Wahrheit erfüllen, erleben sie in sich den Trost für alles Leid.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "스스로를 통해, 자아의 힘을 통해 온유한 이들은 복이 있습니다. 그들이 땅을 물려받을 이들이 될 것이기 때문입니다.",
+      "de": "Selig sind die, die sanftmütig sind durch sich selber, durch die Kraft des Ich; denn sie werden diejenigen sein, die das Erdreich erben.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "4. 의에 대한 갈증.",
+      "de": "4. Durst nach Gerechtigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "5. 자비로운 이들은 복이 있습니다. 그들은 자비를 얻을 수 있기 때문입니다.",
+      "de": "5. Selig sind die Barmherzigen, denn sie können Barmherzigkeit erlangen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "6. 마음이 순결한 이들은 복이 있습니다. 그들은 신을 보게 될 것이기 때문입니다.",
+      "de": "6. Selig sind die, welche reinen Herzens sind, denn sie werden Gott schauen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "7. 첫 번째 영적 구성체로서 영자아를 자신에게 끌어내리는 이들은 복이 있습니다. 그들은 신의 자녀들이라 불릴 것이기 때문입니다.",
+      "de": "7. Selig sind die, die das Geistselbst als erstes geistiges Glied zu sich herunterholen; denn sie werden Gottes Kinder heissen.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "8. 의를 위하여 박해를 받는 이들은 복이 있습니다. 그들은 자신 안에서 하늘들의 나라들을 발견하기 때문입니다.",
+      "de": "8. Selig sind die, die um der Gerechtigkeit willen verfolgt werden; denn in sich finden sie die Reiche der Himmel.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "9. 사람들이 나 때문에 여러분을 모욕하고 박해할 때 여러분은 복이 있습니다.",
+      "de": "9. Selig seid Ihr, wenn euch die Menschen um meinetwillen schmähen u. verfolgen.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "마태복음 5,3-10 (GA 116 참조)",
+      "de": "Matthäus 5,3-10 See GA 116",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "마태복음 5,39 (1903년 11월 21일)",
+      "de": "Matthäus 5,39 (21 November 1903)",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[...] 신약성서에는 마음에 새겨야 할 말씀이 있습니다. “고통을 가함으로써 대항하지 마십시오.” (독일어 번역은 물론 여기에도 터무니없는 오역을 담고 있습니다. '악에 대항하지 말라'고 되어 있습니다.) 그리고 그 '고통을 가함'이 비록 우리에 의해 원인 제공된 것이 아닐지라도, 우리에 의해 야기될 수는 있습니다.",
+      "de": "[...] Es ist ein beherzigenswertes Wort des neuen Testamentes: “Widerstrebe nicht durch Wehethun”. (Die deutsche Übersetzung hat natürlich auch da einen Nonsens: Widerstrebe nicht dem Übel). Und wenn das “Wehe-Thun” auch nicht von uns verursacht ist, so kann es doch von uns bewirkt sein.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "마태복음 5,44-45 (GA 90b 참조)",
+      "de": "Matthäus 5,44-45 See GA 90b",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (주기도문) 마리 슈타이너 노트북 제5호 (1907년?)",
+      "de": "Matthäus 6,9-13 (Vaterunser) NB Marie Steiner Nr. 5 (1907?)",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "하늘에 계신 우리 아버지여, 당신의 이름이 거룩히 여김을 받으소서 ♀ (♂). 당신의 나라가 ☿ (♃) 임하소서. 당신의 뜻이 ☾ (♄) 하늘에서와 같이 땅에서도 이루어지소서. 오늘 우리에게 일용할 양식을 ♄ 주소서. 우리가 우리에게 빚진 자들을 용서하여 준 것같이 우리의 죄를 ♃ 용서하여 주소서.",
+      "de": "Vater unser, der du bist im Himmel Geheiligt werde dein Name ♀ (♂) Dein Reich ☿ (♃) komme Dein Wille ☾ (♄) geschehe wie im Himmel, also auch auf Erden Unser täglich Brod ♄ gib uns heute Und erlass uns unsere Schuld ♃ wie auch wir erlassen unsern Schuldigern.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "그리고 우리를 시험에 들게 하지 마시고 ♂ 다만 악에서 구하소서 ⊙. 나라와 권능과 영광이 영원히 당신께 있나이다.",
+      "de": "Und führe uns nicht in Versuchung ♂ Sondern erlöse uns von dem Uebel ⊙ Denn dein ist das Reich u. die Kraft u. die Herrlichkeit in Ewigkeit",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "아멘!",
+      "de": "Amen!",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (「비의적 주기도문」 또는 「사도들의 주기도문」) 마리 슈타이너 노트북 제5호 (1913년 이전?)",
+      "de": "Matthäus 6,9-13 («Das esoterische Vaterunser» oder das «Vaterunser der Apostel») NB Marie Steiner Nr. 5 (vor 1913?)",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "비의적(사도들의) 주기도문. 옴(Aum)! 아멘! 우리 모두의 가장 깊은 본질 안에 계셨고, 계시며, 계실 아버지여! 당신의 본질이 우리 모두 안에서 영광을 받고 찬미되나이다. 당신의 나라가 우리의 행위와 우리의 삶 속에서 확장되나이다. 오 아버지여, 당신께서 우리 가장 깊은 심정 안에 심어 두신 그대로, 우리는 우리 삶의 활동 속에서 당신의 뜻을 행하나이다. 변화하는 우리 삶의 상태 속에서 당신께서는 영의 양식(생명의 빵)을 우리에게 풍성히 베푸시나이다. 당신의 본질 안에는 어떠한 시험도 존재할 수 없으므로, 당신께서는 시험하는 자가 우리 힘의 능력을 넘어 우리 안에서 작용하지 못하게 하시나이다. 시험하는 자는 오직 가상이요 기만일 뿐이며, 오 아버지여, 당신께서는 당신의 인식의 빛을 통해 우리를 그로부터 확실히 이끌어 내시나이다. 당신의 힘과 영광이 영겁의 세월 속에서 우리 안에 작용하나이다. 옴(Aum)! 아멘!",
+      "de": "Das esoterische (Apostel-) Vater Unser Aum! Amen! Vater, der du warst, bist u. sein wirst in unser Aller innerstem Wesen! Dein Wesen wird in uns allen verherrlicht u. lobgepriesen. Dein Reich erweitert sich in unseren Taten u. in unserem Lebenswandel. Deinen Willen führen wir in der Betätigung unseres Lebens so aus, wie du, o Vater, ihn in unser innerstes Gemüt gelegt hast. Die Nahrung des Geistes (Brod des Lebens) bietest du uns in Ueberfülle in den wechselnden Zuständen unseres Lebens. Den Versucher lässt du nicht über das Vermögen unserer Kraft in uns wirken, da in deinem Wesen keine Versuchung bestehen kann; denn der Versucher ist nur Schein u. Täuschung, aus der du, o Vater, uns durch das Licht deiner Erkenntnis sicher herausführen wirst. Deine Kraft u. Herrlichkeit wirkt in uns in die Zeitläufe der Zeitläufe. Aum! Amen!",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (「비의적 주기도문」 또는 「사도들의 주기도문」) 메모지 5367 (1913년 이전?)",
+      "de": "Matthäus 6,9-13 («Das esoterische Vaterunser» oder das «Vaterunser der Apostel») NZ 5367 (vor 1913?)",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "주기도문. 계셨고, 계시며, 계실 아버지여,",
+      "de": "Vater Unser. Vater, der du warst, bist und sein wirst",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "우리의 가장 깊은 본질 안에 계신 이여.",
+      "de": "In unsrem allerinnersten Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "1 당신의 본질이 우리 안에서 영광을 받고 높이 찬미되소서.",
+      "de": "1 Dein Wesen werde in uns verherrlicht und hochgepriesen.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "2 당신의 나라가 우리의 행위와 우리의 삶 속에서 확장되소서.",
+      "de": "2 Dein Reich erweitere sich in unsren Taten und in unsrem Lebenswandel",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "3 우리는 우리 삶의 활동 속에서 당신의 뜻을",
+      "de": "3 Deinen Willen führen wir in der Betätigung unsres Lebens",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "오 아버지여, 당신께서 우리 가장 깊은 본질 안에 심어 두신 그대로 행하나이다.",
+      "de": "So ein, wie du, o Vater, ihn gelegt hast in unser Allerinnerstes Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "4 영의 양식, 생명의 빵을 당신께서는 변화하는 모든 상태 속에서 우리에게 베푸시나이다.",
+      "de": "4 Die Nahrung des Geistes, das Brot des Lebens, Bietest du uns in allen wechselnden Zuständen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "5",
+      "de": "5",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "6 시험하는 자가 우리 안에서 작용하지 못하게 하소서,",
+      "de": "6 Den Versucher lass du nicht in uns wirken",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "우리 힘의 능력을 넘어서는.",
+      "de": "Ueber das Vermögen unsrer Kräfte.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "오 아버지여, 당신의 본질 안에는",
+      "de": "Da in deinem Wesen, o Vater,",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "어떠한 시험도 존재할 수 없기 때문이나이다.",
+      "de": "Keine Versuchung bestehen kann,",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "시험하는 자는 오직 가상이요 기만일 뿐이나이다.",
+      "de": "Denn der Versucher ist nur Schein und Täuschung.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "오 아버지여, 당신께서는 당신의 인식의 빛을 통해 우리를 그로부터 이끌어 내시나이다.",
+      "de": "Aus der du, o Vater, uns hinaus führst durch das Licht deiner Erkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "당신의 힘과 영광이 영겁의 세월 속에서 우리 안에 작용하소서.",
+      "de": "Deine Kraft und Herrlichkeit wirke in uns in die Zeitläufe der Zeitläufe.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (「비의적 주기도문」 또는 「사도들의 주기도문」) 이타 베그만 노트북 C호",
+      "de": "Matthäus 6,9-13 («Das esoterische Vaterunser» oder das «Vaterunser der Apostel») NB Ita Wegman Nr. C",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "계셨고, 계시며, 계실 아버지여.",
+      "de": "Vater, der du warst, bist und sein wirst.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "우리의 가장 깊은 본질 안에 계신 이여. 당신의 본질이 우리 모두 안에서 영광을 받고 높이 찬미되나이다.",
+      "de": "In unserem aller innerstem Wesen Dein Wesen werde Wird in uns allen verherrlicht und hoch gepriesen",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "당신의 나라가 우리의 행위와 우리의 삶 속에서 확장되었나이다.",
+      "de": "Dein Reich erweiterte sich in unseren Taten und in unseren Lebenswandel",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "오 아버지여, 당신께서 우리 가장 깊은 심정 안에 심어 두신 그대로, 우리는 우리 삶의 활동 속에서 당신의 뜻을 행하나이다.",
+      "de": "Deinen Willen führen wir in der Betätigung unseres Lebens so aus Wie Du, o Vater, ihn in unser innerstes Gemüt gelegt hast.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "영의 양식(생명의 빵)을",
+      "de": "Die Nahrung des Geistes (das Brot des Lebens)",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "당신께서는 변화하는 우리 삶의 모든 상태 속에서 우리에게 풍성히 베푸시나이다.",
+      "de": "Bietest Du uns in Überfülle In allen wechselnden Zuständen unseres Lebens",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "시험하는 자가 우리의 힘을 넘어 우리 안에서 작용하지 못하게 하시나이다.",
+      "de": "Den Versucher lässt Du nicht über unsere Kraft in uns wirken",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "당신의 본질 안에는 어떠한 시험도 존재할 수 없기 때문이나이다.",
+      "de": "Da in Deinem Wesen keine Versuchung bestehen kann",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "시험하는 자는 오직 가상이요 기만일 뿐이나이다.",
+      "de": "Denn der Versucher ist nur Schein und Täuschung",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "오 아버지여, 당신께서는 당신의 인식의 빛을 통해 우리를 그로부터 이끌어 내시나이다.",
+      "de": "Aus der Du, o Vater uns durch das Licht Deiner Erkenntnis herausführst",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "당신의 힘과 영광이 우리 안에서 작용하였나이다,",
+      "de": "Deine Kraft und Herrlichkeit wirkte in uns",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "영겁의 세월 속에서.",
+      "de": "In die Zeitläufe der Zeitläufe",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (울필라의 고트어 주기도문) 마리 슈타이너 노트북 제11호 (1921년 5월 15일)",
+      "de": "Matthäus 6,9-13 (Das gotische Vaterunser von Wulfila) NB Marie Steiner Nr. 11 (15. Mai 1921)",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "「주기도문」 (고트어. 울필라스)",
+      "de": "Das „Vater Unser“ (gothisch. Ulflas)",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "Atta unsar, thu in himinam, veihnai namô thein — 하늘들에 계신 우리 아버지여, 당신의 이름이 거룩히 여김을 받으소서",
+      "de": "Atta unsar, thu in himinam, veihnai namô thein, Vater unser du in Himmeln, geweihet werde Name dein",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "qimai thiudinassus theins; — 당신의 통치가 임하소서",
+      "de": "qimai thiudinassus theins; es komme Herrschaft dein",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "vairthai vilja theins, svê in himina, ja ana airthaj; — 당신의 뜻이 하늘에서와 같이 땅에서도 이루어지소서",
+      "de": "vairthai vilja theins, svê in himina, ja ana airthaj; es werde Wille dein wie im Himmel auch auf Erden",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "hlaif unsarana, thana sinteinan, gif uns himma daga; — 우리의 끊이지 않는 빵을 오늘 이 날 우리에게 주소서",
+      "de": "hlaif unsarana, thana sinteinan, gif uns himma daga; Brot unseres das fortwährende gieb uns an diesem Tage",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "jah aflêt uns, thatei skulans sijaima, — 우리가 빚진 자들임을 우리에게 용서하소서",
+      "de": "jah aflêt uns, thatei skulans sijaima, und erlasse uns dass Schuldige wir seien",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "svasvê jah veis aflêtam thaim skulam unsaraim; — 우리 또한 우리에게 빚진 자들을 용서하여 준 것같이",
+      "de": "svasvê jah veis aflêtam thaim skulam unsaraim; so wie auch wir erlassen den Schuldigern unsern",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "jah ni briggais uns in fraistubnjai, — 우리를 시험에 빠뜨리지 마소서",
+      "de": "jah ni briggais uns in fraistubnjai, und nicht bringe uns in Versuchung",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "ak lausei uns af thamma ubilin; — 다만 악에서 우리를 풀어 주소서",
+      "de": "ak lausei uns af thamma ubilin; sondern löse uns von dem Uebel",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "untê theina ist thiudangardi jah mahts jah vulthus in aivins. — 통치의 집과 권능과 광채가 영원히 당신의 것이기 때문이나이다",
+      "de": "untê theina ist thiudangardi jah mahts jah vulthus in aivins. denn dein ist Herrscherhaus und Macht und Glanz in Ewigkeit",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "아멘(Amên).",
+      "de": "Amên.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (울필라의 고트어 주기도문) 이타 베그만 노트북 C호 (1921년 5월 15일)",
+      "de": "Matthäus 6,9-13 (Das gotische Vaterunser von Wulfila) NB Ita Wegman Nr. C (15. Mai 1921)",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "인류의 대아버지여, 우리는 저 위 영적 높이에서 당신을 느끼나이다.",
+      "de": "Wir empfinden Dich droben in geistigen Höhen, Allvater der Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "당신의 이름이 거룩히 여김을 받으시고, 당신의 통치 영역이 우리에게 임하소서.",
+      "de": "Geweihet sei dein Name, zu uns komme Dein Herrschaftsgebiet",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "당신의 뜻이 하늘에서와 같이 땅에서도 다스리소서.",
+      "de": "Es walte Dein Wille, so wie im Himmel also auch auf der Erde",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "대아버지여, 그분의 이름은 영의 외적 육체성을 형성하나이다.",
+      "de": "Allvater, Dessen Name die äussere Leiblichkeit des Geistes bildet",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "그분의 통치 영역을 우리가 인정하고자 하며, 그분의 뜻이 다스리기를 원하나이다.",
+      "de": "Dessen Herrschaftsbereich wir anerkennen wollen, dessen Wille walten soll",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "당신께서는 또한 지상적인 것도 관통하시어, 우리가 일종의 지상적 영양 섭취를 통해 우리의 몸이 날마다 새롭게 일어나는 것을 보게 하소서.",
+      "de": "Du sollst auch das Irdische durchdringen, so dass wir unsern Leib täglich werden sehen neu erstehen, gewissermassen durch die irdische Ernährung",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "우리가 사회적 삶 속에서 서로가 서로에게 빚진 자가 되지 않고, 동등한 인간으로서 마주 서게 하소서.",
+      "de": "Dass wir im socialen Leben nicht einer der andern Schuldner werden, dass wir uns als gleiche Menschen gegenüberstehen",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "우리가 영적인 것을 지니고서 육체적인 것에 빠져들지 않게 하소서.",
+      "de": "Dass wir nicht mit dem Geistig dem Leiblichen verfallen:",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "* 우리의 몸으로부터 나와 우리의 영을 어둠 속으로 몰아넣는 것에 우리가 빠져들지 않게 하소서.",
+      "de": "* Lass uns nicht verfallen in dasjenige, was aus unserem Leibe heraus unsern Geist in Finsternis bringt:",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "오히려 우리가 영을 가지고 육체적인 것에 지나치게 깊이 빠져들 때 생겨나는 악들로부터 우리를 구원하소서.",
+      "de": "Sondern erlöse uns aus den Übeln, die aber entstehen, wenn wir zu stark mit dem Geiste in das Leibliche verfallen würden.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "* 통치의 권한도 당신의 것이요, 권능의 권리도 당신의 것이며, 빛으로서, 광채로서, 만물을 다스리는 사회적 사랑으로서의 계시도 당신의 것이나이다.",
+      "de": "* Dein ist der Herrschaftsanspruch, Dein ist das Machtrecht, Dein ist die Offenbarung als Licht als Glanz, als allwaltende sociale Liebe.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "* 우리가 지상적 사회 삶의 삼위일체를 초지상적인 것에 연결하게 하소서. 초감각적인 것이 다스려야 하며, 황제와 왕이 되어야 하기 때문입니다. 땅 위에서 감각적인 것도, 개인적인 것도 아니라 초감각적인 것이 다스려야 합니다.",
+      "de": "* Dass wir die Trinität des Irdischen sozialen Lebens anknüpfen an das Überirdische, denn das übersinnliche soll herrschen, soll Kaiser und König sein. Nicht ein Sinnliches, nicht ein Persönliches auf Erden, das übersinnliche soll herrschen",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "마태복음 6,9-13 (GA 325 참조)",
+      "de": "Matthäus 6,9-13 See GA 325",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "마태복음 6,13 (GA 342 참조)",
+      "de": "Matthäus 6,13 See GA 342",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "마태복음 7,22 (GA 90b 참조)",
+      "de": "Matthäus 7,22 See GA 90b",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "마태복음 8,16",
+      "de": "Matthäus 8,16",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "마태복음: 그러나 날이 저물었을 때, 사람들이 귀신 들린 많은 이들을 그분께 데려왔고, 그분은 말씀(λόγῳ)으로 영들을 쫓아내시고 몸이 불편한 모든 이들을 치유하셨습니다.",
+      "de": "Math: Als es aber spät geworden war, brachte man ihm viele Besessene und er trieb die Geister aus durch das Wort (λόγῳ) und heilte alle die sich übel befanden.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "마태복음: 그러나 날이 저물었을 때, 사람들이 귀신 들린 많은 이들을 그분께 데려왔고, 그분은 말씀(λόγῳ)으로 영들을 쫓아내시고 몸이 불편한 모든 이들을 악으로부터 치유하셨습니다.",
+      "de": "Math: Als es aber spät geworden war, brachte man ihm viele Besessene und er trieb die Geister aus durch das Wort (λόγῳ) und heilte alle von Übeln die sich übel befanden.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "마태복음 10,34",
+      "de": "Matthäus 10,34",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "(1909년 10월 26일) 1) 1909년 10월 26일 베를린에서 열린 신지학회 독일 지부 총회 중 질의응답에서 발췌. 원문 기초는 카밀라 반드라이(Camilla Wandrey)의 필기 타자본(강연 목록 번호 2080/2 A)이며, 지금까지 미간행 상태였습니다.",
+      "de": "(26. Oktober 1909) 1Aus der Fragenbeantwortung während der Generalversammlung der deutschen Sektion der Theosophischen Gesellschaft in Berlin am 26. Oktober 1909. Textgrundlage ist die maschinenschriftliche Übertragung der Notizen von CamilIa Wandrey (Vortragsregister-Nr. 2080/2 A), bisher unveröffentlicht.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "그리스도께서는 마태복음 10,34에서 이렇게 말씀하십니다. 「나는 땅에서 평화를 내던져 버리기 위해 땅에 온 것이 아니라, 불화, 곧 불화의 상징인 칼을 제거하기 위해 땅에 왔습니다. 만일 내가 땅에서 평화를 내던져 버리기 위해 왔다면, 아버지와 아들이 서로 반목하는 일이 일어났을 것이기 때문입니다.」 「나는 땅에서 불화를 내던져 버리기 위해 땅에 왔습니다.」 — 이 구절은 원래 이렇게 되어 있습니다. 그런데 이 자리에 무엇이라고 적혀 있습니까? 찾아보십시오. '나는 땅에 평화를 주러 온 것이 아니라 칼을 주러 왔다.' 이토록 그릇되고 왜곡된 번역에 대해서는 실로 놀라지 않을 수 없습니다.",
+      "de": "Der Christus sagt: Matthäus. 10,34: «Ich bin nicht auf die Erde gekommen, um hinwegzuwerfen von der Erde den Frieden, sondern ich bin gekommen auf die Erde, um zu entfernen den Unfrieden, oder das Schwert, als Symbol für den Unfrieden. Denn wenn ich gekommen wäre, den Frieden von der Erde wegzuwerfen, dann würde geschehen, dass Vater und Sohn gegeneinander eifert.» «Ich bin auf die Erde gekommen, um wegzuwerfen von der Erde den Unfrieden.» - So heißt die Stelle. Und was steht an dieser Stelle? Lesen Sie es nach: Ich bin gekommen auf die Erde nicht zu bringen den Frieden, sondern das Schwert. Frappiert kann man wirklich sein über eine so falsche, entstellende Übersetzung.",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "마태복음 10,34 (GA 123 참조)",
+      "de": "Matthäus 10,34 See GA 123",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "마태복음 24,27",
+      "de": "Matthäus 24,27",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "번쩍이는 빛이 동쪽(해 뜨는 곳)에서 생겨나 서쪽(해 지는 곳)까지 비추는 것처럼, 사람의 아들의 나타남[?]도 그러할 것입니다.",
+      "de": "Denn wie das blitzende Licht entspringt im Aufgange und leuchtet bis zum Untergange, also wird auch die Erscheinung [?] des Menschensohnes sein.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "마태복음 28,20 (GA 103 참조)",
+      "de": "Matthäus 28,20 See GA 103",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "마태복음 28,20 (GA 155 참조)",
+      "de": "Matthäus 28,20 See GA 155",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "마태복음 28,20 (GA 298 참조)",
+      "de": "Matthäus 28,20 See GA 298",
+      "en": ""
+    }
+  ]
+}

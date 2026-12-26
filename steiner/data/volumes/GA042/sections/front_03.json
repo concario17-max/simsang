@@ -1,0 +1,74 @@
+{
+  "ga": "GA042",
+  "section_id": "front_03",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "루치퍼의 아이들 (등장인물 및 배경)",
+    "de": "The_Children_of_Lucifer",
+    "en": "The_Children_of_Lucifer"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "루치퍼의 아이들",
+      "de": "Die Kinder des Lucifer",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "에두아르 슈레 작",
+      "de": "von Edouard Schuré",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 윤색",
+      "de": "Sprachlich eingerichtet durch Rudolf Steiner",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "5막 희곡",
+      "de": "Schauspiel in fünf Aufzügen",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "마리 폰 지베르스의 공인 번역본에 따름",
+      "de": "nach einer autorisierten Übersetzung von Marie von Sivers",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "등장인물: 테오클레스(포스포로스라 불림, 디오니시아의 시민), 클레오니스(디오니시아의 그리스도교 처녀), 다미스·프리기우스·안드로클레스(테오클레스의 친구들), 알케타스, 리코프론(점쟁이), 헤라클리도스(알려지지 않은 신의 신전 대사제), 하르팔루스(아시아의 총독), 바쿠스의 대사제, 디오니시아의 주교, 한 수도사, 사막의 아버지, 아글라에·키테리스·미말로네(바쿠스 여사제 차림의 헤타이라들), 테살루스(늙은 노예), 포스포로스의 하인, 총독의 전령, 백인대장, 두 명의 산악민, 젊은 남자·젊은 여자·노인(디오니시아의 백성들), 루치퍼의 모습을 한 수호령, 반짝이는 별의 목소리, 로마 군단병들, 릭토르들, 디오니소스 팔랑크스의 청년들, 사막의 처녀들, 군중",
+      "de": "Personen THEOKLES, genannt Phosphoros, Bürger von Dionysia KLEONIS, christliche Jungfrau in Dionysia DAMIS, PHRYGIUS, ANDROKLES, Freunde des Theokles ALCETAS LYKOPHRON, ein Wahrsager HERAKLIDOS, Hierophant im Tempel des unbekannten Gottes HARPALUS, Prokonsul von Asien DER PONTIFEX DES BACCHUS DER BISCHOF VON DIONYSIA EIN MÖNCH DER VATER DER WÜSTE AGLAË, CYTHERIS, MIMALONE, Hetären in Bacchantinnentracht THESSALUS, ein alter Sklave EIN DIENER des Phosphoros DER HEROLD des Prokonsu1s EIN CENTURIO ZWEI BERGBEWOHNER JUNGER MANN, JUNGES WEIB , GREIS, aus dem Volk von Dionysia EIN GENIUS, in der Gestalt Lucifers DIE STIMME DES FUNKELNDEN STERNES RÖMISCHE LEGIONÄRE LIKTORE JÜNGLINGS DER DIONYSISCHEN PHALANX JUNGFRAUEN DER WÜSTE VOLK",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "때: 그리스도교 기원 4세기 초, 콘스탄티누스 대제 치세",
+      "de": "Die Handlung spielt im Beginn des IV. Jahrhunderts der christlichen Ära, unter der Regierung Konstantins des Großen",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "곳: 소아시아와 이집트",
+      "de": "Ort der Handlung: Klein-Asien und Ägypten",
+      "en": ""
+    }
+  ]
+}

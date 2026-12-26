@@ -1,0 +1,991 @@
+{
+  "ga": "GA043",
+  "section_id": "front_03",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "동방박사극",
+    "de": "Three_Kings_Play",
+    "en": "Three_Kings_Play"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "오베르우퍼 동방박사극",
+      "de": "Oberuferer Dreikönigspiel",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "천사가 말한다: 비웃음 없이 이 자리에 나서며, 하나님께서 여러분께 아름답고 평안한 저녁과 복된 시간을 내려 주시기를 비옵니다. 이는 하늘의 주님께서 우리에게 주시는 은혜입니다. 존경하올 현명하고 너그러우신 신사 숙녀 여러분, 모든 영예 가운데 계신 덕망 높은 부인들과 아가씨들이여, 부디 언짢아 마시고 잠시만 저희 이야기에 귀 기울여 주소서. 이제 여러분 앞에 선보일 이야기는 저희가 지어낸 것도 아니요 이방인들이 꾸며낸 것도 아니며, 오직 성경에서 비롯된 것입니다. 곧 우리에게 위로가 되어 주신 우리 주 예수 그리스도의 탄생 이야기이며, 또한 온 세상에 알려진 동방의 박사들에 관한 이야기입니다. 나그네라면 누구나 알듯 그들은 먼 여행길을 걸어 먼저 예루살렘으로 들어와 새로 태어나신 아기에 대해 물었습니다. 이에 헤로데는 마음속 깊이 근심하며 성경에 능통한 사제들에게 서둘러 성경을 살펴보게 하고 그 일이 어떠한지 물었습니다. 그러니 평온한 마음으로 들으시려거든 조용히 침묵하시고 말을 아껴 주소서. 퇴장.",
+      "de": "ENGEL SPRICHT: Ich trit herein ân’ allen spot, ein schön gutn abend geb euch Got, ein schön gutn abend, ein glückselige zeit, die uns der herr von himel geit. Ersame, wolweise, großgünstige herrn, auch tugendsame fraun und jungfraun in alln ern bitt wollt euch nit verdrießen län, ein kleine weil zu hören an. Was man euch jetzt wird bringen vor ist nicht von uns erdichtet nur, ist auch von heiden nit erdächt, sonder aus der heiling schrift vollbrächt, nämlich von der geburt unseres herrn Jesus Christ, die uns zum trost geschechen ist, wie auch von den weisen aus morgenland, die in der ganzen welt bekannt. Sie sind gezogen ein lange reis wie auch ein jeder wandersman weiß. Sie sind erst komen nach Jerusalem hinein und fragten nach dem neugeborn kindalein. Darüber Herodes ward herzlich betrüebt und seine Priester wolgeüebt in der heiling schrift läst forschen bald und fragt von in wie es sich verhalt. rum wann irs wollt hörn in guter ruh, so schweiget still und sagts nit vül. AB.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 시동아, 나의 나침반과 모든 천문 기구를 어서 이리 가져오너라. 금성이 태양과 합을 이루는 가운데 지금 내 눈앞에 기이한 것이 나타났구나! 하늘의 영광 또한 잊지 말라. 이제껏 본 적 없는 별 하나가 더할 나위 없이 아름다운 큰 광채를 내며 빛나고 있도다! 이 별은 어디서 생겨난 것인가? 우리에게서 그리 멀지 않은 곳에 있으니 무언가 기이한 일을 뜻하는구나. 바로 한가운데에 한 처녀가 서서 아기를 안고 있는 모습이 내 눈에 보이는도다. 그녀의 이마는 큰 광채로 빛나 참으로 이 별빛을 능가하는구나. 그 별은 한곳에 머물러 있지 않고 점점 더 빠르게 움직이고 있네. 처녀가 안고 있는 아기도 내가 보기에 자주 움직이는구나. 시동아, 이 큰 기적을 풀이해 줄 천문학자를 불러오너라. 처녀가 무슨 까닭으로 아기를 안고 있는지 우리에게 말해 줄 자는 좀처럼 찾기 어려우리라.",
+      "de": "KÖNIG MELCHERT SPRICHT: Mein gatter-compas und alle instrument bring her du pagi jetzund behend, wie Venus mit der sonnen sich consamaniert äuget was anders sich itzt vor mir: des himels gloria auch nit vergiß es scheint ein stern der nie gewesen ein großer glanz überaus schön! wovon mag dieses gestirn entstehn? ist auch von uns nicht gelegen so weit auf etwas seltsams dieses deutt. Recht in der mitten steht ein jungfrau ein kindlein tragt wie ich sie schau, von großem glanz ist ire stirn fürwar sie übertrifft diß gestirn; an keinem ort tuts stille stahn sonder schneller und schneller tuts umbgahn. Das kindlein, das die jungfrau trägt wie ich schau zum öftern sich bewegt. Du pagi ruf her den mathematicus der uns verklärt das wunder groß. Schwerlich uns einer wird dies aussagen, was ursach die jungfrau ein kindlein tut tragen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "시동이 말한다: 은혜로우신 임금님, 분부를 받들었사옵니다. 곧장 빌리그라티안을 모셔 오겠나이다.",
+      "de": "PAGI SPRICHT: Gnädigster könig, ich eur wort vernommen han ich wil bald bringen den Viligrazian.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 빌리그라티안, 그대는 이 별에 대해 내게 말해 줄 수 없겠는가?",
+      "de": "KÖNIG MELCHORT SPRICHT: Viligratian, könt ihr mir nicht von diesem sterne sagn?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "빌리그라티안이 말한다:",
+      "de": "VILIGRATIA SPRICHT:",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "은혜로우신 임금님, 저는 참으로 이 별에 대한 지식이 없사오나, 이에 관해 예언자들의 글을 살펴보아 무엇인가 이끌어 낼 수 있는지 알아보겠나이다. 예언자 이사야가 무언가를 암시하며 이런 말씀으로 예언하였나이다: 머지않아 베들레헴에서 하늘과 땅의 왕이신 메시아가 태어나시리라는 것이옵니다.",
+      "de": "Gnädigster könig ich hab warlich keine kundschaft von disem gestirn, hierüber die propheten wil ich consamaniern ob ich von inen etwas möcht deduciern. Der prophet Esaias zwar was andeut und uns mit diesen worten prophezeit: Daß neulich in Bethlahem sollte geboren werden ein könig, messias himels und der erden.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 예언자가 일러 준 바가 베들레헴에서 이루어졌다고 믿노라. 그러므로 나는 아기께 어떤 선물을 바쳐야 할지 깊이 고민하노니, 많은 황금을 가지고 가리라. 황금은 왕께, 곧 하늘과 땅의 왕께 마땅히 어울리는 예물이니, 이로써 그분께서 나를 어여삐 여기시기를 바라노라. 시동아, 우리가 일찍 길을 떠날 수 있도록 온 정성을 다해 준비하라. 빌리그라티안, 내가 여행을 마치고 돌아올 때까지 그대에게 나라의 통치를 맡기노라.",
+      "de": "KÖNIG MELCHERT SPRICHT: Vermein’ was der prophet anzeigen wil, das sei zu Bethlahem erfült, darum mit sorgen ich mich bedenk was ich dem kind präsentier für ein geschenk? ein summa gold wil ich mit mir fürn, denn gold einem könig tut gebürn, sam einem König himels und der erden, ich hoff er sol mir darum hold werden. Pagi, dahin wend du allen fleiß daß wir uns zeitlich machen auf die reis. Viligratia, euch befilch ich das regament so lang bis ich die reis’ gebracht zu end.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "빌리그라티안이 말한다: 은혜로우신 임금님, 폐하의 뜻대로 나라의 통치를 잘 돌보겠나이다. 퇴장.",
+      "de": "VILIGRATIA SPRICHT: Gnädigster könig, nach eurem content wil ich versehen das regament. AB.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "발트하우저 왕: 오늘 내 신하들이 간밤에 일어난 기적을 아뢰었도다. 맑은 빛을 내는 별 하나가 나타나 그 안에 한 처녀가 보였고, 그 곁에 유향을 바쳐야 할 하늘과 땅의 왕, 곱고 어여쁜 아기가 함께 있어 지극히 특별한 기적으로 여겨졌다는구나. 이 별과 기적을 보려고 사람들이 길거리로 쏟아져 나왔으니, 내 신하들이 아뢴 그대로의 일이라면 아, 참으로 이제껏 들어 본 적 없는 기적이요, 확실한 기록에 담긴 신비로다. 정결한 처녀이면서 동시에 어머니이신 분, 그분의 아기는 가난한 이와 부유한 이 모두의 왕이시라니! 별이 우리를 베들레헴으로 인도하니 우리 모두 그리로 길을 떠나야 하리라. 그러나 이 신비는 학자들의 글에 분명히 적혀 있듯 내가 다 헤아릴 수 없구나. 남자 없이 태어나신 아기가 유다인의 왕이 되시리라 하니, 그러므로 내일 아침 날이 밝는 대로 길을 떠나 그 아기를 찾을 수 있는지 알아보리라.",
+      "de": "KÖNIG WALTHAUSER: Mein hofgesind mir heunt hat angesagt, was vor ein wunder geschehn ist über nacht. Ein gestirn welches macht ein reinen schein darin ein jungsrau tet erschienen sein, samt einem könig himels und der erden dabei in weihrauch muß geoffert werden; ein kindalein, so fein und zart vor ein sonderliches wunder gehalten ward. Dise gestirn und wunder zu ersehn, tut auf den straßen hervorgehn; findet ir die sach also bewant wie ich von meinem gesind war ermant: o, wunder, desgleichen nie hab gehört, von einer historia wol bewärt: ein jungfrau rein und mutter zugleich, dessen kindelein könig arm und reich! Nach Bethlahem uns das gestirn tut weisen als sollen wir allesamt dahin verreisen. Aber diß geheimniss weiß ich nicht zu ergründen wie bei den gelerten klärlich ist zu finden: ane man geborn ein kindalein, ein König der Juden wird er sein. Darum wil ich auf sein morgens zu tag und suchen ob ich das Kindlein finden mag.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "카스파르 왕: 오 크나큰 기적이여, 오 지극한 기쁨이여! 마침내 때가 이르러 고대하던 메시아께서 택함 받은 처녀에게서 태어나셨도다. 별이 이를 우리에게 증명하며 경배하라 명하니, 유다인들은 한낱 지어낸 이야기로 여기는 이 사건을 별이 온 세상에 알리고 있구나. 그들은 격렬한 몸짓으로 찾아 헤매다 마침내 그분을 발견하리라. 그런데 아기께서 기뻐하실 만한 선물과 예물은 무엇이어야 할까? 그분은 하늘과 땅의 왕이시니 마땅히 몰약을 바쳐야 하리라. 그런 예물을 갖추어 떠나면 아기 앞에 떳떳이 설 수 있으리라.",
+      "de": "KÖNIG KASPAR: O wunder groß o höchste frölichkeit, weil einmal komen ist die zeit daß der begerte messias ist geborn von einer jungfrau auserkorn. Solches ein gestirn uns beweist und uns zu respectiern heißt, indem es kundbar machet diese geschicht, welche die Juden halten vor ein gedicht: mit heftigen geberden sie ziehen an bis daß sie es gefunden han. Aber was geschank und offer solt es sein damit das kind auch möcht zufriden sein? dieweil er ist ein könig himels und der erden dabei im märchen muß geoffert werden. Mit solchem offer wil ich mich versehn ich hoffe vor dem kind damit zu bestehn.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "극단이 노래한다: 동방박사들의 별이 어찌 이리 아름답게 빛나는가, 영광의 왕께서 이 세상에 오신 것이 분명하네. 아 박사들이여, 사랑하는 나의 박사들이여, 이 순수한 진실을 내게 말해 주소서. 어디서 그 소식을 들으셨나이까? 기쁘고 씩씩하게! 먼 곳에서 별을 따라 영광의 왕을 뵈올 땅으로 서둘러 가소서.",
+      "de": "KOMPANIE SINGT: Wie schön leucht uns der weisen stern, gewiss muß uns der König der ern in diese welt sein komen. Ach weisen, liebste weisen mein sagt mir doch diese warheit rein woher habt irs vernomen? lustig, rüstig! eilt von ferne nach dem sterne zu dem lande, da der könig der ern sich fande.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 시종과 함께 등장한다.",
+      "de": "KÖNIG MELCHORT GEHT HIENEIN MIT LAKAI.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "시종이 말한다: 은혜로우신 임금님, 끝도 없이 많은 이방인들이 몰려오고 있사옵니다. 우리를 자유로이 다스릴 만한 왕이 그들 가운데 있는 듯하옵니다.",
+      "de": "LAKEI SPRICHT: Gnädigster könig, fremdes volk kombt vil dessen zu finden kein maß noch zil scheint fast als wär ein könig dabei, welcher uns regieret’ frei. König",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 내가 그들과 만날 때까지 잠시 이곳에 머물게 하라.",
+      "de": "MELCHORT SPRICHT: Laßet mich ein klein weil bleiben alhier, biß ich zu inen gestößen sein wir.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "시종이 퇴장하고, 두 왕이 등장한다.",
+      "de": "DER LAKEI TRITT AB, UND DIE ZWEN KÖNIG GEHN HIENEIN.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 평안하시오, 훌륭하신 귀인 여러분. 여러분의 마음과 뜻은 어디로 향하고 있소?",
+      "de": "KÖNIG MELCHORT SPRICHT: Seit gegrüeßt, ihr lieben herren gut, wohin steht eur herz, sin und mut?",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "발트하우저 왕이 말한다: 귀하와 귀하의 수행원들께도 평안이 있기를. 이토록 성대한 차림으로 어디로 가시는 길이오?",
+      "de": "KÖNIG WALTHAUSER SPRICHT: Eur lieb sei gegrücßt und eur hofstat, wo denken sie hin mit solchem apparat.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 귀하의 인사에 감사드리오. 우리의 뜻은 예루살렘으로 향하고 있소.",
+      "de": "KÖNIG MELCHORT SPRICHT: Eur lieb well hiemit gedanket sein unser sin steht gen Jerusalem hienein.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "세 왕이 합류한다.",
+      "de": "DIE DREI KÖNIGE VEREINIGEN SICH.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "카스파르 왕이 말한다: 부디 예루살렘에서 무엇을 하려 하시는지 일러 주시겠소?",
+      "de": "KÖNIG KAsPpaR SPRICHT: Seit gebeten zeigt mir doch an was ir zu Jerusalem wellt tân.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 이사야서에 분명히 기록되어 있기를, 아름답고 가난한 한 아기가 하늘과 땅의 왕으로서 베들레헴에서 태어나시리라 하였소. 그 놀라운 일이 별을 통해 드러났으니, 바로 지난 시간에 그 아기께서 이미 태어나셨소.",
+      "de": "KÖNIG MELCHORT SPRICHT: Im Jesajas man klärlich geschriben findt wie daß ein schönes armes kind zu Bethlahem geborn sol werden als ein könig himels und der erden. Solches durch den stern ist worden offenbar, wie wunderlich es geschehn war: in dieser letztentwichnen frist das Kindlein allbereits geboren ist.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "발트하우저 왕이 말한다: 참으로 우리 나라에서도 똑같은 일이 일어났다고 말씀드릴 수 있소. 거기서 우리가 별 하나를 보았는데 그 안에 처녀와 아기가 서 있었소. 이방인들 사이에 감추어져 있던 일이 이제야 세상에 드러나게 되었구려.",
+      "de": "KÖNIG WALTHAUSER SPRICHT: Gleichmäßig mag ich euch mit warheit sagn hât das in unserm land sich zugetragen. Ein stern wir alda habn gesehn, darin ein jungfrau sambt ein Kind tut stehn, komt dieses nunmer an den tag was unter den heiden verborgen lag.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "카스파르 왕이 말한다: 바로 그 일이 나를 길에 나서게 하였소. 크나큰 기적으로 여겨지는 그분을, 어떤 방해도 막지 않는다면 간절히 찾고자 하오.",
+      "de": "KÖNIG KASPAR SPRICHT: Eben diß hat mich auf den Weg gebracht, welchs vor ein groß wunder wird geacht, dessen wirs zu finden heftig begern, so es kein mittel oder weg verwern.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 그런데 우리가 표징으로 보았던 별이 우리를 떠나려 하고, 우리는 이 땅의 모든 길과 거리를 알지 못하며 모두 낯설고 생소한 이방인인지라 아무것도 믿고 의지할 데가 없소. 그러니 잠시 길을 멈추고 예루살렘 성읍으로 들어가 이 일에 대해 더 정확한 소식을 얻을 수 있는지 알아봅시다.",
+      "de": "KÖNIG MELCHORT SPRICHT: Aber weil uns der stern will gar verlân den wir für ein zeichen geschn hän, und uns sind unbekannt alle weg und straßen, auf keine mittel derfen wir uns nicht verläßen weil wir allesambt in diesem land sind ganz fremd und unbekannt: woltn dero wegen von der reis’ abstehn und gen Jerusalem in die stadt eingehn. Alda erkundigen diese geschicht ob wir nicht möchtn habn ein bessern bericht.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "세 왕이 퇴장하며 노래한다: 세 왕이 길을 떠나니 별이 그들 앞을 비추네. 베들레헴에 이르러 별이 멈추어 섰네. 바로 그 집 위에 별이 멈추어 섰네.",
+      "de": "DIE DREI KÖNIGE SINGEN HIENAUS: Es ziehen drei könig, der stern leucht in’ voran, zu Bethlahem tete der stern stil stahn. Wol über dem haus da tete der stern stil stahn.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "극단이 입장하며 노래한다: 1. 헤로데 시절에 머나먼 동방에서 온 박사들이, 2. 예루살렘에 이르렀을 때 그리스도께서는 이미 태어나셨네. 3. 그들이 성읍에서 당당히 묻기를, 새로 태어나신 왕이 어디 계시냐 하였네. 4. 유다인들에게 약속된 그분을 분명히 알려 달라 하였네. 퇴장.",
+      "de": "KOMPANIE SINGT HIENEIN: 1. Die weisen von herodis zeit, wol aus dem morgenland so weit, 2. als sie nun komen gen Jerusalem dar, da Christus schon geboren war. 3. Sie fragten in der stadt hier frei, wo der neue könig geboren sei, 4. Der den juden verheißet war, sie solten in’s anzeigen klar. AB.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "헤로데 왕이 시종과 함께 등장하여 말한다: 내 마음이 심란할 때면 나가서 기분을 풀곤 하지! 내 나라 유다의 의회와 세속 및 종교의 관원들이 나를 이곳의 왕으로 세워 주었도다. 오늘 나는 재판을 열고 젊은이와 늙은이 모두와 이야기하리니, 우리가 기다려 온 이 왕궁 홀로 그들이 모두 들어오리라. 시종아, 멀리 내다보고 누가 문을 두드리는지 살펴보아라.",
+      "de": "KÖNIG HERODES TRITT AUF MIT LAKEI UND SPRICHT: Wann ich einmal werd unmuts vol so geh ich und ergetz’ [mich] wol! in meinem reich der Juden rat weltlich und geistlich magistrat befolhen hat und geraumet ein daß ich alhier solt könig sein. Heunte wern wir gerichte halten reden mit jungen und mit alten, die werden komen alzumal herein in meinen königssal, in dem wir nun gewartet han. Lakei, schau fern, wer klopfet an.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "시종이 말한다: 은혜로우신 임금님, 끝도 없이 많은 이방인들이 몰려오고 있사옵니다. 수많은 귀족과 왕들을 대동하고 있어 혹시 우리를 에워싸려는 것은 아닌지 모르겠나이다. 화려한 의복을 차려입고 매우 당당하고 위풍당당하게 들어오고 있사옵니다.",
+      "de": "LAKEI SPRICHT: Gnädiger könig fremdes volk kombt vil dessen schier zu finden kein maß noch zil vil herren und könige mit sich bringen, weiß nicht ob s’ uns nicht möchtn umringen. Mit herlichen kleidern sind s’ angetan, fast stolz und prächtig sie herein gan.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "헤로데 왕이 말한다: 그들이 어디서 왔으며 무엇을 하려 하는지 알아보아라.",
+      "de": "KÖNIG HERODES SPRICHT: Erkundige von inen wo s’ herkomen oder was zu tun sie han vorgenomen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "시종이 답을 전하러 간다. 시종이 멜키오르 왕에게 말한다: 귀인 여러분, 임금님께서 여러분이 무슨 까닭으로 이 성읍에 오셨으며, 어느 가문 출신이기에 먼 이국에서 오셨는지 알고 싶어 하십니다.",
+      "de": "DER LAKEI BRINGT DIE ANTWORT. LAKEI SPRICHT ZU KÖNIG MELCHORT: Ir Herren ’s will wissen ’s königs majestät was ursach ir seit komen in die stadt, aus was geschlecht ir seit entstanden, daß ir her komt aus fremden landen.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 대답한다: 우리 셋은 모두 왕가의 혈통에서 태어났소. 둘은 사바에서 왔고 셋째는 모어 땅에서 왔소. 헤로데 왕께서 언짢아하시지 않는다면 직접 뵙고 인사를 올리고 싶소.",
+      "de": "KÖNIG MELCHORT ANTWORTET: Aus königlichem stam sind wir alle drei geborn, zwên komen aus Saba, der dritte aus Morn, wir begern könig Herodes selber zu begrüeßen wofern es seiner lieb nicht möchte verdrießen",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 그들 모두를 어서 내 처소로 들이라.",
+      "de": "HERODES SPRICHT: Laß sie komen alzumal behend zu mir herein in mein losament.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "시종이 세 왕에게 말한다: 은혜로우신 임금님께서 여러분을 친견하시고자 하며, 여러분의 용건을 직접 말씀하시기를 바라십니다.",
+      "de": "LAKAI SPRICHT ZU DEN DREI KÖNIGEN: Mein gnädiger herr könig euer gegenwart begert und wil daß ir euer anligen selber erklärt.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "세 왕이 헤로데 앞에 나아가고, 헤로데가 말한다: 귀인 여러분, 환영하오. 어찌하여 먼 이국에서 나를 찾아오셨소?",
+      "de": "DIE DREI KÖNIGE KOMEN FÜR HERODES, DIESER SPRICHT: Ir Herren wilkomen, wie ist das bewant daß ir zu mir komt aus fremdem land.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "카스파르 왕: 폐하께서 너그러이 양해해 주신다면 그 까닭을 간략히 아뢰겠사옵니다. 다름이 아니라 우리 나라 사바에 예사롭지 않은 별이 하나 나타났는데, 그 안에 한 처녀가 아기를 안고 있었사옵니다. 저희의 말을 잘 들으소서. 이를 통해 우리는 메시아께서 오시어 유다의 무리를 다스릴 왕으로 태어나셨음을 처음 알게 되었사옵니다. 우리가 온 정성을 다해 그분을 찾고자 이 여행길에 올랐나이다.",
+      "de": "KÖNIG KASPAR: Euer lieb uns wolle verzeihen die ursach ich kürzlich wil anzeigen: nämlich zu Saba in unsern landen ein ungewönlich gestirn ist entstanden, darin eine jungfrau ein kind tut tragn, merket auf was wir euch sagn. Dadurch wir erstlich haben vernomen, wie daß der messias sei an kommen ein könig er geboren wär, dem dienen sol das jüdisch her, den suchen wir mit allem fleiß zu dem end erhuben wir unser reis.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 이 땅에서 그런 일이 일어났는데 나보다 이방인들이 더 잘 알고 있단 말이오? 그렇다면 당장 베들레헴으로 내려가 보시오. 이곳에서는 그 아기를 찾을 수 없을 것이오. 그분을 찾아 경배하고 귀한 예물을 바친 뒤에 곧장 내게 알려 주시오. 나 또한 가장 먼저 달려가 여러분과 마찬가지로 그 아기께 경배하고 예를 갖추고 싶소. 귀인 여러분, 나도 그 아기께 영광을 돌릴 수 있도록 부디 내 청을 들어주시오.",
+      "de": "HIERODES SPRICHT: Hat sich dies zugetragen hie zu land und ist den fremden besser als mir bekant? so zieht hinab nach Bethlahem von stunden denn hier das kind nicht wird gefunden. Suchet es, und wenn ir’s habt angebett und auch wol begabt, so laßt behende mich es wissen daß ich möcht sein zuerst beflissen, daß ich auch zu gleicher weis das kind anbete und im weis. Das tut mir zu lieb ir herrn, damit ich auch das Kind möcht ern.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "카스파르 왕이 말한다: 폐하, 우리가 그 아기를 찾는 대로 다시 소식을 전해 올리겠나이다.",
+      "de": "KÖNIG KASPAR SPRICHT: Euer lieb, wiefern wir das Kind finden, so weln wir die botschaft wieder bringen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 자, 그러면 이제 예루살렘을 떠납시다.",
+      "de": "KÖNIG MELCHORT SPRICHT: Nun wolan! so verlaßen wir zu Jerusalem den plan.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "발트하우저 왕이 말한다! 보시오, 우리가 동방의 나라에서 아기를 알아보았을 때 보았던 그 별이 다시 나타났소!",
+      "de": "KÖNIG WALTHAUSER SPRICHT! Sih, der stern tut wieder herfür gän, den wir geschn hän, im reich der morgenland, da wir das kindlein han erkant.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "세 왕이 퇴장한다.",
+      "de": "DIE DREI KÖNIGE AB.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "헤로데 왕이 말한다: 이 소식이 나를 적잖이 놀라게 하는구나. 나는 이방인일 뿐 본래의 왕이 아니기 때문이다. 가거라 시종아, 사제들과 율법학자들을 불러오너라. 유다의 무리를 다스릴 새 왕이 어디서 태어날지 물어보아야겠다. 어서 가서 네 주인이 최신 소식을 들을 수 있게 하라.",
+      "de": "KÖNIG HERODES SPRICHT: Die zeitung mich hat erschreckt nicht wenig, weil ich bin ein fremder kein rechter König. Geh lakei, ruf die priester und schriftgelerten, wil fragen, wo der neue könig sol geboren werden, dem dienen sol das jüdische her. Geh, daß dein herr das neuste hör.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "시종이 말한다: 은혜로우신 임금님, 분부를 받들었사옵니다. 당장 달려가 온 나라에서 대사제들을 모셔 오겠나이다.",
+      "de": "LAKEI SPRICHT: Gnädiger könig ich versteh euer wort, von stund an will ich laufen fort, und euch aus dem ganzen land bringen die hohen Priester zur hand.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "가야바(빌라도와 요나가 뛰어 들어온다. 그들의 말투는 유다식이며 몸짓이 매우 부산스럽다. 셋 모두 끊임없이 움직이며 좌우로 뛰어다니고 몸을 구부린 채 자기 어깨—테필린인가?—에 입을 맞추고, 서로 입을 맞추며 손뼉을 치고, 왕의 말에 맞춰 우스꽝스러운 몸짓으로 마지막 단어를 합창하듯 따라 한다)가 말한다(헤로데의 코앞에서 알아듣기 힘들 정도로 빠르게 소리치며): 임금님, 저 가야바는, 아 내 사랑이여, 임금님, 저는 폐하가 틀렸다고 하지 않사옵니다! 제가 분명히 알려 드리고 싶사옵니다, 제가 분명히 알려 드리고 싶사옵니다, 임금님께서 결코 노여워하지 않으신다면 말이옵니다.",
+      "de": "KAIFAS (PILATUS UND JONAS SPRINGEN HEREIN, IHRE AUSSPRACHE IST JÜDISCH, IHRE GEBERDEN UNGEMEIN LEBHAFT; ALLE DREI SIND IN STETER BEWEGUNG, KÜSSEN SICH SELBST RECHTS UND LINKS SPRINGEND, IN GEBEUGTER STELLUNG — DIE TEFILLIM? — DIE SCHULTERN, KÜSSEN EINANDER GEGENSEITIG, SCHLAGEN DIE HÄNDE ZUSAMMEN UND SPRECHEN DEM KÖNIG MIT CARRIKIERTER, DEM GESAGTEN IMMER ENTSPRECHENDER GEBERDE DAS LETZTE WORT IM CHORE NACH) SPRICHT: (GANZ NAHE DEM HERODES UNTER DIE NASE SCHREIEND, UNVERSTÄNDLICH SCHNELL): Herr, ich Kaifas, mein eigene lieb, herr, ich euch nicht unrecht gib’? ich wolt euch gewiss solchs zeigen an, ich wolt euch gewiss solchs zeigen an, wenn es mir königlich majestät in keiner weis vor übel hät.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 말씀해 보시오, 내 마음에 들지 않더라도 이미 용서하였소. 결코 노여워하지 않겠소. 나는 기꺼이 여러분의 뜻을 따르려 하니, 그렇지 않다면 여러분을 부르지도 않았을 것이오. 그러니 여러분의 생각을 말해 보시오.",
+      "de": "HERODES SPRICHT: Sagt herr, es sei euch schon vergebn, ob es mir auch gefällt nicht ebn, vor übel hab ich’s euch mit nichten denn ich mich gern nach euch möcht richten, wölt sonst nach euch gesant nicht han mögt mir euer gemüet doch zeigen an.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "가야바, 빌라도, 요나가 (동시에) 말한다: 은혜로우신 임금님, 곧장 아뢰겠나이다. 유다 땅 베들레헴 성읍이옵니다. 시편 저자의 구절에 분명히 기록되어 있기를, 그 아들이 모든 원수와 그를 대적하는 모든 자를 굴복시킬 것이며, 땅 위의 많은 백성이 그를 따르고 그의 이름으로 복을 받으려 하리라 하였나이다! 에제키엘이 분명히 기록하였듯 그의 이름은 임마누엘이라 불릴 것이니, 버터와 꿀을 먹으며 선을 택하고 악을 잊으리라 하였나이다.",
+      "de": "KAIFAS, PILATUS UND JONAS SPRECHEN (ZUGLEICH): Gnädiger könig, das sag ich euch zur hand: zu der stadt Bethlahem im jüdischen land, wie es klärlich geschriben steht, wie bei den Psalmmaistern der vers geht: sein son sol besitzen all seine feind, auch al die ine zuwider seind, vil volk wird im folgen auf erden! wil in seinem namen gesegnet werden! Sein name wird heißen Imanuel wie es klärlich beschreibt Ezechiel: denn butter und honig wird er essen das gute erwälen, das böse vergessen.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다! 도대체 어찌하여 처녀가 아기를 낳을 수 있단 말이오?",
+      "de": "HIERODES SPRICHT! Wie kan und mag nun dieses sein, daß die jungfrau sol geberen ein kindalein?",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "가야바가 말한다:",
+      "de": "KAIFAS SPRICHT:",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "여인의 후손이 뱀의 머리를 짓밟고 잃어버린 모든 것을 되찾아 오리라 하였나이다.",
+      "de": "Des weibes samen wird der schlangen den kopf zertreten und alles was verloren wird er wieder bringen.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 어느 고귀한 왕이 아무 거리낌 없이 내게 말하기를, 베들레헴에 우리를 위로할 구원자, 곧 우리 모두를 다스릴 의로운 군주이자 참된 목자가 오셨다는 소식을 들었다고 하였소. 이에 대해 확실히 알고 싶어 참말로 묻노니, 지금 내 나라가 큰 위험에 처해 있소. 내 말은 참말이오.",
+      "de": "HEERODES SPRICHT: Ein herer König mir sagt frei und trug mir vor an’ alle scheu, er sagt: zu Bethlahem habn sie vernomen daß uns zu trost ein erlöser sei ankomen, ein gerechter fürst und warer hirt, der uns alsambt regieren wirdt. Möcht hiemit gern ein gewissenheit habn, tu ich euch mit warheit sagn: mein reich steht hier in großer gefar was ich euch sage das ist wahr.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "가야바가 말한다: 임금님, 폐하의 나라가 멸망한다는 뜻으로 이해해서는 안 되옵니다. 그분은 왕이라 불리겠지만 손에 아무런 권세도 쥐지 못할 것이며, 사람들은 그를 사형에 처하고 그의 백성을 조롱거리로 삼을 것이옵니다.",
+      "de": "KAIFAS SPRICHT: Mein herr, also ist es nicht zu verstehn, als solt eur reich zu grunde gehn: ein König wirdt er werden genant, aber keine gewalt habn in seiner hand; verurteilen wird man in zu tod, und sein volk halten für ein spot.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 차라리 재빨리 선수 쳐서 어릴 때 목숨을 끊어 버리는 편이 낫겠군.",
+      "de": "HERODES SPRICHT: Besser wärs, so man im behend fürkäm und in der jugend das lebn abnäm,",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "빌라도가 말한다: 임금님, 마음을 가라앉히시고 동방에서 온 박사들이 돌아와 정말 그러하다고 아뢸 때까지 이 일의 추이를 조금 더 지켜보시옵소서.",
+      "de": "PILATUS SPRICHT: Euer königlich majestät, stellt euer gemut zu ru und scht diesem lauf noch ein wenig zu, iß die weisen kommen aus morgenland und sagen es sei so bewant.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다! 그사이에 유다 땅에 소문이 퍼질까 두렵소. 어제 들은 바로는 한 천사가 들판의 목자들에게 나타나 새 왕이 태어나셨다는 새 소식을 전했다고 하오. 가야바 어른, 대체 유다의 무리를 다스릴 새 왕이 땅 위 어디에서 태어난단 말이오? 여러분의 예언자들은 무엇이라 합니까?",
+      "de": "HERODES SPRICHT! Wir befürchten es möcht werden bekant enzwischen in dem jüdischen land, weil wir gestrigs tags hän vernomen daß ein engel zu den hirten auf’s feld sei komen, hab inen verkündiget neue mär, wie ein neuer könig geboren wär. Herr Kaifas, sagt mir doch, wo auf erden der neue könig sol geboren werden, dem dienen sol das jüdische her; — was sagen eure propheten dann?",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "요나가 말한다: 모든 예언자들이 이르기를, 택함 받은 왕 그리스도께서 베들레헴 성읍에서 태어나시리라 하였나이다. 예언자들이 곧바로 일러 주듯 그 성읍은 유다 땅에 있나이다.",
+      "de": "JONAS SPRICHT: Alle propheten zeigen an: Christus der könig ist auserkorn, der wird in der stat Bethlehem geborn. Die stat ligt im jüdischen land wie die Propheten zeigen zu hand.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 좋소, 이미 충분히 들었소. 이제 물러가 입을 다무시오. 이 일은 내가 알아서 막아 낼 테니. 내 마음속으로 그 아기의 피를 어떻게 흘릴지 궁리하리라. 지옥의 악마가 이를 보고 비웃으며 내 편이 되어 주려나? 내가 이제 와서 이런 곤경에 빠지다니! 차라리 죽어 누워 있는 편이 백 번 낫겠다. 무엇을 해야 하며 무엇을 말해야 한단 말인가? 요즘 세상에 달리 도리가 없으니, 죽기 전에 절망하여 이런 비참한 꼴을 당하게 생겼구나. 내 왕관을 빼앗기게 생겼는데 어찌해야 할지 모르겠도다. 오늘 나를 위로해 줄 자가 아무도 없단 말인가? 영혼이든 사람이든 상관없다! 내가 그들에게 온몸을 바쳐 영원히 따르리라. 어이, 너희는 모두 겁먹었느냐? 아아, 누가 나를 도와줄 것인가?",
+      "de": "HERODES SPRICHT: Ist gut ich hab euch schon gehört genug; nun tretet ab und schweiget stil, der sach ich schon unterkommen wil ich wil erwegen in mein sin und mut, wie ich werd vergießen des kindes blut: des lacht der teufel in der hel schlagt sich zu meinem ungesel? sol ich erst komen in solche not? vil lieber wärs mir ich läg tot. Was sol ich tun, was sol ich sagn? es ist nicht anders in den tagn, ich muß verzagn vor mein end und erst komen in solches ellend. Geraubt wird mir mein königliche kron, ich weiß nicht wie ich es solt lön. Komt denn und tröst’ mich niemand heut? es sein gleich geister oder leur? Ich wil mich inen versprechen gar und inen folgen immerdar: ei seit ir denn alle verzagt? o weh, o weh, wer hilfet mir?",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "악마가 신나게 뛰어 들어와 헤로데 앞에서 말한다: 여기 누구냐, 저기 누구냐? 무엇이 부족한가? 오, 난 너를 결코 저버리지 않지! 말해 보아라, 무슨 큰 근심이 있기에 네 처지를 그리도 애타게 탄식하느냐?",
+      "de": "TEUFEL SPRINGT LUSTIG BEREIN SPRICHT VOR HERODES: Wer hier, wer da? was felet dir? oh dir versag ich nimmermer! Sag an, was ist dein groß beschwer, daß dein not so hart tust klagn?",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 두려움에 완전히 절망할 지경이로다. 유다 땅을 다스릴 새 왕이 태어났다니, 가련한 나 같은 악마는 어디로 가야 한단 말인가?",
+      "de": "HERODES SPRICHT: Vor angst möcht ich schon gar verzagn, die weil ein neuer könig ist geborn übers jüdische land auserkorn: wo sol ich armer teufel hin?",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "악마가 말한다: 조용히 해라, 나도 악마란다! 악마는 다른 악마를 버리지 않는 법이지. 네가 일을 어떻게 처리해야 할지 내가 기꺼이 도와주마. 새로 태어난 왕은 우리 손아귀를 벗어나지 못할 것이다. 나도 너만큼이나 그자를 싫어하니, 내가 좋은 꾀를 일러 주마. — 그러니 어서 채비하고 지체하지 말아라.",
+      "de": "TEUFEL SPRICHT: Schweig still, ich auch ein teufel bin! ein teufel läßt den andern nicht, ich wil dir helfen zu der pflicht wie du dein sach solst greifen an, der neugeborn könig wird uns nicht entgahn: ich bin im gleich so hold als du, ich wil dir schon rat gebn dazu, — drum rüst dich bald und verzih nit lang.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 오 벗이여, 아직 한 가지 두려운 것이 있소. 내가 하나, 둘, 셋을 찔러 죽이게 한다면, 사람들이 내게도 똑같이 갚아 주지 않도록 조심해야 할 텐데. 내가 그리 악독하게 굴면 분명 나도 무사하지 못할 것이오.",
+      "de": "HERODES SPRICHT: O gesel um eins ist mir noch bang, daß ich soll 1 2 3 erstechen lân das macht daß ich mich wol fürsehn kan, daß man mir nicht mit in’ gleich lont; gewiss würd meiner nicht geschont wann ich so übel handeln tät.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "악마가 말한다: 내가 지금 당장 일러 주마. 네가 악마가 되고 싶다면 잘 명심해라, 잘 명심해라! 여자도 아이도 불쌍히 여기지 말고, 부자든 가난한 자든 가리지 말라. 아직 태어나지 않은 아이조차 봐주지 않을 만큼 맹렬한 분노를 품어야 하느니라. 두 살 이하의 사내아이는 모조리 죽여 버려라! 그러면 여우가 거위를 슬쩍 훔치듯 내가 속으로 쾌재를 부르며 웃으리라. 그러니 어서 채비하고 지체하지 말라! 나는 빅스 박스 이름으로 내 패거리들에게 날아가노라, 후다닥!",
+      "de": "TEUFEL SPRICHT: Ich wil dir sagen an der stat: wans d’ein teufel wilst sein, so mirks, so mirks: daß dir weder weib noch kind erbarm und gleich sei reich und gleich sei arm. da must du s’ wagen ein solchen zorn, daß d’ nit schonst selbst was ungeborn Du must umbringen alle knäbelein, die zweijärig und drunter sein und ich lach in meine faust gleichwie der fuchs die gans wol maust. Drum rüst dich bald, verzeuch nit lang; ich far dahin im namen Bix Bax zu meiner geselschaft rauch und rabs.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "극단이 입장하며 노래한다: 하나님과 함께 우리의 작은 노래를 울려 퍼지게 하자! 헤로데가 그 말을 들었을 때 — 세 왕이 모두 길을 떠나니 별이 그들 앞을 비추고, 베들레헴에 이르러 별이 멈추어 섰네.",
+      "de": "KOMPANIE SINGT HIENEIN: Mit Got so läßen wir unser gesängelein klingen! als nun Herodes die red vernomen -- ? sie ziehen alle drei, der stern leucht in vorane, zu Bethlahem tete der stern still stan.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "세 왕이 노래한다: 올해 베들레헴에서 한 아기가 태어나셨으니 [예루살렘이 이를 기뻐하네. 올해 우리가 기뻐 뛰며 주님의 어머니를 찬양하네, 어여쁜 아기와 함께, 어여쁜 아기와 함께. 주 그리스도께 찬양의 노래로 영광을 돌리네, 찬양의 노래로.",
+      "de": "DIE DREI KÖNIGE SINGEN: Ein kind geborn zu Bethlahem [in diesem jar, des freuet sich Jerusalem. In diesem jar frolocken wir die mutter des herrn preisen wir mit irem kindalein zart mit irem kindalein zart Christus den herrn den eren wir mit einem lobgesang mit einem lobgesang.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "2. 올해 그분께서 구유에 누워 계시나, 그분의 다스림은 끝이 없으리라! 올해 우리가 기뻐 뛰며, 올해 우리가 기뻐 뛰며 주님의 어머니를 찬양하네, 어여쁜 아기와 함께, 어여쁜 아기와 함께.]",
+      "de": "2. Hier ligt es in dem krippalein in diesem jar, ân’ ende wärt die herrschaft sein! In diesem jar frolocken wir In diesem jar frolocken wir die mutter des herrn preisen wir mit irem kindalein zart mit irem kindalein zart.)",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "카스파르 왕이 말한다: 오 주여 비옵나니 우리를 버리지 마소서! 곤경 속에서 우리의 눈을 밝혀 주시어 죽음의 잠에 빠지지 않게 하시고, 오 주여, 우리가 여기서 길을 잃지 않도록 바른길로 인도하시며 당신의 계명을 바르게 가르쳐 주소서.",
+      "de": "KÖNIG KASPAR SPRICHT: O herr ich bit, verlâß uns nit! erleucht unser augen in der not, daß wir nit entschlaffen in den tod, geleit uns, herr, auf rechter ban, daß wir alhier nicht irre gän und ler’ uns dein gesatzung recht.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 여기 두 갈래 길이 있는데 어느 쪽이 바른길인가?",
+      "de": "KÖNIG MELCHERT SPRICHT: Hier sind zwen weg, welchs ist der recht?",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "발트하우저 왕이 말한다: 보시오, 별이 바로 여기 멈추어 섰소! 자, 마구간으로 들어가 아기를 뵈옵시다. 하나님께서 평안을 주시길, 어여쁜 처녀여. 우리가 찾던 아기께서 여기 계시지 않나이까?",
+      "de": "KÖNIG WALTHAUSER SPRICHT: Sihe, der stern hier tut stille stahn, Komt, wir weln zum Kind in stal ein gahn. Grüeß euch Got, mein zartes jungfrauelein, ist hier nicht das gewünschte kindalein?",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 여기 여러분이 찾으시던 아기가 허름한 포대기에 싸여 누워 계십니다.",
+      "de": "MARIA SINGT: Hier ligt das gewünschte kindalein gewickelt in schlechte windalein.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다! 자, 어서 우리의 선물과 예물, 곧 유향과 몰약과 붉은 황금을 펼쳐 놓읍시다.",
+      "de": "KÖNIG MELCHORT SPRICHT! Nun wolan! Lâßt’ uns auftan unser geschank und opfer Weihrauch, myrrhen und das rote gold.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 노래한다: 하나님의 외아들 그리스도께 찬양하라, 구세주께 찬양하라, 구유에 누워 계신 어린 주님께 찬양하라.",
+      "de": "KÖNIG MELCHORT SINGT: Psallite unigenito Christo, dei filio, psallite redemptori, domino puerulo, jacenti in praesepio.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "왕들이 노래한다: 자, 누가 먼저 나아가겠소?",
+      "de": "DIE KÖNIGE SINGEN: Nun welcher wil der erste sein?",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "카스파르 왕이 말한다: 연장자이신 귀하께 영예가 돌아감이 마땅하니, 먼저 나아가 경배하소서. 그러면 우리가 곧바로 뒤따르겠소.",
+      "de": "KÖNIG KASPAR SPRICHT: Euch, dem ältern gebürt die er; so tut vor uns zuerst einkern, so folgen wir im nach behend.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "발트하우저 왕: 영예를 받으실 분께 영예를 돌리오.",
+      "de": "KÖNIG WALTHAUSER: Ich gebe dem die ere, dem sie ch gebürt",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 영예를 두고 사양치 않겠소. 하나님의 이름으로 내가 먼저 나아가 아기께 새해의 예물을 바치리다.",
+      "de": "KÖNIG MELCHORT SPRICHT: Ich wil mich um die ere gar nichts wenden? in Gottes namen geh ich vor, und bring dem kind ein neues jar.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 마리아 앞에 무릎을 꿇고 예물을 바친다! 평안하소서, 어린 아기여! 당신을 뵈옵게 해 주신 하나님께 감사드리나이다. 당신을 만나 뵈려고 우리가 먼 길을 왔나이다. 당신께 붉은 황금을 바치오니 부디 나를 어여삐 여겨 주소서. 두 분 모두 아기를 귀히 여기시고 성실한 부모로서 잘 길러 주소서. 참으로 후회하실 일이 없을 터이니, 나의 예물을 기쁘게 받아 주소서.",
+      "de": "KÖNIG MELCHORT KNIET VOR MARIA TUT OBFERN! Gegrüeßt seist du kleines kind, gegrüeßt sei Got, daß ich dich find, eine weite reis wir habn getan, auf daß wir dich noch treffen an. Ich wil dir obfern rotes gold, ich bit du welst mir bleiben hold. Habt ir das kind in ern alle zwei und zieht es auf als eltern treu Fürwar, ös habts es nit z’beklogn und nembt vorlieb mit meinen gabn.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "카스파르 왕의 봉헌: 오 고귀한 왕이여, 오 고귀한 영웅이여, 어찌하여 이토록 초라한 거처에 계시나이까? 누가 당신을 이런 마구간에서 찾으리라 생각했겠나이까, 이곳이 당신의 고귀한 왕궁 홀이란 말이옵니까? 별이 나를 당신께로 인도하였나이다. 오 모든 영예를 받으시기에 합당한 왕이여, 나는 매 시간 당신을 찬미하고 내 입술로 높이 찬양하며 온 세상에 당신의 영광을 전하리이다. 지극히 고귀한 왕이시자 영웅이여, 내 나라의 열매인 좋은 몰약을 받아 주소서. 그 대신 나를 당신의 보호 아래 두시어 아름다운 참된 베들레헴으로 인도하소서. 당신의 이름으로 이제 물러가나이다.",
+      "de": "KÖNIG KASPAR OBFERUNG: O edler König, o edler held, wie häst du so ein armes gezelt, wer hät’ dich hier gesucht in stal, ist das dein edler königssal? ein stern hat mich zu dir gefürt, o könig, dem al Er gebürt, dich wil ich rüemen alle stund und preisen hoch mit meinem mund, dein lob verkündigen alter welt. Nim hin vil edler könig und held die frücht meines lands die mirren gut, nim mich dafür in deine hut in das rechte Bethlahem so schon, im namen dein scheid ich da von.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "발트하우저 왕의 봉헌! 이제 저도 나아오나이다, 오 어여쁜 왕이여, 고귀한 혈통의 영웅이여! 마음 깊은 곳에서 우러나와 당신을 사모하오니 별이 나를 당신께로 인도하였나이다. 모든 왕께 마땅히 어울리는 이 좋은 유향 예물을 받아 주소서. 나의 주여, 내가 다시 당신께 나아올 때에도 부디 계속 은혜를 베풀어 주소서.",
+      "de": "KÖNIG WALTHAUSER OBFERUNG! Nun kom ich auch o könig zart, o edler held von hoher art, dein beger ich aus herzens begird, ein stern hät mich zu dir gefürt, nim hin das obfer den weihrauch gut, wies allen königen gebürn tut, mein herr, wenn ich öfter kom zu dir, bit wollest weiter sein gnädig mir.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 존귀하신 여러분, 곤경에 처한 우리를 찾아와 귀한 예물을 나누어 주셨으니 하나님께서 갚아 주시기를 비오. 자비가 풍성하신 우리 아기께서 여러분께 좋은 상을 내려 주시고, 하나님께서 앞으로도 여러분을 잘 지켜 주시리이다.",
+      "de": "JOSEF SPRICHT: Meine lieben herrn belon euchs got, daß ir uns besucht häbt in der not und mitgeteilt von euren gabn, ir solt auch gute belonung habn: von unserm kindlein reich von gü’eten Got wird euch fü’rbaß wol behüeten.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 존귀하신 여러분, 귀한 예물과 선물에 깊이 감사드립니다. 이로써 마음을 든든히 하시고 다시 기운차게 갈 길을 떠나소서.",
+      "de": "MARIA SINGT: Ir herrn, ich sag euch fleißig dank für eur wertes obfer und geschank: welt euch dämit bestätigen lâßen und wider frisch wandern euer sträßen.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[왕들이] 일어선다.",
+      "de": "AUFSTEHEN DER [KÖNIGE].",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "카스파르 왕이 말한다: 자, 사랑하는 나의 요셉, 아기를 잘 보살펴 주시오. 아기를 위해 수고와 정성을 아끼지 마시오. 주님께서 반드시 그대에게 상을 주시리다.",
+      "de": "KÖNIG KASPAR SPRICHT: Nun wolan, lieber Josef mein lâß dir das kind befolhen sein, kein mü und fleiß an im nicht spar, der herr wird dich belonen zwar.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "발트하우저 왕이 말한다! 이제 전능하신 하나님께서 근심과 두려움과 모든 고난에서 그대를 지켜 주시기를. 영원하신 아버지께서 그대를 지켜 주시기를. 이제 떠나야 할 때로다.",
+      "de": "KÖNIG WALDHAUSER SPRICHT! Nun behüet dich der almächtige Got, vor kumer, angst und aller not, behüet dich der ewige vater dein, von dannen es mueß geschiden sein.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "쟁반을 치운다. — 몇 걸음 물러선다.",
+      "de": "TELLER WEG. — EIN PAAR SCHRITTE WEG",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "멜키오르 왕이 말한다: 이제 헤로데의 청대로 아기가 어디 계신지 일러 주러 갑시다. 하지만 벌써 날이 어두워졌으니 오늘 밤은 여기서 묵고 갑시다.",
+      "de": "KÖNIG MELCHORT SPRICHT: Nun weln wirs Herodes zu gfallen tan, im sagn wo das kind sei zu treffen an, doch weln wir hier bleibn über nacht, denn die zeit hat die finster herbeigebrächt.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "세 왕이 노래하며 잠이 든다: 어느 밤 내가 누워 잠이 들었네. ---",
+      "de": "DIE DREI KÖNIG SINGEN UND SCHLAFFEN EIN: Ich lag in einer nacht und schlief. ---",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "천사가 왕들 앞에 나타나 [말한다]: 동방에서 온 거룩한 세 왕이여, 전능하신 하나님께서 나를 여러분에게 보내시어 큰 위험을 피하도록 알리라 하셨나이다. 폭군 헤로데 왕에게로 갔던 옛길로 돌아가지 마소서. 헤로데가 몰래 끝없는 분노를 품고 있으니, 하나님께서 여러분을 다른 길로 안전히 집으로 인도하시리이다.",
+      "de": "ENGEL TRIT VOR DIE KÖNIGE UND [SPRICHT]: Ir heiling drei König aus morigenland, Got der almächtige hat mich zu euch gesant, daß ich euch solt machen offenbar daß ir meidet solliche gefar, daß ir nicht ziehet die vorige ban zum könig Herodes, dem tyran. Denn Herodes fürt heimling zorn an’ mäß, Got geleit euch heim ein andre straß.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "왕들이 잠에서 깨어나 [말한다].",
+      "de": "DIE KÖNIGE ERWACHEN VOM SCHLAFF UND [SPRECHEN].",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "멜키오르: 기이한 꿈을 꾸었소. 마치 천사가 나타나 내게 일러 주기를, 헤로데의 집을 피하여 다른 길로 떠나라고 한 것 같소. 헤로데가 마음속으로 아기의 피를 흘리려 꾸미고 있기 때문이라더군.",
+      "de": "MELCHIOR: Ein seltsamen traum hab ich gehört, als wenn mir hät ein engel erklärt, daß wir sollen meiden Herodis haus und ein andern weg zichn aus; denn Herodes fürt in seinem mut, wie er wolt vergießen des Kindes blut.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "발트하우저 왕이 [말한다]: 나 역시 우리 방에 나타난 천사에게서 똑같은 말을 들었소. 헤로데가 아기의 피를 흘리려고 마음을 굳혔다고 하더군. 헤로데여, 네가 그토록 사악한 마음을 품고 있다면 우리는 결코 네게 들르지 않으리라.",
+      "de": "KÖNIG WALTHAUSER [SPRICHT]: Desgleichen ich auch hab vernomen von dem engel der in unser gemach ist komen, daß Herodes hat gricht sein sin und mut, wie er wolt vergießen des Kindes blut. Herodes steckst du aber in solcher bosheit, bei dir einzukeren von uns sei weit.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "왕들이 퇴장하며 노래한다: 발트하우저 왕이 아기를 찾아 뵙고 산에서 내려오네 — 참으로 찾아 뵈었네. 퇴장.",
+      "de": "DiE KÖNIGE SINGEN HIENAUS: König Walthauser zieget von berg herabe wie er das Kindlein gefunden hâte -? ja wol gefunden häte. AB.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "천사가 등장하여 요셉에게 말한다: 요셉, 요셉, 경건한 사람이여, 나를 그대에게 보내신 하나님의 말씀을 명심하라. 어서 마리아와 존귀하신 아기를 데리고 이집트 땅으로 피신하라. 내가 다시 일러 줄 때까지 유다로 돌아오지 말라.",
+      "de": "ENGEL TRITT AUF UND SPRICHT ZU JOSEF: Josef, Josef du frommer man, merk was ich dir wil zeigen an, von Got der mich zu euch gesent: Maria nim zu dir behend mitsambt dem kindlein hoch genant und flieh hin ins Egyptenland. Nicht wider nach Judaea kum bis ich dirs sage widerum.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "잠시 멈춤",
+      "de": "KLEINE PAUSE",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "요셉이 말한다: 오, 이 한밤중에 우리가 어디로 가야 한단 말이오! 누가 이런 고난을 상상이나 했겠소! 길도 알지 못하는데 어떻게 이집트 땅까지 간다는 말이오. 들짐승과 도적 떼가 우글거려 위험하기도 하고, 거기까지는 너무나 먼 길이오.",
+      "de": "JOSEEF SPRICHT: O wo solln wir hin bei der nacht, aber wer hät das ellend erdächt, wie kummen wir in’s Egyptenland, die straßen sind uns unbekant. Auch unsicher vor wilden tiern und räubern die da herumhantiern auch ist es mächtig fer dahin.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 하나님께서 우리의 길잡이가 되어 주시어 바른길로 인도하실 거예요. 당신의 사람들을 버리지 않으시고 천사를 함께 보내어 어디서든 우리를 지켜 주실 거예요. 그러니 안심하고 일어나 어서 나귀를 준비하세요.",
+      "de": "MARIA SINGT: Got wird schon unser geleitsman sein und uns fürn auf rechter sträßen Wird die seinen nicht verläßen, Wird sein engel mit uns senden uns regiern an alle enden. Dadurch steh auf in guter ru und richt nur bald den esel zu.",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "요셉이 일어나 말한다: 정든 집아, 평안히 있거라. 달리 도리가 없구나. 하나님의 첫째 명령을 따르기 위해 하나님의 뜻대로 너를 떠나야 하는구나.",
+      "de": "JoSEF STEHT AUF UND SPRICHT: Behüet dich gott du liebes haus, es wird ja doch nichts anders draus; ich muß dich läßen nach Gottes willn, daß wir sein ersts gebot erfülln.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "마리아가 노래한다: 안녕, 안녕, 이제 길을 떠나야 해요. 우리는 이집트 땅으로 갑니다. 퇴장.",
+      "de": "MARIA SINGT: Adie, adie, es muß gewandert sein, wir zichen in’s Egyptenland hinein. AB.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "헤로데 왕이 시동과 함께 등장한다: 내가 꾀와 민첩한 수완으로 동방의 박사들과 새로 태어난 왕을 넉넉히 손에 넣으려 했건만, 아무래도 그들에게 속아 넘어간 듯하구나. 그들이 내게 거짓말을 했도다. 이제 내 왕국이 아주 짧은 시간 안에 보잘것없어질까 몹시 두렵구나. 이제 이 일을 지혜롭게 처리해야 하리니, 어찌해야 오래도록 버틸 수 있을까? 이리저리 궁리해 보노니 어떻게든 새 왕을 붙잡아 어떤 선물을 안겨 줄지 늘 생각하노라. 배고픈 여우가 살찐 암탉을 가지고 놀듯, 고양이가 쥐를 가지고 놀듯 내가 교묘하게 그자를 끝장내 버리리라. 아, 지금 당장 그 아기를 붙잡을 묘안이 떠올랐구나! 내 군사들을 이끌고 당장 수많은 어린아이들을 죽여 버리리라. 유다의 모든 사내아이를 죽이도록 명하리라! 내 왕국을 지키고 이대로 갑자기 망하지만 않는다면, 온 어미들이 나를 향해 살인자라 울부짖은들 내가 무슨 상관이랴!",
+      "de": "KÖNIG HERODES GEHT MIT PAGI HIENEIN: Ob ich mir gleich täte fürsetzen daß ich so reichlich wolt beschätzen die weisen aus morigenland mit listigkeit und geschwinder hand, desgleichen den neuen könig gut, so spür ich doch in meinem mut daß ich von inen wird betrogn und sie mir habn vorgelogn. Nun fürcht ich mich gar grausamling mein königreich daß es gering möcht werden in ser kurzer zeit. Nun ist von nöten daß ich bescheid, mit diesen sachen umzugehn: wie wil ich in die läng bestehn? ich denk bald hin, ich denk bald her wie ich ertappen möcht von ungefär den neuen könig und stets gedenk was ich im möcht halten vor ein geschenk. Ich wil mit im umgehn subtil gleich wie der fuchs treibt sein gespil mit einer feißten hennen gut wan er hät einen frischen mut; ich wil mit im spiln das garaus, gleich wie die katz wol mit der maus. Aber itzt fält mir ein geschwind wie ich ertappen möcht das kind: ich wil mit mein kriegsvolk geschwind von stund umbringen vil der kleinen kind, ich wil mich sollichs unterwinden alle knäblein in Juda lan umbringen; was acht ich ob gleich alle müetter über mich schreien mort und zetter, wan ich nur bleib mein’s reichs ein erb und nicht so plötzlich gar verderb.",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "대장이 헤로데에게 들어온다.",
+      "de": "HAUPTMAN GEHT ZU FERODES HIENEIN.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "마리아가 헤로데 앞에 나아가 노래한다: 은혜로우신 임금님, 자비를 베푸소서. 이토록 많은 무고한 피를 흘리신다면 참으로 곧 후회하시게 될 것입니다. 은혜로우신 임금님, 무엇을 하려 하시는지 부디 살피소서. —",
+      "de": "MARIA GEHT FÜR HERODES UND SINGT: Gnädiger könig, gedenkt an barmherzigkeit, fürwar es wird euch plötzlich tun leid, wenn ir vergießt so vil unschuldigs blut, seht zu, gnädiger könig, was ir tut. —",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 썩 물러가라, 이 어리석은 여편네야! 지금 상황이 얼마나 위급한지 알지도 못하면서! 이 화근을 빨리 없애지 않으면 내 왕위를 빼앗기게 생겼단 말이다. 네가 감히 나를 가르치려 들다니, 왕에게 있을 수 없는 일이다! 너희 병사들아, 각자 무엇을 해야 할지 잘 들었을 것이다. 여기 너희의 주군이자 왕이 내린 칙령이 있으니, 온 사방에 널리 공포하라. 누구나 벌을 면하려면 이에 따라야 하느니라.",
+      "de": "HERODES SPRICHT: Pack dich hinweg, du närrisch weib! weist nicht was’s gibt für angelegenheit? genomen wird mir mein regament wo ich dem übel nicht bald vorwend. Soltst du mich noch erst regieren das wil einem könig nicht gebürn! Ir knecht, ir habt vernomen wol, was ein jedweder tun sol, alhier habt ir das königliche mandat das eur herr und könig befolhen hat; publiciert’s an allen ortn und enden, jederman sol sich bei straff dran wenden.",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "대장이 칙령을 선포한다: 임금님께서 엄중한 칙령으로 명하시기를, 두 살 이하의 사내아이는 모조리 죽이라 하셨다. 재물도 돈도 소용없으니, 이것이 우리 임금님의 뜻이시다. 이 명령을 거역하는 자는 재산과 목숨을 잃으리라.",
+      "de": "HHAUPTMAN SPRICHT DAS MANDAT: Ire königliche Majestät uns mit einem scharffen mandat befolhen hät, daß man sol umbringen alle knäbelein, die zweijärig und darunter sein. Es sol weder helfen gut noch geld, sollichs unserm herrn könig gefält. Wer diesen Geboten wird widerstreben, den sol es kosten sein hab, gut und leben.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "유다가 헤로데에게 와서 매우 과장된 유다식 말투로 말한다: 아이고, 아이고, 이 엄중한 칙령이라니! 왕께서 우리 목숨을 쥐고 계시니, 우리 사내아이들을 죽이게 내버려 두어야 한단 말입니까? 아, 얼마나 큰 고통과 슬픔이 닥칠 것인가!",
+      "de": "JUDAS KOMBT ZU HERODES SPRICHT SEHR CARRIKIERT JÜDISCH: O weh, o weh der scharffen mandat! der könig die macht unsers lebens hät, soln wir läßen ertöten unser’ knäbelein? ach was wird’s gebn für schmerz und pein!",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "헤로데가 [말한다]: 이 자는 죽어 마땅하니, 당장 붙잡아 감옥에 처넣어라.",
+      "de": "HERODES [SPRICHT]: Dieser mensch sol des todes schuldig sein, nembt in und steckt in in’s gefängnis hinein.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "대장이 유다에게 말한다: 이 악당 놈아, 감히 왕께 거역하려 드느냐? 네 재산과 목숨을 잃게 될 것이다. 우리 모두가 함께 망하는 것보다 어린아이들이 죽는 편이 낫지 않으냐?",
+      "de": "HAUPTMAN SPRICHT ZU JUDAS: Du boswicht, wilst du dem könig widerstrebn, es sol dir kosten dein hab, gut und lebn. Ists nicht besser daß die klein kinder sterben, als daß wir allesambt mit inen verderben?",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "칼끝을 유다의 목에 대고, 유다가 처절하게 비명을 지르는 가운데 그를 끌고 나간다.",
+      "de": "LEGT SEIN SCHWERT MIT DER SPITZE AN JUDAS HALS UND ENTFERNT SICH SO MIT IHM WÄHREND DIESER JÄMMERLICH SCHREIT.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "잠시 멈춤.",
+      "de": "PAUSE.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 가거라, 시종아, 달려가서 나의 가장 충직한 대장을 이리 불러오너라.",
+      "de": "HERODES SPRICHT: Geh, lakei, lauf, hol mir herein den aller getreusten hauptman mein.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "헤로데가 대장에게 말한다!: 보아라, 대장아, 여기 이 칼과 최정예 무기를 갖춘 사천 명의 군사를 너에게 주노니, 산을 넘어 가서 모든 어린 사내아이의 목을 졸라 죽여라! 어떤 뇌물에도 넘어가지 말라, 그렇지 않으면 네 목숨이 날아갈 줄 알아라. 가난하든 어리든 부유하든 모든 아이를 남김없이 죽여라. 내가 너에게 두 배의 봉급을 주고 붉은 황금으로 갚아 주리라.",
+      "de": "HERODES SPRICHT ZU DEM HAUPTMAN!: Sê hin, hauptman, hier hast du dies schwert und 4000 man mit irem besten gewer und zieh’ hin über das gebürg und alle kleine knäblein erwürg! Lâß dich bestechen mit keiner gab, sonst kosts dein lebn, wie ich dir sag, töte die kindlein alle zugleich, sie seien arm, jung oder reich ich wil dir geben doppelte besold, ich wil dich zaln mit rotem gold.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "대장이 말한다: 임금님께서 지금 저에게 명하신 바를 기쁨으로 들었으며 모든 말씀을 정확히 새겼나이다. 지극한 충성으로 아무 거리낌 없이 이 일을 완수하겠나이다. 제 온 마음과 뜻이 오직 그리로 향하고 있사옵니다. 어서 그 아이들이 제 앞에 있었으면 좋겠나이다! 결코 지체하지 않고 이 칼로 재빨리 수많은 어린아이들을 베어 버리겠나이다! 붉은 피가 흐르는 것을 보면 제 가슴속에서 웃음이 터져 나오나이다. 마치 잔칫날에 수많은 소와 송아지를 잡는 것 같사옵니다. 자, 이제 물러가 임금님께서 엄히 명하신 일을 행하겠나이다. 시종아, 달려와 나랑 함께 실컷 내리치자!",
+      "de": "HAUPTMAN SPRICHT: Was königliche majestat mir jetzo befolhen hat, hab ich mit freuden angehort auch recht vernomen alle wort: Ich wolt solchs volbringen in höchster treu, versprechen tu ich’s an’ alle scheuh denn mein ganzer sin und mut aller da hin trachten tut. Ich wolt, ich hätt’ sie vor mir bald, gewis ich mich nicht lang saumen wolt’ sondern wolt mit diesem schwert geschwind, umbringen vil der kleinen kind! das herz im leib mir lachen tut, wenn ich siech laufen rotes blut: ich mein als wan man hochzeit macht daß man vil küe und kälber schlacht. Nun wolan, so geh’ ich von der stat, zu tuen, was mir königlich majestat in ernst mir befolhen hat, Lakei lauf, hilf mir auch recht schlagen darauf!",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "시동이 말한다: 예, 대장님! 지금 당장 힘닿는 대로 베고 찌르겠습니다. 아무도 제게 애원해 봤자 소용없을 겁니다.",
+      "de": "PAGI SPRICHT: Ja herr, in dieser stund wil ich hauen und stechen so vil ich kan, kein mensch sol mich erflechen.",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "대장이 [말한다]: 여기 호위병과 병사들이 떼 지어 있구나. 아주 훌륭하게 해낼 녀석들이지! 자, 임금님, 안심하소서. 우리가 그 아기의 피를 흘리고 오겠나이다. 퇴장.",
+      "de": "HAUPPTMMAN [SPRICHT]: Ich siech ein haufen trabanten und knecht, ich sag die wer’n sich wol schicken recht: wolauf, herr könig, habt guten mut wir welln vergießen des kindes blut. AB.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "잠시 멈춤.",
+      "de": "PAUSE.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "대장이 들어와 말한다: 임금님, 저를 잘 보아 주소서. 십사만 사천 하고도 여덟 명을 제 손으로 죽였나이다! 자, 임금님, 안심하소서. 우리가 그 아기의 피를 흘렸나이다. 퇴장.",
+      "de": "HAUPTMAN GEHT HIENEIN UND SPRICHT: Euer königlich majstat nembt mich wol in acht, einmal 100,000 vier und vierzig und acht hab ich mit meiner hand umbracht; wolauf, herr könig, habt guten mut wir han vergossen des kindes blut. AB.",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "병사가 들어온다: 팔만 명이 내가 사방에서 죽인 수라오! 마지막 놈까지 붙잡아 싹둑! 목을 베어 버렸소.",
+      "de": "KRIEGSKNECHT KOMBT: Achtzig 1000 ist mein zal die ich hab umgebracht überal den hab ich auf die letz ertappt und hab im schnapps! den kopf abgehackt.",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "시동이 말한다: 임금님, 제가 그 칙령을 어떻게 따랐는지 보시옵소서. 이천 명을 죽였는데, 어미 품에 안긴 놈까지 붙잡아 죽였나이다.",
+      "de": "PAGI SPRICHT: Hiebei scht euer königliche majestât wie ich nachkomen bin der selbing mandat: zweitausend hab ich umgebracht und den an der mutterbrust ertappt.",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "헤로데 왕이 말한다: 너희 셋 모두 수고했다! 내 나라의 절반을 너희에게 상으로 주리라!",
+      "de": "König HERODES SPRICHT: Habt dank ir knecht alle drei zugleich ich wil euch schenken mein halbes reich!",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "악마가 말한다: 은혜로우신 임금님, 저도 다시 왔습니다. 제 자식들도 데리고 왔는데, 이 녀석들이 감히 제 주머니에서 구운 소시지를 꺼내 먹어 버렸지 뭡니까! 빵 한 조각 줄 바에야 그냥 눕혀서 단번에 때려죽여 버리겠습니다.",
+      "de": "TEUFEL SPRICHT: Gnädiger könig, ich bin auch wieder komen, und hab meine kinder auch mitgenomen die han an mir sich so vermessen, die bratwürst mir aus der taschen gfressen, eh ich inen geb ein bissen brot, eh leg ichs nieder und schlags maustot.",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "대장이 말한다: 임금님, 곧장 아뢰겠나이다. 새로 태어난 왕은 찾지 못하였나이다. 사방팔방을 샅샅이 뒤졌으나 그 왕에 대해서는 아무 소식도 듣지 못하였나이다. 하지만 주군의 말씀대로 두 살 이하의 사내아이는 모조리 죽였으니, 일은 완수되었다고 생각하나이다.",
+      "de": "HAUPTMAN SPRICHT: Eur königliche majestat merkt eng von stunden: dass den neugebornen könig han wir nicht funden gesucht han wir aller end und ort aber von dem könig nichts gehort, aber alle knäbelein, die zwei jar und darunter sein han wir umgebracht nach des herrn worten ich mein es ist vollendet worden.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 너희가 그자를 찾지 못했다니, 분명 이 나라에서 빠져나갔구나! 새로운 신이 태어났다니 나는 이제 반쯤 죽은 목숨이로다. 내가 직접 그자를 어디서 찾을 수 있는지 보리라. 아, 베들레헴 마구간에서라도 그자를 찾을 수만 있다면!",
+      "de": "HERODES SPRICHT: Nun weil ir in nicht habt gefunden er ist gewis aus dem reich entschwunden Jetzt bin ich schon halber tot, die weil geborn ist ein neuer Got. wil selber schaun wo ich in kan finden ei, wenn ich in zu Bethlahem im stal tät finden!",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "잠시 멈춤.",
+      "de": "PAUSE.",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "아, 아, 아이고! 오늘 내가 어찌 이리 기력이 쇠한가.",
+      "de": "Ách, ách und ímer ách wie bin ich heunt so schwach.",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "시동: 주군께 기운을 차리실 음식을 올리게 사과 하나와 칼을 이리 가져오너라.",
+      "de": "PAGI: Bringt mir ein apfel und ein messer her daß ich mein herrn ein labnuss bescher.",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "천사가 헤로데 앞에 나타나 노래한다: 헤로데여, 헤로데여, 이 잔인한 폭군아! 어린아이들이 네게 무슨 죄를 지었기에 그들을 죽이게 했느냐? 기다려라, 죽음이 곧 너를 에워싸리라.",
+      "de": "ENGEL, KOMBT FÜR HERODES, SINGT: Herodes, Herodes du grober tyran was han dir die klein kindlein getan aß du’s hast laßen umbringen wart’ der tod wird dich bald umringen.",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 아, 어찌 이리 눈부신 빛이 나를 에워싸는가! 내 목숨이 다했구나. 가거라 시종아, 달려가서 나의 가장 충직한 대장을 이리 불러오너라.",
+      "de": "HERODES SPRICHT: Ach wie ein heller glanz hat mich umgebn, es ist geschehen um mein lebn, geh Lakei, lauf, hol mir herein den allergetreusten hauptman mein.",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "그가 온다.",
+      "de": "ER KÖMT.",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 보아라 대장아, 여기 이 선물을 죽기 전에 너에게 주노라. 세속의 것들이 나를 너무나 어지럽혔고 악마가 그것으로 나를 꾀었구나. 이제 나는 아브라함의 동산으로 떠나노라.",
+      "de": "HERODES SPRICHT: Sê hin, hauptman, da hast du dies präsent das verer’ ich dir vor meinem end das zeitlich hat mich zu ser verwirrt der teufel hat mich dadurch verfürt: ich far dahin in Abrahams garten.",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "천사가 말한다: 악마들아, 저 자를 기다리고 있다가 너희 소굴로 끌고 가거라. 예로부터 너희의 종이었던 자이니, 어엿한 왕의 옷을 입히고 지옥의 왕관을 씌워 주거라.",
+      "de": "ENGEL SPRICHT: Ir teufel tut nur seiner warten und füert in heim, in eur nest, der von jeher euer diener gwest und kleidt in als ein könig schon und setzt im auf dic hellische kron.",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "대장, 시동, 그리고 두 병사! 높은 보좌와 홀과 왕관이 무슨 소용인가. 홀도 통치도 모든 것이 곧 끝이 나는 것을.",
+      "de": "HAUPTMAN, PASCHIE UND DIE ZWEN KRIEGSKNECHT! Was hilft der hohe thron der szepter und die kron szepter und regiment hat alles bald ein end.",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "paragraph",
+      "ko": "악마가 와서 말한다: 고개 숙여라, 야겔아, 고개 숙여! 신 우유를 다 퍼먹어 버리고 항아리엔 찌꺼기만 남겨 놓았구나.",
+      "de": "TEUFEL KOMT UND SPRICHT: Duck die Jagel, duck di! Hast die saure mülich alle ausgfressen und hast das [Quatten] in häfen laßen.",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 오 악마여, 나를 좀 더 살게 해 다오. 내가 너에게 검은 황소 한 쌍을 주마!",
+      "de": "HIERODES SPRICHT: O teufel, laß mi länger lebn, ich wil, dir ein schwarz par ochsen geb’n!",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "paragraph",
+      "ko": "악마가 말한다: 어림없다, 내가 원하는 건 바로 너다.",
+      "de": "TEUFEL SPRICHT: Nix da, di wil i han.",
+      "en": ""
+    },
+    {
+      "id": "b131",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다: 오 악마여, 나를 좀 더 살게 해 다오. 내가 너에게 검은 말 한 쌍을 주마.",
+      "de": "HERODES SPRICHT: O teufel laß mi länger lebn i wil dir ein schwarz par rappen gebn.",
+      "en": ""
+    },
+    {
+      "id": "b132",
+      "type": "paragraph",
+      "ko": "악마가 말한다: 어림없다, 내가 원하는 건 바로 너다.",
+      "de": "TEUFEL SPRICHT: Nix da di wil i han.",
+      "en": ""
+    },
+    {
+      "id": "b133",
+      "type": "paragraph",
+      "ko": "헤로데가 말한다! 오 악마여, 나를 좀 더 살게 해 다오. 내가 너에게 내 왕국의 절반을 주마.",
+      "de": "HERODES SPRICHT! O Teufel laß mi länger leben ich wil dir mein halb königreich gebn.",
+      "en": ""
+    },
+    {
+      "id": "b134",
+      "type": "paragraph",
+      "ko": "악마가 말한다: 에이, 뭘 자꾸 실랑이를 벌이느냐. 넌 해마다 늘 우리 차지인걸. 너 혼자만이 아니라 더 많은 놈들이 지옥의 고통 속으로 들어가야 해! 잠깐, 네가 얼마나 무거운지 한번 달아 보자. 쥐 한 쌍을 매달고, 고양이 한 쌍을 매달고, 생쥐 한 쌍을 매달아라. 끌어라, 악마야, 끌어라! 헤로데를 데리고 퇴장.",
+      "de": "TEUFEL SPRICHT: Ei, was welln wir zanken imer dar bist doch unser alli jor. müeßen noch mer hinein in die hellische pein, nicht du allein! Wart, ich wirs probiern obs du schwer bist. Spann ich an ein par ratzen, spann ich an ein par katzen, spann ich an ein par mäus: reiß, Teufel, reiß. ab mit Herodes.",
+      "en": ""
+    },
+    {
+      "id": "b135",
+      "type": "paragraph",
+      "ko": "대장이 말한다: 아, 나의 임금님께서 도대체 무슨 짓을 하신 건가, 어린아이들을 모두 죽이게 하시다니! 아, 내가 미리 생각했더라면 결코 그들을 죽이지 않았을 텐데. 아, 할 수만 있다면 지금 당장 가장 높은 나무에 목을 매달고 싶구나! 아, 닿을 수만 있다면 가장 깊은 바다에 몸을 던지고 싶구나! 이제 내가 임금님께 복수하여 이 칼로 내 몸을 찌르리라.",
+      "de": "HAUPTMAN SPRICHT: Ach, was hat mein herr könig getan, daß er die klein kinder hat umbringen lan, ei, hätt” ich mich zuvor bedacht, ich hatt sie gewis nicht umgebracht, ach könt ich es noch erlangen, am höchsten baum wolt ich gleich hangen! Ach könt ich es doch erreichen im tiefsten mer möcht ich mich ersäufen! Aber ich wil mich an meinem herrn könig rächen und wil mich mit diesem schwert erstechen.",
+      "en": ""
+    },
+    {
+      "id": "b136",
+      "type": "paragraph",
+      "ko": "극단이 입장하며 노래한다: 기뻐하고 환호하라, 메시아 예수께 [온 세상을 다스리시는 마리아의 아들이시요, 소와 작은 나귀 곁 구유에 누워 계시네.",
+      "de": "KUMPANIE SINGT HINEIN: Seit frölich und jubilieret Jesu dem messiä [der die ganze welt regieret, ist ein son Mariae, und leit in dem krippelein beim ochsen und eselein.",
+      "en": ""
+    },
+    {
+      "id": "b137",
+      "type": "paragraph",
+      "ko": "자장자장, 자장자장, 어린 아기여! 너는 나의 것, 나는 너의 것. 기뻐 뛰고 춤추며 울리고 노래하라: 오늘, 오늘, 오늘 마리아의 아들 그리스도께서 태어나시어 우리의 모든 슬픔을 거두어 가셨네, 모든 슬픔을, 모든 슬픔을. 오 그리스도여, 우리가 어서 당신께 나아가게 도와주소서!]",
+      "de": "sause, sause! sause, sause, kindelein! du bist mein, ich bin dein. jauchzt und springet, klingt und singer: hodie, hodie, hodie ist geborn Christ das sönlei Mariae, Mariae und hat von uns weggenommen alles we, alles we, alles we. hilf, daß wir balde zu dir kommen, o Christe!]",
+      "en": ""
+    },
+    {
+      "id": "b138",
+      "type": "paragraph",
+      "ko": "천사가 끝맺으며 말한다: 존경하올 현명하고 너그러우신 신사 숙녀 여러분, 모든 영예 가운데 계신 덕망 높은 부인들과 아가씨들이여, 저희의 연극을 끝까지 들어 주셨으니 부디 허물치 말아 주소서. — 저희가 여기서 다소 실수하거나 격식을 제대로 갖추지 못했더라도 나쁘게 여기지 마시고 저희의 미숙함 탓으로 돌리시어, 각자 가장 좋은 뜻으로 새겨 주소서. 이제 전능하신 하나님께서 여러분께 평안한 밤을 내려 주시기를 비옵니다.",
+      "de": "ENGEL SPRICHT ZU ENDE: Ersame, wolweise, großgünstige herrn auch tugendsame fraun und jungfraun in alln ern, dieweil ir unser gspil habt gehört an, bit wolt uns nichts vor übel han. — Sie möchtens uns zum argen nicht auslegn sondern unserm unverstand die ursach gebn: wenn wir etwas gefehlet hier und nicht gehalten die rechte zier sondern ein jedweder das beste betracht, so wünschen wir von Got dem almächtigen ein gute nacht.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "ga": "GA041a",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "04--",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제4강. 시편",
+    "de": "",
+    "en": "4. Psalm"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "4. 시편",
+      "de": "4. Psalm",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "시편 104,13",
+      "de": "Psalm 104, 13",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "“주께서는 위로부터 땅에 물을 대시며, 주의 하신 일의 열매로 땅이 넘치도록 가득 차게 됩니다.” —",
+      "de": "“Du bewässerst von oben herab die Erde; von der Frucht deiner Werke wird übervoll die Erde.” —",
+      "en": ""
+    }
+  ]
+}

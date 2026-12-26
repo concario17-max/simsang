@@ -1,0 +1,197 @@
+{
+  "ga": "GA041a",
+  "title": {
+    "ko": "성서 번역과 자유 역주",
+    "de": "Übersetzungen und freie Übertragungen aus der Bibel",
+    "en": "Translations and Free Renderings from the Bible"
+  },
+  "date_range": "1905–1924",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "01--",
+      "title": {
+        "ko": "제1강. 창세기",
+        "de": "",
+        "en": "1. I Moses"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "02--",
+      "title": {
+        "ko": "제2강. 출애굽기",
+        "de": "",
+        "en": "2. II Moses"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "03--",
+      "title": {
+        "ko": "제3강. 열왕기상",
+        "de": "",
+        "en": "3. I Könige"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "04--",
+      "title": {
+        "ko": "제4강. 시편",
+        "de": "",
+        "en": "4. Psalm"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "05--",
+      "title": {
+        "ko": "제5강. 마태복음",
+        "de": "",
+        "en": "5. Matthäus"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "06--",
+      "title": {
+        "ko": "제6강. 마가복음",
+        "de": "",
+        "en": "6. Markus"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "07--",
+      "title": {
+        "ko": "제7강. 누가복음",
+        "de": "",
+        "en": "7. Lukas"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "08--",
+      "title": {
+        "ko": "제8강. 요한복음",
+        "de": "",
+        "en": "8. Johannes"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "09--",
+      "title": {
+        "ko": "제9강. 사도행전",
+        "de": "",
+        "en": "9. Apostelgeschichte"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "10--",
+      "title": {
+        "ko": "제10강. 고린도전서",
+        "de": "",
+        "en": "10. I Korinther"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "11--",
+      "title": {
+        "ko": "제11강. 갈라디아서",
+        "de": "",
+        "en": "11. Galater"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "12--",
+      "title": {
+        "ko": "제12강. 빌립보서",
+        "de": "",
+        "en": "12. Philipper"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "13--",
+      "title": {
+        "ko": "제13강. 골로새서",
+        "de": "",
+        "en": "13. Kolosser"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "14--",
+      "title": {
+        "ko": "제14강. 디모데전서",
+        "de": "",
+        "en": "14. I Timotheus"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "15--",
+      "title": {
+        "ko": "제15강. 디모데후서",
+        "de": "",
+        "en": "15. II Timotheus"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "16--",
+      "title": {
+        "ko": "제16강. 히브리서",
+        "de": "",
+        "en": "16. Hebräer"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "17--",
+      "title": {
+        "ko": "제17강. 야고보서",
+        "de": "",
+        "en": "17. Jakobus"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "18--",
+      "title": {
+        "ko": "제18강. 요한계시록",
+        "de": "",
+        "en": "18. Offenbarung des Johannes"
+      }
+    }
+  ]
+}

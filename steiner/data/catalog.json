@@ -698,6 +698,101 @@
       "cover": "data/volumes/GA040/cover.jpg"
     },
     {
+      "ga": "GA040a",
+      "theme": "articles",
+      "title": {
+        "ko": "잠언·시·만트라 보충권",
+        "de": "Wahrspruchworte (Ergänzungsband)",
+        "en": "Sayings, Poems, Mantras (Supplementary Volume)"
+      },
+      "date_range": "1903–1925",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 4,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA040a/cover.webp"
+    },
+    {
+      "ga": "GA041a",
+      "theme": "articles",
+      "title": {
+        "ko": "성서 번역과 자유 역주",
+        "de": "Übersetzungen und freie Übertragungen aus der Bibel",
+        "en": "Translations and Free Renderings from the Bible"
+      },
+      "date_range": "1905–1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {},
+      "cover": "data/volumes/GA041a/cover.jpg"
+    },
+    {
+      "ga": "GA041b",
+      "theme": "articles",
+      "title": {
+        "ko": "여러 저작의 번역과 자유 역주",
+        "de": "Übersetzungen und freie Übertragungen verschiedener Werke",
+        "en": "Translations and Free Adaptations of Various Works"
+      },
+      "date_range": "1899–1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 20,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA041b/cover.jpg"
+    },
+    {
+      "ga": "GA042",
+      "theme": "articles",
+      "title": {
+        "ko": "희곡화 I: 에두아르 슈레의 희곡들",
+        "de": "Dramatisierungen I: Dramen von Edouard Schuré",
+        "en": "Dramatizations I: Plays by Edouard Schuré"
+      },
+      "date_range": "1907–1910",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 17,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA042/cover.jpg"
+    },
+    {
+      "ga": "GA043",
+      "theme": "articles",
+      "title": {
+        "ko": "희곡화 II: 오베르우퍼 성탄극",
+        "de": "Dramatisierungen II: Die Oberuferer Weihnachtsspiele",
+        "en": "Dramatizations II: The Oberuferer Christmas Plays"
+      },
+      "date_range": "1914–1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 3,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA043/cover.jpg"
+    },
+    {
       "ga": "GA055",
       "theme": "lectures",
       "title": {

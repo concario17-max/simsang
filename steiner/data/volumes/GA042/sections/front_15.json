@@ -1,0 +1,2020 @@
+{
+  "ga": "GA042",
+  "section_id": "front_15",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "영혼의 수호녀: 제2막",
+    "de": "The_Soul_Keeper_Act_2",
+    "en": "The_Soul_Keeper_Act_2"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "영혼의 수호녀: 제2막",
+      "de": "Die Seelenhüterin: II. Akt",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "파리 포부르 생-제르맹에 있는 공작부인의 내실. 흰색 스터코 장식 벽판. 뒤편에는 열린 문, 왼쪽에는 창문과 닫힌 문이 있고 그 위에 신화 그림이 걸려 있다. 책상과 그 옆의 안락의자. 오른쪽에는 거울이 달린 벽난로와 아모르가 시간을 가리키는 리라 모양의 괘종시계가 놓여 있고, 그 옆에는 긴 의자(셰즈롱그)가 있다.",
+      "de": "Ein Boudoir der Herzogin von Paris, im Faubourg St. Germain. Panneaus im weißen Stuck. Im Hintergrunde eine geöffnete Tür, links ein Fenster und eine geschlossene Tür, darüber ein mythologisches Gemälde. Schreibtisch, daneben ein Lehnstuhl. Rechts Kamin mit Spiegel und einer Pendeluhr in Form einer Lyra, auf welcher ein Amor die Stunde zeigt: daneben eine Chaiselongue.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "heading",
+      "ko": "제1장",
+      "de": "Erste Szene",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "풀장스: 외출복 차림으로 책상 옆에 앉아 있다. 뤼실은 연하늘색 드레스를 입고 허리에 장미 한 송이를 꽂은 채 긴 의자에 나른한 자세로 기대어 책에 몰두해 있다. 케랄리오 경과 마리니 경이 각각 백작부인과 남작부인의 팔짱을 끼고 뒤편에서 들어온다. 나중에 윌리아크가 등장한다.",
+      "de": "Fulgence: im Stadikleide, sitzt neben dem Schreibtisch; Lucile in einem hellblauen Kleide, eine Rose in der Taille, auf der Chaiselongue in nachlässiger Haltung; sie ist in ein Buch vertieft. Herr von Kéralio und Herr von Marigny kommen aus dem Hintergrunde, mit der Gräfin und der Baronin am Arm; später Ulliac.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "백작부인 (케랄리오의 팔짱을 낀 채): 이 콩트르당스(대무)의 이름이 무엇이지요?",
+      "de": "DIE GRÄFIN (am Arm Keralios): Wie heißt dieser Contretanz?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "케랄리오: ‘부러진 수레바퀴 축’입니다.",
+      "de": "KÉRALIO: Die zerbrochenen Räderachsen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "백작부인: 훌륭하군요.",
+      "de": "GRÄFIN: Vorzüglich.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "남작부인 (마리니의 팔짱을 낀 채): 그럼 저쪽 것은요?",
+      "de": "DiE BARONIN (am Arm Marignys): Und der andere?",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "마리니: ‘파포스의 축제’입니다.",
+      "de": "MARIGNY: Die Feste von Paphos.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "남작부인: 황홀하군요.",
+      "de": "BARONIN: Himmlisch.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "케랄리오: 이제 전투로 나갑시다. 하지만 그 전에 숙녀분들께 흰색 모표(코카르드)를 달아 달라고 부탁드려도 될까요?",
+      "de": "KÉRALIO: Und nun zur Schlacht. Doch bitten wir vorher die Damen, uns die weißen Kokarden anzustecken?",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "(백작부인과 남작부인이 주머니에서 커다란 흰색 모표를 꺼내 깃털로 장식된 신사들의 모자에 달아 준다.) :",
+      "de": "(Die Gräfin und die Baronin ziehen große weiße Kokarden aus ihren Beuteln und heften sie an die Hüte der Herren, die mit Federn geschmückt sind.) :",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "케랄리오: 대단히 감사합니다, 아름다운 부인. 이것으로 음모 꾸미는 애국자 놈들을 도망치게 만들겠습니다.",
+      "de": "KÉRALIO: Vielen Dank, schöne Frau. Damit werde ich die ränkevollen Patrioten in die Flucht schlagen.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "마리니: 그리고 저는 허풍쟁이 상퀼로트 놈들을 물리치겠소.",
+      "de": "MARIGNY: Und ich die großmäulige Sanscoulotten.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "(거리에서 소란이 들린다) :",
+      "de": "(Lärm auf der Straße) :",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "남작부인 (놀라며): 무슨 일이지요?",
+      "de": "DIE BARONIN (erschrocken): Was ist's?",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "윌리아크 (선원 복장으로 뒤편에서 등장): 로열-알망 연대의 하사관이 왔습니다. 랑베스크 공께서 백작님과 남작님을 병영에서 기다리신다고 전해 달랍니다. 부대가 출동해야 한다고 합니다... (손을 비비며) : 큰일이 벌어지겠군요!",
+      "de": "ULLIAC (im Matrosenanzug, aus dem Hintergrund): Ein Sergent vom Royal-Allemand ist da. Der Prinz von Lambese lässt dem Herrn Grafen und dem Herrn Baron sagen, dass er Sie in der Kaserne erwarte. Die Truppen müssen ausrücken ... (Er reibt sich die Hände.) : Das wird was werden!",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "마리니: 곧 가겠소.",
+      "de": "MARIGNY: Wir werden kommen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "(윌리아크가 퇴장한다.) :",
+      "de": "(Ulliac geht ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "(거리의 소란. ‘바스티유로, 바스티유로!’ 남작부인이 공포에 질려 백작부인에게 매달린다.)",
+      "de": "(Lärm auf der Straße. Zur Bastille, zur Bastille! Die Baronin klammert sich angstvoll an die Gräfin)",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "백작부인: 두려워하지 마십시오!",
+      "de": "DIE GRÄFIN: Fürchten Sie sich nicht!",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "케랄리오: 부인들께서 여기 계신데 두려움이라니요?",
+      "de": "KÉRALIO: Fürchten, wenn Sie da sind?",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "마리니: 두려움이라니요, 우리는 그저 무도회장을 옮길 뿐입니다.",
+      "de": "MARIGNY: Fürchten; wir verändern doch nur den Tanzplatz.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "남작부인 (떨기를 멈추고 크게 웃으며): 참으로 유쾌하시군요!",
+      "de": "DIE BARONIN (hört zu zittern auf und lacht laut): Sie sind entzückend!",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "케랄리오: 자, 이제 검에 리본을 묶어 주십시오.",
+      "de": "KÉRALIO: Und jetzt die Bänder an die Degen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "백작부인: 네, 우리가 직접 수놓은 리본이지요. (주머니에서 리본을 꺼낸다.) : 제 것은 황금색입니다.",
+      "de": "DIE GRÄFIN: Ja, die Bänder, die wir gestickt haben. (Sie zieht aus ihrem Beutel ein Band.) : Das meine ist golden.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "남작부인 (똑같이 하며): 제 것은 붉은색이에요.",
+      "de": "DIE BARONIN (macht das Gleiche): Das meine ist rot.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "(케랄리오와 마리니가 검을 내민다.) :",
+      "de": "(Kéralio und Marigny reichen ihre Degen.) :",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "케랄리오 (백작부인에게): 진정 부인의 속눈썹처럼 찬란하군요.",
+      "de": "KÉRALIO (zur Gräfin): Wahrhaft glänzend wie Ihre Augenwimpern.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "마리니 (남작부인에게): 제 것은 부인의 입술처럼 붉습니다.",
+      "de": "MARIGNY (zur Baronin): Das meine rot wie Ihr Mund.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "백작부인 (케랄리오의 검에 리본을 묶으며): 또 뵙지요, 이 못된 양반.",
+      "de": "DIE GRÄFIN (befestigt das Band am Degen Kéralios): Auf Wiedersehn, Sie Taugenichts.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "남작부인 (마리니의 검에 자신의 리본을 묶은 뒤): 안녕히 다녀오십시오, 너무 오래 떠나 계시지 말고요.",
+      "de": "DIE BARONIN (nachdem sie das ihre am Degen Marignys befestigt hat): Leben Sie wohl und bleiben Sie nicht lange fort.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "(케랄리오와 마리니가 퇴장한다.) :",
+      "de": "(KÉRALIO und Marigny gehen ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "남작부인: 아무리 마음을 다잡아도 사시나무처럼 떨리는군요. 저분들이 목숨을 잃기라도 하면 어쩌지요?",
+      "de": "DIE BARONIN: Wie ich mich auch zusammennehme, ich zittre wie Espenlaub. Könnte es nicht sein, dass sie zugrunde gehen?",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "백작부인: 그런 생각은 마십시오. 하느님은 근심 없는 자들을 돌보시는 법이니까요.",
+      "de": "DIE GRÄFIN: Denken Sie das nicht. Gott sorgt für die Sorglosen.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "남작부인: 슬픈 시대예요. 사랑의 유희여, 안녕!",
+      "de": "DIE BARONIN: Es sind traurige Zeiten. Lebt wohl, Liebesspiele!",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "백작부인: 그 반대랍니다. 이제야 비로소 시작되는 것이지요.",
+      "de": "DIE GRÄFIN: Im Gegenteil, jetzt kommen sie erst.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "남작부인: 그렇다면 혁명 만세!",
+      "de": "DIE BARONIN: Dann lebe die Revolution!",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "(두 사람은 웃으며 뒤편으로 퇴장한다.) :",
+      "de": "(Sie gehen lachend nach dem Hintergrund ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "heading",
+      "ko": "제2장",
+      "de": "Zweite Szene",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "풀장스, 뤼실, 나중에 윌리아크.",
+      "de": "Fulgence, Lucile, später Ulliac.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "풀장스 (초조하게 일어나며): 저 어리석은 자들이 이해가 되니? 화산 위에서 춤을 추고 있잖아.",
+      "de": "FULGENCE (steht in Ungeduld auf): Begreifst du diese Toren? Sie tanzen auf einem Vulkane.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "뤼실: 눈가리개를 쓰고 다가오는 폭풍을 보지 못하는 자들이 행복한 법이야.",
+      "de": "LUCILE: Glücklich sind diejenigen, die eine Binde vor den Augen haben und den Sturm nicht herankommen sehen.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "(윌리아크가 들어온다.) :",
+      "de": "(Ulliac tritt ein.) :",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "풀장스: 무슨 소식을 가져왔소?",
+      "de": "FULGENCE: Was bringt Ihr?",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "윌리아크: 좋지 않은 소식입니다, 백작부인. 민중이 앵발리드의 무기를 탈취했습니다. 이만 사천 정의 머스킷 총이 햇빛에 번쩍이며 쇠의 강물처럼 파리를 휩쓸고 있습니다. 검은 앞치마를 두른 대장장이가 모루가 거의 두 동강 날 정도로 불꽃을 튀기며 창을 벼리는 것을 보았습니다. 이제부터는 누구나 스스로 천둥을 만들어 낼 것입니다. 경종이 미친 듯이 울리고 온 도시가 ‘무기를 들어라!’고 외치고 있습니다.",
+      "de": "ULLIAC: Nichts Gutes, Frau Gräfin. Das Volk hat sich der Waffen des Invalidenhauses bemächtigt. Vierundzwanzigtausend Musketen erglänzen im Sonnenschein und rollen durch Paris wie ein Strom aus Eisen. Einen Schmied mit schwarzem Schurz sah ich Piken schmieden, dass die Funken nur so flogen und der Amboss fast entzweiging. Von jetzt an wird jeder sich selber den Donner schmieden. Die Sturmglocke wütet und die ganze Stadt schreit: Zu den Waffen!",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "풀장스: 그들이 원하는 게 무엇이오!",
+      "de": "FULGENCE: Was wollen sie!",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "윌리아크: 부인, 그들은 굶주려 있고, 자유를 원합니다.",
+      "de": "ULLIAC: Gnädige Frau, Hunger haben sie, und die Freiheit wollen sie.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "풀장스: 생-리뵐 경은 어디 계시오?",
+      "de": "FULGENCE: Wo ist Herr von Saint-Riveul?",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "윌리아크: 왕비 폐하의 명령을 받으러 베르사유에 가 계십니다. 하지만 돌아오실 수 있을지는 알 수 없습니다. 모든 거리가 군인들로 가득하고 사방에 불타는 바리케이드가 쳐져 있습니다.",
+      "de": "ULLIAC: In Versailles, um die Befehle der Königin entgegenzunehmen. Aber man kann nicht wissen, ob er zurückkommen kann. Alle Straßen sind voll von Soldaten und überall sind brennende Barrieren.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "풀장스: 그리고 케르노에 백작은?",
+      "de": "FULGENCE: Und der Graf von Kernoët?",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "윌리아크: 백작님께서는 바스티유에 가서 모든 것을 직접 보겠다고 하셨습니다.",
+      "de": "UrLLiac: Der sagte, er wolle zur Bastille gehen und alles sich ansehen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "풀장스: 바스티유에! 그곳에서 살해당할 텐데!",
+      "de": "FULGENCE: Zur Bastille. Man wird ihn dort töten!",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "뤼실: 진정해. 오빠에게는 수호의 힘이 있어. 나는 느껴져. 아무도 오빠의 머리카락 하나 건드리지 못할 거야.",
+      "de": "LUCILE: Sei ruhig. Er hat einen Schutz. Ich fühle es. Man wird ihm kein Haar krümmen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "풀장스 (윌리아크에게): 백작이 나가는 것을 보았소?",
+      "de": "FULGENCE (zu Ulliac): Haben Sie ihn weggehen sehen?",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "윌리아크: 예, 부인, 공작부인과 함께 나가셨습니다.",
+      "de": "ULLIAC: Ja, gnädige Frau, er ging mit der Herzogin.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "풀장스 (혼잣말로): 언제나 공작부인과 함께군 (윌리아크에게) : 백작이 어디로 가셨는지 알아보고 오시오.",
+      "de": "FULGENCE (für sich): Immer mit der Herzogin (zu Ulliac) : Sehen Sie, wohin der Graf gegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "(윌리아크가 나간다.)",
+      "de": "(Ulliac geht weg.)",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "풀장스: 너는 이 일에 대해 뭐라고 생각하니?",
+      "de": "FULGENCE: Was sagst du dazu?",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "뤼실: 아무 말도 하지 않겠어. 머지않아 운명의 목소리가 무섭게 온 세상에 울려 퍼질 거야. 나는 인간 내면에서 말씀하시는 하느님의 목소리를 기다리겠어. 그 전까지는 침묵할 거야.",
+      "de": "LUCILE: Gar nichts. Es wird die Stimme des Schicksals bald furchtbar durch die Welt tönen. Ich will die Stimme Gottes abwarten, der im Innern der Menschen spricht. Vorher will ich schweigen.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "풀장스 (그녀 옆에 앉으며): 뤼실, 나는 너 같은 강인함도 평온함도 없어. 나는 종종 이성을 잃거나 제정신이 아니게 되기도 하고, 공포에 질려 굳어 버리기도 해. 프랑스는 열병에 시달리고 왕좌는 흔들리고 있어. 우리 목숨이 위태롭다고. 하지만 믿어 줘, 나를 가장 불안하게 만드는 건 그게 아니야. 지금 벌어지는 혼란 속에서 모든 것이 변하고 있어. 가장 가까운 친척들도, 친구들도 변해 가고 있어. 모두가 알 수 없는 영령들에 사로잡힌 것 같아. 모리스도, 생-리뵐도 예전에는 저런 모습을 본 적이 없어. 그리고 너도 — 심지어 너마저도! 내가 도대체 무엇을 지켜봐야 하는 거니? 때로는 네 침묵 속에 번개가 숨어 있는 것만 같아... 뤼실, 네 안에서 무슨 일이 일어나고 있는 거니?",
+      "de": "FULGENCE (setzt sich neben sie): Lucile, ich habe weder deine Stärke noch deine Ruhe. Ich kann oft den Kopf verlieren oder außer mir sein, oder starr sein vor Angst. Frankreich fiebert, der Thron gerät ins Wanken; unser Leben ist in Gefahr. Doch glaube mir, das ist es nicht, was mich am meisten beunruhigt. In der Verwirrung, die entsteht, verändert sich alles, die nächsten Verwandten, die Freunde, sie verändern sich. Alles ist wie besessen von unbekannten Geistern. Weder Maurice noch Saint-Riveul habe ich früher so gesehen, und auch dich, - selbst dich nicht! Was muss ich alles beobachten? Manchmal glaube ich, in deinem Schweigen berge sich ein Blitz ... Lucile, was geht in dir vor?",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "뤼실: 내 안에서? 나는 언제나 똑같은데, 네가 무슨 말을 하는지 모르겠구나.",
+      "de": "LUCILE: In mir? Ich bin immer die Gleiche und weiß nicht, was du meinst.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "풀장스: 한 달 전 내가 모리스와 함께 케르노에에서 돌아와 이곳에서 너희와 공작부인을 만났지. 꼬박 한 달을 함께 지냈는데, 너는 단 한 순간도 내게 마음을 열어 주지 않았어. 나는 친구를 떠나보냈다가 낯선 사람을 다시 만난 기분이야. 너는 모리스와 나를 피하려는 것 같아. 그가 네 오빠이고 내가 네 가장 친한 친구라는 걸 더 이상 기억하지 못하는 거니?",
+      "de": "FULGENCE: Vor einem Monat kam ich mit Maurice aus Kernoët zurück, um hier euch und die Herzogin zu treffen. Einen ganzen Monat leben wir zusammen, und nicht einen Augenblick hast du gefunden, um mir dein Herz zu öffnen. Ich habe eine Freundin verlassen, und eine Fremde wiedergefunden. Es scheint, als ob du Maurice und mich vermeiden möchtest. Denkst du nicht mehr daran, dass er dein Bruder ist und ich deine beste Freundin bin?",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "뤼실: 너희는 온통 베르사유의 화려함에 속해 있잖아. 나는 거기까지 너를 따라갈 수 없어. 그건 내 취향이 아니거든.",
+      "de": "LUCILE: Ihr gehört ganz der Pracht von Versailles. Dahin kann ich dir nicht folgen. Das ist nicht nach meinem Geschmack.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "풀장스: 안타깝게도 모리스는 그곳에서 환영받지 못하고 있어. 그것도 자기 잘못 때문에. 하지만 너는 나보다도 네 남편에게 더 낯설어진 것 같구나. 생-리뵐과는 어떤 사이니? 제발 진실을 말해 줘.",
+      "de": "FULGENCE: Leider, Maurice ist dort nicht beliebt, und zwar durch seine eigne Schuld. Doch scheinst du mir deinem Gatten noch mehr entfremdet als mir. Wie stehst du zu Saint-Riveul? Bitte, sage mir die Wahrheit.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "뤼실: 네 눈에는 내가 기이하고, 어쩌면 비정상적으로 보일지도 모르겠구나. 하지만 나는 내가 스스로 만들지 않았고 그 궁극적인 의미도 알지 못하는 운명의 도구일 뿐이라고 느껴. 나는 생-리뵐을 결코 사랑한 적이 없어.",
+      "de": "LUCILE: Ich werde dir sonderbar, vielleicht entartet erscheinen, doch fühle ich mich nur als das Werkzeug eines Schicksals, das ich mir nicht selbst bereitet habe, und dessen letzter Sinn mir unbekannt ist. Ich habe SaintRiveul niemals geliebt.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "풀장스: 그럼 대체 왜 그와 결혼한 거니? 다른 여자라면 몰라도, 네가 그랬다니 끔찍한 일이야!",
+      "de": "FULGENCE: Ja, warum hast du ihn dann geheiratet? Einer Andern könnte man dies zumuten, von dir ist es ungeheuerlich!",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "뤼실: 나는 내가 결코 어떤 남자도 사랑하지 못하리라는 걸 알았어. 내가 꿈꾸는 사랑은 이 세상에 담기에는 너무 넓고 너무 높거든. 그 꿈을 이루기 위해 수녀원을 생각했지만, 수녀원은 내게 무덤처럼 보였어. 나는 세상과 삶을 알고 싶었어. 그때 생-리뵐이 청혼했고 나는 그와 결혼했지. 약혼하던 날 우리는 서로에게 무조건적인 자유를 약속했어. 나는 어머니에게서 물려받은 재산 전부를 그에게 넘겨주었고, 그는 남편으로서의 모든 권리를 포기했지. 결혼식 다음 날 우리는 케르노에를 떠나 파리로 왔어. 그는 꼬박 한 달 동안 자신이 좋아하는 대로 파리 생활을 즐겼지. 때로는 외유-드-뵈프 대기실의 음모 속에, 때로는 팔레-루아얄의 난잡한 연회 속에 파묻혀서. 하지만 곧 나는 그가 단순히 자신의 쾌락을 위해 내 재산만을 원한 것이 아니라, 나를 자기 야심의 도구로 삼으려 한다는 걸 깨달았어. 내가 그것을 거절하자 그는 분노했고, 나의 경멸이 그의 안에 정체 모를 정욕에 불을 붙였지. 그는 나를 자기 손아귀에 넣기 위해 나를 욕보이려 했어. 어젯밤 그가 야수처럼 내 방에 들이닥쳤을 때 — 이거 봐, 내 작은 단도가 나를 지켜 주었고 그는 그 앞에서 달아났지. 풀장스, 이제 나는 세상을 알아... 그리고 그도 나를 알게 되었지... [(그녀는 장미 아래 숨겨 두었던 작은 단도를 꺼낸다.)]",
+      "de": "LUCILE: Ich wusste, dass ich niemals einen Mann lieben werde. Mein Traum von Liebe ist zu weit und zu hoch für diese Welt. Ich dachte an das Kloster, um ihn zu verwirklichen; aber das Kloster erschien mir wie ein Grab. Ich wollte Welt und Leben kennenlernen; SaintRiveul bot sich mir an, und ich heiratete ihn. Am Tage unserer Verlobung versprachen wir uns gegenseitige und unbedingte Freiheit. Ich überließ ihm das ganze Vermögen, das von der Mutter herrührt; er entsagte allen Gattenrechten. Am Tage nach unserer Hochzeit verließen wir Kernoät und gingen nach Paris. Er führte einen ganzen Monat lang sein Leben in Paris, wie er es liebt; bald bei den Intrigen des Oeil de Baeuf, bald bei den Orgien des Palais-Royal. Doch bald bemerkte ich, dass er nicht nur in meinem Vermögen das Mittel haben wollte, um das ihm gefällige Leben zu suchen, sondern dass er aus mir ein Werkzeug seines Ehrgeizes machen wollte. Ich versagte es ihm, das erzürnte ihn, und meine Verachtung entflammte unbestimmte Leidenschaften in ihm; er wollte mich entehren, um mich in seine Gewalt zu bekommen. Als er wie ein wildes Tier gestern in mein Zimmer drang, - siehst du, da schützte mich mein kleiner Dolch, vor dem er entfloh. Fulgence, ich kenne jetzt die Welt ... aber er kennt mich auch ... [(Sie zieht einen kleinen Dolch hervor, der unter der Rose versteckt war.)]",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "풀장스: 네가 무슨 짓을 한 거니? 나는 생-리뵐을 알아. 네 저항은 어쩌면 일시적인 변덕이었을 그의 감정을 사나운 집착으로 바꿔 놓을 거야. 그러면 그는 무슨 짓이든 저지를 수 있어.",
+      "de": "FULGENCE: Was hast du getan? Ich kenne Saint-Riveul. Dein Widerstand wird, was vielleicht Laune war, in wilde Leidenschaft verwandeln. Dann wird er zu allem fähig sein.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "뤼실: 쇠가 다이아몬드를 어쩌지 못하듯 그도 나를 어쩌지 못해. 순결한 의지는 투명한 만큼이나 깨뜨릴 수 없는 법이야. 그것은 결정화된 불꽃으로 이루어져 있으니까.",
+      "de": "LUCILE: Er hat nicht mehr Macht über mich als das Eisen über den Diamant. Der jungfräuliche Wille ist ebenso unzerbrechlich wie durchsichtig. Er ist aus kristallisieriem Feuer.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "풀장스: 그렇다면 늘 죽음을 눈앞에 두고 있어야 할 거야.",
+      "de": "FULGENCE: Dann halte dir den Tod stets vor Augen.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "뤼실: 죽음은 두렵지 않아. 내 희망들은 죽음보다 먼저 죽어 버렸으니까.",
+      "de": "LUCILE: Den fürchte ich nicht; meine Hoffnungen sind ihm voraus gestorben.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "풀장스: 너는 증오할 때 참으로 무섭구나, 뤼실. 정말로 사랑하는 곳에서는 얼마나 부드러울까!",
+      "de": "FULGENCE: Du bist furchtbar in deinem Hasse, Lucile: wie sanft würdest du sein, wo du wirklich liebtest!",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "뤼실 (재빨리 일어나며): 그건 불가능해. 하느님께서 그것을 원하지 않으셨어.",
+      "de": "LUCILE (steht rasch auf): Das ist nicht möglich. Gott hat es nicht gewollt.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "풀장스: 대체 왜? 타오르는 심장 깊은 곳까지 인간 전체를 뒤흔드는 그 격정을 단 한 번도 느껴 본 적이 없니? 뤼실 (그녀의 말을 가로막으며): 네가 사랑하는 모리스 이야기나 하자! 내게 털어놓을 비밀이 없니? 너희 둘 사이에 먹구름이 끼어 있더구나. 무슨 일이 있었니? 네 누이에게 털어놓아 봐.",
+      "de": "FULGENCE: Warum denn? Hast du niemals jene Erregung verspürt, die den ganzen Menschen bis in die Tiefen des glühenden Herzens geht? LuciLE (unterbricht sie): Sprechen wir doch von Maurice, den du liebst! Hast du mir denn keine Geheimnisse zu sagen. Es gibt Gewitterwolken zwischen euch. Was ist geschehen. Vertrau es deiner Schwester.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "(두 사람은 책상 옆에 앉는다.) :",
+      "de": "(Sie setzen sich neben dem Schreibtisch.) :",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "풀장스: 짧은 천국, 그리고 지옥. 앞으로 또 무슨 일이 올지 모르겠어. (이어서 자랑스럽게, 나중에는 의기양양하게) : 너희가 떠난 뒤 케르노에에서 보낸 우리의 신혼은 행복의 도취였어. 모리스는 어떤 남자도 여자에게 빠진 적이 없을 만큼 온전히 내게 빠져들었지. 나는 그의 심장의 진정한 여왕이었어. 우리는 서로에게서 눈을 떼지 않았고, 아침이면 들판과 숲을 거닐고 저녁이면 정원 그늘 아래를 산책했지. 우리는 온전히 서로의 것이었어.",
+      "de": "FULGENCE: Ein kurzes Paradies; dann die Hölle; und was mag noch kommen. (Das Weitere stolz, später triumphierend) : Unser Honigmond in Kernoöt nach eurer Abreise, war ein Rausch des Glückes. Maurice ging ganz in mir auf, wie niemals ein Mann in einem Weibe. Ich war die wahre Königin seines Herzens. Wir ließen uns nicht aus den Augen kommen, wanderten des Morgens in Feldern und Wäldern umher, abends im Schatten des Parks. Wir gehörten uns ganz.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "뤼실: 그런데 지금은?",
+      "de": "LUCILE: Und jetzt?",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "풀장스 (불안하게 흥분하며): 파리에 온 뒤로 모든 것이 달라졌어. 갑자기 우리 사이에 장막이 가로놓인 것 같아! 나는 그를 왕비께 소개했고 그가 근위대 대장이 되기를 기대했지. 그런데 그가 무슨 짓을 했는지 아니? 마리 앙투아네트 앞에서 미라보와 국민의회를 찬양하는 바람에, 선량하신 왕비께서 고개를 젖히시며 ‘케르노에 백작, 당신은 신분제 의회 편입니까, 귀족 편입니까?’ 하고 물으셨어. 모리스는 아무 대답도 하지 않았지만, 그 뒤로 베르사유 궁전에는 발길도 끊고 오직 우리 적들과만 어울리고 있어. 내가 꿈꾸었던 출세는 이제 물 건너갔지. 그날 이후로 우리 사이는 전쟁이야.",
+      "de": "FULGENCE (unruhig erregt): Seit wir in Paris sind, ist alles anders. Plötzlich ist es, als ob wir durch einen Schleier getrennt wären! Ich habe ihn der Königin vorgestellt und erwartete, dass er Hauptmann der Leibgarde werde. Was tat er? Vor Marie Antoinette rühmte er Mirabeau und die Nationalversammlung, sodass die gute Königin mit zurückgeworfenem Kopfe ihn fragte: Zählen Sie sich zu den Ständen oder zum Adel, Herr Graf von Kernoët? Maurice antwortete nichts; aber er hat seinen Fuß nie mehr in das Schloss von Versailles gesetzt, und er ist nur noch in Gesellschaft unserer Feinde. An die Karriere, die ich erträumt, ist nicht mehr zu denken. Seither ist Krieg zwischen uns.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "뤼실: 그런데 왜 그렇게 된 거니?",
+      "de": "LUCILE: Und warum dies?",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "풀장스: 짐작도 안 가니? 바로 공작부인 때문이야!",
+      "de": "FULGENCE: Du ahnst es nicht? Die Herzogin!",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "뤼실: 뭐라고?",
+      "de": "LUCILE: Wie?",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "풀장스: 그래, 공작부인! 모리스를 왕비 곁으로 이끌어 주어야 했던 그 친구, 우리의 명예와 행복을 돌봐 주겠다고 약속했던 그 공작부인이 내게서 모리스를 빼앗아 갔어. 나를 배신한 거야!",
+      "de": "FULGENCE: Ja, die Herzogin, die Freundin, welche Maurice in die Nähe der Königin bringen sollte, diese Herzogin, welche mir versprochen hatte, für unsern Ruhm und unser Glück zu sorgen, sie hat Maurice mir entrissen, sie hat mich verraten!",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "뤼실: 결혼한 지 두 달 만에 모리스가 너를 배신했다고? 네 열정이 너를 눈멀게 하고 있어.",
+      "de": "LUCILE: Maurice, dich verraten nach zwei Monaten der Ehe? Deine Leidenschaft betört dich.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "너희 둘을 갈라놓는 것은 어떤 여자가 아니야. 삶을 바라보는 서로 다른 방식 때문이지.",
+      "de": "Euch bringt nicht eine Frau auseinander; das bewirken eure verschiednen Arten, das Leben anzusehn.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "풀장스: 내가 무슨 말을 하는지 나도 잘 알아. 내게도 눈이 있고 귀가 있다고.",
+      "de": "FULGENCE: Ich weiß wohl, was ich sage. Ich habe Augen, ich habe Ohren.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "뤼실: 그럼 증거가 어디 있니?",
+      "de": "LUCILE: Und wo ist ein Beweis?",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "풀장스: 베르사유에서 알현이 있던 날, 야간 연회에서 보이지 않는 악사들이 오랑주리에서 미뉴에트를 연주하고 있었어. (바로 이 순간 무대 뒤에서 바이올린이 그 미뉴에트를 연주한다 — 풀장스가 전율한다.) : — 바로 저 미뉴에트야. — 왕비께서 극락조처럼 흰 깃털로 장식한 공주들과 함께 막 지나가셨지. 그때 공작부인이 모리스의 팔짱을 끼고 나타났어. 나는 정자 뒤쪽에서 모든 것을 볼 수 있었지. 두 사람은 어둠 속을 천천히 걸어갔어. 그녀가 그의 귓가에 몇 마디를 속삭이더군. 도피에 관한 이야기였어.",
+      "de": "FULGENCE: Am Tage der Vorstellung, in Versailles, bei einem Nachtfeste, spielten unsichtbare Musiker in der Orangerie ein Menuett (In diesem Augenblick spielen die Geigen das Menuett hinter der Szene — Fulgence erbebt.) : - Dieses Menuett. - Die Königin war eben mit den Prinzessinnen vorbeigegangen, mit weißen Federn wie Paradiesvögel geschmückt. Da kam die Herzogin an Maurices Arm. Ich konnte aus dem Hintergrund einer Laube alles sehen. Sie gingen langsam in der Dunkelheit. Sie flüsterte ihm einige Worte ins Ohr. Es handelte sich um eine Flucht.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "뤼실: 국왕의 도피에 관한 이야기였겠지, 틀림없이.",
+      "de": "LUCILE: Um die Flucht des Königs, zweifellos.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "풀장스: 아니, 그들 자신의 도피였어. 그녀의 얼굴에서 그것을 읽었고, 떨리는 목소리에서 그것을 들었어.",
+      "de": "FULGENCE: Nein, um die ihre. Ich las es in ihrem Gesichte; ich hörte es aus ihrer bebenden Stimme heraus.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "뤼실: 헛된 상상이야, 얘야. 나는 모리스를 알아. 그는 결코 공작부인을 사랑하지 않아.",
+      "de": "LUCILE: Du phantasierst, meine Liebe; ich kenne Maurice. Er liebt die Herzogin gewiss nicht.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "(바이올린 연주가 멈춘다.)",
+      "de": "(Das Violinspiel hört auf.)",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "풀장스: 그렇게 믿니? 그럼 계속 들어 봐. 어느 날 저녁, 방문을 마치고 돌아오다가 좁은 골목에서 어떤 여자와 팔짱을 끼고 가는 모리스를 보았어. 가로등 불빛에 두 사람이 보였지.",
+      "de": "FULGENCE: Du glaubst? So höre weiter. Eines Abends, als ich von einem Besuche heimkehrte, sah ich in einer engen Gasse Maurice am Arme einer Frau. Der Schein einer Laterne machte sie mir sichtbar.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "뤼실 (불안해하며): 제대로 본 게 맞니?",
+      "de": "LUCILE (unruhig): Hast du richtig gesehn?",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "풀장스: 그 여자는 가면을 쓰고 검은 도미노 망토를 걸치고 있었어.",
+      "de": "FULGENCE: Sie war maskiert und trug [einen] schwarzen Domino.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "뤼실 (놀라며, 혼잣말로): 그건 나였어!",
+      "de": "LUCILE (erschreckt, für sich): Das war ich!",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "풀장스: 공작부인이 늘 그렇게 변장하잖아. 이제 납득이 되니?",
+      "de": "FULGENCE: So pflegt sich die Herzogin zu verkleiden. Bist du jetzt überzeugt?",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "뤼실 (당황하며): 모르겠어... 네가 착각한 거야... 장담할 수 있어.",
+      "de": "LUCILE (erschreckt): Ich weiß nicht ... du täuschest dich ... ich versichere dir.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "(모리스와 공작부인이 들어온다.) :",
+      "de": "(Es treten Maurice und die Herzogin ein.) :",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "풀장스: 저것 좀 봐, 똑같은 변장을 하고 들어오잖아! 그래도 내가 착각했다고 말할 수 있겠니?",
+      "de": "FULGENCE: Sieh nur, da sind sie in derselben Verkleidung! Wagst du noch zu sagen, dass ich mich geirrt habe?",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "heading",
+      "ko": "제3장",
+      "de": "Dritte Szene",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "같은 인물들. 모리스, 검은 도미노 망토를 입은 공작부인. 그녀는 섭정 시대 양식의 가면을 쓰고 있다. 입 부분이 흰 검은색 공단 가면이다.",
+      "de": "Dieselben. Maurice, die Herzogin im schwarzen Domino. Sie trägt die Maske im Sinne der Zeit der Regentschaft; schwarzer Atlas mit weißem Munde.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "공작부인 (황급히 가면과 도미노를 벗어 안락의자에 던진다. 흰 공단 드레스에 흰 깃털과 다이아몬드로 머리를 장식하고 있다): 이 가면 아래서 숨이 막힐 뻔했군요. 무서워서 거의 죽을 뻔했어요. 풀장스, 내가 무슨 일을 겪었는지 아세요! 왕비 폐하의 전갈을 랑베스크에게 전하려 했지요. 그런데 이 거친 폭도들을 계산에 넣지 못했어요... 누더기를 걸치고 훔친 탄약 주머니를 찬 채 기괴한 투구를 쓴 사내들이 제 길을 막아섰습니다. 군도와 망치, 창을 휘두르며 욕설을 퍼부었지요. 야수들의 포효 같았어요. 시장의 거친 아낙네들이 제게 달려들어 집게보다 더 단단한 손으로 저를 붙잡았습니다. ‘오스트리아 여자의 첩자를 보라!’고 외치더군요. 당신의 남편께서 제 목숨을 구해 주시지 않았다면 저는 죽었을 겁니다.",
+      "de": "DIE HERZOGIN (legt hastig Maske und Domino ab, wirft sie in einen Lehnstuhl; ist im weißen Atlaskleide mit weißen Federn und Diamanten im Haar): Ich ersticke unter dieser Maske. Ich bin vor Schreck fast gestorben. Fulgence, was habe ich erlebt! Ich wollte die Aufträge der Königin zu Lambese bringen. Doch ich hatte mit dieser wilden Horde nicht gerechnet ... Männer in Lumpen, mit gestohlenen Patronentaschen, seltsame Helme auf dem Kopf, versperrten mir den Weg. Säbel, Hämmer und Piken schwangen sie. Beschimpfungen. Ein Gebrüll wie von wilden Tieren. Frauen aus dem Volke, die wilden Weiber der Hallen: warfen sich auf mich, fassten mich mit ihren Händen an, die härter waren als eine Zange. Sie schrien: Seht die Spionin der Österreicherin! Ich wäre verloren gewesen, hätte Ihr Gemahl mir nicht das Leben gerettet.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "풀장스 [(냉담하고 쓰라리게) :]: 공작부인, 도무지 이해할 수 없군요. 아무런 실익도 없이 목숨을 위험에 빠뜨리시면서 왕비의 임무도 제대로 수행하지 못하시다니요. 이런 시국에 어떻게 사육제 복장을 하고 거리에 나가실 수 있습니까? 지금 같은 때에는 어리석은 짓입니다.",
+      "de": "FULGENCE [trocken und bitter) :]: Sie sind mir unverständlich, Herzogin. Sie setzen sich Lebensgefahren ohne Nutzen aus und Sie führen die Aufträge der Königin schlecht aus. Wie können Sie in einer solchen Zeit im Faschingskostüm auf die Straße gehen? Das ist eine Torheit in dieser Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "공작부인 (위엄 있게): 백작부인, 말씀드리지만 저는 국왕과 왕비 폐하께 온전히 바친 제 생애 동안 이 변장을 하고 어디든 무사히 다녔습니다. 클럽에도, 살롱에도, 팔레-루아얄에도요. 어디서나 정중한 대우와 예의 바른 미소를 받았지요. 모든 것을 조롱하는 파리도 가면을 쓴 유희 앞에서는 경의를 표하는 법입니다. 저는 그것을 알기에 이렇게 나서는 것입니다. 하지만 부인 말씀이 옳습니다. 시대가 달라졌습니다. 바스티유가 함락된다면 국왕 폐하는 어떻게 되실까요?",
+      "de": "DIE HERZOGIN (mit Hoheit): Gräfin, ich sage Ihnen, ich bin in meinem ganz dem Dienste des Königs und der Königin gewidmeten Leben in dieser Verkleidung überall durchgekommen. In Klubs, Salons, im Palais Royal. Überall fand ich anständiges Entgegenkommen und höfliches Lächeln. Paris, das über alles spottet, hat vor dem maskierten Vergnügen Achtung. Das weiß ich, deshalb trete ich so auf. Aber Sie haben recht. Die Zeiten sind andere geworden. Was soll aus dem König werden, wenn die Bastille erobert wird?",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "모리스: 부인, 국왕이 백성의 복리를 위해 일함으로써 사람들이 자신을 사랑하게 만들 때 비로소 강력한 법입니다. 성 루이나 앙리 4세가 오늘날 살아 계셨다면, 바스티유를 땅과 평평하게 밀어 버리셨을 것입니다. 그러면 감사하는 백성들이 그 폭정의 요새 터에 동상을 세웠겠지요. 그분들이야말로 진정한 왕이었습니다. 하지만 이 루이 16세는 어떻습니까? 싸울 줄도, 물러설 줄도 모릅니다. 위협적으로 한 걸음 앞으로 내디뎠다가도 곧바로 뒤로 한 걸음 물러서지요. 오늘날의 왕은 미라보입니다. 그는 백성의 심장 박동을 느끼는 온전한 사내입니다. 그의 사자 같은 목소리가 그 위력으로 바스티유를 뒤흔들고 있습니다.",
+      "de": "MAURICE: Gnädige Frau, ein König ist mächtig, wenn er die Menschen zwingt, ihn zu lieben, weil er zu ihrem Wohle wirkt. Wenn der heilige Ludwig oder Heinrich IV. heute lebten, machten sie die Bastille dem Erdboden gleich. Dann errichtete das dankbare Volk auf dem Boden der Zwingburg Statuen. Das waren wirkliche Könige. Doch dieser Ludwig XVI. Er versteht weder zu kämpfen noch zurückzuweichen. Macht er einen Schritt drohend vorwärts, so folgt er sogleich mit einem nach rückwärts. Heute ist Mirabeau ein König. Er ist ein ganzer Mann, der den Herzschlag des Volkes fühlt. Seine Löwenstimme erschüttert mit ihrer Gewalt die Basuille.",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "공작부인: 그리고 가엾고 고귀하신 왕비 폐하. 작별할 때의 그 눈빛을 결코 잊지 못할 것입니다. 두려움 속에서도 잃지 않으신 긍지, 눈물 속에서 빛나던 용기. ‘파리로 가십시오, 나의 소중한 친구여, 하지만 당신의 목숨을 아끼십시오. 요구될 때 자신의 목숨을 바치는 것은 왕비들의 몫입니다!’라고 제게 말씀하셨습니다. 모든 것이 끝난 것 같아 두렵습니다. (눈물을 닦으려 손수건을 눈에 대었다가 재빨리 거둔다.) : 케르노에 경, 이 위기 속에서 저희를 버리지 말아 주십시오!",
+      "de": "DIE HERZOGIN: Und die arme edle Königin. Nie werde ich ihren Blick beim Abschied vergessen. Stolz in der Angst noch. Mut, der aus Tränen strahlte. Gehen Sie nach Paris, sagte sie zu mir, Sie meine teure Freundin, aber schonen Sie Ihr Leben. Es ist an den Königinnen, das ihre zu opfern, wenn es gefordert wird! Ich fürchte, es ist alles verloren. (Sie drückt das Tuch vor die Augen, um die Tränen zu trocknen, und nimmt es dann schnell weg.) : Herr von Kernoët verlassen Sie uns nicht in der Not!",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "모리스: 안심하십시오, 부인. 제가 부인을 지켜 드리겠습니다.",
+      "de": "MAURICE: Bleiben Sie ruhig, gnädige Frau, ich werde Sie bewachen.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "공작부인: 오늘 당장 베르사유로 떠나겠습니다.",
+      "de": "DIE HERZOGIN: Ich werde noch heute nach Versailles fahren.",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "(그녀가 종을 울리자 윌리아크가 들어온다.) :",
+      "de": "(Sie klingelt, Ulliac tritt ein.) :",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "풀장스 [(윌리아크를 한쪽으로 부르며) :]: 모든 것을 준비하시오, 여보게. 우리는 오늘 당장 브르타뉴로 떠나겠소.",
+      "de": "FULGENCE [ (nimmt Ulliac beiseite) :]: Bereiten Sie alles, mein Lieber, wir reisen noch heute nach der Bretagne.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "(공작부인이 뤼실과 함께 퇴장한다.) :",
+      "de": "(Die Herzogin geht mit Lucile ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "윌리아크 (혼잣말로): 정말이지 저분들은 제정신이 어디 붙어 있는지 모르는 것 같군. 폭풍에 머리가 홱 돌아 버렸어. 바다에 한 번만 나가 보았더라면 좋을 텐데. (그는 퇴장한다.) :",
+      "de": "ULLIAC (für sich): Ich glaube wahrhaftig, die wissen nicht, wo sie den Kopf haben, der Sturm hat ihn [ihnen] umgedreht. Wären sie nur einmal auf dem Meer gewesen. (Er geht ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "heading",
+      "ko": "제4장",
+      "de": "Vierte Szene",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "풀장스, 모리스",
+      "de": "Fulgence, Maurice",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "풀장스 (그에게 다가가며): 모리스, 아직도 나를 사랑하나요?",
+      "de": "FULGENCE (geht auf ihn zu): Maurice, liebst du mich noch?",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "모리스: 그게 무슨 질문이오? 그건 당연한 일 아니오?",
+      "de": "MAURICE: Was soll die Frage? Versteht sich dies nicht von selbst?",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "풀장스: 좋아요, 그렇다면 한 시간 안에 나와 함께 브르타뉴로 떠남으로써 그것을 증명해 보여요.",
+      "de": "FULGENCE: Nun gut, dann beweis es mir, indem du in einer Stunde mit mir nach der Bretagne abreisest.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "모리스: 무슨 뜻이오?",
+      "de": "MAURICE: Was bedeutet das?",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "풀장스: 파리는 더 이상 견딜 수 없어요.",
+      "de": "FULGENCE: Paris ist nicht mehr erträglich.",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "모리스: 베르사유는요?",
+      "de": "MAURICE: Und Versailles?",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "풀장스: 더더욱 못 견디겠어요.",
+      "de": "FULGENCE: Noch weniger.",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "모리스: 부인께서는 베르사유를 사랑하시는 줄 알았는데요?",
+      "de": "MAURICE: Ich dachte, Sie liebten Versailles?",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "풀장스: 지금은 아니에요.",
+      "de": "FULGENCE: Jetzt nicht.",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "모리스: 부인은 바다처럼 변덕스러우시군요. 하지만 저는 브르타뉴 사람처럼 고집이 셉니다.",
+      "de": "MAURICE: Sie sind launisch wie das Meer, gnädige Frau; aber ich bin hartnäckig wie ein Bretagner.",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "풀장스: 백작, 자신이 무슨 짓을 하는지 잘 생각하세요. 이번만은 풀장스 폰 프레뫼즈에게 맞서지 마세요. 저와 함께 가실 건가요?",
+      "de": "FULGENCE: Überlegen Sie, Graf, was Sie tun; trotzen Sie diesmal Fulgence von Fr&meuse nicht. Werden Sie mit mir gehen?",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "모리스: 유감입니다, 부인. 원하신다면 떠나십시오. 하지만 저는 이 싸움이 끝나기 전에는 파리를 떠나지 않겠습니다.",
+      "de": "MAURICE: Ich bedaure, gnädige Frau, reisen Sie ab, wenn es Ihnen beliebt; doch ich gehe von Paris vor dem Ende des Kampfes nicht fort.",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "풀장스: 오, 그런 식이군요.",
+      "de": "FULGENCE: O, steht es so.",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "paragraph",
+      "ko": "모리스: 예, 그렇습니다. 그리고 부인 스스로 그것을 원하셨지요. 부인이 아니었다면 제가 케르노에를 떠났겠습니까? 제 생각은 오직 위대한 항해와 바다 건너 자유의 땅에서의 투쟁에만 향해 있었습니다. 부인은 훈장과 궁정, 화려한 축제를 꿈꾸셨지요. 저를 베르사유로 끌고 가 근위대에 넣으려 하셨습니다. 국왕과 왕비는 저를 자기 편으로 인정하지 않았고, 어쩌면 그분들이 옳았을지도 모릅니다. 하지만 민중의 운명이 치열한 투쟁 속에서 결정되는 바로 이 날 파리를 떠나다니... 결코 그럴 수 없습니다! 저를 이곳으로 데려오지 않을 수도 있었겠지요. 하지만 단 일 분이 수 세기의 어머니가 되는 이 시각에, 제가 이 순간을 함께 겪고 제 양심이 명하는 대로 행동하는 것을 부인은 막지 못하실 것입니다. 부인이 저를 폭풍 속으로 던져 넣었으니, 저는 그 속에 머물겠습니다.",
+      "de": "MAURICE: Ja, so steht es. Und Sie haben es selbst so gewollt. Hätte ich ohne Sie Kernoët verlassen? Meine Gedanken waren auf große Reisen, auf Kämpfe jenseits des Meeres im freien Lande nur gerichtet. Sie träumten von Auszeichnungen, vom Hofe, von glanzvollen Festlichkeiten. Sie haben mich nach Versailles geschleppt, und wollten mich in der Leibgarde sehn. Der König und die Königin haben mich nicht als einen der ihrigen anerkannt, und vielleicht haben sie recht gehabt. Doch Paris verlassen an dem Tage, wo das Schicksal des Volkes in einem harten Kampfe sich entscheiden soll ... Niemals! Es lag an Ihnen, mich nicht hierher zu führen; doch in der Stunde, wo die Minute Mutter der Jahrhunderte ist, werden Sie mich nicht verhindern, diese Minute mitzuerleben, und zu handeln, wie es mein Gewissen mir auferlegt. Sie haben mich in den Sturm geworfen, ich bleibe darin.",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "풀장스 (그의 눈을 바라보며): 모리스, 부탁이에요. 내 사랑을 위해 이 희생을 치러 줘요.",
+      "de": "FULGENCE (sieht ihm in die Augen): Maurice, ich bitte dich, bringe meiner Liebe dieses Opfer.",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "paragraph",
+      "ko": "모리스: 진정한 사랑은 속박하지 않고 해방시키는 법이오.",
+      "de": "MAURICE: Die wahre Liebe knechtet nicht, sie befreit.",
+      "en": ""
+    },
+    {
+      "id": "b131",
+      "type": "paragraph",
+      "ko": "풀장스 [(지켜보며) :]: 아, 이제야 당신을 알겠군요. 국왕과 명예와 아내를 배신하고서! 민중이니 양심이니 자유니 떠들어 대는군요? 당신은 공작부인을 사랑하는 거예요. 그녀 때문에 여기 남으려는 거라고요.",
+      "de": "FULGENCE [ (beobachtend) :]: Ah, nun kenne ich Sie. Ihren König, Ihre Ehre, Ihre Frau verraten! Sie sprechen von Volk, von Gewissen, von Freiheit? Sie lieben die Herzogin; ihretwillen wollen Sie hier sein.",
+      "en": ""
+    },
+    {
+      "id": "b132",
+      "type": "paragraph",
+      "ko": "모리스 (놀라며): 공작부인이라니! 그런 어리석은 생각을 정말로 믿으시는 겁니까?",
+      "de": "MAURICE (erstaunt): Die Herzogin! Können Sie diese Torheit wirklich glauben?",
+      "en": ""
+    },
+    {
+      "id": "b133",
+      "type": "paragraph",
+      "ko": "풀장스: 나는 다 알아요. 무해해 보이는 방식으로 만나기로 둘이 미리 짜 놓은 거잖아요. 군중 속에서 애인을 지켜 준다는 핑계로 품에 안아 보려니 참 좋았겠지요. (공작부인의 도미노를 가리키며) : 오, 저 변장. — 이제 알겠어요... 두 사람이 한 말은 오늘 밤 함께 도망치겠다는 뜻이었군요. 그렇지 않나요?",
+      "de": "FULGENCE: Ich weiß alles. Es war von euch verabredet, euch zu treffen in einer Art, die harmlos scheint. Es war Ihnen genehm, innerhalb der Menge die Geliebte in die Arme zu nehmen, um sie zu verteidigen. (Sie deutet auf den Domino der Herzogin.) : O diese Verkleidung. - Jetzt weiß ich ... Ihre Worte bedeuteten, dass Sie beide diese Nacht entfliehen. Ist es so?",
+      "en": ""
+    },
+    {
+      "id": "b134",
+      "type": "paragraph",
+      "ko": "모리스: 풀장스, 당신의 부당함에 분노가 치밀어 오릅니다. 제발 진정하고 진실을 직시하도록 노력하십시오.",
+      "de": "MAURICE: Fulgence, Ihre Ungerechtigkeit empört mich. Versuchen Sie es, sich zu beruhigen und die Wahrheit einzusehn.",
+      "en": ""
+    },
+    {
+      "id": "b135",
+      "type": "paragraph",
+      "ko": "풀장스: 아니요, 아무것도 나를 진정시킬 수 없어요. 내가 보는 모든 것, 당신이 하는 모든 말이 내 확신을 굳혀 줄 뿐이에요. 아직 시간은 있어요, 모리스... 우리 운명이, 내 삶이, 당신의 삶이 걸린 문제예요... 나와 함께 가시겠어요?",
+      "de": "FULGENCE: Nein, mich kann nichts beruhigen. Alles, was ich sehe, alles, was Sie sagen, bestärkt mich in meiner Überzeugung. Noch ist es Zeit, Maurice, ... Es handelt sich um unser Schicksal, um mein Leben, um Ihr Leben ... kommen Sie mit mir?",
+      "en": ""
+    },
+    {
+      "id": "b136",
+      "type": "paragraph",
+      "ko": "모리스 (그녀를 바라보며 어깨를 으쓱한다): 정말이지 부인 말씀이 옳은 것 같군요. 공작부인을 사랑하는 편이 내게 훨씬 더 어울리겠소. 그녀는 왕비를 위해 목숨을 걸음으로써 내게 용기를 가르쳐 주었는데, 부인은 내게 도망치라고 설교하고 있으니 말이오.",
+      "de": "MAURICE (sieht sie an und zuckt mit den Achseln): Ich glaube wahrlich, Sie haben recht. Es wäre meiner mehr würdig, die Herzogin zu lieben. Sie hat mich gelehrt, mutig zu sein, indem sie für die Königin ihr Leben wagte; doch Sie, Sie predigen mir die Flucht.",
+      "en": ""
+    },
+    {
+      "id": "b137",
+      "type": "paragraph",
+      "ko": "풀장스: 그만하면 충분해요. 나를 이토록 모욕하다니 비열하군요. 결코 당신을 용서하지 않겠어요. 내 사랑을 믿지 않은 당신에게 화가 있을 거예요. 당신의 풀장스가 품은 증오를 조심하세요... 안녕히 계세요.",
+      "de": "FULGENCE: Es ist genug. Mich so zu beleidigen, ist niedrig. Niemals werde ich Ihnen dies verzeihn. Weh Ihnen, dass Sie an meine Liebe nicht geglaubt haben; mögen Sie bewahrt bleiben vor dem Hasse Ihrer Fulgence ... Leben Sie wohl.",
+      "en": ""
+    },
+    {
+      "id": "b138",
+      "type": "paragraph",
+      "ko": "(그녀가 왼쪽 문으로 퇴장한다. 모리스는 깊은 생각에 잠겨 자리에 앉는다.)",
+      "de": "(Sie geht durch die Türe links ab. Maurice setzt sich nachdenklich nieder.)",
+      "en": ""
+    },
+    {
+      "id": "b139",
+      "type": "heading",
+      "ko": "제5장",
+      "de": "Fünfte Szene",
+      "en": ""
+    },
+    {
+      "id": "b140",
+      "type": "paragraph",
+      "ko": "모리스, 뤼실. 뤼실이 뒤편에서 들어와 긴 의자에 앉아 마치 모리스를 보지 못한 듯 다시 독서를 시작한다.",
+      "de": "Maurice, Lucile, diese kommt aus dem Hintergrund, setzt sich auf die Chaiselongue und nimmt ihre Lektüre wieder auf, wie wenn sie Maurice nicht bemerkte.",
+      "en": ""
+    },
+    {
+      "id": "b141",
+      "type": "paragraph",
+      "ko": "모리스 (일어나 그녀에게 다가가며): 아직도 책에 빠져 있느냐?",
+      "de": "MAURICE (erhebt sich und geht auf sie zu): Noch immer in deine Bücher vertieft?",
+      "en": ""
+    },
+    {
+      "id": "b142",
+      "type": "paragraph",
+      "ko": "뤼실 (고개를 들어 미소 지으며): 나는 나 자신을 포기했어. 하느님께서도 이제 오빠 안에서만 나를 만나실 수 있을 거야.",
+      "de": "LUCILE (hebt den Kopf, lächelt): Ich habe mich aufgegeben. Gott kann mich nur noch in dir treffen.",
+      "en": ""
+    },
+    {
+      "id": "b143",
+      "type": "paragraph",
+      "ko": "모리스: 사랑하는 뤼실, 너는 구름 뒤의 달처럼 아름답지만, 그 달처럼 슬프고 과묵하구나.",
+      "de": "MAURICE: Liebe Lucile, du bist schön wie der Mond hinter einer Wolke, aber so traurig und schweigsam auch wie er.",
+      "en": ""
+    },
+    {
+      "id": "b144",
+      "type": "paragraph",
+      "ko": "뤼실: 그래, 자주 어두워지기는 하지만 결코 흐려지지는 않지.",
+      "de": "LUCILE: Ja, oftmals verdunkelt, niemals getrübt.",
+      "en": ""
+    },
+    {
+      "id": "b145",
+      "type": "paragraph",
+      "ko": "모리스: 어째서 나하고는 그리도 말을 적게 하느냐?",
+      "de": "MAURICE: Warum redest du so selten mit mir?",
+      "en": ""
+    },
+    {
+      "id": "b146",
+      "type": "paragraph",
+      "ko": "뤼실: 말이 필요할까? 눈빛 하나면 오빠의 생각이 다 읽히는걸. 오빠를 떠난 뒤로 나는 온전히 하느님께 나를 바쳤어. 이제는 침묵 속에서 우리 영혼이 가장 잘 서로를 관통해.",
+      "de": "LUCILE: Sind Worte dazu nötig. Ein Blick verrät mir deine Gedanken. Seit ich dich verlassen habe, habe ich mich ganz Gott hingegeben. Jetzt durchdringen sich schweigend unsre Seelen am besten.",
+      "en": ""
+    },
+    {
+      "id": "b147",
+      "type": "paragraph",
+      "ko": "모리스: 그렇구나. 네 눈동자의 다정한 빛이 말을 건네는구나. 네 곁에 있으면 어린 시절의 평화와 젊은 날의 기쁨이 되살아난다. 기억 하나를 들려주고 싶구나. 내가 뉴펀들랜드 항구에 입항했을 때, 북녘의 얼음 벌판 속에서 선원 몇 명이 작은 화단에 헬리오트로프를 심는 것을 보았어. 그들은 가련하게 얼어붙은 꽃들 속에서 머나먼 브르타뉴의 숨결을 들이마시고 있었지. 네 영혼 곁에 있는 내 마음도 꼭 그와 같아. 네 영혼에서 잃어버린 고향의 부드러운 향기를 들이마시고 있구나.",
+      "de": "MAURICE: So ist es. Es spricht der liebe Blick deiner Augen. Neben dir kommt mir der Friede meiner Kindheit, die Fröhlichkeit meiner Jugend. Ich möchte dir eine Erinnerung erzählen. Ich sah, als ich in den Hafen von Neufundland einfuhr, dort einige Seeleute den Heliotrop in kleine Beete pflanzen; in den Eisfeldern des Nordens. Sie atmeten in den armen frierenden Blumen die ferne Bretagne ein. So ist es mir an deiner Seele, aus der ich den milden Duft der verlornen Heimat atme.",
+      "en": ""
+    },
+    {
+      "id": "b148",
+      "type": "paragraph",
+      "ko": "뤼실 (미소 지으며 고개를 끄덕인다): 이거 봐, 여기 페늘롱이 이렇게 말했어. ‘우리가 사랑하는 것은 죽지 않는다.’ 얼마나 달콤한 위로가 담긴 생각인지: 뤼실이 오빠를 사랑하기 때문에 오빠는 죽지 않을 거야. (그녀는 그에게 책을 건네며 그 구절을 가리킨다.)",
+      "de": "LUCILE (lächelt und neigt den Kopf): Sieh, hier sagt Fenelon: «Was wir lieben, wird nicht sterben.» Welcher süße Trost in dem Gedanken: Du wirst nicht sterben, Maurice, weil Lucile dich liebt. (Sie reicht ihm das Buch und zeigt auf die Stelle.)]",
+      "en": ""
+    },
+    {
+      "id": "b149",
+      "type": "paragraph",
+      "ko": "모리스: 너는 영원한 고향을 꿈꾸는구나! 그것이 우리의 소망에서 태어난 한낱 꿈이 아니라는 확신을 무엇이 우리에게 주겠느냐?",
+      "de": "MAURICE: Du träumst von der ewigen Heimat! Was gibt uns Gewissheit, dass sie nicht ein bloßer Traum sei, aus unserem Wunsch geboren?",
+      "en": ""
+    },
+    {
+      "id": "b150",
+      "type": "paragraph",
+      "ko": "뤼실: 오 아니야, 그건 꿈이 아니야 — 나는 그 고향 속에서 살고 있고 — 살아 있으면서 그것을 바라보고 있어. 지상 삶의 어둠 속에서 나는 영혼들의 하얀 윤무가 그 고향으로 올라가는 것을 보고, 영원의 목소리를 듣지.",
+      "de": "LUCILE: O nein, das ist sie nicht - ich lebe in dieser Heimat — und lebend schau ich sie. Im Dunkel des Erdenlebens seh ich den weißen Reigen der Seele in diese Heimat aufsteigen und höre die Stimme der Ewigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b151",
+      "type": "paragraph",
+      "ko": "모리스: 하지만 나, 뤼실, 나는 오직 다가오는 폭풍우의 소리만 들릴 뿐이다. 저 멀리서 들려오는 무서운 굉음이 들리지 않느냐? 바다 위에서는 하늘이 검게 변하고 폭풍이 대기를 뒤흔들더라도 자연의 힘에 맞서 싸울 수 있지. 하지만 이 민중의 폭풍우 속에서는 우리에게 키도 돛도 없구나. —",
+      "de": "MAURICE: Und ich, Lucile, höre nur die Stimme des nahenden Ungewitters. Hörst du nicht dies ferne und schauervolle Brausen. Auf dem Meere, wenn der Himmel schwarz ist, und Sturm die Lüfte durchwühlt, kann man gegen die Elemente kämpfen. Doch hier in diesem Völker-Gewitter fehlen Steuer und Segel uns. —",
+      "en": ""
+    },
+    {
+      "id": "b152",
+      "type": "paragraph",
+      "ko": "뤼실 (그녀는 열병에 걸린 듯한 쾌활함을 보이며 큰 걸음으로 방을 가로지른다.): 나는 이 민중의 폭풍우의 공기를 마시고 싶어. 저 소용돌이치는 군중 속으로 들어가고 싶어. (공작부인이 두고 간 도미노와 가면을 집어 든다.) : 어느 날 저녁 우리가 몰래 빠져나가면서 내가 들키지 않으려고 공작부인의 이 변장을 빌려 입었던 걸 기억해? 브르타뉴인 클럽에서 돌아오는 길에 오빠가 나를 후작부인의 무도회에 데려갔었지. 거기서 한 여인이 탬버린을 들고 춤을 추고 있었어. 오, 도취에 빠진 그 모습이 얼마나 아름다웠는지. 나도 오늘 밤 탬버린을 들고 춤을 추고 싶어 — 삶의 폭풍 속에서. (억지 웃음을 터뜨린다) : 같이 갈래?",
+      "de": "LUCILE (Sie zeigt fieberhafte Heiterkeit, durchmisst das Zimmer mit großen Schritten.): Ich möchte die Luft dieses Völkergewitters atmen. Ich will in diese wühlende Menge. (Sie ergreift Domino und Maske der Herzogin, welche von der Herzogin liegen gelassen worden sind.) : Erinnerst du dich, wie wir eines Abends heimlich weggingen und ich diese Verkleidung der Herzogin nahm, um nicht erkannt zu werden. Als wir vom Klub der Bretagner zurückkehrten, führtest du mich noch zum Ball der Marquise. Dort tanzte eine Frau mit dem Tamburin. O wie schön war sie in ihrem Taumel. So möchte ich heute Abend mit dem Tamburin tanzen - im Sturm des Lebens. (Sie lacht in erzwungener Weise) :. Kommst du?",
+      "en": ""
+    },
+    {
+      "id": "b153",
+      "type": "paragraph",
+      "ko": "(모리스가 걸음을 멈춘다. 뤼실은 갑자기 도미노와 가면을 내던진다.)",
+      "de": "(Maurice bleibt stehen; Lucile wirft plötzlich Domino und Maske weg.)",
+      "en": ""
+    },
+    {
+      "id": "b154",
+      "type": "paragraph",
+      "ko": "아니야 — 이런 거짓은 이제 그만 — 풀장스는 이미 공작부인을 질투하고 있어.",
+      "de": "Nein — nicht mehr diese Lüge — Fulgence ist schon eifersüchtig auf die Herzogin.",
+      "en": ""
+    },
+    {
+      "id": "b155",
+      "type": "paragraph",
+      "ko": "(이 대사가 이어지는 동안 생-리뵐이 뒤편에 나타났다가 곧 사라진다.) :",
+      "de": "(Im Laufe dieser Rede erscheint Saint-Riveul im Hintergrund und verschwindet gleich.) :",
+      "en": ""
+    },
+    {
+      "id": "b156",
+      "type": "paragraph",
+      "ko": "모리스: 네가 알고 있었느냐 —?",
+      "de": "MAURICE: Du weißt — ?",
+      "en": ""
+    },
+    {
+      "id": "b157",
+      "type": "paragraph",
+      "ko": "뤼실: 그녀가 이 변장을 한 나를 본다면 나까지 질투하게 될 거야. (이어서 강한 의지력이 담긴 말투로): 하지만 나는 그녀가 나를 질투하는 것을 원하지 않아.",
+      "de": "LUCILE: Sähe sie mich in dieser Verkleidung, so würde sie auch auf mich eifersüchtig. (Dann mit Worten, welche starke Willensenergie enthalten): Ich will aber nicht, dass sie auf mich eifersüchtig werde.",
+      "en": ""
+    },
+    {
+      "id": "b158",
+      "type": "paragraph",
+      "ko": "모리스: 질투라니 — 너를! 뤼실, 너는 예전에 커다란 비밀에 대해 말한 적이 있지. 언제쯤 내가 그것을 알 수 있겠느냐. (그는 마치 내면의 격정 속에서 생각이 완전히 표현되지 못한 듯한 어조로 말한다. 거리에서 소란이 들린다.) : 민중의 폭풍우 — 저 포효 속에 운명의 목소리가 함께 울리고 있구나. (그는 퇴장한다.)",
+      "de": "MAURICE: Eifersüchtig - auf dich! Lucile, du sprachst vor Zeiten von einem großen Geheimnis. Wann darf ich dieses erfahren. (Er spricht diese Worte wie in innerer Erregung, sodass sie klingen, als ob sie den Gedanken nicht voll ausdrücken. Man hört auf der Straße Lärm.) : Das Volksgewitter - in diesem Gebrüll tönt die Stimme des Schicksals mit. (Er geht ab.)",
+      "en": ""
+    },
+    {
+      "id": "b159",
+      "type": "heading",
+      "ko": "제6장",
+      "de": "Sechste Szene",
+      "en": ""
+    },
+    {
+      "id": "b160",
+      "type": "paragraph",
+      "ko": "뤼실. 생-리뵐",
+      "de": "Lucile. Saint-Riveul",
+      "en": ""
+    },
+    {
+      "id": "b161",
+      "type": "paragraph",
+      "ko": "생-리뵐 (천천히 들어와 방 한가운데 멈춰 선다): 무엇을 하고 계십니까, 부인?",
+      "de": "SAINT-RIVEUL (tritt langsam ein und bleibt in der Mitte des Zimmers stehn): Was machen Sie, gnädige Frau?",
+      "en": ""
+    },
+    {
+      "id": "b162",
+      "type": "paragraph",
+      "ko": "뤼실 (벽난로에 기대어 서 있다가 그의 목소리를 듣고서야 생-리뵐을 보고 깜짝 놀란다): 책을 읽고 있었습니다.",
+      "de": "LUCILE (sie hatte sich am Kamin angestützt; sieht Saint-Riveul erst, als sie durch seine Worte aufmerksam wird - erschrickt): Ich las.",
+      "en": ""
+    },
+    {
+      "id": "b163",
+      "type": "paragraph",
+      "ko": "생-리뵐: 보았습니다. 둘이서 하는 독서였지요. (긴 의자에서 책을 집어 들어 제목을 본다.) : 페늘롱이라. 그건 주교에게서나 볼 법한 책이군요. 부인께서는 오히려 무용 교본을 읽고 계실 줄 알았습니다. 방금 전 집시 여인처럼 춤을 추시는 것 같았거든요. — 제가 보았습니다 — 이 두 눈으로 똑똑히요. 부인, 참으로 새로운 모습이군요.",
+      "de": "SainTt-Riveul: Ich sah’s. Lektüre zu zwei. (Er nimmt das Buch von der Chaiselongue und blickt auf den Titel:) : Fenelon. Das hätte ich eher bei einem Bischof vermutet; bei Ihnen hätte ich eher ein Lehrbuch der Choreografie erwartet. Denn Sie schienen mir eben wie eine Gitana zu tanzen. - Ich habe es gesehen - mit diesen meinen Augen. Gnädige Frau das ist neu.",
+      "en": ""
+    },
+    {
+      "id": "b164",
+      "type": "paragraph",
+      "ko": "뤼실: 어째서 이리 우스꽝스럽게 염탐을 하십니까? 돈이 필요하신가요?",
+      "de": "LUCILE: Wozu das lächerliche Spionieren? Brauchen Sie Geld?",
+      "en": ""
+    },
+    {
+      "id": "b165",
+      "type": "paragraph",
+      "ko": "생-리뵐: 아니요.",
+      "de": "SAINT-RIVEUL: Nein.",
+      "en": ""
+    },
+    {
+      "id": "b166",
+      "type": "paragraph",
+      "ko": "뤼실: 그럼 제게 원하시는 게 무엇입니까?",
+      "de": "LUCILE: Was wollen Sie also von mir?",
+      "en": ""
+    },
+    {
+      "id": "b167",
+      "type": "paragraph",
+      "ko": "생-리뵐: 베르사유에서 오는 길입니다. 왕비 폐하의 명령은 이행되었습니까? 랑베스크와 베장발은 어떻게 되었소?",
+      "de": "SAINT-RIVEUL: Ich komme von Versailles. Sind die Aufträge der Königin ausgeführt? Was ist mit Lambesc und Bésenval?",
+      "en": ""
+    },
+    {
+      "id": "b168",
+      "type": "paragraph",
+      "ko": "뤼실: 모릅니다.",
+      "de": "LUCILE: Ich weiß es nicht.",
+      "en": ""
+    },
+    {
+      "id": "b169",
+      "type": "paragraph",
+      "ko": "생-리뵐: 공작부인은 무엇을 하고 있소? 모리스는요?",
+      "de": "SAINT-RIVEUL: Was macht die Herzogin? Was Maurice?",
+      "en": ""
+    },
+    {
+      "id": "b170",
+      "type": "paragraph",
+      "ko": "뤼실: 그것도 모릅니다.",
+      "de": "LUCILE: Auch dieses weiß ich nicht.",
+      "en": ""
+    },
+    {
+      "id": "b171",
+      "type": "paragraph",
+      "ko": "생-리뵐: 왕당파 본부가 알아낸 게 고작 그뿐이오? 여기 있는 자들도 베르사유의 자들만큼이나 제정신을 잃었군. 사흘의 시간을 활용해 반란 폭도 놈들을 대포로 쓸어버렸어야 했소. 누더기 패거리들을 제 굴로 몰아넣고 주동자들을 사십 피트 높이 교수대에 매달았어야 했소. 그랬다면 모든 게 끝났을 텐데 (어깨를 으쓱한다). 이제는 프랑스 근위대마저 폭도들과 형제애를 나누고 있더군. 하지만 상황은 달라질 것이오. 술 취한 속물들과 굶주린 상퀼로트 무리가 십만 대군을 이겼다는 말은 결코 나오지 않을 테니까. 그보다 우리 이야기를 합시다. 당신은 앞으로 여기 머물 수 없소. 나와 함께 베르사유로 가야 하오.",
+      "de": "SAINT-RIVEUL: Ist das alles, was das royalistische Zentrum erkundet hat. Ihr habt hier ebenso den Kopf verloren wie die in Versailles. Ihr hättet die drei Tage benutzen sollen, um das rebellische Gesindel mit Kanonen zu behandeln; hättet die Lumpenbanden in ihre Löcher zurücktreiben und die Anstifter auf vierzig Fuß hohen Galgen aufknüpfen sollen. Es wäre alles zu Ende gewesen (zuckt mit den Achseln) . Jetzt verbrüdert sich die französische Garde mit dem Gesindel. Aber es wird anders kommen. Es soll nicht heißen, dass ein Haufe von betrunkenen Philistern und verhungerten Sansculotten über ein Heer von hunderttausend Mann triumphiert. Doch um von uns selbst zu reden; Sie werden fortan nicht hier verbleiben. Sie gehen mit mir nach Versailles.",
+      "en": ""
+    },
+    {
+      "id": "b172",
+      "type": "paragraph",
+      "ko": "뤼실: 결코 안 됩니다. 우리가 맺은 약속을 잊지 마십시오. 당신은 제게 명령할 수 없습니다. 저는 당신께 제 재산을 약속했고, 당신은 제게 자유를 약속했습니다.",
+      "de": "LUCILE: Niemals. Vergessen Sie nicht, was wir abgemacht haben. Sie können mir keinen Befehl erteilen. Ich habe Ihnen mein Vermögen versprochen, Sie mir die Freiheit.",
+      "en": ""
+    },
+    {
+      "id": "b173",
+      "type": "paragraph",
+      "ko": "생-리뵐: 당신의 명예와 나의 명예가 허락하는 한도 안에서였소. 내가 당신이 모리스를 따라다니도록 허락한 것은 국왕에 대한 그의 행동을 감시하게 하려던 것이었소. 세상 한가운데서 수녀원 서원을 지키겠다는 당신의 기이한 취향을 존중하겠다고 약속은 했지만, 당신의 애정 행각과 비정상적인 망상의 공범이 되지는 않겠소.",
+      "de": "SAINT-RIVEUL: Innerhalb der Grenzen Ihrer Ehre und der meinen. Ich habe Ihnen gestattet, Maurice zu folgen, damit Sie sein Verhalten dem König gegenüber überwachen. Ihren sonderbaren Geschmack für Klostergelübde inmitten der Welt zu achten, versprach ich Ihnen; zum Mitschuldigen Ihrer Liebeshändel und entarteten Phantasien mache ich mich nicht.",
+      "en": ""
+    },
+    {
+      "id": "b174",
+      "type": "paragraph",
+      "ko": "뤼실: 감히 제게 무슨 말씀을 하시는 겁니까?",
+      "de": "LUCILE: Was wagen Sie mir zu sagen?",
+      "en": ""
+    },
+    {
+      "id": "b175",
+      "type": "paragraph",
+      "ko": "생-리뵐: 당신과 모리스를 지켜보았소.",
+      "de": "SAINT-RIVEUL: Ich habe Sie mit Maurice beobachtet.",
+      "en": ""
+    },
+    {
+      "id": "b176",
+      "type": "paragraph",
+      "ko": "뤼실: 가엾은 방탕아여, 우리 영혼 속에서 무슨 일이 일어나는지 당신이 무엇을 짐작이나 하겠습니까.",
+      "de": "LUCILE: Armer Wüstling, was ahnen Sie von dem, was in unsren Seelen vorgeht.",
+      "en": ""
+    },
+    {
+      "id": "b177",
+      "type": "paragraph",
+      "ko": "생-리뵐: 어쨌든 그를 다시 만나는 것을 금지하오. 내가 당신에게 자유를 준 것은 당신의 이상을 따르라는 것이었지, 나에게서 구하지 않으려는 것을 그에게서 구하라는 것이 아니었소. 당신은 내 아내요. 나와 함께 베르사유로 가든지, 아니면 바스티유에 가두어 버리겠소.",
+      "de": "SAINT-RIVEUL: Dennoch verbiete ich Ihnen, ihn wieder zu sehn. Ich ließ Ihnen Ihre Freiheit, um Ihren Ideen zu folgen, nicht um bei ihm zu suchen, was Sie bei mir nicht suchen wollen. Sie sind meine Frau; Sie kommen mit mir nach Versailles, oder ich lasse Sie in die Bastille bringen.",
+      "en": ""
+    },
+    {
+      "id": "b178",
+      "type": "paragraph",
+      "ko": "뤼실: 그렇다면 당신과 함께 베르사유에 있느니 차라리 백 번 바스티유에 가겠습니다.",
+      "de": "LUCILE: Dann bin ich hundert Mal lieber in der Bastille als bei Ihnen in Versailles.",
+      "en": ""
+    },
+    {
+      "id": "b179",
+      "type": "paragraph",
+      "ko": "생-리뵐: 나를 극단으로 몰지 마시오. 어젯밤 당신이 단도를 들고 내게 달려들었을 때 나는 침묵했소. 하지만 당신이 모리스와 함께 있는 것을 본 이 순간부터는 더 이상 침묵하지 않고 [당신의 남편]으로서 행동하겠소.",
+      "de": "SAINT-RIVEUL: Bringen Sie mich nicht zum Äußersten. In der vorigen Nacht gingen Sie mit dem Dolch auf mich los, ich schwieg. Aber seit jenem Augenblick, da ich Sie mit Maurice gesehen, werde ich nicht mehr schweigen, sondern mich als [Ihr Gatte] fühlen.",
+      "en": ""
+    },
+    {
+      "id": "b180",
+      "type": "paragraph",
+      "ko": "(거리에서 커다란 소란이 들려온다. 생-리뵐이 놀라 서둘러 자리를 피한다. — 뤼실은 잠시 혼자 남는다.)",
+      "de": "(Ein großer Lärm wird auf der Straße hörbar. Saint-Riveul eilt davon erschreckt davon. - Lucile bleibt eine Weile allein.)",
+      "en": ""
+    },
+    {
+      "id": "b181",
+      "type": "heading",
+      "ko": "제7장",
+      "de": "Siebente Szene",
+      "en": ""
+    },
+    {
+      "id": "b182",
+      "type": "paragraph",
+      "ko": "왼쪽 문으로 공작부인이 들어오고, 백작부인과 남작부인이 뒤따른다. 뒤편에서 귀족 무리가 윌리아크를 앞세우고 들어온다. 맨 뒤에 생-리뵐이 따른다.",
+      "de": "Durch die Tür links die Herzogin; es folgen die Gräfin und die Baronin. Eine Gruppe von Edelleuten vom Hintergrund, ihnen voran Ulliac. Hinten folgt Saint-Riveul.",
+      "en": ""
+    },
+    {
+      "id": "b183",
+      "type": "paragraph",
+      "ko": "귀족들 (불안해하며 윌리아크 주위로 몰려든다): 무슨 소식을 가져왔소?",
+      "de": "DIE EDELLEUTE (drängen sich um Ulliac, beunruhigt): Welche Nachrichten bringt Ihr?",
+      "en": ""
+    },
+    {
+      "id": "b184",
+      "type": "paragraph",
+      "ko": "공작부인, 남작부인, 백작부인: 무슨 일입니까? 무슨 일입니까?",
+      "de": "HERZOOGIN, BARONIN, GRÄFIN: Was gibt es? Was gibt es?",
+      "en": ""
+    },
+    {
+      "id": "b185",
+      "type": "paragraph",
+      "ko": "윌리아크: 무슨 일이냐고요? 민중이 바스티유의 첫 번째 해자를 건넜습니다. 수레바퀴 장인이 도끼로 도개교의 쇠사슬을 끊어 버렸습니다. 마치 배에 올라타는 접전 같았습니다.",
+      "de": "ULLIAC: Was es gibt? Das Volk hat den ersten Graben der Bastille überschritten. Ein Wagner hat die Ketten der Zugbrücke mit der Axt zerhauen. Es ist wie beim Entern.",
+      "en": ""
+    },
+    {
+      "id": "b186",
+      "type": "paragraph",
+      "ko": "한 귀족: 그다음에는?",
+      "de": "EIN EDELMANN: Und dann?",
+      "en": ""
+    },
+    {
+      "id": "b187",
+      "type": "paragraph",
+      "ko": "윌리아크: 민중이 승리하여 돌아올 것입니다.",
+      "de": "ULLIAC: Das Volk wird siegreich zurückkommen.",
+      "en": ""
+    },
+    {
+      "id": "b188",
+      "type": "paragraph",
+      "ko": "공작부인, 남작부인, 백작부인: 그다음에는요?",
+      "de": "DIE HERZOOGIN, BARONIN, GRÄFIN: Und dann?",
+      "en": ""
+    },
+    {
+      "id": "b189",
+      "type": "paragraph",
+      "ko": "윌리아크: 그러면 흰색 모표는 끝장입니다.",
+      "de": "ULLIAC: Dann wird es um die weißen Kokarden geschehen sein.",
+      "en": ""
+    },
+    {
+      "id": "b190",
+      "type": "paragraph",
+      "ko": "그 귀족: 이 무뢰한 놈, 감히 그런 말을 내뱉다니.",
+      "de": "DER EDELMANN: Halunke, wagst du das zu sagen.",
+      "en": ""
+    },
+    {
+      "id": "b191",
+      "type": "paragraph",
+      "ko": "윌리아크: 저요? 저는 아무 말도 안 했습니다. 제가 한 말은 다 다른 사람들이 한 말입니다.",
+      "de": "ULLIAC: Ich? Ich habe gar nichts gesagt. Das haben alles die Anderen gesagt, was ich sage.",
+      "en": ""
+    },
+    {
+      "id": "b192",
+      "type": "paragraph",
+      "ko": "그 귀족: 그래, 계속해 봐라!",
+      "de": "DER EDELMANN: Also weiter!",
+      "en": ""
+    },
+    {
+      "id": "b193",
+      "type": "paragraph",
+      "ko": "윌리아크: 계속하자면 — 다른 사람들 말로는 — 저는 민중 편이니 제 머리카락 하나 건드리지 않을 거랍니다. — 하지만 나리들께서는 단단히 계산을 치르게 될 텐데, 그 계산서는 지옥에서나 받아 내셔야 할 거라고 — 다른 사람들이 그러더군요.",
+      "de": "ULLIAC: Weiter — sagen die Andern -, dass sie mir kein Haar krümmen, weil ich zum Volk gehöre. - Aber mit Ihnen werden sie schon abrechnen, doch so, dass Sie die Rechnung sich können - von der Hölle bezahlen lassen - sagen die Andern.",
+      "en": ""
+    },
+    {
+      "id": "b194",
+      "type": "paragraph",
+      "ko": "그 귀족: 네놈을 먼저 지옥으로 보내 버리기 전에 조심해라.",
+      "de": "DER EDELMANN: Gib acht, dass wir dich nicht zuerst in die Hölle senden.",
+      "en": ""
+    },
+    {
+      "id": "b195",
+      "type": "paragraph",
+      "ko": "윌리아크: 글쎄요, 두고 봐야지요. 어쨌든 나리들이나 다른 사람들이나 제게는 마찬가지입니다. 저는 모리스 나리 편이고 제 부대 곁에 있겠습니다. 나리들은 나리들 편으로 가십시오. 바다에서도 그렇게 하는 법입니다.",
+      "de": "ULLIAC: Nun, das soll sich zeigen. Übrigens sind Sie und die Andern mir gleich viel wert. Ich halte zu Herrn Maurice und bleibe bei meiner Truppe; gehen Sie zur Ihrigen. So macht man es auch auf dem Ozean.",
+      "en": ""
+    },
+    {
+      "id": "b196",
+      "type": "paragraph",
+      "ko": "공작부인: 어찌해야 좋단 말입니까. 우리를 구해 주십시오, 생-리뵐!",
+      "de": "DIE HERZOGIN: Was soll geschehen. Retten Sie uns, Saint-Riveul!",
+      "en": ""
+    },
+    {
+      "id": "b197",
+      "type": "paragraph",
+      "ko": "백작부인, 남작부인: 우리를 구해 주십시오.",
+      "de": "GRÄFIN, BARONIN: Retten Sie uns.",
+      "en": ""
+    },
+    {
+      "id": "b198",
+      "type": "paragraph",
+      "ko": "귀족들: 예, 우리를 구해 주십시오. 필요하다면 검을 뽑아 들겠습니다.",
+      "de": "DIE EDELLEUTE: Ja, retten Sie uns, und wenn es nötig ist, wollen wir unsere Degen gebrauchen.",
+      "en": ""
+    },
+    {
+      "id": "b199",
+      "type": "paragraph",
+      "ko": "(뤼실은 생-리뵐의 이름을 듣자 고개를 든다. 이제 그녀는 몸을 곧추세우고 눈을 크게 뜬 채 환시를 보는 듯한 표정으로 거울을 들여다본 뒤, 그 자리에 있는 이들을 향해 돌아선다.) :",
+      "de": "(Lucile hebt, als sie den Namen Saint-Riveul hört, das Haupt; jetzt erhebt sie sich zu voller Größe, die Augen weit geöffnet, nimmt einer visionären Ausdruck an, blickt in den Spiegel und wendet sich dann zu den Anwesenden.) :",
+      "en": ""
+    },
+    {
+      "id": "b200",
+      "type": "paragraph",
+      "ko": "공작부인, 백작부인, 남작부인: 저이에게 무슨 일이 생긴 거지요?",
+      "de": "HERZOGIN, GRÄFIN, BARONIN: Was ist mit ihr?",
+      "en": ""
+    },
+    {
+      "id": "b201",
+      "type": "paragraph",
+      "ko": "생-리뵐: 저 여자 말은 듣지 마시오. 미친 여자처럼 보이는군!",
+      "de": "SAINT-RIVEUL: Hört sie nicht an; sie sieht aus wie eine Tolle!",
+      "en": ""
+    },
+    {
+      "id": "b202",
+      "type": "paragraph",
+      "ko": "뤼실 (황홀경에 빠진 듯 숨 가쁘고 운율 있는 목소리로 말하며, 대포 소리가 자주 그 말을 끊는다): 거울 속에서 죽음의 형상을 보았어요. 검은 날개로 당신들을 위협하고 있었어요. 거짓의 요새가 — 무너지고 있어요 — 그와 함께 온 세계가 무너져요. — 공포와 분노의 회오리바람. — 새로운 세계가 태어나는 끔찍한 진통 — 사형수들의 수레 — 민족들의 전쟁 — 영광스러운 군대들. 자유의 세기가 모습을 드러내요 — 빛나는 어린아이 — 그 손에는 정의의 검, 자유의 홀, 기쁨의 옷이 들려 있어요. (자신을 둘러싼 이들을 향해 돌아서며) : 구원받기를 원하십니까, 거짓과 폭력의 요새를 지키는 불행한 수호자들이여. — 당신들은 살아 있다고 믿지만, 이미 존재하지 않는 자들입니다. — 폭풍이 창백한 유령들처럼 당신들을 쓸어 버립니다. — 공작부인, 아름다운 눈을 가진 당신의 머리가 보여요 — 단두대 아래에서. 백작부인, 당신도요. — 남작부인, 당신도요. (뒤로 물러서는 생-리뵐에게 다가가며) : — 생-리뵐 경, 당신은 그 영예조차 누리지 못하고 이국땅에서 경멸받으며 죽을 것입니다. (다시 돌아서며) : 오, 얼마나 많은 단두대인가. — 피의 바다인가? (낮은 목소리로) : 그리고 이제 — 국왕은? — 왕비는? (그녀는 기절하듯 긴 의자 위로 쓰러진다.) :",
+      "de": "LUCILE (spricht wie in Ekstase, mit fliegendem Atem, kadenzierter Stimme, die durch Kanonendonner öfter unterbrochen wird): Ich habe im Spiegel die Gestalt des Todes gesehen. Er drohte euch mit schwarzen Flügeln. Die Zwingburg der Lüge - sie fällt - mit ihr die ganze Welt. - Ein Wirbelsturm von Angst und Wut. - Die furchtbaren Schmerzen, in denen eine neue Welt geboren wird — Totenkarren - Völkerkriege - ruhmreiche Heere. Das Jahrhundert der Freiheit zeigt sich - ein strahlendes Kind - in seinen Händen das Schwert der Gerechtigkeit, das Zepter der Freiheit, das Kleid der Freude. (Sie wendet sich zu den Anwesenden, die sich im Kreise um sie schließen.) : Ihr wollt gerettet sein, Ihr unglückseligen Verteidiger der Zwingburg der Lüge und der Gewalt. - Ihr glaubt zu sein, und seid schon nie mehr. - Der Sturm fegt euch hinweg wie bleiche Gespenster. - Ihr, Herzogin, da sehe [ich] euer Haupt mit den schönen Augen - unter dem Schafott. Auch Ihr, Gräfin. - Auch Ihr, Baronin (sie schreitet zu Saint-Riveul, der zurückweicht) : — Sie, Herr von Saint-Riveul, werden zu dieser Ehre nicht kommen, Sie werden verachtet im Ausland sterben. (Kehrt wieder zurück) : O, welche Zahl von Schafotten. - Ein Meer von Blut? (mit leiser Stimme) : Und jetzt - der König? - Die Königin? (Sie fällt wie ohnmächtig auf die Chaiselongue hin.) :",
+      "en": ""
+    },
+    {
+      "id": "b203",
+      "type": "paragraph",
+      "ko": "모두 (그녀 주위로 바짝 모여들며): 무슨 일이 일어난 거요?",
+      "de": "ALLE (eng um sie): Was ist geschehen?",
+      "en": ""
+    },
+    {
+      "id": "b204",
+      "type": "paragraph",
+      "ko": "모리스 (엄숙하게): 바스티유가 함락되었습니다. 민중이 승리를 거두고 요새로 진입했습니다. 대포를 끌고 돌아와 해자에 던져 버리고, 죄수들을 개선 행렬처럼 떠메고 나오고 있습니다.",
+      "de": "MAURICE (ernst): Die Bastille ist gefallen. Das Volk zog siegreich in die Zwingburg. Es kehrte mit den Kanonen zurück, wirft sie in die Gräben, und trägt die Gefangenen im Triumph heraus.",
+      "en": ""
+    },
+    {
+      "id": "b205",
+      "type": "paragraph",
+      "ko": "백작부인: 케랄리오는 어디 있습니까?",
+      "de": "DIE GRÄFIN: Wo ist Kéralio?",
+      "en": ""
+    },
+    {
+      "id": "b206",
+      "type": "paragraph",
+      "ko": "남작부인: 마리니 경은 어디 계십니까?",
+      "de": "BARONIN: Wo ist Herr von Marigny?",
+      "en": ""
+    },
+    {
+      "id": "b207",
+      "type": "paragraph",
+      "ko": "모리스: 흰색 모표가 그들의 불행이었습니다. 그들의 머리가 창끝에 꽂힌 채 파리 시내를 돌고 있습니다.",
+      "de": "MAURICE: Die weiße Kokarde war ihr Unglück. Ihre Köpfe, auf Piken gesteckt, werden durch Paris getragen.",
+      "en": ""
+    },
+    {
+      "id": "b208",
+      "type": "paragraph",
+      "ko": "백작부인 (무너지며): 끔찍해!",
+      "de": "GRÄFIN (zusammenbrechend): Schrecklich!",
+      "en": ""
+    },
+    {
+      "id": "b209",
+      "type": "paragraph",
+      "ko": "남작부인: 도망칩시다!",
+      "de": "BARONIN: Fliehen wir!",
+      "en": ""
+    },
+    {
+      "id": "b210",
+      "type": "paragraph",
+      "ko": "생-리뵐: 망명할 때가 되었소. 미친 자들만 여기 홀로 남으라지.",
+      "de": "SAINT-RIVEUL: Es ist höchste Zeit, auszuwandern, mögen hier die Irrsinnigen allein bleiben.",
+      "en": ""
+    },
+    {
+      "id": "b211",
+      "type": "paragraph",
+      "ko": "(모리스와 뤼실을 제외한 모두가 퇴장한다.)",
+      "de": "(Alle, außer Maurice und Lucile, gehen ab.)",
+      "en": ""
+    },
+    {
+      "id": "b212",
+      "type": "heading",
+      "ko": "제8장",
+      "de": "Achte Szene",
+      "en": ""
+    },
+    {
+      "id": "b213",
+      "type": "paragraph",
+      "ko": "모리스, 뤼실",
+      "de": "Maurice, Lucile",
+      "en": ""
+    },
+    {
+      "id": "b214",
+      "type": "paragraph",
+      "ko": "(밖에서 돌바닥에 총개머리판이 부딪히는 소리와 함께, ‘조국’ — ‘자유’ 하고 암호를 주고받는 야간 순찰대의 목소리가 들린다. 거리에서 들고 가는 횃불의 붉은 불빛이 내실 벽면에 어른거린다.)",
+      "de": "(Von draußen der Lärm von Gewehrkolben, die auf die Stein‚fliesen fallen, auch die Stimmen der nächtlichen Patrouillen, welche die Erkennungsworte wechseln: « Vaterland» — « Freiheit». Roter Feuerschein der auf der Straße getragenen Fackeln an den Wänden des Boudoirs.)",
+      "en": ""
+    },
+    {
+      "id": "b215",
+      "type": "paragraph",
+      "ko": "모리스 (깊은 생각에 잠겨 무거운 마음으로, 마치 환시의 잠에 빠진 듯한 뤼실 옆에 앉는다): 무슨 일인가? 저 외침들은 무엇인가? ‘조국’, ‘자유’. 그런데 나는, 나는 자유로운 인간인가? 내게 아직 고향이, 조국이 있는가? 모든 것이 무너져 내렸다. 오직 너, 뤼실만이 내게 남았구나, 어여쁜 꽃이여 — 어느 신이 너를 내 심연의 가장자리에 피워 놓았을까. — 마치 가장 감미로운 꿈이 영혼을 스쳐 지나가는 듯 잠들어 있구나. — 그런데 지금 표정이 변하고 있어 — 무섭고도 숭고한 힘이라던 그 비밀을 꿈꾸고 있는 걸까? — 잠결에 움직이고 있어 — (뤼실이 품속에서 어머니의 초상화와 편지를 꺼내 모리스에게 건넨다.) : — 잠든 채 내게 무엇을 건네는 거지? — 어머니의 초상화와 유언장인가? (그는 편지 내용을 재빨리 훑어본다.) : — 오, 그녀의 어머니가 죄를 지었다니 — 트레베른 기사와 — 이것이 바로 그 비밀이구나. 뤼실은 내 아버지의 딸이 아니야 — 우리는 어머니도 다르지. 그녀는 내 누이동생이 아니야. — 이 혈관 속에는 그녀의 혈관에 흐르는 피가 흐르지 않아 — 오, 얼마나 전율스러운 기쁨인가 — 옛날 모르간의 샘가에서처럼 잠들어 있구나 — 그때 내가 내 입술로 네 눈꺼풀에 입 맞추어 깨웠었지 — 나도... 아, 깨어나고 있어... 뤼실, 우리가 어디 있는지 아느냐?",
+      "de": "Maurice (nachdenklich, bedrückt, setzt sich neben Lucile, die wie in einem visionären Schlaf ist): Was gibt es? Welche Rufe? «Vaterland», «Freiheit». Und ich, bin ich ein freier Mensch? Habe ich noch eine Heimat, ein Vaterland? Alles ist mir zusammengesunken. Allein du, Lucile, bleibst mir, du holde Blume - welcher Gott hat dich am Rande meines Abgrunds wachsen lassen. - Wie sie schläft, wie wenn die lieblichsten Träume durch ihre Seele zögen. - Doch jetzt verändern sich ihre Züge - träumt sie von dem Geheimnis das eine furchtbare und erhabne Macht sein soll? - Sie regt sich - im Schlafe - (Lucile zieht aus ihrer Brust das Bild der Mutter und den Brief derselben und reicht ihn Maurice.) : - Was reicht sie mir schlafend. — Das Bild ihrer Mutter und deren letzten Willen? (Er überfliegt schnell den Inhalt des Briefes.) : - O, ihre Mutter schuldig - mit dem Ritter von Trévern - das ist das Geheimnis. Lucile ist nicht die Tochter meines Vaters - wir sind von andern Müttern. Sie ist nicht meine Schwester. - In diesen Adern fließt [nicht] das Blut, das in den ihren ist - o welche schaurige Freude - Sie schläft, wie einst an der Quelle Morganes - da ich sie weckte, indem ich ihre Augenlider mit meinen Lippen berührte - ich will ... doch sie erwacht ... Lucile, weißt du, wo wir sind?",
+      "en": ""
+    },
+    {
+      "id": "b216",
+      "type": "paragraph",
+      "ko": "뤼실 (손으로 눈을 쓸어내리며): 모르간의 샘가에...",
+      "de": "LUCILE (fährt sich mit der Hand über die Augen): An der Quelle Morganes ...",
+      "en": ""
+    },
+    {
+      "id": "b217",
+      "type": "paragraph",
+      "ko": "모리스: 아니, 파리야.",
+      "de": "MAURICE: Nein, in Paris",
+      "en": ""
+    },
+    {
+      "id": "b218",
+      "type": "paragraph",
+      "ko": "뤼실 (고개를 저으며): 나는 한순간에 수 세기를 살아 버렸어. 다른 세상에 있었거든.",
+      "de": "LUCILE (den Kopf schüttelnd): Ich habe Jahrhunderte in einem Augenblick durchlebt. Ich war in einer andern Welt.",
+      "en": ""
+    },
+    {
+      "id": "b219",
+      "type": "paragraph",
+      "ko": "모리스: 뤼실, 정신을 차려 — 우리 주변의 세계가 무너지고 있어. 바스티유가 함락되었다.",
+      "de": "MAURICE: Lucile, sammle deine Gedanken - eine Welt stürzt um uns zusammen; die Bastille ist gefallen.",
+      "en": ""
+    },
+    {
+      "id": "b220",
+      "type": "paragraph",
+      "ko": "뤼실 (비로소 완전히 깨어나며): 알아, 하지만 우리가 이 세상에 살고 있는 걸까? — 아니, 더 이상 사슬도 없고 가면도 없어. — 우리가 꿈꾸던 저 세계를 차지하자. 내 눈앞에 보여 — 산 정상에서 내려다보듯 — 끝없이 펼쳐져 있어.",
+      "de": "LUCILE (jetzt erst ganz erwachend): Ich weiß es, doch leben wir in dieser Welt? - Nein, keine Fesseln mehr, keine Masken. - Nehmen wir Besitz von jener Welt, die wir erträumten. Ich schaue sie - wie von Bergeshöhe herab -, endlos sich breitend.",
+      "en": ""
+    },
+    {
+      "id": "b221",
+      "type": "paragraph",
+      "ko": "모리스: 사랑하는 뤼실, 지상으로 내려와 다오. — 얼마나 너를 따르고 싶은지 모르지만 — 내 눈에는 네가 보는 그 넓은 지평이 보이지 않아. — 누가 우리를 그곳으로 이끌어 줄까?",
+      "de": "MAURICE: Liebe Lucile, steige herab zur Erde. - Wie gerne möchte ich dir folgen - doch ich sehe deinen weiten Umkreis nicht. — Wer soll uns dahin geleiten?",
+      "en": ""
+    },
+    {
+      "id": "b222",
+      "type": "paragraph",
+      "ko": "뤼실: 하나가 되어 승리하는 우리 두 영혼이지. (신비로운 생기를 띠며) : 방금 꿈을 꾸었어. 오빠의 멋진 배를 타고 대양을 건너는 꿈을 — 우리 앞의 파도가 산처럼 높았지. 하지만 내 소망의 힘 앞에 파도가 가라앉았어. 여명의 불길 속에서 우리가 떠올랐지... 미지의 섬들 위로.",
+      "de": "LUCILE: Unsere vereinten und siegenden Seelen. (Mit geheimnisvoller Lebhaftigkeit) : Eben träumte ich, wie wir den Ozean durchfuhren auf deinem schönen Schiffe - die Wogen vor uns wie Berge. Doch sie senkten sich vor der Macht meines Wunsches. Aus den Gluten der Morgenröte tauchten wir empor ... auf unbekannten Inseln.",
+      "en": ""
+    },
+    {
+      "id": "b223",
+      "type": "paragraph",
+      "ko": "모리스: 너는 나를 황홀하게 하면서도 — 동시에 두렵게 하는구나. 네 꿈속으로 너를 따라가고 싶다 — 하지만 그 전에 먼저 네 영혼의 비밀을 내게 털어놓아 다오.",
+      "de": "MAURICE: Du entzückst mich - und erschreckst mich zugleich. Ich will dir folgen in deine Träume - doch vorher vertraue mir noch das Geheimnis deiner Seele.",
+      "en": ""
+    },
+    {
+      "id": "b224",
+      "type": "paragraph",
+      "ko": "뤼실 [(놀라며) :]: 무슨 비밀?",
+      "de": "LUCILE [ (erschrocken) :]: Welches?",
+      "en": ""
+    },
+    {
+      "id": "b225",
+      "type": "paragraph",
+      "ko": "모리스: 결혼하기 전에 네가 무섭고도 숭고한 비밀이라고 말했던 바로 그것. —",
+      "de": "MAURICE: Das, von welchem du vor deiner Verheiratung gesagt hast, dass es ein furchtbares und erhabenes Geheimnis ist. —",
+      "en": ""
+    },
+    {
+      "id": "b226",
+      "type": "paragraph",
+      "ko": "뤼실 [(경악하며)] : 안 돼, 그건 결코 안 돼. 아니, 차라리 죽음을 택하겠어 — 알아 둬, 우리 삶의 수수께끼는 우리를 영원히 갈라놓을 수도 있어.",
+      "de": "LUCILE [(entsetzt)] : Nein, das niemals. Nein, eher den Tod - wisse, das Rätsel unsres Lebens könnte uns für immer trennen.",
+      "en": ""
+    },
+    {
+      "id": "b227",
+      "type": "paragraph",
+      "ko": "모리스: 뤼실, 나는 모든 것을 알아야만 해. — 고통의 영원이나 기쁨의 영원을 낳을 수 있는 삶의 결정적인 순간이 왔어.",
+      "de": "MAURICE: Lucile, ich muss alles wissen. - Der entscheidende Augenblick des Lebens ist da, der eine Ewigkeit des Schmerzes oder der Freude gebären kann.",
+      "en": ""
+    },
+    {
+      "id": "b228",
+      "type": "paragraph",
+      "ko": "(뤼실이 긴 의자에 쓰러져 두 손으로 얼굴을 감싼다.) :",
+      "de": "(Lucile fällt auf die Chaiselongue, bedeckt das Gesicht mit den Händen.) :",
+      "en": ""
+    },
+    {
+      "id": "b229",
+      "type": "paragraph",
+      "ko": "— 뤼실, 네가 내게 말하려 하지 않는 것 — 나는 짐작하고 있어 — 이제야 비로소 우리의 삶을 이해하게 되었어. 모든 것이 환하게 밝아졌어, 어린 시절도, 청춘도, 현재도, 미래도. — (회상하며) 오, 이 기억, 연못의 붉은 백합을 기억하느냐?",
+      "de": "— Lucile, was du mir nicht sagen willst - ich ahne es - ich verstehe unser Leben jetzt zum ersten Male. Alles hell, die Kindheit, die Jugend, die Gegenwart, die Zukunft. - (Sich besinnend) O, diese Erinnerung, gedenkst du der roten Lilie des Teiches?",
+      "en": ""
+    },
+    {
+      "id": "b230",
+      "type": "paragraph",
+      "ko": "(뤼실이 고개를 들고 혼란스러운 표정으로 모리스의 말을 따라간다.) :",
+      "de": "(Lucile erhebt den Kopf und verfolgt verwirrt die Worte Maurices.) :",
+      "en": ""
+    },
+    {
+      "id": "b231",
+      "type": "paragraph",
+      "ko": "정원 깊은 곳, 울창한 느릅나무들이 빛을 겨우 스며들게 하던 곳 — 연못 위의 작은 섬, 삼나무 그늘 아래 피어 있던 외로운 붓꽃 한 송이 — 세 갈래 불꽃을 뿜는 횃불 같았지. 우리는 얼마나 자주 작은 배를 타고 그 섬 주위를 돌며 그 기이한 꽃을 바라보았던가. 그때 네가 말했지. ‘저 붉은 백합이 얼마나 타오르는지! 하지만 건드리지 마, 네 손에 피가 묻을 것만 같아.’",
+      "de": "In der Tiefe des Parks, wo die dichten Ulmen das Licht nur durchsickern lassen - auf dem Teich eine Insel im Schatten einer Zeder eine einsame Schwertlilie — wie eine Fackel mit drei Flammen. Wie oft fuhren wir um diese Insel in einem kleinen Kahne und starrten die sonderbare Blume an. Da sagtest du: «Wie glüht die rote Lilie! Aber rühre nicht daran, mir scheint, dass an deinen Händen Blut bliebe.»",
+      "en": ""
+    },
+    {
+      "id": "b232",
+      "type": "paragraph",
+      "ko": "뤼실: 모리스, 모리스, 왜 내게 그 일을 떠올리게 하는 거야?",
+      "de": "LUCILE: Maurice, Maurice, warum erinnerst du mich daran?",
+      "en": ""
+    },
+    {
+      "id": "b233",
+      "type": "paragraph",
+      "ko": "모리스: 어느 날 내가 그 꽃을 향해 뛰어들었지 — 너는 비명을 질렀어 — 오, 아직도 그 소리가 들려.",
+      "de": "MAURICE: Eines Tages stürzte ich nach der Blume - du stießest einen Schrei aus - oh, ich höre ihn noch.",
+      "en": ""
+    },
+    {
+      "id": "b234",
+      "type": "paragraph",
+      "ko": "뤼실 (가슴에 손을 얹으며): 오, 아직도 여기서 그 줄기가 꺾이던 느낌이 남아 있어.",
+      "de": "LUCILE (legt ihre Hand aufs Herz): O, noch fühle ich hier, wie der Stängel gebrochen ward.",
+      "en": ""
+    },
+    {
+      "id": "b235",
+      "type": "paragraph",
+      "ko": "모리스: 나는 의기양양하게 네게 백합을 가져다주었지 — 너는 그것을 가슴에 품었어. 그리고 말했지. ‘네가 우리의 꿈을 죽였어.’ 나는 너를 위로할 수 없었어 — 너는 정원을 뛰쳐나가 황야로 달려갔지. — 다음 날 아침 네 방으로 찾아갔을 때 — 너는 깊이 슬퍼하고 있었고 — 백합은 이미 꽃병 속에서 시들어가고 있었어. — 흐느끼며 네 발아래 엎드렸지만 — 너는 단호했지 — 그때 네 안에서 무슨 일이 일어났었는지 나는 결코 알지 못했어.",
+      "de": "MAURICE: Ich brachte dir triumphierend die Lilie - Du drücktest sie ans Herz. Dann sagtest du: «Du hast unsren Traum getötet.» Ich konnte dich nicht trösten — du liefest aus dem Park auf die Heide. - Am andern Morgen suchte ich dich in deinem Zimmer - du warst tief traurig — die Lilie schon welkend in einer Vase. — Schluchzend fiel ich zu deinen Füßen - du bliebst unerbittlich - ich habe nie erfahren, was damals in dir vorgegangen war.",
+      "en": ""
+    },
+    {
+      "id": "b236",
+      "type": "paragraph",
+      "ko": "뤼실 (넋을 잃은 듯 그를 바라보며): 네가 내 영혼의 꽃을 꺾어 버린 것만 같았어.",
+      "de": "LUCILE (ihn wie entgeistert anblickend): Es schien mir, als ob du die Blume meiner Seele gebrochen hättest.",
+      "en": ""
+    },
+    {
+      "id": "b237",
+      "type": "paragraph",
+      "ko": "모리스: 그 꽃은 내 것이 아니냐?",
+      "de": "MAURICE: Gehört diese Blume nicht mir?",
+      "en": ""
+    },
+    {
+      "id": "b238",
+      "type": "paragraph",
+      "ko": "뤼실: 그래, 온전히 오빠 거야.",
+      "de": "LUCILE: Ja, vollkommen.",
+      "en": ""
+    },
+    {
+      "id": "b239",
+      "type": "paragraph",
+      "ko": "모리스: 오, 그때의 그 백합이 다시 피어나고 있어. 세 갈래 불꽃을 뤼실의 심장 속으로 던지고 있어.",
+      "de": "MAURICE: O, die Lilie von damals, sie blüht wieder; sie wirft ihre drei Flammen in Luciles Herz.",
+      "en": ""
+    },
+    {
+      "id": "b240",
+      "type": "paragraph",
+      "ko": "뤼실 (숨 가쁘게): 그만해!",
+      "de": "LUCILE (atemlos): Schweige!",
+      "en": ""
+    },
+    {
+      "id": "b241",
+      "type": "paragraph",
+      "ko": "모리스: 영혼의 언어가 신성모독이란 말이냐? 천사들도 지상에서 사랑하기 위해 육신을 입지 않았느냐! 너는 내게 모든 것이다 — 우리의 사랑은 — 누이의 사랑과 — 아내의 사랑과 — 연인의 사랑을 모두 품고 있어 — 너는 — 언제나 그러했듯 — 나의 뤼실이다. (그녀의 손을 잡으며) :",
+      "de": "MAURICE: Ist die Sprache der Seele eine Lästerung? Haben die Engel nicht Leibesform angenommen, um auf Erden zu lieben! Du bist mir alles - unsere Liebe schließt ein die Liebe - der Schwester - der Frau - der Geliebten — du bist - was du immer warst — meine Lucile (ihre Hände ergreifend) :.",
+      "en": ""
+    },
+    {
+      "id": "b242",
+      "type": "paragraph",
+      "ko": "뤼실 [(미동도 없이 황홀경에 빠진 듯 내맡기며) :]: 오... 우리 영혼의 심연이여!",
+      "de": "LUCILE [ (unbeweglich, lässt es wie in Ekstase geschehen) :]: O ... der Abgrund unserer Seelen!",
+      "en": ""
+    },
+    {
+      "id": "b243",
+      "type": "paragraph",
+      "ko": "(모리스가 그녀에게 초상화와 편지를 보여 준다.) :",
+      "de": "(Maurice zeigt ihr Bild und Brief.) :",
+      "en": ""
+    },
+    {
+      "id": "b244",
+      "type": "paragraph",
+      "ko": "뤼실 (기쁨의 외침을 지르며): 오빠가 내 비밀을 알고 있구나 — 그렇다면 그것을 내게서 빼앗아 간 분은 하느님이야.",
+      "de": "LuciLe (mit einem Freudenruf): Du kennst mein Geheimnis - dann ist es Gott, der es mir entrissen hat.",
+      "en": ""
+    },
+    {
+      "id": "b245",
+      "type": "paragraph",
+      "ko": "모리스: 내가 너를 사랑하듯 — 너도 나를 사랑하느냐?",
+      "de": "MAURICE: Du liebst mich - wie ich dich liebe?",
+      "en": ""
+    },
+    {
+      "id": "b246",
+      "type": "paragraph",
+      "ko": "뤼실: 나는 이 사랑 속에서 살고 — 이 사랑 속에서 숨 쉬며 — 이 사랑 속에서 기꺼이 죽을 거야. — 오빠가 원하는 곳이라면 어디든 나를 데려가 줘.",
+      "de": "LUCILE: Ich lebe in dieser Liebe - ich atme in ihr- ich werde mit Freude in ihr sterben. - Führe mich hin, wohin du willst.",
+      "en": ""
+    },
+    {
+      "id": "b247",
+      "type": "paragraph",
+      "ko": "모리스: 낡은 세계가 우리에게 무슨 소용이 있겠느냐 — 신세계로 가자. — 우리 같은 사랑은 스스로 새로운 세계를 창조할 것이다 — 대양 너머로 가자.",
+      "de": "MAURICE: Was brauchen wir noch die alte Welt - Gehen wir in die neue. - Eine Liebe wie die unsere wird sich neue Welten schaffen - Gehen wir jenseits des Ozeans.",
+      "en": ""
+    },
+    {
+      "id": "b248",
+      "type": "paragraph",
+      "ko": "뤼실: 그래, 가자 — 이 지상은 우리의 사랑에는 너무 좁아. 배 한 척을 타고 — 대양으로.",
+      "de": "LUCILE: Ja gehen wir - diese Erde ist zu klein für unsere Liebe. Ein Schiff - auf den Ozean.",
+      "en": ""
+    },
+    {
+      "id": "b249",
+      "type": "paragraph",
+      "ko": "(거리에서 소란이 들린다)",
+      "de": "(Lärm auf der Straße)",
+      "en": ""
+    },
+    {
+      "id": "b250",
+      "type": "paragraph",
+      "ko": "모리스: 지금 당장 떠날 수 있어. 역마차를 준비시키마. 브르타뉴인 클럽 근처 모퉁이에서 나를 기다려. 윌리아크가 너를 그곳으로 안내할 거야. 그도 우리와 함께 간다.",
+      "de": "MAURICE: Wir können jetzt fliehen. Ich werde einen Postwagen anspannen lassen. Erwarte mich an der Ecke, nahe dem Klub der Bretagner. Ulliac wird dich hinführen. Er kommt mit uns.",
+      "en": ""
+    },
+    {
+      "id": "b251",
+      "type": "paragraph",
+      "ko": "뤼실: 하지만 빠져나가려면 변장이 필요해. (공작부인의 도미노를 집어 든다.) : 이걸 입으면 사람들이 나를 공작부인으로 알 거야. (도미노를 몸에 두르고 가면을 손에 쥔다.) : 어리석음의 가면 — 하지만 — 이 아래서 죽음이 나를 덮친다 해도 좋아. 이 가면 아래서 나는 더 이상 뤼실이 아니야 — 새로운 세계에서 모리스의 연인이야.",
+      "de": "LUCILE: Doch ich brauche eine Verkleidung, um wegzukommen. (Ergreift den Domino der Herzogin.) : In dieser wird man mich für die Herzogin halten. (Sie hält sich in den Domino und hält die Maske in der Hand.) : Maske der Torheit - doch - mag mich unter ihr der Tod treffen Unter ihr bin ich nicht mehr Lucile - ich bin Maurices Geliebte in einer neuen Welt.",
+      "en": ""
+    },
+    {
+      "id": "b252",
+      "type": "paragraph",
+      "ko": "(가면을 쓰고 모리스와 팔짱을 낀 채 문으로 걸어간다. 두 사람이 문가에 멈춰 서는데 — 풀장스가 들어와 두 사람을 지켜본다.) :",
+      "de": "(Legt die Maske an, geht mit Maurice Arm in Arm zur Türe; sie bleiben in der Türe stehn - Fulgence tritt ein und beobachtet die beiden.) :",
+      "en": ""
+    },
+    {
+      "id": "b253",
+      "type": "paragraph",
+      "ko": "모리스 (문가에서): 얼마나 큰 행복인가! 이제 잠시뿐이야. 우리는 유럽을 떠나 곧 신세계에 닿을 것이다. (그는 퇴장한다.) :",
+      "de": "MAURICE (in der Tür): Welches Glück! Noch kurze Zeit. Wir werden Europa verlassen und bald in der Neuen Welt sein. (Er geht ab.) :]",
+      "en": ""
+    },
+    {
+      "id": "b254",
+      "type": "heading",
+      "ko": "제9장",
+      "de": "Neunte Szene",
+      "en": ""
+    },
+    {
+      "id": "b255",
+      "type": "paragraph",
+      "ko": "뤼실. 풀장스.",
+      "de": "Lucile. Fulgence.",
+      "en": ""
+    },
+    {
+      "id": "b256",
+      "type": "paragraph",
+      "ko": "뤼실은 풀장스를 보자 벽난로 쪽으로 몸을 돌려 그곳에 기대어 선다. 그 밖에는 마치 방어하는 듯한 자세를 취하고 있다.",
+      "de": "Als Lucile Fulgence erblickt, wendet sie sich zu dem Kamin und bleibt dort, sich stützend stehen. Im Übrigen in einer Haltung, die wie Verteidigung ist.",
+      "en": ""
+    },
+    {
+      "id": "b257",
+      "type": "paragraph",
+      "ko": "풀장스: 부인, 그 가면은 필요 없습니다. 저는 당신을 압니다. 당신의 고귀함이 숨어 있는 그 광대 가면을 쓰고 계신 모습을 자주 보았으니까요. 당신이 공작부인이라는 것도, 모리스가 당신을 기다리고 있다는 것도 알고 있습니다. 그를 만나러 가셔도 좋습니다. 하지만 그 전에 제 말을 먼저 들으셔야 합니다. 당신은 저를 당신의 집에 맞아들여 주셨습니다. 저는 당신께 제 마음과 저와 모리스의 운명을 맡겼습니다. 당신은 가장 고귀한 수호자처럼 제게 미소 지어 주셨지요. 당신의 미소는 기만이었고, 당신의 환대는 배신이었습니다.",
+      "de": "FULGENCE: Gnädige Frau; Sie brauchten diese Maske nicht: Ich kenne Sie; ich habe Sie oft in dieser Narrenmaske gesehen, unter der sich Ihre Hoheit verbirgt. Ich weiß, dass Sie die Herzogin sind, und dass Maurice Sie erwartet. Sie mögen ihn finden. Doch vorher sollen Sie noch mich anhören. Sie haben mich in Ihrem Hause empfangen. Ich habe Ihnen mein Herz, mein und Maurices Schicksal anvertraut. Sie haben mir zugelächelt, wie die edelste der Beschützerinnen. Ihr Lächeln war Trug, Ihre Gastfreundschaft Verrat.",
+      "en": ""
+    },
+    {
+      "id": "b258",
+      "type": "paragraph",
+      "ko": "(뤼실이 그녀에게 다가간다. 침묵의 정적...) :",
+      "de": "(Lucile nähert sich ihr. Pause in Schweigen ...) :",
+      "en": ""
+    },
+    {
+      "id": "b259",
+      "type": "paragraph",
+      "ko": "공작부인, 당신은 저를 잘못 알고 계십니다. 저는 겉으로 자주 보이는 그런 여자가 아닙니다. 저 역시 저 자신을 감추기 위해 가면이 필요합니다. 물론 당신과는 다른 가면이지요. — 저는 제 감정을 감출 가면이 필요합니다... 아십니까, 저는 이 남자를 사랑합니다 — 그를 위해 기꺼이 제 자존심을 제물로 바치려 했을 만큼 사랑합니다 — 그전에는 단 한 번도 어떤 남자를 진정으로 사랑한 적이 없습니다. 그를 사랑합니다. 제게 그는 온 세계입니다. 그런데 당신에게 그는 무엇입니까? 한낱 변덕이지요 —! 오, 그 변덕이 제게서 — 제 모든 것을 빼앗아 가고 있습니다. (침묵) : 대답해 보십시오. 적어도 당신이 그를 사랑한다고, 나도, 당신의 남편도, 당신의 명예와 의무도 짓밟아 버린 것이 바로 당신의 사랑 때문이라고 말해 주십시오. 오, 그 한마디만 제게 해 주십시오 — 그런 다음 그 가면을 벗으십시오 — 제 심장은 피를 흘리겠지만, 어쩌면 용서의 길을 찾을 수 있을지도 모릅니다.",
+      "de": "Herzogin, Sie verkennen mich; ich bin nicht, die ich oft scheine. Ich brauche auch eine Maske um mich zu verbergen. Allerdings eine andre als Sie. - Ich brauche eine Maske für meine Gefühle ... Wissen Sie es, ich liebe diesen Mann - liebe ihn, dass ich ihm willig meinen Stolz zum Opfer bringen wollte - ich habe nie einen Mann vorher wahrhaft geliebt. Ihn liebe ich. Für mich ist er die Welt; was kann er für Sie sein? Eine Laune -! O diese Laune, sie nimmt mir — mein Alles. (Schweigen) : Antworten Sie mir doch. Sagen Sie mir doch wenigstens, dass Sie ihn lieben, dass es Ihre Liebe ist, um die Sie mit Füßen treten, mich und Ihren Gemahl, Ihre Ehre und Ihre Pflicht. O sagen Sie mir dieses eine Wort -; dann nehmen Sie diese Maske ab - mein Herz wird bluten; aber es wird vielleicht den Weg zur Vergebung finden.",
+      "en": ""
+    },
+    {
+      "id": "b260",
+      "type": "paragraph",
+      "ko": "(뤼실이 고개를 돌린다.) :",
+      "de": "(Lucile wendet den Kopf.) :",
+      "en": ""
+    },
+    {
+      "id": "b261",
+      "type": "paragraph",
+      "ko": "... 침묵하시는군요 — 말할 용기가 없으시군요 — 자신이 무엇을 느끼는지, 자신이 누구인지 고백할 용기가 없으시군요 —... 얼음 같은 침묵을 — 제게 보여 주시는군요. 좋습니다, 모리스와 함께 가십시오 — 하지만 자신의 감정을 비겁하게 숨기지 않는 한 여인의 말을 들으십시오. 당신과 모리스 위에는 결코 행복이 깃들지 않을 것입니다 — 다른 영혼을 죽임으로써 행복을 세울 수는 없으니까요. 당신은 내 연인과 함께 세상에 대한 나의 믿음마저 빼앗아 가고 있습니다. 그것은 행복을 가져다주지 못합니다. 대양 위에서도, 미국에서도 — 그것은 저주를 동반할 뿐입니다. — (그녀는 퇴장한다.) :",
+      "de": "... Sie schweigen — Sie wagen es nicht, zu sprechen — Sie finden nicht den Mut, zu bekennen, was Sie fühlen und wer Sie sind - ... Eisiges Schweigen - zeigen Sie mir. Nun gehen Sie mit Maurice - Aber hören Sie von einer Frau, die ihre Gefühle nicht mutlos verbirgt, dass über Ihnen und Maurice kein Glück walten werde - das begründet man nicht, indem man eine andre Seele tötet. Sie nehmen mir mit meinem Geliebten meinen Glauben an die Welt. Das bringt nicht Glück, nicht auf dem Ocean, nicht in Amerika - das führt den Fluch mit sich. - (Sie geht ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b262",
+      "type": "heading",
+      "ko": "제10장",
+      "de": "Zehnte Szene",
+      "en": ""
+    },
+    {
+      "id": "b263",
+      "type": "paragraph",
+      "ko": "뤼실, 처음에는 혼자, 이어서 반란군 무리의 지도자.",
+      "de": "Lucile, zuerst allein, dann der Führer eines Trupps Rebellen.",
+      "en": ""
+    },
+    {
+      "id": "b264",
+      "type": "paragraph",
+      "ko": "뤼실 (혼자, 여전히 벽난로 옆에서 가면을 벗으며): 그녀가 그를 이토록 사랑하고 있었구나... 그리고 내가 그를 그녀에게 넘겨주었지. 마지막 베일마저 벗겨졌어. — 그녀의 저주가 복수의 영처럼 나를 따라다닐 거야. — 내가 그녀의 연적이 되어야 하다니 —! 모리스와 나는 어찌 되어야 하는가? 우리가 서로 사랑해도 되는가? 천상의 세계를 잃지 않고서는 사랑의 정상에 올랐다가 욕망의 심연으로 떨어질 수 없는 법. — 그래서는 안 돼. 나는 사랑하는 연인으로 모리스 곁에 살 수 없어. 그의 영혼의 수호녀이거나, 그의 아내이거나. 둘 다는 불가능해. (긴 의자에 주저앉아 두 손으로 머리를 감싼다.) : 어떻게 해야 하는가. 하느님, 저를 도와주소서.",
+      "de": "LUCILE (allein, immer noch am Kamin, nimmt die Maske ab): So also liebt sie ihn ... Und ich habe ihn ihr gegeben. Hinweg auch der letzte Schleier. - Ihr Fluch müsste mir wie ein Rachegeist folgen; - ich müsste ihre Nebenbuhlerin werden -! Was soll aus Maurice und mir werden? Dürfen wir uns lieben. Man erklimmt nicht die Höhen der Liebe, um in den Abgrund der Lust zu fallen, ohne dass die himmlischen Welten verloren gehen. - Es darf nicht sein; ich darf Maurice nicht liebend zur Seite leben. Entweder seine Seelenhüterin, oder seine Frau. Beides ist nicht möglich (sinkt auf die Chaiselongue und bedeckt den Kopf mit den Händen) :. Was soll geschehen. Gott helfe mir.",
+      "en": ""
+    },
+    {
+      "id": "b265",
+      "type": "paragraph",
+      "ko": "(거리의 소란. 무장한 반란군 무리가 들이닥친다. 지도자가 앞장선다. 일부는 국민방위대 복장이고, 나머지는 누더기 차림에 총, 군도, 창으로 무장하고 있다. 뤼실은 본능적으로 다시 가면을 쓰고 무대 한가운데 선다.)",
+      "de": "(Lärm auf der Straße. Trupp bewaffneter Rebellen tritt ein. Führer an der Spitze. Die einen in der Kleidung der Nationalgarde; die andern in Lumpen, mit Flinten, Säbeln, Piken bewaffnet. Lucile hat die Maske wie instinktiv wieder angelegt, stellt sich in die Mitte der Bühne.)",
+      "en": ""
+    },
+    {
+      "id": "b266",
+      "type": "paragraph",
+      "ko": "반란군 지도자: 오스트리아 여자의 첩자가 저기 있다. 저것이 귀족 놈들의 배짱이다. 여기가 그들의 본거지다. 저 공작부인을 체포하라.",
+      "de": "DER FÜHRER DER REBELLEN: Da ist die Spionin der Österreicherin. Das ist der Mut der Aristokraten. Da ihr Hauptlager. Nehmt diese Herzogin fest.",
+      "en": ""
+    },
+    {
+      "id": "b267",
+      "type": "paragraph",
+      "ko": "(반란군들이 뤼실을 둘러싸고, 지도자가 그녀에게 다가간다.) :",
+      "de": "(Die Rebellen umringen Lucile; der Führer wendet sich an sie.) :",
+      "en": ""
+    },
+    {
+      "id": "b268",
+      "type": "paragraph",
+      "ko": "공작부인, 당신은 우리의 포로요. 시청으로 함께 가야 하오. 거기서 민중의 법정 앞에 서서 여기서 벌어진 모든 일에 대해 해명해야 할 것이오.",
+      "de": "Herzogin, Sie sind unsere Gefangene. Folgen Sie uns ins Rathaus. Sie werden dort vor dem Gericht des Volkes sich rechtfertigen über alles, was hier vorgegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b269",
+      "type": "paragraph",
+      "ko": "(뤼실은 침착하게 서 있다.)",
+      "de": "(Lucile bleibt ruhig.)",
+      "en": ""
+    },
+    {
+      "id": "b270",
+      "type": "paragraph",
+      "ko": "붙잡아라.",
+      "de": "Ergreift sie.",
+      "en": ""
+    },
+    {
+      "id": "b271",
+      "type": "paragraph",
+      "ko": "(반란군들이 서로 의논한다.)",
+      "de": "(Die Rebellen beraten.)",
+      "en": ""
+    },
+    {
+      "id": "b272",
+      "type": "paragraph",
+      "ko": "첫 번째 반란군 [(옆 사람에게) :]: 나는 못 하겠어!...",
+      "de": "ERSTER REBELL [ (seinem Nachbar) :]: Ich wag es nicht! ...",
+      "en": ""
+    },
+    {
+      "id": "b273",
+      "type": "paragraph",
+      "ko": "두 번째 반란군: 유령처럼 보여.",
+      "de": "ZWEITER REBELL: Sie sieht aus wie ein Gespenst.",
+      "en": ""
+    },
+    {
+      "id": "b274",
+      "type": "paragraph",
+      "ko": "세 번째 반란군: ... 에이, 그저 사육제 가면일 뿐이야.",
+      "de": "DRITTER REBELL: ... Ach, nur wie eine Karnevalsmaske.",
+      "en": ""
+    },
+    {
+      "id": "b275",
+      "type": "paragraph",
+      "ko": "지도자: 가면을 벗으시오, 그렇지 않으면 내가 직접 벗기겠소.",
+      "de": "DER FÜHRER: Die Maske ab, oder ich werde sie Ihnen abreißen.",
+      "en": ""
+    },
+    {
+      "id": "b276",
+      "type": "paragraph",
+      "ko": "(뤼실이 가면을 벗고 도미노도 벗어 던진다. 창백한 얼굴에 하늘색 드레스 차림이다.) :",
+      "de": "(Lucile nimmt die Maske ab, wirft auch den Domino ab, bleich, im himmelblauen Kleid.) :",
+      "en": ""
+    },
+    {
+      "id": "b277",
+      "type": "paragraph",
+      "ko": "모두 (놀라며 뒤로 물러선다): 공작부인이 아니잖아.",
+      "de": "ALLE (treten erstaunt zurück): Nicht die Herzogin.",
+      "en": ""
+    },
+    {
+      "id": "b278",
+      "type": "paragraph",
+      "ko": "뤼실: 오, 나를 죽여 주세요. 당신들에게 감사하겠습니다.",
+      "de": "LUCILE: O tötet mich; ich werde euch dankbar sein.",
+      "en": ""
+    },
+    {
+      "id": "b279",
+      "type": "paragraph",
+      "ko": "지도자: 당신은 누구요?",
+      "de": "DER FÜHRER: Wer sind sie?",
+      "en": ""
+    },
+    {
+      "id": "b280",
+      "type": "paragraph",
+      "ko": "반란군들: 누구 — 누구시오?",
+      "de": "DIE REBELLEN: Wer - wer sind Sie?",
+      "en": ""
+    },
+    {
+      "id": "b281",
+      "type": "paragraph",
+      "ko": "뤼실 (당당한 눈빛으로 사내들을 바라보며): 내가 누구냐고요? 당신들이 조국을 위해 죽었을 것처럼, 자신의 사랑을 위해 죽고자 하는 한 여인입니다.",
+      "de": "LUCILE (mit trotzigem Blick die Männer ansehend): Wer ich bin? Eine Frau, die sterben will für ihre Liebe, wie Ihr für Euer Vaterland gestorben wäret.",
+      "en": ""
+    },
+    {
+      "id": "b282",
+      "type": "paragraph",
+      "ko": "지도자 (모자를 벗으며): 당신은 자유요.",
+      "de": "DER FÜHRER (mit entblößtem Haupt): Sie sind frei.",
+      "en": ""
+    },
+    {
+      "id": "b283",
+      "type": "paragraph",
+      "ko": "(모든 사내들이 모자를 벗는다.) :",
+      "de": "(Alle Männer ziehen die Mützen ab.) :",
+      "en": ""
+    },
+    {
+      "id": "b284",
+      "type": "paragraph",
+      "ko": "우리는 민중을 증오하는 자들을 심판하지만, 사랑하는 자들에게는 경의를 표하오.",
+      "de": "Wir richten die, welche das Volk hassen; wir haben Achtung vor denen, welche lieben.",
+      "en": ""
+    },
+    {
+      "id": "b285",
+      "type": "paragraph",
+      "ko": "뤼실 (절망적인 몸짓으로): 수녀원으로! 그래, 수녀원으로. (그녀는 빠른 걸음으로 퇴장한다.)",
+      "de": "LUCILE (mit einer Gebärde der Verzweiflung): Ins Kloster! Ja, ins Kloster. (Sie geht mit schnellen Schritten ab.)",
+      "en": ""
+    }
+  ]
+}

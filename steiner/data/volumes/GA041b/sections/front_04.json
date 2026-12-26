@@ -1,0 +1,585 @@
+{
+  "ga": "GA041b",
+  "section_id": "front_04",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "현교적 신지학과 밀교적 신지학",
+    "de": "Key_02",
+    "en": "Key_02"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "2. 현교적 신지학과 밀교적 신지학",
+      "de": "2. Exoterische und esoterische Theosophie",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "현재의 신지학회가 아닌 것.",
+      "de": "Was die gegenwärtige Theosophische Gesellschaft nicht ist.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "질문자: 그렇다면 현재의 신지학 가르침은 불교의 부흥도 아니며, 신플라톤주의 신지학의 단순한 재현도 아닙니까?",
+      "de": "Frag.: Es sind also die theosophischen Lehren der Gegenwart weder eine Wiederbelebung des Buddhismus, noch sind sie eine bloße Wiedergabe der neuplatonischen Theosophie?",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "신지학자: 그렇지 않습니다. 이 질문에 대해서는 J. D. 벅(Buck) 박사의 «신지학»에 관한 강연을 인용하는 것보다 더 나은 대답을 드릴 수 없습니다. 이 강연은 지난 시카고 신지학 총회(1889년 4월)에서 행해진 것입니다. 살아 있는 어느 신지학자도 우리의 존경하는 벗 벅 박사만큼 신지학이 본질적으로 무엇인지를 더 잘 표현한 사람은 없습니다.",
+      "de": "Theos.: Das sind sie nicht. Es kann auf diese Frage keine bessere Antwort gegeben werden als durch Anführung eines Vortrages über «Theosophie» von Dr. J. D. Buck. Derselbe wurde bei der letzten theosophischen Generalversammlung in Chicago (April 1889) gehalten. Kein lebender Theosophist hat es besser verstanden auszudrücken, was Theosophie dem Wesen nach ist, als unser verehrter Freund Dr. Buck:",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "«신지학회는 신지학적 가르침을 보급하고 신지학적 삶을 증진할 목적으로 설립되었습니다. 현재의 신지학회는 이러한 종류의 최초의 단체가 아닙니다. 제 앞에는 1697년 런던에서 출간된 『필라델피아 학회의 신지학적 보고』라는 책이 놓여 있으며, 또 다른 책으로는 『신지학 입문, 혹은 그리스도 신비의 학문』이 있습니다. 이는 신적인 것과 자연과 창조에 관한 것이며, 마술적인 힘과 영적인 힘을 아우르는 생명의 창조적 힘들을 포함하고, 가장 숭고한 순수성과 거룩함과 복음적 완전함으로 이끄는 실천적 안내서이자, 초감각적 직관과 숨겨진 기술 및 능력 그리고 거듭남의 다른 은사들에 도달하기 위한 안내서를 이루고 있으며, 1855년 런던에서 출간되었습니다. 이 저작은 다음과 같은 헌사를 담고 있습니다.",
+      "de": "«Die Theosophische Gesellschaft ist gegründet worden zum Zwecke der Ausbreitung theosophischer Lehren und zur Förderung des theosophischen Lebens. Die gegenwärtige Theosophische Gesellschaft ist nicht die erste in ihrer Art. Es liegt mir ein Buch vor mit dem Titel: «Theosophische Mitteilungen der Philadelphian Gesellschaft, veröffentlicht in London 1697; und ein anderes mit dem Titel: «Einleitung in die Theosophie oder «Wissenschaft vom Mysterium Christ»; das ist vom Göttlichen, von der Natur und Schöpfung, umfassend auch die schaffenden Kräfte des Lebens, sowohl die magischen wie die spirituellen und bildend einen praktischen Führer zur erhabensten Reinheit, Heiligkeit und evangelischen Vollkommenheit; auch zur Erreichung des übersinnlichen Schauens, der verborgenen Künste und Fähigkeiten und anderer Gaben der Wiedergeburt; veröffentlicht in London 1855. Das Werk trägt folgende Widmung:",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "«그리스도교 세계의 모든 대학생, 단과대학 및 학교의 학생들에게, 모든 방향의 형이상학·역학·자연과학 교수들에게, 정통 신앙을 지닌 일반 교양 남녀뿐 아니라 이신론자, 아리우스파, 유니테리언, 스베덴보리파 및 기타 불명확하고 근거 없는 신앙 노선의 사람들, 온갖 종류의 합리주의자와 회의주의자들, 올바르게 사고하고 계몽된 무슬림, 유대인 및 동방 교회 신자들에게, 그리고 특히 야만 민족과 문명 민족 모두의 복음 봉사자들과 선교사들에게, 이 『신지학 입문, 곧 모든 비밀의 근원에 관한 학문』을 삼가 경건하고 사랑하는 마음으로 바칩니다.»",
+      "de": "«Allen Studenten der Universitäten, den Collegien und Schulen des Christentums; den Professoren der Metaphysik, Mechanik und Naturwissenschaft in jeder Richtung; den Männern und Frauen mit allgemeiner Bildung sowohl des orthodoxen Glaubens wie auch den Deisten, Arianern, Unitariern, Swedenborgianern und anderer unbestimmter und unbegründeter Glaubensrichtungen, den Rationalisten und Skeptikern jeder Art, den rechtdenkenden und erleuchteten Mohammedanern, Juden und orientalischen Kirchenanhängern; besonders aber den Dienern des Evangeliums und Missionaren sowohl der barbarischen wie der gebildeten Völker, sei diese Einleitung in die Theosophie oder Wissenschaft vom Grunde aller Geheimnisse ergebenst und liebevoll gewidmet.»",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "이듬해(1856년)에는 대형 8절판 600쪽 분량의 호화로운 장정으로 『신지학 잡록(Miscellen zur Theosophie)』이라는 또 다른 책이 출간되었습니다. 이 저작은 비록 500부만 인쇄되었으나 도서관과 대학들에 무료로 배포되었습니다. — 이처럼 많았던 초기의 운동들은 큰 경건함과 엄격한 도덕성, 그리고 흠잡을 데 없는 인격을 지닌 인물들에 의해 교회 권역 안에서 일어났습니다. 이러한 모든 저술은 정통적 형식을 띠고 있었습니다. 그것들은 그리스도교적 표현 방식을 사용했고, 뛰어난 교회 저술가 윌리엄 로(William Law)의 저술들과 마찬가지로 평범한 독자에게는 깊은 진지함과 참된 경건함 외에는 아무것도 눈에 띄지 않았습니다. 그것들은 모두 오직 하나의 목표, 곧 그리스도교 문헌의 더 깊은 가르침과 본래의 의도로 인도하고 신지학적 삶에 대한 표상과 느낌을 주는 것을 목표로 삼았습니다. 이 저작들은 곧 잊혀 오늘날에는 전혀 알려지지 않았습니다. 그것들은 성직자 내부의 개혁과 진정한 경건함의 도래를 시도했기 때문에 그리 환영받지 못했습니다. 그러한 모든 유토피아를 지옥 불에 태워 버리는 데는 «이단적»이라는 단 한 마디로 충분했습니다. 종교개혁 시대에 요하네스 로이힐린은 루터의 친밀하고 신실한 친구였음에도 불구하고 비슷한 시도를 했다가 똑같은 결과를 겪었습니다. 정통주의는 결코 가르침을 받거나 깨우침을 얻기를 원하지 않습니다. 이 개혁가들에게는—페스투스가 바울에게 그랬듯이—지나친 학식이 그들을 미치게 만들 수 있으며 더 나아가는 것은 위험하다는 경고가 내려졌습니다. 시대 권력의 종교적 경계에 의해 제약된 표현 방식을 지나쳐 사안의 핵심으로 다가가 보면, 우리는 이 저술들이 가장 엄밀한 의미에서 신지학적이며 오직 인간의 더 높은 본성과 영혼의 삶에 대한 인식에 관한 것임을 발견합니다. 현재의 신지학 운동은 때때로 그리스도교를 불교로 전환하려는 시도로 지칭되어 왔는데, 이는 그 단어가 자신의 공포와 위력을 상실했음을 증언할 뿐입니다. 모든 시대에 개개인들은 신지학적 가르침을 어느 정도 이해하고 그것을 자신들의 삶을 이끄는 데 받아들였습니다. 이 가르침들은 어느 한 종교에만 배타적으로 속하지 않으며, 특정한 인간 집단이나 시대에 국한되지도 않습니다. 그것은 모든 인간 영혼의 본향적 권리입니다. 정통주의라 불리는 것은 각 개인이 자신의 본성과 능력에 따라 그리고 자신의 경험에 일치하여 극복해야 합니다. 이것은 왜 신지학에서 새로운 종교를 찾는 이들이 그 신조와 의식을 헛되이 묻는지를 설명해 줄 것입니다. 신지학의 신조는 진리에 대한 헌신이며, 그 의식은 «모든 진리를 삶 속에서 실천할 만큼 소중히 여기는 것»입니다.",
+      "de": "Im folgenden Jahre (1856) ist ein anderes Buch erschienen, in Groß-Oktav, 600 Seiten stark, glänzend ausgestattet: «Miscellen zur Theosophie. Von diesem Werke sind allerdings nur 500 Exemplare gedruckt worden, die aber unentgeltlich an Bibliotheken und Universitäten verteilt wurden. — Diese früheren Bewegungen, deren es viele gab, entstanden innerhalb der kirchlichen Kreise, durch Personen von großer Frömmigkeit und Sittenstrenge und von unanfechtbarem Charakter. All solche Schriften waren in einer orthodoxen Form gehalten; sie bedienten sich der christlichen Ausdrucksweise und waren gleich den Schriften des ausgezeichneten Kirchenschriftstellers William Law für den gewöhnlichen Leser durch nichts auffallend als durch großen Ernst und wahre Frömmigkeit. Sie hatten alle nur das eine Ziel, in die tieferen Lehren und ursprünglichen Absichten des christlichen Schrifttumes einzuführen und eine Vorstellung sowie ein Gefühl vom theosophischen Leben zu geben. Diese Werke sind bald vergessen worden und heute ganz unbekannt. Sie versuchten eine Reform innerhalb der Geistlichkeit und die Herbeiführung echter Frömmigkeit, und waren darum nicht besonders beliebt. Es genügte das eine Wort «ketzerisch», um sie in der Hölle all solcher Utopien zu verbrennen. Zur Zeit der Reformation machte Johannes Reuchlin einen ähnlichen Versuch mit demselben Erfolg, obgleich er der vertraute und gläubige Freund Luthers war. Die Orthodoxie wünscht niemals unterrichtet und erleuchtet zu werden. Diesen Reformatoren wurde — gleich Paulus von Festus — bedeutet, dass zu viele Gelehrsamkeit sie verrückt machen könnte und dass es gefährlich sei, weiter zu gehen. Indem wir an der Ausdrucksweise vorübergehen, welche durch die religiösen Grenzen der Zeitmächte bedingt war, und an den Kern der Sache herantreten, finden wir diese Schriften im strengsten Sinne theosophisch und einzig auf des Menschen Erkenntnis seiner höheren Natur und seines Seelenlebens bezüglich. Die gegenwärtige theosophische Bewegung hat man zuweilen als einen Versuch bezeichnet, das Christentum in Buddhismus überzuführen, was nur bezeugt, dass das Wort seinen Schrecken und seine Macht eingebüßt hat. Einzelne Personen haben in jedem Zeitalter mehr oder weniger die theosophischen Lehren verstanden und sie in die Führung ihres Lebens aufgenommen. Diese Lehren gehören nicht einer Religion ausschließlich an, noch sind sie auf eine Menschengruppe oder Zeit beschränkt. Sie sind das Heimatrecht jeder menschlichen Seele. Was man Orthodoxie nennt, muss von jedem Einzelnen überwunden werden, je nach seiner Natur und seinen Fähigkeiten und in Übereinstimmung mit seiner Erfahrung. Das mag erklärlich machen, warum diejenigen, welche in der Theosophie eine neue Religion suchen, vergeblich fragen nach ihrem Bekenntnis und Ritual. Ihr Bekenntnis ist die Hingabe an die Wahrheit und ihr Ritual: «eine jede Wahrheit dahin zu schätzen, dass man sie ins Leben umsetzt.»",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "인류의 넓은 층위에서 형제애의 원칙이 얼마나 적게 이해되어 왔으며, 그 비범한 중요성이 얼마나 드물게 파악되어 왔는지는 신지학회에 대한 견해의 다양성과 순전히 꾸며낸 설명들에서 알 수 있습니다. 이 학회는 이미 짧고 불완전하게 시사된 바와 같이, 인류의 참된 형제 연대를 창조한다는 유일한 원칙 위에 세워졌습니다. 불교와 그리스도교 모두 그 창시자들의 뜻에 따라 형제애를 자신들의 가르침과 삶의 본질로 삼았음에도 불구하고, 이 학회는 마치 그 둘이 동시에 될 수 있기라도 한 것처럼 불교적이자 반그리스도교적이라고 중상모략을 당했습니다. 또한 신지학은 태양 아래 완전히 새로운 것, 혹은 기껏해야 새로운 이름의 가면을 쓴 낡은 신비주의로 여겨졌습니다. 이타심과 참된 형제애를 가꾸는 과제를 지닌 여러 학회들이 설립되어 다양한 이름을 지녔던 것이 사실인 것과 마찬가지로, 현재의 신지학회와 동일한 목표와 원칙을 지닌 많은 단체들이 신지학적이라 불렸던 것도 사실입니다. 그러한 모든 학회에서 본질적인 것은 동일했고 다른 모든 것은 비본질적이었습니다. 비록 많은 사람들이 바로 그 비본질적인 것에 이끌려 본질적인 것을 등한시했다는 점을 부인할 수는 없지만 말입니다.»",
+      "de": "Wie wenig man in größeren Kreisen der Menschheit den Grundsatz der Brüderlichkeit verstanden hat, und wie selten man seine außerordentliche Wichtigkeit erfasst hat, das kann man aus der Verschiedenheit der Meinungen und den rein erfundenen Erklärungen über die Theosophische Gesellschaft entnehmen. Diese Gesellschaft ist auf dem einzigen Grundsatz aufgebaut worden, einen wahren Bruderbund der Menschheit zu schaffen, wie bereits kurz und unvollkommen angedeutet worden ist. Sie wurde als buddhistisch und antichristlich angeschwärzt, wie wenn sie beides auf einmal sein könnte, da doch sowohl der Buddhismus wie das Christentum im Sinne ihrer Stifter die Brüderlichkeit zum Wesentlichen ihrer Lehre und ihres Lebens gemacht haben. Auch hat man Theosophie als etwas völlig Neues unter der Sonne angesehen oder bestenfalls als alten Mystizismus in der Maske eines neuen Namens. Ebenso wie es wahr ist, dass mancherlei Gesellschaften gegründet worden sind mit der Aufgabe, die Selbstlosigkeit und wahre Brüderlichkeit zu pflegen und verschiedene Namen getragen haben, ebenso wahr ist es, dass viele theosophisch genannt worden sind, welche mit der gegenwärtigen gleiche Ziele und Grundsätze haben. Bei allen solchen Gesellschaften ist das Wesentliche gleich gewesen und alles andere ist unwesentlich gewesen, obgleich nicht geleugnet werden soll, dass viele Menschen gerade durch das Unwesentliche angezogen worden sind und das Wesentliche außer Acht gelassen haben.»",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "가장 존경받고 진지한 신지학자들 가운데 한 분에게서 나온 이 말씀보다 위의 질문에 더 훌륭하고 절실한 대답은 주어질 수 없을 것입니다.",
+      "de": "Es könnte keine bessere und eindringlichere Antwort auf obige Frage gegeben werden, die von einer Persönlichkeit herrührt, welche zu den geschätztesten und ernstesten Theosophisten zählt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "질문자: 신지학은 불교의 가르침 외에 어떤 인생관을 신봉하거나 따릅니까?",
+      "de": "Frag.: Welcher Lebensansicht huldigt die Theosophie oder befolgt sie außer der buddhistischen Lehre?",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "신지학자: 어느 하나도 아니며, 또한 모든 것입니다. 신지학은 어느 특정한 개별 종교나 철학을 특별히 신봉하지 않으며, 모든 것 안에서 선한 것을 찾고자 합니다. 그러나 여기서도 다시 말해야 할 것은, 다른 모든 고대의 인생관과 마찬가지로 신지학도 현교적 부분과 밀교적 부분으로 나뉜다는 점입니다.",
+      "de": "Theos.: Keiner und allen. Sie huldigt keiner einzelnen Religion oder Philosophie im Besonderen; sie sucht in jeder das Gute zu finden. Aber auch hier wieder muss gesagt werden, dass wie alle andern alten Lebensansichten Theosophie in exoterische und esoterische Glieder zerfällt.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "질문자: 둘 사이의 차이는 무엇입니까?",
+      "de": "Frag.: Welches ist zwischen beiden der Unterschied?",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "신지학자: 일반적으로 신지학회의 회원들은 학회의 세 가지 목표 중 하나 이상을 따를 의향이 있는 한, 어떤 종교나 철학을 신봉하든, 혹은 원한다면 아무것도 신봉하지 않든 완전히 자유롭습니다. 학회는 박애적이고 학문적인 단체로서, 형제애의 이념을 이론적 방식이 아니라 실천적 방식으로 보급하고자 합니다. 회원들이 그리스도교도이든 무슬림이든, 유대인이든 페르시아인이든, 불교도이든 브라만이든, 심령주의자이든 유물론자이든 상관없습니다. 그러나 모든 회원은 박애가이거나 아리아 문헌 또는 다른 문헌을 연구하는 학도·연구자이거나, 심령 영역의 연구자여야 합니다. 요컨대 그는 할 수 있는 한 학회의 목표 중 적어도 하나를 실현하기 위해 일하려고 노력해야 합니다. 그렇지 않다면 회원이 될 이유가 없습니다. 현교적 학회의 대다수 회원들은 이러한 상황에 있으며, 이들은 «소속» 회원과 «비소속» 회원으로 이루어져 있습니다. (1) «소속» 회원이란 신지학회의 특정 지부에 속한 회원을 말하며, «비소속» 회원이란 학회 전반에 속하여 본부(마드라스 아디아르)로부터 직접 회원증을 받았으나 어느 지부나 로지에도 연결되지 않은 회원을 말합니다. 이들은 진정한 신지학자가 될 수도 있고 그렇지 않을 수도 있습니다. 그들은 학회에 가입함으로써 회원이 됩니다. 그러나 학회는 사물의 신적 토대에 대한 감각이 없거나, 오직 자기 자신의 종파적이고 이기적인 관점에서만 신지학을 이해하는 사람을 신지학자로 만들 수는 없습니다. «아름다운 일을 행하는 자가 아름답다»는 말은 이 경우에 «신지학을 행하는 자가 신지학자다»로 바꿀 수 있을 것입니다.",
+      "de": "Theos.: Die Mitglieder der Theosophischen Gesellschaft im Allgemeinen sind darinnen völlig frei, zu welcher Religion oder Philosophie sie sich bekennen oder ob zu gar keiner, falls sie solches vorziehen, vorausgesetzt, dass sie eines oder mehrere der drei Ziele der Gesellschaft zu befolgen geneigt sind. Die Gesellschaft ist eine philanthropische und wissenschaftliche, welche die Idee der Brüderlichkeit in praktischer statt in theoretischer Art zu verbreiten sucht. Die Anhänger mögen Christen oder Muselmänner, Juden oder Perser, Buddhisten oder Brahmanen, Spiritualisten oder Materialisten sein, das tut nichts zur Sache; aber jedes Mitglied muss entweder Philanthrop oder Schüler, Forscher in der arischen oder einer andern Literatur sein, oder ein solcher auf psychischem Gebiete. Kurz gesagt, er soll sich bestreben, so viel er kann, an der Verwirklichung wenigstens eines der Ziele der Gesellschaft zu arbeiten. Im andern Falle liegt kein Grund vor, Mitglied zu werden. In dieser Weise verhält es sich mit der Mehrzahl der Mitglieder der exoterischen Gesellschaft, die aus «angeschlossenen» und «nicht angeschlossenen» Mitgliedern besteht. 1 Unter einem «angeschlossenen» Mitglied versteht man ein solches, welches einem besonderen Zweig der Theosophischen Gesellschaft angehört. Unter einem «nicht angeschlossenen» aber ein solches, das zur Gesellschaft im Allgemeinen gehört, das sein Diplom unmittelbar vom Hauptquartier (Adyar, Madras) hat, aber mit keinem Zweige oder keiner Loge in Verbindung steht. Diese mögen nun wirkliche Theosophisten werden oder auch nicht; Mitglieder sind sie kraft ihres Eintrittes in die Gesellschaft. Aber die letztere kann aus jemand keinen Theosophisten machen, der keinen Sinn hat für die göttliche Grundlage der Dinge, oder der die Theosophie nur von seinem eigenen sektiererischen und egoistischen Standpunkte aus versteht. «Schön ist, wer Schönes treibt», könnte in diesem Falle umgewandelt werden in «Theosophist ist, wer die Theosophie treibt».",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "heading",
+      "ko": "신지학자와 신지학회 회원.",
+      "de": "Theosophisten und Mitglieder der Theosophischen Gesellschaft.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "질문자: 제가 올바르게 이해했다면 이것은 일반(평신도) 회원들에게 해당되는군요. 그렇다면 신지학의 밀교적 연구를 추구하는 이들은 어떻습니까? 그들은 진정한 신지학자입니까?",
+      "de": "Frag.: Dies hat für die Laien-Mitglieder Bedeutung, wenn ich richtig verstehe. Was gilt nun von denen, welche das esoterische Studium der Theosophie verfolgen; sind dies wirkliche Theosophisten?",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "신지학자: 스스로 그러함을 증명하기 전까지는 반드시 그렇다고 할 수 없습니다. 그들은 내부 그룹에 들어와 오컬트 단체의 규칙을 할 수 있는 한 최대한 따르겠다고 서약했습니다. 이것은 어려운 일입니다. 왜냐하면 맨 첫 번째 규칙이 자기 자신의 인격성을 완전히 비우는 것이기 때문입니다. 즉, 서약한 회원은 완전한 이타주의자가 되어 결코 자기 자신을 생각하지 말아야 하며, 밀교적 모임의 동료 형제들뿐만 아니라 모든 동료 피조물의 복지를 생각하는 앞에서 자신의 허영과 모든 교만을 잊어야 합니다. 밀교적 지침이 그에게 유익하려면, 그는 모든 사람에 대한 자신의 의무를 다하면서 모든 방면에서 자기 포기의 삶, 곧 자기 부정과 엄격한 도덕성의 삶을 실천해야 합니다. 신지학회 안의 소수의 진정한 신지학자들은 바로 이러한 회원들 가운데 있습니다. 그러나 그렇다고 해서 신지학회와 내부 모임 바깥에는 신지학자가 없다고 주장하려는 것은 결코 아닙니다. 바깥에도 신지학자들은 있으며, 보통 알려진 것보다 더 많습니다. 분명 신지학회의 일반 회원들 가운데서 발견될 수 있는 것보다 더 많습니다.",
+      "de": "Theos.: Nicht notwendig, bis sie sich selbst als solche erwiesen haben. Sie sind in die innere Gruppe eingetreten und haben sich verpflichtet, die Regeln der okkulten Körperschaft so gut zu befolgen, als sie nur irgend können. Dies ist ein schwieriges Unterfangen, da die allererste Regel in der vollkommenen Entäußerung von der eigenen Persönlichkeit besteht, das heißt, ein verpflichtetes Mitglied muss ein vollkommener Altruist werden, nimmer an sich selbst denken, und seine eigenen Eitelkeiten und allen Stolz vergessen gegenüber dem Gedanken an die Wohlfahrt seiner Mitgeschöpfe, nicht nur seiner Mitbrüder im esoterischen Kreise. Sollen die esoterischen Anleitungen ihm nützen, so muss er ein Leben der Selbstentsagung nach jeder Richtung üben, ein solches der Selbstverleugnung und strengen Moralität, indem er seine Pflichten allen Menschen gegenüber tut. Die geringe Anzahl wirklicher Theosophisten in der Theosophischen Gesellschaft sind unter diesen Mitgliedern. Damit soll aber durchaus nicht behauptet werden, dass außerhalb der Theosophischen Gesellschaft und des inneren Kreises nicht auch Theosophisten wären; es gibt deren, und mehr als man gewöhnlich weiß; gewiss mehr als unter den Laien-Mitgliedern der Theosophischen Gesellschaft gefunden werden können.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "질문자: 그렇다면 신지학회에 가입하는 것은 어떤 의미가 있습니까? 왜 거기에 가입합니까?",
+      "de": "Frag.: Was hat dann der Beitritt zur Theosophischen Gesellschaft für eine Bedeutung? Warum schließt man sich ihr an?",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "신지학자: 밀교적 가르침과 밀교 철학의 본래적 진리들을 받을 수 있고, 나아가 실제 강령이 실행될 경우 상호 부조와 상호 공감을 통해 증진될 수 있다는 이유 외에 다른 이유는 없습니다. 결합 속에 힘과 조화가 있으며, 잘 조율된 공동의 노력은 기적을 일으킬 수 있습니다. 이것이 인류가 존재한 이래 모든 결사와 학회의 비밀이었습니다.",
+      "de": "Theos.: Aus keinem anderen Grunde, als weil man esoterische Belehrungen empfangen kann und die ursprünglichen Wahrheiten der esoterischen Philosophie, und ferner, falls das wirkliche Programm ausgeführt wird, weil man gefördert wird durch wechselseitigen Beistand und gegenseitige Sympathie. In der Vereinigung liegt Kraft und Harmonie und gut geregelte gemeinsame Anstrengungen können Wunder wirken. Das ist das Geheimnis aller Vereinigungen und Gesellschaften gewesen, seit es eine Menschheit gibt.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "질문자: 하지만 잘 도야된 정신과 확고한 목적의식을 지닌 사람, 말하자면 뛰어난 활력과 인내심을 지닌 사람이 혼자 일하면서도 오컬티스트, 나아가 비의 수행자(아데프트)가 될 수 없는 이유는 무엇입니까?",
+      "de": "Frag.: Aber warum sollte ein Mensch von wohlgebildetem Geist und strenger Zielsicherheit, einer, sagen wir, von tüchtiger Energie und Standhaftigkeit nicht Okkultist und selbst Adept werden, auch wenn er allein arbeitet?",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "신지학자: 될 수는 있습니다. 하지만 천 번 중 한 번을 제외하고는 오류에 빠질 것입니다. 많은 이유 가운데 하나만 들자면, 오늘날 연금술과 중세 신지학의 비밀을 완전한 언어로 서술해 놓은 책은 단 한 권도 없습니다. 그것들은 모두 상징과 비유로 말합니다. 그리고 그 열쇠가 우리 시대 이전에 서구에서 분실되었으므로, 한 개인이 자신이 읽거나 연구하는 것의 올바른 의미를 어떻게 알 수 있겠습니까? 여기에 가장 큰 위험이 있으며, 그것은 무의식적인 흑마술이나 다소 무기력한 영매술로 이어지는 위험입니다. 입문자를 스승으로 모실 수 없는 사람은 그 위험한 연구에 손을 대지 말아야 합니다. 주의를 기울여 주변을 한 번 둘러보십시오. «문명화된» 사회의 3분의 2가 신지학, 오컬티즘, 심령주의, 혹은 카발라가 고려할 만한 것이라는 말마다 비웃는 동안, 나머지 3분의 1은 가장 다양하고 서로 대립하는 요소들로 구성되어 있습니다. 어떤 이들은 신비적인 것, 심지어 초자연적인 것(!)을 믿지만 각자 자기 방식대로 믿습니다. 다른 이들은 자기 방식대로 카발라, 심령학, 메스메리즘, 심령주의, 혹은 다른 형태의 신비주의 연구에 뛰어듭니다. 그 결과 똑같은 방식으로 사고하는 두 사람이 없고, 오컬티즘의 어떤 원칙에 대해서도 합의하는 두 사람이 없으면서도, 수많은 이들이 지혜의 정상에 올랐다고 믿고 자신들이 온전한 비의 수행자라는 생각을 세상에 심어 주려 합니다. 서구에는 오컬티즘에 대한 학문적이고 올바른 지식이 없을 뿐만 아니라—현교적 가르침 속에 일정한 법칙과 완성된 체계를 지닌 유일한 오컬티즘 영역인 참된 점성술에 대해서조차 그렇습니다—진정한 오컬티즘이 무엇을 의미하는지 짐작조차 하는 사람이 없습니다. 어떤 이들은 고대 지혜를 카발라와 유대인의 조하르(Zohar)로 한정하지만, 각자 랍비적 방법에 따른 죽은 문자에 따라 자기 식대로 해석합니다. 다른 이들은 스베덴보리나 뵈메에서 지혜의 최고 표현 형식을 보는 반면, 또 다른 이들은 메스메리즘에서 고대 마술의 위대한 비밀을 알아본다고 주장합니다. 이러한 전제 위에서 자신의 이론을 실천에 옮기는 모든 이들은 무지로 인해 흑마술로 떠밀려 갑니다. 참된 것과 거짓된 것을 구별할 수단도 방법도 없는 상황에서 이 운명을 피하는 이들은 행운아입니다.",
+      "de": "Theos.: Er kann es; aber in tausend Fällen gegenüber einem wird er in Irrtum verfallen. Denn, um nur einen der vielen Gründe zu nennen: es gibt in unseren Tagen kein Buch, welches die Geheimnisse der Alchemie und mittelalterlichen Theosophie in vollkommener Sprache zur Darstellung bringt. Sie sprechen alle in Sinnbildern und Gleichnissen; und da der Schlüssel dazu vor unserm Zeitalter im Westen verloren gegangen ist, wie kann ein Mensch die richtige Bedeutung dessen erfahren, was er liest oder studiert? Darin liegt die größte Gefahr, und zwar eine solche, die entweder zur unbewussten schwarzen Magie oder zur mehr oder weniger hilflosen Mediumschaft führt. Wer nicht einen Eingeweihten zum Meister haben kann, der sollte sich an das gefährliche Studium nicht heranmachen. Man blicke nur einmal mit Aufmerksamkeit um sich. Während zwei Drittel der «zivilisierten» Gesellschaft sich lustig macht über eine jede Bemerkung, dass Theosophie, Okkultismus, Spiritualismus oder Kabbala etwas in Betracht Kommendes sei, ist das letzte Drittel aus den verschiedenartigsten und einander entgegengesetztesten Elementen zusammengesetzt. Einige glauben an das Mystische, selbst an das Übernatürliche (!), aber ein jeder glaubt in seiner Weise. Andere stürzen sich auf eigene Art in das Studium der Kabbala, des Psychismus, des Mesmerismus, Spiritualismus oder in andere Formen des Mystizismus. Daraus ergibt sich dann, dass nicht zwei Menschen in gleicher Art denken, dass nicht zwei über irgend einen Grundsatz des Okkultismus einig sind, und dass dennoch so viele den Gipfel der Weisheit erklommen zu haben glauben und der Welt die Meinung beibringen möchten, dass sie vollgültige Adepten seien. Nicht nur, dass man im Westen keine wissenschaftliche und richtige Kenntnis von Okkultismus hat — selbst nicht von wahrer Astrologie, dem einzigen Gebiet des Okkultismus, das in seinen exoterischen Lehren bestimmte Gesetze und ein ausgebildetes System hat — sondern es hat keiner auch nur eine Ahnung davon, was wirklicher Okkultismus bedeutet. Einige begrenzen die alte Weisheit durch die Kabbala und den jüdischen Zohar, aber ein jeder erklärt diese in seiner eigenen Art gemäß dem toten Buchstaben nach rabbinischer Methode. Andere sehen in Swedenborg oder Böhme die höchsten Ausdrucksformen für die Weisheit; während wieder andere in dem Mesmerismus das große Geheimnis der alten Magie zu erkennen vorgeben. Alle diejenigen, welche auf solche Voraussetzungen hin ihre Theorie in die Praxis umsetzen, treiben durch ihre Unwissenheit der schwarzen Magie zu. Glücklich sind diejenigen, welche diesem Geschick entgehen, trotzdem weder Mittel und Wege vorhanden sind, um das Wahre von dem Falschen zu unterscheiden.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "질문자: 신지학회의 내부 모임이 밀교적 지혜의 진정한 입문자 혹은 스승들로부터 가르침을 받는다고 주장한다는 생각이 맞습니까?",
+      "de": "Frag.: Ist es richtig gedacht, dass der innere Kreis der Theosophischen Gesellschaft behauptet, seine Unterweisungen von wirklichen Eingeweihten oder Meistern der esoterischen Weisheit zu empfangen?",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "신지학자: 직접적으로는 아닙니다. 그러한 스승들의 인격적 현존은 필요하지 않습니다. 그들이 수년간 자신의 지도 아래 공부하고 온전히 그들의 봉사에 헌신한 이들에게 가르침을 주는 것으로 충분합니다. 그러면 그들은 그렇게 받은 인식을 그러한 기회를 갖지 못한 다른 이들에게 전할 수 있습니다. 참된 학문의 한 조각이 소화되지 않고 오해된 수많은 가르침보다 낫습니다. 금 1온스가 먼지 1톤보다 더 가치가 있습니다.",
+      "de": "Theos.: Nicht unmittelbar. Die persönliche Gegenwart solcher Meister ist nicht erforderlich. Es genügt, wenn sie denjenigen Unterweisungen geben, die jahrelang unter ihrer Führung studiert haben, und die sich ganz ihrem Dienst geweiht haben. Solche können dann ihre so empfangene Erkenntnis auf die anderen übertragen, die eine solche Gelegenheit nicht haben. Ein Teil der wahren Wissenschaft ist besser als eine Fülle von unverarbeiteten und missverstandenen Lehren. Eine Unze Gold ist wertvoller als eine Tonne von Staub.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "질문자: 하지만 그 1온스가 진짜 금인지 아니면 모조품인지 어떻게 알 수 있습니까?",
+      "de": "Frag.: Aber wie kann man erkennen, ob die Unze wirkliches Gold oder nur eine Nachahmung ist?",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "신지학자: 나무는 그 열매로, 인생관은 그 결과로 알 수 있습니다. 만약 우리의 반대자들이 고독한 오컬티즘 연구자가 어느 시대에든 지도해 주는 스승 없이 암모니우스 사카스나 플로티노스 같은 거룩한 비의 수행자, 혹은 이암블리코스 같은 테우르기아 수행자가 되었거나, 영매나 자기기만에 빠진 자나 사기꾼이 아니면서도 생제르맹에게서 주장되는 것과 같은 일들을 해냈다는 것을 증명할 수 있다면, 그때 우리는 우리 자신을 오해하고 있음을 인정할 것입니다. 그러나 그때까지 신지학자들은 전승된 성스러운 학문의 잘 증명된 법칙들을 따르는 편을 택할 것입니다. 화학이나 물리학에서 거의 연금술과 오컬티즘의 영역으로 넘어가는 위대한 발견을 한 신비가들이 있고, 오직 자신의 천재성의 도움으로 «신비언어»의 잃어버린 알파벳의 전부는 아니더라도 일부를 재발견하여 히브리어 양피지 두루마리를 올바르게 읽을 수 있는 이들도 있으며, 자연의 숨겨진 비밀을 놀랍게 꿰뚫어 본 선견자들도 있습니다. 그러나 이들은 모두 전문가들일 뿐입니다. 한 사람은 이론적 발명가이고, 다른 사람은 히브리어 학자 곧 카발라 전문가이며, 세 번째 사람은 새로운 형태의 스베덴보리로서, 모두 자신의 특수한 학문이나 종교 바깥에 있는 모든 것을 부인합니다. 이들 중 누구도 보편적 인류적 유익이나 민족적 유익을 이루었다고 주장할 수 없으며, 심지어 자기 자신을 위한 유익조차 거의 이루지 못했습니다. 왕립 의학·외과학회가 돌팔이라 부를 부류의 몇몇 «치유자»들을 제외하면, 누구도 자신의 학문으로 인류를 돕지 못했고 심지어 소수의 사람들에게조차 유익하지 못했습니다. «마술이 아니라 치유 수단으로» 놀라운 치유를 행했다고 전해지는 고대의 칼데아인들은 어디에 있습니까? 어떤 기후와 어떤 상황에서도 병자를 고치고 죽은 자를 일으키는 티아나의 아폴로니우스는 어디에 있습니까? 앞서 언급한 종류의 전문가들은 유럽에도 몇몇 알려져 있지만, 후자와 같은 이들은 오직 «죽음 속에서 사는» 요기의 비밀이 보존된 아시아에만 존재합니다.",
+      "de": "Theos.: Ein Baum ist an seinen Früchten, eine Lebensauffassung an ihren Resultaten zu erkennen. Wenn unsere Gegner im Stande sind zu beweisen, dass ein einsamer Student des Okkultismus zu irgend einer Zeit ein heiliger Adept gleich dem Ammonius Saccas oder Plotin geworden ist, oder ein Theurg gleich Jamblichus, oder dass er Dinge vollbracht habe, wie sie von St. Germain behauptet werden, ohne einen ihn führenden Meister, und all dies ohne ein Medium zu sein, ein in Selbsttäuschung befangener oder ein Scharlatan — dann werden wir zugeben, dass wir uns selbst missverstehen. Bis dahin aber werden die Theosophisten lieber den gut bewiesenen Gesetzen der überlieferten heiligen Wissenschaft folgen. Es gibt Mystiker, welche große Entdeckungen in der chemischen oder physikalischen Wissenschaft gemacht haben, die fast in Alchemie und Okkultismus hinübergreifen, und andere, die durch alleinige Hilfe ihres Genius Teile, wenn nicht das Ganze des verlorenen Alphabetes der «Mysteriensprache» wieder entdeckt haben, und die daher fähig sind, hebräische Pergamentrollen richtig zu lesen; und wieder andere, welche Seher sind und wundervolle Lichtblicke in die verborgenen Geheimnisse der Natur getan haben. Aber alles dieses sind Spezialisten. Der eine ist theoretischer Erfinder, ein anderer hebräischer Gelehrter, das ist ein Kenner der Kabbala, ein dritter ein Swedenborg in neuer Form, die alle Dinge verleugnen, welche außerhalb ihrer eigenen besonderen Wissenschaft oder Religion liegen. Nicht einer von diesen kann behaupten, einen allgemein menschlichen oder einen nationalen Nutzen gestiftet zu haben, ja kaum einen für sich selbst. Mit Ausnahme einiger «Heiler» — von der Klasse derjenigen, welche das königliche Kollegium der Ärzte und Chirurgen Quacksalber nennen würde — hat keiner mit seiner Wissenschaft der Menschheit geholfen, ja ist auch nur einer Anzahl von Menschen nützlich gewesen. Wo sind die Chaldäer der Alten, von denen uns wunderbare Heilungen berichtet werden, nicht «durch Zaubersondern durch Heilmittel»? Wo ist ein Apollonius von Tyana, welcher die Siechen heilt und die Toten unter einem jeglichen Klima und in allen Umständen erweckt? Man kennt einige Spezialisten der vorbesprochenen Art in Europa, aber von den letzteren gibt es welche nur in Asien, wo sich das Geheimnis des Yogi bewahrt hat, der «im Tode lebt».",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "질문자: 그러한 치유자들을 길러내는 것이 신지학의 의도입니까?",
+      "de": "Frag.: Ist die Hervorbringung solcher Heiler die Absicht der Theosophie?",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "신지학자: 신지학의 의도는 여러 가지입니다. 그러나 그중 가장 중요한 것은 도덕적이든 육체적이든 어떤 형태로든 인간의 고통을 덜어 주는 데 이바지하는 것입니다. 그리고 우리는 전자가 후자보다 훨씬 더 중요하다고 여깁니다. 신지학은 인류에게 새로운 정신적 삶을 가져다주어야 합니다. 그것은 영혼을 정화해야 하며, 그러면 사고로 인한 것을 제외하고는 모두 유전으로 얻어진 육체의 질병들도 치유될 것입니다. 오컬티즘은 어떤 이기적인 목적을 위해 연구되어서는 안 됩니다. 개인적 야망과 교만과 허영을 조장함으로써는 결코 고통받는 인류를 돕는 길로 인도될 수 없기 때문입니다. 또한 밀교 철학의 어느 한 분과만을 연구해서는 결코 오컬티스트가 될 수 없으며, 그것들을 모두 통달함으로써만 될 수 있습니다.",
+      "de": "Theos.: Ihre Absichten sind mehrere; aber die wichtigsten darunter sind diejenigen, welche zur Erleichterung des menschlichen Leidens in irgendeiner Form führen, in der moralischen oder physischen. Und wir halten die ersteren für weitaus wichtiger als die letztern. Theosophie soll der Menschheit ein neues Geistesleben bringen; sie soll die Seele reinigen und das wird zu einer Gesundung des physischen Körpers führen, dessen Krankheiten, mit Ausnahme der durch Unfälle bewirkten, alle durch Vererbung erworben sind. Der Okkultismus soll nicht um irgendwelcher selbstischer Zwecke studiert werden, denn durch die Förderung von persönlichem Ehrgeiz, Hochmut, Eitelkeit kann man niemals auf den Weg geführt werden, der leidenden Menschheit zu helfen. Auch kann man keineswegs durch das Studium eines einzelnen Zweiges der esoterischen Philosophie ein Okkultist werden, sondern dadurch, dass man sie alle bemeistert.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "질문자: 이 중요한 목표를 달성하는 데 있어서 밀교적 학문을 연구하는 이들에게만 도움이 주어집니까?",
+      "de": "Frag.: Kommt nur denjenigen in der Erreichung dieses wichtigen Zieles Hilfe zu, welche die esoterischen Wissenschaften studieren?",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "신지학자: 전혀 그렇지 않습니다. 모든 일반 회원은 자신에게 필요한 가르침을 받을 권리가 있습니다. 그러나 «일하는 회원»이 될 준비가 된 사람은 소수에 불과하며, 대다수는 신지학의 «수벌(게으름뱅이)»로 남기를 선호합니다. 밀교적인 것과 현교적인 것, «눈먼 것»과 «의식적인 것»을 가르는 경계를 흐리지 않는 한, 개인이 수행하는 연구 역시 신지학회를 통해 장려된다는 점이 올바르게 이해되어야 합니다.",
+      "de": "Theos.: Ganz und gar nicht. Ein jedes Laien-Mitglied ist zum Empfange derjenigen Belehrungen berechtigt, welche es nötig hat; aber es sind nur wenige bereit, «arbeitende Mitglieder» zu werden; die meisten ziehen vor, die «Drohnen» der Theosophie zu bleiben. Es sollte richtig begriffen werden, dass auch Untersuchungen, welche der Einzelne macht, durch die Theosophische Gesellschaft gefördert werden, insoweit sie die Grenzen nicht verwischen, welche das esoterische von dem exoterischen, das «blinde» von dem «bewussten» trennen.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "heading",
+      "ko": "신지학과 오컬티즘의 차이.",
+      "de": "Der Unterschied zwischen Theosophie und Okkultismus.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "질문자: 신지학과 오컬티즘에 대해 말씀하셨습니다. 이 둘은 같은 것입니까?",
+      "de": "Frag.: Es ist von Theosophie und Okkultismus gesprochen worden. Sind diese ein und dasselbe?",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "신지학자: 어느 면에서도 그렇지 않습니다. 누군가는 어떤 식으로든 오컬티스트가 아니면서도 신지학회 안에서나 밖에서 매우 훌륭한 신지학자가 될 수 있습니다. 그러나 누구도 신지학자가 되지 않고서는 참된 오컬티스트가 될 수 없습니다. 그렇지 않으면 그는 의식적이든 무의식적이든 흑마술사가 될 것이기 때문입니다.",
+      "de": "Theos.: Nach keiner Richtung hin. Jemand kann ein sehr guter Theosoph sein, entweder in oder außerhalb der Theosophischen Gesellschaft, ohne in irgendeiner Art ein Okkultist zu sein. Aber niemand kann ein wahrer Okkultist sein, ohne Theosoph zu sein; denn er wäre sonst ein schwarzer Magier, ob bewusst oder unbewusst.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "질문자: 그것은 무슨 뜻입니까?",
+      "de": "Frag.: Wie ist das gemeint?",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "신지학자: 이미 말씀드렸듯이, 참된 신지학자는 최고의 도덕적 이상을 실천해야 하고, 온 인류와의 일체성을 실현하기 위해 노력해야 하며, 끊임없이 타인을 위해 일해야 합니다. 그런데 만약 오컬티스트가 이 모든 것을 행하지 않는다면, 그는 자기 자신의 이익을 위해 이기적으로 행동하게 될 것이고, 다른 사람들보다 더 큰 효력을 지닌 힘을 얻게 되면 그 주변의 다른 필멸자들보다 세상에 훨씬 더 위험한 적이 될 것입니다. 이는 명백합니다.",
+      "de": "Theos.: Es ist bereits gesagt worden, dass der wahre Theosoph das höchste moralische Ideal ausüben muss, dass er danach streben muss, seine Einheit mit dem ganzen Menschengeschlecht zu verwirklichen, und dass er unaufhörlich für andere arbeiten muss. Wenn nun ein Okkultist dies alles nicht tun würde, so würde er selbstsüchtig zum Nutzen seiner eigenen Person handeln, und wenn er mehr wirksame Macht als andere Menschen erlangen würde, so würde er dadurch ein viel gefährlicherer Feind für die Welt als andere Sterbliche um ihn herum. Das ist klar.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "질문자: 그렇다면 오컬티스트는 단순히 다른 사람들보다 더 많은 힘을 소유한 사람입니까?",
+      "de": "Frag.: Dann ist ein Okkultist einfach ein Mensch, der im Besitze von mehr Kräften ist als andere Menschen?",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "신지학자: 이름뿐인 오컬티스트가 아니라 실천적이고 진정으로 훈련된 오컬티스트라면 그보다 훨씬 더 많은 것입니다. 오컬트 학문은 백과사전들에 묘사된 것처럼 «연금술, 마술, 강령술, 점성술과 같은 숨겨진 성질이나 초자연적 힘과 관련된 중세의 상상의 학문»이 아니라, 오히려 현실적이고 활동적이며 매우 위험한 학문입니다. 그것은 자연 사물의 비밀스러운 힘을 가르치고, 인간 안에 «잠재되어» 있는 숨겨진 힘들을 계발하고 배양함으로써 그에게 다른 무지한 필멸자들에 비해 중대한 우위를 부여합니다. 이제 일반적인 고찰 대상이자 진지한 과학적 연구의 대상이 된 최면술이 이 점에서 좋은 예로 들 수 있는 것입니다. 최면술의 힘은 메스메리즘을 통해 그 길이 예비된 뒤 거의 우연히 발견되었습니다. 그리고 이제 유능한 최면술사는 그것으로 온갖 일을 다 할 수 있습니다. 그는 어떤 사람이 알지도 못하는 사이에 그를 자기에게로 끌어당길 수 있고, 최면술사의 이익을 위해 그리고 최면술사를 대신하여 범죄를 저지르게 만들 수도 있습니다. 이것이 양심 없는 사람들의 손에 주어졌을 때 끔찍한 힘이 아니겠습니까? 그리고 이것이 오컬티즘의 아주 작은 영역에 불과하다는 사실을 기억할 필요가 있습니다.",
+      "de": "Theos.: Weit mehr, falls er ein praktischer und wirklicher gelernter Okkultist ist, und nicht nur einer dem Namen nach. Die okkulte Wissenschaft ist nicht, wie in Enzyklopädien beschrieben wird, «jene eingebildete Wissenschaft des Mittelalters, welche Bezug hatte auf verborgene Eigenschaften oder übernatürliche Kräfte wie Alchemie, Magie, Nekromantie, und Astrologie», denn sie ist vielmehr eine wirkliche, tätige und sehr gefährliche Wissenschaft. Sie lehrt die geheime Macht der Naturdinge, entwickelt und kultiviert die verborgenen Kräfte, die im Menschen «latent» sind und gibt ihm auf diese Art einen bedeutsamen Vorsprung über andere unwissende Sterbliche. Der Hypnotismus, der nun ein allgemeiner Betrachtungsgegenstand und ein solcher geworden ist, der ernstlicher wissenschaftlicher Untersuchung unterworfen wird, ist etwas, was in dieser Hinsicht gut als Beispiel angeführt werden kann. Die Kraft des Hypnotismus ist beinahe durch Zufall entdeckt worden, nachdem der Weg dazu durch den Mesmerismus vorbereitet worden ist; und nunmehr ist ein befähigter Hypnotiseur im Stande alles mögliche damit zu tun; er kann einen Menschen zu sich hinzwingen, ohne dass diesem das bewusst ist; er kann ihn veranlassen, ein Verbrechen zu begehen, zum Nutzen des Hypnotiseurs, und an dessen Stelle. Ist dies nicht eine schreckliche Kraft, wenn sie in die Hände von gewissenlosen Menschen gegeben wird? Und es ist notwendig sich daran zu erinnern, dass dies nur ein kleines Gebiet des Okkultismus ist.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "질문자: 하지만 가장 교양 있고 학식 있는 사람들은 마술 따위의 이러한 오컬트 학문들을 옛 무지와 미신의 잔재라고 부르지 않습니까?",
+      "de": "Frag.: Aber bezeichnen nicht die gebildetsten und gelehrtesten Menschen diese okkulten Wissenschaften, wie Magie und Ähnliches, als Reste einer alten Unwissenheit und eines alten Aberglaubens?",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "신지학자: 이 말은 두 방향에서 고찰되어야 함을 기억해야 합니다. 오늘날의 동시대인들 가운데 «가장 교양 있고 학식 있는» 이들은 그리스도교와 다른 모든 종교도 무지와 미신의 잔재로 여깁니다. 이제 사람들은 최면술을 믿기 시작했고, 가장 진보한 이들 중 일부는 초감각적 현상마저 믿습니다. 그러나 이들 가운데 사제나 맹목적 광신자를 제외하고 누가 기적에 대한 믿음을 고백하려 하겠습니까? 바로 여기에 중요한 구별점이 있습니다. 초자연적인 것, 심지어 신적 기적을 믿는 매우 훌륭하고 순수한 신지학자들은 있을 수 있습니다. 그러나 어떤 오컬티스트도 그러한 믿음을 가질 수 없습니다. 왜냐하면 오컬티스트는 숨겨진 자연 작용에 대한 친밀한 인식에 기초한 학문적 신지학을 실천하기 때문입니다. 반면 이른바 비정상적인 힘들을 행사하고자 하는 신지학자가 오컬티즘의 빛 없이 그렇게 한다면, 그는 비록 신지학과 그 높은 영적 가르침을 신봉하고 선의로 그 힘들을 행사한다 하더라도 어둠 속에서 행하는 것이므로 위험한 형태의 영매술로 향할 수밖에 없습니다. 신지학자이든 심령주의자이든, 예를 들어 최면술, 메스메리즘, 혹은 심지어 드러나지 않은 물리적 현상을 일으키는 분야와 같은 오컬트 학문의 어떤 영역을 다루고자 하는 모든 사람은, 이 힘들의 철학적 근원을 알지 못한 채 폭풍 치는 대양 위를 표류하는 키 없는 배와 같습니다.",
+      "de": "Theos.: Es sei daran erinnert, dass diese Bemerkung nach zwei Richtungen hin betrachtet werden muss. Die «gebildetsten und gelehrtesten» unter den gegenwärtigen Zeitgenossen betrachten auch das Christentum und jede andere Religion als einen Überrest der Unwissenheit und des Aberglaubens. Man beginnt nunmehr an den Hypnotismus zu glauben, und einige der fortgeschrittensten glauben sogar an übersinnliche Erscheinungen. Aber wer von all diesen, mit Ausnahme von Priestern oder blinden Fanatikern, will sich zum Glauben an Wunder bekennen? Und hier ist es, wo ein wichtiger Unterscheidungspunkt vorliegt. Es mag sehr gute und reine Theosophisten geben, die an das Übernatürliche, an göttliche Wunder sogar, glauben; aber kein Okkultist kann einen solchen Glauben haben. Denn ein Okkultist übt wissenschaftliche Theosophie, begründet auf eine intime Erkenntnis der verborgenen Naturwirkungen; aber ein Theosoph, der sogenannte abnorme Kräfte in Ausübung bringen wollte, könnte nur, wenn er dies ohne das Licht des Okkultismus tut, einer gefährlichen Form des Mediumnismus zusteuern; denn obgleich er sich zur Theosophie und ihren hohen geistigen Lehren bekennt, übt er diese Kräfte im Dunkel, wenn auch in gutem Glauben aus. Jeder, ob er nun Theosophist oder Spiritualist ist, der irgend ein Gebiet der okkulten Wissenschaft zu bearbeiten anstrebt, z.B. Hypnotismus, Mesmerismus oder selbst das Feld, die unoffenbaren physischen Erscheinungen hervorzubringen, ist ohne die Kenntnis der philosophischen Urgründe dieser Kräfte wie ein steuerloses Boot, das auf sturmbewegtem Ozean dahinirrt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "heading",
+      "ko": "신지학과 심령주의의 차이.",
+      "de": "Der Unterschied zwischen Theosophie und Spiritualismus.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "질문자: 신지학자들은 심령주의를 믿지 않습니까?",
+      "de": "Frag.: Glauben die Theosophisten nicht an den Spiritualismus?",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "신지학자: 심령주의라는 말로 심령주의자들이 초감각적 현상에 대해 내놓는 설명을 뜻한다면, 단호하게 '아니오'라고 대답해야 합니다. 그들은 그러한 현상이 모두 세상을 떠난 죽은 자들의 «영»에 의해 일으켜진다고 주장하며, 그들의 견해에 따르면 이 영들은 자신들이 사랑했거나 이끌리는 이들과 교류하기 위해 지상으로 돌아온다는 것입니다. 이는 신지학적 관점에서 부인되어야 합니다. 오히려 죽은 자들의 영은—나중에 논의할 드물고 예외적인 경우를 제외하고는—지상으로 돌아올 수 없으며, 전적으로 주관적인 수단을 통하지 않고는 인간과 교류할 수 없다고 말해야 합니다. 객관적으로 나타나는 것은 과거 육체적 인간의 유령(환영)일 뿐입니다. 그러나 심적이며 말하자면 영적인 심령주의는 아주 단호히 견지되어야 합니다.",
+      "de": "Theos.: Wenn man unter Spiritualismus die Erklärung versteht, die von den Spiritualisten den übersinnlichen Erscheinungen gegeben wird, dann ist mit Entschiedenheit zu erwidern: Nein. Denn diese behaupten, dass solche Erscheinungen alle durch die «Geister» der hingegangenen Toten hervorgebracht werden, die, nach ihrer Meinung, zur Erde zurückkehren um mit denen zu verkehren welche sie geliebt haben oder zu denen sie sich hingezogen fühlen. Dies ist vom theosophischen Standpunkt zu verneinen. Vielmehr ist zu sagen, dass die Geister der Toten nicht zur Erde zurückkehren können, — außer in seltenen und ausnahmsweisen Fällen, die später zu besprechen sein werden — noch dass sie mit Menschen verkehren können, ausgenommen durch ganz subjektive Mittel. Das, was objektiv erscheint, ist nur das Phantom des ehemals physischen Menschen. Aber an dem psychischen und dem sozusagen spirituellen Spiritualismus ist ganz entschieden festzuhalten.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "질문자: 초감각적 현상들도 거부해야 합니까?",
+      "de": "Frag.: Sind auch die übersinnlichen Erscheinungen abzulehnen?",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "신지학자: 의도적인 사기의 경우를 제외하고는 결코 그렇지 않습니다.",
+      "de": "Theos.: Sicherlich nicht, ausgenommen in den Fällen des beabsichtigten Betruges.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "질문자: 그것들은 어떻게 설명될 수 있습니까?",
+      "de": "Frag.: Wie können dieselben erklärt werden?",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "신지학자: 여러 가지 방식으로 설명됩니다. 그러한 현현의 원인들은 심령주의자들이 생각하는 것처럼 결코 단순하지 않습니다. 대부분의 경우 이른바 «물질화»에서 «데우스 엑스 마키나(배후의 작동자)»는 단순히 영매나 참석자 중 다른 누군가의 «아스트랄체» 혹은 «분신(더블)»입니다. 이 아스트랄체는 보통 석판 글쓰기 현현이나 그와 유사한 모든 현상의 산출자이기도 합니다.",
+      "de": "Theos.: In verschiedener Art. Die Ursachen solcher Offenbarungen sind in keiner Hinsicht so einfach wie die Spiritualisten annehmen. Bei den meisten ist der «deus ex machina» in den sogenannten «Materialisationen» einfach der «Astralkörper» oder die «Doublette» des Mediums oder eines anderen der Anwesenden. Dieser Astralkörper ist auch gewöhnlich der Erzeuger der Offenbarungen mit der Schreibtafel und aller ähnlichen Erscheinungen.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "질문자: «보통»이라고 하셨는데, 나머지 경우의 산출자는 무엇입니까?",
+      "de": "Frag.: Es wird da «gewöhnlich» gesagt; was ist der Erzeuger in den übrigen Fällen?",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "신지학자: 그것은 현현의 종류에 따라 다릅니다. 때로는 «카말로카(Kamaloka)»에 머물러 있는 세상을 떠난 이들의 아스트랄적 잔여물, 곧 «껍질»을 다루게 되고, 다른 경우에는 정령(원소령)들을 다루게 됩니다. «영»은 다양하고 그 자체로 불명확한 의미를 지닌 말입니다. 심령주의자들이 그것으로 무엇을 뜻하는지 말하기는 쉽지 않으나, 그들은 물리적 현상들이 거듭 육화하는 «자아», 곧 불멸하는 영적 개체성에서 유래한다고 생각하는 듯합니다. 그러나 이 가설은 완전히 배척되어야 합니다. 탈육화된 존재의 의식적 개체성은 물질화될 수 없으며, 데바찬(Devachan) 세계에서 지상적 객관성의 세계로 되돌아올 수도 없습니다.",
+      "de": "Theos.: Das ist verschieden, je nach der Art der Offenbarungen. Bisweilen hat man es mit den astralen Überbleibseln, den in «Kamaloca» befindlichen «Hüllen» der dahingeschiedenen Personen zu tun; in andern Fällen aber mit Elementarwesen. «Geist» ist ein Wort von mannigfaltiger und in sich unklarer Bedeutung. Es ist nicht leicht zu sagen, was die Spiritualisten darunter verstehen; aber man kann annehmen, dass sie der Meinung sind, es handle sich darum, dass die physischen Erscheinungen von dem sich immer wieder verkörpernden «Ich» herrühren, von der unsterblichen, spirituellen Individualität. Aber diese Hypothese ist völlig zu verwerfen. Die bewusste Individualität des Entkörperten kann nicht sich materialisieren, noch kann sie aus der devachanischen Welt in diejenige der irdischen Objektivität zurückkehren.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "질문자: 그러나 «영들»로부터 받은 전언들 중에는 지성뿐만 아니라 영매에게 알려지지 않은 사실들, 심지어 종종 탐구자나 참석자 중 누구의 정신에도 알려지지 않은 사실들에 대한 지식까지 발견되지 않습니까?",
+      "de": "Frag.: Aber in manchen der Mitteilungen, welche von «Geistern» empfangen werden, findet man nicht nur Intelligenz, sondern auch ein Wissen von Tatsachen, welche dem Medium unbekannt sind, ja die oft nicht einmal dem Geist der Nachforschenden oder eines der Anwesenden bekannt sind?",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "신지학자: 그것이 반드시 문제의 지성과 지식이 «영들»에게 속한다거나 탈육화된 영혼들에서 유래한다는 증거는 아닙니다. 몽유병자들이 엑스터시 상태에서 훈련받은 음악가나 수학자가 아닌데도 음악이나 시를 짓고 수학 문제를 푼다는 사실이 알려져 있습니다. 다른 이들은 깊은 잠의 상태에서 깨어 있을 때는 전혀 알지 못하는 히브리어나 라틴어 같은 언어로 주어진 질문에 분별 있게 대답합니다. 이런 것마저 «영들»에게서 유래한다고 주장할 수 있겠습니까?",
+      "de": "Theos.: Dies ist nicht notwendig ein Beweis davon, dass die Intelligenz und die Kenntnis, die in Betracht kommen, den «Geistern» angehören oder von entkörperten Seelen herrühren. Es ist von Somnambulen bekannt, dass sie in ihrer Ekstase Musikalisches oder Poetisches komponieren oder mathematische Probleme lösen, ohne dass sie gelernte Musiker oder Mathematiker wären. Andere antworten verständig auf Fragen, die an sie gestellt werden in Sprachen selbst wie hebräisch oder lateinisch, von denen sie im wachen Zustande keine Kenntnis haben — dies alles vollbringen sie im Zustande tiefen Schlafes. Kann man da etwa noch behaupten, dass solches von «Geistern» herrührt?",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "질문자: 그렇다면 그 모든 것은 어떻게 설명됩니까?",
+      "de": "Frag.: Aber wie ist das alles zu erklären?",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "신지학자: 인간 안의 신적 불꽃은 보편 정신과 그 본질에서 하나이자 동일하다는 점을 견지해야 합니다. 우리의 «영적 자아»는 실질적으로 전지하지만, 물질의 제약 때문에 자신의 인식을 드러낼 수 없습니다. 그런데 이 장애물들이 제거될수록—다시 말해 깊은 잠이나 깊은 트랜스, 혹은 질병 속에서처럼 육체가 자신의 독립적인 활동과 의식에 관해 무력화될수록—내적 자아는 이 세계에서 그만큼 더 많이 자신을 드러낼 수 있습니다. 이것이 부인할 수 없는 지성과 지식이 드러나는 더 높은 종류의 참으로 경이로운 현상들에 대한 우리의 설명입니다. 이제 더 낮은 종류의 현현, 곧 물리적 현상들과 평범한 «영»의 진부한 말들에 관해서는, 그것들에 대한 주요 가르침을 제시하기에 현재 우리가 쓸 수 있는 것보다 더 많은 시간과 지면이 필요합니다. 우리는 다른 어떤 신앙보다 심령주의자들의 신앙에 더 깊이 관여할 뜻이 없습니다. 증명 책임은 이 신앙의 신봉자들에게 있습니다. 현재 심령주의의 지도자들, 그중에서도 가장 경험 많고 분별 있는 이들은 더 높은 종류의 현현이 탈육화된 영혼들에 의해 일어난다고 확신하면서도 모든 현상이 영들에서 유래하는 것은 아니라고 봅니다. 점차 그들은 온전한 진리를 알게 될 것입니다. 그러나 그때까지 우리는 그들을 우리의 관점의 신봉자로 만들 권리도 뜻도 없습니다. 순수하게 심적이고 영적인 현현의 경우, 우리도 살아 있는 자들의 영과 탈육화된 자들의 영 사이의 교류를 믿기 때문에 더욱 그렇습니다.",
+      "de": "Theos.: Es ist daran festzuhalten, dass der göttliche Funke im Menschen Eins ist und identisch in seinem Wesen mit dem Universal-Geist; unser «geistiges Selbst» ist praktisch allwissend; aber es kann seine Erkenntnis nicht offenbaren, infolge der Beschränkungen des Stoffes. Nun, je mehr diese Hindernisse entfernt werden oder mit andern Worten, je mehr der physische Körper außer Kraft gesetzt wird was seine eigene unabhängige Tätigkeit und sein Bewusstsein anbetrifft, wie im tiefen Schlaf oder im tiefen Trance oder wohl auch in der Krankheit, umso mehr kann das innere Selbst auf dieser Welt sich offenbaren. Dies ist unsere Erklärung jener wahrhaft wunderbaren Erscheinungen einer höheren Art, in denen unleugbar Intelligenz und Kenntnis zu Tage treten. Was nun die niedere Art von Offenbarungen, die physischen Erscheinungen und die Gemeinplätze des gewöhnlichen «Geistes» anbetrifft, so gehörte mehr Zeit und Raum dazu, als wir gegenwärtig anwenden können, um die wichtigsten Lehren über sie vorzubringen. Es fehlt uns der Wunsch, uns tiefer mit dem Glauben der Spiritisten als mit einem andern Glauben einzulassen. Die Beweislast obliegt denen, welche Anhänger dieses Glaubens sind. Gegenwärtig sind die Führer der Spiritisten, und zwar die erfahrensten und verständigsten unter ihnen, zwar überzeugt, dass die höhere Art von Offenbarungen von entkörperten Seelen bewirkt werden, dass aber doch nicht alle Erscheinungen von Geistern herrühren. Stufenweise werden sie die ganze Wahrheit erkennen lernen; aber bis dahin haben wir weder ein Recht noch auch den Wunsch, sie zu Bekennern unserer Gesichtspunkte zu machen. Dies umso weniger, als wir im Falle von reinen psychischen und spirituellen Offenbarungen an den Verkehr der Geister der Lebenden mit denen Entkörperter glauben.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "우리는 그러한 경우에 죽은 자들의 영이 산 자들에게 내려오는 것이 아니라, 산 자들의 영이 순수하게 영적인 영혼들에게 올라간다고 말합니다. 사실 올라감도 내려옴도 없으며, 단지 영매의 상태 변화가 있을 뿐입니다. 영매의 육체가 무력화되거나 일종의 수면 상태에 놓이면, 영적 자아는 그로써 자신의 족쇄에서 풀려나 탈육화된 영들과 동일한 의식 세계에 놓이게 됩니다. 그러므로 꿈에서 종종 일어나듯이 둘 사이에 영적 인력이 존재하면 둘은 교류할 수 있습니다. 영매적 본성과 민감하지 않은 본성의 차이는 다음과 같습니다. 영매의 해방된 영은 수면 상태에 놓인 자기 육체의 수용적 기관들에 영향을 미쳐, 자신의 의지에 따라 행동하고 말하고 쓰게 할 가능성과 능력을 지닙니다. 자아는 메아리처럼 탈육화된 존재들의 사상과 이념을 마치 자기 자신의 것처럼 인간의 언어로 드러낼 수 있습니다. 그러나 매우 능동적인 인격의 영향을 받지 않고 민감하지 않은 유기체는 이런 방식으로 영향을 받을 수 없습니다. 그러므로 수면 중에 자신의 자아가 자신이 사랑하고 잃은 이들과 자유롭게 교류하지 않는 인간은 거의 없음에도 불구하고, 깨어났을 때 이를 기억으로 되살릴 수 있는 사람은 자신의 능동적이고 비수용적인 본성 때문에 극소수에 불과한 것입니다.",
+      "de": "Wir sagen, dass in solchen Fällen nicht die Geister der Toten zu den Lebenden herabsteigen, sondern dass die Geister der Lebenden zu den rein spirituellen Seelen hinaufsteigen. In Wahrheit hat man es weder mit einem Hinauf-, noch mit einem Herabsteigen zu tun, sondern nur mit einem Wechsel im Zustand des Mediums. Der Körper des letzteren wird außer Kraft gesetzt oder in eine Art Schlafzustand gebracht, das spirituelle Ich wird dadurch von seinen Fesseln frei und befindet sich dann selbst in derselben Bewusstseinswelt wie die entkörperten Geister. Daher können diese beiden in Verkehr treten, wenn eine geistige Anziehung zwischen ihnen besteht, wie es sich öfters in Träumen ereignet. Der Unterschied zwischen einer mediumistischen und einer nicht sensitiven Natur ist dieser: der befreite Geist des Mediums hat die Möglichkeit und Fähigkeit einer Beeinflussung der auffassungsfähigen Organe seines in Schlafzustand versetzten Körpers, so dass er sie zum Handeln, Sprechen, Schreiben seinem Willen gemäß bringen kann. Das Ich kann, echoartig, die Gedanken und Ideen entkörperter Wesen in menschlicher Sprache zum Vorschein bringen wie seine eigenen. Aber der nicht zu beeinflussende und nicht sensitive Organismus einer sehr positiven Persönlichkeit kann in dieser Art nicht beeinflusst werden. Daher kommt es, dass, obwohl es kaum ein menschliches Wesen gibt, dessen Ich nicht während des Schlafes frei verkehrte mit denen, die es liebt und verloren hat, doch nur wenige dies in die Erinnerung zurückrufen können, wenn sie erwachen, wegen ihres positiven und nicht auffassungsfähigen Wesens.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "질문자: 그렇다면 심령주의의 견해는 전체적으로 배척되어야 합니까?",
+      "de": "Frag.: Ist demnach die Anschauung des Spiritismus im Ganzen zu verwerfen?",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "신지학자: «견해»라는 말로 불완전한 이론들을 뜻한다면 그러합니다. 그러나 사실 그러한 견해라는 것 자체가 존재하지 않습니다. 심령주의의 가장 훌륭하고 분별 있으며 진지한 옹호자들도 이를 인정합니다. 보이지 않는 힘과 권능에 의해 이끌리는 영매들을 통해 현상들이 일어난다는 그들의 의심할 여지 없는 근본 진리는 헉슬리 학파의 맹목적 유물론자 외에는 아무도 부인할 수 없습니다. 그러나 그들의 견해에 관해서는 『라이트(Light)』의 편집자가 이에 대해 말한 바를 인용해 보겠습니다. 심령주의자들은 그보다 더 합리적이고 헌신적인 옹호자를 내세울 수 없기 때문입니다. 소수의 심령주의 철학자 중 한 사람인 M. A. 옥슨(Oxon)은 심령주의자들의 신중함 결여와 맹목적 신앙에 관해 다음과 같이 씁니다.",
+      "de": "Theos.: Wenn unter «Anschauung» die unvollkommenen Theorien verstanden werden, so ist dies der Fall. Aber in Wahrheit gibt es eine solche Anschauung gar nicht. Die besten, die verständigsten und ernstesten Verteidiger des Spiritismus geben das zu. Ihre Grundwahrheit, die nicht anzuzweifeln ist, nämlich, dass Erscheinungen sich ereignen durch Medien, die von unsichtbaren Kräften und Mächten geleitet werden, kann niemand leugnen, außer ein blinder Materialist der Huxley’schen Schule. Was aber ihre Anschauung anbetrifft, so wollen wir anführen, was der Herausgeber des «Light» darüber ausspricht. Denn die Spiritisten können keinen vernünftigeren und ergebeneren Verfechter anführen. Das folgende schreibt M. A. Oxon, einer der weniger spiritistischen Philosophen, mit Bezug auf Mangel an Umsicht und blinde Gläubigkeit der Spiritisten:",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "«이 점을 차분히 직시하는 것은 가치 있는 일입니다. 왜냐하면 이것이 바로 핵심이기 때문입니다. 우리는 다른 모든 지식이 그 앞에서 하찮아지는 경험과 지식을 지니고 있습니다. 평범한 심령주의자는 누군가가 미래에 대한 자신의 확실한 지식과 내세에 대한 무조건적 확신을 의심하면 흥분합니다. 다른 사람들이 더듬거리는 손으로 미래를 향해 나아갈 때, 그는 지도를 가지고 길을 아는 사람처럼 대담하게 나아갑니다. 다른 사람들이 경건한 동경에 만족하거나 전승된 신앙에 안주할 때, 그는 남들이 그저 믿기만 하는 것을 자기는 알고 있으며, 자신의 풍부한 보고에서 희망에만 근거한 흔들리는 신앙을 떠받쳐 줄 수 있다고 주장합니다. 그는 인간에게 가장 가치 있는 것들을 다루는 자신의 방식 덕분에 자신이 강하다고 느낍니다. ‹여러분은› 하고 그는 말하는 듯합니다. ‹내가 증명할 수 있는 것을 희망할 뿐입니다. 여러분은 내가 가장 엄밀한 과학적 방법에 따라 경험적으로 증명할 수 있는 것에 대해 전승된 신앙을 가질 뿐입니다. 낡은 신앙고백들은 흔들리고 있습니다. 거기서 떠나십시오. 그것들은 진실만큼이나 많은 거짓을 담고 있습니다. 오직 확실한 증거의 토대 위에 세워질 때에만 여러분의 건물은 굳건히 설 수 있습니다. 모든 낡은 신조는 흔들리고 있습니다. 붕괴를 피하고 그것들로부터 물러나십시오.",
+      "de": "«Es ist wertvoll, ruhig diesen Punkt ins Auge zu fassen, denn er ist der Lebenspunkt. Wir haben eine Erfahrung und ein Wissen, dem gegenüber alles andere Wissen unbedeutend ist. Der gewöhnliche Spiritist gerät außer sich, wenn irgendjemand anzweifelt seine sichere Kenntnis von der Zukunft und seine unbedingte Gewissheit eines kommenden Lebens. Während andere Menschen mit tastenden Händen sich in die Zukunft bewegen, geht er kühnlich vor wie einer, der eine Landkarte hat und den Weg kennt. Während andere Menschen sich bei einem frommen Sehnen begnügen oder mit dem überlieferten Glauben zufrieden sind, behauptet er, dass er weiß, was sie nur glauben, und dass er aus seiner reichen Schatzkammer den schwankenden nur auf die Hoffnung begründeten Glauben stützen könne. Er fühlt sich mächtig durch seine Behandlungsart der Dinge, die dem Menschen am wertvollsten sind. «Ihr hoffv, scheint er zu sagen, «auf das, was ich beweisen kann. Ihr habt einen überlieferten Glauben an das, was ich erfahrungsgemäß beweisen kann in Übereinstimmung mit der genauesten wissenschaftlichen Methode. Die alten Glaubensbekenntnisse kommen ins Wanken: Kommet von ihnen ab. Sie enthalten ebenso viel Falsches wie Wahres. Nur wenn es auf einem sicheren Grund der Beweise aufgebaut wird, kann Euer Gebäude feststehen. Alle alten Bekenntnisse sind wankend. Vermeidet den Zusammensturz und entfernt euch von ihnen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "그런데 이제 누군가가 그러한 능력을 자랑하는 인물과 논쟁해 보려 하면 무엇이 드러납니까? 매우 기이하고 실망스러운 것이 드러납니다. 그는 자신의 근거에 대해 너무나 확신에 차 있어서 다른 이들이 그 사실들을 어떻게 설명하는지에는 아예 신경 쓰지 않습니다. 온 시대의 지혜가 그가 단순히 증명되었다고 여기는 것을 설명하는 데 몰두해 왔건만, 그는 그 모든 것에 조금의 관심도 기울이지 않습니다. 그는 심지어 자기 형제 심령주의자와도 일치하지 않습니다. 그것은 언제나 옛 분열된 단체의 이야기, 곧 한 남자가 자기 아내와 함께 하나의 ‹교회›를 이루었던 이야기와 같습니다. 그들은 각자 천국의 열쇠를 독점하고 있었는데, 아니 오히려 아내 쪽이 그러했습니다. 왜냐하면 그녀는 ‹지미에 대해서는 확신하지 못했기› 때문입니다. 이처럼 끝없이 분열하고 또 분열하고 다시 분열하는 심령주의 종파들은 서로를 향해 고개를 가로저으며 어느 쪽도 다른 쪽을 확신하지 못합니다. 그러나 인류의 공통된 경험은 단결이 힘을 만들고 불화가 약함과 오류의 원천이라는 점에서 확고부동합니다. 어깨를 맞대고 훈련받고 규율을 갖추면 무질서한 군중도 군대가 되며, 한 사람 한 사람이 그에 맞서는 훈련받지 않은 백 사람만큼의 가치를 지니게 됩니다. 조직은 인간 활동의 모든 영역에서 노동과 유익과 전개를 가능하게 함으로써 성공을 보장합니다. 방법과 계획의 결여, 닥치는 대로의 행동, 힘의 분산, 규율 없는 노력 — 이 모든 것은 추구하는 바의 실패를 초래합니다. 인류의 목소리가 이 진리를 확증합니다. 심령주의자는 이 경험을 고려하고 그에 따라 행동합니까? 참으로 그는 그렇게 하지 않습니다. 그는 조직하기를 거부합니다. 그는 스스로 자신에게 법이 되고자 하며, 그리하여 이웃의 옆구리에 박힌 가시가 됩니다.» (『라이트(Light)』, 1889년 6월호)",
+      "de": "Wenn nun irgendjemand mit einer sich solcher Macht rühmenden Persönlichkeit sich auseinandersetzen will, was kommt zum Vorschein? Etwas sehr sonderbares und enttäuschendes. Sie ist so sicher in Bezug auf ihre Begründungen, dass sie sich um die Erklärungen der Tatsachen durch andere nicht bekümmert. Die Weisheit ganzer Zeitalter hat sich mit der Erklärung dessen befasst, was sie einfach für bewiesen hält; sie aber würdigt das alles keiner Aufmerksamkeit. Sie befindet sich nicht einmal mit ihrem Bruder Spiritist im Einklange. Es ist immer wieder die Geschichte von der alten zerspaltenen Gesellschaft, wo Einer mit seiner Gattin eine «Kirche» bildete. Sie hatten jedes ausschließlich den Schlüssel zum Himmelreich oder vielmehr, sie hatte, denn sie war bezüglich «Jimies nicht sicher». So sind die ins Unendliche geteilten und weiter geteilten und abermals geteilten Sekten der Spiritisten, welche die Köpfe übereinander schütteln und keine der andern sicher ist. Aber die gemeinsame Erfahrung der Menschheit ist feststehend und unerschütterlich in Bezug auf den Punkt, dass Einigkeit stark macht und Uneinigkeit die Quelle von Schwäche und Fehlern ist. Schulter an Schulter, geschult und diszipliniert wird eine ungeordnete Masse zu einer Armee, jeder Mensch wird so viel wert wie hundert von unerzogenen Menschen, die gegen ihn auftreten. Organisation verbürgt auf jedem Gebiet menschlicher Tätigkeit den Erfolg, indem sie Arbeit, Nutzen und Entfaltung möglich macht. Der Mangel an Methode, an Plan, das Treiben aufs Geratewohl, die Zerstreuung von Kraft, undisziplinierte Anstrengungen — das alles bewirkt Fehlschlagen des Erstrebten. Die Stimme der Menschheit bestätigt diese Wahrheit. Berücksichtigt der Spiritist diese Erfahrung und handelt er danach? Wahrhaftig, er tut es nicht. Er lehnt es ab, sich zu organisieren. Er will sich selbst Gesetz sein und wird dadurch ein Dorn an der Seite seines Nächsten.» (Light. Juni 1889.)",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "질문자: 신지학회가 원래 심령주의에 대한 믿음과 인간 개체성의 존속에 대한 믿음을 파괴하기 위해 설립되었다고 하는데 사실입니까?",
+      "de": "Frag.: Es wird gesagt, dass die Theosophische Gesellschaft ursprünglich gegründet worden ist um den Glauben an den Spiritualismus und das Überleben einer Individualität des Menschen zu zerstören?",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "신지학자: 그것은 오해입니다. 우리의 믿음은 불멸하는 개체성에 기초해 있습니다. 그러나 사람들은 인격성과 개체성을 혼동합니다. 서구의 심리학자들은 둘 사이의 정확한 구별을 세우지 않습니다. 그러나 바로 이 구별이 동방 철학을 이해하는 열쇠를 제공하며, 바로 여기에 신지학과 심령주의 사이의 분기점이 놓여 있습니다. 그리고 이로 인해 일부 심령주의자들의 분노가 더욱 커진다 하더라도, 신지학이야말로 참되고 순수한 심령주의(영성주의)인 반면, 그 이름이 현재 쓰이는 방식은 초월적 유물론에 지나지 않는다고 말해야 합니다.",
+      "de": "Theos.: Das ist ein Missverständnis. Unser Glaube ist auf die unsterbliche Individualität begründet. Aber man verwechselt Persönlichkeit und Individualität. Die westlichen Psychologen stellen keinen genauen Unterschied der beiden fest. Aber gerade dieser Unterschied liefert den Schlüssel um die Philosophie des Ostens zu verstehen; und hier liegt eben auch die Scheidung zwischen Theosophie und Spiritismus. Und wenn dadurch auch der Ärger einiger Spiritisten noch mehr erregt wird, so muss doch gesagt werden, dass die Theosophie der wahre unverfälschte Spiritualismus ist, während die Art wie der Name augenblicklich gebraucht wird nichts weiter ist als transzendentaler Materialismus.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "질문자: 그것을 좀 더 분명하게 설명해 주실 수 있습니까?",
+      "de": "Frag.: Kann das nicht deutlicher erklärt werden?",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "신지학자: 신지학자들의 견해는, 비록 그들의 가르침이 정신과 물질의 통일성에 기초해 있고, 정신은 물질의 더 높은 형태이며 물질은 마치 얼음이 응축된 수증기인 것처럼 단순히 결정화된 정신이라고 말하기는 하지만, 그럼에도 그들에게 «전체(All)»의 본래적이고 영원한 의미는 정신이 아니라 «초정신(Übergeist)»이라는 것입니다. 말하자면 가시적이고 단단한 물질은 단순히 정신의 주기적인 현현일 뿐입니다. 신지학은 «정신»이라는 표현이 오직 «참된 개체성»에만 적용될 수 있다는 점을 견지합니다.",
+      "de": "Theos.: Die Meinung der Theosophen ist, dass, obgleich ihre Lehren auf der Einheit von Geist und Stoff beruhen, und obgleich sie sagen, dass der Geist die höhere Form des Stoffes ist und der Stoff einfach krystallisierter Geist, gerade wie Eis verdichteter Dampf ist, so ist für sie doch die ursprüngliche und ewige Bedeutung des «All» nicht Geist, sondern «Übergeist»; es ist so zu sagen der sichtbare und feste Stoff einfach eine periodische Offenbarung des Geistes. Die Theosophie hält daran fest, dass der Ausdruck «Geist» nur auf die «wahre Individualität» angewendet werden kann.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "질문자: 그런데 «참된 개체성»과 우리가 의식하고 있는 «자아» 혹은 «에고» 사이의 차이는 무엇입니까?",
+      "de": "Frag.: Aber welches ist der Unterschied zwischen der «wahren Individualität» und dem «Ich» oder «Ego», dessen wir uns bewusst sind?",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "신지학자: 그에 대답하기 전에, 우리는 «자아» 혹은 «에고»로 무엇을 이해해야 하는지 합의해야 합니다. «나는 나다»라는 말로 표현되는 단순한 자기의식, 단순한 느낌과 «나는 슈미트 씨 혹은 브라운 부인이다»라는 복합적 사상을 구별해야 합니다. 우리는 동일한 «에고»의 연속적인 탄생, 곧 재육화를 믿으므로, 전체 이념은 이 근본적 구별 위에 세워져야 합니다. «슈미트 씨»는 실제로 기억의 실에 꿰어져 «슈미트 씨»가 «자기 자신»이라 부르는 것을 의미하는 긴 일련의 일상적 경험들을 뜻함이 분명합니다. 그러나 이러한 «경험들» 중 어느 것도 실제로 «자아» 혹은 «에고»가 아니며, «슈미트 씨»에게 자신이 «자기 자신»이라는 느낌을 주지도 않습니다. 그는 이 경험들의 대부분을 잊어버리며, 그것들은 그가 그것을 겪는 동안에만 그 안에서 자기성의 느낌을 일으키기 때문입니다. 그러므로 신지학자들은 우리가 «거짓(유한하고 비본질적이므로) 인격성»이라 부르는 이 «경험들의 다발»과, 인간 안에서 «나는 나다»라는 느낌을 일으키는 요소를 구별합니다. 이 «나는 나다»를 «참된 개체성»이라 부릅니다. 그리고 이 «에고» 혹은 개체성은 마치 배우처럼 삶의 무대에서 여러 역할을 연기한다고 말합니다. (후술할 제7장 «개체성과 인격성에 대하여» 참조.) «에고»가 지상에서 겪는 각각의 새로운 삶을 삶의 무대에서의 하룻밤이라 부를 수 있습니다. 하룻밤에는 배우, 곧 «에고»가 맥베스로 등장하고, 다음 밤에는 리어 왕으로 등장하는 식으로, «재육화»의 전체 주기를 통과할 때까지 계속됩니다. «에고»는 아리엘이나 퍽 같은 영으로 자신의 삶의 순례를 시작하여, 병사나 합창단의 하인 역을 맡고, 이어 «대사가 있는 배역»으로 넘어가 사소한 배역들이 끼어드는 주연들을 연기하다가, 마침내 마법사 «프로스페로»로서 무대에서 물러납니다.",
+      "de": "Theos.: Bevor ich darauf antworten kann, müssen wir darüber uns einigen, was unter «Ich» oder «Ego» zu verstehen ist. Man hat zu unterscheiden zwischen dem einfachen Selbstbewusstsein, dem einfachen Gefühl, das sich ausdrückt in dem «Ich bin Ich» und dem zusammengesetzten Gedanken «Ich bin Herr Schmidt oder Frau Braun». Da wir an eine Folge von Geburten desselben «Ego» oder an eine Wiederverkörperung glauben, so muss die ganze Idee auf diesem Grundunterschied aufgebaut werden. Es muss doch einleuchten, dass «Herr Schmidt» in Wirklichkeit eine lange Reihe von täglichen Erfahrungen bedeutet, die am Faden des Gedächtnisses aufgereiht werden und die dasjenige bedeuten, was «Herr Schmidt» «sich selbst» nennt. Aber keine von diesen «Erfahrungen» ist in Wirklichkeit das «Ich» oder «Ego», noch gibt sie dem «Herrn Schmidt» das Gefühl, dass er «er selbst» sei, denn er vergisst den größten Teil dieser Erfahrungen, und sie erzeugen das Gefühl der Selbstheit nur so lange in ihm als er sie hat. Die Theosophen unterscheiden daher zwischen diesem «Bündel» von «Erfahrungen», die wir die «falsche (weil sie endlich und unwesentlich ist) Persönlichkeit» nennen und jenem Element im Menschen, das in ihm das Gefühl «Ich bin Ich» hervorbringt. Dieses «Ich bin Ich» nennt man die «wahre Individualität». Und man sagt, dass dieses «Ego» oder diese Individualität gleich einem Schauspieler verschiedene Rollen auf der Lebensbühne spielt. (Vergl. später Abschrift VII: «Über Individualität und Persönlichkeit».) Man kann ein jedes neue Leben auf Erden, welches das «Ego» durchmacht, einen Abend auf der Lebensbühne nennen. Einen Abend erscheint der Schauspieler oder das «Ego» als Macbeth, am nächsten als König Lear und so weiter, bis er durch den ganzen Cyklus von «Wiederverkörperungen» hindurchgeschritten ist. Das «Ego» beginnt seine Lebenspilgerschaft als ein Geist, als Ariel oder Puck; er spielt dann die Rolle als Soldat, Diener im Chor, es geht dann zu «sprechenden Partien» über, spielt Hauptrollen, die von unbedeutenden unterbrochen werden, bis es sich endlich als «Prospero» der Magier von der Bühne zurückzieht.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "질문자: 그것은 이해할 수 있습니다. 그렇다면 참된 에고는 사후에 지상으로 돌아올 수 없다고 주장하시는군요. 하지만 배우가 자신의 개체성에 대한 느낌을 간직하고 있다면, 원할 경우 이전 활동의 무대로 돌아오는 것이 분명 자유롭지 않겠습니까?",
+      "de": "Frag.: Das kann man verstehen. Es wird also behauptet, dass das wahre Ego nicht nach dem Tode zur Erde zurückkehren kann. Aber es steht sicherlich dem Schauspieler frei, wenn er sich das Gefühl für seine Individualität bewahrt hat, auf dem Schauplatz seiner früheren Wirksamkeit zurückzukehren, wenn er solches wünscht?",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "신지학자: 그것은 부인되어야 합니다. 단순히 그러한 지상으로의 귀환은 사후의 지복 상태와 양립할 수 없기 때문이며, 이는 증명될 수 있습니다. 인간은 생전에 자신과 연결된 타인들의 잘못이나 자신의 환경 때문에 너무나 많은 억울한 비참함을 겪으므로, 다시 한 번 삶의 짐을 짊어지기 전에 완전한 휴식을 누릴 권리가 있다고 말해야 합니다. 이에 대해서는 나중에 다루겠습니다.",
+      "de": "Theos.: Das muss verneint werden; einfach weil eine solche Rückkehr auf die Erde unvereinbar wäre mit dem Glückseligkeitszustande nach dem Tode, was bewiesen werden kann. Es muss gesagt werden, dass der Mensch so vielem unverdienten Elend während seines Lebens unterliegt, durch die Fehler anderer, mit denen er verbunden ist, oder durch seine Umgebung, dass er auf vollkommene Ruhe Anspruch hat, bevor er die Last des Lebens wieder einmal auf sich nimmt. Darüber soll später gesprochen werden.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "heading",
+      "ko": "왜 사람들은 신지학을 고백하는가?",
+      "de": "Warum man sich zur Theosophie bekennt?",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "질문자: 그 모든 것은 어느 정도 이해할 수 있습니다. 하지만 신지학의 가르침은 심령주의나 통용되는 종교적 표상들보다 더 복잡하고 형이상학적인 것 같습니다. 여기서 옹호되는 이 신지학적 견해가 왜 그토록 많은 관심과 동시에 그토록 많은 적대감을 불러일으키는지 말씀해 주실 수 있습니까?",
+      "de": "Frag.: Das alles ist in gewisser Weise zu verstehen; aber ich sehe, dass die theosophischen Lehren komplizierter und metaphysischer sind als der Spiritismus oder die im Umlauf befindlichen religiösen Vorstellungen. Kann man mir sagen, warum diese theosophische Anschauung, die hier verteidigt wird, ebenso viel Interesse wie Feindschaft gleichzeitig hervorbringt?",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "신지학자: 그에는 여러 가지 이유가 있습니다. 그중 다음과 같은 것들을 들 수 있습니다. 1) 이제 모든 과학적 표상의 기저에 놓여 있는 거친 유물론적 이론들의 저항. 2) 여러 그리스도교 교회의 인위적인 신학에 대한 일반적인 불만과, 서로 모순되는 종파들의 날로 늘어나는 수. 3) 이기심과 모순 위에 세워진 신조들은 참일 수 없으며, 증명될 수 없는 주장들 역시 진리를 주장할 수 없다는 점점 더 분명해지는 인식. 관습적 종교들에 대한 이러한 자연스러운 불신은 민중 속에서 도덕과 사회적 순수성을 보존하는 데 그것들이 실패함으로써 더욱 커질 수밖에 없습니다. 4) 단순히 꾸며낸 것이 아니라 학문적인 세계관이 어딘가에 존재해야 한다는 다수의 확신과 소수의 지식. 5) 마지막으로, 그러한 세계관은 우리의 현대적 신앙에 선행했던 이념들 속에서 찾아야 한다는 점입니다.",
+      "de": "Theos.: Dafür gibt es mehrere Gründe. Unter anderem mögen die folgenden erwähnt werden: 1) Der Widerstand der groben materialistischen Theorien, die nun in allen wissenschaftlichen Vorstellungen zu Grunde liegen. 2) Die allgemeine Unzufriedenheit mit der künstlichen Theologie der verschiedenen christlichen Kirchen, und die täglich wachsende Zahl mit einander in Widerspruch stehenden Sekten. 3) Die immer deutlicher hervortretende Erkenntnis, dass Bekenntnisse, die auf die Selbstsucht und den Widerspruch gebaut sind, doch nicht wahr sein können, und dass Behauptungen, die nicht zu beweisen sind, ebenso wenig auf Wahrheit Anspruch erheben können. Dieses naturgemäße Misstrauen gegenüber den konventionellen Religionen muss noch gesteigert werden durch ihre Misserfolge im Bewahren der Moral und der gesellschaftlichen Reinheit bei den Volksmassen. 4) Eine Überzeugung Vieler, und ein Wissen Weniger, dass es eine Weltansicht irgendwo geben muss, welche wissenschaftlich und nicht bloß erdacht ist. 5) Zuletzt, dass eine solche Weltanschauung in Ideen gesucht werden müsse, die unserem modernen Glauben vorangegangen sind.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "질문자: 어째서 이 세계관이 바로 지금 나타납니까?",
+      "de": "Frag.: Wie kommt es, dass diese Weltanschauung gerade jetzt auftritt?",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "신지학자: 때가 무르익었다고 판단되었기 때문입니다. 이는 수많은 진지한 탐구자들이 어떤 대가를 치르더라도, 그리고 진리가 어디에 숨어 있더라도 진리를 찾고자 애쓰고 있다는 사실로 증명됩니다. 진리의 수호자들은 이를 보고 그 일부를 공개하는 것을 허락했습니다. 신지학회가 몇 년만 더 늦게 설립되었더라면, 교양 있는 민족들의 절반은 유물론자들의 대열에, 나머지 절반은 신인동형론자들과 현상론자들의 대열에 들어섰을 것입니다.",
+      "de": "Theos.: Weil man die Zeit dafür reif befunden hat, — eine Tatsache, welche dadurch sich erweist, dass so viele ernste Forscher bestrebt sind, die Wahrheit zu suchen, was es auch koste und wo immer sie auch verborgen sein mag. Da die Hüter der Wahrheit dieses sahen, haben sie erlaubt, dass einige Teile derselben veröffentlicht werden dürfen. Wäre die Theosophische Gesellschaft noch einige Jahre später begründet worden, so wäre die eine Hälfte der gebildeten Nationen in die Reihe der Materialisten, die andere in jene der Anthropomorphisten und Phänomenalisten eingetreten.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "질문자: 신지학은 어떤 식으로든 계시로 간주됩니까?",
+      "de": "Frag.: Ist die Theosophie in irgendeiner Art als Offenbarung zu betrachten?",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "신지학자: 결코 그렇지 않습니다. 어떤 더 높은 초자연적 존재들, 혹은 적어도 «초인적» 존재들의 폭로라는 의미에서조차 그렇지 않습니다. 다만 신지학을 통해, 지금까지 그것을 알지 못했고 심지어 그러한 고대 지혜의 존재조차 몰랐던 이들에게 오래된, 아주 오래된 진리들이 베일을 벗고 드러난다는 의미에서만 그러합니다.",
+      "de": "Theos.: Das ist sie in keiner Art — nicht einmal in dem Sinne, dass sie eine Enthüllung einiger höherer, übernatürlicher Wesen wäre, oder wenigstens «übermenschlicher» Wesen: sondern allein in dem Sinne, dass durch sie alte, sehr alte Wahrheiten entschleiert werden denen, die bisher damit unbekannt waren, die nicht einmal von der Existenz einer solchen alten Weisheit etwas wussten.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "오늘날 이집트인, 그리스인, 로마인 같은 위대하고 교양 있는 민족들의 신비의식 속에는 사제들의 사기 외에는 아무것도 들어 있지 않다고 말하는 것이 좋은 취향인 양 여겨집니다. 마찬가지로 장미십자회 회원들도 절반은 미치광이로, 절반은 사기꾼으로 취급됩니다. 그들에 관한 많은 책이 쓰였고, 불과 몇 년 전에야 그 이름을 겨우 알게 된 초심자들이 연금술, 철학, 생명의 불, 그리고 일반 신비주의의 철저한 전문가인 양 행세합니다. 그럼에도 이집트인, 인도인, 칼데아인, 아랍인의 긴 입문자 계보는 서구의 현자들과 함께 이러한 것들을 지혜와 신적 학문이라 불렀습니다. 그들은 모든 학문의 기원과 토대를 참으로 «신적»인 것으로 여겼기 때문입니다. 플라톤은 신비의식을 전적으로 거룩한 것으로 보았고, 스스로 엘레우시스 신비의식에 입문했던 알렉산드리아의 클레멘스는 그 안에 담긴 가르침이 모든 인간 인식의 궁극적 목표를 포괄한다고 선언했습니다. 플라톤과 클레멘스가 두 명의 사기꾼이거나 두 명의 바보였습니까, 아니면 둘 다였습니까?",
+      "de": "Es ist heute zum guten Ton gehörig, zu sagen, dass in den Mysterien der großen und gebildeten Völker, wie in denen der Ägypter, der Griechen und Römer nichts enthalten sei als Priesterbetrug. Ebenso behandelt man die Rosenkreuzer halb als Irrsinnige, halb als Schelme. Viele Bücher sind über sie geschrieben worden; und Anfänger, die kaum den Namen davon vor wenigen Jahren kennen gelernt haben, gebärden sich als gründliche Kenner der Alchemie, der Philosophie, des Lebensfeuers und der Mystik im Allgemeinen. Und doch hat eine lange Reihe von Eingeweihten der Ägypter, der Inder, der Chaldäer, der Araber im Verein mit den Weisen des Westens diese Dinge als Weisheit und göttliche Wissenschaft bezeichnet; denn sie betrachten Ursprung und Grundlage einer jeden Wissenschaft als wirklich «göttlich». Plato betrachtete die Mysterien als durchaus heilig und Clemens von Alexandrien, der selbst in die eleusinischen Mysterien eingeweiht war, hat erklärt, dass die in ihnen enthaltenen Lehren das Endziel alles menschlichen Erkennens umfassen. Waren Plato und Clemens zwei Schelme oder zwei Narren, oder waren sie etwa beides?",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "질문자: 적대감에 대해 말씀하셨습니다. 신지학이 제시하는 것이 진리라면, 왜 그것은 찬동보다는 그토록 많은 반대에 부딪혔습니까?",
+      "de": "Frag.: Es wurde von Feindseligkeit gesprochen. Wenn es Wahrheit ist, was von der Theosophie dargestellt wird, warum begegnete sie so vielem Widerspruch und fand nicht vielmehr Zustimmung?",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "신지학자: 그에는 많고 다양한 이유가 있습니다. 그중 하나는 사람들이 자신들이 «혁신»이라 부르는 것을 싫어한다는 점입니다. 이기심은 그 본질상 보수적이며 어떤 방해도 못마땅해합니다. 진리가 아주 사소한 안락함이라도 희생하기를 요구한다면, 이기심은 가장 위대한 진리보다 편안하고 부정확한 거짓말을 선호합니다. 즉각적인 이익과 보상을 약속하지 않는 모든 일에서 정신적 나태의 힘은 큽니다. 우리 시대는 무엇보다 비정신적이며 물질 광신에 빠져 있습니다. 게다가 신지학적 가르침은 익숙한 표상들에 어긋나고 환상적으로 보이며, 그중 일부는 일부 종파들이 가꾸어 왔고 그럼에도 인간 영혼 속에 널리 자리 잡은 불명확함들과 모순된다는 점도 고려됩니다. 여기에 내부 모임에 속하고자 하는 이들에게는 개인적 노력과 삶의 순수성이 요구되며, 게다가 이타적 이상에 호응하는 이들의 범위는 아주 작다는 점까지 더해지면, 신지학이 산을 향해 천천히 기어오를 수밖에 없는 운명임이 충분히 이해될 것입니다. 신지학은 본질적으로 고통받는 이들, 그리고 다른 수단으로는 삶의 비참함에서 벗어날 수 있다는 희망을 잃은 이들의 세계관입니다. 게다가 낯선 영역에 새로 심어진 어떤 신조나 견해의 역사라도, 처음에는 몽매주의와 이기심의 장애물에 부딪혔음을 보여 줍니다. «모든 혁신가의 면류관은 가시관»이라는 말은 전적으로 옳습니다. 낡고 벌레 먹은 건물을 허무는 일은 위험 없이 수행될 수 없습니다.",
+      "de": "Theos.: Dafür sind viele und mannigfaltige Gründe vorhanden. Einer davon ist, dass die Menschen dem abgeneigt sind, was sie «Neuerungen» nennen. Selbstsucht ist konservativ in ihrem Wesen und missbilligt jede Störung. Sie zieht eine behagliche, unexakte Lüge der größten Wahrheit vor, wenn die letztere fordert, dass auch nur eine geringfügige Bequemlichkeit geopfert werde. Die Kraft geistiger Trägheit ist groß in allem was nicht unmittelbar Vorteil und Lohn verspricht. Unser Zeitalter ist vor allen Dingen ungeistig und dem Stofffanatismus ergeben. Darüber hinaus kommt noch in Betracht, dass die theosophischen Lehren den gewohnten Vorstellungen zuwiderlaufen, dass sie phantastisch erscheinen und dass einige von ihnen den Unklarheiten widersprechen, welche von einigen Sekten gepflegt werden und die doch vielfach in die menschlichen Seelen sich eingelebt haben. Wird noch hinzugefügt, dass von denen, welche dem innern Kreis angehören wollen, persönliche Anstrengungen und Reinheit des Lebens verlangt wird, dass außerdem der Kreis derer nur klein ist, denen ein selbstloses Ideal zusagt: dann wird es genügend begreiflich erscheinen, dass Theosophie zu einem nur langsamen Hinanklimmen auf den Berg verurteilt ist. Sie ist im Wesentlichen die Weltansicht derjenigen welche leiden und welche die Hoffnung verloren haben, dass ihnen durch andere Mittel aus dem Elend des Lebens herausgeholfen werde. Außerdem zeigt doch die Geschichte irgendeines Bekenntnisses oder einer Ansicht, die in fremdem Bereich neu eingepflanzt worden ist, dass sie im Beginne auf die Hindernisse des Dunkelmännertums und der Selbstsucht stieß. Es ist durchaus richtig, dass «die Krone aller Neuerer eine Dornenkrone» ist. Kein Umreißen alter, wurmstichiger Gebäude kann ohne Gefahr ausgeführt werden.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "질문자: 이 모든 것은 신지학의 인생관과 철학에 더 관련되어 있습니다. 신지학회의 목표와 제도에 대한 일반적인 개념을 말씀해 주실 수 없습니까?",
+      "de": "Frag.: Alles dieses ist mehr auf die Lebensansicht und Philosophie der Theosophie bezüglich. Kann nicht aber eine allgemeine Idee von den Zielen und Einrichtungen der Theosophischen Gesellschaft gegeben werden?",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "신지학자: 그것들은 결코 비밀로 유지된 적이 없습니다. 그것들에 대해 물어보시면 충분한 안내를 받으실 것입니다.",
+      "de": "Theos.: Diese hat man nie geheim gehalten. Man erkundige sich nach denselben und man wird genugsame Auskünfte erhalten.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "질문자: 하지만 서약에 묶이게 된다고 들었습니다.",
+      "de": "Frag.: Aber es wird gesagt, dass man an ein Gelöbnis gebunden wird.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "신지학자: 오직 비밀 부서, 곧 밀교 부서에서만 그렇습니다.",
+      "de": "Theos.: Nur in der geheimen oder esoterischen Abteilung.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "질문자: 또한 일부 회원들은 탈퇴한 후에는 더 이상 침묵을 지킬 의무가 없다고 여겼다는 말도 있습니다. 그것이 옳습니까?",
+      "de": "Frag.: Auch ist gesagt worden, dass einige Mitglieder nach dem Austritte sich nicht mehr zum Schweigen verbunden hielten. Ist das richtig?",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "신지학자: 그것은 그들이 명예에 대해 불완전한 견해를 가지고 있었음을 보여 줄 뿐입니다. 그런 일이 어떻게 옳을 수 있겠습니까? 그러한 사례에 대해 뉴욕에 있는 우리의 신지학 기관지 『패스(Path)』는 매우 올바르게 다음과 같이 말합니다. «어떤 병사가 서약 위반과 규율 경시로 유죄 판결을 받고 군에서 쫓겨났다고 가정해 보자. 자신이 자초했고 그 결과도 미리 고지받았던 판결에 대한 복수심으로, 그 병사는 적에게 거짓 정보를 넘기며 간첩이자 배신자로서, 그리고 옛 상관들에 대한 복수자로서 행동하면서, 자신이 유죄 판결을 받았으므로 서약에서 풀려났고 모든 충성심에서 벗어났다고 주장한다. 그러한 자가 정당하게 행동한다고 말할 수 있겠는가? 그를 오히려 명예롭지 못한 자라고 불러야 하지 않겠는가?»",
+      "de": "Theos.: Das zeigt nur, dass sie unvollkommene Ansichten von Ehre hatten. Wie kann so etwas richtig sein? Ganz richtig wird über einen solchen Fall im «Path», unserem theosophischen Organ in New-York, gesagt: «Man nehme an, ein Soldat werde wegen Eidbruch und Disziplinverachtung verurteilt und vom Dienste entfernt. In seiner Rache über das Urteil, das er selbst heraufbeschworen hat, und dessen Wirkungen ihm vorher bekannt gegeben worden sind, wendet sich der Soldat an den Feind mit falschen Mitteilungen, als Spion und Verräter, als Rächer an seinen früheren Vorgesetzten und behauptet dabei, er sei wegen seiner Verurteilung von dem Gelöbnis entbunden und aller Loyalität ledig. Kann man von einem solchen sagen, dass er berechtigt handelt? Muss man ihn nicht vielmehr einen unehrenhaften Menschen nennen?",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "질문자: 그것은 인정해야 합니다. 그런데도 어떤 이들은 다르게 생각합니다.",
+      "de": "Frag.: Das muss zugegeben werden. Und doch denken manche anders.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "신지학자: 그들에게 더욱 안된 일입니다. 그러나 이 주제에 대해서는 필요에 따라 나중에 이야기하겠습니다.",
+      "de": "Theos.: Umso schlimmer von ihnen. Doch soll, nach Erfordernis, von diesem Gegenstande später gesprochen werden.",
+      "en": ""
+    }
+  ]
+}

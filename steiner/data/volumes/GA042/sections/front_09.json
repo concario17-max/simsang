@@ -1,0 +1,417 @@
+{
+  "ga": "GA042",
+  "section_id": "front_09",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "엘레우시스의 신성한 드라마 — 프롤로그: 페르세포네의 납치",
+    "de": "The_Sacred_Children_of_Eleusis",
+    "en": "The_Sacred_Children_of_Eleusis"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "엘레우시스의 신성한 드라마 — 프롤로그: 페르세포네의 납치",
+      "de": "Das heilige Drama von Eleusis Prolog: Der Raub der Persephone",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "에두아르 슈레 재구성 / 루돌프 슈타이너 자유율 각색",
+      "de": "Rekonstrniert durch Edouard Schuré In freie Rhythmen gebracht durch Rudolf Steiner",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "3막의 희곡",
+      "de": "Schauspiel in drei Akten",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "마리 폰 지베르스의 공인 번역본에 따름",
+      "de": "nach einer autorisierten Übersetzung von Marie von Sivers",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "등장인물과 그 숨겨진 의미 목록 (주1: 이 모든 인물들은 나중에 야코스(Jackos)라는 이름으로 엘레우시스에 도입된 디오니소스를 제외하면, 모두 호메로스의 데메테르 찬가 「데메테르 찬양」에 등장합니다.):",
+      "de": "Liste 1 Alle diese Persönlichkeiten befinden sich in dem Homerischen Hymnos an Demeter «Lob der Demeter», mit Ausnahme des Dionysos, der später in Eleusis eingeführt wurde unter dem Namen Jackos. der Gestalten mit ihrem geheimen Sinn:",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "히에로케릭스 또는 신성한 전령 — 헤르메스와 동일시되며, 인간과 신들 사이를 중개하는 수호령이자 비의(密儀)의 해석자.",
+      "de": "DER HIEROCERYX oder HEILIGE HEROLD, dem Hermes gleichgestellt, vermittelnder Genius zwischen den Menschen und den Göttern, Interpret der Mysterien.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "제우스 — 데미우르고스, 우주의 숭고한 창조주. 에우몰포스 가문의 수장이자 엘레우시스의 대사제인 히에로판트에 의해 연기된다.",
+      "de": "ZEUS, der Demiurg, erhabener Schöpfer des Universums, dargestellt durch den Hierophanten, das Haupt der Familie der Eumolpiden und Hohepriester von Eleusis.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "데메테르 — 신성한 이성과 천상의 빛. 엘레우시스 대사제의 아내인 여사제장(히에로판티데)에 의해 연기된다.",
+      "de": "DEMETER, die göttliche Vernunft und das himmlische Licht, dargestellt durch die Hierophantide, die Gattin des Hohepriesters von Eleusis.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "디오니소스 — 제우스와 데메테르의 아들. 우주 안에서 작용하는 말씀 또는 신성한 정신.",
+      "de": "DIONYSOS, Sohn des Zeus und der Demeter, das Wort oder der göttliche Geist, wirkend im Universum.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "페르세포네 — 제우스와 데메테르의 딸. 온 인류의 원초적 영혼.",
+      "de": "PERSEPHONE, Tochter des Zeus und der Demeter, Ursprungsseele der gesamten Menschheit.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "에로스 — 날개 달린 소년의 모습. 만물의 변화자이자 변형자. 데미우르고스의 도구이며 그의 마법적 중개자.",
+      "de": "EROS, in der Gestalt eines geflügelten Knaben. Der Wandler und Umformer aller Dinge. Werkzeug des Demiurgen, sein magischer Mittler.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "님프들의 합창",
+      "de": "CHOR DER NYMPHEN",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "삼중의 헤카테 — 달의 여신, 변화와 변형의 수호령. 영혼이 육화하고 다시 자신의 근원으로 되돌아가기 위해 통과해야 하는 세 영역을 동시에 상징한다.",
+      "de": "Die dreifache HEKATE, Göttin des Mondes, Genius der Umwandlungen und Metamorphosen, zugleich versinnbildlichend die drei Regionen, welche die Seele durchschreiten muss, um sich zu verkörpern und um zu ihrem Ursprung wiederzukehren.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "메타니라 — 엘레우시스의 왕 켈레오스의 미망인.",
+      "de": "METANIRA, Witwe des Keleos, des Königs von Eleusis.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "트립톨레모스 — 그녀의 아들, 젊은 청년(에페보스).",
+      "de": "TRIPTOLEM, ihr Sohn, junger Ephebe.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "로도페, 칼리로에, 파이노 — 메타니라의 딸들.",
+      "de": "RHODOPE, KALLIRHÖE, PHAINO, Töchter der Metanira.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "플루토 — 저급 세계 또는 조밀한 물질의 신.",
+      "de": "PLUTO, der Gott der niederen Welt oder der dichten Materie.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "괴물들과 환영들, 망령(라르바)들과 악령(레무르)들 — 헤카테의 심연에서 나온 존재들.",
+      "de": "UNGEHEUER und PHANTOME, LARVEN und LEMUREN, aus dem Schlunde der Hekate.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "입문자(미스텐)들의 합창 — 비의에 참여하는 자들, 진리를 탐구하는 개별 영혼들.",
+      "de": "CHOR DER MYSTEN, die an den Mysterien teilnehmen, individuelle Seelen auf der Suche nach Wahrheit.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "축복받은 자들의 합창 — 데메테르의 빛 안에 있는 존재들.",
+      "de": "CHOR DER SELIGEN, im Lichte der Demeter.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "영웅들의 합창",
+      "de": "CHOR DER HELDEN",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "heading",
+      "ko": "프롤로그: 페르세포네의 납치",
+      "de": "Prolog: Der Raub der Persephone",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "헤르메스 [비의의 전령, 참석자들에게]: 자신의 영혼 속에서 신의 생성력을 예감하며, 인간은 사유하는 마음을 대지의 어머니 데메테르에게로 높일지어다. 그녀는 두 가지 신의 선물을 통해 인간의 본질을 우주 안에 온전히 세워 주었나니, 땅의 열매를 거두게 하여 인간이 동물성을 극복하는 자가 되게 하였고, 인식의 성별된 힘을 인간의 영혼 가장 깊은 갱도 속으로 비추어 영원의 신성한 씨앗들이 자신의 정신 속에서 힘차게 자라남을 느끼게 하였느니라. 그녀의 선물들이 어떻게 열매를 맺어 가는가, 이제 여러분이 듣고 바라보게 될 말들과 사물들 속에서 깊이 주목하십시오.",
+      "de": "HERMES [ der Herold der Mysterien, zu den Anwesenden ]: Erahnend Gottes Werdekraft in seiner Seele Erhebe denkend seinen Sinn der Mensch Zu Demeter, der Erdenmutter. Sie hat durch zwei der Göttergaben Sein Wesen wohl gestellt ins Weltenall. Sie lässt der Erde Früchte ihn gewinnen, Dass er der Tierheit Überwinder werde. Sie strahlt Erkenntnis-Weihemacht In seiner Seele tiefste Schachten, Dass er der Ewigkeiten Gotteskeime In seinem Geiste kraften fühlt. Wie ihrer Gaben Früchte reifen, Des achtet in den Worten, in den Dingen, Die ihr nun hören und auch schauen sollt.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "배경에는 은매화 숲과 몇 그루의 포플러 나무로 둘러싸인 동굴이 있는 바위들이 보인다. 앞쪽에는 풀밭이 펼쳐져 있으며, 샘물 주위에 님프들이 누워 쉬고 있다.",
+      "de": "Im Hintergrunde sieht man Felsen mit einer Grotte, umgeben von einem Myrtenhain und einigen Pappeln. Im Vordergrunde eine Wiese, auf der, um eine Quelle herum, Nymphen lagern.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "데메테르 [머리에 칼라토스(성스러운 바구니)를 쓰고 손에 홀을 든 채 엄숙한 목소리로]: 신들에게 소중한 아이야, 너를 이 동굴에 두고 가노라. 여기서 너를 다정히 둘러싼 님프들의 무리 속에서 베일을 짜며 어머니가 돌아오기를 기다리거라. 하늘에서는 네 눈이 사랑스러운 고향을, 우주에서는 자랑스러운 소유를 바라볼 수 있느니라. 모든 신들이 너의 부름에 따르리라! 그러나 에로스의 유혹하는 목소리에는 결코 귀를 기울이지 말라. 그는 교활하여 부드러운 눈빛에도 불구하고 오직 간교한 조언만을 줄 뿐이니라. 이 동굴을 떠나지 말고, 대지의 매혹적인 꽃들을 꺾지 말라. 그 향기가 너를 취하게 하여 하늘의 빛을 빼앗고, 네 영혼에서 기억마저 앗아 가 버릴 것이니라. 너를 다정히 둘러싼 명랑한 님프들의 무리 속에 머물러라. 내가 돌아오면, 불길에 휩싸인 뱀이 끄는 수레를 타고 높은 에테르로 함께 날아오르자꾸나!",
+      "de": "DEMETER den Kalathos auf dem Haupt, das Zepter in der Hand, mit ernster Stimme: In dieser Grotte lass ich dich, Den Göttern teures Kind. Den Schleier webe hier, Der Mutter Heimkehr harre Im Kreis der Nymphen, die freundlich dich umringen. Im Himmel darf dein Auge Die liebe Heimat, im Weltenall Das stolze Eigentum erkennen. [Die Götter alle folgen deinem Ruf! Doch höre nicht auf des Eros lockende Stimme, Denn listig ist er, und tückischen Rat Nur kann er geben, trotz sanften Blicken. Verlassen sollst du diese Grotte nicht Und pflücken nicht die verführerischen Blumen Der Erde; berauschen würde dich ihr Duft, Und rauben müsst’ er dir das Licht des Himmels, Die Erinnerung selbst würd’ er entreißen deiner Seele. Im Kreis der heitern Nymphen bleib, Die freundlich dich umringen, Und kehr zurück ich dir, Enteilen wir zum hohen Äther, Im Schlangenwagen, feuerumlodert!",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "페르세포네 [길고 오색찬란한 베일에 수를 놓으며]: 숭고하고 엄격하신 어머니, 당신께 맹세하겠습니다. 당신의 고귀한 신성한 모습에서 뿜어져 나와 딸의 영혼에 소중한 저 빛의 엄숙한 광채가 저의 맹세의 증인이 될 것입니다. 순종하지 않는 자에게는 신들의 형벌이 가차 없이 내릴 것입니다.",
+      "de": "PERSEPHONE an einem langen, vielfarbigen Schleier stickend : Erhabne, strenge Mutter, Geloben will ich’s dir. Des Lichtes ernster Glanz, Der deiner edlen Gottgestalt Entstrahlt und teuer ist Der Seele deiner Tochter, Er sei Zeuge meines Schwurs. Der Götter Strafe treffe Erbarmungslos die Ungehorsame.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "데메테르가 퇴장한다.",
+      "de": "Demeter geht ab.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "님프들의 합창: 오 페르세포네여! 오 처녀여! 하늘의 순결한 신부여! 그대는 베일 속에 신들의 빛나는 형상들을 수놓고 있구나. 대지의 헛된 기만은 영원히 그대에게서 멀어지기를! 진리의 순수한 광채만이 그대의 눈길에 비치기를! 최고천(엠피레움)에는 하늘이 친히 택한 신랑 디오니소스가 그대를 위해 살아 있나니, 머나먼 태양의 순결한 빛줄기처럼 그의 입맞춤만이 그대에게 닿으리라. 그는 그대의 숨결로 살고, 그대는 그의 빛 속에서 숨 쉬나니, 드넓은 우주 어디에도 이보다 더 큰 축복은 없으리라.",
+      "de": "CHOR DER NYMPHEN!: O Persephone! O Jungfrau! Des Himmels keusche Braut! In deinen Schleier webest du Der Göuter lichte Formen. Der Erde eitler Trug Sei ewig ferne dir! Der Wahrheit reiner Glanz Nur strahle deinem Blick! Im Empyreum lebei dir Dionysos, der Gemahl, Vom Himmel selbst erkoren. Wie ferner Sonne keuscher Strahl Berührt sein Kuss dich nur. Von deinem Atem lebet er, In seinem Lichte atmest du Es ist nicht größ’res Heil Zu finden im weiten All.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "페르세포네: 세상의 무수한 형상들이 내 손으로 저 드넓은 에테르 베일의 푸른 하늘빛 속에 수놓아졌구나. 주름마다 또 주름이 겹쳐 있고, 그 주름마다 신들의 뜻에 따라 내 상아 바늘로 엮어 낸 형상들이 깃들어 있네. 이제 나의 기예는 이 신들의 나라 끝에 다다랐구나. 혼돈의 백 개 머리와 천 개의 팔을 내가 모두 수놓았으니, 죽을 운명의 존재들이 그 모태로부터 싹터 나오게 하려 함이라. 그러나 누가 이제 그들을 황량한 깊은 곳에서 빛나는 기쁨의 삶으로 불러 올리는가? 신들의 아버지께서 그 어두운 수수께끼를 내게 알려 주셨지. 그러나 그런 기적을 이루는 이의 모습을 보고 싶어 내 마음이 간절히 뛰고 있구나.",
+      "de": "PERSEPHONE: Der Weltendinge ungezählte Formen Von meiner Hand sind sie Gewirkt ins Himmelsblau Des weiten Ätherschleiers; Er zeiget Falte neben Falte. Doch jede birgt Gestalten, Von meiner Elfenbeinnadel Gewoben nach der Götter Ratschluss. An dieses Götterreiches Ende Ist meine Kunst gelangt. Des Chaos hundert Köpfe Und seine tausend Arme, Sie alle hab’ ich eingewebt, Auf dass die sterblichen Wesen Entkeimen sollen seinem Schoß. er aber ruft nun sie Aus öder Tiefe auf Zu lichtem Freudeleben? Verraten hat der Göttervater Das dunkle Rätsel mir. Verlangend aber pocht mein Herz, Zu sehen dess’ Gestalt, Der solches Wunder gewirkt.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "님프들: 그것을 생각하지 마십시오! 헛된 물음에서 벗어나십시오.",
+      "de": "DIE NYMPPHEN: Nicht dessen gedenke! Der eitlen Frage Entziehe dich.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "페르세포네 [일어서며 베일을 뒤로 젖힌다]: 오 에로스여, 신들 가운데 가장 오래되었으면서도 가장 젊은 이여, 기쁨과 눈물의 마르지 않는 우주의 샘이여! 보이지 않고 알려지지 않은 채 불멸자들 가운데 헤아려지는 그대를 사람들은 그렇게 부른다지. 신비로 감싸인 에로스여! 그대 이름의 황홀한 울림만 들어도 강력한 마법에 취한 듯 내 영혼에서 의식이 달아나 버리는구나.",
+      "de": "PERSEPHONE erhebt sich und wirft ihren Schleier zurück : O Eros, du, der Götter Ältester und ihr Jüngster, er Freuden wie der Tränen Unversieglicher Weltenquell: So nennt man dich, Der unsichtbar, unbekannt Unsterblichen beigezählt. Geheimnisumwobener Eros! Betäubt wie von mächtigem Zauber Entflieht Bewusstsein meiner Seele, Wenn nur deines Namens Berauschenden Klang sie hört.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "님프들의 합창: 더 이상 캐묻지 마십시오! 인간들에게도, 신들에게도 닥쳐오는 위험을 피하십시오.",
+      "de": "CHOR DER NYMPHEN: Nicht weiter forsche! Entflieh Gefahren, Den Menschen drohend Und auch den Göttern.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "페르세포네 [겁에 질린 눈으로 허공을 응시하며]: 영혼의 기억이 떠오르는 것일까? 예감의 공포가 영혼을 채우는 것일까? 혼돈... 인간의 형상들, 심연으로부터 셀 수 없이 솟아오르는 세대들, 생성하는 세계의 절규, 증오와 전쟁의 외침! 무서운 죽음의 권세! 그 모든 것이 내 눈앞에 펼쳐져 있구나! 심연이 갈망하며 나를 그 어두운 깊은 곳으로 끌어당기는구나. 내 영혼이 아래로 내려가려 한다. 에로스의 마법이 나를 사로잡고, 그가 내게 횃불을 비추니, 죽음이 벌써 내 앞에 서 있구나. 나를 떠나라, 이 끔찍한 환영이여! [그녀는 두 손으로 얼굴을 가리고 흐느낀다.]",
+      "de": "PERSEPHONE starrt ins Leere mit entsetzten Augen : Entsteigt der Seele Erinnerung? Erfüllt sie der Ahnung Schrecken? Das Chaos ... Menschenformen, Geschlechter aus dem Abgrund Aufsteigend ohne Zahl Der Schrei der Werdewelt, Des Hasses Schreien und des Krieges! es furchtbaren Todes Macht. Das alles steht vor Augen mir! Verlangend zieht der Abgrund In seine dunkle Tiefe mich. Hinunter strebt meine Seele. Des Eros Zauber fasst mich, Die Fackel weist er mir: Der Tod schon steht vor mir. Verlass mich, schrecklich Traumgesicht. [Sie bedeckt das Gesicht mit den Händen und schluchzt.]",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "님프들의 합창: 오 신성한 처녀여! 그것은 한낱 꿈일 뿐이나, 죄스러운 소망이 그것을 그대의 영혼 속으로 불러들이면 실체가 되고 맙니다. 구원의 경고가 헛되이 울린다면, 하늘의 환희는 그대에게 헛된 허상으로 사라지고 말 것입니다. 계속 베일을 짜십시오. 에로스가 불결하게 그대에게 드러낼지 모르는 것들을 잊으십시오.",
+      "de": "CHOR DER NYMPHEN: O göttliche Jungfrau! Ein Traum ist es nur, Doch Wesen wird er, Wenn schuldiger Wunsch In deine Seele ihn ruft. In Schein muss vergehen Des Himmels Wonne dir, Wenn Heiles Mahnung Umsonst dir ertönt. Den Schleier webe weiter, Vergiss, was Eros unkeusch Dir offenbaren mag.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "페르세포네 [얼굴에서 두 손을 내린다. 그녀의 표정은 달라져 있다]: 어리석은 너희들이여, 그리고 얼마나 어리석었던 나였던가! 이제 기억이 싹트고 있다. 그저 신성한 비의들을 떠올리기만 하면 되는 것을. 올림포스에서 그것이 내게 계시되었지. 신들 가운데 가장 아름다운 분은 바로 에로스이시다. 원소들이 형상을 빚으며 결합하여 존재들을 창조할 때, 그는 날개 달린 수레를 타고 불멸의 신들 앞을 달려가신다. 그의 사랑의 선율이 혼돈의 깊은 곳에서 영웅들을 불러내어 에테르의 정상으로 이끈다. 그의 지혜는 끝이 없으며, 창조가 솟아 나온 불꽃처럼 그의 힘이 세계들에 영혼을 불어넣는다. 대지와 하늘의 문 열쇠를 바로 그가 쥐고 있는 것이다! 오 에로스여, 내게 모습을 드러내소서!",
+      "de": "PERSEPHONE [lässt die Hände von ihrem Antlitz sinken, das einen andern Ausdruck erhalten hat] : Unsinnige, die ihr seid, O ich Törin, die ich war. Nun keimt Erinnerung. Nur brauch ich zu denken Der heiligen Mysterien. In Olympia enthüllt’ sich’s mir: Der Götter Schönster ist Eros. Auf seinem Flügelwagen fährt Unsterblichen Göttern er voran, Wenn formenbildend Elemente Sich binden, Wesen schaffend. Des Chaos’ Tiefe entlockt Sein Liebeston die Helden Und führt zu Ätherhöhen sie. Sein Wissen kennt nicht Grenzen. Dem Feuer gleich, aus dem Die Schöpfung quoll, Beseelt die Welten seine Kraft. Die Schlüssel zu den Pforten Der Erde und des Himmels selbst, Er darf sie führen! O Eros, enthüll’ dich mir!",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "님프들의 합창: 불행한 분이여, 멈추십시오!",
+      "de": "CHOR DER NYMPHEN: Unglückliche, halt ein!",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "에로스 [날개 달린 소년의 모습으로 숲에서 나오며]: 페르세포네의 갈망이 에로스에게 이토록 힘차게 울려 퍼졌으니, 여기 내가 왔노라.",
+      "de": "EROS [tritt aus dem Walde in Gestalt eines geflügelten Knaben] : Es klingt so mächtig Persephones Verlangen Zu Eros: Hier ist er.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "페르세포네 [자리에 앉으며]: 오 에로스여, 사람들이 내게 그려 주었던 모습과 어찌 이리도 다르게 당신을 바라보게 되는지요. 그들은 배신과 교활함이 당신의 영혼을 채우고 있다고 말했습니다. 그러나 지금 당신을 보니, 이토록 맑고 열린 눈빛을 바라보니 내 마음과 영혼이 넓어지는구나. 어린아이의 아름다움과 순수의 맑은 광채가 당신의 몸에서 흘러나오고 있네요. 사람들은 당신의 슬기로움과 모든 일에 뛰어난 솜씨를 높이 칭송하지요. 지금 페르세포네에게 그것을 보여 주어, 이 뜻깊은 베일 작업에 도움을 주시겠습니까?",
+      "de": "PERSEPHONE [lässt sich auf ihren Sitz nieder] : Wie anders, Eros, muss Persephone dich schauen, Als man im Bilde Dich ihr gezeichnet. Verrat und List, So sprachen sie, Erfülle deine Seele, Nun seh’ ich dich, Und weit wird Herz Und Seele mir, Erblicke ich das Auge So klar und offen. Des Kindes Schönheit, Der Unschuld reiner Glanz Entströmt deinem Leibe. An dir wird hoch gepriesen Die Klugheit, nicht minder Geschick in jeglicher Arbeit. Erweis Persephone sie jetzt, Ihr Hilfe leistend An dieses Schleiers Bedeutungsvoller Arbeit.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "에로스: 그러한 소망에 순종하여, 페르세포네는 내가 발아래 엎드려 이 베일의 직조에 경탄하는 모습을 보게 될 것이오. 이 베일은 놀라워하는 관찰자에게 예술가의 푸른 눈빛을 거울처럼 되비추고 있구려. 그대의 손은 비할 데 없는 형상들을 수놓았소. 우주에서 그 아름다움을 능가할 수 있는 것은 오직 하나뿐이니, 자기 자신에게는 알려지지 않았고 거울 속에서 자신을 한 번도 본 적이 없는 것, 바로 예술가 자신의 모습이오. [그가 교활하게 미소 짓는다.]",
+      "de": "EROS: Gehorchend solchem Wunsch, Zu ihren Füßen sieht Persephone mich liegen, Bewundernd des Schleiers Gewebe, das spiegelgleich zurückstrahlt Der Künstlerin Augenblau Dem staunenden Beschauer. Und Formen ohnegleichen Hat deine Hand hineingewoben, An Schönheit sie übertreffen Kann eines nur im Weltenall, Das unbekannt sich selbst, Das nie im Spiegel sich geschaut: Der Künstlerin eigne Gestalt. [Er lächelt listig.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "페르세포네: 자기 자신을 바라보는 것이 가능하단 말입니까? [그녀가 얼굴을 붉힌다.] 에로스는 그러한 형상들을 알고 있습니까?",
+      "de": "PERSEPHONE: Ist’s möglich, sich zu schauen? [Sie errötet.] Erkennt Eros solche Formen?",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "에로스: 내 영혼은 그것을 잘 알고 있소. 신들의 생성이 그 형상들 속에서 나를 향해 바라보고 있소. — 그런데 왜 그대의 작업은 혼돈에서 멈추어 있소? 탐구하는 영혼에게 투쟁의 시작과 그 목표가 드러나는 것은 바로 그 이후부터인데. 티탄들의 반란, 그리고 인간들이 태어나 사랑의 힘에 이르는 과정이 살피는 눈길 앞에 빠져 있구려.",
+      "de": "EROS: Nicht unbekannt sind Sie meiner Seele, Der Götter Werden blickt Aus ihnen mir entgegen. — Warum doch endet Beim Chaos deine Arbeit? Da erst ist des Kampfes Beginn und sein Ziel Der forschenden Seele kenntlich. Der Titanen Empörung, Wie Menschen zur Geburt Erstehen und zur Liebesmacht, Vermisst der prüfende Blick.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "페르세포네: 그러한 계시에 이르기에는 제 지식이 미치지 못합니다. 그 뒤에 이어질 일은 오직 에로스의 도움이 있어야만 페르세포네가 이룰 수 있습니다.",
+      "de": "PERSEPHONE: Nicht reicht mein Wissen Zu solcher Offenbarung. Was folgt, das kann Persephone nur leisten, Wenn Eros’ Hilfe ihr wird.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "에로스 [그녀에게 불꽃 튀는 눈길을 던지며]: 돕는 이에게 딱 한 가지만 허락해 준다면, 그대 영혼이 갈망하는 것이 부족함 없이 채워질 것이오. 나와 함께 풀밭으로 가서 가장 아름다운 꽃을 따 오도록 합시다.",
+      "de": "EROS [wirft ihr einen zündenden Blick zu] : Nicht fehlen soll dir, Wonach die Seele dir verlangt, Wenn erst du eines nur Gewähren willst dem Helfer: Die Wiese sollst besuchen mit ihm, Der Blumen schönste zu holen.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "페르세포네 [엄숙하게]: 그런 걸음을 내딛는다면, 지혜롭고 엄격하신 어머니의 엄중한 계명을 어기게 될 것입니다. '에로스의 목소리에 유혹되어 풀밭에서 꽃을 따서는 안 된다. 네 마음이 이 경고에 따르지 않는다면, 너는 돌이킬 수 없이 신들 가운데 가장 비참한 자가 될 것이다.' —",
+      "de": "PERSEPHONE [ernst] : Wollt solchen Schritt ich tun, Der Mutter, der weisen Und strengen, ernstlich Gebot Verletzen müsst’ ich: «Des Eros Stimme darf nicht Verlocken dich, die Blumen Zu holen von der Wiese. Wenn solcher Mahnung Dein Sinn nicht sich fügte, Der Götter Elendste müsstest Unwiderruflich du werden.» —",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "에로스: 어머니는 대지와 지옥의 비밀이 딸의 영혼에 열리는 것을 원치 않으시는 것이오. 그 꽃의 향기를 들이마심으로써 그대는 그 계시를 얻게 될 것이오.",
+      "de": "EROS: Nicht will die Mutter, dass Der Erde und der Höllen Geheimnisse sich erschließen Der Tochter Seele. Dem Atmen jener Blumen Duft Verdankest du die Offenbarung.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "페르세포네: 그리고 당신은 그 비밀을 알고 있습니까?",
+      "de": "PERSEPHONE: Und dir sind sie kund?",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "에로스: 내 지식에 빠진 것은 단 하나도 없소. 오히려 그 힘으로 인해 나는 더욱 젊어짐을 느낀다오. 신들의 딸이여, 아시오! 심연은 하늘이 알지 못하는 공포와 전율로 가득 차 있소. 그러나 대지와 지옥의 권능을 모르는 자는 결코 신성을 온전히 알지 못한다오.",
+      "de": "EROS: Nicht eines fehlt meiner Kenntnis. Und jünger nur geworden Von ihrer Kraft empfinde ich mich. Der Götter Tochter, wisse es! Von Schrecken und Schauern Erfüllt ist der Abgrund, Die unbekannt sind dem Himmel. Doch niemand erkennt Göttlichkeit, Dem Erd- und Höllenmacht verborgen.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "페르세포네: 당신은 내 영혼에 그러한 지식을 줄 수 있습니까?",
+      "de": "PERSEPHONE: Vermagst du zu geben Der Seele solches Wissen?",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "에로스: 증명해 보이리다! [그가 활끝으로 땅을 건드리자 커다란 수선화 한 송이가 솟아오른다.]",
+      "de": "EROS: Bewiesen soll es sein! [Er berührt die Erde mit der Spitze seines Bogens, eine ‚große Narzisse steigt auf.]",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "페르세포네: 오, 어찌 이런 기적이! 떨리는 마음속에 뜻깊은 기억이 깨어나는구나. 나의 사랑하는 별에 있을 때, 나는 종종 산 정상에 누워 쉬곤 했었지. 잠에서 깨어날 때면, 드넓게 펼쳐진 하늘의 옅은 푸른빛 속에서 오팔처럼 반짝이는 은빛 별 하나가 나를 향해 빛나곤 했어. 그것은 신들이 내게 약속한 신랑의 예고처럼 느껴졌지. 그 별은 내게 디오니소스의 횃불처럼 보였으나, 나타난 뒤에는 늘 곧 가라앉아 버렸어. 이 꽃이 바로 그 횃불과 같구나.",
+      "de": "PERSEPHONE: O welch ein Wunder! Bedeutsam Erinnerung Erwacht im zitternden Herzen. Auf meinem geliebten Sterne war’s, Da lag ich ruhepflegend Auf Bergesgipfel oft. Erwachend strahlte dann Entgegen mir silbern Ein Stern, erglänzend Opalgleich im blassen Blau Des weit sich dehnenden Himmels. Mir war’s als sei er Verkündigung meines Gemahls, Von Göttern mir versprochen. Die Fackel Dionysos’ schien mir Der Stern, der doch stets Nach seinem Erscheinen bald versank. Der Fackel gleich ist die Blume.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "에로스: 만물의 변화와 변형, 그것이 바로 내 일이오. 나는 작은 것에서 가장 큰 것의 형상과 비유를 피워 내고, 깊은 곳에서 하늘의 거울을 이끌어 낸다오. 형상 없는 깊은 곳으로부터 빚어내야 할 형상들을 나는 땅과 하늘 속에 섞어 넣소. 그대가 자신의 것이라 부르는 그 별을 내가 심연으로부터 꽃의 모습으로 건져 올렸으니, 이제 그대가 그 향기를 들이마실 수 있게 하려는 것이오.",
+      "de": "EROS: Der Dinge Wandlung Und Umformung, mein Werk ist's. Aus Kleinem lass’ erstehen ich Des Größten Bild und Gleichnis. Der Tiefe entlock ich Des Himmels Spiegel. In Erde und Himmel Vermische die Formen ich, Die aus den formenlosen Tiefen Zu gestalten mir obliegt. Dem Abgrund hab’ ich Den Stern, den dein Du nennst, dir entrissen In Blumenform, auf dass Den Duft zu atmen du vermagst.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "님프들의 합창: 조심하십시오, 페르세포네여! 마법에서는 쉽게 불행이 생겨나는 법입니다.",
+      "de": "CHOR DER NYMPHEN: Gib acht, Persephone, Unheil kann leicht Aus Zauberei entstehen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "페르세포네: 이 꽃의 이름을 내게 알려 주십시오.",
+      "de": "PERSEPHONE: Den Namen künde mir Von dieser Blume.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "에로스: 사람들이 이 꽃에 붙인 이름은 수선화(나르키소스)요, 나의 언어로는 소망의 영원한 상징이라 부른다오. 자세히 들여다보시오. 이 꽃이 그대를 올려다보고 있소. 살아 있는 것처럼 부드럽고 하얀 꽃관이 빛나고 있구려. 그 향기는 안쪽에 황금빛으로 살아 숨 쉬는 심장에서 뿜어져 나와 주위를 환희로 가득 채우오. 이 마법의 꽃을 그대의 얼굴로 들어 올리시오. 그러면 심연의 모든 괴물들과 대지 깊은 곳이 품고 있는 수수께끼들, 그리고 인간의 마음을 움직이는 모든 것들이 그림처럼 그대의 눈앞에 나타날 것이오. 그대에게 숨겨질 것은 아무것도 없으리다.",
+      "de": "EROS: Narzisse ist der Name Von Menschen ihr gegeben, Des Wunsches ewig Sinnbild heißt In meiner Sprache sie. Betrachte sie genau: Zu dir blickt sie auf, Gleich Lebendem glänzt Die zarte, weiße Krone. Ihr Duft entströmt dem Herzen, Das golden ihr im Innern lebt. Mit Lust erfüllt Den Umkreis sie. Erhebe die Zauberblume Zu deinem Antlitz, Und bildhaft vor dem Blick Erscheinen sollen alle Ungeheuer Des Abgrunds und was an Rätseln Die Erdentiefe birgt, Und was Menschenherz bewegt. Verborgen bleibt dir nichts.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "페르세포네: 오 경이로운 꽃이여, 너의 향기가 어찌 이리 황홀한가! 내 마음이 떨리고, 너를 붙잡는 손가락이 뜨겁게 타오르는구나! 너를 들이마시고 싶구나, 너를 내 입술에 대고 내 가슴에 품은 채, 너의 마법 같은 숨결 속에서 황홀하게 죽고 싶구나!",
+      "de": "PERSEPHONE: O Wunderblume, Berauschend ist dein Duft! Das Herz erbebt mir, Die Finger erglühen, Ergreifen sie dich! Einatmen will ich dich, Will dich an die Lippe drücken, Aufs Herz mir legen Und selig sterben, In deinem Zauberhauch!",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "그녀의 옆에서 땅이 갈라진다. 활짝 열린 검은 틈 사이로 검은 말들이 끄는 수레를 탄 플루토가 천천히 절반 높이까지 솟아오른다. 그는 페르세포네가 꽃을 꺾는 바로 그 순간 그녀를 붙잡아 강제로 자기 쪽으로 끌어당긴다. 그녀는 그의 품 안에서 헛되이 몸부림치며 커다란 비명을 지른다. 곧바로 수레가 가라앉아 사라지고, 그 바퀴 구르는 소리가 땅속의 천둥처럼 멀리서 울려 퍼지며 사라진다. 님프들은 탄식하며 숲속으로 흩어지고, 에로스는 웃으며 달아난다.",
+      "de": "Die Erde spaltet sich neben ihr. Aus dem weitgeöffneten, schwarzen Spalt sieht man langsam, bis zu halber Höhe, Pluto aufsteigen, in einem Wagen, bespannt mit schwarzen Pferden. Er ergreift Persephone in dem Augenblick, wo sie die Blume pflückt, und zieht sie gewaltsam an sich. Diese windet sich vergebens in seinen Armen und stößt einen großen Schrei aus. Alsbald versinkt der Wagen und verschwindet, Sein Rollen verhallt in der Feme wie unterirdischer Donner. Die Nymphen zerstreuen sich seufzend im Hain. Eros läuft lachend davon.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "페르세포네의 목소리 [땅속에서]: 살려 주세요, 어머니, 어머니!",
+      "de": "Die Stimme PERSEPHONES [unter der Erde] : Zu Hilfe, Mutter, Mutter!",
+      "en": ""
+    }
+  ]
+}

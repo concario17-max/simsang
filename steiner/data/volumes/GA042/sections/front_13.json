@@ -1,0 +1,74 @@
+{
+  "ga": "GA042",
+  "section_id": "front_13",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "영혼의 수호녀",
+    "de": "The_Soul_Keeper",
+    "en": "The_Soul_Keeper"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "영혼의 수호녀",
+      "de": "Die Seelenhüterin",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "에두아르 슈레 지음",
+      "de": "von Edouard Schuré",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 언어 각색",
+      "de": "Sprachlich eingerichtet durch Rudolf Steiner",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "4막 희곡",
+      "de": "Schauspiel in vier Aufzügen",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "마리 폰 지버스의 공인 번역을 바탕으로 함",
+      "de": "nach einer autorisierten Übersetzung von Marie von Sivers",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "등장인물:",
+      "de": "Personen:",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "모리스 폰 케르노에 / 뤼실, 그의 누이동생 / 풀장스 폰 프레뫼즈 / 생-리뵐 / 안젤리카 원장 수녀, 우르술라회 수녀원장 / 공작부인 / 백작부인 / 남작부인 / 케랄리오, 마리니, 국왕의 장교들 / 볼네, 렌의 시민 / 에르보아니크, 늙은 목동 / 가이드, 그의 딸 / 윌리아크, 선원 / 하인 / 샘의 현현 / 아이들 / 브르타뉴 농부들 / 백파이프 연주자 두 명 / 루이 16세 궁정의 귀부인들과 귀족들",
+      "de": "MAURICE VON KERNOET LUCILE, seine Schwester FULGENCE VON FRÉMEUSE SAINT-RIVEUL DIE MUTTER ANGELIKA, Äbtissin der Ursulinerinnen DIE HERZOGIN EINE GRÄFIN EINE BARONIN KÉRALIO, MARIGNY, Offiziere des Königs VOLNEY, Bürger von Rennes ERVOANIK, ein alter Hirte GAÏD, seine Tochter ULLIAC, ein Matrose EIN BEDIENTER Die ERSCHEINUNG DER QUELLE KINDER BRETONISCHE BAUERN Zwei DUDELSACKSPIELER DAMEN UND EDELLEUTE vom Hofe Ludwigs XVI.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이야기는 1789년 브르타뉴와 파리를 배경으로 펼쳐진다.",
+      "de": "Die Handlung spielt in der Bretagne und in Paris, im Jahre 1789",
+      "en": ""
+    }
+  ]
+}

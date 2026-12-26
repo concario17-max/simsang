@@ -1,0 +1,39 @@
+{
+  "ga": "GA041a",
+  "section_id": "lecture_03",
+  "group": "lecture",
+  "date": "03--",
+  "location": "도르나흐",
+  "title": {
+    "ko": "제3강. 열왕기상",
+    "de": "",
+    "en": "3. I Könige"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "3. 열왕기상",
+      "de": "3. I Könige",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "열왕기상 21,19",
+      "de": "I. Könige 21, 19",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "“개들이 나봇의 피를 핥은 바로 그곳에서 개들이 너의 피도 핥을 것이며, 성벽 앞에서 이세벨의 살을 먹을 것입니다.”",
+      "de": "“Am demselben Orte, wo die Hunde Naboths Blut lekten, werden sie auch dein Blut lecken und das Fleisch der Jezabel werden sie fressen vor den Mauern der Stadt”",
+      "en": ""
+    }
+  ]
+}
