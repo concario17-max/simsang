@@ -1290,6 +1290,101 @@
       "cover": "data/volumes/GA069b/cover.jpg"
     },
     {
+      "ga": "GA069c",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "새로운 그리스도 체험",
+        "de": "Neues Christuserlebnis",
+        "en": "A New Experience of Christ"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA069c/cover.jpg"
+    },
+    {
+      "ga": "GA069d",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신과학의 빛 속에서 본 죽음과 불멸성",
+        "de": "Tod und Unsterblichkeit im Lichte der Geisteswissenschaft",
+        "en": "Death and Immortality in the Light of Spiritual Science"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 27,
+      "exports": {},
+      "cover": "data/volumes/GA069d/cover.jpg"
+    },
+    {
+      "ga": "GA069e",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신과학과 인류의 미래",
+        "de": "Geisteswissenschaft und Zukunft der Menschheit",
+        "en": "Spiritual Science and the Future of Humanity"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 25,
+      "exports": {},
+      "cover": "data/volumes/GA069e/cover.jpg"
+    },
+    {
+      "ga": "GA070a",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인간의 영혼, 운명 그리고 죽음",
+        "de": "Menschenseele, Schicksal und Tod",
+        "en": "The Human Soul, Fate and Death"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 20,
+      "exports": {},
+      "cover": "data/volumes/GA070a/cover.jpg"
+    },
+    {
+      "ga": "GA070b",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인간 영혼의 영원한 힘에 대한 인식으로 가는 길",
+        "de": "Wege zur Erkenntnis der ewigen Kräfte der Menschenseele",
+        "en": "Ways to a Knowledge of the Eternal Forces of the Human Soul"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA070b/cover.jpg"
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {

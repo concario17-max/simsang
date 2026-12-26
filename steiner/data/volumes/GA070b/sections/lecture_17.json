@@ -1,0 +1,760 @@
+{
+  "ga": "GA070b",
+  "section_id": "lecture_17",
+  "group": "lecture",
+  "date": "1916-03-19",
+  "location": "",
+  "title": {
+    "ko": "제17강. 건강한 영혼 생활과 정신 탐구",
+    "de": "",
+    "en": "A Healthy Emotional Life and Spiritual Research"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "17. 건강한 영혼 생활과 정신 탐구",
+      "de": "17. Gesundes Seelenleben und Geistesforschung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분!",
+      "de": "Sehr verehrte Anwesende!",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 제가 이미 여러 해 동안 이곳에서 행해 온 강연들에서 뜻하는 정신 탐구는, 잘 알려져 있듯이 다른 세계관 조류들이 각자의 특성에 따라 갖는 적수—유물론에는 영혼주의가, 영혼주의에는 유물론이, 관념론에는 실재론이 적수이듯이—만을 갖는 것이 아니라, 어떤 의미에서는 오늘날 아직 온갖 가능한 세계관 방향들로부터 공격받고 있다고 말할 수 있습니다. 그러면 다음과 같은 질문이 생겨날 수밖에 없습니다. 바로 정신과학이 오늘날의 시대 교양 전반에 의해 이토록 강하게 거부되는 본질적인 까닭은 무엇입니까?",
+      "de": "[ 1 ] Die Geistesforschung, wie sie gemeint ist in den Vorträgen, die ich nun schon seit Jahren hier halten durfte, sie hat, wie ja hinlänglich bekannt ist, im Grunde genommen nicht nur Gegner und Gegnerschaften von jenen Seiten her, von denen andere Weltanschauungsströmungen je nach ihrer Eigenschaft Gegner und Gegnerschaften haben — der Materialismus hat am Spiritualismus, der Spiritualismus am Materialismus, der Idealismus am Realismus und so weiter seine Gegner —, von Geisteswissenschaft kann man in einem gewissen Sinne heute noch sagen, sie werde bekämpft von allen möglichen Weltanschauungsrichtungen her. Und da muss denn die Frage entstehen: Woran liegt es eigentlich im Wesentlichen, dass gerade Geisteswissenschaft von der gegenwärtigen Zeitbildung im Ganzen und Großen in einer so starken Weise abgelehnt wird?",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이 질문에서 중요한 점에 대해서는 제가 이곳에서 이미 거듭 지적한 바 있습니다. 바로 이 정신과학에 고유한 점은, 적대감이 이 정신과학을 더 자세히 알고 연구한 뒤 동의할 수 없어서 생겨나는 것이 아니라, 주로 이쪽이나 저쪽 편에서 이 정신과학적 방향의 본질적이고 뜻깊은 내용 속으로 들어가려는 의향이 거의 없다는 데 근거하고 있다는 것입니다.",
+      "de": "[ 2 ] Es ist ja von mir auf dasjenige, worauf es in Bezug auf diese Frage ankommt, hier schon wiederholt aufmerksam gemacht worden. Das Eigentümliche liegt gerade bei dieser Geisteswissenschaft vor, dass die Gegnerschaften nicht entspringen dadurch, dass man diese Geisteswissenschaft genauer kennenlernt, dass man sich mit ihr befasst, um dann mit ihr nicht einverstanden sein zu können, sondern die Gegnerschaften liegen vielmehr darinnen in der Hauptsache begründet, dass wenig Neigung besteht auf dieser oder jener Seite, sich in das eigentlich Wesentliche, in das Bedeutungsvolle dieser geisteswissenschaftlichen Richtung einzulassen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그 대신 사람들은 정신과학을 알지도 못한 채 스스로 만든 표상에 따라 이 정신과학이 지녔을 법한 온갖 특성들을 꾸며 냅니다. 대략 이렇게 생각합니다. '내가 알고 여기저기서 대충 들은 바에 따르면, 이 정신과학은 이것저것을 원한다—아니 그보다 더 나아가, 당연히 이것저것을 원할 수밖에 없다. 그러므로 그것은 이런저런 의미에서 당연히 배척되어야 한다.'",
+      "de": "[ 3 ] Dafür aber erdichtet man allerlei Eigenschaften, welche diese Geisteswissenschaft haben müsse nach den Vorstellungen, die man sich ohne Kenntnis von ihr selber macht. Man denkt ungefähr so: Nach alledem, was ich weiß und nach dem, was ich so obenhin von da oder dort habe sagen hören, will diese Geisteswissenschaft das oder jenes — oder vielmehr, man denkt sogar noch anders, man denkt: muss sie ja dies oder jenes wollen. Also ist sie in diesem oder jenem Sinne selbstverständlich verwerflich.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 그리고 정신과학과 다른 세계관 조류들의 관계를 더 깊이 고찰해 보면 다음과 같은 특이한 점이 드러납니다. 많은 사람들이 정신과학을 겨냥할 수 있다는 전제 아래 정신과학에 맞서 이것저것을 주장하지만, 실제로는 그 사람들이 주장하는 바에 대해 여기서 뜻하는 의미의 정신과학자로서 전적으로 동의하며 그 사람들이 말하는 바에 아무런 반대도 없는데, 오직 그들이 정신과학적 관점에 서 있다는 이유만으로 우리가 그들에게 이것저것 반박할 것이라 믿을 뿐이라는 사실입니다.",
+      "de": "[ 4 ] Und da stellt sich denn die Eigentümlichkeit heraus — gerade die Eigentümlichkeit wird, wenn man tiefer eingeht bei der Betrachtung des Verhältnisses der Geisteswissenschaft zu anderen Weltanschauungsströmungen, beobachtet werden können —, da stellt sich dann das Eigentümliche heraus, dass viele Menschen gegen Geisteswissenschaft dies oder jenes geltend machen unter der Voraussetzung, dass es die Geisteswissenschaft treffen könne, während in Wahrheit das vorliegt, dass man in Bezug auf dasjenige, was diese Leute behaupten, als Geisteswissenschafter in dem Sinne, wie die Geisteswissenschaft hier gemeint ist, ganz einverstanden ist, dass man gar nichts dawider hat gegen das, was diese Leute sagen, dass sie nur glauben, man müsse, weil man eben gerade auf dem Gesichtspunkte der Geisteswissenschaft steht, dies oder jenes gegen sie einwenden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 즉 존경하는 청중 여러분, 정신과학이 요구하는 모든 긍정적인 바에 있어 사실상 전적으로 동의하는 이들에 의해 정신과학이 매우 자주 공격받는다는 특이한 현상이 벌어지고 있습니다.",
+      "de": "[ 5 ] Also das Eigentümliche liegt vor, sehr verehrte Anwesende, dass Geisteswissenschaft bekämpft wird von demjenigen sehr häufig, mit denen sie eigentlich ganz einverstanden ist in allem Positiven, das sie fordern.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 방금 지적한 빛 아래서 비추어 보아야 할 특별한 영역이 바로 오늘 고찰의 주제인 「건강한 영혼 생활과 정신 탐구」입니다. 오늘날의 사유 습관의 영향 아래 순수한 자연과학의 토대 위에 자신의 견해를 세웠다고 믿는 이들에 의해, 정신과학적 탐구의 절차와 방법, 정신과학이 걸어온 길들이 불건강한 것, 병적인 것처럼 취급되거나 적어도 병적인 것과 한데 묶이는 일이 거듭 벌어지기 때문입니다. 그런데 존경하는 청중 여러분, 그러한 오해의 원인이 오직 그쪽에서 오해에 찬 적대감을 키우는 이들에게만 있다고 말할 수도 없으며, 그 원인은 오늘 고찰의 후반부에서 다룰 전혀 다른 상황들 속에도 놓여 있습니다.",
+      "de": "[ 6 ] Ein besonderes Gebiet, das gewissermaßen von dem Lichte, auf das hier eben hingewiesen worden ist, aus beleuchtet werden muss, ist dasjenige, das zum Gegenstand der heutigen Betrachtung gemacht werden soll: «Gesundes Seelenleben und Geistesforschung». Denn es wird sich immer wieder und wiederum einstellen, dass gerade die Verfahrensarten, die Methoden des geisteswissenschaftlichen Forschens, dass die Wege, die Geisteswissenschaft eingeschlagen hat, dass diese hingestellt werden namentlich von denjenigen, die sich unter dem Einfluss der heutigen Denkgewohnheiten ihre Anschauungen auf dem Boden reiner Naturwissenschaft glauben errichtet zu haben — es wird sich immer wieder herausstellen, dass diese Methoden, diese Verfahrensarten wie etwas Ungesundes, wie etwas Krankes behandelt werden oder wenigstens zusammengeworfen werden mit etwas Krankem. Und dabei kann man nicht einmal sagen, sehr verehrte Anwesende, dass die Ursache zu solchen Missverständnissen einzig und allein bei denen liegt, die von dieser Seite her missverständliche Gegnerschaft entwickeln, sondern es liegen die Ursachen noch in ganz anderen Verhältnissen, die dann im zweiten Teile der heutigen Betrachtung auch berücksichtigt werden sollen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 우선 저는 정신과학의 절차와 관련해 몇 가지 본질적인 바를 전개함으로써, 정신 탐구의 실제 방법을 통해 이 방법을 병적인 영혼 생활과 아주 조금이라도 연관된 무언가로 가리키는 것이 얼마나 부당한지 보여 주고자 합니다. 오늘 저는 여러 해 동안 이곳에서 자주 서술했던 것, 곧 인간 영혼이 정신 탐구의 길에 들어서서 그 길을 걷기 위해 수행해야 할 바에 대한 상세한 묘사는 생략하겠습니다. 영혼의 내적 절차에 관한 더 자세한 내용은 이미 여러 차례 언급한 책들—『신비학 개론』 제2부, 『신지학』 말미, 그리고 『어떻게 초감각적 세계의 인식에 도달할 것인가』—에 상세히 서술되어 있습니다. [이 저술들에서 절차에 관한 많은 내용이 드러날 것입니다. 오늘 저는 정신 탐구자가 해야 할 일보다는 정신 탐구의 길이 인간 영혼에 미치는 작용, 곧 그가 행해야 할 바가 그의 영혼에 어떤 작용을 미치는지를 묘사하고자 합니다.]",
+      "de": "[ 7 ] Zunächst aber möchte ich einiges Wesentliche in Bezug auf die Verfahrensarten der Geisteswissenschaft entwickeln, um so an der wirklichen Methode der Geistesforschung zu zeigen, wie wenig Berechtigung es hat, wenn auf diese Methode als auf irgendetwas hingewiesen wird, das auch nur im Allerentferntesten mit einem irgendwie krankhaften Seelenleben zusammenhängen könnte. Ich werde dabei absehen heute von dem, was ich oftmals mir hier schon darzustellen erlaubte im Laufe der Jahre; ich werde absehen von einer genaueren Schilderung desjenigen, was die Menschenseele zu vollziehen hat, um auf den Weg der Geistesforschung zu kommen und diesen Weg zu wandeln. Das Genauere über die inneren Verfahrensarten der Seele findet man ja ausführlich beschrieben in den schon öfter hier angeführten Büchern: im zweiten Teil meiner «Geheimwissenschaft im Umriss», auch am Schlusse meiner «Theosophie» und ausführlich in dem Buche «Wie erlangt man Erkenntnisse der höheren Welten?». [Aus diesen Schriften wird in Bezug auf die Verfahrensarten viel hervorgehen. Ich möchte heute aber schildern die Wirkung des geistesforscherischen Weges auf die Menschenseele, also nicht so sehr dasjenige, was der Geistesforscher zu tun hat, als vielmehr dasjenige, wie die Wirkung auf seine Seele ist von dem, was er zu wirken hat.]",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 정신 탐구자가 정신 세계로 들어가는 길 위에서 움직이기 위해 성취해야 할 본질적인 바는, 자주 강조했듯이 사유, 곧 인간 사유의 일정한 변형과 개발입니다. 통상적으로 인간의 세 영혼 힘인 사유, 감정, 의지를 구별합니다. 이 세 영혼 힘 모두가 정신과학적 길의 작용 아래 영혼 생활 속에서 일정한 변화, 일정한 내적 발전을 겪습니다.",
+      "de": "[ 8 ] Ein Wesentliches von dem, was der Geistesforscher zu vollbringen hat, um sich auf dem Weg in die geistige Welt hineinzubewegen, ist ja, wie oftmals betont worden ist, eine gewisse Umformung, eine Entwicklung des Denkens, des menschlichen Denkens. Man unterscheidet ja so populär auch die drei menschlichen Seelenkräfte: Denken, Fühlen und Wollen. Alle drei Seelenkräfte erfahren unter der Einwirkung des geisteswissenschaftlichen Weges eine gewisse Veränderung, eine gewisse innere Entwicklung im Seelenleben.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그러한 발전 방향 가운데 하나는 사유에 관한 것입니다. 인간이 정신과학적 탐구자가 되려 할 때, 인간이 자신의 사유라 부르는 것에 본래 어떤 일이 행해집니까? 일정한 방식으로 사유에 영혼의 자의로부터 충동이 주어져, 이 사유가 일상생활에서와는 다른 것이 됩니다. 일상생활에서 사유는 사유 내용(생각)을 전개합니다. 이 생각들은 어떤 외적 현실을 모사하기 위해 존재합니다. 참된 생각이란 그것이 모사하는 현실과 관계할 때 얻어진다고 말합니다. 사유의 이러한 목표는 일상적 사유와 통상적 의미의 학문적 사유에 있어 전적으로 건강합니다.",
+      "de": "[ 9 ] Eine solche Entwicklungsrichtung bezieht sich nun auf das Denken. Was wird — so kann die Frage gestellt werden — mit dem, was der Mensch sein Denken nennt, eigentlich vorgenommen, wenn er geisteswissenschaftlicher Forscher werden will? In einer gewissen Weise wird dem Denken ein Anstoß gegeben — aus der Willkür der Seele heraus ein Anstoß gegeben —, sodass dieses Denken etwas anderes wird, als es im gewöhnlichen Leben ist. Im gewöhnlichen Leben entwickelt das Denken Gedanken. Diese Gedanken sind dazu da, dass sie irgendein äußeres Wirkliches abbilden. Man sagt, man habe ja dadurch einen wahren Gedanken, dass dieser wahre Gedanke sich auf ein Wirkliches bezieht, das er abbildet. Solches Ziel des Denkens ist für das alltägliche Denken und auch für das im gewöhnlichen Sinne des Wortes wissenschaftliche Denken durchaus gesund.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 정신 탐구자에게 일상생활에서 정당하고 통상 학문에서 반드시 적용되어야 하는 이 사유는 오직 탐구 길의 출발점일 뿐입니다. 정신 탐구자는 사유 과정 안에서 자신의 주의를 사유의 내용—말씀드렸듯이 그것은 다른 일을 위해 중요하지만 우선 정신 탐구의 길을 위해서는 아닙니다—이 아니라, 사유라는 특정한 활동, 내적 수행 자체로 돌리는 내적 작업에 몰두해야 합니다. 여기서 뜻하는 사유 도야의 핵심은 주의를 사유의 내용으로부터 떼어내어 수행되고 있는 사유의 내적 활동 자체로 온전히 돌리는 데 있습니다.",
+      "de": "[ 10 ] Für den Geistesforscher ist dieses Denken, das im alltäglichen Leben gerechtfertigt ist, das in der gewöhnlichen Wissenschaft unbedingt angewendet werden muss, nur der Ausgangspunkt seines Forschungsweges. Der Geistesforscher muss sich solchen inneren Verrichtungen hingeben, dass er innerhalb des Denkvorganges seine Aufmerksamkeit nicht so sehr wendet auf den Inhalt der Gedanken — das, wie gesagt, ist für anderes wichtig, nicht zunächst für den geistesforscherischen Weg —, also nicht auf den Inhalt der Gedanken wird die Aufmerksamkeit gewendet, sondern — das Denken ist ja eine bestimmte Tätigkeit, eine innere Verrichtung —, die Aufmerksamkeit wird abgelenkt — darin besteht im Wesentlichen die Kultur dieses Denkens, das hier gemeint ist —, die Aufmerksamkeit wird abgelenkt von dem Inhalte des Denkens und wird hingelenkt ganz und gar auf die innere Tätigkeit des Denkens, die verrichtet wird.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 사유하는 자는 사유하는 행위 속에서 스스로를 파악하고, 이 사유 행위, 곧 자기 안에서 벌어지는 바에 주의를 너무나 강하게 집중하여, 그 주의가 모든 사유 내용으로부터 완전히 떨어져 나가고 마침내 사유 내용이 의식에서 완전히 밀려나, 인간이 어떤 대상과 관련된 특정한 생각들로 채워지지 않은 채 사유라는 내적 활동 과정 자체를 스스로 수행하는 데 이릅니다.",
+      "de": "[ 11 ] Der Denkende erfasst sich in denkerischem Tun, richtet so stark die Aufmerksamkeit auf dieses denkerische Tun, auf das, was da eigentlich in ihm vorgeht, dass diese Aufmerksamkeit zugleich völlig abgelenkt wird von einem jeglichen Gedankeninhalt — ja, dass es so weit kommt, dass der Gedankeninhalt vollständig aus dem Bewusstsein ausgetrieben wird, und der Mensch zuletzt dazu gelangt, dies selber zu machen in einem inneren Tätigkeitsprozess, der Denken ist, aber der nicht erfüllt ist von bestimmten, auf irgendetwas bezüglichen Gedanken.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 그러나 이로써 인간은 사유 과정 속에서 일상생활과 통상 학문에서는 결코 의식되어서는 안 되는—그렇게 되면 외적이고 감각적인 실재에 대한 판단이 흐려지기 때문입니다—무언가를 의식하게 되는 특이한 체험을 합니다.",
+      "de": "[ 12 ] Dadurch aber erlebt man das Eigentümliche in dem Denkvorgang, etwas zum Bewusstsein zu bringen, was im gewöhnlichen Leben und in der gewöhnlichen Wissenschaft in diesem Denkvorgang nicht zum Bewusstsein kommen darf, weil sonst das Urteil über die äußeren, sinnlich wirklichen Dinge getrübt wird.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 우리의 사유 과정 기저에는 숨겨진 의지 과정이 놓여 있습니다. 사유 의지인 이것, 사유 과정 속에 본래 무의식적인 의지 과정으로 존재하는 이것이 일상생활의 사유로부터 분리되며, 영혼은 오직 사유의 이 내적 의지 현실 위에만 의식을 유지합니다. 이로써 일상생활의 사유로부터 철저히 실재적인 내적·정신적·영혼적 과정을 통해, 마치 화학 과정에서 물로부터 수소를 분리하고 수소를 산소로부터 떼어내듯—다만 물리적인 것이 아니라 정신적·영혼적 영역으로 옮겨져—무언가가 분리됩니다. 즉 외적 삶에서 충분히 인정받는 학문적 방법이 단순히 정신적·영혼적 영역으로 옮겨지는 것입니다.",
+      "de": "[ 13 ] Unserem Denkvorgang liegt verborgen zugrunde ein Willensprozess. Dies, was Denkwille ist, was im Denkvorgang als ein eigentlich unbewusster Willensvorgang ist, das wird abgelöst von dem, was das Denken sonst im Leben ist, und die Seele hält das Bewusstsein einzig und allein auf dieser inneren Willenswirklichkeit des Denkens. Dadurch wird von dem Denken des gewöhnlichen Lebens durch einen inneren, geistig-seelischen Vorgang, der durchaus ein wirklicher ist, etwas losgelöst in demselben Sinne, nur eben geistig-seelisch, nicht physisch, etwas losgelöst — wie in dem chemischen Prozesse, der Wasserstoff aus dem Wasser heraus loslöst, den Wasserstoff vom Sauerstoff trennt, eben der Wasserstoff vom Wasser losgebunden wird, in genau demselben Sinne — nur eben ins Seelisch-Geistige übertragen. Es wird also eine wissenschaftliche Methode, die im äußeren Leben wohl anerkannt ist, die wird einfach ins Geistig-Seelische übertragen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 존경하는 청중 여러분, 거기서 도달하는 바는 당연히 오직 체험될 수 있을 뿐입니다. 그리고 체험되는 바는 사유 과정에서 의지 과정을 분리해 냈고, 이제 그 안에서 살면서 자신이 더 이상 육체 안에 살고 있지 않음을 안다는 것입니다. 이것은 당연히 이 사안에 익숙하지 않은 사람에게는 처음에 공상적으로 들립니다. 또한 자신의 사유 습관으로 자연과학의 확고한 토대 위에 서 있다고 믿으며 방금 말한 바와 같은 것을 처음부터 공상적으로 여기는 많은 이들에게도 공상적으로 들립니다.",
+      "de": "[ 14 ] Dasjenige, wozu man da kommt, das kann nur erlebt werden, sehr verehrte Anwesende, selbstverständlich nur erlebt werden. Und was erlebt wird, das besteht darinnen, dass man nun losgelöst hat von dem Denkprozess einen Willensprozess, von dem man jetzt weiß, dass — indem man in ihm lebt — man nicht mehr im physischen Leibe lebt. Das klingt selbstverständlich zunächst phantastisch für denjenigen, der sich mit diesen Dingen nicht vertraut gemacht hat. Es klingt auch phantastisch für viele, die da glauben, mit ihren Denkgewohnheiten auf dem festen Boden der Naturwissenschaft zu stehen, und von vornherein so etwas, wie das, was eben gesagt worden ist, als phantastisch ansehen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 그럼에도 인내와 강철 같은 힘으로 영혼 속에서 방금 서술한 사유 개발을 계속 추진할수록, 마침내 사유 과정 속에 존재하는 의지만을 영혼 속에서 체험하되 그 체험이 육체로부터 자유로운 요소 속에서 실제로 살고 있음을 점점 더 자각하게 됩니다.",
+      "de": "[ 15 ] Dennoch, indem man immer weiter und weiter mit Ausdauer und eiserner Energie die eben beschriebene Entwicklung des Denkens treibt in seiner Seele, desto mehr wird man gewahr, wie man wirklich dadurch zuletzt in einem Element lebt, welches nur den Willen, der im Denkprozesse vorhanden ist, in der Seele erlebt; aber so erlebt, dass das Erlebnis frei vom Leibe ist.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이 체험이 육체로부터 자유롭다는 사실은 두 가지 방식으로 경험됩니다. 첫째는 방금 서술한 경지에 이르렀을 때, 평소 자신에게 속한다고 경험하던 자기 자신의 육체와 물리적 체험들마저 마치 물리적 지각에서 산과 책상과 의자 같은 외적 사실들을 자기 앞에 두듯 자기 바깥에 두고 있다는—실로 충격적이라 할 수 있는—체험을 하게 된다는 것입니다. 육체로부터 벗어났다는 사실은 이제 이 육체를 주관적 체험 안에 두는 것이 아니라 외적 대상, 외적 객체로 마주함으로써 경험됩니다. 이것이 첫째입니다.",
+      "de": "[ 16 ] Man erfährt das, dass es frei vom Leibe ist, dieses Erlebnis, auf zweierlei Art, durch zweierlei: Das erste ist, dass man das — und man darf wohl sagen — erschütternde Erlebnis haben kann, dass man wirklich nunmehr, wenn man so weit gekommen ist, wie es eben beschrieben worden ist, die eigene Leiblichkeit, auch die physischen Erlebnisse, die man sonst als zu sich gehörig erfährt, dass man diese so außer sich ungefähr hat, wie man sonst im physischen Wahrnehmen Berge, Tische und Stühle [— eben äußere Tatsachen —] vor sich hat. — Das Herausgetreten-Sein aus dem physischen Leibe erfährt man dadurch, dass man nun diesen physischen Leib nicht mehr innerhalb des subjektiven Erlebens hat, sondern dass man ihn als äußeren Gegenstand, als äußeres Objckt hat. — Das ist das Eine.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 둘째는 방금 서술한 과정들을 통해 사유의 아주 특정한 변환이 이루어진다는 것입니다. 인간이 일상과 통상 학문에서 전개해야 하는 통상적 사유는, 그것이 전개한 생각들이 기억될 수 있다는 특성을 지니며 또 반드시 지녀야 합니다. 육체 안의 건강한 영혼 생활을 위해서는, 외적 사물이나 내적 영혼 과정에서 전개된 생각들이—투박한 표현을 쓰자면—살아 있으면서 달라붙어 남아 나중에 다시 영혼 생활로부터 끄집어낼 수 있어야 합니다. 체험한 생각들을 기억할 수 있는 이 가능성, 곧 기억 능력은 일상과 통상 학문의 건강한 영혼 생활과 결합되어 있어야 합니다.",
+      "de": "[ 17 ] Das Zweite aber ist, dass eine ganz bestimmte Umwandlung des Denkens durch die Vorgänge sich vollzieht, die eben beschrieben worden sind. Das gewöhnliche Denken, das der Mensch im Alltag und in der gewöhnlichen Wissenschaft entwickeln muss, das hat die Eigentümlichkeit — und muss die Eigentümlichkeit haben —, dass die Gedanken, die es entwickelt, erinnert werden können. Für das gesunde Seelenleben innerhalb des physischen Leibes ist dies eine Notwendigkeit, dass die Gedanken, die entwickelt werden an den äußeren Dingen oder an den inneren Seelenvorgängen, dass diese Gedanken — wenn wir den groben Ausdruck gebrauchen dürfen —, indem sie leben, haften bleiben und später wiederum aus diesem Seelenleben heraufgeholt werden können. Diese Möglichkeit, die erlebten Gedanken zu erinnern, diese Fähigkeit zum Gedächtnisse, die muss verbunden sein mit dem gesunden Seelenleben des Alltags und der gewöhnlichen Wissenschaft.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] 저는 이곳에서도 이미 여러 차례, 우리가 아주 어린 시절 처음으로 자아를 의식할 수 있었던 시점까지 거슬러 올라가는 이러한 기억 능력이 없다면 이 건강한 영혼 생활이 장애를 겪게 된다고 언급했습니다. 지속적인 기억 능력에 단절이 생겨 자신의 체험이 자기 자아에 속함을 인정할 수 없는 영혼 생활은 병든 영혼 생활일 것입니다.",
+      "de": "[ 18 ] Ich habe ja auch hier schon öfter erwähnt, wie dieses gesunde Seelenleben gestört wäre, wenn solche Erinnerungsfähigkeit nicht vorhanden wäre zurück bis zu dem Zeitpunkt, dem wir uns überhaupt unseres Ichs in der Kindheit, in der ersten Kindheit bewusst werden können. Ein Seelenleben, das eine Unterbrechung hat in der fortlaufenden Erinnerungsfähigkeit, das nicht anerkennen könnte, dass seine Erlebnisse zu seinem Ich gehören, das wäre ein krankes Seelenleben.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 실제로 영혼 생활의 그러한 질환이 있습니다. 아주 분별 있고 지적인 행동을 수행할 수 있으면서도, 자신의 내적 삶에서 이것저것을 어떻게 겪었는지 잊어버리는 상태에 빠지는 사람들이 있습니다. 그런 사람들은 기억 능력과 그토록 깊이 연결된 자아가 자기 안에서 단절됨으로써, 지적인 행동을 수행하면서도 기억 능력 면에서 병든 영혼 생활을 지닌 것으로 나타납니다.",
+      "de": "[ 19 ] Es gibt solche Erkrankungen des Seelenlebens. Es gibt Menschen, bei denen der Zustand eintritt, dass sie ganz verständig sind, intelligente Handlungen ausführen können, dass sie aber vergessen, wie sie in ihrem inneren Leben dies oder jenes haben an sich herantreten sehen oder wie dies oder jenes in ihrem inneren Leben geworden ist. Da können solche Menschen — gewissermaßen dadurch, dass ihr Ich in ihnen unterbrochen ist, dieses Ich, das mit der Erinnerungsfähigkeit so innig zusammenhängt —, trotzdem sie intelligente Handlungen ausführen, durchaus als mit einem kranken Seelenleben behaftet erscheinen in der Erinnerungsfähigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] 존경하는 청중 여러분, 이처럼 기억 능력은 사유 속에서 생각을 간직하는 일과 결합되어 있습니다.",
+      "de": "[ 20 ] So ist, sehr verehrte Anwesende, die Erinnerungsfähigkeit, dasjenige, was mit dem Hegen der Gedanken [im] Denken verbunden ist.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] 반면 방금 서술한 바를 영혼 속에서 수행할 때 도달하는 저 내적 영혼 수행에서는 사정이 전혀 다릅니다. 거기서 인간은 우선 막연한 체험 속에서 참으로 직조할 가능성을 얻습니다. 인간은 자신이 새로운 현실, 곧 외적 감각 현실 및 오성으로 파악할 수 있는 현실과 본질적으로 구별되는 현실 안에 있음을 아주 정확히 압니다.",
+      "de": "[ 21 ] Ganz anders ist das bei jener inneren Seelenverrichtung, zu der man kommt, wenn man das in der Seele vollzieht, was eben beschrieben worden ist. Da erlangt man die Möglichkeit, wirklich zu weben in einem zunächst unbestimmten Erleben. Man weiß ganz genau: Man ist in einer neuen Wirklichkeit darinnen; in einer Wirklichkeit, die sich wesentlich unterscheidet von der äußeren Sinneswirklichkeit und auch [von] der Wirklichkeit, die mit dem Verstande erfasst werden kann.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] 그러나 인간이 체험하는 것, 곧 우선 의지 현실을 관통해 직조하는 심상들—이른바 이마기나치온(Imaginationen), 이에 대해서는 앞서 언급한 책들에 상술되어 있습니다—속에서 드러나는 것은, 직접 있는 그대로는 기억 능력으로 넘어갈 수 없는 방식으로 드러납니다. 이것이 이 더 높은 사유의 본질입니다. 다른 표현이 없으므로 그렇게 부르자면, 사유로부터 개발되는 이 더 높은 사유는 직접적으로 기억될 수 없습니다. 그것은 지금 살고 직조하는 세계, 끊임없는 생성 속에 있으며 스쳐 지나가는 세계에 속합니다. 그것은 우선 기억에 새겨지지 않고 스쳐 지나가는 꿈—물론 일상생활의 통상적인 꿈과는 다른 종류의 꿈—과 비유할 수 있습니다.",
+      "de": "[ 22 ] Aber das, was man erlebt, was sich zunächst in die Willenswirklichkeit durchwebenden Bildern, sogenannten Imaginationen zeigt — Sie finden das in den genannten Büchern ausgeführt —, das zeigt sich so, dass es so, wie es unmittelbar ist, nicht in die Erinnerungsfähigkeit übergehen kann. Und das ist ein Wesentliches dieses höheren Denkens. Weil schon kein anderer Ausdruck da ist, soll es so genannt werden: Dieses höhere Denken, das aus dem Denken heraus entwickelt wird, das kann nicht so unmittelbar erinnert werden. Das gehört einer Welt an, in der man jetzt lebt und webt, die in stetigem Werden ist, einer Welt, die vorbeihuscht. Man könnte es zunächst vergleichen mit vorüberhuschenden, nicht der Erinnerung sich einprägenden Träumen, wo diese Träume eben andersartig sind als die gewöhnlichen Träume des alltäglichen Lebens.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] 방금 서술한 이 영혼 체험을 직접 취해 보면, 인간은 한 번 특정한 영혼 내용을 체험하더라도 그것은 있는 그대로 직접 기억에 새겨지지 않습니다. [나중에 '그때 내가 무엇을 체험했지?'라고 물으며 그 체험을 다시 하지 않고도 단순히 기억해 낼 수 있는 것이 아닙니다!] 그렇게 정신적으로 체험한 바를 다시 얻고자 한다면, 똑같은 방식으로 다시 새롭게 체험해야 합니다. 그리고 정신 세계에서 체험한 것의 기억 잔여물이 직접 남지 않는다는 사실에서 비로소 자신이 참으로 정신 세계 안에 서 있음을 인식합니다. 바로 그것으로 인식하는 것입니다!",
+      "de": "[ 23 ] Wenn man so unmittelbar dieses seelische Erleben nimmt, das eben beschrieben worden ist, dann kann man sagen: Man erlebt einmal einen bestimmten Seeleninhalt; er prägt sich so, wie er ist, unmittelbar nicht dem Gedächtnis ein — [etwa in einer Weise, dass man später sagen könnte: Was habe ich dazumal erlebt? Und dass man dann das Erlebnis nicht wieder zu haben bräuchte, sondern sich einfach daran erinnern könnte; das ist eben nicht so!] Will man das, was man geistig so erlebte, wiederhaben, dann muss es in derselben Art auch wieder neu erlebt werden. Und daran erkennt man, dass man wirklich in der geistigen Welt drinnensteht, dass kein Erinnerungsrest von dem bleibt unmittelbar, was man in der geistigen Welt erinnert. Daran erkennt man es gerade!",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] 그리고 거기서 또 다른 것도 인식합니다. 통상적인 일상 사유처럼 기억 잔여물을 남기는 모든 것은 그 경과에 있어 인간의 육체를 도구로 의존하고 있음을 인식합니다. 바로 이 점에서 근대 자연과학의 특정 방향들과 완전히 일치할 수 있는 정신 탐구자는, 이 통상적 사유가 신체 유기체와 신경계, 그리고 나머지 신체 유기체에서 신경계와 연결된 부분이 작동하지 않고서는 결코 진행될 수 없음을 깨닫습니다. 그리고—다시 투박한 의미로 말하자면—사유 생활이 육체적 삶에 각인됨으로써 기억 잔여물이 남는 것입니다.",
+      "de": "[ 24 ] Und daran erkennt man noch ein anderes: Daran erkennt man, dass alles dasjenige, was, wie das gewöhnliche, alltägliche Denken Erinnerungsreste lässt, dass dies angewiesen ist in seinem Verlaufe auf die Leiblichkeit des Menschen als seinem Werkzeuge. Und gerade der Geistesforscher, der hierinnen vollständig übereinstimmen kann mit gewissen Richtungen der neueren Naturwissenschaft, gerade der Geistesforscher sieht ein, dass dieses gewöhnliche Denken gar nicht ablaufen kann, ohne dass in Tätigkeit versetzt wird der Leibesorganismus, das Nervensystem und dasjenige, was mit dem Nervensystem im übrigen Leibesorganismus zusammenhängt. Und durch die — im groben Sinne wiederum gesprochen — Einprägung des Gedankenlebens in das leibliche Leben bleiben die Erinnerungsreste.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 이처럼 인간은 정신적인 영역에서 참으로 체험된 것과, 단지 사유되어 육체에 묶여 있는 것을 구별하는 법을 배울 수 있습니다. 그리고 방금 서술한 종류의 정신적 체험이 근본적으로 오직 체험 자체와 그 진행 속에서만 존재함을 인식함으로써, 그것을 육체에 묶여 있는 모든 것과 구별하는 법을 배웁니다. 물리적 인간 안에 어떤 잔여물이라도 남는 순간에는 육체적 삶도 관여하기 때문입니다.",
+      "de": "[ 25 ] So kann man unterscheiden lernen, was wirklich im Geistigen erlebt ist [von dem, was] nur erdacht ist und gebunden ist an die Leiblichkeit. Und gerade dadurch, dass man das geistige Erlebnis der beschriebenen Art so erkennt, dass es im Grunde genommen nur im Erlebnis selber da ist, in seinem Vorgehen selber da ist, dadurch lernt man es erkennen, [lernt man es] unterscheiden von alledem, was an die physische Leiblichkeit gebunden ist. Denn in dem Augenblicke, wo irgendein Rest zurückbleibt im physischen Menschen, ist auch das Leibesleben beteiligt.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 26 ] 존경하는 청중 여러분, 정신과학으로 파고들고자 한다면 더 정확한 구별을 해야 합니다. 이제 여러분은 '그렇다면 정신 탐구자는 방금 서술한 방식으로 정신 영역에서 한 번 체험한 것을 기억할 가능성이 전혀 없는가?'라고 질문하실 수 있기 때문입니다.",
+      "de": "[ 26 ] Man muss schon, sehr verehrte Anwesende, wenn man in die Geisteswissenschaft eindringen will, genauere Unterscheidungen allerdings machen. Sie könnten jetzt nämlich die Frage aufwerfen: Ja, also gibt es für den Geistesforscher keinerlei Möglichkeit, sich an dasjenige zu erinnern, was er einmal auf dem Gebiete des Geistes in der beschriebenen Art erlebt hat?",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 27 ] 정확히 말하기 위해 제가 언제나 사용한 한 단어에 유의해 주시기 바랍니다. 저는 '정신적 체험은 **직접적으로** 기억에 새겨지지 않는다'고 말했습니다. 직접적으로는 아니지만, 이 정신적 체험을 하고 나면 그것을 통상적 표상 속으로 흘려보낼 수 있습니다. 그것은 통상적 사유로 옮겨질 수 있으며, 인간은 외적 삶의 과정을 기억할 수 있는 것과 똑같이 이 통상적 사유를 기억할 수 있습니다. 인간은 그것에 대한 표상을 형성했고 그 표상을 간직하지만, 삶의 과정 자체를 삶 속에 지니고 다니지는 않습니다. 그것을 다시 얻고자 하면 다시 새롭게 체험해야 합니다. 외적 삶의 과정도 그 자체가 기억 속에 살아남는 것이 아니라 그것에 대해 형성한 표상 속에서만 살아남는 것과 같습니다.",
+      "de": "[ 27 ] Ich habe, um richtig zu sprechen, immer ein Wort gebraucht, das ich wohl zu beachten bitte. Ich habe das Wort gebraucht: «Unmittelbar prägt sich das geistige Erlebnis nicht dem Gedächtnisse ein.» — Nicht «unmittelbar»; aber wenn es dann erlebt ist, wenn dieses geistige Erlebnis gemacht ist, dann kann man es herüberströmen lassen, in das gewöhnliche Vorstellen. Es kann umgesetzt werden in einen gewöhnlichen Gedanken, und an diesen gewöhnlichen Gedanken kann man sich dann erinnern, genau ebenso, wie man an einen äußeren Lebensvorgang sich erinnern kann. Man hat sich von ihm eine Vorstellung gebildet. Die Vorstellung behält man; aber den Lebensvorgang, den trägt man nicht mit im Leben. Will man ihn wiederhaben, dann muss man ihn neu erleben, genauso wie mit einem äußeren Lebensvorgange, der auch nicht selber im Gedächtnis fortlebt, sondern nur in der Vorstellung, die man sich von ihm gebildet hat.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 28 ] 외적 삶의 과정에서 그러하듯 정신적 체험에서도 그러합니다. 정신적 체험 그 자체가 기억으로 넘어가는 것이 아니라, 먼저 자의로 그 정신적 체험을 통상적 사유 생활 속으로 흘려보냈을 때 생겨난 것만이 기억으로 넘어갑니다.",
+      "de": "[ 28 ] Genauso, wie das bei dem äußeren Lebensvorgang ist, so ist es dann im geistigen Erleben. Nicht das geistige Erleben als solches geht in das Gedächtnis über, sondern nur dasjenige geht ins Gedächtnis über, was entstanden ist, wenn man das geistige Erlebnis zuerst selber wiederum durch Willkür hat hereinströmen lassen in das gewöhnliche Gedankenleben.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 29 ] 방금 제가 서술한 대로 정신적·영혼적 삶이 육체적 삶으로부터 분리되는 한 측면이 이루어집니다. 그러나 이 측면만 단독으로 머물러서는 안 됩니다. 그렇기 때문에 정신 세계로 이끄는 길을 제시하는 모든 내적 영혼 수행들이 앞서 언급한 책들에 서술되어 있습니다. 그것들은 방금 특징지은 영혼 생활의 이 발전과 나란히 또 다른 발전이 병행되도록 짜여 있습니다. 한 발전이 내적 충동을 통해 사유를 특정한 방향으로 이끌듯, 다른 방향은 인간의 의지 생활, 곧 의욕을 일상생활에는 존재하지 않으며 통상 학문과 통상 심리학도 알지 못하는 특정한 전개로 이끕니다.",
+      "de": "[ 29 ] So wie ich es eben beschrieben habe, vollzieht sich die eine Seite der Loslösung des geistig-seelischen Lebens von dem Leibesleben. Aber diese Seite darf nicht die einzige bleiben. Und daher sind auch alle die inneren Seelenverrichtungen, die den Weg angeben sollen, der in die geistige Welt hineinführt, in den genannten Büchern beschrieben. Sie sind so angelegt, dass dieser Entwicklung des Seelenlebens, wie sie eben charakterisiert worden ist, eine andere Entwicklung parallel geht. Und wie die eine Entwicklung das Denken in eine gewisse Richtung bringt durch einen inneren Anstoß, so bringt die andere Richtung das Willensleben des Menschen, das Wollen zu einer gewissen Entfaltung, die nun wiederum als solche nicht da ist im gewöhnlichen Leben und von der auch die gewöhnliche Wissenschaft, auch die gewöhnliche Seelenwissenschaft, nichts wissen kann.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 30 ] 말씀드렸듯이 오늘은 여기서 자주 논의한 수련법을 되풀이하지 않고 그 작용을 묘사하겠습니다. 인간은 평소 외적 대상들을 바라보듯 자기 의지를 바라보도록 의지를 도야할 수 있습니다. 일상생활에서 인간은 의지를 지니며, 의견이나 외적 관심사 등에서 비롯된 의지 충동을 지닙니다. 그러나 의욕할 때 의욕 자체는 행동으로 이루어지는 것과 너무나 밀접히 합쳐지거나 소망의 감각 속에 담겨 있어, 본래의 의지 과정은 직관되지 못합니다. 흔히 신비적이라 불리는 자기 관찰—자기가 세운 목표에 쉽게 도달한다고 믿는 자기 관찰—조차도 의지에 대한 참된 관찰에 대해서는 아무것도 모릅니다.",
+      "de": "[ 30 ] Man kann — wie gesagt, heute sollen nicht die Dinge wiederholt werden, die hier oftmals besprochen worden sind, sondern die Wirkungen [sollen] beschrieben werden —, man kann den Willen des Menschen so kultivieren, dass man auf diesen Willen hinschaut, wie man sonst nur auf äußere Gegenstände hinschaut. Im gewöhnlichen Leben hat man Wille. Man hat Willensimpulse, die aus Meinungen, aus äußeren Anliegen und dergleichen stammen. Aber wenn man will, so fließt dasjenige, was Wollen ist, so eng zusammen mit dem, was sich als Handlung und dergleichen vollzieht, oder es bleibt in der Empfindung des Wunsches enthalten, dass der eigentliche Willensvorgang nicht angeschaut wird. Auch die oftmals mystisch genannte Selbstbeobachtung, die so leicht zu gewissen [Zielen], die sie sich steckt, zu kommen glaubt, auch diese Selbstbeobachtung weiß nichts von einer wirklichen Beobachtung des Willens.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 31 ] 의지에 대한 이 참된 관찰 역시 길고 힘차며 끈기 있는 영혼 작업을 통해 도달해야 합니다. 거기서 인간은 자기 의지의 관찰자가 되려는 노력에 일정한 형태를 부여하는 데 이릅니다. 그런데 여기서 다시금 매우 기이한 일이 벌어집니다. 자기 의지의 관찰자가 되려 노력하고, 평소 외적인 광물·식물 등의 존재를 바라보듯 자기 자신의 의욕을 바라보려 노력하다 보면, 점차 아주 자연스럽게 자기 자신을 잃어버리고 관찰자이기를 멈추게 됩니다.",
+      "de": "[ 31 ] Diese wirkliche Beobachtung des Willens muss wiederum in einer langen, energischen und ausdauernden Seelenarbeit erreicht werden. Da gelangt der Mensch dazu, dem Streben eine gewisse Gestalt zu geben: Zuschauer seines eigenen Willens zu werden. Aber da stellt sich etwas sehr Sonderbares wiederum heraus. Indem man strebt, Zuschauer seines eigenen Willens zu werden, indem man gewissermaßen danach strebt, das eigene Wollen so anzuschauen, wie man sonst äußere mineralische oder pflanzliche oder sonstige Wesenheiten anschaut, da gelangt man dazu, dass man sich nach und nach ganz wie selbstverständlich verliert, dass man aufhört, gewissermaßen Zuschauer zu sein.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 32 ] 즉 힘차게 추구해야 할 바로 그것—자기 의지의 관찰자가 되는 것—이 이 관찰자 됨을 닦아 나가는 과정에서 스스로 소멸해 버리는 기이한 일이 일어납니다! 자기 의지를 점점 더 바라보려 애쓰는 가운데 인간은 실제로 스스로를 소멸시킵니다!",
+      "de": "[ 32 ] Also das Sonderbare tritt ein, dass man dasjenige, was man gerade energisch anstreben muss — Zuschauer zu sein seines Willens —, dass das im Erarbeiten dieser Zuschauerschaft wie sich selbst auslöscht! Man löscht sich wirklich aus, indem man versucht, immer mehr und mehr auf seinen Willen hinzuschauen, man löscht sich aus!",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 33 ] 그 대신 바라보고 있는 의지는 점점 더 의지로서의 성격, 의욕으로서의 성격을 덜 띠게 됩니다. 지금까지 의욕으로 체험해 온 것이 내적 영혼 존재의 표면 형성물처럼 보이게 됩니다. 그리고 이 표면 아래 지하로부터 이전에는 전혀 알지 못했던 무언가가 이 표면을 뚫고 솟아나오며, 인간은 의욕의 표면 아래 무언가가 숨겨져 있음을 인식하게 됩니다.",
+      "de": "[ 33 ] Dafür aber wird der Wille, den man anschaut, immer weniger und weniger den Charakter des Willens, den Charakter des Wollens tragen. Dasjenige, was man bisher als Wollen erlebt hat, wird einem erscheinen wie eine Oberflächengestaltung des inneren Seelendaseins. Und aus dieser Oberfläche dringt gewissermaßen aus einem Unterirdischen hervor durch diese Oberfläche, durch etwas, wovon man früher gar nichts gewusst hat, man lernt erkennen, dass unter der Oberfläche des Wollens etwas verborgen ist.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 34 ] 제가 지금 말씀드리는 것은 단순한 비유나 은유나 허상이 아니라 온전한 현실이며, 심지어 어떤 외적이고 손에 잡히는 사건보다도 훨씬 더 실재적인 현실입니다! 일상생활에서는 늘 무의식적으로 머무는 의지로부터 솟아오르는 것은 바로 하나의 의식 그 자체입니다. 인간은 평생 동안 자기 안에 자기 모든 의욕을 지켜보는 내적이고 보이지 않는 무의식적 관찰자를 지니고 있었음을 경험합니다.",
+      "de": "[ 34 ] Was ich jetzt erzähle, ist nicht ein Bild nur, nicht eine Metapher oder ein Scheinbild, sondern es ist eine volle Wirklichkeit, eine Wirklichkeit, die sogar viel wirklicher ist als irgendwelche äußeren, handgreiflichen Ereignisse! Das, was da herausspringt aus dem Willen, was immer im alltäglichen Leben unbewusst bleibt, das ist, ja, es ist ein Bewusstsein selber. Man erfährt, dass man in sich trägt während seines ganzen Lebens einen inneren, unsichtbaren, unbewussten Zuschauer seines ganzen Wollens.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 35 ] 인간 안의 이 또 다른 인간은 참으로 실재합니다. 그것은 모든 인간 영혼 안에 존재하며, 오직 의욕을 향해 시선을 돌림으로써만 직관될 수 있습니다. 그리고 자기 의식이 말하자면 소멸함으로써 [의욕의 표면을 뚫고 또 다른 더 높은 의식이 솟아나와] 통상적 의식의 자리를 대신하게 되면, 앞서 암시한 방식으로 정신 발전을 통해 사유로부터 길어 올려지는 의지 현실과 만나게 됩니다. 이처럼 일상적 의식과는 다른 의식이 의지 활동으로부터 풀려나오는 것입니다.",
+      "de": "[ 35 ] Dieser andere Mensch im Menschen ist eben ganz wirklich. Er ist in jeder Menschenseele vorhanden, und er kann nur so angeschaut werden, dass man den Blick auf das Wollen hinrichtet. Und dadurch, dass gewissermaßen das eigene Bewusstsein ausgelöscht wird, [durch die Oberfläche des Wollens ein anderes, ein höheres Bewusstsein hervordringt], das sich an die Stelle des gewöhnlichen Bewusstseins setzt, ist es Willenswirklichkeit, die auf die vorhin angedeutete Weise durch Geistesentwicklung aus dem Denken geholt wird, holbar wird. So ist es ein anderes Bewusstsein als das alltägliche Bewusstsein, das nun entbunden wird der Willenstätigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 36 ] 그리고 이제 인간은 통상적 의식으로만 세계를 바라보는 대신, 자기 의지의 물결과 움직임으로부터 스스로 낳은 이 의식으로 새로운 세계를 바라보는 법을 배웁니다.",
+      "de": "[ 36 ] Und man lernt nun, statt in dem gewöhnlichen Bewusstsein die Welt bloß anzuschauen, mit diesem Bewusstsein, das man selber aus dem Gewoge und Getriebe seines Willens geboren hat, mit diesem Bewusstsein eine [neue] Welt anzuschauen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 37 ] 그러나 이처럼 의지로부터 전개되어 의지·영혼 힘으로 알게 되는 것은 사유로부터 전개된 것과 결합해야 합니다. 의지로부터 터져 나온 이 의식은 사유로부터 터져 나온 저 의지 현실과 말하자면 정신적·화학적으로 결합해야 합니다. 그때 비로소 내적 정신 인간이 현존하게 됩니다. 그 정신 인간은 이제 육체적인 것으로부터 완전히 자유로운 정신 인간으로 스스로를 자각하며, 동시에 감각 인간이 눈과 귀로 물리적·감각적 현실 안에 있음을 알듯이 정신적 현실 안에 있음을 자각합니다.",
+      "de": "[ 37 ] Aber dasjenige, was also aus dem Willen sich entwickelt hat, was man also als eine Willens-Seelenkraft kennenlernt, das muss sich verbinden mit dem, was sich aus dem Denken entwickelt. Dieses Bewusstsein, das aus dem Willen hervorgebrochen ist, muss sich — ich möchte sagen — geistig-chemisch verbinden mit jener Willenswirklichkeit, die aus dem Denken hervorgebrochen ist. Dann ist der innere Geistmensch vorhanden — der sich nun weiß als der Geistmensch völlig frei vom Leiblichen und zu gleicher Zeit weiß in einer geistigen Wirklichkeit drinnen, so wie der Sinnesmensch mit seinen Augen und Ohren sich in der physisch-sinnlichen Wirklichkeit drinnen weiß.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 38 ] 만약 사유로부터 길어 낼 수 있는 것만 개발한다면, 인간은 점점 더 불안하고 심지어 두려운 영혼 분위기, 내적 고독감에 빠지게 될 것입니다. 사유로부터 분리할 수 있는 것을 분리함으로써 인간은 오직 정신적 생성 과정 속에서 직조하고 존재하는 자기 자신만을 발견하기 때문입니다. 거기서 일면적으로 체험하게 될 바는 사방으로 손을 뻗어 붙잡는 동작을 하지만 어디서도 아무것도 잡지 못하는 능력에 비유할 수 있습니다. 자기 자신의 정신적·영혼적 현실은 체험하겠지만 자기 바깥의 정신적·영혼적 현실은 체험하지 못할 것입니다. 자기 바깥의 이 정신적·영혼적 현실은 의지 본질로부터 앞서 암시한 의식을 끌어올림으로써 체험합니다. 그리고 이 의식 안에서, 이 의식을 통해 인간은 감각을 통해 물리적 외계를 체험하듯 이제 정신적 외계를 체험합니다.",
+      "de": "[ 38 ] Würde man nur dasjenige entwickeln, was sich aus dem Denken herausholen lässt, so würde man in eine immer mehr und mehr bange, man könnte sogar sagen angstvolle Seelenstimmung kommen, zu einem Erfühlen einer inneren Einsamkeit. Dadurch, dass man loslöste vom Denken das, was von ihm losgelöst werden kann, findet man sich eigentlich nur selber, selber webend und wesend in geistigem Werden — in einem geistigen Werdeprozess. Das, was man da einseitig erleben würde, ließe sich vergleichen mit der Fähigkeit, seine Hände überall hin auszustrecken, überall hin Greifbewegungen zu machen, aber nirgend etwas ergreifen zu können. Seine eigene geist-seelische Wirklichkeit würde man erleben, aber nicht eine geist-seelische Wirklichkeit außerhalb [von] einem [selbst]. Diese geist-seelische Wirklichkeit außerhalb von einem erlebt man dadurch, dass aus dem Willenswesen das Bewusstsein, das angedeutet worden ist, herausgehoben wird. Und in und durch dieses Bewusstsein, in diesem und durch dieses Bewusstsein erlebt man jetzt eine geistige Außenwelt, wie man durch die Sinne eine physische Außenwelt erlebt.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 39 ] 존경하는 청중 여러분, 이로부터 여러분은 모든 정신 탐구 노력에서 중요한 것이 영혼을 모든 육체성으로부터 완전히 독립시키는 무언가를 영혼 안에 개발하는 일임을 보실 것입니다. 그리고 영혼이 실제로 개발하는 과정들은 오로지 영혼적·정신적 과정뿐입니다. 영혼의 발전을 위해 일어나는 모든 일은 육체가 전혀 거들 수 없는 내밀한 내적 영혼 과정입니다. 그 본질 자체가 정신적·영혼적인 것을 육체적인 것으로부터 끌어내는 데 있기 때문입니다. 따라서 육체적인 것 그 자체는 참된 정신 탐구 방법의 개발에 아무런 몫도 가질 수 없습니다. 그 방법의 본질이 바로 모든 육체적인 것으로부터 독립하는 데 있기 때문입니다.",
+      "de": "[ 39 ] Sie sehen daraus, sehr verehrte Anwesende, dass es darauf ankommt bei allem Streben nach Geistesforschung, innerhalb der Seele etwas zu entwickeln, was vollständig diese Seele unabhängig von aller Körperlichkeit macht. Und diejenigen Vorgänge, die die Seele wirklich entwickelt, die sind einzig und allein seelisch-geistige Vorgänge. All das, was geschieht zur Fortentwicklung der Seele, all das sind intime, innere Seelenvorgänge, bei denen der Körper nichts mittun kann; denn sie bestehen gerade ihrem Wesen nach darinnen, dass das Geistig-Seelische herausgezogen wird aus dem Körperlichen. Daraus aber folgt, dass das Körperliche als solches keinen Anteil haben kann an der Entwicklung der wirklichen geistesforscherischen Methoden, weil deren Wesenheit gerade darinnen besteht, dass man sich unabhängig macht von allem Körperlichen.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 40 ] 심지어 기억마저 직접적으로는 배제될 만큼 벗어 버려야 하는 육체적 과정을 통해 정신 세계로 들어갈 수 있다고 믿는 사람은 완전히 착각하고 있는 것입니다.",
+      "de": "[ 40 ] In dem Augenblicke, wo man glaubt, dass man durch irgendwelche Vorgänge in der Körperlichkeit, die so weit abgestreift werden müssen, dass sogar unmittelbar das Gedächtnis ausgeschlossen ist — wer da glaubt, dass man durch irgendwelche körperlichen Vorgänge sich in die Geistwelt hineinleben kann, der ist eben in einem vollständigen Irrtum.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 41 ] 이제 스스로에게 물어보십시오, 존경하는 청중 여러분. 인간을 자신의 육체로부터 완전히 자유로운 무언가를 체험하도록 이끄는 절차를 통해 어떻게 불건강한 인간 체험이 초래될 수 있겠습니까? 모든 육체로부터 독립함으로써 비로소 자기 자신이 되는 무언가에 의해 육체가 어떻게 망가지거나 해를 입을 수 있겠습니까? 물론 학문적 판단력을 지닌 더 넓은 계층에서 참된 정신과학적 방법—정신 세계로 참으로 이끄는 유일한 방법—이 인간을 모든 육체적인 것으로부터 완전히 독립시키므로 정신 탐구 절차와 관련해 병든 영혼 생활을 말하는 것은 어불성설임을 깨닫기까지는 아직 시간이 좀 걸릴 것입니다. 방금 몇 줄로 특징지은 전제로부터, 바로 정신 탐구는 영혼 생활이 육체적 체험에 의존한다는 점에 관해 근대 자연과학이 말해야 할 모든 바에 대해 참된 자연과학과 전적으로 동의하기 때문입니다.",
+      "de": "[ 41 ] Und nun frage man sich, sehr verehrte Anwesende: Wie soll es möglich sein, dass irgendwie ein ungesundes menschliches Erleben herbeigeführt werde durch Verfahrensarten, die den Menschen dahin bringen, etwas zu erleben, was völlig frei ist von seiner Leiblichkeit? Wie soll die Leiblichkeit ruiniert werden können, beeinträchtigt werden können von irgendetwas, was gerade dadurch das ist, was es ist, dass es sich unabhängig macht von aller Leiblichkeit? Es wird allerdings noch eine Weile dauern, bis in weiteren Kreisen derjenigen Leute, die ein wissenschaftliches Urteil haben, eingesehen wird, dass wahrhaftige geisteswissenschaftliche Methoden — und es sind dies ja nur diejenigen, die wirklich in die Geisteswelt hineinführen — so den Menschen von allem Körperlichen unabhängig machen, dass es ein Unding ist, von einem kranken Seelenleben in irgendeinem Zusammenhange mit den geistesforscherischen Verfahrensarten zu sprechen! Denn gerade Geistesforschung — aus solchen Voraussetzungen heraus, wie sie jetzt mit einigen Strichen eben charakterisiert worden sind — muss damit Bezug auf alles dasjenige, was die neuere Naturwissenschaft zu sagen hat über Abhängigkeit des Seelenlebens von dem körperlichen Erleben, gerade mit wahrer Naturwissenschaft voll einverstanden sein.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 42 ] 건강한 영혼 생활 안에 서 있는 영혼 힘인 통상적 기억만 보아도, 사유가 기억 가능한 생각들을 전개하면서 사유의 직조를 육체 속으로 물결쳐 보내어 육체에 그 몫을 부여해야 하므로, 정신 탐구는 육체라는 도구의 역할을 잘 알고 있습니다.",
+      "de": "[ 42 ] Schon das gewöhnliche Gedächtnis, das also durchaus eine Seelenkraft ist, die innerhalb des gesunden Seelenlebens steht, schon das gewöhnliche Gedächtnis weiß: Geistesforschung ist an das Werkzeug des Leibes geknüpft, weil das Denken so wirken muss, dass gleichsam das Denkgewebe hineinwellt — seine Wellen hinein fortschickt in das Leibliche und daher dem Leiblichen seinen Anteil gibt, indem es erinnerungsfähige Gedanken entwickelt.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 43 ] 바로 정신 탐구가 영혼 생활에 대한 육체적 삶의 몫에 관해 깊은 통찰에 도달합니다. 어떤 자연과학적 방향에서 참된 정신 탐구가 통상적 사유 생활이나 의지 생활의 육체 의존성을 부인하려 한다고 여긴다면 그것은 착각이고 망상일 뿐입니다. 바로 이 정신 탐구를 통해 독립적인 영혼적·정신적 삶이 되려면 먼저 통상적 영혼 생활로부터 풀려나와야 한다는 점이 분명해집니다.",
+      "de": "[ 43 ] Zu einer tiefen Einsicht kommt gerade die Geistesforschung mit Bezug auf den Anteil des Leibeslebens an dem Seelenleben. Und es ist nur ein Irr- und Wahnglaube, wenn von irgendeiner naturwissenschaftlichen Richtung aus gemeint wird, dass wahre Geistesforschung in Abrede stellen wolle die Abhängigkeit des gewöhnlichen Gedankens- oder auch Willenslebens von der Leiblichkeit. Gerade durch diese geistige Forschung wird es klar, dass dasjenige, was unabhängiges, seelisch-geistiges Leben sein soll, erst heraus entbunden werden muss aus dem gewöhnlichen Seelenleben.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 44 ] 반면 통상적 영혼 생활은—그리고 자유로워진 영혼 생활의 관점에서 바로 이 점을 경험합니다—그 수행에 있어 도처에서 통상적 육체적 삶 속으로 잠겨 들어가며, 따라서 어느 정도 이 육체적 삶에 의존합니다.",
+      "de": "[ 44 ] Das gewöhnliche Seelenleben aber ist so — und gerade vom Gesichtspunkt des frei gewordenen Seelenlebens erfährt man das —, das gewöhnliche Seelenleben ist so, dass es überall untertaucht mit seiner Verrichtung in das gewöhnliche Leibesleben und damit von diesem Leibesleben bis zu einem gewissen Grade abhängig ist.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 45 ] 나아가 정신과학자의 체험된 탐구 속에서는, 정당하게 병적 영혼 체험으로 꼽히는 다른 영혼 표현과 영혼 체험들이 어떻게 철저히 육체적 삶에 묶여 있는지도 드러납니다. 자연과학자가 와서 '우리는 환영, 환각, 착각을 안다. 모든 세부 사항을 다 탐구하지는 못했더라도, 착각적이고 환각적인 영혼 생활은 영혼 생활이 사용해야 하는 육체라는 도구가 올바로 작동하지 않기 때문에 생겨난다는 입장에 서야 한다'고 말한다면, 참된 정신 탐구자는 그와 전적으로 동의합니다. 환영, 환각, 착각을 방금 참된 정신 탐구에서 전개되는 것으로 서술한 바와 한데 묶는 것은 낮과 밤만큼이나 다른 것을 한데 묶는 일이기 때문입니다.",
+      "de": "[ 45 ] Und weiter zeigt sich in dem erlebten Forschen des Geisteswissenschafters, wie andere Seelenäußerungen, andere Seelenerlebnisse, welche mit Recht unter die krankhaften Seelenerlebnisse gerechnet werden, wie die durchaus an das Leibesleben gebunden sind. Wenn der Naturforscher kommt und sagt: Wir kennen Visionen, wir kennen Halluzinationen, wir kennen Illusionen — wir müssen, wenn wir auch nicht alle Einzelheiten erforscht haben, durchaus auf dem Standpunkt stehen, dass ein illusionäres, ein halluzinatorisches Seelenleben darinnen begründet ist, dass das Werkzeug, des Leibes, das in Anspruch genommen werden muss durch das Seelenleben, nicht in der richtigen Weise funktioniert. Wenn der Naturforscher dies sagt, so wird er finden, wenn er nur will: Da ist gerade der wahre Geistesforscher mit ihm völlig einverstanden. Denn das Zusammenwerfen von Visionen, Halluzinationen, Illusionen mit demjenigen, was eben beschrieben worden ist als sich im wahren Geistesforscherischen entwickelnd, dieses Zusammenwerfen bedeutet ein Zusammenwerfen von Dingen, die so verschieden sind wie Tag und Nacht.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 46 ] 정신 탐구가 필요로 하는 영혼 힘의 개발은 영혼 안에서 환각, 환영, 착각으로 이끄는 과정들과 정반대 방향에 놓여 있습니다. 정신 탐구 능력을 개발하는 자는 환영이나 착각이나 환각으로 이끄는 영혼의 요소에 몸을 맡길 수 없으며, 오히려 오직 자신에게 풍요롭고 환각·착각·환영을 몰아내고 물리치며 제거할 수 있는 영혼의 힘에 몸을 맡겨야 함을 압니다. 환영·환각·착각으로부터 건강하게 만들어 주는 힘의 고양 속에 정신 탐구적 영혼 생활의 발전이 놓여 있습니다. 환각, 환영, 착각은 일상에서 전개하는 건강한 통상적 영혼 생활보다 훨씬 더 높은 정도로 인간을 육체적 삶에 의존하게 만들기 때문입니다.",
+      "de": "[ 46 ] Die Entwicklung der Seelenkräfte, die die Geistesforschung braucht, liegt in der genau entgegengesetzten Linie von denjenigen Vorgängen in der Seele, die zu Halluzinationen, Visionen oder Illusionen führen, und derjenige, der darinnen steht in der Entwicklung der geistesforscherischen Fähigkeiten, der weiß, dass er nicht demjenigen in der Seele sich hingeben kann, was etwa zu Visionen, Illusionen oder Halluzinationen führt, sondern dass er sich gerade vielmehr denjenigen Kräften in der Seele hingebe, die allein fruchtbar für ihn sind, die allein ihn führen zu etwas, welches geeignet ist, Halluzinationen, Illusionen, Visionen zu vertreiben, zu bekämpfen, wegzuschaffen. In einer Steigerung dessen, in etwas, was gesund macht von Visionen, gesund macht von Halluzinationen oder Illusionen liegt die Entwicklung des geistesforscherischen Seelenlebens. Denn Halluzinationen, Visionen, Illusionen machen den Menschen in einem viel höheren Grade abhängig im Sinne des Geistesforscherischen von seinem Leibesleben, als ihm das gewöhnliche Seelenleben, das er im Alltag entwickelt, dieses gesunde gewöhnliche Seelenleben, vom Leibe abhängig erscheinen lässt.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 47 ] 그런데 여기서 정신 탐구자는 자연과학에서보다는 오히려 자신도 정신 탐구이기를 원하는 어떤 세계관 방향으로부터 오해받는 영역에 닿게 됩니다. 어떤 사람들은 참된 정신 탐구가—사실 어려운 일인데—어렵지 않아야 한다고 요구합니다. 시계를 이해하는 것은 어렵지만 이해하고 싶으면 수고를 들입니다. 그런데 세계의 깊은 비밀과 영혼의 비밀은 이해하기 어렵지 않아야 한다는 것입니다!",
+      "de": "[ 47 ] Da wird allerdings eine Welt berührt, indem man nun ja gerade als Geistesforscher vielleicht nicht so sehr von der Naturwissenschaft, aber von einer Weltanschauungsrichtung, die auch Geistesforschung sein will, missverstanden wird. Und da berührt man ja dasjenige Gebiet, wo manche Menschen [fordern, dass] wahre Geistesforschung — die ja schwierig ist — [nicht schwierig sein soll;] schwierig sollen diese Dinge nicht sein. Eine Uhr zu verstehen, ist schwierig; man lässt sich aber darauf ein, wenn man sie begreifen will; aber dasjenige, was die tiefen Weltgeheimnisse und die Geheimnisse der Seele sind, das soll nicht schwierig sein zu verstehen!",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 48 ] 정신 탐구의 어려움을 꺼리는 자들은 비록 온갖 치장을 두르더라도 환영적이고 환각적인 삶이 나타나는 데서 정신 세계를 들여다보는 편리한 길을 찾습니다. 그리고 폐단은 차이를 살피려 하지 않는 이들에 의해, 정신 탐구가 참된 정신적 직관 대신 환영과 환각을 거두어들이려는 온갖 아마추어적 행태와 너무 쉽게 한데 묶여 버린다는 데 있습니다.",
+      "de": "[ 48 ] Diejenigen aber, die die Schwierigkeit der Geistesforschung scheuen, die finden einen bequemen Weg, um in die geistige Welt hineinzublicken, gerade in dem Hervortreten eines visionären, eines halluzinatorischen Lebens — wenn auch diese halluzinatorische Welt in allerlei Verbrämungen auftritt. Und das Übel ist dann, dass Geistesforschung von denjenigen, die sich auf die Unterschiede nicht gern einlassen, nur allzu leicht zusammengeworfen wird mit all dem dilettantischen Treiben, das Visionen, Halluzinationen statt wahrer geistiger Anschauung einheimsen will.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이 문제에 대해 정신 탐구자는 다음과 같은 입장에 서며, 이 입장은 정신 탐구에서 실천이 됩니다. 물리적 환경과 뇌에 묶인 오성으로 파악할 수 있는 것들을 건강한 방식으로 알려 주는 통상적 정신 생활은 그 사유·감정·의지에 있어 온전한 인간 육체에 묶여 있습니다. 정상적으로 조직된 온전한 인간 육체가 이 외적으로 건강한 정신 생활의 도구입니다. 참된 투시가 일어나 정신 세계를 참으로 들여다보려면, 인간은 건강한 육체에 묶인 이 정상적인 통상적 사물 직관 위로 솟아올라야 합니다. 인간은 자신의 직관을 더 포괄적으로 만들어야 하며, 무엇보다 더 유능하고 의지에 더 종속되도록 만들어야 합니다. 통상적 정신 생활에서는 육체가 도구로 쓰이기 때문에 많은 부분이 무의식적으로 흘러가는 반면, 정신적 직관에서는 통상적 직관 때처럼 수동적일 수 없고 자신이 직관하는 모든 것에 능동적이어야 하며 의지와 내적 활력을 전개해야 합니다. 요컨대 참된 투시에서 인간은 육체에 묶인 체험보다 자신의 체험 폭이 더 넓어져야 합니다.",
+      "de": "[ 49 ] Der Geistesforscher steht in Bezug auf diese Dinge auf dem folgenden Standpunkt, er steht auf diesem Standpunkt so, dass dasjenige, was er von ihm aus zu vertreten hat, in der Geistesforschung Praxis wird. Er steht auf diesem Standpunkt: Das gewöhnliche Geistesleben, das uns bekannt macht in gesunder Weise mit der physischen Umwelt, und mit manchem, was an der physischen Umwelt durch den Verstand begriffen werden kann, der an das Gehirn gebunden ist, dieses Geistesleben ist in seinem Denken, Fühlen und Wollen an den ganzen menschlichen Leib gebunden. Der normal organisierte ganze menschliche Leib ist das Werkzeug für dieses äußerlich gesunde Geistesleben. Wenn wahres Hellschen eintreten soll, sodass man wirklich in eine Geisteswelt hineinschaut, dann muss der Mensch sich erheben über dieses normale, an den Leib, an den gesunden Leib gebundene, gewöhnliche Anschauen der Dinge. Er muss sein Schauen umfassender machen. Und vor allen Dingen: Er muss es tauglicher, mehr dem Willen unterworfen machen. Er muss es so machen, dass — während ein großer Teil desjenigen, was im gewöhnlichen Geistesleben verfließt, eben weil der Leib als Werkzeug dient, unbewusst bleibt — im geistigen Anschauen der Mensch nicht so passiv sein kann, wie er beim gewöhnlichen Anschauen ist, sondern tätig sein muss in allem, was er sich zur Anschauung bringt; er muss Wille, innere Regsamkeit entwickeln. Kurz, der Mensch muss bei wahrem Hellsehen weiter werden in seinem Erleben, als dasjenige ist, dasjenige Erleben ist, das an den Leib gebunden ist.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 50 ] 반면 환각적·환영적·착각적 영혼 생활에서 직관되는 것은 육체에 더 묶여 있습니다. 대개 온전한 육체가 아니라 육체의 일부분에 묶여—육체의 다른 부분은 심지어 마비되어—있기 때문에 일상에서 전개되는 통상적 정신 생활보다 육체에 더 묶여 있는 것입니다.",
+      "de": "[ 50 ] Dasjenige aber, was im halluzinatorischen, im visionären, im illusionären Seelenleben angeschaut wird, das ist mehr an den Leib gebunden. Weil zumeist nicht an den vollständigen Leib, sondern an einen Teil des Leibes — sodass ein anderer Teil des Leibes sogar heruntergelähmt ist —, ist das mehr an den Leib gebunden, als das gewöhnliche Geistesleben, das in dem Alltag entfaltet wird.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 51 ] 따라서 환영, 환각, 착각의 길에서는 외적 감각 세계보다 더 많은 해명을 주는 정신 세계를 들여다보는 것이 아니라, 정반대로 초감각적인 것이 아니라 하감각적인 것에 도달합니다. 온전한 육체를 도구로 쓰는 일상생활보다 육체의 더 적은 부분만을 도구로 쓰고 있는 것입니다.",
+      "de": "[ 51 ] Sodass man auf dem Wege der Visionen, der Halluzinationen, der Illusionen nicht in eine geistige Welt hineinschaut, die einem mehr Aufschlüsse geben kann als die äußere Sinneswelt, sondern im Gegenteil: Man kommt nicht zu einem Übersinnlichen, sondern man kommt zu einem Untersinnlichen. Man bedient sich eines geringeren Teiles seines Leibes als Werkzeug als im gewöhnlichen Leben, in dem man sich seines ganzen Leibes als Werkzeug bedient.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 52 ] 바로 그렇기 때문에 환각, 환영, 착각은 일상생활의 직관보다 자의와 의지 행위에 덜 종속되는 반면, 참된 투시는 일상생활의 직관보다 더 능동적이고 의지에 더 종속됩니다. 그리고 환각·환영·착각 속에 떠오르는 상들은 통상적 기억의 상들보다 훨씬 더 육체에 묶여 있습니다. 인간이 현명하다면 방금 묘사한 방식으로 육체에 묶여 있는 환영·환각·착각 속의 온갖 공상보다 통상적 기억의 상들이 나타나는 것을 더 높이 평가할 것입니다. 인간은 일상에서 보는 것을 높이 평가하지 않고 희귀한 것, 어떤 희귀한 과정을 통해 산출하는 것을 삶의 비밀 탐구를 위해 더 높이 평가하는 것이 오직 자신의 자극 추구 욕구 때문임을 깨달을 것입니다. 이 불행한 심리적 자극 추구 속에 아마추어적 정신 세계관의 수많은 일탈이 놓여 있습니다.",
+      "de": "[ 52 ] Dadurch aber auch ist es, dass Halluzinationen, Visionen, Illusionen weniger der Willkür, weniger der Willenshandlung unterworfen sind als die Anschauungen des gewöhnlichen Lebens; während das wahre Hellsehen ein tätigeres ist, das heißt, mehr dem Willen unterworfen ist als diese Anschauung des gewöhnlichen Lebens. Und viel mehr als das gewöhnliche Gedächtnis sind die Bilder an den Leib gebunden, die in Halluzination, in Vision und Illusion auftauchen, vielmehr als die Bilder des gewöhnlichen Gedächtnisses. Und wenn der Mensch gescheit wäre, würde er das Auftreten der Bilder des gewöhnlichen Gedächtnisses höher schätzen als alle Phantasterei, die in Visionen und Halluzinationen und Illusionen lebt, insofern diese in der geschilderten Weise an den Leib gebunden sind. Er würde einsehen, der Mensch, dass es nur sein Sensationsbedürfnis ist, das dahin geht, nicht das zu schätzen, was er im Alltag sieht, sondern das mehr zu schätzen, was selten ist, was man durch irgendeinen seltenen Vorgang hervorbringt — das mehr zu schätzen für die Erforschung der Geheimnisse des Lebens als das alltägliche Anschauen. Und in dieser unseligen, psychischen Sensationslust liegt eine Unsumme von Verirrungen, die in dilettantischer geistiger Weltanschauung bestehen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 53 ] 사람들은 이런저런 영매(Medium)를 두고 있다고 가리키며 기뻐합니다. '정신 탐구자는 자기 의식으로부터 모든 것을 말하니 믿을 필요가 없다. 일상과 똑같이 의식으로부터 말하니 확실하지 않다. 그러나 영매가 있으면 의지가 작용하지 않고 모든 것이 자연 과정으로 일어나니 확실하다. 거기에 참된 의지 배제 학문이 있다!'고 말입니다.",
+      "de": "[ 53 ] Da freut man sich, gerade darauf hinweisen zu können, man habe dieses oder jenes Medium. Der Geistesforscher, der sagt ja alles aus seinem Bewusstsein heraus; dem braucht man nicht zu glauben. Der sagt ja geradeso wie im Alltag alles aus seinem Bewusstsein heraus. Da ist man nicht sicher. Da braucht man nicht zu glauben. Aber wenn man ein Medium hat, da kann man sicher sein, denn da spielt der Wille keine Rolle, da geschieht alles in Naturvorgängen. Da ist echte, willensbefreite Wissenschaft vorhanden!",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 54 ] 참된 정신 탐구자는—영매를 통한 일부 탐구 방법에 반대하려는 것은 아니며 이미 이곳에서 그에 대해 말한 바 있습니다—영매적 직관에서 세계를 내다보는 시야가 일상의 통상적 직관보다 더 넓은 것이 아니라 더 좁다는 것을 압니다. 건강한 감각과 건강한 오성으로 이루어지는 통상적 직관과 통상 학문에서, 비정상적 조건 아래 더 좁은 시야만 조망하기 때문에 기이한 것만 경험할 수 있는 모든 종류의 영매술보다 존재의 비밀에 대해 훨씬 더 많이 배웁니다. (청중의 야유: «그건 틀렸소!», «오호!»)",
+      "de": "[ 54 ] Der wahre Geistesforscher weiß, dass das Gesichtsfeld in die Welt beim Medium — wenn auch nichts eingewendet werden soll gegen manche Forschungsmethoden mit Medien-Befragen, ich habe auch darüber schon hier gesprochen —, aber der wahre Geistesforscher sieht, dass das Blickfeld in die Welt hinaus beim medialen Schauen ein engeres ist, nicht ein weiteres, sondern ein engeres ist als beim gewöhnlichen Schauen im Alltag. Beim gewöhnlichen Schauen, bei der gewöhnlichen Wissenschaft, die einfach mit gesunden Sinnen und mit gesundem Verstande zustande kommen, erfährt man viel mehr von den Geheimnissen des Daseins als durch jede Art von Medialität, durch die man nur etwas Sonderbares erfahren kann — etwas Sonderbares, weil unter abnormen Verhältnissen eben ein geringeres Blickfeld überschaut wird. (Zwischenrufe: «Das ist falsch!»; «Oho!»).",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 55 ] 그러나 핵심은 바로 참된 투시를 위해서는 이 시야가 확장되어야 하며, 일상생활에서 세계의 비밀에 관해 경험하는 것에 모든 육체적 활동과 완전히 무관하게 체험되는 바가 덧붙여짐으로써 이 시야가 확장되어야 한다는 점입니다!",
+      "de": "[ 55 ] Aber das ist es gerade, um was es sich handelt, dass für wahres Hellsehen dieses Blickfeld erweitert werden muss, dass dieses Blickfeld gerade dadurch erweitert werden muss, dass, was man erfährt sonst an Weltgeheimnissen im gewöhnlichen Leben, eine Hinzufügung erfährt, um dasjenige, was nun erlebt wird, völlig unabhängig von aller körperlichen Tätigkeit!",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 56 ] 존경하는 청중 여러분, 그러므로 모든 것은 자연과학의 참되고 진정한 조건들로부터, 모든 투시력의 발전이 건강한 삶을 약화시켜 환각적·영매적 상태 따위에 빠질 때 인간 영혼이 향하는 방향과 정반대 방향으로 전개된다는 점을 인식하는 사람들이 점차 나타나는 데 달려 있습니다.",
+      "de": "[ 56 ] Davon also, sehr verehrte Anwesend, hängt alles ab, dass allmählich sich eine Anzahl Menschen finde, welche erkennen, gerade aus den echten, wahren Bedingungen der Naturwissenschaft heraus, wie sich alle Entwicklung in Hellsichtigkeit nach der Gegenseite hin entwickelt, der Gegenseite, von der, wohin sich die Menschenseele entwickelt, wenn sie durch eine Herabstimmung des gesunden Lebens in Halluzinatorisches, in Mediumistisches und dergleichen verfällt.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 57 ] 존경하는 청중 여러분, 이미 암시했듯이 참된 학문성으로부터 이러한 정신적 길에 대한 인정을 얻어 내기까지는 아직 꽤 시간이 걸릴 것입니다. 정신 탐구의 본질로 제시되는 바를 오늘날 여전히 틀렸다고 부르는 사람들이 오래도록 있을 것이기 때문입니다! 이 사람들은 코페르니쿠스적 세계관이 인류사에 도입될 때 처음 반기를 들었던 부류에 속합니다. 이 사람들은 세계 발전에 새로 들어오는 모든 것은 처음에는 틀려 보이거나 적어도 몽상적이고 미치고 공상적으로 보일 수 있다는 법칙에 당연히 종속되기 때문에, 인류의 발전 과정을 논할 때 계산에 넣지 않는 부류에 속합니다.",
+      "de": "[ 57 ] Ich deutete schon an, sehr verehrte Anwesende, es wird noch eine ganze Weile dauern, bis aus echter Wissenschaftlichkeit heraus die Anerkennung eines solchen geistigen Weges errungen werden kann. Denn die Leute, die dasjenige, was also als das Wesentliche der Geistesforschung angeführt wird, heute noch falsch nennen, diese Leute wird es noch lange geben! Diese Leute werden gehören in diejenige Kategorie, die sich zunächst aufgelehnt haben, als die kopernikanische Weltanschauung in die Menschheitsgeschichte eingeführt wurde; diese Leute gehören unter diejenigen, auf die nicht gezählt wird, wenn es sich um den Fortentwicklungsgang der Menschheit handelt, weil sie ganz selbstverständlich unterliegen dem Gesetze, dass alles dasjenige, was eben in die Weltentwicklung eintritt, zunächst vielleicht als falsch erscheint, mindestens als etwas Träumerisches, Verrücktes, Phantastisches erscheinen kann. [...]",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 58 ] 그러나 존경하는 청중 여러분, 이로써 근본적으로 정신과학과 자연과학 사이의 화해가 서서히 다가오고 있음이 이미 암시되었습니다. 자연과학은 점차 참된 정신 탐구자가 전적으로 자신의 토대 위에 서 있음을 깨닫게 될 것입니다.",
+      "de": "[ 58 ] Damit aber, sehr verehrte Anwesende, ist schon hingedeutet darauf, wie im Grunde genommen — ich möchte sagen — der Ausgleich zwischen Geisteswissenschaft und Naturwissenschaft langsam kommt. Die Naturwissenschaft wird nach und nach einsehen, dass der wahre Geistesforscher ja durchaus auf ihrem Boden steht.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 59 ] 그러나 오늘날에는 다른 편에서 오는, 직시해야 할 위험이 여전히 존재합니다. 이 위험은 참되고 정직한 학자이기에 잘 근거 지어진 사유 습관으로부터 정신과학의 적수가 된 이들에게서 찾을 것이 아니라, 종종 스스로 정신과학의 매우 충실한 추종자라고 믿는 이들에게서 찾아야 합니다. 정신과학은—투박한 표현을 쓰자면—자기 옷자락에 달라붙는 많은 것들을 떨쳐 내야 합니다. 그리고 무엇보다 자신이 걷는 방금 특징지은 길과, 일상에 비해 시야를 넓히지 않고 오히려 좁히는 환각적·환영적·영매적 길 사이에 정확한 경계선을 그어야 합니다.",
+      "de": "[ 59 ] Aber heute ist noch eine Gefahr vorhanden, der man unmittelbar ins Auge sehen muss, und die von anderer Seite her kommt. Diese Gefahr ist nicht bei denen zu suchen, die vielleicht aus recht gut begründeten Denkgewohnheiten heraus, weil sie Wissenschafter sind, echte, wahre, ehrliche Wissenschafter sind, Gegner der Geisteswissenschaft sind; sondern die Gefahr liegt bei denjenigen, die oftmals glauben, recht treue Anhänger der Geisteswissenschaft zu sein; denn Geisteswissenschaft hat vieles von ihren Rockschößen — wenn ich den groben Ausdruck gebrauchen darf — abzuschütteln, was sich an sie heranmacht. Und vor allen Dingen hat sie eine genaue Scheidelinie zu ziehen zwischen den Wegen, die sie einschlägt und die charakterisiert worden sind, und denjenigen, die ins Halluzinatorische, Visionäre und so weiter, ins Mediale führen, und die das Blickfeld nicht erweitern gegenüber dem Alltag, sondern es verengen.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 60 ] 오늘날의 자연과학적 정신의학 같은 자연과학 분야에 깊이 몸담아 성실한 자연과학적 탐구로 자연과학 절차의 엄격함이 무엇을 뜻하는지 경험하고, 참되고 정직한 자연과학 영역에 지배적인 진리 감각의 노고를 아는 사람은, 오늘날 단순히 자신의 사유 습관 때문에 아직 정신과학에 다가가지 못하더라도 일정한 방식으로 존중받아야 합니다. 그런데 그에게 자연과학 방법만큼이나 엄격한 진지한 방법으로 정신과학이 대변되는 원천에서 정신과학을 접하지 못하고 온갖 추종자들을 통해 접하여 그 추종자들을 참된 정신 탐구와 한데 묶어 버리는 일이 쉽게 일어날 수 있으며, 바로 거기에 위험이 놓여 있습니다.",
+      "de": "[ 60 ] Derjenige, der sich eingelebt hat in irgendein naturwissenschaftliches Gebiet, sagen wir — weil dies ja uns für unser heutiges Thema ganz besonders interessieren muss —, sagen wir in die naturwissenschaftlich begründete Psychiatrie von heute, der sich in ein solches Gebiet heute eingelebt hat, der Erfahrungen hat durch treue, und treu gemeinte naturwissenschaftliche Forschung, was der Ernst der Verfahrensarten in der Naturwissenschaft bedeutet, der die Anstrengungen kennt im echten Wahrheitssinn, der gerade auf dem Gebiet der Naturwissenschaft heute da, wo sie wahr und ehrlich auftritt, herrscht, der muss in einer gewissen Weise wohl beachtet werden, wenn er heute, einfach aus seinen Denkgewohnheiten heraus noch nicht kann an die Geisteswissenschaft herantreten. Und wenn ihm das passiert, was leicht passieren kann, dass er nicht unmittelbar die Geisteswissenschaft da, wo sie durch ihre ernsten Methoden — durch Methoden, die ebenso ernst sind wie die naturwissenschaftlichen Methoden — vertreten wird, wenn er diese Geisteswissenschaft nicht in diesen Quellen kennenlernt, sondern sie kennenlernt durch allerlei Anhängerschaft und wenn er dann zusammenwirft diese Anhängerschaft mit demjenigen, was wahre Geistesforschung ist, da liegt aber eine Gefahr vor.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 61 ] 존경하는 청중 여러분, 저는 외적인 것들에 대해서는 아예 말하고 싶지 않습니다. 어떤 정신 탐구의 길에 들어서기 위해 어떻게 먹느냐를 본질적인 문제로 보는 사람들이 오늘날에도 여전히 있다는 이야기는 하지 않겠습니다! 채식주의자냐 아니냐는 취향의 문제이며 다른 일에 달려 있습니다. 일정한 이점이 있을 수는 있지만, 앞서 말씀드린 힘들을 낳고 정신 세계로 이끄는 영혼 생활의 내밀한 발전과는 무엇을 먹느냐 안 먹느냐가 **직접적으로는** 아무 상관이 없습니다. 나란히 가는 육체적 삶을 편하게 해 줄 수는 있어도 직접적인 상관은 없습니다. 특정 음식을 먹지 않는다고 해서 정신 세계로 '먹어서 올라갈' 수는 없습니다. 그런 외적·유물론적 과정으로 정신 세계에 올라갈 수 있다고 믿는 사람은, 그저께 근대 유물론의 아버지로 언급한 라메트리가 한 끼 식사와 섭취한 물질이 인간의 본래 삶에 미치는 영향에 대해 본 바를 유물론으로부터 받아들이는 사람만큼이나 잘못된 길에 서 있는 것입니다.",
+      "de": "[ 61 ] Ich will von Äußerlichkeiten gar nicht sprechen, sehr verehrte Anwesende, will nicht davon sprechen, dass es heute noch immer Menschen gibt, die ein Wesentliches darinnen sehen, wie man sich ernährt, um auf den Weg einer gewissen Geistesforschung zu kommen! Ob man Vegetarier ist oder nicht, das ist Geschmackssache; das hängt von anderen Dingen ab. Es kann gewisse Vorteile und Vorzüge haben; aber mit demjenigen, was die intime Entwicklung des Seelenlebens ist, die die Kräfte erzeugt, von denen gesprochen worden ist, die in die geistige Welt hineinführt, hat dasjenige, was man isst oder nicht isst, unmittelbar — ich sage «unmittelbar» — nichts zu tun. Es kann das nebenher gehende Leibesleben bequemer machen; aber es hat unmittelbar nichts damit zu tun. Man kann sich in die geistige Welt nicht hinaufessen dadurch, dass man gewisse Dinge nicht isst zum Beispiel. Und derjenige, der glaubt, dass man durch solche äußeren materialistischen Vorgänge sich in die geistige Welt hinaufessen oder nicht essen — sagen wir: hungern kann, der ist ebenso auf dem Holzwege, wie derjenige, der aus seinem Materialismus heraus dasjenige annimmt, was de La Mettrie, den ich vorgestern angeführt habe als den Vater des neuzeitlichen Materialismus —, was de La Mettrie über den Einfluss der Speisen eines Mahles, der aufgenommenen Stoffe, auf das eigentliche Leben des Menschen sah. Diese Dinge sind ja einleuchtend.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 62 ] 예컨대 라메트리가 '기쁨이 우리에게 미치는 힘은 얼마나 큰가. 슬픈 마음에 기쁨이 깨어나 식탁 동료들의 영혼으로 옮겨 가 프랑스인이 탁월하게 부르는 매혹적인 노래로 표현된다'고 말하거나, 로테르담의 에라스뮈스와 퐁트넬이 뇌 속 작은 톱니바퀴 하나만 다르게 발달했더라도 천재가 되지 못했을 것이라는 분명 참된 사실을 지적하는 것은, 정신 탐구자가 더 나아가 제시해야 할 모든 것보다 훨씬 더 그럴듯해 보입니다.",
+      "de": "[ 62 ] Einleuchtend ist es zum Beispiel, viel einleuchtender selbst als alles dasjenige, was der Geistesforscher in weiterer Entwicklung vorbringen muss, viel einleuchtender ist cs, wenn de La Mettrie sagt: Welche Macht übt die Freude auf uns. Die Freude erwacht in einem traurigen Herzen; sie geht in die Seelen der Tischgenossen über und wird in jenen reizenden Gesängen ausgedrückt, in denen der Franzose sich auszeichnet. Und dann macht de La Mettrie noch darauf aufmerksam — auf die gewiss wahre Tatsache aufmerksam —, dass Erasmus von Rotterdam und Fontenelle zum Beispiel nicht die Genies geworden wären, die sie geworden sind, wenn nur ein kleines Rädchen in ihrem Gehirn anders sich entwickelt hätte, als es sich entwickelt hat.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 63 ] 이쪽에서 나오는 진리들은 무엇보다 평범할 정도로 자명하지만, 참된 정신과학이 다루는 영역은 전혀 건드리지 못한다는 점이 특징입니다. 퐁트넬과 에라스뮈스에 관한 라메트리의 그 말은 심지어 더 극대화할 수도 있습니다. '에라스뮈스가 태어나기 전에 그의 어머니가 어떤 강도에게 살해당했더라면 에라스뮈스 자체가 태어나지 않았을 것이다. 거기서 정신 생활의 육체 의존성이 보인다'고 말할 수 있으니까요.",
+      "de": "[ 63 ] Die Wahrheiten, die von dieser Seite kommen, zeichnen sich vor allen Dingen dadurch aus, dass sie selbstverständlich sind, so selbstverständlich bis zur Trivialität sind, dass sie aber das Gebiet, um das es sich bei wahrer Geisteswissenschaft handelt, gar nicht berühren. Denn ein solcher Ausspruch — de La Mettrie macht ihn in Bezug auf Fontenelle und Erasmus —, der kann ja sogar noch gesteigert werden. Wenn man sich ihn noch gesteigert denkt, kann man sagen: Nun ja, wenn die Mutter des Erasmus vor der Geburt des Erasmus von irgendeinem Banditen ermordet worden wäre, dann wäre der ganze Erasmus nicht entstanden. Da sieht man die Abhängigkeit des geistigen Lebens von der Körperlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 64 ] 그렇습니다, 존경하는 청중 여러분. 핵심은 이쪽에서 오는 정신과학의 적수가 참된 정신과학이 자신의 그 평범한 진리들에 근본적으로 얼마나 동의하는지 전혀 눈치채지 못한다는 점입니다. 또한 안타깝게도 정신 탐구적 세계관 조류가 종종 그것으로 평가받는 다른 외적인 것들—정신 탐구에 속한다는 일부 여성들이 짧은 머리를 하고 남성들이 긴 머리를 하며 특정한 옷을 입는 따위—에 대해서도 말하지 않겠습니다. 그런 사소한 것들은 다 한데 묶어 치워 버려도 됩니다. 그러나 훨씬 더 진지한 영역, 곧 가까운 미래와 먼 미래에 정신과학에 대한 가장 심한 공격과 적대감이 자라날 영역이 있습니다.",
+      "de": "[ 64 ] Ja, sehr verehrte Anwesende, das ist doch das Wesentliche, dass der Gegner der Geisteswissenschaft von dieser Seite her gar nicht ahnt, wie im Grunde genommen einverstanden mit seinen Trivialitäten wahre Geistesforschung ist. — Ich will auch von andern Äußerlichkeiten nicht sprechen, Äußerlichkeiten, nach denen aber leider auch oftmals eine geistesforscherische Weltanschauungsströmung beurteilt wird, von jenen Äußerlichkeiten, die sich zum Beispiel darin ausdrücken — würde es nicht besprochen, so bräuchte man auch nicht dazu irgendwie sich zu äußern —, dass gewisse, zur Geistesforschung sich rechnende Damen kurze Haare tragen — wenn es Männer sind lange Haare tragen —, dass sie gewisse Kleider tragen und so weiter. Nun, gewiss, alle solche Firlefanzereien kann man ja zusammenwerfen. Aber es gibt ein viel ernsteres Gebiet — dasjenige Gebiet, das ganz gewiss dazu geeignet ist, dass in der nächsten Zukunft, in der weiteren Zukunft die schlimmsten Angriffe und Gegnerschaften der Geisteswissenschaft erwachsen werden.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 65 ] 예컨대 참된 자연과학 및 참된 정신의학과 정신과학은 전적으로 동의할 수 있습니다. 정신 탐구자는 정신과 의사에게 특정한 병적·신비적 소질이 있으며, 단순히 인간 육체의 어떤 성질 때문에 인간이 내적 사색에 빠지는 충동을 보이고 혼란스러운 내적 감정 생활 속에서 거대한 세계 수수께끼의 해답을 찾으려 하게 된다는 점을 서슴없이 인정할 것입니다. 그러한 충동이 육체적 삶과 연결되어 있다는 점을 오늘날 정신과 의사는 주장해야 하며, 정신 탐구자는 거기에 전적으로 동의합니다! 그 이유는 정신 탐구자가 정신 세계에 들어가기 위해 영혼적·정신적 존재로 개발해야 하는 것은 바로 육체적인 것으로부터 독립되어야 하며, 따라서 혹시 병든 육체로부터도 독립된 채 남아야 하기 때문입니다.",
+      "de": "[ 65 ] Mit wahrer Naturwissenschaft zum Beispiel, auch mit wahrer Psychiatrie wird Geisteswissenschaft voll einverstanden sein können. Ohne Weiteres wird der Geistesforscher dem Psychiater zugeben, dass es zum Beispiel eine gewisse krankhafte mystische Veranlagung gibt, und dass einfach durch irgendeine Beschaffenheit des menschlichen Leibes der Mensch einen gewissen Trieb des inneren Grübelns zeigt; dass er denn darauf kommt, in einem gewissen chaotischen inneren Gefühlsleben die Lösung großer Welträtsel finden zu wollen. Dass solche Triebe mit dem Leibesleben zusammenhängen, das wird der Psychiater heute behaupten müssen. Darinnen wird der Geistesforscher mit ihm vollständig einverstanden sein! Und er kann es ja aus dem Grunde, weil dasjenige, was er entwickeln muss als seelisch-geistiges Wesen, um in die geistige Welt einzutreten, das muss gerade unabhängig gemacht werden von dem Leiblichen, muss also auch unabhängig bleiben von einem etwa krankhaften Leiblichen.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 66 ] 정신 탐구가 서야 할 관점에 선 사람은 심지어 병적이고 신비적인 영혼 소질을 지닌 경우에도 강화된 영혼 생활의 과정을 바라보아야 합니다. 그리하여 설령 자기 안에 병적이고 신비적인 소질을 지니고 있더라도 그 병적이고 신비적인 소질을 바깥에서 하나의 대상, 하나의 객체처럼 바라볼 수 있게 됩니다. 그리고 참되고 건강한 정신과학적 입장을 향해 나아갈 때 비로소 자기 자신의 수행에 대해 건강한 판단에 도달하게 됩니다.",
+      "de": "[ 66 ] Derjenige, der auf dem Gesichtspunkt steht, auf den sich Geistesforschung stellen muss, der muss hinschauen gerade auf einen solchen Prozess des erkrafteten Seelenlebens, selbst bei einer krankhaften, mystischen Seelenveranlagung. Und so wird, wenn man selbst in sich tragen würde krankhafte, mystische Veranlagung, diese krankhafte mystische Veranlagung wie ein Gegenstand, wie ein Objekt von außerhalb angeschaut werden können. Und man würde gerade zu einem gesunden Urteil über seine eigene Verrichtung kommen, wenn man auf einen wahren, gesunden geisteswissenschaftlichen Standpunkt zustrebte.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 67 ] 바로 이 영역에서는 구별이 중요합니다. 정신 탐구자는 특정한 정신적 현상들과 관련해, 자신을 둘러싼 정신적 현실들이 오직 색채 심상으로만 표현될 수 있도록 체험된다는 점을 보여 주어야 합니다. 저의 『신지학』과 『신비학 개론』에 그러한 색채 심상들이 묘사되어 있습니다. 그러한 색채 심상, 아우라 심상들이 참된 정신 탐구에서 나온 것이라면, 그것이 환각일 수도 있는 어떤 색채 인상을 수동적으로 받아들인 것이 아니라, 실제로 정신적으로 체험되는 바를 위해 내적 의지로 개발된 것임을 명확히 알아야 합니다.",
+      "de": "[ 67 ] Auf Unterscheidungen wird es gerade auf diesem Gebiet ankommen. Der Geistesforscher müsste in Bezug auf gewisse geistige Erscheinungen zeigen, wie geistige Wirklichkeiten um ihn herum so erlebt werden, dass die Erlebnisse nur ausgedrückt werden können in farbigen Bildern. Sie finden solche farbigen Bilder geschildert in meiner «Theosophie», in meiner «Geheimwissenschaft im Umriss». Solche farbigen Bilder, solche aurischen Bilder, man muss, wenn sie aus wahrer Geistesforschung entsprungen sind, sich klar sein darüber, dass sie mit innerem Willen entwickelt werden für dasjenige, was real geistig erlebt wird, dass nicht in einem passiven Aufsich-Wirkenlassen irgendeines Farbeneindruckes — der aber auch eine Halluzination sein kann —, eine solche Schilderung eines geistigen Erlebnisses des Farbigen gemacht wird.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 68 ] 이 영역에서의 환각과 관련해 정신 탐구자는 다시금 자연과학적 토대 위에 선 정신과 의사와 전적으로 동의합니다. 정신 탐구자는 병든 영혼 생활로부터 그러한 직관이 자라날 수 있음을 압니다. 특정 단어를 읽거나 특정 글자가 작용할 때 아주 특정한 내적 색채 체험이 생기는 사람들이 있고, 불쾌한 말을 들으면 왼쪽 귀로만 듣고 유쾌한 말을 들으면 오른쪽 귀로만 듣는 사람들도 있습니다. 이런 일들은 전적으로 육체적 삶이 일상의 통상적 세계 직관보다 영혼 생활과 더 밀접히 결합된 영역에 속합니다.",
+      "de": "[ 68 ] Mit Bezug auf das Halluzinieren auf diesem Gebiet ist wiederum der Geistesforscher völlig einverstanden mit dem auf naturwissenschaftlichem Boden stehenden Psychiater. Der Geistesforscher weiß, dass selbstverständlich aus dem kranken Seelenleben heraus solche Anschauungen erwachsen können. Es gibt Menschen, bei denen entstehen einfach ganz bestimmte innere Farbenerlebnisse, wenn sie gewisse Worte lesen, wenn gewisse Buchstaben auf sie wirken; es gibt Menschen, wenn denen etwas Unangenehmes gesagt wird, so hören sie es nur auf dem linken Ohre; wenn ihnen etwas Angenehmes gesagt wird auf dem rechten Ohre, und so weiter. Diese Dinge gehören durchaus dem Gebiete an, mit dem das Leibesleben verknüpft ist — inniger verknüpft ist mit dem Seelenleben, als bei den gewöhnlichen, alltäglichen Anschauungen der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 69 ] 이 사안들에서 정신 탐구자는 자연과학자가 서 있는 토대 위에 완전히 서 있습니다. 그리고 육체가 자기 자신의 과정에 미리 정해진 대로 몸을 맡김으로써 그러한 비자발적·환각적 시각이 어떻게 생겨나는지 자연과학자보다 더 정확히 통찰할 수 있는 반면, 참된 투시에서는 정신 세계와 관련해 체험하는 모든 세부 사항에서 육체로부터 독립된 자유로운 의지 활동이 함께 작용합니다. 인간이 망상이나 강박 관념에 빠질 때, 정신 탐구자는 이 영역에서 오늘날 자연과학적 교육을 받은 정신과 의사가 서 있는 토대 위에 어쩌면 더 강하게 설 것이며, 인간이 저항할 수 없는 강박을 행사하는 특정 표상들이 육체적 삶의 병적 변화에 의해 규정됨을 명확히 압니다. 그리고 육체적 삶으로부터 자유로워진 정신 생활로써, 모든 비자발적이고 비정상적인 표상이 육체와 그 작용에 묶여 있음을 자연과학자 자신보다 더 정확히 들여다볼 수 있습니다. 참된 정신과학이 자연과학의 정당한 요구와 결코 부조화 속에 서 있을 필요가 없다는 점이 점점 더 깊이 이해된다면 얼마나 좋겠습니까.",
+      "de": "[ 69 ] Aber der Geistesforscher steht in Bezug auf diese Sachen völlig auf dem Boden, auf dem der Naturforscher steht. Und genauer noch als der Naturforscher kann er einsehen, wie aus der prädestinierten Hingabe des Leibes an seine eigenen Prozesse solches unwillkürlich halluzinatorische Sehen entsteht, während beim wirklichen Hellsehen in jeder Einzelheit, die man erlebt in Bezug auf die geistige Welt, freie, unabhängige, vom Leibe unabhängige Betätigung des Willens mitwirkend ist. Wenn der Mensch verfällt, sagen wir, in Wahn oder in Zwangsvorstellungen — der Geistesforscher wird vielleicht sogar noch stärker gerade mit Bezug auf diese Gebiete auf den Boden sich stellen, auf dem heute der naturwissenschaftlich gebildete Psychiater steht, und sich klar darüber sein, dass gewisse Vorstellungen, die auftreten, die auf den Menschen einen Zwang ausüben, dessen er sich nicht erwehren kann, dass die dadurch bedingt sind, dass das Leibesleben krankhaft abgeändert ist. Aber er wird gerade mit seinem vom Leibleben frei gewordenen Geistesleben noch genauer hineinschauen können auf diese Gebundenheit aller unwillkürlich, abnormen Vorstellungen an den Leib und an seine Verrichtungen als der Naturforscher selber. Wenn man nur einmal das immer tiefer einsehen würde, dass wahre Geisteswissenschaft durchaus in keiner Disharmonie zu stehen braucht mit dem, was die Naturwissenschaft als berechtigte Forderung geltend macht.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 70 ] 그러나 존경하는 청중 여러분, 정신 탐구자가 도달하는 바가 설령 자기 자신일지라도 자기 바깥에 서 있으며 육체에 부딪히지 않는 한 육체를 변화시킬 수 없다는 점이 참임에도, 육체에 묶인 특정한 발전 속에서 통상적인 세계와 전혀 다른 세계로의 참된 통찰을 얻는다고 믿는 사람들이 점점 더 많아질 것입니다. 그리고 그들에게서 혼동이 생길 것이며, 바로 그들이 온갖 정신과학적 세계관, 심지어 참된 정신과학적 세계관에 기대어 종종 그들에 의해 이 정신과학적 세계관이 평가받게 됩니다.",
+      "de": "[ 70 ] Aber, sehr verehrte Anwesende, obzwar es wahr ist, dass dasjenige, zu dem der Geistesforscher kommt, und selbst, wenn es sein eigenes Selbst ist, außer ihm steht — und im Grunde genommen außerdem ebenso wenig seinen Leib verändern kann, wenn er gar nicht an dasselbe anstößt —, obzwar dieses durchaus richtig ist, so wird dennoch es immer mehr und mehr Menschen geben, die gerade in einer gewissen, an den Leib gebundenen Entwicklung dasjenige zu erkennen glauben, was auch zu wirklichen Einsichten in eine ganz andere Welt, als die gewöhnliche ist, führt. Und bei denen wird es Verwechslungen geben; und die sind oftmals gerade diejenigen, die sich an allerlei geisteswissenschaftliche, auch wirkliche geisteswissenschaftliche Weltanschauungen anlehnen und nach denen oftmals diese geisteswissenschaftlichen Weltanschauungen beurteilt werden.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 71 ] 예컨대 처음부터 비정상적인 영혼 생활로 향하는 어떤 소질을 지닌 사람들이 있습니다. 그들이 정신과학적 조류 바깥에 머물렀더라도 일정 시간이 지나면 당연히 정신 이상에 이르렀을 것입니다. 그런데 어떤 사정으로 그들이 정신과학적 세계관 조류에 가까이 다가왔습니다. 그러면 그들은 바깥에서 온갖 미친 생각에 빠지는 대신 이 정신과학 안에서 자기들의 미친 생각에 빠집니다. 구별하지 못하는 사람은 당연히 '거봐, 정신과학이 저 사람을 미치게 만들었어!'라고 아주 그럴듯하게 말할 수 있습니다. 그러나 그런 말이 결국 무슨 가치가 있습니까?",
+      "de": "[ 71 ] Da gibt es Menschen, sagen wir, die von vornherein mit irgendeiner Anlage nach dem abnormen Seelenleben behaftet sind. Wären sie außerhalb einer geistesswissenschaftlichen Strömung geblieben, so wären sie außerhalb derselben im Laufe einer gewissen Zeit selbstverständlich zur Verrücktheit gekommen. Nun hat es sich durch irgendwelche Verhältnisse ergeben, dass sie einer geisteswissenschaftlichen Weltanschauungsströmung nahegetreten sind. Statt dass sie nun draußen allerlei verrückten Ideen sich hingegeben hätten, ergeben sie sich dann innerhalb dieser Geisteswissenschaft ihren verrückten Ideen. Denn dann kann man, wenn man nicht unterscheidet, selbstverständlich sehr wahr sagen: Nun ja, die Geisteswissenschaft hat den Betreffenden verrückt gemacht! — Aber was sind denn schließlich solche Aussagen wert?",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 72 ] 존경하는 청중 여러분, 그것은 언제나 위대한 해부학자 히르틀의 말년을 돌보았던 한 노파를 떠올리게 합니다. 히르틀이 세상을 떠나자 그 노파는 길에 나가 이렇게 말했습니다. '그래, 이제 히르틀이 죽었어! 공부를 너무 많이 하니까 저렇게 뇌졸중에 걸리지!' 히르틀은 여든네 살까지 살았습니다!",
+      "de": "[ 72 ] Sie erinnern einen immer wieder und wiederum, sehr verehrte Anwesende, an jenes alte Weiblein, welches den großen Anatomen Hyrtl betreut hat in seinen letzten Tagen; und als er gestorben war, ging sie auf die Straße hinaus und sagte: Ja, jetzt ist der Hyrtl gestorben! So kommt es, wenn man sich so viel mit Studieren beschäftigt! Da trifft einen der Schlag! — Vierundachtzig Jahre ist der Hyrtl alt geworden!",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 73 ] 이 사례에서 공부가 훨씬 젊은 나이에 뇌졸중에 걸리게 하는 어떤 이들의 포도주와 맥주 마시기보다 덜 해로웠다는 꽤 괜찮은 증거가 되지 않겠습니까?",
+      "de": "[ 73 ] Es dürfte das doch einigermaßen ein Beweis dafür sein, dass gerade bei diesem Beispiel das Studieren weniger schädlich war, als für manchen das Wein- und Biertrinken ist, und den in viel früheren Lebensjahren der Schlag trifft.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 74 ] 어떤 병적인 정신 소질을 지닌 사람이 정신과학적 견해를 접하고 얼마 뒤 정신 이상을 보일 때 '저 사람이 이 정신과학에 오지 않았더라면 미치지 않았을 텐데!'라고 내리는 판단들도 똑같이 영리한 판단입니다.",
+      "de": "[ 74 ] Ebenso gescheit sind diejenigen Urteile, die oftmals gefällt werden, wenn irgendjemand, der nun mit irgendeiner krankhaften Geistesanlage behaftet, geisteswissenschaftliche Anschauungen hat und dort sich nach einiger Zeit verrückt zeigt — wenn da gesagt wird: Wäre der nicht zu dieser Geisteswissenschaft gekommen, so wäre er nicht verrückt geworden!",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 75 ] 진실은 이렇습니다. 사람은 영리함으로 정신과학에 올 수 있는 만큼 어리석음으로도 올 수 있고, 삶에서 이것저것에 불만족스러울 때 자기 약한 소질이나 비정상적 소질 때문에 거기서 정신 이상에 이를 수도 있습니다. 만족을 얻으려 여기저기 기웃거리다, 처음에는 어려워 보이지만 명료하게 하려는 노력도 없이 낯설고 불명확한 표상 속에 도취되면 기분이 좋아지는 곳에서 삶의 억압으로부터 해방될 수 있다고 믿습니다. 바로 이 측면에서 정신 탐구에 얼마나 많은 누명이 씌워지는지는 이루 다 말할 수 없습니다!",
+      "de": "[ 75 ] Die Wahrheit ist diese: Man kann selbstverständlich ebenso gut wie durch Gescheitheit, so durch Verrücktheit zur Geisteswissenschaft kommen und ebenso gut durch seine schwachen Anlagen da zur Verrücktheit kommen, oder durch irgendwelche anders gearteten abnormen Anlagen zur Verrücktheit kommen, wenn man durch dieses oder jenes unbefriedigt ist im Leben. Man geht da oder dort hin, um Befriedigung zu erlangen, glaubt dann natürlich, in dem, was zunächst schwierig erscheint, in dem man sich wohl befinden kann, indem man in fremden, unklaren Vorstellungen, die man sich klarzumachen gar kein Bestreben hat, schwelgt, man glaubt sich dadurch von irgendwelchen Lebensbedrückungen befreien zu können. Wie viel der Geistesforschung angehängt wird gerade von dieser Seite, die also charakterisiert werden muss, das ist im Grunde genommen gar nicht erschöpfend genug zu sagen!",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 76 ] 그러나 이것은 모든 정신 탐구 방법이 병든 영혼 생활을 규정할 수 있는 모든 것으로부터 스스로를 해방하는 데 온전히 토대를 두고 있으므로, 그 본성상 결코 어떤 병든 영혼 생활과도 연관을 맺을 수 없음을 더욱더 지적하도록 촉구합니다.",
+      "de": "[ 76 ] Das aber fordert auf, fordert immer mehr und mehr auf dazu, darauf hinzuweisen, dass schon ihrer Natur nach alle geistesforscherische Methode unbedingt in gar keinem Zusammenhange stehen kann mit irgendeinem krankhaften Seelenleben, weil sie ganz aufgebaut ist gerade auf dem Sich-Freimachen von alledem, was krankhaftes Seelenleben bedingen kann.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 77 ] 제가 개별적으로 정신과학에 맞서는 위험과 적대감을 지적할 수 있었듯이, 사회적 삶과 인간 삶 전반에서의 대변과 관련해서도 정신과학은 온갖 아마추어적이고 사기성 짙은 사기꾼의 길들과 너무 쉽게 한데 묶입니다. 존경하는 청중 여러분, 오늘날 이 문제들이 유물론적 세계관 계층에서도 논의되고 있으므로, 정신 탐구자는 자신이 정직한 진리 노력 속에서 오직 진리 목표로만 추구하는 바와, 인간의 미신과 경솔한 믿음에 쉽게 기대어 온갖 불순한 목적을 위해 이른바 정신과학적 혹은 오컬트적 지식을 퍼뜨려 사람들을 현혹한 뒤 그들 위에 권력을 휘두르려는 온갖 행태 사이에 엄격한 경계벽을 세워야 합니다. 오늘날 사람들이 마침내 옛 권위 신앙에서 벗어나 '자유로운 판단'을 고백하는 시대라고 거듭 말하고 있음에도 말입니다.",
+      "de": "[ 77 ] Aber wie ich so hinweisen konnte auf gewisse Gefahren, Gegnerschaften, die sich der Geisteswissenschaft gegenüber geltend machen, im Einzelnen, so kann man sagen: Auch mit Bezug auf ihre Vertretung im sozialen Leben, im Menschenleben überhaupt wird sie nur allzu leicht zusammengeworfen mit allen möglichen dilettantischen, ja schwindelhaften, scharlatanhaften Wegen, und weil diese Dinge, sehr verehrte Anwesende, heute nun schon einmal in mehr materialistischen Kreisen der Weltanschauung besprochen werden, hat der Geistesforscher notwendig hinzuweisen darauf, wie er eine strenge Scheidewand zieht zwischen dem, was er in ehrlichem Wahrheitsstreben eben nur als Wahrheitsziel verfolgt, und all dem Mancherlei, das sich gerade auf einem Gebiete geltend macht, wo man so leicht auf den Aberglauben, auf die Leichtgläubigkeit der Menschen bauen kann und für allerlei unreinliche Ziele angebliches Geisteswissenschaftliches oder — wie man auch sagt — Okkultes zu verbreiten sucht, damit man die Leute benebelt durch allerlei Ausstreuungen desjenigen, was okkulte Erkenntnis sein soll, und wenn man sie dann benebelt hat, eine gewisse Gewalt über sie bekommt — wenn auch in unserer heutigen Zeit immer wieder und wieder gesagt wird: Es sei die Zeit, in der man endlich losgekommen ist von dem alten Autoritätsglauben, und in der die Menschen sich zu einem «freien Urteil» bekennen.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 78 ] 그런데 이 주장의 기저에 놓인 바는 그리 대단하지 않습니다. 사람들은 '옛날에는 사람들이 교부들의 교리를 믿었다'고 뽐냅니다. 그렇습니다. 옛사람들에게 교부들의 이름은 테르툴리아누스, 나지안주스의 그레고리우스, 이레나이우스 등이었습니다. 반면 어떤 권위도 따르지 않는다고 생각하는 현대인들에게—그렇게 생각한다는 점이 옛사람들이 그렇지 않았던 것보다 어쩌면 더 해롭습니다—오늘날 '교부들'의 이름은 헬름홀츠, 헤켈, 다윈, 뒤부아-레몽 등입니다. 그저 세속적 교부들일 뿐입니다. 그들을 원칙처럼 말하지만 그들에 대한 의존성은 완전히 똑같습니다. 우리 시대에 경솔한 믿음과 미신이 특별히 줄어들었다고 결코 믿어서는 안 됩니다. 그저 다른 모습을 취했을 뿐입니다.",
+      "de": "[ 78 ] Nun, gar so weit her ist es nicht mit dem, was dieser Behauptung zugrunde liegt. Zwar renommieren die Leute sehr stark damit, dass sie sagen: In früherer Zeit, da haben die Leute an Dogmen der Kirchenväter geglaubt. Ja, für diese Leute hießen die Kirchenväter Tertullian, Gregor von Nazianz, Irenäus und so weiter; für die modernen Menschen, die nach ihrer Meinung — und dass sie die Meinung haben, ist ja vielleicht noch schädlicher, als es für die alten Leute war, dass sie es nicht hatten. Für die modernen Leute, die die Meinung haben, dass sie auf keine Autoritäten hinschauen, heißen die «Kirchenväter» heute: Helmholtz, Haeckel, Darwin, Dubois-Reymond und so weiter — es sind nur weltliche Kirchenväter. Man spricht von ihnen mehr als Prinzip; aber die Abhängigkeiten von ihnen sind durchaus dieselben. Man darf durchaus nicht glauben, dass die Leichtgläubigkeit und der Aberglaube in unserer Zeit so ganz besonders zurückgegangen seien. Sie haben nur eine andere Gestalt angenommen.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[ 79 ] 따라서 참된 정신 탐구자는 바로 운명을 짊어진 현재의 시대에, 이른바 오컬트 학문의 외투 아래 온갖 불순하고 해로운 목적을 추구하는 자들과 한데 묶이지 않도록 주의해야 합니다. 가장 노골적이고 어리석은 미신의 영역에 속하는 모든 것이, 충분히 증명할 수 있듯이 통상 학문보다도 더 밝고 명료하며 빛으로 관통된 사유를 지닌 이 정신과학과 날이 갈수록 점점 더 한데 묶이고 있기 때문입니다.",
+      "de": "[ 79 ] Und so hat der wahre Geistesforscher nötig, damit er gerade in der gegenwärtigen schicksaltragenden Zeit nicht zusammengeworfen werde mit dem, was unter dem Mantel einer angeblichen okkulten Wissenschaft allerlei unlautere Ziele, verderbliche Ziele verfolgt. Damit er nicht zusammengeworfen werden kann — denn das geschieht von Tag zu Tag immer mehr und mehr, dass man alles, was auch in das Gebiet des krassesten, törichtesten Aberglaubens gehört, zusammenwirft mit derjenigen Geisteswissenschaft, die gerade ein helleres, ein klareres, ein durchleuchteteres Denken auch hat als sogar die gewöhnliche Wissenschaft, wie hinlänglich bewiesen werden kann.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 80 ] 그래서 정신 탐구자가 자신에게서 떨쳐 내고자 하는 바를 알지 못하면 이 영역에서 너무 쉽게 오류가 생길 수 있으므로, 한 가지 현상에 주의를 환기해야 합니다. 현재의 중대한 세계사적 사건들과도 연관된 특정 사안들을 지적하는 것은 실로 의무입니다. 오직 정신과학을 그 순수함 속에 세우고 불순한 것에 경계를 긋기 위해, 그리고 정신과학에 적대적인 신문들에서 논의되고 있다는 이유만으로 몇 가지 사실만 들어 말씀드리겠습니다.",
+      "de": "[ 80 ] Und da muss denn auf eine Erscheinung aufmerksam gemacht werden, weil sonst gar zu leicht Irrtümer auf diesem Gebiet entstehen könnten, wenn man nicht wissen würde, was der Geistesforscher von sich abstreifen will; es ist geradezu Pflicht, darauf aufmerksam zu machen auf gewisse Dinge, die zusammenhängen mit unseren jetzigen schwerwiegenden weltgeschichtlichen Ereignissen auch. Nur, wie gesagt, um die Geisteswissenschaft in ihrer Reinheit hinzustellen und gegen Unlauteres eine Grenze zu ziehen, sei Folgendes erwähnt. Nur einzelne Tatsachen seien herausgegriffen und auch nur aus dem Grunde, weil sie in geisteswissenschaftlich gegnerischen Blättern besprochen werden.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "[ 81 ] 예컨대 유럽 서쪽의 한 수도에 사는 어떤 인물이 여러 해 동안 매년 일종의 '연감(Almanach)'을 펴냈습니다. 1912년에 이미 1913년판 연감이 출간되었습니다. 존경하는 청중 여러분, 1912년에 출간된 이 1913년판 연감에는 오스트리아의 발전과 관련해 다음과 같은 말이 적혀 있었습니다. '자신이 통치할 것이라 믿는 자는 통치하지 못할 것이다. 대신 지금 아직 통치하지 않을 것이라 여겨지는 다른 젊은 남자가 통치할 것이다.' 그리고 1913년에 인쇄된 1914년판 연감에서도 이 내용이 반복되었습니다.",
+      "de": "[ 81 ] Da ließ zum Beispiel erscheinen, schon durch Jahre, eine Persönlichkeit, die im europäischen Westen, in einer Hauptstadt des europäischen Westens lebt, jedes Jahr eine Art von «Almanach», ein Jahrbuch — 1912 ist schon erschienen ein solches Jahrbuch, welches das Jahrbuch war für 1913 —, eine Art von Almanach erscheinen. In diesem Jahrbuch für 1913, das 1912 erschienen ist, standen, sehr verehrte Anwesende, die Worte mit Bezug auf die Entwicklung Österreichs — da standen die Worte: Derjenige, welcher glaubt, dass er regieren werde, wird nicht regieren; dagegen ein anderer junger Mann, von dem man glaubt, dass er jetzt noch nicht regieren werde, der wird regieren. — Und in dem Almanach, der 1913 für 1914 gedruckt worden ist, wurden diese Dinge wiederholt.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "[ 82 ] 우리 시대의 경솔한 믿음과 어리석은 미신은 당연히 거기서 쉽게 온갖 예언을 믿을 수 있습니다. 이 영역에서 예언을 믿었을 사람이 얼마나 많겠습니까!",
+      "de": "[ 82 ] Die Leichtgläubigkeit unserer Zeit, der törichte Aberglaube, kann selbstverständlich da leicht an allerlei Prophetien glauben. Und wie viele werden geglaubt haben an Prophetie auf diesem Gebiete!",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "[ 83 ] 그러나 그 연감에 이 구절이 실린 것과 거의 동시에 평범한 파리 신문 『파리-미디』에 적절한 시기에 오스트리아 황태자 프란츠 페르디난트가 암살되기를 바란다는 취지의 문장이 실렸음을 안다면, 아마 예언을 덜 믿게 될 것입니다.",
+      "de": "[ 83 ] Vielleicht wird man aber weniger an Prophetie glauben, wenn man weiß, dass fast gleichzeitig mit dem Erscheinen dieser Stelle in dem besagten Almanach, in einem ganz gewöhnlichen Pariser Blatt — «Paris-Midi» — die Sätze standen, die ungefähr dahin gingen, dass gesagt wurde, man wünsche, dass zur rechten Zeit der Erzherzog Franz Ferdinand von Österreich ermordet werde.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[ 84 ] 자기 연감에 그런 글을 쓴 그 인물은 아마 온갖 지하 통로를 통해 이런저런 목적을 추구하는 특정 계층과 연결되어 있을 것입니다. 그리고 정신 탐구에 정직한 사람이라면, 비록 그것이 우선 유물론 계층에서 제기되더라도 이 영역에서는 진지한 학문적 사유에 동의하며, 예언자 행세의 가면 아래 온갖 사기꾼 같고 불순한 목적을 추구하는 속임수에는 동의하지 않는다는 점을 보여 주어야 합니다. 이 연감을 펴내 미래 예언처럼 무슨 일이 일어날지 미리 안다고 자처한 바로 그 인물은, 1914년 8월 초 곧바로 파리에서 로마로 건너가 그곳의 특정 인물들에게 자기 방식으로 영향을 미쳐, 잘 알려진 현재 사건들에의 가담에 적어도 무언가를 기여했거나 기여하려 했습니다.",
+      "de": "[ 84 ] Die Persönlichkeit, die in ihrem Almanach solche Dinge geschrieben hat, steht wohl in Verbindung mit gewissen Kreisen, die durch allerlei unterirdische Kanäle dieses oder jenes Ziel verfolgen. Und gerade derjenige, der es mit Geistesforschung ehrlich meint, der muss auch zeigen, dass er auf diesem Gebiete mit ernstem, wissenschaftlichem Denken, und wenn es sich auch zunächst aus dem Kreis des Materialismus heraus geltend macht, einverstanden ist, und nicht mit dem Schwindel, der unter der Maske des Prophetismus allerlei scharlatanistische oder unlautere Ziele verfolgt. Dieselbe Persönlichkeit, die diesen Almanach hat erscheinen lassen, und da angeblich vorauszusagen wusste, was vorgehen werde wie eine Zukunftsprophetie, die fuhr gleich in den ersten Augusttagen des Jahres 1914 von Paris nach Rom, um dort gewisse Leute auch in ihrer Art zu beeinflussen zu gewissen Dingen, die dann zu der bekannten Anteilnahme an den gegenwärtigen Ereignissen wenigstens irgendetwas beigetragen hat, oder wenigstens einiges beitragen sollte.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 85 ] 자기 연감에 그런 글을 쓴 그 인물은 아마 온갖 지하 통로를 통해 이런저런 목적을 추구하는 특정 계층과 연결되어 있을 것입니다. 그리고 정신 탐구에 정직한 사람이라면, 비록 그것이 우선 유물론 계층에서 제기되더라도 이 영역에서는 진지한 학문적 사유에 동의하며, 예언자 행세의 가면 아래 온갖 사기꾼 같고 불순한 목적을 추구하는 속임수에는 동의하지 않는다는 점을 보여 주어야 합니다. 이 연감을 펴내 미래 예언처럼 무슨 일이 일어날지 미리 안다고 자처한 바로 그 인물은, 1914년 8월 초 곧바로 파리에서 로마로 건너가 그곳의 특정 인물들에게 자기 방식으로 영향을 미쳐, 잘 알려진 현재 사건들에의 가담에 적어도 무언가를 기여했거나 기여하려 했습니다.",
+      "de": "[ 85 ] Die Persönlichkeit, die in ihrem Almanach solche Dinge geschrieben hat, steht wohl in Verbindung mit gewissen Kreisen, die durch allerlei unterirdische Kanäle dieses oder jenes Ziel verfolgen. Und gerade derjenige, der es mit Geistesforschung ehrlich meint, der muss auch zeigen, dass er auf diesem Gebiete mit ernstem, wissenschaftlichem Denken, und wenn es sich auch zunächst aus dem Kreis des Materialismus heraus geltend macht, einverstanden ist, und nicht mit dem Schwindel, der unter der Maske des Prophetismus allerlei scharlatanistische oder unlautere Ziele verfolgt. Dieselbe Persönlichkeit, die diesen Almanach hat erscheinen lassen, und da angeblich vorauszusagen wusste, was vorgehen werde wie eine Zukunftsprophetie, die fuhr gleich in den ersten Augusttagen des Jahres 1914 von Paris nach Rom, um dort gewisse Leute auch in ihrer Art zu beeinflussen zu gewissen Dingen, die dann zu der bekannten Anteilnahme an den gegenwärtigen Ereignissen wenigstens irgendetwas beigetragen hat, oder wenigstens einiges beitragen sollte.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "[ 86 ] 말씀드렸듯이 이런 일들이 공개적으로 논의되고 있으므로, 정신 탐구자는 그러한 배경에 놓인 이런저런 '계시'에 인간 영혼이 불건강하게 기울어지는 모든 태도를 바로 참된 정신 탐구를 통해 뿌리째 뽑아 버려야 함을 지적해야 합니다! 참된 정신 탐구는 불건강한 것이 아니라 건강한 것을 향해 작용합니다. 참된 정신 탐구는 사유를 어둡게 하지 않고 삶의 외적 실제 과정 앞에서 인간을 어리석게 만들지 않기 때문입니다. 정신 생활을 마비시키고 앞서 묘사한 그릇된 길로 이끄는 모든 것은 사유도 흐리게 하며 삶의 냉철한 연관에 대해 사유를 둔하게 만듭니다. 반면 일상생활을 넘어 시야를 넓혀 주는 이 정신 탐구적 확장은 일상생활을 위한 건강한 판단력도 밝혀 줍니다. 그것은 인간을 미신의 영향 아래 속아 넘어가게 하지 않고, 오히려 삶의 상황들을 더 명료하고 밝게 꿰뚫어 보게 합니다.",
+      "de": "[ 86 ] Weil, wie gesagt, diese Dinge öffentlich besprochen werden, hat gerade der Geistesforscher notwendig, darauf hinzuweisen, dass alles ungesunde Entgegenbringen der menschlichen Seele dieser oder jener «Offenbarung», die auf solchen Untergründen beruht, gerade durch wahre Geistesforschung mit Stumpf und Stiel ausgerottet werden muss! Nicht nach dem Ungesunden, gerade nach dem Gesunden wird wahre Geistesforschung hinwirken. Denn diese wahre Geistesforschung ist in der Lage, das Denken nicht zu verdunkeln, den Menschen nicht dumm zu machen gegenüber den äußeren wirklichen Vorgängen des Lebens. Alles dasjenige, was das Geistesleben herablähmt und in die Abwege führt, die geschildert worden sind, das benebelt auch das Denken; das macht auch das Denken stumpf für die nüchternen Zusammenhänge des Lebens. Alles dasjenige, was Erweiterung gibt, diese geistesforscherischen Erweiterungen des Blickekreises über das gewöhnliche Leben hinaus, das erhellt auch das gesunde Urteil für dieses gewöhnliche Leben. Das zwingt den Menschen nicht dazu, sich unter dem Einfluss des Aberglaubens beschwindeln zu lassen, sondern es führt dazu, gerade klarer und heller zu durchschauen die Verhältnisse des Lebens.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "[ 87 ] 물론 이 영역에서 정신과학은 아직 해야 할 힘찬 일이 많습니다. 존경하는 청중 여러분, 오늘날 사람들은 사유라는 무기가 얼마나 무뎌졌는지, 얼마나 많은 무사유가 지배하고 있는지 전혀 깨닫지 못하기 때문입니다!",
+      "de": "[ 87 ] Allerdings auf diesem Gebiete hat Geisteswissenschaft noch vieles, noch Kraftvolles zu leisten. Denn man merkt heute gar nicht, sehr verehrte Anwesende, wie — ich möchte sagen — stumpf gerade die Waffe des Denkens geworden ist, wie viel Gedankenlosigkeit stets herrscht!",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 88 ] 끝으로 불건강한 사유가 어디에 있으며 그 불건강한 사유가 정신과학에 있지 않음을 보여 줄 한 가지 예를 더 들겠습니다.",
+      "de": "[ 88 ] Auch dafür lassen Sie mich Ihnen zum Schlusse noch ein Beispiel anführen, das Ihnen zeigen wird, wo ungesundes Denken liegt und dass dieses ungesunde Denken nicht bei der Geisteswissenschaft liegt.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "[ 89 ] 우연이 제게 지금 말씀드릴 일을 가까이 가져다주었습니다. 존경하는 청중 여러분, 얼마 전 저는 오스트리아의 한 도시에서 강연을 했습니다. 거기서 저는 몇 달 전 이곳 뮌헨에서 독일 관념론의 세계상에 관해 행한 강연과 그저께 이곳에서 개별 민족혼들에 관해 행한 강연에서 전개한 사유들을 전개했습니다.",
+      "de": "[ 89 ] Ich möchte sagen: Der Zufall hat gerade an mich nahegebracht, was ich in Bezug auf das Folgende nun auszuführen habe. Ich habe vor einiger Zeit, sehr verehrte Anwesende, einen Vortrag in einer Stadt Österreichs gehalten. Da habe ich Gedanken entwickelt, die ich auch hier in München zum Teil in dem Vortrage, den ich vor Monaten hier gehalten habe, entwickelt habe, über das Weltbild das Deutschen Idealismus, zum Teil in dem Vortrage, den ich vorgestern über die einzelnen Volksseelen hier gehalten habe.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "[ 90 ] 건강한 사유를 하는 사람이라면 어떻게 비판적으로 대하든 간에, 민족정신과 개별 민족혼에 대한 참된 통찰 속에서 각 민족혼이 다른 민족혼과 특정한 방식으로 구별되는 특징이 드러난다는 점만큼은 최소한 인정할 수 있을 것입니다.",
+      "de": "[ 90 ] Ich denke jedes gesunde Denken wird in der Lage sein, mindestens das anzuerkennen — wie man sich dann auch kritisch dazu stellt — mindestens das anzuerkennen, dass bei einer wirklichen Einsicht in die Volksgeister, in die einzelnen Volksseelen sich gewisse Charakteristiken darbieten, sodass sich die einzelne Volksseele von der anderen in einer bestimmten Weise unterscheidet.",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "[ 91 ] 저는 오스트리아의 그 도시에서도 이것을 강연했습니다. 당시 한 『일간지』에서 혼란스러운 머리를 가진 자가 전혀 이해하지도 못한 이 진리에 대해 '우연히 동방과 서방과 중부 유럽이 전쟁 세력 관계로 대립하자 정신적 대립까지 꾸며 냈다'고 떠들어 댄 데 그치지 않았습니다. 일간지라면 그 정도 혼란은 눈감아 줄 수도 있습니다. 그러나 한 독일 잡지에 당시 그 일간지에 실렸던 글이 재수록되었고, 그 독일 잡지에서 스스로 오스트리아계 독일인이라 밝힌 한 남자가 참으로 다음과 같은 글을 썼습니다.",
+      "de": "[ 91 ] Dies trug ich auch in jener Stadt Österreichs vor. Nicht nur, dass ein konfuser Kopf in einem «Tageblatt» dazumal sich ergangen hat über diese Wahrheit, die er gar nicht verstanden hat; denn er sagte: Ich hätte Gelegenheit genommen, weil zufällig die kriegerischen Machtverhältnisse im Osten und Westen und Mitteleuropa in Gegnerschaft sich gebracht hätten, nun auch noch einen geistigen Gegensatz zu konstruieren. — Nun, das war eine Konfusion, wie man sie einem «Tageblatt» durchaus konzipieren, erlauben kann. Aber damit war es nicht genug; sondern in einer deutschen Zeitschrift erschien ein Wiederabdruck desjenigen, was dazumal in jenem «Tageblatt» gestanden hat. Und in einer deutschen Zeitschrift schreibt — nach seiner Angabe ist es ein österreichischer Deutscher —, schreibt ein Mann die folgenden Worte, wirklich die folgenden Worte:",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "quote",
+      "ko": "«현재의 세력 배치로부터 대립적인 문화들을 꾸며 냈다는 기고자의 비난은 슈타이너에게 정당하게 해당한다. 아무리 애써도 나는 슈타이너처럼 중부 유럽 문화와 서유럽 및 동유럽 문화 사이의 본질적 차이를 지각할 수 없다. 내 견해로는 유럽 문화는 그 본질상 완전히 똑같다.»",
+      "de": "«Der Vorwurf des Referenten, aus der gegenwärtigen Mächte-Konstellation gegensätzliche Kulturen konstruiert zu haben, trifft Steiner mit Recht. Es ist mir beim besten Willen nicht möglich, wie Steiner eine Wesensverschiedenheit zwischen mitteleuropäischer und west- und osteuropäischer Kultur wahrzunehmen. Meines Erachtens ist die europäische Kultur ihrem Wesen nach vollkommen gleich.»",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "[ 92 ] 이런 주장을 관통하는 사유의 빛을 시험해 보십시오! 존경하는 청중 여러분, 시험해 보십시오! 그런데 바로 그 사람은 심지어 이렇게 말할 여지까지 찾아냅니다.",
+      "de": "[ 92 ] Prüfen Sie das Licht des Denkens, das durch eine solche Behauptung weht! Prüfen Sie das, sehr verehrte Anwesende! Derselbe Mann findet allerdings sogar die Möglichkeit, zu sagen:",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "quote",
+      "ko": "«지적 삶 역시 이 방향으로 발전해 왔으며 이 노력 속에 몰입해 있다. 지상 재화의 소유를 향한 유럽 문화인의 거친 탐욕은, 개인들이 철의 국가 형태 속에 갇혀 있지 않다면 만인의 만인에 대한 맹수 같은 투쟁으로 변질되었을 것이다.»",
+      "de": "«Auch das intellektuelle Leben hat sich in dieser Richtung entwickelt und geht in diesem Streben auf. Die wilde Gier des europäischen Kulturmenschen nach dem Besitze irdischer Güter würde in einen raubtierartigen Kampf aller gegen alle ausarten, wären die Individuen nicht in eisernen Staatsformen gezwängt.»",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "[ 93 ] 이제 여러분께 여쭙겠습니다. 오늘날 전쟁을 선포한 것은 '인간 개인들'입니까, 아니면 국가의 정점에 서 있는 자들입니까?",
+      "de": "[ 93 ] Nun frage ich Sie: Haben die «menschlichen Individuen» heute die Kriege erklärt oder diejenigen, die an den Spitzen der Staaten sind?",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "[ 94 ] 이처럼 가장 단순한 사유로도 알 수 있는 사실의 뺨을 완전히 때리면서 사람들을 현혹합니다! 오늘날 사람들이 너무 둔감해져서 불건강함을 알아차리지 못하는 사유의 세계에 이런 일들이 존재합니다. 반면 참된 정신과학을 알지 못할수록 그 안에서 사람들을 오도하고 혼란스러운 표상을 낳는 요소를 찾아내려 합니다.",
+      "de": "[ 94 ] Also mit einem vollständigen Ins-Gesicht-Schlagen dessen, was dem einfachsten Gedanken zugänglich ist, betört man die Leute! Solche Dinge, die bestehen in der Welt desjenigen Denkens, dem man heute das Ungesunde nicht anmerken will, weil man sich zu sehr dagegen verstumpft hat. Dafür findet man, je weniger man es kennt namentlich, in dem, was in der wahren Geisteswissenschaft enthalten ist, dasjenige, was die Menschen irreführen soll, was in den Menschen verworrene Vorstellungen erzeugen soll.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "[ 95 ] 정신 탐구자의 성격에 그것이 조금이라도 맞기만 하다면, 정신 탐구의 건강한 사유 생활과 대비되어 실제로는 지극히 불건강함이 드러나는 오늘날의 매우 통용되는 사유가 얼마나 큰 표상의 혼란을 일으키는지 보며 일종의 자기만족에 빠질 수도 있을 것입니다.",
+      "de": "[ 95 ] Wahrhaftig, der Geistesforscher könnte, wenn er das mit seiner sonstigen Charakteranlage irgendwie nur vereinbar fände, er könnte in eine gewisse Zufriedenheit mit sich verfallen, wenn er sieht, welche Verworrenheit der Vorstellungen heute durch ein sehr gangbares Denken — das aber in Wahrheit sich als recht ungesund herausstellt gegenüber dem auch gesunden Denkleben der Geistesforschung — sich geltend macht.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "[ 96 ] 햄릿의 말대로 '필기판을 가져오라!'고 해서 적어 두어야 할 만큼, 인류에게 그런 말을 떠넘길 수 있는 인간이 존재하고 그것을 인쇄하는 잡지가 존재한다는 것이 가능합니다! 그 잡지를 펴내는 사람은 튀빙겐에 사는 프리드리히 마이어 박사입니다. 불건강한 사유와 정신 생활이 어디에 존재하는지 깨닫게 하기 위해 이런 일들은 반드시 지적되어야 합니다.",
+      "de": "[ 96 ] Möglich ist es — man muss das schon, ich möchte sagen, als mit Hamlets Worten sagen: «Schreibtafel her!», damit man es aufschreiben kann —, möglich ist es, dass ein Mensch existiert, der so etwas der Menschheit aufzubinden vermag! Und möglich ist es, dass eine Zeitschrift existiert, die so etwas druckt! Der Mensch, der die Zeitschrift herausgibt, heißt: Doktor Friedrich Maier und lebt in Tübingen. Und es muss schon auf solche Dinge aufmerksam gemacht werden, damit man einsieht, wo ungesundes Denken und geistiges Leben existieren.",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "[ 97 ] 존경하는 청중 여러분, 혹시 제가 이런 말을 다소 흥분해서 하는 것을 보고 상처받은 개인적 허영심 때문이라고 여기는 분이 계실지 모르지만, 저는 이 경우 그 잡지 자체로부터 반증을 제시할 수 있습니다. 저를 알고 제가 정신과학을 어떻게 대변하는지 아는 분이라면, 제가 행하고 말하는 바를 누군가 칭찬하든 비난하든 개인적으로는 제게 지극히 무관심한 일이라는 말을 믿어 주실 것입니다! 그러나 병들거나 건강한 공적 정신 생활이 어디에 있는지 밝혀야 할 때는 순수한 정신과학의 관점에서 발언해야 한다는 소명을 느낍니다.",
+      "de": "[ 97 ] Ich kann in diesem Falle, sehr verehrte Anwesende, wenn sich der eine oder andere verwundern könnte, dass ich mit scheinbarer Ereiferung solche Dinge sage vielleicht — wie man immer in einem solchen Falle glauben kann —, vielleicht aus gekränkter, persönlicher Eitelkeit heraus, ich kann in diesem Falle den Gegenbeweis führen, aus der Zeitschrift selber den Gegenbeweis führen — obwohl derjenige, der mich kennt und weiß, wie ich Geisteswissenschaft vertrete, mir zutrauen wird, wenn ich sage, ob dasjenige, was ich tu und sage, einer lobt oder tadelt, persönlich ist mir das so gleichgültig als möglich! Wirklich, ob einer das, was ich tu und sage, lobt oder tadelt, persönlich ist mir das gleichgültig. Aber wenn es sich darum handelt, aufzuweisen, wo krankes oder gesundes öffentliches Geistesleben ist, da fühle ich mich aufgefordert, gerade vom Gesichtspunkt reiner Geisteswissenschaft mitzusprechen.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "[ 98 ] 제가 여기서 허영심 때문에 말하는 것이 아니라는 증거를 말씀드리겠습니다. 저는 『전쟁 시기의 사유: 독일인들과 그들을 미워해야 한다고 믿지 않는 이들을 위하여(베를린, 1915)』라는 소책자를 펴냈습니다. 거기에는 예시는 조금 다르지만 본질적으로 제가 도나우 강변의 린츠와 이곳에서 유럽 민족혼의 차이에 관해 강연한 것과 완전히 같은 사유가 담겨 있습니다. 방금 말씀드린 그 잡지가 그토록 어리석게 비난한 바로 그 사유가 담겨 있습니다. 그런데 그 잡지의 다음 호에는 그 기사의 속편이 실려 같은 어조로 계속 이어지더니, 바로 그 호의 마지막 부분에 『전쟁 시기의 사유』 소책자를 다루는 서평이 실렸고 거기서는 이 책을 아주 특별히 칭찬했습니다! 기사의 한 부분은 1915년 8월에 쓰였고 끝부분은 1915년 10월에 쓰였습니다. 그리하여 제가 인용한 그 어리석음이 담긴 기사 바로 옆에, 완전히 똑같은 내용을 담은 책에 대한 극찬 서평이 함께 실린 것입니다! 존경하는 청중 여러분, 한 가지 예만 들었지만 참된 정신과학이 인류의 전체 정신 생활 속에 종종 어떤 식으로 놓여 있는지 보여 주는 사례입니다. 저는 현재의 정신적·문화적 근본 조건들이 이제부터 미래를 향해 인류 발전 속에 정신과학적 요소가 들어올 것을 요구한다고 자주 지적해 왔습니다.",
+      "de": "[ 98 ] Dass ich es hier nicht mit Eitelkeit zu tun habe, davon kann ich, wie gesagt, den Beweis führen; denn, ich habe eine Broschüre erscheinen lassen — «Gedanken während der Zeit des Krieges. Für Deutsche und diejenigen, die nicht glauben, sie hassen zu müssen — Berlin 1915». Darinnen stehen — allerdings in etwas anderen Beispielen, aber im Wesentlichen — genau dieselben Gedanken, die ich dazumal in Linz an der Donau und in anderen Vorträgen, die ich — wie ich hier ausgeführt habe —, über die Verschiedenheit der europäischen Volksseelen. Jene Gedanken stehen drinnen, von denen die betreffende Zeitschrift, von der ich jetzt gerade geredet habe, in einer solchen Weise, wie es angedeutet worden ist, gesprochen hat, in einer wirklich so unsinnigen Weise gesprochen hat. — Das nächste Heft dieser Zeitschrift enthält die Fortsetzung des Artikels. Jedenfalls geht es so noch weiter in demselben Tone. Und da findet sich dann zum Schluss in derselben Nummer ein Abschnitt, worin die Broschüre «Gedanken während der Zeit des Krieges» besprochen wird. Und da wird dieses Buch ganz besonders gelobt. — Der eine Teil des Artikels ist im August 1915 geschrieben, der Schluss im [Oktober] 1915. Und in diesem [...] Artikel wird also neben dem Artikel, in dem die betreffende Torheit steht, die ich angeführt habe, zugleich eine lobende Rezension über das Buch gegeben, das genau dasselbe sagt! Da haben wir es zu tun, sehr verehrte Anwesende — ich wollte nur ein Beispiel herausheben —, mit einem Fall, der wirklich gesehen werden sollte, und an dem gesehen werden sollte, wie wahre Geisteswissenschaft hineingestellt ist in das geistige Gesamtleben der Menschheit oftmals. Ich habe oftmals darauf aufmerksam gemacht, wie ja gerade die geistigen und Kulturgrundbedingungen der Gegenwart es erfordern, dass von jetzt ab und in die Zukunft hinein der geisteswissenschaftliche Einschlag in die Entwicklung der Menschheit hineinkommen müsse.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "[ 99 ] 물론 정신과학을 비난하고 중상모략하며 공격하는 사람들은 오래도록 있을 것입니다. 그러나 오늘 그리고 다른 자리에서 특징지은 토대 위에 굳건히 서 있는 정신과학은, 진리가 참으로 진리라면—진리가 아니라면 인류에게 해를 끼치지 않고 저절로 사라질 것입니다—편견과 중상모략과 적대감의 바위 덩어리가 아무리 거대하게 솟아올라 진리가 통과할 아주 작은 틈새만 남겨 두더라도, 진리는 가장 좁은 틈새를 뚫고서라도 기어코 나아간다는 의식을 언제나 지녀야 합니다.",
+      "de": "[ 99 ] Gewiss, es wird noch lange Menschen geben, die die Geisteswissenschaft anklagen, verleumden, bekämpfen: Aber Geisteswissenschaft, feststehend auf dem Boden, den sie sich durch die heute und auch sonst gekennzeichneten Grundlagen zu schaffen vermag, sie wird immer und immer das Bewusstsein haben müssen, dass die Wahrheit, wenn sie die Wahrheit ist — und wenn sie die Wahrheit ist, wird sie schon der Menschheit nicht schaden, sondern sie wird von selber verschwinden —, dass die Wahrheit, wenn sie die Wahrheit ist, sich durch die dünnsten Spalten hindurchwindet, wenn noch so große Felsenmassen von Vorurteilen und von Verleumdungen und Gegnerschaften sich erheben, die eben nur die kleinen Spalten für das Durchlassen der Wahrheit lassen.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "[ 100 ] 그러므로 존경하는 청중 여러분, 정신 탐구와 연관된 참으로 건강한 영혼 생활을 몇 줄로 암시하고자 했던 오늘의 고찰을, 자신의 학문의 근본 신경을 자기 안에 지닌 정신 탐구자 속에 살아 있으며 그에게 확신에 찬 힘과 활동 및 의욕의 확실성을 주는 원천을 말씀드리며 마무리하겠습니다.",
+      "de": "[ 100 ] Deshalb lassen Sie mich, sehr verehrte Anwesende, diese heutigen Betrachtungen, die auf wahrhaft gesundes Seelenleben im Zusammenhange mit der Geistesforschung nur mit einigen Strichen hindeuten wollten, beschließen durch dasjenige, was im Geistesforscher, der den Grundnerv seiner Wissenschaft in sich trägt, lebt als der Quell, der ihm überzeugende Kraft und Sicherheit des Wirkens und des Wollens gibt.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "[ 101 ] 이 정신 탐구자에게는—비유로 말씀드리자면—인간 영혼이 진리의 자매처럼 보입니다. 이 사유를 품으며 그는 스스로에게 말합니다. 진리를 공격할 수는 있고, 그 투쟁이 어느 시기에 진리의 존재를 어렵게 만들 수는 있어도, 진리는 자기 안에 놓인 진리의 힘으로 거듭 스스로를 관철할 것이다. 권력으로 진리를 일정 기간 억압하고 억누를 수는 있어도, 인류 발전사 전체에 걸쳐 억누를 수는 없다.",
+      "de": "[ 101 ] Diesem Geistesforscher erscheint — im Bilde sei das ausgesprochen — die Menschenseele wie eine Schwester der Wahrheit. Und indem er diesen Gedanken hegt, sagt er sich: Man kann die Wahrheit bekämpfen, sie wird durch die in ihr liegende Wahrheitskraft sich immer und immer wiederum geltend machen, wenn auch der Kampf ihr das Dasein in einer gewissen Zeit schwierig machen sollte. Man kann mit Macht sogar die Wahrheit bedrücken, unterdrücken für eine gewisse Zeit; nicht unterdrücken für die gesamte Entwicklungsgeschichte der Menschheit.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "[ 102 ] 억압받은 진리는 언제나 다시 떠오를 것입니다. 인간 영혼과 진리는 남매이기 때문입니다. 설령 어떤 시대에는 남매 사이에도 흔히 그렇듯 일종의 부조화와 낯섦 속에 살지라도, 진리와 인간 영혼이 남매 관계 속에서 다시 만나 자신들의 공통된 근원, 세상 속 아버지 되는 원천을 함께 기억하는 시기가 거듭 찾아올 것입니다. 그리고 진리와 인간 영혼을 위한 세상 속 이 공통된 아버지 되는 원천, 동시에 모든 참된 영혼 탐구의 원천이 바로 정직한 노력 속에서 정신과학이 건강한 방식으로 찾고자 하는 것입니다. 그것은 바로 물질이라는 출발점으로부터 그 안으로 파고드는 것이 모든 참되고 건강한 정신 탐구의 과제이자 목표인, 세계를 관통해 직조하며 영원에서 영원으로 물결치는 세계정신 그 자체입니다.",
+      "de": "[ 102 ] Die bedrückte Wahrheit wird immer wieder und wiederum auftauchen, denn die Menschenseele und die Wahrheit sind Geschwister. Und wenn sie auch in gewissen Zeitepochen, wie sonst das auch bei Geschwistern vorkommen mag, in einer Art von Disharmonie und Fremdheit leben: Es werden immer wieder und wiederum die Zeitabschnitte kommen, in denen sich die Wahrheit und die Menschenseele in ihrem geschwisterlichen Verhältnis zusammenfinden und sich gemeinschaftlich erinnern ihres Ursprungs, ihres gemeinsamen Ursprunges ihres väterlichen Quells in der Welt. Und dieser gemeinsame väterliche Quell in der Welt für Wahrheit und Menschenseele, der zugleich der Quell für alle wahre Seelenforschung ist, das ist dasjenige, was in ehrlichem Streben Geisteswissenschaft in gesunder Weise suchen will. Das ist der die Welt durchwebende und von Ewigkeit zu Ewigkeit durchwellende Weltengeist selber, in den von dem Ausgangspunkte der Materie aus einzudringen, die Aufgabe und das Ziel aller wahren und gesunden Geistesforschung ist.",
+      "en": ""
+    }
+  ]
+}

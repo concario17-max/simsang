@@ -1,0 +1,935 @@
+{
+  "ga": "GA070a",
+  "section_id": "lecture_18",
+  "group": "lecture",
+  "date": "1915-06-14",
+  "location": "",
+  "title": {
+    "ko": "제18강. 왜 '그들'은 실러와 피히테의 민족을 '야만 민족'이라 부르는가? (원전 제20강)",
+    "de": "",
+    "en": "Why do you call the people of Schiller and Fichte a “Barbarians”?"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "20. 왜 '그들'은 실러와 피히테의 민족을 '야만 민족'이라 부르는가?",
+      "de": "20. Warum Nennen «Sie» Das Volk Schillers und Fichtes ein «Barbarenvolk»?",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "정신과학의 토대 위에 선 고찰",
+      "de": "Eine Betrachtung auf Grundlage der Geisteswissenschaft",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이 강연의 텍스트는 헤다 훔멜의 매우 판독하기 어려운 속기록(ST HH 2)을 새로 전사하고, 판독은 쉬우나 매우 불완전한 요하나 아르놀트의 속기록(ST JA 12)을 참고하여 새롭게 작성되었습니다. 수많은 불분명한 곳들이 미해결 상태로 남아 있습니다. 그럼에도 기록 보존의 이유로 이 강연은 단편적인 상태로 인해 부록에만 수록됩니다. 대괄호 안에는 편집자의 추가 사항과 보완된 인용문이 들어 있습니다. 인용문들은 두 속기록 모두에서 대체로 매우 단편적으로만 받아 적혔으므로, 편집자가 원문에 따라 보완했습니다. 인용문 자체와 그 길이는 받아 적힌 단편들이나 본 권의 다른 유사한 강연들에서 루돌프 슈타이너가 인용한 방식에 따라 결정되었습니다. 곳곳에 요하나 아르놀트의 속기록에서 가져온 단어나 구절이 삽입되었으며, 이는 각각 표시되어 있습니다.",
+      "de": "Die Textgrundlage des Vortrages wurde neu erstellt aufgrund einer Nenübertragungen eines nur sehr schwer leserlichen Stenogramms von Hedda Hummel (ST HH 2) unter Zuhüfenahme eines gut leserlichen, aber sehr unvollständigen Stenogramms von Johanna Arnold (ST JA 12). Zahlreiche unklare Stellen bleiben ungeklärt. Aus dokumentarischen Gründen wird der Vortrag trotzdem, wegen seines fragmentarischen Zustands jedoch nur im Anhang publiziert. In eckigen Klammern sind Hinzufügungen durch die Herausgeberin und vervollständigte Zitate. Die Zitate wurden in beiden Stenogrammen meist nur sehr bruchstückhaft mitgeschrieben. Deshalb wurden die Zitate von der Herausgeberin gemäß Originalzitat vervollständigt. Das Zitat selbst und die Länge des Zitats ergaben sich jeweils aus den mitgeschriebenen Bruchstücken oder wie sie in anderen ähnlichen Vorträgen des vorliegenden Bandes durch Rudolf Steiner zitiert wurden. Stellenweise wurden Wörter oder Passagen aus dem Stenogramm von Johanna Arnold eingefügt, diese sind dann jeweils ausgewiesen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 1 ] 존경하는 청중 여러분! 지난 몇 년간 거의 매년 저는 이곳에서도 제가 \"정신과학적 세계관\"이라 부르고자 하는 문화 고찰의 영역에서 강연을 할 수 있었습니다. 이 도시의 우리 정신과학 운동의 벗들이 이 운명적인 시대인 올해에도 제가 그러한 강연을 하기를 원했으므로, 오늘날의 이러한 고찰이 바로 현재의 인간들을 가장 깊은 감정에서 건드리고 우리 모두의 감각—사유·감정·의지—속으로 깊이 파고드는 것, 곧 이토록 크고 웅장하며 그 품속에 그토록 많은 것을 품고 우리 주위에서 일어나고 있으며 동시에 오늘날 인류에게 무수한 희생과 광범위한 고통과 시련을 불러일으킨 것에 연결된다는 점은 이해할 만할 것입니다. 그러나 오늘날 팸플릿과 책과 강연으로 수없이 쏟아져 나오는 넘쳐나는 전쟁 문헌에 또 하나의 고찰을 보태기 위해 오늘 이 강연을 하는 것이 아니라, 존경하는 청중 여러분, 우리가 겪고 있는 일과 관련하여 정신과학적 고찰 역시 말할 바가 있다고 진정 믿어도 좋기 때문입니다. 비록 오늘의 이 정신과학적 고찰이 제가 지난 몇 년간 이곳에서 정신과학의 이런저런 물음들과 관련해 했던 다른 강연들과 같을 수는 없고, 정신과학적인 것이 주로 고찰의 방식과 불러일으켜진 감정 속에 놓여 있어야 하겠지만, 그럼에도 사건들에 대한 이러한 정신과학적 고찰은 정당한 것으로 보일 수 있을 것입니다.",
+      "de": "[ 1 ] Sehr verehrte Anwesende! Fast in jedem Jahr durfte ich in der letztverflossenen Zeit auch hier in dieser Stadt einen Vortrag aus dem Gebiete der Kulturbetrachtungen — das ich mir erlaube zu nennen «geisteswissenschaftliche Weltanschauung» — halten. Da die Freunde unserer geisteswissenschaftlichen Bewegung in dieser Stadt den Wunsch hatten, dass auch in diesem Jahre in dieser unserer schicksalstragenden Zeit ein solcher Vortrag von mir gehalten werde, so wird es begreiflich erscheinen, wenn eine [solche] Betrachtung in unseren Zeiten angeknüpft wird an dasjenige, was die Menschen der unmittelbaren Gegenwart in ihren tiefsten Empfindungen betrifft, was tief in unser aller Sinne — Denken, Fühlen und Wollen — eingreift, wenn angeknüpft wird an dasjenige, was in so großer, gewaltiger, so vieles im Schoße tragender Gegenwart um uns herum geschieht, und was zugleich so unzählige Opfer, so umfassende Schmerzen und Leiden unserer gegenwärtigen Menschheit hervorgerufen hat. Aber nicht um die ja, ich möchte sagen überflutende Kriegsliteratur der Gegenwart, die sich so zahlreich in Broschüren, Büchern und Vorträgen ausspricht, auch noch um eine Betrachtung zu vermehren, sei diese heute gehalten, sondern darum, weil man in der Tat des Glaubens sein durfte, meine sehr verehrten Anwesenden, dass mit Bezug auf das, was wir durchleben, auch eine geisteswissenschaftliche Betrachtung etwas zu sagen hat, wenn auch selbstverständlich diese geisteswissenschaftliche Betrachtung heute nicht das sein kann, was andere Vorträge der verflossenen Jahre [sein konnten], die [ich] hier gehalten habe, die sich auf diese oder jene Frage der Geisteswissenschaft bezogen [haben]; wenn sie auch das sein muss, dass das Geisteswissenschaftliche mehr in der Art der Betrachtung, in den aufgerufenen Empfindungen liegt, so wird doch eine solche geisteswissenschaftliche Betrachtung gegenüber den Ereignissen als gerechtfertigt erscheinen können.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 2 ] 물론 존경하는 청중 여러분, 지금까지 이야기된 많은 것들에 대해—특히 현재의 사건들을 어떤 더 정신적인 파악의 입장에서 말한 것들에 대해—우선은 민족들의 순전히 정치적인 문제를 다루고 있을 뿐이라는 반론이 제기되었습니다. 심지어 어떤 정신을 향한 고찰이 현재 사건들의 판단에 개입하여 온갖 깊은 이유를 대며 우리가 펼쳐지는 것을 느끼는 일의 원인을 부정하려 드는 것을 우려스럽다고 여기기도 했습니다. 오늘날의 사건들 앞에서 형이상학적 안개를 피우려 하지 말고 명료한 사유로 현실을 꿰뚫어 보며, 세상에서 그토록 치열하게 싸우고 있는 말들을 온갖 안개로 꾸미지 말고 일어나는 일을 단순하고 명료하게 보아야 한다고 말했습니다. 그리고 모든 종류의 정신 지향적 고찰 방식에서 벗어나, 우선은 민족들의 순전히 정치적인 이해 대립—하나를 꼽자면 예를 들어 독일 민족과 영국 민족 사이에서는 독일의 정치적 과거와 정치적 미래라는 순전히 외적인 이해 대립—이 놓여 있음이 강조되었습니다.",
+      "de": "[ 2 ] Allerdings, meine sehr verehrten Anwesenden, man hat ja schon gegenüber dem vielen, das gesprochen worden ist, eingewendet — insbesondere gegenüber dem, was vom Standpunkt irgendeiner geistigeren Erfassung der Dinge über unsere Ereignisse der Gegenwart gesprochen worden ist —, dass man es ja zunächst zu tun habe mit einer rein politischen Angelegenheit der Völker. Man hat sogar bedenklich gefunden, wenn sich irgendeine geistzugewandte Betrachtung einmischt in die Beurteilung der gegenwärtigen Ereignisse, und aus allerlei tiefen Gründen heraus die Ursache leugnen wollen für das, was wir sich abspielen fühlen. Man hat gesagt, nicht metaphysischen Dunst wolle man gegenüber den heutigen Ereignissen sich vormachen, sondern mit klarem Denken die Realität durchschauen, nicht das, was in Worten, um die in der Welt so heiß gekämpft wird, mit allerlei Nebel verbrämen, sondern einfach und klar das sehen, was geschieht. Und es war, ja ist, ich möchte sagen herausgehoben aus aller Art von geistzugewandten Betrachtungsweisen, dass vorliege zunächst ein rein politischer Interessengegensatz der Völker — wenn wir einen herausgreifen —, dass es sich zum Beispiel zwischen dem deutschen und dem englischen Volk handelt um den rein äußeren Interessengegensatz der politischen Vergangenheit und der politischen Zukunft Deutschlands.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 3 ] 자, 존경하는 청중 여러분, 망상이 아니라 현실을 향하는 순수한 정신과학적 입장에 선다 해도, 다른 한편으로 다음과 같은 점을 고려하게 하지 않을 수 없다면 그러한 요구에 동의할 수도 있을 것입니다. 즉 한때 중세 초기에 게르만 민족들이 로마 제국과 싸우고 있을 때도, 게르만 민족들의 로마 제국에 대한 이해 대립을 말할 수 있었을 것입니다. 그러나 당시의 그 이해 대립이 그 품속에 품고 있던 것으로부터 점차 우리가 근대의 문화로 둘러싸여 있는 모든 것이 발전해 나왔습니다. 거기에는 오늘날 우리 영혼이 박혀 있는 모든 정신적인 것이 담겨 있었습니다. 예를 들어 거기에는 당시 그리스-로마-오리엔트 세계로부터 그리스도교가 나왔고, 이 그리스도교와 동시에 게르만 민족들의 원초적 힘들이 유럽 땅 위에서 발휘되었으며, 역사적 발전의 과정에서 그리스도교적 충동이 게르만 민족들—그들의 원초적 힘—속으로 흘러듦으로써 비로소 우리가 발전하는 것을 보는 유럽 문화가 될 수 있었다는 사실이 담겨 있었습니다. 그리하여 직접적인 현재 고찰에서는 가까이서 조망할 수 있는 이해 대립만이 놓여 있지만, 조금 더 멀리 바라보는 이에게는 일어나는 일 속에서 미래의 인류 발전을 위한 가장 깊은 충동들을 담을 수 있는 것이 작용하고 있다고 말할 수밖에 없습니다. 바로 그러한 것에 대해 무엇보다도 말씀드리고자 합니다.",
+      "de": "[ 3 ] Nun, meine sehr verehrten Anwesenden, man könnte sich sogar, wenn man auf einem [rein] geisteswissenschaftlichen Standpunkt steht, der ja auch den Realitäten und nicht Hirngespinsten zugewandt ist, mit einer solchen Forderung in Einklang befinden, wenn man nicht andererseits zu bedenken geben müsste, dass ja einmal, als im Beginn des Mittelalters germanische Völkerschaften im Kampf mit [dem] Römischen Reich standen, man auch hätte sprechen können von Interessengegensätzen germanischer Völkerschaften gegen das Römische Reich. Allein aus dem, was der damalige Interessengegensatz in seinem Schoße trug, entwickelte sich nach und nach all das, wovon wir als Kultur der neueren Zeit umgeben sind. Darin lag alles Geistige, in das heute unsere Seelen eingebettet sind. Zum Beispiel lag darin, dass dazumal aus der griechisch-römisch-orientalischen Welt hervorgegangen ist das Christentum, dass gleichzeitig mit diesem Christentum die elementaren Kräfte der germanischen Völkerschaften auf europäischem Boden sich geltend machten, und sich gezeigt hat im Laufe der geschichtlichen Entwicklung, dass durch das Einfluten der christlichen Impulse in die germanischen Völkerschaften — in deren elementaren Kräfte — erst das hat werden können, was wir als die europäische Kultur sich entwickeln sehen; sodass man allerdings sagen muss: Für eine unmittelbare Gegenwartsbetrachtung liegen bloß, ich möchte sagen im Nähersehen zu überschauende Interessengegensätze vor. Für den, der ein wenig weiter blickt, wirkt sich aber in dem, was geschieht, aus, was die tiefsten Impulse für eine zukünftige Menschheitsentwicklung enthalten können; und über solches soll vor allen Dingen gesprochen werden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 4 ] 연설가나 문학이나 과학이 유일하게 사용할 수 있는 말과 생각과 개념으로는 물론 펼쳐지고 있는 큰 사건들에 대해 어떤 결정적인 일도 할 수 없습니다. 그것을 결정하는 것은 무기와 사건의 현장에 서 있는 이들의 용감한 담대함입니다. 그러나 존경하는 청중 여러분, 시대사를 과거와 가능한 미래와의 연관 속에서 조망해 보면, 우리 시대의 운명적인 사건들에 의해 불러일으켜져, 우리 시대 사건들에 대한 더 깊은 고찰을 가능하거나 바람직할 뿐만 아니라 어쩌면 필연적으로까지 만드는 견해에 도달하게 됩니다.",
+      "de": "[ 4 ] Mit Worten, mit Gedanken, mit Begriffen, die ja allein dem Redner oder [der] Literatur oder Wissenschaft zur Verfügung stehen, kann selbstverständlich nicht irgendetwas Entscheidendes getan werden über die großen Ereignisse, die sich abspielen. Das entscheiden die Waffen, die mutige Tapferkeit derer, die auf [dem] Feld der Ereignisse stehen. Aber wenn man die Zeitgeschichte in ihrem Zusammenhange mit der Vergangenheit und mit einer möglichen Zukunft überblickt, meine sehr verehrten Anwesenden, dann kommt man allerdings — ich möchte sagen hervorgerufen durch die schicksalstragenden Ereignisse unserer Zeit — zu einer Anschauung, welche eine tiefere Betrachtung unserer Zeitereignisse allerdings nicht nur möglich oder wünschenswert, sondern vielleicht notwendig sogar macht.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 5 ] 현재 다른 이들이 행한 여러 고찰에서도, 좌우남북의 온갖 중상모략에도 불구하고 이 시대에 중부 유럽에 제기되는 바가 무엇인지 이미 드러났습니다. 이 모든 반론에도 불구하고 미래에 확고한 역사적 사실로 드러날 것은, 중부 유럽 민족들이 현재의 저 거대한 투쟁에서 자신들이 불러일으키지 않은 방어전을 치르고 있다는 사실입니다. 이전 시대에는 상상조차 할 수 없었을—지구의 34개 개별 민족이 싸우고 있는—이 무력 방어전은 더 깊은 세계 고찰 앞에서 볼 때 전혀 다른 투쟁, 곧 정신들 사이에서도 펼쳐지고 있는 거대한 투쟁의 표현으로 나타납니다. 이 투쟁에서 중부 유럽, 무엇보다도 독일 정신은 외적 전장에서와 똑같이 방어적 위치에 서 있으며 똑같이 가장 성스러운 자산들을 위해 싸우고 있습니다. 그리고 이것이 오늘 고찰의 토대에 놓으려는 생각입니다. 현재—아니 이미 과거에도 그랬고 미래에도 그러할 것입니다—공격받고 있는 것은 독일 민족의 경제적·외적·정치적 자산만이 아니라, 실제로 정신적 삶이 공격받고 방어를 강요받고 있습니다. 그리고 정치적·경제적·사회적 삶을 방어하기 위해 무기를 들어야 하는 것과 똑같이, 이 정신적 삶을 방어하기 위한 무기들도 단조되어야 할 것입니다.",
+      "de": "[ 5 ] Es ist ja wohl schon aus vielerlei Betrachtungen, die auch von anderen angestellt wurden in der Gegenwart, hervorgegangen das, was trotz aller Verleumdungen — von links und rechts, von Norden und Süden — gegen Mitteleuropa in dieser Zeit eingewendet wird. Was trotz aller dieser Einwände sich als eine feste historische Tatsache in der Zukunft einmal herausstellen wird, das ist, dass die mitteleuropäischen Völker in jenem gewaltigen Ringen der Gegenwart eine Verteidigung führen, eine Verteidigung, die nicht sie herbeigeführt haben. Diese kriegerische Verteidigung, in der da ringen — ich glaube, frühere Zeiten haben sich davon keine Vorstellung machen können —, in der da ringen 34 einzelne Völkerschaften der Erde — dieses kriegerische Ringen erscheint vor einer tieferen Weltbetrachtung doch als der Ausdruck noch für ein ganz anderes Ringen, für einen gewaltigen Kampf, der sich auch unter den Geistern abspielt, für einen Kampf, in dem nun Mitteleuropa, vor allen Dingen der deutsche Geist, ebenso in einer Verteidigungsstellung steht, ebenso um heiligste Güter kämpft, wie das geschieht auf äußeren Waffenfeldern. Und dies ist der Gedanke, der den heutigen Betrachtungen zugrunde gelegt werden soll. Nicht nur angegriffen sind in der Gegenwart — ja schon in der Vergangenheit und werden in der Zukunft sein —, nicht nur angegriffen [sind] die wirtschaftlichen, die äußeren, die politischen Güter des deutschen Volkes, angegriffen ist und zur Verteidigung gezwungen ist tatsächlich das geistige Leben. Und Waffen werden geschmiedet werden müssen für die Verteidigung dieses geistigen Lebens, genau ebenso wie die Waffen geführt werden müssen für die Verteidigung des politischen, des wirtschaftlichen, des sozialen Lebens.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 6 ] 오늘날 우리는 사방에서 \"이 독일 야만인들!\"이라는 외침이 울려 퍼지는 것을 듣습니다. 어떤 이들은 덧붙여 말합니다. […] \"한때 괴테, 실러, 피히테 같은 정신들이 살았던 이들이 어쩌다 이토록 타락했는가!\"",
+      "de": "[ 6 ] Wir hören heute von allen Seiten her den Ruf ertönen: «Diese deutschen Barbaren!». Mancher fügt noch hinzu: [unleserliches Wort]. «Wie sind sie heruntergekommen, die, unter denen einst Geister wie Goethe, Schiller, Fichte und so weiter gelebt haben!»",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 7 ] 자, 물론 존경하는 청중 여러분, 정신적 세계 고찰의 입장에 선 사람도 이 야만성이라는 비난을 지나치게 심각하게 받아들일 필요는 없을 것입니다. 왜냐하면 오늘날 그것을 선포하는 데 쓰이는 것과 똑같은 궤변과 헛소리로 언젠가는 그 비난도 말로 지워져 버릴 것이기 때문입니다. 언젠가는 그에 대한 말도 찾아낼 것입니다. \"그렇소, 독일인들이 피히테, 실러, 괴테, 베토벤 등을 내세울 때 우리가 야만인이라 말한 것은 당연히 그것을 뜻한 게 아니었소\"라고 말할 것입니다. 뜻한 것은 전쟁 수행 방식, 전쟁 자체에서 독일이 다른 민족들을 대한 방식이었다고 말할 것입니다. 그러나 더 깊이 고찰하면 사정은 그렇게 단순하지 않습니다. 신적-정신적 문화의 발전을 조금이라도 아는 이에게는, 우리가 우리의 가장 소중한 것, 우리의 영혼, 우리의 문화라 부르는 것이 근본적으로 \"야만주의\"라 불릴 수 있다는 발언이 결코 처음 들리는 것이 아닙니다. 그리고 기이하게도 존경하는 청중 여러분, 믿기 어렵겠지만 최근에—\"야만주의\"라는 단어를 자주 보았습니다—중부 유럽 문화에 대한 \"야만성\"이라는 비난은 어쩌면 러시아로부터, 러시아적 본질 측으로부터 가장 크게 울려 퍼졌습니다. 그리고 이때 외적 신문 문헌이나 신문 발언에 의지할 필요도 없이, 바로 러시아적 본질의 선도적 정신들이 자신들의 가장 의미심장한 견해로 대변한 것에 의지하면 됩니다.",
+      "de": "[ 7 ] Nun, gewiss, meine sehr verehrten Anwesenden, auch derjenige, der auf dem Standpunkt einer geistigen Weltbetrachtung steht, wird, ich möchte sagen nicht allzu ernst zu nehmen haben diese Vorwürfe des Barbarentums. Denn mit derselben Sophisterei, derselben Faselei, mit der [er] auch für heute verkündet wird, wird [der Vorwurf] einmal hinwegdisputiert werden. Man wird einmal dafür auch die Worte finden, findet man heute ja viele hundert wahrerer Worte, um ein Anrecht zu haben. Man wird sagen, «Ja das, was die Deutschen da haben, wenn sie sich auf Fichte, Schiller, Goethe und die anderen, Beethoven, berufen, das haben wir selbstverständlich nicht gemeint, wenn wir von Barbaren sprachen.» Was gemeint worden ist, wird man sagen, das sei die Kriegsführung, die Art und Weise, wie Deutschland den anderen Völkern gegenübergetreten ist im Kriege selbst. Allein, so einfach liegen die Dinge nicht, wenn man sie tiefer [betrachtet]. Demjenigen, der die Entwicklung der göttlichen Kultur, [der] göttlich-geistigen Kultur ein bisschen kennt, dem tönt nicht zum ersten Mal der Ausspruch, dass sich das, was wir als unser Teuerstes, als unsere Seele bezeichnen, als unsere Kultur bezeichnen, dass sich das im Grunde als «Barbarismus» bezeichnen lasse. Und sonderbarerweise, meine sehr verehrten Anwesenden, in den letzten Zeiten — man hat ja das Wort «Barbarismus» oft gesehen — ertönte vielleicht am meisten, so wenig man es glauben will, ertönte vielleicht am meisten der Vorwurf des «Barbarentums» gegenüber der mitteleuropäischen Kultur, von Russland, vonseiten des russischen Wesens herüber. Und da braucht man sich nicht etwa auf äußere Zeitungsliteratur, äußere Zeitungsaussprüche zu berufen, sondern gerade auf das, was tonangebende führende Geister des russischen Wesens als ihre bedeutungsvollste Ansicht vertreten haben.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 8 ] 곧바로 구체적인 예로 들어가자면, 19세기 러시아 정신생활 안에서 그 나름대로 진정 의미 있는 한 정신, 호먀코프가 등장한 모습을 주목해 보십시오. 그는 자신의 러시아적 입장에서 유럽 문화의 전체 행로를 조망하고 특징지으려 시도했습니다. 그는 유럽 역사의 한 그림을 그리려 했습니다. 이 유럽 문화 발전의 행로에는 세 가지 힘이 작용한다고 그는 말했습니다. 첫 번째 힘은 고대 로마성에서 유래한 것입니다. 두 번째는 오해된 그리스도교에서 유래한 것입니다. 세 번째 힘은 서유럽적 야만성에서 유래한 것입니다. 물론 당시에는 이 서유럽적 야만성 안에 오늘날 러시아와 동맹을 맺은 서유럽 민족들을 통해 드러난 것도 포함되어 있었습니다. 그리고 호먀코프는 자신의 관점에서 서유럽의 전체 \"야만주의\"—그가 표현한 대로—를 어떻게 특징지으려 했습니까? 그는 인간 심정의 가장 깊은 곳에 신적인 것으로 직접 기초한 것을 유럽 정신 발전은 로마성으로부터 물려받았다고 말했습니다. 이 로마성이 발전하여 오늘날에도 사유적 합리주의로 계속 작용하고 있다는 것입니다. 이 로마성은 오직 외적 국가 제도, 외적 물질적·사회적 공동생활에 대한 감각만 가졌을 뿐, 인간 본질의 가장 내밀한 마음의 방, 인간 영혼의 가장 깊은 깊이 속으로 충동을 일깨워야 하는 그리스도교의 깊이에 대한 감각은 없었다고 합니다. 로마성은—호먀코프에 따르면—그리스도교를 영혼의 충동으로 변형하거나 이어 갈 줄 몰랐고, 오직 국가적·사회적·순전히 정치적 제도의 외적 수단으로만 삼았습니다. 이로써—호먀코프에 따르면—그의 생각에 온 유럽의 야만주의를 그토록 깊이 지배하는 합리주의, 순전히 사유적인 문화라는 비난이 근거를 갖게 된다는 것입니다.",
+      "de": "[ 8 ] Und damit wir gleich auf etwas Konkretes eingehen, sei darauf aufmerksam gemacht, wie ein wirklich in seiner Art bedeutender Geist innerhalb des russischen geistigen Lebens im neunzehnten Jahrhundert aufgetreten ist: Chomjakow. Er versuchte von seinem russischen Standpunkt aus den ganzen Gang der europäischen Kultur zu überschauen und zu charakterisieren. Er versuchte geradezu ein Bild der europäischen Geschichte zu geben. Drei Kräfte, so sagte er, walten in dem Gange dieser europäischen Kulturentwicklung. Die erste Kraft ist diese, die noch herrührt vom alten Römertum. Die zweite sei die, welche herrührt vom missverstandenen Christentum. Die dritte Macht sei die, welche herrührt vom westeuropäischen Barbarentum. Allerdings wurde dazumal eingeschlossen in dieses westeuropäische Barbarentum auch dasjenige, was durch die heute mit Russland verbündeten Völker des Westens zutage getreten ist. Und wie hat Chomjakow von seinem Gesichtspunkt aus den ganzen «Barbarismus» — wie er sich ausdrückte — des Westens, zu charakterisieren versucht? Er sagte, was im Tiefsten des Menschengemütes unmittelbar als ein Göttliches begründet ist, habe die europäische Geistesentwicklung vom Römertum mitbekommen. Dieses Römertum habe sich ausgebildet und wirke heute noch fort als ein gedankenmäßiiger Rationalismus. Dieses Römertum habe nur Sinn gehabt für äußere staatliche Einrichtungen, für äußeres materielles und soziales Zusammenleben. Es habe aber keinen Sinn für die Tiefe des Christentums, für das /unleserliches Wort] Christentum, welches in die innerste Herzkammer des menschlichen Wesens, in die tiefste Tiefe der Menschenseele hinein Impulse erwecken soll. Nicht zu Seelenimpulsen verstand das Römertum — so meint Chomjakow — umzugestalten das Christentum oder fortzuführen das Christentum, sondern allein zu einem Mittel, einem äußeren Mittel staatlicher, sozialer, rein politischer Einrichtungen. Damit aber — meint Chomjakow — sei begründet der Vorwurf des Rationalismus, der rein gedankenmäßigen Kultur, welche nach seinen Gedanken in so tiefer Art den ganzen europäischen Barbarismus beherrscht.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그리고 이 유럽 민족들은—호먀코프가 말하길—로마인들이 이끌었던 발전 행로를 이어 가려 하면서, 영혼의 모든 힘을 움직여야 할 그리스도교적 충동을 단지 사유 속으로만 끌어올려 스콜라 철학, 철학, 사유적·과학적 활동, 곧 합리화된 그리스도교를 만들어 냈습니다. 그리고 이 로마성, 이 합리화된 그리스도교가 중부 및 서부 유럽의 야만적 영혼 속에 이식되어 그 가장 의미심장한 본능과 충동들이 주입되었다는 것입니다. 그러한 그리스도교로부터 나올 수 있었던 것은 오직 모든 낯선 의견에 대한 예속화, 다른 모든 의견에 자기 의견을 강요하는 것, 그리하여 끊임없는 전쟁과 예속화뿐이라고, 러시아로부터 중부 및 서부 유럽 문화 전체를 \"야만주의\"라 부르려는 호먀코프는 말합니다. 그리고 그의 후계자 중 한 사람인 악사코프는 호먀코프와 전적으로 일치하여, 서유럽적 야만주의를 조망해 보면 도처에 예속화 정신, 증오, 자유의 제한이 발견되는 반면—악사코프가 믿기로는—러시아적 본질 전체는 그 깊은 곳에서 \"자유, 화합, 평화\"로 채워져 있다고 선언했습니다.",
+      "de": "[ 9 ] Und dann versuchten fortzuführen diese europäischen Völker — so sagt Chomjakow — den Entwicklungsgang, der durch die Römer angeführt worden war, so, dass sie das, was als christlicher Impuls bewegen sollte alle Kräfte der Seele, nur heraufholten in Gedanken, eine Scholastik, eine Philosophie, ein gedankenmäßiges, wissenschaftliches Getriebe daraus machten, ein rationalisiertes Christentum. Und hineinverpflanzt — so meint Chomjakow — wurde dieses Römertum, dieses rationalisierte Christentum in die barbarische Seele Mittel- und Westeuropas, [es wurden] deren bedeutsamste Instinkte und Impulse eben eingebracht. Es habe allein von einem solchen Christentum kommen können: Unterjochung jeder fremden Meinung, Aufdrängen der eigenen Meinung jeder anderen Meinung gegenüber, daher fortdauernd Krieg und Unterjochung; so sagt Chomjakow, der von Russland her die ganze mittel- und westeuropäische Kultur als «Barbarismus» bezeichnen will. Und einer seiner Nachfolger, Aksakow, erklärte ganz in Übereinstimmung mit Chomjakow, dass wenn man überschaue den westeuropäischen Barbarismus, so fände man überall Unterjochungssinn, Hass, Freiheitsbeschränkung, während — wie er glaubt, Aksakow — das ganze russische Wesen durchsetzt ist in seinen Tiefen von «Freiheit, Eintracht und Frieden».",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 10 ] 존경하는 청중 여러분, 오늘날 그 계승이 범슬라브주의라 불리는 이 슬라브주의의 발전에 특히 선도적이었던 인물 중 하나가 다닐렙스키입니다. 바로 그에게서, 이쪽에서 중부 및 서부 유럽의 \"야만주의\"라 부르는 것, 예컨대 다닐렙스키와 함께 러시아인의 입장에서 \"서유럽의 썩어 빠진 정신생활\"이라 불러야 하는 것에 대해 러시아 영혼이 생각하고 사유로 느낄 수 있는 바가 여실히 표현됩니다. 그것은 바로 최근에 거듭거듭 우리 앞에 나타난 표현입니다.",
+      "de": "[ 10 ] Sehr verehrte Anwesende, einer derjenigen, die da besonders tonangebend wurden für die Fortentwicklung dieses Slawismus, dessen Fortsetzung heute Panslawismus genannt wird, ist Danilewski. Gerade in ihm kommt so recht zum Ausdruck, was sozusagen das sei, was die russische Seele denken kann, als Gedanken empfinden, über das, was von dieser Seite mittel- und westeuropäischer «Barbarismus» genannt wird, was mit Danilewski zum Beispiel genannt werden muss, vom Standpunkt des Russen, das «verfaulte, geistige Leben des Westens». Das ist der Ausdruck, der uns gerade in den letzten Zeiten immer wiederum entgegengetreten ist.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 11 ] 다닐렙스키는 야만적인 유럽 서부의 역사적 발전에서 특정한 문화 발전 유형들이 연속적으로 나타났으며, 로망스-게르만 유형은 먼저 안개 뒤에 있다고 묘사하려 합니다. 그것은 사람들이 영혼을 가장 깊은 깊이에서 사로잡고 영혼을 세계의 신적 정신과 연결되어 있다는 의식으로 채울 수 있는 것에까지 파고들지 못했다는 점으로 특징지어진다는 것입니다. 로망스-게르만적 본질에서 이 의식은 단지 사유적인 것, 외적인 것, 과학적-오성적인 것에 불과했습니다. 유럽 삶의 바로 그 게르만적 유형은 진정한 러시아적 유형에 의해 대체되어야 하며, 이 진정한 러시아적 유형은 그러한 문화 유형에 속한 자에게는 이 넓은 세상에 이 문화 유형과의 결합 외에는 아무것도 없음을 알아야 한다는 것입니다. 미래 인류의 축복이 될 수 있는 모든 것은 러시아 민족의 힘들이 펼쳐 보이는 것 속에서 발견되어야 하며, 이 러시아 민족의 과제들로부터 나와야 한다는 것입니다.",
+      "de": "[ 11 ] Danilewski versucht darzustellen, wie aufeinanderfolgend in der geschichtlichen Entwicklung des barbarischen europäischen Westens aufgetreten seien gewisse Typen der Kulturentwicklung, [der] romanisch-germanische Typus, er sei zunächst hinter Dunst, so meint Danilewski. Er zeichne sich dadurch aus, dass die Menschen nicht haben vordringen können zu demjenigen, was die Seele in ihrer tiefsten Tiefe ergreifen kann, [was] erfüllen kann die Seele mit dem Bewusstsein davon, dass sie mit dem göttlichen Geist der Welt zusammenhängt. Dieses Bewusstsein war bei dem romanisch-germanischen Wesen doch nur etwas Gedankenmäßiges, etwas Äußerliches, Wissenschaftlich-Verständiges. Abgelöst müsse werden der gerade germanische Typus des europäischen Lebens von dem echt russischen Typus, und dieser echt russische Typus müsse wissen, dass für den, der einem solchen Kulturtypus angehört, es nichts gibt in der ganzen weiten Welt als das Verbundensein mit diesem Kulturtypus. All das, was zum Segen der zukünftigen Menschheit gereichen kann, müsse sich finden in dem, was die Kräfte des russischen Volkes darlegen, was in diesen Kräften des russischen Volkes steht, müsse sich ergeben auch aus den Aufgaben dieses russischen Volkes.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 12 ] 그리고 그러한 과제들로부터 나오는 것은 옳고, 이 과제들로부터 나오지 않는 것은 틀렸습니다. 독일의 진리 감정에는, 다닐렙스키에게 진리의 목소리여야 할 것에 발칸 반도로의 러시아 팽창과 콘스탄티노플 정복이 무조건 속한다는 말을 들으면 기이하게 느껴집니다. 그는 철학적 진리와 세계에 대해 품는 견해가 콘스탄티노플 정복을 추구하는 데 달려 있다고 말했습니다. 그러한 견해를 통해 무엇이 드러날 수 있는지 작은 견본 하나를 보여 드리겠습니다.",
+      "de": "[ 12 ] [Folgender Satz unsichere Lesung] Und das ist richtig, was sich aus solchen Aufgaben ergibt, das aber falsch, was [sich] nicht aus diesen Aufgaben ergibt. Sonderbar mutet es deutschem Wahrheitsgefühl an, wenn man hört, dass zu dem, was Wahrheitsstimmen sein sollten — wie [für] Danilewski unbedingt die Ausbreitung Russlands über den Balkan und die Eroberung Konstantinopels [dazulgehört. So sprach er davon, dass die philosophische Wahrheit und das, was man [von der] Welt hält, abhänge von dem, dass man anstrebe, Konstantinopel zu erobern. Was durch eine solche Anschauung zutage treten kann, davon sei eine Probe, eine kleine Probe, ich möchte sagen vorgeführt.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 13 ] 다닐렙스키는 러시아에게 \"가장 가까운 목표는 콘스탄티노플의 합병\"이며, [...] \"그로부터 유럽 자체, 인류, 자유, 문화에 어떤 결과가 생겨날지 신경 쓰지 않고\" 이를 목표로 추구해야 한다고 말합니다. \"사랑도 없이 증오도 없이—러시아 민족의 유일무이한 문화 유형 바깥에 사는 이 낯선 세계에서는 어떤 것도 우리의 공감이나 반감을 불러일으킬 수 없으므로—붉은 자들에게나 흰 자들에게나 똑같이 무관심하게 […]\" \"유럽에서 러시아에 가장 해롭고 위험한 것은 정치적 힘의 균형이며, 따라서 어느 쪽에서 오든 그 균형의 모든 파괴는 유익하고 바람직하다. […] 우리는 유럽의 이해관계와의 모든 연대를 최종적으로 포기해야 한다.\"",
+      "de": "[ 13 ] Danilewski sagt, für Russland sei «das nächste Ziel die Annexion Konstantinopels», [...] «ohne darauf zu achten, welche Folgen daraus für Europa selbst, für die Menschheit, die Freiheit, die Kultur entspringen könnten». Dies sei [als] das Ziel anzustreben. «Ohne Liebe und ohne Hass — denn in dieser uns fremden Welt», [das ist] all das, was so außerhalb des einzigartigen Kulturtypus des russischen Volkes lebt, «kann kein Ding unsere Sympathie oder Antipathie erwecken —, in demselben Maße gleichgültig gegen alle, gegen Rote und Weiße [.——].» /Auslassung einer unleserlichen Passage] «Am schädlichsten und gefährlichsten für Russland ist in Europa das Gleichgewicht der politischen Kräfte, jede Verletzung desselben, von welcher Seite sie auch komme, ist also nützlich und wünschenswert. [...] Wir müssen endgültig jede Solidarität mit den europäischen Interessen aufgeben.»",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 14 ] 존경하는 청중 여러분, 동유럽 문화가 낳은 가장 위대한 인물 중 하나이자 진정 유일하게 의미 있는 정신인 솔로비요프는 이러한 견해들을 결코 명쾌하게 보지 않았습니다. 솔로비요프에게도 서유럽 문화가 몰락할 때가 무르익었다는 것은 분명했습니다. 솔로비요프에게도 구원은 오직 러시아적 본질로부터만 올 수 있다는 것이 분명했습니다. 그러나 솔로비요프는 자신이 러시아 민족의 본질 속에서 미래를 담지할 힘으로 보아야 할 것을 위해 헌신하더라도, 현재 이 민족이 자신의 영혼, 특히 선도자들의 영혼 속에 품고 있는 혼돈스럽고 무질서한 힘들을 직시할 수 있었습니다. 그리하여 위대한 철학자 솔로비요프는 러시아 내부에서 바로 호먀코프, 다닐렙스키, 카트코프, 악사코프 등으로 특징지어지며, 현재 유럽에 대한 러시아의 탐욕스러운 […] 침탈 의도 속에 외적·징후적 표현을 찾은 그 러시아적 본질에 대한 가장 혹독한 비판가가 되었습니다.",
+      "de": "[ 14 ] Meine sehr verehrten Anwesenden, einer der größten, den die osteuropäische Kultur hervorbrachte, ein wirklich einzig bedeutender Geist, Solowjow, er fand diese Ansichten keineswegs klar. Auch für Solowjow war es klar, dass die westeuropäische Kultur zum Untergang reif sei. Auch für Solowjow war es klar, dass das Heil einzig und allein aus dem russischen Wesen kommen könne, aber Solowjow war in der Lage, einzusehen, dass er sich einsetzen dürfe für das, was er als zukunfttragend, weil zukunftsgewaltig in dem Wesen des russischen Volkes zu sehen hat, das, was dieses Volk an chaotischen und ungeordneten Kräften in der Gegenwart in seiner Seele, ja gerade in den Seelen der Tonangebenden birgt. Und so wurde dann Solowjow, der große Philosoph, innerhalb Russlands selbst zum herbsten Kritiker desjenigen russischen Wesens, das sich durch Chomjakow, Danilewski, Katkow, Aksakow und andere charakterisiert, das seinen äußeren Ausdruck, ich möchte sagen, symptomatischen Ausdruck gefunden hat in dem, was gegenwärtig in gieriger und [unleserliches Wort] Vereinnahmung Russland gegen Europa vorhat.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 15 ] 솔로비요프는 자신이 기꺼이 어울렸던 슬라브주의자들에게, 그들이 참된 이상과 참된 정신적인 것에 대한 감각이 없으며 문화의 큰 기만들을 시장 상품, 곧 문화의 길 위에 던져진 모든 구호에 팔려 나가는 헛소리꾼들과 매수 가능한 자들 사이에나 살아야 할 것과 혼동한다고 비난했습니다. 그리하여 서유럽적 본질의 벗이었다고는 결코 말할 수 없는 러시아인 자신인 솔로비요프가, 거기서 정신적으로 준비되고 있는 것을 특징짓는 말들을 찾아냈습니다. 그의 성실한 철학적 정신과 러시아 민족혼 속에 가장 깊이 서 있음으로 인해 우리가 진정으로 믿어도 좋을 말들입니다. 솔로비요프는 이렇게 말했습니다. \"유럽은 […] 우려와 불쾌감을 가지고 우리를 바라본다. 러시아 민족의 원초적 힘은 어둡고 수수께끼 같으며, 그 정신적·문화적 힘은 열등한 반면, 그 요구는 명백하고 단호하며 크기 때문이다. 터키와 오스트리아를 멸망시키고, 독일인들을 쳐부수며, 콘스탄티노플과 가능하다면 인도까지도 빼앗으려는 우리 민족주의의 외침이 유럽에 크게 울려 퍼지고 있다.\"",
+      "de": "[ 15 ] Solowjow warf denjenigen, in deren Mitte er selbst gerne weilte — den Slawophilen —, [vor], dass sie keinen Sinn haben für das wirklich Ideale, das wirklich Geistige, das sie das verwechseln, dass sie den Sinn richten sollen für die großen Trugheiten der Kultur, mit dem was [Marktware] ist, was nur leben sollte unter denjenigen, die Faselhänse, käufliche Menschen seien, käuflich für jedes Schlagwort, das der Kultur in den Weg geworfen wird. Und so fand dann gerade Solowjow, der Russe selbst, er — von dem nicht gesagt werden darf, dass er etwa ein Freund westeuropäischen Wesens gewesen sei —, er fand Worte, um zu charakterisieren das, was sich da geistig vorbereitet, Worte, die wir ihm wahrhaftig glauben dürfen wegen seines aufrichtigen philosophischen Geistes, glauben dürfen wegen seines tiefsten Darinnenstehens in der russischen Volksseele. So sagte Solowjow: «Europa [...] schaut auf uns mit Befürchtung und mit Unwillen, da die elementare Kraft des russischen Volkes dunkel und rätselhaft, seine geistigen und kulturellen Kräfte minderwertig, seine Ansprüche dagegen deutlich, bestimmt und groß sind. Laut ertönt in Europa das Geschrei unseres Nationalismus, der die Türkei und Österreich vernichten, die Deutschen schlagen, Konstantinopel und, wenn es gelänge, auch Indien an sich reißen möchte.»",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 16 ] 정치는—이미 19세기 말에 솔로비요프가 그렇게 말했습니다—이 러시아 민족의 선도적 영혼들에 맞서 살아 있는 모든 것입니다. [속기록 누락]",
+      "de": "[ 16 ] Politik ist — das sprach am Ende des neunzehnten Jahrhunderts schon Solowjow — all das, was gegenüber denen, den tonangebenden Seelen dieses russischen Volkes lebt. [Lücke im Stenogramm]",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 17 ] \"그 모든 것을 점령하고 파괴한 뒤 우리가 무엇으로 인류를 행복하게 할 것인지 누군가 묻는다면, 우리는 침묵하거나 무의미한 미사여구만 지껄일 수 있을 뿐이다. […] 따라서 […] 정직하고 이성적인 애국심이 떠맡아야 할 가장 본질적이고 유일하게 중요한 물음은 러시아의 권력과 사명이 아니라 러시아의 죄악에 있다.\"",
+      "de": "[ 17 ] «Wollte man uns fragen, womit wir nach Einnahme und Vernichtung alles dessen die Menschheit beglücken werden, so können wir nur schweigen oder sinnlose Phrasen herplappern. [...] Somit [...] besteht jene wesentlichste, ja die einzig wichtige Frage, deren sich ein ehrlicher und vernünftiger Patriotismus annehmen sollte, nicht in der Macht und Sendung Russlands, sondern in dessen Sünden.»",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 18 ] 독일인도 서유럽인도 아닌, 자신의 러시아 현재를 가장 깊이 아는 솔로비요프가 이 말을 했습니다. 그러나 솔로비요프는 또 다른 일도 했습니다. 솔로비요프는 오늘날 우리 눈앞에 그토록 고통스럽게 펼쳐진 일의 준비자들로 볼 수 있는 이들을 한 번 살펴보았습니다. 러시아 영혼을 유혹해 범슬라브적 사명을 믿게 만든 모든 이들을 살펴보았습니다. 그리고 무엇을 알아냈습니까? 그는 주위에 풍성한 범슬라브주의 문헌이 있음을 보았습니다. 거기서 그는 기이한 사실을 발견해 이렇게 특징지을 수밖에 없었습니다. \"아니, 당신들은 무엇을 원하는가? 당신들은 서유럽에 썩어 빠진 문화, 야만주의에 빠진 문화를 비난하려 한다! 인류의 모든 구원이 오직 오늘날 러시아 민족 안에 살아 있는 것으로부터 와야 한다고 말하며, 그것을 과학적 원리—하지만 과학적 치장에 불과한 것—로 퍼뜨리고 있다! 나는 당신들이 이 과학적 치장을 어디서 가져왔는지 조사해 보았다!\"",
+      "de": "[ 18 ] Nicht ein Deutscher, nicht ein Westeuropäer, Solowjow, der tiefste Kenner seiner russischen Gegenwart, hat diese Worte ausgesprochen. Aber Solowjow hat noch ein anderes getan. Solowjow schaute sich einmal diejenigen an, die er ansehen konnte als die Vorbereiter desjenigen, was heute uns in so schmerzbewegender Art vor Augen steht. Alle diejenigen schaut er sich an, die die russische Seele verführt haben, zu glauben an ihre panslawische Sendung. Und was brachte er heraus? Da fand er um sich eine reiche panslawische Literatur. Da kam er auf etwas Sonderbares, auf etwas, was er so charakterisieren musste, er sagte: «Ja, was wollt ihr denn? Ihr wollt dem Westen eine verfaulte Kultur, eine ins Barbarentum versunkene Kultur vorwerfen! Ihr sagt, alles Heil der Menschheit müsse kommen allein aus dem, was heute in dem russischen Volk lebt, ihr verbreitet das mit allein wissenschaftlichen Grundsätzen, [aber nur] in wissenschaftlicher Verbrämung! Ich habe nachgeschen, wo [ihr] diese wissenschaftliche Verbrämung herhabt!»",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 19 ] 그리고 그는 정말로 꼼꼼히 조사해 보았습니다. 그는 다닐렙스키와 카트코프의 정신적 손끝을—적절한 표현이 아니라 해도 그렇게 말하겠습니다—유심히 살펴보았고, 이 사람들이 유혹자로서 작업한 사유 형식과 사유 의도들이 모두 그 \"썩어 빠진 서유럽\"에서 가져온 것임을 알아냈습니다. 그리고 슬라브주의가 작업한 이 사유 형식 중 가장 중요한 것을 기이하게도 예수회주의에 깊이 빠져 있던 서유럽 철학자 드 메스트르에게서 발견했습니다. 이 슬라브주의자들은 조제프 마리 드 메스트르 백작 자신을 직접 연구하지도 않고, 다소 […]한 정신인 가스통 베르주레를 연구했던 것입니다. 서유럽의 나쁜 유럽적 본질이 슬라브 이론에 충동을 제공한 것입니다.",
+      "de": "[ 19 ] Und er hatte nachgeschen, genau nachgeschen. Dem Danilewski [und] Katkow hatte er einmal ein wenig — ich möchte sagen, wenn das Wort nicht berechtigt wäre, ich werde es doch sagen — auf die geistigen Finger geschaut, und er kam darauf, dass die Gedankenformen, die Gedankenintentionen, mit denen diese Leute als Verführer gearbeitet haben, dass sie alle dem verfaulten Westen entnommen waren, und die wichtigste dieser Gedankenform, mit denen der Slawismus arbeitete, fand er kurioserweise bei dem tief im Jesuitismus steckenden westeuropäischen Philosophen de Maistre. Nicht einmal haben sich diese Slawophilen eingelassen, [Joseph Marie Comte] de Maistre selbst zu studieren, sondern [Gaston] Bergeret, einen etwas [unleserliches Wort] von Geist. Westliches, schlechtes europäisches Wesen hat die Impulse abgegeben für slawische Theorien.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 20 ] 그리고 그는 다닐렙스키의 문화사적 유형과 관련해서도 그의 손끝을 살펴보았습니다. 그러자 솔로비요프는 1850년대에 책을 써서 다닐렙스키가 시대사의 발전에 관해 늘어놓은 어리석음을 과학적으로 다룬 반쯤 미친 저술가 하인리히 뤼케르트를 발견했습니다. 그것이 솔로비요프가 자기 주위에 살아 있는 충동들에 대해 한 발견이었습니다. 요컨대 서유럽을 썩어 빠진 문화로 낙인찍기 위해 서유럽에서 무기를 빌려 온 것입니다. 자, 존경하는 청중 여러분, 지난 수세기 동유럽의 모든 정신생활을 관통하며 하나의 기조음처럼 울려 퍼지는 것이 바로 오성 문화와 폭력성 속에 완전히 빠져 있는 야만적이고 썩어 빠진 서유럽이라는 발언입니다. 자세히 들여다보면, 동유럽에서 서유럽에 대해 그렇게 말하는 모든 이들은 유럽의 한가운데에서 독일 영혼의 깊이로부터 보편적 세계 문화에 편입된 모든 것을 잠들어 놓쳐 버렸다고 말해야 합니다. 우리가 우리의 보물이라 부르는 것, 곧 피히테, 실러, 괴테와 물론 다 열거할 수 없는 다른 이들에게서 유래한 것조차 놓쳐 버린 것입니다.",
+      "de": "[ 20 ] Und dem Danilewski schaute [er] auf die Finger mit Bezug auf seine [kultur]-historischen Typen. Und Solowjow fand einen halb wahnsinnigen Schriftsteller, [Heinrich] Rückert, [der] in den 1850er-Jahren ein Buch geschrieben hat und wissenschaftlich die Torheiten, welche Danilewski [unleserliches Wort] [über die Entwicklung der Zeitgeschichte macht]. Das war die Entdeckung, die Solowjow machte über die Impulse, die um ihn lebten. Das waren also die Waffen, die man sich aus dem Westen geholt hat, um diesen Westen als verfaulte Kultur zu kennzeichnen. Nun, meine sehr verehrten Anwesenden, ich möchte sagen, wie ein Grundton tönt durch alles geistige Leben der letzten Jahrhunderte des Ostens dieser Ausspruch von dem barbarischen, verfaulten Westen, der ganz und gar in Verstandeskultur, in Gewalttätigkeit schwimmt. Blickt man näher zu, dann muss man sagen, verschlafen, verträumt ist von all denen, die da im Osten so über den Westen reden, all das geworden, was in Europas Mitte aus der Tiefe der deutschen Seele, der allgemeinen Weltkultur einverleibt worden ist. Verträumt ist selbst das geworden, was wir unsere Schätze nennen, die herstammen von Fichte, Schiller, Goethe und anderen, die nicht alle genannt werden können selbstverständlich.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 21 ] 그러나 존경하는 청중 여러분, 야만적 토양이라 여겨지는 그 토양에서 싹튼 것을 동유럽에서 영혼들에게 진지하게 전해 주려 시도하면, 독일 헤겔 관념론을 러시아에 이식한 고귀한 [판독 불가]가 겪어야 했듯이 통하지 않습니다. 그는 가장 아름다운 방식으로 그것을 행했으나, 호응을 얻지 못했을 뿐만 아니라 도처에서 거부, 반론, 조롱, 비웃음만 겪어야 했습니다. 그리고 이 모든 것이 무엇에 기초하는지 더 자세히 들여다보면, 독일 정신이 단순히 어떤 역사적 유형의 대변자로서가 아니라 자기 영혼 깊이의 유출로서 세계 문화에 주어야 할 것에 대해 취하는 전체 태도가 드러납니다. 곧 독일 정신과 그 세계관의 깊은 결합, 영혼이 신적-정신적인 것과 하나 되어 자라난 깊은 영혼의 심층으로부터 독일 세계관이 싹터 나온다는 사실입니다.",
+      "de": "[ 21 ] Aber, meine sehr verehrten Anwesenden, wenn man einmal versucht, in einer eindringlichen Weise im Osten das, was da auf dem Boden entsprossen ist — den man so für einen barbarischen Boden hält —, den Seelen es einmal geben will, wenn man ihnen das gibt, wovon eben gesprochen ist, dann dringt man nicht durch, wie der edle [unleserlicher Name] erfahren musste, der den deutschen hegelianischen Idealismus nach Russland verpflanzt hat. Er tat es in schönster Weise, aber [er] fand nicht nur keinen Anklang, sondern musste überall nur Ablehnung, Widerspruch, Spott und Hohn erfahren. Und sieht man genauer zu, worauf das alles beruht, dann stellt sich heraus, dass die ganze Art und Weise, wie der deutsche Geist zu demjenigen steht — was er nun nicht als der Vertreter bloß irgendeines historischen Typus, sondern als den Ausfluss der Tiefe seiner Seele der Weltkultur zu geben hat —, wie der deutsche Geist zu all dem steht: das tiefe Verbundensein des deutschen Geistes mit seiner Weltanschaung, das Hervorsprießen seiner deutschen Weltanschauung aus den tiefen Tiefen der Seele, den Tiefen, in denen die Seele verwachsen ist mit dem GöttlichGeistigen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 22 ] 이러한 방식은 괴테, 실러, 피히테에게서 가장 잘 표현되어 있으며, 반드시 도래할 미래를 위해 독일인이 실러나 피히테 같은 우리 민족의 정신들이 세워 둔 무기고에서 정신적 무기들도 필요로 한다는 점에 바로 오늘 시선을 돌릴 때가 되었을 것입니다.",
+      "de": "[ 22 ] Diese Art und Weise sehen wir am besten ausgedrückt bei Goethe, Schiller [und] Fichte, und es mag heute wohl an der Zeit sein, eben gerade darauf den Blick zu wenden, wie für eine Zukunft, die ganz sicher kommen wird, der Deutsche auch geistige Waffen braucht aus den Zeugkammern, die da unsere Volks[geister] errichtet haben, Geister wie Schiller, wie Fichte.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 23 ] 그리고 감상적인 감정을 불러일으키기 위해서가 아니라, 독일적 본질이 무엇인지를 이 본질의 두 위대한 대변자를 통해 우리 영혼의 눈앞에 세우기 위해—바로 독일 민족의 두 위대한 정신인 실러와 피히테의 생애에서 이 정신들이 물리적 세계를 떠나 정신적 삶의 다른 세계로 건너가던 순간, 곧 실러와 피히테의 임종 순간에 연결하여—살펴보겠습니다. 이 새로운 시대에 독일 민족의 정신생활을 지켜야 할 이들과 함께, 우리에게 역사적으로 전해진 것을 통해 실러의 마지막 생애 순간을 바라볼 수 있습니다.",
+      "de": "[ 23 ] Und nicht um sentimentale Empfindungen hervorzurufen, sondern, ich möchte sagen, um so recht das, was deutsches Wesen ist, an zwei bedeutenden Vertretern dieses Wesens vor unser Seelenauge zu stellen — angeknüpft gerade an diejenigen Augenblicke im Leben zweier großer Geister des deutschen Volkes, Schiller und Fichte, an die Augenblicke, in denen diese Geister die physische Welt verließen, hinübertraten in eine andere Welt des geistigen Lebens, an die Todesaugenblicke Schillers und Fichtes —, [daran] sei angeknüpft mit jener Innigkeit, mit der der Deutsche so gern das /unleserliches Wort), was auch unmittelbar, und auch noch jetzt das Wort ausspricht: «Geistig-Menschliches». [Mit] denen /unleserliches Wort], die über das geistige Leben des deutschen Volkes zu wachen haben in dieser neuen Zeit, können wir auch aus dem, was uns geschichtlich übermittelt war, hinschauen auf Schillers letzte Lebensaugenblicke.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 24 ] 호메로스 번역가 포스의 아들인 젊은 포스가 우리를 실러의 임종 방으로 안내합니다. 그는 실러가 마지막 안식을 위해 눕기 전 몇 주, 며칠 동안 이미 세상과 사람들 앞에서 보인 그의 전체 태도와 모습 속에서, 사실상 이미 죽은 육체 위로 솟아오르는 정신과 영혼의 언어의 엄청난 내적 승리가 말하고 있었음을 보여 줍니다. 실러가 발휘한 거인의 힘으로 […] 이 마지막 날들이 온전한 힘으로 쓰였습니다. 그다음 그는 누워야 했습니다. 그리고 우리는 그가 마지막 순간에도 여전히 자신의 영혼을 정신 세계로부터 인류에게 열어 보이고자 했던 것에 향하고 있음을 봅니다. 주위 사람들로부터 막내아이를 건네받아 품에 안고 아이의 눈을 깊이 들여다보는 모습을 봅니다. 그 아이의 눈을 들여다보며 우리는 그의 영혼 속에서 말할 수 없이 의미심장하고 어쩌면 고통스럽게 비극적인 것을 파악할 수 있습니다. 그런 뒤 그는 아이를 돌려주고 돌아누웠으며, 오직 두서없는 문장들만 말할 수 있었습니다.",
+      "de": "[ 24 ] Da führt der jüngere Voß, der Sohn des Homer-Übersetzers Voß, [uns] in das Todeszimmer Schillers hinein, da zeigt er uns, wie schon die Wochen, die Tage, bevor Schiller zur letzten Ruhe sich hinlegte, [wie] in seinem ganzen Verhalten und Auftreten vor der Welt und [den] Menschen [etwas sprach] von dem ungeheuren inneren Sieg des Geistes, der Seele — der Sprache, [die] über einen eigentlich schon toten Leib kommt —, [dies] wurde von Schiller mit der Riesenkraft, die er aufbrachte /Lücke im Stenogramm] und hingeschrieben diese letzten Tage, aber in voller Kraft hingeschrieben. Dann musste er sich hinlegen. Dann sehen wir, wie er in seinen letzten Augenblicken seine Seele noch diesem zugewendet hat — demjenigen, was er aus den geistigen Welten heraus der Menschheit hat erschließen wollen —, [wir] sehen, wie er dann, wie er von seiner Umgebung sein jüngstes Kind erhält, es an sich nimmt, ihm tief in die Augen schaut, dieses Kind offenbart — [ihm] in die Augen schauend ungleich Bedeutungsvolles, vielleicht schmerzlich Tragisches, [was wir] in seiner Seele erfassen können. Dann gab er das Kind zurück, [und] wandte sich ab, nur unzusammenhängende Sätze konnte er sprechen.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 25 ] 다시 한 번 말씀드리지만, 여러분 안에 감상적인 감정을 불러일으키기 위해서가 아니라, 가장 위대한 독일인 중 한 사람이 정신적 본질과 자기 민족의 본질에 얼마나 깊이 연결되어 있는지를 보여 주기 위해 이 실러의 이야기를 환기합니다. 왜냐하면 진실로 우리는 감상적이 되지 않고서도, 그가 아이에게 향한 그 시선—포스는 그가 아이에게 얼마나 많은 존재가 되어 주고 싶었으나 그럴 수 없음을 표현하려 했다고 보았습니다—이 시선이 온 독일 민족을 향한 것이었다고 말할 수 있기 때문입니다. 그는 독일 민족에게 자신이 얼마나 더 많은 존재가 되어야 했으나 더 이상 그럴 수 없음을 말하려 했습니다. 그리고 이 민족과 관련하여 실러는 자신의 민족이 지닌 세계사적 소명에 대해 어떻게 생각하는지, 자신이 민족에게 어떤 존재가 되고자 했는지와 연결된 모든 것에 대해 어떻게 생각하는지를 말했습니다. 실러가 일종의 유언처럼 남긴 것—실러가 적은 지 1세기가 지나 실러 문학관이 열리면서 비로소 사람들의 눈앞에 나타난 것—속에서, 실러가 독일적 본질이 이 정신적 세계관으로부터 인류에게 어떤 존재가 되어야 한다고 생각했는지를 봅니다. 최근 독일인들의 영혼 앞에 끊임없이 떠오른 이 말들을 우리 영혼 앞에 세워 봅시다:",
+      "de": "[ 25 ] Noch einmal, nicht um sentimentale Empfindungen in Ihnen zu erregen, sondern um zu zeigen, wie einer der größten Deutschen mit dem geistigen Wesen und mit dem Wesen seines Volkes verbunden ist, sei auf diese Schiller’sche Geschichte aufmerksam gemacht. Denn wahrhaftig, wir können, ohne sentimental zu sein, sagen, der Blick, den er auf sein Kind richtete — von dem Voß meint, er habe ausdrücken wollen, wie viel er dem Kind hätte sein wollen und nicht sein können —, dieser Blick — man kann meinen, er traf das ganze deutsche Volk —, er hat sagen wollen, wie viel er ihm noch hätte sein sollen und nicht mehr sein können, und in Bezug auf dieses Volk; ja, Schiller, er hat es ausgesprochen, was er denkt über den weltgeschichtlichen Beruf dieses seines Volkes, was er denkt über all das, was zusammenhängt mit dem, was er selbst seinem Volk hat sein wollen, das, was Schiller wie in einer Art Testament — es ist erst nachträglich gefunden worden, ein Jahrhundert, nachdem es Schiller niederschrieb, ist es erst mit der Eröffnung des SchillerArchivs vor menschliche Augen getreten —, man sieht darin, was Schiller dachte über das, was deutsches Wesen aus dieser geistigen Weltauffassung heraus der Menschheit sein müsse. Lassen wir diese Worte, die ja in der letzten Zeit ständig vor die Seele der Deutschen traten, vor unsere Seele treten:",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "quote",
+      "ko": "정신을 형성하고 지배하는 자에게 마침내 지배권이 돌아가야 하리니, 마침내 시간의 목표에 이르러, 세계에 어떤 계획이 있고 인간의 삶에 조금이라도 의미가 있다면, 마침내 도덕과 이성이 승리하고 거친 폭력은 형식 앞에 굴복할 것이며, 가장 느린 민족이 모든 빠르고 덧없는 민족들을 따라잡을 것이다. […] 가장 높은 것이 예정되어 있으니, 그가 유럽 민족들의 한가운데에 있듯이 그는 인류의 핵심이며, 저들은 꽃과 잎이다.",
+      "de": "Dem, der den Geist [bildet, beherrscht, muss zuletzt die Herrschaft werden, denn endlich an dem Ziel der Zeit, wenn anders die Welt einen Plan, wenn des Menschen Leben irgend nur Bedeutung hat, endlich muss die Sitte und die Vernunft siegen, die rohe Gewalt der Form erliegen und das langsamste Volk wird alle die schnellen Flüchtigen einholen. [...] ist das Höchste bestimmt, und so wie er in der Mitte von Europens Völkern sich befindet, so ist er der Kern der Menschheit, jene sind die Blüte und das] Blatt.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "quote",
+      "ko": "그는 세계정신에 의해 선택받아, 시대의 투쟁 동안 인간 도야의 영원한 건축물을 짓고 시대가 가져오는 것을 보존하도록 부름받았기에, 지금까지 낯선 것을 자기 것으로 삼아 자기 안에 보존해 왔다. 다른 시대와 민족들에게서 일어나 시간과 함께 생겨났다 사라진 모든 가치 있는 것을 그는 보존해 두었으니, 수세기의 보물들이 그에게 잃어버려지지 않았다. 순간에 반짝이며 자기 역할을 연기하는 것이 아니라 시간의 위대한 과정을 승리하는 것. 모든 민족은 역사 속에 자신의 날을 가지나, 독일인의 날은 온 시간의 수확이다.",
+      "de": "[Er ist erwählt von dem Weltgeist, während des Zeitkampfs an dem ewigen Bau der Menschenbildung zu arbeiten, zu bewahren, was die Zeit bringt, daher hat er bisher Fremdes sich ange- eignet und es in sich bewahrt. Alles, was Schätzbares bei andern Zeiten und Völkern aufkam, mit der Zeit entstand und schwand, hat er aufbewahrt, es ist ihm unverloren, die Schätze von Jahrhunderten. Nicht im Augenblick zu glänzen und seine Rolle zu spielen, sondern den großen Prozess der Zeit zu gewinnen. Jedes Volk hat seinen Tag in der Geschichte, doch der Tag des Deutschen ist die] Ernte der ganzen Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 26 ] 존경하는 청중 여러분, 여기서 실러가 뜻한 것은 그가 독일적 본질과 깊이 하나 되어 자라남에 따라 이 독일적 본질의 세계적 소명을 위한 충동을 제공한다고 믿을 수밖에 없었던 바로 그것입니다.",
+      "de": "[ 26 ] Sehr verehrte Anwesende, was hier Schiller gemeint hat, das ist schon dasjenige, wovon er glauben musste — nach seinem tiefen Verwachsensein mit dem deutschen Wesen —, dass es die Impulse abgebe für einen Weltberuf dieses deutschen Wesens.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그러나 독일적 본질과 연결되지 않아 그것을 반쯤만 생각하거나 전혀 생각하지 못하는 이들에게 들리고 느껴질 때는 공격적인 본질처럼 작용하여, 이미 발전했고 앞으로도 더욱 발전할 필연성, 곧 독일인이 자신의 정신적 보물 속에 지닌 것을 온 세계에 맞서 방어해야 할 필연성을 불러일으킨다고 진정 믿을 수도 있습니다.",
+      "de": "[ 27 ] Aber wovon man wirklich auch glauben kann — wenn es nur gehört, vernommen, empfunden und gefühlt wird von denen, die es nur halb oder gar nicht denken können, die nicht verbunden sind mit dem deutschen Wesen —, dass es wirkt wie [ein] aggressives Wesen, wirklich so, dass eben herbeigeführt wird das, was man nennen muss — weil es sich schon entwickelt hat und immer mehr entwickeln wird — [eine] Notwendigkeit, dass der Deutsche dasjenige, das er unter seinem geistigen Schatz hat, gegen eine ganze Welt verteidigt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 28 ] 이런 의미에서 세계시민 실러는 가장 깊은 곳에서 결코 부정적인 정신이 아니었으며, 외적 상황과 이해관계에도 눈멀지 않았습니다. 그는 독일적 본질의 깊이를 그렇게 들여다보았습니다. 그가 외적 상황에 얼마나 눈멀지 않았는지를 보여 주는 다음의 말도 하지 않았습니까:",
+      "de": "[ 28 ] [Folgender Satz unsichere Lesung] In diesem Sinne war der Kosmopolit Schiller im Tiefsten nie ein negativer Geist, er, der ja auch nicht blind war für die äußeren Verhältnisse und Interessen. Er sah so in die Tiefe des deutschen Wesens hinein. Hat er doch — damit zeigt er, wie wenig er blind war, für die äußeren Verhältnisse — die Worte auch gesprochen:",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "quote",
+      "ko": "두 거대한 민족이 싸우노라\n세계의 독점적 소유를 두고.\n모든 나라의 자유를 집어삼키려\n그들은 삼지창과 번개를 휘두르노라.",
+      "de": "Zwei gewalt’ge Nationen [ringen Um der Welt alleinigen Besitz; Aller Länder Freiheit zu verschlingen, Schwingen sie den Dreizack und den Blitz.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "quote",
+      "ko": "모든 땅이 그들에게 황금을 달아 바쳐야 하며,\n거친 시대의 브렌누스처럼\n프랑크인은 자신의 청동 검을\n정의의 저울 위에 올려놓노라.",
+      "de": "Gold muss ihnen jede Landschaft wägen Und, wie Brennus in der rohen Zeit, Legt der Franke seinen eh’rnen Degen In die Waage der Gerechtigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "quote",
+      "ko": "영국인은 자신의 상선대를\n문어 발처럼 탐욕스럽게 뻗치며,\n자유로운 암피트리테의 왕국을\n자기 집처럼 닫아 걸려 하노라.",
+      "de": "Seine Handelsflotten streckt der Brite Gierig wie Polypenarme aus; Und das Reich der freien Amphitrite Will er schließen, wie sein eig’nes] Haus.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 29 ] 실러는 현실정치가이기도 할 수 있었습니다.",
+      "de": "[ 29 ] Realpolitiker konnte schon auch Schiller sein.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 30 ] 독일적 충동이 독일 발전에 어떻게 흘러들었는지를 진정으로 고찰하려 할 때 우리 눈앞에 나타나는 또 다른 인물은 피히테, 요한 고틀리프 피히테입니다. 위대한 철학자이자 동시에 위대한 인간이었던 피히테입니다. 그리고 다시금 피히테의 외적 지상 존재의 마지막 순간들을 우리 영혼 앞에 세워 봅시다. 독일이 유럽 서부의 깊은 압박 아래 쓰러져 있던 시절, 피히테는 말하자면 당시의 전쟁 사건들에 간접적으로 쓰러졌습니다. 드문 여인이었던 피히테의 아내가 야전병원 봉사에서 야전병원 열병을 집으로 옮겨 왔던 것입니다.",
+      "de": "[ 30 ] Eine andere Erscheinung — die vor unsere Augen tritt, wenn wir so recht betrachten wollen, wie das, was deutsche Impulse sind, [die] in die deutsche Entwicklung hineingeflossen ist —, eine andere Erscheinung ist Fichte, Johann Gottlieb Fichte, Fichte, der große Philosoph, aber zugleich der große Mensch. Und wiederum seien die letzten Augenblicke des äußeren irdischen Daseins Fichtes zunächst vor unsere Seele gestellt: In der Zeit, in der Deutschland darniederlag, tief bedrängt von dem europäischen Westen, da war es, als Fichte, ich möchte sagen indirekt erlag den damaligen Kriegsereignissen. Die Frau Fichtes, eine seltene Frau, sie hatte aus dem Lazarettdienst [Lazarettfieber nach] Hause gebracht.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 31 ] 아내 자신은 회복되었으나 피히테에게 옮겨졌고, 그는 쓰러졌습니다. 마지막 순간에 우리는 지극히 기이한 일이 펼쳐지는 것을 봅니다:",
+      "de": "[ 31 ] [Sie] selbst genas; auf Fichte war es verpflanzt, und er erlag. In den letzten Augenblicken sehen wir etwas höchst Merkwürdiges sich abspielen:",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 32 ] 열병의 헛소리 속에 누워 있던 철학자—인간이 자신의 성격에 따라 어떤 존재인가에 따라 자신의 세계관으로 어떤 철학을 선택하는지가 달라진다는 위대한 말을 남긴 철학자, 인간성과 사유가 가장 내밀한 조화를 이루었던 철학자—가 열병의 꿈속에 누워 있었습니다. 그는 외적으로가 아니라 자신의 인간 본질의 가장 깊은 섬유로부터 시대적 사건들과 연결되어 있었습니다. 그는 고통스럽고 가장 어려운 시대에 독일적 본질 앞에 세계적 소명을 유일무이하게 힘차고 웅장하게 세워 놓은 연설들을 행했습니다. 헛소리 속에 누워 있던 수정처럼 맑은 철학자의 열병 환상은 당시의 전장으로 향했고, 사유가 명석한 철학자의 이 열병 꿈은 블뤼허의 라인강 도하로 향했습니다. 그리고 독일의 승리 소식이 그에게 전해졌을 때, 그는 오직 열병의 꿈속에서만 체험할 수 있었던 일에 대해 가장 깊은 만족을 표현했습니다. 영혼이 그 안에서도 외적 물리적인 것에 승리했던 것입니다. 기쁨에 찬 깊은 곳에서 격동하는 꿈속에 약을 눈앞에 보았을 때, 그는 그것을 밀어내며 \"나는 회복될 것이오!\"라고 말하고 누워 세상을 떠났습니다.",
+      "de": "[ 32 ] Im Fieberwahn, der Philosoph — der Philosoph, der das große Wort ausgesprochen hat, man wählt die Philosophie zu seiner Weltanschauung, die davon abhängig ist, je nach dem man als Mensch nach seinem Charakter gestaltet ist —, der Philosoph, bei dem Menschentum und Denken im innigsten Einklang waren, er lag da in seinem Fiebertraume. Er war ja verbunden — nicht äußerlich, sondern aus den tiefsten Fasern seines menschlichen Wesens heraus —, verbunden mit den Zeitereignissen. Er hatte in schmerzbewegten, schwierigsten Zeiten die Reden gehalten, in denen er die Weltberufung in einzigartiger Weise kraftvoll und gewaltig vor das deutsche Wesen hinstellte. Im Wahn lag er da, die Fieberphantasie des kristallklaren Philosophen, sie bewegt sich auf dem damaligen Kriegsschauplatz, dieser Fiebertraum des gedankenklaren Philosophen ging hin zu Blüchers Rheinübergang, und er sprach, als ihm die Kunde von deutschen Siegen kam, sein tiefstes Befriedigtsein aus über das, was er nur im Fiebertraume erleben durfte. Die Seele hatte auch in ihm gesiegt über das äußere Physische, als sein [unleserliche Wörter] sprach. Als er so in seiner freudigen Tiefe in bewegtem Traume die Arznei vor sich sah, [stieß er sie weg und sprach:] «Ich werde genesen!», und er legte sich hin und starb.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 33 ] 이처럼 한 덩어리로 빚어지고 내적 통일성에서 나온 이 가장 독일적인 철학자는, 또한 독일적인 것이 온 세계의 정신성을 파악하도록 소명받았음을 본 철학자였습니다. 오늘날 그 연설의 핵심 사상이 무엇인지 굳이 지적할 필요는 없습니다. 피히테가 거기서 독일적 본질이 서유럽적 본질과 어떻게 구별되는지—독일인은 자신의 가장 원초적인 발전 자체에서 나온 원초적 언어를 말하는 반면, 로망스인은 나중에 접붙여진 언어를 말하기 때문에 삶의 가장 깊은 원천 자체와 연결될 수 없고, 독일인은 자신의 언어를 통해 이미 그것과 연결될 수밖에 없음을—보여 주려 한 방식 말입니다. 우리는 다만 피히테가 독일적 본질을 자기 민족 앞에 세워 놓는 그 깊고 진실한 파토스에만 주의를 기울이면 됩니다.",
+      "de": "[ 33 ] So aus einem Gusse heraus, so aus einer inneren Einheit heraus ist dieser deutscheste Philosoph, aber auch dieser Philosoph, welcher das Deutsche [darin] berufen gesehen hat im Erfassen der Geistigkeit der ganzen Welt. Wir brauchen heute nicht darauf aufmerksam zu machen, welches der Kerngedanke der Rede ist. Wie Fichte da versucht zu zeigen, wie sich das deutsche Wesen unterscheidet von dem westeuropäischen Wesen [dadurch, dass der Deutsche eine] ursprüngliche Sprache spreche, die aus seiner elementarsten Entwicklung selbst gekommen ist, dagegen der Romane spreche eine Sprache, die ihm später aufgepfropft worden ist, unmöglich daher zusammenhängen kann mit den tiefsten Quellen des Lebens selbst, der Deutsche aber durch seine Sprache schon damit zusammenhängen musste. Nur darauf aufmerksam zu machen brauchen wir, auf den tiefen wahrhaftigen Pathos, in dem Fichte deutsches Wesen vor sein Volk hinstellt.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 34 ] 그러나 정신과학이 피히테와 관련하여 주장할 수 있는 것은, 피히테가 엄청난 깊이로부터 세계의 정신적 토대를 끊임없이 강조했으며, 그의 철학과 사유 속에서 자기 민족에 관한 것까지도 도처에서 자기 민족의 가장 깊은 본질에 관해 자신이 얻었다고 믿은 인식으로부터 길어 올렸다는 점입니다. 진실로 모든 외적 세계 고찰, 오직 물질적인 것에만 기대려는 모든 것은 피히테의 원초적 독일 세계관 안에 거대한 적수를 두고 있습니다. 피히테는 이렇게 말합니다:",
+      "de": "[ 34 ] Das aber, was Geisteswissenschaft geltend machen darf mit Bezug auf Fichte, ist das, dass Fichte aus ungeheuren Tiefen heraus die geistige Grundlage der Welt unablässig betont, ja überall das, was in seiner Philosophie, in seinem Denken auch über seinem Volk lag, herausgeholt war aus der Erkenntnis, die er gewonnen zu haben glaubte über das tiefste Wesen seines Volkes. Wahrhaftig, alle äußere Weltbetrachtung, all das, was sich nur an Materielles anlehnen will, hat seine gewaltigen Gegner in der Fichte’sehen urdeutschen Weltanschauung. So sagt Fichte:",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "quote",
+      "ko": "시간과 영원과 무한을 그것은 바라보노니",
+      "de": "Zeit [und] Ewigkeit und Unendlichkeit [erblickt] sie",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 35 ] —그는 독일 철학을 뜻합니다—",
+      "de": "[ 35 ] —und er meint die deutsche Philosophie —",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "quote",
+      "ko": "그 자체로 절대적으로 비가시적이며 오직 이 비가시성 속에서만 올바르게 파악되는 저 하나가 나타나고 가시화되는 데서 그 발생을 본다. […] 정신적 삶이 아닌 것으로 나타나는 모든 지속적 존재는 보는 것으로부터 던져지고 무(無)를 통해 여러 겹으로 매개된 텅 빈 그림자에 불과하며, 이와 대립하여 그리고 그것을 여러 겹으로 매개된 무로 인식함으로써, 보는 것 자체가 자기 자신의 무를 인식하고 비가시적인 것을 유일한 참된 것으로 인정하는 데로 고양되어야 한다.",
+      "de": "in [ihrer Entstehung aus] dem Erscheinen fund Sichtbarwerden jenes Einen, das an sich schlechthin unsichtbar ist, und nur in dieser seiner Unsichtbarkeit erfasst, richtig erfasst wird.] [...] [Alles als nicht geistiges Leben erscheinende beharrliche Dasein ist nur ein aus dem Sehen hingeworfener, vielfach durch das Nichts vermittelter leerer Schatten, im Gegensatze mit welchem und durch dessen Erkenntnis als vielfach vermitteltes Nichts, das Sehen selbst sich erheben soll zum Erkennen seines eigenen Nichts und zur Anerkennung des Unsichtbaren als des] einzigen [Wahren.]",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 36 ] 그러나 존경하는 청중 여러분, 피히테가 일반적으로 인간 영혼이 가장 어려운 상황에서 가장 높은 과제를 위해 자기 자신의 충동을 길어 올려야 할 세계의 정신적 토대를 지적했기 때문만이 아니라—오늘날 정신과학이 피히테를 가리키며 인류의 미래 속으로 작용해 들어가려는 정신과학은 독일 정신이 수정처럼 맑고 심정 깊이 세계 본질에 열어 놓은 것에서 그 원천을 찾아야 한다고 말할 수 있게 해 주는 것은—바로 피히테에게서, 독일 민족혼의 온 본질로부터 자신의 철학을 동시에 자신의 깊고 진실한 영혼의 표현으로 창조하고자 하는 이가, 오늘날과 미래에 정신과학이 온전한 명료함으로 끌어올려야 할 바를 어떻게 느끼고 감각했는지가 드러났기 때문입니다.",
+      "de": "[ 36 ] Aber, meine sehr verehrten Anwesenden, nicht nur, dass Fichte im Allgemeinen hingewiesen hat auf die geistige Grundlage der Welt, aus welcher die Menschenseele in den schwierigsten Lagen in den höchsten Aufgaben ihren eigenen Impuls schöpfen muss, nicht allein aus dem, dass Geisteswissenschaft heute auf Fichte so hinweisen darf, dass man sagen muss, jene Geisteswissenschaft, welche hineinwirken will in die Menschenzukunft, muss ihre Quellen suchen bei dem, was deutscher Geist in kristallklarer und gemütstiefer Art dem Weltenwesen erschlossen hat, nicht allein das, dass Fichte also hingedeutet hat auf alle geistigen Grundlagen der Welt, macht Geisteswissenschaft berechtigt, dies zu sagen, sondern gerade bei Fichte hat es sich gezeigt, wie derjenige, der aus dem ganzen Wesen der deutschen Volksseele heraus seine Philosophie zu gleicher Zeit als seinen tiefen wahrhaftigen Seelenausdruck schaffen will, wie er das fühlte und empfand, was Geisteswissenschaft heute und in der Zukunft zu voller Klarheit erheben muss.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 37 ] 피히테는 아직 정신과학을 가지고 있지 않았지만, 그 안에는 오직 참된 정신 탐구에 의해서만 관통될 수 있는 감정과 감각들이 살아 있었으며, 이 감각과 감정들은 오늘날 정신과학이 자신의 탐구로 가리키려는 바로 그 세계들을 가리킵니다. 그리고 정신과학이 진정으로 피히테를 가리킬 수 있음을 보여 주기 위해 한 가지 점만 주목해 봅시다. 정신과학은 오늘날 지극히 능동적인 과학의 토대 위에 서 있으며, 오직 생각과 외적 감각에만 자신을 맡기는 모든 외적 과학은 세계의 덜 중요한 한 측면만을 드러낼 수 있을 뿐, 참된 세계 내용을 찾기 위해서는 영혼에서 끌어내어져 정신적 귀와 정신적 눈으로 이끄는 영혼의 숨겨진 힘들에 호소하는 능동적 과학이 개입해야 한다고 말합니다. 그러면 존경하는 청중 여러분, 그러한 힘들을 통해 인간이 탄생과 죽음 너머에 놓인 것에 대해 실제로 무언가를 알 수 있음을 보여 줄 수 있습니다. 정신과학은 인간의 전체 정신적 본질이 무엇인지 무지하게 말하는 것이 아니라, 인간이 필요한 방법들을 거치기만 하면 죽음의 문을 통과하는 인간의 이 정신적 본질이 마치 외적 물질이 관찰되듯 관찰될 수 있는 경지에 이를 수 있다고 말합니다. 그러나 인류는 미래에 정신과학을 통해—이때 정신과학은 외적 과학이 산소와 수소를 말하듯 말합니다—인간의 영혼 본질은 신체와 결합되어 있는 동안에는 인식될 수 없으나 육체적인 것으로부터 분리되면 정신 탐구자에 의해 인식될 수 있음을 경험하게 될 것입니다.",
+      "de": "[ 37 ] Fichte hatte noch nicht eine Geisteswissenschaft, aber in ihm lebten die Gefühle und Empfindungen, die nur von wirklicher Geistesforschung zu durchdringen sind, dann weisen diese Empfindungen und Gefühle in jene Welten, in welche heute Geisteswissenschaft mit ihrer Forschung hinweisen will. Und da sei auf einen Punkt nur aufmerksam gemacht, um zu zeigen, wie von der Geisteswissenschaft wahrhaftig auf Fichte hingewiesen werden darf. Geisteswissenschaft steht ja heute auf dem Boden einer außerordentlich aktiven Wissenschaft, und [sie sagt], dass alle äußere Wissenschaft, die sich nur überlässt den Gedanken und den äußeren Sinnen, nur eine, die geringere Seite der Welt offenbaren kann, dass eingreifen muss — um den wirklichen Weltinhalt zu finden — eine aktive Wissenschaft, die appelliert an die verborgenen Kräfte der Seele, die aus der Seele geholt [werden] müssen, und die da führen zu geisten Ohren und geistigen Augen. Dann kann gezeigt werden, dass an solchen Kräften gezeigt werden kann, meine sehr verehrten Anwesenden, dass der Mensch wirklich etwas wissen kann über das, was über Geburt und Tod hinaus liegt. Geisteswissenschaft spricht nicht bloß in unwissender Weise über das, was das ganze geistige Menschenwesen ist, sondern davon, dass, wenn der Mensch nur die notwendigen Methoden durchmacht, er dahin gelangen kann, dieses geistige Wesen des Menschen, das durch die Pforte schreitet, beobachtet werden kann, wie äußerlich Substanz beobachtet werden kann. Das will die Menschheit sich nicht /unleserliches Wort]. Das aber wird die Menschheit in Zukunft durch Geisteswissenschaft erfahren — und da spricht dann Geisteswissenschaft wie die äußere Wissenschaft von Sauerstoff und Wasserstoff —, dass das menschliche Seelenwesen etwas ist, was nicht erkannt werden kann, solange [es] mit dem Körper verknüpft [ist], aber erkannt werden kann durch Geistesforscher, wenn [es] abgesondert von dem Leiblichen [ist].",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 38 ] 오늘날 사람들은 화학에 대해 들어 본 적 없는 사람이 물은 불을 끄는데 물 안에 불타는 수소가 들어 있다는 것을 믿지 않듯이, 그것을 아직 믿지 않습니다. 그러나 오늘날 물리적 화학이 있듯이 정신적 화학도 있을 것입니다. 그것은 인간의 영원한 본질을 실제로 탐구하고 관찰할 수 있다고 말할 것입니다. 피히테는 아직 그것에 대해 말할 수 없었습니다. 정신과학의 시대는 비로소 우리 현재에 올 것입니다. 그러나 다음은 매우 기이합니다. 오늘날 정신 탐구자가 인간의 영원한 핵심에 대해 말할 때, 그는 이 핵심이 죽음 이후에 자신의 정신적 눈과 귀를 얻어, 오늘날 우리가 외적 세계를 바라보듯 자신이 뒤에 남겨 둔 육체를 바라보고 귀 기울인다고 말할 것입니다.",
+      "de": "[ 38 ] Heute glaubt man das noch ebensowenig wie der, der von Chemie nicht gehört hat, [glaubt,] dass in dem Wasser Wasserstoff ist, [der] brennt, [während] Wasser löscht. Aber ebenso wie [es] heute eine physische Chemie gibt, so wird es eine geistige Chemie geben. Die wird davon sprechen, dass man wirklich erforschen und beobachten kann des Menschen ewiges Wesen. Davon konnte Fichte noch nicht sprechen. Die Zeit zur Geisteswissenschaft wird erst in unserer Gegenwart kommen. Aber sehr merkwürdig ist das Folgende: Wenn der Geistesforscher heute spricht von dem ewigen Kern des Menschen, so würde er so sprechen, dass dieser Kern nach dem Tode erhält seine geistigen Augen und Ohren, [hinhorcht und] hinsieht auf [den] physischen Leib, den er zurückgelassen, wie wir heute hinsehen auf die äußere Welt.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 39 ] 물론 오늘 강연에서는 이 모든 것을 자세히 설명하지 못하고 단지 암시할 수밖에 없지만, 제가 방금 말씀드린 바가 수세기 전 자연과학이 그랬듯이 정신문화의 의미 속에 편입될 것임을 암시합니다. 그리고 당시 자연과학적 세계관에 저항했듯이 오늘날 정신과학에 저항하고 있습니다. 이제 우리는 피히테에게서 평범한 숭배자라면 연설에서 그냥 지나칠지도 모를 기이한 점을 발견합니다. 그것은 우리에게 기이한 무언가를 예고합니다. 그는 독일 민족이 모든 외세의 지배로부터 자유로워지는 시대로 들어설 수 있게 하는 교육을 구상했다고 말하려 합니다. 그는 현재에 완전히 갇혀 편견에 사로잡힌 이들은 그 교육을 꿈꾸지 못한다고 말하며, 이제 자신이 원하는 새로운 것이 이전의 것에 대해 자신에게 어떻게 보이는지를 설명하려 합니다. 거기서 그는 매우 기이하게 표현합니다. 생각보다는 그의 감정 속에 놓인 것에 시선을 돌려 보십시오.",
+      "de": "[ 39 ] Selbstverständlich kann ich in dem heutigen Vortrag dies alles nur andeuten, nicht genauer ausführen, aber nur andeuten, dass das, was ich eben gesagt habe, in dem Sinne der Geisteskultur eingefügt werden wird, wie vor Jahrhunderten die Naturwissenschaft. Und wie man sich dazumal gegen die naturwissenschaftliche Weltauffassung gesträubt hat, [so] [sträubt man sich] heute gegen Geisteswissenschaft. Nun entdecken wir das Merkwürdige bei Fichte, etwas, worüber der gewöhnliche Verehrer vielleicht hinwegsieht in den Reden. Das kündigt uns etwas Merkwürdiges an. Er will sagen, er habe sich eine Erziehung ausgedacht, durch die das deutsche Volk eintreten könne [in] eine Zeit, in der das deutsche Volk sich von aller Fremdherrschaft frei macht. Er sagte, von der Erziehung träumen die nicht, die ganz in Gegenwart stehen, [die ganz in den Vorurteilen befangen sind] und jetzt will er ausführen, wie ihm das, was er will, [das Neue], erscheint gegenüber dem [Früheren]; da spricht er sich sehr merkwürdig aus. Weniger auf die Gedanken sei der Blick gerichtet als vielmehr auf das, was in seiner Empfindung liegt.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "quote",
+      "ko": "이 시대는",
+      "de": "Die Zeit",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 40 ] —피히테가 말했습니다—",
+      "de": "[ 40 ] — sagte Fichte —,",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "quote",
+      "ko": "마치 텅 빈 그림자처럼 나에게 보인다. 방금 수많은 질병의 무리가 자신을 몰아낸 자기 시신 위에 서서 탄식하며, 한때 그토록 사랑했던 껍질로부터 시선을 떼지 못하고, 역병의 거처 속으로 다시 들어가기 위해 절망적으로 온갖 수단을 시도하는 그림자처럼 말이다. 비록 떠난 영혼이 들어선 저편 세계의 생동하는 공기가 이미 그녀를 받아들여 따뜻한 사랑의 숨결로 감싸고 있고, 자매들의 은밀한 목소리들이 기쁘게 그녀를 맞이하며 환영하고 있고, 그녀가 자라나야 할 더 찬란한 형상을 발전시키기 위해 내면에서 이미 사방으로 움직이고 뻗어 나가고 있지만, 아직 그녀는 이 공기에 대한 감각도 이 목소리들에 대한 청각도 없으며, 설령 있다 해도 자기 자신까지 잃어버렸다고 믿는 그 상실의 고통 속에 완전히 빠져 버렸다.",
+      "de": "erscheint mir wie [wie ein leerer Schatten], [der über seinem Leichname, aus dem soeben ein Heer von Krankheiten ihn herausgetrieben, steht und jammert, und seinen Blick nicht loszureißen vermag von der ehedem so geliebten Hülle, und verzweifelnd alle Mittel versucht, um wieder hineinzukommen in die Behausung der Seuchen. Zwar haben schon die belebenden Lüfte der andern Welt, in die die abgeschiedene eingetreten, sie aufgenommen in sich, und umgeben sie mit warmem Liebeshauche, zwar begrüßen sie schon freudig heimliche Stimmen der Schwestern und heißen sie willkommen, zwar regt es sich schon und dehnt sich in ihrem Innern nach allen Richtungen hin, um die herrlichere Gestalt, zu der sie erwachsen soll, zu entwickeln, aber noch hat sie kein Gefühl für diese Lüfte oder kein Gehör für diese Stimmen ‚oder, wenn sie es hätte, so ist sie aufgegangen in Schmerz über ihren Verlust, mit welchem sie sich selbst verloren zu haben] glaubt.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 41 ] 거기서 피히테는 물론 정신과학적으로 말하지는 않지만, 현대의 정신 탐구자도 달리 표현할 수 없을 감각과 감정들을 표현하고 있습니다.",
+      "de": "[ 41 ] Da spricht Fichte allerdings nicht geisteswissenschaftlich, aber er spricht Empfindungen, Gefühle aus, die der moderne Geistesforscher nicht anders aussprechen könnte.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 42 ] 그러므로 존경하는 청중 여러분, 피히테가 이런 방식으로 개입한 저 발전은 바로 세계의 정신적 인식, 정신적 삶의 과학인 것을 세상에 많이 주도록 소명받았다고 말해도 좋습니다. 그리고 이 독일적 본질과 하나 되어 자라나지 않은 이들이, 이 독일적 본질 속에서 자신들에게 알려지지 않은 무언가, 어떤 면에서 자신들에게 위험한 무언가를 예감할 수밖에 없다는 점을 이해할 수 있습니다. 다가가려 하지 않는 그러한 미지의 것 앞에서 양심의 가책이 생겨나고, 그것이 \"야만주의\" 같은 비난으로 표현됩니다. 그런데 언제나 그랬습니까? 이와 관련하여, 독일적 본질이 그 전체 발전 속에서 다른 민족들의 뛰어난 정신들에게 어떻게 작용했는지를 한 번 살펴보는 것은 진실로 흥미롭지 않을 수 없습니다.",
+      "de": "[ 42 ] Da dürfen wir sagen, meine sehr verehrten Anwesenden, jene Entwicklung, in die Fichte mit solcher Art eingegriffen hat, diese Entwicklung ist berufen, der Welt vieles zu geben gerade von dem, was geistige Erkenntnis der Welt ist, von dem, was Wissenschaft vom geistigen Leben ist. Und begreifen kann man es, meine sehr verehrten Anwesenden, dass diejenigen, die nicht verwachsen sind mit diesem deutschen Wesen, nicht anders können als etwas ihnen Unbekanntes in diesem deutschen Wesen [zu] ahnen, etwas, was ihnen in einer gewissen Beziehung gefährlich ist. Ein schlechtes Gewissen entwickelt sich solchem Unbekannten, dem man nicht nahetreten will, gegenüber, und es spricht sich aus in Vorwürfen wie dem des «Barbarentums». War das aber immer so? In dieser Beziehung ist es wahrhaftig nicht uninteressant, einmal zu sehen, wie deutsches Wesen in seiner ganzen Entwicklung auf hervorragende Geister anderer Nationen gewirkt hat.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 43 ] 우리 독일인 스스로 안에서 독일적 본질을 자기 말로 특징지어야 하는 것은 분명 […]한 일이 아닙니다. 물론 이 독일적 본질의 대변자들을 세워 놓는 것은 허용되어야 합니다. 그러나 오늘날 우리가 독일인들이 \"야만인\"이라는 말을 사방에서 듣는다면—이 \"야만주의\"라는 비난은 독일성만 조롱하는 것이 아니라 우리에게 적대적인 민족들의 정신적 대변자들 중 많은 이들도 사로잡고 있으므로—좀 더 평온했던 시절에 다른 민족들의 뛰어난 정신적 대변자들이 방금 암시된 원천들로부터 나온 독일적 본질에 대해 어떻게 생각했는지 한 번 살펴보는 것이 적절합니다. 무엇보다도 미국의 뛰어난 대변자인 에머슨을 지적하겠습니다. 그는 독일적 본질에 대해 다음과 같은 말을 했습니다:",
+      "de": "[ 43 ] Es ist ja gewiss nicht [unleserliches Wort], deutsches Wesen in uns Deutschen selbst charakterisieren zu sollen, wenn man dafür eigene Worte finden soll. Erlaubt selbstverständlich muss es sein, diejenigen hinzustellen, die die Repräsentanten dieses deutschen Wesens sind. Aber wenn wir heute vernehmen das Wort, die Deutschen seien «Barbaren», [und] von allen Seiten hören, dann ist es doch wohl angezeigt — weil dieser Vorwurf des «Barbarentums» nicht bloß das Deutschtum [verhöhnt], sondern weil er ergreift viele von denen, die auch, ich möchte sagen die geistigen Vertreter der uns feindlichen Nationalitäten sind —, da ist es angemessen, zu sehen einmal, was zu ruhigeren Zeiten hervorragende geistige Vertreter anderer Nationen über deutsches Wesen, so wie es [unleserliche Wörter], aus den Quellen, die eben angedeutet worden sind — gedacht haben. [Es sei auf] Emerson vor allen Dingen hingewiesen, den hervorragenden Vertreter Amerikas. Er sprach über deutsches Wesen die folgenden Worte aus:",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "quote",
+      "ko": "괴테가 자신의 온 민족과 공유하는 특히 한 가지 속성이 프랑스와 영국 대중의 눈에 그를 탁월한 인물로 만드니, 그것은 그에게서 모든 것이 오직 내적 진리에만 기초한다는 점이다.",
+      "de": "Eine [Eigenschaft vornehmlich, die Goethe mit seiner ganzen Nation gemein hat, macht ihn in den Augen des französischen wie des englischen Publikums zu einer ausgezeichneten, dass sich alles bei ihm nur auf die innere] Wahrheit basiert.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 44 ] 이 말들은 벨기에에서 프랑스인들 앞에서 독일어로 말해지지 않았고, 에머슨에 의해 영어로 말해졌습니다. 그는 이어서 말합니다:",
+      "de": "[ 44 ] Diese Worte sind nicht in deutscher Sprache in Belgien vor Franzosen ausgesprochen, [sondern] sie sind in englischer Sprache von Emerson ausgesprochen. Er sagt weiter:",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "quote",
+      "ko": "영국과 미국에서는 재능을 존중하지만, 그 재능이 자기 확신에 따라 어느 당파를 지지하거나 반대하는 활동을 하면 만족한다. 프랑스에서는 빛나는 생각을 보면 그것이 어디로 가려 하든 이미 황홀해한다. 그러나 이 모든 나라에서 재능 있는 사람들은 자기 재능이 미치는 만큼 글을 쓴다. 그들이 내놓는 것이 분별 있는 독자를 자극하고 품위에 어긋나는 것을 포함하지 않으면 충분한 것으로 여겨진다. 지면이 많을수록 즐겁고 유익하게 보낸 시간이 많아질 뿐이다. 독일 정신은",
+      "de": "In England und Amerika [respektiert man das Talent, allein man ist zufriedengestellt, wenn es für oder gegen eine Partei seiner Überzeugung nach tätig ist. In Frankreich ist man schon entzückt, wenn man brillante Gedanken sieht, einerlei wohin sie wollen. In all diesen Ländern aber schreiben begabte Männer, soweit ihre Gaben reichen. Regt, was sie vorbringen, den verständigen Leser an und enthält es nichts, was gegen den guten Ton anstößt, so wird es für genügend angesehen. So viel Spalten, so viel angenehm und nützlich verbrachte] Stunden. Der deutsche Geist",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 45 ] —에머슨이 영어로 이렇게 말합니다—",
+      "de": "[ 45 ] — das sagt Emerson in englischer Sprache —,",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "quote",
+      "ko": "독일 정신은 프랑스의 활달함도, 실용적인 것에 날카롭게 맞춰진 영국인의 이해력도, 끝으로 미국의 모험심도 지니지 않았으나, 그가 지닌 것은 사물의 외적 가상에 결코 머물지 않고 언제나 핵심 물음인 \"그것이 어디로 가려는가?\"로 되돌아가는 일종의 성실성(Probität)이다. 독일 대중은 작가에게 사물들 위에 서서 그것에 대해 솔직하게 말할 것을 요구한다. 정신적 활발함이 있다, 좋다. 그것은 무엇을 위해 나서는가? 그 사람의 견해는 무엇인가? 어디서?—그는 이 모든 생각을 어디서 얻었는가?",
+      "de": "der deutsche Geist besitzt weder [die französische Lebhaftigkeit noch das für das Praktische zugespitzte Verständnis der Engländer noch endlich die amerikanische Abenteuerlichkeit, allein, was er besitzt, ist eine gewisse Probität, die niemals beim äußerlichen Scheine der Dinge stehen bleibt, sondern immer wieder auf die Hauptfrage zurückkommt: «Wo will das hin?» Das deutsche Publikum verlangt von einem Schriftsteller, dass er über den Dingen stehe und sich einfach darüber ausspreche. Geistige Regsamkeit ist vorhanden, wohl an: Wofür tritt sie auf? Was ist des Mannes] Meinung? [Woher?] — woher hat er all diese Gedanken?»",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 46 ] 그리고 에머슨은 계속 말합니다:",
+      "de": "[ 46 ] Und weiter sagt Emerson:",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "영국인들은 개별적인 것만 볼 뿐, 인류를 더 높은 법칙에 따라 하나의 전체로 파악할 줄 모른다.",
+      "de": "Die Engländer [sehen nur das Einzelne, sie wissen die Menschheit nicht nach höheren Gesetzen als ein Ganzes aufzufassen.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "quote",
+      "ko": "독일인들은 유럽을 위해 사유한다.",
+      "de": "Die Deutschen denken für] Europa.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 47 ] 이것은 독일인이 한 말이 아닙니다. \"영국인들은 독일 정신의 깊이를 헤아리지 못한다\"고 에머슨이 영어로 말했습니다.",
+      "de": "[ 47 ] Das hat kein Deutscher gesagt: «Die Engländer ermessen die Tiefe des deutschen [Geistes] nicht», so sagt in englischer Sprache Emerson.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 48 ] 우리는 이러한 발언들로부터, 외적인 독일의 정치적 본질뿐만 아니라 독일 정신생활에 맞서 이미 발전했고 앞으로도 더욱 발전할 적대감이 어디에 놓여 있는지를 봅니다. 독일 정신생활은 방어되어야 하며, 그것을 방어할 방법과 무기를 알아야 합니다. 에머슨은 이어서 말합니다:",
+      "de": "[ 48 ] Wir sehen aus solchen Aussprüchen, worin das Gegnerische liegen muss, das sich schon entwickelt hat und immer mehr entwickeln wird, nicht nur gegen äußeres deutsches politisches Wesen, sondern gegen deutsches Geistesleben. Deutsches Geistesleben muss verteidigt werden, und die Methoden muss man kennen, die Waffen muss man kennen, mit denen es zu verteidigen ist. Emerson sagt weiter:",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "quote",
+      "ko": "이러한 이유로 고차원적 대화에서 쓰이는 구별 개념들은 모두 독일 기원이다.",
+      "de": "Aus diesem Grunde sind die in der [höheren Konversation gebräuchlichen Unterscheidungsbegriffe alle deutschen] Ursprungs.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이로써 그는 이 독일적 본질이 다른 민족들에게 왜 그토록 섬뜩한지 그 이유를 제시합니다. 높은 정신적 직관에 속하는 구별 개념들을 창조해야 했던 것이 바로 이 독일적 본질의 독일적 기원이기 때문입니다. 그러나 독일적 본질은 이 구별 개념들을 방어해야 할 것입니다.",
+      "de": "[ 49 ] Damit gibt er den Grund an, warum dieses deutsche Wesen den anderen Völkerschaften so unheimlich ist, weil die deutschen Ursprünge dieses [deutschen] Wesens für das, was höhere geistige Anschauung ist, die Unterscheidungsbegriffe zu schaffen hatten. Deutsches Wesen wird aber diese Unterscheidungsbegriffe zu verteidigen haben.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "quote",
+      "ko": "예리함과 박학함으로 칭송받는 영국인과 프랑스인들이 자신의 연구와 입장을 일종의 피상성으로 바라보며, 그들의 개인적 성격이 그들이 파악한 것이나 그것을 표현하는 방식과 그리 깊은 연관을 맺지 않는 반면, 괴테는",
+      "de": "Während die ihres Scharfsinns [und ihrer Gelehrsamkeit wegen mit Auszeichnung genannten Engländer und Franzosen ihr Studium und ihren Standpunkt mit einer gewissen Oberflächlichkeit ansehen, und ihr persönlicher Charakter mit dem, was sie ergriffen haben, und mit der Art, wie sie sich darüber ausdrücken, in nicht allzu tiefem Zusammenhange steht], spricht Goethe,",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 50 ] —그리고 여기서도 괴테만이 아니라 독일 민족의 머리와 내용을 뜻합니다—",
+      "de": "[ 50 ] — und wiederum nicht Goethe allein, sondern er meint das Haupt und den Inhalt der deutschen Nation —,",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "재능이 있어서가 아니라, 진리가 그의 영혼 속에 빛줄기를 모아 그로부터 빛나기 때문에 말한다.",
+      "de": "[nicht, weil er Talent hat, sondern die Wahrheit konzentriert ihre Strahlen in seiner Seele und leuchtet] heraus [aus ihr].",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 51 ] 에머슨은 독일 민족의 머리인 괴테에게서 진리가 그의 영혼으로부터 빛나고 진리가 그 영혼 속에 빛줄기를 모은다고 봅니다.",
+      "de": "[ 51 ] So meint Emerson, Goethe, das Haupt der deutschen Nation, die Wahrheit leuchtet aus Goethes Seele heraus und die Wahrheit konzentriert sich mit ihren Strahlen in dieser Seele.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "quote",
+      "ko": "그는 최고 수준으로 현명하며, 비록 그의 지혜가 종종 그의 재능에 의해 가려진다 해도 그러하다. 그가 말하는 바가 아무리 탁월해도, 그는 거기서 훨씬 더 나은 무언가를 염두에 두고 있다. […] 그는 진리와의 교제에서 비롯되는 그 두려움을 불러일으키는 독립성을 지니고 있다.",
+      "de": "Er ist weise im höchsten Grade, [mag auch seine Weisheit ‚oftmals durch sein Talent verschleiert werden. Wie vortrefflich das ist, was er sagt, er hat etwas im Auge dabei, das noch besser ist.] [...] [Er hat jene furchterweckende Unabhängigkeit, die aus dem Verkehr mit der Wahrheit entspringt.]",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 52 ] 이 두려움을 불러일으키는 독립성이 다른 이들에게 주는 인상은, 다른 이들 안에 이 두려움을 불러일으키는 독립성으로부터 스스로를 구해 내려는 반응을 낳습니다. 그것은 \"야만주의\"라는 비난을 낳습니다. 물론 이렇게 말할 수도 있을 것입니다. 그것은 오래전 일이고, 에머슨은 19세기 전반기에 이 말을 썼으며, 괴테·피히테·실러가 이 민족의 실체 속으로 흘러들었던 그 시절 이후 독일인들이 얼마나 타락했는지가 오늘날 분노에 차서 우리 귀에 거듭 쏟아져 들어오고 있다고 말입니다.",
+      "de": "[ 52 ] Der Eindruck dieser furchterweckenden Unabhängigkeit auf andere, das erzeugt in anderen gewiss das, mit dem sie sich retten wollen vor dieser furchterregenden Unabhängigkeit. Es erzeugt den Vorwurf des «Barbarismus». Was man sagen könnte: Das ist lange her, Emerson habe diese Worte geschrieben in der [ersten] Hälfte des neunzehnten Jahrhunderts und das wird uns ja im Grunde mit Wut immer wiederum in die Ohren hineingetan, wie die Deutschen hinuntergekommen seien seit jenen Zeiten, in denen Goethe, in denen Fichte, in denen Schiller eingeflossen sind in diese Volkssubstanz.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 53 ] 자, 만약 현재 전쟁이 발발하기 그리 오래지 않아 한 영국 학자가 쓴 다른 말들이 없다면 그것이 그럴듯하게 들릴 것입니다. 북잉글랜드의 한 도시에서 학자 허퍼드가 한 이 말들은, 그 자신이 말하듯 영국의 신문 집필 대중에게 독일적 본질 속에 깃든 것을 일깨워 주기 위해 한 말이었습니다. 전쟁 얼마 전 영국에서 그 학식 있는 정신이 한, 제가 곧 여러분께 읽어 드릴 이 말들에 대해 영국의 신문 집필 대중이 어떻게 생각하는지는 오늘날 영국 신문에서 보시는 바를 통해 잘 아실 것입니다. 허퍼드는 말합니다:",
+      "de": "[ 53 ] Nun, das klänge wahr, wenn wiederum [es nicht] andere Worte [gäbe], die ein englischer Gelehrter geschrieben hat nicht lange vor dem Ausbruch des gegenwärtigen Krieges. In einer nordenglischen Stadt waren diese Worte von Herford, dem Gelchrten, gesprochen, weil er mit seinen Worten, wie er sagt, das englische zeitungsschreibende Publikum aufmerksam machen wollte auf das, was im deutschen Wesen ruht. Nun, was das zeitungsschreibende englische Publikum von den Worten [hält], die ich Ihnen gleich verlesen werde, die gesprochen worden sind nicht lange vor dem Krieg in England von dem gelehrten Geist, das wissen Sie ja aus dem, was Sie heute in englischen Zeitungen finden. Herford sagt:",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "quote",
+      "ko": "데카르트와 뉴턴의 동포들 가운데 크게 축복받은 소수에게는",
+      "de": "Der hochbegünstigten Auslese unter [Descartes’ und Newtons] Landsleuten",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 54 ] —즉 프랑스인과 영국인을 뜻합니다—",
+      "de": "[ 54 ] — damit meint er also die Franzosen und Engländer —",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "quote",
+      "ko": "과학의 정신이 의심할 여지 없이 알려져 있었으나, 지식을 향한 열정적 충동은 근대 유럽에—만약 가르쳐졌다면—무엇보다도 수천 명의 독일 탐구자들에 의해 가르쳐졌다.",
+      "de": "war der Geist der Wissenschaft fraglos bekannt; aber der leidenschaftliche Drang nach Wissen wurde dem modernen Europa, falls überhaupt, vor allem durch [Tausende von deutschen] Forschern gelehrt",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 55 ] —[…]가 아니라 영국에서 영어로 말해졌습니다.",
+      "de": "[ 55 ] —, nicht in [unleserliches Wort], gesprochen in England in englischer Sprache.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "quote",
+      "ko": "상상력, 감정, 의지가 이성 곁에서 혹은 이성을 넘어 경청될 권리를 주장했고, 그 변혁적 압력 아래 우주는 더 깊고 더 넓고 더 경이로워졌다. 비합리적인 것이 깨달음의 원천으로 인정받았고, 어린아이와 꽃으로부터 지혜를 길어 올렸으며, 과학·철학·시학이 서로 가까워졌다.",
+      "de": "Die Einbildungskraft, [das Gefühl, der Wille machten ihr Recht neben der Vernunft oder über sie hinaus gehört zu werden geltend, und unter ihrem umgestaltendem Druck wurde das Weltall tiefer, weiter und wundervoller. Das Irrationale] wurde [als eine Quelle der Erleuchtung] anerkannt; [Weisheit wurde vom Kinde und der Blume geholt; Wissenschaft, Philosophie und Dichtung kamen einander nahe.]",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 56 ] —영국인이 그렇게 말했습니다. […]이 말한 것과 비교해 보십시오.",
+      "de": "[ 56 ] — so der Engländer, vergleichen wir es mit dem, was die [unleserliche Wörter] gesagt haben.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "quote",
+      "ko": "우리 영국에서는",
+      "de": "Bei uns in England",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 57 ] —영국인이 영어로 이렇게 말합니다—",
+      "de": "[ 57 ] — so sagt der Engländer in englischer Sprache —",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "quote",
+      "ko": "상상력의 이러한 부활이 고귀한 시학을 낳았으나 과학과 철학은 거의 건드리지 못했다. 전체 시대를 이해하는 열쇠 중 하나는, 영국과 프랑스에서는 시적·철학적·과학적 운동이 대체로 분리된 수로를 따라 흘렀던 반면, 독일에서는 그것들이 서로 닿고 완전히 하나로 녹아들었다는 사실이다. 워즈워스는 노래했고 벤담은 계산했으나, 헤겔은 시학의 천재를 자신의 논리학 그물 안에 붙잡았고, 발견하고 설명하는 사유와 새로운 것을 낳는 상상력은 괴테의 천재 안에서 풍요로운 조화를 이루며 함께 작용했다.",
+      "de": "[schuf diese Wiederbelebung der Einbildungskraft eine edle Dichtung, ließ jedoch die Wissenschaften und die Philosophie fast unberührt. Einer der Schlüssel zum Verständnis der ganzen Periode ist die Tatsache, dass, während in England und Frankreich die poetischen, philosophischen und wissenschaftlichen Bewegungen größtenteils in getrennt liegenden Kanälen dahinflossen, sie in Deutschland] einander berührten und [oder] völlig ineinander aufgingen. [Wordsworth sang und Bentham rechnete;] Hegel [aber fing den Genius der Dichtung im Netz seiner Logik; und der Gedanke, welcher entdeckt und erklärt, und die Einbildungskraft, welche Neues hervorbringt, sie wirkten in fruchtbarer Harmonie zusammen in dem Genius] Goethes.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "[ 58 ] 그리고 전쟁 직전 그 영국인은 이어서 말합니다:",
+      "de": "[ 58 ] Und weiter von dem Engländer kurz vor dem Krieg:",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "quote",
+      "ko": "다사다난했던 생애의 끝에 선 파우스트 속에서 우리는 오늘날의 독일, 곧 쉼 없고 대담한 의지와 행위의 독일이 예고된 것을 보며, 국가와 민족성을 종속적이고 때로 해로운 이상으로 여겼던 위대한 세계시민이 그럼에도 불구하고 독일 제국의 창건자인 비스마르크 곁에서 독일 제국의 최고 시인이라는 흔들리지 않는 자리를 차지하는 이유를 더욱 잘 이해할 수 있다.",
+      "de": "Im Faust [am Schluss seines vielbewegten Lebens sehen wir das heutige Deutschland vorgebildet, das Deutschland rastlos-kühnen Wollens und Handelns, und wir können umso besser verstehen, weshalb der große Weltbürger, in dessen Augen Staat und Volkstum untergeordnete und manchmal schädliche Ideale waren, dennoch seine unangreifbare Stelle als der höchste Dichter des Deutschen] Reiches [neben Bismarck,] seinem Schöpfer, behauptet.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[ 59 ] 그리고 독일적 본질을 특징짓는 똑같은 영국인이 벨기에에서 프랑스 청중 앞에서가 아니라 영국에서 영어로 한 격언이 있습니다. \"이것들, 곧 참됨(wahr), 철저함(gründlich), 성실함(treu)을 가리키는 단어들보다 민족적 윤리의 수액에 더 깊이 젖어 있는 독일어 단어는 없다.\"",
+      "de": "[ 59 ] Und ein Diktum, aber nicht in Belgien vor französischem, sondern in England in englischer Sprache gesprochen ist von demselben deutsches Wesen charakterisierenden Engländer: «Keine deutschen Wörter sind tiefer [mit dem Saft nationaler Ethik durchtränkt als die, welche diese Dinge bezeichnen: wahr, gründlich, treu.]».",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 60 ] 전쟁 얼마 전 해협 건너편에서 우리에게 그렇게 울려 퍼졌습니다. 그런데 독일 대포가 불쾌하다거나 불가피하게 치러지는 전쟁이 비사회적이라는 이유로 독일인들이 \"야만인\"이라고 말하는 자는, 방금 이 사람이 머리로는 가장 고귀한 생각을 하고 가슴으로는 가장 고귀한 감정을 품는다고 말해 놓고는, 그가 분명 손을 쓸 것이기 때문에 난폭한 자라고 주장하는 셈입니다. 그러한 판단은 터무니없으며, 어떤 궤변도 그러한 판단을 구제해 줄 수 없습니다.",
+      "de": "[ 60 ] So tönte es kurze Zeit vor dem Krieg von jenseits des Kanals zu uns herüber. Derjenige der dann sagt — weil eben die deutschen Kanonen unangenehm sind oder der notwendig geführte Krieg nicht sozial ist — die Deutschen seien «Barbaren», der muss behaupten, dass, nachdem er eben gesagt hat, dieser Mensch erzeuge in seinem Kopf die edelsten Gedanken, in seinem Herzen die edelsten Gefühle, sei [ein] Grobian, weil er werde bestimmt seine Hände gebrauchen. Abgeschmackt ist ein solches Urteil, und kein Sophismus kann über ein solches Urteil hinweghelfen.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "[ 61 ] 그리고 똑같은 영국인은 언론인들을 교육하기 위해 했다는 그 강연들에서 이어서 말했습니다:",
+      "de": "[ 61 ] Und derselbe Engländer sagte weiter in jenen Vorträgen, die er, wie gesagt, zum Unterricht der Publizisten gehalten hat:",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "quote",
+      "ko": "전반적으로 볼 때 독일 제국의 수립이 세계 평화에 기여했다는 것은 의문의 여지가 없다. 이 선언은 현재의 사건들 외에는 아무것도 알지 못하고 역사를 끊임없이 변하는 눈부신 활동사진(시네마토그래프)으로만 여기는 이들에게는 이상하게 보일 것이다. 그러나 역사는 그 이상이어야 한다. 역사에는 과거의 빛을 현재의 혼란스러운 소용돌이 위에 비추는 일이 어울리며, 그 더 높은 빛 속에서 모욕적으로 보이는 것들이 자연스러운 모습을 띠게 될 것이다. 왜냐하면 과거를 돌아보면, 우리 조상들은 오늘날 가장 거친 소란꾼들이 독일을 두려워하는 것보다 훨씬 더 큰 두려움으로 프랑스를 바라보았음을 발견하기 때문이다.",
+      "de": "[Im Ganzen und Großen ist es außer Frage, dass die Errichtung des Deutschen Reiches dem Frieden der Welt förderlich gewesen ist. Diese Erklärung wird denen] seltsam erscheinen, die von nichts [etwas wissen, als von den Ereignissen der Gegenwart, und für welche die Geschichte nichts anderes ist, als ein ewig sich verändernder, blendender] Kinematograf. [Die Geschichte sollte aber doch etwas mehr sein. Ihr ziemt es, das Licht der Vergangenheit auf der Gegenwart wirres Getriebe scheinen zu lassen, und in jenem höheren Licht werden Dinge, welche verletzend erscheinen, ein natürliches Ansehen gewinnen. Denn wenn wir in die Vergangenheit blicken, so finden wir, dass unsere Vorfahren Frankreich mit weit größerer Furcht betrachteten, als die wildesten Lärmschläger heute Deutschland] fürchten.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 62 ] 전쟁 발발 얼마 전 해협 건너편에서 그렇게 울려 퍼졌습니다.",
+      "de": "[ 62 ] Kurze Zeit vor dem Ausbruch des Krieges tönte das von jenseits des Kanals herüber.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "quote",
+      "ko": "그리고 우리 조상들의 두려움은—",
+      "de": "Und die Furcht unserer Voreltern —",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "[ 63 ] 프랑스에 대한 두려움을 뜻합니다—",
+      "de": "[ 63 ] die Furcht vor Frankreich meint er —",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "quote",
+      "ko": "충분한 근거가 있었다. […] 요컨대 모든 것을 종합해 보면, 독일 제국의 건국은 유럽에 이익이 되었고 따라서 영국에도 이익이 되었음을 보여 줄 수 있다.",
+      "de": "[hatte ihren guten Grund.] [...] Es lässt sich also, [um alles zusammenzufassen], zeigen, [dass die Gründung des Deutschen Reiches ein Gewinn für Europa gewesen ist, und deshalb auch für] Großbritannien.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "[ 64 ] —영국인이 그렇게 말합니다—",
+      "de": "[ 64 ] — so sagt der Engländer —",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "quote",
+      "ko": "왜냐하면 1866~1871년의 사건들은 그때까지 무방비 상태였던 유럽의 중심부를 겨냥한 약탈 전쟁의 가능성을 영원히 끝장냈고, 이로써 지난 수세기 동안 프랑스를 그토록 자주 잘못된 길로 유혹했던 전쟁의 유혹을 제거했으며, 독일 민족이 그때까지 위축되어 있던 정치적 능력을 발전시킬 수 있게 해 주었고, 40년 동안 평화를 유지한 새로운 유럽 체제를 안전한 토대 위에 세우는 데 기여했기 때문이다. 이 축복은 독일의 통일이 영국이 온갖 피와 돈을 쏟고도 결코 이룰 수 없었던 일, 곧 큰 전쟁이 모든 모험 중 가장 위험한 것이 되도록 힘의 균형을 그토록 단호하게 확보하는 일을 단번에 이루어 냈다는 사실에서 비롯되었다.",
+      "de": "Denn die Ereignisse [der Jahre 1866–1871 machen ein für alle Mal der Möglichkeit, Raubkriege gegen die bis dahin unbeschützte Mitte von Europa zu unternehmen, ein Ende, und beseitigten damit eine Lockung zum Kriege, welche in früheren Jahrhunderten Frankreich so oft auf falsche Bahnen gelockt hatte, sie setzten das deutsche Volk instand, seine bis dahin verkümmerten, politischen Fähigkeiten zu entwickeln, und sie halfen dazu, auf sicherer Grundlage ein neues, europäisches System zu errichten, welches] vierzig Jahre lang den Frieden erhalten hat. Dieser Segen ergab sich aus der Tatsache, [dass die deutsche Einheit auf einen Schlag zustande brachte, was Großbritannien trotz all seines Aufwandes von Blut und Geld nie hatte] bewirken können, nämlich das Gleichgewicht [der Kräfte] in so entschiedener Weise [zu sichern, dass ein großer Krieg zum gefährlichsten aller] Wagnisse wurde.",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "[ 65 ] 영국의 용기가 이것을 이 역사적 고찰의 결과로 여긴다면—비록 현재에는 […] 스스로 그렇게 말하지 않겠지만—오늘날 독일적 본질에 대해 지껄이고 떠드는 모든 것은 [속기록 누락] 그가 \"전반적으로 볼 때 독일 제국의 수립이 세계 평화에 기여했다는 것은 의문의 여지가 없다. 이 선언은 현재의 사건들 외에는 아무것도 알지 못하고 역사를 끊임없이 변하는 눈부신 활동사진으로만 여기는 이들에게는 이상하게 보일 것이다\"라고 지적한 바에 속합니다. 오늘날 사람들은 마치 현재에 대해 아무것도 알 필요가 없다고 믿는 것처럼 보입니다. 그리고 그는 1914년 이래 일어난 모든 일을 이해하라고 상기시킵니다.",
+      "de": "[ 65 ] Wenn das der Mut Englands hält für das Ergebnis dieser geschichtlichen Betrachtung, dann spricht man wohl auch in seinem Sinne — wiewohl er das nicht selbst sagen wird, weil in der Gegenwart wie man sagt [Lücke im Stenogramm] —, dann ist all das, was heute geschwätzt und gefaselt wird über deutsches Wesen /Lücke im Stenogramm]. Zu dem gehört, was er bezeichnet /Lücke im Stenogramm]: «[Im Ganzen und Großen ist es außer Frage, dass die Errichtung des Deutschen Reiches dem Frieden der Welt förderlich gewesen ist.] Diese Erklärung wird denen seltsam [erscheinen, die von nichts etwas wissen als von den Ereignissen der Gegenwart, und] denen [für welche] [die Geschichte nichts anderes ist als ein ewig sich verändernder blendender] Kinematograf.» Erscheint es doch wahrhaftig heute so, als ob die Leute glauben, sie bräuchten nichts zu wissen über die Gegenwart. Und er erinnert [daran] zu verstehen, all das, was seit 1914 geschehen ist.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "[ 66 ] 인류 역사에서 여러분의 눈길을 끌었을 이름인 홀데인 경은 자신의 강연 인쇄본에 서문을 썼습니다. 그리고 홀데인은 이 서문에 이렇게 썼습니다:",
+      "de": "[ 66 ] [Lord] Haldane, ein Name der Ihnen /unleserliches Wort] aufgefallen ist in der Menschheitsgeschichte, er hat eine Vorrede geschrieben zu dem Druck seiner Vorlesung. Und Haldane schrieb in dieser Vorrede:",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "quote",
+      "ko": "독일의 정신적·정치적 삶의 흐름의 원천은 종교개혁에 있다. 그러나 18세기 말과 19세기 초에 세계사에서 유일무이한 흐름이 흐르기 시작하여 그때 이래 줄곧 특징적으로 이어져 왔다. 고대 그리스 시대 이래 세계는 정치가의 삶과 사상가의 삶이 이토록 긴밀하게 융합된 광경을 본 적이 없다. 오늘날 독일의 정신은 고도로 구체적이고 실용적이다.",
+      "de": "[Die Quelle des Stromes seines geistigen wie politischen Lebens liegt in der Reformation. Am Ende des achtzehnten und zu Beginn des neunzehnten Jahrhunderts aber begann eine in der Weltgeschichte einzige Strömung in einer Weise zu fließen, die seit jener Zeit so ununterbrochen wie charakteristisch gewesen ist. Seit den Tagen des alten Griechenlands hat die Welt kein solches Schauspiel engster Verschmelzung des Lebens des Staatsmannes mit dem des Denkers geschen. Der Geist des heutigen Deutschlands ist in hohem Maße konkret] praktisch.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "[ 67 ] 그리고 그는 왜 이것을 썼는지 덧붙였습니다:",
+      "de": "[ 67 ] Und dann setzte er hinzu, warum er dies schrieb:",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "quote",
+      "ko": "참된 지식의 영향력만이 불신의 구름을 몰아내고, 실제로는 우리 중 누구도 염두에 두지 않은 공격에 대비해 무장해야 하는 짐으로부터 우리를 해방시킬 수 있다.",
+      "de": "Der Einfluss wahrer Kenntnis [kann allein des Misstrauens Wolken verscheuchen und uns von der Last befreien, uns gegen Angriffe zu rüsten, die in Wirklichkeit keiner von uns im] Sinne hat.",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "[ 68 ] 존경하는 청중 여러분, 다른 민족의 뛰어난 사람들이 다른 시대에 독일적 본질에 대해 내린 이러한 판단들의 특징을 몇 마디로 다 담기는 어려울 것입니다. 오늘날 세상에서 독일 정신생활에 가해지는 모든 침해와 공격, 그리고 독일 정신생활이 맞서 방어해야 할 바를 느낄 수 있을 뿐입니다. 예를 들어 우리는 프랑스어로 글을 쓰고 독일에서 특별히 인정받았던 벨기에의 뛰어난 정신 모리스 마테를링크가 자신이 말하는 독일의 \"야만주의\"에 대해 가장 쓰라린 비난을 퍼붓고, 거리의 헛소리꾼들 사이에 완전히 섞여 들어 오직 거리에나 어울리는 말들로 이른바 독일의 \"야만성\"을 운운하는 모습을 겪어야 했습니다.",
+      "de": "[ 68 ] Meine sehr verehrten Anwesenden, es ist vielleicht nicht mit wenigen Worten dasjenige zu umfassen, was charakteristisch ist für diese Urteile, die hervorragende Menschen anderer Nationen über deutsches Wesen in anderen Zeiten gefällt haben. Man kann nur empfinden all dasjenige, was auch an Übergriffen und Attacken gegenüber deutschem Geistesleben heute in der Welt liegt und wogegen sich auch deutsches Geistesleben zu verteidigen hat. Haben wir es ja zum Beispiel doch erleben müssen, dass ein hervorragender Geist Belgiens, der seine Worte in französischer Sprache geschrieben hat, der ganz besonders anerkannt worden ist in Deutschland, dass Maurice Maeterlinck die bittersten Vorwürfe dem, wie er sagt, deutschen «Barbarismus» gemacht hat, dass er ganz und gar sich gemischt hat unter die Faselhänse der Straße und Worte gebraucht hat vom sogenannten deutschen «Barbarentum», die einzig und allein dieser Straße würdig sind.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "[ 69 ] 그러나 마테를링크의 동포, 그와 같은 언어로 글을 쓴 또 다른 사람의 말을 들어 봅시다. 그는 자신이 독일적 본질, 그것이 가장 깊이 드러난 곳—예를 들어 노발리스—로부터 어떤 영향을 받았는지 특징짓고자 합니다. 이 프랑스어권 벨기에인, 마테를링크의 동포—그가 마테를링크와 얼마나 가까운지 곧 보게 될 것입니다—는 노발리스가 독일적 본질로부터 창조한 것과 같은 것을 자기에게 작용하게 두면, 이 영혼 존재 노발리스의 의미를 특징지을 말을 유럽에서는 정말로 찾을 수 없다고 말합니다. 셰익스피어나 소포클레스가 인물들을 행동하게 할 때 그들은 지상의 인간들이 관심을 갖는 인간사를 다룹니다. 그러나 노발리스는 독일적 본질의 깊이로부터, 만약 천사 존재들, 우주적 존재들이 지상으로 내려온다고 생각할 때 지상의 인간들뿐만 아니라 그들도 관심을 가질 무언가를 창조했습니다. 그들에게 흥미로울 무언가를 내놓고자 한다면 셰익스피어나 소포클레스를 들고 가서는 안 됩니다. 그것은 그들에게 의미가 없으며, 다른 정신적·에테르적 세계들에도 의미를 지니는 영원의 원천이 그토록 깊이 각인된 노발리스의 글 같은 것을 들고 가야 합니다. 그리고 마테를링크의 이 동포는 노발리스 영혼의 영원하고 직조하는 것으로부터 자신이 받은 것에 대해 이렇게 말합니다:",
+      "de": "[ 69 ] Aber hören wir — ich will /unleserliches Wort] einmal sagen — einen Landesgenossen von Maeterlinck, einen anderen, der in derselben Sprache geschrieben hat wie er. Der will charakterisieren, welchen Einfluss er erfahren hat unter anderem auch vom deutschen Wesen, da wo es am tiefsten in die Erscheinung getreten ist, zum Beispiel bei Novalis: Dieser französische Belgier, ich will sagen, dieser Landesgenosse Maeterlincks — wir werden gleich sehen, wie nahe er Maeterlinck steht —, er sagt, wenn man so etwas, wie es Novalis geschaffen hat aus dem deutschen Wesen heraus, auf sich wirken lässt, kann man sagen, man findet in Europa wirklich gar keine Worte, um die Bedeutung dieses Scelenwesens Novalis zu charakterisieren. Man muss die Worte in folgender Weise prägen, wenn Shakespeare dieses oder anderes geschrieben hat: [Wenn Shakespeare oder] Sophokles [ihre Figuren handeln lassen,] so beschäftigen sie sich mit Menschheitsangelegenheiten, die die Menschen auf der Erde interessieren. Novalis hat aus der Tiefe des deutschen Wesens etwas geschaffen, wofür sich nicht allein Menschen auf der Erde interessieren müssen, wenn man denken würde, dass Engelwesen, kosmische Wesenheiten, hinunterstiegen auf die Erde. Und wenn man ihnen etwas bieten wollte, was sie interessieren würde, darf man nicht kommen mit Shakespeare [oder] Sophokles. Das hat für sie keine Bedeutung, da muss man kommen mit etwas, was so mit den Quellen des Ewigen — das auch Bedeutung hat für andere geistige, ätherische Welten — geprägt ist wie das, was Novalis geschrieben hat. Und was macht dieser Landesgenosse Maeterlincks, wenn er so spricht von dem, was er von dem Ewigen, Webenden der Seele Novalis empfangen hat:",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "quote",
+      "ko": "그러나 그가 다른 증거를 필요로 한다면, 그녀는 그를 작품이 거의 침묵에 닿아 있는 이들 가운데로 이끌 것이다.",
+      "de": "Wenn er aber [anderer Beweise bedürfte, so würde sie ihn unter die führen, deren Werke fast an Schweigen rühren.]",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "[ 70 ] 침묵에 닿아 있다는 것은 언어의 말로는 말해야 할 것을 표현할 수 없기 때문입니다.",
+      "de": "[ 70 ] An Schweigen meint er, weil die Worte der Sprache nicht ausdrücken können, was man zu sagen hat.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "quote",
+      "ko": "그녀는 어떤 이들이 자기 육체의 작은 몸짓에는 신경 쓰지 않고 오직 그녀 자체를 위해 그녀를 사랑했던 왕국의 문을 열 것이다. 그들은 함께 의식이 한 단계 고양되는 외로운 고원으로 올라갈 것이며, 그곳에서는 자기 자신에 대한 불안으로 가득 찬 모든 이들이 현상 세계를 우리의 더 높은 세계들과 연결하는 거대한 고리를 주의 깊게 배회한다. 그녀는 그와 함께 인류의 경계로 갈 것이다. 왜냐하면 인간이 끝나는 것처럼 보이는 지점에서 아마도 인간이 비로소 시작되며, 인간의 가장 본질적이고 무궁무진한 부분은 오직 비가시적인 것 속에만 있어서 거기서 인간은 끊임없이 깨어 있어야 하기 때문이다. 오직 이 높이에서만 영혼이 승인할 수 있는 생각들과, 영혼을 닮고 영혼 자신만큼이나 위엄 있는 표상들이 존재한다. 거기서 인류는 한순간 군림했으며, 이 희미하게 빛나는 봉우리들은 어쩌면 정령의 왕국에 지구를 알리는 유일한 빛일 것이다. 그 반사광은 진실로 우리 영혼의 색을 띤다. 우리는 정신과 육체의 열정들이 낯선 이성의 눈에는 종소리의 탄식처럼 보일 것임을 느끼지만, 내가 말하는 이 사람들은 자신들의 작품 속에서 열정이라는 작은 마을을 벗어나 지상의 공동체에 속하지 않는 이들에게도 가치 있는 것들을 말했다.",
+      "de": "[Sie würde die Pforte des Reiches öffnen, wo einige sie um ihrer selbst willen liebten, ohne sich um die kleinen Gebärden ihres Körpers zu bekümmern. Sie würden zusammen auf die einsamen Hochflächen steigen, wo das Bewusstsein sich um eine Stufe erhebt, und wo alle, welche die Unruhe über sich selbst erfüllt, aufmerksam den ungeheueren Ring umschweifen, der die Erscheinungswelt mit unseren höheren Welten verknüpft. Sie würde mit ihm zu den Grenzen der Menschheit gehen; denn an dem Punkte, wo der Mensch zu enden scheint, fängt er wahrscheinlich erst an, und seine wesentlichsten und unerschöpflichsten Teile befinden sich nur im Unsichtbaren, wo er unaufhörlich auf seiner Hut sein muss. Auf diesen Höhen allein gibt es Gedanken, welche die Seele billigen kann, und Vorstellungen, die ihr ähneln, und die so gebieterisch sind, wie sie selbst. Dort hat die Menschheit einen Augenblick geherrscht und diese schwach erleuchteten Spitzen sind vielleicht die einzigen Lichter, welche die Erde im] Geisterreiche ankündigen. [Ihr Widerschein hat fürwahr die Farbe unserer Seele. Wir empfinden, dass die Leidenschaften des Geistes und des Körpers in den Augen einer fremden Vernunft den Klagen von Glocken gleichen würden; aber die Menschen, von denen ich rede, sind in ihren Werken aus dem kleinen Dorfe der Leidenschaften herausgekommen, und haben Dinge gesagt, die auch denen von] Wert sind, [die nicht zur irdischen] Gemeinde [zählen.]",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "[ 71 ] 자, 존경하는 청중 여러분, 저는 말씀드렸듯이 마테를링크와 가까운 한 인물의 이 말들로 여러분을 잠시 붙들어 두었습니다. 이 인물이 느끼는 바를 생각해 볼 때, 이 영혼이 최근 모리스 마테를링크가 독일적 본질에 대해 감히 내뱉은 말을 들었다면 다음과 같은 말을 했으리라 믿어도 좋을 것입니다:",
+      "de": "[ 71 ] Nun, meine sehr verehrten Anwesenden, ich habe Sie mit diesen Worten einer Persönlichkeit — wie gesagt, die Maeterlinck nahesteht — eine Weile beschäftigt. Man darf glauben, dass dasjenige, was diese Persönlichkeit fühlt, sie die Worte hätte aussprechen können — als sie hörte, was Maurice Maeterlinck über deutsches Wesen sich zu sagen anmaßte in jüngster Zeit —, sie die Worte hätte aussprechen können, diese Seele:",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "quote",
+      "ko": "진실로 자기 영혼에 묻고, 영혼을 둘러싼 쓸모없는 고함꾼들 한가운데서 영혼의 연약한 어린아이 목소리를 듣는 것은 어려운 일이다.",
+      "de": "In Wahrheit ist [es schwer, seine Seele zu befragen, und ihre schwache Kinderstimme inmitten der unnützen] Schreier zu vernehmen, die sie umgeben.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "[ 72 ] 그러나 존경하는 청중 여러분, 저는 여러분을 잠시 속였을 뿐입니다. 제가 노발리스에 대해 여러분께 읽어 드린 말을 한 사람은 바로 마테를링크 자신입니다. 그리고 쓸모없는 고함꾼들에 대해 말한 사람도 역시 마테를링크 자신입니다. 독일 \"야만인\"이라는 발언의 기저에 어떤 심성이 놓여 있는지 판단을 내리는 것은 아주 사소한 일입니다.",
+      "de": "[ 72 ] Aber, meine sehr verehrten Anwesenden, ich habe Sie nur eine Weile, ich möchte sagen /unleserliches Wort] mystifiziert. Der, der das sagt, was ich Ihnen vorgelesen habe über Novalis, ist nämlich Maeterlinck selbst. Und derjenige, der von den unnützen Schreiern gesprochen hat, ist ebenso Maeterlinck selbst. Es ist /unleserliches Wort] Kleinigkeit, sich ein Urteil über die Gesinnung zu bilden, welche zugrunde liegt dem Ausspruch von den deutschen «Barbaren».",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "[ 73 ] 존경하는 청중 여러분, 이미 1870년에 독일인 다비트 프리드리히 슈트라우스가 《예수의 생애》의 저자 르낭과 출판된 서신 교환을 했습니다. 당시 그 프랑스인은 독일이 이미 1870년 전쟁으로 프랑스를 덮쳤던 바로 그 시기에 독일적 본질에 대해 기이한 말들을 했습니다. 르낭은 자신이 나이가 든 뒤에야 독일 정신생활을 알게 되었음을 지적했습니다. 독일 정신생활에 있는 것을 르낭 자신의 말로 여러분의 영혼 앞에 세워 보겠습니다:",
+      "de": "[ 73 ] [Unleserliches Wort], meine sehr verehrten Anwesenden, es war im Jahre 1870 schon, da führte der Deutsche [David Friedrich] Strauß, seinen gedruckten Briefwechsel mit Renan, dem Schreiber [von] «Das Leben Jesu». Merkwürdige Worte hat damals der Franzose gesprochen über deutsches Wesen, er sprach sie in der Zeit selbst, als Deutschland Frankreich mit [dem] Krieg von 1870 schon überzogen hatte. Renan machte darauf aufmerksam, dass er in späterem Lebensalter erst mit deutschem Geistesleben sich bekannt gemacht hat. Das, was im deutschen Geistesleben /unleserliches Wort] ist, möchte ich mit den Worten Renans selbst vor Ihre Seele führen:",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "[ 74 ] \"독일은\"—르낭은 말합니다—\"근대의 가장 중대한 혁명인 종교개혁을 이루었고, 그 외에도 […] 가장 아름다운 정신적 발전 중 하나\"를 이루었으며, 그것은 독일 정신에 \"초등수학만 아는 자가 미분학에 정통한 자에 대하는 것과 같은\" 단계와 깊이를 더해 주었습니다.",
+      "de": "[ 74 ] «Deutschland» — sagt Renan — «hat die bedeutendste [Revolution der neueren Zeiten, die Reformation gemacht, außerdem] [...] [eine der schönsten geistigen Entwicklungen» die dem deutschen Geist eine Stufe, eine Tiefe zugesetzt hat, die so ist, wie einer] [der nur die Elementarmathematik kennt, zu dem, der in Differenzial-] rechnung bewandert ist.",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "[ 75 ] 독일적 본질이 세상에 어떤 존재여야 하는지를 특징짓기 위해 독일어를 쓸 필요도 없습니다. 그런데 이제 똑같은 르낭이 당시 유럽의 미래와 프랑스의 관계에 대해 어떻게 생각했는지 들어 봅시다. 그는 매우 흥미로운 말을 했습니다. 그는 프랑스에 두 가지 흐름이 있음을 지적했습니다. 첫 번째는 \"우리는 독일에 아무것도 할양하지 않으려 노력하고, 프랑스 내부의 질서를 회복하여 유럽의 문명을 위해 독일과 동맹을 맺으려 한다\"는 흐름입니다. 그러나 그다음에 그는 \"우리는 일단 평온을 얻기 위해 알자스-로렌을 할양하겠지만, 그다음에는 독일 인종에 맞서 동맹할 수 있는 누구와도 동맹을 맺겠다\"고 말하는 다른 흐름을 지적했습니다.",
+      "de": "[ 75 ] Man braucht nicht deutsche Worte zu gebrauchen, um zu charakterisieren, was deutsches Wesen der Welt sein soll. Aber nun hören wir denselben Renan dazumal aussprechen dasjenige, was er über die Zukunft Europas und ihr Verhältnis zu Frankreich denkt. sehr interessante Worte hat er gesprochen. Er hat darauf aufmerksam gemacht, dass [es] in Frankreich zwei Strömungen gebe. Die erste ist die, welche sich sagt: Wir wollen versuchen, nichts an Deutschland abzutreten, wir wollen versuchen, in Frankreich selbst Ordnung herzustellen und mit Deutschland ein Bündnis [zu] schließen für die Gesittung von Europa. — Dann aber machte er aufmerksam auf eine andere Strömung, die da sagt: Wir wollen nur einmal Ruhe haben, Elsass-Lothringen abtreten, aber dann Bündnis mit jedem, mit dem wir uns gegen die deutsche Rasse verbünden können.",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "[ 76 ] 존경하는 청중 여러분, 이게 무슨 판단입니까? 즉 자기 민족의 지도자 중 한 사람인 이가, 자신이 독일 정신생활에서 인식한 것이 다른 것들에 대해 미분학이 초등수학에 대하는 것과 같은 관계에 있음을 이해하면서도, 자기 민족이 이 독일적 본질의 적이 될 수 있는 누구와도 동맹을 맺는 것을 어리석다고 여긴다는 것입니다. 그렇습니다, 역사를 활동사진처럼 보지 말고 좀 더 깊이 들여다보아야, 독일적 본질이 세상에서 방어해야 할 것이 많으며 이 거대한 투쟁은 그 외적·징후적 표현일 뿐이라는 명제를 이해할 수 있습니다. 그리고 자신의 무능—르낭의 말로 \"문화의 미분학\"으로 올라서지 못하는 무능—때문에 우리를 \"야만인\"이라 부르는 이들로부터 또 어떤 말들을 듣습니까? 우리는 독일이 이 세계대전의 책임자라는 말을 거듭거듭 듣습니다. 그런 발언은 오직 근시안적인 이들에게만 어울립니다. 존경하는 청중 여러분, 지금 무력으로 충돌하고 있는 것이 수년에 걸쳐 유럽에서 작용하고 직조하며 폭발을 향해 치달아 왔음을 외적으로도 쉽게 증명할 수 있습니다. 그리고 유럽 국가들의 흐름 속에 있던 것에 비추어 독일이 이 전쟁을 원했다고 말하는 것은, 언젠가 독일 \"야만주의\"라 부르는 것에 대한 두려움을 양심 없음의 원천으로 삼는 이들의 양심 없는 주장이자 단순한 넌센스로 인식될 것입니다.",
+      "de": "[ 76 ] Was ist das für ein Urteilen, meine sehr verehrten Anwesenden? Das heißt, ein Mensch versteht, ein Mensch, der zu den Führenden seiner Nation gehört, versteht, dass das, was er im deutschen Geistesleben erkannt hat, sich verhält zu anderem, was ihm geboten worden ist, [wie die Differenzialrechnung zu der elementaren Mathematik.] Und derselbe findet es töricht, dass sich nunmehr sein Volk verbündet mit jedem, der als Feind für dieses deutsche Wesen zu haben ist. Ja, man muss schon die Geschichte nicht wie einen Kinematografen nehmen, sondern man muss etwas in die Tiefe hineingehen, wenn man den Satz begreifen will, dass deutsches Wesen viel zu verteidigen haben wird in der Welt und dass der gewaltige Kampf nur der äußere symptomatische Ausdruck [ist]. Und was hören wir für andere Worte auch von denen, die uns aus ihrem Unvermögen — und sagen wir mit den Renan-Worten: zur «Differenzialrechnung der Kultur» aufzusteigen — «Barbaren» nennen, was hören wir alles anderes? Wir hören oftmals und immer wiederum, Deutschland sei schuld an diesem Weltkrieg. Nur Kurzsichtigen kann eigentlich [ein] solcher Ausspruch zugemutet werden. Man kann in leichter Weise auch äußerlich beweisen, meine sehr verehrten Anwesenden, wie das, was jetzt kriegerisch aufeinanderprallt, durch Jahre hindurch waltet und webt in Europa und nach Ausbruch drängt. Und demgegenüber, was da in den Strömungen der europäischen Länder war, zu sagen, Deutschland habe diesen Krieg gewollt, wird einmal als einfacher Unsinn erkannt werden, als die gewissenlose Behauptung derer, die zum Quell ihrer Gewissenlosigkeit Scheu vor demselben haben, was jene deutschen «Barbarismus» nennen.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "[ 77 ] 1870년 전쟁 중에 유럽 정세에 대해 더 높은 안목을 지녔던 한 사람이 다음과 같이 말했습니다—마지막으로 덧붙이겠습니다. 자연 탐구자 카를 포크트가 보불전쟁 중에 다음과 같이 말했습니다:",
+      "de": "[ 77 ] Während [des] Krieges 1870 sagte ein Mensch, der einen höheren Blick über die europäischen Verhältnisse hatte, das Folgende — so lassen Sie mich zum Schluss noch hinzufügen. — Carl Vogt, der Naturforscher, sagte während des Deutsch-Französischen Krieges das Folgende:",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "quote",
+      "ko": "나로 말하자면, 게르만 세계와 슬라브 세계 사이의 충돌이 임박해 있으며, 그것은 동방, 특히 터키를 통해서나 오스트리아의 민족 분쟁을 통해, 어쩌면 둘 다를 통해 점화될 것이고, 거기서 러시아가 한쪽의 지도권을 잡을 것이라는 점에 단 한 순간도 의심하지 않는다. 이 강대국은 이미 지금 그 사태에 대비하고 있다. 러시아 민족주의 언론은 독일을 향해 불과 화염을 뿜고 있다. […] 독일 언론도 이미 지금 경고의 목소리를 울리고 있다.",
+      "de": "Was mich nun betrifft, [so bin ich keinen Augenblick im Zweifel, dass ein Konflikt zwischen der germanischen und slawischen Welt bevorsteht, dass derselbe sich entweder durch den Orient, speziell die Türkei, oder durch den Nationalitätenstreit in Österreich, vielleicht durch beide, entzünden, und dass Russland in demselben die Führerschaft auf der einen Seite übernehmen wird. Diese Macht bereitet sich schon jetzt auf die Eventualität vor; die national-russische Presse speit Feuer und Flamme gegen Deutschland. [.—.] Die deutsche Presse lässt schon jetzt ihre Warnungsrufe] erschallen.",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "[ 78 ] 1870년에 쓰인 글입니다.",
+      "de": "[ 78 ] 1870 ist das geschrieben.",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "quote",
+      "ko": "크림 전쟁 이후 러시아가 힘을 모은 지 오랜 시간이 흘렀으며, 이제 페테르부르크에서는 동방 문제를 다시 한 번 꺼내는 것이 적절하다고 여기는 듯하다. 지중해가",
+      "de": "Seitdem [nach dem Krimkriege Russland sich sammelte, ist eine lange Zeit verflossen, und wie es scheint, wird es jetzt in [Petersburg] zweckmäßig gefunden, die orientalische Frage wieder einmal aufzunchmen.] Wenn das Mittelmeer",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "[ 79 ] —그는 이어서 말합니다—",
+      "de": "[ 79 ] — so sagt er weiter —",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "quote",
+      "ko": "한때 진실이라기보다 과장된 표현으로 \"프랑스의 호수\"가 되어야 했다면, 러시아는 흑해를 러시아의 호수로, 마르마라해를 러시아의 연못으로 만들려는 훨씬 더 적극적인 의도를 가지고 있다. 콘스탄티노플이 러시아 도시가 되고 그리스가 러시아의 직접적인 속국이 되어야 한다는 것은, 공통의 종교와 범슬라브주의에서 지지 지렛대를 찾는 러시아 정책의 확고한 목표점이다. 그러면 도나우강은 철문(Iron Gate) 부근에서 러시아의 차단막에 의해 닫히게 될 것이다.",
+      "de": "[einst nach dem mehr pompösen als wahren Ausdruck «ein französischer See» werden sollte, so hat Russland die noch viel positivere Absicht, aus dem Schwarzen Meere einen russischen See und aus dem Marmarameer einen russischen Teich zu machen. Dass Konstantinopel eine russische Stadt, Griechenland ein direkter Vasallenstaat Russlands werden müsse, ist ein feststehender Zielpunkt der russischen Politik, die ihren Unterstützungshebel in der gemeinsamen Religion und in dem Panslawismus findet. Die Donau würde dann am Eisernen Tor etwa von dem russischen Schlagbaum] geschlossen werden.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "[ 80 ] 그리고 동방의 탐욕에서 비롯되는 이 전쟁의 필연성에 대한 이 통찰로부터, 저자는 만약 동방이 유럽 서부에서 동맹국을 찾게 된다면 유럽 문명에 얼마나 무거운 책임이 지워질 것인지를 경고합니다. [판독 불가 구절 생략]",
+      "de": "[ 80 ] Und aus dieser seiner Einsicht in die Notwendigkeit dieses Krieges, aus dem Gelüst des Ostens heraus, macht der Schreiber [auf] dieses Ziel aufmerksam, wie verantwortungsvoll es werden muss für Europas Gesittung, wenn der Osten etwa seine Bundesgenossen finden sollte in dem europäischen Westen. /Auslassung einer unleserlichen Passage.]",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "[ 81 ] 아주 마지막으로, 우리가 지금 겪고 있는 것이 현재에 비로소 생겨난 것이 아니라 유럽의 갈등으로부터 필연적으로 발전해 나와 중부 유럽의 독일인들을 이 본질의 방어로 불러냈다는 증거처럼 또 다른 하나를 보여 드리고자 합니다. 빠르면 1914년, 즉 1년 남짓 전부터 펼쳐진 일을 몇 마디로 특징짓겠습니다. 시대사를 추적해 온 분들은 제가 여기서 특징지으려는 것이 실제로 시대 상황에 부합함을 아실 것입니다. 우리가 동방에서 볼 수 있었던 것은 범슬라브주의의 이상을 받아들인 일종의 언론 캠페인이 시작된 것이었습니다. 그리고 그것은 오스트리아 황태자 암살 훨씬 이전부터 러시아의 요구를 충족시키기 위해 무엇을 시도하려 했는지를 보여 줍니다.",
+      "de": "[ 81 ] Ganz zum Schluss möchte ich noch etwas anderes Ihnen vorführen, wie ein Beweis dafür, dass wir es nicht zu tun haben mit etwas, was in dieser unserer Gegenwart erst entstanden ist, sondern dass wir es zu tun haben mit etwas, was sich mit Notwendigkeit entwickelt hat aus dem europäischen Konflikt heraus und was die Deutschen in Mitteleuropa aufgerufen hat zur Verteidigung dieses Wesens. Ich möchte mit einigen Worten charakterisieren dasjenige, was sich so abgespielt hat seit frühstens 1914, seit etwas mehr als einem Jahr. Diejenigen, die verfolgt haben die Zeitgeschichte, werden wissen, dass das, was ich hier charakterisieren will, wirklich die Zeitverhältnisse trifft. Das, was wir sehen konnten im Osten, war das Aufgehen einer gewissen Presskampagne, die aufnahm die Ideale des Panslawismus. Und es zeigt lange vor der Ermordung des österreichischen Thronfolgers, zeigt, was man versuchen will, um die Ansprüche Russlands zu befriedigen.",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "[ 82 ] 1년 남짓 전부터 일어난 일을 요약하자면 다음과 같은 말로 정리할 수 있습니다. […] 페테르부르크에서 점차 일종의 언론 캠페인이 시작되어 […] 독일의 의도가 의심받게 되었다. 이 공격들은 이어지는 몇 주 동안 우리가 오스트리아의 권리를 함부로 침해할 수 없는 사안에서 오스트리아에 압력을 행사하라는 강한 요구로까지 고조되었다. 우리는 거기에 손을 빌려줄 수 없었다. 왜냐하면 우리가 오스트리아와 소원해지면, 유럽에서 완전히 고립되지 않으려면 필연적으로 러시아에 종속될 수밖에 없었기 때문이다. 그러한 종속이 견딜 만했을까? 이전에는 \"우리에게는 다툴 이해관계가 전혀 없으며, 러시아가 우리와의 우호를 끊을 이유가 전혀 없다\"고 생각했기에 그럴 수 있다고 믿었을지도 모른다. 러시아 벗들과 그런 논의에 대해 이야기할 때 그들에게 정면으로 반박할 수는 없다. 그러나 사건들은 우리의 정책을 일정 기간 러시아 정책에 완전히 봉사하게 하는 것조차, 우리의 의지와 노력에 반하여 러시아와 분쟁에 빠지는 것으로부터 우리를 지켜 주지 못한다는 것을 보여 주었다.",
+      "de": "[ 82 ] Folgende Worte könnte man sich zusammenstellen, um das, was sich seit etwas mehr als einem Jahr zugetragen hat: [...] wie allmählich eine Art von Presskampagne in Petersburg anfing, [...] wie Deutschland in seiner Absicht verdächtigt wurde. Diese [Angriffe] steigerten sich in den folgenden [Wochen] bis zu starken [Forderungen eines Druckes, den wir auf Österreich üben sollten in Sachen wo wir das] österreichische Recht nicht [ohne Weiteres] angreifen konnten. Man konnte dazu seine Hand nicht bieten, denn [wenn wir uns Österreich entfremdeten, so gerieten wir, wenn wir nicht ganz isoliert sein wollten in Europa, notwendig in Abhängigkeit von Russland. Wäre eine solche Abhängigkeit erträglich gewesen? Man hatte früher glauben können, sie könnte es sein, weil man sich sagte: Wir haben gar keine streitigen Interessen; es ist gar kein Grund, warum Russland je die Freundschaft uns kündigen sollte. Wenn man mit russischen Freunden spricht von dergleichen Auseinandersetzungen, so kann man ihnen nicht gerade widersprechen. Die Vorgänge zeigten aber, dass selbst ein vollständiges In-Dienst-Stellen unserer Politik — für gewisse Zeit — in die russische uns nicht davor schützte, gegen unseren Willen und gegen unser Bestreben] mit Russland in Streit zu geraten.",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "[ 83 ] 전쟁 발발 직전까지 일어난 일을 그렇게 특징지을 수 있습니다. 존경하는 청중 여러분, 이 최근 시기를 특징짓기 위해 제가 방금 여러분께 읽어 드린 말들은 제가 쓴 것이 아닙니다. 약간의 수정만 가해 이 말들을 다시 읽어 드리겠습니다. 이것은 1888년 2월 6일 비스마르크가 독일 제국의회에서 한 연설입니다. 그때 비스마르크는 이렇게 말했습니다:",
+      "de": "[ 83 ] So könnte man charakterisieren das, was sich zugetragen hat, nun, sagen wir bis zum Ausbruch des Krieges hin. Meine sehr verehrten Anwesenden, die Worte, die ich Ihnen eben vorgelesen habe zur Charakterisitk dieser letzten Zeit sind nicht von mir. Diese Worte muss ich Ihnen noch einmal vorlesen mit einer kleinen Veränderung. Damit sind sie 1888 am 6. Februar von Bismarck im Deutschen Reichstag gesprochen. Da sagte Bismarck:",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "quote",
+      "ko": "[…] 페테르부르크에서 점차 일종의 언론 캠페인이 시작되어 독일 정책이 공격받고 나 개인의 의도가 의심받게 되었다. 이 공격들은 이어지는 해 1879년까지 우리가 오스트리아의 권리를 함부로 침해할 수 없는 사안에서 오스트리아에 압력을 행사하라는 강한 요구로까지 고조되었다. 나는 거기에 내 손을 빌려줄 수 없었다. 왜냐하면 우리가 오스트리아와 소원해지면, 유럽에서 완전히 고립되지 않으려면 필연적으로 러시아에 종속될 수밖에 없었기 때문이다. 그러한 종속이 견딜 만했을까? 나는 이전에는 \"우리에게는 다툴 이해관계가 전혀 없으며, 러시아가 우리와의 우호를 끊을 이유가 전혀 없다\"고 생각하며 그럴 수 있다고 믿었었다. 적어도 나에게 그런 설명을 하던 러시아 동료들에게 정면으로 반박하지는 않았었다. 회의에 관한 사건이 나를 실망시켰고, 그것은 나의 정책을 일정 기간 러시아 정책에 완전히 봉사하게 하는 것조차, 우리의 의지와 노력에 반하여 러시아와 분쟁에 빠지는 것으로부터 우리를 지켜 주지 못한다는 것을 나에게 말해 주었다.",
+      "de": "[.—.] wie allmählich [eine Art von Presskampagne in Petersburg anfing, durch welche die deutsche Politik angegriffen, ich persönlich in meinen Absichten verdächtigt wurde. Diese Angriffe steigerten sich während des darauffolgenden Jahres] bis 1879 [zu starken Forderungen eines Druckes, den wir auf Österreich üben sollten in Sachen, wo wir das österreichische Recht nicht ohne Weiteres angreifen konnten. Ich konnte dazu meine Hand nicht bieten; denn wenn wir uns Österreich entfremdeten, so gerieten wir, wenn wir nicht ganz isoliert sein wollten in Europa, notwendig in Abhängigkeit von Russland. Wäre eine solche Abhängigkeit erträglich gewesen? Ich hatte früher geglaubt, sie könnte es sein, indem ich mir sagte: Wir haben gar keine streitigen Interessen, es ist gar kein Grund, warum Russland je die Freundschaft uns kündigen sollte. Ich hatte wenigstens meinen russischen Kollegen, die mir dergleichen auseinandersetzten, nicht geradezu widersprochen. Der Vorgang betreffs des Kongresses enttäuschte mich, der sagte mir, dass selbst ein vollständiges Indienststellen unserer Politik (für gewisse Zeit) in die russische uns nicht davor schützte, gegen unsern Willen und gegen unser Bestreben mit Russland in] Streit zu geraten.",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "[ 84 ] 1888년에 정확히 똑같은 표현으로 타당했던 그 말들이 1914년에도 타당합니다. 그런데도 누군가 이 전쟁이 그 원인 면에서 1914년에 중부 유럽에 의해 일어났다고 말한단 말입니까! 그 흐름은 언제나 거기에 있었습니다. 그리하여 저는 오늘 단지 스케치만 한 논의를 통해, 독일과 오스트리아를 거대한 요새처럼 포위하고 이 중부 유럽을 기아로 굶겨 죽이려 드는 공격이 외적 형세나 사회·경제적 조건만을 겨냥하는 것이 아니라, 독일 영혼이자 독일 정신인 것을 점점 더 겨냥할 것임을 보여 주었다고 믿습니다. 그러나 바로 피히테와 실러 같은 정신들을 고찰해 보면, 독일적 본질과 그 발전 속에 놓인 것이 이제 막 씨앗 속에서 생동하고 있음을 알 수 있습니다.",
+      "de": "[ 84 ] Dieselben Worte gelten für 1914, die gegolten haben in genau derselben Prägung für 1888. Und da sage jemand, dieser Krieg sei in Bezug auf seine Gründe 1914 hervorgerufen worden durch Mitteleuropa. Die Strömung war immer da. So aber glaube ich, durch die heutige nur skizzierte Auseinandersetzung gezeigt zu haben, dass der Angriff — der einschließt Deutschland und Österreich wie in einer großen Festung, und am liebsten dieses Mitteleuropa aushungern wollte — sich nicht allein richtet gegen die äußere Konfiguration, nicht allein gegen soziale Wirtschaftsverhältnisse, sondern immer mehr richten wird gegen das, was deutsche Seele ist, was deutscher Geist ist. Annehmen aber kann man, gerade wenn man Geister wie Fichte und Schiller betrachtet, wie das, was im deutschen Wesen und seiner Entwicklung liegt, erst im Keim belebt ist.",
+      "en": ""
+    },
+    {
+      "id": "b124",
+      "type": "paragraph",
+      "ko": "[ 85 ] 감각과 감정 속에서 우리는 피히테를 통해 점점 더 널리 퍼져 나가야 할 정신의 인식을 찾아낼 수 있습니다. \"왜 그들은 이 민족을 '야만 민족'이라 부르는가?\"라는 물음에 대한 대답에는, 세계의 발전을 위해 독일 민족에 의해 필연적으로 방어되어야 할 것 앞에 사람들이 스스로 쳐 놓으려는 안개를 인식하는 것이 본질적으로 속합니다. 현재의 전쟁은 독일의 용기와 독일의 담대함이 결정할 것입니다. 그러나 똑같은 이유로 공격을 받을 수밖에 없고 이미 공격을 받은 것, 곧 독일의 정신적 본질을 방어하기 위해, 우리는 독일 영혼이 지닌 가장 성스러운 것에서 꺼낸 무기들을 필요로 할 것입니다. 왜냐하면 정신의 인식 위에 세워지고 정신의 인식을 목표로 삼는 이 독일의 정신적 본질은, 스펜서나 다닐렙스키 식의 외적 철학 속에서만 작용하려는 모든 것을 적으로 두고 있으며, 데카르트의 프랑스성 등에서 발전해 나온 것들도 적수로 두고 있기 때문입니다.",
+      "de": "[ 85 ] In Empfindung und Gefühl können wir durch Fichte aufsuchen das, was an Erkenntnis des Geistes sich immer weiter ausbreiten muss. Zu der Beantwortung der Frage, warum nennen sie [das Volk ein «Barbarenvolk»? Zu dieser Beantwortung] wird im Wesentlichen gehören die Erkenntnis des Nebels, den sich die Menschen vormachen wollen, vor demjenigen, was notwendigerweise um der Entwicklung der Welt willen von dem deutschen Volk aus verteidigt werden muss. Den Krieg der Gegenwart wird der deutsche Mut, die deutsche Tapferkeit entscheiden. Aber Waffen werden wir brauchen, die entnommen sind dem Heiligsten, was die deutsche Seele hat, um das zu verteidigen, was aus demselben Grund heraus Angriffe wird erfahren müssen und schon erfahren hat, das deutsche geistige Wesen. Denn dieses deutsche geistige Wesen — aufgebaut auf einer Erkenntnis des Geistes, richtet hin seine Ziele auf [die] Erkenntnis des Geistes — hat zu Feinden all das, was nur in äußerer Philosophie etwa nach Spencer’scher oder Danilewski’scher Art walten will, hat selbst zu Gegnern das, was sich aus Descartes’ Franzosentum heraus entwickeln konnte und so weiter und was es für andere Philosophien hat.",
+      "en": ""
+    },
+    {
+      "id": "b125",
+      "type": "paragraph",
+      "ko": "[ 86 ] 이 독일적 본질은 정신 그 자체와 연결되고자 하는 더 깊은 근거들로부터 자신의 논리를 길어 올립니다. 그리고 오늘날 여전히 민족적인 공격들 속에는 논리가 진실로 매우 적습니다. 에밀 부트루, [판독 불가], 베르그송 같은 철학자들을 보면—그들은 독일인들이 살아 있는 것을 파악하고 정신을 바라보는 법을 잊어버렸고 외적 유물론으로 굳어 버렸다고 말합니다—그럴 때 이렇게 묻고 싶습니다. \"당신들은 사방에서 독일을 포위해 놓고, 독일이 국경에서 노발리스와 실러와 괴테를 낭독하며 이 시인들이 당신들의 대포 소리를 듣지 못하는 방식으로 스스로를 방어하리라고 정말 믿었소?\"",
+      "de": "[ 86 ] Dieses deutsche Wesen holt seine Logik aus tieferen Gründen heraus, aus Gründen, in denen es verbunden sein will, dieses deutsche Wesen, mit dem Geist selbst. Und Logik ist ja wahrhaftig recht wenig in den Angriffen, die heute noch völkisch [sind], aber wenn wir auf Philosophen wie [Emile] Boutroux, [unleserlicher Name], Bergson — [unleserliches Wort] nicht mehr Fils de Montagne —, wie man hinschaut auf solche Philosophen, wie sie sprechen, dass die Deutschen verlernt haben, das Lebendige zu erfassen [und] auf den Geist zu blicken, wie sie durch äußeren Materialismus erstarren, dann möchte man fragen: Glaubt ihr wirklich, dass nachdem ihr Deutschland von allen Seiten [eingekreist] habt, [Deutschland sich] dadurch verteidigt, [indem man] Novalis, Schiller und Goethe vorliest an seinen Grenzen und diese Dichter eure Kanonen nicht hören?",
+      "en": ""
+    },
+    {
+      "id": "b126",
+      "type": "paragraph",
+      "ko": "[ 87 ] 당신들은 독일 정신에서 단지 기계 장치로만 나온 것을 불러냈습니다. 그러나 그것은 또한 […] 피히테에게서 한 번 끌어내어졌던 본질—누군가 그에 대해 매우 적절히 \"그 본질의 저항할 수 없는 힘은 정신적 본질의 군사적 방어를 통해 그의 심정이 끊임없이 조율되어 있음에 있다\"고 말했던 그 본질—없이는 이루어지지 않을 것입니다.",
+      "de": "[ 87 ] Ihr habt hinausgerufen das, was nur als Mechanismus aus dem deutschen Geist hervorging. Das aber wird auch nicht, ohne dass aus dem Wesen, was gerade in /unleserliche Wörter] Fichte einmal hervorgeholt werden musste, als jemand von ihm sagte recht treffend: Das Unwiderstehliche des Wesens sei die unaufhörliche Gestimmtheit seines Gemüts durch [militärische] Verteidigung des geistigen Wesens.",
+      "en": ""
+    },
+    {
+      "id": "b127",
+      "type": "paragraph",
+      "ko": "[ 88 ] 거기서 작용하는 논리는 사실에 대한 피상적인 개관조차 증언하지 못합니다. 오늘날 독일인들에게서 이 전쟁의 원인을 찾는 똑같은 논리로, 독일인들이 오늘날 사방에서 이토록 공격받는 것은 독일인들 책임이라고 말할 수 있습니다. 왜냐하면 그들을 공격할 수 있는 것은 독일인들이 인쇄술을 발명했기 때문이니, 그들이 당하는 모욕은 그들 책임이라는 것입니다. 오늘날 우리 귀에 많이 울려 퍼지는 논리가 바로 그와 같습니다. 더 나아가 야만적인 전쟁에서 화약으로 총을 쏘는데, 프랑스인들이 화약을 발명했다고 할 수는 없고 전쟁의 발명을 독일인들에게 돌려야 하니, 이 전쟁과 근대의 모든 전쟁이 치러지는 것도 독일인들 책임이라고 말할 수 있습니다. 그러나 그 모든 것은 외적인 […]일 뿐입니다. 그리고 독일인이 정신적 삶의 깊이로부터 끌어올리도록 소명받은 것, 그의 가장 뛰어난 정신들에게 심어져 있고 그들이 가리킨 것에 대해서는 이렇게 말해야 합니다. 그것은 자신의 자연스러운 발전 속에서 과거를 호흡하고 있음을 보여 주며, 또한 미래를 보여 주고, 내적인 발전 원인과 발전력을 지니고 있으며, 이로부터 독일의 심정과 독일 영혼은 적들이 그것을 압도하지 못할 것이며 세상을 위해 독일적 본질을 방어할 수단과 길, 힘과 끈기를 찾을 것이라는 확신과 희망을 길어 올립니다.",
+      "de": "[ 88 ] Die Logik, die da waltet, zeugt ja ebenso wenig wie [unleserliches Wort] Erkenntnis [unleserliches Wort] auch nur von einem oberflächlichen Überblick über die Tatsachen. Mit derselben Logik, mit der heute bei den Deutschen die Ursache dieses Krieges gesucht wird, mit derselben Logik kann man sagen, die Deutschen seien daran schuld, dass sie heute so angegriffen werden von allen Seiten, denn man kann sie nur angreifen, [denn] die Buchdruckerkunst, die haben sie erfunden, die Deutschen. Also sind sie schuld an dem Schimpf, der ihnen angetan wird. Das ist dieselbe Logik, die sich viel uns heute in die Ohren tönt. Denn man kann noch weitergehen, kann sagen, es wird ja in einem barbarischen Krieg mit Pulver geschossen. Man kann nicht von den Franzosen sagen, dass sie das Pulver erfunden haben. Man muss schon die Erfindung des Krieges den Deutschen zuschreiben. So sind sie allerdings auch schuld, dass überhaupt dieser Krieg und alle Kriege der neueren Zeit geführt werden. Aber all das ist nur äußeres /unleserliches Wort]. Und das, was der Deutsche berufen ist hervorzuholen aus der Tiefe des geistigen Lebens, was veranlagt [ist] bei seinen besten Geistern, worauf seine besten Geister hingewiesen haben, von dem muss man sagen: Es zeigt in seiner eigenen natürlichen Entwicklung darauf, dass es Vergangenheit atmet, es zeigt auch Zukunft, es hat innere Entwicklungsursachen und Entwicklungskräfte, und aus diesen schöpft das deutsche Gemüt, die deutsche Seele Zuversicht und Hoffnung, dass die Feinde es nicht überwältigen werden, dass es Mittel und Wege finden wird, Kraft und Ausdauer finden wird, deutsches Wesen für die Welt zu verteidigen.",
+      "en": ""
+    },
+    {
+      "id": "b128",
+      "type": "paragraph",
+      "ko": "[ 89 ] 오늘 제가 여러분께 말씀드릴 수 있었던 모든 것이 잠겨 있던 감정들로부터, 우리 시대에 독일적 본질에 일어나는 일, 적대 세력이 이 독일적 본질에 예언하고 단언하는 일을 바라봄으로써 우리 영혼에 솟아나올 수 있는 바를 몇 마디 요약하는 말로 새기고자 합니다.",
+      "de": "[ 89 ] Aus den Empfindungen heraus, in die getaucht war all das, was ich heute zu Ihnen sprechen konnte, möchte ich einige wenige zusammenfassende Worte sagen, in die ich prägen möchte das, was [unleserliches Wort] für unsere Seele hervorgehen kann durch die Anschauung desjenigen, was dem deutschen Wesen in unserer Zeit geschieht, was von Feindesmacht diesem deutschen Wesen vorausgesagt und zugesprochen wird.",
+      "en": ""
+    },
+    {
+      "id": "b129",
+      "type": "paragraph",
+      "ko": "[ 90 ] 독일적 본질에 대해 떠들고 지껄이는 모든 것, 독일적 본질이 몰락하고 있다는 모든 말에 맞서, 어두운 감정에서가 아니라 독일적 본질이 무엇인지에 대한 명료한 인식으로부터, 이 강연의 핵심 내용을 요약하는 다음의 말들을 드리고자 합니다:",
+      "de": "[ 90 ] Allem, was da gesagt und geschwätzt wird über deutsches Wesen, all dem gegenüber, was gesprochen wird darüber, dass das deutsche Wesen in seinem Niedergang sei; nicht gegen das deutsche Wesen, nicht bloß aus dunklen Gefühlen heraus, sondern aus der klaren Erkenntnis dessen, was das deutsche Wesen ist, seien [gesprochen] die Worte, in die ich Ihnen, ich möchte sagen den Kerngehalt dieses Vortrages zusammenfassen möchte:",
+      "en": ""
+    },
+    {
+      "id": "b130",
+      "type": "quote",
+      "ko": "독일 정신은 아직 완수하지 않았노라,\n세상에 바쳐야 할 바를.\n그는 미래의 근심 속에서 희망차게 살며,\n생명력 넘치게 미래의 행위를 희망하노라.\n자기 본질의 깊이에서 그는 힘차게 느끼노라,\n여전히 무르익으며 작용해야 할 숨겨진 것을.\n이해 없는 적대 세력 속에서 어찌\n그의 종말을 바라는 소원이 살아날 수 있으랴,\n그를 본질의 뿌리에서 창조적으로 붙들어 주는\n생명이 그에게 스스로를 드러내는 한!",
+      "de": "[Der deutsche Geist hat nicht vollendet, Was er der Welt erbringen soll.] Er [lebt in Zukunfts]sorgen hoffnungsvoll, [Er hofft auf Zukunfttaten lebensvoll. In seines Wesens Tiefe fühlt er mächtig Verborgenes, das noch reifend wirken muss. Wie darf in Feindesmacht verständnislos, Der Wunsch nach seinem Ende sich beleben, Solang das Leben sich ihm offenbart, Das ihn in Wesenswurzeln schaffend hält.]",
+      "en": ""
+    }
+  ]
+}
