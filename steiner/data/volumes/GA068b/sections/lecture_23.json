@@ -1,0 +1,305 @@
+{
+  "ga": "GA068b",
+  "section_id": "lecture_23",
+  "group": "lecture",
+  "date": "1906-12-04",
+  "location": "",
+  "title": {
+    "ko": "제23강. 리하르트 바그너와 신비주의 (원전 제21강)",
+    "de": "",
+    "en": "Richard Wagner and Mysticism"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "21. 리하르트 바그너와 신비주의",
+      "de": "21. Richard Wagner und die Mystik",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 신지학적 세계관은 단지 이론적 욕구를 충족시키기 위해 존재하는 것이 아니라, 신지학적 세계관이라 불리는 것은 포괄적이고 보편적인 것으로 구상되어 있습니다. 비록 지난 30년 동안 신지학 운동이 아직 많은 추종자를 얻지는 못했을지라도, 신지학을 통해 정신생활의 모든 분야에 빛을 비추는 무언가가 주어져야 한다는 이해가 점점 늘어나고 있다고 말할 수 있습니다.",
+      "de": "[ 1 ] Die theosophische Weltanschauung ist nicht bloß dazu da, theoretische Bedürfnisse zu befriedigen, sondern das, was man theosophische Weltanschauung nennt, ist als etwas Umfassendes, Universelles gedacht. Wenn auch innerhalb der letzten 30 Jahre die theosophische Bewegung noch wenig Anhänger gewonnen hat, so darf man doch sagen, dass das Verständnis dafür im Zunehmen ist, dass mit ihr etwas gegeben sein soll, was Licht verbreitet über alle Zweige des geistigen Lebens.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 오늘은 신지학적 세계관의 관점에서 리하르트 바그너(Richard Wagner)의 인격을 어떻게 특별한 방식으로 이해할 수 있는지 보여 주고자 합니다.",
+      "de": "[ 2 ] Heute soll versucht werden, zu zeigen, wie vom Standpunkt der theosophischen Weltanschauung die Persönlichkeit Richard Wagners in besonderer Weise zu verstehen ist.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 신비주의(Mystik)라는 말로 오늘날의 사람은 보통 명료한 개념을 결부시킬 수 없는 것을 이해합니다. 오늘날 사람들은 그리스도교 기원 초기 수세기 동안 신비주의를 마테시스(Mathesis)라고 불렀던 시대가 있었음을 완전히 잊어버렸습니다. 신비주의는 인식 가운데 가장 명료하고 가장 직관적이며 가장 밝은 것이어야 했고, 오직 가장 명료하고 가장 직관적인 학문인 수학(Mathematik)과만 비교될 수 있었기 때문입니다.",
+      "de": "[ 3 ] Unter Mystik versteht der heutige Mensch gewöhnlich dasjenige, womit man einen klaren Begriff nicht verbinden kann. Man hat heute ganz und gar vergessen, dass es eine Zeit gegeben hat — die ersten Jahrhunderte der christlichen Zeitrechnung —, wo man Mystik genannt hat Mathesis, weil Mystik das klarste, anschaulichste, hellste der Erkenntnis sein soll und sich nur vergleichen lässt mit dem Klarsten, Anschaulichsten, der Mathematik.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 신비주의는 물리적 세계에 대해 수학이 수행하는 역할을 초감각적 세계에 대해 수행해야 합니다. 초감각적인 것을 탐구하는 데 이르는 방식을 말할 때는 이를 신비주의라 부르고, 방법보다는 탐구 자체를 더 가리킬 때는 이를 신지학(Theosophie)이라 부릅니다. 신지학은 어떤 신적인 것의 탐구나 어떤 신의 탐구가 아닙니다. 신지학자에게 신적인 것은 세계의 가장 작은 현상과 가장 포괄적인 현상의 토대를 이루는 만유를 포괄하는 것입니다. 인간이 아직 미발달된 단계에 있다면 세계의 극히 일부만 인식할 것이고, 더 발달해 있다면 더 많이 인식할 것입니다. 그러나 신지학은 인간이 신의 본성을 인식할 수 있다고 말할 만큼 결코 오만하지 않습니다. 우리는 결코 완결된 신 인식에 대해 말할 수 없으며, 우리가 신 안에서 살고 움직이며 존재한다는 점을 분명히 알아야 합니다. 인식은 신적인 것 안에 있지만, 신적인 것은 결코 인식에 의해 포괄될 수 없습니다.",
+      "de": "[ 4 ] Mystik soll das für die übersinnliche Welt sein, was Mathematik für die physische Welt ist. Spricht man von der Art, wie man zur Erforschung des Übersinnlichen kommen kann, so nennt man das Mystik; meint man mehr die Erforschung ohne die Methoden, so nennt man das Theosophie. Theosophie soll nicht sein die Erforschung eines Göttlichen oder die Erforschung eines Gottes. Das Göttliche ist dem Theosophen das Allumfassende, was den geringsten und den umfassendsten Erscheinungen der Welt zugrunde liegt. Ist der Mensch noch auf einem unentwickelten Standpunkt, so wird er nur ein wenig von der Welt erkennen; ist er entwickelter, so wird er mehr erkennen. Die Theosophie wird aber niemals sich vermessen, zu sagen, der Mensch könne die Natur Gottes erkennen. Wir können niemals von einer abgeschlossenen Gotteserkenntnis reden; wir müssen uns klar sein, dass wir in Gott leben, weben und sind. Das Erkennen ist im Göttlichen, aber das Göttliche kann niemals vom Erkennen umfasst werden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 요한 고틀리프 피히테(Johann Gottlieb Fichte)는 1811년 베를린 강의에서 철학적 지향의 토대를 이루는 심성과 관점을 이렇게 특징지었습니다. 그는 청중에게 말했습니다. 「저는 이 강의에서 여러분에게 아주 특별한 것을 말씀드리려 합니다. 오감이 말하거나 오성이 결합하는 것에 관한 이야기가 아닙니다. 초감각적 대상들은 감각 지각을 넘어섭니다. 이를 위해서는 새로운 감각이 필요합니다.」 중요한 것은 초감각적 세계에 대한 인식을 얻을 수 있다는 믿음을 갖는 것입니다. 누군가 이 정신적 세계를 알지 못한다면, 그는 색채와 빛에 대해 아무것도 볼 수 없는 맹인과 같습니다. 신지학과 신비주의가 초감각적인 것을 말하는 것은 그것이 우리 세계 바깥에 있는 무언가라는 뜻이 아니라, 수술을 받은 맹인이 색채와 빛의 세계를 보게 되는 것과 같은 의미로, 인간이 자신의 영혼 안에 잠들어 있는 힘과 능력을 깨운다는 의미에서입니다. 이른바 정신의 눈과 정신의 귀를 깨우는 것이 가능합니다. 무언가를 알 수 있다고 말하는 사람이 불손한 것이 아니라, 아무것도 알 수 없다고 주장하는 사람이 불손한 것입니다. 색채에 대해 판단해야 할 사람은 맹인이 아니라 보는 사람입니다. 초감각적 세계에 대해 판단해야 할 사람은 정신적으로 보는 사람입니다.",
+      "de": "[ 5 ] Johann Gottlieb Fichte hat in einer Berliner Vorlesung im Jahre 1811 das charakterisiert, was als Gesinnung, als Anschauung dem philosophischen Streben zugrunde liegt. Er sagte zu seinen Zuhörern: Ich habe Ihnen in diesen Vorträgen etwas ganz Besonderes zu sagen, nichts über das, was die fünf Sinne sagen, was der Verstand kombiniert. Die übersinnlichen Gegenstände gehen über die Sinneswahrnehmung hinaus. Ein neuer Sinn ist dazu notwendig. — Worauf es ankommt, ist, dass man den Glauben hat, dass man Erkenntnisse der übersinnlichen Welt gewinnen kann. Wenn jemand diese geistige Welt nicht kennt, so ist er wie ein Blinder, der nichts sehen kann von Farbe und Licht. Nicht in dem Sinn spricht Theosophie und Mystik vom Übersinnlichen, dass es etwas wäre außerhalb unserer Welt, sondern in dem Sinne, wie der Blinde, der operiert wird, die Farben und Lichtwelt sieht, in dem Sinn, wie der Mensch Kräfte und Fähigkeiten, die in seiner Seele sind und schlummern, erweckt. Es ist möglich, das zu erwecken, was man Geistesaugen und Geistesohren nennt. Unbescheiden ist derjenige nicht, der sagt, man kann etwas wissen, sondern der, welcher behauptet, man kann nichts wissen. Über die Farben hat der Sehende zu entscheiden, nicht der Blinde. Über die übersinnliche Welt hat der zu entscheiden, der geistig sehend ist.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이처럼 정신적으로 보는 사람들은 언제나 존재해 왔습니다. 그들을 입문자(Initiierten) 또는 비의 전수자(Eingeweihten)라고 부릅니다. 그들은 세계의 선교사들이었습니다. 모든 종교는 정신적 세계를 들여다본 이들의 가르침에 기초해 있습니다. 정신적 세계를 들여다보는 것을 신비주의 또는 신지학이라고 부릅니다. 스스로 인식하며 들여다보지 않고도 정신적 세계로부터 작용을 끌어낼 수 있는 가능성도 있습니다. 정신적 세계의 성격을 묘사할 수는 없으면서도 그 안을 들여다본 이들이 바로 위대한 예술가들이었습니다. 단테(Dante), 괴테(Goethe), 리하르트 바그너 같은 위대한 예술가들은 정신적 세계로부터 길어 올렸습니다.",
+      "de": "[ 6 ] Solche Menschen, die geistig sehend waren, hat es immer gegeben. Man nennt sie die Initiierten oder Eingeweihten. Sie waren die Missionare für die Welt. Alle Religionen sind begründet auf den Lehren derjenigen, die hineingeschaut haben in die geistigen Welten. Das Hineinschauen in die geistigen Welten nennt man Mystik oder Theosophie. Es gibt Möglichkeiten, herauszuwirken aus den geistigen Welten, ohne dass man selbst erkennend hineinschaut. Diejenigen, die hineingeschaut haben, ohne den Charakter derselben schildern zu können, das waren die großen Künstler. Aus der geistigen Welt haben die großen Künstler geschöpft, wie Dante, Goethe, Richard Wagner.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 리하르트 바그너가 정신적 세계로부터 길어 올린 이념들을 그 자신이 이해했다고 주장하려는 것은 아닙니다. 그것은 사안의 진실성에 대한 반론이 전혀 되지 못합니다. 식물 역시 식물학자가 자신에게서 얻어 내는 이념이나 서정시인이 자신 앞에서 품는 이념에 대해 아무것도 알지 못합니다. 식물은 식물학자와 서정시인의 이념을 알지 못하지만, 식물학자가 나중에 그것에 대해 사유하는 바에 따라 자라며 그 법칙들을 실현합니다. 식물과 마찬가지로 시인 역시 자신이 품고 있는 것, 즉 나중에 자신을 이해 가능하게 만들어 주는 것을 스스로 이해할 필요는 없습니다. 식물이 자신이 따라 자라는 법칙을 스스로 안다고 믿는 것이 어불성설인 것과 마찬가지로, 리하르트 바그너가 그에게서 이끌어 내어 이해할 수 있는 바를 스스로 알았다고 믿는 것도 어불성설일 것입니다.",
+      "de": "[ 7 ] Es soll nicht behauptet werden, dass die Ideen, die Richard Wagner aus den geistigen Welten geschöpft hat, selbst von ihm verstanden worden wären. Das ist gar kein Einwand gegen die Wahrheit der Sache. Die Pflanze weiß auch nichts von den Ideen, die der Botaniker daran gewinnt oder die der Lyriker dabei hat. Sie weiß nichts von den Ideen des Botanikers und Lyrikers, aber sie wächst nach dem, was der Botaniker nachher darüber denkt, sie verwirklicht diese Gesetze. So wenig wie die Pflanze braucht der Dichter das zu verstehen, was er in sich trägt, was ihn dann verständlich macht. Ebenso, wie es ein Unding wäre, wenn man glauben würde, dass die Pflanze selbst ihre Gesetze kennt, nach denen sie wächst, ebenso wäre es ein Unding, zu glauben, dass Richard Wagner etwas von dem wusste, was man aus ihm heraus verstehen kann.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 리하르트 바그너는 단지 시인이자 음악가였던 것이 아니라 새로운 문화의 담지자였습니다. 그는 언젠가 이렇게 말했습니다. 「진정으로 교향적인 모든 기악 음악은 우리에게 법칙들과 그 연관성을 드러내 보일 수 있다. 때로는 예술이 우리에게 밝혀 주는 비밀들 때문에 오성이 당혹스러워지고 궁지에 몰릴 수도 있다.」 — 「악기들은 자연 그 자체의 기관들이다.」 — 예술가는 단지 현실적인 것만을 그리는 것이 아니라 참된 것을 그립니다.",
+      "de": "[ 8 ] Richard Wagner war nicht bloß Dichter und Musiker; er war der Träger einer neuen Kultur. Er hat einmal gesagt: Eine jede wahrhaft symphonische Instrumentalmusik ist imstande, uns die Gesetze und ihren Zusammenhang erscheinen zu lassen — manchmal kann durch die Geheimnisse, die die Kunst uns enthüllt, der Verstand befangen gemacht und in die Enge getrieben werden. - Die Musikinstrumente sind die Organe der Natur selbst. — Der Künstler zeichnet nicht bloß das Wirkliche, sondern das Wahrhaftige.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 생애의 여러 시기에 리하르트 바그너는 가장 큰 세계 문제들에 대한 해답을 매우 진지하게 찾았습니다. 그는 자신의 집에 이렇게 적어 두었습니다.",
+      "de": "[ 9 ] In verschiedenen Zeiten seines Lebens hat Richard Wagner sehr ernst gesucht nach einer Lösung der größten Weltprobleme. Auf sein Haus schrieb er:",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "quote",
+      "ko": "이 집을 반프리트(Wahnfried)라 부르리라,\n여기서 내 미혹(Wähnen)이 안식을 찾았기에.",
+      "de": "Wahnfried sei dies Haus genannt, Weil hier mein Wähnen Ruhe fand.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 그는 참으로 구도자였습니다. 평생토록 그는 찾았습니다. 1840년대 중반 리하르트 바그너에게서는 순수한 그리스도교 정신, 곧 수세기에 걸쳐 전해져 내려온 그리스도교적 세계관이 발견됩니다. 그러다가 1840년대에—1850년대까지 이어진—일종의 무신론이나 유물론 같은 것이 그를 사로잡았습니다. 그 시기에는 강하고 대담한 정신들이 저 위 세계에서도 무기 자연에서와 동일한 법칙들이 지배한다는 것을 인식하기에 이르렀습니다. 이는 당시 가장 대담한 정신들이 발전시킨 세계관이었습니다. 리하르트 바그너 역시 어느 정도 이에 사로잡혔습니다. 그러나 물질적 실재는 그에게 여전히 윤리적·도덕적 성격을 띠게 되었습니다. 순수한 유물론자는 감각 세계가 전부라고 믿었습니다. 바그너에게는 이러한 믿음과도 깊은 도덕과 삶의 의미에 대한 위대한 관점이 결합되어 있었습니다. 그는 말했습니다. 인간이 이기심 없고 사랑 가득한 존재가 될 수 있는 것은 오직 이 현존재로 모든 것이 끝난다고 스스로에게 말할 때, 즉 우주 전체 속에 녹아들어 세계를 위해 모든 것을 이해하고 자신을 위해서는 아무것도 취하지 않을 수 있을 때뿐이다. 그리하여 그는 유물론마저 윤리적·도덕적으로 승화시키고자 했습니다. 그러나 그는 곧 쇼펜하우어(Schopenhauer)를 통해 다른 세계관에 도달했습니다. 쇼펜하우어는 예술가이자 음악가로서 그에게 깊은 만족을 주는 무언가를 주었습니다.",
+      "de": "[ 10 ] Er war wirklich ein Suchender. Sein ganzes Leben hindurch hat er gesucht. In der Mitte der Vierzigerjahre finden wir in Richard Wagner einen rein christlichen Geist, diejenige christliche Weltanschauung, die durch die Jahrhunderte sich fortgepflanzt hat. Dann ergriff ihn etwas in den Vierzigerjahren — das dauerte bis zu den Fünfzigerjahren — wie eine Art Atheismus oder Materialismus. In der Zeit waren starke, kühne Geister dazu gekommen, zu erkennen, dass droben in der Welt dieselben Gesetze herrschen wie in der unorganischen Natur. Dies war eine Weltanschauung, die die kühnsten Geister damals ausgebildet haben. Auch Richard Wagner war von ihr mehr oder weniger ergriffen. Aber die materielle Wirklichkeit gewann für ihn doch einen ethischen oder moralischen Charakter. Der echte Materialist glaubte, die Sinnenwelt sei das Um und Auf. Für Wagner verband sich selbst mit diesem Glauben eine tiefe Moral, wie eine große Anschauung vom Sinn des Lebens. Er sagte: Selbstlos, liebevoll kann der Mensch nur werden, wenn er sich sagt, es hört auf mit diesem Dasein — wenn er fähig ist, aufzugehen im Weltenall, für die Welt alles, nichts für sich zu begreifen. —So wollte er auch den Materialismus ethisch, moralisch verklären. Aber er kam bald zu einer anderen Anschauung durch Schopenhauer. Dieser gab ihm etwas, was ihm tief befriedigend als Künstler und als Musiker war.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 쇼펜하우어는 다른 모든 예술들이 음악보다 세계의 본질에 훨씬 더 낯설게 마주 서 있다고 말했습니다. 그는 예술 전반 가운데 음악에 아주 특별한 지위를 부여합니다. 쇼펜하우어는 근본적으로 자신의 세계관 토대에 하나의 중심 모티프를 두었습니다.",
+      "de": "[ 11 ] Schopenhauer sprach es aus, dass alle anderen Künste dem Wesen der Welt viel fremder gegenüberstehen als die Musik. Er weist der Musik eine ganz besondere Stellung an unter den Künsten überhaupt. Schopenhauer hat im Grunde genommen das eine Leitmotiv seiner Weltanschauung zugrunde gelegt:",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "quote",
+      "ko": "삶은 고달픈 일이며, 나는 그것에 대해 숙고함으로써 그것을 견딜 만하게 만들고자 한다.",
+      "de": "Das Leben ist eine missliche Sache, und ich suche es erträglich zu machen dadurch, dass ich darüber nachdenke.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 12 ] 모든 것의 토대에는 무의식적이고 맹목적인 의지가 놓여 있습니다. 그 의지는 언제나 불만족스럽기 때문에 돌을 형성하고, 그다음 돌로부터 식물을 형성하며, 이처럼 점점 더 높은 형태들을 만들어 냅니다. 인간의 삶 자체에도 큰 차이가 있습니다. 둔탁한 의식 속에 사는 「미개인」은 존재의 고통을 훨씬 더 명료하게 느낄 수 있는 더 높은 수준의 인간보다 의지의 불만족을 훨씬 덜 느낍니다. 이어서 쇼펜하우어는 말합니다. 인간이 의지 외에 아는 두 번째 것이 있으니, 그것이 바로 표상(Vorstellung)이다. 이는 마치 바닷물결이 잔물결을 일으키고 거기에 어두운 충동인 의지의 형상들이 비치는 것과 같다. 인간 안에서 의지는 신기루와 같은 가상의 형상으로 솟아오른다. 그 안에서 인간은 자기 밖에 있는 것의 상을 만들어 낸다. 표상은 가상(Schein)이다. 인간은 불만족한 의지 때문에 고통받을 뿐만 아니라, 의지로부터 끊임없이 표상을 일깨울 줄 안다는 사실 때문에 고통받는다. 그러나 인간이 의지의 맹목적 충동으로부터 일종의 구원에 이를 수 있는 수단이 하나 있다. 그 수단이 바로 예술이다. 예술을 통해 인간은 그렇지 않으면 의지로부터 생겨날 불만족을 넘어설 수 있다. 인간이 예술 작품 속에서 창조할 때, 그는 표상으로부터 창조한다. 다른 표상들은 단지 이미지에 불과한 반면, 그는 예술을 다른 것으로 본다. 참된 예술가는 자연의 모상을 창조하지 않는다. 예컨대 제우스(Zeus) 같은 작품을 창조할 때, 그는 수많은 인상을 결합하여 모든 장점은 기억에 간직하고 모든 결점은 빼 버렸다. 많은 인간들로부터 그는 자연 속 어디에도 실현되어 있지 않지만 수많은 개별 개성들에 나누어져 있는 하나의 원형을 빚어낸 것이다.",
+      "de": "[ 12 ] Zugrunde liegt allem ein unbewusster, blinder Wille. Er bildet den Stein und dann aus dem Stein die Pflanze und so immer höhere Formen, weil er immer unbefriedigt ist. Im Menschenleben selbst gibt es große Unterschiede. Der im dumpfen Bewusstsein lebende «Wilde» fühlt viel weniger das Unbefriedigte des Willens als der höher stehende Mensch, der viel klarer den Schmerz des Daseins empfinden kann. Dann sagt Schopenhauer: Es gibt noch ein Zweites, das der Mensch kennt außer dem Willen, das ist die Vorstellung. Es ist dies so, als wenn die Meereswellen sich kräuseln, und sich darin spiegeln die Gebilde des Willens, des dunkeln Dranges. Im Menschen erhebt sich der Wille zu dem Scheingebilde der Fata Morgana. Darin schafft sich der Mensch ein Bild von dem, was außer ihm ist. Die Vorstellung ist Schein. Der Mensch leidet nicht nur unter dem unbefriedigten Willen, sondern darunter, dass er fort und fort weiß, die Vorstellung aus dem Willen zu erwecken. Es gibt aber ein Mittel, wodurch der Mensch zu einer Art Erlösung von dem blinden Drang des Willens kommen kann. Ein Mittel dazu ist die Kunst. Durch die Kunst vermag der Mensch sich hinwegzuversetzen über das, was sich sonst als Unbefriedigung aus dem Willen ergeben würde. Wenn der Mensch im Kunstwerke schafft, schafft er aus der Vorstellung heraus. Während andere Vorstellungen bloß Bilder sind, sieht er die Kunst als etwas anderes an. Der echte Künstler schafft nicht ein Abbild der Natur. Wenn er solche Werke schafft wie zum Beispiel einen Zeus, so hat er da viele Eindrücke kombiniert, alle Vorzüge im Gedächtnis behalten und alle Mängel weggelassen. Aus vielen Menschen hat er sich ein Urbild geformt, das nirgendwo in der Natur verwirklicht ist, aber doch auf viele einzelne Individualitäten verteilt ist.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 13 ] 쇼펜하우어에 따르면 예술 작품들 속에서는 일종의 본질(Essenz)이 우리 앞에 나타납니다. 인간이 말하자면 창조하는 자연의 심연으로 내려감으로써 그는 실재인 무언가를 창조합니다. 다른 예술들은 표상을 거쳐야 하므로 의지의 이미지들을 제시하는 반면, 쇼펜하우어에게 음(Ton)은 의지 그 자체의 표현입니다. 예술가는 자연의 의지를 듣고 그것을 음으로 재현합니다.",
+      "de": "[ 13 ] Eine Art Essenz tritt uns nach Schopenhauer entgegen in den künstlerischen Werken. Dadurch, dass der Mensch sich gleichsam zu den Tiefen der schaffenden Natur begibt, schafft er etwas, was Wirklichkeit ist. Während andere Künste durch die Vorstellung hindurchgehen müssen, also Bilder geben des Willens, ist für Schopenhauer der Ton ein Ausdruck des Willens selbst. Er vernimmt den Willen der Natur und gibt ihn in Tönen wieder.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 14 ] 괴테는 자연 어디에서나 의도(Absicht)를 봅니다. 이것은 빈말이 아니라, 자연이 모든 존재 안에서 자신의 의도를 부분적으로만 달성한다는 사실을 괴테가 분명히 알고 있었기 때문입니다. 모든 존재 안에는 그것이 표현하는 것보다 훨씬 더 많은 것이 들어 있습니다. 그 안에서 드러나지 못한 것을 예술가가 자연으로부터 구원해 내며, 그는 자연을 넘어서는 무언가를 창조합니다. 인간이 자연을 본떠 창조하면서 더 높은 형상을 만들어 낼 때, 그는 자연마저 넘어섭니다. 괴테는 존재들의 발전 사슬에서 가장 높은 고리로 인간을 봅니다.",
+      "de": "[ 14 ] Goethe sieht in der Natur überall Absichten. Das ist nicht eine Phrase, sondern es ist so, dass Goethe sich klar war, dass die Natur in jedem Wesen ihre Absicht nur teilweise erreicht. In jedem Wesen steckt viel mehr, als es zum Ausdruck bringt. Das, was darin nicht zum Vorschein kommt, das erlöst der Künstler aus der Natur heraus; er schafft etwas, was über die Natur hinausgeht. Wenn der Mensch, der Natur nachschaffend, ein höheres Gebilde schafft, so geht er noch über die Natur hinaus. Als höchstes Glied in der Entwicklungskette der Wesen sieht Goethe den Menschen an.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "quote",
+      "ko": "인간의 건강한 본성이 하나의 전체로서 작용할 때, 인간이 스스로를 크고 아름답고 존엄하며 가치 있는 전체로서의 세계 안에 있다고 느낄 때, 조화로운 안온함이 그에게 순수하고 자유로운 황홀경을 선사할 때, 만일 우주가 스스로를 느낄 수 있다면 자신의 목표에 도달한 것처럼 환호하며 자신의 본질과 생성의 정점을 경탄할 것이다. (『빈켈만론(Über Winckelmann)』)",
+      "de": "Wenn die gesunde Natur des Menschen als ein Ganzes wirkt, wenn er sich in der Welt als in einem großen, schönen, würdigen und werten Ganzen fühlt, wenn das harmonische Behagen ihm ein reines, freies Entzücken gewährt: dann würde das Weltall, wenn es sich selbst empfinden könnte, als an sein Ziel gelangt, aufjauchzen und den Gipfel des eigenen Wesens und Werdens bewundern. (Über Winkelmann)",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 15 ] 자연으로부터 인간을 통해 예술 작품으로 고양된 것은, 예술 작품 속에서 자연의 신적 심층이 인간을 향해 빛나도록 합니다. 예술가는 플라톤적 이념들 속에서 창조하며, 예술적인 것을 향유하는 이 역시 그 속에서 향유합니다. 예술가들은 사물들의 공통된 원형을 찾습니다. 그들은 표상보다 더 높은 것을 창조하지만, 표상의 요소 안에서 살고 움직입니다. 쇼펜하우어에게 음악은 세계의 본질로부터 울려 나오는 것입니다. 음 속에서 예술적으로 활동하는 인간은 마치 자신의 귀를 자연의 심장에 대고 있는 것과 같습니다. 그는 자연의 의지를 듣고 그것을 음으로 재현합니다. 이처럼 인간은 물자체(Ding an sich)와 친밀한 관계에 서며, 사물들의 가장 깊은 본질 속으로 침투해 들어간다고 쇼펜하우어는 말합니다. 그는 일종의 본능적 인식으로부터 음악에 우주의 본질을 직접 표현하는 역할을 부여했습니다. 그는 실제 사정에 대한 일종의 본능적 예감을 지니고 있었습니다.",
+      "de": "[ 15 ] Das, was aus der Natur durch den Menschen zum Kunstwerk erhöht wird, ist so, dass dem Menschen im Kunstwerk der göttliche Untergrund der Natur entgegenleuchtet. Der Künstler schafft und das Künstlerische genießt der, der es genießt, in den platonischen Ideen. Die Künstler suchen das gemeinsame Urbild der Dinge. Sie schaffen Höheres als die Vorstellung, aber leben und weben im Elemente der Vorstellung. Die Musik ist für Schopenhauer etwas, was aus dem Wesen der Welt herausklingt. Der Mensch, der im Ton künstlerisch tätig ist, ist gleichsam so, als ob er mit seinem Ohr am Herzen der Natur läge; er vernimmt den Willen der Natur und gibt ihn in Tönen wieder. So, sagt Schopenhauer, stehe der Mensch in einem vertrauten Verhältnis zu den Dingen an sich, so dringe er ein in das innerste Wesen der Dinge. Er hatte aus einer Art instinktiver Erkenntnis heraus der Musik die Rolle zugewiesen, das Wesen des Kosmos unmittelbar darzustellen. Er hatte eine Art instinktiver Ahnung von dem wirklichen Sachverhalt.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 16 ] 쇼펜하우어의 관점은 리하르트 바그너의 마음을 고양시켰습니다. 거기에서 출발하여 그는 음악가이자 시인으로서 세계 속 자신의 자리를 정립하고자 했습니다. 음악은 그에게 세계의 본질에 대한 직접적 표현이 되었습니다.",
+      "de": "[ 16 ] Die Anschauung Schopenhauers war herzerhebend für Richard Wagner. Von da aus suchte er seine Stelle als Musiker und als Dichter in der Welt zu fixieren. Die Musik wurde ihm ein unmittelbarer Ausdruck für das Wesen der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 17 ] 리하르트 바그너는 고대 그리스를 되돌아보며 말했습니다. 고대 그리스의 문화 요소 속에도 하나의 예술이 있었다. 이 예술은 음악만도 아니고 시만도 아니었다. 그리스의 이 원예술(Urkunst)에는 춤과 시와 음악의 협동이 있었다. 춤의 움직임들, 고대 춤의 그 몸짓들은 바그너에게 인간 영혼 속에서 일어날 수 있는 바의 표현이 됩니다. 그는 연인과 사랑하는 이 사이의 친밀한 관계, 가장 고귀한 관계가 몸짓과 움직임으로 표현되는 모습을 상상했습니다. 바그너에게 춤은 원래 영혼의 가장 깊은 사랑 체험을 감각적으로 비춘 모상이었습니다. 시인이 말한 것은 영혼 속에서 일어나는 일의 또 다른 표현일 뿐이었습니다. 말은 춤에 더해져야 하는 두 번째 표현 수단입니다. 세 번째 표현 수단은 음악입니다. 리하르트 바그너는 음악도, 시도, 춤도 따로 떨어져 있지 않은 원초적 예술을 바라보았습니다. 그는 스스로에게 말했습니다. 원래 온 인류는 더 이기심이 없었고, 서로의 안에 녹아드는 태도로 훨씬 더 충만해 있었다. 손가락이 의식을 지녔다면 스스로를 한 유기체의 지체로 느껴야 할 것처럼, 그리스 시민은 온 국가의 한 지체였다. 수세기가 흐르면서 비로소 이기심, 곧 자립성을 가져다준 그 필연적 이기심이 고개를 들었다. 그의 이념은 미래가 필연적으로 이기심에서 사랑으로의 전환을 가져와야 한다는 것이었습니다.",
+      "de": "[ 17 ] Richard Wagner sah ins alte Griechentum zurück und sagte: Im alten griechischen Kulturelement gab es auch eine Kunst. Diese Kunst war nicht nur Musik, nicht nur Dichtung. In dieser Urkunst in Griechenland war ein Zusammenwirken von Tanz, Poesie und Musik. —- Die Bewegungen beim Tanz, jene Gesten beim alten Tanz, werden für Wagner der Ausdruck dessen, was in der Seele des Menschen vor sich gehen kann. Er stellte sich vor, die intimen Beziehungen zwischen dem Liebenden und der Geliebten, die edelsten Beziehungen, in der Geste, der Bewegung ausgedrückt. Tanz war für Wagner ursprünglich ein sinnliches Abbild der tiefsten Liebeserlebnisse der Seele. Das, was der Dichter sprach, war nur ein anderer Ausdruck für das, was in der Seele vor sich geht. Das Wort ist das andere Ausdrucksmittel, das zum Tanz hinzukommen muss. Das dritte Ausdrucksmittel ist die Musik. Richard Wagner sah auf eine ursprüngliche Kunst hin, die weder Musik noch Poesie noch Tanz für sich war. Er sagte sich, ursprünglich war die ganze Menschheit selbstloser; sie war viel mehr durchdrungen von dem Aufgehen ineinander. Wie der Finger, wenn er Bewusstsein hätte, sich fühlen müsste als Glied eines Organismus, so war der griechische Bürger ein Glied des ganzen Staates. Im Laufe der Jahrhunderte ist erst der Egoismus heraufgezogen, jener notwendige Egoismus, der die Selbstständigkeit heraufgebracht hat. Seine Idee war, dass notwendigerweise die Zukunft eine Umkehr herbeiführen müsse vom Egoismus zur Liebe.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 18 ] 모든 인간과 인간의 모든 산물 역시 이기심을 통과하는 길을 걸어왔습니다. 예술들은 예전에 하나로 속해 있다가 그제야 비로소 분리되었습니다. 그것들은 다시 하나의 총체로 결합해야 합니다.",
+      "de": "[ 18 ] Alle Menschen und alle menschlichen Hervorbringungen haben auch den Weg durch den Egoismus hindurch gemacht. Die Künste gehörten früher zusammen und trennten sich erst dann. Sie müssen sich erst wieder zusammenfügen zu einer Gesamtheit.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 19 ] 바그너는 시인으로서 셰익스피어(Shakespeare)를, 음악가로서 베토벤(Beethoven)을 모범으로 삼았습니다. 그들은 바그너가 스스로에게 「예술가로서 무언가를 이루고자 한다면 그들에게서 음악적·시적 창작을 배워야 한다」고 말하게 한 예술가들이었습니다. 그는 이전의 작곡 작품들에서 대본(Libretto)이 감정과 음악 사이에 끼어들어 있는 것을 보았고, 이를 바꾸고자 했습니다. 음악이 인간과 연관되어 있다는 것이 그에게는 분명했습니다. 그는 예술가로서 한편으로는 셰익스피어 위에, 다른 한편으로는 베토벤 위에 토대를 세웠습니다.",
+      "de": "[ 19 ] Wagner stellte sich als Dichter ein Vorbild vor in Shakespeare, als Musiker Beethoven. Diese waren Künstler, von denen er sich sagte: Will man als Künstler etwas erreichen, so muss man von ihnen lernen ein musikalisch-dichterisches Schaffen. Er sah in den früheren Kompositionen, dass das Libretto zwischen das Gefühl und die Musik trat; das wollte er ändern. Ihm war klar, dass die Musik im Zusammenhang steht mit dem Menschen. Er baute als Künstler auf der einen Seite auf Shakespeare auf, auf der anderen Seite auf Beethoven.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이를 이해하려면 인간 안의 신비적 요소가 무엇인지 알아야 합니다. 온 세계와 모든 움직임 속에서 정신적인 것을 볼 수 있는 사람이 신비가입니다. 인간은 예컨대 한 개인을 바라보듯 온 우주를 바라볼 수 있는 가능성을 지니고 있습니다. 인간에게 있는 모든 것은 영혼적 내면의 표현이 됩니다. 인상학이라는 베일을 통해 우리는 모든 인간의 내면을 들여다봅니다. 신비가가 식물계와 광물계를 바라볼 때, 그는 모든 식물과 모든 돌 속에서 자연의 공동 정신, 곧 모든 존재들 안에 있는 하나의 정신의 표현을 알게 됩니다. 어떤 식물들은 그에게 기뻐하는 대지 영혼의 웃는 표정처럼 보이고, 다른 식물들은 대지 영혼의 슬픔을 표현하는 눈물처럼 보입니다. 그는 대지가 산출하는 것 속에서 참으로 도덕적인 무언가, 곧 정신적인 것의 표현을 봅니다. 올바른 방식으로 온 세계 속으로 살아 들어갈 수 있는 사람은 누구나 세계 속에 표현되는 것이 마치 수학적인 것이 인간 앞에 서듯 그토록 통일적으로 서 있음을 느낍니다. 『파우스트』의 대지 영혼(Erdgeist)은 괴테에게도 하나의 실재였습니다. 우리가 그의 다음 구절을 읽을 때,",
+      "de": "[ 20 ] Um das zu verstehen, müssen wir wissen, was das mystische Element in den Menschen ist. Der ist ein Mystiker, der in aller Welt, in aller Bewegung das Geistige zu sehen vermag. Es gibt die Möglichkeit, dass der Mensch den ganzen Kosmos so ansieht, wie man zum Beispiel einen einzelnen Menschen ansieht. Alles am Menschen wird zum Ausdruck eines seelischen Innern. Durch den Schleier der Physiognomie sieht man in jeden Menschen hinein. Wenn der Mystiker die Pflanzenwelt, die Mineralwelt ansieht, dann lernt er in jeder Pflanze, in jedem Stein den Ausdruck des gemeinschaftlichen Geistes der Natur, eines Geistes in allen Wesenheiten kennen. Die einen Pflanzen werden ihm wie der lachende Ausdruck des sich freuenden Erdgeistes, die andern wie die Tränen, die die Trauer des Erdgeistes zum Ausdruck bringen. Er sieht in dem, was die Erde hervorbringt, wirklich etwas Moralisches, den Ausdruck eines Geistigen. Jeder, der in der richtigen Weise sich in die ganze Welt hineinzuleben vermag, der empfindet, dass das, was in der Welt zum Ausdruck kommt, so einheitlich vor dem Menschen steht, wie das Mathematische vor ihm steht. Der Erdgeist des Faust war für Goethe auch eine Wirklichkeit. Wenn wir bei ihm lesen die Worte:",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "quote",
+      "ko": "숭고한 영이여, 그대는 내게 주셨나이다, 내가 청한 모든 것을 주셨나이다.\n그대는 헛되이 불꽃 속에서 내게 얼굴을 돌리지 않으셨나이다.\n그대는 장엄한 자연을 왕국으로 내게 주셨고,\n그것을 느끼고 누릴 힘도 주셨나이다.\n차갑게 경탄하는 방문만을 허락하신 것이 아니라,\n마치 친구의 품속을 들여다보듯\n자연의 깊은 가슴속을 들여다보게 하셨나이다.\n그대는 살아 있는 모든 것의 행렬을\n내 앞으로 지나가게 하시며, 고요한 숲속과\n공기와 물속에서 나의 형제들을 알아보게 하시나이다.\n그리고 숲속에 폭풍이 몰아치고 삐걱거릴 때,\n거대한 전나무가 쓰러지며 이웃 가지들과\n이웃 줄기들을 짓누르며 훑고 내려가,\n그 쓰러짐에 언덕이 둔탁하고 공허하게 울릴 때,\n그대는 나를 안전한 동굴로 이끌어\n나 자신을 내게 보여 주시나니, 그때 내 자신의 가슴속\n비밀스럽고 깊은 경이들이 열리나이다.",
+      "de": "Erhab’ner Geist, du gabst mir, gabst mir alles, Worum ich bat. Du hast mir nicht umsonst Dein Angesicht im Feuer zugewendet. Gabst mir die herrliche Natur zum Königreich, Kraft, sie zu fühlen, zu genießen. Nicht Kalt staunenden Besuch erlaubst du nur, Vergönnest mir, in ihre tiefe Brust, Wie in den Busen eines Freunds zu schauen. Du führst die Reihe der Lebendigen Vor mir vorbei und lehrst mich meine Brüder Im stillen Busch, in Luft und Wasser kennen. Und wenn der Sturm im Walde braust und knarrt, Die Riesenfichte stürzend Nachbaräste Und Nachbarstämme quetschend niederstreift, Und ihrem Fall dumpf hohl der Hügel donnert, Dann führst du mich zur sichern Höhle, zeigst Mich dann mir selbst, und meiner eignen Brust Geheime tiefe Wunder öffnen sich.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 21 ] 우리가 괴테의 이 구절을 읽을 때, 인간이 자연 속에서 신적·정신적인 것을 인식하고 그것이 자기 자신의 마음속에서 피어오르는 것을 느낀다는 사실이 그에게 얼마나 분명했는지를 보게 됩니다.",
+      "de": "[ 21 ] Wenn wir diese Worte Goethes lesen, da sehen wir, wie ihm klar wird, wie der Mensch in der Natur das Göttlich-Geistige erkennt und das in seinem eigenen Herzen aufgehen fühlt.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 22 ] 참된 신비주의에서는 참된 인식으로 인도됩니다. 인간이 명상과 집중을 수련하면 아스트랄계의 빛과 색채의 세계를 들여다보게 되는 때가 옵니다. 이 세계는 마치 색채들이 공간 속에 자유롭게 떠다니며 정신적 존재들의 표현이 되는 것처럼 보입니다. 거기서는 모든 것이 투과 가능하지만, 정신적 존재들의 표현인 빛과 색채가 있습니다. 세 번째 세계는 인간의 본래적 정신적 고향입니다. 이곳은 정신적 울림의 세계이며, 그 안으로 살아 들어가면 우리 주변의 모든 것이 흘러 넘치는 음들의 세계로 나타납니다.",
+      "de": "[ 22 ] In der wahren Mystik wird man zu einer wirklichen Erkenntnis geführt. Wenn der Mensch sich übt in Meditation und Konzentration, dann kommt die Zeit, wo er einen Einblick gewinnt in die Licht- und Farbenwelt des Astralen. Diese Welt nimmt sich so aus, wie wenn die Farben frei im Raume schweben würden und der Ausdruck würden für geistige Wesenheiten. Dort ist alles durchlässig, aber Licht haben wir und Farben haben wir, die der Ausdruck sind für geistige Wesen. Die dritte Welt ist die eigentliche geistige Heimat des Menschen. Diese ist eine Welt des geistigen Tönens, in die man sich einlebt so, dass alles um uns herum als eine Welt flutender Töne erscheint.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 23 ] 우리는 오늘날의 인간에게서 세 가지 영혼 상태를 구별할 수 있습니다. 첫째는 일상 의식 곧 각성 의식이고, 둘째는 수면 속의 무의식적 삶이며, 셋째는 그 사이의 꿈 의식입니다.",
+      "de": "[ 23 ] Wir können beim heutigen Menschen unterscheiden drei Seelenzustände: erstens, das Alltagsbewusstsein, das Wachbewusstsein; zweitens, das bewusstlose Leben im Schlafe; drittens, dazwischen das Traumbewusstsein.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 24 ] 신비가, 곧 깨어난 자에게 영혼은 밤에 단지 존재할 뿐만 아니라 의식적이기도 합니다. 그때 영혼은 밤중에 흘러 넘치는 음들의 세계를 지각할 수 있습니다. 이 단계에 도달했다면, 그는 수면 의식에서 각성 의식으로의 이행을 깨어 있는 상태에서도 정신적 세계를 지각할 수 있도록 이루어야 합니다. 실천적 신비가가 거리와 골목을 걸을 때, 그는 어디서나 물리적인 것뿐만 아니라 정신적인 것도 봅니다. 인간이 수면 상태 내내 살고 움직이는 곳이 바로 데바찬 세계입니다. 영혼은 거기서 자신의 본래적 고향, 곧 음의 세계, 천구의 조화의 세계, 그 자신을 관통하여 울리고 노래하는 세계 속에 삽니다. 신비적으로 깨어난 자에게는 모든 존재의 영혼으로부터 하나의 울림이 들려옵니다. 신지학은 피타고라스적 세계관이 천구의 조화라고 부르는 것을 꿈꾸어 낸 것이 아니라 실재로 봅니다. 물리적 음의 세계에서 음악을 들을 때, 우리는 정신적 세계를 단지 그림자 상으로만 듣는 것입니다. 미적으로 향유하는 사람은 음악이 영혼의 고향과 친연성이 있음을 느낍니다.",
+      "de": "[ 24 ] Für den Mystiker, den Erweckten, ist die Seele in der Nacht nicht bloß da, sondern sie ist sich dann auch bewusst. Sie kann dann in der Nacht eine Welt flutender Töne wahrnehmen. Wenn er diese Stufe erreicht hat, dann muss er den Übergang vom Schlafbewusstsein zum Wachbewusstsein so nehmen, dass er auch im wachen Zustande die geistige Welt wahrnehmen kann. Wenn der praktische Mystiker durch Straßen und Gassen geht, sieht er überall nicht bloß das Physische, sondern auch das Geistige. Die Devachanwelt ist es, in der der Mensch lebt und webt während des ganzen Schlafzustandes. Die Seele lebt da in ihrer eigentlichen Heimat, in einer Tonwelt, in der Welt der Sphärenharmonie, der Welt, die ihn selbst durchklingt und durchsingt. Es wird für den mystisch Erweckten aus der Seele aller Wesen ein Klang hörbar. Die Theosophie sieht in dem, was die pythagoräische Weltanschauung Sphärenharmonie nennt, nichts Erträumtes, sondern Wirklichkeit. Wenn man in der physischen Welt der Töne die Musik hört, hört man nur im Schattenbild die geistige Welt. Der ästhetisch Genießende fühlt, dass die Musik verwandt ist mit der Heimat der Seele.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 25 ] 리하르트 바그너는 말했습니다. 인간의 영혼을 표현하고자 할 때 우리는 내면을 표현하는 세 가지 방식, 곧 움직임, 말, 음악을 취할 수 있다. 음악은 영혼의 가장 깊은 핵심과 연결되어 있다. 지금까지 음악은 오직 인간의 내면, 그의 내면에 감추어진 것만을 표현해 왔다. 그러나 가장 위대한 것은 이것이 행위로 변화하는 것이다.",
+      "de": "[ 25 ] Richard Wagner sagte: Wenn wir die Seele des Menschen zum Ausdruck bringen wollen, da können wir ein Dreifaches ergreifen, wie man sein Inneres zum Ausdruck bringt, in Bewegungen, in Worten und in Musik. Die Musik ist verknüpft mit dem innersten Kern der Seele. Bisher hat die Musik nur das Innere des Menschen zum Ausdruck gebracht, das, was in seinem Innern verborgen ist. Das aber ist das Größte, dass dies sich in Handlung verwandelt.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 26 ] 교향곡은 한 인간이 내면에서 체험할 수 있는 것을 묘사해 줍니다. 그러나 영혼이 체험하는 것이 행위로 넘어가는 곳, 감정이 행위로 넘어가는 곳에서는 지금까지 음악이 영혼의 표현으로서 충분하지 못했습니다. 오직 단 한 번, 한 교향곡—베토벤의 제9번—이 내면에 살아 있는 것을 표현하는 데 이르렀습니다. 거기서 작곡가는 내면을 말로 표현하게 만드는 힘에 굴복합니다. 거기서 내면은 솟구쳐 나오는 내면의 표현으로서 적어도 말이 되려고 밀어붙입니다.",
+      "de": "[ 26 ] Die Sinfonie schildert uns, was ein Mensch im Innern erleben kann. Da aber, wo das, was die Seele erlebt, übergeht in Handlung, wo das Gefühl übergeht in Handlungen, da war bisher die Musik nicht entsprechend als Ausdruck der Seele. Nur einmal ist eine Sinfonie — Beethovens Neunte —- dazu gekommen, zum Ausdruck zu bringen, was im Innern lebt. Da gibt der Komponist der Gewalt nach, die das Innere in Worten zum Ausdruck bringt. Da drängt das Innere dazu, wenigstens zum Worte zu werden als Ausdruck des heraussprudelnden Innern.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 27 ] 셰익스피어는 영혼 자체가 이미 자신의 내면과 매듭을 지은 뒤에 인간이 행할 수 있는 것을 묘사합니다. 언어 연극은 외적 행위를 묘사했지만 영혼 안에 살아 있는 것은 침묵 속에 두었습니다. 음악은 인간에게서 영혼의 내면에 머물러 있는 것을 표현하는 자였습니다. 리하르트 바그너는 말했습니다. 「음악은 단지 시에 곡을 붙이는 데 그쳐서는 안 되며, 인간 자신과 직접 마주 서야 한다.」 행위로 흘러넘치는 것은 그가 말로 시화하고, 행위의 근거로서 영혼 안에 살아 있는 것은 음악이 말해 줍니다.",
+      "de": "[ 27 ] Shakespeare stellt dar, was der Mensch tun kann, wenn die Seele selbst schon mit ihrem Innern fertig ist. Die Wortdramatik hat die äußere Handlung dargestellt, aber das verschwiegen, was in der Seele lebt. Die Musik ist der Darsteller dessen gewesen, was vom Menschen im Innern der Seele bleibt. Richard Wagner sagte: Die Musik darf nicht bloß die Dichtung komponieren, sondern sie muss dem Menschen selbst unmittelbar gegenüberstehen. — Was in die Handlung überfließt, dichtet er in Worten, was als Grund zur Handlung in der Seele lebt, das spricht die Musik aus.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 28 ] 신비가는 인간이 단지 개별 인격으로서 여기 지상에 사는 것이 아니라, 개별 인간 역시 다른 인간들 없이는 존재할 수 없다는 것을 압니다. 그들을 묶어 주는 유대는 정신적인 것입니다. 정신적 세계를 들여다보는 사람은 개별 민족들이 어떻게 하나의 온전한 자연 유기체의 지체들인지를 볼 수 있습니다. 손에서 잘려 나간 손가락이 시들어 버리듯, 대지 유기체에서 떨어져 나온 개별 인간 역시 유기체에서 분리된 손가락처럼 시들어 버리는 존재입니다.",
+      "de": "[ 28 ] Der Mystiker weiß von dem Menschen, dass er nicht bloß als einzelne Persönlichkeit hier auf der Erde lebt, dass auch der einzelne Mensch ohne die andern Menschen nicht da sein kann. Das Band, das sie verbindet, ist geistiger Art. Wer in die geistigen Welten schaut, kann sehen, wie die einzelnen Völker Glieder eines ganzen Naturorganismus sind. Wie der Finger, abgeschnitten von der Hand, verdorrt, so ist auch der einzelne Mensch, losgelöst von dem Erdenorganismus, etwas, was verdorrt wie der Finger, wenn man ihn vom Organismus trennt.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 29 ] 한 인간이 다른 인간을 구원할 수 있다는 이념은 신비적 이상을 고려하지 않으면 아무런 의미가 없습니다. 예를 들어 우리는 하르트만 폰 아우에(Hartmann von Aue)의 『가엾은 하인리히』에서 이러한 연관성에 대한 앎을 알아볼 수 있습니다. 다른 그릇에서 무언가를 흘려보내 유리잔의 빈 곳을 채울 수 있듯, 열기를 건너가게 할 수 있듯, 인류 안에도 한 인간에게서 다른 인간에게로 전달될 수 있는 무언가가 있습니다. 모든 구원 이념의 토대에는 깊은 신비주의가 놓여 있습니다. 리하르트 바그너는 인간 안의 정신적인 것, 인간을 넘어 초인(Übermensch)으로 올라가는 것을 느꼈습니다. 초인적 형상을 통해 그는 온 인간 유기체 안에 하나의 연관성이 존재함을 보여 줍니다. 그리하여 그는 예컨대 『방황하는 네덜란드인』에서 자기 자신을 희생하는 여성 존재에 의해 네덜란드인이 구원받는 구원의 문제를 제시합니다. 탄호이저(Tannhäuser)는 엘리자베트(Elisabeth)에 의해 구원받습니다.",
+      "de": "[ 29 ] Die Idee, dass ein Mensch den andern erlösen kann, hat keinen Sinn, wenn man nicht das mystische Ideal in Betracht zieht; zum Beispiel erkennen wir ein Wissen von diesem Zusammenhang bei Hartmann von der Aue in seinem «Armen Heinrich». So, wie man die Leere in einem Glase wettmachen könnte, indem wir ihm etwas zufließen lassen aus einem anderen Gefäße, so wie man Wärme überströmen lassen kann, so gibt es in der Menschheit etwas, was sich übertragen lässt von einem Menschen auf einen andern. Allen Erlösungsideen liegt tiefe Mystik zugrunde. Richard Wagner fühlte das Geistige im Menschen, das Hinaufsteigen über den Menschen hinaus zum Übermenschen. An der übermenschlichen Gestalt zeigt er, wie ein Zusammenhang innerhalb des ganzen Menschenorganismus besteht. So bringt er Erlösungsprobleme zum Beispiel im «Fliegenden Holländer», wo der Holländer erlöst wird durch eine sich aufopfernde weibliche Wesenheit. - Tannhäuser wird erlöst durch Elisabeth.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이처럼 그는 인간의 운명을 인간의 운명에 잇습니다. 이를 가장 웅장하게 보여 주는 작품이 『니벨룽겐의 반지(Nibelungenring)』와 『파르지팔』입니다. 『니벨룽겐의 반지』에서 우리는 그가 어떻게 온 우주의 작용을 묘사하며, 언제나 존재해 온 인류의 태고의 과거를 가리키는지 볼 수 있습니다. 예전에는 모든 인류 발전의 토대에 태고의 투시력이 있었습니다. 신화와 전설은 옛 투시력에서 나왔습니다. 인간이 더 높은 단계에서 다시 쟁취하게 될 그 투시적 의식이 존재했던 것입니다. 그는 인류가 투시적 몽유 의식에서 일상 의식으로, 그리고 다시 일상 의식에 투시적 의식을 덧붙여 얻게 되는 의식으로 넘어가는 과정을 보여 줍니다. 원래 덜 닫혀 있고 아직 투시적이었던 인격에서 감각적 관조로 넘어가는 이 전체 과정이 바로 황금의 정복, 즉 감각적 관조와 인간 권력의 정복을 뜻합니다. 사랑은 이기심으로 넘어가고, 나중에 다시 사랑으로 넘어갑니다. 자아를 앞세우려는 자는 사랑을 포기해야 하며, 그 대가로 황금을 손에 넣습니다. 자아, 곧 이기적 자아가 어떻게 발전해 나오는지를 리하르트 바그너는 『니벨룽겐의 반지』에서 묘사했습니다. 즉 원래의 투시 상태로부터 사랑 없는 인간으로 어떻게 솟아오르는지를 보여 준 것입니다. 거기서 알베리히가 솟아오를 때 우리는 자아의 출현을 느낍니다. 리하르트 바그너는 『라인의 황금』의 내림마장조 지속저음으로 사랑 없는 자아를 표현하고자 했으며, 뒤따르는 이화음 속에서 우리는 그것이 경이롭게 펼쳐지는 소리를 듣습니다.",
+      "de": "[ 30 ] So knüpft er Menschenschicksal an Menschenschicksal. Am großartigsten zeigt er das im «Nibelungenring» und im «Parsifal». Im Nibelungenring kann man sehen, wie er das ganze Weltenwirken darstellt, wie er hinweist auf eine uralte Menschenvergangenheit, eine Menschheit, die immer da war. Früher war auf dem Grunde aller Menschheitsentwicklung ein uraltes Hellsehen. Die Mythen und Sagen sind aus alter Hellsichtigkeit hervorgegangen. Es gab jenes hellseherische Bewusstsein, das der Mensch auf höherer Stufe wieder erringen wird. Von dem hellsichtigen somnambulen Bewusstsein lässt er die Menschheit zum gewöhnlichen Bewusstsein und dann wieder zu einem Bewusstsein übergehen, wo der Mensch zu dem gewöhnlichen Bewusstsein noch das hellseherische Bewusstsein hinzuerhält. Das ganze Übergehen von einer ursprünglich weniger in sich geschlossenen Persönlichkeit, die noch hellsehend war, zu einem sinnlichen Schauen, das bedeutet die Eroberung des Goldes: Erobern sinnlicher Anschauung und menschlicher Macht. Die Liebe geht über in Egoismus; später geht sie wieder über in Liebe. Ein solcher, der das Ich herauskehren will, der muss der Liebe abschwören, und dafür handelt er das Gold ein. Wie das Ich sich herausentwickelt, das selbstsüchtige Ich, das hat Richard Wagner dargestellt im Nibelungenring; wie es sich heraushebt aus dem ursprünglichen Hellsichtigkeitszustand zu dem liebelos werdenden Menschen. Wie da Alberich sich heraushebt, da fühlt man den Aufgang des Ich. Richard Wagner wollte darstellen das liebeleere Ich im Orgelpunkt in Es-Dur im Rheingold, und in dem nachfolgenden Zweiklang hören wir das sich wunderbar ausleben.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 31 ] 우리는 신들이 원초적 의식으로부터 어떻게 나오는지, 그리고 그것이 경고하는 목소리처럼 어떻게 떠오르는지를 봅니다. 그 목소리는 에르다의 모습으로 보탄 앞에 서 있습니다. 그녀는 인류를 대신해 거기 서 있습니다. 보탄이 그녀를 부르며 말합니다.",
+      "de": "[ 31 ] Wir sehen, wie die Götter hervorgehen aus einem ursprünglichen Bewusstsein, wie es da heraufkommt wie eine warnende Stimme. Die steht vor Wotan da in Erda. Sie steht da für die Menschheit. Wotan ruft sie; er sagt:",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "quote",
+      "ko": "그대는 알고 있도다,\n깊은 곳이 품고 있는 것을,\n산과 골짜기, 공기와 물을 꿰뚫고 흐르는 것을.\n존재들이 있는 곳에 그대의 숨결이 불고,\n두뇌들이 사색하는 곳에 그대의 뜻이 깃드나니,\n모든 것이 그대에게 알려져 있다 하도다.",
+      "de": "Bekannt ist dir, Was die Tiefe birgt, Was Berg und Tal, Luft und Wasser durchwebt. Wo Wesen sind Wehet dein Atem: Wo Hirne sinnen Haftet dein Sinn: Alles, sagt man, Sei dir bekannt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 32 ] 이에 에르다가 대답합니다.",
+      "de": "[ 32 ] Darauf sagt Erda:",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "quote",
+      "ko": "나의 잠은 꿈꾸는 것이요,\n나의 꿈은 사색하는 것이요,\n나의 사색은 앎의 다스림이로다!",
+      "de": "Mein Schlafen ist Träumen, Mein Träumen Sinnen, Mein Sinnen Walten des Wissens!",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 33 ] 브륀힐데(Brünhilde)는 희생을 통해 구원을 가져옵니다. 희생의 이념, 구원의 이념이 가장 웅장하게 관철된 작품은 『파르지팔』입니다. 1857년 성금요일, 취리히 호숫가의 베젠동크 저택에서 바그너는 바깥의 싹트고 움트며 꽃피는 자연을 내다보았습니다. 그리고 바로 그 순간 그에게는 싹트는 자연과 십자가 위 그리스도의 죽음 사이의 연관성이 분명해졌습니다. 이 연관성이 바로 성배의 비밀입니다. 그 순간부터 리하르트 바그너의 영혼에는 성배의 비밀을 음악적 형상화로 세상에 내보내야 한다는 생각이 끊임없이 자리 잡았습니다.",
+      "de": "[ 33 ] Brünhilde bringt durch ein Opfer die Erlösung. Am großartigsten ist die Idee des Opfers, die Idee der Erlösung durchgeführt im Parsifal. Es war am Karfreitag 1857 in der Villa Wesendonck, am Züricher See, da sah Wagner hinaus in die sprießende, aufkeimende, blühende Natur. Und in diesem Augenblick ist ihm klar geworden der Zusammenhang zwischen der aufsprießenden Natur und dem Tode Christi am Kreuze. Dieser Zusammenhang ist das Geheimnis vom Heiligen Gral. Von diesem Moment an ging durch Richard Wagners Seele fortwährend der Gedanke, er müsse das Geheimnis des heiligen Grals in die Welt hinausschicken in musikalischer Bearbeitung.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 34 ] 리하르트 바그너의 이러한 생각들을 이해하려면 우리는 인류 발전에서 수백 년 전으로 거슬러 올라가야 합니다. 당시 유럽에도 비의 전수처들이 있었습니다. 신비극(Mysterien)에서 인간에게 전해진 지혜를 통해 인간은 신들과 의식적으로 교류하게 되었습니다. 그런 인간을 비의 전수자라고 부릅니다. 그러한 가르침의 형식만 시대에 따라 바뀔 뿐입니다. 중세 유럽의 신비극에서 리하르트 바그너가 느낀 비밀, 곧 봄에 싹트는 자연이 십자가의 비밀과 어떻게 연결되어 있는지가 최고도로 펼쳐졌습니다. 이는 중세의 비의 전수 학교들, 곧 장미십자회 학교라 불리는 곳에서 특별한 방식으로 가르쳐졌습니다. 우리는 이를 대화 형식으로 가장 잘 묘사할 수 있습니다. 스승이 제자에게 대략 다음과 같이 말한다고 생각해 봅시다. 「식물을 보아라. 뿌리를 땅속에 박고 잎과 꽃을 태양을 향해 내밀고 있다. 신적 순수와 순결 속에서 식물은 자신의 생식 기관을 태양을 향해 내민다. 이제 인간을 보아라. 인간은 거꾸로 된 식물이다. 인간은 머리를 태양을 향해 돌리는데, 이는 식물의 뿌리에 해당하며, 식물이 순결하게 태양을 향해 내미는 기관들은 땅을 향해 돌리고 있다.」 제자의 영혼에는 식물에 표현된 신적 순결의 감정이 스며들어야 했습니다. 그에게는 인간 역시 다시 욕망 없고 순결해질 인류의 미래가 제시되었습니다. 그때에는 위로부터 아래로 하나의 정신적 성배가 열려 인간을 내려다볼 것입니다. 그리고 지금 태양 광선이 식물을 향해 내려오듯, 그때에는 인간의 정화된 힘이 신적 성배와 결합할 것입니다. 신비극에서 제자에게 사실로 제시된 이 거꾸로 된 꽃받침이 바로 성배의 실재적 이상입니다. 태양 광선은 성스러운 사랑의 창입니다.",
+      "de": "[ 34 ] Um diese Gedanken Richard Wagners zu verstehen, müssen wir einige Hundert Jahre zurückgehen in der Entwicklung der Menschheit. Damals gab es auch in Europa Einweihungsstätten. Durch die Weisheit, welche dem Menschen in den Mysterien mitgeteilt wurde, wurde er in einen bewussten Umgang mit den Göttern gebracht. Einen solchen Menschen bezeichnet man als einen Eingeweihten. Nur die Formen solcher Lehren ändern sich zu verschiedenen Zeiten. In den Mysterien Europas im Mittelalter ist zur höchsten Entfaltung gebracht das Geheimnis, welches Richard Wagner empfunden hat, nämlich, wie zusammenhängt die im Frühling aufsprießende Natur mit dem Geheimnis des Kreuzes. In besonderer Weise wurde dies gelehrt in den Einweihungsschulen im Mittelalter, die man die rosenkreuzerischen nennt. Wir können dies am besten in Form eines Gespräches darstellen. Denken wir uns den Lehrer, der zum Schüler etwa Folgendes sagt: Schau dir die Pflanze an, wie sie mit der Wurzel in der Erde steckt und Blätter und Blüten der Sonne entgegenhält. In göttlicher Unschuld und Keuschheit hält sie der Sonne entgegen ihre Fruchtorgane. Und nun schau den Menschen an. Der Mensch ist die umgekehrte Pflanze. Sein Haupt wendet er der Sonne zu, das entspricht der Wurzel der Pflanze, und die Organe, welche die Pflanze keusch der Sonne entgegenhält, wendet er zur Erde. - Durch die Seele des Schülers musste ziehen das Gefühl der göttlichen Keuschheit, wie sie in der Pflanze zum Ausdruck kommt. Eine Zukunft der Menschheit wurde ihm gezeigt, wo auch der Mensch wieder begierdelos und keusch sein wird. Es wird dann von oben herunter ein geistiger Kelch sich öffnen und herab zum Menschen schauen. Und wie jetzt der Sonnenstrahl zur Pflanze sich herabsenkt, so wird dann des Menschen geläuterte Kraft sich mit dem göttlichen Kelch vereinigen. — Dieser umgekehrte Blütenkelch, wie er in den Mysterien dem Schüler als Tatsache dargestellt wurde, das ist das reale Ideal vom Heiligen Gral. Der Sonnenstrahl ist die heilige Liebeslanze.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "ga": "GA068c",
+  "section_id": "lecture_35",
+  "group": "lecture",
+  "date": "1912-01-13",
+  "location": "",
+  "title": {
+    "ko": "제35강. 파라켈수스에서 괴테로",
+    "de": "",
+    "en": "From Paracelsus to Goethe"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "35. 파라켈수스에서 괴테로",
+      "de": "35. Von Paracelsus zu Goethe",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "존경하는 내빈 여러분!",
+      "de": "Meine sehr verehrten Anwesenden!",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 오늘 저녁 이곳의 신지학적 혹은 정신과학적 세계관의 몇몇 벗들의 요청에 따라 제가 말씀드리고자 하는 관점은, 결코 세상에서 인기 있거나 더 넓은 계층에서 인정받는 관점이 아닙니다. 깊은 인식과 이 문제에 대한 오랜 탐구를 통해 여기서 다루고자 하는 세계관의 방향으로 강렬하게 작용하는 확신을 얻은, 비교적 아직 소수에 불과한 우리 동시대인 몇몇을 제외하면, 이 관점은 어디서나 반박과 의심과 오해에 부딪힙니다. 그리고 어떤 장소에서 이러한 주제에 관해 처음으로 강연하는 사람은, 짧은 강연 속에서 제시할 수 있는 몇 가지 언급의 암시만으로 어떠한 확신을 불러일으킬 수 있으리라는 환상에 당연히 빠지지 않습니다. 실로 저는 오늘 저녁, 신지학적 세계관에서 여러 가지 사항을 언급해야만 하는 다소 미묘한 처지에 놓여 있습니다. 이 사항들은 해당 영역으로 더 깊이 들어가는 이에게는 충분한 증거들이 존재하지만, 오늘 저녁에는 필요한 모든 증거와 함께 제시될 수는 없을 것이기 때문입니다.",
+      "de": "[ 1 ] Der Gesichtspunkt, von welchem aus von mir heute Abend gesprochen werden soll auf Wunsch einiger hiesigen Freunde der theosophischen oder geisteswissenschaftlichen Weltanschauung, dieser Gesichtspunkt ist keineswegs ein in der Welt beliebter und in weiteren Kreisen anerkannter. Mit Ausnahme einiger, verhältnismäßig noch weniger unserer Zeitgenossen, welche aus einer tiefen Erkenntnis und langen Beschäftigung mit der Sache eine intensiv wirkende Überzeugung nach der Richtung der in Betracht kommenden Weltanschauung gewonnen haben, mit Ausnahme dieser findet dieser Gesichtspunkt überall Widerspruch, Zweifel und Missverständnis. Und derjenige, der zum ersten Male an einem Orte über einen solchen Gegenstand spricht, gibt sich natürlich nicht einer Illusion hin, dass mit der Andeutung einiger Bemerkungen, die in einem kurzen Vortrag gemacht werden können, irgendwie eine Überzeugung hervorgerufen werden könne. Bin ich doch an dem heutigen Abend in der etwas zweifelhaften Lage, mancherlei anführen zu müssen aus der theosophischen Weltanschauung, wofür es zwar hinlänglich Beweise gibt für denjenigen, der tiefer in das gemeinte Gebiet eintritt, was aber doch heute Abend nicht mit allen notwendigen Beweisen wird angeführt werden können.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이곳에 계신 우리 세계관의 벗들의 바람에 따라, 인류의 정신적 발전사에 등장하는 한 인물, 곧 이 도시에 오래 살았기에 우리가 서 있는 이 지역에 어느 정도 흥미로울 수밖에 없는 한 인물과 연결 지어 말씀드리고자 하며, 나아가 누구나 인정할 수밖에 없듯이 우리 시대의 정신생활에 깊이 개입한 한 인격, 곧 괴테와 연결 지어 말씀드리고자 합니다. 파라켈수스와 괴테의 세계관 속에서 오직 정신과학으로부터 나올 수 있는 바를 확인받기만 하려 한다는 뜻이 아니라, 이미 그들에게서, 바로 그들의 고투와 노력을 통해, 정신과학 혹은 신지학이 지향하는 바가 근대 정신 발전의 도래와 우리 현재에 즈음하여 시대의 징표와 인간 영혼의 필요를 각자의 방식으로 해석하려 했던 이들에 의해 간절히 갈망되고 추구되어 왔음을 보여 주는 인물들이 주어져 있다는 점을 드러내고자 하는 것입니다.",
+      "de": "[ 2 ] Angeknüpft soll werden, nach den Wünschen der hiesigen Freunde unserer Weltanschauung, an eine Gestalt der geistigen Menschheitsentwicklung, die gewissermaßen diesem Erdenteil, auf dem wir uns befinden, interessant sein muss, weil sie lange hier gelebt hat in dieser Stadt, und angeknüpft soll werden weiter an eine Persönlichkeit, die, wie jeder anerkennen muss, tief eingegriffen hat in das Geistesleben unserer Zeit — an Goethe. Nicht, dass gezeigt werden soll, dass man aus der Weltanschauung des Paracelsus und Goethe nur bestätigt finden könnte, was aus Geisteswissenschaft hervorgehen kann, sondern gezeigt soll werden, dass schon in ihnen Gestalten gegeben sind, welche gerade in ihrem Ringen und Streben zeigen, dass dasjenige, was Geisteswissenschaft oder Theosophie will, herbeigesehnt und erstrebt worden ist von denjenigen, die beim Herannahen der neuzeitlichen Geistesentwicklung und unserer Gegenwart in ihrer Art versuchten, die Zeichen der Zeit und die Bedürfnisse der menschlichen Seele zu deuten.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그러나 파라켈수스와 괴테의 정신적 의의, 그리고 파라켈수스에서 괴테에 이르기까지 발전이 걸어온 길과 연결 지어 말씀드리기 전에, 우리는 먼저 신지학 혹은 정신과학이 오늘날 세상 속에서 우리 앞에 다가오는 그대로의 신지학의 입장을 특징지어야 할 것입니다. 신지학 혹은 정신과학은 결코 우리 지구의 어느 지역에 속한 어떠한 종교적 신앙고백과도 혼동되어서는 안 되는 것입니다. 신지학은 외적인 종교적 신앙고백들에 맞서려 하거나, 하물며 어떠한 종교나 종파를 형성하려는 의도를 전혀 가지고 있지 않습니다. 그러한 일은 신지학과 거리가 먼데, 그 원천이 인간의 종교적 신앙고백이나 종교적 확신을 결코 손상시킬 수 없는 성질의 것이기 때문입니다.",
+      "de": "[ 3 ] Bevor wir aber in der Lage sein werden, anzuknüpfen an die geistige Bedeutung von Paracelsus und Goethe und den Weg, den die Entwicklung von Paracelsus bis Goethe genommen, werden wir den Standpunkt der Theosophie erst charakterisieren müssen, so wie uns Theosophie oder Geisteswissenschaft in der Gegenwart in der Welt entgegentritt. Theosophie oder Geisteswissenschaft ist keineswegs etwas, das verwechselt werden darf mit irgendwelchen religiösen. Bekenntnissen irgendeines Gebietes unserer Erde. Nicht hat sie die Absicht, an die äußeren religiösen Bekenntnisse zu treten, oder gar irgendeine Religion oder Sekte zu bilden. Das liegt ihr fern, weil ihre Quellen solche sind, dass sie kann in keiner Weise beeinträchtigen die religiösen Bekenntnisse oder die religiösen Überzeugungen der Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 다른 한편으로, 방금 특징지은 이 주제는 특히 정신연구가들 역시 높이 평가하는 자연과학의 토대 위에 굳건히 서 있다고 믿는 이들 가운데서 반대자들을 만납니다. 정신과학적 관점의 위대함은, 그것이 사유의 방식에 있어서는 전적으로 과학적 사유의 토대 위에 선다는 점에 있습니다. 그러나 정신과학은 이 과학적 사유로부터 출발하여, 인간 영혼이 그 인식을 갈망하는 존재의 가장 높은 영역들로 이끌어 올리고자 합니다. 인간 영혼이 그것을 갈망하는 이유는, 인간이 자신이 활동해야 하는 외적이고 가시적인 세계 내에서의 작업에 확신을 갖고자 한다면 더 높은 세계들을 향한 전망을 필요로 하기 때문입니다. 정신의 세계로, 곧 초감각적 세계라고도 부를 수 있는 저 세계로 신지학 혹은 정신과학은 이끌어 올리고자 합니다. 존경하는 내빈 여러분, 바로 이로써 오늘날 신지학에 엄청나게 많은 적대자들을 만들어 낼 수밖에 없는 이유가 동시에 제시됩니다. 오늘날 차분하게 사유하는 일류 과학자들도, 통상적인 과학의 수단으로 도달하는 바가 이 세계를 관통하고 꿰뚫어 짜는 가장 높은 힘들과 존재들에 대해서는 결코 해명을 줄 수 없다는 점을 인정하기는 합니다. 따라서 우리의 감각적 세계의 기저에 하나의 정신적 세계가 놓여 있다는 점은 흔히 인정됩니다. 그러나 그러한 신중한 현대인들이, 유물론적 사유로부터 출발하여 “인간은 우리를 둘러싸고 있는 것 외에는 아무것도 실재하지 않는다는 것을 안다”고 말하려는 사람들의 입장에 서려 하지는 않을지라도, 그들은 여전히 흔히 “우리의 감각적 세계 배후에 초감각적 세계가 존재할지는 모르나, 인간의 인식 능력은 너무나 제한되어 있어서 이 정신세계 앞에서 멈추어 서야만 한다”고 말하는 입장에 서 있습니다.",
+      "de": "[ 4 ] Auf der anderen Seite findet der charakterisierte Gegenstand seine Widersacher namentlich unter denen, welche fest zu stehen glauben auf dem auch von den Geistesforschern geschätzten Boden der Naturwissenschaft. Das ist das Große der geisteswissenschaftlichen Anschauung, dass sie sich in Bezug auf die Art ihres Denkens ganz auf den Boden wissenschaftlichen Denkens stellt; aber sie will, ausgehend von diesem wissenschaftlichen Denken, hinaufführen zu den höchsten Regionen des Daseins, nach deren Erkenntnis die menschliche Seele sich sehnt. Sich sehnt aus dem Grunde, weil der Mensch braucht Ausblicke nach höheren Welten, wenn er sicher sein will in seiner Arbeit innerhalb der äußeren sichtbaren Welt, in der er zu wirken hat. In die Welt des Geistigen, in jene Welt, welche man auch nennen kann: die übersinnliche Welt, soll Theosophie oder Geisteswissenschaft hinaufführen. Damit ist zugleich dasjenige angegeben, meine sehr verehrten Anwesenden, was ihr ungeheuer viele Gegner schaffen muss in der Gegenwart, denn es geben ja heute ruhig denkende erste Wissenschaftler auch zu, dass dasjenige, was man mit den Mitteln der gewöhnlichen Wissenschaft erreicht, durchaus nicht Aufschluss geben kann über das Höchste, was an Kräften, an Wesenheiten diese Welt durchwebt und durchsetzt. Zugegeben wird also vielfach, dass unserer sinnlichen Welt eine geistige zugrunde liegt. Aber wenn auch solche besonnenen Menschen der Gegenwart nicht auf den Boden derjenigen Menschen sich stellen wollen, welche aus materialistischem Denken heraus sagen wollen: Der Mensch weiß, dass nichts wirklich ist, als was uns umgibt, so stehen sie doch vielfach auf dem Boden, dass sie sagen: Mag eine übersinnliche Welt hinter unserer sinnlichen Welt existieren — die Menschen-Erkenntniskräfte sind aber so beschränkt, dass man haltmachen muss vor dieser Geisteswelt.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 인간이 자신의 신체적 힘들로 외계에 속하듯이, 자신의 영혼과 그 안에서 정신적으로 살아 있는 것으로써 똑같이 속해 있는 하나의 정신적 세계가 존재한다는 것, 이것이 정신과학을 통해 다시 세상에 알려지고자 하는 첫 번째 사항입니다. 그리고 자연과학에서와 똑같은 수단으로 이 세계 안으로 들어갈 수 있다는 것이 두 번째 사항입니다. 우리의 시간이 제한되어 있으므로, 지금 곧바로 인간이 어떻게 자연과학과 그 사유의 방식으로 정신적 세계를 올려다볼 수 있는지에 주의를 기울이는 것이 좋겠습니다. 자연과학은 자신이 탐구하고자 하는 대상 안으로 관찰을 통해 들어가며, 또한 실험을 통해서도 들어갑니다. 관찰을 통한 탐구, 그리고 어느 정도 실험을 통한 탐구는 정신과학의 수단이기도 합니다. 여기서도 곧바로 지적해야 할 점은, 정신과학이 우리 학문의 방법을 미리 예감한 괴테의 한 발언의 토대 위에 지극히 정직하고 성실하게 서야만 한다는 것입니다.",
+      "de": "[ 5 ] Dass es eine geistige Welt gibt, der der Mensch ebenso angehört mit seiner Seele und mit dem, was in ihm geistig lebt, wie der Mensch mit seinen körperlichen Kräften angehört der Außenwelt, das ist wieder etwas, was durch die Geisteswissenschaft wieder der Welt bekannt gemacht werden soll. Dass man mit ebensolchen Mitteln wie in der Naturwissenschaft eindringen kann in diese Welt, das ist das Zweite. Es wird gut sein, da unsere Zeit beschränkt ist, jetzt zugleich darauf aufmerksam zu machen, wie der Mensch in der Art der Naturwissenschaft und ihres Denkens in die geistige Welt hinaufblicken kann. Naturwissenschaft dringt in das, was sie erforschen will, durch die Beobachtung, sie dringt ein aber auch durch das Experiment. Erforschung durch die Beobachtung, aber auch in etwa durch das Experiment, sind auch die Mittel der Geisteswissenschaft. Auch hier muss gleich darauf aufmerksam gemacht werden, dass sie, die Geisteswissenschaft, ganz ehrlich und aufrichtig sich stellen muss auf den Boden eines Goethe’schen Ausspruchs, der die Methode unserer Wissenschaft vorausgeahnt hat:",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "quote",
+      "ko": "환한 대낮에도 신비로운 자연은\n스스로의 베일을 벗겨 주려 하지 않나니,\n그녀가 그대의 정신에 드러내려 하지 않는 것은\n지렛대와 나사로도 억지로 빼앗을 수 없다네.",
+      "de": "Geheimnisvoll am lichten Tag Lässt sich Natur des Schleiers nicht berauben, Und was sie deinem Geist nicht offenbaren mag, Das zwingst du ihr nicht ab mit Hebeln und mit Schrauben.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이러한 발언은 근본적으로 무엇을 말하고자 하는 것입니까? 그것은 다음과 같이 말하고자 합니다. 외적인 사물들의 세계와 그 기저에 놓인 힘들의 세계 안으로는, 세상에서 외적으로 제작되는 모든 도구들을 가지고 들어갈 수 있습니다. 그리고 자연과학의 새로운 기구들을 제쳐 두고서라도, 우리는 이미 기초적인 영역에서 현미경을 통해 무한히 작은 세계가, 그리고 망원경을 통해 무한히 큰 세계, 곧 대우주가 탐구되어 왔음을 알고 있습니다. 사물들의 세계 안으로는 그렇게 들어가지만, 정신의 세계 안으로는 그렇게 들어갈 수 없습니다. 정신의 세계 안으로는 오직 인간의 정신만이 들어갈 수 있으며, 거기에는 오직 단 하나의 도구, 곧 인간의 정신 그 자체만이 있을 수 있습니다.",
+      "de": "[ 6 ] Was will im Grunde genommen ein solcher Ausspruch sagen? Er will sagen: In die äußere Welt der Dinge und in die Kräfte, die ihr zugrunde liegen, können wir eindringen, mit all den Werkzeugen, die äußerlich in der Welt hergestellt werden. Und wenn wir absehen von den neuen Instrumenten der Naturwissenschaft, so wissen wir schon, dass auf elementarischem Gebiete durch das Mikroskop die Welt des unendlich Kleinen, und durch das Teleskop die unendlich große Welt, der Makrokosmos, erforscht worden ist. So dringt man ein in die Welt der Dinge, so kann man nicht eindringen in die Welt des Geistes. In die Welt des Geistes kann nur der Geist des Menschen eindringen, da kann es nur das einzige Werkzeug geben: den Geist des Menschen selber.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그런데 인간 안에 있는 이 정신에는 일정한 한계가 있어서, 오직 지성에 묶여 있는 일정한 것들만을 파악할 수 있을 뿐입니다. 여기서는 그저 스쳐 지나갈 수밖에 없지만, 온갖 권력과 모든 부보다 더 큰 의미를 지니는 바, 곧 인간이 더 나아가 완전히 다른 세계들 안으로 들어갈 수 있게 이끌릴 수 있다는 점에 관해서는, 여러분께서 저의 저서 『어떻게 고차 세계의 인식을 얻는가?』에서 읽어 보실 수 있습니다.",
+      "de": "[ 7 ] Nun ist es so, dass, was dieser Geist ist im Menschen, gewisse Grenzen hat, dass nur gewisse Dinge begriffen werden können, die an den Verstand gebunden sind. Sie können nachlesen, was hier nur gestreift werden kann, und was mehr als alle Macht und aller Reichtum bedeutet, dass der Mensch weitergeführt werden kann, dass er einzudringen vermag in ganz andere Welten, in meiner Schrift: «Wie erlangt man Erkenntnisse höherer Welten?».",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 8 ] 실험실이나 병원에서 하는 방식으로는 인간의 영혼을 초감각적 세계로 들어가는 데 적합하게 만들 수 없습니다. 오직 순전히 정신적인 과정들을 통해서만 그렇게 할 수 있습니다. 자연과학의 방법들에서 이루어지는 방식대로 사유 속에서 매우 명철할 수 있음을 보여 주는 다음의 예를 분명히 이해한다면, 이 정신적 과정의 전체 의미를 이해하게 됩니다.",
+      "de": "[ 8 ] So wie man es im Laboratorium macht, wie in der Klinik, so kann man die menschliche Seele nicht geeignet machen, in die übersinnliche Welt einzudringen. Nur durch rein geistige Vorgänge kann man das. Man versteht den ganzen Sinn dieses geistigen Vorgangs, wenn man dieses folgende Beispiel sich klarmacht, an dem gezeigt wird, dass in dem Denken man ganz klug sein kann, in dem, wie es in den Methoden der Naturwissenschaften gemacht wird.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 9 ] 물이 있을 때, 우리는 이 물을 그 두 성분인 수소와 산소로 분해하면 이해할 수 있다는 것을 압니다. 그것은 누구나 압니다. 그러나 수소가 무엇이고 산소가 무엇인지를 조사하려면, 산소나 수소를 분리해 내어야 하며, 그래야만 그것을 그 자체로 고찰할 수 있습니다.",
+      "de": "[ 9 ] Wenn man Wasser hat, weiß man, dass dieses Wasser begriffen werden kann, wenn man es zerlegt in seine beiden Teile: Wasserstoff und Sauerstoff. Das weiß man. Aber, was Wasserstoff ist, und was Sauerstoff, um das zu untersuchen, muss man ihn abtrennen, den Sauerstoff oder den Wasserstoff, dann kann man ihn für sich betrachten.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 10 ] 이제 정신과 영혼은 세상 속에 서 있는 인간에게 있어서, 산소와 수소가 물과 결합해 있듯이 온몸과 결합해 있습니다. 우리의 영혼적-정신적인 것은 감각과 지성을 통해 오직 외적인 세계만을 색채, 소리, 냄새, 맛으로 지각합니다. 우리는 자연법칙들을 발견함으로써 하나의 상(像)을 만들어 냅니다. 정신적-영혼적인 것이 도달하는 모든 것은, 마치 산소가 물속에서 수소와 결합해 있을 때와 같은 방식으로 도달하는 것입니다. 그러나 우리가 그것을 조사하고자 한다면, 산소를 조사하고자 할 때 수소로부터 분리해야 하는 것과 똑같이, 그것을 신체적인 것으로부터 분리해야만 합니다. 이제 이 정신적-영혼적인 것을 분리해 내는 수단들이 있습니다. 곧 명상과 집중입니다. 이 모든 것은 화학자가 물을 산소와 수소로 분해할 때 일으키는 것과 비슷한 작용을 영혼 안에서 일으키는 수단들입니다.",
+      "de": "[ 10 ] Geist und Seele sind nun beim Menschen, so wie er in der Welt dasteht, verbunden mit dem ganzen Leibe, wie Sauerstoff und Wasserstoff mit dem Wasser. Unser Seelisch-Geistiges nimmt durch die Sinne, durch den Verstand nur die äußerliche Welt wahr in Farben, Tönen, Gerüchen und Geschmäcken. Man macht sich ein Bild, indem man die Naturgesetze entdeckt. Alles, was das Geistig-Seelische erreicht, erreicht es so, wie der Sauerstoff, wenn er im Wasser verbunden ist mit dem Wasserstoff. Wenn wir es aber untersuchen wollen, müssen wir es gerade so abtrennen vom Leiblichen, wie wir den Sauerstoff, wenn wir ihn untersuchen wollen, abtrennen müssen von dem Wasserstoff. Nun gibt es Mittel, dieses Geistig-Seelische abzusondern: die Meditation, die Konzentration. Alle diese sind Mittel, durch die in der Seele etwa das bewirkt wird, was der Chemiker bewirkt, wenn er das Wasser zerlegt in Sauerstoff und Wasserstoff.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 11 ] 이를 특징짓기 위해, 깨어 있음과 잠듦 사이에서 의지 충동, 희망, 근심으로 인간을 채우고 있는 것들을 살펴보겠습니다. 이처럼 우리를 채우고 있는 모든 것을 우리가 더 면밀히 들여다본다면, 그것들이 외적인 계기 없이는 존재하지 않는다는 사실을 발견하고 보게 될 것입니다. 우리는 붉은 장미를 볼 때 그 상을 붙잡아 두지만, 그 상을 스스로 영혼 안에서 만들어 낸 것이 아님을 압니다. 우리가 지성을 통해 자연법칙들을 발견하는 방식도 마찬가지입니다. 우리의 희망을 들여다보거나, 마찬가지로 우리의 욕망과 열정을 들여다보아도, 우리는 그것들이 외적인 것에 의해 자극받았음을 발견합니다. 우리가 그것을 자신의 의지로 얻어 냈다고 어찌 말할 수 있겠습니까? 우리는 그것이 외계의 계기들을 통해, 우리 영혼생활의 알지 못하는 깊은 곳을 거쳐 지나간다는 것을 압니다. 우리의 고통과 기쁨, 우리의 슬픔과 쾌락은 우리의 개입 없이 외계가 마련해 주는 것입니다. 영혼 안에서 이루어지는 그 체험을 우리가 영혼의 중심에 놓은 것이 아닙니다. 바로 이것이 정신연구가가 착수해야 할 일입니다. 정신연구가가 순수한 내적 의지를 통해 스스로 만들어 낸 그러한 표상들, 이를테면 ‘상징상(Sinnbilder)’을 자신의 영혼 안으로 가져올 때를 생각해 보십시오. 예를 들어 어떤 천체로부터 뻗어 나오는 빛을 표상한다고 가정해 봅시다. 그러나 우리는 이 빛을, 마치 우리가 살로 된 몸을 가지고 있듯이 빛의 몸을 가진 한 정신적 존재의 몸처럼 표상합니다. 만약 여러분이 저에게 그것은 오류라고 말씀하신다면, 저는 우리가 정신적 도구로 사용할 수 있는 그러한 표상들을 다룰 때, 그로써 외계에 대한 표상을 얻는다는 환상에 결코 빠지지 않는다는 점을 특별히 강조하고자 합니다. 그러한 표상들이 주어질 때, 그것은 우리가 외계에서 형성하는 여느 표상들과 같은 의미에서 참되기 위해 존재하는 것이 아니라, 영혼생활의 사실들로서 기능하는 과제를 지닙니다. 인간이 그러한 표상들에 도달하기 위해서는 무한한 인내와 에너지가 필요합니다. 외적인 감각세계와 관련된 모든 생각을 물리쳐야 하기 때문입니다. 그는 잠든 상태의 인간과 같아져야 합니다. 모든 외적인 인상이 침묵하고 지성마저 침묵하며 인간이 어둠에 둘러싸여 무의식 속에 있는 상태처럼, 수년 또 수년 동안 내적 수련에 헌신하는 인간은 — 마치 우리 자신의 표상이 도덕적 내용이 되듯이 — 외계와 여타의 영혼생활에 관하여 잠든 상태의 인간과 같아지는 데 이르게 됩니다. 다만 거기에는 무의식이 존재하지 않을 뿐입니다. 그때 힘들이 솟아오릅니다. 이제 우리는 영혼이 스스로에게 내용을 부여할 수 있는 정신적 존재임을 알게 됩니다. 영혼은 신비주의에서처럼 미사여구로 거기에 도달하는 것이 아닙니다. 인간이 외적으로 물리적 도구를 통해 기울이는 것과 똑같은 고찰의 노력을 통해, 영혼은 자신을 내적으로 체험하는 데 이르게 됩니다. 거기서 영혼은, 산소가 화학적으로 수소로부터 분리되었을 때 수소로부터 자유롭듯이, 신체성과 물질성으로부터 자유로운 하나의 체험에 도달합니다.",
+      "de": "[ 11 ] Um das zu charakterisieren, werden wir sehen, was den Menschen zwischen Wachen und Schlafen erfüllt an Willensimpulsen, Hoffnungen und Sorgen. Das alles, was uns so erfüllt, wenn wir genauer zusehen, werden wir finden [und wir werden sehen], dass es nicht ohne äußeren Anlass da ist. Wir wissen, dass wenn wir die roten Rosen sehen, dass wir dann das Bild festhalten, wie man das Bild nicht selbst in der Seele geschaffen hat. So auch ist die Art, wie wir die Naturgesetze finden durch unseren Verstand. Wenn wir auf unsere Hoffnungen blicken, ebenso auf unsere Begierden, Leidenschaften, finden wir sie angeregt durch Äußeres. Wie können wir sagen, dass wir uns das durch eigenen Willen angeeignet haben? Wir wissen, wie das durch Anlässe der Außenwelt, durch unbekannte Tiefen unseres Seelenlebens geht. Unseren Schmerz, unsere Freude, unser Leid und unsere Lust bereitet die Außenwelt ohne unser Zutun. Das in der Seele Erleben haben nicht wir in den Mittelpunkt der Seele gestellt. Das ist, was der Geistesforscher unternehmen muss. Wenn der Geistesforscher durch reinen inneren Willen solche Vorstellungen, die er sich selbst gemacht hat, in seine Seele bringt, sagen wir «Sinnbilder». Nehmen wir zum Beispiel an, wir stellen uns vor, das Licht von irgendeinem Weltenkörper ausgehend. Aber dieses Licht stellen wir uns so vor wie den Körper eines geistigen Wesens, das ebenso einen Lichtkörper hat, wie wir einen Fleischkörper haben. Wenn Sie mir sagen, das sei ein Irrtum, so mache ich besonders darauf aufmerksam, dass bei solchen Vorstellungen, die wir als geistige Instrumente gebrauchen dürfen, wir uns keineswegs der Illusion hingeben, dass wir uns dadurch eine Vorstellung der Außenwelt gewinnen. Wenn solche Vorstellungen angegeben werden, die bestehen dazu, wahr zu sein nicht in dem Sinne, wie sonst die Vorstellungen, die wir uns in der Außenwelt bilden; sie haben die Aufgabe, als Tatsachen des Seelenlebens zu dienen. Der Mensch braucht unendliche Geduld und Energie, um zu solchen Vorstellungen zu gelangen, denn er muss alle Gedanken, die auf die äußere Sinneswelt Bezug haben, abweisen. Er muss so werden, wie der Mensch im Schlaf ist. Wenn alle äußeren Eindrücke schweigen, und auch der Verstand schweigt, während der Mensch von Finsternis umgeben und in der Bewusstlosigkeit ist, wird der Mensch, der sich Jahre und Jahre lang den inneren Übungen hingibt — sowie uns eine eigene Vorstellung zum moralischen Inhalte wird —, dazu kommen, in Bezug auf die Außenwelt und das übrige Seelenleben so zu werden, wie er im Schlaf ist. Nur dass die Bewusstlosigkeit nicht da ist. Es steigen da Kräfte herauf. Jetzt wissen wir, dass die Seele ein geistiges Wesen ist, das sich einen Inhalt geben kann. Da kommt die Seele nicht phrasenhaft hin, wie in der Mystik. Durch ebensolche Betrachtungsanstrengungen, wie der Mensch sie äußerlich durch physikalische Werkzeuge macht, da kommt die Seele dazu, sich innerlich zu erleben. Da kommt sie zu einem Erleben, das so frei ist von Leiblichkeit, von Stofflichkeit, wie der Sauerstoff frei ist von Wasserstoff, wenn er chemisch von ihm getrennt ist.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 12 ] 처음부터 이를 믿기란 물론 어렵습니다. 그러나 인간이 정신적인 눈과 정신적인 귀를 얻게 된다는 사실을 믿는 것은, 자연과학의 새로운 결과를 믿는 것보다 더 어렵지 않습니다. 이러한 길에서 얻을 수 있는 인식의 첫 번째 결과는, 우리가 저녁에 잠들 때 실제로 무슨 일이 일어나는지를 인간이 깨닫게 된다는 것입니다. 정신과학의 관점에서 보면, 침대에 누워 남아 있는 것은 인간이 식물계와 공통으로 지닌 것, 곧 외적인 신체성이며, 이 신체성으로부터 내적인 정신적-영혼적 본질핵이 빠져나갑니다. 이 정신적-영혼적 본질핵은 잠드는 순간부터 깨어나는 순간까지 인간의 물리적 본질 안에 있는 것이 아니라, 자기 자신의 세계 안에 있습니다. 다만 인간이 그것을 지각하지 못할 뿐입니다. 그러나 인간이 저 정신적인 눈과 귀를 획득하게 되면 이것이 지각됩니다. 그때 인간은 자신이 우리의 감각적 세계에서와 마찬가지로 정신적 사실들이 펼쳐지는 한 세계 안에 있음을 알게 됩니다. 자연은 정신연구가가 의식으로서 일구어 내는 것을 매일 밤 분리해 내지만, 인간이 그것을 알지 못할 뿐입니다. 이제 정신과학의 중요한 결과가 드러납니다. 곧, 위대한 정신들이 언제나 예감해 왔고, 물론 매우 넓은 계층에서는 공상으로 여겨지지만, 세상의 수많은 반박을 뚫고 살아남은 다른 많은 것들과 마찬가지로 세계 문화 속에서 제 길을 개척해 나갈 어떤 것에 대해 정신과학의 수단으로 증거를 제시할 수 있다는 것입니다. 여기서 저는 유사한 한 가지 사실에 주의를 환기하고 싶습니다. 그리 오래전도 아닌 시절에, 인류는 하등 동물들, 작은 하등 동물들이 단순한 무생물적 물질, 생명 없는 물질로부터 생겨날 수 있다고 믿었습니다. 심지어 벌레들이 강바닥 진흙에서 생겨날 수 있다고까지 믿었습니다. 그리고 불과 몇 세기 전까지만 해도 학식 있다고 여겨지는 책들에서 동물들이 어떻게 그렇게 생겨나는지가 서술되어 있는 것을 볼 수 있었습니다.",
+      "de": "[ 12 ] Es ist wohl schwierig, daran zu glauben von vorneherein. Aber nicht schwieriger, als zu glauben an ein neues Ergebnis der Naturwissenschaft, ist es, zu glauben, dass ein Mensch gelangt dazu, zu wissen, dass er geistige Augen und geistige Ohren bekommt. Ein erstes Ergebnis einer Erkenntnis, die auf diesem Wege gewonnen werden kann, ist, dass der Mensch gewahr wird, was eigentlich vorgeht, wenn wir abends einschlafen. Für die Geisteswissenschaft liegt vor, dass im Bette liegen bleibt dasjenige, was der Mensch gemein hat mit der Pflanzenwelt, eine äußere Leiblichkeit, dass aber herausgeht aus dieser Leiblichkeit ein innerer geistig-seelischer Wesenskern. Ein geistig-seelischer Wesenskern, der vom Einschlafen bis zum Aufwachen nicht in der physischen Wesenheit des Menschen ist, sondern in seiner eigenen Welt. Der Mensch kann das nur nicht wahrnehmen. Wahrgenommen aber wird dies, wenn der Mensch sich jene geistigen Augen und Ohren erworben hat. Dann weiß der Mensch, dass er in einer Welt sich befindet, in welcher ebenso geistige Tatsachen sich abspielen wie in unserer sinnlichen Welt. Die Natur trennt jede Nacht, was der Geistesforscher als Bewusstsein erwirkt hat, nur weiß der Mensch es nicht. Nun kommt ein wichtiges Ergebnis der Geisteswissenschaft zutage: dass man mit Mitteln der Geisteswissenschaft einen Beweis geben kann für etwas, was große Geister immer geahnt haben, was allerdings in weitesten Kreisen als eine Träumerei angesehen wird, was aber einen Weg machen wird durch die Weltenkultur, wie manches andere, das sich durch manchen Widerspruch der Welt hindurchgelebt hat. Da möchte ich auf etwas Ähnliches aufmerksam machen. Es ist noch nicht lange her, da hat die Menschheit geglaubt, dass niedere Tiere, kleine niedere Tiere, entwickeln sich können aus bloßem unlebendigen Stoff, leblosem Stoff. Man hat sogar geglaubt, dass Würmer aus Flussschlamm sich entwickeln können. Und bis vor wenigen Jahrhunderten konnte man in Büchern, die als gelehrt galten, dargestellt finden, wie Tiere hier sich entwickelten.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 13 ] 생명 없는 물질로부터는 생겨날 수 없고, 오직 살아 있는 것으로부터만 살아 있는 것이 생겨날 수 있다는 점을 사람들에게 일깨워 준 것은 이탈리아의 자연연구가 프란체스코 레디의 위대한 업적이었습니다. 실제로는 그 강바닥 진흙 속에 살아 있는 존재로부터 유래한 살아 있는 배아가 있었던 것입니다. 이를 인식하고 처음으로 말한 이 사람은 간신히 조르다노 브루노의 운명을 면했습니다.",
+      "de": "[ 13 ] Es war eine große Tat des italienischen Naturforschers Francesco Redi, die Menschen darauf hingewiesen zu haben, dass nicht aus unlebendigen Stoffen sich entwickeln kann, sondern aus Lebendigem nur sich entwickeln kann Lebendiges. In Wahrheit ist in diesem Flussschlamm ein lebendiger Keim gewesen, von Lebewesen herrührend. Der Mann, der das erkannt und zuerst ausgesprochen hat, ist mit knapper Not dem Schicksal des Giordano Bruno entgangen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 14 ] 근대의 정신과학은 “살아 있는 것은 오직 살아 있는 것에서 유래한다”는 이 명제를 인간에게 적용해야 하며, 나아가 인간이 모든 살아 있는 존재들 위에 서 있는 만큼이나 “살아 있는 것은 오직 살아 있는 것에서 유래한다”는 명제보다 더 높은 차원의 증거들에 도달해야 합니다. 인간에게서 우리는 하나의 개체(Individuum)를 대하고 있는 반면, 다른 모든 생물들은 집단과 종(種)으로 나타나기 때문입니다. 우리 시대에는 프란체스코 레디가 살아 있는 것에 관해 말했던 것처럼 정신적-영혼적인 것에 관해 말하는 것이 이미 지극히 자연스러운 일입니다. 즉, 어떤 인간이 일정한 소질과 능력, 심지어 일정한 운명을 지니고 삶 속으로 태어났을 때, 사람들이 그것이 단순히 유전에 기인한다고 여긴다면, 이는 사람들이 벌레가 강바닥 진흙에서 생겨날 수 있다고 믿었던 것이 부정확한 관찰에 기인했던 것과 마찬가지로 단순히 부정확한 관찰에 기인할 뿐이라고 말해야 합니다.",
+      "de": "[ 14 ] Die neuere Geisteswissenschaft muss diesen Satz: «Lebendiges stammt nur aus Lebendigem» anwenden auf den Menschen, muss allerdings dann auch zu Beweisen kommen, die ebenso hoch über dem Satz «Lebendiges stammt nur aus Lebendigem» stehen, wie der Mensch über allem Lebendigen steht, denn beim Menschen haben wir es mit einem Individuum zu tun, während alle anderen Lebewesen in Gruppen und Arten sich darstellen. Für unsere Zeit ist es schon ganz natürlich, dass man in Bezug auf Geistig-Seelisches sprechen muss wie Francesco Redi in Bezug auf Lebendiges; dass man sagen muss: Falls ein Mensch mit gewissen Anlagen und Fähigkeiten, ja sogar mit einem gewissen Schicksal, hineingeboren wird in das Leben, und die Menschen dann meinen, das beruhe bloß auf Vererbung — so beruht dies bloß auf ungenauer Beobachtung, gerade wie es auf ungenauer Beobachtung beruht hat, dass die Menschen glaubten, dass Würmer aus Flussschlamm sich entwickeln können.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 15 ] 레싱이 보여 주었듯이, 정신연구는 한 인간이 자라날 때 어떻게 내면으로부터 이목구비가 점점 더 뚜렷해지고 능력이 점점 더 분명해지며 정신적-영혼적인 것이 점점 더 표현되는지를 보여 줍니다. 그렇다면 우리는 그것이 단지 아버지와 어머니, 할아버지와 할머니로부터 물려받은 것만이 아니라, 현재에는 비웃음을 받지만 “살아 있는 것은 오직 살아 있는 것에서만 생겨날 수 있다”는 명제와 마찬가지로 자리를 잡게 될 정신적-영혼적인 것으로 거슬러 올라가야 한다고 말할 수 있습니다. 우리와 함께 태어나고, 탄생이나 잉태의 순간부터 우리를 형성하는 것은 이전의 지상 생애로부터 온 것이며, 지금 우리가 정신적-영혼적 본질핵으로서 우리 안에 지니고 있는 것은, 우리가 죽음의 문을 통과할 때 정신적 세계에서 계속 살아가다가 훗날의 지상 생애에서 다시 하나의 몸을 형성하게 될 어떤 것입니다. 우리 시대 자연과학의 정신에 전적으로 부합하여, 정신연구는 여러 지상 생애에 대한 관점에, 곧 광기로 매도당하는 환생론에, 그리고 우리가 체험하는 것, 우리가 어떤 존재인지, 우리가 세계에 대해 어떻게 처신할 수 있는지가 이전의 지상 생애들에서 우리가 행하고 체험하고 느낀 것의 결과이며, 지금 우리가 행하고 체험하고 느끼는 것이 훗날의 지상 생애에서 우리가 행하고 체험하고 느끼게 될 것의 원인이 되리라고 말하는 카르마의 가르침에 도달합니다.",
+      "de": "[ 15 ] Die Geistesforschung zeigt, wie Lessing gezeigt hat, dass wenn ein Mensch heranwächst, wie von innen heraus immer bestimmter die Züge, immer bestimmter die Fähigkeiten werden, immer mehr sich ausdrückt das Geistig-Seelische. Dann dürfen wir sagen, dass es nicht nur Geerbtes von Vater und Mutter, Großvater und Großmutter ist, sondern wir müssen das zurückführen auf Geistig-Seelisches, was in der Gegenwart verlacht wird, aber sich ebenso einleben wird wie der Satz: Lebendiges kann nur aus Lebendigem entstehen. Was mit uns geboren wird, was uns gestaltet von unserer Geburt oder von der Empfängnis an, das kommt von einem früheren Erdenleben, und mit dem, was wir jetzt in uns tragen als geistig-seelischen Wesenskern, haben wir etwas, das, wenn wir durch die Pforte des Todes schreiten, weiterleben wird in der geistigen Welt, um sich wieder einen Leib zu bilden in einem späteren Erdenleben. Ganz im Sinne der Naturwissenschaft unserer Zeit kommt die Geistesforschung zu der Anschauung von verschiedenen Erdenleben, zu jener als Wahnsinn verschrieenen Reinkarnationslehre und zu jener Lehre von Karma, welche sagt, dass das, was wir erleben, was wir sind und wie wir uns zur Welt stellen können, eine Wirkung ist dessen, was wir getan, erlebt und gefühlt haben in früheren Erdenleben. Dass das, was wir jetzt tun, erleben und fühlen, eine Ursache sein wird für das, was wir tun, erleben und fühlen werden in einem späteren Erdenleben.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이처럼 정신연구가는 자신의 삶을 탄생과 죽음 사이, 그리고 새로운 탄생 사이의 영역으로 나누어 보며, 이 안에서 그는 하나의 정신적 존재입니다. 인간의 자립성, 곧 자기 안에 각인된 고유성은 정신과학을 통해 정신을 분리해 낼 때 비로소 얻어집니다. 산소가 물속에서 수소와 결합해 있는 동안에는 산소를 인식할 수 없듯이, 정신이 신체성과 결합해 있는 동안에는 정신을 인식할 수 없습니다. 정신을 신체성으로부터 분리해 낼 때 비로소 그것을 인식할 수 있습니다. 그러면 또한 정신이 신체적인 것에 의해 소멸될 수 없으며, 지속적인 것, 영원한 것으로 특징지어진다는 사실도 인식하게 됩니다.",
+      "de": "[ 16 ] So teilt der Geistesforscher sein Leben zwischen dem, was zwischen Geburt und Tod und einer neuen Geburt ist, und in diesem ist er ein geistiges Wesen. Die Selbstständigkeit, die In-sich-Geprägtheit des Menschen erlangt man erst durch die Geisteswissenschaft, wenn man den Geist trennt. Sowenig man den Sauerstoff erkennen kann, so lange er im Wasser verbunden ist mit dem Wasserstoff, sowenig kann man den Geist erkennen, solange er verbunden ist mit der Leiblichkeit. Wenn man ihn heraustrennt von der Leiblichkeit, kann man ihn erkennen. Dann erkennt man auch, dass er nicht zu vernichten ist durch Leibliches, dass er sie charakterisiert als etwas Bleibendes, als etwas Ewiges.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 17 ] 우리가 이 정신과학 혹은 신지학이 근대에 등장하는 것을 볼 때, 그것은 여기저기서 주워 모을 수 있는 옛것에 기대는 것이어서는 안 됩니다. 예컨대 어떤 이들은 이렇게 말합니다. “그래, 이 정신연구가 환생론과 카르마의 가르침을 내놓아 보았자, 그것은 우리가 불교에서 발견하는 것에 불과하지 않은가.” 그러나 우리는 정신과학이 가장 중요하고 본질적인 점에서 불교가 환생론으로 제시하는 가르침과 구별되며, 정신으로써 스스로 인식해 낸 것임을 발견할 수 있습니다. 정신과학이 불교에 기대고 있다는 것은 오류입니다. 아닙니다, 정신과학은 자기 자신의 토대 위에 서 있습니다. 그것은 자신의 영혼을 정신적 세계로 들어갈 수 있는 도구로 만드는 이들의 탐구를 통해 자신이 인식하고자 하는 바에 도달합니다.",
+      "de": "[ 17 ] Wenn wir diese Geisteswissenschaft oder Theosophie in der neueren Zeit hervortreten sehen, so soll sie nichts sein, was anknüpft an Altes, was man da oder dort auflesen kann. So zum Beispiel sagen manche: Ja, da bringt diese Geistesforschung mit ihrer Wiederverkörperungslehre, mit ihrer Lehre von Karma doch nur etwas, was wir im Buddhismus finden. Wir können aber finden, dass sie sich in ihrem Wichtigsten und Wesentlichsten unterscheidet von der Lehre, die der Buddhismus gibt als Wiederverkörperungslehre, etwas, was sie aus sich selbst mit dem Geist erkennt. Das ist ein Irrtum, dass sie sich an den Buddhismus anlehne, nein, sie steht auf ihrem eigenen Boden. Sie kommt zu dem, was sie erkennen will, durch die Untersuchungen derjenigen, die die eigene Seele machen zu einem Instrument, das in die geistige Welt eindringen kann.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 18 ] 우리는 우리의 가장 훌륭한 정신들이 온갖 갈망을 품고서, 오늘날 정신과학이 인식의 나무에서 잘 익은 열매로 따고자 하는 바를 향해 기울어 있었음을 볼 수 있습니다. 그리하여 우리는 한 정신에게로 시선을 돌리게 되는데, 저에게 허락되었던 것처럼 마리아-아인지델른(Maria-Einsiedeln) 인근에 오랫동안 머물러 본 사람이라면, 그곳이 이 정신이 세상의 빛을 본 곳이며 그 탄생지라는 것, 곧 파라켈수스가 1493년에 그곳에서 태어나 열네 살까지 그곳에서 살았다는 것을 알 때 이해하게 되는 그런 정신입니다. 이 파라켈수스에게서 우리는 참으로 특이한 정신을 발견합니다. 마리아-아인지델른의 그 자연 속을 거닐어 보면 영혼에 참으로 특별한 느낌이 찾아듭니다. 그곳의 자연에서 우리를 둘러싸고 있는 것들은, 그 소년이 그 경이로운 환경 속에서 훗날 그의 정신 안에서 그토록 위대하게 우리 앞에 다가오는 것으로 어떻게 자라났는지를 떠올리게 합니다. 그리고 그것은 우리 안에 다음과 같은 소망을 불러일으킵니다. ‘우리의 후계자들이 될 사람들은, 우리가 우리의 선조들에게 대하는 것보다 우리에게 더 공정하기를!’ 우리는 너무나 가볍게 이렇게 말하곤 합니다. “그래, 사실 파라켈수스에게는 꽤 인정할 만한 노력이 있기는 했지만, 그가 밝혀낸 것들은 오늘날 어느 누구도 더 이상 진지하게 받아들일 수 없지, 우리는 이미 그것을 넘어섰으니까.” 요컨대, 다소간 미사여구로 포장했을 뿐, 결국 그런 사람은 얼간이에 불과하다고 말하는 것과 다를 바 없습니다. 부디 후세가 우리에게는 더 공정하기를 바랍니다. 오늘날 식물학자가 알고 있는 것도 몇 세기 뒤에는 똑같이 평가될 수 있을 것이며, 오직 근시안적인 사람만이 그것이 영원토록 지속되리라고 말할 수 있을 것이기 때문입니다.",
+      "de": "[ 18 ] Wir können sehen, wie die besten unserer Geister mit all ihrem Sehnen hinneigten zu dem, was die Geisteswissenschaft heute als eine reife Frucht pflücken will vom Baum der Erkenntnis. Und da kommt man dahin, den Blick zu lenken auf einen Geist, den man begreift, wenn man, wie es mir gegönnt war in der Nähe von Maria-Einsiedeln, längere Zeit in der Umgebung geweilt hat, von dem man weiß, dass dieser Geist das Licht der Welt erblickt hat, dass dort die Geburtsstätte dieses Geistes ist, dass Paracelsus dort geboren ist im Jahre 1493 und dort gelebt hat bis zu seinem vierzehnten Jahre. Einen merkwürdigen Geist finden wir da in diesem Paracelsus. Es ist einem da so ganz besonders in der Seele, wenn man sich da erging in dieser Natur von Maria-Einsiedeln. Was uns da in der Natur umgibt, erinnert daran, wie der Knabe da in wunderbarer Umgebung heranwuchs in das, was uns später so groß in seinem Geiste entgegentritt. Und das erregt in uns den Wunsch: Möchten doch diejenigen, die unsere Nachfolger sein werden, gerechter sein gegen uns, als wir gegen unsere Vorfahren. Da sagen wir so leichthin: Ja, eigentlich hatte wohl Paracelsus ein recht anerkennenswertes Streben, aber das, was er zutage gefördert hat, das kann doch heute kein Mensch mehr ernst nehmen, über das sind wir ja doch hinausgekommen. Kurz, in einem mehr oder weniger verbrämten Sinne sagt man doch nichts anderes, als dass solch ein Mensch ein Tropf sei. Möchte doch die Nachwelt gegen uns gerechter sein, denn das, was jetzt der Botaniker kennt, wird nach einigen Jahrhunderten ebenso charakterisiert werden können, denn nur ein Kurzsichtiger wird sagen können, dass das in alle Ewigkeit währt.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 19 ] 그러나 파라켈수스는, 우리가 스스로 정신연구가가 될 때 겪게 되는 바에 비추어 볼 때, 더 높은 세계로 들어가고자 하는 이에게 낯설게 다가오는 한 개성입니다. 그는 자기 시대의 더욱 영민하고 특징적인 표현이었으며, 바로 그러한 점이 두드러지게 나타나는 기이한 시대에 속한 인물이었기 때문입니다. 파라켈수스는 실제로 가장 이른 유년기부터 자연 속에서 작용하고 엮이는 모든 것과 깊이 얽혀 있었던 것처럼 우리에게 보입니다. 우리는 괴테가 한 말을 파라켈수스에게 적용하지 않을 수 없습니다.",
+      "de": "[ 19 ] Aber Paracelsus ist uns doch, gegenüber dem, was wir durchmachen, wenn wir selbst Geistesforscher werden, eine Individualität, die sich fremdartig hinstellt für den, der hineindringen will in die höhere Welt, weil er ein klügerer und charakteristischerer Ausdruck seiner Zeit war, einer Zeit, die gerade da sich merkwürdig ausnimmt, in einer Zeit, wo gerade das sich hinstellt. Paracelsus erscheint uns tatsächlich so, wie wenn er von frühester Jugend an mit allem, was in der Natur wirkt und webt, innig verwoben war. Man kann nicht anders als die Worte, die Goethe spricht, auf Paracelsus anwenden:",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "자연이여! 우리는 그대에게 둘러싸여 감싸여 있노라 — 그대 밖으로 빠져나갈 수도 없고, 그대 안으로 더 깊이 들어갈 수도 없는 채로. 청하지도 않았고 예고도 없이 자연은 우리를 제 춤의 순환 속으로 받아들여, 우리가 지쳐 그녀의 품에서 떨어져 나갈 때까지 우리와 함께 몰아친다. 그녀는 영원히 새로운 형상들을 창조한다. 지금 있는 것은 일찍이 없었던 것이고, 지나간 것은 다시 오지 않는다 — 모든 것이 새롭고, 그러면서도 언제나 옛것이다.",
+      "de": "Natur! Wir sind von dir umgeben und umschlungen — unvermögend aus ihr herauszutreten, und unvermögend tiefer in sie hineinzukommen. Ungebeten und ungewarnt nimmt sie uns in den Kreislauf ihres Tanzes auf und treibt sich mit uns fort, bis wir ermüdet sind und ihrem Arme entfallen. Sie schafft ewig neue Gestalten; was da ist war noch nie, was war kommt nicht wieder — Alles ist neu und doch immer das Alte.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 20 ] 괴테는 여기서 인간이 자연과 이렇게 얽혀 있음을 경이로운 방식으로 기리고 있습니다. 파라켈수스에게 그것은 존재했는데, 다만 그가 단순히 눈과 지성으로만 본 것이 아니라 자신의 정신으로 보았다는 점에서 그러했습니다. 그리고 그것은 오늘날 묘사된 저 영혼의 수련을 필요로 하지 않았던 시절의 일이었습니다. 오히려 천성적으로, 그가 나무들이 설레는 소리를 듣고 바람이 공간 속을 누비며 노니는 것을 느낄 때, 그는 자연의 정신적 힘들을 지각했습니다. 그는 자연 속에 있는 것을 결코 분리해서 지각하지 않았습니다. 그는 말했습니다. “거기에는 단순히 종이 반죽으로 만든 것이 아닌 인간에게서와 마찬가지로 하나의 영혼이 표현되고 있다.” 이처럼 파라켈수스는 자연 속에서 단지 외적인 것만이 아니라, 초감각적 세계에 존재하는, 자연 속에서 작용하는 정신적 존재들의 몸짓을 보았습니다. 그러므로 그는 어떤 자연적 사실이나 자연적 존재가 자신 앞에 나타날 때마다 어디서나 정신적-영혼적인 것을 추구했습니다. 그는 자신이 자라난 방식을 통해 마치 그렇게 되도록 예정된 듯했습니다. 그래서 그는 훗날 언제나 자신이 본래적인 인간으로 남아 있는 방식에 자부심을 느낀다고 말했습니다. “나는 설탕처럼 고상한 자들처럼 밀빵과 무화과를 먹고 자라지 않았다. 나는 호밀죽과 거친 통밀빵을 먹고 자랐다.” 자연과 이렇게 하나 되어 자란 데서 파라켈수스에게는 정신적 세계와 연결되어 있다는 내적 확신이 솟아났습니다. 그 소년이 마리아-아인지델른에서 아버지의 손을 잡고 자연 속을 거닐며, 이미 가장 이른 유년 시절에 자연의 비밀들에 관해 수많은 대화를 나누었던 삶 역시 참으로 경이롭습니다.",
+      "de": "[ 20 ] In wunderbarer Weise ehrt Goethe dieses Verwobensein der Menschen mit der Natur da. Bei Paracelsus war es vorhanden, nur so, dass er in seinem Geiste, nicht bloß durch die Augen und den Verstand sah. Und zwar war es noch so, dass er nicht brauchte jene Ausbildung der Seele, die heute geschildert worden ist. Sondern von Natur war es so, dass, wenn er die Bäume rauschen hörte, den Wind durch den Raum spielen fühlte, nahm er die geistigen Naturkräfte wahr; nie nahm er abgesondert wahr, was in der Natur sich findet. Er sagte: Da drückt sich eine Seele aus, wie im Menschen, der nicht bloß von Papiermache ist. So sah Paracelsus in der Natur nicht nur Äußeres, sondern Gebärden für die in der Natur wirkenden geistigen Wesenheiten, die in einer übersinnlichen Welt vorhanden sind. Überall trachtete er daher, wo ihm eine Naturtatsache, eine Naturwesenheit entgegentrat, dem Geistig-Seelischen nach. Er war wie prädestiniert durch die Art, wie er herangewachsen war, dazu. Er sagte daher später immer, dass er stolz sei auf die Art und Weise, wie er ein ursprünglicher Mensch geblieben sei: Ich bin nicht aufgewachsen bei Weizenbrot und Feigen, wie die Zuckerfeinen: Ich bin aufgewachsen bei Roggenbrei und Schrotbrot. Aus diesem Verwachsensein mit der Natur entsprang bei Paracelsus eine innere Sicherheit, im Zusammenhang zu stehen mit der geistigen Welt. Es ist auch ein wunderbares Leben, wie der Knabe an der Hand des Vaters in Maria-Einsiedeln durch die Natur gegangen, und da manches Gespräch schon hatte in den frühesten Kindheitstagen über die Geheimnisse der Natur.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 21 ] 그리고 우리가 그 사람이 자라나, 자연과의 이 공존을 자기 안에서 너무나 강하게 느낀 나머지 자신을 둘러싼 모든 것에 맞서기를 주저하지 않았던 모습을 볼 때, 그것은 우리에게 얼마나 색다른 감동을 줍니까! 우리는 그저 당시 학문의 입장에 서 보기만 하면 됩니다. 당시에는 시선이 자연의 사실들에 향해 있지 않았고, 본질적으로 오래된 전승들, 책 속에 보존된 전승들이 대물림되고 있었습니다. 사람들은 아리스토텔레스나 갈레노스가 무엇을 가르쳤는지, 사람들이 무엇을 말했는지에 귀를 기울였습니다. 당시 상황이 어떠했는지를 보여 주기 위해 제가 지금 여러분께 들려드리는 이야기는 결코 단순한 전설이 아닙니다. 당시 사람들은 아리스토텔레스가 가르친 대로, 인간의 신경이 머리가 아니라 심장에서 시작된다고 믿었습니다. 갈릴레이에게 학식 있는 신사인 친구가 하나 있었습니다. 갈릴레이는 그에게 시신을 통해 그것을 간단히 증명해 보일 수 있다고 지적했지만, 그 친구는 믿으려 하지 않았습니다. 그래서 갈릴레이가 그를 데려가 시신을 통해 신경이 뇌에서 뻗어 나온다는 것을 보여 주자, 그 학식 있는 신사는 그에게 이렇게 말했습니다. “그럴 수도 있겠지, 자네 말이 맞을 수도 있네. 하지만 내가 자연을 보고 아리스토텔레스에게 물어볼 때, 나는 그래도 아리스토텔레스를 더 믿겠네.”",
+      "de": "[ 21 ] Und wie anders berührt es uns, wenn wir den Mann heranwachsen sahen, so stark in sich fühlend dieses Zusammenleben mit der Natur, dass er sich in Gegensatz zu stellen wagte mit dem, was um ihn herum war. Wir müssen uns nur auf den Standpunkt der damaligen Wissenschaft stellen. Da war der Blick nicht gerichtet auf die Tatsachen der Natur, sondern es waren da im Wesentlichen alte Überlieferungen, in Büchern aufbewahrte Überlieferungen, die erbten sich fort. Man hörte da auf dasjenige, was die Menschen sagten, was Aristoteles, was Galen gelehrt hatte. Es ist ja keineswegs eine bloße Legende, was ich Ihnen erzähle jetzt, um zu zeigen, wie es in der damaligen Zeit stand. Da hatte man geglaubt, und so hatte Aristoteles gelehrt, dass die Nerven des Menschen nicht vom Kopf, sondern vom Herzen entspringen. Galilei hatte einen Freund, der ein gelehrter Herr war. Diesen machte er darauf aufmerksam, dass man es ja an einer Leiche einfach demonstrieren könne, aber das wollte der Freund nicht glauben. Da führte ihn Galilei dahin, und zeigte es ihm an der Leiche, dass die Nerven vom Gehirn ausgehen, und darauf sagte der gelehrte Herr zu ihm: Das kann recht sein, du magst recht haben, aber wenn ich die Natur sehe und frage den Aristoteles, da glaube ich doch eher den Aristoteles.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 22 ] 이를 통해, 다시 자연의 원천으로 이끌고자 했던 노력이 얼마나 거대한 것이어야만 했는지 알 수 있습니다. 파라켈수스는 책에서 배우려 하지 않았습니다. 그래서 우리는 그가 발길이 닿는 모든 나라, 곧 영국, 프랑스, 헝가리, 폴란드, 터키를 두루 여행하는 모습을 봅니다. 세상에 대해 무언가를 알고자 하는 사람은 그것이 자기에게 오기를 기다릴 것이 아니라 그곳으로 가야 합니다. 세상은 하나의 거대한 유기체와 같아서 인류를 건강하게도 하고 병들게도 합니다. 그러나 프랑스에서의 건강과 독일에서의 건강은 서로 다릅니다. 파라켈수스는 자연이라는 거대한 책 속에서 읽고자 했습니다. 그러므로 그는 농부들과 양치기들이 하는 말, 심지어 백정들이 하는 말까지도 듣기를 꺼리지 않았습니다. 그는 그들이 자신의 소박한 관찰을 통해 참된 인식을 위한 무언가를 발견할 수 있음을 알았기 때문입니다.",
+      "de": "[ 22 ] Da kann man sehen, wie gewaltig die Anstrengungen sein mussten, die wieder an die Quelle der Natur führen wollten. Paracelsus wollte nicht aus Büchern lernen. Daher sehen wir ihn alle wegsamen Länder durchreisen: England, Frankreich, Ungarn, Polen, die Türkei. Wer etwas wissen will von der Welt, muss es nicht zu sich kommen lassen, sondern dahin gehen. Die Welt ist wie ein großer Organismus: Er macht die Menschheit gesund und krank. Aber ein anderes ist Gesundheit in Frankreich, ein anderes Gesundheit in Deutschland. In dem großen Buche der Natur wollte Paracelsus lesen. Daher scheute er sich nicht zu hören, was die Bauern sagten und die Schäfer, was die Schinder sogar sagten. Er wusste, dass diese mit ihrer elementaren Beobachtung etwas finden konnten für die wahre Erkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 23 ] 그러니 이 파라켈수스가 다른 이들이 가르침을 받던 모든 학술 서적들을 말하자면 책상 뒤로 치워 버린 뒤, 자신이 경험한 바를 자연이 그에게 들려준 것과 깊이 친연한 언어 형식으로 표현하고자 했던 것은 놀랄 일이 아닙니다. 그는 자연이 그 정신으로부터 자신의 영혼 안으로 비추어 들여보내는 것을 표현했습니다. 그는 그것을 당시 관례였던 라틴어가 아니라 자신의 모국어로 주조하고자 했습니다. 바로 이 점이 그를 당시의 학계와 그토록 극심한 대립에 빠뜨렸습니다. 그가 바젤로 초빙되었을 때, 그는 자신이 직접 관찰한 것을 가르쳤을 뿐만 아니라, 감히 그것을 독일어로 가르치기까지 했습니다. 그리고 그가 당시의 다른 관습들마저 어겼을 때, 그는 더 이상 그곳에 머물 수 없게 되었습니다. 말하자면 그의 경이로운 강연이 그의 목숨줄을 끊어 놓은 셈입니다. 그는 에라스무스와 다른 위대한 정신들에게 높이 평가받을 만큼 당시 명망 있는 인사들에게 훌륭한 치료를 행했지만, 결코 사례금을 염두에 두고 환자들을 대하지 않았습니다. 그가 사람들을 대하는 방식은 정신적-영혼적인 것이었습니다. 그는 결코 외적으로 드러나는 것만을 보지 않았습니다. 그는 말했습니다. “나의 주된 약은 사랑이다.” “나는 사랑과 감정을 담아 나의 환자들 속으로 침잠한다.” 그리하여 그 몸 안에 있던 것이 파라켈수스의 영혼 안에서 생생하게 살아났습니다. 인간의 내적 질병의 상이 파라켈수스 자신의 영혼과 마주칠 때, 그의 영혼 안에서는 마치 저절로 그가 다루어야 할 식물이나 광물의 상이 떠올랐습니다. 그리하여 그는 크고 의미 있는 성공들을 거두었습니다. 비록 사람들의 눈에는 어느 의미에서 방랑자처럼 보였을지라도, 그는 인류의 위대한 은인이었습니다.",
+      "de": "[ 23 ] So war es aber nicht zu verwundern, dass dieser Paracelsus, nachdem er sozusagen hinter die Bank gelegt hatte alle die gelehrten Werke, nach denen die anderen unterrichtet wurden, dass er das, was er erfahren hatte, ausdrücken wollte in Wortformen, die tief verwandt waren mit dem, was die Natur zu ihm sprach. Er drückte das aus, was die Natur hineinleuchten lässt von ihrem Geist in seine Seele: Er wollte es prägen, nicht in lateinischer Sprache, wie damals üblich war, er wollte es prägen in seine Muttersprache. Das war es, was ihn so sehr in Widerspruch brachte mit der damaligen Gelehrsamkeit. Als er nach Basel berufen war, da lehrte er nicht nur, was er selbst beobachtete, sondern er wagte noch, es in deutscher Sprache zu lehren. Und als er sich noch gegen andere Sitten von dazumal verging, da war seines Bleibens nicht länger. Das Genick hat ihm sozusagen gebrochen sein wunderbarer Vortrag. Er hatte von Angesehenen der damaligen Zeit geschätzte Kuren gemacht, geschätzt von Erasmus und anderen großen Geistern, niemals aber sich so den Patienten gegenübergestellt, dass er auf Honorar gesehen hätte. Es war das Geistig-Seelische, wie er zu den Menschen stand. Er sah niemals bloß, was sich im Äußeren darstellte. Er sagte: Meine Hauptarznei ist die Liebe. Ich versenke mich mit Liebe und Gefühl in meine Patienten; und das, was da war in dem Leibe, das wurde lebendig in der Seele des Paracelsus. Wenn das Bild der inneren Krankheit des Menschen mit der eigenen Seele des Paracelsus zusammentraf, dann stieg in seiner Seele, wie von selbst, das Bild der Pflanze oder des Minerals auf, die er zu verarbeiten hatte. Daher hatte er auch seine großen, seine bedeutsamen Erfolge. Wenn er auch im gewissen Sinne der Menschen angesehen werden konnte wie ein Landstreicher, er war ein großer Wohltäter der Menschheit.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 24 ] 그러나 그것이 다음과 같은 일이 벌어지는 것을 막지는 못했습니다. 어떤 높은 귀족이 치료를 받기 위해 파라켈수스를 찾아갔습니다. 사례금으로 백 탈러가 약정되었습니다. 파라켈수스는 약을 처방했습니다. 세 번 복용하자 그 귀족은 완쾌되었습니다. 그러자 그는 이렇게 말했습니다. “아니, 내가 이렇게 빨리 나았다면 그건 백 탈러의 가치가 없소.” 파라켈수스는 평소에는 보수에 특별한 가치를 두지 않았음에도 불구하고, 이때는 격분하여 당시 말로 ‘악의적인 쪽지’, 오늘날 말로 팸플릿을 인쇄해 돌리게 했습니다. 그러자 한 친구가 그에게 도망치라고 조언했고, 그는 자리를 잃었습니다.",
+      "de": "[ 24 ] Aber das hinderte nicht, dass etwas vorkommen sollte wie das Folgende. Ein großer Herr ging zu Paracelsus, um sich von ihm heilen zu lassen. Es waren hundert Taler ausgemacht als Honorar. Paracelsus verordnete ein Mittel. Nachdem es dreimal genommen worden war, wurde der Herr gesund. Dann aber sagte er: Ja, wenn ich so schnell gesund worden bin, so ist das nicht hundert Taler wert. Und obschon Paracelsus ja sonst keinen besonderen Wert auf die Bezahlung legte, da wurde Paracelsus wild und ließ «böse Zettel» drucken, wie es damals hieß, oder wie man heute sagt: Pamphlete. Die ließ er herumgehen. Ein Freund riet ihm dann, zu fliehen, und er verlor seine Stelle.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 25 ] 그의 삶에서는 대개 이런 식이었습니다. 그의 죽음에 관해 전해지는 이야기는 외적으로는 전설일지도 모르지만, 의사들이 그에게 품었던 증오가 너무나 컸기에, 1541년 잘츠부르크에서 어떤 자가 그를 비탈 아래로 밀어 떨어뜨려 죽음에 이르게 했다는 이야기가 믿기지 않을 정도는 아닙니다. 파라켈수스는 지극히 열정적인 사람이었고 자신이 체험한 바를 온 열의를 다해 대변했으므로, 특히 근심으로 주름진 얼굴을 한 파라켈수스의 마지막 초상화를 바라볼 때, 여기에는 내적인 진실이 담겨 있다고 말할 수 있습니다. 그때 우리는 다음과 같은 느낌을 받습니다. “이 사람은 자신의 영혼 안에서 위대하게 펼쳐졌던 것이 자기 시대의 왜소함과 화합할 수 없었기에 비극적으로 몰락했구나.”",
+      "de": "[ 25 ] Es ging ihm aber durchaus im Leben meistens so. Äußerlich mag es eine Legende sein, was einem über seinen Tod berichtet wird, aber die Ärzte hatten einen solchen Hass auf ihn geworfen, dass es nicht unglaublich scheint, dass in Salzburg ihn ein Individuum einen Abhang hinunter und zu Tode stürzte — im Jahr 1541. Da Paracelsus ein durchaus temperamentvoller Mensch war und durchaus das, was er erlebte, mit seinem ganzen Enthusiasmus vertrat, so kann man sagen, dass dies eine innerliche Wahrheit hat, zumal wenn wir das letzte Bild des Paracelsus mit dem gramdurchfurchten Gesichte betrachten, dann haben wir die Empfindung: Der ist tragisch zugrunde gegangen, weil das, was sich in Größe auslebte in seiner Seele, sich nicht vertrug mit der Kleinheit seiner Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 26 ] 그가 시대를 바라본 방식을 고찰해 보면, 우리는 이렇게 말할 수 있습니다. 그는 아직 반복되는 지상 생애의 가르침에까지는 나아가지 못했지만, 지금 내 앞에 서 있는 인간이 자신의 물리적 존재로 다 소진되는 존재가 아니라 내적인 본성을 지니고 초감각적 세계의 내적이고 보이지 않는 힘들과 연결되어 있는 존재임을 알고 있었습니다. 실로 그는 이렇게 말했습니다. 인간은 그를 삼중적 존재로 파악할 때만 인식될 수 있다. 우선 물리적 지성으로 인식될 수 있는 인간이 있습니다. 그러나 이 물리적 세계 위에는 오직 정신의 눈으로만 볼 수 있는 하나의 세계가 있습니다. 이 인간은 파라켈수스가 부르기도 했듯이 아스트랄적 혹은 항성적(siderisch) 세계로부터 취해진 것입니다. 이어서 그는 순전히 정신적인 세계에 속하는 가장 높은 인간을 구별합니다. 이처럼 파라켈수스는 우리의 감각세계 안에 신비롭게 스며들어 있는 다른 두 세계와, 이 두 세계와 얽혀 있는 인간을 보았으며, 인간이 정신적-영혼적 세계에 속해 있음을 알았습니다.",
+      "de": "[ 26 ] Wenn wir das betrachten, wie er angesehen hat die Zeit, so können wir sagen: Er hat noch nicht vordringen können bis zur Lehre von den wiederholten Erdenleben, aber er weiß, der Mensch, der da vor mir steht, ist kein Wesen, das sich erschöpft mit seinem physischen Dasein, sondern ein Wesen, das innerliche Natur hat, zusammenhängt mit inneren unsichtbaren Kräften einer übersinnlichen Welt. Ja, er sagte: Der Mensch kann nur erkannt werden, wenn man ihn als dreigliedriges Wesen nimmt, Zunächst ist da der Mensch, der mit dem physischen Verstand erkannt werden kann. Über dieser physischen Welt aber ist eine, die Geistesaugen allein schauen können. Dieser Mensch ist entnommen der astralischen oder siderischen Welt, wie Paracelsus sie auch nannte. Dann unterscheidet er weiter den höchsten Menschen, der der rein geistigen Welt angehört. Da sah Paracelsus hineingeheimnisst in unsere Sinnenwelt zwei andere, und der Mensch verwoben mit diesen zwei anderen, und wusste, dass der Mensch hineingehört in die geistig-seelische Welt.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그리고 파라켈수스는 다시 이렇게 말했습니다. 우리가 이 인간을 고찰할 때, 사유하고 사색하는 인간은 물론 하나의 정신적-영혼적인 것으로 나타나야 합니다. 그가 자신의 유기체 내부에서 음식물에 대해 어떤 선택이 이루어지는 것을 보았을 때, 그것은 파라켈수스에게 사유하고 탐구하는 인간과 신체성 속에 나타나는 인간 사이에 또 다른 존재가 있다는 징표였습니다. 그리하여 그는 인간이 죽음의 문을 통과할 때 함께 가지고 가는 하나의 정신적 몸(geistiger Leib)에 대해 말합니다.",
+      "de": "[ 27 ] Und dann sagte Paracelsus wiederum: Wenn wir diesen Menschen betrachten, muss der Mensch, wie er denkt und sinnt, sich allerdings darstellen als ein Geistig-Seelisches. Wenn er sah, wie eine Wahl getroffen wird im Innern seines Organismus an der Nahrung, so war das für Paracelsus ein Zeichen, dass zwischen dem Menschen, der denkt und forscht, und dem, der in der Leiblichkeit sich darstellt, noch ein anderer vorhanden ist. So spricht er von einem geistigen Leib, der mitgenommen wird, wenn der Mensch durch die Pforte des Todes geht.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 28 ] 파라켈수스는 이 내적인 인간을 ‘내적 연금술사’라고 부릅니다. 그가 자연의 물질들을 변환시켜 인간을 구축하는 재료가 되게 하기 때문입니다. 그리고 파라켈수스는 인간을 치유하고자 할 때 외적인 수단만을 사용해서는 안 되며, 인간이 건강하거나 병들 때 거기에는 초감각적 힘들이 작용하고 있다는 사실을 분명히 알고 있었습니다. 그러므로 그는 단지 “인간은 자연의 시험을 통과해야 한다”고 말할 뿐만 아니라, 경건한 사람이기도 했습니다. 그는 인간을 치유하고자 한다면 질병의 가장 깊고 숨겨진 원인들 안으로 들어가야 한다는 것을 알고 있었습니다. “그러므로 나는 환자와 마주 설 때 내가 하나의 약제를 가지고 있음을 알지만, 그 모든 것보다 더 크게 작용하는 것은 내가 내 영혼 안에서 무언가를 흘러넘치게 할 수 있을 때이다. 그것이 나의 희망이다. 사건들의 정신적 흐름 속에서 내가 정신적 체험으로 쟁취한 것이 또한 흘러들어 갈 수 있기를, 내가 온통 젖어 있는 나의 희망으로부터 흘러나오는 힘이 흘러나갈 수 있기를.”",
+      "de": "[ 28 ] Paracelsus nennt diesen inneren Menschen den inneren Alchemisten, weil er die Stoffe der Natur verwandelt, so, dass sie zum Aufbauer des Menschen werden können. Und Paracelsus ist sich klar darüber, dass er nicht nur äußere Mittel brauchen darf, wenn er Menschen heilen will, sondern da arbeiten die übersinnlichen Kräfte, wenn der Mensch gesund oder krank ist. Daher sagt er nicht nur: Der Mensch muss durch ein Naturexamen gegangen sein, sondern er ist ein frommer Mann. Er weiß, dass wenn er Menschen heilen will, er bis in die tiefsten verborgenen Ursachen der Krankheiten hineindringen muss. Daher weiß ich, wenn ich einem Kranken gegenüberstehe, ich habe ein Präparat, aber mehr als alles das wirkt, wenn ich in meiner Seele überfließen lassen kann etwas: Das ist meine Hoffnung. Dass in dem geistigen Laufe der Ereignisse das, was ich als geistiges Erlebnis errungen habe, auch einfließen kann, dass ausfließen kann die Kraft, die ausfließt von meiner Hoffnung, von der ich ganz durchdrungen bin.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 29 ] 아직도 해야 할 말이 많지만, 파라켈수스를 또 다른 방식으로 더 잘 알기 위해, 우리는 시선을 파라켈수스로부터 더 후대의, 더욱 깨어 있는 정신인 괴테에게로 돌릴 수 있습니다. 그리고 괴테를 고찰할 때, 마치 파라켈수스가 괴테의 어깨 너머로 들여다보고 있는 것처럼 파라켈수스의 모습이 아주 기이하게 괴테 곁에 나란히 서게 됩니다. 특히 괴테의 필생의 역작인 『파우스트』를 고찰할 때 더욱 그렇습니다. 외적인 성격 묘사에 있어서 파우스트가 파라켈수스와 어느 정도 닮아 있다는 점은 참으로 기이합니다. 그러나 우리는 그것을 이해할 수 있습니다. 괴테는 언제나 16세기의 파우스트 곁에 파라켈수스의 모습도 자기 영혼 앞에 두고 있었습니다. 그리고 파라켈수스가 한동안 옛 갈레노스를 옆으로 치워 두었던 것처럼, 우리는 이 파우스트에 대해서도 그가 성경을 잠시 책상 뒤로 치워 두고 세상 속에 사는 인간이 되었다고 읽습니다. 물론 파라켈수스가 성경을 책상 뒤로 치워 둔 것은 아니지만, 그는 옛 의학 서적들에서 등을 돌리고 자립적인 지식에 도달하고자 했습니다. 그리고 괴테가 파우스트를 묘사하는 모든 대목에서, 그가 시골 사람들과 함께 밖으로 나가고, 그들이 그에게 소년 시절 아버지가 그를 어떻게 가르쳤는지를 상기시켜 주는 장면을 따라가다 보면, 아버지의 손을 잡은 저 소년 파라켈수스의 모습이 떠오릅니다. 그리하여 우리는 괴테가 ‘성문 앞 산책’에서 그려 낸 것과 똑같은 장면을 보게 됩니다.",
+      "de": "[ 29 ] Man müsste noch vieles sagen, aber man kann von Paracelsus den Blick hinweglenken, um ihn in noch anderer Weise kennenzulernen, zu einem späteren noch aufgeweckteren Geist, zu Goethe. Und da stellt sich ganz merkwürdig neben die Betrachtung Goethes die Gestalt des Paracelsus, wie wenn Paracelsus Goethe über die Schulter herüberschauen würde, und insbesondere, wenn man sich der Betrachtung des Lebenswerkes Goethes, des «Faust», hingibt. Da ist es merkwürdig, dass in Bezug auf die äußere Charakteristik Faust etwas Ähnlichkeit mit Paracelsus hat. Doch man kann das verstehen. Goethe hat immer neben dem Faust des sechzehnten Jahrhunderts auch die Gestalt des Paracelsus vor seiner Seele gehabt. Und wie Paracelsus eine Zeit den alten Galen zur Seite gelegt, so lesen wir von diesem Faust: Er legte die Bibel eine Weile hinter die Bank und wurde ein Mensch, der in der Welt lebt. Die Bibel hat allerdings Paracelsus nicht hinter die Bank gelegt, aber er wandte sich von den alten medizinischen Büchern ab und wollte zu selbstständigem Wissen kommen. Und wenn wir so Faust verfolgen, in allem, wie Goethe ihn schildert, wie er hinausgeht mit den Landleuten und wie er von ihnen erinnert wird, wie der Vater ihn belehrt hat als Knaben, da kommt einem das Bild dieses Knaben Paracelsus, an der Hand seines Vaters in den Sinn. Und man hat so dasselbe Bild, so wie Goethe es gegeben hat in dem Spaziergang vor dem Tore.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 30 ] 그러나 한 가지는 지극히 기이합니다. 파라켈수스는 마흔여덟 살까지 살았습니다. 그는 풍부한 내면성으로 가득 찬 삶을 산 뒤 죽음의 문을 통과했으며, 만일 자기 시대의 왜소함에 의해 건강을 해치지 않았더라면, 그 역시 “그대 홀로 서 있도다”라고 말해야 했을 것입니다. 이것이 바로 『파우스트』의 이상입니다. 우리는 파우스트를 파라켈수스가 세상을 떠날 때의 나이와 같은 나이로 지극히 자연스럽게 상상할 수 있지 않습니까? 이를 방해하는 것은 아무것도 없습니다. 그러나 파라켈수스는 풍부하고 고귀하며 가치 있는 내면생활을 통해, 세상의 모든 갈망과 조화롭게 균형을 이루며 서 있었을 그 나이에 — 파라켈수스가 탁월한 만족과 인식의 정점에 서 있는 바로 그 무렵의 나이에 — 파우스트는 절망에 빠져 우리 앞에 서 있습니다. 파라켈수스라면 다음과 같은 말과 함께 서 있을 수는 없었을 것입니다.",
+      "de": "[ 30 ] Aber eines ist doch höchst merkwürdig. Paracelsus ist 48 Jahre alt geworden. Da ist er durch die Pforte des Todes gegangen nach einem Leben mit reicher Innerlichkeit, und hätte er die Gesundheit gehabt, nicht beeinträchtigt durch die Kleinheit seiner Zeit, so hätte er auch sagen müssen: Da stehst du allein; was das Ideal des «Faust» ist. Können wir uns nicht ganz sachgemäß Faust so alt vorstellen wie Paracelsus, als er gestorben ist? Nichts hindert uns. Während aber Paracelsus da hätte gestanden durch das reiche, kostbare, schätzensvolle Innenleben, durch das harmonische Sich-Ausgleichen mit allen Sehnsüchten der Welt, steht Faust vor uns — ungefähr in demselben Alter, wo Paracelsus auf der Höhe eminenter Befriedigung und Erkenntnis steht, steht Faust vor uns in Verzweiflung. Paracelsus hätte nicht dastehen können mit den Worten:",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "quote",
+      "ko": "아아, 이제 철학도,\n법학도 의학도,\n그리고 안타깝게도 신학까지도\n뜨거운 열정으로 두루 공부했건만.",
+      "de": "Habe nun, ach! Philosophie, Juristerei und Medizin, Und leider auch Theologie durchaus studiert mit heißem Bemühn.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 31 ] 파라켈수스라면 이렇게 말해야 했을 것입니다. “이 모든 것들을 공부해야 했을 때 내가 일찍이 도망쳐 나와 자연으로 갔으니 하느님께 감사하노라.” 그러므로 그는 자연의 위대한 사물들에 대해 파우스트와는 다르게 서 있었습니다. 지령(Erdgeist)은 그에게 결코 이렇게 말하지 않았을 것입니다.",
+      "de": "[ 31 ] Paracelsus hätte sagen müssen: Gott sei Dank, dass ich bald davongelaufen bin, als ich studieren sollte alle diese Dinge, und zur Natur gegangen bin. Daher stand er zu den großen Dingen der Natur anders wie Faust. Nie hätte von ihm der Erdgeist gesagt:",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "quote",
+      "ko": "그대는 그대가 파악하는 영과 닮았을 뿐, 나와는 닮지 않았도다!",
+      "de": "Du gleichst dem Geist, den du begreifst, nicht mir!",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 32 ] 오히려 그는 다음과 같은 영과 친연했습니다.",
+      "de": "[ 32 ] Sondern er war verwandt mit dem Geiste, der",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "quote",
+      "ko": "생명의 물결 속에서, 행위의 폭풍 속에서\n나는 오르내리며,\n이리저리 엮어 짜노라!",
+      "de": "In Lebensfluten, im Tatensturm Wall' ich auf und ab, Webe hin und her!",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 33 ] 그리고 파우스트는 공포에 질려 이 영에게서 돌아섭니다.",
+      "de": "[ 33 ] und von dem Faust mit Schrecken sich abwendet:",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "quote",
+      "ko": "끔찍한 환영이로구나.",
+      "de": "schreckliches Gesicht.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 34 ] 그리하여 파우스트는 학문이 우리에게 줄 수 있는 것에 절망하면서도, 마법에 몸을 맡긴 뒤에도 자신이 찾는 바를 발견하지 못한 채 서 있습니다. 시간이 촉박하므로 우리는 물론 이 모든 것을 그저 스쳐 지나갈 수밖에 없습니다.",
+      "de": "[ 34 ] Und so steht der Faust, verzweifelt an dem, was uns die Wissenschaft geben kann, und doch nicht finden könnend das, wonach er sucht, nachdem er sich der Magie ergeben. Wir können das, da die Zeit drängt, natürlich alles nur streifen.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 35 ] 괴테는 자신의 파우스트로 하여금 인간이 방황을 통해 얻을 수 있는 모든 것을 통과하게 합니다. 곧, 인간이 올바른 방식으로 정신적 세계에 들어가지 않을 때 거치게 되는 모든 방황을 통과하게 하며, 특히 ‘마녀의 부엌’에서 이를 제시합니다. 파우스트로 묘사된 인물은 괴테가 특히 자신의 『파우스트』에서 바랐던 바에 조화로운 방식으로 도달하지 못합니다. 다만 괴테는 특히 이탈리아 여행을 통해 자연이 자신에게 주는 것 안으로 점점 더 깊이 파고듭니다.",
+      "de": "[ 35 ] Goethe lässt seinen Faust durchgehen durch alles, was der Mensch durch seine Verirrung erlangen kann, er lässt ihn hindurchgehen durch alle Verirrungen, durch die der Mensch geht, wenn er nicht in der richtigen Weise in die geistige Welt eindringt, und besonders stellt er das vor in der Hexenküche. Derjenige, der in Faust dargestellt ist, kommt nicht in harmonischer Weise zu dem, was Goethe in seinem «Faust» insbesondere sich gewünscht. Nur dringt Goethe mehr und mehr, insbesondere durch seine italienischen Reisen, immer mehr in das, was Natur ihm gibt.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "quote",
+      "ko": "숭고한 영이여, 그대는 내게, 내가 청한\n모든 것을 주셨도다. 그대는 헛되이\n불꽃 속에서 그대의 얼굴을 내게 돌리신 것이 아니었노라.\n그대는 장엄한 자연을 내게 왕국으로 주셨고,\n그것을 느끼고 누릴 힘을 주셨도다.\n단지 차갑게 경탄하는 방문만을 허락하신 것이 아니라,\n벗의 품속을 들여다보듯\n그녀의 깊은 가슴속을 들여다보게 해 주셨도다.\n그대는 살아 있는 것들의 행렬을\n내 앞으로 지나가게 하시고, 고요한 수풀과\n공기와 물속의 내 형제들을 알게 해 주셨도다.",
+      "de": "Erhabner Geist, du gabst mir, gabst mir alles, Warum ich bat. Du hast mir nicht umsonst Dein Angesicht im Feuer zugewendet. Gabst mir die herrliche Natur zum Königreich, Kraft, sie zu fühlen, zu genießen. Nicht Kalt staunenden Besuch erlaubst du nur, Vergönnest mir, in ihre tiefe Brust, Wie in den Busen eines Freunds zu schauen. Du führst die Reihe der Lebendigen Vor mir vorbei, und lehrst mich meine Brüder Im stillen Busch, in Luft und Wasser kennen.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 36 ] 자연의 정신과 이렇게 얽혀 있음을 파우스트는 지니고 있습니다. 그러나 그는 정신을 성숙한 형태로 인식할 수 있을 만큼 나아가 있지는 못합니다. 그러므로 괴테는 더 높은 세계의 인정을 앞서 특징지은 ‘마녀의 부엌’의 형태로 묘사해야만 합니다. 그러나 우리는 더 나아가, 파우스트가 황제의 궁정에 이르러 거기서 온갖 방식으로 황제를 즐겁게 해야 하고, 마침내 저승으로부터 헬레나를 불러와야 하는 모습을 봅니다. 우리는 괴테가 그로 하여금 ‘어머니들의 영역’, 곧 영혼적-정신적인 것의 세계로 내려가게 하는 것을 봅니다. 그러나 거기서 그는 우선 헬레나의 상(像)만을 불러올 뿐입니다. 그러나 시간이 흐르면서 그는 정신적 헬레나와 닮은 상만이 아니라, 그녀가 정신적 세계에서 실제로 존재하는 바를 불러와야 합니다. 이를 위해 무엇이 필요합니까? 그가 몸과 영혼과 정신의 올바른 결합, 곧 정신과학적 의미에서의 육체, 에테르체, 아스트랄체를 알게 되는 것입니다. 파우스트가 처음에는 헬레나를 붙잡는 데 성공하지 못하고 먼저 몸과 영혼과 정신을 결합해야 하듯이, 여기서는 먼저 한쪽에서는 몸이, 다른 쪽에서는 정신이 그 안으로 들어갈 수 있도록 이 영혼이 묘사되어야 합니다 — 바로 호문쿨루스입니다. 괴테는 여기서 사람들이 오랫동안 깊이 연구해 온 기이한 상을 취합니다.",
+      "de": "[ 36 ] Dieses Verwobensein mit dem Geist der Natur, Faust besitzt es: aber er ist nicht so weit, dass er den Geist in einer reifen Gestalt erkennen kann. Daher muss Goethe die Anerkennung der höheren Welt in der charakterisierten Gestalt der Hexenküche darstellen. Wir schreiten aber weiter, und sehen, wie er — Faust — an den Kaiserhof gelangt, und wie er da den Kaiser vergnügen muss auf allerlei Weise, und endlich ihm die Helena aus der Unterwelt herbeischaffen muss. Wir sehen, wie Goethe ihn heruntersteigen lässt in das Reich der Mütter, das heißt in die Welt des Seelisch-Geistigen. Da bringt er aber zunächst nur das Bild der Helena herauf. Aber er muss im Laufe der Zeit nicht nur das Bild, was der geistigen Helena ähnlich ist, sondern das, was sie in der geistigen Welt wirklich ist, heraufholen. Was ist dafür nötig? Dass er die richtige Verbindung kennenlernt von Leib, Seele und Geist, nämlich den physischen Leib, den ätherischen und astralischen Leib im geisteswissenschaftlichen Sinne. Wie es Faust zunächst nicht gelingt, Helena festzuhalten, sondern wie er erst verbinden muss Leib, Seele und Geist, da muss erst diese Seele so dargestellt werden, dass in sie hineindringen kann von der einen Seite der Leib, und von der anderen der Geist - Homunculus. Goethe greift da zu einem merkwürdigen Bilde, an dem die Leute viel herumstudiert haben: ;",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "quote",
+      "ko": "그에게는 정신적 자질이 부족하지 않으나,\n손에 잡히는 튼실함이 너무나 부족하도다.",
+      "de": "Ihm fehlt es nicht an geistigen Eigenschaften, doch gar zu sehr am greiflich Tüchtighaften.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 37 ] 그리고 탈레스는 그에게 조언합니다.",
+      "de": "[ 37 ] Und Thales rät ihm:",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "quote",
+      "ko": "칭찬할 만한 갈망에 따라\n창조를 처음부터 다시 시작하라!\n신속한 활동을 준비하라!\n그대는 영원한 규범에 따라 움직이며,\n수천 또 수만 가지 형상을 거쳐\n인간에 이르기까지 시간이 있노라.",
+      "de": "Gib nach dem löblichen Verlangen Von vorn die Schöpfung anzufangen! Zu raschem Wirken sei bereit! Da regst du dich nach ewigen Normen, Durch tausend abertausend Formen, Und bis zum Menschen hast du Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 38 ] 그, 곧 호문쿨루스가 인간이 되어야 한다는 점은 분명히 묘사되어 있습니다. 이어서 말합니다.",
+      "de": "[ 38 ] Dass er - der Homunculus - Mensch werden soll, ist klar dargestellt. Weiter:",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "quote",
+      "ko": "정신적으로 축축한 광활함으로 함께 오라,\n거기서 그대는 곧 길이와 너비 속에서 살며,\n여기서 마음대로 움직이리라.\n다만 더 높은 훈장(Orden)을 추구하지는 말라.",
+      "de": "Komm geistig mit in feuchte Weite, Da lebst du gleich in Läng’ und Breite, Beliebig regest du dich hier; Nur strebe nicht nach höheren Orden.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 39 ] 여기서 주석가들은 ‘훈장(Orden)’에 강세를 두어 마치 그가 훈장을 얻으려 애쓴 것처럼 해석하는 바람에 본문에서 완전히 벗어나고 맙니다. 그러나 그것은 아주 단순한 일입니다. 거기서 괴테는 흔히 그러했듯이 자신의 프랑크푸르트식 독일어로 말했고, 사람들이 그것을 그대로 인쇄한 것일 뿐, 그것은 단순히 ‘장소들(Orten)’, 곧 “다만 더 높은 곳들(Orten)을 추구하지는 말라”라고 읽어야 합니다. 즉 정신적 자질이 부족하지 않은 호문쿨루스가 고전적 발푸르기스의 밤에 이르렀을 때, 자연과학이 가르치는 바대로 인간이 광물계, 식물계, 동물계를 거쳐 인간의 신체성으로 상승 발전하듯이, 그러한 자연의 영역들을 거쳐야 한다는 조언을 받는 것입니다.",
+      "de": "[ 39 ] Da kommen die Kommentare ganz aus dem Text, weil man den Ton auf Orden gelegt hat, als ob er danach gestrebt habe, Orden zu bekommen. Es ist aber eine ganz einfache Sache. Da hat Goethe, wie so manches Mal, sein Frankfurter Deutsch gesprochen, und da haben es die Leute auch gedruckt, es muss aber einfach heißen Orten: «Doch strebe nicht nach höheren Orten». Es wird nämlich dem Homunculus, dem es nicht an geistigen Eigenschaften fehlt, es wird ihm, als er in die klassische Walpurgisnacht kommt, der Rat gegeben, er müsse durch solche Reiche der Natur gehen, durch das, was die Naturwissenschaft lehrt, dass der Mensch sich hinaufentwickelt durch das mineralische, Pflanzen- und Tierreich zur menschlichen Leiblichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 40 ] 가장 깊고 가장 낮은 곳에서 시작해야 합니다. 식물계의 푸르름을 통과하는 과정은 인간이 식물적 단계를 체험할 때 겪는 바를 특징짓기 위해 묘사되며, 호문쿨루스는 이렇게 말합니다.",
+      "de": "[ 40 ] Im Tiefsten, Untersten musst du beginnen. Das Durchgehen durch das Grünen der Pflanzenwelt ist dargestellt, um dasjenige zu charakterisieren, was der Mensch erlebt, wenn er das Stadium des Pflanzlichen erlebt, und Homunculus sagt:",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "quote",
+      "ko": "참으로 푸릇푸릇한 기운이 도는구나.",
+      "de": "Es grunelt so.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 41 ] 그리고 이제 사랑을 통해 인간 안에서 일어나는 일에 이르기 위해, 우리는 제2막의 결말을 체험합니다. 거기서 자연의 세 영역의 힘들을 자기 안에 지닐 만큼 자라난 호문쿨루스가 — 이는 원소들에 대한 암시를 통해 우리에게 묘사됩니다 — 갈라테아의 조개껍데기에 부딪혀 산산조각 납니다. 그러고 나서 정신적인 것이 세 영역을 거쳐 그토록 체화되었을 때, 그것은 헬레나의 모습으로 우리 앞에 나타납니다.",
+      "de": "[ 41 ] Und um nun auf das zu kommen, was durch die Liebe in den Menschen bewirkt wird, erleben wir das Ende des zweiten Aktes, wo Homunculus, der so weit gediehen ist, dass er die Kräfte der drei Reiche der Natur in sich hat —- das wird uns durch den Anklang an die Elemente dargestellt —, an der Muschel der Galathee zerschellt. Dann, wenn sich so weit verleiblicht hat das Geistige durch die drei Reiche, tritt uns das dar als das Bild der Helena.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 42 ] 이어서 괴테는 파우스트가 어떻게 더 발전하는지를 보여 줍니다. 괴테가 파우스트의 점점 더 깊어지는 인식을 눈앞에 펼쳐 보이면서, 두 눈이 멀어 버리는 바로 그 순간에 비로소 완성된 인식을 보여 주는 방식은 참으로 경이롭습니다. 밖은 어둠이지만 안에서는 빛이 비춥니다. 정신적 세계를 함께 체험함으로써 그는 외적인 세계로부터 자유로워질 수 있습니다. 괴테는 파우스트가 외적인 빛이 꺼진 뒤에야 비로소 내적인 직관을 체험하게 함으로써 이를 우리에게 보여 줍니다. 그럼에도 불구하고 괴테는 파우스트를 파라켈수스처럼 세워 둘 수는 없습니다. 파우스트는 불행에 빠집니다. 그는 외적인 것이 자신에게 죽어 없어짐으로써, 곧 완전히 다른 인간이 됨으로써만 정신적 빛의 직관에 도달할 수 있습니다. 파라켈수스는 적들에 의해 죽음으로 내몰릴 수 있었습니다.",
+      "de": "[ 42 ] Dann zeigt Goethe weiter, wie Faust sich weiterentwickelt. Wunderbar, wie er vor Augen führt, wie Faust immer tiefer zur Erkenntnis kommt, dass Goethe das erst als eine vollendete zeigt in dem Augenblicke, wo die Augen erblinden. Finsternis außen, aber innen leuchtet das Licht. Durch Miterleben der geistigen Welt kann er frei werden von der äußerlichen Welt. Das zeigt er uns damit, dass Faust erst, als das äußere Licht erlischt, das innere Schauen erlebt. Und dennoch, so darf Goethe doch nicht den Faust hinstellen wie Paracelsus. Faust fällt in Unglück: Er kann nur zur Anschauung des geistigen Lichtes kommen dadurch, dass das Äußere für ihn erstirbt, dadurch, dass er ein ganz anderer Mensch wird. Paracelsus konnten die Feinde zum Tode führen.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 43 ] 어째서 파라켈수스에서 괴테로 가는 길에서 인간의 탐구와 인식의 형태에 이러한 변화가 일어난 것입니까? 그 해답은 파라켈수스가 죽음의 문을 통과한 지 불과 몇 년 뒤에 일어났고, 파라켈수스에서 괴테로 가는 길에서 하나의 거대한 사건으로 체험된 한 사건이 우리에게 줍니다. 세상이 코페르니쿠스적 세계관을 알게 된 것입니다. 사람들은 그것이 무엇을 의미하는지 아직 분명히 깨닫지 못했습니다. 그때까지 지구는 천공이 그 주위를 도는 중심점으로 여겨져 왔는데, 이제 니콜라우스 코페르니쿠스에 의해 말하자면 인간의 발밑에서 땅이 사라져 버린 것입니다. 그러므로 이보다 더 큰 세계관의 전복은 없었습니다. 이러한 전환의 열매는 무엇이었습니까? 이제부터 영혼이 정신적 세계의 직접적 인식에 이르는 그러한 길에 도달할 수 있게 되었다는 것입니다. 그때까지 최고의 성과를 낸 것은 물리적 공간 속에 있는 것만을 유일한 것으로 인식하고, 감각이 인식하는 그대로 그것을 제시하는 세계관이었습니다. 감각적 과정이 기준으로 세워졌고, 외적인 사실들 속에서 세계 수수께끼의 해답이 추구되었습니다.",
+      "de": "[ 43 ] Warum ist auf dem Wege von Paracelsus zu Goethe eine solche Verwandlung der menschlichen Forschung und Erkenntnisgestalten eingetreten? Die Antwort gibt uns ein Ereignis, welches wenige Jahre nach der Zeit, wo Paracelsus durch die Pforte des Todes geschritten, und welches auf dem Weg von Paracelsus zu Goethe als ein großes erlebt wurde. Die Welt wurde bekannt gemacht mit der Kopernikanischen Weltanschauung. Man hat sich noch nicht klargemacht, was das heißt. Bis dahin hatte die Erde als der Mittelpunkt gegolten, um den sich das Firmament bewege, jetzt wurde durch Nikolaus Kopernikus den Menschen sozusagen der Boden unter den Füßen genommen. Mithin hat es keinen größeren Umstoß der Weltanschauung gegeben. Was war nun die Frucht eines solchen Umschwungs? Dass von jetzt ab ein solcher Gang der Seele zur unmittelbaren Erkenntnis der geistigen Welt kommen konnte. Bis jetzt hatte ein Höchstes geleistet eine Weltanschauung, welche das, was im physischen Raum ist, erkennt als das Einzige, und das, was sie hinstellt so, wie wenn es die Sinne erkennen. Ein sinnlicher Vorgang wurde als das Maßgebende hingestellt, in den äußeren Tatsachen die Lösung der Welträtsel gesucht.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 44 ] 이제 파라켈수스는 세계 수수께끼에 대한 그러한 유물론적 해답에 흔들리지 않고 세계 앞에 서서, 자연에 대한 직접적 직관을 통해 자신이 인식할 수 있는 바를 얻어 냈습니다. 그러나 그의 시대에는 그 밖의 곳에서 외적인 사실들 속에서, 감각적 과정들을 통해 세계 수수께끼의 해답이 추구되었습니다. 이로써 한동안 인간 영혼의 가장 깊은 곳에서 영혼의 내면을 정신적인 것으로 향하게 하는 힘이 억눌리고 말았습니다.",
+      "de": "[ 44 ] Paracelsus stand nun unbeirrt durch eine solche materialistische Lösung der Weltenrätsel der Welt gegenüber und erwarb sich da, was er durch unmittelbare Anschauung der Natur erkennen konnte. Es wurde aber sonst in seiner Zeit in äußeren Tatsachen, durch sinnliche Vorgänge die Lösung der Welträtsel gesucht. Damit aber war für eine Weile im Innersten der Menschenseele erdrückt die Kraft, sich im Innersten der Seele auf das Geistige hinzurichten.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 45 ] 파우스트에게는 정신적 세계를 향한 충동이 아무런 만족도 얻지 못합니다. 인간의 영혼은 다른 사유 습관들로 이끌려 있었습니다. 파우스트는 정신적 학문 앞에 절망하며 서 있었습니다. 거기서 정신으로 처음 드러나는 것이 그에게 말을 걸지 않았기 때문입니다 — 이로써 괴테는 파우스트를 18세기의 인간으로 만들었습니다. 괴테는 파우스트 안에서 자신이 정신적 세계에서 얻어야 할 바를 체험해야만 했습니다. 이로써 괴테는 또한 우리의 직접적인 현재, 곧 우리 시대를 특징지었습니다.",
+      "de": "[ 45 ] Dem Faust kann der Drang nach der geistigen Welt keine Befriedigung gewinnen. Die menschliche Seele war zu anderen Denkgewohnheiten gebracht. Faust stand der geistigen Wissenschaft verzweifelnd gegenüber, denn das Erste, was da als Geist sich offenbart, das sprich nicht zu ihm — wodurch Goethe Faust zu einem Menschen des achtzehnten Jahrhunderts gemacht hat. Goethe musste in Faust dasjenige erleben, was er erlangen sollte in der geistigen Welt. Damit hat Goethe auch charakterisiert unsere unmittelbare Gegenwart, unsere Zeit.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 46 ] 괴테는 자신의 파우스트 상을 비극적인 것으로 만들며 이렇게 말했습니다. 우리 시대에는 인간이 아직 감각세계와의 연관을 잃지 않고서는 정신적 세계로 들어갈 수 있을 만큼 나아가 있지 못하므로, 파우스트는 눈을 잃어야만 했다고 말입니다.",
+      "de": "[ 46 ] Goethe hat seine Faustgestalt zu einer tragischen gemacht, gesagt: In unserer Zeit ist der Mensch noch nicht so weit, dass er ohne Verlust des Zusammenhangs der Sinneswelt eindringen kann in die geistige Welt, so musste Faust das Auge verlieren.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 47 ] 그러나 정신과학 혹은 신지학은 괴테가 근대의 과제로 특징지은 바에 대한 일종의 성취를 지니고 있습니다. 정신과학은 근대 자연과학이 사실로서 가져온 것과, 정신이 정신적 세계의 사실로서 존재할 수 있는 것 사이의 균형이 되고자 하기 때문입니다. 인간은 그것을 필요로 하며, 우리는 이에 대한 증거로 올바로 이해된 파우스트 상 외에 다른 아무것도 필요로 하지 않습니다. 인간은 외적인 사실들의 진화론만을 필요로 하는 것이 아니라, 외적인 세계의 담지자이자 형성자인 것에 대한 인식을 필요로 합니다. 그리하여 살아 있는 것은 오직 살아 있는 것에서만 생겨날 수 있다는 프란체스코 레디의 법칙 곁에 또 다른 법칙이 나란히 서게 됩니다. 곧, 현재의 지상 생애에서의 정신적-영혼적인 것은 이전의 지상 생애들에서의 정신적-영혼적인 것으로부터 생겨난다는 것입니다.",
+      "de": "[ 47 ] Geisteswissenschaft oder Theosophie aber hat eine Art Erfüllung dessen, was Goethe als Aufgabe der neueren Zeit charakterisiert hat, denn Geisteswissenschaft will sein ein Ausgleich zwischen dem, was die neuere Naturwissenschaft als Tatsachen herbeigeführt hat, und dem, was der Geist als Tatsache der geistigen Welt sein kann. Der Mensch braucht das, und wir brauchen nichts weiter als Beweis dafür als die richtig begriffene Faustgestalt. Der Mensch braucht nicht bloß seine Entwicklungslehre der äußeren Tatsachen, sondern er braucht eine Erkenntnis von dem, was der Träger, der Gestalter der äußeren Welt ist. Und dadurch reiht sich an das Gesetz von Francesco Redi, dass Lebendiges nur aus Lebendigem entstehen kann, ein anderes: Geistig-Seelisches im jetzigen Erdenleben entsteht aus Geistig-Seelischem in früheren Erdenleben.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 48 ] 그리하여 정신적-영혼적인 것은 자연과학의 지극히 정당한 계승처럼, 말하자면 한 파우스트의 환생처럼 보일 것입니다. 눈이 멀 필요가 없으면서도 여전히 정신의 눈과 정신의 귀를 지닌 파우스트 말입니다. 그리하여 우리가 괴테에게서 읽을 수 있듯이 다음과 같이 될 것입니다.",
+      "de": "[ 48 ] So wird Geistig-Seelisches wie die ganz legitime Fortsetzung der Naturwissenschaft erscheinen, gleichsam eine Wiederverkörperung eines Faust. Eines Faust, der nicht zu erblinden braucht, und doch Geistesaugen und Geistesohren hat, sodass es sein wird, wie wir bei Goethe lesen können:",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "귀 기울이라! 호라(Horen)들의 폭풍에 귀 기울이라!\n정신의 귀에는 울려 퍼지며\n이미 새로운 날이 태어나노라.\n바위 문들이 삐걱이며 덜컹거리고,\n포이보스의 바퀴들이 우르르 굴러가며,",
+      "de": "Horchet! horcht dem Sturm der Horen! Tönend wird für Geistesohren Schon der neue Tag geboren. Felsentore knarren rasselnd, Phöbus’ Räder rollen prasselnd,",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "quote",
+      "ko": "빛이 얼마나 요란한 소리를 가져오는가!\n나팔 소리 울리고, 트럼펫 소리 울려 퍼지며,\n눈은 깜빡이고 귀는 놀라나니,\n들어 본 적 없는 것은 들리지 않노라.",
+      "de": "Welch Getöse bringt das Licht! Es trommetet, es posaunet, Auge blinzt und Ohr erstaunet, Unerhörtes hört sich nicht.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이처럼 파라켈수스는 우리가 아직 옛 시대, 곧 사람들이 아직 오래된 유산을 지니고 있어서 정신적 투시력이 정신적 세계로부터 길어 올릴 수 있었던 시대에 발견하는 한 인격처럼 보입니다. 그러나 외적인 유물론에 의해 정신적 영혼의 힘들이 어두워진 시대가 왔습니다. 이제 우리는 그 힘들이 다시금 발전하게 될 시대에 서 있으며, 우리가 우리의 사색과 사유를 통해 추구하는 모든 것의 보장과 희망과 성취를 통해 자연과학은 따뜻해지고 밝혀질 것입니다. 그리하여 자연과학은 많은 유용한 것을 가르치겠지만, 정신과학 혹은 신지학은 인간이 자신의 가장 깊은 본질핵으로써 정신적 세계에 속해 있음을 가르칠 것입니다.",
+      "de": "[ 49 ] So erscheint Paracelsus wie eine Persönlichkeit, die wir noch in alten Zeiten finden, wo die Menschen noch ein altes Erbgut hatten, wo die geistigen Seherkräfte aus der geistigen Welt schöpfen konnten. Es kam aber die Zeit, wo die geistigen Seelenkräfte verdunkelt wurden durch den äußeren Materialismus. Jetzt stehen wir in einer Zeit, wo wiederum sie sich entwickeln werden, und erwärmt und erleuchtet wird werden die Naturwissenschaft durch die Sicherung, Hoffnung und Erfüllung alles dessen, was wir durch unser Sinnen und Denken anstreben. So wird Naturwissenschaft viel Nützliches, Geisteswissenschaft oder Theosophie aber wird lehren, dass der Mensch mit seinem innersten Wesenskern der geistigen Welt angehört.",
+      "en": ""
+    }
+  ]
+}

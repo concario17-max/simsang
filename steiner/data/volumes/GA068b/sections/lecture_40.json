@@ -1,0 +1,529 @@
+{
+  "ga": "GA068b",
+  "section_id": "lecture_40",
+  "group": "lecture",
+  "date": "1909-01-17",
+  "location": "",
+  "title": {
+    "ko": "제40강. 갈림길에 선 자연과학 (원전 제36강)",
+    "de": "",
+    "en": "Science at a Crossroads"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "36. 갈림길에 선 자연과학",
+      "de": "36. Die Naturwissenschaft am Scheidewege",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 전설과 동화는 그 단순함 속에서 오성이 제기하는 문제나 철학, 물음들보다 인간 영혼의 동경과 탐구를 종종 더 잘 표현합니다. 그러므로 자연과학적 신조와 정신과학적 세계관의 관계에 대해 고찰하고자 하는 오늘, 비록 우리와는 멀리 떨어져 있지만 인간이 모든 인식과 탐구 속에서 갈망하는 바가 무엇인지 실로 생생한 느낌으로 일깨워 줄 수 있는 한 몽골 동화를 떠올려 보는 것도 허락될 것입니다. 이 몽골 동화는 이렇게 말합니다. 이마에 눈이 하나, 그러니까 두 번째 눈은 없이 오직 눈 하나만 달린 한 여인이 넓은 세상을 두루 헤매며, 만나는 모든 것, 모든 돌멩이, 모든 사물을 집어 들어 그 외눈 가까이로 들어 올려 살펴보고는 멀리 내던집니다. 이때 여인의 얼굴에는 쓰라린 실망감이 어립니다. 동화는 이어서 말하기를, 그 여인은 외아들을 잃고 그 충격으로 상당 부분 정신을 놓아 버린 채 이제 자신의 아이를 다시 찾기 위해 넓은 세상을 헤매고 있다는 것입니다. 그녀는 모든 돌멩이와 모든 사물 속에서 자신의 아이를 들어 올릴 수 있으리라 믿지만, 번번이 자신이 속았음을 깨닫고 실망 속에서 그 사물을 자기에게서 멀리 내던져 버립니다.",
+      "de": "[ 1 ] Sagen und Märchen drücken oftmals in ihrer Einfachheit das Sehnen und Suchen der menschlichen Seele besser aus als die Probleme, Philosophien und Fragen, die der Verstand aufstellt. Deshalb darf es vielleicht auch gestattet sein, heute, wo wir Betrachtungen anstellen wollen über das Verhältnis von naturwissenschaftlichem Bekenntnis und geisteswissenschaftlicher Weltanschauung, an ein uns allerdings weit entlegenes Märchen zu erinnern, an ein mongolisches Märchen, das einem wirklich ein Gefühl davon erwecken kann, was der Mensch bei all seinem Erkennen und Forschen ersehnt. Dieses mongolische Märchen sagt: Eine Frau, die ein Auge an der Stirn hat, also kein zweites Auge, nur ein Auge, durchwandert die weite Welt, und alles, was ihr begegnet, jeder Stein, jeder Gegenstand, wird von ihr aufgenommen, gehoben zu dem einen Auge, angesehen und dann weit weggeschleudert, und ein Gefühl bitterer Enttäuschung drückt sich dabei auf dem Antlitz der Frau aus. Das Märchen sagt uns weiter, dass die Frau ihr einziges Kind verloren hat, darüber zum großen Teil um die Besinnung gekommen ist, und nun durch die weite Welt wandert, ihr Kind wieder zu suchen. In jedem Stein, in jedem Gegenstand glaubt sie, ihr Kind aufheben zu können, und immer wieder und wieder muss sie merken, wie sie sich getäuscht hat, und schleudert den Gegenstand aus ihrer Enttäuschung heraus weit von sich weg.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이 동화는 일종의 애수와 함께 우리 영혼 속에 인간이 종종 품게 되는 저 정조, 곧 진리를 향한 인간 영혼의 탐구와 동경에서 비롯되는 정조를 울려 퍼지게 합니다. 인간은 무언가를 찾고 있습니다. 인간은 어떤 면에서 이 탐구의 대상 없이는 살아갈 수 없으며, 이 대상이 자기에게 가장 중요하고 가장 의미 있는 것과 연결되어 있음을 압니다. 그래서 인간은 온 세상에서 찾고 또 찾습니다. 모든 사물 뒤에 마침내 자신에게 진리를 밝혀 줄 신비로운 무언가가 숨어 있으리라 예감하기 때문에 인간은 모든 사물을 집어 듭니다. 그리고 인간이 여기저기서 찾아낸 사물들, 삶의 수수께끼에 대한 인식을 얻고자 했던 그 사물들로 인해 자신이 속았음을 깨닫고 그 사물들을 다시 내던져야 하는 일이 번번이 되풀이될 수 있습니다.",
+      "de": "[ 2 ] Mit einer gewissen Wehmut kann dieses Märchen anklingen lassen in unserer Seele jene Stimmung, die wohl der Mensch des Öfteren entwickeln kann, jene Stimmung, die aus dem Suchen und Sehnen der menschlichen Seele nach Wahrheit kommt. Etwas sucht der Mensch; er weiß, dass er in einer gewissen Beziehung ohne den Gegenstand dieses Suchens nicht leben kann, dass dieser Gegenstand zusammenhängt mit dem, was ihm das Wichtigste, das Bedeutungsvollste ist. Und er sucht und sucht in der ganzen Welt. Alle Dinge greift er auf, weil er ahnt, dass hinter allen Dingen etwas Geheimnisvolles sich verbergen muss, was ihm endlich die Wahrheit enthüllen soll. Und immer wieder und wiederum kann es sein, dass der Mensch durch die Gegenstände, die er da und dort findet und durch die er die Erkenntnis der Lebensrätsel finden wollte, dass er sich getäuscht sieht und diese Gegenstände wieder wegwerfen muss.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그리고 사물을 피상적으로만 바라본다면—신중히 말씀드리는 바입니다만—인간 영혼은 인류 발전 이래로 더 깊은 진리가 문제 되는 곳에서는 스스로 저 몽골 동화 속 여인과 같은 탐구자라고 믿고 싶은 유혹에 빠질 수도 있을 것입니다. 특히 오늘날 시대 문화가 진리를 향한 인간의 노력과 탐구에 제공할 수 있는 것과 마주할 때, 많은 이들 속에서 그러한 정조가 떠오를 수 있습니다. 왜냐하면 우리는 옛 전승들, 종교적 전승들로부터 존재의 거대한 수수께끼 같은 물음들에 대한 답을 찾았을 때 한때 인간을 감싸던 그 만족감과 지복이 가장 넓은 계층의 마음에서 사라져 버린 시대에 살고 있기 때문입니다.",
+      "de": "[ 3 ] Und fast könnte man meinen, wenn man die Dinge oberflächlich besieht — mit Bedacht sei es gesagt —, fast könnte man versucht sein, zu glauben, dass die menschliche Seele seit der Entwicklung der Menschheit, da, wo es sich um die tieferen Wahrheiten handelt, selbst eine solche Sucherin sei wie jenes Weib im mongolischen Märchen. Insbesondere wird heute gegenüber dem, was die Zeitkultur dem Menschen bieten kann für sein Streben und Suchen nach Wahrheit, insbesondere wird heute bei vielen eine solche Stimmung auftauchen können, denn wir leben in einer Zeit, in welcher in weitesten Kreisen jene Befriedigung und jene Seligkeit aus den Herzen gewichen ist, die einstmals den Menschen überkam, wenn er aus den alten Überlieferungen, aus den religiösen Überlieferungen heraus sich Antwort suchte auf die großen Rätselfragen des Daseins.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 우리 동시대인 중 많은 이들은 스스로에게 이렇게 말합니다. 아, 사람들이 물리적 존재 배후의 정신적·영혼적 세계에 대해 믿어 온 것들은 어린아이 같은 환상에 지나지 않으며, 인류는 이제 장년기, 성숙기에 접어들었다고 말입니다. 특히 지난 세기에 외적 학문이 인간 정신에 경탄할 만한 성과들을 안겨 주었으므로, 오늘날 인간에게 어울리는 일은 오직 자연과학의 이 확실한 성과들을 토대로 세계관을 구축하는 것뿐이라고 합니다. 그리고 모든 옛 신앙과 편견, 민족들의 모든 옛 환상적 표상들은 사라져야 한다고 말합니다. 또한 이른바 계몽이 가장 넓은 계층을 사로잡은 시대에, 진실하고 정직하게 진리를 추구하는 많은 이들로부터 우리는 자연과학의 성과를 바라보는 자는 전래된 옛 자연관을 배 밖으로 내던지고 오직 사실들의 견고한 토대가 보여 주는 것만을 붙잡을 수밖에 없다는 말을 들어 왔습니다.",
+      "de": "[ 4 ] Viele unserer Zeitgenossen sagen sich, ach, was da die Menschen geglaubt haben über geistige, über seelische Welten hinter dem physischen Dasein, das seien doch nichts anderes als kindliche Phantasien gewesen, die Menschheit sei nun eingetreten in das Mannesalter, in das Reifestadium; bewunderungswürdige Ergebnisse habe die äußere Wissenschaft, insbesondere im letzten Jahrhundert, dem Menschengeist gegeben, und es gezieme sich heute für den Menschen nur, sich auf Grundlage dieser sicheren Ergebnisse der Naturwissenschaft eine Weltanschauung aufzubauen. Und es müssten schwinden aller alter Glaube und Vorurteile, alle alten Phantasievorstellungen der Völker. Und wir haben es gehört von manchem echten und ehrlichen Wahrheitsstreben in der Zeit, in der die sogenannte Aufklärung die weitesten Kreise ergriffen hat, dass derjenige, der auf die Ergebnisse der Naturwissenschaft schaut, nicht anders kann als über Bord werfen die überkommenen alten Naturanschauungen und sich einzig halten an das, was der feste Boden der Tatsachen zeigt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 그러나 이에 반해 많은 영혼들은 자연과학의 성과들이 아무리 경탄스럽고 웅장하며, 대담한 정신들이 이 사실들로부터 이끌어 낸 신조들이 아무리 사상적으로 깊고 예리하더라도, 이 외적 학문은 결국 인간에게 수수께끼를 줄여 주기보다는 오히려 늘려 놓았다는 느낌을 결코 극복할 수 없었습니다. 그리하여 많은 이들이 이러한 문제에 관한 어떤 대중서, 예를 들어 헤켈의 『우주의 수수께끼』나 『자연창조사를』 손에 들었을 때, 그 앞에 서서 스스로에게 이렇게 말합니다. 그렇다, 사실 여기서 나에게 제시되는 것은 존재의 거대한 수수께끼 같은 물음들에 대한 해결이 아니라, 그 자체로 더욱더 큰 수수께끼일 뿐이다.",
+      "de": "[ 5 ] Aber manche Seele hat demgegenüber das Gefühl niemals überwinden können, dass — so bewunderungswürdig und großartig die Ergebnisse der Naturwissenschaft, so gedankentief und gedankeneinschneidend die Bekenntnisse sind, die kühne Geister aus diesen Tatsachen gezogen haben —, dass denn doch diese äußere Wissenschaft dem Menschen eher die Rätsel vermehrt als vermindert hat. Und so steht denn mancher, wenn er irgendein populäres Buch über diese Dinge, zum Beispiel Haeckels «Welträtsel» oder seine «Natürliche Schöpfungsgeschichte», etwa in die Hand nimmt, da und sagt sich: Ja, eigentlich ist das, was mir hier geboten wird, nicht eine Lösung der großen Rätselfragen des Daseins, sondern ein noch größeres Rätsel selbst.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 그러나 다른 한편으로 우리는—그리고 이를 간과하지 않는 것이 중요합니다—오늘날 자연과학의 영역 속에 깊이 살아가며 정직하고 성실하게 이 자연과학의 영역으로부터 하나의 세계관을 쟁취하고자 애쓰는 사람에게는, 어떤 면에서 자연과학과는 다른 전제들에서 출발하는 모든 것들이 근본적으로 매우 어렵게 다가온다는 사실을 말해야 합니다. 여기서 우리는 오늘날 두 가지 방향을 봅니다. 하나는 오직 외적인 자연과학적 사실들의 토대 위에서만 세계의 건축물을 세우려는 방향입니다. 그리고 우리는 또 다른 정신적 방향을 보는데, 그것은 곧 정신과학적 방향, 혹은 사람들이 부르는 데 익숙해진 대로 신지학적 방향으로서, 물리적·감각적 세계 배후에 있는 정신적 사실들과 정신적 존재들을 다시금 가리키고자 하는 정신적 방향입니다. 이 정신과학은 우리에게 말합니다. 물론 자연과학의 위대한 업적들은 경탄할 만하며, 특히 19세기에는 인간이 가장 먼 천체 공간 속을 들여다볼 수 있게 하는 웅장하고 경탄할 만한 도구들과 방법들이 발명되었습니다. 그 모든 것은 분명 경탄할 만하지만, 그럼에도 그 모든 것에는 하나의 도구, 곧 인간이 정신적 세계 속을 들여다볼 수 있게 하는 도구가 결여되어 있습니다.",
+      "de": "[ 6 ] Auf der anderen Seite aber müssen wir sagen — und es ist wichtig, dass wir es nicht außer Acht lassen — dass derjenige, der sich heute einlebt in das naturwissenschaftliche Gebiet, der ehrlich und aufrichtig sich aus diesem naturwissenschaftlichen Gebiet heraus eine Weltanschauung zu erringen bestrebt ist, dass der es im Grunde genommen mit all dem sehr schwer hat, was in einer gewissen Beziehung noch von anderen Voraussetzungen ausgeht als die Naturwissenschaft. Da sehen wir in der heutigen Zeit zwei Richtungen: Die eine ist diejenige, die sich ein Weltgebäude bilden will allein auf Grundlage der äußeren naturwissenschaftlichen Tatsachen. Und wir sehen eine andere Geistesrichtung, welche geradezu die geisteswissenschaftliche, oder - wie man gewohnt geworden ist, sie zu nennen — theosophische ist, eine Geistesrichtung, welche wiederum hinweisen will auf die geistigen Tatsachen und geistigen Wesenheiten hinter der physisch-sinnlichen Welt. Diese Geisteswissenschaft sagt uns: Gewiss, bewunderungswürdig sind die großen Leistungen der Naturwissenschaft, und besonders im neunzehnten Jahrhundert sind großartige, bewunderungswürdige Instrumente und Methoden erfunden worden, durch welche der Mensch in die fernsten Himmelsräume hineinzuschauen vermag. Alles das ist gewiss bewunderungswürdig, aber das entbehrt alles doch eines Instrumentes: desjenigen, durch das der Mensch in die geistige Welt hineinschauen kann.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그러한 도구는 존재합니다. 그러나 이 도구가 쓸모 있으려면 외적 학문의 어떤 도구 못지않게 세심하게 준비되어야 합니다. 이 도구는 다름 아닌 인간 자신입니다.",
+      "de": "[ 7 ] Es gibt ein solches Instrument, aber dieses Instrument muss nicht minder sorgfältig hergerichtet werden, wenn es brauchbar sein soll, als irgendein Instrument der äußeren Wissenschaft. Dieses Instrument ist kein anderes als der Mensch selbst.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 모든 정신과학은 두 가지 근본 원칙에서 출발합니다. 첫째, 감각적 세계 배후에 정신적 세계가 존재한다는 것. 둘째, 인간은 자신의 인식 능력으로 이 정신적 세계 속으로 침투해 들어갈 수 있다는 것입니다. 물론 지금 있는 그대로의 모습으로 머물고자 하는 입장에 서 있다면 침투해 들어갈 수 없습니다. 이를 위해서는 인간이 일상적 삶에서는 자신의 영혼 속에 잠들어 있는 특정한 힘들과 능력들을 먼저 일깨워야 하며, 우리가 '각성'이라고밖에는 달리 부를 수 없는 입장, 곧 이러한 능력들로 먼저 스스로를 고양시켜야 하기 때문입니다.",
+      "de": "[ 8 ] Von zwei Grundsätzen geht alle Geisteswissenschaft aus: erstens, dass es eine geistige Welt hinter der sinnlichen gibt; zweitens, dass der Mensch imstande ist, in diese geistige Welt mit seinem Erkenntnisvermögen einzudringen, einzudringen allerdings nicht, wenn man auf dem Standpunkte steht, dass man so bleiben will, wie man eben jetzt ist. Denn dazu ist notwendig, dass der Mensch gewisse Kräfte und Fähigkeiten, die für das gewöhnliche Leben in seiner Seele schlummern, erst erwecke, dass er zuerst sich hinaufentwickelt zu diesen Fähigkeiten, zu dem Standpunkte, den wir nicht anders bezeichnen können als den der «Erweckung».",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 인간에게는 영혼적·정신적인 것과 관련하여 선천적 맹인이 수술을 받는 것과 같은 위대한 순간이 찾아올 수 있습니다.",
+      "de": "[ 9 ] Es kann für den Menschen der große Moment eintreten, wo es ihm in Bezug auf das Seelisch-Geistige so gehen wird wie einem Blindgeborenen, der operiert wird.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 우리가 이 강당 안으로 선천적 맹인을 데려온다고 합시다. 그는 우리를 둘러싸고 있는 빛과 색채에 대해 아무것도 보지 못합니다. 그런데 만약 우리에게 행운이 따라 여기서 그에게 시력을 되찾아 줄 수 있어서, 그가 비록 이전에는 지각할 수 없었을지라도 이미 그전부터 자신의 주위에 있던 세계를 갑자기 바라보게 된다면, 그에게는 시각 능력으로의 물리적 각성이 일어난 셈일 것입니다.",
+      "de": "[ 10 ] Wenn wir in diesen Saal hereinführen einen Blindgeborenen — der sieht nichts von dem Licht und den Farben, die uns umgeben. Wenn wir nun aber das Glück hätten, ihm hier das Augenlicht zu geben, sodass er dann plötzlich eine Welt um sich erblickte, die zwar vorher auch um ihn gewesen ist, wenn er sie auch nicht hat wahrnehmen können — eine physische Erweckung zum Sehvermögen würde für ihn eingetreten sein.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 정신과학은 맹인이 비록 지각하지 못하더라도 빛과 색채의 세계에 둘러싸여 있는 것과 전혀 다르지 않은 의미에서 정신적 세계의 실재성, 사실성을 주장합니다. 우리 주위에도, 우리의 일상적 세계 안에도 정신적 세계, 곧 고차 세계가 존재합니다. 문제는 오직 인간이 그것을 보는 법을 배우는 것, 괴테가 '정신의 눈', '정신의 귀'라고 부른 것에 도달하는 것입니다. 그러면 인간은 말하자면 자기 주위의 새로운 것을 보기 위한 하나의 도구로 형성됩니다.",
+      "de": "[ 11 ] In keinem anderen Sinne behauptet die Geisteswissenschaft die Wirklichkeit, die Tatsächlichkeit der geistigen Welt, als wie der Blinde von einer Welt von Licht und Farben umgeben ist, wenn er sie auch nicht wahrnimmt. Um uns herum, innerhalb unserer gewöhnlichen Welt ist auch die geistige Welt, die höhere Welt. Es handelt sich nur darum, dass der Mensch sie sehen lernt, dass er zu dem vordringt, was Goethe die Augen des Geistes, die Ohren des Geistes nennt. Dann gestaltet sich der Mensch zu einem Instrument, um sozusagen Neues um sich herum zu sehen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 우리가 이러한 의미에서 정신적 세계에 대해 이야기하고, 나아가 투시자, 곧 각성한 자가 이 정신적 세계 속에서 바라보는 바, 인식하게 되는 바, 거기서 이 존재의 근원들로 알게 되는 바를 전달할 때, 오늘날 자연과학의 토대 위에 굳건히 서 있는 사람은 그러한 전달을 이해하는 데 큰 어려움을 겪습니다. 그러나 정신과학자를 몽상가나 공상가로 여기는 사람에게 악의 따위를 전제한다면 그것은 전적으로 부당한 일일 것입니다. 왜냐하면 '자연과학의 토대 위에 굳건히 서 있다'고 일컬어지는 상태는 인간이 기존의 사유 습관으로부터 벗어나기 매우 어렵게 만들며, 정신과학에서 우선 인정되어야 할 바를 인정하기 매우 어렵게 만들기 때문입니다.",
+      "de": "[ 12 ] Wenn wir in diesem Sinne von der geistigen Welt sprechen und dann dasjenige mitteilen, was der Seher, der Erweckte, in dieser geistigen Welt schaut, was er erkennen lernt, was er als die Urgründe dieses Daseins dort kennenlernt, dann hat derjenige, der heute fest auf dem Boden der Naturwissenschaft steht, große Schwierigkeiten des Verständnisses gegenüber solchen Mitteilungen. Es hieße nun aber ganz und gar ungerecht sein, wenn man bösen Willen oder derartiges voraussetzen wollte bei dem, der den Geisteswissenschafter für einen Träumer oder Phantasten hält. Denn das, was man nennt «Feststehen auf dem Boden der Naturwissenschaft», das lässt den Menschen sehr schwer los von den Denkgewohnheiten und lässt ihn sehr schwer das anerkennen, was zunächst in der Geisteswissenschaft anerkannt werden muss.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 물론 이렇게 말할 수도 있습니다. 소수의 사람들이 스스로를 그러한 도구로 만들어 우리에게 정신적 세계에서 이것저것을 들려준들, 우리 자신이 직접 볼 수 없다면 그것이 우리에게 무슨 소용이 있느냐고 말입니다. 하지만 말씀해 보십시오. 자연과학을 공부하는 사람이 거기서 배우는 모든 것을 스스로 다 보았습니까? 결코 그렇지 않습니다. 거기서 사람들이 방법의 정확성을 신뢰하고 현미경 등의 도구를 통해 지각하는 바에 의지하듯이, 정신과학에서도 마찬가지일 수 있습니다. 그러나 사정은 그 정도에 그치지 않습니다. 정신과학에서는 오히려 일반 자연과학에서보다 인간에게 더 쉽게 열려 있습니다. 정신적 세계에서 연구하고 탐구하는 일은 오직 이 연구를 위해 적용되어야 하는 방법, 곧 『루시퍼-그노시스』의 논문 「어떻게 고차 세계의 인식을 얻는가」에 서술된 방법을 적용할 때만 가능하다는 점은 아무리 강조해도 지나치지 않습니다. 그것을 자기 자신에게 적용해 보면, 그것이 공상이나 몽상과는 얼마나 거리가 먼지 곧 깨닫게 됩니다.",
+      "de": "[ 13 ] Gewiss, man kann sagen: Was hilft es uns, wenn sich einzelne Menschen zu einem solchen Instrument machen und uns das oder jenes erzählen aus der geistigen Welt, was nützt das einem, wenn man es nicht selbst schauen kann? Aber sagen Sie nun doch, hat denn derjenige, der Naturwissenschaft studiert, alles das selbst gesehen, was er da lernt? Das ist gewiss nicht der Fall. Wie man sich da auf die Richtigkeit der Methoden verlässt, wie man sich an das hält, was man durch die Instrumente, das Mikroskop und so weiter wahrnimmt, so könnte es wohl auch in der Geisteswissenschaft sein. Aber so liegen die Sachen nicht einmal. In der Geisteswissenschaft wird es dem Menschen sogar leichter gemacht als in der gewöhnlichen Naturwissenschaft. Es kann nicht oft genug betont werden, dass man forschen und untersuchen in der geistigen Welt nur kann, wenn man diejenige Methode anwendet, die für diese Forschung angewendet werden muss und die in «Lucifer - Gnosis» geschildert ist in dem Aufsatz «Wie erlangt man Erkenntnis der höheren Welten». Wenn man das auf sich anwendet, dann merkt man schon, wie wenig das Phantastik oder Träumerei ist.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 그렇게 함으로써 감각적 세계 배후의 정신적 세계를 보게 됩니다. 물론 그렇게 할 수 있습니다. 하지만 그것을 자기 자신에게 적용한 이들이 그 결과들을 이야기할 때, 곧 자신들이 보고 체험한 바를 이야기할 때, 그것을 이해하는 데는 아주 평범하고 편견 없는 인간의 오성만으로도 충분합니다. 연구하고 탐구하는 것은 오직 이 방법을 자기 자신에게 적용한 경우에만 가능합니다. 그러나 이야기된 바가 옳다는 것을 인식하는 데는 오직 편견 없는 건전한 인간의 오성만이 필요할 뿐입니다. 물론 이 인간의 오성은 온갖 암시와 편견들로 흐려져서는 안 됩니다. 정신과학은 근본적으로 자연과학보다 사람들에게 더 쉽게 다가갑니다. 정신과학은 오직 투시자가 들려주는 바가 편견 없이 논리적으로 검토되기만을 요구할 뿐이며, 그러면 그것이 내적으로 서로 조화를 이루고 논리적 검토를 견뎌 낸다는 사실을 곧 발견하게 될 것입니다.",
+      "de": "[ 14 ] So kommt man denn dazu, die geistige Welt hinter der sinnlichen zu sehen. Gewiss, man kann es, aber wenn dann diejenigen, die dieses auf sich angewendet haben, die Ergebnisse erzählen, dasjenige erzählen, was sie geschaut und erlebt haben, dann reicht der ganz gewöhnliche, vorurteilslose Menschenverstand hin, um es auch zu begreifen. Forschen, untersuchen kann man nur, wenn man diese Methode auf sich angewendet hat. Um zu erkennen, dass das Erzählte richtig ist, dazu gehört nur ein vorurteilsloser, gesunder Menschenverstand. Dieser Menschenverstand darf allerdings nicht getrübt werden durch allerlei Suggestionen und Vorurteile. Die Geisteswissenschaft macht es im Grunde genommen den Menschen leichter als die Naturwissenschaft. Sie fordert nur, dass das, was der Seher zu erzählen weiß, vorurteilslos, logisch geprüft werde, dann wird man schon finden, dass es innerlich zusammenstimmt und logischer Prüfung standhält.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 그럼에도 불구하고 좀 더 유물론적인 세계관의 토대 위에 서 있을 때 정신과학의 성과에 동의하기란 어렵습니다. 그 까닭은 오늘 우리의 고찰을 통해 어떤 면에서 분명해질 수 있을 것입니다.",
+      "de": "[ 15 ] Trotzdem wird es schwer, den Ergebnissen der Geisteswissenschaft seine Zustimmung zu geben, wenn man auf dem Boden einer mehr materialistischen Weltauffassung steht. Das kann uns in einer gewissen Beziehung durch unsere heutige Betrachtung klar werden.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 16 ] 먼저 오늘날 우리 시대에 작용하고 있는 두 정신적 조류, 곧 정신과학과 자연과학—오직 외적 사실들 위에 세워진 저 학문—이 무엇으로 구별되는지를 우리 눈앞에 세워 봅시다.",
+      "de": "[ 16 ] Zuerst wollen wir dasjenige vor unser Auge hinstellen, wodurch sich die beiden Geistesströmungen, die in unsere Gegenwart hereinspielen, unterscheiden: Geisteswissenschaft und Naturwissenschaft — diejenige Wissenschaft, die auf bloß äußere Tatsachen aufgebaut ist.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 17 ] 하나의 지점에서 출발해 봅시다. 우리 자신의 인간 생성과 관련된 지점에서 출발해 봅시다. 19세기는 거대한 진보를 통해 인간과 고등 동물 사이에 친연성이 존재한다는 것을 증명해 냈습니다. 찰스 다윈의 포괄적인 사실 감각과 엄청난 종합 능력에 대해 누가 감히 이의를 제기하겠습니까? 에른스트 헤켈이 인간에 이르기까지 생물들의 발전 속에 담긴 내적 사실들을 꿰뚫어 보는 데서 실로 거대한 업적을 이루었다는 것을 누가 부정하겠습니까? 사실에 관한 한, 우리는 정신과학적 관점에서도 얼마나 위대하고 중대한 업적이 이루어졌는지를 온전히 인정해야 합니다. 사실에 대해 이의를 제기하는 것은 학문을 하는 것이 아니라 미친 짓일 것입니다.",
+      "de": "[ 17 ] Gehen wir einmal von einem Punkte aus. Gehen wir von demjenigen aus, was mit unserer eigenen Menschwerdung zusammenhängt. Durch gewaltige Fortschritte hat es das neunzehnte Jahrhundert dazu gebracht, nachzuweisen, dass Verwandtschaft zwischen den Menschen und den höheren Tieren besteht. Wer wollte gegen den umfassenden Tatsachensinn und das ungeheure Kombinationstalent Charles Darwins irgendetwas einwenden? Wer wollte leugnen, dass durch Ernst Haeckel ganz Gewaltiges geleistet worden ist in der Durchdringung der inneren Tatsachen in der Entwicklung der Lebewesen bis herauf zum Menschen? Soweit es sich um Tatsachen handelt, müssen wir vom geisteswissenschaftlichen Standpunkt aus voll anerkennen, was Großes und Bedeutsames geleistet worden ist. Gegen Tatsachen etwas einzuwenden, das hieße nicht Wissenschaft treiben, sondern das hieße wahnsinnig sein.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 18 ] 그러나 이제 다른 문제가 고려되어야 합니다. 19세기의 자연과학은 이 사실들의 총합으로부터 일종의 신앙고백을 이끌어 냈는데, 이 신앙고백은 근본적으로 결코 사실들의 필연적인 결과가 아님에도 많은 이들에게 그러한 것으로 믿어지고 있습니다. 거기서는 이렇게 말합니다. 우리가 인정하는 완전성을 지닌 인간은 하등 동물계로부터 진화해 나왔으며, 가장 단순하고 하위의 생물로부터 인간에 이르기까지의 계통이 추적된다고 말입니다. 그리고 이 가장 단순한 생물들이 인간에 이르기까지 점점 더 분화하고 점점 더 많은 기관을 얻게 되었으며, 인간은 사실들의 외적 침투를 통해 그렇게 발전했다고 입증하려 합니다.",
+      "de": "[ 18 ] Aber nun kommt etwas anderes in Betracht. Die Naturwissenschaft des neunzehnten Jahrhunderts hat aus dieser Summe von Tatsachen eine Art Glaubensbekenntnis hergeleitet, ein Glaubensbekenntnis, welches im Grunde genommen durchaus nicht ein notwendiges Ergebnis der Tatsachen ist, aber von vielen geglaubt wird als solches. Es wird da gesagt: Der Mensch mit seinen von uns anerkannten Vollkommenheiten, er hat sich herausentwickelt aus der niederen Tierwelt, und es wird die Linie verfolgt von dem einfachsten, untergeordnetsten Lebewesen bis herauf zum Menschen. Und es soll dargetan werden, dass diese einfachsten Lebewesen bis herauf zum Menschen sich immer mehr und mehr gliedern und immer mehr Organe bekommen und dass der Mensch durch äußere Durchdringung von Tatsachen sich so entwickelt habe.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 19 ] 사람들은 인간을 점점 더 동물계에 편입시키려 합니다. 인간의 생명 발현, 영혼과 정신의 발현을 동물계에서도 발견되는 것에 가깝게 끌어다 놓으려 합니다. 심지어 인간의 감정과 의지 충동조차도 동물적 조상들의 더 높은 산물일 뿐이며, 동물계에서도 발견되는 것이 우리의 기관들을 통해 더 높은 단계로 완성되고 변형된 것에 불과하다고 합니다. 나아가 인간의 도덕적 삶조차도 특정 본능들의 확장일 뿐이라고 합니다. 심지어는 동물의 애착으로부터 인간의 종교적 노력의 기원을 이끌어 내는 데까지 나아갔습니다.",
+      "de": "[ 19 ] Man sucht den Menschen immer mehr und mehr anzugliedern an die Tierwelt. Man sucht seine Lebensäußerungen, seine Seelen- und Geistesäußerungen nahezubringen dem, was man auch in der Tierwelt findet. Selbst das Gefühl des Menschen und seine Willensimpulse sollten nur höhere Ergebnisse der tierischen Vorfahren sein, auf höherer Stufe durch unsere Organe bewirkte Vervollkommnung, Abartung dessen, was man auch im Tierreich findet. Ja, selbst das sittliche Leben des Menschen soll nur ein Ausbau gewisser Instinkte sein. Man ist sogar so weit gegangen, von der Anhänglichkeit der Tiere den Ursprung der religiösen Bestrebungen beim Menschen abzuleiten.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 20 ] 우리는 이렇게 말할 수 있습니다. 외적 학문의 토대 위에 서 있는 사람은 진화를 대략 다음과 같이 생각합니다. 오늘날 우리 주변 세계를 보면 인간에 이르기까지 다양한 종류의 동물들을 봅니다. 우리가 진화를 거슬러 올라가면 점점 더 불완전한 인간들에게로, 마침내 인간 문화의 매우 낮은 단계에 있는 인간들에게로 계속 거슬러 올라가게 됩니다. 그리고 마침내 더 뒤로 파고들면 아직 인간이라 부를 수 없는 존재들에 도달하게 됩니다. 우리는 인간과 유인원 사이의 존재들에 도달하고, 이어서 인간은 아직 존재하지 않았지만 인간이 물리적으로 진화해 나온 모든 것이 지구상에 물리적·감각적으로 존재했던 시대들에 도달하게 될 것입니다. 그리하여 이렇게 말하고 싶어집니다. 만약 그러한 관찰자가 의자 하나를 들고 우주 공간 밖으로 나가 그 위에 앉을 수 있다면, 그는 그 모든 것이 순전히 외적으로 진행되는 모습을 볼 수 있으리라 믿을 것입니다. 이것이 바로 이 견해가 그리는 상(像)입니다.",
+      "de": "[ 20 ] Wir können sagen: Derjenige, der auf dem Boden der äußeren Wissenschaft steht, denkt sich die Entwicklung etwa so: Sehen wir heute unsere Umwelt, so schauen wir die verschieden gearteten Tiere bis herauf zum Menschen. Wir verfolgen die Entwicklung zurück und wir kommen immer weiter und weiter zurück zu immer unvollkommeneren und unvollkommeneren Menschen, endlich zu Menschen, die auf sehr tiefer Stufe der Menschenkultur stehen. Dann endlich weiter rückwärts dringend würden wir zu Wesen kommen, die noch nicht Menschen genannt werden können. Wir würden zu Wesen zwischen Menschen und affenähnlichen Tieren kommen, dann zu Epochen, wo zwar der Mensch noch nicht vorhanden war, aber wo alles das physisch-sinnlich auf der Erde vorhanden war, woraus sich der Mensch physisch entwickelt hat. Und man möchte sagen: Wenn ein solcher Betrachter einen Stuhl nehmen könnte und in den Weltenraum hinausstellen, und sich darauf setzen, so würde er glauben, sehen zu können, wie das alles rein äußerlich vor sich gegangen ist. Das ist das Bild dieser Anschauung.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 21 ] 이제 물어봅시다. 정신과학의 관점에서 본 상은 어떠합니까? 정신과학의 관점에서 이러한 결론이 어떻게 보이는지 살펴봅시다. 오늘은 단순히 사실들을 이야기하는 데는 가능한 한 덜 머물고, 이 정신과학이 자신의 결론과 사상에 있어서 얼마나 철저히 자연과학적으로 나아가는지를 지적하고자 합니다. 우선 정신과학은 정신, 곧 본래적인 정신적인 것을 철저히 근원적인 것으로 보고, 모든 물질적인 것은 정신적인 것의 작용으로 본다는 점이 전제되어야 합니다. 그리하여 정신과학은 이렇게 말합니다. 우리 앞에 거대한 구름이나 물이 펼쳐져 있다고 가정해 봅시다. 그것이 투명하기 때문에 처음에는 보이지 않습니다. 그러므로 그 자리에 서서 오직 자신의 눈으로 보이는 것만을 믿으려는 사람은 그 구름을 보지 못할 것입니다. 이제 이 물 덩어리의 부분들이 어떤 과정을 거쳐 얼음 덩어리들로 응축된다고 가정해 봅시다. 그러면 오직 눈으로 보이는 것만을 믿는 사람은 무(無)로부터 얼음 조각들이 튀어나오는 것을 보고는 이렇게 말할 것입니다. 얼음 덩어리 주위에는 아무것도 없다, 저 얼음 덩어리들이야말로 실재하는 것이다.",
+      "de": "[ 21 ] Fragen wir nun: Wie ist das Bild vom Standpunkt der Geisteswissenschaft aus? Wir wollen sehen, wie diese Schlussfolgerung vom Standpunkt der Geisteswissenschaft aussieht. Wir wollen uns möglichst wenig heute auf die bloße Erzählung der Tatsachen einlassen, sondern auch hinweisen darauf, wie diese Geisteswissenschaft in Bezug auf ihre Schlussfolgerungen und Gedanken ganz naturwissenschaftlich vorgeht. Vorerst muss vorausgesetzt werden, dass die Geisteswissenschaft den Geist, das eigentlich Geistige durchaus als das Ursprüngliche ansieht, und alles Materielle sieht sie als Wirkung des Geistigen an. So sagt sie: Nehmen wir einmal an, vor uns wäre ausgebreitet eine große Wolke oder Wasser. Dadurch, dass die durchsichtig ist, sieht man sie zunächst nicht. Derjenige, der sich also hinstellt und sich auf nichts anderes als auf seinen Augenschein verlassen will, würde die Wolke nicht sehen. Nehmen wir nun an, die Teile dieser Wassermassen verdichteten sich durch irgendwelche Vorgänge zu Eisballen, da würde derjenige, der sich nur auf den Augenschein verlässt, sehen, wie aus dem Nichts Eisstücke herauskommen, und er würde sagen: Es ist nichts da um die Eisballen herum, die sind das Wirkliche.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 22 ] 정신과학은 말합니다. 우리 주위에는 물리적 세계보다 훨씬 더 넓은 범위로 정신적 세계가, 사실들과 실재들로 가득 찬 정신적 세계가 펼쳐져 있습니다. 이 정신적 세계는 실재적입니다. 이로부터 마치 응축을 통하듯 물리적·감각적 세계의 사실들, 사건들과 현상들이 빠져나옵니다. 그런데 오직 물리적 감각에만 의지하는 사람은 결과들만 볼 뿐 원인들은 보지 못합니다. 물리적·감각적 물질성은 정신적인 것의 일종의 응축과 같습니다. 정신과학은 정신적인 것 속에서 물리적·감각적인 것의 원인을 봅니다.",
+      "de": "[ 22 ] Die Geisteswissenschaft sagt: Um uns herum ist die geistige Welt, und zwar in einem viel weiteren Umkreis als die physische Welt, die geistige Welt voller Tatsachen, voller Wirklichkeiten. Diese geistige Welt ist eine reale. Aus ihn treten wie durch eine Verdichtung die Tatsachen, die Ereignisse und Geschehnisse der physisch-sinnlichen Welt heraus. Derjenige nun, der sich nur auf die physischen Sinne verlässt, der sieht nur die Wirkungen, aber nicht die Ursachen. Die physisch-sinnliche Materialität ist wie eine Verdichtung des Geistigen. In dem Geistigen sieht die Geisteswissenschaft die Ursache des PhysischSinnlichen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 23 ] 이제 정신과학이 이러한 문제들에 대해 어떻게 생각하는지 설명하기 위해, 오래전부터 잘 알려진 하나의 사실에서 출발해 봅시다. 누구나 알고 있는 인간 영혼의 두 가지 감정, 곧 공포감과 수치심을 예로 들어 봅시다. 공포감이 인간 영혼에 일어나면 인간을 창백하게 만듭니다. 그때 도대체 무슨 일이 일어난 것입니까? 인간이 공포에 사로잡힘으로써 그의 혈액 작용에 변화가 일어난 것입니다. 혈액이 뒤로 물러난 것입니다. 즉 내적인 것, 인간의 공포감이 그의 물질적 부분들의 재배치를 불러일으킨 것입니다. 물질적 사건이 그 영혼적 원인의 결과입니다. 수치심의 경우도 마찬가지입니다. 영혼이 자기 안에 무언가를 숨기고 싶을 때 인간의 얼굴에 홍조가 떠오르는데, 이 역시 혈액의 재배치입니다. 이처럼 영혼적·정신적 과정들을 통해 신체적 과정들이 조종됩니다. 여기서 우리는 아주 작은 규모로, 지극히 작은 규모로, 어떻게 물리적·감각적 과정들이 영혼적·정신적인 것의 작용일 수 있는지를 보게 됩니다.",
+      "de": "[ 23 ] Und nun wollen wir anknüpfen an eine altbekannte Tatsache, um darlegen zu können, wie die Geisteswissenschaft über diese Dinge denkt. Nehmen wir zwei Gefühle der menschlichen Seele, die jeder kennt: das Furchtund das Schamgefühl. Furchtgefühl tritt auf in der menschlichen Seele, macht den Menschen erblassen. Was ist denn da geschehen? Dadurch, dass der Mensch von Furcht befallen worden ist, dadurch ist eine Veränderung in den Vorgängen seines Blutes eingetreten. Das Blut ist zurückgetreten. Also ein Inneres, das Furchtgefühl des Menschen, hat eine Umlagerung seiner stofflichen Teile hervorgebracht. Materielles Geschehen ist Folge seiner seelischen Ursache. Ebenso ist es beim Schamgefühl. Wenn die Seele irgendetwas in sich verbergen möchte, dann tritt Schamröte dem Menschen ins Gesicht, wiederum eine Umlagerung des Blutes. Durch seelisch-geistige Vorgänge sind so körperliche Vorgänge dirigiert. Da haben wir etwas im Kleinen, im ganz Kleinen, woran wir sehen, wie physisch-sinnliche Vorgänge die Wirkung sein können von Seelisch-Geistigem.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 24 ] 이제 정신과학은 말합니다. 오늘날 영혼적·정신적인 것이 물리적 과정을 일으키는 이 두 가지 예에서 우리에게 나타나는 것은, 훨씬 더 포괄적인 의미에서 똑같은 일을 수행했던 태고의 정신적·영혼적 과정들의 마지막 잔재입니다. 정신과학은 이를—어떻게 보여 주는지는 오늘 우리를 붙잡지 않을 것입니다—오늘날에도 여전히 존재하는 사실들과 조화롭게 보여 줍니다. 정신과학은 말합니다. 아득히 먼 과거로 거슬러 올라가면, 우리는 오늘날보다 더 단순한 물질적 과정들을 만나지만, 그 대신 훨씬 더 포괄적인 정신적·영혼적 과정들을 만나게 됩니다. 오늘날 인간은 물리적·감각적으로 복잡한 존재입니다. 오늘날 인간은 자신의 영혼적 흥분을 통해 수치심이나 공포감에서처럼 아주 작은 규모로만 신체적 과정을 조종할 수 있습니다. 그러나 지구 진화에서 아득히 멀리 거슬러 올라가면, 이제는 정신적·영혼적인 것이 단지 과정이나 사건과 사실들을 불러일으킬 뿐만 아니라, 자기 자신의 응축을 통해 물질 자체를 자기 자신으로부터 나오게 했다는 사실을 발견합니다. 그리고 더 거슬러 올라가면 인간에 대해 오직 정신적·영혼적인 것만 존재했던 태고의 시대에 도달합니다. 그리고 나서 우리는 정신으로부터 먼저 인간의 물리적 형태가 단순한 방식으로 나오는 것을 봅니다—물리적인 것은 정신적·영혼적인 것에 의해 조종되었습니다—그리고 정신적인 것이 복잡하기 때문에 점차 물리적인 것도 점점 더 복잡해졌습니다.",
+      "de": "[ 24 ] Geisteswissenschaft sagt nun: Was heute uns in diesen zwei Beispielen entgegentritt, dass Seelisch-Geistiges physische Vorgänge bewirkt, das ist ein letzter Rest uralter geistig-seelischer Vorgänge, die in einem umfassenderen Sinn dasselbe darstellten. Sie zeigt nun —- wie sie das zeigt, das soll uns heute nicht beschäftigen —, sie zeigt das auch im Einklang mit heute noch bestehenden Tatsachen. Sie sagt: Gehen wir zurück in weite, weite Fernen der Vergangenheit, so haben wir es zu tun mit einfacheren materiellen Vorgängen als heute, aber dafür mit umfassenderen geist-seelischen Vorgängen. Heute ist der Mensch physisch-sinnlich ein kompliziertes Wesen. Heute kann der Mensch durch seine seelische Erregung körperliche Vorgänge nur noch so im Kleinen dirigieren wie beim Scham- und Furchtgefühl. Gehen wir aber weit, weit zurück in der Erdentwicklung, so finden wir, dass nunmehr das Geistig-Seelische nicht nur Prozesse, Geschehnisse und Tatsachen hervorruft, sondern dass es auch durch seine eigene Verdichtung die Materie selbst aus sich hat hervorgehen lassen. Und noch weiter zurück kommen wir zu uralten Zeiten, wo vom Menschen nur Geistig-Seelisches vorhanden war. Und dann sehen wir aus dem Geiste zuerst seine physische Gestalt in einfacher Weise hervorgehen — das Physische wurde durch Geistig-Seelisches dirigiert - und dadurch, dass das Geistige kompliziert ist, ist nach und nach auch das Physische immer komplizierter geworden.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 25 ] 자연과학은 말합니다. 과거로 거슬러 올라가면 그리 멀지 않은 시기에 인간은 아직 존재하지 않고 동물들만 존재했던 시점에 도달한다. 그리고 고등 동물들로부터 인간이 진화해 나왔다고 말입니다.",
+      "de": "[ 25 ] Naturwissenschaft sagt: Gehen wir zurück in die Vergangenheit, so kommen wir in nicht allzu ferner Zeit an einen Zeitpunkt, wo die Menschen noch nicht vorhanden waren, wo nur Tiere vorhanden waren. Und aus den höheren Tieren hat sich dann der Mensch entwickelt.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 26 ] 정신과학은 말합니다. 그렇습니다, 지구 진화에서 충분히 멀리 거슬러 올라가면 물리적·감각적으로 지구가 오직 동물과 식물들로만 채워져 있는 것을 분명히 보게 됩니다. 인간은 아직 물리적·감각적 존재로 나타나지 않던 시기에 바로 정신적·영혼적으로 지구와 결합되어 있었습니다. 우리 지구는 오늘날 우리가 공기에 둘러싸여 있듯이 우리의 정신적·영혼적인 것에 둘러싸여 있었습니다. 우리는 계속해서 더 멀리 거슬러 올라갑니다. 지구가 인간 없이 존재했던 시기에는 도달하지 않습니다. 왜냐하면 인간은 동물, 식물, 광물 등 다른 모든 존재들보다 훨씬 더 일찍 우리 지구체와 결합되어 있었기 때문입니다.",
+      "de": "[ 26 ] Geisteswissenschaft sagt: Ja, wenn wir weit genug in der Erdentwicklung zurückgehen, so sehen wir allerdings, dass physisch-sinnlich die Erde nur bevölkert ist von Tieren und Pflanzen. Der Mensch ist in der Zeit, wo er noch nicht als physisch-sinnliches Wesen auftritt, eben mit der Erde geistig-seelisch verbunden. Unsere Erde war umgeben von unserem Geistig-Seelischen, wie wir heute von der Luft. Wir gehen immer weiter und weiter zurück. Zu einer Zeit, wo die Erde ohne Menschen war, kommen wir nicht, denn der Mensch ist mit unserem Erdenkörper weit früher verbunden gewesen als alle anderen Wesen: Tiere, Pflanzen, Mineralien.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그렇다면 동물, 식물, 광물은 도대체 무엇을 통해 생겨났습니까? 원래는 본래 인간의 소질 외에는 아무것도 없었습니다. 그렇습니다, 지구 진화의 과정에서 하등 존재들이 실제로 어떻게 생겨났는지에 대해 하나의 표상을 형성해 봅시다. 그 과정은 매우 복잡하며 저의 『신비학 개론』에 상세히 서술되어 있습니다. 우리는 지구상에 저급 문화 민족과 고급 문화 민족이 있다는 사실에서 출발해 봅시다. 지금 그 차이에 대해 논쟁하려는 것이 아니라, 일상생활에서 나란히 놓여 있는 그대로 받아들이려는 것입니다. 구체적인 예를 들어 봅시다. 가령 아메리카 인디언의 몰락과 유럽인들을 예로 들어 보겠습니다. 그러면 오늘날의 좀 더 유물론적인 태도로 생각하는 사람은 이렇게 말할 것입니다. 오늘날 더 높은 문화 수준에 있는 민족들 속에 사는 모든 인간들은 원래 더 낮은 문화 단계에 있던 민족들에 속해 있었으며, 그저 더 높은 문화 단계로 발전했을 뿐이라고 말입니다.",
+      "de": "[ 27 ] Wodurch sind Tiere, Pflanzen, Mineralien überhaupt entstanden? Ursprünglich hat es eigentlich nichts gegeben als die Anlage zum Menschen. Ja, wir wollen uns eine Vorstellung bilden, wie eigentlich die niedrigen Wesen im Laufe der Erdenentwicklung entstanden sind. Der Vorgang ist ein sehr komplizierter und ist in meiner «Geheimwissenschaft» ausführlich geschildert. Wir gehen davon aus, dass es auf der Erde gibt niedere und höhere Kulturvölker. Wir wollen uns jetzt nicht über den Unterschied streiten, wir nehmen das so, wie es eben im gewöhnlichen Leben nebeneinandersteht. Wir wollen ein konkretes Beispiel nehmen, meinetwegen den Untergang der Indianer Amerikas und die Europäer. Da wird derjenige, der im Sinne der heutigen, mehr materialistischen Einstellung denkt, der wird sagen: Alle Menschen, die heute in Völkern leben, die auf höheren Kulturniveau stehen, gehörten ursprünglich Völkern an, die auf niederen Kulturstufen standen, sie haben sich einfach zu einer höheren Kulturstufe entwickelt.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 28 ] 정신과학은 말합니다. 오늘날 '원시적인', 이른바 미개한 민족들은 민족으로서 결코 직접 더 높은 문화 단계로 발전할 수 없을 것이며, 사정은 이렇습니다. 인류 진화의 진행 속에서 특정 민족들 안에는 더 높이 발전할 소질들이 존재했습니다. 그들은 말하자면 더 나중의 시기까지 자신들의 발전을 기다렸습니다. 그들은 그 소질들을 내면에 더 머물게 두었다가 더 나중의 시기에야 비로소 밖으로 꺼내 놓았습니다. 더 낮은 단계에 머물러 버린 민족들은 말하자면 너무 일찍 조밀한 지구 영역으로 진입해 버린 것입니다. 그들은 너무 일찍 물리적·감각적 존재 속으로 자신을 잃어버렸고 아무것도 간직해 두지 않았습니다. 그들은 자신의 모든 소질과 함께 그 자리에 머물러 버렸고, 다른 이들은 앞으로 나아갔습니다. 그렇습니다, 우리는 이렇게 말해야 합니다. 어떤 인간 종족이 덜 발전했을수록, 그들은 물리적인 것으로 내려오는 것을 그만큼 더 기다리지 못했으며, 반면 다른 이들은 지구상에 유리한 조건이 마련될 때까지 기다렸던 것입니다.",
+      "de": "[ 28 ] Geisteswissenschaft sagt: Diejenigen Völker, die heute «primitive», sogenannte wilde Völker sind, die würden sich nie als Völker zu höherer Kulturstufe unmittelbar entwickeln können, sondern die Sache ist so, dass im Fortgang der Menschheitsentwicklung in gewissen Völkern die Anlagen vorhanden waren, sich höher zu entwickeln. Die haben sozusagen gewartet mit ihrer Entwicklung bis zu einer späteren Zeit. Sie ließen die Anlagen mehr im Innern bleiben, haben sie erst herausgebracht in einer späteren Zeit. Diejenigen Völker, die auf niedrigerer Stufe stehen geblieben sind, sind sozusagen zu früh in die dichte Erdensphäre eingetreten. Sie haben sich zu früh in das physisch-sinnliche Dasein verloren, haben nichts zurückbehalten. Sie sind mit all ihren Anlagen stehen geblieben, die andern sind fortgeschritten. Ja, wir müssen sagen: Je unentwickelter eine Menschenart ist, desto weniger hat sie es erwarten können, herunterzusteigen ins Physische, während andere gewartet haben, bis auf der Erde günstige Verhältnisse waren.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 29 ] 이제 이 사상을 지구 진화 전체에 적용해 봅시다. 우리 지구가 아직 진화의 초기에 있고 인간이 정신적·영혼적 상태에 있는 시점을 바라봅시다. 이때 어떤 정신적·영혼적 소질들은 유리한 지구 조건이 마련될 때까지 기다리지 못하고 너무 일찍 존재 속으로 진입하여 하등 존재들이 됩니다. 다른 것들은 기다렸다가 다시 특정한 시기에 존재 속으로 진입합니다. 그리하여 우리는 어느 시기에 우리 유인원 종족이 진화해 나온 저 존재들이 너무 일찍 물리적 진화 속으로 내려왔음을 보게 됩니다. 그리고 나아가 우리는 인간이야말로 가장 늦게 육화한 존재이며, 가장 오랫동안 자신의 정신성을 간직한 존재임을 보게 됩니다. 다른 하등 존재들은 너무 일찍 물리적·감각적 존재 속으로 진입했기 때문에 뒤처지게 된 것입니다.",
+      "de": "[ 29 ] Jetzt wenden wir diesen Gedanken auf die ganze Erdenentwicklung an: Blicken wir auf den Zeitpunkt, wo unsere Erde noch im Anfang ihrer Entwicklung und der Mensch geistig-seelisch ist. Nun, gewisse geistig-seelische Anlagen, sie können es nicht erwarten, bis günstige Erdenverhältnisse da sind, sie treten zu früh ins Dasein, sie werden niedrige Wesen. Andere warten, treten wiederum zu einer bestimmten Zeit ins Dasein, und so sehen wir, dass zu einer gewissen Zeit jene Wesen, aus denen sich unser Affengeschlecht entwickelt hat, zu früh herunterstiegen in die physische Entwicklung. Und weiter sehen wir, dass der Mensch dasjenige Wesen ist, das am spätesten sich verkörpert hat, das am längsten seine Geistigkeit bewahrt hat. Dadurch sind die anderen niederen Wesen zurückgeblieben, dass sie zu früh in das physisch-sinnliche Dasein getreten sind.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이처럼 우리는 인간이 다른 모든 피조물보다 정신적·영혼적으로는 더 일찍 소질을 부여받았지만, 물리적 존재 속으로 진입하기까지는 가장 오랫동안 기다렸음을 봅니다. 인간은 정신적인 것으로부터 진화해 나왔으되, 역시 정신적인 것으로부터 진화해 나온 다른 존재들보다 더 늦게 나왔습니다. 따라서 존재들이 서로 다른 진화 단계에 서 있는 그 분화는 정신적인 것에 근거하고 있습니다. 그러므로 우리는 '인간이 하등 동물 형태로부터 진화해 나왔다'고 말해서는 안 되며, '인간은 직접 정신적인 것에서 유래하며, 하등 동물 형태들 역시 정신적인 것에서 진화해 나왔으나 너무 일찍 물리적 존재 속으로 진입했다'고 말해야 합니다. 이를 통해 우리는 동물과 인간의 친연성도 올바른 조명 아래 둘 수 있습니다. 동물들은 당연히 인간과 동일한 형태와 특징들을 지닐 수밖에 없습니다. 왜냐하면 그들도 동일한 진화 노선을 거쳤으되, 단지 너무 일찍 응축되었을 뿐이기 때문입니다.",
+      "de": "[ 30 ] So sehen wir, dass der Mensch geistig-seelisch früher veranlagt ist als alle übrigen Geschöpfe, dass er aber am längsten wartete, bis er ins physische Dasein trat. Er entwickelte sich aus dem Geistigen heraus, aber später als die anderen Wesen, die sich auch aus dem Geistigen heraus entwickelt haben. Im Geistigen liegt also die Differenzierung begründet, dass die Wesen auf verschiedenen Entwicklungsstufen stehen. Wir dürfen also nicht sagen: Der Mensch hat sich aus einer niederen Tierform heraus entwickelt, sondern wir müssen sagen: Der Mensch stammt direkt aus dem Geistigen, und auch die niederen Tierformen haben sich aus dem Geistigen heraus entwickelt, sind aber zu früh ins physische Dasein getreten. Dadurch können wir auch die Verwandtschaft der Tiere mit den Menschen ins richtige Licht bringen. Die Tiere müssen ja dieselben Formen und Züge tragen wie die Menschen, denn sie haben ja dieselbe Entwicklungslinie durchgemacht, haben sich aber zu früh verdichtet.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 31 ] 이는 물론 인간 진화에 대해 오직 물리적·감각적 사실들만을 인정하려는 사람들에게는 매우 이해하기 어려운 상입니다. 자연과학과 정신과학적 사실들이 얼마나 전적으로 다른지를 보여 주기 위해 또 하나의 다른 예, 두 번째 사실을 들어 보겠습니다.",
+      "de": "[ 31 ] Das ist allerdings ein Bild, welches sehr schwer verständlich ist für diejenigen, die nur physisch-sinnliche Tatsachen für die Menschenentwicklung gelten lassen wollen. Noch ein anderes Beispiel, eine zweite Tatsache sei angeführt, um zu zeigen, wie so gänzlich verschieden die Naturwissenschaft und geisteswissenschaftliche Tatsachen sind.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 32 ] 여러분 모두는 19세기—특히 19세기 중엽 무렵—자연과학적 신앙고백의 행로가 이른바 원자론적 세계관을 구축하는 데로 이어졌다는 것을 분명히 알고 계실 것입니다. 이 원자론적 신앙고백이 어떻게 생겨났는지 가능한 한 단순하게 우리 영혼 앞에 떠올려 봅시다. 인간이 어떤 소리를 들을 때 스스로에게 이렇게 말합니다. 나는 귀로 소리를 듣는데, 이때 공기가 일종의 진동 상태에 있음을 알아차린다. 나에게서 멀리 떨어진 곳에서 대포가 발사되었다. 그 진동이 전파되었다. 내 귀는 이 공기 진동을 소리로 지각한다. 또 이렇게 말할 수도 있습니다. 현(絃)을 하나 잡아 활로 켜 보면, 그 현이 규칙적으로 진동하고 있음을 증명할 수 있으며, 당신은 그 진동을 소리로 지각한다. 인간이 이러한 직관적 사실들을 영혼 앞에 떠올리면 쉽게 스스로에게 이렇게 말합니다. 내 밖에는 진동하는 물질 외에는 아무것도 존재하지 않으며, 귀와 청각이 진동하는 공기를 소리로 지각하는 것이다.",
+      "de": "[ 32 ] Sie alle wissen gewiss, dass der Gang der naturwissenschaftlichen Glaubensbekenntnisse im neunzehnten Jahrhundert — vornehmlich gegen die Mitte des Jahrhunderts — dazu geführt hat, dass man sich eine sogenannte atomistische Weltanschauung aufgebaut hat. Wir wollen uns dies in möglichster Einfachheit einmal vor die Seele rücken, wie dieses atomistische Glaubensbekenntnis entstanden ist. Da hört der Mensch einen Ton und er sagt sich: Den Ton höre ich mit meinem Ohr, und da merke ich, dass die Luft in einer gewissen Erschütterung ist. Entfernt von mir ist eine Kanone abgeschossen worden. Die Erschütterung hat sich fortgepflanzt. Mein Ohr empfindet diese Lufterschütterung als Töne. Man kann auch sagen: Nimm einmal eine Saite und streiche sie mit dem Bogen, und du kannst nachweisen, dass die Saite in Schwingungen ist in regelmäßiger Weise, und du empfindest die Schwingungen als Ton. Da sagt sich der Mensch leicht, wenn er diese anschaulichen Tatsachen sich vor die Seele treten lässt: Außer mir ist überhaupt nichts vorhanden als schwingende Materie, und das Ohr und das Gehör empfindet die schwingende Luft als ein Tönen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 33 ] 그런데 자연과학적 신앙고백의 행로는 이 사실을 점차 시각의 영역, 곧 특히 빛과 색채의 영역으로까지 옮겨 놓았습니다. 수많은 저서에서 여러분은 색채라는 것이 우리 밖에는 전혀 존재하지 않는 무언가라는 말을 거듭 읽을 수 있습니다. 자연과학은 말하기를, 우리 밖에는 움직이는 물질 외에는 아무것도 없다고 합니다. 우리가 소리를 들을 때 공기가 진동하듯이, 색채와 빛을 지각할 때는 에테르라고 불리는 미세한 물질이 진동합니다. 이 에테르가 특정한 운동을 하면 우리 눈은 특정한 횟수의 진동을 파란색으로, 빨간색으로 지각합니다. 우리 밖에는 파란색이나 빨간색이 없고, 우리 밖에는 빛이 없으며, 우리 밖에는 진동하는 물질이 있을 뿐이고, 우리가 색채와 빛으로 지각하는 것은 이 진동들이 우리 눈에 도달하여 뇌까지 전파됨으로써 우리에 의해 불러일으켜진다는 것입니다.",
+      "de": "[ 33 ] Nun ist aber der Gang des naturwissenschaftlichen Glaubensbekenntnisses so gewesen, dass man diese Tatsache nach und nach auf das Gebiet des Sehens, also namentlich auf das Gebiet des Lichtes und der Farben übertragen hat. In zahlreichen Schriften können Sie es immer wieder nachlesen, wie dasjenige, was Farbe ist, etwas ist, was außer uns gar nicht existiert. Außer uns, so sagt die Naturwissenschaft, ist nichts als bewegter Stoff. So, wie die Luft schwingt, wenn wir Töne hören, so schwingt feiner Stoff, den man Äther nennt, bei Farbenund Lichtwahrnehmungen. Dieser Äther macht gewisse Bewegungen und unser Auge empfindet eine gewisse Anzahl von Schwingungen als Blau, als Rot. Außer uns ist nicht Blau oder Rot, außer uns ist nicht Licht, außer uns ist schwingender Stoff, und das, was wir als Farbe und Licht empfinden, das wird hervorgerufen durch uns dadurch, dass diese Schwingungen an unser Auge herankommen und sich fortpflanzen bis zum Gehirn.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 34 ] 다른 영역들에 대해서도 유사한 주장이 제기되었습니다. 예를 들어 19세기 마지막 3분의 1 시기에 등장한 이른바 기계적 열이론이 그러합니다. 예컨대 기체의 경우, 기체의 열은 우리 밖에 있는 것이 아니며, 우리 손이 기체와 접촉하여 열을 느낄 때, 기체 자체 안에는 수백만, 수천만의 입자들이 움직이고 있고, 이 운동이 우리 내면에 열의 감각을 불러일으킨다고 말합니다. 그리하여 원자론적 세계관이라 부를 수 있는 기이한 학설이 발전할 수 있었습니다.",
+      "de": "[ 34 ] Ähnliches hat man auch für andere Gebiete behauptet, zum Beispiel in dem, was im letzten Drittel des neunzehnten Jahrhunderts aufgetreten ist als sogenannte mechanische Wärmetheorie. Man sagt zum Beispiel bei Gas, die Wärme des Gases sei nicht außerhalb uns, und wenn unsere Hand mit Gas in Berührung kommt und Wärme empfindet. Im Gase selbst sind Millionen und Abermillionen Teile, die sich bewegen, und diese Bewegung ruft das Gefühl der Wärme in unserem Inneren hervor. So konnte sich eine merkwürdige Lehre entwickeln, die man eine atomistische Weltanschauung nennen könnte.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 35 ] 이 학설을 그 궁극적 귀결까지 밀고 나가면 마침내 스스로에게 이렇게 말하게 됩니다. 우리가 지각하는 모든 것, 오르내리며 물결치는 모든 소리, 색채와 빛으로 이루어진 다채롭고 경이로운 양탄자, 모든 따뜻함과 차가움, 우리가 감각을 통해 지각하는 모든 것은 오직 우리 내면에서 체험하는 무언가일 뿐이며, 우리 밖에는 움직이는 물질, 진동하는 원자들 외에는 아무것도 없다. 만약 밖에 다른 아무것도 없다면 그다음 결론은 무엇이어야 합니까? 그렇다면 우리 뇌 안에도 진동하는 물질 외에는 아무것도 없다는 것입니다. 자, 그렇게 되면 우리는 어디에 이르게 됩니까?",
+      "de": "[ 35 ] Wenn man diese Lehre bis in ihre letzten Konsequenzen verfolgt, so sagt man sich zum Schluss: Alles, was wir wahrnehmen, alle die auf- und abwogenden Töne, all der bunte und wunderbare Teppich von Farbe und Licht, alle Wärme und Kälte, alles, was wir durch die Sinne wahrnehmen, das alles ist nur etwas, was wir in unserem Innern erleben, und außer uns ist nichts als bewegte Materie, schwingende Atome. Wenn draußen nichts anderes ist, was muss dann der nächste Schluss sein? Dann ist in unserem Gehirn auch nichts als schwingende Materie. Nun, wozu kommen wir da?",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 36 ] 그렇게 되면 우리는 지각 가능한 공간을 원자들로 가득 채워 놓고, 그 원자들이 진동하고 춤추고 소용돌이치며 온갖 다양한 직물로 엮여 우리 눈과 귀에 작용하여 소리와 색채를 불러일으킨다고 생각하게 됩니다. 이는 당연히 실재의 세계가 원자들로 구성되어 있으며, 운동 중에 있는 원자 세계 외에는 아무것도 아니라는 결론을 낳습니다. 그리고 이 움직이는 원자들의 세계 속에서 다양한 존재들의 내적 삶으로 여겨지는 것은 하나의 환영(幻影)으로 귀결됩니다.",
+      "de": "[ 36 ] Da haben wir uns den wahrnehmbaren Raum ausgefüllt mit Atomen und denken, die schwingen, die tanzen, die wirbeln sich zu den mannigfaltigsten Geweben zusammen, die auf unsere Augen und Ohren einwirken und Töne und Farben hervorrufen. Das ergibt natürlich den Schluss, dass die Welt der Wirklichkeiten aus Atomen zusammengesetzt sei, dass sie nichts sei als eine in Bewegung begriffene Atomwelt. Und in dieser Welt bewegter Atome ergibt sich als Phantom das, was man als inneres Leben der verschiedenen Wesenheiten ansieht.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 37 ] 그러한 이론을 학문으로 세우는 것은 어떤 면에서는 유용할 수 있습니다. 그러나 그것을 세계관으로 세운다면 그 귀결들도 함께 세워야 하며, 그 귀결은 세계에서 유일하게 실재하는 것은 원자 운동의 세계뿐이고, 그렇다면 인간 역시 움직이는 원자들의 총합에 지나지 않는다는 것 외에 다른 무엇일 수 없습니다.",
+      "de": "[ 37 ] Wenn man solche Theorie als Wissenschaft aufstellt, so kann dies ja in gewisser Beziehung nützlich sein; wenn man sie aber als Weltanschauung aufstellt, so müsste man auch die Konsequenzen aufstellen, und diese können nichts anderes sein, als dass das einzig Wirkliche in der Welt eine Welt von Atombewegungen ist, und dann wäre auch der Mensch nichts anderes als eine Summe bewegter Atome.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 38 ] 그렇다면 인간이 죽을 때 인간에게서 무엇이 남습니까? 인간이 죽으면 이 원자들은 흩어져 버리고, 인간에게서 남는 것은 아무것도 없으며, 그의 영혼이었던 것도, 그의 정신이었던 것도 아무것도 남지 않고, 오직 원자만이 영원합니다. 원자들만이 유일하게 영원하고 파괴되지 않는 것입니다. 그리하여 이 사유 과정을 끝까지 밀고 나가면, 그것은 가장 무관심한 것, 곧 작은 원자적 우상의 영원성에 대한 신앙고백이 되고 맙니다.",
+      "de": "[ 38 ] Was bleibt dann vom Menschen, wenn er stirbt? Wenn er stirbt, so zerstieben diese Atome, es bleibt nichts von dem Menschen, es bleibt nichts von dem, was seine Seele, nichts von dem, was sein Geist war, nur das Atom ist ewig. Die Atome sind das Einzige, was ewig und unzerstörbar ist. So wird dieser Gedankengang, wenn man ihn ausdenkt, zum Glaubensbekenntnis von der Ewigkeit des Gleichgültigsten: des kleinen atomistischen Götzen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 39 ] 뒤부아-레몽이 자신의 유명한 연설에서 \"자연과학은 원자들의 운동을 통해 세계의 모든 사실을 설명하는 것 외에는 다른 어디로도 이끌 수 없다\"고 말한 것은 근본적으로 일종의 불충분하다는 느낌에서 나온 것이었습니다. 그는 \"인간을 자연과학적으로 설명한다는 것은 이 원자 운동들을 끝까지 이해하는 것을 뜻한다\"고 말했습니다. 그러나 그는 이러한 설명의 불충분함을 깨닫고 스스로에게 이렇게 말했습니다. \"하지만 내가 운동들, 움직이는 원자들을 보는 것과, 내 안에서 '나는 빨간색을 본다'거나 '장미 향기를 맡는다'거나 '오르간 소리를 듣는다'는 저 고유한 사실을 체험하는 것은 전혀 다른 일이다.\"",
+      "de": "[ 39 ] Es war im Grunde genommen nur aus einem gewissen Gefühl des Unzulänglichen heraus, als Du BoisReymond in seiner berühmten Rede sagte: Naturwissenschaft kann zu nichts anderem führen als zu einer Erklärung aller Tatsachen der Welt durch Bewegung der Atome. - Er sagte: Den Menschen naturwissenschaftlich erklären heißt, diese Atombewegungen bis ins Letzte hinein verstehen. - Aber er fand das Unzureichende dieser Erklärung, und er sagte sich: Aber es ist doch etwas anderes, ob ich Bewegungen sche, bewegte Atome, oder ob ich die einzigartige Tatsache in mir erlebe: Ich sehe Rot, oder ich rieche Rosenduft, oder höre Orgelton.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 40 ] 뒤부아-레몽은 여기서 독일 철학자 라이프니츠가 이미 말한 바를 상기시켰습니다. 라이프니츠는 이렇게 말했습니다. 인간의 뇌를 거대한 기계로, 여러분이 그 안을 산책할 수 있을 만큼 큰 기계로 상상해 보십시오. 내가 지금 '나는 빨간색을 본다'고 생각하고 있는 동안, 여러분은 거기서 무슨 일이 일어나는지 관찰합니다. 기계의 바퀴와 벨트처럼 여러분은 내가 그것을 생각하는 동안 내 뇌 속 원자들의 모든 운동을 볼 수 있습니다. 그러나 거기서 무엇이 생각하는지, 이 운동들이 진행되는 동안 영혼이 무엇을 체험하는지는 여러분이 보지 못합니다. 내가 왜 '나는 빨간색을 본다'고 느끼는지 그 사실은 여러분에게 분명해지지 않습니다. 뒤부아-레몽 역시 이를 느꼈고, 자연과학은 어떤 내적 체험에 대해 원자와 분자의 운동 외에는 아무것도 제시할 수 없다고 말하며, 이를 '인간에 대한 천문학적 인식'이라 불렀습니다. 그는 학문이 단순한 원자들의 운동인 것으로부터 영혼 속에 분명한 표상으로 존재하는 바에 대한 진정한 설명으로 나아가는 것은 불가능하다고 말했습니다. 원자들의 무리가 어떻게 배열되거나 배열될지, 어떻게 소용돌이치고 춤출지가 그 원자들에게 왜 무관심하지 않겠습니까? 어째서 그것들이 부정할 수 없는 표상들, 곧 한 번은 빨간색을 보고 다른 한 번은 파란색을 보는 따위의 표상들을 불러일으켜야 합니까? 자연과학은 결코 외적 지각에서 나의 내적 표상으로 다리를 놓을 수 없을 것이라고 뒤부아-레몽은 생각했습니다.",
+      "de": "[ 40 ] Du Bois-Reymond hat hier auf etwas aufmerksam gemacht, was der deutsche Philosoph Leibniz schon ausgesprochen hatte, indem er sagte: Stellt euch einmal das menschliche Gehirn vor als eine Riesenmaschine, und zwar so groß, dass ihr darin spazieren gehen könnt. Während ich nun denke, «ich sehe Rot», beobachtet ihr nun, was da vorgeht. Wie die Räder und Riemen an einer Maschine könnt ihr nun sehen alle die Bewegungen der Atome meines Gehirns, während ich das denke. Aber was da denkt, aber was die Seele erlebt, während diese Bewegungen vor sich gehen, das seht ihr nicht. Die Tatsache wird euch nicht klar, warum ich fühle: «ich sehe Rot». Das fühlte auch Du Bois-Reymond, und er sagte: Naturwissenschaft kann nichts anderes geben als die Bewegung der Atome und Moleküle für irgendein inneres Erlebnis —, und das nannte er die astronomische Erkenntnis des Menschen. Er sagte, unmöglich könne die Wissenschaft vorrücken von dem, was bloß Bewegungen der Atome sind, zu einer wirklichen Erklärung dessen, was doch vorhanden ist als bestimmte Vorstellungen in der Seele. Warum sollte es auch einer Gruppe von Atomen nicht gleichgültig sein, wie sie lagern oder lagern werden, wie sie wirbeln und tanzen? Warum sollten sie hervorrufen die Vorstellungen, die nicht wegzuleugnenden: Das eine Mal sehe ich Rot, das andere Mal Blau und so weiter? Niemals werde die Naturwissenschaft imstande sein, die Brücke zu schlagen von äußerer Wahrnehmung zu meiner inneren Vorstellung, meinte Du Bois-Reymond.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 41 ] 그것이 당시 자연과학의 한계에 대한 한 자연과학자의 고백이었습니다. 그것은 동시에 이 원자론에 족쇄를 채운 고백이기도 했습니다.",
+      "de": "[ 41 ] Das war dazumal das eine Bekenntnis des Naturforschers über die Grenzen der Naturwissenschaft. Es war zu gleicher Zeit das Bekenntnis, das diesen Atomismus in FCSSCII'I gcschlagen hat",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 42 ] 자, 자연과학이 멈추는 곳에서 정신과학이 시작됩니다. 정신과학은 이 모든 것에 대해 무엇이라 말합니까? 정신과학은 이렇게 말합니다. 그렇다, 당신이 소리를 들을 때 저 밖에 움직이는 공기만 있다는 사실을 아무리 많이 확인한다 하더라도, 그로부터 귀가 소리를 창조한다고 결론지어서는 안 된다. 그것은 대략 다음과 같은 이야기만큼이나 어리석은 일입니다. 내가 미국으로부터 \"이것저것을 즉시 보내라\"는 전보를 받았다고 가정해 봅시다. 그런데 내가 가서 전선을 조사하고 거기서 물질적 과정들을 발견하고는, \"그러므로 내 자신의 내면이나 전보 기사가 전보의 내용을 만들어 내는 것이다\"라고 결론지으려 하는 것과 같습니다.",
+      "de": "[ 42 ] Nun, da, wo Naturwissenschaft aufhört, da setzt Geisteswissenschaft ein. Was sagt Geisteswissenschaft zu all dem? Sie hat dazu zu sagen: Ja, wenn du noch so viel konstatierst, dass da draußen nur bewegte Luft ist, wenn du einen Ton hörst, so darfst du daraus nicht schließen, dass das Ohr den Ton erschafft. Das ist ungefähr ebenso gescheit, wie das Folgende: Angenommen, ich bekomme ein Telegramm aus Amerika: «Schicke mit sofort das und das», und ich gehe und untersuche den Draht und finde da materielle Vorgänge und wollte daraus schließen: Also schafft mir mein eigenes Innere oder der Telegrammbeamte den Inhalt des Telegrammes.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 43 ] 여기서는—합리적으로 볼 때—전선이라는 물질적인 것이 수신자와 발신자 사이의 매개로 사용되고 있습니다. 우리는 어떤 물질적 과정을 본다고 해서 오직 그것만이 실재로 존재한다고 믿을 권리가 결코 없습니다. 우리는 아직 지각 기관을 만들어 내지 못한 영역에 대해서는 판단해서는 안 됩니다. 그에 대해 판단할 권리가 없는 것은 마치 맹인이 색채와 빛에 대해 판단할 권리가 없는 것과 같습니다.",
+      "de": "[ 43 ] Es wird hier — vernünftigerweise — der Draht, das Materielle benützt zur Vermittlung zwischen Empfänger und Absender. Wir haben nie das Recht, wenn wir einen materiellen Vorgang sehen, zu glauben, dass nur dieser als Realität vorhanden wäre. Wir dürfen über ein Gebiet nicht urteilen, für das wir uns noch keine Wahrnehmungsorgane erschaffen haben, dazu haben wir ebenso wenig ein Recht zu urteilen wie ein Blinder über Farbe und Licht.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 44 ] 정신과학은 말합니다. 소리는 실재 세계에 속하며, 공기의 진동을 불러일으킨 것은 바로 소리였다고 말입니다.",
+      "de": "[ 44 ] Geisteswissenschaft sagt: Der Ton gehört der realen Welt an, und er war es, der die Erschütterungen der Luft hervorgerufen hat.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 45 ] 원자란 무엇입니까? 우리는 우리 앞의 공간에 어떤 사물이 있고 그것이 물질적 존재를 지닌다는 것을 무엇을 통해 압니까? 우리는 그것을 우선 우리의 외적 감각 지각을 통해, 곧 그것이 우리에게 특정한 색채나 어떤 광택으로 나타나거나, 소리를 낼 수 있거나, 우리에게 특정한 따뜻함을 보여 주거나, 냄새가 나거나 맛이 나는 것을 통해 압니다. 우리는 그것이 우리 감각에 드러내고 우리에게 색채·소리·냄새·맛·온도 감각을 불러일으키는 속성들을 통해 그것을 지각합니다.",
+      "de": "[ 45 ] Was ist ein Atom? Wodurch wissen wir nun, dass ein Ding im Raum vor uns ist und ein materielles Dasein hat? Wir wissen es zunächst durch unsere äußere Sinneswahrnehmung, dadurch, dass es uns erscheint mit einer bestimmten Farbe oder einem gewissen Glanze, oder so, dass es tönen kann, oder uns eine gewisse Wärme zeigt, riecht oder schmeckt; wir nehmen es wahr durch seine Eigenschaften, die es unseren Sinnen offenbart und durch die es uns Farben-, Ton-, Geruchs-, Geschmacksund Wärmeempfindungen anregt.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 46 ] 그렇다면 원자란 무엇입니까? 원자는 공간 속의 실재적 사물이 아닙니다. 그것은 고유한 열을 가지고 있지 않습니다. 왜냐하면 열은 원자들의 운동을 통해서야 비로소 생겨나기 때문입니다. 그것은 색채를 가지고 있지 않습니다. 색채는 원자들의 운동을 통해서야 비로소 불러일으켜지기 때문입니다. 다른 속성들도 전혀 가지고 있지 않습니다. 왜냐하면 이 모든 속성들은 원자들의 운동을 통해서야 비로소 불러일으켜지기 때문입니다. 실재성이 없는 이 원자는 실재적으로 사유하는 사람에게는 아무것도 아닙니다. 그것은 사물들에 덧붙여 지어낸 것, 연구의 계산 화폐, 어떤 도식으로부터 세계를 파악할 수 있게 해 주는 인간의 생각일 뿐입니다.",
+      "de": "[ 46 ] Was ist nun ein Atom? Ein Atom ist kein wirkliches Ding des Raumes. Eigene Wärme hat es nicht, denn Wärme entsteht erst durch die Bewegung der Atome; eine Farbe hat es nicht, die Farbe wird erst hervorgerufen durch die Bewegung der Atome, auch andere Eigenschaften hat es keine, denn alle diese Eigenschaften werden erst hervorgerufen durch die Bewegung der Atome. Dieses Atom, das keine Wirklichkeit hat, ist überhaupt nichts für den, der real denkt. Es ist etwas, was zu den Dingen hinzu erfunden worden ist, eine Rechnungsmünze der Forschung, ein menschlicher Gedanke, der es uns möglich macht, aus einem gewissen Schema heraus die Welt zu begreifen.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 47 ] 원자 세계는 몽상이며, 순전한 환상으로서, 색채와 빛만큼도 실재적이지 않고 오직 모든 것에 덧붙여 생각된 것일 뿐입니다.",
+      "de": "[ 47 ] Träumerei ist die Atomwelt, die reinste Phantasie, nicht einmal so wirklich wie Farbe und Licht, sondern nur zu allem hinzugedacht.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 48 ] 정신과학은 이처럼 온전히 괴테의 토대 위에 서 있습니다. 괴테가 시인인 것만큼이나 위대한 자연과학자였다는 사실을 아는 사람은 극소수입니다. 그리고 그와 마찬가지로 정신과학적으로 사유하는 사람은 우리 감각 앞에 서 있는 것 속에서 실재성을 봅니다. 그는 감각 세계 속에서 우리가 정신적 세계에서 체험하는 것의 결합 외에는 다른 아무것도 보지 않습니다.",
+      "de": "[ 48 ] Geisteswissenschaft steht so ganz auf dem Boden Goethes, von dem die wenigsten Leute wissen, dass er ein ebenso großer Naturforscher wie Dichter war, und so wie er sicht derjenige, der geisteswissenschaftlich denkt, Wirklichkeit in dem, was vor unseren Sinnen steht. Er sieht in der Sinnenwelt nichts anderes als Zusammenfügen von dem, was wir in der geistigen Welt erleben.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 49 ] 우리가 장미 한 송이를 보고 그것이 노란색일 때, 우리는 특정한 형태와 색채를 보고, 특정한 온도와 특정한 향기 등을 지각합니다. 그리고 그때 우리는 스스로에게 이렇게 말해야 합니다. 사물들 뒤를 들여다보고 싶다면, 네가 지어낸 원자들을 조사할 것이 아니라, 사물들 뒤에 서 있으며 네 영혼이 체험할 수 있는 정신을 조사해야 한다. 현상 자체가 실재이며, 그 안의 정신이야말로 공간 속에 펼쳐진 채 우리가 찾을 수 있는 것입니다. 얼음이 물로부터 응축되어 나왔듯이, 정신적인 것으로부터 물리적·감각적 세계가 응축되어 나온 것입니다.",
+      "de": "[ 49 ] Wenn wir eine Rose sehen, und sie ist gelb, so sehen wir eine gewisse Form, eine Farbe, nehmen einen gewissen Wärmegrad wahr, einen bestimmten Geruch und so weiter, und dann müssen wir uns sagen: Willst du hinter die Dinge schauen, so musst du nicht die Atome untersuchen, die du erfunden hast, sondern den Geist, der hinter den Dingen steht und den deine Seele erleben kann. Die Erscheinung selbst ist die Realität, der Geist in ihr, das ist dasjenige, was wir suchen können im Raume ausgebreitet. Wie das Eis sich aus dem Wasser heraus verdichtet hat, so hat aus dem Geistigen heraus sich die physisch-sinnliche Welt verdichtet.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 50 ] 자연과학적 사유와 정신과학은 서로 마주 서 있습니다. 정신과학은 물리적·감각적 세계 배후에 환상적인 원자 춤을 지어내지 않고, 색채 배후에서, 소리 배후에서, 열 배후에서 등등 정신적 존재들을 봅니다.",
+      "de": "[ 50 ] Das naturwissenschaftliche Denken und Geisteswissenschaft, sie stehen einander gegenüber: Geisteswissenschaft, sie erfindet nicht hinter der physisch-sinnlichen Welt phantastische Atomtänze, sondern sie sieht hinter Farben, hinter Tönen, hinter Wärme und so weiter geistige Wesenheiten.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 51 ] 두 조류 사이의 소통은 어렵지만, 그것은 오직 유물론적 사유의 토대 위에 머물러 있을 때만 어렵습니다. 한 가지 예를 손에 들고 사실의 세계로 다가가 보면, 우리는 바로 정신과학자로서, 정신적 세계의 참된 신봉자로서, 자연과학적 신앙고백의 견고한 토대로 여겨졌던 바로 그것이 최근 몇 년 사이에 조각조각 무너져 내렸음을 발견하게 됩니다. 불과 2년 전만 해도 인간이 고등 동물로부터 유래했다고 주장되었습니다.",
+      "de": "[ 51 ] Schwer ist eine Verständigung zwischen den beiden Strömungen möglich, aber schwer nur, wenn man auf dem Boden des materialistischen Denkens stehen bleibt. Gehen wir einmal an der Hand eines Beispieles an die Tatsachenwelt heran, so finden wir gerade als Geisteswissenschafter, als wahre Bekenner der geistigen Welt, wie gerade das, was gegolten hat als festes Fundament für das naturwissenschaftliche Glaubensbekenntnis, Stück um Stück in den letzten Jahren abgebröckelt ist. Noch vor zwei Jahren wurde behauptet, dass der Mensch von den höheren Tieren abstamme.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 52 ] 한번 스스로에게 물어봅시다. 인간이 고등 동물, 곧 유인원으로부터 유래했다는 설은 어떻게 되어 있습니까? 물론 인간의 신체와 고등 유인원의 신체 사이에는 일정한 유사성이 존재합니다. 그것이 다소 피상적인 고찰에 머물렀던 헉슬리에게 인간의 구조와 고등 유인원의 구조 사이의 차이가 고등 유인원과 하등 원숭이 종들 사이의 차이보다 더 작다는 명제를 떠올리게 했습니다. 그러나 최근 몇 년 동안 인간의 구조를 유인원의 구조에 기대어 설명하는 것이 불가능하다는 점이 드러났습니다. 물론 어떤 면에서는 인간이 긴팔원숭이와 큰 유사성을 지니지만, 긴팔원숭이는 거의 땅에 닿을 만큼 끔찍하게 긴 앞발을 가지고 있습니다. 이 점에 있어서는 인간이 긴팔원숭이보다 훨씬 더 하등한 원숭이 종들과 훨씬 더 유사합니다.",
+      "de": "[ 52 ] Legen wir uns einmal die Frage vor: Wie steht es mit der Abstammung des Menschen von den höheren Tieren, von den Affen? Es besteht zwar zwischen dem Körper eines Menschen und eines höheren Affen eine gewisse Ähnlichkeit. Das hat der mehr oberflächlich gebliebenen Betrachtung Huxleys den Satz eingegeben, dass zwischen dem Bau eines Menschen und dem Bau des höheren Affen ein geringerer Unterschied sei als zwischen den höheren und niederen Affenarten. In den letzten Jahren hat sich aber die Unmöglichkeit gezeigt, den Menschenbau an den Affenbau anzulehnen. In gewisser Beziehung hat allerdings der Mensch mit dem Gibbon große Ähnlichkeit, nur hat der Gibbon furchtbar große Vorderfüße, fast bis auf den Boden. In Bezug darauf ist er viel ähnlicher viel niedriger stehenden Affenarten als dem Gibbon.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 53 ] 그런데도 만약 인간이 긴팔원숭이로부터 유래했다는 주장을 고수하려 한다면, 이렇게 생각해야 할 것입니다. 자, 역사는 이렇게 흘러갔으리라. 처음에 그들 원숭이들은 짧은 손을 가지고 있었는데, 긴팔원숭이가 생겨나면서 긴 손을 얻게 되었고, 그러고 나서 인간에게 와서 다시 짧아졌다고 말입니다. 그리하여 사람들은 점차, 긴팔원숭이가 특정한 속성들에 있어서는 인간과 가장 유사함에도 불구하고, 이 인간은 오히려 더 하등한 원숭이로부터 유래해야 하며, 긴팔원숭이는 특별히 긴 손을 얻게 된 일종의 방계(傍系)일 뿐이라고 말하게 되었습니다.",
+      "de": "[ 53 ] Wenn man nun dabei bleiben wollte, dass der Mensch vom Gibbon abstamme, so müsste man denken: Nun, die Geschichte ginge so: Zunächst haben sie, die Affen, kurze Hände, dann aber, als der Gibbon-Affe entstanden ist, haben sie lange Hände bekommen, und dann wieder sind sie kurz geworden beim Menschen. So ist man allmählich darauf gekommen, zu sagen, dass, trotzdem der Gibbon in Bezug auf gewisse Eigenschaften am ähnlichsten dem Menschen ist, dieser Mensch hinwiederum von einem niedriger stehenden Affen abstammen müsse, und der Gibbon nur eine Art Seitenlinie wäre, die besonders lange Hände bekommen habe.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 54 ] 이것은 단순한 사례입니다. 그러나 이러한 비교를 더 밀고 나가자, 바로 고등 유인원으로부터 인간을 이끌어 내는 것은 전혀 불가능하다는 점이 드러났습니다. 그렇게 되면 모든 고등 유인원은 그저 방계일 뿐이고 더 하등한 원숭이로 거슬러 올라가야만 합니다. 그러나 계속 더 거슬러 올라가도 맞아떨어지지 않습니다. 나아가 인간이 훨씬 더 하등한 동물 형태들로 거슬러 올라가야 한다는 무게 있는 목소리들이 제기되었고, 사람들은 말하자면 인간에게 가장 가까이 서 있는 동물군들을 인간으로부터 점점 더 멀리 떼어 놓지 않을 수 없게 되었습니다. 이 길은 계속 나아갈 것이며, 인간과 직접적인 친연성을 지닌 것은 그 무엇도 발견되지 않는다는 사실을 알게 될 것이고, 진화 노선을 점점 더 뒤로 추적해야만 하게 되어, 마침내 인간이 유래한 존재는 애초에 물리적인 것이 아니라 정신적인 것이었다는 결론에 도달하게 될 것입니다.",
+      "de": "[ 54 ] Das ist ein einfacher Fall; aber in Bezug auf solche Vergleiche ist man weitergegangen, und da hat es sich gezeigt, dass es ganz unmöglich ist, gerade aus den höheren Affen den Menschen herzuleiten. Da müsste man schon zurückgehen auf niedrigere Affen, sodass alle höheren Affen nur Seitenlinien wären. Doch immer weiter will es nicht stimmen. Ja, es haben sich gewichtige Stimmen erhoben, dass der Mensch auf viel niedrigere Tierformen zurückgehen müsste, und man ist gezwungen worden sozusagen, diejenigen Tiergruppen, die dem Menschen am nächsten stehen, immer mehr abzurücken vom Menschen. Dieser Weg wird weitergehen, und man wird herausfinden, dass alles dasjenige, was unmittelbare Verwandtschaft ist mit dem Menschen, nicht gefunden wird, und man wird die Entwicklungslinie weiter und weiter zurückverfolgen müssen, und man wird darauf kommen, dass überhaupt das Wesen, von dem der Mensch hergeleitet ist, gar nicht physisch, sondern geistig war.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 55 ] 자연과학은 아직 그것을 알지 못하지만, 사실들에 의해 그 목표가 정신과학에 의해 미리 그려져 있는 길로 밀려나고 있습니다. 물리적 사실의 세계는 점점 더 정신과학에 대한 확증으로 드러날 것입니다.",
+      "de": "[ 55 ] Die Naturwissenschaft weiß es noch nicht, aber sie ist durch die Tatsachen auf den Weg gedrängt, der seinem Ziele nach durch die Geisteswissenschaft vorgezeichnet ist. Die physische Tatsachenwelt wird sich immer mehr und mehr als eine Bestätigung der Geisteswissenschaft ergeben.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 56 ] 그리고 이제 우리 스스로에게 물어봅시다. 우리의 또 다른 예인 원자 세계에 대해서는 어떻게 되어 있습니까? 이미 더 깊이 파고드는 특정 이론들로부터 최근의 한 자연과학자, 곧 화학자 오스트발트는 원자론 전체를 아예 폐기해 버렸습니다. 80년대 말 뤼베크 자연과학자 대회에서 오스트발트는 유물론의 극복에 대해 강연하며 유물론의 모순성을 지적했습니다. 거기서 그는 영원한 물질적 원자 덩어리라는 견해를 대변하지 않고, 오히려 원자로 나타나는 모든 것은 힘-에너지 중심들이라고 말했습니다.",
+      "de": "[ 56 ] Und nun fragen wir uns: Wie steht es in Bezug auf unser anderes Beispiel, die Atomwelt? Schon aus gewissen tiefer eindringenden Theorien heraus hat ein neuerer Naturforscher, der Chemiker Ostwald, überhaupt die ganze Atomistik verworfen. Auf der Lübecker Naturforscherversammlung hatte Ende der Achtzigerjahre Ostwald über die Überwindung des Materialismus gesprochen und da auf das Widerspruchsvolle derselben hingewiesen. Er vertrat da nicht die Anschauung von dem ewigen materiellen Atomklümpchen, vielmehr sagt er: Alles, was als Atome auftrete, seien Kraftenergiezentren.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 57 ] 그는 한 가지 비유를 들어 이렇게 말했습니다. 내가 막대기로 한 대 맞았을 때, 나에게 막대기의 물질은 전혀 중요하지 않고 오직 내가 맞은 그 힘만이 본질적인 것이 아닌가? 당신에게 쏟아지는 그 에너지 말이다. 어디에나 힘들과 에너지들이 있으며, 인간이 그 힘들을 공간을 채우는 것으로 지각할 때 물질을 지각하는 것이다.",
+      "de": "[ 57 ] Er gebrauchte einen Vergleich und sagte: Wenn ich einen Schlag mit einem Stock bekomme, ist mir da nicht die Materie des Stockes ganz gleichgültig und nur die Kraft, mit der ich den Schlag erhielt, das Wesentliche? Die Energie, die auf dich losgelassen wird? Überall sind es Kräfte, Energien, und wenn der Mensch die Kräfte als raumerfüllend empfindet, dann empfindet er Materie.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 58 ] 그것은 아직 사변이었지만, 다른 이들은 사실들에 의해 이미 훨씬 더 멀리 나아갔습니다. 구리와 염소가 결합한다고 가정해 봅시다. 이것들은 불꽃 현상을 동반하며 결합합니다. 열이 발생합니다. 이제 이 물체들을 다시 분리하고자 하면 똑같은 열을 다시 공급해야 합니다. 그러므로 단순한 운동일 뿐이라던 이 열이 여기서는 매우 실재적인 무언가로 입증되는 것입니다.",
+      "de": "[ 58 ] Das war noch eine Spekulation, andere sind schon durch die Tatsachen noch weitergeführt worden. Nehmen wir an, es verbinden sich Kupfer und Chlor. Diese verbinden sich unter Feuererscheinungen. Wärme tritt auf. Wenn man nun diese Körper wieder trennen will, so muss man dieselbe Wärme wieder zuführen. Da erweist sich also diese Wärme als etwas sehr Reales, die doch nur Bewegung sein soll.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 59 ] 더 깊이 사색한 어떤 연구자들은 이제 스스로에게 이렇게 말했습니다. 그렇다면 어떤 원자들이 결합하여 서로 맞붙을 때 열이 발생하고, 이것들을 다시 분리하려면 열을 다시 공급해야 한다. 그로부터 그들은 다음과 같이 결론지었습니다. 그러므로 우리는 원자들을 공기가 채워진 어린이용 풍선과 비슷하게 표상해야 한다. 그것을 누르면 공기가 빠져나간다. 다시 팽팽하게 만들려면 공기를 불어넣어야 한다. 이 어린이용 풍선 속의 공기처럼 원자 속의 열을 표상해야 한다고 그들은 생각했습니다. 원자와 분자 자체를 우리는 일종의 자루로 표상해야 하며, 열은 밀가루가 밀가루 자루를 채우듯 그 자루들을 채우는 것입니다. 유리된 구리와 염소의 경우 이 자루들은 열로 가득 차 있습니다. 그러나 이 물체들이 결합하면 이 자루들이 서로 눌리면서 열이 밖으로 밀려 나옵니다. 우리가 어떤 수단으로 이것들을 다시 떼어 놓으면, 그때 우리는 다시 열을 첨가해야 합니다.",
+      "de": "[ 59 ] Gewisse Forscher, die tiefer nachdachten, haben sich nun gesagt: Also Wärme tritt auf, wenn gewisse Atome sich verbinden, sich aneinanderlegen; will man diese wieder trennen, so muss man die Wärme wieder zuführen. Daraus haben sie nun geschlossen: Wir müssen uns die Atome also ähnlich vorstellen wie solche Kinderballons, die mit Luft gefüllt sind. Wenn man diese zusammendrückt, so geht die Luft heraus. Will man sie wieder prall haben, so muss man Luft hineinleiten. Wie die Luft in diesen Kinderballons, so müsse man sich — meinten sie — die Wärme in den Atomen vorstellen. Atome und Moleküle selbst müssen wir uns vorstellen als eine Art Säcke, und die Wärme ist das, was die Säcke ausfüllt, wie Mehl die Mehlsäcke. Bei freiem Kupfer und Chlor, da sind nun diese Säcke mit Wärme ganz angefüllt. Verbinden sich aber diese Körper, dann pressen sich diese Säcke zusammen und die Wärme wird ausgetrieben. Bringen wir sie durch irgendetwas wieder auseinander, dann müssen wir auch wieder die Wärme hinzufügen.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 60 ] 이러한 사상가들은 이처럼 보통은 단순한 운동으로만 여겨지는 열을—비록 여전히 어떤 껍질 속에 들어 있어야 한다고는 하지만—실재적이고 현실적인 무언가로 인정하지 않을 수 없게 되었습니다. 이제 정신과학자라면 이렇게 말할 것입니다. 당신은 결국 열을 실재적이고 현실적인 것으로 여기고 있으며, 오직 당신의 원자를 구해 내기 위해서만 그 껍질을 덧붙이는 것이다. 나는 당신에게 그 껍질마저도 거저 주겠다. 정신과학은 원자와 분자가 응축된 질(質), 곧 열 그 자체에 다름 아니며, 단지 내용물뿐만 아니라 자루까지도 그러하다는 견해를 지닙니다. 우리가 껍질을 버리면 형태를 갖춘 열이 남으며, 우리는 물질적 입자라는 것을 형태를 갖춘 감각 지각 외에 다른 어떤 것으로도 표상하지 않습니다. 바로 그것이 진정으로 실재적인 것입니다.",
+      "de": "[ 60 ] Solche Denker sind so dazu gezwungen worden, die Wärme — etwas, was sonst bloß als eine Bewegung angesehen wird — als etwas Wirkliches, Reales anzuerkennen, die sich allerdings noch in einer Schale befinden soll. Der Geisteswissenschafter würde nun sagen: Du rechnest also mit der Wärme als mit etwas Wirklichem, Realem, und nur damit du dein Atom noch retten kannst, fügst du die Schale hinzu. Ich schenke dir auch noch die Schale. — Geisteswissenschaft ist der Anschauung, dass das Atom und Molekül nichts anderes als die kondensierte Qualität Wärme selbst ist, und zwar nicht nur die Füllung, sondern auch die Säcke dazu. Wenn wir die Schale weglassen, dann bleibt geformte Wärme, und wir stellen uns unter einem materiellen Teilchen nichts anderes vor als die geformte Sinnesempfindung. Das ist dann dasjenige, was wirklich real ist.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 61 ] 다른 이들은 여기서 한 걸음 더 나아갔습니다. 공기를 빼낸 유리관, 이른바 가이슬러 관에 전류를 통과시키면 그 안에 빛 현상이 나타납니다.",
+      "de": "[ 61 ] Andere haben noch einen Schritt weiter gemacht. Leitet man einen elektrischen Strom durch ausgepumpte Glasröhren, sogenannte Geißler’sche Röhren, dann treten darin Lichterscheinungen auf.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 62 ] 이를 통해 사람들은 그 안에 단순히 움직이는 물질만 있는 것이 아니라, 전기가 물질로부터 떨어져 나와 독립적으로 계속 흐른다고밖에는 달리 생각할 수 없다는 점이 드러났음을 가정하게 되었습니다. 흐르는 전기라는 것이 실제로 존재함을 보게 된 것입니다. 예전에는 오직 물질의 한 속성으로만 보았던 것을 이제는 이미 독립적인 무언가로 보게 된 것입니다. 속성 자체가 전기 속에서 흘러가며, 사람들은 그러한 흐르는 전기를 전자(電子)라고 불렀습니다.",
+      "de": "[ 62 ] Dadurch ist man darauf gekommen, anzunehmen, dass da nicht bloß bewegte Materie darinnen sei, sondern es hat sich gezeigt, dass man gar nicht anders denken kann, als dass die Elektrizität sich loslöst von der Materie und selbstständig weiterfließt. Man hat gesehen, es gibt überhaupt fließende Elektrizität. Das, was man früher nur als eine Eigenschaft der Materie angesehen hat, das sah man nun schon als etwas Selbstständiges an. Die Eigenschaft selbst fließt dahin in der Elektrizität und Elektronen nannte man solche fließende Elektrizität.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 63 ] 전 영국 총리 밸푸어는 1904년 한 연설에서 이러한 견해들을 통해 물질과 관련하여 본질적으로 변화된 고찰 방식이 도래해야만 한다는 점을 지적했습니다... [결락] 물질이란 어떤 면에서 얼어붙은 전기 외에는 아무것도 아니라는 것입니다.",
+      "de": "[ 63 ] Der ehemalige englische Premierminister Balfour hat 1904 in einer Rede darauf aufmerksam gemacht, dass durch solche Anschauungen wesentlich veränderte Betrachtungsformen in Bezug auf die Materie eintreten müssen ... /Lücke] dass Materie überhaupt nichts anderes sei als in gewisser Beziehung gefrorene Elektrizität.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 64 ] 이러한 견해의 전복은 자연과학이 정신이 근원적인 것이며 나머지는 모두 응축된 정신일 뿐이라는 신지학적 가르침으로 나아가는 길 위에 있음을 우리에게 분명히 보여 주지 않습니까?",
+      "de": "[ 64 ] Zeigt uns diese Umwälzung der Anschauungen nicht deutlich, wie die Naturwissenschaft auf dem Wege ist, zu der theosophischen Lehre zu kommen, dass der Geist das Ursprüngliche ist und das Übrige nur verdichteter Geist?",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 65 ] 그리하여 예전에는 오직 물질의 운동일 뿐이어야 했던 것을 이미 독립된 흐르는 전기로 보게 되었고, 이에 따르면 물질은 근본적으로 응축된 흐르는 전기일 뿐입니다.",
+      "de": "[ 65 ] So ist man dahin gekommen, das, was früher nur Bewegung der Materie sein sollte, bereits verselbstständigt als fließende Elektrizität anzusehen, und die Materie ist im Grunde genommen darnach nur verdichtete, fließende Elektrizität.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 66 ] 그러나 이 모든 것의 정점을 찍은 것은 불과 최근 몇 년 사이에 우리에게 다가온 한 발견, 곧 라듐의 발견입니다. 이 라듐 연구는 무엇을 보여 주었습니까? 여러분 모두는 라듐이 특정 물질들—방사성 물질들—이 예컨대 부도체인 공기를 전기 전도체로 만들고 사진 건판에 작용하는 등 오직 그 작용들을 통해서만 확인할 수 있는 기이한 방사를 지닌다는 사실을 인류에게 일깨워 주었음을 알고 계십니다. 라듐의 이 방사는 그것을 다룬 해당 사상가들에게 처음에는 그 방사가 원자 내부까지 미친다고 가정하는 것 외에는 다른 어떤 방식으로도 설명할 수 없는 것이었습니다. 이 방출—에마나치온(방사기체)이라고도 불리는—을 내보내는 것은 바로 원자 자체이며, 나아가 원자가 자신의 작용들 속에서 점차 완전히 방사되어 버린다는 사상에 이르지 않을 수 없게 되었습니다. 우리는 원자가 완전히 해체되고 산산조각 나서, 우리가 그것을 오직 그 작용들과 속성들 속에서만 지각할 수 있게 됨을 봅니다.",
+      "de": "[ 66 ] Die Krone aber hat all dem aufgesetzt eine Entdeckung, die in den letzten Jahren erst an uns herangetreten ist: die Entdeckung des Radiums. Diese Radiumforschung, was hat sie gezeigt? Sie wissen alle, dass das Radium den Menschen aufmerksam gemacht hat darauf, dass gewisse Substanzen — die radioaktiven Substanzen — merkwürdige Ausstrahlungen haben, die nur durch ihre Wirkungen festgestellt werden können, zum Beispiel, dass sie die nicht leitende Luft elektrisch leitend machen und dass sie auf die fotografische Platte wirken. Diese Ausstrahlungen des Radiums, die waren für die betreffenden Denker, die damit zu tun hatten, auf keine andere Art zunächst erklärbar als dadurch, dass sie annahmen, die Ausstrahlung gehe bis in das Atom hinein. Das Atom ist es selbst, welches diese Ausströmungen — auch Emanation genannt — aussendet, ja, man ist zu dem Gedanken gezwungen worden, dass das Atom sich nach und nach vollständig ausstrahlt in seinen Wirkungen. Wir sehen, das Atom ist vollständig abgebaut und zersplittert, sodass wir es nur noch in seinen Wirkungen, in seinen Eigenschaften wahrnehmen können.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 67 ] 그렇습니다, 우리는 그보다 더 많은 것을 봅니다. 천재적인 영국 물리학자 램지는 라듐의 특정 방사, 곧 에마나치온을 다른 물질, 다른 원소인 헬륨으로 전환할 수 있음을 보여 주었습니다. 물리학자들은 그러한 물질의 속성들이 도대체 언제 완전히 사라지는지, 그러한 원자가 언제 완전히 산산조각 나는지를 계산하기 시작하고 있습니다. 우리는 오늘날—저는 계산의 정확성이 아니라 오직 사유 방식의 전환에 대해서만 말씀드리고자 합니다—어떤 물질들이 50억 년 뒤에는 모든 속성을 잃고 더 이상 물질적 실체로 존재하지 않게 되어 우주 공간 속으로 용해되어 버릴 것이라는 계산이 이루어지고 있음을 봅니다. 당시 사람들은 아무런 속성도 없는 원자만이 영원하며, 오직 화학 원소들, 원자들만이 영원하고 다른 모든 것은 사라진다고 생각했습니다.",
+      "de": "[ 67 ] Ja, wir sehen noch mehr. Der geniale englische Physiker Ramsay hat gezeigt, dass man eine gewisse Ausstrahlung, eine Emanation des Radiums überführen kann in eine andere Substanz, ein anderes Element, das Helium. Die Physiker fangen an zu berechnen, wann überhaupt völlig die Eigenschaften einer solchen Substanz aufhören, wann sich ein solches Atom völlig zersplittert. Wir sehen, wie heute berechnet wird — ich will nicht über die Richtigkeit der Berechnung, sondern nur über die Umwandlung der Denkweise sprechen —, wie gewisse Substanzen in 5000 Millionen Jahren so weit sein werden, dass sie alle ihre Eigenschaften verloren haben, dass sie nicht mehr da sein werden als materielle Substanz, sich aufgelöst haben werden in den Weltenraum. Ewig ist das Atom allein, das keine Eigenschaften hat, meinte man damals, nur die chemischen Elemente, die Atome sind das Ewige, alles andere vergeht.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 68 ] 이제 이 새로운 연구 결과들을 통해, 가장 견고한 것으로 여겨졌던 것, 곧 원자가 어떻게 용해되고 산산조각 나는지, 이 원자의 몸이 자연과학자의 손안에서 오직 그것의 운동에 의해서만 생겨나야 했을 속성들로 어떻게 무너져 내리는지를 보여 주는 사실적 결과들이 사람들의 시야에 들어오고 있습니다. 그리하여 영원한 원자라는 사상은 산산이 부서질 수밖에 없었습니다. 그것은 덧없고 흩어져 버리며, 옛 의미의 원자론자로 남고자 하는 사람의 손에는 이제 아무것도 남아 있지 않습니다.",
+      "de": "[ 68 ] Durch diese neuen Forschungsergebnisse nun treten die Tatsachen in den Gesichtskreis der Menschen, die Tatsachenergebnisse, die zeigen, wie dasjenige, was man als das Festeste angeschen hatte, das Atom, sich auflöst, zersplittert, wie der Leib dieses Atoms dem Naturforscher unter den Händen zerfällt in die Eigenschaften, die durch seine Bewegungen allein hätten entstehen sollen. So musste der Gedanke an ein ewiges Atom zerschellen, es ist vergänglich, es zerstiebt, und nichts hat derjenige, der Atomistiker im alten Sinne sein will, mehr in den Händen.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 69 ] 이처럼 우리 시대의 자연과학은 하나의 갈림길에 서 있습니다. 자연과학은 옛 이론들을 계속 쌓아 올려 사실들과 점점 더 모순되고 사실들이 그에 대해 그야말로 조롱거리가 되는 이론들을 가지거나, 아니면 인간의 조상을 점점 더 뒤로 밀어 정신적·영혼적인 것 속으로까지 나아가고 물질을 점점 더 용해시켜 나가는 길을 갈 수 있습니다—그리고 그 마지막 용해 산물은 바로 정신이 될 것입니다. 이처럼 우리는 정신과학이 미래를 위해 앞서 일하는 개척자임을 봅니다. 그리고 이 미래 속에서 우리 앞에는 다음과 같은 말로 표현할 수 있는 무언가가 서 있습니다. 우리는 자연과학과 정신과학 사이의 평화, 곧 자연 인식과, 정신의 인식을 통해 인간을 확신과 지복으로 채워 줄 수 있는 것 사이의 평화를 내다봅니다.",
+      "de": "[ 69 ] So ist die Naturwissenschaft in unserer Zeit an einen Scheideweg gestellt. Entweder kann sie ihre alten Theorien weiter fortbauen und dann Theorien haben, die mit den Tatsachen immer mehr in Widerspruch kommen, gegen welche die Tatsachen geradezu zum Spott da sind, oder aber sie kann den Weg gehen, der nach und nach dahin führt, den Vorfahren des Menschen immer weiter und weiter zurückzurücken bis in das Geistig-Seelische hinein und die Materie immer mehr aufzulösen - und das letzte Auflösungsprodukt, das wird der Geist sein. So sehen wir, wie die Geisteswissenschaft ein Pionier ist, der vorausarbeitet der Zukunft, und vor uns steht in dieser Zukunft etwas, das wir aussprechen können mit den Worten: Wir sehen voraus den Frieden zwischen Naturwissenschaft und Geisteswissenschaft, zwischen dem, was Naturerkennen ist, und dem, was durch Erkenntnis des Geistes den Menschen mit Sicherheit und Seligkeit erfüllen kann.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 70 ] 물론 100여 년 전에는 이 두 조류가 결합하기에 아직 너무 일렀으며, 실러가 두 조류는 아직 각자의 길을 가야 하고 더 나중의 시기에야 비로소 하나로 합쳐질 수 있다고 말한 것은 옳았습니다.",
+      "de": "[ 70 ] Freilich war es vor mehr als 100 Jahren noch zu früh für eine solche Verbindung dieser beiden Strömungen, und Schiller hatte recht, als er sagte: Beide müssten noch getrennte Wege gehen und erst in späterer Zeit könnten sie sich einmal vereinigen.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 71 ] 이제 19세기가 길을 가리켜 주었습니다. 외적이고 감각적인 것의 학문은 순전히 감각적·현실적인 토대 너머로 스스로 밀고 나아가는 사실들을 발견하고 성과들을 낳았습니다. 그 곁에서 신지학이 발전했습니다. 신지학은 스스로 자기 자신으로부터, 자신의 정신적 인식들로부터 사실들로 향하는 길을 보여 줄 수 있을 것입니다. 신지학은 외적 감각 세계가 어떻게 정신적인 것의 표현인지를 보여 줄 수 있을 것입니다. 그리하여 정신과학은 100년 전만 해도 오직 추상적 개념들 속에서만 살며 구름 높이 떠돌던 철학, 곧 초감각적인 것의 인식을 아래로 끌어내려, 그것이 단지 추상적 개념과 이념들만 다루는 것이 아니라 정신적인 것 속의 실재적이고 구체적인 사실 인식을 가리키도록 할 것입니다. 그리고 자연과학은 위로 올라가 순전히 외적인 감각 현상들로부터 정신으로 가는 길을 찾을 것이며, 그리하여 100여 년 전에는 개념 철학이 구체적 현실의 사실들로 내려올 수 없었던 반면, 이제 두 조류는 서로 만나게 될 것입니다.",
+      "de": "[ 71 ] Das neunzehnte Jahrhundert hat nunmehr den Weg gewiesen: Die Wissenschaft des Äußeren, Sinnlichen, sie hat Tatsachen gefunden und Ergebnisse gezeitigt, die selbst hinausdrängen über den Boden des rein SinnlichWirklichen. Daneben hat sich die Theosophie entwickelt. Sie, die Theosophie, wird selbst aus sich heraus, aus ihren geistigen Erkenntnissen, den Weg zu den Tatsachen zeigen können. Sie wird zeigen können, wie die äußere Sinneswelt ein Ausdruck des Geistigen ist. So wird Geisteswissenschaft herunterführen die Philosophie, die Erkenntnis des Übersinnlichen, die vor hundert Jahren noch nur in abstrakten Begriffen lebte, die in Wolkenhöhen schweb-te, sie herunterführen so, dass sie nicht nur mit abstrakten Begriffen und Ideen allein hantiert, sondern hinweist auf die wirkliche, konkrete Tatsachenerkenntnis im Geistigen, und Naturwissenschaft wird hinaufsteigen und von den nur rein äußeren Sinneserscheinungen den Weg finden zum Geiste, und so werden sich beide treffen, während vor mehr als hundert Jahren die Begriffsphilosophie nicht herunterkommen konnte zu den Tatsachen der konkreten Wirklichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 72 ] 그 위로 시간이 흘러야 했습니다. 그 시간은 이제 흘렀습니다. 정신은 현실 속으로 내려오고자 하며, 이 외적 현실 속에서도 적용 가능하고 결실을 맺고자 합니다. 그리하여 우리는 정신 세계의 아름다운 지평, 아름다운 전망을 제시하며 이렇게 말할 수 있습니다. 바로 우리가 감각적 세계뿐만 아니라 정신적 세계의 사실들의 토대 위에 현실적으로 설 때, 우리는 자연과학과 정신과학이 어떻게 하나로 합류하여 인간에게 삶이 되는 것, 인간 영혼 속에서 변화하여 삶 속에서 인간에게 힘과 확신과 자기 자신에 대한 신뢰를 줄 것, 그리고 오직 정신을 통해서만 인식될 수 있는 것, 곧 인간 영혼 속의 영원한 것을 자기 안에서 느끼고 지각하고 인식할 힘을 줄 것을 선사하는지를 보게 됩니다.",
+      "de": "[ 72 ] Darüber musste Zeit verfließen. Die ist nun verflossen. Der Geist drängt in die Wirklichkeit herunter und will anwendbar und fruchtbar werden auch in dieser äußeren Wirklichkeit. Und so können wir einen schönen Horizont, eine schöne Perspektive der Geisteswelt hinstellen und können sagen: Gerade, wenn wir uns realistisch auf den Boden der Tatsachen stellen, der sinnlichen sowohl wie der geistigen Welt, so sehen wir, wie Naturwissenschaft und Geisteswissenschaft zusammenlaufen, um etwas zu geben, was für den Menschen Leben ist, was sich umwandeln wird in der menschlichen Seele und dem Menschen geben wird Kraft und Sicherheit und Zuversicht zu sich selbst im Leben und was ihm auch Kraft geben wird, in sich zu fühlen und zu empfinden und zu erkennen das, was nur durch den Geist erkannt werden kann: das Ewige in der Menschenseele.",
+      "en": ""
+    }
+  ]
+}

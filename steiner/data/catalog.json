@@ -1100,6 +1100,196 @@
       "cover": "data/volumes/GA063/cover.jpg"
     },
     {
+      "ga": "GA064",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "운명을 짊어진 시대로부터",
+        "de": "Aus schicksaltragender Zeit",
+        "en": "From a Fateful Time"
+      },
+      "date_range": "1914–1915",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 14,
+      "exports": {},
+      "cover": "data/volumes/GA064/cover.jpg"
+    },
+    {
+      "ga": "GA065",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "중부유럽의 정신생활로부터",
+        "de": "Aus dem mitteleuropäischen Geistesleben",
+        "en": "From Central European Spiritual Life"
+      },
+      "date_range": "1915–1916",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA065/cover.jpg"
+    },
+    {
+      "ga": "GA066",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신과 물질, 삶과 죽음",
+        "de": "Geist und Stoff, Leben und Tod",
+        "en": "Mind and Matter, Life and Death"
+      },
+      "date_range": "1917",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA066/cover.jpg"
+    },
+    {
+      "ga": "GA067",
+      "theme": "public",
+      "title": {
+        "ko": "인간 영혼 속의 영원한 것: 불멸과 자유",
+        "de": "Das Ewige in der Menschenseele. Unsterblichkeit und Freiheit",
+        "en": "The Eternal in the Human Soul"
+      },
+      "date_range": "1918",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA067/cover.jpg"
+    },
+    {
+      "ga": "GA068a",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "그리스도교의 본질",
+        "de": "Das Wesen des Christentums",
+        "en": "The Essence of Christianity"
+      },
+      "date_range": "1903–1910",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 56,
+      "exports": {},
+      "cover": "data/volumes/GA068a/cover.jpg"
+    },
+    {
+      "ga": "GA068b",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "감각계·영혼계·정신계에서의 인간 삶의 순환",
+        "de": "Der Kreislauf des menschlichen Lebens in der Sinnen-, Seelen- und Geisteswelt",
+        "en": "The Circular Flow of Man's Life"
+      },
+      "date_range": "1904–1910",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 55,
+      "exports": {},
+      "cover": "data/volumes/GA068b/cover.jpg"
+    },
+    {
+      "ga": "GA068c",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "괴테와 현대",
+        "de": "Goethe und die Gegenwart",
+        "en": "Goethe and the Present"
+      },
+      "date_range": "1889–1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 35,
+      "exports": {},
+      "cover": "data/volumes/GA068c/cover.jpg"
+    },
+    {
+      "ga": "GA068d",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신과학의 빛으로 본 인간의 본질",
+        "de": "Das Wesen des Menschen im Lichte der Geisteswissenschaft",
+        "en": "The Nature of Man in the Light of Spiritual Science"
+      },
+      "date_range": "1905–1909",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 32,
+      "exports": {},
+      "cover": "data/volumes/GA068d/cover.jpg"
+    },
+    {
+      "ga": "GA069a",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신탐구의 진리와 오류",
+        "de": "Wahrheiten und Irrtümer der Geistesforschung",
+        "en": "Truths and Errors in Spiritual Research"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA069a/cover.jpg"
+    },
+    {
+      "ga": "GA069b",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인식과 불멸성",
+        "de": "Erkenntnis und Unsterblichkeit",
+        "en": "Knowledge and Immortality"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA069b/cover.jpg"
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {
