@@ -1385,6 +1385,82 @@
       "cover": "data/volumes/GA070b/cover.jpg"
     },
     {
+      "ga": "GA071a",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "영혼의 불멸성, 운명의 힘 그리고 인간 삶의 과정",
+        "de": "Seelenunsterblichkeit, Schicksalskräfte und menschlicher Lebenslauf",
+        "en": "Soul Immortality, Forces of Destiny and the Course of Human Life"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 19,
+      "exports": {},
+      "cover": "data/volumes/GA071a/cover.jpg"
+    },
+    {
+      "ga": "GA071b",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신과 영혼의 존재로서의 인간",
+        "de": "Der Mensch als Geistes- und Seelenwesen",
+        "en": "The Human Being as a Spirit and Soul Being"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA071b/cover.jpg"
+    },
+    {
+      "ga": "GA072",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "자유, 불멸성 그리고 사회생활",
+        "de": "Freiheit – Unsterblichkeit – Soziales Leben",
+        "en": "Freedom, Immortality and Social Life"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA072/cover.jpg"
+    },
+    {
+      "ga": "GA073",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인지학을 통한 자연과학의 확장",
+        "de": "Die Ergänzung heutiger Wissenschaften durch Anthroposophie",
+        "en": "Extending Natural Science through Anthroposophy"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA073/cover.jpg"
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {

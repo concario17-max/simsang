@@ -1,0 +1,781 @@
+{
+  "ga": "GA071a",
+  "section_id": "lecture_08",
+  "group": "lecture",
+  "date": "1916-10-25",
+  "location": "",
+  "title": {
+    "ko": "제8강. 인지학과 인간 삶의 수수께끼",
+    "de": "",
+    "en": "Anthroposophy and the Mysteries of Human Life"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "인지학과 인간 삶의 수수께끼",
+      "de": "Anthroposophie und die Menschlichen Lebensrätsel",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 존경하는 청중 여러분! 저는 오늘 밤 개개인의 인간에게 가장 강렬하게 와닿을 수밖에 없는 주제를, 오늘날 아직 아주 넓은 계층에서 호의적인 반대뿐만 아니라 그야말로 매우 악의적인 반대와 적대감까지도 불러일으키는 한 관점에서 말씀드리고자 합니다. 이러한 공격들은 주로 여기서 말하는 정신과학 곧 인지학이 인간 삶의 수수께끼를 향해 나아가는 길이 오늘날 아직 많은 사람들에게 전적으로 낯설기 때문에 비롯된다고 말할 수 있습니다 — 다만 더 깊이 바라보는 사람에게는, 어느 시대에나 새로운 사유 방식이 낡은 사유 방식에 대해 그러했던 것 이상으로 낯설지는 않습니다. 그리고 다른 한편으로 이러한 반대들은, 이 정신과학 곧 인지학이 바로 우리가 오늘 논의하고자 하는 질문, 곧 우리 안에 영혼으로 살아 있는 것의 영원한 본질에 관한 질문은 일상생활과 일상적 학문에서 정당하게 유용하다고 인정받는 통상적인 능력들로는 탐구될 수 없으며, 그러한 탐구를 위해 이 정신과학 곧 인지학은 일상생활에 힘과 활력을 주고 일상적 학문에서도 유용하고 인정받는 능력들과는 본질적으로 다른 인식 능력들의 계발에 호소해야 한다는 입장에 설 수밖에 없다는 사실에서 주로 비롯됩니다.",
+      "de": "[ 1 ] Sehr verehrte Anwesende! Über ein Thema habe ich Ihnen heute Abend zu sprechen von einem Gesichtspunkte aus, welches in intensivster Weise jeden einzelnen Menschen berühren muss, und zwar von einem Gesichtspunkte aus, der allerdings in unserer Gegenwart noch in weitesten Kreisen nicht nur wohlwollende, sondern man kann sagen, schon recht übelwollende Gegnerschaft und Anfeindungen findet. Man kann sagen, dass diese Anfechtungen hauptsächlich davon herkommen, dass der Weg, den Geisteswissenschaft oder Anthroposophie, wie sie hier gemeint ist, zu den Rätseln des menschlichen Lebens einschlägt, heute allerdings noch vielen Menschen ein durchaus ungewohnter ist — allein nicht mehr ungewohnt für den, der tiefer blickt als neuere Denkweisen gegenüber den älteren zu aller Zeiten waren. Und auf der anderen Seite schreiben sich diese Gegnerschaften auch her vorzugsweise von der Tatsache, dass diese Geisteswissenschaft oder Anthroposophie geradezu auf den Punkt sich stellen muss, dass solche Fragen, wie diejenige ist, die wir heute besprechen wollen, die Frage nach dem ewigen Wesen desjenigen, was als Seele in uns lebt, nicht erforscht werden können mit den gewöhnlichen, für das alltägliche Leben und für die gewöhnliche Wissenschaft mit Recht als tauglich anerkannten Fähigkeiten; sondern dass diese Geisteswissenschaft oder Anthroposophie appellieren muss zu solcher Erforschung an die Entwicklung wesentlich anderer Erkenntnisfähigkeiten, als diejenigen sind, die dem gewöhnlichen Leben seine Stärke und Kraft geben, und die auch in der gewöhnlichen Wissenschaft die tauglichen und anerkannten sind.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 그러나 사람들에게 다른 능력들로부터 길어 올려야 하는 인식들에 주목하게 하면, 그것은 우선 그러한 연구를 인정하기를 몹시 불편해하는 감정에 부딪힙니다. 왜냐하면 일상적인 눈으로는 찾거나 볼 수 없는 것들을 밝혀내기 위해 온갖 도구로 눈을 무장시키는 일에는 우리 시대 사람들도 이미 기꺼이 동의하고 익숙해져 있기 때문입니다. 하지만 어떤 일들은 오직 인간 본성의 깊은 곳으로부터 계발된 능력들을 요구하고, 어떤 면에서는 인간이 일종의 자기 교육과 자기 수양을 통해 이 능력들에 도달할 것을 필요로 하는 수단들로만 탐구될 수 있다는 사실은 오늘날 아주 넓은 계층, 특히 아주 넓은 학자 계층에서 좀처럼 달가워하지 않습니다.",
+      "de": "[ 2 ] Wenn man aber den Menschen aufmerksam macht auf Erkenntnisse, die aus anderen Fähigkeiten heraus geschöpft werden müssen, so ist das zunächst einer Empfindung ausgesetzt, die es recht unbequem finder, solche Forschung anzuerkennen; denn, dass man das Auge durch allerlei Werkzeuge bewaffnet, um Dinge ausfindig zu machen, die das gewöhnliche Auge nicht finden kann, nicht sehen kann, darauf lässt man sich ja in unserer Zeit schon gerne ein; da hinein hat man sich gewöhnt. Dass aber gewisse Dinge nur erforscht werden können mit Mitteln, die aus den Tiefen der menschlichen Natur heraus entwickelte Fähigkeiten fordern, die in gewisser Weise erforderlich machen, dass der Mensch durch eine Art von Selbsterziehung und Selbstzucht zu diesen Fähigkeiten kommen soll, das lässt man sich heute in weitesten Kreisen, insbesondere auch in weitesten Gelehrtenkreisen, nicht gerne gefallen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그리하여 이러한 원천에서 비롯된 반대들은, 오늘날 이미 이 정신과학 곧 인지학에 관심을 갖는 사람들이 너무나 많아져, 여기 스위스 땅 바젤 근교 도르나흐에 이 정신과학의 배양에 이바지할 건축물이 세워질 수 있게 되었다는 사실이 드러난 이래 특히 격렬해졌습니다. 바로 인지학을 위한 이 가시적인 표지가 반대자들을 한층 더 들끓게 했음을 우리는 보았습니다.",
+      "de": "[ 3 ] Und so haben denn aus solchen Quellen stammende Gegnerschaften sich besonders ärgerlich gezeigt, seit die Tatsache zutage trat, dass schon immerhin in der Gegenwart eine so große Anzahl von Menschen für diese Geisteswissenschaft oder Anthroposophie sich interessiert, dass jener Bau in Dornach bei Basel hier auf Schweizer Boden aufgeführt werden kann, welcher der Pflege dieser Geisteswissenschaft dienen soll. Man hat gesehen, dass gerade dieses sichtbare Zeichen für Anthroposophie die Gegnerschaften erst recht aufgerührt hat.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 존경하는 청중 여러분, 저는 이미 이 도시의 이전 강연들에서 모든 인간 본성 속에 숨겨져 있고 그로부터 계발될 수 있는 특별한 종류의 능력들, 곧 여기서 말하는 정신과학·인지학이 호소하는 그러한 능력들에 대해 말씀드린 바 있습니다. 또한 이전 강연들에서 인간이 어떻게 그러한 능력들에 도달하는지에 대해서도 일부 설명했습니다.",
+      "de": "[ 4 ] Nun, sehr verehrte Anwesende, ich habe schon in früheren Vorträgen in dieser Stadt sprechen dürfen über die besondere Art von Fähigkeiten, die in jeder Menschennatur verborgen liegen und aus ihr entwickelt werden können, an welche Art solcher Fähigkeiten Geisteswissenschaft oder Anthroposophie, wie sie hier gemeint ist, appelliert. Ich habe in früheren Vorträgen auch einiges ausgeführt davon, wie der Mensch zu solchen Fähigkeiten kommt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 오늘의 주제를 적어도 어느 정도 개략적으로나마 다 다루기 위해, 저는 바로 이 능력들의 계발에 자세히 들어가 이전에 이곳에서도 말씀드린 내용을 반복할 수는 없으며, 그러한 능력들에 도달하는 정확한 서술은 제 저서들, 예를 들어 «어떻게 고차 세계의 인식을 얻는가?»와 «신비학 개론» 또는 다른 책들에 제시되어 있음을 말씀드려야 하겠습니다. 여기서는 정신적 세계의 다른 사실들과 더불어 인간 영혼의 영원한 본질을 탐구할 수 있게 해 주는 그러한 능력들의 특별한 성격과 특성에 대해 원칙적인 점만 몇 가지 말씀드리고자 합니다. 우선 이 능력들을 비유적으로 가리키기 위해 하나의 비유를 들고자 하는데, 이는 강연이 진행됨에 따라 단순한 비유 이상의 것으로 드러날 것입니다.",
+      "de": "[ 5 ] Um das jetzige Thema wenigstens einigermaßen skizzenhaft erschöpfen zu können, kann ich nicht in ausführlicher Weise gerade auf die Entwicklung dieser Fähigkeiten eingehen und früher Gesagtes, auch hier Gesagtes, wiederholen, sondern ich muss verweisen darauf, dass die genaue Schilderung, wie man zu solchen Fähigkeiten kommt, in meinen Büchern, zum Beispiel «Wie erlangt man Erkenntnisse der höheren Welten?» und in meiner «Geheimwissenschaft im Umriss» oder in anderen Büchern angegeben sind. Nur gewissermaßen prinzipiell möchte ich einiges vorbringen über die besondere Art und Eigenschaft solcher Fähigkeiten, durch welche, neben anderen Tatsachen der geistigen Welten, das ewige Wesen der Menschenseele erforscht werden kann. Nur um zunächst vergleichsweise auf diese Fähigkeiten hinzuweisen, möchte ich eben zu einem Vergleich greifen, der im späteren Verlaufe des Vortrages sich schon als mehr herausstellen wird denn als ein Vergleich.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 존경하는 청중 여러분, 우리는 일상생활에서 육체 안에 머무르는 동안 우리 존재의 두 상태를 겪어 냅니다. 누구나 일상생활을 통해 이 두 상태, 곧 잠의 상태와 깨어 있음의 상태를 너무나 잘 알고 있습니다. 이제 저는 잠의 상태 자체보다는 잠의 과정 중에 나타날 수 있고 누구나 잘 아는 상태, 곧 꿈꾸는 상태에 주목하고자 합니다. 일상적인 잠 속에 종종 혼돈스럽게, 혹은 어느 정도 정돈되어 보이기도 하는 형상들이 나타나 흘러가고, 깨어난 상태에서 어느 정도 기억할 수 있는 그 상태 말입니다.",
+      "de": "[ 6 ] Wir durchleben, sehr verehrte Anwesende, im gewöhnlichen Leben zwei Zustände unseres Daseins, das wir im physischen Leibe zubringen. Und jeder kennt aus dem täglichen Leben nur allzu gut diese beiden Zustände — die Zustände des Schlafens, des Wachens. Nun will ich weniger auf den Zustand des Schlafes verweisen als auf denjenigen Zustand, der im Verlaufe des Schlafes eintreten kann und jedem auch gut bekannt ist: auf den Zustand des Träumens, auf jenen Zustand, in dem sich hereinstellt in das gewöhnliche Schlafen, chaotisch oftmals, mehr oder weniger geordnet auch erscheinende Bilder, die ablaufen, und an die man sich dann im Wachzustande mehr oder weniger erinnern kann.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 우리는 이 꿈꾸는 상태를, 우리가 깨어나 휴식 상태에서 일상생활의 상태로 넘어갈 때 나타나는 상태와 대조합니다. 인간이 한 상태에서 다른 상태로 넘어갈 때 실제로 무슨 일이 일어나는지를 상세히 서술하자면 매우 길어지겠지만, 상세히 들어가지 않고도 말할 수 있는 몇 가지만으로 충분할 것입니다.",
+      "de": "[ 7 ] Diesen Zustand des Träumens stellen wir dem entgegen, welcher eintritt dadurch, dass wir erwachen und übertreten aus dem Zustand der Ruhe in den Zustand des gewöhnlichen Alltagslebens. Es würde nun sehr weit führen, in ausführlicherer Art zu beschreiben, was eigentlich geschieht, wenn der Mensch aus dem einen Zustand in den anderen übergeht; allein einiges wird genügen, was, ohne ausführlicher zu werden, gesagt werden kann.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 약간의 자기 성찰만 가지고 고요히 이러한 자기 관찰로 나아가면, 꿈의 상태와 깨어남 곧 각성 상태 사이의 가장 본질적인 차이는, 꿈을 꾸는 동안에는 전적으로 비자발적으로, 우리 의지를 투입하지 않은 채 — 비록 그것이 불분명하지는 않을지라도 — 형상들의 흐름을 눈앞에 두고 있다는 점에 있음을 알아차리게 됩니다. 우리는 우리의 의지로 꿈의 이 형상 세계에 개입할 수 없습니다.",
+      "de": "[ 8 ] Man braucht nur einige Selbstbesinnung zu haben, und ich möchte sagen: mit Ruhe sich zu dieser Selbstbeschauung zu entwickeln, so wird man bemerken, dass der wesentlichste Unterschied des Traumzustandes vom Erwachen, vom Wachzustande, darinnen besteht, dass wir während des Traumes gänzlich unwillkürlich, ohne Aufwendung unseres Willens, vor uns haben — obwohl dieser uns ja nicht unbestimmt sein mag —, vor uns haben den Bilderablauf. Wir können mit unserem Willen in diese Bilderwelt des Traumes nicht eingreifen.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그리고 이 자기 성찰은 또한 깨어나는 순간에 마치 꿈이 우리 영혼의 깊은 곳에서 [솟아나려 할 때] 형상 표상 능력을 장악하는 것과 같음을 가르쳐 줍니다. 각성 상태에서는 역시 하나의 형상인 한 표상을 다른 표상에 이어 붙이며, 우리가 그것을 종종 주의력이 스며든 우리의 의지로 행하고 있음을 압니다. 그렇습니다, 깊이 연구해 보면 외부 세계와 관계를 맺는 이 의지야말로 꿈의 상태와 각성 상태를 구별 짓는 본질적인 힘이며, 꿈속에서는 우리의 사지 등등에 이르기까지 외부 세계의 형상과 관계를 맺는 의지가 배제되어 있음을 알게 됩니다. 그리하여 각성 상태에서는 본질 없는 형상들이 오르내리게 두지 않고, 외적 현실처럼 현실성을 지닌 형상들을 형성합니다.",
+      "de": "[ 9 ] Und diese Selbstbesinnung lehrt auch, dass im Augenblicke des Erwachens es ist, wie wenn der Traum aus den Tiefen unserer Seele [hervorquellen will] sich bemächtige der Fähigkeit des Bildervorstellens. Und im Wachzustande setzen wir eine Vorstellung, die ja auch Bild ist, an die andere Vorstellung an und wissen, dass wir das aus unserem, oftmals von der Aufmerksamkeit durchdrungenen Willen tun. Ja, man merkt bei eingehender Forschung, dass dieser Wille, der in Beziehung tritt zur Außenwelt, gerade die wesentliche Kraft ist, die unterscheidet den Traumzustand vom Wachzustand, dass im Träumen ausgeschlossen ist der Wille, der sich in Beziehung setzt bis in unsere Gliedmaßen und sonst mit dem Bilde der Außenwelt; sodass wir nicht wesenlose Bilder auf- und abwogen lassen, sondern Bilder ausgestalten, welche Wirklichkeit haben, wie äußere Wirklichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 이는 말하자면 깨어남과 함께 번개처럼 우리 표상의 흐름 속으로 의지가 내리꽂히기 때문입니다. 그리고 제기될 수 있는 모든 반론 — 시간이 있다면 제가 여기서 얼마든지 언급할 수 있는 반론들 — 에도 불구하고, 육체적인 영역에서 각성 상태와 수면 상태의 차이는 바로 이 의지의 내리꽂힘에 근거합니다.",
+      "de": "[ 10 ] Dies beruht darauf, dass, ich möchte sagen, mit dem Erwachen wie blitzartig einschlägt in den Ablauf unseres Vorstellens der Wille. Und auf diesem Einschlag des Willens beruht im Leiblichen — trotz alles Einwandes, der gemacht werden kann, und den ich sehr wohl, wenn die Zeit dazu da wäre, auch hier erwähnen könnte —, auf diesem Einschlag des Willen beruht der Unterschied des wachen Zustandes von dem Schlafzustand.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 이제 존경하는 청중 여러분, 우리가 일상적인 혼돈스럽거나 상징적으로 형성되는 꿈의 삶에서 일상적인 낮의 각성 삶으로 깨어날 수 있듯이, 우리는 더 높고 더 정신적인 깨어남, 각성 상태에 도달할 수 있습니다. 그리고 더 높고 정신적인 각성 상태로의 이 깨어남은 바로 인간 영혼의 영원한 본질과 다른 정신적 사실들을 탐구할 수 있게 해 주는 힘들의 전개로 이어집니다.",
+      "de": "[ 11 ] Nun, sehr verehrte Anwesende, so wie man erwachen kann aus dem gewöhnlichen chaotischen oder auch symbolisch sich gestaltenden Traumleben zu dem gewöhnlichen Tages-Wachleben, so kann man zu einem höheren, zu einem geistigeren Erwachen, Wachzustande, kommen. Und dieses Erwachen zu einem höheren, geistigen Wachzustande, das führt nun zur Entfaltung derjenigen Kräfte, durch die man erforschen kann das ewige Wesen der Menschenseele und andere geistige Tatsachen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 정신적 세계를 진정으로 탐구하고자 하는 사람은 반드시 이러한 깨어남, 곧 낮의 체험으로부터 더 높은 체험으로 — 제가 최근 저서 «인간의 수수께끼에 관하여»에서 부른 대로 '관조하는 의식'으로 — 나아가야 합니다.",
+      "de": "[ 12 ] Von einem solchen Erwachen — also aus dem Tageserleben heraus zu einem höheren Erleben, wie ich es in meinem letzten Buche über das Menschenrätsel genannt habe: zu einem schauenden Bewusstsein — muss derjenige kommen, der wirklich in den geistigen Welten forschen will.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 이 비유에 이어, 점차 이 관조하는 의식의 서술로 넘어가기 위해, 일상적 각성 상태가 꿈의 상태와 구별되는 토대가 실제로 무엇인지를 조금 특징지어 보겠습니다. 오늘날 이에 대해 학문적으로 아직 그토록 적게 말할 수 있는 이유는, 바로 무한히 흥미로운 꿈의 세계에 관한 학문이 정신과학 곧 인지학의 영역 밖에서는 아직 거의 배양되지 않았기 때문입니다. 저는 폴켈트의 흥미로운 저서 «꿈의 환상»만 떠올려 보겠습니다. 다른 저서들도 열거할 수 있을 것입니다. 물론 꿈의 세계에 관한 흥미로운 연구들이 있기는 하지만, 제가 여기서 제시하고자 하는 결과들, 특히 꿈의 세계와 일상적 각성 상태의 관계에 대해서는 오직 정신과학 곧 인지학만이 도달하게 해 줍니다. 우리가 잠에 빠져들고 잠에서 꿈이 솟아오를 때, 우리에게는 실제로 무슨 일이 일어난 것입니까?",
+      "de": "[ 13 ] Nach diesem Vergleich möchte ich, um allmählich übergehen zu können zu der Schilderung dieses schauenden Bewusstseins, ein wenig charakterisieren, worauf eigentlich der gewöhnliche Wachzustand im Unterschiede von dem Traumzustand beruht. Dass darüber heute wissenschaftlich noch so wenig gesagt werden kann, beruht darauf, dass gerade die Wissenschaft von der unendlich interessanten Traumwelt noch außerhalb der Kreise der Geisteswissenschaft oder Anthroposophie wenig gepflegt worden ist. Ich erinnere nur an die interessante Schrift von Volkelt über «Die Traum-Phantasie»; es könnten auch andere aufgezählt werden. Zwar gibt es interessante Forschungen über die Traumwelt, allein zu jenen Ergebnissen, die ich hier anführen will, führt doch nur Geisteswissenschaft oder Anthroposophie — namentlich zu dem Verhältnis der Traumwelt zu dem gewöhnlichen Wachzustande. Was ist denn eigentlich geschehen mit uns, wenn wir versunken sind in den Schlaf und aus dem Schlafe aufsteigen die Träume?",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 우리가 수면 상태로 넘어가는 출발점인 일상적 각성 상태에서는, 인식과 노동에 바쳐지는 이 일상적 인간 삶이 영혼적으로 표상·사유·감정·의지 속에서 진행된다는 사실이 알려져 있습니다. 모든 인간은 약간의 자기 성찰만으로도 자신의 각성 삶이 의지를 통해 외적 현실과 관계 맺는 표상들의 끊임없는 부침으로 이루어져 있으며, 자신의 행위들이 내면에서 솟아나는 충동들로부터 흘러나옴을 압니다.",
+      "de": "[ 14 ] Im gewöhnlichen Wachzustande, aus dem wir übergehen in den Schlafzustand, ist bekannt, wie unser Leben dieses gewöhnliche Menschenleben, das dem Erkennen und der Arbeit gewidmet ist abläuft seelisch im Vorstellen, im Denken; im Fühlen und im Wollen. Jeder Mensch weiß bei einiger Selbstbesinnung, wie sein Wachleben besteht in dem fortdauernden Auf- und Absteigen von Vorstellungen, die sich auf eine äußere Wirklichkeit beziehen, durch seinen Willen darauf bezogen sind; und er weiß, wie seine Handlungen aus Impulsen, die im Inneren entspringen, herausfließen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 바로 우리 의지가 토대에 놓여 있는 우리의 행위들은 우리 내면으로부터 어떻게 솟아납니까? 이것을 통찰하는 것은 매우 중요한데, 왜냐하면 사실상 외부 세계의 모든 인식, 모든 지각에도 하나의 행위가 결합되어 있기 때문입니다. 우리가 눈으로 무언가를 [지각할] 때, 이 지각에는 눈만 참여하는 것이 아니라 — 누구나 생리학에서 쉽게 확인할 수 있듯이 — 외적 행위에서 함께 작용하는 것과 같은 운동 충동이 토대에 놓여 있는 근육들이 참여합니다. 그리고 우리의 행위, 사실상 우리 낮의 삶 전체의 토대에 놓여 있는 모든 것은 — 다시금 더 정밀한 자기 관찰이 보여 주듯이 — 우리가 호감과 반감의 충동이라 부를 수 있는 것으로 관통되어 있음이 드러납니다. 근본적으로 우리가 행하고 체험하는 모든 것은, 어떤 것이 우리에게 호감으로 다가와 그 호감에 의해 이것저것을 행하도록 추동되고, 다른 것은 우리에게 반감으로 다가와 그 반감에 의해 이것저것을 삼가게 되는 영향 아래 놓여 있습니다.",
+      "de": "[ 15 ] Wie entspringen unsere Handlungen, denen ja gerade unser Wille zugrunde liegt, wie entspringen sie aus unserem Innern heraus? Und darauf, dies einzuschen, kommt ja so manches an, aus dem Grunde, weil eigentlich eine Handlung verknüpft ist auch mit jedem Erkennen der äußeren Welt, mit jedem Wahrnehmen. Wenn wir durch unsere Augen irgendetwas [wahrnehmen], so ist nicht nur an diesem Wahrnehmen das Auge beteiligt, sondern — wie sich jeder leicht aus der Physiologie überzeugen kann — da sind Muskeln, denen solche Bewegungsimpulse zugrunde liegen, wie die [bei] äußeren Handlungen mitspielen. Und all das, was unserem Handeln, was eigentlich unserem ganzen Tagesleben zugrunde liegt, das zeigt sich durchdrungen — wiederum ergibt das eine genauere Selbstschau —, das zeigt sich durchdrungen von dem, was wir nennen können die Impulse der Sympathie und Antipathie. Alles im Grunde, was wir tun und erleben, steht unter dem Einflusse dessen, dass uns das eine sympathisch erscheint, und durch die Sympathie wir angetrieben werden, dies oder jenes zu tun — dass uns das andere antipathisch erscheint, und wir durch diese Antipathie veranlasst werden, dies oder jenes zu unterlassen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 16 ] 호감과 반감은 실제로 우리의 깨어 있는 낮의 삶 전체 위로 펼쳐져 있습니다. 그리고 우리가 양심이라는 도덕적 개념 아래 포괄하는 올바른 호감과 반감에 의해 지탱되면서, 호감과 반감으로부터 우리의 행위들이 솟아나옵니다 — 마치 각성 상태에서의 일상적 사유와 표상이 우리 감각이 지각하는 것으로부터 솟아나오듯이 말입니다. 우리 내면에서는 호감과 반감으로부터 우리의 의지 충동들이 솟아오릅니다. 그리고 우리 내면 안으로는 지각으로부터 태어나는 표상들이 밀려들어 옵니다.",
+      "de": "[ 16 ] Sympathie und Antipathie breiten sich wirklich aus über unser ganzes waches Tagesleben. Und aus der Sympathie und Antipathie quellen heraus, getragen nun von der rechten Sympathie und Antipathie, die wir zusammenfassen unter dem moralischen Begriff des Gewissens, unsere Handlungen — so wie unser gewöhnliches Denken und Vorstellen im Wachzustande hervorquillt aus dem, was unsere Sinne wahrnehmen: Es steigen aus unserm Innern unsere Willensimpulse auf, aus Sympathie und Antipathie heraus. Es drängen sich in unser Inneres herein die Vorstellungen, die geboren werden aus unserem Wahrnehmen heraus.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 17 ] 이제 우리가 외부의 낮의 삶과 노동 생활에는 별 의미가 없지만 인식에 있어서는 수수께끼 같고 풀리지 않을 [것처럼 보이는] 많은 것을 담고 있는 이 꿈의 세계를 탐구하면 — 이 질문이 올바른 길을 가기만 한다면 — '꿈을 꿀 때 우리의 영혼 생활에는 실제로 무슨 일이 일어나는가?'라는 질문에 답할 수 있습니다.",
+      "de": "[ 17 ] Wenn wir nun die Traumeswelt, diese ja für das äußere Tages- und Arbeitsleben wenig bedeutsame Traumwelt, aber für die Erkenntnis doch so manches Rätselhafte, unlösbar [Scheinende] des Traumes, durchforschen, so können wir uns dann die Frage beantworten — wenn diese Frage nur die rechten Wege geht —, können wir uns die Frage beantworten: Was geht eigentlich mit unserem Seelenleben vor, wenn geträumt wird?",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 18 ] 그때 드러나는 것은, 평소 우리 각성 삶에서 내적 연관들로 결합되어 있는 것들 — 우리의 표상, 의지, 감정 — 이 만약 찢겨 떨어져 있다면 우리 영혼 생활이 교란될 텐데, 그렇게 긴밀히 연결되어 있는 것들이 존경하는 청중 여러분, 우리가 꿈을 꿀 때에는 분리되어 나타난다는 사실입니다. 사람들이 이 분리를 아직 거의 알아차리지 못한 이유는 바로 이러한 일들을 아직 충분히 시험해 보지 않았기 때문입니다. 우리의 표상과 사유는 수면 중에 우리의 의지 및 감정 충동들과는 전혀 다른 길을 택합니다. 우리의 표상과 사유는 수면 동안 실제로 우리의 감각 기관들 속으로 잠겨 들어갑니다.",
+      "de": "[ 18 ] Da zeigt sich, dass dasjenige, was sonst in unserem Wachleben verbunden ist durch innere Zusammenhänge — unsere Vorstellungen, unser Wollen und unser Fühlen —, wären sie auseinandergerissen, so würde unser Seelenleben gestört sein. Was da innig zusammenhängt, sehr verehrte Anwesende, das zeigt sich, wenn wir träumen, getrennt. Und man hat diese Trennung nur noch wenig bemerkt aus dem Grunde, weil man eben diese Dinge noch wenig durchprobt hat. Unser Vorstellen, unser Denken nimmt im Schlafe ganz andere Wege an als unsere Willens- und Gefühlsimpulse. Unser Vorstellen, unser Denken versenkt sich nämlich während des Schlafs in Wirklichkeit in unsere Sinnesorgane.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 19 ] 수면 중에 표상과 사유의 세계가 평소 감각 기관들에 의해 둘러싸여 있는 세계 속으로 잠겨 들어감으로써 비로소 꿈의 형상들이 솟아오른다는 사실을 오늘날 이미 정확하게 인식할 수 있는 흥미로운 개별 경로들을 다 보여 드리려면 시간이 오래 걸릴 것입니다. 그리고 이 꿈의 형상들은, 역시 솟아오르지만 다른 방식으로 생겨나는 또 다른 꿈의 형상들, 곧 호감과 반감으로 스며든 우리의 의지 충동들이 이번에는 우리의 나머지 유기체 속으로 잠겨 들어감으로써 생겨나는 꿈의 형상들과는 전혀 다른 성격을 지닙니다.",
+      "de": "[ 19 ] Es würde lange dauern, wenn ich die einzelnen interessanten Weg zeigen würde, durch die man exakt heute schon erkennen kann, dass während des Schlafes nur aus dem Versenktsein der Vorstellungs- und Denkwelt in die Welt, die sonst von den Sinnesorganen umflossen wird, die Traumesbilder aufsteigen. Und diese Traumesbilder haben einen ganz anderen Charakter als andere Traumesbilder, die auch aufsteigen, und die auf eine andere Art entstehen, die dadurch entstehen, dass sich unsere Willensimpulse, die durch Sympathie und Antipathie durchtränkt sind, dass sich diese ihrerseits versenken in unsern übrigen Organismus.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이처럼 우리는 수면 중에 대체로 평소 각성 삶에서 의지 전개로 존재하는 것은 우리의 나머지 유기체 속으로 내려가고, 표상과 사유인 것은 말하자면 감각들 속으로, 감각 세계 속으로 들어가는 방식으로 삽니다. 그러므로 꿈의 세계를 더 정밀하게 탐구하면 두 가지 종류의 꿈 체험의 차이를 아주 잘 알아차릴 수 있습니다. 첫째는 외부 세계에 대한 형상과 회상, 혹은 약한 감각 인상들의 변형을 마치 상징처럼 우리 영혼 앞에 세워 놓는 꿈 체험입니다. 예를 들어 얕은 잠결에 어떤 시계가 똑딱거리는 소리를 들으면 꿈이 그것을 말발굽 소리를 듣는 것처럼 상징적으로 변형시켜 마법처럼 보여 주는 경우입니다. 이쪽에 아주 큰 부류의 꿈 체험들이 속합니다.",
+      "de": "[ 20 ] So leben wir überhaupt im Schlafe so, dass hinunterzicht in unseren übrigen Organismus dasjenige, was sonst als Willensentfaltung im wachen Leben vorhanden ist, und dass sich gleichsam in die Sinne hineinschlägt, in die Sinneswelt hineintritt dasjenige, was Vorstellen und Denken ist. Daher kann man bei einer genaueren Durchforschung der Traumeswelt sehr wohl bemerken den Unterschied von zweierlei Traumeserlebnissen: solchen, die Bilder, Reminiszenzen an die Außenwelt, oder Umgestaltungen schwacher Sinneseindrücke, wie symbolisch vor unsere Seele hinstellen, wie zum Beispiel, wenn wir irgendeine Uhr ticken hören im leisen Schlafe, und der Traum uns das symbolisch umgestaltet dadurch, dass er uns Pferdegetrampel, das wir hören, vorzaubert. Auf dieser Seite liegt eine ganze große Art von Traumeserlebnissen.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 21 ] 다른 한쪽에는 탐구해 보면 우리 자신의 내적 삶의 상징적 변형으로 드러나는 꿈 체험들이 있습니다. 예를 들어 타오르는 난로의 상징을 꿈꾸다가 깨어났더니 심장이 평소보다 강하게 뛰고 있거나 어딘가 열이 올라 있었고, 그 꿈이 바로 그 결과였던 경우입니다.",
+      "de": "[ 21 ] Auf der anderen Seite liegen diejenigen Traumeserlebnisse, die, wenn sie durchforscht werden, sich uns zeigen als symbolische Umgestaltungen unseres eigenen inneren Lebens, wie wenn wir zum Beispiel träumen in dem Symbol eines kochenden Ofens, wir wachen auf und unser Herz schlägt stärker, als es gewohnt ist, oder wir sind irgendwie in Hitze gekommen, und der Traum ist die Folge davon.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 22 ] 한 종류의 꿈은 우리의 표상과 사유가 평소 감각 체험으로 지니는 것 속으로 잠겨 내려갔기 때문에 비롯됩니다. 다른 종류의 꿈은 우리의 의지 충동들이 우리의 나머지 유기체 속으로 잠겨 들어갔기 때문에 비롯됩니다. 따라서 우리는 잠에서 각성 상태로 넘어갈 때 우리의 사유와 표상을 감각들로부터 되찾아 오고, 우리의 의지를 나머지 유기체로부터 되찾아 와서 그것들을 다시 결합합니다. 그리고 이제 유기체 안에 더 중심을 잡게 된 사유·감정·의지의 이 결합 속에 우리의 일상적 영혼 생활이 있습니다.",
+      "de": "[ 22 ] Die eine Art der Träume rührt davon her, dass unser Vorstellen, unser Denken hinunterversenkt ist in dasjenige, was wir sonst als Sinneserlebnisse haben. Die andere Art von Träumen rührt davon her, dass unsere Willensimpulse untergetaucht sind in unseren übrigen Organismus. Wir holen also, indem wir aus dem Schlafe in den Wachzustand übergehen, unser Denken und Vorstellen aus unsern Sinnen zurück; und unser Wollen holen wir aus unserm übrigen Organismus zurück und vereinen das wieder. Und in dieser Verbindung des jetzt mehr im Organismus zentrierten Denkens, Fühlens und Wollens besteht unser alltägliches Seelenleben.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 23 ] 우리가 잠의 삶에서 깨어남을 통해 감각들로부터 표상과 사유를, 나머지 유기체로부터 의지를 끌어올림으로써 일상적 각성 상태로 나아가듯이 — 제가 말씀드린 것은 오직 이해를 돕기 위한 것이지 다른 의도가 아닙니다 — 우리는 일상적 표상과 사유, 그리고 호감과 반감의 영향 아래 있는 의지보다 더 깊이 자리 잡고 있는 무언가를 다시금 우리 자신으로부터 끌어낼 수 있습니다. 곧 우리가 사물들을 향해 올라가 그 안에서 작업할 때 계발하는 일상적 표상과 사유로부터 끌어내고, 다른 한편으로는 호감과 반감에 뿌리를 둔 우리의 일상적 의지 속에 더 깊이 잠겨 있는 무언가를 끌어낼 수 있습니다.",
+      "de": "[ 23 ] So wie wir aufrücken — und dasjenige, was ich gesagt habe, sollte nur zur Verdeutlichung dienen, nicht zu irgendetwas anderem — so wie wir aufrücken vom Schlafesleben durch das Erwachen zu dem gewöhnlichen Wachzustand, indem wir aus den Sinnen herausheben unser Vorstellen und Denken und aus unserem übrigen Organismus unser Wollen, so können wir etwas, was tiefer sitzt, als das gewöhnliche, alltägliche Vorstellen und Denken und als das unter dem Einflusse von Sympathie und Antipathie stehende Wollen, so können wir solch ein tiefer in uns Sitzendes wiederum aus uns herausholen aus dem gewöhnlichen Vorstellen und Denken wie wir es entwickeln, wenn wir zu den Dingen uns erheben und innerhalb ihrer arbeiten, und andererseits etwas herausholen, was tiefer in uns eintaucht in unserem alltäglichen, in Sympathie und Antipathie wurzelnden Wollen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 24 ] 첫 번째 것은 이른바 명상 — 표현은 중요하지 않습니다 — 속에서 자기 안의 사유를 아주 특정한 방식으로 다룸으로써 도달합니다. 이를 통해 우리는 단지 다른 사유에 도달할 뿐만 아니라, 사물들의 형상만을 주는 일상적 사유로부터 살아 있고 실재적인 사유로 넘어가는 이행을 찾게 되며, 이 사유는 — 우리가 보게 되듯이 — 우리를 각성 삶 동안 우리를 둘러싸고 있는 세계와는 실제로 다른 세계 안으로 이끌어 줍니다. 이때 사유와 표상은 특정한 방식으로 다루어져야 합니다.",
+      "de": "[ 24 ] Das Erstere erreicht man, indem man in der sogenannten Meditation — auf Ausdrücke kommt es nicht an — in der sogenannten Meditation das Denken in sich in einer ganz bestimmten Weise behandelt. Dadurch gelangt man nicht nur zu einem anderen Denken, sondern dadurch findet man den Übergang von dem gewöhnlichen Denken, das nur Bilder gibt von Dingen, zu einem lebendigen, realen Denken, das — wie wir sehen werden — uns wirklich in eine andere Welt hineinführt als diejenige ist, die uns während des wachen Lebens umgibt. Dabei muss das Denken und Vorstellen in einer gewissen Weise behandelt werden.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 25 ] 존경하는 청중 여러분, 여러분 모두가 아시듯이 일상적 사유와 표상은 특정한 감각 느낌들과 지각들을 거듭거듭 의지적으로 자기 앞에 불러옴으로써 삶을 위해 단련되고 굳건해집니다. 우리는 교육과 수업에서 반복되는 인상들과 반복적인 수용을 통해 올바른 방식으로 사유를 예리하게 하는 데 얼마나 많은 것이 달려 있는지 알고 있습니다. 일상적 각성 삶을 위해 그렇게 이루어지는 일이, 관조하는 의식의 깨어남을 위해서는 더 높은 단계에서 실행됩니다. 다만 거기서는 우리가 사유에 도달하기 위해 감각 현상들과 감각 지각들을 다루는 것과 똑같은 방식으로 표상과 사유 자체를 다룹니다. 그리고 이는 삶에서 평소 그러하듯 감각 지각에 주의를 기울이는 대신, 자신에게 특히 적합하다고 판단했거나 이런 일에 경험이 있는 이의 조언을 받아 선택한 특정한 표상 내용에 주의를 기울이고 거듭거듭 새롭게 기울임으로써, 곧 특정한 표상 내용으로 거듭 되돌아옴으로써 이루어집니다.",
+      "de": "[ 25 ] Sie alle wissen, sehr verehrte Anwesende, dass das gewöhnliche Denken und Vorstellen sich dadurch für das Leben erhärtet und festigt, dass es gewisse Sinnesempfindungen, gewisse Wahrnehmungen immer wieder und wiederum wollentlich sich vorführt. Wir wissen, wie viel in Unterricht und Erziehung darauf beruht, dass wir in der rechten Weise das Denken schärfen an wiederholten Eindrücken, an wiederholtem Aufnehmen desjenigen — was so für das gewöhnliche Wachleben geschieht, das wird auf einer höheren Stufe ausgeführt für das Erwachen des schauenden Bewusstseins. Nur verfahren wir da mit dem Vorstellen, mit dem Denken selber so, wie wir, um zum Denken zu kommen, mit den Sinneserscheinungen, mit den Sinneswahrnehmungen verfahren. Und das geschieht dadurch, dass man, statt wie sonst im Leben, die Aufmerksamkeit auf Sinneswahrnehmungen zu richten, die Aufmerksamkeit richtet und immer wiederum von Neuem richtet auf einen gewissen Vorstellungsinhalt, den man besonders geeignet gefunden hat für sich, oder durch jemand, der in solchen Dingen Erfahrung hat, sich hat raten lassen — dass man auf einen gewissen Vorstellungsinhalt immer wieder zurückkommt.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 26 ] 존경하는 청중 여러분, 이 되돌아옴은 종종 매우 불편합니다. 왜냐하면 이 되돌아옴이 하루 중 많은 시간을 차지하는 것은 아니지만, 거듭거듭 반복되어야 하기 때문입니다. 인간이 강렬한 내적 표상 생활 속에서 날마다 똑같은 특정 표상 내용으로 거듭거듭 되돌아올 때 — 그것은 종종 여러 해 동안 지속됩니다 — 그러한 표상 내용으로 되돌아옴으로써 이 표상과 사유 힘들이 마침내 정신연구를 위해 반드시 일어나야 할 일이 실제로 일어날 정도로 예리해집니다.",
+      "de": "[ 26 ] Dieses Zurückkommen ist allerdings, sehr verehrte Anwesende, oftmals recht unbequem, denn dieses Zurückkommen nimmt allerdings nicht viel Zeit während des Tages in Anspruch, braucht nicht viel Zeit eines Tages in Anspruch zu nehmen, aber es muss immer wieder und wiederum wiederholt werden. Wenn immer wieder und wiederum derselbe bestimmte Vorstellungsinhalt, zu dem Tag für Tag in intensivem innerem Vorstellungsleben der Mensch zurückkehrt — das dauert oftmals jahrelang —, bis durch das Zurückkehren zu einem solchen Vorstellungsinhalt dieses Vorstellen, diese Denkkräfte so geschärft sind, dass wirklich das eintritt, was eintreten muss zur Geistesforschung.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그런데 그때 일어나는 일은 제가 이미 말씀드렸듯이 단지 사유의 더 높은 계발이나 발달에 그치는 것이 아니라, 사유의 완전한 변모가 되며, 그것에 비하면 일상적 사유는 말하자면 죽은 것처럼 보입니다. 그리고 인간 본성 안에서 다음과 같이 말할 수 있는 일이 일어납니다. 인간은 여기서는 개략적으로만 서술한 자신의 이 노력들의 결과로서 이제 자기 안에 객관적으로 있는 무언가, 사유처럼 주관적인 것이 아니라 마치 우리 눈이 우리 안에 객관적으로 있듯이 우리 안에 객관적으로 있는 무언가로 자신이 내적으로 관통되어 있음을 느낍니다. 그리고 우리의 육체적 눈이 우리에게 감각적 지각을 매개해 주듯이, 우리가 거듭된 명상적 노력을 통해 일상적 사유로부터 말하자면 떼어 내고 끌어낸 그것은 우리에게 정신적 지각을 매개해 줍니다. 이처럼 우리가 감각적 지각과 감각 생활로부터 일상적 사유 의식을 획득하듯이, 우리는 이 일상적 사유로부터 관조하는 의식을 깨우는 것입니다.",
+      "de": "[ 27 ] Was aber dann eintritt, das ist, wie ich schon gesagt habe, dann nicht bloß eine höhere Ausbildung des Denkens, eine höhere Entwicklung des Denkens, sondern das wird eine völlige Umgestaltung des Denkens, wird etwas, dem gegenüber das gewöhnliche Denken, ich möchte sagen wie tot erscheint. Und es tritt etwas ein in der menschlichen Natur, von dem wir sagen können: Der Mensch fühlt sich jetzt innerlich durchdrungen von etwas als Ergebnis dieser seiner hier nur skizzenhaft beschriebenen Anstrengungen, der Mensch fühlt sich von etwas durchdrungen, was nun objektiv in ihm ist, nicht so subjektiv, wie das Denken, sondern was objektiv in ihm ist, so wie unser Auge objektiv in uns ist. Und wie unser Auge, unser leibliches Auge, uns ein sinnliches Wahrnehmen vermittelt, so vermittelt uns eine geistige Wahrnehmung dasjenige, was wir gewissermaßen losgelöst, herausgeholt haben durch immer wiederholte, meditative Anstrengungen aus unserem gewöhnlichen Denken; so erwecken wir aus diesem gewöhnlichen Denken das schauende Bewusstsein, wie wir das gewöhnliche denkende Bewusstsein aus der sinnlichen Wahrnehmung heraus erwerben, aus dem Sinnenleben heraus erwerben.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 28 ] 이제 이러한 방식으로 우리는 우리 안에 살아 있는 사유가, 마치 꿈의 삶이 [일상적인 깨어 있는 표상 생활]로 변모하듯이 실제로 변모할 수 있음을 인식하는 법을 배웁니다.",
+      "de": "[ 28 ] Nun lernt man erkennen auf diese Weise, wie das Denken, so wie es in uns lebt, in der Tat so umgestaltet werden kann, wie das Traumleben umgestaltet wird zu dem [gewöhnlichen wachen Vorstellungsleben].",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 29 ] 오늘날 이러한 표상들에 아직 익숙하지 않은 사람들은, 표상 생활의 이러한 계발을 말할 때 인간이 온갖 자기기만이나 암시에 빠질 수 있고, 깨어난 의식처럼 나타나는 이 표상 생활의 계발이 단순한 환영이나 환각에 불과할지도 모른다고 생각하는 것도 이해할 만합니다. 저는 그런 생각에 이를 수 있음이 이해할 만하다고 말씀드립니다. 그러나 그것은 바로 — 오늘날 아직 자연스러운 일이지만 — 제 저서 «어떻게 고차 세계의 인식을 얻는가?»에서 읽으실 수 있는 모든 예방 조치들, 곧 정신연구자가 이러한 관조하는 의식으로 나아가기 위해 스스로에게 부과하는 예방 조치들을 알지 못한다는 사실을 보여 줄 뿐입니다. 그 예방 조치들은 모두 다가올 수 있는 모든 종류의 암시를 조사하여 배제할 수 있게 하는 데 목적을 둡니다. 마찬가지로 환각이나 환영에 이를 수 있는 모든 가능성도 엄격히 배제되는데, 바로 그러한 것들로 이어질 수 있는 길들을 정확히 알기 때문입니다. 그리고 사람들은 그 길들을 아주 잘 알게 되며, 그러한 것들을 아주 쉽게 피하는 법을 배웁니다. 왜냐하면 제가 여기서 개략적으로 제시하려는 길은 환각적이고 환영적인 삶으로 이끄는 것이 아니라, 오히려 단순한 환영과 환상을 모두 몰아내기에 적합한 바로 그 힘들의 계발로 이끌기 때문입니다. 그러한 빗나간 길로 이끄는 모든 힘들을 말하자면 올바르고 긍정적인 방식으로 돌려놓는 데서 바로 정신연구의 길의 고유한 특징이 드러납니다.",
+      "de": "[ 29 ] Menschen, die mit diesen Vorstellungen heute noch wenig bekannt sind, die werden begreiflicherweise finden, dass der Mensch, indem er von einem solchen Entwickeln des Vorstellungslebens spricht, in allerlei Selbsttäuschungen befangen sein kann, in Suggestionen befangen sein kann, dass er sich Selbsttäuschungen hingibt, vielleicht auch, dass dieses, was da als eine Entwicklung des Vorstellungslebens wie ein erwachtes Bewusstsein auftritt, bloß auf irgendwelchen Visionen oder Halluzinationen beruht. Ich sage: begreiflicherweise kann man zu solchen Gedanken kommen. Allein man zeigt eben dadurch, was ja heute noch natürlich ist, dass man all die Vorsichtsmaßregeln, von denen Sie lesen können in meinem Buche «Wie erlangt man Erkenntnisse der höheren Welten?» nicht kennt, welche der Geistesforscher sich selber vorschreibt, um zu einem solchen schauenden Bewusstsein vorzudringen, und die alle dahin gehen, dass jede Art von Suggestion, die da kommen kann, untersucht wird, damit sie ausgeschlossen werden kann. Ebenso wie jede Möglichkeit zu irgendetwas von einer Halluzination oder von einer Vision zu kommen, streng ausgeschlossen wird, weil man gerade die Wege kennt, die zu solchen Dingen führen können. Und die lernt man sehr gut kennen. Und man lernt diese Dinge sehr leicht vermeiden; denn der Weg, den ich hier skizzieren will, führt nicht in das Halluzinatorische, in das visionäre Leben hinein, sondern zur Entwicklung gerade derjenigen Kräfte, die geeignet sind, alles bloß Visionäre, alles Phantastische zu vertreiben. Gerade in der richtigen, positiven Weise, wie man gewissermaßen alle die Kräfte abbiegt, welche zu solchen Abwegen führen, zeigt das Charakteristische des geistesforscherischen Weges.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이제 또 혹자는 이렇게 말할 수도 있습니다. '그렇다면 정신연구자는 자신의 [관조하는] 의식이 깨어났을 때, 자신이 뇌에 매여 있고 일상에서 뇌를 도구로 삼아 발달하는 일상적 표상 생활의 특별한, 아마도 [더 높은] 계발에 불과한 것, 여전히 뇌에 매여 있는 무언가를 자기 안에 계발한 것이 아니라는 사실을 어떻게 아는가?'",
+      "de": "[ 30 ] Nun könnte man ja auch vielleicht sagen: Ja, aber woher weiß denn der Geistesforscher, dass er, wenn sein [schauendes] Bewusstsein erwacht ist, nicht einfach darinnen eine besondere, vielleicht [höhere], aber nur besondere Ausbildung des gewöhnlichen Vorstellungslebens, das an das Gehirn gebunden ist, und durch das Gehirn als seinem Werkzeug sich im Alltag entwickelt —, dass er nicht etwas, was nur im [höheren] Sinne zwar ausgebildet ist, aber doch an das Gehirn gebunden ist, in sich entwickelt hat?",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 31 ] 존경하는 청중 여러분, 그가 그것을 아는 이유는 다음과 같습니다. 평소에는 없다가 이제 마치 우리 눈이 객관적으로 우리 안에 자리 잡고 있듯이 정신-영혼적인 것으로 우리 안에 자리 잡은, 제가 객관적 표상 기관이라 부른 것을 실제로 형성하는 그 순간에, 그는 이 기관을 통해 자신이 깨어나 나온 일상적 생각들이 곁에서 어떻게 [생겨나며] 그것들이 뇌라는 도구에 어떻게 매여 있는지를 동시에 관찰할 수 있기 때문입니다. 어떤 일 안에 들어앉아 있을 때에는 그것을 결코 꿰뚫어 볼 수 없습니다. 그 가장 좋은 예가 바로 우리 눈 자체입니다. 눈은 모든 것을 보고 다른 것들을 판단하도록 우리에게 매개해 주지만, 자기 자신은 보지 못합니다. 마찬가지로 뇌에 매여 있는 일상적 표상 역시 자기 자신 안에 서 있는 한 자신을 판단할 수 없습니다. 그러나 인간이 이 일상적 사유 밖으로 나와 이제 이 일상적 사유를 바깥에서 바라보는 데 도달하면, 일상적 표상은 바로 그 고유한 성격 속에서, 그리고 탄생에서 죽음에 이르는 일상적 물리적 지상 생애에서 뇌에 매여 있다는 사실 속에서 인식됩니다.",
+      "de": "[ 31 ] Das weiß er dadurch, sehr verehrte Anwesende, dass er in dem Augenblicke, wo er wirklich zu der Bildung desjenigen, was ich objektives Vorstellungsorgan genannt habe, das sonst nicht da ist, und das nun als GeistigSeelisches in uns sitzt, wie sonst objektiv unser Auge in uns sitzt, dass er durch dieses Organ gleichzeitig beobachtet, beobachten kann wie die gewöhnlichen Gedanken, aus denen er erwacht ist, nebenher [entstehen], und wie diese gebunden sind an das Werkzeug des Gehirnes. Wenn man in einer Sache drinnen steht, kann man sie ja gar nicht durchschauen. Das beste Beispiel dafür ist unser Auge selbst. Das Auge sieht alles und kann anderes zur Beurteilung uns vermitteln; aber es sieht nicht sich selber. Ebenso kann das gewöhnliche Vorstellen, das an das Gehirn gebunden ist, solange es in sich selbst steht, nicht sich beurteilen. Aber es wird gerade in seiner Eigenart erkannt, und wird gerade in seiner Gebundenheit an das Gehirn in dem gewöhnlichen physischen Erdenleben von der Geburt bis zum Tode erkannt, wenn der Mensch dahin gelangt ist, dass er herausgetreten ist aus diesem gewöhnlichen Denken und dieses gewöhnliche Denken nunmehr von außen anschaut.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 32 ] 존경하는 청중 여러분, 인간이 이러한 방식으로 도달하는 것은 여러 면에서 엄청난 충격, 영혼 깊숙이 파고드는 체험이며, 그 체험을 겪는 사람을 두 가지 방식으로 뒤흔들 수 있는 체험입니다. 첫째로, 이 관조하는 의식이 실제로 나타나면 마치 깨어났을 때 꿈이 더 이상 거기에 없듯이 감각 세계가 더 이상 거기에 없기 때문입니다. 그로 인해 관조하는 의식 동안에는 평소 감각 세계에서 우리 주위에 있는 모든 것이 직접 우리 주위에 있지 않게 되며, 말하자면 발밑에서 땅이 꺼져 허공에 떠 있는 것과 같다고 할 수 있습니다. 온 감각 세계가 꺼지듯 사라지고 우리 안에 새로운 기관이 깨어나는 그러한 체험에 사람들은 먼저 익숙해져야 합니다.",
+      "de": "[ 32 ] In mehrfacher Hinsicht, sehr verehrte Anwesende, ist dasjenige, zu dem der Mensch auf diese Art gelangt, eine außerordentliche Erschütterung, ein tief in die Seele eingreifendes Erlebnis, ein Erlebnis, welches in zweifacher Weise seinen Träger erschüttern kann — erstens dadurch, dass, indem dieses schauende Bewusstsein wirklich auftritt, die Sinneswelt nicht mehr da ist, geradeso, wie der Traum nicht mehr da ist, wenn man erwacht ist; dadurch aber ist ja das alles während des schauenden Bewusstseins nicht unmittelbar um uns, was sonst in der Sinneswelt um uns ist; und man könnte sagen: es ist, wie wenn uns der Boden unter den Füßen entzogen würde und wir in der Luft schweben würden. Man muss sich an solche Erlebnisse erst gewöhnen, wenn uns die ganze sinnliche Welt wie erlischt und ein neues Organ in uns erwacht.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 33 ] 그러나 이 체험은 또 다른 점에서도 충격적으로 드러납니다. 이 체험을 통해 우리는 분명 관조하는 의식으로 이끌리지만, 이 관조하는 의식이 인간 자신에게로 되돌아볼 때 — 그리고 이 관조하는 의식에 주어지는 첫 번째 대상은 바로 인간 자신입니다 — 이 관조하는 의식은 아주 특별한 방식으로, 저는 이 표현을 가장 본래적인 의미로 써도 좋을 텐데, 일종의 놀람(공포)을 겪게 됩니다. 그러므로 앞서 언급한 책들의 취지에 따라 주의를 기울이는 사람은 이 정신연구의 길 위에서 일방적으로 이 관조하는 의식만 계발하도록 이끌려서는 안 되며, 관조하는 의식으로부터 자기 자신을 바라봄으로써 생겨날 수 있는 그 섬뜩함에서 즉각 공포를 덜어 주는 다른 영혼 체험들, 이른바 연습들이 나란히 병행되어야 합니다. 이 관조하는 의식은 처음에는 아주 자연스럽게 인간 자신에게로 향합니다. 그러나 그것이 일상적 각성 의식 속에 있는 그대로의 인간에게 단순히 향하게 된다면, 이 관조하는 의식에는 눈부심, 곧 이 관조하는 의식에 정신적 고통을 안겨 줄 눈부심에 비유할 수 있는 무언가가 생겨날 것입니다.",
+      "de": "[ 33 ] Aber noch durch etwas anderes zeigt sich das Erlebnis als erschütternd; und das ist: durch dieses Erlebnis werden wir allerdings zum schauenden Bewusstsein geführt. Aber dieses schauende Bewusstsein, das wird ganz besonders, möchte ich sagen — und ich darf diesen Ausdruck im ganz eigentlichsten Sinne gebrauchen — in einer gewissen Art erschreckt, wenn dieses schauende Bewusstsein auf den Menschen selbst zurückblickt; und das erste Objekt, das diesem schauenden Bewusstsein gegeben wird, ist der Mensch selbst. Daher muss es auch so geschehen, dass derjenige, welcher aufmerksam gemacht wird im Sinne der erwähnten Bücher, auf diesem geistesforscherischen Weg nicht einseitig dazu geführt wird, dieses schauende Bewusstsein zu entwickeln, sondern dass andere Seelenerlebnisse, sogenannte Übungen, parallel gehen, welche das Schreckhafte, das eintreten würde dadurch, dass man sich nun selber beschaut von dem schauenden Bewusstsein aus, welches dieses Schreckhafte sogleich einem nimmt den Schrecken. Dieses schauende Bewusstsein ist zunächst ganz naturgemäß auf den Menschen selbst hingelenkt. Würde es aber auf den Menschen, so wie er ist in dem gewöhnlichen wachen Bewusstsein, einfach hingelenkt werden, dann würde etwas entstehen für dieses schauende Bewusstsein, das sich vergleichen lässt wie mit einer Blendung, einer Blendung, die diesem schauenden Bewusstsein geistig Schmerz bereiten würde.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 34 ] 왜 그렇습니까? 존경하는 청중 여러분, 이 관조하는 의식에 눈부신 인상, 지나치게 번쩍이는 인상을 주는 것은 바로 우리의 일상적 인간 삶에서 — 이 일상적 인간 삶에서는 반드시 그래야 하듯이 — 우리를 삶 속에 세워 놓는 호감과 반감으로부터 솟아나는 충동들이기 때문입니다. 만약 미리 대비하지 않았다면, 관조하는 의식이 이 일상적인 호감과 반감을 바라보는 것은 마치 눈이 눈부신 태양에 직접 노출되는 것과 같을 것입니다. 그러므로 관조하는 의식을 깨우는 연습들과 나란히 특정한 연습들이 병행되어야 합니다. 그리고 이 연습들은 인간이 관조하는 의식을 전개하는 그 순간에 일상생활에서 출렁이는 호감과 반감 속에 살아 있는 모든 것을 가라앉힐 수 있는 처지에 놓이도록 하는 데 있습니다. 표상이나 사유의 계발에서는 사유력·표상력을 가능한 한 강렬하게 형성하여 일상적 사유로부터 끌어내고 일상적 사유로부터 깨워 내는 것이 중요하다면, 다른 한편으로는 언급한 책들에 자세히 서술되어 있는 영혼 연습들 — 일상생활에 결코 [방해가 되지 않는] 연습들 — 을 행하는 것이 중요합니다. 방해가 된다면 큰 해악이 될 것입니다. 그러면 정신연구자 대신 삶에서 쓸모없는 온갖 인간들이 세상에 내놓아질 것이기 때문입니다. 삶에서 우리는 우리의 호감과 반감을 필요로 합니다. 일상생활에서 호감과 반감을 쫓아내어 물고기 같은 성질로 만들어 버리고, 그저 물고기 같은 성질로만 삶을 살아가려는 사람들은 올바른 정신연구자가 아닙니다. 따라서 비자발적으로 호감과 반감을 억누르는 데 이르러서는 안 되며, 인간이 정신적 세계를 들여다보고자 하는 특정한 순간들 동안 전체 호감과 반감의 삶을 가라앉혀 정지시킬 수 있는 처지에 스스로를 둘 수 있게 되어야 합니다. 그리하여 평소 삶에서 의지로서 늘 호감과 반감의 물결 위를 질주하는 것이 호감과 반감으로부터 완전히 떼어 내어지고 분리되도록 하는 것입니다.",
+      "de": "[ 34 ] Warum dieses? Aus dem Grunde, sehr verehrte Anwesende, weil ein blendender Eindruck, ein überglänzender Eindruck für dieses schauende Bewusstsein diejenigen Impulse in unserem gewöhnlichen Menschenleben sind, die so, wie sie sein müssen in diesem gewöhnlichen Menschenleben, aus Sympathien und Antipathien, die uns in das Leben hineinstellen, entspringen. Der Hinblick des schauenden Bewusstseins auf diese gewöhnlichen Sympathien und Antipathien gestaltete sich so, wenn dem nicht vorgesorgt wäre, wie wenn das Auge unmittelbar der blendenden Sonne ausgesetzt würde. Daher müssen gewisse Übungen parallel gehen den anderen, welche das schauende Bewusstsein erwecken. Und diese Übungen bestehen darinnen, dass der Mensch in die Lage versetzt wird, in dem Momente, wo er das schauende Bewusstsein entfaltet, abdämpfen zu können alles dasjenige, was im gewöhnlichen Leben in den auf- und abwogenden Sympathien und Antipathien lebt. Wie es bei der Entwicklung des Vorstellens oder Denkens darauf ankommt, dass wir möglichst intensiv die Denk- oder Vorstellungskraft gestalten und dadurch sie herausholen aus dem gewöhnlichen Denken, sie aufweckend machen aus dem gewöhnlichen Denken, handelt es sich auf der andern Seite darum, dass wir solche Seelenübungen, die wiederum in den genannten Büchern im Einzelnen beschrieben sind, machen, welche in keiner Weise für das gewöhnliche Leben [störend sind]. Das wäre von großem Übel, denn dadurch würden ins Leben hineingestellt statt Geistesforschern allerlei im Leben unbrauchbare Menschen; im Leben brauchen wir unsere Sympathien und Antipathien. Menschen, welche zu Fischnaturen gemacht würden dadurch, dass ihnen die Sympathien und Antipathien im gewöhnlichen Leben ausgetrieben würden, und sie wie so rechte Fischnaturen nur durch das Leben gehen wollten, die wären nicht die rechten Geistesforscher —, also nicht zu einem im Unwillkürlichen lebenden Abdämpfen der Sympathie und Antipathie darf es kommen, sondern dazu, dass der Mensch für gewisse Momente, wo er in die geistige Welt hineinblicken will, in die Lage sich versetzen kann, das ganze Sympathieund Antipathieleben abzudämpfen, es zum Stillstand zu bringen, sodass dasjenige, was sonst als Wille im Leben immer dahinschießt auf den Wellen der Sympathie und der Antipathie, dass das ganz und gar herausgerissen, herausgelöst wird aus den Sympathien und Antipathien.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 35 ] 그리고 앞에서 서술한 방식으로 명상을 통해 표상과 사유의 삶이 끌어내어지고 깨어남에 이르듯이, 평소 의지 속에 살아 있지만 오직 우리 육체 유기체를 통해서만 발달할 수 있는 호감과 반감의 삶 안에 갇혀 있던 것이 이제 새로운 방식으로 이 관조하는 의식 앞에 세워집니다. 이제 우리는 평소 우리의 의지 충동들 속에 살아 있는 것을 이 육체 유기체로부터 떼어 내는 것입니다.",
+      "de": "[ 35 ] Und wie auf die vorhin beschriebene Weise durch die Meditation herausgeholt wird, zum Erwachen gebracht wird das Vorstellungs- und Denkleben, so wird in einer neuen Weise vor dieses schauende Bewusstsein hingestellt dasjenige, was sonst im Wollen lebt, aber eingeschlossen ist in das Sympathie- und Antipathieleben, welches sich nur durch unseren leiblichen Organismus entwickeln kann. Von diesem leiblichen Organismus reißen wir jetzt aber los dasjenige, was sonst in unseren Willensimpulsen lebt.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 36 ] 그러면 우리는 우선 특별한 종류의 인간 자기 인식에 도달합니다. 괴테의 표현을 빌려 진정한 의미에서 '정신적 눈'이라 부를 수 있는 것, 곧 관조하는 의식이 이제 호감과 반감으로부터, 그리하여 육체 생활로부터 떼어 내어지고 분리된 그것을 향해 나아갈 수 있습니다. 그리고 이제 인간 안에서 태어나는 것은 더 높은 인간에 대한 단순한 추상적 관념이나 인간 안의 정신적 인간에 대한 단순한 추상적 이상이 아니라, 실제적인 정신적 감각 기관들을 지니고 새로운 세계가 주어진 실재적인 정신적 인간입니다. 그런데 무엇을 통해 새로운 세계가 주어집니까? 인간이 정신연구자로서 제가 서술한 이러한 발달을 거침으로써 일어나는 일은 대략 다음과 같은 비유로 생생하게 설명할 수 있습니다.",
+      "de": "[ 36 ] Dann haben wir zunächst eine besondere Art von Selbsterkenntnis des Menschen. Dasjenige, was nun in wirklichem Sinne, um diesen Goethe’schen Ausdruck zu gebrauchen, ein «geistiges Auge» genannt werden kann, das schauende Bewusstsein, das kann sich hinrichten auf dasjenige, was aus den Sympathien und Antipathien, und dadurch aus dem Leibesleben herausgerissen ist, herausgelöst ist. Und geboren ist im Menschen nun nicht bloß die abstrakte Idee eines höheren Menschen, nicht bloß das abstrakte Ideal eines geistigen Menschen im Menschen, sondern ein realer geistiger Mensch mit wirklichen geistigen Sinnesorganen, dem eine neue Welt gegeben ist; und wodurch [ist] eine neue Welt gegeben? Dasjenige, was nun eintritt dadurch, dass der Mensch als Geistesforscher solche Entwicklung, wie ich sie beschrieben habe, durchmacht, das lässt sich in folgender Weise etwa durch einen Vergleich veranschaulichen.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 37 ] 보십시오, 존경하는 청중 여러분, 우리는 삶 속에서 한 장소에서 다른 장소로 걸어갈 수 있습니다. 우리는 근육의 힘을 쓰고, 적절한 방향을 잡기 위해 눈을 좌우와 앞쪽으로 돌리는 등등, 요컨대 우리를 한 걸음 한 걸음 앞으로 나아가게 하는 것은 우리의 직접적인 유기체와 연결되어 있습니다. 그러나 우리는 마차에 올라타고 달릴 수도 있습니다. 그러면 우리의 일상적 유기체는 쉬고 있지만 우리는 여전히 앞으로 나아가며 길을 갑니다. 그리고 어쩌면 우리가 직접 마차를 몰면서, 평소 필요한 활동에 또 다른 활동을 덧붙임으로써 평소와는 전혀 다른 방식으로 방향을 잡습니다.",
+      "de": "[ 37 ] Sehen Sie, sehr verehrte Anwesende, wir können im Leben gehen von einem Orte zum andern; wir strengen unsere Muskelkräfte an, wir bahnen uns unseren Weg dadurch, dass wir unsere Augen links und rechts und nach vorwärts richten, um die entsprechende Orientierung zu haben, und so weiter, kurz dasjenige, was uns Schritt für Schritt vorwärtsbringt, das hängt zusammen mit unserem unmittelbaren Organismus. Wir können aber auch uns in eine Kutsche setzen und fahren; dann ruht unser gewöhnlicher Organismus, und wir kommen doch vorwärts, wir legen doch unsern Weg zurück. Und indem wir vielleicht die Kutsche selber lenken, orientieren wir uns in einer ganz anderen Weise, als wir uns sonst orientiert hätten, indem wir zu der uns sonst notwendigen Tätigkeit noch eine andere hinzufügen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 38 ] 이제 우리는 방금 서술한 것과 같은 정신적 힘들을 우리 안에 계발함으로써, 실제로 우리가 타고 달리는 수레에 비유할 수 있는 무언가를 정신적으로 우리 자신에게 만들어 낸 것입니다. 우리의 일상적 사유는 마치 우리가 수레 안에 앉아 있듯이 자기 자신 안에 닫혀 있으며, 우리는 일상적 사유를 그렇게 지니고 있습니다. 그러나 이 사유는 결국 관조하는 의식이 전개하는 바에 의해 완전히 뒤흔들립니다. 그리고 우리가 평소 삶에서 호감과 반감 속에 전개하는 일상적 의지 생활은, 우리가 발을 애쓰지 않아도 수레가 우리를 계속 실어 나르듯이 계속 맥동하며 나아갑니다.",
+      "de": "[ 38 ] Wir haben nun, indem wir solche geistigen Kräfte in uns entwickeln, wie die geschilderten, in der Tat uns geistig etwas anerschaffen, welches sich vergleichen lässt mit einem Wagen, in dem wir fahren. Unser gewöhnliches Denken ist in sich selber beschlossen, wie wir in dem Wagen drinnen sitzen, so haben wir unser gewöhnliches Denken: aber dieses Denken ist am Schlusse völlig erschüttert [von dem, was] das schauende Bewusstsein entfaltet. Und unser gewöhnliches Willensleben, das wir sonst im Leben entfalten in Sympathie und Antipathie, das pulsiert weiter fort, wie uns der Wagen weiterträgt, ohne dass wir unsere Füße anstrengen.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 39 ] 우리는 이제 우리를 세계 너머로 실어 나르는 두 번째 인간을 지니게 됩니다. 그리고 이 두 번째 인간 안에 첫 번째 인간이 남아 있습니다. 사유와 의지가 전개되되, 마치 자신이 타고 달리는 수레 안의 사람처럼 어떤 면에서는 자기 자신 안에서 고요에 이른 상태로 전개됩니다.",
+      "de": "[ 39 ] Wir haben einen zweiten Menschen, der uns nun durch die Welt trägt. Und innerhalb dieses zweiten Menschen ist der erste geblieben. Es entwickelt sich das Denken, das Wollen, aber so, dass [es] in einer gewissen Weise in sich selber zur Ruhe gekommen ist, wie der Mensch innerhalb des Wagens, in dem er fährt.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 40 ] 이제 오늘 우리의 주제를 위해 중요한 본질적인 점은, 의지가 호감과 반감의 물결 위를 흐르는 것으로부터 떼어 내어지고 분리될 때, 이 의지가 실제로 분리되어 관조하는 의식에 의해 관찰되면 결코 추상적인 현상으로 나타나지 않고, 존경하는 청중 여러분, 이 의지가 우리 육체가 어떤 특정한 방식으로 결합되어 있는 실제적인 정신적 세계 안에 우리가 편입되어 있음을 보여 준다는 사실입니다.",
+      "de": "[ 40 ] Das Wesentliche nun, worauf es ankommt für unser heutiges Thema, ist dieses, dass, indem der Wille losgerissen wird, losgelöst wird von dem Strömen auf den Wellen von Sympathie und Antipathie, da zeigt sich dieser Wille nicht als eine abstrakte Erscheinung, wenn er wirklich losgelöst wird und beobachtet wird von dem schauenden Bewusstsein, dann, sehr verehrte Anwesende, dann zeigt sich dieser Wille so, dass er uns eingegliedert zeigt in eine wirkliche geistige Welt, mit der unser Leib verbunden ist in irgendeiner bestimmten Weise.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 41 ] 저는 여기서 다시금 — 오늘날 아직 낯선 이러한 표상들은 오직 비유적으로만 분명히 할 수 있으므로 — 제가 말씀드려야 할 바를 아주 직관적으로 만들기 위해 하나의 비유를 쓰고자 합니다.",
+      "de": "[ 41 ] Ich möchte hier wiederum, weil man ja solche Vorstellungen, die heute noch ungewohnt sind, nur vergleichsweise klarmachen kann, ich möchte hier wiederum einen Vergleich gebrauchen, um ganz anschaulich zu machen dasjenige, was ich zu sagen habe.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 42 ] 우리는 일상생활에서 잠듦과 깨어남의 리듬 안에 살고 있습니다. 이 리듬은 외부 물리적 세계의 리듬이기도 합니다. 우리의 내적인 잠듦과 깨어남의 리듬 사이에 실제로 어떤 연관이 있는지, 이것이 낮과 밤을 일으키는 세계의 힘들과 우리 유기체의 내적 친연성을 어떻게 모사하는지, 잠듦과 깨어남의 이 내적 리듬이 거대한 우주 자연 속의 낮과 밤의 교대와 실제로 어떻게 연결되어 있는지를 다 보여 드리려면 너무 길어질 것입니다. 우리는 내면에서 체험하며 이 낮과 밤의 리듬을 모사합니다. 우리는 잠듦과 깨어남 속에서 내적인 밤과 내적인 낮을 겪어 냅니다. 인간은 자신의 전체 내적 법칙성에 있어서 외부 세계의 리듬을 모사한 리듬 안에 서 있는 존재입니다. 그리고 인간이 물리적으로 자기 내면에서 체험하는 것 역시 전적으로 외부 물리적 세계 리듬의 모사입니다.",
+      "de": "[ 42 ] Wir leben im gewöhnlichen Leben in einem Rhythmus von Schlafen und Wachen darinnen eben. Dieser Rhythmus ist auch ein Rhythmus der äußeren physischen Welt. Es würde zu weit führen, zu zeigen, wie wirklich ein Zusammenhang ist zwischen unserem inneren Rhythmus von Schlafen und Wachen, wie dieser nachbildet eine innere Verwandtschaft unseres Organismus mit den Kräften der Welt, welche Tag und Nacht verursachen, wie dieser innere Rhythmus von Schlafen und Wachen wirklich zusammenhängt mit dem Wechsel in der großen kosmischen Natur von Tag und Nacht. Wir bilden nach, in uns erlebend nach, diesen Rhythmus von Tag und Nacht. Eine innere Nacht und einen inneren Tag machen wir durch im Schlafen und im Wachen. Der Mensch ist durchaus ein Wesen, das in seiner ganzen inneren Gesetzmäßigkeit ruht in einem Rhythmus, der dem äußeren Weltenrhythmus nachgebildet ist. Und was der Mensch auch physisch in seinem Inneren erlebt, ist durchaus ein Nachbild des äußeren physischen Weltenrhythmus.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이러한 일들은 외부 학문 역시 점점 더 많이 탐구하게 될 것이며, 그로써 미래에는 실생활에도 깊이 개입할 엄청나게 흥미로운 결과들을 밝혀낼 것이고, 근대 생활에 그토록 큰 실용적 진보를 가져다준 전기의 힘 등과는 전혀 다른 힘들을 발견하게 될 것입니다.",
+      "de": "[ 43 ] Solche Dinge wird auch die äußere Wissenschaft immer mehr und mehr erforschen und wird dadurch ungeheuer interessante Resultate zutage fördern, welche in der Zukunft auch tief eingreifen werden in das praktische Leben, [und wird] noch ganz andere Kräfte entdecken als die Kraft der Elektrizität und Ähnliches, die so große praktische Fortschritte in das neuere Leben hereingebracht haben.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 44 ] 그러나 탄생과 죽음 사이의 육체 안에서의 우리의 일상적 삶이 그 리듬에 있어서 낮과 밤의 리듬을 모사하듯이, 유기체에 매여 호감과 반감의 물결 위를 흘러가는 의지의 토대에 놓여 있는 우리 안의 의지는 우리가 일상적 의식에서는 전혀 알지 못하는 정신적 리듬, 정신적 세계의 리듬을 모사합니다. 그리하여 우리는 일상생활에서 잠듦과 깨어남의 일상적 리듬 안에 살고 있는 것과 똑같이 하나의 정신적 리듬 안에 살고 있음을 깨닫게 됩니다. 이 리듬은 다음과 같이 서술되어야 합니다. 마치 아침에 깨어남이 시작되듯이, 우리가 탄생을 통해 존재로 들어섬으로써 정신적-육체적 상태의 어떤 국면이 시작되어 우리의 온 지상 생애를 관통해 흐르다가, 빠르든 늦든 찾아오는 죽음과 함께 끝납니다. 그것은 우리가 잠듦이라 부르든 깨어남이라 부르든 상관없으며, 중요한 것은 거기서의 교대 관계입니다. 그러나 또한 우리가 오늘 일상적 의식을 통해 깨어날 때 오늘의 삶이 어제의 삶의 연속임을 알듯이, 우리는 의지의 더 깊은 힘들로 우리가 살아가는 이 리듬이 탄생에서 죽음에 이르는 우리의 삶 위로 펼쳐지면서, 먼저 우리의 이전 죽음과 현재의 탄생 혹은 수태 사이에 흘러간 삶에서 비롯되고, 더 거슬러 올라가 이전 지상 생애로 이어지며, 그렇게 계속된다는 것을 압니다. 그리고 우리가 죽음의 문을 통과할 때 이 삶의 리듬의 다른 국면, 곧 탄생과 죽음 사이의 국면보다 본질적으로 훨씬 더 오래 지속되는 국면, 순전히 정신적인 존재의 국면, 곧 우리의 죽음과 새로운 탄생, 새로운 물리적 지상 생애로의 진입 사이에 우리가 겪어 내는 존재로 들어간다는 것을 압니다.",
+      "de": "[ 44 ] Aber so, wie unser gewöhnliches Leben im physischen Leibe zwischen Geburt und Tod in seinem Rhythmus nachbildet den Rhythmus von Tag und Nacht, so bildet das Wollen in uns — das jenem Wollen zugrunde liegt, das an den Organismus gebunden ist und auf den Wellen von Sympathie und Antipathie dahinströmt —, dieses Wollen bildet nach einen geistigen Rhythmus, einen Rhythmus in der geistigen Welt, den wir im gewöhnlichen Bewusstsein gar nicht kennen. Und wir kommen darauf, dass wir in einem geistigen Rhythmus leben, genau ebenso, wie wir im gewöhnlichen Rhythmus von Schlafen und Wachen im gewöhnlichen Leben eben leben, welcher so beschrieben werden muss, dass wir sagen: Es beginnt, so, wie unser Aufwachen beginnt etwa am Morgen, es beginnt, indem wir durch die Geburt ins Dasein treten, ein gewisser Zustand in der geistig-leiblichen Verfassung, welcher abläuft durch unser ganzes Erdenleben durch, und mit dem Tode, der früher oder später eintritt, endet. Das ist so, wir könnten sagen wie das Schlafen oder Wachen, darauf kommt es nicht an, sondern es kommt auf das Wechselverhältnis dabei an. Aber wir merken auch, dass geradeso, wie wenn wir heute erwachen durch unser gewöhnliches Bewusstsein, es wissen, dass unser heutiges Leben die Fortsetzung des gestrigen Lebens ist, so wissen wir, dass der Rhythmus, in dem wir mit den tieferen Kräften unseres Willens drinnenleben, dass dieser Rhythmus, indem er sich erstreckt über unser Leben von der Geburt bis zum Tode, zunächst hervorgeht aus einem Leben, das erflossen ist zwischen einem früheren Sterben von uns und unserem jetzigen Geboren- oder Empfangenwerden, und weiter zurück geht zu einem früheren Erdenleben, und so weiter; und dass, indem wir durch die Pforte des Todes schreiten, wir eintreten in eine andere Phase dieses Lebensrhythmus, in eine Phase, die allerdings wesentlich länger dauert als die Phase zwischen Geburt und Tod, in eine Phase von einem rein geistigen Dasein, einem Dasein, das wir nun durchmachen zwischen, sagen wir unserem Tode und unserer neuen Geburt, einem neuen Eintritt in ein physisches Erdenleben.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 45 ] 그리고 일상적 의식이 수면 상태들로 나뉜 연속적인 나날들 속의 반복되는 삶의 리듬을 조망하듯이, 관조하는 의식은 — 처음에는 물론 놀랍게 느껴지겠지만 — 훨씬 더 광범위한 국면들 위로 펼쳐지는 리듬, 곧 우리 인간 영혼의 영원한 본질이 반복되는 지상 생애들과 죽음과 새로운 탄생 사이의 훨씬 더 긴 중간 상태들을 거쳐 흘러가는 리듬을 조망합니다. 그리고 의지를 신체성에 묶어 두는 호감과 반감의 얽매임에서 의지를 벗겨 냄으로써 그것이 드러납니다. 인간 영혼의 영원한 본질로서 반복되는 지상 생애들과 죽음과 탄생 사이의 다른 삶들을 관통해 펼쳐지는 것이 관조하는 의식 앞에 나타납니다. 관조하는 의식에게 그것은 밤에 의해 — 혹은 깨어 있음과 [거듭되는] 깨어 있음이 수면 상태들에 의해 — 나뉘는 낮과 거듭되는 새로운 낮 사이의 교대 리듬과 다른 종류의 리듬이 아닙니다.",
+      "de": "[ 45 ] Und so, wie das gewöhnliche Bewusstsein überschaut den Rhythmus des wiederholentlichen Lebens in den aufeinanderfolgenden Tagen, getrennt durch die Schlafzustände, so überschaut das schauende Bewusstsein etwas, was allerdings zunächst frappierend ist, einen über weiter ausgedehnte Phasen sich erstreckenden Rhythmus, in dem das ewige Wesen unserer Menschenseele abläuft, abläuft durch wiederholte Erdenleben, und viel längere Zwischenzuständen hindurch zwischen dem Tod und einer neuen Geburt. Und aufgedeckt wird, indem wir den Willen entkleiden seines Befangenseins in Sympathie und Antipathie, die ihn an die Körperlichkeit binden; es erscheint vor dem schauenden Bewusstsein dasjenige, was als ewiges Wesen der Menschenseele durch wiederholte Erdenleben und andere Leben zwischen Toden und Geburten sich erstreckt. Für das schauende Bewusstsein ist das kein Rhythmus anderer Art als der Rhythmus des Abwechselns zwischen dem Tag und immer wieder neuem Tag, die durch die Nächte — respektive im Wachen und [immer wieder] Wachen —, die durch die Schlafzustände geschieden sind.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 46 ] 이처럼 저는 정신연구가 어떻게 반복되는 지상 생애라는 관점에 도달하는지를 이해할 수 있도록 보여 드리고자 했습니다. 왜냐하면 우리가 [정신과학에서 반복되는 지상 생애에 대해] 말하는 것은 환상의 유희나 철학적으로 지어낸 무언가가 아니라, 하나의 직관, 곧 암시한 방식으로 실재로서 획득되는 실제적인 관조하는 의식에 근거한 것이기 때문입니다.",
+      "de": "[ 46 ] So versuchte ich Ihnen zu zeigen, wie man verstehen kann, wie die Geistesforschung kommt zu der Anschauung der wiederholten Erdenleben. Denn nicht ein Phantasiespiel, nicht irgendetwas philosophisch Ersonnenes ist dasjenige, was wir [von wiederholten Erdenleben in der Geisteswissenschaft] sprechen, sondern es ist etwas, was auf einer Anschauung beruht, allerdings auf dem wirklichen, schauenden Bewusstsein, das als Realität erworben wird auf die angedeutete Weise.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 47 ] 사람들이 일상적 의식이 관조하는 의식으로 깨어나는 것의 온전한 진리를 이해하게 될 때 비로소, 오늘날 아직 많은 이들에게 그토록 기괴하게 보이는 것 — 곧 반복되는 지상 생애의 관점 — 이 더 이상 기괴해 보이지 않게 될 것입니다. 오히려 존경하는 청중 여러분, 이 관점은 처음에는 이단처럼 여겨졌다가 나중에는 자명한 것이 된 인류의 수많은 정신적 성취들이 겪은 바로 그 운명을 겪게 될 것입니다. 갈릴레이와 코페르니쿠스 등이 발견한 것들만 떠올려 보시기 바랍니다.",
+      "de": "[ 47 ] Erst dann, wenn die Menschen begriffen haben werden die ganze Wahrheit des Erwachens des gewöhnlichen Bewusstseins zum schauenden Bewusstsein, wird ihnen dasjenige, was heute noch so grotesk für viele ist — die Anschauung von den wiederholten Erdenleben —, nicht mehr grotesk erscheinen; sondern es wird diese Anschauung das Schicksal erleben, sehr verehrte Anwesende, das viele geistige Errungenschaften der Menschheit erlebt haben, die zunächst wie Ketzereien aufgefasst worden sind, und die dann zu Selbstverständlichkeiten geworden sind. Ich erinnere nur an dasjenige, was Galilei, was Kopernikus und so weiter gefunden haben.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 48 ] 이제 관조하는 의식 앞에 열리는 반복되는 지상 생애들과 관련하여 인간 삶에 어떤 일이 연결되어 있는지를 조금 더 깊이 들여다보아야 합니다. 여기서 먼저 제가 이 도시의 이전 강연들에서도 이미 암시한 바 있는 한 가지에 주목하고자 합니다. 수많은 다른 것들과 마찬가지로 정당하게 주목해야 할 사항인데 — 정당하게라고 분명히 말할 수 있습니다. 왜냐하면 정신과학은 자연과학을 거부하는 것이 아니라 그 모든 성취를 경탄하기 때문입니다 — 그것은 근대 자연과학, 곧 생리학적·심리학적 연구가 정당하게 자부심을 갖는 성과, 곧 근대에 유전 문제와 관련하여 매우 중대하고 훌륭한 진보가 이루어졌다는 사실입니다. 오늘날 인간 삶에서 나타나는 많은 것들에 대해, 후손이 자신의 물리적 천성을 우회하여 자기 안에서 작용하는 특정한 특성들을 아주 멀리 떨어진 조상들에 이르기까지 선조들의 특성으로부터 유전을 통해 어떻게 지니게 되었는지를 말할 수 있습니다.",
+      "de": "[ 48 ] Nun handelt es sich darum, dass man etwas weiter hineinschaue in dasjenige, was für das menschliche Leben zusammenhängt mit den wiederholten Erdenleben, die sich auftun für das schauende Bewusstsein. Hier darf zunächst auf etwas aufmerksam gemacht werden, auf das ich ja auch in früheren Vorträgen, hier auch in dieser Stadt, schon hingedeutet habe, es darf auf etwas aufmerksam gemacht werden, worauf, wie auf so vieles, mit Recht aufmerksam [gemacht werden] soll — durchaus kann gesagt werden mit Recht, denn Geisteswissenschaft lehnt die Naturwissenschaft nicht ab, sondern bewundert sie in allen Errungenschaften —, es soll aufmerksam gemacht werden auf etwas, worauf die neuere Naturwissenschaft, die physiologische, psychologische Forschung mit Recht stolz ist, das ist, dass in der neueren Zeit recht erhebliche, schöne Fortschritte mit Bezug auf das Vererbungsproblem gemacht worden sind. Nun, es kann heute für vieles, was im menschlichen Leben auftritt, gesagt werden, wie der Nachkomme gewisse Eigenschaften, die auf dem Umwege durch sein physisches Naturell in ihm wirken, von Eigenschaften seiner Vorfahren bis hinauf zu weit, weit stehenden Vorfahren durch Vererbung hat.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 49 ] 괴테에 관한 훌륭한 책이 한 권 쓰였는데 — 유전에 관해 겉보기에 깊은 정당성을 가지고 말해지는 다른 많은 것들과 마찬가지로 관심 있는 사람이라면 누구나 뜨거운 흥미를 가지고 읽을 수 있는 책입니다 — 이 책에서는 괴테의 조상들에 관해 연구될 수 있는 모든 것을 서술하여, 조상 계보를 멀리 거슬러 올라가는 선조들이 어떻게 바로 이런저런 특성들을 보였고, 그것들이 말하자면 합산되어 괴테에게서 다시 나타나, 많은 선조들에게 흩어져 있던 것이 괴테 안에서 어떻게 집중되었는지를 이해할 수 있게 하려 합니다. 물론 개별 사례 하나만으로는 아무것도 증명되지 않겠지만, 이 방향으로 많은 시도가 이루어졌고 훌륭한 결과들이 밝혀졌습니다.",
+      "de": "[ 49 ] Es ist ein schönes Buch geschrieben worden über Goethe — dieses Buch kann von jedem, der sich dafür interessiert, wie vieles andere, was auch über die Vererbung mit scheinbar tiefem Recht gesagt wird, mit brennendem Interesse gelesen werden —, es ist ein schönes Buch über Goethe geschrieben worden, in dem versucht wird, alles dasjenige darzustellen, was erforscht werden kann über Goethes Vorfahren wie diese weit hinaufgehenden Vorfahren in der Ahnenreihe ganz diese oder jene Eigenschaften auch zeigen, die dann gewissermaßen summiert bei Goethe wieder auftreten und uns begreiflich machen, wie in Goethe sich konzentriert hat dasjenige, was sich auf viele Vorfahren verteilt hat. Einzelnes selbstverständlich wäre nichts Beweisendes, aber in dieser Richtung sind viele Versuche unternommen worden, und schöne Resultate sind zutage gefördert worden.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 50 ] 그러자 이제 누군가가 와서 이렇게 말할 수 있습니다. '그렇다면 당신은 인간이 자신의 모든 소질과 그 소질에 의해 이끌리는 모든 운명의 타격들을 가지고 전개하는 현재의 지상 생애 전체를 대체 무엇으로 되돌려 설명하려는 것인가? 그것은 조상들이 후손에게 무엇을 전달했는지 보는 것만으로 설명될 수 있지 않은가.'",
+      "de": "[ 50 ] Und nun könnte jemand kommen und könnte sagen: Ja, was willst du denn nun eigentlich mit deinem Zurückführen des gegenwärtigen Erdenlebens in seinem ganzen Fortschreiten, wie es der Mensch entfaltet mit all seinen Anlagen, mit all seinen Schicksalsschlägen, zu denen er durch seine Anlagen geführt wird? Erklärbar ist es dadurch, dass wir sehen, was die Vorfahren auf den Nachkommen übertragen haben.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 51 ] 물론 정신과학은 이 분야에서 경이롭고 웅대한 업적이 이루어졌음을 결코 간과해서는 안 됩니다. 그러나 이 전체 사유 방식의 토대에는 원칙적인 오류 하나가 놓여 있습니다. 자연과학이 이 분야에서 발견한 바에 대해서는 아무런 반론도 제기하지 않습니다. 말해지는 것들은 순전히 사실로서는 어떤 면에서 충분히 근거가 있습니다. 그러나 누군가가 특정한 특성들을 보이고 그것이 그의 조상들에게서도 나타난다고 해서, 그것이 오직 오늘날 사람들이 생각하는 의미에서 그가 조상들로부터 물리적으로 물려받았기 때문일 수밖에 없다고 원칙적으로 증명된 것처럼 여기는 것은 기이한 일입니다. 그렇게 해서는 사실의 세계 앞에서 실제로 아무것도 증명하지 못합니다!",
+      "de": "[ 51 ] Gewiss soll von Geisteswissenschaft nicht übersehen werden, dass Wunderbares, Großartiges auf diesem Gebiete geleistet worden ist; allein ein prinzipieller Fehler liegt zugrunde dieser ganzen Denkweise. Gegen das, was die Naturwissenschaft auf diesem Gebiete findet, soll gar nichts eingewendet werden; die Dinge, die gesagt werden, sind in einer gewissen Weise rein als Tatsachen voll begründet. Allein, es ist sonderbar, dass man für Beweisendes hält prinzipiell, wenn jemand gewisse Eigenschaften zeigt, und die bei seinen Vorfahren wieder vorkommen, so könne es nur darauf beruhen, dass er sie physisch von seinen Vorfahren, in dem Sinne, wie man das heute meint, übernommen habe. So beweist man eigentlich der Tatsachenwelt gegenüber nichts!",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 52 ] 증명력이 있으려면 전혀 다른 것이 필요합니다. 존경하는 청중 여러분, 제가 이미 자주 쓴 비유를 여기서도 쓸 수 있습니다. 누군가가 자신의 조상에게서 발견된 특성들을 보인다는 것은 지극히 자연스러운 일입니다. 왜냐하면 그는 물리적으로 조상들로부터 자신에게까지 내려오는 모든 힘들을 통과해 왔기 때문입니다. 그리고 그가 조상들이 지녔던 이 특성들을 물리적으로 보인다는 것은 — 더 깊이 생각해 보시면 아시겠지만 — 물에 빠졌다가 건져 올려진 사람이 젖어 있다는 사실보다 더 놀라운 일이 아닙니다. 그는 자신이 통과해 온 요소 속에서 자기 것으로 만든 것을 보일 뿐입니다. 만약 정말로 논리적이고자 한다면, 정신적 특성의 유전을 실제로 입증하기 위해서는 오늘날 한 사람에게서 나타나는 정신적 특성들이 그의 후손에게 어떻게 유전되는지를 보여 주어야 할 것입니다. 후손을 조상에게로 거슬러 올라가 설명할 것이 아니라, 정신적인 조상에서 출발하여 그의 특성들이 어떻게 유전되는지를 보여 주어야 합니다. '보시오, 조상에게서 나타난 특별한 정신적 특성들이 관찰해 보니 후손에게서도 나타나지 않소?'라고 말할 수 있겠습니까? 사람들은 아마 그것을 포기할 것입니다. 괴테의 아들이나 손자에게서 위대한 정신적 특성의 특별한 징표를 보지는 못할 것입니다. 그리하여 사람들은 그런 시도를 그만둘 텐데, 별로 들어맞지 않을 것이기 때문입니다.",
+      "de": "[ 52 ] Beweisend wäre etwas ganz anderes; denn, sehr verehrte Anwesende, ich habe den Vergleich schon oft gebraucht, man kann den Vergleich gebrauchen: Wenn jemand zeigt die Eigenschaften, die bei seinem Vorfahren sich fanden, so ist das ganz natürlich, denn er ist physisch durch all die Kräfte durchgegangen, die sich von seinen Vorfahren herunter erstrecken bis zu ihm; und es ist nicht wunderbarer, dass er diese Eigenschaften physisch zeigt, die seine Vorfahren gehabt haben, nicht wunderbarer, als — wenn man tiefer darüber nachdenken wird, wird man finden —, es ist nicht wunderbarer, als dass ein Mensch, der ins Wasser fällt und herausgezogen wird, nass ist. Er zeigt eben dasjenige, was er sich angeeignet hat in dem Element, durch das er durchgegangen ist. Wollte man logisch sein, wirklich logisch sein, dann würde man müssen zeigen, um die Vererbung geistiger Eigenschaften wirklich zu erhärten, wie geistige Eigenschaften, die heute bei einem Menschen auftreten, sich auf seine Nachkommen vererben. Man müsste nicht den Nachkommen auf die Vorfahren zurückführen, sondern man müsste von dem geistigen Vorfahr ausgehen und zeigen, wie seine Eigenschaften sich vererben. Ja, würde man sagen können: Seht ihr, das, was bei den Vorfahren aufgetreten ist an besonderen geistigen Eigenschaften, das zeigt sich an dem Nachkomme, wenn man es beobachtet? Das würde man wohl bleiben lassen. Man sähe nicht an Goethes Sohn oder Enkel gerade besondere Merkmale großer geistiger Eigenschaften. Und man würde solches schon bleiben lassen, denn es würde wenig zutreffend sein.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 53 ] 그럼에도 말씀드렸듯이 이것이 그것을 논리적으로 증명할 유일한 가능성일 것입니다. 거기에는 원칙적인 오류가 놓여 있습니다. 그렇다고 해서 유전학에서 나타나고 증명될 수 있는 사실들을 결코 부정하려는 것은 아닙니다. 이전 지상 생애에서 넘어와 죽음과 새로운 탄생 사이의 정신적 세계를 통과해 온 우리의 정신, 우리의 영혼-정신적인 것을 위해 우리가 필요로 하는 도구들을 유전을 통해 받는다는 사실은 부정되지 않습니다. 우리는 우리 정신과학 자체도 활용하고 있으며 유전에서 비롯된 이 사실을 바라볼 수 있습니다. 그러나 그러면서도 정신적 직관, 곧 관조하는 의식에게는 다른 사실이 여전히 성립하며, 이 두 사실은 서로 아주 잘 결합됩니다. 정신연구가 정확히 보여 주는 바, 곧 우리가 죽음의 문을 통과하며 들어가는 정신적 세계는 물리적 세계로부터 어딘가 멀리 떨어져 있는 것이 아니라 그 전체 영역에 걸쳐 어디서나 물리적 세계를 관통하고 있다는 점만 생각하면 됩니다. 정신적 세계는 어디에 있습니까? 그렇습니다, 정신적 세계는 물리적 세계가 있는 곳 외에 다른 어디에도 있지 않습니다. 그것은 장소가 아니라 방식에 의해 물리적 세계와 구별됩니다. 그리고 우리가 정신적으로 그 시간을 겪어 내는 동안, 우리는 바로 유전 흐름 속에서 여러 세대에 걸쳐 우리가 지상 생애에 들어설 때 보이게 될 특징들이 준비되는 그 동일한 시간을 겪어 내고 있습니다. 우리는 — 비록 세계 안에 물리적으로 현존하지는 않더라도 — 물리적 세계의 모든 것이 솟아나오는 그 정신과 결합되어 있습니다.",
+      "de": "[ 53 ] Dennoch wäre dies, wie gesagt, die einzige Möglichkeit, es logisch zu beweisen. Es liegt ein prinzipieller Fehler der Sache zugrunde. Dennoch soll durchaus nicht geleugnet werden dasjenige, was an Tatsachen in der Vererbungslehre auftaucht und bewiesen werden kann. Es soll nicht geleugnet werden, wie wir durch Vererbung empfangen diejenigen Werkzeuge, die wir brauchen, um unsern Geist, der aber nun herübergekommen ist, unser Seelisch-Geistiges, das herübergekommen ist aus einem früheren Erdenleben und durch eine geistige Welt zwischen Tod und neuer Geburt gegangen ist; wir können auf diese Tatsache, die diese unsere Geisteswissenschaft selbst verwendet und die aus der Vererbung her gekommen ist, hinblicken. Aber dabei bleibt für das geistige Anschauen, für das schauende Bewusstsein, die andere Tatsache bestehen; und es vereinen sich die beiden Tatsachen sehr gut miteinander. Man braucht nur daran zu denken, was Geistesforschung genau zeigt, dass die geistige Welt, von der sie spricht, in die wir eintreten, indem wir durch das Tor des Todes gehen, dass diese geistige Welt nicht irgendwo entfernt von der physischen Welt ist, sondern dass sie in ihrer ganzen Ausdehnung überall die physische Welt durchdringt. Wo ist die geistige Welt? Ja, die geistige Welt ist nirgends anders, als wo die physische ist. Sie ist durch die Art, nicht durch den Ort von der physischen verschieden. Und indem wir geistig die Zeit durchleben, durchleben wir dieselbe Zeit, in welcher sich durch viele Generationen in der Vererbungsströmung die Merkmale vorbereiten, die wir dann zeigen, wenn wir in ein Erdenleben eintreten. Wir sind verbunden — obwohl nicht physisch in der Welt anwesend — mit dem Geiste, aus dem alles in der physischen Welt hervorquillt.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 54 ] 그리고 우리가 긴 세대 계보를 통해 물리적 사실로 확인되는 모든 것을 바라볼 때, 그것은 오직 정신적 세계에서 일어나는 사건들의 유출일 뿐입니다. 모든 물리적인 것은 정신적 세계를 사건들의 유출로서 보여 주기 때문입니다. 그 정신적 사건들 속에서, 우리의 죽음과 새로운 탄생 사이에 정신적 세계로부터 직접 유전을 이끄는 것은 바로 우리 자신입니다. 여기 물리적 세계에서 지니는 것과는 다른 의식을 가지고, 우리는 긴 세대들에 걸친 전체 유전 흐름을 눈앞에 두고 있습니다. 그리고 우리가 여기 물리적 삶에서 어떤 행위를 시작하려 할 때 시작점부터 나아가듯이, 우리는 죽음과 새로운 탄생 사이의 정신적 세계에서 특정한 유전 흐름에 합류하여 말하자면 정신적 세계로부터 그 안으로 살아 들어가며, 그리하여 지난 지상 생애에서 체험하고 획득한 힘들을 새로운 지상 생애로 옮겨 갈 수 있도록 우리에게 필요한 특성들을 줄 수 있는 그 조상들의 후손으로 태어나게 되는 것입니다.",
+      "de": "[ 54 ] Und wenn wir hinschauen auf alles das, was als Tatsachen, als physische Tatsachen zu konstatieren ist durch eine lange Generationenreihe her, so ist das nur der Ausfluss von Geschehnissen, die in der geistigen Welt vor sich gehen; denn alles Physische zeigt die geistige Welt als einen Ausfluss von Geschehnissen. Bei den geistigen Geschehnissen sind wir es zwischen unserm Tod und einer neuen Geburt, welche aus der geistigen Welt heraus selber die Vererbung leiten. Mit einem anderen Bewusstsein, als wir es hier in der physischen Welt haben, haben wir vor uns die ganze Vererbungsströmung durch lange Generationen hindurch. Und geradeso, wie wir hier im physischen Leben beginnen, wenn wir eine Handlung beginnen wollen, mit dem Anfang /Lücke] und so weiter, so schließen wir uns in der geistigen Welt zwischen Tod und einer neuen Geburt einer gewissen Vererbungsströmung an, in die wir uns gewissermaßen von der geistigen Welt hineinleben, und die uns dazu führt, dann als Nachkomme jener Vorfahren geboren zu werden, welche uns die Eigenschaften geben können, die wir brauchen, damit wir dasjenige, was wir in einem letzten Erdenleben erlebt haben, was wir uns angeeignet haben an Kräften, hinübertragen können in ein neues Erdenleben.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 55 ] 존경하는 청중 여러분, 방금 제가 설명한 내용은 관조하는 의식에게는 하나의 사실입니다. 실제로 인간이 물리적 세계에서 태어나거나 수태되기 수세기 훨씬 전에, 정신적 세계 안에서 전체 유전 흐름을 향한 하나의 정신적 인력의 띠 — 말하자면 우리가 죽음과 새로운 탄생 사이에 지니는 더 높은 의식에 의해 이루어지는 유전 흐름 속에서의 선택 — 가 형성되어, 우리 안의 영원한 본질을 이루는 영혼을 가지고 이전 지상 생애들에서 준비한 내적 소질들을 살아 낼 수 있게 해 줄 바로 그 조상들에게로 우리 스스로를 이끌어 가는 것입니다.",
+      "de": "[ 55 ] Das, was ich jetzt eben ausgeführt habe, ist für das schauende Bewusstsein eine Tatsache, sehr verehrte Anwesende. Und die Sache ist so, dass in der Tat sich innerhalb der geistigen Welt weit, weit vor Jahrhunderten vor der Geburt oder Empfängnis eines Menschen in der physischen Welt ein geistiges Anziehungsband bildet zu der ganzen Vererbungsströmung — gewissermaßen eine durch ein höheres Bewusstsein, das wir haben zwischen dem Tod und einer neuen Geburt bewirkte Wahl in der Vererbungsströmung —, [das] führt uns hinein, dass wir uns mit der Seele, die das ewige Wesen in uns darstellt, selber hingeleiten zu denjenigen Vorfahren, die wir brauchen, damit wir das an inneren Anlagen ausleben können, was wir uns vorbereitet haben in früheren Erdenleben.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 56 ] 이것이 한 가지입니다. 다른 한 가지는 다음과 같은 방식으로 이해되어야 합니다. 다시금 이 다른 한 가지로 이끄는 것도 상세하고 정확하며 성실하게 수행된 정신적 연구들입니다. 동시대 사람들은 이 정신적 연구들이 생리학적이나 천문학적 연구들보다 얼마나 더 성실하고 얼마나 더 힘겹게 수행되는지를 아직 거의 알지 못합니다. 그러므로 그들은 이 정신적 연구에 아직 그토록 적은 신뢰를 보내고, 그것을 환상적인 것이라며 그토록 쉽게 비웃습니다.",
+      "de": "[ 56 ] Das ist das eine. Das andere muss in der folgenden Weise begriffen werden. Wiederum sind es die ausführlichen, exakten, gewissenhaft unternommenen geistigen Forschungen, die zu diesem anderen führen. Und die Mitwelt weiß noch wenig, wie gewissenhaft und wie viel mühevoller als die physiologischen oder astronomischen Forschungen diese geistigen ausgeführt werden. Daher bringt sie noch so wenig Vertrauen diesem geistigen Forschen entgegen, macht sich noch so leicht über sie als etwas Phantastischem lustig.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 57 ] 존경하는 청중 여러분, 관조하는 의식이 계발되면, 우리가 물리적 인간으로서 살고 있는 이 세계에서 우리의 일상적 의식이 조망하는 것과는 전혀 다른 일이 벌어지고 있음을 보게 됩니다. 우선 한 가지 사례만 들어 보겠습니다. 한편으로 우리는 삶 속에서 이 사람이나 저 사람과 관계를 맺고, 이 관계들을 살아 냅니다. 그러나 우리가 일상생활에서 사람들과 맺는 관계들을 살아 내는 방식은, 이 관계들이 우리의 일상적 의식 안으로 작용해 들어오고 들어와서 우리가 다른 사람과의 관계 속에서 관념적으로 우리의 삶을 형성하는 것입니다. 그러나 우리가 다른 사람들과의 기본적인 관계로서 이처럼 의식 안으로 받아들이는 것은, 관조하는 의식에게는 실제로 맺어지는 것의 아주 작은 부분에 불과합니다.",
+      "de": "[ 57 ] Wenn das schauende Bewusstsein entwickelt ist, dann sieht man, sehr verehrte Anwesende, wie sich etwas ganz anderes abspielt in der Welt, in der wir als physischer Mensch leben, als dasjenige, was unser gewöhnliches Bewusstsein überschaut. Lassen Sie mich nur einen Fall herausheben zunächst. Auf der einen Seite traten wir im Leben zu diesem oder jenem Menschen in Bezichung, wir leben diese Beziehungen auch aus. Aber wir leben die Beziehungen, in die wir zu den Menschen im gewöhnlichen Leben treten, dadurch aus, dass diese Beziehungen in unser gewöhnliches Bewusstsein hereinwirken, in unser gewöhnliches Bewusstsein hereintreten und wir ideell unser Leben im Verhältnis zu dem anderen Menschen gestalten. Aber das, was wir so in unser Bewusstsein hereinnehmen an elementarem Verhältnis zu anderen Menschen, das ist für das schauende Bewusstsein nur ein kleiner Teil desjenigen, was sich wirklich anknüpft.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 58 ] 왜냐하면 이 관조하는 의식 앞에서는, 우리가 한 사람이나 다른 존재, 혹은 물리적 외부 세계와 어떤 상호 관계에 들어설 때, 우리의 더 깊은 영혼 본질 속에서는 한 번의 지상 생애 안에서 충족될 수 있는 것보다 훨씬 더 넓은 범위의 관계들이 생겨난다는 사실이 드러나기 때문입니다. 다만 이 관계들은 우선 의식의 문턱 아래에 머무를 뿐입니다. 그러나 이 관계들은 실재적이며 단순한 생각 속의 관계가 아니라, 실재적인 작용을 전개할 수 있을 만큼 우리 안에 실재적으로 존재합니다. 그것들은 마치 식물 꽃 속에서 식물 씨앗이 발달하여 단순한 식물의 생각이 아니라 이제 물리적인 방식으로 새로운 식물을 형성할 실재적 힘을 자기 안에 지니고 있듯이 우리 안에 살아 있습니다.",
+      "de": "[ 58 ] Für dieses schauende Bewusstsein stellt sich nämlich heraus, dass, wenn wir zu einem Menschen oder auch zu einem anderen Wesen oder auch zu der physischen Außenwelt in gewisse Wechselverhältnisse treten, in unserem tieferen Seelenwesen in einem viel weiteren Umfange Beziehungen eintreten, als sich erfüllen lassen in einem Erdenleben. Nur bleiben diese Beziehungen unter der Schwelle des Bewusstseins zunächst darunter; aber diese Beziehungen sind real, sind nicht bloß gedachte Beziehungen, sind in uns so real, dass sie reale Wirksamkeiten entfalten können. Sie leben so in uns, wie der Pflanzenkeim sich in der Pflanzenblüte entwickelt, und nicht bloß ein Gedanke der Pflanze ist, sondern in sich die reale Kraft hat, jetzt auf physische Art eine neue Pflanze zu bilden.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 59 ] 우리 안에 정신-영혼적으로 살아 있는 것은 비록 정신-영혼적일지라도 실제로 죽음의 문을 통과해 가고, 정신적 세계 안으로 살아 들어가며, 죽음과 새로운 탄생 사이의 긴 삶 동안 다른 사람들을 향해 — 그들 역시 죽음의 문을 통과했든, 아니면 우리가 이미 죽음의 문을 통과한 동안 그들은 아직 육체 안에 있든 — 계속 발달해 가는 실제적인 힘입니다. 이 관계들은 형성되고 길 위에서 함께 가지고 가게 됩니다. 그리고 한편으로 우리가 새로운 지상 생애로 낳아 들여올 내적 소질들을 위해 유전 흐름들을 따르면서, 우리는 우리의 정신적 존재 속에서 이전 지상 생애들에 주위 환경과 관련하여 계발한 더 깊은 관계들 모두로 자신을 관통시킵니다. 그리고 이로부터 새로운 지상 생애의 상황에 관한 일종의 이마기나치온, 일종의 내적 형성이 생겨납니다. 우리는 서술한 기간 동안 우리의 내적 영혼 소질들만 발달시키는 것이 아니라, 죽음과 새로운 탄생 사이의 더 높은 의식 속에서 예언적으로 형성하는 힘을 가지고 특정한 삶의 상황 속으로 — 그야말로 특정한 장소, 특정한 가족 등등, 특정한 상황 속으로 — 들어가는 우리의 길을 형성합니다.",
+      "de": "[ 59 ] Dasjenige, was geistig-seelisch in uns lebt, ist, trotzdem es geistig-seelisch ist, real eine wirkliche Kraft, die durch die Pforte des Todes geht, die sich in die geistige Welt hineinlebt, die sich weiter ausbildet in der Welt, in der wir nun in dem langen Leben zwischen Tod und neuer Geburt zu den anderen Menschen entwickeln, wenn auch diese durch die Pforte des Todes gegangen sind oder auch noch, während sie im physischen Leibe sind, und wir schon durch die Pforte des Todes gegangen sind. Diese Beziehungen, sie werden ausgestaltet, sie werden mitgenommen auf dem Wege. Und indem wir auf der einen Seite uns für unsere inneren Anlagen, die wir hineingebären in ein neues Erdenleben, nach den Vererbungsströmungen richten, durchdringen wir uns in unserem geistigen Dasein mit alledem, was wir an tieferen Beziehungen in früheren Erdenleben mit Bezug auf unsere Umgebung ausgebildet haben. Und aus diesem heraus bildet sich eine gewisse Imagination, eine gewisse innere Gestaltung über die Situation des neuen Erdenlebens. Nicht nur, dass wir unsere inneren Seelenanlagen entwickeln in der geschilderten Zeit, sondern wir gestalten mit einer prophetisch gestaltenden Kraft in einem höheren Bewusstsein zwischen dem Tod und einer neuen Geburt unsern Weg in eine bestimmte Lebenssituation hinein — geradezu an einen bestimmten Ort, in eine bestimmte Familie hinein und so weiter, in eine bestimmte Situation hinein.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 60 ] 이것이 영혼이 죽음과 새로운 탄생 사이에 살아 내는 바입니다. 곧 영혼은 자신의 내적 소질로 이어지며 여러 세대에 걸쳐 유전력들과 인력의 띠를 맺고 있는 한 흐름과, 이전 지상 생애의 정신적·영혼적·심정적 및 여타 체험들에 근거하여 이제 함께 작업되는 다른 흐름을 합류시킵니다. 그리고 이 두 흐름이 함께 작업된 결과로서, 우리는 한편으로는 특정한 가족으로부터 태어나도록 이끌려 태어나고, 다른 한편으로는 특정한 삶의 상황 속으로 들어가게 됩니다. 그리고 상대방 역시 우리가 그에게 인력의 띠를 지니듯 우리에게 인력의 띠를 지니므로, 흔히 먼 지상 생애들에서 우리가 다시 만나게 되는 일이 형성됩니다. 물론 거기에는 교차가 일어날 수 있어 어떤 사람은 바로 다음 지상 생애에, 혹은 여러 지상 생애가 지난 뒤에야 다른 사람과 다시 만나게 되는 등등의 일이 있을 수 있습니다. 그런 세부 사항에는 지금 들어갈 수 없습니다.",
+      "de": "[ 60 ] Das ist dasjenige, was die Seele auslebt zwischen dem Tod und einer neuen Geburt, indem sie zusammenströmen lässt den einen Strom, welcher zu ihren inneren Anlagen führt, und der mit den Vererbungskräften durch Generationen ein Anziehungsband hat mit dem anderen Strome, der auf den geistigen, auf den seelischen, auf den gemütlichen oder sonstigen Erlebnissen eines vorigen Erdenlebens beruht, und der jetzt zusammengearbeitet wird. Und aus dem Zusammengearbeiteten dieser beiden Strömungen entsteht, wie wir auf der einen Seite geboren werden dadurch, dass wir hingezogen werden, um geboren zu werden aus einer bestimmten Familie heraus, und auf der anderen Seite in eine bestimmte Lebenssituation hinein. Und indem der andere Mensch ebenso zu uns das Anziehungsband hat wie wir zu ihm, gestaltet sich vielfach das aus, dass wir in ferneren Erdenleben wiederum zusammengebracht werden, obwohl da Übergreifungen stattfinden können, und ein Mensch im nächsten oder erst in vielen Erdenleben wieder zusammengeführt wird mit dem anderen, und dergleichen. Auf solche Einzelheiten kann ich jetzt nicht eingehen.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 61 ] 존경하는 청중 여러분, 보시다시피 우리가 이제 인간 운명으로 인식하는 것은 무엇보다, 여기 지상에서 낮과 밤, 잠듦과 깨어남으로 외적으로 표현되는 삶의 리듬 안에 인간이 서 있듯이, 더 높은 의미에서 인간 영혼의 영원한 본질이 서 있는 법칙적인 삶의 리듬에 근거한 무언가를 보여 줍니다.",
+      "de": "[ 61 ] Sie sehen, sehr verehrte Anwesende, dasjenige, was wir jetzt als menschliches Schicksal erkennen, das zeigt vor allem etwas, was begründet ist im gesetzmäßigen Rhythmus des Lebens, in dem in einem höheren Sinne das ewige Wesen der Menschenseele drinnensteht, wie hier im Rhythmus des Lebens, der äußerlich sich ausdrückt durch Tag und Nacht, durch das Schlafen und das Wachen, der Mensch drinnensteht.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 62 ] 우리가 이런 방식으로 삶을 조망하고 운명이 말하자면 관조하는 의식 앞에 세워지면, 물론 아주 쉽게 이렇게 말할 수 있습니다. '자, 그러면 당신은 인간에게서 자유롭게 발달할 모든 가능성을 빼앗아 버리는 셈이군!' 저는 제 저서 «자유의 철학»에서 순전히 철학적인 관점에서 자유의 문제를 다룬 바 있습니다. 이 책을 올바르게 숙고하는 사람이라면 제가 인간의 자유에 반항하는 어떤 인생관을 대변한다고 여기지는 않을 것입니다. 오히려 성실한 정신연구 속에서 전개되는 바야말로 자유가 어디에 근거하고 있는지를 보여 줍니다. 우리가 육체 안에서 겪어 내는 이 지상 생애 — [그리고 서술한 방식으로 우리 영혼의 영원한 본질이 들어오는 이 육체] — 를 우리는 그저 한 해의 순환을 살기 위해 겪는 것도 아니며, 불교가 믿듯이 하나의 악과 고통으로 겪는 것도 아니라, 우리의 전체 정신적 삶의 중대하고 본질적인 한 마디로서 겪어 내는 것입니다.",
+      "de": "[ 62 ] Wenn wir in dieser Weise des Leben überschauen, und das Schicksal gewissermaßen sich vor das schauende Bewusstsein hinstellt, so kann man natürlich sehr leicht sagen: Nun ja, da nimmst du ja dem Menschen alle Möglichkeit, sich frei zu entwickeln! Ich habe auf das Problem der Freiheit in meinem Buche «Die Philosophie der Freiheit» hingewiesen vom rein philosophischen Standpunkt aus. Und wer dieses Buch richtig in Erwägung zieht, wird mir nicht zuschreiben, dass ich irgendeine Lebensanschauung vertrete, welche gegen die Freiheit des Menschen sich aufbäumt. Aber gerade dasjenige, was in gewissenhafter Geistesforschung entwickelt wird, zeigt, worinnen die Freiheit begründet ist. Dieses Erdenleben, das wir durchmachen im physischen Leibe — [und in den in der geschilderten Weise unser ewiges Wesen der Seele eintritt] —, dieses Erdenleben machen wir nicht bloß durch, um in einem Jahreslauf zu leben, nicht, um es als ein Übel und als ein Leiden, wie der Buddhismus glaubt, sondern wir machen dieses Erdenleben durch als ein gewichtiges, wesentliches Glied unseres gesamten geistigen Lebens.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 63 ] 그리고 우리가 아무리 많은 정신적 세계들에서 산다 하더라도 오직 물리적 지상 생애를 통해서만 우리 삶에 [덧붙여지는] 수많은 것들, 그리하여 우리가 정신적 세계에서 추가적인 가공을 필요로 하는 수많은 것들에 더하여, 바로 물리적 지상 생애에서 자유로운 의지의 성취가 덧붙여집니다. 왜냐하면 이 자유로운 의지는 바로 죽음과 새로운 탄생 사이의 정신적 세계에서 전혀 다른 조건 아래 살아 있는 것이 탄생이나 수태를 통해 인간의 육체 안으로 잠겨 들어가, 그로써 다시 육체의 감각 지각에 의지하는 표상들 속에 살고, 다른 한편으로는 호감과 반감의 물결 위를 흐르는 의지 속에 살게 된다는 사실에 근거하기 때문입니다. 그리고 바로 이런 방식으로 이 지상 생애를 통과하는 가운데 우리가 자유로운 의지를 쟁취하는 것은, 우리가 감각들을 통해 관조하는 의식이나 죽음과 새로운 탄생 사이의 의식에는 주어지는 정신적 세계로의 저 직접적인 들여다봄으로부터 차단되어 있기 때문이며, 일상적인 물리적 각성 삶에서는 이 정신적 삶으로부터 말하자면 차단되어 있기 때문입니다. 그리고 우리의 짧은 리듬이 잠듦과 깨어남 위로 펼쳐지듯이 긴 시간 위로 펼쳐지는 우리의 리듬에 의해, 우리 영혼의 영원히 흘러가는 본질 속의 상태로부터 우리가 단절되어 있기 때문에, 바로 이 단절 안에서, 이 고립 속에서, 말하자면 정신적 세계에 대한 이 고독 속에서 우리는 자유라 부르고 자유로운 의지라 부르는 것을 계발하는 것입니다. 이것은 우리가 반복되는 지상 생애들을 통과하며 자기 것으로 만드는 만큼 결코 다시 잃어버리지 않는 능력입니다. 이것이 정신연구가 자유에 관해 보여 주는 특별한 결과입니다.",
+      "de": "[ 63 ] Und zu dem vielen anderen, [was] zu unserem Leben [hinzugefügt wird] — wenn wir noch in so vielen geistigen Welten leben würden —, hinzugefügt wird durch das physische Erdenleben, zu dem vielen, dass wir dann weitere Verarbeitungen brauchen in der geistigen Welt, zu dem vielen wird gerade im physischen Erdenleben die Errungenschaft des freien Wollens hinzugefügt. Denn dieses freie Wollen beruht gerade darauf, dass dasjenige, was unter ganz anderen Bedingungen in der geistigen Welt zwischen Tod und neuer Geburt lebt, in dem physischen Menschenleib durch die Geburt oder Empfängnis sich hineinversenkt, und dadurch wiederum lebt in solchen Vorstellungen, welche sich an die Sinneswahrnehmungen des physischen Leibes anlehnen; und auf der anderen Seite in solch einem Wollen, welches dahinströmt auf den Wellen von Sympathie und Antipathie. Und gerade im Durchgang durch dieses Erdenleben in solcher Art erringen wir uns das freie Wollen dadurch, dass wir durch die Sinne abgeschlossen werden von jenem unmittelbaren Hineinschauen in die geistige Welt, das sich ja ergibt für das schauende Bewusstsein, und auch für das Bewusstsein ergibt zwischen dem Tod und einer neuen Geburt, dass wir da von diesem geistigen Leben gewissermaßen abgeschlossen sind im gewöhnlichen, physischen Wachleben. Und dass wir von unserem Rhythmus, der sich über lange Zeiten erstreckt, wie unser kurzer Rhythmus über Schlafen und Wachen, dass wir durch diesen Rhythmus abgeschnitten sind von dem Zustand im ewigen dahinströmenden Wesen unserer Seele, dadurch entwickeln wir innerhalb dieses Abgeschnittenseins, in dieser Isoliertheit, gewissermaßen in dieser Einsamkeit gegenüber der geistigen Welt, entwickeln [wir], was wir als Freiheit und was wir als freies Wollen entwickeln. Das ist eine Fähigkeit, die uns in dem Maße, wie wir [sie] beim Durchgehen durch wiederholte Erdenleben uns aneignen, niemals wieder verloren geht. Das zeigt als ein besonderes Ergebnis über die Freiheit die Geistesforschung.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 64 ] 이러한 일들에 더 자세히 들어가 보고자 하는 분은 바로 자유의 문제에 관해서도 제 최신 저서 «인간의 수수께끼에 관하여»에서 읽으실 수 있습니다. 거기에는 관조하는 의식과 고차 세계의 인식 사이의 전체 관계가 제시되어 있습니다. 한 편의 강연에서 모든 것을 다 말할 수는 없으므로 괄호 안에 덧붙이듯 언급하자면, 누군가 '그렇다면 당신은 인간 삶이 영원토록 반복되는 지상 생애들 속에서만 진행된다고 보는가?'라고 반문한다면 그것은 근거 없는 반문입니다. 제 «신비학 개론»에서 보실 수 있듯이, 이 반복되는 지상 생애들은 언젠가 시작되었고 언젠가 끝날 것이며, 이 지구 자체도 다른 행성에서 유래했고 다른 행성적 상태들로 나아갈 것이며, 인간 역시 그때에는 제가 서술한 것과는 다른 조건들 아래 살았고 미래에도 다른 조건들 아래 살게 될 것입니다.",
+      "de": "[ 64 ] Wer näher auf diese Dinge eingehen will, der kann das lesen, gerade auch über das Freiheitsproblem, in meinem neuesten Buche «Vom Menschenrätsel», wo auf die ganze Beziehung des schauenden Bewusstseins zu einer Erkenntnis der höheren Welten hingewiesen ist. Ich brauche nur, ich möchte sagen, in Parenthese zu erwähnen, weil ja in einem Vortrage nicht alles gesagt werden kann, dass es unbegründet wäre, wenn jemand einwenden würde: Also siehst du das menschliche Leben an, als ob es sich in Ewigkeit in wiederholten Erdenleben abspielen würde? Das ist nicht der Fall! Aus meiner «Geheimwissenschaft im Umriss» können Sie ersehen, dass diese wiederholten Erdenleben einmal begonnen haben und einmal enden werden, dass diese Erde selbst aus einem anderen Planeten hervorgegangen ist und zu anderen planetarischen Zuständen fortschreiten wird, und dass auch der Mensch dann unter anderen Verhältnissen lebt, [wie] ich sie geschildert habe, und in Zukunft leben wird unter anderen Verhältnissen.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 65 ] 존경하는 청중 여러분, 이로써 저는 짧은 강연에서 드릴 수 있는 간략한 스케치로, 정신과학 곧 인지학이 인간 영혼의 영원한 본질에 관해 말해야 하는 바의 일부를 서술해 드렸습니다. 이 정신과학에서는 추상적인 방식으로 영원의 개념 등을 가리키며 말하는 것이 아니라, 정신적 체험들을 가리키며 마치 다음 해의 식물이 이전 해의 식물에서 식물 씨앗을 통해 나오듯이 한 지상 생애가 다른 지상 생애로부터 어떻게 나오는지를 보여 주며 말합니다. 그리고 이 체험들이 무엇인지로부터 마침내 영원의 이념이 구성되는 것입니다.",
+      "de": "[ 65 ] Ich habe Ihnen damit, sehr verehrte Anwesende, in einer kurzen Skizze — wie ja eine solche nur gegeben werden kann in einem kurzen Vortrage — einiges von dem geschildert, was Geisteswissenschaft oder Anthroposophie zu sagen hat über das ewige Wesen der Menschenseele. Da wird nicht in dieser Geisteswissenschaft in einer abstrakten Weise gesprochen, indem man auf eine solche abstrakte Weise auf den Begriff der Ewigkeit und dergleichen hindeutet, sondern da wird gesprochen, indem auf die geistigen Erlebnisse hingewiesen und gezeigt wird, wie ein Erdenleben aus einem anderen hervorgeht, geradeso wie die Pflanze des nächsten Jahres aus der Pflanze des vorhergehenden Jahres aus dem Pflanzenkeim hervorgeht. Und aus dem, was diese Erlebnisse sind, setzt sich zuletzt die Idee der Ewigkeit zusammen.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 66 ] 존경하는 청중 여러분, 말씀드렸듯이 영혼-정신적인 것과 물리적-육체적인 것의 참된 관계, 그리고 심화된 더 높은 의지에 관한 이러한 관점에 대해서는 오늘날 아직 호응이 그리 많지 않습니다. 이미 언급했듯이, 3~4세기 전 근대 자연과학이 인류의 정신생활 속에 들어서야 했고 들어섰던 것과 비슷한 이유로 오늘날 인류의 정신적 발전에 들어서야 하는 성실한 정신연구가 적대시되고 있습니다. 무엇보다 어떤 특정한 문제와 관련하여 여기서 개략적으로 제시한 것처럼 세계를 바라보는 방식에 대해서는 또 다른 종류의 반대가 있습니다. 한편으로는 자신의 종교적 신앙 고백이 위협받는다고 믿는 종교 신봉자들이나 그러한 종파의 신학자들에게서 반론이 나오고, 다른 한편으로는 자연과학 쪽에서 공격이 들어옵니다.",
+      "de": "[ 66 ] Man hat, sehr verehrte Anwesende, wie gesagt, heute noch nicht viel Entgegenkommen für eine solche Art der Anschauung über das wahre Verhältnis des Seelisch-Geistigen und des Physisch-Leiblichen und von dem vertieften höheren Willen. Wie ich schon erwähnte, wird angefeindet dasjenige, was als gewissenhafte Geistesforschung sich heute ebenso in die Geistesentwicklung der Menschheit hineinstellen muss, aus ähnlichen Gründen, wie sich die Naturwissenschaft vor drei bis vier Jahrhunderten als neuere Naturwissenschaft in dieses Geistesleben der Menschheit hineinstellen musste, hineingestellt hat; vor allen Dingen, man hat eine andere Art von Gegnerschaft gegen eine solche Art, die Welt anzuschauen, wie sie skizziert worden ist in Bezug auf ein gewisses Problem. Man hat Einwendungen auf der einen Seite von Anhängern religiöser Bekenntnisse, die ihr religiöses Bekenntnis gefährdet glauben oder von den Theologen solcher Bekenntnisse herkommen, man hat auch Angriffe, die von naturwissenschaftlicher Seite her kommen.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 67 ] 정신과학이 보여 주는 여러 내용에 들어가 보는 사람이라면 — 그러한 반대들을 입증하기 위해 제가 인쇄해 낸 «정신과학의 과제와 도르나흐의 그 건축물»이라는 강연에서 특히 확인하실 수 있습니다 — 거기서 설명된 바가 보여 주듯이, 종교나 신학의 입장에서 정신과학이 영혼 생활과 그 영원한 본질에 대해 제시하는 바를 공격해야 한다고 믿는 사람은, 한편으로는 정신과학 곧 인지학이 무엇인지에, 다른 한편으로는 그것이 바로 종교적 신앙 고백의 가장 훌륭한 버팀목이 될 수 있다는 점에 충분히 깊이 들어가지 않았음을 스스로 드러낼 뿐입니다. 다른 한편 자연과학 쪽에서 오는 반대들의 경우에도 사정은 똑같습니다.",
+      "de": "[ 67 ] Derjenige, der sich einlässt auf mancherlei, was Geisteswissenschaft zeigt — Sie können das insbesondere erschen aus einem Vortrage, den ich, um solche Gegnerschaften zu belegen, habe drucken lassen, über «Die Aufgabe der Geisteswissenschaft und deren Bau in Dornach» —, dasjenige, was dort auseinandergesetzt ist, zeigt, wie eben derjenige, der glaubt, vonseiten der Religion oder der Theologie das, was Geisteswissenschaft vorzubringen hat über das Seelenleben und sein ewiges Wesen, bekämpfen zu müssen, der zeigt damit, dass er sich nicht tief genug eingelassen hat in dasjenige, was Geisteswissenschaft oder Anthroposophie ist auf der einen Seite, und in dasjenige, was sie gerade als die beste Stütze des religiösen Bekenntnisses werden kann. Auf der anderen Seite ist es mit den Gegnerschaften, die von naturwissenschaftlicher Seite her kommen, gerade ebenso.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 68 ] 바로 이 점에 대해 끝으로 몇 마디만 말씀드리겠습니다. 우선 종교적 진리인 것은 정신과학에 의해 결코 손상되지 않습니다. 오히려 그것은 — 이미 오늘날 높은 정도로 자연과학적 사유 방식과 자연과학적 세계관에 의해 규정되어 있고 앞으로 점점 더 그렇게 될 현대 생활 전체를 꿰뚫어 보면 점점 더 확신할 수 있듯이 — 영향을 받습니다. 반대로 이 종교적 삶은 자연과학에 의해 그야말로 정신과학 쪽에서의 균형추가 필요할 정도로 영향을 받고 있습니다. 물론 오늘날 이러저러한 종교적 신앙 고백 안에 올바른 신봉자로 서 있다고 믿는 이들은 사안을 다른 측면에서 봅니다. 그리고 거기서 참으로 기이한 일들이 벌어집니다.",
+      "de": "[ 68 ] Lassen Sie mich davon gerade zum Schluss einige wenige Worte sprechen. Dasjenige zunächst, was religiöse Wahrheiten sind, das wird von Geisteswissenschaft durchaus nicht beeinträchtigt; wohl aber wird es — davon kann man sich immer mehr und mehr überzeugen, wenn man das ganze moderne Leben durchschaut, das schon heute in hohem Grade bestimmt ist von der naturwissenschaftlichen Denkweise, der naturwissenschaftlichen Weltanschauung, und es immer mehr und mehr werden wird — beeinflusst. Dagegen wird dieses religiöse Leben geradezu von der Naturwissenschaft in einer solchen Weise beeinflusst, dass das Gegengewicht notwendig ist vonseiten der Geisteswissenschaft. Allerdings die, die glauben, heute als rechte Bekenner in diesem oder jenem Religionsbekenntnis zu stehen, die sehen die Sache von einer anderen Seite an. Und da ergeben sich denn ganz merkwürdige Dinge.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 69 ] 정신과학은 많은 면에서 종교적 신앙 고백 안에 종교적 계시로 나타나는 것이 바로 자신의 통찰들을 통해 올바르게 뒷받침됨을 보여 줍니다. 강연의 제약상 세부 사항에 들어갈 수는 없지만, 바로 신학자들이 자연과학으로 인해 발밑의 땅을 빼앗긴 듯 느끼면서 기이한 타협들을 맺고 있습니다. 제가 지어내는 이야기가 아니라, 그러한 기이한 타협들이 실제로 맺어졌습니다. 예를 들어 저는 자신의 청중에게 이렇게 말하는 오늘날의 저명한 한 신학자이자 종교 지도자를 떠올립니다.",
+      "de": "[ 69 ] Geisteswissenschaft zeigt in vieler Beziehung, wie dasjenige, was innerhalb der Religionsbekenntnisse als religiöse Offenbarung auftritt, gerade durch ihre Einsichten recht gestützt wird. Auf Einzelheiten gestattet der Vortrag nicht, sich einzulassen, aber durch die Naturwissenschaft finden gerade Theologen sich den Boden unter den Füßen entzogen, sodass sie merkwürdige Kompromisse eingehen. Ich erzähle nicht irgendetwas, das ich ausdenke, sondern solche merkwürdigen Kompromisse wurden wirklich eingegangen. So gedenke ich eines hervorragenden Theologen und Religionsführers der Gegenwart, der zu seinem Publikum sagt:",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "quote",
+      "ko": "그렇소, 신학이나 종교적 신앙 고백은 자연과학이 물리적 인간에 대해 말하는 바에 반항해서는 안 되오. 신학은 물리적 인간을 온전히 자연과학에 맡기고, 오직",
+      "de": "Ja, die Theologie oder das Religionsbekenntnis sollte sich nicht auflehnen gegen dasjenige, was Naturwissenschaft über den physischen Menschen zu sagen hat; sie soll den physischen Menschen ganz der Naturwissenschaft überlassen und soll sich nur",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 70 ] — 이 신학자의 표현에 따르면 —",
+      "de": "[ 70 ] — wie er sich ausdrückt, dieser Theologe —",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "quote",
+      "ko": "자유의 인간만을 자기 몫으로 남겨 두어야 하오.",
+      "de": "den Menschen der Freiheit aufsparen.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 71 ] 문제는 과연 그런 일이 가능한가 하는 점입니다. 신학자로서, 특히 신학을 향해 거세게 밀어닥치는 자연과학적 세계관에 맞서, 진정한 분할을 행함으로써 — '물리적 인간에 관한 것은 네게 주고, 자유의 인간에 관한 것은 내가 갖겠다' — 대처할 수 있다면 참 좋겠지요. 물론 빵 한 덩어리는 나눌 수 있지만, 그때의 분할은 양쪽이 똑같은 것을 갖게 되는 방식으로 이루어집니다. 방금 말한 의미에서 인간을 나누어 '한쪽은 자연과학에 주고 다른 쪽은 신학에 준다'고 말한다면, 빵의 한쪽 절반과 마찬가지로 자연과학에 넘겨진 부분에도 정신과 물리가 들어 있을 것이고, 신학에 넘겨진 다른 부분에도 역시 정신과 물리가 들어 있을 것입니다. 그리고 존경하는 청중 여러분, 그러한 분할에서는 기껏해야 한스와 카를 사이에서 일어난 일 외에는 아무것도 나올 수 없습니다. 그들이 사과 하나를 나누려 할 때 아버지가 말했습니다. '얘야, 그리스도인답게 나누어라, 사랑하는 한스야!' 그러자 한스가 물었습니다. '아버지, 그리스도인답게 나누는 게 어떤 건데요?' 아버지가 대답했습니다. '네가 작은 쪽을 갖고 카를에게 큰 쪽을 주도록 나누는 거란다.' 그러자 한스가 말했습니다. '그럼 차라리 카를이 사과를 나누게 하세요.' 거기서도 대략 그런 식의 분할이 일어나서, 각자 어떻게 하면 더 큰 조각을 차지할지만 궁리하게 될 것입니다. 그러나 문제는 그런 것이 아닙니다.",
+      "de": "[ 71 ] Es fragt sich nur, ob solches möglich ist. Es wäre ja schön, wenn man dadurch als Theologe, besonders mit der heftig gegen die Theologie anstürmenden, naturwissenschaftlichen Weltanschauung ankommen könnte, dass man eine echte Teilung vornimmt: das gebe ich dir, was sich auf den physischen Menschen bezieht, und das nehme ich dir, was sich auf den Menschen der Freiheit bezieht. Einen Laib Brot kann man ja allerdings teilen, wobei die Teilung sich aber so vollzicht, dass beide Teile dasselbe haben. Würde man den Menschen im geschilderten Sinne teilen und sagen: Das eine gibt man der Naturwissenschaft, das andere gibt man der Theologie, so würde geradeso wie die eine Hälfte des Brotes der Teil, der der Naturwissenschaft gegeben wird, Geist und Physis enthalten, und der andere Teil, der der Theologie gegeben wird, würde auch Geist und Physis enthalten. Und bei einer solchen Teilung kann nichts anderes herauskommen, sehr verehrte Anwesende, als höchstens, was zwischen Hänschen und Karlchen geschah. Als sie einen Apfel teilen sollten, da sagte der Vater: Ja, aber teile ihn christlich, mein lieber Hans! Da sagte der Hans: Ja, aber wie soll man denn christlich teilen? Na, sagte der Vater, teile ihn so, dass du dir die kleinere Hälfte behältst und gibt dem Karlchen die größere. Nun, da sagte der Hans: Da mag lieber das Karlchen den Apfel teilen. So ungefähr mag da auch die Teilung geschehen, dass der eine darauf bedacht ist, wie er das größere Teilstück bekommt. Aber darum kann es sich nicht handeln.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 72 ] 만약 정신적 세계 고찰과 자연과학 사이의 진정한 협동으로 이어질 그러한 분할을 실제로 수행하고자 한다면, 그것은 마치 빵을 밀가루와 물로 나누듯이 나누어야 합니다. 그러면 물론 그것은 더 이상 빵이 아니며, 한쪽에는 밀가루를 주고 다른 쪽에는 물을 주는 것입니다. 실제로 사정이 그렇습니다. 자연과학이 인간에게서 탐구할 수 있는 것은 인간이 자신의 영원한 본질을 가지고 잠겨 들어가는 그 대상입니다. 그것은 인간 자체가 아닙니다. 왜냐하면 탄생과 죽음 사이의 이 인간 안에는 이 영원한 본질도 들어 있지만, 이 영원한 본질은 앞서 보여 드렸듯이 반복되는 지상 생애들과 죽음과 탄생 사이의 다른 삶들을 통과해 가기 때문입니다. 그리고 인간이 탄생을 통해 존재로 들어섬으로써 그토록 변모시키며 개입하고, 빵에서 물이 밀가루를 관통하듯 물리적 인간을 관통하는 것은 실제로 관조하는 의식을 통해 그 자체로 고찰될 수 있으며, 손으로 만지고 육체적 눈으로 보며 일상적 자연과학 도구들로 인식될 수 있는 것 — 곧 외적 물리적 인간 — 으로부터 분리될 수 있습니다.",
+      "de": "[ 72 ] Wenn man nämlich tatsächlich eine solche Teilung, die zu einem wirklichen Zusammenarbeiten zwischen geistiger Weltenbetrachtung und Naturwissenschaft führen soll, verrichten will, so muss dies so sein, so sich vollführen, dass man eben teilt, wie wenn man das Brot abteilt in Mehl und Wasser zum Beispiel; dann ist es natürlich nicht mehr Brot, dann gibt man auf der einen Seite das Mehl hin, auf der andern das Wasser. So ist es in der Tat: Dasjenige, was die Naturwissenschaft vom Menschen erforschen kann, das ist das, in das der Mensch untertaucht mit seinem ewigen Wesen. Das ist nicht der Mensch; denn in diesem Menschen zwischen Geburt und Tod sitzt auch dieses ewige Wesen; aber dieses ewige Wesen geht durch wiederholte Erdenleben und durch andere Leben zwischen Toden und Geburten hindurch, wie das gezeigt worden ist. Und dasjenige, was so umgestaltend eingreift, indem der Mensch durch die Geburt ins Dasein tritt, was durchzieht, wie im Brote das Wasser das Mehl, so den physischen Menschen, das kann in der Tat für sich betrachtet werden durch schauendes Bewusstsein, und abgetrennt werden von demjenigen, was mit Händen greift und mit physischen Augen schaut, und mit gewöhnlichen naturwissenschaftlichen Werkzeugen erkannt werden kann: der äußere physische Mensch.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 73 ] 현재와 미래가 점점 더 강하게 제기할 요구들에 따라 정신과학이 전체 정신문화에 무엇이 될 수 있고 무엇이 되어야 하는지를 통찰하고자 한다면, 많은 일에서 오늘날 인간에게 가능한 것보다 훨씬 더 정확하고 다르게 사유하는 일이 필요할 것입니다. 그리고 자연과학과 관련해서도 많은 편견이 극복되어야 할 것입니다. 오늘날 자연연구자들은 단지 물리적 인간 — 밀가루가 빵이 아니듯 결코 인간 전체가 아닌 — 만을 탐구하면서도 온전한 인간을 탐구하고 있다고 믿습니다. 그러나 자연과학에 의해 탐구되는 이 인간은, 자연과학적 가설 앞에서 더 깊은 감수성이 존재에 대한 그 완전한 부적절함을 아주 잘 느끼는 다른 영역의 경우와 다르지 않습니다. 그것은 자연과학이 여러 해에 걸쳐 세워 놓은 이른바 칸트-라플라스 이론의 경우입니다. 존경하는 청중 여러분, 저는 오늘날 많은 이들이 이 칸트-라플라스 이론을 크게 수정하여 생각하고 있음을 알고 있습니다. 그러나 오늘날에도 그것이 세워지는 정신은 칸트와 라플라스 자신이 그것을 세웠던 정신과 똑같습니다. 거기서는 회전하고 있던 일종의 원시 성운에서 점차 태양과 다른 행성들이 분리되어 나왔고, 오늘날 우리를 둘러싼 태양계가 이런 방식으로 생겨났다고 보여 줍니다. 다만 이 원시 성운 안에 이미 정신적으로 존재하여 오늘날의 이 정신적으로 형성된 것으로 이끈 것은 도외시될 뿐입니다.",
+      "de": "[ 73 ] Es wird in vielen Dingen notwendig sein, noch genauer und anders zu denken, als das heute schon dem Menschen möglich ist, wenn man dasjenige wird einsehen wollen, was Geisteswissenschaft der ganzen Geisteskultur nach den Forderungen, die die Gegenwart und die Zukunft immer mehr und mehr erheben werden, sein kann und sein soll. Und auch in Bezug auf die Naturwissenschaft wird manches Vorurteil überwunden werden müssen. Heute glauben allerdings die Naturforscher, indem sie bloß den physischen Menschen — der überhaupt nicht der Mensch ist, wie das Mehl nicht das Brot ist —, indem sie den durchforschen, glauben sie den ganzen Menschen zu durchforschen. Allein mit diesem Menschen, der da durchforscht wird von der Naturwissenschaft, ist es nicht anders, als es ist, möchte ich sagen auf einem anderen Gebiete, wo der naturwissenschaftlichen Hypothese gegenüber ein tieferes Empfinden sehr wohl das ganz Unangemessene dem Dasein [gegenüber] empfindet. Das ist, wenn die Naturwissenschaft im Laufe der Jahre aufgestellt hat das, was man ja die KantLaplace’sche Theorie nennt. Ich weiß, sehr verehrte Anwesende, dass diese Kant-Laplace’sche Theorie heute von vielen sehr modifiziert gedacht wird; aber der Geist, aus dem heraus sie auch heute aufgestellt wird, der ist derselbe, aus dem sie von Kant und Laplace selbst aufgestellt worden ist. Da wird gezeigt, wie aus einer Art von Urnebel, ja, der in einer Rotierung war, sich nach und nach die Sonne und andere Planeten abgeschieden haben, und wie dasjenige, was heute uns umgibt als Sonnensystem, auf diese Art entstanden ist. Da wird nur außer Acht gelassen, was innerhalb dieses Urnebels schon geistig war und zu diesem Geistig-Gestalteten von jetzt geführt hat.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 74 ] 사람들은 이런 일을 심지어 아주 직관적으로 만들 수도 있으며, 이 직관성은 큰 유혹이 될 수 있습니다. 이미 학교에서 아이들에게 물 위에 뜨는 작은 기름 방울을 취하고, 카드 조각을 잘라내어 빨대를 꽂아 전체를 회전시켜, 실제로 이 가운데 방울에서 작은 방울들이 떨어져 나오게 하여 보여 줍니다. 그러면 회전하는 점들로 이루어진 작은 세계, 온전한 우주 체계를 얻게 됩니다. 이 직관성은 대단히 명백합니다. 그리고 오늘날 사람들은 이처럼 명백한 것을 몹시 사랑하지만, 평소에는 종종 잊어도 좋은 한 가지, 곧 거기서 바늘을 돌린 것이 바로 자기 자신이었다는 사실을 잊어버립니다! 그리고 자연과학적 실험에서는 아무것도 잊어서는 안 됩니다. 따라서 우주 체계의 성립을 설명하는 이 실험에서는, 저 바깥에도 어떤 위대한 선생님, 위대한 교수님이 서서 바늘을 꽂아 돌렸다고 가정해야 할 것입니다. 그것 없이는 회전도, 행성들의 분리도 일어날 수 없었을 테니까요! 다른 한편으로는 기름 방울에서는 오직 다시 기름 방울들만, 곧 원시 성운 안에 들어 있을 수 있는 것과 같은 형태의 것만 분리되어 나온다는 사실도 잊어버립니다.",
+      "de": "[ 74 ] Man kann solche Dinge sogar sehr anschaulich machen, und diese Anschauung kann ja ein großer Versucher sein: Man zeigt den Kindern schon in der Schule, indem man einen kleinen Tropfen Öl nimmt, der auf dem Wasser schwimmt, und ein Kärtchen, ein Kartenblatt zurechtschneidet, und einen Strohhalm durchschiebt, das Ganze zum Rotieren bringt, bis sich in der Tat von diesem mittleren Tropfen kleine Tröpfchen abgelöst haben: man hat eine Welt im Kleinen von rotierenden Punkten, ein ganzes Weltensystem. Diese Anschaubarkeit, die ist ungemein einleuchtend. Und das so Einleuchtende, das lieben ja die Leute heute so sehr, nur dass man vergisst dabei das eine, was sonst oftmals gut ist zu vergessen, man vergisst, dass man selber es war, der da gedreht hat! Und bei einem naturwissenschaftlichen Experiment darf man nichts vergessen. Man müsste also — bei diesem Experiment zur Verdeutlichung des Entstehens eines Weltensystems — annehmen, dass da draußen ein großer Herr Lehrer, ein großer Herr Professor auch dastehen würde und eine Nadel durchgesteckt hätte; denn ohne das würde die Rotation nicht habe eintreten können, die Absonderung der Planeten! Auf der anderen Seite vergisst man, dass sich von dem Öltropfen nur wieder Öltropfen absondern, also etwas, was von gleicher Gestalt ist als etwas, das im Urnebel enthalten sein kann.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 75 ] 그러므로 더 깊은 정신들은 저명한 예술사가 헤르만 그림이 표현한 것처럼 이것을 느꼈습니다. 그는 괴테를 원용하며 '괴테라면 세계상을 만들어 내는 그러한 환상들을 가장 끝자리에 두었을 것이다'라고 말합니다. 헤르만 그림은 이렇게 말하는데, 더 깊은 감정을 지닌 사람들이 이러한 일들을 어떻게 대하는지 주목할 만합니다.",
+      "de": "[ 75 ] Deshalb haben tiefere Geister dies so empfunden wie Herman Grimm das ausgesprochen hat, der bedeutende Kunstforscher, der sich dabei auf Goethe bezieht und sagt: «Goethe würde solche Phantasien über Herbringung eines Weltenbildes zuletzt haben.» Herman Grimm sagt, und es ist wohl zu beachten, wie solche Menschen mit tieferen Gefühlen diesen Dingen gegenüberstehen:",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "quote",
+      "ko": "이미 오래전 그의",
+      "de": "Längst hatte in seinen",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 76 ] — 괴테의 —",
+      "de": "[ 76 ] — Goethes —",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "quote",
+      "ko": "젊은 시절부터 지구의 탄생과 장차의 멸망에 관한 거대한 라플라스-칸트적 환상이 자리 잡고 있었다. 스스로 회전하는 우주 성운에서 — 아이들은 이미 학교에서 그것을 배워 온다 — 중심의 기체 방울이 형성되어 훗날 지구가 되고, 식어 굳어 가는 구체로서 헤아릴 수 없는 시간 동안 인류가 거주하는 삽화를 포함한 모든 단계를 거쳐 마침내 다 타 버린 찌꺼기가 되어 태양으로 다시 추락한다. 길지만 오늘날의 대중에게는 완전히 이해 가능한 과정이며, 그것이 성립하는 데에는 태양을 동일한 가열 온도로 유지하려는 어떤 외부의 힘의 노력 외에는 더 이상 어떤 외부적 개입도 필요하지 않다.",
+      "de": "Jugendzeiten schon, die große Laplace-Kant’sche Phantasie von der Entstehung und dem einstigen Untergange der Erdkugel Platz gegriffen. Aus dem in sich rotierenden Weltnebel — die Kinder bringen es bereits aus der Schule mit — formt sich der zentrale Gastropfen aus dem hernach die Erde wird, und macht, als erstarrende Kugel, in unfassbaren Zeiträumen alle Phasen, die Episode der Bewohnung durch das Menschengeschlecht mit einbegriffen, durch, um endlich als ausgebrannte Schlacke in die Sonne zurückzustürzen: ein langer, aber dem heutigen Publikum völlig begreiflicher Prozess, für dessen Zustandekommen es nun weiter keines äußeren Eingreifens mehr bedürfe als die Bemühung irgendeiner außenstehenden Kraft, die Sonne in gleicher Heiztemperatur zu erhalten.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "quote",
+      "ko": "미래를 위해 이보다 더 불모적인 전망은 생각할 수 없다",
+      "de": "Es kann keine fruchtlosere Perspektive für die Zukunft gedacht werden",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "[ 77 ] — 헤르만 그림은 계속 말합니다 —",
+      "de": "[ 77 ] — sagt Herman Grimm weiter",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "quote",
+      "ko": "오늘날 우리에게 과학적 필연성으로 강요되려 하는 이 기대보다 더 불모적인 전망은 없다. 굶주린 개조차 피해 돌아갈 썩은 뼈다귀도, 결국 우리 지구가 태양에 다시 귀속될 때의 이 창조의 배설물에 비하면 오히려 상쾌하고 입맛 돋우는 조각일 것이다. 우리 세대가 이런 것을 받아들이고 믿는다고 여기는 그 호기심은 병든 환상의 징후이며, 미래 시대의 학자들은 그것을 하나의 역사적 시대 현상으로 설명하기 위해 언젠가 많은 예지를 기울이게 될 것이다.",
+      "de": "als die, welche uns in dieser Erwartung als wissenschaftlich not wendig heute aufgedrängt werden soll. Ein Aasknochen, um den ein hungriger Hund einen Umweg machte, wäre ein erfrischendes, appetitliches Stück im Vergleiche zu diesem Schöpfungsexkrement, als welches unsere Erde schließlich der Sonne wieder anheimfiele, und es ist die Wissbegier, mit der unsere Generation dergleichen aufnimmt und zu glauben vermeint, ein Zeichen kranker Phantasie, die als ein historisches Zeitphänomen zu erklären, die Gelehrten zukünftiger Epochen einmal viel Scharfsinn aufwenden werden.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "quote",
+      "ko": "괴테는 결코 그러한 황량한 절망에 마음을 열어 준 적이 없다.",
+      "de": "Niemals hat Goethe solchen Trostlosigkeiten Einlass gewährt.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[ 78 ] 헤르만 그림은 이렇게 말했습니다.",
+      "de": "[ 78 ] So sagte Herman Grimm.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 79 ] 그렇습니다. 인식이 — 자신의 한계 안에서는 온전히 정당한 — 이 가설에 머무를 수 없듯이, 인간 영혼의 영원한 본질과 관련해서도 인식은 자연연구자가 생리학적으로 신경계나 나머지 유기체, 육체성으로부터 말할 수 있는 바에 결코 머무를 수 없습니다. 왜냐하면 헤르만 그림이 더 깊은 인류애적 감수성으로부터 자신의 한계를 부당하게 넘어서는 칸트-라플라스 이론에 대해 말한 바로 그 말들은, 오늘날 여러 자연연구자가 인간 영혼의 영원한 본질과 관련하여 진정한 세계관에 맞서 내세우는 주장들에도 똑같이 적용될 수 있기 때문입니다.",
+      "de": "[ 79 ] Nein, ebenso wenig, wie bei dieser — in ihren Grenzen vollberechtigten — Hypothese die Erkenntnis stehen bleiben kann, ebenso wenig kann die Erkenntnis mit Bezug auf das ewige Wesen der Menschenseele stehen bleiben bei demjenigen, was physiologisch der Naturforscher überhaupt aus dem Nervensystem, aus dem übrigen Organismus, aus der Leiblichkeit heraus zu sagen hat. Denn dieselben Worte, die Herman Grimm aus einem tieferen Menschheitsempfinden heraus auf die Kant-Laplace’sche Theorie, wenn sie über ihre Grenzen hinaus unberechtigt erscheint, zu sagen hat, die ließen sich auch sagen gegen das, was mancher Naturforscher der Gegenwart gegenüber einer wirklichen Weltanschauung in Bezug auf das ewige Wesen der Menschenseele heute vorzubringen hat.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "[ 80 ] 그러면서도 오늘 제 강연의 정신에서 아마 알아보셨겠지만, 이 자연과학의 실제적이고 긍정적인 결과들에 대해서는 결코 아무런 반론도 제기하지 않습니다. 종교 신봉자들이 정신과학에 실제로 들어가 본다면 정신과학이야말로 인간의 종교적 삶을 위한 확고한 버팀목임을 보게 될 것이며, 한 신학자 — 저는 지금 이 문제들이 의제에 오를 때마다 늘 떠오르는 한 가톨릭 신학자를 생각합니다. 그는 훌륭한 사제였고 죽을 때까지 자신이 교회의 충실한 아들로 남기를 원했다고 강조했습니다 — 와 연결하여 말할 수 있는 바가 깊이 참되다는 것을 알게 될 것입니다. 그는 그리스도교 철학 교수였으며 총장 취임 연설에서, 근대의 그리스도교적 마음가짐은 갈릴레이가 인류의 정신적 발전에 도입한 것과 같은 것에 반항해서는 안 된다고 말했습니다. 왜냐하면 이런 방식으로 인류의 정신적 발전에 도입되는 모든 것에 대해서는 '그러한 발견들을 통해 펼쳐져 있는 지혜, 신적 우주로부터 흘러나온 신적 지혜가 줄어드는 것이 아니라 오히려 인식 속에서 더욱 높아진다'고 스스로에게 말하며 대해야 하기 때문입니다.",
+      "de": "[ 80 ] Dabei soll durchaus nichts — das haben Sie aus dem Geiste meines heutigen Vortrages wohl erkannt vielleicht — gegen die wirklichen, positiven Resultate dieser Naturwissenschaft eingewendet werden. So wie die Bekenner der Religion sehen würden, wenn sie auf die Geisteswissenschaft wirklich eingingen, dass Geisteswissenschaft gerade eine feste Stütze für das religiöse Leben des Menschen ist, und dass es wahr ist, tief wahr, was gesagt werden kann in Anknüpfung an einen Theologen und ich meine jetzt einen katholischen Theologen, an den ich mich immer wieder erinnern muss, wenn diese Fragen auf die Tagesordnung kommen, ein katholischer Theologe, der ein guter Priester war und bis zu seinem Tode betont hat, dass er ein treuer Sohn seiner Kirche habe immer bleiben wollen, er hat bei der Rektoratsrede, beim Antritt seines Rektoramtes — er war Professor für christliche Philosophie —, dass die neuere christliche Gesinnung sich nicht auflehnen sollte gegen so etwas, wie es Galilei in die Geistesentwicklung der Menschheit eingeführt hat. Denn gegenüber alle dem, was auf diese Weise in die Geistesentwicklung der Menschheit eingeführt wird, muss man sich so verhalten, dass man sich sagt: Durch solche Entdeckungen wird die Weisheit, die ausgebreitet ist, die göttliche Weisheit, die ausfloss vom göttlichen Universum, nicht vermindert, sondern im Gegenteil, in der Erkenntnis erhöht.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "[ 81 ] 마찬가지로 우리도 이렇게 말할 수 있습니다. 정신적 세계의 비밀들이 인식됨으로써 신적 지혜의 작용은 더 어두운 빛 아래 놓이는 것이 아니라, 점점 더 넓게 비추는 빛 아래 놓입니다. 그리고 자연연구 역시 자신이 중대한 성과로 제시하는 바로 그 내용들이, 정신과학이 정신적 세계에 관해 말해야 하는 바로 숨결을 불어넣을 때 비로소 설명 가능해진다는 것을 보게 될 것입니다.",
+      "de": "[ 81 ] So kann man auch sagen: Dadurch, dass erkannt werden die Geheimnisse der geistigen Welt, wird das Wirken der göttlichen Weisheit nicht in ein geringeres Licht gestellt, sondern in ein immer weiter und weiter leuchtendes Licht gestellt. Und auch die Naturforschung wird sehen, dass gerade dasjenige, was sie als ihr Bedeutendes vorzubringen hat, erst erklärbar wird, wenn es beseelt werden kann von dem, was Geisteswissenschaft über die geistigen Welten zu sagen hat.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 82 ] 물론 지금은 자연과학, 혹은 그 대표자들이 이러한 일들에 들어가 보려는 의향이 아직 적습니다. 그러나 존경하는 청중 여러분, 이 점과 관련하여 사람들은 때때로 이 자연연구가 아주 특별한 대목에서 스스로를 드러내는 순간을 포착할 수 있습니다. 오늘날 정신과학에 대한 반대, 정신과학의 전체 마음가짐에 대한 반대를 지적하고자 할 때 결코 하찮고 열등한 정신들만 가리킬 필요가 없으며, 오늘날 가장 저명한 자연연구자들을 가리킬 수 있습니다. 그런데 근대 자연과학 방향의 지속적인 영향 아래에서 그러한 자연연구자들이 때때로 어떻게 생각합니까?",
+      "de": "[ 82 ] Jetzt allerdings ist die Naturwissenschaft, beziehungsweise ihre Vertreter, noch wenig geneigt, sich auf diese Dinge einzulassen. Allein, sehr verehrte Anwesende, in dieser Beziehung kann man manchmal diese Naturforschung auf etwas ganz Besonderem ertappen. Man braucht durchaus nicht aufmerksam zu machen auf bloß unbedeutende, minderwertige Geister, wenn man hinweisen will auf Gegnerschaften gegen die Geisteswissenschaft heute — auf Gegnerschaften gegen die ganze Gesinnung der Geisteswissenschaft —, man kann auf die bedeutendsten Naturforscher der Gegenwart hinweisen. Allein, wie denken manchmal unter dem bleibenden Einflusse der neueren naturwissenschaftlichen Richtung solche Naturforscher?",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "[ 83 ] 저는 제가 높이 평가하는 매우 저명한 한 자연연구자의 글을 인용하고자 합니다. 그는 천체물리학 분야에서 매우 중요한 책을 썼는데, 그 서문에서 다음과 같이 말합니다. 여기서 그는 말하자면 무의식적으로 자신을 표현하고 있기에, 오늘날 자연연구자 안에서 그토록 기이하게 작용하고 있는 내적 감정을 아주 똑똑히 포착할 수 있습니다. 다시 한번 강조하거니와 대단히 저명한 이 자연연구자는 이렇게 말합니다.",
+      "de": "[ 83 ] Ich will etwas von einem bedeutenden, von mir hochgeschätzten Naturforscher anführen, der ein Buch geschrieben hat, das sehr bedeutend ist auf dem Gebiet der Astrophysik, und der in seinem Vorwort das Folgende sagt, in dem man ihn, ich möchte sagen, weil er im Unbewussten sich ausdrückt, so recht ertappen kann aus dem inneren Fühlen, das aus dem Naturforscher heute so sonderbar in Geltung ist. Da sagt dieser, wie ich nochmals betone, außerordentlich bedeutende Naturforscher:",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "quote",
+      "ko": "때때로 우리가 '최선의 세계'에 살고 있다는 말을 듣는다. 그에 대해서는 잘 근거 지워진 말을 하기 어렵지만, 우리 — 적어도 자연연구자들 — 는 우리가 '최선의 시대'에 살고 있다고 확신을 가지고 주장할 수 있다. 우리는 미래가 더욱 좋아지리라는 확고한 희망 속에서 위대한 자연과 인간의 통찰자인 괴테와 함께 말할 수 있다",
+      "de": "Zuweilen hört man sagen, dass wir in der «besten der Welten» leben; darüber lässt sich schwer etwas Wohlbegründetes aussagen, aber wir — wenigstens die Naturforscher — können mit aller Sicherheit behaupten, dass wir in der «besten der Zeiten» leben. Wir können in der festen Hoffnung, dass die Zukunft nur noch besser werden wird, mit dem großen Natur- und Menschenkenner Goethe sagen",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "[ 85 ] — 그는 자연과학이 산출하는 것에 어떤 정신연구의 해명도 전혀 필요 없다는 확신을 가지고 있으며, 그래서 자연연구자로서 '최선의 시대'에 살고 있다는 것입니다 —",
+      "de": "[ 85 ] — er ist sich klar darüber, dass das, was die Naturwissenschaft hervorbringt, gar keine Erläuterung durch irgendeine Geistesforschung braucht; deshalb lebt man in der «besten der Zeiten» als Naturforscher —,",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "quote",
+      "ko": "우리는 미래가 더욱 좋아지리라는 확고한 희망 속에서 위대한 자연과 인간의 통찰자인 괴테와 함께 말할 수 있다.",
+      "de": "wir können in der festen Hoffnung, dass die Zukunft nur noch besser werden wird, mit dem großen Natur- und Menschenkenner Goethe sagen:",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "quote",
+      "ko": "«시대의 정신 속으로 몸을 옮겨 놓고, 우리 앞서 현명한 이가 어떻게 사유했는지, 그리고 우리가 마침내 얼마나 훌륭하게 멀리 왔는지 바라보는 것은 참으로 큰 즐거움이다.»",
+      "de": "«Es ist ein groß’ Ergötzen, Sich in den Geist der Zeiten zu versetzen, Zu schauen, wie vor uns ein weiser Mann gedacht, Und wie wir’s dann zuletzt so herrlich weit gebracht.»",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "[ 86 ] 존경하는 청중 여러분, 이 위대한 자연연구자가 자기 자신을 정당화하기 위해 이 순간 바로 느끼지 못하고 있는 바를 여러분 모두는 잘 아실 것입니다. 존경하는 청중 여러분, 괴테가 이 말을 바그너가 파우스트 앞에 섰을 때 바그너의 입에 올려놓았다는 사실을 여러분 모두 아십니다. '위대한 자연과 인간의 통찰자 괴테'가 아니라, 현학자 바그너, 편협한 인간 바그너가 파우스트에게 맞서 이 말을 내뱉는 것입니다!",
+      "de": "[ 86 ] Sie wissen es wohl alle, sehr verehrte Anwesende, was der große Naturforscher, um sich vor sich selber zu rechtfertigen, in diesem Augenblicke eben nicht fühlt. Sie wissen alle, sehr verehrte Anwesende, dass Goethe diese Worte dem Wagner in den Mund legt, als Wagner dem Faust gegenübertritt. Nicht «Goethe, der große Natur- und Menschenkenner», sondern Wagner, der Pedant Wagner ist es, der beschränkte Mensch Wagner ist es; der setzt diese Worte dem Faust entgegen!",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "[ 87 ] 오늘날 가장 저명한 자연연구자 중 한 사람에게서 바로 이런 대목을 포착해 냄으로써 참으로 흥미로운 마음가짐이 드러납니다. 그러나 바그너의 마음가짐을 바라보는 파우스트 — 마치 헤르만 그림이 예를 들어 칸트-라플라스 가설에서 모든 세계관 인식의 '전부'를 찾는 자연연구자들을 바라보듯이 — 는 이렇게 말합니다.",
+      "de": "[ 87 ] Es wird auf eine nette Gesinnung — gerade bei einem der allerbedeutendsten Naturforscher der Gegenwart hingewiesen, indem man ihn bei so etwas abfängt. Faust aber, der sagt, indem er auf Wagners Gesinnung hinschaute, wie etwa Herman Grimm hinschaut auf jene Naturforscher, welche zum Beispiel in der Kant-Laplace’schen Hypothese das «Umundum» aller Weltanschauungserkenntnisse suchen, Faust sagt:",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "quote",
+      "ko": "늘 밍밍한 잡동사니에 매달려, 탐욕스러운 손으로 보물을 파내며, 지렁이를 찾아내고서 기뻐하는 저 머리에서 어찌 모든 희망이 사라지지 않는단 말인가!",
+      "de": "Wie nur dem Kopf nicht alle Hoffnung schwindet, Der immerfort an schalem Zeuge klebt, Mit gier’ger Hand nach Schätzen gräbt, Und froh ist, wenn er Regenwürmer findet!",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "[ 88 ] 어쨌든 바그너보다는 괴테의 마음가짐을 더 잘 표현하는 파우스트, 어쩌면 우리는 그 파우스트와 함께 '위대한 자연과 인간의 통찰자 괴테와 함께' 말할 수 있을 것입니다. 그는 이렇게 말합니다.",
+      "de": "[ 88 ] Faust, der jedenfalls mehr Goethes Gesinnung ausdrückt als der Wagner, vielleicht können wir mit ihm, dem Faust sagen «mit dem großen Natur- und Menschenkenner Goethe», er sagt:",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "quote",
+      "ko": "늘 밍밍한 잡동사니에 매달려, 탐욕스러운 손으로 보물을 파내며, 지렁이를 찾아내고서 기뻐하는 저 머리에서 어찌 모든 희망이 사라지지 않는단 말인가!",
+      "de": "Wie nur dem Kopf nicht alle Hoffnung schwindet, Der immerfort an schalem Zeuge klebt, Mit gier’ger Hand nach Schätzen gräbt, Und froh ist, wenn er Regenwürmer finder!",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "[ 89 ] 오늘날 많은 저명한 자연연구자들에게도, 많은 음악가들이 예를 들어 «마탄의 사수»의 작곡가 베버에게 맞설 수 있는 것과 똑같은 권리로 이 말을 돌려줄 수 있을 것입니다. 베토벤의 교향곡 제7번을 들은 베버는 이렇게 말했습니다.",
+      "de": "[ 89 ] Das könnte man heute manchem bedeutenden Naturforscher mit demselben Recht entgegenhalten, wie manche Musiker sie entgegenhalten könnten, diese Gesinnung, zum Beispiel Weber, dem Komponisten des «Freischütz», Weber, der die siebente Symphonie Beethovens gehört hatte, und sagte:",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "quote",
+      "ko": "이 기행들로 베토벤은 극한에 도달했다. 그는 정신병원에 갈 때가 완전히 되었다!",
+      "de": "Mit diesen Extravaganzen hat Beethoven das Nonplusultra erreicht; er ist vollständig reif fürs Irrenhaus!",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "[ 90 ] 여기서 보듯이, 결코 하찮은 사람일 필요는 없으며 «마탄의 사수»의 작곡가 베버라 하더라도 인류의 정신적 발전에 들어서서 훗날 자신의 모든 해석에도 불구하고 그 위대함을 인정받게 되는 것을 알아보지 못할 수 있습니다.",
+      "de": "[ 90 ] Man sieht dabei, dass man nicht einmal ein unbedeutender Mensch zu sein braucht, sondern Weber sein kann, der Komponist des «Freischütz», und etwas verkennen, was sich in die Geistesentwicklung der Menschheit hineinstellt, und was später in seiner Größe anerkannt wird, trotz aller Deutungen, die man selbst hat.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "[ 91 ] 그러므로 자연과학과 또한 종교적 신앙 고백으로부터 정신과학에 맞서 제기되는 반대들에 대해 거듭거듭 말해야 합니다. 괴테가 바그너의 입에 올려놓은 그 말, 곧",
+      "de": "[ 91 ] Deshalb muss auch immer wieder und wiederum gesagt werden, gerade gegenüber den Gegnerschaften, die sich aus der Naturwissenschaft und auch aus religiösen Bekenntnissen heraus gegenüber der Geisteswissenschaft ergeben — es darf schon hingewiesen werden darauf, dass man wohl vielleicht mit einem «großen Geiste, wie Goethe», eher spricht, wenn man statt der Worte, die er einem Wagner in den Mund legt, statt der Worte",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "quote",
+      "ko": "«시대의 정신 속으로 몸을 옮겨 놓고, 우리 앞서 현명한 이가 어떻게 사유했는지, 그리고 우리가 마침내 얼마나 훌륭하게 멀리 왔는지 바라보는 것은 참으로 큰 즐거움이다.»",
+      "de": "«Es ist ein groß’ Ergötzen Sich in den Geist der Zeiten zu versetzen, Zu schauen, wie vor uns ein weiser Mann gedacht, Und wie wir’s dann zuletzt so herrlich weit gebracht.»",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "[ 92 ] — 라는 말 대신 다른 말을 쓸 때 오히려 '괴테 같은 위대한 정신'과 함께 말하는 것일지 모른다고 지적해도 좋을 것입니다. 왜냐하면 존경하는 청중 여러분, 이 말은 정체의 정신적 마음가짐, 편견의 정신, 인류의 정신적 발전에 들어서야 할 것과 함께 나아가려 하지 않는 마음을 표현하기 때문입니다. 아무것도 필요로 하지 않고 이미 가진 것만을 고집하려는 이들에 맞서, 우리는 괴테와 그리고 인류 진보의 정신 속에 깊이 서 있는 모든 이들과 함께, 바그너의 그 말 —",
+      "de": "[ 92 ] —, wenn man statt dieser Worte andere gebraucht. Denn, sehr verehrte Anwesende, diese Worte drücken aus die geistige Gesinnung des Stillstandes, den Geist des Vorurteils, die nicht mitgehen wollen mit dem, was sich in die Geistesentwicklung der Menschheit hineinstellen muss. Denen gegenüber, die wohl nichts bedürfen, sondern die bestehen wollen auf demjenigen, was sie schon haben, denen gegenüber wird man mit Goethe und mit all denjenigen, die tief drinnenstehen in dem Geiste des Menschheitsfortschritts eher sprechen, wenn man diesen Wagner-Worten andere gegenüberstellt, mit denen Sie mich meine heutigen Betrachtungen abschließen lassen wollen, sehr verehrte Anwesende, den Worten gegenüber des Wagner:",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "quote",
+      "ko": "«시대의 정신 속으로 몸을 옮겨 놓고, 우리 앞서 현명한 이가 어떻게 사유했는지, 그리고 우리가 마침내 얼마나 훌륭하게 멀리 왔는지 바라보는 것은 참으로 큰 즐거움이다.»",
+      "de": "«Es ist ein groß’ Ergötzen, Sich in den Geist der Zeiten zu versetzen, Zu schauen, wie vor uns ein weiser Mann gedacht, Und wie wir’s dann zuletzt so herrlich weit gebracht.»",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "[ 93 ] — 에 다른 말을 맞세울 것입니다. 존경하는 청중 여러분, 오늘의 고찰을 마무리하며 인류 발전 안에서 언제나 진보의 충동이었던 것에 진정으로 진지한 모든 이가 사용해야 할 다른 말을 다음과 같이 표현해 보고자 합니다.",
+      "de": "[ 93 ] — muss ein jeder, der es wirklich ernst meint mit dem, was innerhalb der Menschheitsentwicklung immer der Impuls des Fortschritts war, andere Worte gebrauchen, die ich so formulieren möchte:",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "quote",
+      "ko": "시대의 정신으로 스스로를 고양하여, 수많은 참된 현자들이 말하는 바를 듣는 것은 참으로 큰 체험이다. 오직 끊임없이 분투해야만 우리는 빛으로 나아간다.",
+      "de": "Es ist ein groß’ Erleben, Sich zu dem Geist der Zeiten zu erheben, Zu hören, wie so mancher echte Weise spricht: Nur immer strebend dringen wir zum Licht.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "ga": "GA072",
+  "section_id": "lecture_08",
+  "group": "lecture",
+  "date": "1918-10-31",
+  "location": "",
+  "title": {
+    "ko": "제8강. 자연과학을 통한 초감각적 인식의 정당화",
+    "de": "",
+    "en": "Justification of Supersensible Knowledge Through Natural Science"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "8. 자연과학을 통한 초감각적 인식의 정당화",
+      "de": "8. Rechtfertigung der übersinnlichen Erkenntnis durch die Naturwissenschaft",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 제가 이 강연들에서 윤곽을 그려 특징짓고자 하는 인지학적으로 지향된 정신과학은 우리 동시대인들에 의해 대개 더 정확한 이해에서 비롯된 바에 따라 판단되기보다는, 말하자면 외부로부터, 어떤 표어들에 따라 판단을 형성하는 피상적인 이해에 따라 판단되고 있습니다.",
+      "de": "[ 1 ] Anthroposophisch orientierte Geisteswissenschaft, wie ich sie in Umrissen in diesen Vorträgen charakterisieren möchte, wird von unseren Zeitgenossen zumeist nicht beurteilt nach demjenigen, was sich aus genauerer Kenntnisnahme ergibt, sondern, man möchte sagen, von außen her, nach oberflächlicher Kenntnisnahme, welche nach irgendwelchen Schlagworten das Urteil bildet.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 특히 이러한 토대 위에서 여기서 말하는 정신과학적 세계관에 맞서는 두 가지 편견, 또는 오해가 제기됩니다. 그중 하나는 이 정신과학이 근대와 근대 인간의 인식 태도를 철저히 지배해야만 하고 근대에 승리에서 승리로 나아갔으며 결코 거슬러서는 안 되는 자연과학적 세계관의 진지하고 성실한 방법과 연구 방식에 위배된다는 것입니다.",
+      "de": "[ 2 ] Insbesondere aus solchen Untergründen heraus machen sich zwei Vorurteile, man könnte auch sagen, Mißverständnisse gegen die hier gemeinte geisteswissenschaftliche Weltanschauung geltend. Das eine ist, daß diese Geisteswissenschaft verstoße gegen die ernste, gewissenhafte Methode, Forschungsweise der naturwissenschaftlichen Weltanschauung, welche die neuere Zeit, die neuere menschliche Erkenntnisgesinnung durchaus beherrschen müsse, welche von Triumph zu Triumph in der neueren Zeit geeilt sei und gegen die eben nicht verstoßen werden dürfe.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 물론 여기서 말하는 이 정신과학이 자연과학적 세계관 앞에서 스스로를 정당화할 수 없다면, 그것을 단죄해야 할 것입니다. 그러므로 오늘 이곳에서 다루어야 할 물음 중 하나는 바로 이것입니다. 여기서 대변되는 방향의 정신과학적 세계관은 오늘날의 자연과학, 곧 진정하고 참된 자연과학 앞에서 어떻게 정당화될 수 있는가?",
+      "de": "[ 3 ] Gewiß, wenn diese hier gemeinte Geisteswissenschaft nicht in der Lage wäre, sich zu rechtfertigen vor naturwissenschaftlicher Weltanschauung, man müßte sie verurteilen. Deshalb wird dieses eine der Fragen sein, die heute hier zur Sprache kommen müssen: Wie ist geisteswissenschaftliche Weltanschauung in der hier vertretenen Richtung vor der Naturwissenschaft der Gegenwart, vor wirklicher, wahrer Naturwissenschaft zu rechtfertigen?",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이와 같은 종류의 또 다른 편견, 사실 방금 특징지은 것과 긴밀하게 연결된 편견은, 이 정신과학이 신비주의적 영혼 상태와 세계관의 어둠과 혼탁함 속으로 이끌어 간다는 것입니다. 오늘의 고찰을 통해 첫 번째 편견과 마찬가지로 두 번째 편견 역시 근거가 없다는 점이 드러날 것이며, 우리는 바로 거기서부터 서론적으로 출발하고자 합니다.",
+      "de": "[ 4 ] Ein anderes, gleichgeartetes Vorurteil, das aber eigentlich innig mit dem eben charakterisierten zusammenhängt, ist das, daß diese Geisteswissenschaft führe in die Dunkelheiten, in die Trübnisse mystischer Seelenverfassung, Weltanschauung. Aus den heutigen Betrachtungen soll hervorgehen, daß ebenso das erste Vorurteil unbegründet ist wie das zweite, denn davon wollen wir einleitend ausgehen.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 여기서 고찰되는 정신과학으로 이끄는 연구가 거쳐야 하는 전 여정은 무엇보다도 말하자면 두 개의 인식의 문(Erkenntnistore)을 통과해야 합니다. 그리고 이 두 문을 통과하지 않고서는 여기서 말하는 바 안으로 올바른 방식으로 들어갈 수 없습니다. 첫 번째 문은 다음과 같이 특징지을 수 있습니다. 곧 정신 연구가는 오늘날의 의미에서 자연 인식으로 이끄는 전체 태도, 전체 사유 및 연구 방식 안에 진정으로 서 있어 보아야 하며, 단지 이 연구 방식 안에 서 있어 보았을 뿐만 아니라 이 연구와 함께 중요하고 의미심장한 체험이 그에게 다가왔어야 한다는 것입니다. 자연과학을 다루는 대부분의 사람들에게 자연과학은 사실 단지 과학으로, 곧 자신이 지식으로 소유하고 있어서 이를 통해 실존의 이러저러한 영역들로 침투해 들어갈 수 있다고 믿는 무언가로 남습니다.",
+      "de": "[ 5 ] Der ganze Weg, den jene Forschung durchzumachen hat, welche zu der hier betrachteten Geisteswissenschaft führt, er hat vor allen Dingen, ich möchte sagen, durch zwei Erkenntnistore zu führen. Und man kann eigentlich nicht in rechter Weise in das hineinkommen, was hier gemeint ist, wenn man diese zwei Tore nicht passiert hat. Das eine Tor ist dahin zu charakterisieren, daß der Geistesforscher wirklich drinnengestanden haben muß in der ganzen Gesinnung, in der ganzen Denk- und Forschungsweise, welche im gegenwärtigen Sinne zur Naturerkenntnis führt, daß er aber nicht nur in dieser Forschungsweise drinnengestanden hat, sondern auch an ihn herangetreten ist ein wichtiges, bedeutungsvolles Erlebnis mit dieser Forschung. Für die meisten, die sich mit Naturwissenschaft beschäftigen, bleibt ja eigentlich Naturwissenschaft nun eben Wissenschaft, etwas, was man als Wissen hat, womit man glaubt, in diese oder jene Gebiete des Daseins eindringen zu können.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 정신 연구가에게 자연 인식은 여기에 머물러서는 안 됩니다. 그에게 중요한 것은 말하자면 내적으로 영혼적으로 시험해 보는 것입니다. 곧 실존의 심층으로 침투해 들어가려 할 때 자연과학적 표상들은 얼마나 쓸모 있는 도구인가, 혹은 얼마나 쓸모 없는 도구인가를 말입니다. 그는 다소 평범하게 표현하자면 자연과학적 사유를 다루는 법을 배워야 하며, 이 자연과학적 사유를 가지고 가장 다양한 방향들로 성실하게 시험해 보았어야 합니다. 즉 그것이 외적 자연 자체인 것에 침투해 들어가는 데 적합한지 아닌지를 말입니다.",
+      "de": "[ 6 ] Für den Geistesforscher darf Naturerkenntnis nicht dieses bleiben. Für ihn handelt es sich darum, daß er, ich möchte sagen, innerlich seelisch probiert habe: Was für ein taugliches oder untaugliches Instrument sind die naturwissenschaftlichen Vorstellungen, wenn es sich darum handelt, in die Untergründe des Daseins einzudringen? Er muß gewissermaßen gelernt haben — wenn ich mich trivial ausdrücken darf — die Handhabung des naturwissenschaftlichen Denkens und mit diesem naturwissenschaftlichen Denken nach den verschiedensten Richtungen in gewissenhafter Weise, nun, ich will eben sagen, probiert haben: Wie taugt es oder taugt es nicht, um in das einzudringen, was äußere Natur selbst ist?",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그런데 자연과학의 영역 자체에서도 다소간 의식적으로 “자연과학적 연구는 거대한 인식의 수수께끼들과 관련하여 인간을 어디까지 이끌어 주는가?”라는 물음에 답하고자 했던 인물들이 등장했다고 말할 수 있습니다. 그리고 거듭거듭 상기해야 할 것은 위대한 자연 연구가이자 위대한 생리학자인 뒤 부아-레몽(Du Bois-Reymond)이 1870년대에 행한 연설, 곧 자연 인식의 한계에 관한 유명한 연설입니다. 그는 이 연설을 통해 자연 인식이 어떤 한계에, 그것도 인간의 노력에 아주 가까이 놓여 있는 한계에 도달할 수밖에 없음을 밝히고자 했습니다. 당시 뒤 부아-레몽은 자연 연구가 자연 현상들의 연관성을 일정한 법칙들로 정리하고 이 법칙들 배후의 원자론적 세계에서 연관성들을 찾아낼 수는 있지만, 설령 이 자연 인식의 이상이 실현되었다고 가정하더라도 그것으로는 다음 두 가지 경계 물음조차 답할 수 없다고 설명했습니다. 하나는 “물질(Materie), 곧 질료(Stoff)란 무엇인가?”이고, 다른 하나는 “가장 단순한 감각, 가장 단순한 영혼적 체험조차도 무엇인가?”입니다.",
+      "de": "[ 7 ] Nun kann man ja sagen, daß auf dem Gebiete der Naturwissenschaft selbst Persönlichkeiten erstanden sind, die mehr oder weniger bewußt sich damit befaßt haben, die Frage zu beantworten: Wie weit führt den Menschen mit Bezug auf die großen Erkenntnisrätsel das naturwissenschaftliche Forschen? — Und immer wieder und wieder muß erinnert werden an die Rede, die ein großer Naturforscher, ein großer Physiologe, Du BoisReymond, in den siebziger Jahren gehalten hat, an die berühmte Rede über die Grenzen des Naturerkennens, durch die er darlegen wollte, daß eben Naturerkennen an eine gewisse Grenze, und zwar an eine Grenze, die eigentlich dem menschlichen Streben sehr naheliegt, kommen müsse. Du Bois-Reymond führte dazumal aus, daß zwar die Naturforschung in der Lage sei, die Zusammenhänge der Naturerscheinungen in gewisse Gesetze zu bringen und hinter diesen Gesetzen Zusammenhänge in der atomistischen Welt zu finden, daß aber, selbst wenn man sich das Ideal dieser Naturerkenntnis erfüllt dächte, man mit ihr nicht einmal die zwei Grenzfragen beantworten könne: Was ist Materie, was ist Stoff? — und die andere: Was ist auch nur die allereinfachste Empfindung, das einfachste seelische Erlebnis?",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 당시 뒤 부아-레몽은 이 두 물음 앞에서 자연과학적 고찰은 멈춰 설 수밖에 없다고 생각했습니다. 그리고 그는 자연과학적 고찰이 유일하게 진정한 과학적 고찰이라는 견해를 가지고 있었기 때문에, 인간은 암시된 두 물음과 관련하여, 곧 인간의 영혼 생활과 자연 배후에 본래 서 있는 것에 관해서는 결코 어떠한 인식에도 도달할 수 없으며, 자연 인식의 한계뿐만 아니라 인간 인식 일반의 한계가 존재한다고 생각했습니다.",
+      "de": "[ 8 ] Vor diesen zwei Fragen, meinte dazumal Du BoisReymond, müsse naturwissenschaftliche Betrachtung haltmachen. Und da er der Anschauung war, daß naturwissenschaftliche Betrachtung die einzige wirkliche wissenschaftliche sei, so meinte er, daß der Mensch überhaupt niemals zu irgendeiner Erkenntnis in bezug auf die beiden angedeuteten Fragen, also auch nicht zu einer Erkenntnis über das menschliche Seelenleben und über dasjenige, was eigentlich hinter der Natur steht, kommen könne, daß es nicht nur Grenzen des Naturerkennens, daß es Grenzen des menschlichen Erkennens überhaupt gebe.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 뒤 부아-레몽과 다른 많은 이들—저는 그를 단지 예로 들었을 뿐입니다—에게서 일종의 논리적 사변으로부터 하나의 판단으로 형성된 바가, 정신 연구가에게서는 삶으로 옮겨져야 합니다. 정신 연구가는 말하자면 자연 인식과 더불어 모든 희망을 경험하고 모든 실망을 경험했어야 합니다. 그는 자연 인식이 자신에게 작용하도록 내버려 두어, 그것을 가지고 인간 정신의 노력이 부딪히는 장애물들을 극복하려 시도했어야 합니다. 그는 이 연구가 아무리 엄밀하고 성실하다 하더라도 이 자연 인식이 일정한 한계로서 결코 넘어설 수 없는 특정한 지점들에 도달하고 만다는 쓰라린 경험을 겪었어야 합니다. 정신 연구가의 영혼 안에 떠오르는 것은 말하자면 체험이어야 합니다. 그는 자연과학적 개념들을 가지고 자연 실존 속에 나타나는 특정한 모퉁이 기둥들(Eckpfeiler)에 부딪혀 보는 법을 배워야 합니다.",
+      "de": "[ 9 ] Dasjenige, was da bei Du Bois-Reymond und bei vielen anderen — ich führe ihn nur als Beispiel an — aus einem gewissen logischen Spekulieren heraus als Urteil sich gebildet hat, das muß beim Geistesforscher ins Leben umgesetzt sein. Der Geistesforscher muß gewissermaßen, wenn ich mich des Ausdrucks bedienen darf, alle Hoffnungen mit dem Naturerkennen erlebt haben und alle Enttäuschungen erlebt haben. Er muß das Naturerkennen so haben auf sich wirken lassen, daß er mit ihm versuchte, die Hindernisse menschlichen Geistesstrebens zu überwinden. Er muß durchgemacht haben die bittere Erfahrung, daß man eben, so streng und so gewissenhaft dieses Forschen ist, doch an gewisse Punkte herankommt, über die dieses Naturerkennen als über bestimmte Grenzen nicht hinwegkommt. Es muß gewissermaßen Erlebnis sein, was da in der Seele des Geistesforschers auftaucht. Er muß gelernt haben, sich zu stoßen mit den naturwissenschaftlichen Begriffen an gewissen Eckpfeilern, die sich darbieten im Naturdasein.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 이제 저는 그러한 모퉁이 기둥들을 많이 들 수 있겠지만, 모든 것에 대해 가장 단순한 것들, 예를 들어 힘(Kraft)과 질료(Stoff)의 개념에 대해 말할 수 있는 것과 동일한 말을 할 수 있을 것입니다. 자연 인식이 인간에게 제공하는 표상들을 가지고 우리는 이 자연을 어느 정도까지 관통할 수 있습니다. 그러나 그로써 형성할 수 있는 자연의 상(像) 안에서 언제나 파악되지 않은 채 남는 것은 힘과 질료, 그리고 그 밖의 많은 것들과 같은 말들로 대변되는 바입니다. 다른 것들에 대해서는 깊이 들어가지 않겠습니다. 자연 안에 화학적으로 존재하는 것의 본질 속으로 바로 결실 있게 침투해 들어가는 바로 그 방법, 바로 그 사유 방식을 가지고서는, 질료로 펼쳐지고 힘으로서 자연의 현상들과 과정들을 조건 짓는 것 속으로는 침투해 들어갈 수 없다는 것을 보게 됩니다. 사람은 말하자면 힘과 질료에 부딪힙니다. 마침내는 다음과 같은 고백에 이르게 됩니다. 곧 자연과학적 표상들이 접근 가능한 영역들에서 적합할수록, 이러한 모퉁이 기둥들에 대해서는 점점 더 부적합해진다는 것입니다.",
+      "de": "[ 10 ] Nun könnte ich viele solcher Eckpfeiler anführen, es würde sich in bezug auf alle dasselbe sagen lassen, was sich über die allereinfachsten Sachen sagen läßt, über die Begriffe von Kraft und Stoff zum Beispiel. Man kann mit dem, was Naturerkenntnis an Vorstellungen den Menschen darbietet, diese Natur bis zu einem gewissen Grade durchdringen. Aber unbegriffen bleibt in dem Bilde der Natur, das man sich dadurch machen kann, immer dasjenige, was sich in solchen Worten repräsentiert, wie Kraft und Stoff und vieles andere. Ich gehe auf das andere nicht ein. Man sieht, daß man mit denselben Methoden, mit derselben Denkweise, mit welcher man gerade fruchtbar in das Wesen des chemisch Vorhandenen in der Natur eindringt, daß man mit diesen Begriffen, mit diesen Vorstellungen, nicht in solches eindringen kann, das sich als Stoff ausbreitet, das als Kraft die Phänomene der Erscheinungen, der Vorgänge der Natur bedingt. Man stößt sich sozusagen an Kraft und Stoff. Man muß zuletzt zu dem Bekenntnis kommen: Je geeigneter die naturwissenschaftlichen Vorstellungen auf den zugänglichen Gebieten sind, desto ungeeigneter werden sie immer mehr und mehr für diese Eckpfeiler.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 그리고 이러한 시험을 충분히 겪고 나면 하나의 분명한 물음에 도달하게 됩니다. 그때 사람은 스스로에게 묻습니다. “도대체 자연 인식을 가지고 이러한 경계 기둥들에 도달하게 되는 이유는 본래 무엇인가?” 그러면 탐구하는 영혼 생활에게는 그러한 모퉁이 기둥들에 부딪히는 근본 조건이 인간의 조직, 인간의 본질 자체 안에 놓여 있다는 점이 드러납니다. 마침내 사람은 깨닫게 됩니다. 자연이 어떤 수수께끼의 해답을 내어주지 않는 것은, 그러한 해답이 자기에게 흘러들어 오려면 자기 자신이 달라야만 하기 때문이라는 것을 말입니다.",
+      "de": "[ 11 ] Und ich möchte sagen, wenn man genügend erlebt hat in diesem Probieren, dann kommt man zu einer bestimmten Fragestellung. Dann fragt man sich: Ja, was ist denn eigentlich der Grund, warum man mit dem Naturerkennen zu solchen Grenzpfeilern kommt? — Und da ergibt sich denn dem forschenden Seelenleben, daß die Grundbedingung für das Anstoßen an solchen Eckpfeilern in der menschlichen Organisation, in der menschlichen Wesenheit selbst liegt. Man merkt zuletzt: Die Natur gibt gewisse Rätsellösungen nicht her, weil man selbst anders sein müßte, wenn solche Rätsellösungen einem zufließen sollten.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 제가 여기서 여러분 앞에 전개하는 사고 과정은 칸트의 그것과 아주 본질적으로 다릅니다. 그러나 그 차이에 관해서는 지금 막 개정판으로 출간된 제 저서 《자유의 철학》을 참조하시도록 말씀드릴 수밖에 없습니다. 이 구별을 상세히 설명하는 것은 너무 멀리 나아가는 일이 될 것입니다.",
+      "de": "[ 12 ] Der Gedankengang, den ich hier vor Ihnen entwickle, ist ganz wesentlich unterschieden von dem Kantschen. Aber ich kann bezüglich der Verschiedenheit nur auf meine, jetzt in der Neuauflage eben erschienene «Philosophie der Freiheit» verweisen. Es würde zu weit führen, wenn ich diese Unterscheidung ausführlich auseinandersetzen würde.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 정신 연구가에게 중요한 것은 진정한 자기 관찰을 통해 인간의 조직 안의 무언가가 우리가 제시된 모퉁이 기둥들을 관통하는 것을 가로막고 있다는 사실에 도달하는 것입니다. 그러면 우선 다음이 드러납니다. 인간이 이 모퉁이 기둥들을 지나쳐 나아가는 것을 가로막는 바로 그 힘은, 일상생활에서 그리고 우리의 전체 실존 속에서 우리에게 사랑(Liebe)을 가능하게 하는 힘이라는 것입니다. 그리고 이것이 제가 어제 특징지은 그러한 길들 위에서 이루어지는 중대한 발견입니다. 정신 연구가는 말하자면 가설적으로 다음과 같은 물음을 던져야 합니다. “자연과학적 견해들을 발전시켜 자연 안의 접근 가능한 것들과 똑같은 방식으로 이 모퉁이 기둥들마저도 표상적으로 투명하게 계시되도록 하는 존재—그것은 그렇다면 인간이 아닐 것입니다—는 어떻게 구성되어 있어야 하는가?”",
+      "de": "[ 13 ] Für den Geistesforscher handelt es sich darum, darauf zu kommen, durch wirkliche Selbstbeobachtung darauf zu kommen, daß irgend etwas in der menschlichen Organisation uns hindert, die dargelegten Eckpfeilern zu durchdringen. Da zeigt sich zunächst: Dieselbe Kraft, welche den Menschen hindert, an diesen Eckpfeilern vorbeizukommen, das ist die Kraft, welche uns im gewöhnlichen Leben, überhaupt in unserem ganzen Dasein befähigt zur Liebe. Und das ist die bedeutsame Entdeckung, die man auf solchen Wegen, wie ich sie gestern charakterisiert habe, macht. Man muß gewissermaßen als Geistesforscher hypothetisch die Frage stellen: Wie müßte ein Wesen beschaffen sein — das dann nicht Mensch wäre —, welches solche naturwissenschaftlichen Anschauungen ausbildete, daß, in derselben Weise wie das Zugängliche in der Natur, auch diese Eckpfeiler gewissermaßen durchsichtig, vorstellungsgemäß durchsichtig sich offenbaren?",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 그러한 인간은 사랑의 힘으로 관통되지 않은 정신 조직을 가져야만 할 것입니다. 왜냐하면 진정한 자기 관찰 속에서 우리가 가장 넓은 의미에서 사랑이라 부르는 삶의 발현—단지 어떤 인간 존재에 대한 사랑만이 아니라 사랑할 만한 모든 것에 대한 사랑—속에 드러나는 바를 탐구해 보면, 이 특이한 영혼의 힘의 성격은 바로 이 사랑하는 활동 속에서 자연 현상을 추적하거나 실험을 구성하고 추적할 때 나타나야 하는 저 표상적으로 능동적인 활동이 인간 본성 안에서 우선 본능적으로 억압된다는 데 있기 때문입니다.",
+      "de": "[ 14 ] Ein solcher Mensch würde eine Geistesorganisation haben müssen, die nicht von der Kraft der Liebe durchdrungen wäre. Denn untersucht man dasjenige in wirklicher Selbstbeobachtung, was in jener Lebensäußerung zutage tritt, die wir Liebe in weitestem Sinne nennen, nicht nur Liebe zu irgendeinem menschlichen Wesen, die wir Liebe eben zu jeglichem Liebbaren nennen, untersucht man diese eigentümliche seelische Kraft, so ist ihr Charakter gerade der, daß in dieser Betätigung des Liebens unterdrückt wird, zunächst instinktiv in der menschlichen Natur unterdrückt wird, jene vorstellungsgemäß aktive Betätigung, welche im Verfolgen einer Naturerscheinung oder im Zusammenstellen und Verfolgen eines Experimentes auftreten muß.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 사랑과 자연과학적 연구는 인간 영혼 생활의 두 가지 상반된 활동이어야 합니다. 그러나 사랑할 수 있는 능력(Liebefähigkeit)은 인간 본성 안에 있어야 합니다. 인간은 자연과학적으로 활동하는 시간 동안 사랑할 수 있는 능력을 서류철에 넣어 치워 버리듯 제거할 수 없습니다. 그는 한쪽으로는 자연과학적으로 표상적인 방식에 따라 자신을 표현할 수 있습니다. 그러나 그에게 사랑을 가능하게 하는 것도 그때 그 안에 있습니다. 그리고 바로 그것이 제가 특징지은 저 경계 기둥들 앞에서 표상적 활동을 둔화시키고 마비시키는 것입니다.",
+      "de": "[ 15 ] Liebe und naturwissenschaftliches Forschen müssen zwei entgegengesetzte Betätigungen des menschlichen Seelenlebens sein. Aber Liebefähigkeit muß in der menschlichen Natur sein. Der Mensch kann nicht gewissermaßen die Liebefähigkeit ad acta legen, beseitigen für die Zeit, in der er naturwissenschaftlich tätig ist. Er kann nach der einen Seite sich äußern nach dem naturwissenschaftlich Vorstellungsmäßigen. Aber dasjenige, was ihn zur Liebe befähigt, ist dann auch in ihm. Und das ist es, was gewissermaßen abdumpft, ablähmt die vorstellungsmäßige Tätigkeit an denjenigen Grenzpfeilern, die ich charakterisiert habe.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이것이 정신 연구가가 자신의 길 위에서 반드시 겪어야 하는 첫 번째 중대한 체험, 곧 내면 관찰입니다. 물론 누군가는 “그것을 논리적으로 증명해 보라”고 말할 수 있습니다. 이 물음은 쉽게 떠오릅니다. 반면 어떤 경우에 그러한 물음을 던질 수 있는지에 대해 숙고하는 일은 덜 쉽게 떠오릅니다. 우리는 “왜 황소는 논리적 이유에서 뿔을 가지고 있고 물고기는 지느러미를 가지고 있는가?”라고 물을 수도 없습니다. 이런 것들은 우선 관찰의 결과들입니다. 그리고 정신 연구가 역시 암시된 길 위에서 바로 자연과학적 연구의 경험들과 더불어 도출되는 관찰을 가리켜 보일 수 있을 뿐입니다.",
+      "de": "[ 16 ] Dies ist ein erstes bedeutsames Erlebnis, eine Innenbeobachtung, welche der Geistesforscher auf seinem Wege gemacht haben muß. Gewiß, man kann sagen: Beweise das logisch. — Diese Frage liegt nahe. Weniger nahe liegt dann das Nachdenken darüber, in welchen Fällen man eine solche Frage eigentlich stellen kann. Man kann ja auch nicht die Frage stellen: Warum hat aus logischen Gründen der Stier Hörner oder der Fisch Flossen? Diese Dinge sind zunächst noch Ergebnisse der Beobachtung. Und der Geistesforscher kann auch nur auf die Beobachtung hinweisen, die sich auf dem angedeuteten Wege mit den Erfahrungen gerade des naturwissenschaftlichen Forschens ergibt.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 17 ] 물론 “나는 내 영혼 상태를 그런 체험들에 이르도록 이끌고 싶지 않다”고 말할 수도 있습니다. 좋습니다, 당연히 그렇게 하지 않을 수 있습니다. 그러나 그렇다면 진리의 영역에서 무언가를 결정할 권리가 있다고 주장할 수는 없습니다. 진정한 진리 속으로 침투해 들어갈 수 있는 사람은 오직 지적된 그러한 암초들을 실제로 만나고, 말하자면 그것을 돌아 항해한 사람뿐이기 때문입니다.",
+      "de": "[ 17 ] Man kann ja sagen: Ich will meine Seelenverfassung nicht so führen, daß sie zu solchen Erlebnissen kommt. — Nun gut, man kann selbstverständlich das unterlassen. Aber man kann dann nicht Anspruch darauf machen, daß man im Gebiete der Wahrheit irgend etwas zu entscheiden hat. Denn in wirkliche Wahrheit eindringen kann eben nur derjenige, der solche Klippen, wie die bezeichneten, wirklich angetroffen und, ich möchte sagen, dann umschifft hat.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 18 ] 두 번째 내적 정신과학적 발견으로 이끄는 두 번째 체험은, 예를 들어 제가 방금 설명한 결과에 도달했을 때 겪게 되는 체험입니다. 현대 정신과학이 해야 하는 것처럼 그토록 분명하고 구체적으로 예시되지는 않겠지만, 지금 제가 개괄한 바가 다른 영역에서 행해지는 경우는 거의 없을 것입니다. 그러나 본능적으로, 다소간 의식적으로 혹은 무의식적으로 사람들은 실존의 비밀 속으로 침투해 들어가는 데 자연 직관이 얼마나 쓸모없는 도구인지를 깨달았습니다. 그래서 그들은 이 자연 직관으로부터 등을 돌리고 다른 길로, 곧 신비주의적 길로, 내면적 자기 관찰과 내면적 자기 체험의 길로 이 비밀들을 탐구하려 시도했습니다. 정신 연구가가 자연과학적 직관으로 체험할 수 있는 바를 잘 알아야 하는 것과 마찬가지로, 그는 내면적·신비주의적 침잠의 길에서 도출되는 바도 잘 알아야 합니다. 그는 거기서도 말하자면 시험해 보았어야 합니다. “자신의 영혼 생활 속으로 내려가는 길, 흔히 신비주의적이라 불리는 길 위에서 실존의 원천들에 도달하는 것이 가능한가? 인간이 그것들과 어떤 식으로든 연결되어 있어야만 그것들이 인간과 관련이 있을 터인데, 그 원천들에 도달할 수 있는가?” 정신 연구가는 이 길에서도 마찬가지로 희망을 품고 실망을 겪으며 마침내 중요한 결과에 도달하게 됩니다. 곧 단순한 외적 자연 직관의 길에서와 마찬가지로, 자신의 내면 속으로의 어두운 신비주의적 침잠의 길에서도 실존의 비밀들에 도달할 수 없다는 것입니다. 거기서도 그는 말하자면 하나의 벽에 부딪히게 되는데, 다만 그 벽은 자신의 내면, 곧 영혼적인 것 안에 있는 벽입니다. 그리고 다시금 그는 흔히 불리는 신비주의적 침잠의 길에서도 왜 실존의 원천들에 도달하지 못하는지 그 이유를 탐구할 과제를 안게 됩니다.",
+      "de": "[ 18 ] Das zweite Erlebnis, welches zu der zweiten inneren geisteswissenschaftlichen Entdeckung führt, das ist das, welches man macht, wenn man zum Beispiel angelangt ist bei dem Ergebnis, das ich eben jetzt auseinandergesetzt habe. So ausgesprochen, so exemplifiziert, wie das die moderne Geisteswissenschaft zu tun hat, wird das, was ich jetzt eben skizziert habe, allerdings kaum auf einem anderen Felde gemacht werden. Aber instinktiv, mehr oder weniger bewußt oder unbewußt, sind Leute doch darauf gekommen, wie ein gewissermaßen unbrauchbares Instrument die Naturanschauung ist, um in die Geheimnisse des Daseins einzudringen. Dann haben sie sich abgewendet von dieser Naturanschauung und versuchten auf anderem Wege diese Geheimnisse zu erforschen, nämlich auf mystischem Wege, auf dem Wege der innerlichen Selbstbeobachtung, des innerlichen Selbsterlebens. Ebenso wie der Geistesforscher gut kennen muß dasjenige, was man mit dem naturwissenschaftlichen Anschauen erleben kann, so muß er gut kennen dasjenige, was sich auf dem Wege innerlicher, mystischer Versenkung ergibt. Er muß gewissermaßen auch da probiert haben: Ist es möglich, auf dem Wege des Hinuntersteigens in das eigene Seelenleben, auf dem Wege, den man oftmals als den mystischen bezeichnet, zu den Quellen des Daseins zu gelangen? Zu jenen Quellen, mit denen ja doch der Mensch in irgendeiner Weise verbunden sein muß, wenn sie ihn überhaupt irgend etwas angehen? Der Geistesforscher wird auf diesem Wege ebenso Hoffnungen durchmachen, Enttäuschungen erleben und endlich bei dem wichtigen Ergebnisse anlangen, daß man ebensowenig auf diesem Wege der dunklen mystischen Versenkung in das eigene Innere zu den Geheimnissen des Daseins gelangen kann, wie auf dem Wege bloßer äußerer Naturanschauung. Auch da zeigt sich ihm, ich möchte sagen, eine Wand, gegen die er stößt, allerdings eine Wand, die dann in dem eigenen Inneren, im Seelischen, ist. Und wiederum hat er die Aufgabe, nunmehr zu erforschen, woran es eigentlich liegt, daß man auch auf dem Wege der mystischen Versenkung, wie sie oftmals genannt wird, nicht zu den Quellen des Daseins kommt.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 19 ] 이 영역에서 명료함에 도달하기 위해서는 사실 거리낌 없이, 진정으로 거리낌 없이 자연과학적 태도를 적용하는 것이 필요합니다. 신비주의가 흔히 나아가는 저 망상적 관념들이나 불분명한 내면 침잠의 관념들로 나아가는 것이 아니라, 비록 늘 건조할 필요는 없겠지만 온갖 명료한 탐구를 가지고 이 내면을 연구하는 것입니다. 인간의 이 내면을 탐구하는 것은 사실 바로 명료함을 추구하는 사람에게는 그리 쉽지 않습니다. 왜냐하면 인간의 이 내면은 자신의 시선 앞에서 매우 복잡하게 드러나는 경우가 많기 때문입니다. 저는 이를 보여주기에 적합한 예를 문헌, 곧 자연과학 문헌에서 하나 들고자 합니다. 백 배로 늘려 들 수도 있겠지만, 직접 찾아 읽어 보실 수 있도록 베르그만 출판사에서 나온 잠재의식적 자아에 관한 논문, 루이스 발트슈타인(Louis Waldstein)의 《잠재의식적 자아, 건강과 교육에 대한 그 관계》에서 인용하고자 합니다. 말씀드렸듯이 백 배로 늘려 들 수 있지만, 자신의 영혼 생활을 탐구하고자 할 때 얼마나 주의를 기울여야 하는지, 그리고 바로 이 연구 영역에서 착각이 얼마나 쉽게 일어나는지를 보여주는 한 가지 예만 들고자 합니다.",
+      "de": "[ 19 ] Da ist notwendig eigentlich, um zur Klarheit auf diesem Gebiete zu kommen, rückhaltlos, wirklich rückhaltlos naturwissenschaftliche Gesinnung anzuwenden, nicht mit jenen Wahnideen, mit jenen unklaren Versenkungsideen in das Innere, mit denen oftmals Mystik vorgeht, auch vorzugehen, sondern mit aller — zwar braucht es nicht immer nüchtern zu sein-, aber mit aller klaren Erforschung dieses Innere zu studieren. Dieses Innere des Menschen zu erforschen, es ist ja eigentlich gerade für den, der Klarheit anstrebt, nicht so ganz leicht. Denn dieses Innere des Menschen zeigt sich vielfach vor den eigenen Blicken recht, recht kompliziert. Ich möchte ein Beispiel anführen aus der Literatur, der naturwissenschaftlichen Literatur, welches geeignet ist, das zu zeigen. Es könnte in hundertfältiger Weise vermehrt werden, aber damit man es nachlesen kann, möchte ich es anführen aus einer Abhandlung über das unterbewußte Ich, die erschienen ist in dem Bergmannschen Verlag: «Das unterbewußte Ich, sein Verhältnis zu Gesundheit und Erziehung» von Louis Waldstein. Wie gesagt, es könnte das hundertfach vermehrt werden, ich möchte nur ein solches Beispiel anführen, welches zeigt, wie sehr man achtgeben muß, wenn man das eigene Seelenleben erforschen will, und wie leicht die Täuschung gerade auf diesem Gebiete des Forschens ist.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 20 ] 거기서 자연과학적 태도를 가지고 그러한 자기 인식을 추구한 인물이 자신에 대해 다음과 같은 이야기를 들려줍니다. 그는 어느 날 거리의 한 서점 앞에 서 있었습니다. 그의 눈길이 연체동물(Mollusken)에 관한 책 한 권에 머물렀습니다. 그리고 자연 연구가로서 연체동물에 관한 이 책 제목을 읽는 동안, 그는 미소를 짓고 웃음을 터뜨리지 않을 수 없었습니다. 처음에 그는 연체동물에 관한 이 책 제목이 왜 자기를 미소 짓고 웃게 만들었는지 전혀 짐작하지 못했습니다. 그리고 정말 지극히 기묘한 일이라고 말하지 않을 수 없습니다. 진지한 자연 연구가가 서점에서 진지한 자연과학 서적을 보고 웃지 않을 수 없다니 말입니다. 그런데 보십시오, 그에게 이런 생각이 떠올랐습니다. “눈을 감아 보면 내가 왜 여기서 웃게 되었는지 알아낼 수 있을지도 모른다.” 그는 눈을 감고 귀를 기울였습니다. 아주 멀리서 거의 들리지 않을 정도로 어떤 멜로디의 음률이 들려왔는데, 그것은 그가 수십 년 전에 들었고 그 곡에 맞춰 춤을 배웠던 멜로디였습니다. 손풍금(Leierkasten)을 통해 들려오고 있었던 것입니다. 그는 대략 기억해 내건대 수십 년 동안 그 음률을 들은 적이 없었습니다. 책 제목을 보고 있는 동안에도 그는 그것을 의식적으로 받아들이지 않았습니다. 그러나 그 음률은 말하자면 그의 영혼을 스쳐 지나가며 그를 미소 짓게 만들었습니다. 아주 잠재의식적인 방식으로 그의 영혼은 그가 수십 년 전에 가졌던, 그리고 매우 흐릿했던 인상들로 향하게 되었던 것입니다. 왜냐하면 그는 스스로 인정해야 했습니다. 당시 처음 춤을 배울 때 그는 멜로디 자체에 생각을 집중하기보다는 자신의 발걸음을 제대로 내딛는 데 훨씬 더 신경을 썼기 때문입니다. 또한 그의 생각은 또 다른 사소한 것에도 향해 있었는데, 그에게 파트너가 있었기 때문입니다. 그렇지 않습니까. 그러나 그 모든 것이 잠재의식 속에서 계속 작용했고, 그는 미소 짓지 않을 수 없었던 것입니다.",
+      "de": "[ 20 ] Da erzählt zum Beispiel derjenige, der auf solche Selbsterkenntnis mit naturwissenschaftlicher Gesinnung ausgegangen ist, von sich das folgende: Er stand eines Tages auf der Straße vor einem Buchladen. Seine Augen fielen auf ein Buch über die Mollusken. Und während er als Naturforscher diesen Buchtitel über die Mollusken liest, muß er lächeln und lachen. Er hat keine Ahnung zunächst, wie ihn dieser Buchtitel über die Mollusken zum Lächeln und Lachen veranlaßt. Und man muß auch sagen, es ist doch etwas höchst Merkwürdiges: Ein ernster Naturforscher sieht ein ernstes naturwissenschaftliches Buch in einem Buchladen — und muß lachen. Und siehe da, es fällt ihm ein: Vielleicht komme ich darauf, warum ich da ins Lachen komme, wenn ich die Augen zumache. — Er macht die Augen zu und lauscht. Ganz in der Ferne zeigen sich kaum hörbar die Töne einer Melodie, die er vor Jahrzehnten gehört hat und bei der er tanzen gelernt hat. Durch einen Leierkasten wird es hörbar. Diese Töne hat er, darauf kann er sich ungefähr besinnen, seit Jahrzehnten nicht gehört. Nun hat er sie bewußt auch nicht aufgenommen, während er den Buchtitel angeschaut hat; aber sie huschten gewissermaßen an seiner Seele vorbei und veranlaßten ihn zum Lächeln; auf ganz unterbewußte Weise wurde seine Seele veranlaßt, sich hinzuwenden den Eindrücken, die er vor Jahrzehnten gehabt hat und die recht undeutlich waren. Denn er muß sich selbst gestehen: Dazumal paßte er vielmehr auf, daß er seine Schritte ordentlich machte beim ersten Tanzenlernen, als daß er auf die Melodie selbst seine Gedanken gerichtet hätte. Seine Gedanken waren auch noch auf etwas anderes Unbedeutendes gerichtet, denn er hatte eine Partnerin, nicht wahr. Das alles wirkte aber im Unterbewußten nach, und er mußte lächeln.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 21 ] 이제 말씀드렸듯이 백 배로 늘려 들 수 있는 이 예를 진지하게 받아들여 봅시다. 이 예는 우리의 실존을 관통해 흐르는 수많은 체험들을 대표하며, 인간이 자신의 의식 속에서 영혼 생활의 아래쪽에서 일어나는 일과 얼마나 적게 연결되어 있는지를 보여줍니다. 이 영혼 생활 안에서는 오래전에 잊힌 것뿐만 아니라—이에 대해서는 제 저서 《어떻게 고차 세계의 인식에 도달하는가?》에서 더 자세히 설명했습니다—오래전에 잊히고 한때 분명했던 것만이 아니라 의식적으로 지각되지 않았던 것까지도 울려 올라옵니다. 우리가 거기에 있던 것을 완전히 바라보거나 귀 기울여 듣지 않았더라도, 그것은 일정한 인상을 남겼고 적절한 순간에 떠오르는 것입니다!",
+      "de": "[ 21 ] Nun, nehmen wir aber das Beispiel, das wie gesagt hundertfach vermehrt werden könnte, nehmen wir das Beispiel ernst. Es ist maßgebend für unzählige Erlebnisse, die durch unser Dasein durchwallen und die uns zeigen, wie wenig eigentlich der Mensch in seinem Bewußtsein zusammenhängt mit dem, was unten im seelischen Leben vor sich geht, wie da in diesem Seelenleben herauftönt längst Vergessenes, ja nicht nur längst Vergessenes — ich habe darüber genauere Ausführungen gemacht in meinem Buche «Wie erlangt man Erkenntnisse der höheren Welten?» —, nicht nur längst Vergessenes und einmal Klargewesenes klingt da herauf im Seelenleben, sondern auch nicht bewußt Wahrgenommenes. Wir brauchen gar nicht einmal voll hingesehen oder hingehorcht zu haben auf dasjenige, was da war, und dennoch hat es einen gewissen Eindruck gemacht und kommt im geeigneten Augenblick herauf!",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 22 ] 성실한 정신 연구가는 여기서 첫걸음으로 암시된 길을 발전시켜 나갑니다. 그는 영혼 생활의 깊은 곳에 무엇이 다 존재하는지를 탐구하며, 그러면 순진하고 믿기 쉬운 신비주의자들이 얼마나 자주 그런 것들의 희생양이 되는지를 깨닫게 됩니다. 이 순진한 신비주의자들은 자신의 내면에 침잠하여 내면으로부터 온갖 것을 끌어올리고, 그것을 ‘실존의 근원과 함께하는 느낌’이라 부르지만, 어쩌면 그것은 단지 손풍금의 변형된 음률에 불과한지도 모릅니다! 어쩌면 그것은 제가 여러분께 들려드린 이야기가 생겨난 것과 똑같은 경로로 생겨난 것인지도 모릅니다. 왜냐하면 영혼 생활에서는 한때 인상을 남기고 계속 작용하는 그러한 회상들(Reminiszenzen)이 단지 그대로 떠오르는 것이 아니라, 순전히 우리 조직 자체 안에서 변형되어 원래의 모습이 아니라 전혀 다른 무언가로 떠오르는 특이한 현상이 나타나기 때문입니다. 그럼에도 그것들은 우리가 그렇게 경험한 바의 상적 사실에 다름 아닙니다. 어떤 이들은 자신의 자기 관찰로부터 심오한 신비주의를 전할 수 있다고 믿지만, 실제로는 변형된 유년기의 인상 따위를 다루고 있을 뿐인 것입니다.",
+      "de": "[ 22 ] Derjenige, der gewissenhaft Geistesforscher ist, bildet den Weg aus, der hier mit einem ersten Schritte angedeutet ist. Er untersucht, was alles da in den Tiefen des Seelenlebens vorhanden ist, und dann kommt er darauf, wie gutgläubige, naive Mystiker oftmals solchen Dingen zum Opfer fallen. Diese gutgläubigen, naiven Mystiker, sie versenken sich in ihr Inneres, holen aus ihrem Inneren allerlei herauf, holen herauf dasjenige, was sie dann nennen ein Gefühl des Zusammenseins mit dem Urquell des Daseins, aber vielleicht sind es doch nur die umgewandelten Töne des Leierkastens! Vielleicht kommt es doch auf demselben Wege zustande, wie das zustande gekommen ist, von dem ich Ihnen erzählt habe. Denn das Eigentümliche zeigt sich im Seelenleben, daß solche Reminiszenzen, solche Dinge, die einmal Eindruck gemacht haben und dann fortwirken, nicht nur so heraufkommen, sondern umgewandelt, rein innerhalb unserer Organisation selbst, nicht nur wie sie ursprünglich waren, sondern als etwas ganz anderes. Dennoch sind sie nichts anderes als eine Bildtatsache desjenigen, was wir so erlebt haben. Mancher glaubt, tiefe Mystik tradieren zu können aus seiner Selbstbeobachtung heraus, und man hat es nur zu tun mit umgewandelten Jugendeindrücken oder dergleichen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 23 ] 바로 이 길 위에서 정신과학은 가장 세심하게 나아가야 합니다. 정신과학은 가장 혼란스러운 것이 아니라 바로 가장 명료한 것이 되어야 하기 때문입니다. 이 점은 제가 이미 거듭 강조했습니다.",
+      "de": "[ 23 ] Gerade auf diesem Wege muß sorgfältigst Geisteswissenschaft wirklich vorgehen, denn sie soll gerade das Klarste und nicht das Verworrenste sein. Das bemerkte ich schon wiederholt.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 24 ] 그리하여 정신 연구가는 인간의 영혼 안에서 통상적인 완전 의식의 기억 생활이 온갖 잠재의식적인 삶의 회상들, 변형된 기억들 등과 어떻게 연결되어 있는지를 바로 연구하게 됩니다. 그리고 정신 연구가가 이 길을 추적하고 진정으로 자연과학적 태도를 가지고 이 길 위를 나아감으로써, 그는 두 번째 물음에 대한 답에 도달합니다. 곧 신비주의와의 체험은 어떠한가? 진정으로 올바른 인식의 힘들을 자기 안에서 느낄 때, 통상적인 신비주의의 길에서는 왜 근본적으로 불만족스러운 것에만 도달하게 되는가? 하는 물음입니다.",
+      "de": "[ 24 ] Und so kommt denn der Geistesforscher dazu, gerade dasjenige in der menschlichen Seele zu studieren, wodurch das, was man im gewöhnlichen vollbewußten Erinnerungsleben hat, zusammenhängt mit allerlei unterbewußten Lebensreminiszenzen, umgewandelten Erinnerungen und so weiter. Und indem der Geistesforscher diesen Weg verfolgt, indem er wirklich mit naturwissenschaftlicher Gesinnung auf diesem Wege vorgeht, kommt er zur Beantwortung der zweiten Frage: Wie ist das Erlebnis mit der Mystik? Warum kommt man auf dem Wege gewöhnlicher Mystik im Grunde auch nur zu etwas Unbefriedigendem, wenn man wirklich die rechten Kräfte der Erkenntnisse in sich verspürt?",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 25 ] 그때 바로 인간 안에 무언가가 존재해야만 한다는 점이 드러납니다. 자연과학적 한계를 제공하는 사랑의 힘이 존재해야만 하는 것과 마찬가지로, 인간 안에는 신비주의자가 원하는 대로 통상적인 의식 속에서 자신의 본질의 심층으로 진정으로 잠수해 들어가는 것을 가로막는 무언가가 존재해야만 합니다. 왜냐하면—여기서도 다시 가설적으로 반문을 던질 수 있습니다—만약 인간이 남김없이 내려가서 제가 말한 길 위에서 만나는 모든 것, 그리고 신비주의자가 인간의 내면에서 찾을 수 있다고 믿는 모든 것을 추적할 능력을 가지고 있다면, 인간은 삶에 필요한 또 다른 능력, 곧 기억의 힘, 회상의 힘 자체를 갖지 못할 것이기 때문입니다. 삶의 인상들, 삶의 표상들은 말하자면 가로막혀 쌓여야(stauen) 합니다. 그것들은 우리의 가장 깊은 내면까지 들어가서는 안 됩니다. 우리는 우리의 내면 앞에 거울처럼 작용하여 그로부터 우리의 체험들이 기억으로 반사되어 나오는 베일을 가지고 있어야 합니다. 그리고 우리가 거울 앞에 서 있을 때 거울 뒤에 놓여 있는 것을 보지 못하는 것과 마찬가지로, 우리는 사실상 우리의 기억들을 만들어 내는 저 거울 뒤에 놓여 있는 인간의 내면을 보지 못하는 것입니다.",
+      "de": "[ 25 ] Da zeigt sich denn, daß eben im Menschen etwas dasein muß: geradeso wie die Liebeskraft dasein muß, die die naturwissenschaftliche Grenze liefert, so muß etwas da sein im Menschen, was ihn verhindert, in die Untergründe seines eigenen Wesens, wie es der Mystiker will, im gewöhnlichen Bewußtsein wirklich hinunterzutauchen. Würde nämlich der Mensch — man kann wiederum hypothetisch diese Gegenfrage stellen — die Fähigkeit haben, restlos hinunterzusteigen, alles zu verfolgen, was auf dem Wege anzutreffen ist, von dem ich gesprochen habe, und was der Mystiker glaubt, finden zu können in dem menschlichen Inneren, dann würde der Mensch die andere, für das Leben notwendige Fähigkeit nicht haben: nämlich die Kraft des Gedächtnisses, die Kraft der Erinnerung selbst. Es müssen sich gewissermaßen die Eindrücke des Lebens, die Vorstellungen des Lebens stauen. Sie dürfen nicht bis in unser Innerstes hineingehen. Wir müssen den Schleier vor unserem Inneren haben, der wie ein Spiegel wirkt und aus dem heraus zurückstrahlen unsere Erlebnisse als Erinnerungen. Und so wenig wir, wenn wir vor einem Spiegel stehen, das sehen, was hinter dem Spiegel liegt, so wenig sehen wir das menschliche Innere, das hinter jenem Spiegel liegt, der eigentlich unsere Erinnerungen zustande bringt.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 26 ] 그리하여 이 두 번째 체험을 한 사람은 마침내 통상적인 신비주의의 길에서 도달할 수 있는 모든 것이 근본적으로 정신 연구가에게는 쓸모가 없다는 사실을 진정으로 깨닫게 됩니다. 왜냐하면 그것이 단지 통상적인 의식 속에서만 처리될 때에는 어떤 식으로든 근본적으로는 삶의 회상이나 변형된 기억 따위로 드러나기 때문입니다.",
+      "de": "[ 26 ] Und so kommt zuletzt derjenige, der dieses zweite Erlebnis hat, wirklich darauf, daß im Grunde genommen alles, was auf dem Wege der gewöhnlichen Mystik zu erreichen ist, für den Geistesforscher nicht zu gebrauchen ist, weil es sich in irgendeiner Weise, wenn es nur im gewöhnlichen Bewußtsein verarbeitet wird, im Grunde doch als Lebensreminiszenz, als umgewandelte Erinnerungen oder dergleichen ausweist.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 27 ] 이처럼 정신 연구가가 되고자 한다면 반드시 거쳐야 하는 두 개의 출발점, 두 개의 체험이 있습니다. 곧 자연 직관과의 체험과 회상들, 변형된 기억들과의 체험입니다. 그리고 이 체험들로부터 사람은 말하자면 하나의 일정한 인식 방식을 얻게 됩니다. 그리고 이 체험들을 진정으로 진지하게 받아들여, 단지 이론적으로 전수하는 것이 아니라 이 두 체험에 결부된 모든 실망과 함께 자신의 영혼에서 직접 배워 알게 되면, 그러한 체험은 동시에 하나의 내적 힘의 생성을 의미합니다. 그리고 이 힘은 사람으로 하여금 통상적인 의식으로 추적하는 것과는 다른 방식으로 인식의 길을 추적하게 만듭니다.",
+      "de": "[ 27 ] So sind zwei Ausgangspunkte, zwei Erlebnisse, die durchgemacht sein müssen, wenn man Geistesforscher sein will: das Erlebnis mit der Naturanschauung und das Erlebnis mit den Reminiszenzen, mit den umgewandelten Erinnerungen. Und aus diesen Erlebnissen heraus erhält man, ich möchte sagen, eine gewisse Erkenntnisweise. Und diese Erlebnisse, werden sie wahrhaftig ernst gemacht, werden sie nicht bloß, ich möchte sagen, theoretisch tradiert, sondern gelernt, mit allen Enttäuschungen, die mit diesen beiden Erlebnissen verbunden sind, an der eigenen Seele kennengelernt, dann bedeutet solches Erlebnis zu gleicher Zeit die Erzeugung einer inneren Kraft. Und diese Kraft bringt einen dazu, in anderer Weise den Erkenntnisweg zu verfolgen, als er mit dem gewöhnlichen Bewußtsein verfolgt wird.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 28 ] 제가 방금 설명한 바가 바로 정신 연구가의 후속 작업이 세워지는 토대입니다. 그 작업은 일상생활을 위해 사랑할 수 있는 능력과 기억할 수 있는 능력이어야 하는 통상적인 의식을 가지고 초감각적 세계 안으로 침투해 들어가 우리가 탐구하는 비밀들이 드러나기를 바라는 것이 아니라, 먼저 다른 의식을 길러 내고 다른 의식을 훈련하여 이 다른 의식의 도움을 받아 초감각적 세계 안으로 침투해 들어가는 것을 목표로 합니다.",
+      "de": "[ 28 ] Das eben, was ich auseinandergesetzt habe, ist die Unterlage, auf welcher sich aufbaut jenes Weiterarbeiten des Geistesforschers, das dahin zielt, nicht mit dem gewöhnlichen Bewußtsein — das ja Liebefähigkeit und Erinnerungsfähigkeit sein muß für das gewöhnliche Leben —, nicht mit dem gewöhnlichen Bewußtsein hineindringen zu wollen in die übersinnliche Welt, daß die Geheimnisse, nach denen wir forschen, sich enthüllen müssen; sondern erst sich ein anderes Bewußtsein heranerziehen, ein anderes Bewußtsein ausbilden, um mit Hilfe dieses anderen Bewußtseins in die übersinnliche Welt einzudringen.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 29 ] 여기서 방금 암시되었듯이, 인간이 추구할 수 있는 진리에 도달하기 위해서는 일상생활과 통상적인 과학에 적합한 통상적인 의식 상태를 넘어 다른 의식 상태에 도달할 수 있어야 합니다. 그러나 이 요구 앞에서 우리 동시대인들의 대부분은 여전히 주저합니다. 그들은 차라리 이 요구를 공상적인 것, 몽상적인 것으로 치부하려 하며, 그로써 두 가지 오류 중 하나에 빠집니다. 곧 고차 진리의 인식 가능성을 거부하거나, 아니면 통상적인 의식을 가지고 그것에 다가가려 하는 것입니다. 앞에서 말한 바로부터 이 두 길 모두에서는 어떤 목표에도 도달할 수 없다는 것은 자명합니다.",
+      "de": "[ 29 ] Es wurde hier eben angedeutet, daß es nötig ist, um zu der dem Menschen erstrebbaren Wahrheit zu kommen, über den gewöhnlichen Bewußtseinszustand, der für das alltägliche Leben und auch für die gewöhnliche Wissenschaft der richtige ist, hinausgelangen zu können zu einem anderen Bewußtseinszustand. Aber vor dieser Forderung schrecken die meisten unserer Zeitgenossen noch zurück. Sie wollen diese Forderung lieber als etwas Phantastisches, als etwas Schwärmerisches hinstellen, und verfallen dadurch in ein Zweifaches: entweder die Möglichkeit der Erkenntnis der höheren Wahrheiten abzulehnen oder an sie herantreten zu wollen mit dem gewöhnlichen Bewußtsein. Es ist selbstverständlich aus dem Gesagten, daß man auf beiden Wegen nicht zu irgendeinem Ziele kommen kann.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이제 어떤 방식으로든 바로 이러한 체험들로부터 우리가 택해야 할 길의 본성과 본질이 도출될 것입니다. 앞에서 말한 바에 따르면, 통상적인 의식 속에서 자신의 내면으로 내려가지 못하게 막는 것은 무엇입니까? 그것은 기억, 곧 회상하는 힘입니다. 인간이 무언가를 기억하는 능력의 근저에 놓여 있는 모든 것을 탐구해 보면, 기억 능력이 바로 인간의 육체 유기체에 묶여 있다는 것을 발견하게 됩니다.",
+      "de": "[ 30 ] Nun wird sich ja in einer gewissen Weise gerade aus diesen Erlebnissen heraus die Natur und Wesenheit des Weges ergeben, den man einzuschlagen hat. Was ist es denn nach dem Gesagten, was einen nicht hinuntersteigen läßt im gewöhnlichen Bewußtsein in das eigene Innere? Es ist das Gedächtnis, es ist die Erinnerungskraft. Erforscht man alles dasjenige, was zugrunde liegt der menschlichen Fähigkeit, sich an etwas zu erinnern, dann findet man, wie eben die Erinnerungsfähigkeit gebunden ist an den menschlichen Leibesorganismus.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 31 ] 기억, 적어도 기억의 일부가 인간의 유기체에 묶여 있지 않다고 생각하는 것은 베르그송의 엄청난 오류입니다. 정신과학은 우리가 사유로 관통하는 감각 지각의 과정이 생리적인 것 안에 편입되어 있어서 그것이 기억을 향해 나아간다는 점을 바로 보여줍니다. 우리가 기억할 수 있다는 것은 이미 표상적으로 관통되는 감각 지각 과정 자체 안에 놓여 있는 것입니다.",
+      "de": "[ 31 ] Es ist ein ganz kolossaler Irrtum von Bergson, daß er meint, das Gedächtnis, wenigstens ein Teil des Gedächtnisses, sei nicht gebunden an den menschlichen Organismus. Geisteswissenschaft zeigt gerade, daß der Vorgang der Sinneswahrnehmung, den wir denkend durchdringen, in das Physiologische so eingeordnet ist, daß er nach der Erinnerung hindrängt. Daß wir erinnern können, das liegt schon im Sinneswahrnehmungsvorgang, der vorstellungsgemäß durchdrungen wird, selbst.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 32 ] 그러나 기억으로 이끄는 모든 것, 곧 자연 직관을 지향하는 모든 것은 이미 보여드렸듯이 인간의 내면으로 내려가게 할 수 없습니다. 그러므로 다음과 같은 물음이 생겨납니다. 기억과는 아무런 관련이 없는, 말하자면 건강하려면 언제나 기억에 호소해야 하는 일상적이고 통상적인 과학적 삶으로부터 끌어올려진 그러한 표상적 내적 영혼 활동을 발전시킬 가능성이 있는가?",
+      "de": "[ 32 ] Nun, alles aber, was zur Erinnerung führt, was also nach der Naturanschauung hinzielt, das kann nicht, wie gezeigt worden ist, in das menschliche Innere hinunterführen. Die Frage entsteht also: Gibt es eine Möglichkeit, eine solche vorstellungsmäßige innere Seelenbetätigung zu entwickeln, die nichts mit der Erinnerung zu tun hat, die gewissermaßen herausgehoben ist aus dem alltäglichen und sonstigen wissenschaftlichen Leben, das ja, wenn es gesund sein will, immer an die Erinnerungen appellieren muß?",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 33 ] 아마도 여기서는 개인적이고 주관적인 것이 객관적 가치를 가질 수 있기에, 수십 년 전에 저 자신이 이 기억 능력의 본질과 관련하여 훗날 저를 더 깊은 정신 연구로 이끌어 준 첫 번째 기초적 걸음들로 어떻게 인도되었는지를 여기 덧붙여 말씀드려도 좋을 것입니다.",
+      "de": "[ 33 ] Vielleicht, weil hier das Persönliche, Subjektive, einen objektiven Wert haben könnte, darf ich hier einschalten, wie ich vor vielen Jahrzehnten selbst dahin geführt worden bin, zu den ersten elementarsten Schritten geführt worden bin, die dann zur weiteren Geistesforschung mich gebracht haben in bezug auf dieses Wesen der Erinnerungsfähigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 34 ] 그것은 여러분께는 아주 사소하게 보일지도 모르는 제 어린 시절의 체험입니다. 그러나 학창 시절 내내 저는 저 자신에게서 거듭거듭 다음과 같은 사실을 관찰해야 했습니다. 수학이나 기하학에 관련된 모든 과목에서 저는 최고의 진보를 이루었음에도 불구하고, 수학 공식들—그것이 무엇인지 아마 아실 것입니다—을 기억으로 외우는 데는 전혀 재능이 없었다는 것입니다. 그것들을 외울 수 없었다기보다는, 그것들을 암기하여 내 것으로 삼고 싶은 성향이 전혀 없었다고 말할 수도 있습니다. 그래서 이 과목에서 시험이나 과제를 치를 때면, 다른 학생들은 외워 둔 수학 공식에 따라 대수적으로 계산을 했습니다. 반면 저는 언제나 그 순간에 근본 원리로부터 이 수학 공식들을 도출해 내야 했고, 곧 언제나 전체 유도 과정을 거친 다음에야 그 공식으로 계산했습니다. 그것을 기억으로 간직하는 법을 알지 못했기 때문에, 저는 공식으로 이끄는 표상적 추론을 언제나 현재에 생생하게 지니고 있으려 노력해야 했고, 곧 표상 속에서 말하자면 기억에 호소하지 않는 무언가를 발전시켜야 했던 것입니다.",
+      "de": "[ 34 ] Es ist ein vielleicht Ihnen sehr unbedeutend erscheinendes Erlebnis meiner Kindheitsjahre. Aber immer und immer wiederum mußte ich während meiner Schulzeit an mir selbst die Wahrnehmung machen, daß ich, obwohl ich eigentlich in allen Fächern, welche zur Mathematik oder Geometrie hinneigten, die allerbesten Fortschritte machte, daß ich gar kein Talent hatte, mathematische Formeln — Sie werden ja vielleicht wissen, was das ist mir gedächtnismäßig zu merken. Ich könnte auch sagen, es lag nicht einmal daran, daß ich sie mir nicht hätte merken können, aber ich hatte keine Neigung, sie mir aneignen zu können. Wenn also eine Klausurarbeit, Schülerarbeit in diesen Dingen gemacht wurde, so machten die anderen ihre Rechnung algebraisch nach den mathematischen Formeln, die sie sich gemerkt hatten. Ich hatte immer wieder diese mathematischen Formeln im Augenblicke auch zu entwickeln aus dem Grundprinzip heraus, also immer die ganze Ableitung zu machen, und dann rechnete ich mit der Formel. Weil ich nicht verstanden habe, das gedächtnismäßig zu behalten, mußte ich immer suchen, den vorstellungsmäßigen Schluß, der zu der Formel führt, gegenwärtig zu haben, also etwas in den Vorstellungen zu entwickeln, das gewissermaßen nicht appelliert an das Gedächtnis.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 35 ] 그것이 제 개인적으로는 모든 정신 연구가를 진정으로 변화된 의식 상태로 이끌어 주는 내적 영혼 작업을 배양하는 길, 곧 관조적 명상(kontemplatives Meditieren), 내적 표상적 영혼 생활 안에 머무름이라 부를 수 있는 길로 나아가는 출발점이었습니다. 그러나 이 표상 작업은 동일한 것이 다시 나타나야 할 때 반복적인 기억 기반의 표상 작업이 아니라 말하자면 동일한 충동으로부터 새롭게 나오도록 구성되어야 합니다.",
+      "de": "[ 35 ] Das war für mich persönlich der Ausgangspunkt auf jenem Wege, der jeden Geistesforscher dazu führen muß, solche innere Seelenarbeit zu kultivieren, die dann wirklich zu einem veränderten Bewußtseinszustand führt, die man nennen könnte: kontemplatives Meditieren, Verweilen im inneren vorstellungsmäßigen Seelenleben. Aber dieses Vorstellungsarbeiten muß so eingerichtet sein, daß es, wenn dasselbe wieder auftreten soll, gewissermaßen aus demselben Impulse herauskommt, nicht eine wiederholte, erinnerungsmäßige Arbeit im Vorstellen ist.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 36 ] 오늘의 일에 대해 말씀드려도 된다면 다시금 이렇게 말해야겠습니다. 보십시오, 저는 같은 주제에 대해 여러 장소에서 때로는 열 번, 스무 번, 서른 번 강연을 합니다. 그러나 같은 주제에 대해 똑같은 방식으로 다시 강연하는 것은 저에게 결코 불가능할 것입니다. 매번 다릅니다. 왜냐하면 저는 무언가를 외워 두었다가 진행하려는 것이 아니라, 제가 그것을 말하는 바로 그 순간에 그것이 실제로 현재에서 생성되도록 하기 때문입니다. 따라서 거기서도 기억 속에 남을 수 있는 것에 의존하지 않습니다.",
+      "de": "[ 36 ] Darf ich vom Heutigen sprechen, so muß ich wiederum sagen — sehen Sie, ich halte über dieselben 'Themen manchmal zehn, zwanzig, dreißig Vorträge an verschiedenen Orten—: Niemals wäre ich imstande, einen Vortrag wiederum in derselben Weise zu halten über dasselbe Thema. Jeder ist anders, weil ich es eigentlich nicht so durchmachen will, daß ich mir irgend etwas merke, sondern daß in dem Momente, wo ich die Dinge ausspreche, sie sich wirklich auch gegenwärtig erzeugen. Also auch da kein Reflektieren auf dasjenige, was gedächtnismäßig bleiben kann.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 37 ] 저를 오해하지 마십시오. 정신 연구가 기억적인 것을 배제하는 데 있다고 주장하려는 생각은 추호도 없습니다. 인간에게서 기억을 빼앗는다면 당연히 인간을 삶에 쓸모없게 만들 것입니다. 인간이 자신의 사유를 훈련하여 일상적인 영혼 생활 안으로 거듭거듭 새롭게 생성되어야 하고 기억력에 의존하지 않는 그러한 영혼 활동을 들여온다고 해서 기억이 빼앗기지는 않습니다. 이것이 근본적으로 제가 《어떻게 고차 세계의 인식에 도달하는가?》, 《신비학 개요》 및 다른 저서들에서 가장 다양한 세부 사항들로 서술한 바입니다. 그것은 이런저런 영혼적 보조 수단들을 통해 이 방식 혹은 저 방식으로 추구될 수 있지만, 언제나 다음으로 귀결됩니다. 곧 제가 어제 말씀드렸듯이 일상생활이 건강하려면 외적 직관을 동반하고 기억으로 이어져야 하는 저 사유에, 기억적인 것을 산출하려 하지 않고 언제나 새롭게 영혼 안에 살며 언제나 새롭게 생성되어야 하는 또 다른 사유가 덧붙여지는 것입니다.",
+      "de": "[ 37 ] Mißverstehen Sie mich nicht; es fällt mir nicht ein, etwa zu behaupten, daß Geistesforschung darinnen bestünde, das Gedächtnismäßige auszuschalten. Man würde den Menschen selbstverständlich unbrauchbar für das Leben machen, wenn man ihm das Gedächtnis nehmen würde. Es wird ihm auch nicht genommen, wenn er in dieser Weise sein Denken ausbildet, daß er in das gewöhnliche Seelenleben hinein solch eine Seelenbetätigung führt, die nötig macht, immer wieder und wiederum neu erzeugt zu werden, und die nicht auf das Erinnerungsvermögen reflektiert. Das ist es im Grunde, was ich in den verschiedensten Einzelheiten dargestellt habe in meinem Buche «Wie erlangt man Erkenntnisse der höheren Welten?», in meiner «Geheimwissenschaft» und in anderen Büchern; das ist es, was in der einen oder in der anderen Weise durch diese oder jene seelischen Hilfsmittel angestrebt werden kann, was aber immer auf das Folgende hinausläuft: Zu jenem Denken, von dem ich gestern gesagt habe, daß es eigentlich nur das äußere Anschauen begleiten und dann zur Erinnerung führen muß, wenn das gewöhnliche Leben gesund sein soll, zu diesem Denken kommt ein anderes hinzu, das nicht darauf ausgeht, Erinnerungsgemäßes zu erzeugen, sondern solches, welches in immer neuer und neuer Weise in der Seele lebt, immer neu und neu erzeugt werden muß.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 38 ] 이를 통해 인간은 단지 기억적인 것만을 자기 안에 받아들일 때와는 완전히 다른 요소와 영혼적으로 연결됩니다. 이를 통해 인간은 점차 일상생활이나 통상적인 과학의 부수 현상으로 알려진 저 창백한 표상 활동이 아닌 표상들, 표상 활동을 발전시키게 되며, 기억에 호소하지 않는 이러한 표상들을 연습하는 가운데 점차 하나의 생동감, 표상의 강화(Erkraftung)가 나타납니다. 이는 표상 속에서 시각이나 청각 같은 감각 지각이 없으면서도, 평소 우리가 감각 지각을 가질 때에만 우리 영혼 생활이 갖는 것과 똑같이 생동감 있는 것입니다. 사람은 단순한 표상, 그러나 평소 영혼 생활이 풍요롭고 생생한 외적 감각 세계 앞에 마주 설 때에만 갖는 것과 똑같이 힘차고 충만하며 생동감 있는 표상에 도달하게 됩니다. 곧 직관과 같은 사유, 그리고 내적으로 생성된 사유와 같은 직관에 도달하는 것입니다.",
+      "de": "[ 38 ] Dadurch bringt sich der Mensch seelisch mit einem ganz anderen Element in Verbindung, als wenn er nur das Erinnerungsmäßige in sich aufnimmt. Dadurch gelangt der Mensch dazu, allmählich Vorstellungen, eine Vorstellungsbetätigung zu entwickeln, die nun wirklich nicht bloß jene blasse Vorstellungsbetätigung ist, die man kennt als Begleiterscheinung des gewöhnlichen Lebens oder der gewöhnlichen Wissenschaft, sondern es tritt nach und nach im Üben solcher nicht an die Erinnerung appellierender Vorstellungen eine Lebendigkeit auf, eine Erkraftung des Vorstellens, die, ohne daß man im Vorstellen Sinneswahrnehmungen hat, Augen-, Gehörswahrnehmungen hat, doch so lebendig ist, wie sonst nur unser Seelenleben ist, wenn wir Sinneswahrnehmungen haben. Man kommt zu einem Vorstellen, zu einem bloßen Vorstellen, welches so kraftvoll, so gesättigt ist, so lebendig ist, wie sonst nur das Seelenleben ist, wenn es der ganzen, vollsaftigen äußeren Sinneswelt gegenübersteht: ein Denken, das wie ein Anschauen ist, und ein Anschauen, aber ein innerlich erzeugtes Anschauen, das wie ein Denken ist.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 39 ] 이것이야말로 비로소 본래적인 인간 삶의 본성에 대해 우리에게 가르쳐 줄 수 있습니다. 왜냐하면 이제 이러한 직관적 표상을 가질 가능성을 자기 안에 받아들이고 나서야 비로소 이 표상을 일상과 통상적인 과학의 통상적인 표상과 비교할 수 있기 때문입니다. 그리고 그때에야 비로소 후자 자체가 어떤 본질을 가지고 있는지를 깨닫게 됩니다. 그때 사람은 스스로에게 이렇게 말하게 됩니다. “그래, 자연과학은 그 자체의 본질상 기억을 향해 조직된 표상들만을 사용한다. 자연과학은 내가 특징지은 방식으로 인간 본성 안에서 길러지는 저 표상들은 결코 사용하지 않는다.”",
+      "de": "[ 39 ] Dies kann einen erst unterrichten über die Natur des eigentlichen menschlichen Lebens. Denn jetzt, wenn man in sich die Möglichkeit aufgenommen hat, solch anschauliches Vorstellen zu haben, jetzt erst kann man dieses Vorstellen vergleichen mit dem gewöhnlichen Vorstellen des Alltags und der gewöhnlichen Wissenschaft. Und dann kommt man erst darauf, was das letztere selbst für eine Wesenheit hat. Dann kommt man darauf, sich zu sagen: Ja, die Naturwissenschaft verwendet ja nur solche Vorstellungen, welche durch ihre eigene Wesenheit nach der Erinnerung hin organisiert sind; sie verwendet niemals diejenigen Vorstellungen, die so heranerzogen werden in der menschlichen Natur, wie ich es charakterisiert habe.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 40 ] 그러나 그러한 사유, 그러한 직관적 사유를 발전시키면, 사람은 또한 제가 앞서 비유적으로 말한 거울을 뚫고 들어가 진정으로 기억의 배후로 내려가 인간의 내면 안으로 침투해 들어갈 수 있는 저 체험에 도달하게 됩니다.",
+      "de": "[ 40 ] Aber dann, wenn man solches Denken entwickelt, solch anschauliches Denken, dann kommt man auch zu jenem Erlebnis, welches gewissermaßen den Spiegel, von dem ich vorhin vergleichsweise gesprochen habe, durchstößt, welches wirklich hinter das Gedächtnis hinunterdringt und in das menschliche Innere hineindringen kann.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 41 ] 그런데 이때 다음이 드러납니다. 평소 기억의 거울에 의해 가려져 있던 영역으로 들어가면, 준비되지 않은 의식을 처음에는 특이한 방식으로 건드리는 무언가를 만나게 됩니다. 사람은 말하자면 포화감(Übersättigung)이라는 개인적 체험과만 비교될 수 있는 체험을 겪게 되며, 인간 안에 오직 암시된 길 위에서만 찾을 수 있는 무언가, 곧 인간에게 자기 자신에 대한 무의식적 반감(Antipathie)을 불어넣는 무언가—그를 끊임없이 밀어내는 자신의 내면—가 살고 있음을 깨닫게 됩니다. 빛이 거울의 도금막에 의해 반사되듯이 밀어내는 힘이 거기에 존재해야만 합니다. 거울의 도금막은 말하자면 거기서 잠재의식적인 반감이나 포화감으로 작용하는 것과 비교될 수 있습니다. 통상적인 의식에서는 그것을 알아차리지 못하는데, 그것이 바로 거울의 도금막이어서 반사된 것을 기억 속에서 체험하기 때문입니다.",
+      "de": "[ 41 ] Da zeigt sich allerdings: Kommt man in die Region, die sonst durch den Gedächtnisspiegel verdeckt wird, dann trifft man etwas, was das unvorbereitete Bewußtsein zunächst in einer eigentümlichen Weise berührt. Man macht ein Erlebnis durch, das sich nur vergleichen läßt mit dem persönlichen Erlebnis, ich möchte sagen, der Übersättigung, und man kommt darauf, daß im Menschen etwas lebt, das man nur auf dem angedeuteten Wege finden kann, das dem Menschen eine unbewußte Antipathie zu ihm selbst einflößt, sein eigenes Inneres, das ihn fortwährend zurückstößt. Zurückstoßende Kraft muß da vorhanden sein, wie Licht zurückgestoßen wird durch den Spiegelbelag. Der Spiegelbelag läßt sich gewissermaßen vergleichen mit dem, was da als ein unterbewußtes Antipathie- oder Übersättigungsgefühl sich geltend macht. Man merkt das nicht im gewöhnlichen Bewußtsein, weil es eben Spiegelbelag ist, weil man das, was zurückgestrahlt ist, erlebt in der Erinnerung.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 42 ] 그러나 이제 새롭게 발전된 표상 생활을 가지고 사람은 아래로 내려가게 되며, 기억의 거울 뒤에 있는 저 묘사된 반감을 극복해야 합니다. 사람은 묘사된 체험들에 또 다른 체험들을 덧붙일 때에만, 곧 기억에 호소하지 않는 그러한 표상을 자기 안에서 발전시키려 시도할 뿐만 아니라, 매우 일상적인—아니, 매일 밤 일어나는(allnächtlich)이라고 말하는 편이 더 낫겠습니다—인간의 활동 속에 존재하지만 매우 약하고 쓸모없는 방식으로 존재하는 저 힘을 자기 안에서 훈련하려 시도할 때에만 그 반감을 극복합니다. 제가 말하는 것은 꿈(Traum) 속에서 펼쳐지는 인간 영혼의 활동입니다.",
+      "de": "[ 42 ] Jetzt aber, mit dem neu entwickelten Vorstellungsleben, dringt man ja hinunter, und man hat zu überwinden jene geschilderte Antipathie hinter dem Gedächtnisspiegel. Man überwindet sie nur, wenn man noch andere Erlebnisse zu den geschilderten hinzufügt, wenn man nicht nur versucht, solches Vorstellen in sich zu entwikkeln, das nicht Anspruch macht auf das Gedächtnis, sondern wenn man versucht, jene Kraft in sich auszubilden, welche in einer sehr alltäglichen, ich könnte besser sagen, allnächtlichen menschlichen Betätigung vorhanden ist, aber in einer sehr schwachen Weise, in einer unbrauchbaren Weise vorhanden ist. Ich meine jene Betätigung der menschlichen Seele, die sich im Traume darlebt.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 43 ] 꿈꾸기, 곧 꿈의 활동은 정신 연구가가 매우 잘 연구해야 하는 것입니다. 왜냐하면 영혼은 물론 꿈속에서도 살기 때문입니다. 누구나 알듯이 영혼은 꿈을 꾸며 살 때 어떤 방식으로 비실재 속에서 삽니다. 꿈은 언제나 사람들로 하여금 삶의 어떤 수수께끼 물음들을 제기하게 만들었습니다.",
+      "de": "[ 43 ] Das Träumen, die Traumtätigkeit ist etwas, was der Geistesforscher sehr wohl studieren muß, denn die Seele lebt natürlich auch in Träumen. Sie lebt, wie ja jeder weiß, in einer gewissen Weise in einer Unwirklichkeit, indem sie im Träumen lebt. Träume haben ja immer die Menschen dazu geführt, gewisse Rätselfragen des Lebens aufzuwerfen.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 44 ] 정신 연구가는 옛날 해몽서(Traumbücher)의 본보기를 따라 꿈을 연구할 수도 없고, 현대 정신분석학이 하는 방식으로 연구할 수도 없습니다. 왜냐하면 둘 다 본래 꿈의 배후에 놓여 있는 저 힘을 인식하는 데로 이끌지 못하기 때문입니다. 꿈꾸기를 추적할 수 있다면, 모든 꿈에 인간의 육체 내면이 관여하고 있다는 사실이 언제나 드러납니다. 어떤 식으로든 언제나 육체적 과정들이 꿈꾸기와 연결되어 있는데, 그 육체적 과정들은 고요한 잠의 삶을 넘어서 영혼 생활 안으로 밀고 들어와 어떤 상적 불분명함으로 표현되는 방식으로 나타납니다.",
+      "de": "[ 44 ] Der Geistesforscher wird weder so über die Träume forschen können, wie man das früher nach dem Muster der Traumbücher getan hat, noch wird er so zu forschen haben, wie es die moderne Psychoanalyse tut, denn beidesführtnichtin dasErkennen jener Kraft, die eigentlich hinter dem Träumen liegt. Kann man das Träumen verfolgen, dann zeigt sich immer, daß an jedem Traume beteiligt ist das menschliche Leibesinnere. Irgendwie sind es immer Leibesvorgänge, die mit dem Träumen zusammenhängen, aber Leibesvorgänge, die sich so äußern, daß sie in einer gewissen Weise hinausgehen über das ruhige Schlafesleben, sich hineindrängen in das Seelenleben und in irgendeiner bildlichen Unklarheit zum Ausdrucke kommen.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 45 ] 이 꿈꾸기를 그 상(像)들이 나타내는 그대로 받아들이려는 생각은 정신 연구가에게는 당연히 떠오르지 않습니다. 한 번은 강연 후에 어떤 정신분석학자가 저에게 이렇게 물었습니다. “당신이 인지학이라 부르는 것은 꿈을 그 직접적인 내용과 관련하여 받아들입니다. 그러나 우리 정신분석학자들은 꿈의 상들로부터 잠재의식 속에서 무엇이 들끓고 있는지를 탐구하고자 꿈을 받아들입니다.” 이제 이 문제를 더 길게 논하지는 않겠지만, 그에 대해서는 이렇게 답해야 합니다. 정신분석학자가—비록 불충분한 수단을 가지고서이지만—꿈을 그 상적 모습 그대로 받아들이지 않고 그 배후의 무언가를 탐구하고자 하는 것처럼, 정신 연구가는 더욱더 그렇게 하지만 불충분한 수단으로 하지 않습니다. 진정으로 자연과학적 태도를 가지고 수행된 인간 영혼 생활의 탐구로부터 그에게 분명한 것은, 영혼 내면에서 일어나는 동일한 일이 꿈을 꿀 때 완전히 다른 상들로 옷 입혀질 수 있다는 것입니다. 예를 들어 꿈속에서 산에 올라갔다가 반대편으로 떨어진다고 합시다. 똑같은 일이 눈앞에 있는 종이를 찔러 구멍을 내는 꿈을 꿀 때에도 일어날 수 있습니다. 꿈속에 나타나는 상들은 단지 장식이고 외적인 옷 입힘에 불과합니다. 그리고 꿈의 내용, 꿈의 상적 내용을 찾는 사람은 꿈속에 놓여 있는 인간 영혼의 저 힘의 비밀에 결코 도달하지 못할 것입니다. 오직 꿈을—그것이 상적으로 어떻게 표현되는지와는 전혀 무관하게—말하자면 그 극적 전개(dramatische Folge) 속에서 추적할 수 있는 사람, 곧 영혼 생활 속에서 긴장과 이완, 혹은 해소되지 않고 남는 긴장이 어떻게 나타나는지를 추적할 수 있는 사람만이 꿈속에 놓여 있는 힘의 배후에 도달합니다. 그것은 가장 다양한 상들로 옷 입혀질 수 있습니다. 오직 제가 묘사한 그러한 사유만이 통상적인 의식에서 혼란스러운 꿈들이 유래하는 영혼 생활의 영역들 속으로 침투해 들어갈 수 있습니다. 왜냐하면 꿈꾸기는 인간 조직 안에서 거울 뒤에 놓여 있는 영역에 속하기 때문입니다.",
+      "de": "[ 45 ] Dieses Träumen so nehmen zu wollen, wie es sich in seinen Bildern darstellt, das kann dem Geistesforscher ja nicht einfallen. Man hat mich einmal im Anschluß an einen Vortrag von seiten eines Psychoanalytikers gefragt: Ja, das, was Sie Anthroposophie nennen, das nimmt die Träume mit Bezug auf ihren unmittelbaren Inhalt. Wir aber, wir Psychoanalytiker, nehmen die Träume, indem wir aus ihren Bildern erforschen wollen, was da im Unterbewußten rumort. — Nun, ich will die Sache nicht weiter ausführen, aber darauf ist zu erwidern: Wie der Psychoanalytiker — allerdings mit unzulänglichen Mitteln — die Träume nicht unmittelbar in ihrer Bildhaftigkeit nimmt, sondern etwas hinter ihnen erforschen will, so macht es erst recht der Geistesforscher, aber nicht mit unzulänglichen Mitteln. Ihm ist klar, gerade aus einer wirklich mit naturwissenschaftlicher Gesinnung getriebenen Erforschung des menschlichen Seelenlebens, daß dasselbe, was im Seeleninnern vorgeht, sich in ganz verschiedene Bilder kleiden kann, wenn geträumt wird. Ich will sagen: Man geht im Traum auf einen Berg hinauf und fällt auf der anderen Seite hinunter-, dasselbe könnte vorgehen, wenn man träumt, man habe ein Papier vor sich, das man durchstößt, in das man ein Loch macht. Die Bilder, die im Traume auftreten, sie sind nur eine Verbrämung, nur eine äußerliche Auskleidung. Und derjenige, der nach dem Inhalt des Traumes, nach dem Bildinhalt des Traumes sucht, wird niemals hinter das Geheimnis jener Kraft in der menschlichen Seele kommen, die im Träumen liegt. Derjenige allein kommt hinter die Kraft, die im Träumen liegt, der den Traum, ich möchte sagen, in seiner dramatischen Folge — ganz abgesehen davon, wie er sich bildhaft zum Ausdrucke bringt — verfolgen kann, der verfolgen kann, wie Spannungen und Lösungen oder stehenbleibende Spannungen im Seelenleben auftreten. Die können sich dann in die verschiedensten Bilder kleiden. Erst ein solches Denken, wie ich es geschildert habe, erst ein solches Denken kann eindringen in diejenigen Regionen des Seelenlebens, aus denen die verworrenen Träume im gewöhnlichen Bewußtsein kommen. Denn derjenigen Region in der menschlichen Organisation gehört das Träumen an, welche hinter dem Spiegel liegt.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 46 ] 기억에 호소하지 않는 훈련된 표상을 가지고 인간의 내면 속으로 잠수해 들어가면 거울 뒤에 놓여 있는 영역으로 잠수하게 됩니다. 왜냐하면 거기서 평소에는 단지 배아적으로 혹은 불완전하게 꿈속에서만 펼쳐지는 힘, 곧 인간 내면의 이 힘을 그 참된 모습으로 만나게 되기 때문입니다. 평소에는 인간의 잠재의식적 본성으로서 아래에 있는 것이 잠재의식적 반감으로부터 의식과 영혼 생활로 치밀어 올라옴으로써 바로 기억의 반사를 일으킵니다. 이제 사람은 잠수해 들어갑니다. 그리고 오직 이처럼 묘사된 표상만이—기억 기반의 표상이 아니라—반감이 극복되도록 그렇게 잠수해 들어갈 수 있습니다. 반감이야말로 우리의 의식을 자신의 내면에 대해 둔감하게 만들고, 우리가 아래로 내려가 거울을 깨뜨리고 거울의 도금막 아래로, 곧 평소에는 인간 영혼 생활에 대해 무의식적 반감으로 드러나는 영역 안으로 침투해 들어가지 못하게 막는 것입니다.",
+      "de": "[ 46 ] Man taucht unter in das Gebiet, das hinter dem Spiegel liegt, wenn man mit ausgebildetem Vorstellen, das nicht an Erinnerungen appelliert, nun untertaucht in das menschliche Innere. Denn da trifft man die Kraft, die sonst nur, ich möchte sagen, embryonal oder unvollkommen in Träumen sich auslebt, da trifft man diese Kraft des menschlichen Inneren in ihrer wahren Gestalt. Sonst ist dasjenige, was da unten als die unterbewußte Natur des Menschen ist, etwas, was aus unterbewußter Antipathie in das Bewußtsein, in das Seelenleben heraufschlägt und dadurch eben die Spiegelung des Gedächtnisses bewirkt. Jetzt taucht man unter. Und allein dieses so Geschilderte, nicht die erinnerungsmäßigen Vorstellungen, kann so untertauchen, daß die Antipathie überwunden wird. Die Antipathie ist es, die unser Bewußtsein abstumpft gegen das eigene Innere, die uns nicht hinunterkommen läßt, zu zerstoßen den Spiegel, zu dringen unter den Spiegelbelag, hinein in eine Region, die sonst sich als Antipathie, unbewußte Antipathie für das menschliche Seelenleben erweist.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 47 ] 이를 통해 우리는 평소 삶 속에서도 존재하는 하나의 힘을 발전시키게 됩니다. 저는 오늘 이미 일상생활에서의 그 의미와 관련하여 그 힘을 언급했습니다. 곧 인간의 사랑할 수 있는 능력(Liebefähigkeit)입니다. 이 사랑할 수 있는 능력을 우리는 평소에는 일상생활에서 발현되는 그 단초들 속에서만 알게 됩니다. 그러나 우리가 암시된 길을 따라 자신의 내면으로 내려가 기억에 기반하지 않은 표상을 가지고 이 영역으로 침투해 들어가면, 바로 사랑할 수 있는 능력의 힘이 높아집니다. 그리고 이것이 정신 연구가가 훈련해야 하는 영혼 생활의 두 번째 측면입니다.",
+      "de": "[ 47 ] Dadurch entwickeln wir eine Kraft, welche auch sonst im Leben vorhanden ist. Ich habe sie heute schon genannt in ihrer Bedeutung für das gewöhnliche Leben: jene Kraft, welche die menschliche Liebefähigkeit ist. Diese Liebefähigkeit lernen wir sonst erkennen, ich möchte sagen, in ihren Ansätzen, wie sie sich im gewöhnlichen Leben äußert. Dringen wir aber auf dem angedeuteten Weg hinunter in unser eigenes Inneres, dringen wir mit dem nicht erinnerungsmäßigen Vorstellen in dieses Gebiet hinunter, dann erhöht sich gerade die Kraft der Liebefähigkeit. Und das ist die zweite Seite des Seelenlebens, die der Geistesforscher ausbilden muß.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 48 ] 첫 번째 힘은 기억 위에 세워지지 않은 표상 생활을 발전시키는 데 있습니다. 다른 하나는—그것은 곧 의지 생활로 드러나는데, 거기서 체험되는 모든 것이 의지 충동들 속에서 펼쳐지기 때문입니다—사랑할 수 있는 능력을 본질적으로 고양시키는 그러한 내적 삶을 발전시키는 것입니다. 그러므로 정신을 탐구하고자 하는 영역에서는 기억이 말 그대로 배제되어야 하는 반면, 사랑할 수 있는 능력은 통상적인 의식이 전혀 짐작하지 못하는 정도로 고양되어야 합니다. 왜냐하면 이 통상적인 의식은 대개 외적 존재들과 외적 사물들에 대해서만 사랑을 발전시킬 뿐 정신적인 것에 대해서는 그렇지 않기 때문입니다. 그리고 정신적인 것은 제가 방금 말한 길, 곧 인간의 기억을 깨뜨리고 인간의 내면 안으로 들어가는 길 위에서 만나게 됩니다.",
+      "de": "[ 48 ] Die erste Kraft besteht darinnen, daß er ein Vorstellungsleben entwickelt, das nicht auf Erinnerung hin gebaut ist. Das andere ist, daß er ein solches inneres Leben entwickelt — und es stellt sich bald heraus als ein Willensleben, denn das alles, was da erlebt wird, lebt sich aus in den Willensimpulsen —, ein solches Leben entwickelt, das im wesentlichen steigert die Liebefähigkeit. Während also auf dem Gebiete, auf dem man den Geist erforschen will, geradezu die Erinnerung ausgeschlossen sein muß, muß die Liebefähigkeit erhöht werden in einem Grade, von dem sich das gewöhnliche Bewußtsein keine Ahnung macht, weil dieses gewöhnliche Bewußtsein in der Regel nur die Liebe entwickelt in bezug auf äußere Wesen und äußere Dinge, nicht aber in bezug auf das Geistige; und das Geistige wird angetroffen auf dem Wege, von dem ich eben gesprochen habe, der durch das Zerbrechen des menschlichen Gedächtnisses in das menschliche Innere hineinkommt.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이처럼 어쩌면 역설적으로 들릴지도 모르는 사실이 드러납니다. 곧 통상적인 자연 연구가와 일상생활에 필요한 기억 능력과 사랑할 수 있는 능력이, 정신 연구가 거쳐야 하는 길 위에서는 표상 생활은 한쪽에서 기억에 전혀 호소할 수 없는 영역으로 들어가야 하고, 의지 생활은 사랑할 수 있는 능력이 본질적으로 고양되는 영역으로 들어가야 하는 방식으로 형성된다는 것입니다.",
+      "de": "[ 49 ] So stellt sich die vielleicht paradox klingende Tatsache heraus, daß dasjenige, was notwendig ist für den gewöhnlichen Naturforscher und das gewöhnliche Leben, die Erinnerungsfähigkeit und die Liebefähigkeit, auf dem Wege, den die Geistesforschung durchzumachen hat, sich so ausbildet, daß das Vorstellungsleben auf der einen Seite einlaufen muß in eine Region, wo auf das Erinnern kein Anspruch gemacht werden kann, das Willensleben aber einlaufen muß in eine Region, wo die Liebefähigkeit im wesentlichen erhöht wird.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 50 ] 이를 통해 인간은 평소에는 자연과학적 한계들 뒤에 놓여 있는 영역들로 침투해 들어갑니다. 그가 제가 말한 바를 인간 본성의 두 측면을 향해 발전시키면, 그는 모퉁이 기둥들에 나타나는 저 암초들을 넘어 나아가게 됩니다.",
+      "de": "[ 50 ] Dadurch dringt der Mensch in diejenigen Gebiete ein, die sonst hinter den naturwissenschaftlichen Grenzen liegen. Entwickelt er dasjenige, von dem ich gesprochen habe, eben nach den zwei Seiten der menschlichen Natur hin, dann gelangt er hinaus über jene Klippen, die an den Eckpfeilern sich darstellen.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 51 ] 평소에는 단지 자연 연관성으로만 나타나는 것이 말하자면 꿰뚫어 보이게 됩니다. 그때 사람은 물론 원자에 도달하지 않고, 평소 이야기되는 가설적 질료나 물질에 도달하지 않습니다. 자연을 꿰뚫어 보고 탐구함으로써 그는 초감각적인 것, 곧 정신(Geist)에 도달합니다. 자연 배후에 그리고 자연 안에 살아 있는 정신에 도달하는 것은 말하자면 깨어남(Aufwachen)을 통해서입니다. 제가 방금 묘사한 것은 통상적인 의식과 관련하여 하나의 깨어남이기 때문입니다. 비유적으로 말하자면 인간이 둔탁한 잠이나 꿈의 실존 속에서 살다가 통상적인 낮의 의식 속으로 깨어나는 것처럼, 제가 묘사한 것은 더 높은 깨어남입니다. 곧 제가 묘사한 표상과 의지를 가지고 겪는 체험에 비하면, 통상적인 깨어 있는 삶은 평소 꿈의 삶이 이 깨어 있는 삶에 대해 갖는 것과 같은 위치에 놓이게 되는 그러한 깨어남입니다.",
+      "de": "[ 51 ] Dasjenige, was sonst sich nur darstellt eben als Naturzusammenhang, wird gewissermaßen durchschaut. Man kommt dann allerdings nicht auf Atome, man kommt nicht auf den hypothetischen Stoff, die Materie, von denen sonst gesprochen wird; man kommt, indem man die Natur durchschaut, durchforscht, zum Übersinnlichen, zum Geist. Dadurch kommt man zum Geist, der hinter der Natur und in der Natur lebt, daß man gewissermaßen aufwacht. Denn ein Aufwachen ist es mit Bezug auf das gewöhnliche Bewußtsein, was ich eben geschildert habe. Wie der Mensch — das kann ich vergleichsweise sagen — im dumpfen Schlafes- oder Traumesdasein leben kann und dann aufwacht in das gewöhnliche Tagesbewußtsein hinein, so ist dasjenige, was ich geschildert habe, ein höheres Aufwachen, ein Aufwachen so, daß dem Erleben gegenüber, welches man mit dem Vorstellen, mit dem Wollen, wie ich es geschildert habe, durchmacht, das gewöhnliche Wachleben so ist, wie sonst das Traumesleben diesem Wachleben gegenüber.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 52 ] 특히 한 가지 점에 대해 이 비유를 더 전개해 보고 싶습니다. 건강한 의식은 누구나 꿈을 상(像)들의 총합으로 보며, 꿈에서 나와 통상적인 실재로 들어갈 때 상의 세계에서 존재의 영역으로 들어간다는 것을 압니다. 꿈속에서는 통상적인 존재의 세계가 상의 세계가 됩니다. 이와 마찬가지로 정신 연구가가 된 사람은 이제 깨어난 초감각적 의식 속에서 체험하는 세계를 마주하기 시작합니다. 그는 우리가 눈으로 보고 귀로 듣고 다른 감각들로 지각하는 이 통상적인 세계가 그에게는 초감각적으로 체험된 것에 대한 상의 세계가 된다는 것을 압니다. 평소 꿈의 세계가 통상적인 외적 감각 생활의 존재에 대한 상의 세계인 것처럼, 자연 전체가 초감각적으로 체험된 것에 대한 상의 세계가 됩니다. 그러면 그 모든 웅장하고 거대한 성취들을 이룬 근대 자연 연구의 여정이—정신 연구가는 자연 연구에 대해 부정적이 아니라 긍정적인 태도를 취합니다—이 전체 현대 자연 연구가 사실상 오직 상적 자연(Bildnatur)을 제시하는 데 국한하고, 자신이 가진 수단들로 상들 배후의 비밀 안으로 침투해 들어가려 하지 않음으로써만 위대해졌다는 사실이 드러납니다.",
+      "de": "[ 52 ] Namentlich mit Bezug auf eines möchte ich den Vergleich weiter ausführen. Den Traum sieht jedes gesunde Bewußtsein als eine Summe von Bildern an, und es weiß: Indem es aus dem Traume heraustritt und in die gewöhnliche Wirklichkeit eintritt, tritt es aus der Bilderwelt eben in die Seinssphäre herein. Im Traume wird die gewöhnliche Seinswelt Bilderwelt. So beginnt derjenige, der ein Geistesforscher geworden ist, der Welt, die er im übersinnlichen Bewußtsein, im erweckten übersinnlichen Bewußtsein nun erlebt, gegenüberzutreten. Er weiß: Diese gewöhnliche Welt, die wir mit Augen schauen, mit Ohren hören, mit den anderen Sinnen wahrnehmen, die wird für ihn eine Bilderwelt für das übersinnlich Erlebte. Die ganze Natur wird eine Bilderwelt für das übersinnlich Erlebte, wie die Traumeswelt sonst Bilderwelt ist für das gewöhnliche, äußere Sinnesleben-Sein. Da stellt sich heraus, daß eigentlich der Gang der neueren Naturforschung mit all ihren großartigen, gewaltigen Errungenschaften — denn der Geistesforscher stellt sich in bejahender, nicht in negativer Weise zu der Naturforschung —, daß diese ganze moderne Naturforschung eigentlich nur dadurch groß geworden ist, daß sie sich beschränkt darauf, Bildnatur zu geben, nicht eindringen will mit den Mitteln, die ihr zur Verfügung stehen, in dasjenige, was als Geheimnis hinter den Bildern ist.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 53 ] 저는 다시금 하나의 비유를 통해, 제가 사랑할 수 있는 능력의 고양이라고 말한 저 의지에 어떻게 도달하는지를 아주 단순하고 기초적인 비교, 그러나 계속해서 더 발전시킬 수 있는 비교로 예시해 보고 싶습니다. 사람들은 보통 여러 사람들을 바라볼 때 인간의 ‘글쓰기(Schreiben)’라 불리는 것이 완전히 다른 두 가지 활동을 나타낸다는 사실을 알지 못합니다. 글쓰기와 관련된 이러한 더 섬세한 심리적 관찰을 하는 사람은 극히 드뭅니다. 한 사람이 글을 쓸 때, 이 글쓰기는 그 내적 본질상 어떤 지점과 관련하여 다른 사람이 글을 쓸 때와 완전히 같을 필요는 없습니다. 즉—대부분의 사람들이 그렇습니다—글자의 전체 형태가 말하자면 손목에 놓여 있도록 글자를 형성하며 쓰는 사람들이 있습니다. 물론 저는 그와 관련된 모든 것을 함께 의미합니다. 그 사람은 그렇게 자신의 필체를 가지고 있으며, 그것은 그의 조직 안에 놓여 있고 그의 조직으로부터 떨어져 나오지 않습니다.",
+      "de": "[ 53 ] Ich möchte wiederum durch ein Gleichnis noch veranschaulichen, wie man zu jenem Wollen kommt, von dem ich gesagt habe, es ist eine Erhöhung der Liebefähigkeit, durch einen Vergleich, einen ganz einfachen, elementaren Vergleich, der aber dann weiter und immer weiter ausgebildet werden kann: Man weiß gewöhnlich nicht, daß dasjenige, was man Schreiben der Menschen nennt, wenn man auf verschiedene Menschen hinschaut, zwei ganz verschiedene Tätigkeiten darstellt. Diese feineren psychologischen Beobachtungen mit Bezug auf das Schreiben machen die wenigsten Menschen. Wenn der eine schreibt, so braucht dieses Schreiben seiner inneren Wesenheit nach mit Bezug auf einen gewissen Punkt nicht ganz dasselbe zu sein, was es ist, wenn der andere schreibt. Es gibt nämlich — und das ist bei den meisten Menschen der Fall — solche Personen, die schreiben, indem sie die Buchstaben so formen, daß die ganze Konfiguration des Buchstabens, ich möchte sagen, im Handgelenk liegt. Und natürlich meine ich damit mehr in alledem, was damit zusammenhängt. Der Mensch hat so seine Schrift, aber sie liegt in seiner Organisation, sie löst sich nicht los von seiner Organisation.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 54 ] 저는 다르게 글을 쓰는 다른 사람들을 알고 있습니다. 그들은 글쓰기가 자신의 조직으로부터 더 많이 떨어져 나오도록 글을 씁니다. 그들은 글을 쓰면서 말하자면 그림을 그립니다. 실제로 글을 쓰면서 그림을 그리는 사람들, 언제나 글자 형태에 대한 직관을 가지고 글자를 매번 형성하고 그려 내어, 글자 안에서 훨씬 더 객관적으로 살아가는 사람들이 있다는 사실을 알게 되면 매우 흥미롭습니다. 그들은 글씨의 형태를 손목에 가지고 있는 것이 아니라, 글씨를 그려 냅니다.",
+      "de": "[ 54 ] Ich kenne andere Leute, die schreiben anders; die schreiben so, daß sich das Schreiben mehr loslöst von ihrer Organisation; sie malen gewissermaßen, indem sie schreiben. Es ist außerordentlich interessant, wenn man darauf kommt, daß es solche Menschen gibt, die eigentlich malen, indem sie schreiben, die eigentlich immer eine Anschauung von der Buchstabenform haben, die den Buchstaben immer formen, die ihn zeichnen, die also viel objektiver im Buchstaben leben. Die haben nicht im Handgelenk die Formen der Schrift, sondern sie zeichnen die Schrift.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 55 ] 대개 이들은 젊은 시절에 큰 사랑할 수 있는 능력을 드러냈던 사람들이며, 젊은 시절에 다음과 같은 특징을 보였던 사람들입니다. 곧 자신이 존경하는 사람을 한 번 보면 그 사람처럼 글을 쓰고 그의 필체를 모방했습니다. 다른 사람을 좋아하게 되면 그 사람의 필체를 따라 그렸습니다. 그리하여 그들에게는 글쓰기가 사실상 데생 같은 것, 회화 같은 것이라는 이 능력이 평생 남게 되었습니다.",
+      "de": "[ 55 ] Gewöhnlich sind das solche Leute, die in ihrer Jugend eine große Liebefähigkeit an den Tag gelegt haben und die in ihrer Jugend die Eigentümlichkeit gezeigt haben: Wenn sie einmal einen Menschen gesehen hatten, den sie schätzten, so haben sie auch so geschrieben wie der, haben seine Schrift nachgeahmt. Wenn sie angefangen haben, einen anderen Menschen gern zu bekommen, malten sie seine Schrift nach. Und so blieb ihnen diese Fähigkeit für das Leben, daß die Schrift eigentlich ein Zeichnerisches, ein Malerisches ist.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 56 ] 여기서 우리는 인간의 아주 기초적인 활동 하나가 인간으로부터 떨어져 나와 대상 속으로 더 깊이 들어갈 수 있으며, 이 대상 속으로 들어가는 일이 바로 인간의 사랑할 수 있는 능력과 연결되어 있다는 점에 주목하게 됩니다. 제가 앞서 의지의 훈련으로 말한 저 사랑할 수 있는 능력, 곧 정신을 향한 이 사랑할 수 있는 능력은 사실상 자신의 조직에 의해 규정된 필체를 갖지 않고 근본적으로 왼쪽으로든 오른쪽으로든 세워서든 눕혀서든 원하는 대로 언제나 글을 쓸 수 있고 글자를 이리저리 형성할 수 있는 사람들에게서 주로 잘 발달되어 있음을 보게 됩니다. 이는 객관적 세계 속으로 잠수해 들어갈 수 있는 능력, 사랑스럽게 잠수해 들어갈 수 있는 능력과 연결되어 있습니다.",
+      "de": "[ 56 ] Da wird man aufmerksam, daß eine ganz andere elementare Betätigung des Menschen sich loslösen kann von dem Menschen, mehr in das Objekt hineinsteigen kann, und daß dieses In-das-Objekt-Hineinsteigen gerade mit der Liebefähigkeit des Menschen zusammenhängt. Man wird jene Liebefähigkeit, von der ich vorhin als einer Ausbildung des Willens gesprochen habe, diese Liebefähigkeit für den Geist bei solchen Menschen vorzugsweise ausgebildet finden, die eigentlich keine durch ihre Organisation bedingte Schrift haben, die im Grunde genommen immer schreiben können, wie sie wollen, nach links, nach rechts, stehend, liegend, was sie wollen, die die Buchstaben so oder so formen können. Das hängt zusammen mit dem Untertauchenkönnen, mit dem liebevollen Untertauchenkönnen in die objektive Welt.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 57 ] 이제 제가 여기 글쓰기라는 기초적 활동에 대해 설명한 바는 현실적이 될 수 있으며, 인간에게 더 높은 활동들로 이끌어 줄 수 있습니다. 이것이 바로 제가 기억에 호소하지 않는 표상에 외적 객관성과 말하자면 함께 자라나는 저 의지 충동들이 덧붙여져야 한다고 보임으로써 뜻했던 길 위에 놓여 있는 것입니다.",
+      "de": "[ 57 ] Nun, dasjenige, was ich hier für die elementare Tätigkeit des Schreibens ausgeführt habe, das kann aktuell werden, das kann für den Menschen so werden, daß es auch in höhere Betätigungen hineinführt. Das ist dasjenige, was auf dem Wege liegt, den ich gemeint habe, indem ich zeigte, daß zu dem nicht an die Erinnerungen appellierenden Vorstellen jene Willensimpulse dazukommen müssen, welche gewissermaßen zusammenwachsen mit der äußeren Objektivität.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 58 ] 이것이 다시금 정신 연구가 안에서 말하자면 높은 정도까지 훈련되어야 하는 것입니다. 그러면 그에게는 평소 통상적인 의식에 거칠고 투박하게 작용하는 것, 곧 세계가 바로 그 진리 속에서 스스로를 드러냄으로써 상(像)이 되고, 그는 진정으로 초감각적인 것을 향해 꿰뚫고 나아가게 됩니다.",
+      "de": "[ 58 ] Das ist wiederum dasjenige, was im Geistesforscher, ich möchte sagen, bis zu einem hohen Grade sich ausbilden muß. Dann wird für ihn dasjenige, was sonst grob, robust wirkt für das gewöhnliche Bewußtsein, es wird für ihn die Welt zum Bilde, indem sie sich gerade in ihrer Wahrheit enthüllt, und er dringt dann in Wahrheit durch zu dem Übersinnlichen.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 59 ] 그리하여 제가 다음과 같은 방식으로 특징짓고자 하는 무언가가 드러납니다. 오늘날 어떤 측면에서 제가 매우 높이 평가하지 않을 수 없는 한 철학자가 있습니다. 비록 그가 말하는 것에는 사실상 아무것도 동의할 수 없지만 말입니다. 그러나 그는 바로 “자연과학적 태도는 본래 세계에 대해 무엇을 알 수 있는가?”라는 물음에 답하는 일을 아주 잘 다룬 철학자입니다. 그리고 그는 가장 다양한 측면에서 이 물음에 답했습니다. 그는 철학자 리하르트 발레(Richard Wahle)입니다. 저는 이 철학자를 많은 사람들이 생각하는 방식뿐만 아니라 오늘날의 사유 전반이 지향하는 방식의 대표자로 내세우고 싶습니다. 마치 제가 어제 철학자들을 인류의 스승으로 내세우려 한 것이 아니라 시대의 어떤 증상들을 드러내는 이들로 내세웠던 것과 같습니다. 이 리하르트 발레는 자신이 아는 현대의 세계관들에게—그는 정신과학을 알지 못하며 알려고 하지도 않을 것입니다—“너는 참된 실재에 대해 무엇을 배울 수 있는가?”라고 물어보려 시도했습니다. 그리고 그는 다음과 같이 말하게 되었습니다. 자연과학적 본보기에 따라 세계를 바라볼 때 우리는 어디에서도 힘 있는 것, 과정들을 일으키는 것을 인식하는 데 이르지 못하며, 오직 과정들의 연속, 하나의 과정에서 다른 과정이 형성되는 것만을 인식하게 될 뿐이라는 것입니다. 그러나 하나의 사건 안에서 밀고 나아가 다른 것이 생겨나게 하는 힘의 원천, 발레가 부르는 ‘근원 인자들(Urfaktoren)’은 알게 되지 못합니다. 그리하여 현재 대학 교수인 이 리하르트 발레는 “자연 연구로 무엇을 할 수 있는가?”라는 물음에 성실하게 답하려 시도하면서, 이 현대 자연 직관이 사실상 외적 세계의 진리상, 실재상을 주는 것이 아니라, 본래 자연의 실재 안에 있지 않은 것, 곧 ‘자연의 유령 같은 것(Naturgespenstisches)’을 준다는 견해에 도달합니다. 그리고 자연과학의 이상이 실현될수록 자연에 대한 상 안에 존재하는 것은 더욱더 유령 같아집니다. 리하르트 발레는 자신의 저서 《정신적 삶의 메커니즘에 관하여》에서, 우리는 그러한 유령 같은 견해 외에는 전혀 다른 어떤 것에도 도달할 수 없다고 말합니다.",
+      "de": "[ 59 ] So stellt sich dann etwas heraus, das ich in der folgenden Weise charakterisieren möchte: Es gibt heute einen Philosophen, den ich von einer gewissen Seite her sehr schätzen muß, obwohl ich eigentlich mit nichts einverstanden sein kann, was er sagt. Aber es ist ein Philosoph, der sich gerade gut befaßt hat mit der Beantwortung der Frage: Was kann naturwissenschaftliche Gesinnung eigentlich über die Welt wissen? — Und er hat von verschiedensten Seiten her diese Frage beantwortet. Es ist der Philosoph Richard Wahle. Dieser Philosoph, ich möchte ihn als einen Repräsentanten hinstellen nicht nur für die Art, wie viele denken, sondern für die Art, nach der überhaupt das Denken der Zeit tendiert, ebenso wie ich gestern die Philosophen nicht etwa als die Lehrer der Menschheit hinstellen wollte, sondern als diejenigen, welche gewisse Symptome der Zeit zur Darstellung bringen. Dieser Richard Wahle versuchte, die modernen Weltanschauungen, wie er sie kennt — er kennt eben Geisteswissenschaft nicht und wird sie nicht kennenlernen wollen —, er versuchte, moderne Weltanschauungen zu fragen: Was kannst du lernen über die wahre Wirklichkeit? — Und er kam dazu, zu sagen: Nirgends, wenn wir nach naturwissenschaftlichem Muster die Welt anschauen, kommen wir dazu, das Kraftvolle zu erkennen, dasjenige, was die Vorgänge bewirkt; sondern wir lernen nur erkennen die Aufeinanderfolge der Vorgänge, das Bilden des einen Vorganges aus dem anderen. Aber dasjenige, was im einen Geschehen sich drängt, so daß das andere werden kann, das Kraftende, die Urfaktoren, wie Wahle es nennt, die lernt man nicht kennen. Und so kommt denn, indem er gewissenhaft versucht, die Frage zu beantworten: Was kann man mit der Naturforschung? —, so kommt denn dieser Richard Wahle, der ein Universitätsprofessor der Gegenwart ist, zu der Anschauung, daß diese moderne Naturanschauung eigentlich nun wirklich nicht ein Wahrheitsbild, ein Wirklichkeitsbild gibt von der äußeren Welt, sondern daß sie das gibt, was eigentlich nicht in der Wirklichkeit der Natur ist, sondern ein Naturgespenstisches. Und gerade je mehr das Ideal der Naturwissenschaft erfüllt ist, desto gespensterhafter wird dasjenige, was nun in dem Bild von der Natur vorhanden ist. Richard Wahle, in seinem «Über den Mechanismus des geistigen Lebens» sagt, man kann überhaupt zu nichts anderem kommen als zu einer solchen gespensterhaften Anschauung.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 60 ] 이제 이것은 그에게 말하자면 모든 철학적 노력에 대한 단죄를 안겨 줍니다. 그는 철학자이며, 현대의 철학뿐만 아니라 과거의 철학에 대해서도 특이한 판결을 내렸습니다. 오늘날 대학에서 철학을 공식적으로 대표하는 인물이 제가 곧 인용할 그러한 판결을 철학에 대해, 곧 말하자면 자신의 직업에 대해 내린다는 것은 참으로 기묘한 사실입니다. 그것은 오늘날에 지극히 특징적이지만 실제로 그러합니다. 그리고 그것은 어떤 면에서 바로 하나의 현상, 하나의 사실로서 지극히 주목할 만합니다. 이 리하르트 발레는 철학이, 그리고 자기 자신이 철학 분야에서 이룬 바를 바라보며 대략 이렇게 말합니다. “옛날에 철학은 요리사와 웨이터들이 손님들에게 먹지 못할 음식을 내놓는 식당과 같았다. 그리고 지금 철학은 요리사와 웨이터들이 할 일이 전혀 없이 어슬렁거리고 있는 식당이다.” 그는 이처럼 오늘날의 이 기묘한 식당에 있는 웨이터들, 곧 철학자들을 가리키며, 어떤 면에서는 정확한 물음인 “자연과학은 무엇을 할 수 있는가?”에서 출발합니다. 그리고 그는 외면에만 매달릴 수밖에 없는 자연과학의 유령 같은 본질을 자신의 영혼 앞에 세움으로써 자연과학의 한계를 직시하게 됩니다. 그는 모든 자연 인식의 상적 본성(Bildnatur)을 인식하는 데까지 나아갑니다. 그리고 이것은 오늘날 정신생활에서 참으로 중대한 현상입니다.",
+      "de": "[ 60 ] Nun, das gibt für ihn, ich möchte sagen, geradezu die Verurteilung alles philosophischen Strebens. Er ist Philosoph, und er hat ein eigentümliches Urteil über die Philosophie nicht nur der Gegenwart, sondern auch über die Philosophie der Vergangenheit gefällt. Es ist allerdings eine merkwürdige Tatsache, daß der offizielle Vertreter der Philosophie an einer Universität in der Gegenwart zu dem Urteile kommt, das ich gleich anführen will, über Philosophie, also sozusagen über sein eigenes Handwerk. Es ist außerordentlich charakteristisch für die Gegenwart, aber es ist so. Und es ist auch in gewisser Beziehung gerade als Phänomen, als Tatsache außerordentlich beachtenswert. Dieser Richard Wahle schaut sich an das, was die Philosophie, was er selbst auf philosophischem Gebiet geleistet hat, und sagt ungefähr: Früher glich die Philosophie einem Restaurant, in dem Köche und Kellner ungenießbare Speisen den Gästen darboten; und jetzt ist die Philosophie ein Restaurant, in dem Köche und Kellner herumstehen und überhaupt nichts zu tun haben. — Er verweist also auf diese Kellner, will sagen Philosophen, in diesem merkwürdigen Restaurant der Gegenwart und geht aus von einer in gewisser Beziehung exakten Frage: Was kann die Naturwissenschaft? — Und er kommt dazu, die Grenze der Naturwissenschaft sich vor Augen zu stellen, indem er ihr gespensterhaftes Wesen, das nur an der Außenseite haften muß, eben sich vor die Seele führt. Er bringt es zur Erkenntnis der Bildnatur alles Naturerkennens. Und das ist überhaupt ein bedeutsames Phänomen im Gegenwarts-Geistesleben.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 61 ] 자연과학은 바로 자기 자신을 잘 인식할 때, 자신이 사실상 오직 상(像)들만을 제공하며, 자신이 자연이라 부르는 것은 어떤 것의 상에 불과하다는 사실을 점점 더 인식하지 않을 수 없는 방향으로 나아가고 있습니다.",
+      "de": "[ 61 ] Die Naturwissenschaft tendiert dahin, gerade wenn sie sich gut selbst erkennt, immer mehr und mehr das erkennen zu müssen, daß sie eigentlich nur Bilder liefert, daß dasjenige, was sie Natur nennt, nur Bild ist von irgend etwas.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 62 ] 오늘날 성실한 자연과학적 사상가는 어리석은 일원론에 빠지지 않고, 모든 자연 인식의 상적 성격(Bildhaftigkeit)을 인정하는 데 이릅니다. 이를 위해서는 오늘날 이미 무수한 증언들을 들 수 있습니다. 자연과학적 인식론의 과정에 편협하게 매달리지 않고, “자연과학은 어느 정도까지 진리와 실재 인식을 위한 적합한 도구인가?”라는 물음에 성실하게 답하고자 하는 고찰들을 취해 보면 됩니다. 그리하여 오늘날 한쪽에서는 자연과학이 자신의 한계에 다다르고 있습니다. 그리고 이 자연과학이 더 많이 발전할수록, 그 이상이 더 많이 실현될수록, 자연과학은 바로 자기 자신을 통해, 자신의 본질을 성실하게 추적함으로써 자신의 상적 성격을 인정하는 데로 더욱더 나아가게 될 것입니다.",
+      "de": "[ 62 ] Derjenige, der heute gewissenhafter naturwissenschaftlicher Denker ist, kommt nicht zum törichten Monismus, sondern er kommt zu der Anerkennung der Bildhaftigkeit alles Naturerkennens. Dafür könnten heute schon unzählige Zeugnisse angeführt werden, indem man diejenigen Betrachtungen nimmt, die nicht kleinlich sich hingeben dem naturwissenschaftlichen erkenntnistheoretischen Vorgang, sondern die in gewissenhafter Weise versuchen, sich die Frage zu beantworten: Inwiefern ist Naturwissenschaft ein taugliches Instrument zur Wahrheits- und Wirklichkeitserkenntnis? — Da ist es auf der einen Seite heute so, daß die Naturwissenschaft an ihre Grenze herankommt. Und je mehr sie sich ausbilden wird, diese Naturwissenschaft, je mehr ihr Ideal erfüllt wird, desto mehr wird sie gerade durch sich selbst, durch gewissenhafte Verfolgung ihres eigenen Wesens, zur Anerkenntnis ihrer Bildhaftigkeit kommen.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 63 ] 그리고 다른 한쪽에는 인간 안에서 상(像)을 넘어 실재로 돌파해 나아가는 인식을 발전시키는 데 이르는 정신 연구의 여정이 있습니다. 자연과학은 “내가 찾을 수 있는 것은 상이다”라고 보여줍니다. 정신과학은 “아주 엄밀하게 적용되는 길들 위에서 더 높은 의식을 훈련함으로써, 너는 통상적인 의식 안에서, 통상적인 의식과 통상적인 과학을 위해 존재하는 것이 상적 본성을 지니고 있으며, 오직 상적 본성을 넘어설 때에만 실재적인 것을 발견한다는 사실을 보여준다”고 말합니다.",
+      "de": "[ 63 ] Und von anderer Seite haben wir den Gang der Geistesforschung, die dazu kommt, im Menschen ein solches Erkennen zu entwickeln, das über das Bild hinaus zur Wirklichkeit vorstößt. Naturwissenschaft zeigt: Was ich finden kann, ist Bild. — Geisteswissenschaft zeigt: Indem du ein höheres Bewußtsein ausbildest auf den Wegen, die ganz exakt angewendet werden, zeigst du, daß dasjenige, was im gewöhnlichen Bewußtsein, für das gewöhnliche Bewußtsein und für die gewöhnliche Wissenschaft existiert, Bildnatur hat und daß du das Wirkliche nur findest, wenn du über die Bildnatur hinausgehst.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 64 ] 정신과학이 스스로 인간 발전을 이끌어, 자연과학이 자기 자신을 이해할 때 스스로의 결과로서 찾아낼 수밖에 없는 바로 그것을 인정하게 만든다는 사실보다 자연과학 앞에서 정신과학이 더 잘 정당화될 수 있는 길이 어디 있겠습니까?",
+      "de": "[ 64 ] Wie könnte Geisteswissenschaft vor der Naturwissenschaft besser gerechtfertigt sein als durch die Tatsache, daß Geisteswissenschaft von sich aus die menschliche Entwickelung dazu bringt, anzuerkennen dasjenige, was aus sich heraus als ihr Ergebnis, wenn sie sich selbst versteht, die Naturwissenschaft selber finden muß.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 65 ] 말이 아니라 정신과학이 인간의 영혼 안에서 산출하는 사실들이 자연과학으로부터 흘러나오는 것과 일치할 것입니다. 그로써 둘 사이의 협동 속에서 자연스럽게 ‘자연과학의 법정 앞에서의 정신과학의 정당화’라 부를 수 있는 것이 저절로 도출될 것입니다.",
+      "de": "[ 65 ] Nicht Worte, sondern die Tatsachen, die die Geisteswissenschaft in der menschlichen Seele produziert, sie werden übereinstimmen mit dem, was aus der Naturwissenschaft fließt. Dadurch wird sich im Zusammenarbeiten ganz von selbst dasjenige ergeben zwischen den beiden, was man nennen kann die Rechtfertigung der Geisteswissenschaft vor dem Forum der Naturwissenschaft.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 66 ] 바로 그것을 저는 오늘 몇 가지 설명과 고찰을 통해 암시하고자 했습니다. 곧 자연과학 앞에서 정신과학을 정당화하는 것은 바로 올바로 이해된 자연과학 자체입니다.",
+      "de": "[ 66 ] Eben das wollte ich mit einigen Ausführungen und Betrachtungen heute andeuten: Was die Geisteswissenschaft vor der Naturwissenschaft rechtfertigt, das ist die recht verstandene Naturwissenschaft selbst.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 67 ] 정신과학이 구상하는 인간 정신문화의 길을 저는 다음 주 두 번의 강연에서 더 전개할 것입니다. 한 강연에서는 탄생에서 죽음에 이르는 인간의 실존을 추적하고 탄생과 죽음을 넘어 인간 영혼의 영원한 여정 속으로 들어갈 것이며, 다른 강연에서는 정신과학의 관점에서 역사적·사회적·도덕적·종교적 삶이 어떻게 보이는지를 보여드릴 것입니다. 그러나 거기에는 정신 연구가가 인류에게 기꺼이 전하고자 하는 의식을 관통하는 일종의 기조음(Grundton)처럼, 정당하게 지금처럼 시대 속에 자리 잡고 있는 자연 연구에 맞선 근본 사실로서 관통해야 하는 무언가가 있습니다. 이 기조음은 다음과 같이 표현될 수 있습니다. 자연과학이 자기 자신을 올바로 이해하기만 한다면, 그것은 스스로에게 “여기서 나는 나의 한계에 서 있다, 여기서는 다른 무언가가 요구된다”고 말하지 않을 수 없는 지점에 도달합니다.",
+      "de": "[ 67 ] Ich werde den Weg der menschlichen Geisteskultur, wie sich ihn die Geisteswissenschaft denkt, in den zwei Vorträgen der nächsten Woche weiter ausführen, in dem einen, indem ich das Dasein des Menschen von der Geburt bis zum Tode verfolgen werde und über Geburt und Tod hinaus in den ewigen Gang der menschlichen Seele hinein; in dem anderen, indem ich zeigen werde, wie sich das geschichtliche, soziale, sittlich-religiöse Leben vom Standpunkte der Geisteswissenschaft ausnehmen. Etwas aber ist da, was, ich möchte sagen, wie ein Grundton durchgehen muß durch das Bewußtsein, das der Geistesforscher der Menschheit gern übermitteln möchte, durchgehen muß als eine Grundtatsache gegenüber der mit Recht sich so, wie sie es tut, in die Zeit hineinstellenden Naturforschung. Dieser Grundton kann in folgender Art ausgesprochen werden: Wenn Naturwissenschaft sich selber nur richtig versteht, sie mündet an einem Punkte, an dem sie sich sagen muß: Hier stehe ich an meinen Grenzen, hier wird ein anderes gefordert.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 68 ] 그렇습니다, 바로 이 다른 무언가를 정신과학이 줄 것입니다. 그리고 그로써 정신과학은 자기 자신으로부터가 아니라 자연과학을 통해 자연과학 자체 앞에서 정당화된 것으로 나타날 것입니다.",
+      "de": "[ 68 ] Nun gut, dieses andere wird Geisteswissenschaft geben. Und damit wird sie nicht von sich aus, sondern durch die Naturwissenschaft vor der Naturwissenschaft selbst gerechtfertigt erscheinen.",
+      "en": ""
+    }
+  ]
+}
