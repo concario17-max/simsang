@@ -1,0 +1,67 @@
+{
+  "ga": "GA044",
+  "section_id": "front_24",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "24. 제1 및 제2 시나리오",
+    "de": "Probation_01",
+    "en": "Probation_01"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "24. 제1 및 제2 시나리오",
+      "de": "24. Erstes und zweites Szenarium",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "카페시우스와 발데 부인의 대화 = 영감을 줌 / 마리아와 요하네스 토마시우스의 대화 / 환상들 / 카페시우스, 토마시우스 / 슈트라더의 영혼의 투쟁 / 토마시우스와 카페시우스 측에서 본 삶의 이미지들",
+      "de": "Capesius Gespräch mit Frau Balde = Inspirierend Maria Gespräch mit Johannes Thomasius Visionen Capesius Thomasius Seelenkampf des Strader Bilder des Lebens von Seite des Thomasius und Capesius",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "카페시우스와 슈트라더가 서로 대화를 나눕니다. 여기서 슈트라더는 인식(E.)이 존재한다는 것을 믿게 해 준 자신의 체험에 대해 말합니다. 카페시우스는 요하네스 토마시우스와 겪은 체험에 바탕을 두고 말합니다. 카페시우스의 서재 (1",
+      "de": "Capesius und Strader im Gespräche miteinander, dabei Strader von seiner Erfahrung, die ihm glaubhaft macht, daß es E. [Erkenntnis] gibt. Capesius auf Grund der Erfahrung mit Johannes Thomasius. BIBLIOTHEK DES CAPESIUS (1",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "카페시우스와 발데 부인. 발데 부인은 자신만의 방식으로 인간들과 어울리는 요정 같은 존재에 대해 이야기합니다. 발데 부부의 집 (2",
+      "de": "Capesius mit Frau Balde. Diese redet von einem Feenartigen Wesen, das in seiner Art mit Menschen beschäftigt ist. HAUS BEI BALDES (2",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "카페시우스와 마리아. 여기서 카페시우스와 요하네스 토마시우스의 비극적 심화가 이루어집니다. 붉은 방에서",
+      "de": "Capesius mit Maria. Dabei die tragische Vertiefung des Capesius und Johannes Thomasius IM ROTEN ZIMMER",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "카페시우스에게 나타나는 환상적인 장면: 성전기사단의 성 (3",
+      "de": "Visionartiges für Capesius: TEMPELRITTERBURG (3",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "그 성 안의 한 방 (4",
+      "de": "EIN RAUM IN DERSELBEN (4",
+      "en": ""
+    }
+  ]
+}

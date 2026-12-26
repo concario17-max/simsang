@@ -1,0 +1,277 @@
+{
+  "ga": "GA044",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "1. 입문의 문: 제1 및 제2 시나리오",
+    "de": "Portal_00",
+    "en": "Portal_00"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "1. 입문의 문: 제1 및 제2 시나리오",
+      "de": "1. Die Pforte der Einweihung: Erstes und zweites Szenarium",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너는 괴테의 《녹색 뱀과 아름다운 백합의 동화》와 장미십자회 신비극 《입문의 문》 사이의 연관성을 거듭 지적했습니다. 첫 번째 초고에서는 괴테의 《동화》에서 가져온 수많은 인물 이름을 통해 이러한 연관성이 외적으로 드러납니다. 그러나 이미 그다음 초고들에서는 인물들이 고유한 이름을 얻게 됩니다. 아래는 그 대응 관계입니다:",
+      "de": "Wiederholt hat Rudolf Steiner auf den Zusammenhang von Goethes «Märchen» von der grünen Schlange und der schönen Lilie mit dem Rosenkreuzermysterium «Die Pforte der Einweihung» hingewiesen. In der ersten Niederschrift zeigt sich dieser Zusammenhang äußerlich durch zahlreiche Personennamen aus dem Goetheschen «Märchen». Doch schon in den folgenden Entwürfen erhalten die Gestalten individuelle Namen. Nachstehend die Entsprechungen:",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "백합(Lilie) — 마리아 / 인간(Mensch) — 요하네스 토마시우스 / 제1 도깨비불 — 카페시우스 / 제2 도깨비불 — 슈트라더 / 의지의 왕 — 로만 / 등불을 든 남자 — 펠릭스 발데 / 감정의 왕 — 테오도시우스",
+      "de": "Lilie — Maria Mensch — Johannes Thomasius 1. Irrlicht — Capesius 2. Irrlicht — Strader König des Willens - Romanus Der Mann mit der Lampe — Felix Balde König des Gefühls -—- Theodosius",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "뱀 — 다른 마리아 / 등불을 든 남자의 아내 — 펠리시아 발데 / 제1 소녀 — 필리아 / 제2 소녀 — 아스트리드 / 제3 소녀 — 루나 / 거인 — 게르만 / 카나리아 — 아이",
+      "de": "Schlange — Die andere Maria Die Frau des Mannes mit der Lampe — Felicia Balde 1. Mädchen — Philia 2. Mädchen — Astrid 3. Mädchen — Luna Riese - German Kanarienvogel -— Kind",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "그 밖에: 히에로판트 — 베네딕투스 / 대우주 — 원소들의 정령 / 남자 — 에스텔라 / 여자 — 소피아",
+      "de": "Ferner: Hierophant — Benedictus Makrokosmos — Der Geist der Elemente Mann — Estella Frau - Sophia",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "heading",
+      "ko": "제1 시나리오",
+      "de": "Erstes Szenarium",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "1. 도입 장면. 방. 한 여인과 그녀의 방문객",
+      "de": "1. Einleitungsszene. Zimmer Eine Frau, deren Besucherin",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "2. 장미십자회 취지로 꾸며진 방. 대화하는 이들",
+      "de": "2. Im Rosenkreuzer-Sinne gehaltenes Zimmer Die Unterredner",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "3. 바위 풍경. 인간",
+      "de": "3. Felsszenerie Mensch",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "4. 히에로판트와 백합 사이의 장면",
+      "de": "4. Szene zwischen Hierophant und Lilie",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "5. 백합과 인간 사이의 장면",
+      "de": "5. Szene zwischen Lilie und Mensch",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "heading",
+      "ko": "제2 시나리오",
+      "de": "Zweites Szenarium",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "1. 방. 여인 - 방문객",
+      "de": "1. Zimmer Frau - Besuch",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "2. 장미십자회 모임방. 대화들",
+      "de": "2. Rosenkrenzer- Vereinigungszimmer Unterredungen",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "3. 자연 장면. 인간",
+      "de": "3. Naturszene Mensch",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "4. 장미십자회 명상실 a) 백합 - 히에로판트 b) 백합 - 인간 c) 인간 - 히에로판트",
+      "de": "4. Rosenkreuzer- Meditationszimmer a) Lilie - Hierophant b) Lilie - Mensch c) Mensch - Hierophant",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "5. 다른 색조의 자연 장면. 등장: 개인적 본성의 대표자로서의 루치퍼; 사라짐.",
+      "de": "5. Die Naturszene, in andrem Farbenton Es tritt auf: Lucifer als Repräsentant der persönlichen Natur; verschwindet.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "알려지지 않은 정신적 존재, 두 도깨비불, 뱀",
+      "de": "Unbekannte Geistwesenheit, Die beiden Irrlichter, Die Schlange",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "지하 바위 신전",
+      "de": "Unterirdischer Felsentempel",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "그다음 다시 자연 풍경. 대화: 노인과 함께하는 인간",
+      "de": "Dann wieder die Naturszenerie Unterredung: Mensch mit Alten",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "장면: 백합, 낙원의 정원. 백합. 세 동료. 새의 모습을 한 아이. 위쪽에 몽유병자 [테오도라]가 새의 모습으로 나타남",
+      "de": "Szene: Lilie, Paradiesischer Garten Lilie. Drei Genossinnen. Kind als Vogel Oben erscheint Somnambule [Theodora] als Vogel",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "장미십자회 명상실. 인간. 독백",
+      "de": "Rosenkrenzer-Meditationszimmer Mensch. Monolog",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "백합 — 히에로판트",
+      "de": "Lilie -: Hierophant",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "간주극. 도입 장면의 두 여인",
+      "de": "Intermezzo Die beiden Frauen der Einleitungsszene",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "장미십자회 명상실. 인간",
+      "de": "Rosenkreuzer-Meditationszimmer Mensch",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "1. 백합. 낙원의 정원 2. 천장이 창공으로 된 신전. 개인적 통일성이 벗어났음이 분명히 드러남. 뱀의 희생",
+      "de": "1. Lilie. Paradiesischer Garten 2. Tempel mit Decke als Firmament ersichtlich, daß die persönliche Einheit verlassen ist Opferung der Schlange",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "장미십자회 명상실. 인간 = 히에로판트",
+      "de": "Rosenkreuzer- Meditationszimmer Mensch = Hierophant",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "불타는 심연. 물. 연기와 안개가 섞인 듯한 증기",
+      "de": "Feuriger Abgrund Wasser Dunst wie aus Rauch und Nebel gemengt",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "동굴로 들어가는 입구가 보임; 빛나기 시작하는 듯함",
+      "de": "Eingang in Höhlung zu sehen; wie leuchtend werdend",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "심연에서 솟아오름: 1. 루치퍼. «앞을 바라보라» — 2. 물 위를 건너온 도깨비불들 3. 뱀",
+      "de": "Aus dem Abgrund steigen auf: 1. Lucifer. «Schaue vorwärts» — 2. Irrlichter über das Wasser gefahren 3. Schlange",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "지하 신전",
+      "de": "Unterirdischer Tempel",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "자연 풍경, 그러나 낙원의 정원은 없음",
+      "de": "Die Naturszenerie, doch ohne Paradiesischen Garten",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[여기서 장면 순서에 대한 두 번째 스케치가 끝납니다. 한 메모지에는 다음과 같은 기록이 더 발견되었습니다]:",
+      "de": "[Hier hört die zweite Skizzierung der Szenenfolgen auf. Es fand sich noch auf einem Notizblatt folgende Aufzeichnung]:",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "거인: 무의식적 힘 / 청년: 인간 / 백합: 완전성 / 상태 / 시녀들 / 매 / 카나리아 / 퍼그 개",
+      "de": "Riese: unbewußte Kräfte Jüngling: Mensch Lilie: die Vollkommenheit / Zustand Dienerinnen Habicht / Kanarienvogel / Mops",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[색채 지시: 전주곡 - 명상실]",
+      "de": "[Farbangaben: Vorspiel - Meditationszimmer]",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "r(빨강)\no(주황)      viol.(보라)\ng(노랑)       bl.(파랑)\n   gr.(초록)",
+      "de": "r\no      viol.\ng       bl.\n   gr.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "누르스름한 기운이 감도는 붉은색 = 첫 번째 방 / 분홍빛 기운이 감도는 붉은색 = 두 번째 방 / 음침함 - 어두움 [풍경] / 보라색 [명상실]",
+      "de": "rot mit Anflug ins Gelbliche = erstes Zimmer rot mit Anflug ins Rosa = zweites Zimmer düster - dunkel [Gegend] violett [Meditationszimmer]",
+      "en": ""
+    }
+  ]
+}

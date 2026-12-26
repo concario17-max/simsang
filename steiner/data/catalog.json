@@ -888,6 +888,25 @@
       "cover": "data/volumes/GA043/cover.jpg"
     },
     {
+      "ga": "GA044",
+      "theme": "articles",
+      "title": {
+        "ko": "네 편의 신비극 초고·단편·보유",
+        "de": "Entwürfe, Fragmente und Paralipomena zu den vier Mysteriendramen",
+        "en": "Drafts, Fragments and Paralipomena to the Four Mystery Dramas"
+      },
+      "date_range": "1910–1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 60,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA044/cover.jpg"
+    },
+    {
       "ga": "GA045",
       "theme": "articles",
       "title": {
@@ -905,6 +924,25 @@
       "lecture_count": 0,
       "exports": {},
       "cover": "data/volumes/GA045/cover.jpg"
+    },
+    {
+      "ga": "GA046",
+      "theme": "articles",
+      "title": {
+        "ko": "유고 논문과 단편집 (1879–1924)",
+        "de": "Aus dem Nachlaß: Aufsätze und Fragmente 1879–1924",
+        "en": "Posthumous Essays and Fragments 1879–1924"
+      },
+      "date_range": "1879–1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 143,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA046/cover.jpg"
     },
     {
       "ga": "GA051",
@@ -3549,6 +3587,44 @@
       "lecture_count": 16,
       "exports": {},
       "cover": "data/volumes/GA174b/cover.jpg"
+    },
+    {
+      "ga": "GA175",
+      "theme": "history",
+      "title": {
+        "ko": "골고다의 신비 인식을 위한 초석: 우주적·인간적 변형",
+        "de": "Bausteine zu einer Erkenntnis des Mysteriums von Golgatha. Kosmische und menschliche Metamorphose",
+        "en": "Building Stones for an Understanding of the Mystery of Golgotha"
+      },
+      "date_range": "1917",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 2,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA175/cover.jpg"
+    },
+    {
+      "ga": "GA176",
+      "theme": "history",
+      "title": {
+        "ko": "인간과 인류의 발달 진리: 유물론의 카르마",
+        "de": "Menschliche und menschheitliche Entwicklungswahrheiten. Das Karma des Materialismus",
+        "en": "The Karma of Materialism"
+      },
+      "date_range": "1917",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA176/cover.jpg"
     },
     {
       "ga": "GA177",

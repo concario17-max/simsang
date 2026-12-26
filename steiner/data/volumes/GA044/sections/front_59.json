@@ -1,0 +1,557 @@
+{
+  "ga": "GA044",
+  "section_id": "front_59",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "59. 제1, 제2, 제3, 제6, 제8, 제9, 제13 장면에 관한 보유(Paralipomena)",
+    "de": "Awaken_13",
+    "en": "Awaken_13"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "59. 제1, 제2, 제3, 제6, 제8, 제9, 제13 장면에 관한 보유(Paralipomena)",
+      "de": "59. Paralipomena zum ersten, zweiten, dritten, sechsten, achten, neunten und dreizehnten Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[제1 장면에 관하여]",
+      "de": "[Zum ersten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "비서: 그리고 게오르겐하임의 거래처들도\n불만스럽다고 선언하고 있습니다.",
+      "de": "SEKRETÄR: Und auch Geschäftsfreunde in Georgenheim Erklären, daß sie unzufrieden sind.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "사무국장: 그렇다면 벌써 여덟 번째 사례로군.\n그리고 이 오랜 고객들에게서 언제나\n똑같은 이유들이 제시되고 있어.",
+      "de": "BÜROCHEF: Das wäre also schon der achte Fall, Und immer finden sich die gleichen Gründe Bei diesen alten Kunden angegeben.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "비서: 납기 지연과, 다른 공장들은 흠잡을 데 없이\n만들어 내는 물건들의 결함 —\n지금 여러 곳에서 우리에게 그렇게 편지를 보내옵니다.\n제가 고객들을 방문할 때에도\n오늘날 고트게트로이의 검증된 회사에 대한 칭찬은\n거의 들을 수 없습니다.\n오래된 충실한 벗들이, 선량한 고트게트로이 씨가\n더 높은 세계에 도취되어 지상 삶에서는\n견실한 작업만 방해할 뿐인 계획들을 꾸미는\n공상가들과 몽상가들을 섬기느라\n물려받고 일구어 온 사업의 명성을 희생하고 있다며\n안타까워하는 것을 볼 때마다 마음이 아픕니다.\n이 일은 이미 널리 소문이 퍼졌습니다.",
+      "de": "SEKRETÄR: Unpünktlichkeit und Mängel in den Dingen, Die andre Werke tadellos bereiten, So schreibt man uns von vielen Seiten jetzt. Und wenn ich Kunden zu besuchen habe, Da hör ich wenig nur von Gottgetreu's Bewährtem Hause heute noch gesprochen. Es macht mir Schmerz, wenn alte treue Freunde Bedauern, wie der gute Gottgetreu Ererbten und erworbnen Arbeitsruhm Hinopfre, um Phantasten, Träumern Zu dienen, die in höhern Welten schwelgen Und Pläne schmieden, die im Erdenleben Gediegne Arbeit doch nur hemmen können. Die Sache hat sich schon herumgesprochen.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "사무국장: 그렇다면 많은 고객들 사이에서 이미\n고트게트로이 씨가 미래의 계획을 위해\n그 사람들에게 마음을 빼앗겼다는 것을 알고 있단 말인가?",
+      "de": "BÜROCHEF: So weiß man schon in vielen Kundenkreisen, Daß Gottgetreu von diesen Leuten sich Für Zukunftspläne hat gewinnen lassen?",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "(힐라리우스 고트게트로이 등장)",
+      "de": "(Hilarius Gottgetreu tritt ein)",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "사무국장: (비서에게) 잠시 사장님과 단둘이\n남겨 두어 주시겠습니까. (비서 퇴장)",
+      "de": "BÜROCHEF: (zum Sekretär): Ich bitte Sie, mich kurze Zeit allein Mit meinem Chef zu lassen. (Der Sekretär geht ab)",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "사무국장: 지금 제가 사장님과 진지한 대화를 나눌\n기회를 찾게 만든 것은 바로 염려 때문입니다.",
+      "de": "BÜROCHEF: Sorge ist's Die mich Gelegenheit zur Unterredung Mit meinem Chef jetzt ernstlich suchen heißt",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "힐라리우스: 나의 믿음직한 조언자가 오늘\n무슨 말을 하려는가?",
+      "de": "HILARIUS: Was ist's, das mein bewährter Rater heute Zu sagen hat?",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "사무국장: 이제 저는 우리 회사의 미래에 분명\n중대한 결과를 가져올 사건들을 그 가치에 따라\n검토할 수 있게 되었습니다. 사람들은 우리 회사에서\n나온 물건들의 작업 방식이 피상적이라고 불평하며,\n많은 고객들이 우리에게 등을 돌리고 있습니다.",
+      "de": "BÜROCHEF: Es ist mir möglich jetzt, Vorfälle ihrem Werte nach zu prüfen, Die folgenreich für unsres Werkes Zukunft Gewiß sich zeigen werden. Man beklagt Die Oberflächlichkeit der Arbeitsweise An Dingen, die aus unsrem Hause sind, Und viele Kunden wenden sich von uns.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "힐라리우스: 그것은 내가 이미 분명히 내다본 일일세.\n그것은 어떤 의미에서도 나를 혼란스럽게 할 수 없네.\n새로운 것을 창조하려는 자는 낡은 것의 몰락을\n침착하게 바라볼 수 있어야 하네.\n인간의 과업을 정신의 높은 곳에서 바라보는\n저 모임과 내가 어떻게 결합했는지,\n그리고 그곳에서 지상 존재에 유익함이 입증된 작업 목표들을 가지고\n이제 새로운 토대 위에서 어떻게 일하고자 하는지\n자네에게 이미 여러 번 말하지 않았는가.",
+      "de": "HILARIUS: Das habe ich doch klar vorausgesehn. Es kann in keinem Sinne mich verwirren. Wer Neues schaffen will, der muß gelassen Des Alten Untergang erblicken können. Ich habe Ihnen öfter schon gesprochen, Wie ich mit jenem Kreise mich verbunden, Der Menschenwerk aus Geisteshöhen schaut; Und wie mit Arbeitszielen, welche dort Dem Erdenwesen heilsam sich erweisen, Auf neuen Gründen ich jetzt wirken will.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "사무국장: 우리의 작업이 어떻게 그런 식으로\n증진될 수 있는지 저는 도무지 이해할 수 없습니다.\n작업에 의미가 있는 것은 오직 세월의 흐름 속에서\n개선되고 실무를 통해 꾸준히 발전시켜 온 것뿐입니다.\n우리 작업 방식의 좁은 테두리 안에서 진보를 이해하고,\n현재 지상 운행에서 통용되는 일반적 방식 속에서\n우리 몫을 감당해 내는 것이 우리의 의무입니다.",
+      "de": "BÜROCHEF: Ich bin ganz unvermögend zu verstehn, Wie unsre Arbeit so zu fördern ist. Für sie kann doch bedeutsam nur sich zeigen, Was sich im Zeitenlauf an ihr verbessern Und durch die Praxis stetig fördern ließ. Im engen Kreise unsrer Arbeitsweise Obliegt es uns, den Fortschritt zu verstehn, Daß wir gewachsen uns erweisen können Mit unsrem Teil der allgemeinen Art, Die jetzt im Erdenlaufe Geltung hat.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "힐라리우스: 바로 그 점이 내게는 아주 파멸적으로 보이네.\n오늘날 누구나 오직 가장 좁은 테두리 안에서만\n자기 작업 방식의 완성을 추구할 뿐,\n위대한 전체의 모든 조화는 생각 없는 작용에만\n맡겨져 있다는 것 말일세.\n내게 물려주어져 우리가 그저 옛 방식 그대로\n수년간 이어 온 이 작은 일터를 확장하는 것,\n그것이 내가 이루고자 하는 바일세.\n지금까지 우리가 오직 홀로 돌보아 온 손의 노동이\n앞으로는 육체가 영혼을 섬기듯 하나의 전체 안에서\n정신의 작용을 섬길 수 있도록 하려는 것이네.\n이 일터에서는 이제 이것저것에 쓰일 작업물들을\n온 세상으로 내보내지 않을 것이네.\n앞으로 우리가 생산하는 것은 내가 토마시우스를 위해\n세우고자 하는 예술가의 터전에 바쳐질 것이네.\n그리하여 우리는 실용 산업을 예술에 봉사하는\n토대로 바꾸어 놓을 것이네.\n참으로, 오직 생계 유지에만 이바지하고\n정신적 목표로부터 더 높은 의미를 길어 올리지 못하는 영리 활동은\n인간답지 못하게 보이네.",
+      "de": "HILARIUS: Das ist's, wo's mir so ganz verderblich scheint, Daß heute jeder nur im engsten Kreise Vollendung seiner Arbeitsweise will, Und alle Harmonie des großen Ganzen Gedankenlosem Wirken nur verbleibt. Erweiterung der kleinen Schaffensstätte, Die mir vererbt und die wir so nur weiter In alter Art durch Jahre fortgeführt, Das will ich leisten. Daß der Hände Arbeit, Die wir bis jetzt doch nur allein besorgt, Dem Geisteswirken wie der Leib der Seele In einem Ganzen künftig dienen kann. Von dieser Stätte werden Arbeitswerke Nicht mehr in alle Welt geliefert werden, Die dann zu dem und jenem dienen können. Was wir erzeugen werden, soll fortan Der Künstlerstätte übergeben werden, Die ich Thomasius errichten will. Wir werden so das Nutzgewerbe wandeln Zur Unterlage für den Dienst der Kunst; Fürwahr, mir scheint Erwerb nicht menschenwürdig, Der nur der Lebensfristung dient, und nicht Den höhern Sinn aus Geisteszielen holt.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[제1 장면에 관하여]",
+      "de": "[Zum ersten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "사무국장: 존경하는 사장님, 지금까지 제가 드린 말씀은\n부하 직원으로서 사장님의 영혼 앞에 놓아드린 것입니다.\n그러나 사장님의 태도는 제게 벗이 벗에게 털어놓듯\n마음을 열 권리도 주시는군요.\n사장님 곁에서 일하며 저는 오래전부터\n비밀스러운 것들의 지식을 드러내고자 하는 책들로부터\n인식을 얻으려는 충동을 느꼈습니다.\n그렇게 저는 사장님의 본질을 이해하고자 애썼습니다.\n비록 저는 정신적 존재를 알지 못하지만,\n그것을 소유했다고 믿는 인간이 무엇을 느끼는지는\n짐작할 수 있습니다.\n제게는 그러한 사람들이 자신과 다른 이들을,\n온갖 주의에도 불구하고 망상과 현실이 서로 뒤섞이는 영역으로\n판단을 몰아넣는 분위기 속으로 밀어 넣고 있는 것처럼 보입니다.\n특히 그러한 사람들이 정신의 높은 곳으로부터\n지상의 강제에 의해 평범한 일상으로\n다시 내던져져야 할 때 상황은 더욱 위험해집니다. 영혼들의 깨어남",
+      "de": "BÜROCHEF: Mein werter Chef, als Diener stellte ich Vor Ihre Seele, was bisher ich sagte; Doch gibt mir Ihre Haltung auch das Recht, Als Freund dem Freunde mich zu vertrauen. An Ihrer Seite wirkend fühlt' ich reich Seit lange schon gedrängt, Erkenntnis mir Aus Schriften mir zu holen, die Wissen Geheimer Dinge offenbaren wollen. So strebt ich nach Verständnis Ihres Wesens. Obgleich mir Geisteswesen unbekannt, Vermag ich doch zu ahnen, was ein Mensch Empfindet, der es zu besitzen meint. Mir scheint, daß solche Menschen sich und andre In eine Stimmung drängen, die das Urteil In Sphären bringt, wo Wahn und Wirklichkeit Trotz aller Vorsicht ineinander fließen. Gefährlich ganz besonders wird die Lage, Wenn solche Menschen aus den Geisteshöhn Vom Erdenzwang gemeinem Tagesleben Sich wieder überliefert sehen sollen. Der Seelen Erwachen",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[제2 장면에 관하여]",
+      "de": "[Zum zweiten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "요하네스: 이제 내 마음이 어디로 향하든\n넓은 정신 왕국의 세계가 이렇게 말을 거는구나.\n영혼의 존재들이 나를 따라다니는구나.\n요하네스여, 옛날 네가 사유의 다툼에 혼란스럽고\n느낌의 폭풍에 짓눌려 평온을 찾았을 때,\n신적 자연의 말 없는 직조와 아름다운 침묵 속에서\n너는 축복을 느꼈건만.",
+      "de": "JOHANNES: So spricht die Welt des weiten Geistesreiches, Wohin nun auch mein Sinn sich wenden mag. Sie folgen mir die Seelenwesen. Johannes, wenn du dereinst verwirrt Vom Streit des Denkens und bedrückt Vom Sturme deines Fühlens Ruhe suchtest, Im stummen Weben und dem schönen Schweigen Der Gottnatur, du fandest dich beseligt.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "요하네스: 내가 자연을 동반자이자 위로자로 부를 때에도\n정신과 정신적 존재들이 이토록 의미심장하게\n나를 에워싸고 있음을 발견하는구나.\n자연은 내게 말없이 머물렀으나, 그 말 없는 위대함 앞에서\n마음과 감각은 축복을 느꼈지.\n이제 그것들은 창조의 권세들이 나누는\n숭고한 언어에 귀 기울여야만 하니 ...",
+      "de": "JOHANNES: So find ich mich von Geist und Geisteswesen Bedeutungsvoll umringt, wenn ich Natur Mir zum Genossen und zum Tröster rufe. Sie blieb mir stumm, beseligt waren aber An ihrer stummen Größe Sinn und Herz. Sie müssen lauschen nun der hohen Sprache, Die Schöpfermächte führen ...",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "요하네스: 그러니 너희 영들과 정신의 조력자들이여,\n내 앞에서 의미심장한 세계의 행위들을 창조하라.\n나의 존재는 너희와 긴밀히 맺어져 있나니,\n내가 너희를 부르든, 혹은 자아 존재에 목말라\n잠시라도 너희에게서 도망치고자 하든\n너희는 내 곁에 있구나.\n창조에 지치고 노동의 수고에 내몰린 영혼이\n자연스레 잠에 대한 갈망을 느끼듯,\n요하네스는 정신으로 가득 찬 밝은 세계의 광활함을\n체험하는 한가운데에서,\n정신과 정신세계의 마법에 한 번도 사로잡힌 적 없는\n사람들에게 햇살 비치는 신선한 산비탈과\n공기와 물, 바위와 초원이 드러내 보이는 것과 같은\n정신이 침묵하는 존재를 한 번이라도 바라보기를 갈망하노라.\n오직 내 영혼의 본질일 뿐인 요하네스는\n자기 앞에 다른 요하네스가 경고하듯 서 있음을 느끼노라.\n그가 떠나기는 했으나 정복하지는 못한 자,\n한때 젊은 인간성으로 가득 찼던 자...",
+      "de": "JOHANNES: So schaffet ihr Geister und Geisteshelfer Vor mir bedeutungsvolle Weltentaten. Mein Dasein ist euch eng verbunden, Ihr seid bei mir, ob ich euch rufe, Ob ich nach Selbstsein durstig lechzend Euch auch nur für kurze Zeit entfliehen will. Wie eine Seele, die ermüdet vom Schaffen Und die getrieben von der Arbeit Mühen, Naturgemäß die Schlafessehnsucht fühlt, So lechzt Johannes mitten im Erleben Der geisterfüllten hellen Weltenweiten Nach einem Blick in geisterstummes Sein, Wie sonnbeglänzte frische Bergeshänge, Wie Luft und Wasser, Fels- und Wiesengrund Es Menschen offenbaren, die noch nie Im Bann von Geist und Geisteswelten standen. Johannes, der nur meiner Seele Wesen Er fühlt vor sich den andern mahnend stehen, Den er verlassen zwar, doch nicht besiegt, Der voll der jungen Menschlichkeit dereinst...",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "요하네스: 그러니 너희 정신과 정신의 조력자들이여,\n내 앞에서 의미심장한 세계의 행위들을 창조하라!\n존재의 깊은 곳에서 나는 너희와 함께 서 있노라,\n나의 본질을 너희의 본질과 하나로 묶는 너희와.\n너희가 나를 나 자신 너머로 들어 올려\n세계 창조의 원천으로 이끈다는 것을 나는 아노라.\n그러나 너희의 현존은 단 한 순간도\n온전히 순수하게 드러날 수 없구나.\n너희 한가운데에는 언제나 젊은 시절 그대로의\n요하네스가 서 있나니,\n늘 내게 적대적인 눈빛을 띤 채로.\n그리고 내가 그의 굳은 얼굴을 들여다볼 때면,\n마치 그가 내게 쓰라리게 이렇게 말하는 듯하구나.\n'너는 지금 영들과 의미심장한 교제를 억지로 맺을 수는 있겠지.\n그러나 지나간 것은 비록 버려졌을지언정\n정복되지 않은 채 여전히 존재 속에 살아 있다면 계속 작용하느니라.\n나는 네 안에서 여전히 행위를 촉구하며 작용했어야 했거늘,\n네가 나를 너의 존재에서 추방했으니,\n너의 힘이 내게 구원을 가져다줄 때까지\n나는 이제 정신적 존재로 떠돌아야만 하느니라.' 영혼들의 깨어남",
+      "de": "JOHANNES: So schaffet, ihr Geist und Geisteshelfer Vor mir bedeutungsvolle Weltentaten! In des Daseins Tiefen stehe ich mit euch, Die ihr mein Wesen mit dem euren einet. Ich weiß, ihr hebt mich über mich Und führt mich an des Weltenschaffens Quellen. Doch nie doch kann sich eure Gegenwart Für Augenblicke nur ganz rein enthüllen. In eurer Mitte steht Johannes immer, Wie er einst war in seiner Jugendzeit, Doch mit dem Blick, der mir stets feindlich ist. Und wenn ich dem ins starre Antlitz schau, So ist's, wie wenn er zu mir bitter sagte, Du magst wohl gegenwärtig mit den Geistern Bedeutungsvoll Gemeinschaft dir erzwingen, Vergangnes doch bleibt wirksam, wenn verlassen Doch nicht besiegt es noch im Dasein lebt. Ich sollt' in dir noch tatenfordernd wirken; Doch hast du mich verbannt aus deinem Sein, So muß ich jetzt als Geisteswesen wandeln, Bis deine Kraft Erlösung mir verschafft. Der Seelen Erwachen",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "또 다른 필리아: 그는 나의 영역으로 피신했다.\n나는 세계의 계율에 따라 그를 돌보아야 한다.\n미래의 시간 속에서 그는 너의 정신적 꿈들보다\n훨씬 더 강하게 네 앞에 나타나리라.",
+      "de": "DIE ANDRE PHILIA: Er hat in meine Sphäre sich geflüchtet. Ich muß ihn pflegen nach dem Weltgebot. Er wird in künft'gen Zeiten sich wohl stärker Als deine Geistesträume dir erzeugen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[제2 장면에 관하여]",
+      "de": "[Zum zweiten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "요하네스: 오, 숭고한 정신세계들이여, 내게 보여 주소서.\n내가 도망쳤음에도 여전히 나 자신인\n이 영혼 존재로부터 어떻게 벗어날 수 있는지를.",
+      "de": "JOHANNES: O zeigt mir doch erhabne Geisteswelten, Wie ich entkomme diesem Seelenwesen, Das ich doch bin, trotzdem ich ihm entflohn.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "마리아: 요하네스, 기만의 권세들이 혼란스럽게\n당신의 영혼을 결합시키려 하는 정신적 존재 속에서\n벗의 목소리를 들으십시오.",
+      "de": "MARIA: Johannes, höre doch der Freundin Stimme Im Geisteswesen, dem sich Truggewalten Verwirrend dir die Seele einen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "요하네스: 마리아, 그대가 인간적으로 내 영혼에 말을 걸면\n선한 존재들을 내 주위에서 몰아낼 수는 있소.\n그러나 나를 괴롭히는 저 영은,\n그저 외부 존재에서 내 내면으로 그 작용을 돌리게 할 뿐\n다른 어찌할 도리가 없소.",
+      "de": "JOHANNES: Maria, du vermagst die guten Wesen Aus meinen Kreisen mir hinwegzubannen, Wenn menschlich du zu meiner Seele sprichst. Doch zwingst du jenen Geist, der mich quält, Zu andrem nicht, als daß vom Außensein Nach meinem Innern er sein Wirken wendet.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "마리아: 그는 당신의 내면에서도 완전히 사라져야 합니다.\n당신이 쟁취하여 지금까지 그토록 많은 것을 얻게 해 준\n영혼의 힘이, 옛 인간 본질에서 당신에게 남은\n마지막 잔재까지도 이겨내야 합니다.",
+      "de": "MARIA: Er muß dir auch im Innern ganz verschwinden. Die Kraft der Seele, die du dir errungen Und die so vieles dir bisher erworben, Sie muß den letzten Rest auch noch besiegen, Der dir vom alten Menschenwesen blieb.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "요하네스: 마리아, 지금 내 앞에 서 있는 그대는\n나를 그대 자신과 조화를 이룬 모습으로 보고 있소.\n나는 그대가 그대의 정신적 높이에서 내게 줄 수 있는 것을\n받아들여도 좋소.\n그러나 내 안에는 한때 욕망에 차서 그대에게\n전혀 다른 것을 요구하려 했던 한 존재가 살고 있소.\n그리고 이 존재는 싸우며 그 소망들을 억눌렀으나\n사실은 그저 마비시켰을 뿐이오.\n그 소망들은 더 이상 내 영혼에 살아 있지는 않으나,\n내 안에서 죽은 존재로 남아 있소.\n나는 내 온전한 정신적 펼침을 위해\n내 안에서 존재로 이끌어 냈어야 할\n내 본질의 일부를 내 안에 지니고 있소.\n내가 도망쳐 나온 예정된 운명에 대한 기억이\n내 안에 남아 있소.\n마리아, 나는 인간적으로 소망이 담긴 방식으로\n그대를 사랑했어야 했소.\n거절당한 사랑은 끔찍한 고통으로\n영혼을 칠 수도 있는 법이오.",
+      "de": "JOHANNES: Maria, wie du jetzt so vor mir stehst, Erblickst du mich im Einklang mit dir selbst. Ich darf von dir empfangen, was du Auf deiner Geisteshöhe mir geben kannst. Doch lebt in mir ein Wesen, das ganz andres Von dir begierdevoll einst fordern wollte, Und dieses Wesen unterdrückte kämpfend Die Wünsche, die es doch nur übertäubte. Sie leben wohl nicht mehr in meiner Seele, Doch führen sie in mir ein totes Sein. Ich trag in mir ein Teil des eignen Wesens, Das ich zu meiner vollen Geistentfaltung In mir zum Dasein hätte bringen müssen. Erinnerung an vorbestimmt Geschick, Dem ich entlaufen bin, sie bleibt in mir. Ich hätte dich Maria lieben sollen In menschlich wunscherfüllter Art. Die Liebe, die sich zurückgewiesen sieht, Sie mag als furchtbar Leid die Seele treffen.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[제2 장면에 관하여]",
+      "de": "[Zum zweiten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "요하네스: 내 앞에 정신의 광채 속에 한 세계가 서 있구나.\n그 세계는 내가 젊은 시절부터 나의 영혼 성장 속에서\n펼쳐 온 힘들을 사로잡았다.\n그 세계는 내게 인간의 위대함을 보여 주었고,\n인간이 선한 근원 권세들과 또한 악한 근원 권세들과 싸우며\n싸움으로써 비로소 스스로를 이루어 낼 수 있음을 계시해 주었다.\n이것을 체험한 자는, 인식을 향해 정신의 날개를\n헛되이 펼치는 사람들을 종종 어두운 영혼의 심연으로\n끌어내리는 염려들을 알지 못한다.\n나는 획득한 정신의 보물들에 만족하며 몸을 맡기고,\n참된 정신의 넓은 작용의 들판에 살아 있음을 알 수 있다.\n그러나 내가 그렇게 정신 안에서 나를 붙잡을 때마다,\n나는 내가 가진 모든 것을 통해 시간의 존재로부터\n밀려나 있음을 늘 느끼며,\n내 앞에는 어떤 정신적 노력에도 아직 사로잡히지 않은 채\n한때 마리아에게 다가갔던 젊어진 토마시우스가 서 있구나.",
+      "de": "JOHANNES: Vor mir steht eine Welt in Geistesglanz, Sie hat Besitz ergriffen von den Kräften, Die ich seit meinen Jugendjahren durfte In meinem Seelenwachstum mir entfalten. Sie hat des Menschen Größe mir gezeigt Und mir geoffenbart, wie er mit guten Und auch mit bösen Urgewalten kämpfen Und kämpfend sich erst selbst erwirken darf. Wer dies erlebt, der kennt Bedenken nicht, Die oft in trübe Seelengründe reißen Die Menschen, welche ernstlich nach Erkenntnis Die Geistesflügel vergeblich lenken. Ich kann mich an erworbne Geistesschätze Befriedigt geben und mich lebend wissen In wahren Geistes weiten Wirkensfeldern. Doch wenn ich so im Geiste mich erfasse, So fühl ich stets durch alles, was ich bin, Mich aus dem Zeitensein hinausgewiesen Und vor mir steht Thomasius verjüngt, Wie er dereinst Marien sich genaht Von allem Geistesstreben noch unergriffen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[제2 장면에 관하여]",
+      "de": "[Zum zweiten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "요하네스: = 그는 자신과 현실 사이에 정신세계가 끼어들어 있음을 발견한다. 그것은 생각처럼 자유롭게가 아니라 강제적으로 밀려든다 — 따라서 그는 자신이 자아로부터 분리되어 있다고 느낀다 — 그는 뒤를 돌아보며 과거 속에서 자신의 자아를 발견한다 — 젊은 시절로 옮겨진 요하네스 — 그에 걸맞게 스스로를 체험함 — 카페시우스가 그를 그런 모습으로 발견함 — 그가 자기 자신에게로 인도됨 — 루치퍼가 그 안에서 작용함. 마리아가 다가온다. 요하네스는 그녀를 그런 식으로 원하지 않는다 — 그녀를 다르게 본다 — 정령들 — 테오도라 —",
+      "de": "JOHANNES: = Er findet zwischen sich und die Wirklichkeit eingeschoben die geistige Welt. Sie drängt sich auf zwangsweise — nicht frei wie Gedanken; er fühlt daher sich von seinem Selbst getrennt — er blickt zurück und findet sein Selbst in der Vergangenheit — Johannes in seine Jugendzeit versetzt — sich demgemäß erlebend — Capesius ihn so findend — dessen zu sich geführt werden — Luzifer in ihn wirkend. Maria kommt hinzu. Johannes will sie so nicht haben — schaut sie anders — Elementengeister — Theodora —",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "마리아 = 기억의 시도, 어째서 이것인가? 그녀는 요하네스를 자신에게 묶어 두었다 —",
+      "de": "Maria = Erinnerungsversuch, warum dieses? Sie hat Johannes an sich gebunden —",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "베네딕투스 = 그녀에게 감각 존재를 가리켜 보인다.",
+      "de": "Benedictus = verweist sie auf das Sinnensein.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "문턱의 수호자 = 그녀는 정신적으로 요하네스의 더 높은 자아에 묶여 있기 때문에 감각 존재로 놓여날 수 없다. 그녀는 그곳에서 길을 찾아야만 한다. —",
+      "de": "Hüter der Schwelle = Sie kann nicht entlassen werden zum Sinnensein, weil sie im Geistigen an Johannes' höheres Selbst gebunden ist. Sie muß sich da zurecht finden. —",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "힐라리우스와 슈트라더 — 힐라리우스 쪽에서 좌절됨. 이에 대해 게르만 및 로만과도 논의함. 이제 베네딕투스가 등장 — 토마시우스와 카페시우스 쪽의 좌절을 — 카페시우스는 물러나려 함 — 베네딕투스 — 펠릭스 발데.",
+      "de": "Hilarius mit Strader - von Seite Hilarius' gescheitert; Erörterung dar-über auch mit German und Roman. Es kommt nun Benedictus — der das Scheitern von Thomasius und Capesius' Seite — Capesius will sich zurückziehen — Benedictus — Felix Balde.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "카페시우스는 슈트라더의 인도를 통해 특별한 경우 카르마가 어떻게 실현되는지를 본다 — 영혼은 그것을 필요로 한다 — 희망으로 가득 찬 카페시우스 — 힐라리우스 등장 — 희망을 무너뜨림 — 이를 통해 카페시우스는 자신이 오직 자기 안에서만 모든 것을 세웠음을 깨닫는다 —",
+      "de": "Capesius sieht an Straders Führung, wie sich Karma im besondern Fall vollzieht — das braucht die Seele — Capesius voll Hoffnung — Hilarius erscheint — zerstört die Hoffnungen — dadurch Capesius erkennend, wie er in sich allein alles erbaut hat —",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "카페시우스, 토마시우스에 대하여. 그는 토마시우스 안에서 자신이 오직 수줍게만 다가갈 수 있는 자를 본다 —",
+      "de": "CAP. gegenüber Thom. Er erblickt in ihm den, dem er nur scheu sich nähert —",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "카페시우스 = 혼란스럽게 부재함 = 광활함 속에서 해방되어 제정신으로 돌아옴 —",
+      "de": "Cap. = verwirrt abwesend = befreit in Weiten zu sich gekommen —",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "자연 앞에 선 요하네스 —",
+      "de": "Joh. der Natur gegenüber —",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "요하네스 곁의 카페시우스, 이어서 정령 존재들",
+      "de": "Cap. bei Joh. dann Elementarwesen",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "마리아 — 카페시우스에 대한 마리아의 빚. 《문턱의 수호자》 33쪽 [311] 루치퍼를 통한 요하네스의 온전한 투시력 34쪽 [311/12] 마리아의 서원 40쪽 [318/19] 토마시우스 앞에서 혼란스러워하는 슈트라더 42쪽 [321] 카페시우스, 테오도라 42쪽 [321] 슈트라더를 위한 비반복 44쪽 [323] 테오도라와 토마시우스에 관한 카페시우스 50쪽 [329]",
+      "de": "Maria - Marias Schuld an Capes. Hüter der Schwelle Seite 33 [311] Joh. durch Lucif. die volle Seherkraft S. 34 [311/12] Marias Gelöbnis S. 4O [318/19] Strader an Thomasius verwirrt S. 42 [321] Cap. Theod. S. 42 [321] Für Strader Nicht-Wiederholung S. 44 [323] Cap. über Theod. und Thomas. S. 5O [329]",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[초기 《문턱의 수호자》 판본의 쪽수; 대괄호 안은 1962년 판본의 쪽수]",
+      "de": "[Seitenzahlen aus der frühen «Hüter»-Ausgabe; in Klammem die Seitenzahlen der Ausgabe von 1962]",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "토마시우스 [그의 나이] 20 《입문의 문》 27 3 《영혼의 시련》 — 3 3 3 《문턱의 수호자》 — 13 3 13 13 39 [《문턱의 수호자》 시작 시점] 46",
+      "de": "Thom. [sein Alter] 2O Pf. d. E.\t27 3 Prf. der Seele — 3\t3 3 H. d. Sch — 13\t3 13\t13 39 [Zu Beginn des «Hüter» 46",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[아마도 마리아의 나이]",
+      "de": "[vermutlich Alter der Maria]",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[제3 장면에 관하여]",
+      "de": "[Zum dritten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "펠릭스 발데: 그대의 말 속에는 내가 여러 해 동안\n엄격히 찾아 헤맨 신비주의의 분위기가 울려 퍼지오.\n오직 그것만이 인간의 정신이 세계의 정신 안에서\n명료한 직관으로 알며 스스로를 체험하는\n저 빛에 도달할 수 있소.",
+      "de": "FELIX BALDE: In eurer Rede tönt der Mystik Stimmung, Die ich durch viele Jahre streng gesucht, Und die allein zu jenem Lichte dringt, In dem der Menschengeist im Weltengeist Mit klarem Schauen wissend sich erlebt.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[제6 장면에 관하여]",
+      "de": "[Zum sechsten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "정령들 II [실프들], 테오도라에 대하여 = 그녀는 여기서 받기만 할 뿐 아무것도 주지 않아. 그녀는 완전히 쓸모없는 영혼의 삶을 살고 있어 —",
+      "de": "Die Elementargeister II [Sylphen] von Theodora = Sie nimmt hier nur, doch gibt sie nichts; Sie führt ein völlig unnütz Seelenleben —",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "정령들 I — [그놈들] 그녀는 정신의 구원을 위한 보물을 감추고 있어. 그녀가 여기 없다면 다른 이들은 높은 정신-세계 영역의 그림자에 불과할 텐데. —",
+      "de": "Die Elementargeister 1 — [Gnomen] Sie verbirgt den Schatz zum Geistesheile. Wär sie nicht hier; die andern wären Schatten Der hohen Geistes-Weltensphären nur. —",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "마리아: 그녀는 이곳에서 내게 선한 천사입니다.\n그녀의 본질과 하나 되어 그녀를 바라볼 때 비로소,\n내가 정신의 직물 속에서 창조할 수 있는 모든 것이\n의식적으로 내 앞에 떠오릅니다.",
+      "de": "MARIA: Sie ist ein guter Engel mir am Orte. Vereint mit ihrem Wesen schauend sie, Was ich im Geistgewebe schaffen darf, Wird erst bewußt mir alles vorgestellt.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "발데 부인 (그녀 앞에 정령들 II): 내가 정신의 행로에서 지나온\n모든 별들로부터 힘들을 가져왔노라.\n너희는 인류의 구원을 위해 그것들을 사용해야 하느니라.\n혼란스러운 물질이 고귀한 힘의 도구로 빚어지려면\n지구가 그것들을 필요로 하느니라.",
+      "de": "FRAU BALDE (vor ihr die Elementargeister II): Ich bring euch Kräfte mit von allen Sternen, Die ich durcheile in meinem Geisteslauf; Ihr sollt sie nutzen für der Menschen Heil. Es braucht die Erde sie, wenn wirrer Stoff Zum Werkzeug edler Kraft sich bilden soll.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "정령들: 그 힘들이 그대에게서 우리에게로 흘러넘치는 모습 그대로는\n무력할 뿐이오. 그대는 효력 있는 인간의 느낌으로\n그 정신 형상들을 채워야만 하오.",
+      "de": "ELEMENTARGEISTER: Sie sind doch machtlos nur, wie sie von dir Zu uns herüberströmen, du mußt erfüllen Die Geistgebilde mit wirksam Menschenfühlen",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "카페시우스의 영혼: 한때 산 깊은 곳에서 기쁘게 광석을 찾고\n우리 신비 결사에서 나온 동화들에 깊이 잠겼던 영혼이\n참회자로서 정신의 들판을 거닐고 있구나. 그리고 다른 영혼은...",
+      "de": "CAPESIUS' SEELE: Als Büßer wandelt in Geistgefilden Die Seele, die einst in Bergesgründen Die Erze freudig suchte und sinnig in die Märchen sich vertiefte, die aus unsrem Mystenbunde kamen; und die andre...",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "마리아: 엄격한 수호자여, 당신은 우리를 이 정신의 섬으로\n이끄시는군요. 인간의 영혼들은 세계의 한밤중에\n번개가 번뜩이며 세계의 토대 속 필연성들을\n눈부시게 밝히는 이곳을 피해 달아납니다.\n그 빛은 너무도 눈부셔 정신의 시선이 인식 속에서 죽고,\n죽은 지혜를 유산으로 남길 뿐이니,\n... 속에 있는 영혼들에게",
+      "de": "MARIA: Auf diese Geistesinsel führst du uns, Du strenger Hüter, Menschenseelen fliehn Den Ort, an dem zur Weltenmitternacht Die Blitze zucken, die Notwendigkeiten Im Weltengrund beleuchten; blendend hell, Daß Geistesblicke im Erkennen sterben Und tote Weisheit als Vermächtnis lassen Den Seelen, die im ...",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "요하네스의 영혼: 나는 영혼들을 예감하지만 그들을 보지는 못하노라.\n그들이 내게 아주 가까이 있건만,\n오직 먼 곳에서만 내게 빛나는 사유만을 낳을 뿐이로구나.",
+      "de": "JOHANNES' SEELE: Ich ahne Seelen; doch ich schau sie nicht. Sind sie mir auch ganz nah, so zeugen sie Doch Denken, das mir nur in Fernen leuchtet;",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "필리아: 아득한 세계의 먼 곳에서 빛나는 빛을 보라.\n그것은 이 시간과 함께 네게서 사라져 가리라.\n너는 저 영혼들이 네게 하는 말을 바라보고 있느니라.",
+      "de": "PHILIA: Erschau das Leuchten in den Weltenfernen. Es schwindet dir mit dieser Zeit dahin. Du schaust, was jene Seelen zu dir sprechen.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "요하네스의 영혼: 스승의 영혼이 제자에게 하는 말씀이여,\n먼 곳에서 나의 영혼의 원을 비추어 주소서.",
+      "de": "JOHANNES' SEELE: Was eines Führers Seele spricht zum Schüler, Erleuchte mir von ferne meinen Seelenkreis.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "필리아: 그러니 스승이 제자에게 하는 말씀을 보라.",
+      "de": "PHILIA: So schaue, was der Führer spricht zum Schüler.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "베네딕투스의 영혼: 이 정신의 한밤중에\n훗날 지상의 힘이 네게 형상을 깨워 줄 때\n네가 다시 느끼고자 하는 그 의지를 창조하라.",
+      "de": "BENEDICTUS' SEELE: In dieser Geistesmitternacht erschaff Den Willen, den du wieder fühlen willst, Wenn dir einst Erdenkraft die Form erweckt.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "마리아의 영혼: 그리하여 한밤중에 내가 루치퍼의 권세가\n내게 데려온 영혼에게 맡기는 이 말씀이\n세계의 빛 속에서 힘을 얻게 하소서.",
+      "de": "MARIA'S SEELE: So sei im Weltenlicht das Wort erkraftet, Das ich zur Mitternacht vertrau der Seele, Die Lucifers Gewalten mir gebracht.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[정신의 영역에 관하여]",
+      "de": "[Zum Geistgebiet]",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "세계 속에 잠겨 든다 — 변형 — 자아감정 — 의지 속의 강한 자아감정, 분열 — 오직 자아로서만 존재하는 세계 — 내면적으로 = 모든 외부는 존재들이다",
+      "de": "Man taucht unter in dem. Welt — Verwandl. — Ichgefühl — das starke Ichgefühl im Willen die Zerklüftung — Die Welt nur noch als Selbst — Innerlich = Alles Außen sind Wesen",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "강화된 자아감정 = 자기 자신의 본질을 함께 창조하는 의지, 느낌 — 공감과 반감의 생성 — 헌신 = 사유 — 존재들 안에서 — 내면. —",
+      "de": "Das verstärkte Ichgefühl = Wille, der das eigene Wesen mitschafft Fühlen — Erzeugen von Symp. Ant. — Hingabe = Denken — in den Wesen — Inneres. —",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "정신의 영역: 감각세계의 토대로부터 떨어져 나온 것 — 사유는 완전히 지혜가 되어야만 한다 —",
+      "de": "GEISTGEBIET: was sich losgelöst hat von der Unterlage der Sinneswelt — das Denken muß völlig zur Weisheit geworden sein —",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "등장 = 9 = [제9 장면] 아스트리드, 루나, 실재들 10 = [제10 장면] 또 다른 필리아, 아리만, 루치퍼 13 — [제13 장면] 필리아",
+      "de": "Es werden = 9 = [Bild 9] Astrid Luna Realitäten 10 = [Bild 10] Andre Philia Ahriman. Lucifer 13 — [Bild 13] Philia",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[제8 장면에 관하여]",
+      "de": "[Zum achten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "희생제의 현자: 우리의 희생제에 합당한 일이 이루어졌다.\n영혼은 자신이 무엇이었는지를 잊었다.\n원소들의 모순이 오류의 거짓된 겉모습을\n영혼에게서 지워 버렸나니,\n그것은 세계 힘들의 다툼 속에 계속 살아 있느니라.\n영혼은 오직 본질만을 구해 내었다.\n그리고 본질에 살아 있는 바를 영혼은\n불꽃 속에서 말하는 세계의 말씀 안에서 읽어야 하느니라.",
+      "de": "DER OPFERWEISE: Es ist geschehn, was unsrem Opfer frommt. Der Seele ist Vergessen, was sie war. Der Elemente Widersprüche haben Des Irrtums falsches Scheinen ihr getilgt; Er lebt im Streit der Weltenkräfte fort. Gerettet hat die Seele nur das Wesen. Und was dem Wesen lebt, sie soll es lesen Im Weltenwort, das aus der Flamme spricht.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[제9 장면에 관하여]",
+      "de": "[Zum neunten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "마리아: 나의 사유가 정신의 빛 속에 머물렀네.\n시간의 품속에 숨겨져 쉬고 있던 나의 존재에 대한\n인식을 내게로 길어 올리려 나로부터 벗어나갔나니 —\n내면의 빛이 내 안에서 힘차게 유지될 수 있다면\n이제 그것이 정신의 눈앞에 분명히 드러나리라. 나는 바라보네, ...............",
+      "de": "MARIA: Mein Denken weilte mir im Geisteslicht. ntrungen hat sichs mir, zu holen mir Erkenntnis meines Seins, das mir verborgen Im Zeitenschoße ruhte — jetzt sich klar Dem Geistesauge zeigt, wenn innres Licht Sich kräftig mir erhalten kann; ich schaue, ...............",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[제13 장면에 관하여]",
+      "de": "[Zum dreizehnten Bild]",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "힐라리우스: 당신이 슈트라더를 높이 평가하면서도\n어떻게 그의 생명줄을 끊어 놓을 수 있소.\n그는 자신의 벗들 없이는 그 일을\n완수할 수 없소. 진정으로 그를 위해 애쓰려 한다면\n당신 방식이 아니라 그의 방식으로 도와야 하오.",
+      "de": "HILARIUS: Wie ist's nur möglich, daß Ihr Strader schätzt; Und doch die Lebenskraft ihm unterbindet. Er kann doch ohne seine Freunde nicht Die Tat vollführen; wollt' ihr für ihn In Wahrheit euch bemühe, müßt ihr in seinem Und nicht in eurem Sinne hilfreich sein.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "로만: 벗이여, 내가 왜 슈트라더를 높이 평가하는지 그대는 알지 않소.\n나는 그의 삶의 행로가 운명의 힘으로\n내 것과 연결되어 있음을 느끼오. 베네딕투스와\n그의 가장 가까운 제자들은",
+      "de": "ROMANUS: Mein Freund, ihr wißt, warum ich Strader schätze. Ich fühle seine Lebensbahn der meinen Durch Schicksalsmacht verbunden; Benedictus Und seine nächsten Schüler",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[이어서 수첩에는 이미 알려진 전체 장면의 텍스트가 이어지며, 오직 필리아의 대사만 초고 형태로 남아 있다.]",
+      "de": "[Dann folgt im Heft der Text des ganzen Bildes, wie er bekannt ist, nur die Worte der Philia haben noch eine erste Form.]",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "프리마(필리아) 등장: 카페시우스, 찾음 속에서 찾지 않았던 것이\n네게 드러날 때 그것을 곧 주목하는 법을 배운다면,\n수많은 빛깔의 빛이 네게 힘을 불어넣으리라.\n자아의 태양 본질이 토성의 깊은 지혜가\n가라앉히는 것을 비추어야 하느니라.",
+      "de": "PRIMA erscheint: Capesius, wenn bald du achten lernst, Was ungesucht im Suchen sich dir zeigt, Wird dich der vielen Farben Licht erkraften. Des Selbstes Sonnenwesen muß bestrahlen, Was ihm Saturns vertiefte Weisheit dämpft.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[전체에 관하여]",
+      "de": "[Zum Ganzen]",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "힐라리우스: 내 눈앞에는 옛 시대의 여러 형상들이 떠오르오. 나는 그것들을 인류 진보 속의 새로운 힘들과 비교해 보지 않을 수 없소. 오늘날 사상은 예전에 의미했던 것과는 다른 의미를 지니오. 옛날에는 민족들이 군대를 이루어 서로 맞섰소. 오늘날에는 사상 속에서 인간이 인간과 맞서고 있소. 그리고 사상들은 그 내적 힘으로 승리할 것이오. 그러나 사상의 전투를 통해서는 옛날 물리적 대립을 통해 풀려났던 것과는 다른 것이 풀려나게 될 것이오.",
+      "de": "HILARIUS: Mir stehen vor Augen die Bilder mancher alten Zeiten. Vergleichen muß ich sie mit den neuen Kräften in dem Menschenfortschritte. Es bedeuten Gedanken jetzt andres, als sie ehedem bedeutet haben. In Heeren standen sich einst die Völker gegenüber. In Gedanken steht heute Mensch gegen Mensch. Und siegen werden die Gedanken durch ihre innre Kraft. Doch wird anderes entfesselt durch die Gedankenschlachten als einst durch die physischen Gegensätze.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "ga": "GA046",
+  "section_id": "front_42",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "42. 현재의 정치적 상황과 사회민주주의의 목표",
+    "de": "46-03-42",
+    "en": "46-03-42"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "42. 현재의 정치적 상황과 사회민주주의의 목표",
+      "de": "42. Die politische Lage der Gegenwart und die Ziele der Sozialdemokratie",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "1.) 사회적 및 경제적 제반 관계의 발전은 정부와 지배 계급으로 하여금 일종의 사회정책을 펼치도록 강제했습니다. 바로 그들이 이 정책을 추진하는 방식 자체가 그것이 하나의 계급정책임을 보여 줍니다.",
+      "de": "1.) Die Entwicklung der sozialen und ökonomischen Verhältnisse hat die Regierung und die herrschenden Klassen zur einer Art Sozialpolitik gezwungen. Gerade die Art, in welcher sie diese treiben, zeigt, dass es eine Klassenpolitik ist.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "2.) 현재의 재정정책을 보면, 노동자의 주머니에서 흘러나온 국가 수입이 노동자가 아무런 이해관계도 갖지 않으며 심지어 그의 신념에 반하는 목적들에 사용되고 있음이 드러납니다.",
+      "de": "2.) Es zeigt sich an der gegenwärtigen Finanzpolitik, dass die Staatseinnahmen, die aus den Taschen des Arbeiters fließen, zu Zwecken verwendet werden, an denen er kein Interesse hat, ja die seinen Überzeugungen widersprechen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "3.) 현재의 위기가 노동자들에게 미치는 영향은, 산업의 침체기를 통해 프롤레타리아가 피해를 입고 심지어 파멸에 이르게 됨을 다시금 보여 줍니다. 왜냐하면 그는 자신의 노동력을 활용할 수 없고, 호황기로부터 아무것도 가지고 넘어올 수 없기 때문입니다.",
+      "de": "3.) Der Einfluss der gegenwärtigen Krise auf die Arbeiter zeigt wieder, dass durch die Niedergangs-Perioden der Industrie der Proletarier geschädigt, ja ruiniert wird, weil er seine Arbeitskraft nicht verwerten kann und aus den Zeiten des Aufschwungs nichts mit herübernehmen kann.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "4.) 필수 식료품의 가격 상승과 무의미한 관세정책은 현재의 상황을 선명하게 비추어 줍니다. 현재의 경제 위기는 이 체제가 유지될 수 없음을 보여 줍니다.",
+      "de": "4.) Die Verteuerung der notwendigen Lebensmittel und die sinnlose Zollpolitik werfen ein helles Schlaglicht auf die gegenwärtige Lage. Die gegenwärtige Wirtschaftskrisis zeigt die Unhaltbarkeit des Systems.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "5.) 사회민주주의는 현재의 사적 자본 지배 체제를 대신하여 생산수단의 사회화를 실현하고자 합니다. 사회민주주의가 사용하는 모든 수단은 이를 지향합니다.",
+      "de": "5.) Die Sozialdemokratie sucht an die Stelle des gegenwärtigen Systems der Privatkapitalherrschaft die Vergesellschaftung der Produktionsmittel zu setzen. Dazu sollen alle Mittel führen, die sie anwendet:",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "6.) 사회민주주의는 8시간 노동제와, 노동자를 사회적 우연 너머로 이끌어 주는 노동자 보험을 요구합니다. 또한 노동자를 기업가들의 자의로부터 벗어나게 하는 노동법을 요구하며, 생활 수준과 건강을 위해 여성 및 아동 노동의 규제(또는 폐지)를 요구합니다. 나아가 작업장에 인격적 존엄, 도덕성 및 위생에 부합하도록 정비된 시설을 요구합니다.",
+      "de": "6.) Sie fordert den 8-Stunden-Tag, eine den Arbeiter über den sozialen Zufall hinaus führende Arbeiterversicherung; sie fordert ein Arbeiterrecht, das ihn der Willkür des Unternehmertums enthebt; sie fordert zugunsten der Lebenshaltung und Gesundheit eine Regelung (resp[ektive] Abschaffung) der Frauen- und Kinderarbeit; sie fordert ferner der persönlichen Würde, der Sittlichkeit und der Hygiene entsprechend geregelte Einrichtungen in den Arbeitsstellen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "7.) 사회민주주의는 무제한적인 단결권, 모든 선거권의 민주적 정비, 그리고 계급적 편견과 계급적 특권을 철폐하는 사법 제도를 통해 노동자의 완전한 인격적 자기결정권을 요구합니다. 또한 사회정의에 부합하는 조세 입법을 요구합니다. — 나아가 여론의 완전한 자유를 요구합니다.",
+      "de": "7.) Sie fordert die volle persönliche Selbstbestimmung des Arbeiters durch uneingeschränktes Koalitionsrecht, durch Ordnung jedes Wahlrechts im demokratischen Sinne und durch juristische Einrichtungen, welche die Klassenvorurteile und Klassenvorrechte beseitigen. Sie fordert eine der sozialen Gerechtigkeit entsprechende Steuergesetzgebung. - Sie fordert völlige Freiheit der öffentlichen Meinung.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "8.) 사회민주주의는 인간의 존엄성과 도덕적·위생적 요구에 부합하는 주거 환경의 정비를 추구합니다. 나아가 간접세의 폐지와 사회정의에 부합하는 요금·임금 제도를 추구합니다.",
+      "de": "8.) Sie erstrebt eine Regelung der Wohnungsverhältnisse im Sinne der Menschenwürde, der sittlichen und sanitären Forderungen. Sie erstrebt ferner die Beseitigung der indirekten Steuern und ein Tarifwesen, das der sozialen Gerechtigkeit entspricht.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "9.) [사회민주주의는 이미] 현재의 사회 관계 안에서도 소비조합을 통해 지배 계급에 의한 노동자 착취를 가능한 한 예방하고자 합니다.",
+      "de": "9.) [Sie sucht schon] innerhalb der gegenwärtigen Gesellschaftsverhältnisse durch Konsumgenossenschaften der Ausbeutung des Arbeiters durch die herrschenden Klassen nach Möglichkeit vorzubeugen.",
+      "en": ""
+    }
+  ]
+}

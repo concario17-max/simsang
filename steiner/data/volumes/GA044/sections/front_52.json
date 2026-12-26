@@ -1,0 +1,81 @@
+{
+  "ga": "GA044",
+  "section_id": "front_52",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "52. 제3장면",
+    "de": "Awaken_06",
+    "en": "Awaken_06"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "52. 제3장면",
+      "de": "52. Drittes Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "(산길을 따라 걸어오는 펠릭스 발데와 발데 부인이 등장한다.) (펠릭스 발데가 발데 부인에게 말한다.)",
+      "de": "(Es treten auf einem Gebirgswege kommend Felix Balde und Frau Balde auf). (Felix Balde spricht mit Frau Balde):",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "펠릭스 발데: 여기까지는 그들과 함께 걸어올 수 있었소. 더 이상은 불가능하오. 나는 슈트라더를 사랑하지만, 그가 자신의 모든 동료들을 유혹하는 자가 되어 가는 것처럼 보이오. 영혼의 가장 깊은 곳에서 비밀로 피어나야 할 것을 일상성 속으로 끌어내려 하니, 그는 결국 늘 정신생활에서 멀리 떨어져 있을 수밖에 없소. 정신을 찾고자 하는 자는 세상을 떠나야 하는 법이오.",
+      "de": "FELIX BALDE: Bis hierher konnte ich mit ihnen gehen. Weiter ist es unmöglich. Ich liebe Strader; doch scheint er mir der Verführer aller seiner Genossen zu werden. Er muß für sich doch stets dem Geistesleben ferne bleiben, weil er in die Alltäglichkeit tragen will, was doch im Innersten der Seele als Geheimnis blühen muß. Die Welt ist doch zu verlassen von dem, der den Geist suchen will.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "발데 부인: 그래도 저는 슈트라더를 이해하고 싶어요. 사람들은 자신들의 활동 속에서 자연과 자연의 정신으로부터 멀어졌잖아요. 왜 슈트라더의 뜻대로 다시 자연으로 돌아가는 길을 찾을 수 없겠어요.",
+      "de": "FRAU BALDE: Ich möchte doch gerne Strader verstehen. Die Menschen haben sich doch in ihrem Wirken von der Natur und ihrem Geiste entfernt. Warum sollte man im Sinne Straders nicht wieder den Weg zu ihr zurück finden.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "펠릭스 발데: 당신의 동화들을 인형들에게 연기시켜 보시오. 그러면 모든 것이 당신의 정신 속에 그려져 있는 바와 얼마나 멀리 떨어져 있는지 알게 될 것이오.",
+      "de": "FELIX BALDE: Versuche du deine Märchen von Puppen aufführen zu lassen und du wirst sehen, wie weit entfernt alles dann sein wird von dem, was dir im Geiste vorschwebt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "발데 부인: 저는 제가 상상하는 것을 제 눈앞에서 생생하게 보고 싶을 때가 많아요. 저는 그런 인형극을 보며 진심으로 기뻐할 수 있을 것 같아요.",
+      "de": "FRAU BALDE: Oft sehn ich mich darnach, was ich vorstelle, leibhaftig vor mir zu sehen. Ich glaube, ich könnte mich über solches Puppenspiel herzlich freuen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "펠릭스 발데: 당신의 영혼에서 그토록 아름답게 솟아나는 것을 어떤 식으로든 표현해 놓으면 내게는 추하게 보일 것이오. 영혼의 내면의 힘들이 올라갈 수 있는 그 높은 세계들을 생각하면, 슈트라더가 실현하려는 모든 것도 내게는 거의 인형극처럼 보이오. 외적인 삶에는 그 세계들에 상응할 수 있는 것이 아무것도 없소. 내가 바라보는 것에는 바깥에 어떤 대응물도 없소.",
+      "de": "FELIX BALDE: Mir erschiene häßlich alle Darstellung dessen, was so schön aus deiner Seele quillt. So erscheint mir auch fast puppenhaft alles, was Strader verwirklichen will, wenn ich gedenke der hohen Welten, zu denen emporsteigen der Seele Innenkräfte können. Es gibt im äußern Leben nichts, was ihnen entsprechen kann. Was ich schaue, hat kein Gegenbild im Äußern.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "발데 부인: 당신의 세계는 그럴지도 모르죠, 사랑하는 펠릭스. 하지만 저는 제 동화 속 존재들을 모두 아름다운 인형으로 빚어서, 인형들이 춤추고 뛰어노는 모습을 보며 아이들과 함께 기뻐하고 싶어요.",
+      "de": "FRAU BALDE: Das mag so mit deiner Welt sein, mein lieber Felix. Ich aber möchte alle meine Märchenwesen als schöne Puppen gestalten; und mit Kindern mich freuen, wenn sie tanzten und springen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "(펠릭스 발데와 발데 부인이 퇴장한다.)",
+      "de": "(Felix Balde und Frau Balde gehen ab).",
+      "en": ""
+    }
+  ]
+}

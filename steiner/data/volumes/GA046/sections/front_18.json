@@ -1,0 +1,280 @@
+{
+  "ga": "GA046",
+  "section_id": "front_18",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "18. 원자론과 그 반박",
+    "de": "46-01-18",
+    "en": "46-01-18"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "18. 원자론과 그 반박",
+      "de": "18. Die Atomistik und ihre Widerlegung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 우리는 먼저 오늘날 일반적으로 통용되는 감각 감정에 관한 학설을 머릿속에 떠올려 본 뒤, 그 안에 있는 모순들과 관념론적 세계관에 더 부합하는 견해를 지적하고자 합니다.",
+      "de": "[ 1 ] Wir wollen uns zuerst die heute allgemein übliche Lehre von der Sinnesempfindung vergegenwärtigen und dann auf die Widersprüche in derselben und auf eine der idealistischen Weltansicht gemäßere Anschauung hinweisen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 오늘날의 자연과학은 온 우주 공간이 무한히 희박한 물질인 에테르(Äther)로 채워져 있다고 생각합니다. 이 물질은 오직 무한히 작은 부분들, 곧 에테르 원자들로 이루어져 있습니다. 이 에테르는 물체가 없는 곳에만 존재하는 것이 아니라, 물체들 안에 있는 미세한 틈새(공극)에도 존재합니다. 물리학자는 모든 물체가 무한히 많고 측정할 수 없을 정도로 작은 부분들, 곧 원자들로 이루어져 있다고 표상하기 때문입니다. 이 원자들은 서로 직접 맞닿아 있지 않고 작은 간격으로 서로 떨어져 있습니다. 원자들은 다시 더 큰 형성물인 분자들로 결합하지만, 이 분자들 역시 여전히 맨눈으로는 지각할 수 없습니다. 무한히 많은 분자들이 서로 모여 배열됨으로써 비로소 우리가 감각으로 물체라고 지각하는 것이 생겨납니다.",
+      "de": "[ 2 ] Die heutige Naturwissenschaft denkt sich den ganzen Weltraum mit einem unendlichen dünnen Stoffe, dem Äther, ausgefüllt. Dieser Stoff besteht aus lauter unendlich kleinen Teilen, den Ätheratomen. Dieser Äther ist nicht nur da vorhanden, wo keine Körper sind, sondern auch in den Poren, die sich in den Körpern befinden. Der Physiker stellt sich nämlich vor, dass ein jeder Körper aus unendlich vielen, unmessbar kleinen Teilen, den Atomen, besteht. Diese Atome sind nicht unmittelbar aneinanderliegend, sondern durch kleine Zwischenräume voneinander getrennt. Die Atome vereinigen sich wieder zu größeren Gebilden, den Molekülen, die aber noch immer für das bloße Auge nicht wahrnehmbar sind. Erst indem sich unendlich viele Moleküle aneinandergruppieren, entsteht das, was wir mit den Sinnen als Körper wahrnehmen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이 표상 방식을 한 가지 예로 설명해 봅시다. 자연에는 우리가 수소라 부르는 기체와 산소라 부르는 기체가 있습니다. 수소는 측정할 수 없을 정도로 작은 수소 원자들로, 산소는 똑같은 산소 원자들로 이루어져 있습니다. 수소 원자를 빨간 작은 원으로, 산소 원자를 파란 작은 원으로 표시해 봅시다. 그러면 물리학자는 일정량의 수소를 우리 그림 1처럼, 일정량의 산소를 그림 2처럼 표상할 것입니다.",
+      "de": "[ 3 ] Wir wollen diese Vorstellungsweise an einem Beispiele erläutern. Es gibt in der Natur ein Gas, das wir Wasserstoff, und ein solches, das wir Sauerstoff nennen. Der Wasserstoff besteht nun aus unmessbar kleinen Wasserstoffatomen, der Sauerstoff aus ebensolchen Sauerstoffatomen. Wir wollen die Wasserstoffatome mit roten, die Sauerstoffatome mit blauen Kreischen bezeichnen. Sonach würde sich der Physiker ein bestimmtes Quantum Wasserstoff wie unsere Fig. 1, ein solches von Sauerstoff wie Fig. 2 vorstellen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA046/images/46-02.webp",
+      "alt": "그림 1 및 2: 수소·산소 기체 원자 모형 도판 (Figures 1 & 2)"
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그림 1 및 2",
+      "de": "Figures 1 & 2",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이제 우리는 여기서 더 자세히 다룰 필요는 없는 특별한 과정들을 통해 수소를 산소와 그런 관계 속에 놓을 수 있는데, 곧 각각의 수소 원자에 하나의 산소 원자가 달라붙어 다음과 같은 그림 3으로 나타내야 할 복합 물질이 생겨나게 할 수 있습니다.",
+      "de": "[ 4 ] Wir sind nun imstande, den Wasserstoff durch besondere Vorgänge, die uns hier nicht weiter interessieren, zum Sauerstoffe in eine solche Beziehung zu setzen, dass sich an je ein Wasserstoffatom ein Sauerstoffatom anlagert, sodass dann ein zusammengesetzter Stoff entsteht, den wir durch folgende Fig. 3 darstellen müssten:",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "image",
+      "src": "data/volumes/GA046/images/46-03.webp",
+      "alt": "그림 3: 수소 원자와 산소 원자의 결합 분자 모형 도판 (Figure 3)"
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "그림 3",
+      "de": "Figure 3",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 5 ] 그림 3 [부록의 컬러 도판 참조] 여기서는 언제나 수소 원자 하나와 산소 원자 하나가 하나의 전체를 이룹니다. 그리고 두 원자로 이루어진 이 여전히 지각할 수 없는 작은 형성물을 우리는 분자라 부릅니다. 그런데 그 분자들이 각각 수소 원자 하나와 산소 원자 하나로 이루어진 물질이 바로 물입니다.",
+      "de": "[ 5 ] Fig. 3 [Farbreproduktion im Anhang] Hier bilden immer je ein Wasserstoffatom mit einem Sauerstoffatom ein Ganzes. Und dieses aus zwei Atomen bestehende, noch immer nicht wahrnehmbare kleine Gebilde nennen wir Molekül. Der Stoff aber, dessen Moleküle aus je einem Wasserstoff- und einem Sauerstoffatom besteht, ist das Wasser.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 6 ] 하나의 분자가 3개, 4개, 5개 등의 서로 다른 원자들로 이루어질 수도 있습니다. 예컨대 알코올(주정)의 분자 하나는 탄소, 수소, 산소의 원자들로 이루어져 있습니다.",
+      "de": "[ 6 ] Es kann auch sein, dass ein Molekül aus 3, 4, 5 etc. verschiedenen Atomen besteht. So besteht ein Molekül Weingeist (Spiritus) aus Atomen von Kohlenstoff, Wasserstoff und Sauerstoff.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그러나 동시에 우리는 이로부터 현대 물리학이 모든 물체(액체, 고체, 기체)를 사이에 빈 공간 부분(공극)이 있는 부분들로 이루어진 것으로 표상한다는 것을 봅니다.",
+      "de": "[ 7 ] Zugleich sehen wir aber hieraus, dass sich die moderne Physik jeden Körper (flüssige, feste und gasförmige) aus Teilen bestehend vorstellt, zwischen denen leere Raumteile (Poren) sind.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이제 온 우주 공간을 채우고 있는 에테르 원자들이 이 공극들 속으로도 침투하므로, 에테르 원자들을 [검은] 잉크 점으로 그려 넣으면 우리는 하나의 물체를 그림 4처럼 표상해야 합니다.",
+      "de": "[ 8 ] In diese Poren dringen nun die Ätheratome, die den ganzen Weltraum ausfüllen, auch ein, sodass wir uns, wenn wir die Ätheratome als Punkte (mit [schwarzer] Tinte) einzeichnen, einen Körper wie Fig. 4 vorzustellen haben.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "image",
+      "src": "data/volumes/GA046/images/46-04.webp",
+      "alt": "그림 4: 물체 원자(빨강·파랑 원)와 에테르 원자(검은 점) 분포 도판 (Figure 4)"
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "그림 4",
+      "de": "Figure 4",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그림 4 (빨간색과 파란색 작은 원들은 물체 원자이고, 검은 점들은 에테르 원자입니다.) [부록의 컬러 도판 참조] 이제 물체 원자들과 에테르 원자들 모두가 끊임없는 운동 상태에 있다고 표상해야 합니다. 이 운동은 진동 운동입니다. 모든 원자(물체 원자든 에테르 원자든)가 시계추처럼 앞뒤로 움직인다고 생각해야 합니다.",
+      "de": "[ 9 ] Fig. 4 (Die roten und blauen Kreischen sind Körperatomg, die schwarzen Punkte Ätheratome.) [Farbreproduktion im Anhang] Nun muss man sich vorstellen, dass sowohl die Körper- wie die Ätheratome in fortwährendem Zustande der Bewegung sind. Diese Bewegung ist eine schwingende. Man muss sich denken, dass ein jedes (sowohl Körperwie Äther-) Atom sich so hin- und herbewegt wie das Pendel einer Uhr.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 10 ] 이제 A 지점에 그 분자들이 끊임없이 운동하고 있는 한 물체가 있다고 표상해 봅시다. 이 운동은 공극 속의 에테르 원자들에 전달되고, 거기서 다시 물체 바깥 B에서 예컨대 C까지의 에테르에 전달됩니다. 이제 D에 감각 기관, 예컨대 눈이 있다고 가정하면, 에테르의 진동은 눈에 도달하고 눈을 통과해 신경 N에 이르러 거기에 부딪친 뒤, 신경 경로 L을 통해 뇌 G까지 전달될 것입니다.",
+      "de": "[ 10 ] Nun stellen wir uns bei A einen Körper vor, dessen Moleküle in unaufhörlicher Bewegung sind. Diese Bewegung überträgt sich auf die Ätheratome in den Poren und von da auf den Äther außerhalb des Körpers von B, zum Beispiel bis C. Nehmen wir nun an: in D sei ein Sinnesorgan, z.B. das Auge, so werden die Schwingungen des Äthers an das Auge und durch dasselbe hindurch an den Nerv N kommen, dort anschlagen und von da durch die Nervenleitung L bis in das Gehirn G geleitet werden.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "image",
+      "src": "data/volumes/GA046/images/46-05.webp",
+      "alt": "그림 5: 물체 A의 분자 진동과 에테르 파동 전달 도판 (Figure 5)"
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "그림 5",
+      "de": "Figure 5",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 11 ] 예컨대 물체 A가 그 분자가 1초에 461조 번 앞뒤로 진동하는 그런 운동 상태에 있다고 가정합시다. 그러면 모든 에테르 분자 역시 1초에 461조 번 앞뒤로 진동하여 (N의) 시신경에 461조 번 부딪치고, 신경 경로 L은 이 461조 번의 진동을 뇌까지 전달하며, 여기서 우리는 하나의 감각, 이 경우에는 진홍색을 느끼게 됩니다. 그러므로 물리학자는 이렇게 말합니다. 내가 진홍색을 표상하는 동안 외계에서는 분자들이 1초에 461조 번 진동하는 것 외에 아무 일도 일어나지 않는다고 말입니다. 만약 461조 번 대신 760조 번 진동한다면 나는 보라색을, 548조 번이라면 노란색 등을 느낄 것입니다. 모든 색채 감각에는 외계의 특정한 운동이 대응합니다.",
+      "de": "[ 11 ] Nehmen wir z.B. an: der Körper A sei in einer solchen Bewegung, dass das Molekül in einer Sekunde 461 billionenmal hin- und herschwingt. Dann schwingt auch jedes Äthermolekül 461 billionenmal hin und her und stößt 461 billionenmal an den Sehnerv (in N), die Nervenleitung Z. überträgt diese 461 Billionen Schwingungen bis zum Gehirn, und hier haben wir eine Empfindung, in diesem Falle: hochrot. Der Physiker sagt also: Während ich mir hochrot vorstelle, geschieht in der Außenwelt nichts weiter, als dass die Moleküle 461 Billionen Schwingungen in einer Sekunde ausführen. Wenn sie statt 461 Billionen Schwingungen 760 Billionen hätten, dann würde ich violett, bei 548 Billionen gelb usw. empfinden. Jeder Farbenempfindung entspricht in der Außenwelt eine bestimmte Bewegung.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 12 ] 소리 감각의 경우에는 이것이 더욱 단순합니다. 여기서도 물체 분자들이 진동합니다. 그러나 이 진동을 우리 귀로 전달하는 매개체는 에테르가 아니라 공기입니다. 예컨대 어떤 물체의 분자들이 148번 진동하고 공기가 이 148번의 진동을 우리 귀까지 전파하면, 우리는 [d] 음을 지각하고, 371번이면 fis’ 음 등을 지각합니다.",
+      "de": "[ 12 ] Einfacher ist dies noch bei der Schallempfindung. Hier schwingen auch die Körpermoleküle. Das Mittel aber, welches diese Schwingungen an unser Ohr überträgt, ist nicht der Äther, sondern die Luft. Wenn z.B. die Moleküle eines Körpers 148 Schwingungen ausführen und die Luft diese 148 Schwingungen bis zu unserem Ohre fortpflanzt, so nehmen wir den Ton [d] wahr, bei 371 fis’ usw.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 13 ] 따라서 우리는 이 전체 학설이 무엇을 겨냥하고 있는지 봅니다. 우리가 세계에서 감각으로 지각하는 모든 것—색채, 소리 등등—은 실제로는 존재하지 않고, 외계에 특정한 진동 운동 형태들이 존재할 때 오직 우리 뇌 속에서만 나타난다는 것입니다. 내가 열기를 지각한다면 그것은 오직 내 주위의 에테르가 운동하고 있고 에테르 원자들이 내 피부 신경에 부딪치기 때문이며, 내가 빛을 느낀다면 똑같은 에테르 원자들이 내 시신경에 다가오기 때문이라는 것입니다.",
+      "de": "[ 13 ] Wir sehen also, worauf diese ganze Lehre hinauswill. Alles, was wir in der Welt mit den Sinnen wahrnehmen: Farben, Töne usw. soll nicht wirklich existieren, sondern nur in unserem Gehirne auftreten, wenn in der Außenwelt bestimmte schwingende Bewegungsformen vorhanden sind. Wenn ich Hitze wahrnehme, so ist dies nur deshalb, weil der Äther um mich herum in Bewegung ist und die Ätheratome an meine Hautnerven anschlagen; wenn ich Licht empfinde, weil dieselben Ätheratome an meinen Sehnerven herankommen usw.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 14 ] 그러므로 현대 물리학자는 말합니다. 현실에는 진동하고 운동하는 원자들 외에 아무것도 존재하지 않으며, 나머지 모든 것은 외계의 운동에 접촉할 때 내 뇌가 스스로 만들어 내는 내 뇌의 산물일 뿐이라고 말입니다.",
+      "de": "[ 14 ] Daher sagt der moderne Physiker: Es gibt in Wirklichkeit nichts als schwingende, sich bewegende Atomg; alles Übrige ist nur ein Geschöpf meines Gehirnes, das sich dieses bildet, wenn es von der Bewegung in der Außenwelt berührt wird.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 15 ] 이러한 세계관이 얼마나 암울한지는 굳이 지적할 필요도 없습니다. 이 방향에 완전히 사로잡혀 있는 후고 마그누스(Hugo Magnus) 같은 이가 «에테르 운동은 색채 가운데 실제로 그리고 참으로 객관적으로 존재하는 유일한 것이다. 비로소 인간의 신체, 곧 뇌 속에서 이 에테르 운동들이 우리가 보통 빨강, 노랑, 초록 등으로 부르는 표상들로 변형된다. 따라서 우리는 세계 그 자체는 절대적으로 무색이라고 말해야 한다. 무색의 에테르 운동이 눈을 통해 우리 뇌로 전달됨으로써 비로소 그것들이 우리가 색채라 부르는 표상들로 탈바꿈되는 것이다»라고 외칠 때, 누가 가장 슬픈 표상들에 사로잡히지 않겠습니까? 나는 사유가 건전한 이념의 토대 위에 서 있고 어릴 적부터 이러한 기이한 사고의 비약에 길들여지지 않은 사람이라면 누구나 이 주장을 단순히 터무니없다고 여길 것이라 확신합니다.",
+      "de": "[ 15 ] Ich brauche nicht auf das Trostlose einer solchen Weltansicht hinzuweisen. Wer möchte nicht von den traurigsten Vorstellungen erfüllt werden, wenn z.B. Hugo Magnus, der ganz in dieser Richtung befangen ist, ausruft: «Die Ätherbewegung ist das Einzige, was von der Farbe wirklich und wahrhaftig objektiv vorhanden ist. Erst im menschlichen Körper, im Gehirn werden diese Ätherbewegungen zu den Vorstellungen umgeformt, welche wir für gewöhnlich als Rot, Gelb, Grün usw. bezeichnen. Wir müssen sonach also sagen, die Welt an sich ist absolut farblos; erst dadurch, dass die farblosen Ätherbewegungen durch das Auge unserm Gehirn zugeführt werden, werden sie zu Vorstellungen umgeschaffen, die wir Farbe nennen.» Ich bin überzeugt davon, dass jedermann, dessen Denken auf einer gesunden Ideengrundlage ruht und der nicht von Jugend an in diese sonderbaren Gedankensprünge eingewöhnt worden ist, die Sache einfach absurd finden muss.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 16 ] 그러나 이 문제에는 훨씬 더 심각한 측면이 있습니다. 만약 현실 세계에 진동하는 원자들 외에 아무것도 없다면, 참으로 객관적인 이념과 이상(Ideal)도 존재할 수 없습니다. 왜냐하면 내가 어떤 이념을 품을 때 나는 스스로에게 «이 이념이 내 의식 밖에서는 무엇을 의미하는가?»라고 물을 수 있기 때문입니다. 그것은 내 뇌 분자들의 운동 외에 아무것도 아닙니다. 내 뇌 분자들이 이 순간 이러저러하게 진동하기 때문에, 내 뇌가 내게 어떤 이념을 환상처럼 보여 주는 것입니다. 세계에서 현실적인 모든 것은 운동일 뿐이고, 다른 것은 공허한 안개, 이 운동의 산물일 뿐이 됩니다.",
+      "de": "[ 16 ] Die Sache hat aber eine noch viel bedenklichere Seite. Wenn es in der wirklichen Welt überhaupt nichts gibt als schwingende Atome, dann kann es auch keine wahrhaft objektiven Ideen und Ideale geben. Denn wenn ich eine Idee fasse, so kann ich mich fragen: Was bedeutet diese Idee außer meinem Bewusstsein. Nichts weiter als eine Bewegung meiner Hirnmoleküle. Weil meine Hirnmoleküle in diesem Momente so und so schwingen, gaukelt mir mein Gehirn irgendeine Idee vor. Alles Wirkliche in der Welt wäre Bewegung, das andere leerer Dunst, Erzeugnis dieser Bewegung.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 17 ] 만약 이 표상 방식이 옳다면, 나는 스스로에게 인간이란 진동하는 분자들의 덩어리에 불과하며 이것이 인간에게서 유일하게 현실적인 것이라고 말해야 할 것입니다. 내가 위대한 이념을 품고 그 기원을 추적해 보면 결국 이러저러한 운동에 도달하게 됩니다. 나는 선한 행위를 하려 합니다. 그러나 이것은 오직 내 뇌의 분자 덩어리가 마침 어떤 특정한 운동을 수행하기를 좋아할 때에만 가능합니다. 이러한 전제 아래서 선이나 악이 도대체 무슨 가치를 가질 수 있겠습니까? 나는 어차피 내 뇌 분자들의 운동에서 비롯되는 것만 수행할 수 있을 뿐입니다.",
+      "de": "[ 17 ] Wäre diese Vorstellungsweise die richtige, dann müsste ich mir sagen, der Mensch ist weiter nichts als eine Masse schwingender Moleküle. Dies ist das allein Wirkliche an ihm. Habe ich eine große Idee und verfolge sie nach ihrem Ursprunge, so komme ich auf diese oder jene Bewegung. Ich will eine gute Handlung vollbringen. Dies kann ich nur, wenn es gerade einer Masse von Molekülen meines Gehirnes beliebt, eine bestimmte Bewegung auszuführen. Hat unter solchen Voraussetzungen gut oder schlecht überhaupt noch einen Wert? Ich kann ja doch nur vollbringen, was aus der Bewegung meiner Gehirnmoleküle resultiert.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 18 ] 바로 이러한 동기들로부터 델레 그라치에(delle Grazie)의 염세주의가 생겨났습니다. 그녀는 말합니다. 이 모든 것이 원자들의 운동에 불과하다면 이 이념과 이상의 환상 세계가 무슨 소용인가? 그리고 그녀는 오늘날 자연과학의 정당성을 믿습니다. 그녀는 이 자연과학 위로 올라설 수 없었고 무관심한 사람들처럼 그 암울함을 넘겨 버릴 수도 없었기 때문에 염세주의에 빠진 것입니다.",
+      "de": "[ 18 ] Aus diesen Beweggründen ist der Pessimismus der delle Grazie hervorgegangen. Sie sagt: Wozu diese Gaukelwelt von Ideen und Idealen, wenn dies nichts ist als Bewegung der Atome. Und sie glaubt an die Richtigkeit der heutigen Naturwissenschaft. Weil sie sich über diese nicht erheben kann und nicht wie die gleichgültigen Menschen über die Trostlosigkeit hinwegkommt, darum verfiel sie dem Pessimismus.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 19 ] 이 자연과학의 결론들 바닥에 놓여 있는 오류는 너무나 단순해서, 현대의 온 학계가 어떻게 이 끝없는 오류에 빠질 수 있었는지 참으로 이해할 수 없을 정도입니다.",
+      "de": "[ 19 ] Der Fehler, der den Schlüssen dieser Naturwissenschaft zugrunde liegt, ist so einfach, dass man in der Tat nicht begreifen kann, wie die ganze gelehrte Welt der Gegenwart in diesen grenzenlosen Irrtum verfallen konnte.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 20 ] 우리는 간단한 예 하나로 이 문제를 분명히 할 수 있습니다. 누군가 A라는 곳에서 내게 전보를 보냈다고 가정해 봅시다. 그 전보가 내게 배달되었을 때, 내 앞에는 종이와 문자 기호 외에 아무것도 없습니다. 그러나 내가 이것들을 마주하고 읽을 줄 앎으로써, 나는 종이와 문자 기호보다 본질적으로 훨씬 더 많은 것, 곧 아주 특정한 사상 내용을 알게 됩니다. 이제 내가 이 사상 내용을 내 뇌 속에서 비로소 산출했으며 유일하게 현실적인 것은 종이와 문자 기호뿐이라고 말할 수 있겠습니까? 결코 그렇지 않습니다. 지금 내 안에 있는 그 내용은 A라는 곳에도 똑같이 들어 있기 때문입니다. 이 예는 선택할 수 있는 가장 적확한 예이기도 합니다. 왜냐하면 눈에 보이는 방식으로는 A에서 내게로 아주 사소한 것조차 건너오지 않았기 때문입니다. 누가 전신선이 실제로 사상을 한 곳에서 다른 곳으로 실어 나른다고 주장하려 하겠습니까? 우리의 감각 감정도 완전히 이와 같습니다. 1초에 589조 번 앞뒤로 진동하는 일련의 에테르 입자들이 내 눈에 도달하여 시신경을 자극할 때, 내게서는 물론 예컨대 초록색의 감각이 일어납니다. 그러나 에테르 파동은 위 전보의 예에서 종이와 문자 기호와 마찬가지로, 물체에 실제로 존재하는 초록색의 매개체(운반자)일 뿐입니다. 매개자가 사안의 실재 자체는 아닙니다. 전보에서 전선과 전기가 그러하듯이, 여기서는 진동하는 에테르가 매개자로 사용될 뿐입니다. 우리가 진동하는 에테르를 통해 그리고 그것을 매개로 초록색을 파악한다고 해서, 초록색이 단순히 진동하는 에테르와 같다고 말해서는 안 됩니다.",
+      "de": "[ 20 ] Wir können durch ein einfaches Beispiel die Sache klarmachen. Nehmen wir einmal an, jemand gibt in dem Orte A ein Telegramm an mich auf. Wenn mir das Telegramm überbracht wird, habe ich nichts vor mir als Papier und Schriftzeichen. Indem ich diese Dinge mir aber gegenüberhalte und zu lesen verstehe, erfahre ich wesentlich mehr, als was Papier und Schriftzeichen sind, nämlich einen ganz bestimmten Gedankeninhalt. Kann ich nun sagen: ich habe diesen Gedankeninhalt erst in meinem Gehirne erzeugt, und das einzig Wirkliche seien nur Papier und Schriftzeichen? Gewiss nicht. Denn der Inhalt, den ich jetzt in mir habe, ist genau ebenso auch im Orte A enthalten. Dieses Beispiel ist sogar das treffendste, das man wählen kann. Denn es ist doch auf sichtbare Weise nicht das Allergeringste von A herüber zu mir gekommen. Wer wollte behaupten, dass die Telegrafendrähte wirklich die Gedanken von einem Orte zum andern tragen? Genau ebenso ist es mit unseren Sinnesempfindungen. Wenn eine Reihe von Ätherteilchen, die in einer Sekunde 589 billionenmal hin- und herschwingen, an mein Auge kommen und den Sehnerv erregen, so tritt bei mir allerdings z.B. die Empfindung des Grün auf. Aber die Ätherwellen sind, wie oben beim Telegramm, Papier und Schriftzeichen, nur die Träger des Grün, das an dem Körper wirklich ist. Der Vermittler ist ja doch nicht das Wirkliche der Sache. So wie beim Telegramm Draht und Elektrizität, so wird hier der schwingende Äther als Vermittler benützt. Man darf aber deshalb, weil wir durch und vermittelst des schwingenden Äthers das Grün erfassen, nicht sagen: Grün sei einfach dasselbe wie der schwingende Äther.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 21 ] 매개자와 매개되는 내용 사이의 이 조잡한 혼동이 현대 자연과학 전체의 바닥에 놓여 있습니다.",
+      "de": "[ 21 ] Diese grobe Verwechslung von Vermittler und Inhalt, der vermittelt wird, liegt der ganzen modernen Naturwissenschaft zugrunde.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 22 ] 초록색은 물체의 한 속성이라고 가정해야 합니다. 이 초록색이 1초에 589조 번의 진동 운동을 일으키고, 이 운동이 시신경에 도달하며, 시신경은 589조 번의 진동이 도착하면 그것이 오직 초록색 면에서만 나왔을 수 있음을 알도록 구조화되어 있는 것입니다.",
+      "de": "[ 22 ] Man muss annehmen, das Grün sei eine Eigenschaft der Körper; dieses Grün errege eine schwingende Bewegung von 589 Billionen Schwingungen in der Sekunde, diese Bewegung kommt an den Sehnerv und dieser sei so eingerichtet, dass er weiß, wenn 589 Billionen Schwingungen ankommen, dann können diese nur von einer grünen Fläche ausgegangen sein.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 23 ] 우리의 다른 모든 표상도 마찬가지입니다. 내가 어떤 특정한 생각, 이념, 이상을 가질 때, 그것은 당연히 실재적인 방식으로 우리 뇌 안에도 현존해야 합니다. 이것은 오직 뇌의 부분들이 특정한 방식으로 운동함으로써만 가능합니다. 왜냐하면 공간 속에 연장된 존재는 운동 외의 다른 변화를 겪을 수 없기 때문입니다. 그러나 이념의 내용과 그것이 신체 속에 나타나는 방식을 혼동하여 운동 자체가 이념이라고 말한다면 그것은 심한 착각일 것입니다. 아닙니다. 운동은 오직 이념이 형태, 곧 공간적 존재를 얻을 가능성을 제공할 뿐입니다.",
+      "de": "[ 23 ] Ebenso ist es mit allen unsern andern Vorstellungen beschaffen. Wenn ich einen bestimmten Gedanken, Idee, Ideal habe, so muss derselbe natürlich auch auf reale Weise in unserem Gehirne gegenwärtig sein. Dies ist nur so möglich, dass die Gehirnteile in einer bestimmten Weise sich bewegen. Denn ein im Raume ausgedehntes Wesen kann keine anderen Veränderungen als Bewegungen erleiden. Aber es wäre eine arge Verwechslung von dem Inhalte der Idee und der Art, wie sie im Körper auftritt, wenn man sagen wollte: die Bewegung selbst sei die Idee. Nein, die Bewegung bietet nur die Möglichkeit, dass die Idee Gestalt, räumliches Dasein, gewinnt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 24 ] 그러나 우리는 이 문제를 전혀 다른 측면에서도 다룰 수 있습니다. 우리 인간에게 우리의 이념, 이상, 표상 덩어리만큼 우리가 그 안에 온전히 현존해 있는 것은 없습니다. 우리는 그것들 속에서 살고 움직입니다. 우리가 어둠 속에서, 아무 소리도 없는 정적 속에 있어 감각 인상을 전혀 받지 못할 때, 우리가 온전하고 충만하게 의식하고 있는 것은 무엇입니까? 우리의 사상과 이념입니다. 그다음에야 내가 감각을 통해 지각하는 모든 것이 옵니다. 이것은 내가 나의 감각 기관을 외계를 향해 열어 두고 수용적으로 유지할 때 주어집니다. 그러나 이념, 이상, 감각 인상 외에는 내게 아무것도 주어져 있지 않습니다. 나머지 모든 것은 오직 추론될 수 있을 뿐, 즉 감각 인상과 이념에 근거하여 존재하는 것으로 가정될 수 있을 뿐입니다.",
+      "de": "[ 24 ] Wir können aber die Sache noch von einer ganz anderen Seite anfassen. Es gibt für uns Menschen überhaupt nichts, worinnen wir so ganz gegenwärtig sind, wie unsere Ideen, Ideale und Vorstellungsmassen. In ihnen leben und weben wir. Wenn wir im Dunkeln, in lautloser Stille sind, sodass wir gar keine Sinneseindrücke haben, was ist das, wessen wir uns da ganz und voll bewusst sind? Unsere Gedanken und Ideen. Nach diesen kommt dann alles, was ich durch die Sinne wahrnehme. Dieses habe ich gegeben, wenn ich meine Sinnesorgane der Außenwelt gegenüber offen und empfänglich halte. Außer Ideen, Idealen und Sinneseindrücken ist mir aber nichts gegeben. Alles Übrige könnte nur erschlossen, d.h. aufgrund der Sinneseindrücke und Ideen als bestehend angenommen werden.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 25 ] 그렇다면 운동하는 원자들에 관해 그러한 가정을 해도 됩니까? 운동이 일어난다면 운동하는 무언가가 존재해야 합니다. 나는 운동을 어디서 압니까? 오직 물체들이 공간 속에서 자신의 위치를 바꾸는 것을 봄으로써 압니다. 그러나 내 앞에서 움직이는 그것은 색채 등등의 모든 속성을 지닌 물체들입니다.",
+      "de": "[ 25 ] Darf ich eine solche Annahme in Bezug auf bewegte Atome machen? Wenn Bewegung stattfindet, so muss doch etwas da sein, welches sich bewegt. Woher kenne ich die Bewegung? Doch nur daher, dass ich sehe, dass die Körper ihren Ort im Raume verändern. Was aber sich da vor mir bewegt, das sind Körper mit allen Eigenschaften von Farbe usw.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 26 ] 그러므로 물리학자는 무엇을 설명하려 합니까? 가령 색채라고 합시다. 그는 색채가 운동이라고 말합니다. 무엇이 운동합니까? 무색의 물체입니다. 아니면 그는 열을 설명하려 합니다. 그는 다시 열이 운동이라고 말합니다. 무엇이 운동합니까? 열이 없는 물체입니다. 요컨대, 우리가 물체의 모든 속성을 운동으로 설명한다면, 우리는 결국 운동하는 것은 아무런 속성도 가지고 있지 않다고 가정해야 합니다. 왜냐하면 모든 속성은 비로소 운동으로부터 생겨나기 때문입니다.",
+      "de": "[ 26 ] Was will also der Physiker erklären? Sagen wir die Farbe. Er sagt: sie sei Bewegung. Was bewegt sich? Ein farbloser Körper. Oder er will die Wärme erklären. Er sagt wieder, sie ist Bewegung usf. Was bewegt sich? Ein wärmeloser Körper. Kurz: Wenn wir alle Eigenschaften der Körper durch Bewegung erklären, so müssen wir zuletzt doch annehmen, dass jenes, was sich bewegt, keine Eigenschaften hat. Denn alle Eigenschaften entstehen ja erst aus der Bewegung.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 27 ] 요약해 봅시다. 물리학자는 감각으로 지각되는 모든 속성을 운동으로 설명합니다. 따라서 운동하는 것은 아직 아무런 속성도 가질 수 없습니다. 그러나 아무런 속성도 없는 것은 도무지 운동할 수 없습니다. 따라서 물리학자들이 가정하려는 원자는 예리한 판단 앞에서 무(無)로 녹아 사라져 버리는 사물입니다.",
+      "de": "[ 27 ] Wir rekapitulieren: Der Physiker erklärt alle durch die Sinne wahrzunehmenden Eigenschaften durch Bewegung. Was sich bewegt, kann somit noch keine Eigenschaften haben. Was aber keine Eigenschaften hat, kann sich überhaupt nicht bewegen. Folglich ist das Atom, das die Physiker annehmen wollen, ein Ding, das vor der scharfen Beurteilung in Nichts zerfließt.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 28 ] 이로써 그 전체 설명 방식은 무너집니다. 우리는 운동과 마찬가지로 색채, 열, 소리 등에도 객관적 존재를 부여해야 합니다. 이로써 우리는 물리학자들을 반박했고 현상 세계와 이념 세계의 객관적 실재성을 증명했습니다.",
+      "de": "[ 28 ] Die ganze Erklärungsweise zerfällt damit. Wir müssen den Farben sowie der Wärme, den Tönen usw. geradeso eine objektive Existenz zuschreiben wie der Bewegung. Damit haben wir die Physiker widerlegt und die objektive Realität der Erscheinungs- und Ideenwelt nachgewiesen.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 29 ] 루돌프 슈타이너",
+      "de": "[ 29 ] Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

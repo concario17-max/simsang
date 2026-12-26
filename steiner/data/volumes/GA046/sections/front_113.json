@@ -1,0 +1,115 @@
+{
+  "ga": "GA046",
+  "section_id": "front_113",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "113. 몇 가지 자연과학적 기본 개념의 본질에 대하여",
+    "de": "46-04-113",
+    "en": "46-04-113"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "113. 몇 가지 자연과학적 기본 개념의 본질에 대하여",
+      "de": "113. Über das Wesen einiger naturwissenschaftlicher Grundbegriffe",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "I.) 원자는 이념적 공간 내용으로 보아야 합니다. 그 내용적인 것은 서로 만나는 힘의 방향들의 결과입니다 — 예컨대 힘의 방향 a, b, c가 공간에서 작용하고, 그것들의 만남을 통해 사면체적 성격을 띤 원자로 작용하는 합력이 생겨납니다.",
+      "de": "I.) Atome sind anzusehen als ideelle Rauminhalte; das Inhaltliche sind die Ergebnisse von sich begegnenden Kräfterichtungen - z.B. Kräfterichtung a b c wirken im Raume, durch ihre Begegnung wird eine Kraftresultante bewirkt, die als Atom von tetraedrischem Charakter wirkt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA046/images/46-22.webp",
+      "alt": "도식 22: 이념적 공간 내용으로서의 원자와 힘의 방향(a, b, c) 교차 도식 (Diagram)"
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "원소는 특정한 힘의 만남들의 표현입니다. 그것들이 원소로서 드러나는 것은, 한 힘이 다른 힘과 만날 때 어떤 작용을 산출하는 반면 다른 힘의 작용들은 서로에 대해 무효하기 때문입니다.",
+      "de": "Elemente sind der Ausdruck bestimmter Kraftbegegnungen; dass sie sich als solche offenbaren, beruht darauf, dass die eine Kraft in ihrer Begegnung mit einer andern eine Wirkung hervorbringt; während andere Kraftwirkungen gegeneinander unwirksam sind.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "결정은 더 복잡한 힘의 만남들의 결과이며, 원자는 더 단순한 힘의 만남들의 결과입니다.",
+      "de": "Kristalle sind die Ergebnisse komplizierterer Kraftbegegnungen; Atome die der einfacheren.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "비정질 덩어리는 힘의 방향들이 중화됨으로써 생겨납니다.",
+      "de": "Amorphe Massen ergeben sich durch die Neutralisierung der Kraftrichtungen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "II.) 힘은 일면적으로 공간적으로 바라본 정신의 계시입니다. 물질은 오직 서로 만나는 힘의 광선들의 작용 배열로만 이루어져 있으므로, 힘이 물질에 작용한다고 말할 수 없습니다. 한 에너지 형태가 다른 에너지 형태로 넘어가는 일은 결코 없습니다. 한 사람의 행위가 다른 사람의 행위로 넘어가지 않는 것과 마찬가지입니다. 넘어가는 것은 오직 산술적 척도 표현뿐입니다. '역학적 에너지가 열에너지로 전환될 때', 실재적 과정은 이렇습니다. 일정량의 역학적 에너지가 열로서 스스로를 계시하는 한 정신 존재 안에서 일정량의 그 계시를 자극할 수 있는 것입니다. (J. R. 마이어에게서는 아직도 이것이 건전한 방식으로 파악되어 있었습니다. 헬름홀츠에 이르러서야 사안이 혼동되었습니다.)",
+      "de": "II.) Kraft ist die einseitig räumlich angesehene Offenbarung des Geistes. Man kann nicht sagen, dass Kraft auf die Materie wirke, da Materie nur in der Anordnung der Wirkungen sich begegnender Kraftstrahlen besteht. Es geht niemals eine Energieform auf die andere über; so wenig wie das Tun des einen Menschen in das des andern. Was übergeht, ist nur der arithmetische Maßausdruck. «Geht mechanische in Wärmeenergie über», so ist der reale Vorgang: es ist ein bestimmtes Quantum mech. Energie imstande in einem Geistwesen, das als Wärme sich offenbart, ein bestimmtes Quantum dieser Offenbarung anzuregen. (So ist das in gesunder Art noch bei J. R. Mayer. Erst Helmholtz hat die Sache verwechselt.)",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "III.) 소리도, 열도, 빛도, 전기도 진동이 아닙니다. 말이 질주하는 발걸음들의 합이 아닌 것과 마찬가지입니다. 예컨대 소리는 본질적인 질(Quale)이며, 이 본질적 질이 공기를 통과할 때 일으키는 작용이 바로 진동입니다. 감각하는 인간에게 진동은 자기 안에서 그 질을 모방하게 하는 계기이며, 바로 여기에 소리의 지각이 성립합니다. 공기 등 다른 것에서도 마찬가지입니다.",
+      "de": "III.) Weder Ton, noch Wärme, noch Licht, noch Elektrizität sind Schwingungen, so wenig als ein Pferd eine Summe von Galoppschritten ist. Ton z.B. ist ein wesenhaftes Quale und die Wirkung dieses wesenhaften Quale beim Durchgang durch die Luft ist: die Schwingung. Für den empfindenden Menschen ist die Schwingung die Veranlassung, in sich das Quale nachzuahmen; darin besteht die Wahrnehmung des Tones. Ähnlich ist es bei andern: Luft etc.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "IV.) 빛은 지각되는 바로 그것입니다(괴테의 《색채론》에 붙인 나의 서문 참조). 진동은 에테르 속에서 빛이 드러나는 계시입니다.",
+      "de": "IV.) Licht ist das, als was es wahrgenommen wird (siehe meine Einleitung zu Goethes Farbenlehre); die Schwingung ist die Offenbarung des Lichtes im Äther.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "빛의 굴절은 빛의 방향에 대한 특정한 힘의 방향의 작용에 바탕을 둡니다. 뉴턴의 색환, 간섭 현상은 빛의 복사(에테르 속에서의 빛의 작용)와 빛의 경로에 놓인 다른 (약화시키는, 단계적으로 약화시키는) 힘의 작용들의 결과입니다. 편광 현상도 마찬가지입니다. 편광 무늬는 빛의 질의 구조에서 찾을 것이 아니라, 빛의 경로를 가로막는 매질의 구조에서 찾아야 합니다.",
+      "de": "Die Brechung des Lichtes beruht auf der Wirkung bestimmter Kraftrichtung auf die Lichtrichtung. Newton’sche Farbenringe, Interferenzerscheinungen sind Ergebnisse der Lichtstrahlung (Wirkung des Lichtes im Äther) und in dem Weg des Lichtes [sich] befindlicher andrer (abschwächender, stufenweise abschwächender) Kraftwirkungen. Ebenso Polarisationserscheinungen. Man sollte die Polarisationsfiguren nicht in der Struktur des Lichtquale suchen, sondern in der Struktur des Mediums, das sich dem Licht in den Weg stellt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "전파 속도는 매질에 대한 빛의 일종의 마찰의 결과입니다.",
+      "de": "Die Fortpflanzungsgeschwindigkeit ist das Ergebnis einer Art Reibung des Lichtes am Medium.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "V.) 빛은 전기의 함수로 고찰할 것이 아니라, 후자(전기)를 빛의 일종의 신체적 담지자로 보아야 합니다.",
+      "de": "V.) Licht ist nicht als Funktion der Elektrizität zu betrachten, sondern die Letztere als eine Art leiblicher Träger des Lichtes.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "전하를 띤 물질: 특정한 힘의 집적들이 전기로서 드러나는 힘의 집적들을 붙잡아 두고 있는 것입니다.",
+      "de": "Elektrisch geladene Materie: gewisse Kraftansammlungen halten diejenigen Kraftansammlungen fest, die sich als Elektrizität kundgeben.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "VI.) 수학은 공간에서 작용하는 힘들의 추상화된 총합입니다. 수학적 명제들이 선험적으로 타당하다고 말할 때, 그것은 인간이 다른 존재들과 동일한 역선 안에 들어 있으며, 공간 도식 등이 아닌 다른 모든 것으로부터 추상할 수 있다는 데 바탕을 둡니다.",
+      "de": "VI.) Die Mathematik ist die abstrahierte Summe der im Raume wirkenden Kräfte. Wenn man sagt: die math. Sätze gelten apriorisch, so beruht das darauf, dass der Mensch in denselben Kraftlinien darinnen ist wie die andern Wesen und dass er abstrahieren kann von allem andern, was nicht Raumes- etc. Schema ist.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "ga": "GA046",
+  "section_id": "front_91",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "91. 정신과학과 감각 인식",
+    "de": "46-04-91",
+    "en": "46-04-91"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "91. 정신과학과 감각 인식",
+      "de": "91. Geisteswissenschaft und Sinneserkenntnis",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "인간의 환상들은 본래 정신세계를 향해야 하는데 그곳을 향하지 않는 표상 활동의 결과입니다. 그러나 어떤 경우에 다른 것의 환상성을 비판함으로써 단지 옳은 것을 인식한다고 해서 환상에서 자유로워지는 것은 아닙니다. 왜냐하면 그렇게 되면 환상을 산출하려는 힘이 다른 영역으로 옮겨 가기 때문입니다.",
+      "de": "Die menschlichen Illusionen sind das Ergebnis derjenigen Vorstellungstätigkeit, die eigentlich auf die geistige Welt gerichtet sein sollte und nicht dahin gerichtet wird; man wird aber nicht illusionsfrei, wenn man in einem Falle das Richtige bloß dadurch erkennt, dass man das Illusionäre des Andern kritisiert; denn dann legt sich die Kraft, welche die Illusion hervorbringen will, auf ein anderes Gebiet.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "해방된 표상들 안으로 흘러들어오는 정신적인 것에 자신을 내맡기는 일 — 여기서는 감각 세계에서 지각들에 맞서 자신의 고유 본질을 보존할 때 갖는 것과 동일한 힘을 가져야 합니다. 다만 지각들의 경우에는 지각들의 변화에 맞서 자아를 유지하는 것이지만, 정신세계와 관련해서는 자아를 생성 안으로, 변화 안으로 들여놓는 것입니다. 즉 자아를 끊임없이 다른 정신적 존재들과 관계 맺게 하고 그들과 동일시하는 것입니다.",
+      "de": "Sich übergeben dem Geistigen, das in die befreiten Vorstellungen fließt - man muss da dieselbe Kraft haben, seine Eigenwesenheit zu bewahren, wie man es in der sinnlichen Welt den Wahrnehmungen gegenüber hat. Nur bei den Wahrnehmungen ist es ein Erhalten des Ich gegenüber dem Wechsel der Wahrnehmungen; bezüglich auf die geistige Welt ist es ein ins Werden, in den Wechsel Bringen des Ich - indem man es in Beziehung bringt zu stets anderen geistigen Wesen und sich mit ihnen identifiziert.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "정신과학은 우선 지각의 길 위에서는 물질적인 것 외에 아무것도 인식되지 않는다는 점을 인식합니다.",
+      "de": "Geisteswissenschaft erkennt zunächst, dass auf dem Wege der Wahrnehmung nichts erkannt wird, als was materiell ist. —",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "물질은 자신에게 속하지 않는 힘들에 의해 죽음의 법칙으로부터 벗어나 있으며, 이 힘들은 오직 물질로부터 벗어날 때에만 직관될 수 있습니다. 왜 정신적인 것을 인식하지 못하는가? 인식 과정에서 그것의 현상을 파괴하기 때문입니다. 이 파괴 과정 안에서 인간은 인류 의식을 획득합니다. 왜냐하면 파괴 과정 안에서 자기 자신 안에 살아야 하기 때문입니다.",
+      "de": "Der Stoff ist entzogen den Gesetzen des Todes durch Kräfte, die ihm nicht angehören - die nur erschaut werden können, wenn man sich dem Stoffe entzieht. - Warum erkennt man das Geistige nicht? Weil man seine Erscheinung im Erkenntnisvorgang zerstört. In diesem Zerstörungsvorgang erlangt man das Menschheitbewusstsein. Denn man muss in sich selbst leben im Zerstörungsprozess. —",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "사유 안에서 우리는 육체를 파괴합니다.",
+      "de": "Im Denken zerstören wir den physischen Leib.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "감정 안에서 우리는 에테르체를 파괴합니다. 그러므로 우리는 내면에서 육체의 활동을 체험합니다.",
+      "de": "Im Fühlen zerstören wir den Ätherleib - daher erleben wir die Tätigkeit des physischen Leibes im Innern.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "의지 안에서 우리는 아스트랄체를 파괴합니다. 그러므로 우리는 밖을 향한 육체의 활동을 체험합니다.",
+      "de": "Im Wollen zerstören wir den Astralleib — daher erleben wir die Tätigkeit des physischen Leibes nach Außen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "이마기나치온 안에서 우리는 ‘자아’를 파괴합니다. 그러므로 우리는 외부 세계의 활동을 체험합니다.",
+      "de": "Im Imaginieren zerstören wir das «Ich» - daher erleben wir die Tätigkeit der Außenwelt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "분명히 알아야 합니다. 사유된 것은 언제나 거기에 있으며, 그것은 생성하는 것입니다. 의식은 단지 그것을 영혼 앞에 비추어 줄 뿐이며, 영혼은 비추어 내는 도구로서 물질을 필요로 합니다.",
+      "de": "Man sei sich klar: das Gedachte ist immer da - es ist zeugend - das Bewusstsein spiegelt es nur vor die Seele hin — die Seele braucht den Stoff als das Werkzeug der Spiegelung.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "일상적인 학문은 외적 내용(지각)을 찾습니다. 그러나 이 외적 내용 안에는 영혼이 포함되어 있지 않으며, 영혼이 외부와 접촉하는 것은 이 외부를 파괴합니다. 그러나 바로 그로 인해 그것이 지각되는 것입니다.",
+      "de": "Die gewöhnliche Wissenschaft sucht einen äußeren Inhalt (Wahrnehmung); aber in diesem äußeren Inhalt ist nicht die Seele enthalten - ihre Berührung mit dem Äußern zerstört dieses Äußere — dadurch aber wird es eben wahrgenommen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "정신과학에 대한 반대는 정당한 관찰에 대한 반박에 근거하는 것이 아니라, 그 개념들이 현대 인류에게 낯설다는 데 근거합니다. 그 표상들은 육체로부터 해방된 체험 안에서, 즉 자유로운 표상 활동 안에서 획득되는데, 이 활동은 현실을 밖으로부터가 아니라 안으로부터 자신 안으로 받아들입니다. 내면의 현실을 놓치지 않을 힘을 가져야 합니다. 이 힘은 일상적 체험에서는 육체에 작용하여 육체가 그때그때 외부 세계를 비추도록 하는 데 사용되지만, 초감각적 인식에서는 이러한 작용을 포기해야 합니다.",
+      "de": "Die Bekämpfung der Geisteswissenschaft beruht nicht auf dem Widerspruch gegen die berechtigte Beobachtung, sondern darauf, dass ihre Begriffe der gegenwärtigen Menschheit ungewohnt sind - die Vorstellungen sind in vom Leibe losgelöstem Erleben gewonnen, in freier Vorstellungstätigkeit, die aber eine Wirklichkeit nicht von außen, sondern von innen in sich aufnimmt: man muss die Kraft haben, die Wirklichkeit im Innern nicht fallen zu lassen: Diese Kraft wird im gewöhnlichen Erleben dazu verwendet, auf den Leib zu wirken, dass er jeweilig die Außenwelt spiegelt - auf diese Wirkung muss verzichtet werden im übersinnlichen Erkennen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "깨어 있는 지각 안에서는 정신적 생명의 흐름 속에서 현존하는 영혼 자신의 활동이 영혼 앞에 감추어져 있습니다. 왜냐하면 이 활동은 육체의 요소들이 영혼의 활동 안으로 편입됨으로써 성립하기 때문입니다.",
+      "de": "Im wachenden Wahrnehmen verbirgt sich vor der Seele deren eigene Tätigkeit, die im Strome des geistigen Lebens west. - Denn diese Tätigkeit kommt dadurch zustande, dass die Elemente des Leibes in die Seelentätigkeit eingeschaltet sind.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "잠자는 삶 안에서는 영혼의 활동이 자기 자신을 지각하기에는 너무 약합니다. 영혼은 과거라는 버팀대 없이 살아갑니다.",
+      "de": "Im schlafenden Leben ist die Seelentätigkeit zu schwach, um sich wahrzunehmen - sie lebt ohne die Widerlage des Vergangenen. —",
+      "en": ""
+    }
+  ]
+}

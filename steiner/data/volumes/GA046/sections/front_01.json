@@ -1,0 +1,290 @@
+{
+  "ga": "GA046",
+  "section_id": "front_01",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "1. 피히테의 《지식학》에 대하여",
+    "de": "46-01-01",
+    "en": "46-01-01"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "1. 피히테의 《지식학》에 대하여",
+      "de": "1. Über Fichtes «Wissenschaftslehre»",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "서론",
+      "de": "Einleitung.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "I.",
+      "de": "I.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 1 ] 인간의 의식이 깨어날 때, 인간은 지각을 통해 그 대상들이 주어지는 세계 속에 자신이 놓여 있음을 보게 됩니다. 어떻게 그리고 어떠한 방식으로 그러한지는 나중의 탐구에서 살펴보고자 합니다. 그러나 인간 정신은 주어져 있음에 머무르지 않고 더 나아가 주어진 것을 이해하고 파악하고자 합니다. 인간은 앎(지식)을 추구합니다. 그러므로 우리는 여기서 두 가지 것을 다루게 됩니다. 첫째는 주어진 것인데, 인간은 이것에 만족하지 못하고 둘째 것, 즉 앎을 필요로 합니다. 이것은 탐구되는 것이며 추구되는 것입니다. 하지만 탐구되는 것이 어떻게든 이미 알려져 있다고 생각해서는 안 됩니다. 만약 그렇다면 그것을 굳이 찾지 않을 것이기 때문입니다. 오히려 그것은 완전히 알려지지 않은 것, 아직 한 번도 소유한 적이 없는 획득되어야 할 것입니다. 인간 정신의 이러한 추구는 그 성격을 규정합니다. 인간이 갈망하는 만족은 이 추구되는 것의 달성에 달려 있습니다. 세계사와 문화사의 어느 페이지를 펼쳐 보더라도, 우리는 매 페이지에서 어떤 목표를 향한 이러한 추구를 발견합니다. 사물들은 지각되며, 인간은 그 본성을 해명하려 하고, «세계를 가장 깊은 내면에서 하나로 묶고 있는 것»을 인식하려 애씁니다. 고대 인도인들을 한번 보십시오. 세계는 그들에게 주어져 있었지만, 그들은 거기에 머무를 수 없었습니다. 그들은 다른 어떤 것, 즉 직접적으로 주어지지 않고 주어진 것을 통해 간접적으로 주어지는 어떤 것을 찾았습니다. 그들은 브라흐마와 그에 결부된 모든 것에 도달했습니다. 따라서 우리는 인간 정신의 추구의 성격이 주어진 대상들을 넘어서서 그 본성을 규명하는 데 있음을 봅니다.",
+      "de": "[ 1 ] Wenn das Bewusstsein des Menschen erwacht, sieht er sich versetzt in eine Welt, deren Objekte ihm durch die Wahrnehmung gegeben werden. Wie und auf welche Weise wollen wir in einer späteren Untersuchung sehen. Doch der menschliche Geist bleibt beim Gegebensein nicht stehen, er geht weiter und will das Gegebene verstehen und begreifen. Er strebt nach Wissen. Wir haben es hier also mit zweierlei zu tun, mit einem Gegebenen, welches das erste ist; doch damit nicht zufrieden, braucht der Mensch noch ein zweites, das Wissen. Dies ist ein Gesuchtes, ein Erstrebtes. Allein man darf sich nicht denken, dass das Gesuchte etwa irgendwie bekannt sei, denn sonst würde man es eben nicht suchen, sondern es ist ein völlig Unbekanntes, ein zu Erwerbendes, das man noch niemals besessen hat. Dieses Streben des menschlichen Geistes bezeichnet seinen Charakter. Von der Erreichung dieses Erstrebten hängt die Befriedigung des Menschen ab, die er begehrt. Man möge die Welt- und Kulturgeschichte aufschlagen auf welcher Seite man wolle, man findet dieses Streben nach einem gewissen Ziele auf jeder Seite. Die Dinge werden wahrgenommen und man strebt, ihre Natur zu enträtseln, man strebt zu erkennen, «was die Welt im Innersten zusammenhält». Man sehe einmal zu den alten Indern. Die Welt war ihnen gegeben, allein dabei konnten sie nicht stehen bleiben; sie suchten nach einem andern, nach einem, das ihnen nicht unmittelbar gegeben war, sondern mittelbar durch das Gegebene. Sie kamen auf Brahma und was sich an ihn alles anschließt. Wir sehen also, dass der Charakter des Strebens des menschlichen Geistes darinnen besteht, hinauszugehen über die gegebenen Objekte und ihre Natur zu ergründen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "II.",
+      "de": "II.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이제 앎은 참된 앎이어야 합니다. 즉, 앎과 인식은 타당성의 성격을 지녀야 하며, 달리 말하면 앎은 설득력을 가져야 합니다. 여기서 질문이 제기됩니다. 앎은 어떻게 설득할 수 있으며, 인식은 어떻게 타당성을 가질 수 있습니까? 이 물음에 대해서는 개별 학문들 속에서 아무것도 결정되지 않습니다. 왜냐하면 개별 학문들은 앎 그 자체의 토대를 탐구하지 않은 채, 대상들에 대한 앎인 한에서의 앎만을 다루기 때문입니다. 그런데 개별 학문들 중 어느 것도 자신의 수단으로는 앎의 토대를 증명할 수 없으므로, 이를 위한 고유한 학문, 곧 확신의 근거들을 다루는 학문이 존재해야 합니다. 우리는 이러한 가르침을 앎 자체에 관한 학문 또는 지식학(Wissenschaftslehre)이라 부를 수 있습니다. 우선 그러한 학문이 과연 필요한가 하는 물음이 제기됩니다. 그것이 필요하다는 점은 여러 사실로부터 드러납니다. 첫째로, 인간이 사유하기 시작한 이래로 이러한 필요를 느껴 왔다는 사실만으로도 그러합니다. 모든 시대의 필요성은 우선 그러한 필요가 위선적이거나 인위적으로 꾸며진 것이 아니라는 점, 그리고 또한 그것이 충족을 요한다는 점을 명백히 해 주기에 충분할 것입니다. 둘째 사실은, 모든 앎의 가능성을 의심해 온 사람들이 이미 존재해 왔다는 점입니다. 이제 우리는 먼저 지식학이 가능한지, 위의 필요를 충족시킬 수 있는지 분명히 해야 합니다. 그런데 이 가능성은 인간 이성의 필연적인 요청입니다. 왜냐하면 지식학의 가능성을 부정한다면, 앞에서 암시한 회의론자들의 입장에 완전히 서는 것 외에는 다른 도리가 없기 때문입니다. 무언가가 주어져 있기 때문에 반드시 무언가는 확실해야 하며, 문제는 다만 도대체 무엇이 확실한지를 밝혀내는 것뿐입니다. 만약 그 반대를 가정하여 «아무것도 확실하지 않다»고 말한다면, 그 명제가 보편적으로 타당하려면 그 본성상 자기 자신에게도 적용될 수 있어야 합니다. 즉, 그 명제 자체도 확실하지 않다는 뜻이 됩니다. 따라서 그것은 자기 자신을 폐기하며, 그것도 오직 자기 자신이 타당한 한에서만 그러하므로 완전한 모순이며 아무것도 할 수 없는 명제가 됩니다. 그러므로 우리는 지식학의 필요성뿐만 아니라 가능성도 이성의 요청으로 인정해야 합니다. 이로써 앎 일반의 과제와 동시에 지식학의 과제가 확정되었습니다.",
+      "de": "[ 2 ] Das Wissen nun soll wahres Wissen sein, d.h., es soll das Wissen und Erkennen den Charakter der Gültigkeit tragen, oder mit andern Worten: Das Wissen soll überzeugen. Es fragt sich nun; wie kann ein Wissen überzeugen, wie können Erkenntnisse Gültigkeit haben? Über diese Frage wird in den einzelnen Wissenschaften nichts ausgemacht, weil dieselben es mit dem Wissen, insoferne es Wissen von Gegenständen ist, zu tun haben, ohne die Grundlagen des Wissens selbst zu untersuchen. Da nun die Letzteren keine der einzelnen Wissenschaften mit ihren Mitteln nachzuweisen vermag, so muss es für diese eine eigene Wissenschaft geben, eine Wissenschaft, in welcher von den Gründen der Überzeugung gehandelt wird. Wir können eine solche Lehre als Wissenschaft vom Wissen selbst oder als Wissenschaftslehre bezeichnen. Es fragt sich vorerst, ob denn eine solche Wissenschaft Bedürfnis sei. Dass sie dieses ist, geht aus verschiedenen Tatsachen hervor. Einmal schon daraus, dass man, seitdem man angefangen hat zu denken, dies Bedürfnis verspürte. Das Bedürfnis aller Zeiten wäre wohl geeignet, allein die Notwendigkeit klarzumachen, dass erstlich ein solches Bedürfnis nicht erheuchelt oder erkünstelt sei, und dann aber auch, dass es einer Befriedigung bedarf. Eine zweite Tatsache ist wohl die, dass es ja schon Leute gegeben hat, die an der Möglichkeit jedes Wissens gezweifelt haben. Man muss sich nun vorerst klar werden, ob eine Wissenschaftslehre möglich sei, ob dem obigen Bedürfnisse abzuhelfen sei. Diese Möglichkeit ist aber ein notwendiges Postulat der menschlichen Vernunft. Wenn man nämlich die Möglichkeit einer Wissenschaftslehre leugnet, so kann man nichts anderes tun, als sich völlig auf den oben angedeuteten Standpunkt der Skeptiker stellen. Es muss eben etwas gewiss sein, weil etwas gegeben ist, und es handelt sich nur [darum] auszumachen, was denn eigentlich gewiss ist. Denn man nehme das Gegenteil an und sage: Es ist nichts gewiss; so muss der Satz, wenn er allgemein gelten soll, vermöge seiner Natur auf sich selbst anwendbar sein, d.h., er ist selbst nicht gewiss. Er hebt also sich selbst auf, das aber nur insoferne, als er selbst gültig ist, er ist also ein vollkommener Widerspruch und es ist mit ihm nichts anzufangen. Wir müssen also ebenso die Möglichkeit wie die Notwendigkeit einer Wissenschaftslehre als ein Postulat der Vernunft zugestehen. Damit ist die Aufgabe des Wissens überhaupt und zugleich die Aufgabe der Wissenschaftslehre festgestellt.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "III.",
+      "de": "III.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 3 ] 인식들은 비로소 생겨나야 하며 발전한다는 고유한 특성을 지니고 있습니다. 이로부터 여러 어려움이 생겨나는데, 특히 서로 다른 시대의 서로 다른 사람들의 인식이 다르다는 점, 나아가 세계사가 서로 다른 시대에 인간들의 완전히 다른 견해들을 우리에게 제시하며 그것들이 등장할 당시에는 언제나 타당성을 주장했다는 점을 고려할 때 그러합니다. 이제 우리는 어떻게 해야 합니까? 우리의 현재 견해만을 유일하게 옳은 것으로 보고 이전의 모든 견해는 오류로 간주해야 합니까? 아니면 우리 견해의 타당성 자체에 대해 아예 절망해야 합니까? 둘 다 받아들일 수 없는 것이며, 어느 쪽도 이성의 시험을 결코 통과할 수 없습니다. 후자는 이미 위에서 해결되었고, 전자는 다음과 같은 물음을 남깁니다. 즉, 이전의 모든 견해가 틀렸다면 어째서 하필 우리의 견해만 옳아야 합니까? 이 모든 견해가 다 타당하다고 가정하는 것 외에는 다른 출구가 없는 것처럼 보입니다. 그러나 그렇게 되면 동시에 모든 것이 옳고 오류는 존재하지 않는다는 것을 인정하게 됩니다. 이러한 가정의 문제점은 뚜렷이 눈에 띕니다. 이제 오직 하나의 가설만이 남는데, 그것은 다음과 같이 정식화할 수 있습니다. 즉, 이 모든 견해에는 참되고 타당한 무언가가 들어 있으며, 곧 진리는 변형(수정)될 수 있다는 것입니다. 이것은 지금까지 단지 하나의 가설로 제시되었을 뿐이며, 이로부터 아무것도 연역되지는 않습니다.",
+      "de": "[ 3 ] Die Erkenntnisse haben das Eigentümliche an sich, dass sie erst entstehen müssen, dass sie sich entwickeln. Daraus gehen verschiedene Schwierigkeiten hervor, namentlich, wenn wir berücksichtigen, dass die Erkenntnisse verschiedener Menschen zu verschiedenen Zeiten verschieden sind, wenn wir ferner berücksichtigen, dass die Weltgeschichte uns zu verschiedenen Zeitaltern ganz verschiedene Ansichten der Menschen an die Hand gibt, welche zur Zeit ihres Auftretens doch immer den Anspruch der Gültigkeit erheben. Was sollen wir nun tun, unsere jetzigen Anschauungen als die allein richtigen anschauen und alle frühern als Irrtümer? Oder soll man an der Gültigkeit unserer Anschauungen überhaupt verzweifeln? Beides anzunehmen wäre unmöglich, das eine wie das andere kann die Probe vor der Vernunft nie und nimmermehr bestehen. Das Letztere hat ja oben schon seine Erledigung gefunden, das Erstere lässt die Frage übrig: Ja, wenn alle früheren Anschauungen falsch waren, warum sollten gerade die unsrigen die richtigen sein? Es scheint kein andrer Ausweg zu sein, als anzunehmen: alle diese Anschauungen seien gültig. Dann hat man aber zugleich zugegeben, alles ist richtig, es gibt keinen Irrtum. Nun, das Bedenkliche dieser Annahme springt auffällig in die Augen. Es bleibt nur noch eine Hypothese übrig, welche sich so formulieren lässt: Es haben alle diese Anschauungen etwas Wahres und Gültiges, d[as] ilst]: die Wahrheit ist einer Modifikation fähig. Dieses ist bis jetzt nur als eine Hypothese hingestellt, und es wird aus derselben gar nichts gefolgert.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "IV.",
+      "de": "IV.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 4 ] 개별 인간의 견해들도, 전체 집단의 견해들도 차례로 등장할 때 서로 무관하게 서 있지 않습니다. 그것들은 바로 하나가 다른 하나로부터 발전하며 서로에 의해 조건 지어집니다. 우리는 이것을 언제 어디서나 관찰할 수 있습니다. 개별적인 관점들은 바로 단계들을 형성하며, 그 각각의 다음 단계는 이전 단계로부터 자라납니다. 견해들의 이러한 밀접한 친연성은 그것들이 모두 서로 공통된 무언가를 가지고 있으며, 그것이 단지 시간의 흐름 속에서 변형될 뿐일지도 모른다는 점을 일단 예감하게 해 줍니다. 그러므로 핵심은 불변하지만, 각각의 개인이나 전체 민족의 좁거나 넓은 시야에 의해 조건 지어져 단지 서로 다른 형태들을 취할 뿐이어서, 변화하는 것은 이전의 시야에서는 타당하지만 나중의 시야에서는 더 이상 타당하지 않게 되는 것일 수도 있습니다. 실제로 경험은 우리의 가정이 전적으로 허용될 수 있는 것임을 보여 줍니다. 이것이 서로 다른 시대, 인간, 그리고 전체 민족의 견해들이 지닌 친연성의 한 측면입니다. 이제 우리는 두 번째 측면의 서술로 나아갑니다.",
+      "de": "[ 4 ] Weder die Anschauungen des einzelnen Menschen noch jene ganzer Kreise stehen, wenn sie nacheinander auftreten, außer Zusammenhang; sie entwickeln sich eben eine aus der andern und [sind] durch einander bedingt. Man kann dieses immer und überall beobachten. Die einzelnen Anschauungsweisen bilden eben Stufen, deren jede folgende aus der vorhergehenden herauswächst. Diese nahe Verwandtschaft der Anschauungen lässt uns nun wohl vorläufig ahnen, dass sie doch alle etwas miteinander gemein haben könnten, welches eben nur im Laufe der Zeiten modifiziert wird. Es könnte also wohl sein, dass der Kern unwandelbar sei, dass derselbe aber nur verschiedene Gestalten annehme, welche bedingt sind durch den engeren oder weiteren Gesichtskreis jedes Einzeln[en] oder ganzer Völker, sodass, was sich verändert, zwar gültig sei für einen früheren Gesichtskreis, doch nicht mehr für einen späteren. In der Tat zeigt die Erfahrung, dass unsere Annahme eine durchaus erlaubte sei. Dies ist die eine Seite der Verwandtschaft der Anschauungen verschiedener Zeiten, Menschen und ganzer Völker. Wir gehen zur Darlegung einer zweiten.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "V.",
+      "de": "V.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 5 ] 하나의 관점은 그것이 어떤 인격에 속하는 한에서만, 즉 그 인격에 의해 형성되는 한에서만 관점입니다. 그런데 인격이란 다른 것이 될 수 없는 아주 특정한 무언가이며, 그 특정성은 바로 그것이 일정한 방식으로 자신의 관점들을 형성한다는 데 있습니다. 인격은 오늘은 이렇게, 내일은 저렇게, 이 지각 군에서는 이렇게, 저 지각 군에서는 저렇게 관점을 형성할 수 없으며, 오직 자신에게 고유한 방식으로 그것을 형성해야 합니다. 그리하여 관점들은 아주 특정한 성격을 얻게 되며, 바로 인격의 관점들로서 그 형성 법칙들에 종속됩니다. 이 법칙들을 통해 관점들이 되는 바의 그것이 바로 관점으로서의 그 본질이며, 다른 어떤 것일 수 없습니다. 따라서 이 형성 법칙들은 관점들에 각인을 찍으며, 그것들을 비로소 지금의 그것으로 만들고, 그런 한에서 관점들은 서로 친연성을 지니며 지닐 수밖에 없습니다. 그것들은 동일한 경로를 통해 생겨났기 때문에 친연성을 갖습니다. 모든 관점이 생겨났고 지금도 생겨나고 있는 이 경로를 탐구하는 것이 바로 지식학의 일입니다. 따라서 지식학이 인격으로부터 출발해야 한다는 점은 처음부터 명백합니다. 그러나 우리는 지식학의 원천에 관한 해명을 얻기 위해 이 문제를 또 다른 측면에서도 조명해 보고자 합니다.",
+      "de": "[ 5 ] Eine Anschauung ist eine solche nur insoferne, als sie einer Person zukommt, d.h., insoferne sie von derselben gebildet wird. Person ist nun etwas ganz bestimmtes, was kein anderes sein kann und deren Bestimmtheit eben darinnen besteht, dass sie auf eine gewisse Weise ihre Anschauungen bildet. Sie kann sie nicht heute so, morgen so, nicht bei dieser Gruppe von Wahrnehmungen so, bei jener so bilden, sondern sie muss sie in einer ihr eigentümlichen Weise bilden, und dadurch bekommen sie einen ganz bestimmten Charakter, sie sind eben Anschauungen der Person und deren Bildungsgesetzen unterworfen. Was sie durch diese Gesetze werden, das sind sie als Anschauungen, und etwas anderes können sie nicht sein. Diese Bildungsgesetze drücken ihnen also den Stempel auf, sie machen sie erst zu dem, was sie sind, und insoferne sind und müssen sie auch verwandt sein. Sie sind verwandt, weil sie auf demselben Wege entstanden sind. Diesen Weg, auf dem alle Anschauungen entstanden sind und noch entstehen, zu erforschen ist nun das Geschäft der Wissenschaftslehre. Es ist also von vornherein klar, dass die Wissenschaftslehre ihren Ausgang von der Person zu nehmen haben wird. Doch wir wollen die Sache noch von einer anderen Seite beleuchten, um uns über die Quelle der Wissenschaftslehre Aufschluss zu verschaffen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "VI.",
+      "de": "VI.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 6 ] 경험은 그 원천이 될 수 없습니다. 왜냐하면 경험을 통해서는 경험이 우리에게 어떤 설득력을 갖는지를 규정할 수 없기 때문입니다. 개별 학문들이 사용하는 모든 수단은 지식학에서 아주 사소한 것조차 밝혀내기에 전혀 충분하지 않습니다. 지식학에서는 개별 학문들의 타당성이 비로소 증명되어야 하는데, 의심으로부터 벗어나기 위한 목적으로 우리가 의심하고 있는 바로 그것을 사용할 수는 없기 때문입니다. 따라서 지식학은 다른 모든 학문과는 본질적으로 다른 원천을 가져야 합니다. 이 원천의 흔적을 찾고자 한다면, 하나의 인식이 성립하기 위해 도대체 무엇이 속하는지를 자문해야 합니다.",
+      "de": "[ 6 ] Erfahrung kann die Quelle nicht sein. Denn man kann durch Erfahrung doch nicht bestimmen, welche Überzeugungskraft für uns die Erfahrung hat. Es reichen überhaupt alle Mittel, welche die einzelnen Wissenschaften anwenden, nicht hin, um in der Wissenschaftslehre das Geringste auszumachen. In ihr soll ja erst die Gültigkeit der einzelnen Wissenschaften nachgewiesen werden, und man darf doch nicht dasjenige, was man bezweifelt, zum Behufe des Herauskommens aus dem Zweifel verwenden. Die Wissenschaftslehre muss somit eine wesentlich andere Quelle als alle anderen Wissenschaften haben. Wollen wir dieser Quelle auf die Spur kommen, so müssen wir uns fragen, was denn zum Zustandekommen einer Erkenntnis eigentlich gehört.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 7 ] 여기에는 다음이 속합니다. 1. 분명히 인식되어야 할 대상입니다. 그러나 우리는 이미 보았듯이 이것에서 출발할 수 없습니다. 2. 인식하는 행위 자체입니다. 그러나 문제가 바로 진리들의 타당성 토대가 무엇인지를 탐구하는 것이므로, 우리는 인식의 행위에서도 출발할 수 없으며, 따라서 우리에게 남는 것은:",
+      "de": "[ 7 ] Dazu gehört: 1. Offenbar ein zu erkennender Gegenstand; davon können wir aber, wie wir schon gesehen haben, nicht ausgehen. 2. Der Akt des Erkennens selbst. Da es sich aber darum handelt, eben zu untersuchen, welches die Grundlagen der Gültigkeit von Wahrheiten sind, so können wir vom Akt der Erkenntnis nicht ausgehen und es bleibt uns daher:",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 8 ] 3. 오직 하나, 인식하는 자뿐입니다. 인식들이 확실한 것으로 간주되는 한, 우리는 이 인식하는 자 안에서 인식들의 토대를 찾아야 합니다. 확실성의 원천이자 따라서 지식학의 원천은 바로 인식하는 인격입니다.",
+      "de": "[ 8 ] 3. nur noch: der Erkennende. In diesem müssen wir die Grundlagen der Erkenntnisse, insoferne sie als gewiss angesehen werden sollen, suchen. Die Quelle der Gewissheit und somit auch der Wissenschaftslehre ist die erkennende Person.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이 말로써 여기서 취하는 입장이 규정되었습니다. 개별 학문들이 하는 것과 같은 의미에서 실정적인 진리들을 다루는 것이 아니라, 그러한 진리들이 어떻게 가능한지, 어떻게 생겨날 수 있는지, 그리고 그것들에 어떤 의미가 부여되는지를 보여 주는 것을 우리는 우리의 과제로 삼습니다.",
+      "de": "[ 9 ] Mit diesen Worten ist der Standpunkt, der hier eingenommen wird, gekennzeichnet. Nicht positive Wahrheiten in dem Sinne, wie es die einzelnen Wissenschaften machen, abzuhandeln, betrachten wir als unsere Aufgabe, sondern zu zeigen, wie solche Wahrheiten möglich sind, wie sie entstehen können und welche Bedeutung ihnen zukommt.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 10 ] 대부분의 철학 체계들은 진리 그 자체가 어떻게 생겨나는지를 아직 탐구하기도 전에 진리들을 연역하려 시도한다는 오류를 지니고 있습니다. 이는 마치 선한 것, 아름다운 것이 어떻게 필연적인가라는 물음을 던지기도 전에 무엇이 선하거나 아름다운지를 확정하려 시도하는 것과 같습니다. 지식학은 인식들의 '무엇(Was)'에는 신경 쓰지 않고, 오직 그 '어떻게(Wie)'만을 다룹니다. 지식학을 제외한 모든 개별 학문들은 인식하는 자가 겉보기에 자기 자신으로부터 밖으로 나올 때, 즉 대상들 앞에서 겉보기에 사라질 때에만 성립할 수 있다는 고유한 특성을 지닙니다. 반면에 지식학의 특징은 인식하는 자가 자기 자신으로부터 밖으로 나오지 않는다는 데 있습니다. 따라서 우리는 다양한 관점들 속에서 인식하는 인격의 고유한 자아가 고요한 극을 이루고 있으며, 우리가 우선 이것으로부터 출발해야 함을 봅니다.",
+      "de": "[ 10 ] Die meisten philosophischen Systeme haben den Fehler an sich, dass sie Wahrheiten abzuleiten unternehmen, ehe sie noch untersuchen, wie Wahrheit selber entsteht, so wie sie es unternehmen, festzustellen, was gut oder schön ist, bevor sie die Frage sich aufwerfen, wie ist ein Gutes, ein Schönes notwendig. Die Wissenschaftslehre kümmert sich nicht nach dem Was der Erkenntnisse, sie handelt nur von dem Wie derselben. Alle einzelnen Wissenschaften außer der Wissenschaftslehre haben das Eigentümliche an sich, dass sie nur entstehen können, wenn der Erkennende scheinbar aus sich herausgeht, wenn er gegenüber den Objekten scheinbar verschwindet; für die Wissenschaftslehre dagegen ist charakteristisch, dass der Erkennende nicht aus sich herausgeht. Wir sehen also, dass in der Mannigfaltigkeit der Anschauungen das eigene Ich der erkennenden Persönlichkeit einen ruhigen Pol bildet, von dem wir zunächst auszugehen haben.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "heading",
+      "ko": "제1장",
+      "de": "I. Kapitel.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "VII. 인격 또는 «자아»에 관한 가르침.—",
+      "de": "VII. Die Lehre von der Person oder dem «Ich».—",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 11 ] 우리의 노력은 우선 이 자아의 본질을 파악하는 데로 향해야 합니다. 인간은 자신에 대해 말합니다. «나는 사유한다, 나는 파악한다, 나는 직관한다, 나는 느낀다, 나는 의욕한다 등등.» 이 모든 것에서 인간은 자신이 «자아»라고 부르는 어떤 한 점을 지시합니다. 이 자아는 자신이 «나는 사유한다, 나는 행위한다 등등»이라고 주장할 때마다 언제나 똑같은 그 하나입니다. 자아가 자아로 남아 있어야 한다면, 자아 안에 분열이 일어난다고는 결코 가정할 수조차 없습니다. 가령 사유하는 자아가 의욕하는 자아와 다른 것이라고 가정해 보면, 우리는 이 사태를 다음과 같이 표상해야 합니다. 사유하는 첫 번째 자아를 A, 그 행위를 a라 하고, 행위하는 두 번째 자아를 2[B], 그 행위를 b라 가정합시다. A에게 [행위] b가 어떤 의미라도 가지려면, 그것은 A에게도 무언가여야 합니다. 즉, 그것은 예컨대 £[β]와 같은 방식으로 A의 형성 법칙들 속으로 들어가야 합니다. 그리고 a가 B에게 무언가가 되려면, 그것은 예컨대 a[α]와 같은 방식으로 B의 형성 법칙들 속으로 들어가야 합니다. 이제 우리는 이 전체 과정을 다음과 같은 도식으로 감각화할 수 있습니다.",
+      "de": "[ 11 ] Unser Streben muss zunächst dahin gehen, das Wesen dieses Ich zu begreifen. Der Mensch sagt von sich: Ich denke, ich begreife, ich schaue an, ich fühle, ich will u[nd] s[o] f[ort]; er bezieht sich bei alledem auf einen gewissen Punkt, den er sein «Ich» nennt. Dieses Ich ist immer ein und ebendasselbe, so oft es von sich behauptet: ich denke, ich handle etc. Wir können gar nicht einmal annehmen, dass in dem Ich eine Spaltung eintritt, wenn das Ich ein Ich bleiben soll. Angenommen nämlich, das Ich, welches denkt, sei ein anderes als jenes, welches will, so müssen wir uns die Sache folgenderweise vorstellen: Angenommen das erste Ich, welches denkt, sei A, seine Handlung a, das zweite Ich, welches handelt, sei 2, seine Handlung sei b. Soll für A [die Handlung] b überhaupt eine Bedeutung haben, so muss es auch für A etwas sein, d.h., es muss eingehen in die Bildungsgesetze von A z.B. in der Weise £; und soll a etwas für B sein, so muss es in dessen Bildungsgesetze eintreten, etwa in der Weise a. Wir können nun den ganzen Vorgang durch folgendes Schema versinnlichen.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "image",
+      "src": "data/volumes/GA046/images/46-01.webp",
+      "alt": "도판 1 (46-01): 자아 A와 B 사이의 상호작용 및 형성 법칙 도식"
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 12 ] 따라서 우리는 B와 다르다고 여겨지는 하나의 자아 \\(A\\)에게 \\( \\)B의 행위들이 의미를 갖는 것은 오직 [그것들이] 자신의 행위들이 될 때뿐임을 봅니다. 여기서 논의되는 자아를 순수 자아라 부른다면, 우리는 다음 명제에 도달합니다. 순수 자아는 유일무이한 것입니다. 이 자아를 우리가 앞으로 다루게 될 경험적 자아와 철저히 구별하십시오. 여기서 뜻하는 것은 모든 시간 관계—물론 여기서는 전혀 생각할 필요가 없는—를 도외시한, 자아의 자기 자신과의 질적·수적 동일성입니다. 예컨대 내가 고대 세계의 역사를 중세 및 근대의 역사와는 전혀 다른 법칙들에 따라 나의 인식으로 만든다면, 그것은 자아의 이중성일 것입니다. 이런 일은 결코 있을 수 없으며, 오히려 모든 것은 하나의 공통된 점, 하나의 통일된 자아와 관련되어야 합니다. 자아는 온갖 다양한 직관, 인식 등등 속에서, 우리가 그것을 주시하려 할 때마다 끊임없이 뒤로 빠져나가 버리기 때문에 붙잡을 수 없는 바로 그 초점입니다.",
+      "de": "[ 12 ] Wir sehen, dass also für das eine Ich \\(A\\), welches von B verschieden sein soll, die Handlungen des\\( \\)B nur dann eine Bedeutung haben, wenn [sie] zu seinen Handlungen werden. Nennen wir das Ich, von dem hier die Rede ist, das reine Ich, so kommen wir zu dem Satze: Das reine Ich ist ein Unikum. Man halte dieses Ich wohl auseinander mit dem empirischen Ich, von dem wir noch werden zu sprechen haben. Was hier gemeint ist, ist die qualitative und numerische Identität des Ich mit sich selbst, abgesehen von allen Zeitverhältnissen, an welche natürlich hier gar nicht zu denken ist. Zweiheit des Ich würde es z.B. sein, wenn ich die Geschichte der alten Welt nach ganz andern Gesetzen zu meinen Erkenntnissen machen würde, als jene der mittleren und neueren Zeit. Dies kann eben nicht sein, sondern es muss alles auf einen gemeinsamen Punkt, auf ein einheitliches Ich bezogen werden. Das Ich ist in aller Mannigfaltigkeit von Anschauungen, Erkenntnissen und so fort jener Brennpunkt, welchen zu ergreifen unmöglich ist, da er immer und immer nach rückwärts entschlüpft, wenn wir ihn ins Auge fassen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "VIII.",
+      "de": "VIII.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 13 ] 여기서 뜻하는 자아는 경험적 또는 심리학적 자아와 본질적으로 다릅니다. 후자는 이미 전자를 전제합니다. 심리학적 자아는 내가 나의 모든 표상을 그것들이 교차하는 하나의 공통된 중심점과 관련시킴으로써 생겨나며, 표상들이 하나의 공통된 중심점과 관련되어 있음 자체가 바로 심리학적 자아입니다. 그러나 관련되어 있음에 앞서 관련시키는 것이, 행해진 일(Tat)에 앞서 활동함(Tätigsein)이 선행하며, 이것 없이는 일어날 수 없습니다. 따라서 이 심리학적 자아는 더 이상 근원적인 순수 자아가 아니라 반성을 통해 생겨난 자아, 곧 순수 자아의 활동을 통해 생겨난 자아입니다. 순수 자아는 가장 엄밀한 의미에서 존재하지도 않고 어떤 사물도 아닙니다. 그것의 파악 가능한 전체 본질은 그것의 활동함을 통해 주어지며, 우리는 그것이 무엇인지 알 수 없고 오직 그것이 무엇을 하는지만 알 수 있습니다. 피히테가 자아의 순수 본질이 자기 자신을 정립함이라고 여겼다면, 이는 매우 자의적인 말입니다. 왜냐하면 자아는 자기 자신만을 정립하는 것이 아니라 다른 것도 정립하며, 이는 피히테 자신도 인정해야 했을 것이기 때문입니다. 그러나 모든 경우에 자아는 언제나 활동적이므로, 그것의 전체 본질은 그 활동에 있으며, 이는 «자아는 활동적이다»라는 명제로 표현될 수 있습니다. 자아처럼 활동적이지 않은 것은 무엇이든 자아가 아닐 것입니다. 자아에 대해 이 이상은 인식할 수 없다는 점은 다음으로부터 드러납니다. 우리가 위에서 암시한 바를 여기서 분명히 말할 수 있습니다. 자아가 인식하고자 할 때, 자아는 하나의 대상을 자신의 인식 활동 속으로 받아들여야 합니다. 그런데 위에서는 자아가 자기 자신을 이 대상으로 받아들일 것이 요구됩니다. 자기가 인식할 수 있으려면 한 단계 위로 올라가야 하고, 반면에 자기 자신을 인식하려면 한 단계 아래로 내려와야 하는데, 이는 명백히 불가능합니다. 그러나 이 전체 문제에서 가장 중요한 핵심의 바닥에 이르는 데에 방금 한 언급보다 더 적합한 것은 없습니다. 즉, 이로부터 자아는 자기 스스로를 만들어 내는 바의 것 외에는 아무것도 아니라는 점이 완전히 명백하게 드러납니다. 우리는 자아가 경험되거나 인식될 수 있는 어떤 것이 아님을 보았으므로, 자아는 오직 자기 스스로를 만들어 내는 바로 그것일 수밖에 없습니다. 자기 스스로를 무언가로 만들지 않는다면 자아는 아무것도 아니며, 존재하지 않는 것이나 다름없습니다. 여러 철학 체계들의 오류는 바로 자아의 이러한 본질을 제대로 밝히지 못했다는 데 있습니다. 즉, 그것들은 오히려 자아를 자아가 아닌 다른 어떤 것으로 세워 놓았고, 나아가 자아가 자기 스스로 만들어 내는 것 외에 또 다른 무언가라고 가정했습니다. 이 다른 것이 무엇이든 간에, 그것만은 자아가 아닙니다. 자아가 의욕하는 자아가 되려면 스스로를 의욕하는 자로 만들어야 하며, 자신의 모든 활동에서도 그러합니다. 자아의 «무엇(Was)»은 자신의 고유한 산물입니다. 비유적으로 말하자면, 자아는 자기 자신에게 자신의 각인을 부여합니다. 피히테는 이 말에 매우 가까이 다가갔지만, 그는 자아의 아주 특정한 무엇, 특정한 본질을 제시할 수 있고 또 제시해야 한다고 여겼습니다. 그러나 이는 필요하지도 가능하지도 않으며, 여기서 하는 것처럼 그 '무엇'을 완전히 포기할 수 있고, 다만 자아의 그러한 '무엇'은 자아 자신에 의해 산출되어야 한다는 점만을 확정하면 됩니다.",
+      "de": "[ 13 ] Das hier gemeinte Ich ist wesentlich verschieden von dem empirischen oder psychologischen Ich. Dieses Letztere setzt das Erstere bereits voraus. Das psychologische Ich entsteht dadurch, dass ich alle meine Vorstellungen auf einen gemeinsamen Mittelpunkt beziehe, in dem sie sich durchkreuzen, und dieses Bezogensein der Vorstellungen auf einen gemeinsamen Mittelpunkt ist das psychologische Ich. Allein dem Bezogensein geht das Beziehen, der Tat das Tätigsein vorher und kann ohne dieses nicht stattfinden. Dieses psychologische Ich ist daher nicht mehr das ursprüngliche reine, sondern ein durch Reflexion entstandenes Ich, entstanden durch die Tätigkeit des reinen Ich. Das reine Ich ist weder, noch ist es irgendetwas im strengsten Sinne des Wortes. Sein ganzes ergreifbares Wesen ist gegeben durch sein Tätigsein, wir können nicht wissen, was es ist, sondern nur, was es tut. Wenn Fichte meinte, das reine Wesen des Ich sei das Setzen seiner selbst, so ist dieses sehr willkürlich gesagt, denn das Ich setzt nicht nur sich selbst, sondern es setzt auch noch anderes, wie Fichte selbst zugestehen müsste. In allen Fällen ist es aber immer tätig, sein ganzes Wesen besteht also in seiner Tätigkeit, was zum Ausdrucke gebracht werden kann in dem Satze: Das Ich ist tätig. Alles, was nicht tätig wäre wie das Ich, wäre kein Ich. Dass man vom Ich nicht mehr erkennen kann als dieses, geht aus Folgendem hervor. Was wir oben andeuteten, können wir hier deutlich aussprechen. Wenn das Ich erkennen will, so muss es ein Objekt in seine Tätigkeit des Erkennens aufnehmen; im obigen wird nun gefordert, dass es sich selbst als dieses Objekt aufnehme. Damit es sich erkennen kann, muss es um eine Stufe höhersteigen, um aber sich zu erkennen, müsste es um eine Stufe herabsteigen, was offenbar unmöglich ist. Nichts ist aber geeigneter, der für die ganze Sache wichtigsten Sache auf den Grund zu kommen, als gerade die obige Bemerkung. Es geht nämlich daraus mit vollständiger Klarheit hervor, dass das Ich nichts anderes ist, als zu was es sich selber macht. Da wir gesehen haben, dass das Ich nichts ist, was erfahren oder erkannt werden könnte, so kann es nur dasjenige sein, zu dem es sich selber macht. Ohne dass es sich zu etwas macht, ist das Ich gar nichts, es ist so gut wie nicht vorhanden. Es ist ein Fehler mancher philosophischer Systeme, dass sie dieses Wesen des Ich nicht gehörig klargelegt haben. Dass sie vielmehr das Ich als irgendetwas anderes hingestellt haben, denn als Ich, dass sie ferner annehmen, dass Ich sei noch etwas anderes, als zu was es sich selber macht; mag nun dieses andere sein, was es will, nur ist es kein Ich. Soll das Ich ein wollendes sein, so muss es sich zu einem wollenden machen und so mit aller seiner Tätigkeit. Sein «Was» ist sein eigenes Produkt. Man könnte bildlich sagen, das Ich gibt sich selbst sein Gepräge. Fichte kam dem Gesagten sehr nahe, allein er meinte, ein ganz bestimmtes Was, ein bestimmtes Wesen des Ich angeben zu können und zu müssen, was weder notwendig noch möglich ist, sondern man kann, wie es hier geschieht, auf dieses Was ganz verzichten, nur das muss man feststellen, dass ein solches Was des Ich durch das Ich selbst hervorgebracht werden muss.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 14 ] 피히테의 사상 전개를 제시하기 위해 다음과 같은 비유적 도식을 선택할 수 있습니다. \\(A\\)를 자아라 하면, 이것은 활동적이며 자기 자신을 \\( = A\\)로 정립합니다. 이것이 '무엇'이며, 그 행위는 \\(A = A\\)로 감각화됩니다. 즉 \\(A\\)의 본질은 바로 \\(A\\)를 정립함에 있다는 것입니다. 우리의 사상 전개는 다음과 같이 비유적으로 도식화할 수 있습니다.",
+      "de": "[ 14 ] Um Fichtes Gedankengang anzugeben, kann man folgende bildliche Darstellung wählen: Es sei \\(A\\) das Ich, dieses ist tätig und setzt sich selbst\\( = A\\), dies ist das Was, und die Handlung ist versinnlicht durch \\(A = A\\); es sollte das Wesen des \\(A\\) eben im Setzen von \\(A\\) bestehen. Unseren Gedankengang kann man folgendermaßen bildlich darstellen:",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 15 ] 자아를 \\(A\\)로 나타냅시다. 자아는 \\(\\alpha\\), \\(\\beta\\), \\(\\gamma\\), ...의 방식들로 활동하며, 그로써 언제나 아주 특정한 성격 \\(a\\), \\(b\\), \\(c\\), ...을 얻게 되고, 이것이 전체 성격 A를 이룹니다. 이제 우리는 다음과 같이 주장합니다. \\(A\\)뿐만 아니라 \\(a\\), \\(b\\), \\(c\\) 등등이 실제로 자아에게 의미를 가지려면, \\(a\\), \\(b\\), \\(c\\) ..., \\(A\\)가 무엇인지는 전혀 결정하지 않은 채로, 자아 자신이 스스로를 \\(a\\), \\(b\\), \\(c\\), ... 나아가 A로 만들어야 합니다.",
+      "de": "[ 15 ] Das Ich sei dargestellt durch \\(A\\), es ist tätig in den Weisen \\(\\alpha\\), \\(\\beta\\), \\(\\gamma\\), ... und bekommt dadurch immer einen ganz bestimmten Charakter \\(a\\), \\(b\\), \\(c\\), ...; was den Gesamtcharakter A gibt. Wir behaupten nun; soll \\(A\\) sowie auch \\(a\\), \\(b\\), \\(c\\) usw. wirklich für das Ich eine Bedeutung haben, so muss sich das Ich selbst zu \\(a\\), \\(b\\), \\(c\\), ... respektive A machen, ganz unentschieden, was \\(a\\), \\(b\\), \\(c\\) ..., \\(A\\) sei.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "IX.",
+      "de": "IX.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 16 ] 철학적 숙고를 일상적 숙고와 엄격히 구별하지 않으면 여기서 매우 쉽게 혼동이 일어날 수 있습니다. 철학자는 자신과 비철학자가 모두 행하는 바를 단지 의식하려 할 뿐이며, 이는 마치 자연과학자가 자신과 비자연과학자가 모두 지각하는 바를 단지 설명하고자 하는 것과 같습니다. 철학자가 비철학자와 다른 일을 하는 것이 아니라, 철학자는 두 사람이 모두 행하는 바에 대한 의식을 갖는 반면, 후자는 그것을 갖지 못할 뿐입니다. 그러나 자연과학자와 철학자 사이에는 아주 본질적인 차이가 있습니다. 즉, 전자는 자신의 대상들을 오직 간접적으로만—나중에 우리에게 완전히 명백해지겠지만, 그것들을 자신의 활동 속으로 받아들임으로써—장악할 수 있는 반면, 철학자는 자기 자신이 행하는 바를 주장할 수 있는 위치에 있습니다. 그리고 그의 인식들은 만들어진 것, 즉 자아에 의해 만들어진 것 외에는 아무것도 아니며, 그의 자아는 동시에 그것들을 만들어 내는 바로 그 자아이고 이제 그것들을 만들어 낸다는 사실을 의식할 뿐이므로, 그는 자신이 말하는 바가 그렇게 되어야만 한다고 주장할 수 있습니다. 왜냐하면 그가 바로 그것을 그렇게 만드는 자이기 때문입니다. 반면에 자연과학자는 자신이 주장하는 바가 자신에게 그렇게 나타난다고, 즉 자신의 활동 속으로 그렇게 받아들여졌다고만 말할 수 있습니다. 철학자가 비판적이면서 동시에 독단적일 수 있는 까닭이 바로 여기에 있습니다. 비판적 방법이란 어떤 것을 인식하는 것이 어떻게 가능한지를 규정하는 방법을 뜻하며, 독단적 방법이란 스스로 주장을 세우는 방법을 뜻합니다. 우리가 이것을 파악하자마자, 비판주의로서의 지식학은 즉시 불가능한 것으로 보입니다. 왜냐하면 인식들이 어떻게 가능한지를 말하기 위해서는 스스로 독단적인 주장들을 세워야 하기 때문입니다. 그런데 이 주장들은 그 탐구에 앞서서는 안 되지만, 그것들 없이는 그 탐구가 불가능합니다. 독단적 철학이 주장해서는 안 되는 것—어쩌면 그런 것들을 주장하는 것 자체가 완전히 불가능할지도 모르므로—을 주장함으로써 좌초하듯이, 비판적 철학은 스스로 독단적이어야 한다는 점에서 좌초합니다. 그러므로 순수한 비판적 철학은 순수한 독단적 철학만큼이나 불가능합니다.",
+      "de": "[ 16 ] Es kann hier sehr leicht eine Verwechslung stattfinden, wenn man das philosophische Nachdenken nicht streng vom gemeinen unterscheidet. Der Philosoph sucht nur dessen sich bewusst zu werden, was sowohl er, wie der Nicht-Philosoph tut, sowie ja auch der Naturforscher nur das erklären will, was er und auch der Nicht-Naturforscher wahrnehmen. Nicht etwas anderes tut der Philosoph als der Nicht-Philosoph, sondern er hat nur Bewusstsein von dem, was beide tun, während dies der Letztere nicht hat. Aber es ist doch ein ganz wesentlicher Unterschied zwischen dem Naturforscher und dem Philosophen. Während nämlich der Erstere sich seiner Gegenstände nur mittelbar bemächtigen kann, nämlich, wie uns später vollständig klar werden wird, durch Aufnahme derselben in seine Tätigkeit, ist der Philosoph in der Lage, das zu behaupten, was er selber auch tut, und da seine Erkenntnisse nichts anderes sind als gemachte, d[as] ilst] vom Ich gemachte, sein Ich zugleich dasjenige ist, welches dieselben macht und nun sich nur bewusst wird, dass es dieselben macht, so kann er behaupten, dass das, was er sagt, so sein müsse, weil er derjenige ist, der es so macht, während der Naturforscher doch nur sagen kann, das, was er behauptet, erscheint ihm so, ist so in seine Tätigkeit aufgenommen. Daher kommt es, dass der Philosoph kritisch und dogmatisch zugleich sein kann. Man hat unter einem kritischen Verfahren dasjenige zu verstehen, welches bestimmt, wie etwas zu erkennen möglich ist. Unter einem dogmatischen Verfahren dasjenige, welches selbst Behauptungen aufstellt. Sowie wir das begriffen haben, erscheint uns Wissenschaftslehre als Kritizismus sofort als eine Unmöglichkeit. Denn um zu sagen, wie Erkenntnisse möglich seien, muss man selbst dogmatische Behauptungen aufstellen. Nun dürfen diese aber jener Untersuchung nicht vorangehen, doch ist sie aber ohne dieselben unmöglich. Wie die dogmatische Philosophie daran scheitert, dass man etwas behauptet, was man nicht behaupten darf, weil es vielleicht ganz unmöglich ist, dergleichen Sachen zu behaupten, scheitert kritische Philosophie daran, dass sie selbst dogmatisch sein muss. Eine reine kritische Philosophie ist daher eben so unmöglich wie eine reine dogmatische.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "X.",
+      "de": "X.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 17 ] 그러므로 철학이 비판적일 수도 없고 독단적일 수도 없다면, 위에서 이미 완전히 모순적인 것으로 증명된 회의주의에 빠지지 않으려 할 때 남는 것은 오직 하나뿐입니다. 곧 비판적이면서 동시에 독단적인 철학이며, 바로",
+      "de": "[ 17 ] Wenn also Philosophie weder kritisch noch dogmatisch sein kann, so ist nur noch eines möglich, wenn man nämlich nicht in den schon oben als völlig widersinnig nachgewiesenen Skeptizismus verfallen will: eine Philosophie, die kritisch und dogmatisch zugleich ist, und so ist es",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 18 ] 지식학이 실제로 그러합니다. 이것이 어떻게 가능한지 탐구해 봅시다. 지식학은 자아가 자기 스스로를 만들어 내는 바의 것 외에는 아무것도 아니라고 주장함으로써 독단적입니다. 즉, 사실상 자아가 독단적인 것입니다. 그리고 자아가 바로 그것일 뿐이며 자기 스스로를 만들어 내는 바의 것 외에는 다른 아무것도 될 수 없다고 주장함으로써 비판적입니다. 지식학은 자기 자신을 자신이 될 수 있는 바로 그것으로 만들어 내는 하나의 원리를 장악함으로써 비판적이면서 동시에 독단적이며, 가능한 유일한 중도(中道)입니다. 따라서 참된 철학은 지식학, 곧 비판적·독단적 철학입니다.",
+      "de": "[ 18 ] mit der Wissenschaftslehre wirklich; wir wollen untersuchen, wie dies sein kann. Indem die Wissenschaftslehre behauptet, das Ich ist nichts anderes, als zu was es sich selber macht, ist sie dogmatisch, d.i., eigentlich das Ich ist dogmatisch; indem sie behauptet, dass es eben nur das ist und nichts anderes sein kann als das, wozu es sich selber macht, ist sie kritisch. Sie ist, indem sie sich eines Prinzipes bemächtigt, welches sich selbst zu dem macht, was es sein kann, kritisch und dogmatisch zugleich, sie ist der einzige Mittelweg, der möglich ist. Die wahre Philosophie ist somit die Wissenschaftslehre, d.i. die kritisch dogmatische Philosophie.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "heading",
+      "ko": "제2장",
+      "de": "II. Kapitel.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "XI. «비자아(Nicht-Ich)»에 관한 가르침. —",
+      "de": "XI. Die Lehre vom «Nicht-Ich». —",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 19 ] 지금까지 우리는 자아에 속하는 것으로 간주하고자 하는 모든 것을 자아의 활동으로 지칭해야 함을 보았습니다. 그러나 활동 그 자체는 완전히 텅 비고 내용이 없으며, 먼저 어떤 특정한 무언가를 자기 안에 받아들여야 합니다. 자아의 순수한 성격은 활동의 성격이겠지만, 이것은 오직 개별 활동들 속에서만 드러납니다. 물론 아무것도 하지 않는 행위, «순수 행위», «단순한 능력», «죽은 힘», 행위 밖의 행위, 행위 없는 행위라면 비난을 면치 못하겠지만, 경험적 활동들 속에 나타나며 자아로부터 나오는 활동함에는 결코 이러한 비난이 해당하지 않습니다. 그런데 자아의 활동이 드러나자마자, 곧바로 어떤 낯선 요소, 곧 자아에 완전히 낯설고 대립하는 요소가 자아 속으로 들어오는 것처럼 보입니다. 이제 물음이 제기됩니다. 어떻게 그러한 낯선 요소가 자아 속으로 들어올 수 있습니까? 이것은 완전히 이해할 수 없는 일이며 우리의 앞선 논의들과 정면으로 대립하는 것처럼 보입니다. 왜냐하면 어떤 낯선 것이 들어온다면, 자아는 더 이상 자기 자신을 통해 존재하는 바의 것이 아니라 다른 것을 통해 존재하는 것이 되기 때문입니다. 우리는 이 관계를 좁은 의미의 표상 작용에서 한번 분명히 해 보고자 합니다. 모든 표상 작용에는 이중적인 것, 즉 인식하는 주체와 인식되어야 할 대상이 속합니다. 첫째는 활동적인 것이고 둘째는 수동적인 것입니다. 하나가 표상함으로써 다른 하나가 표상됩니다. 어떤 대상이 표상된다는 것은 주체의 일이고, 어떤 대상이 표상된다는 것은 대상의 일입니다. 내가 표상하는 자이고 내가 장미를 표상한다면, 장미의 표상은 나의 산물인 반면, 장미의 표상은 장미의 산물입니다.",
+      "de": "[ 19 ] Wir sahen bis nun, dass wir alles, was wir als zum Ich gehörig ansehen wollen, als dessen Tätigkeit zu bezeichnen haben. Aber die Tätigkeit als solche ist ganz leer und inhaltslos, sie muss erst ein bestimmtes Etwas in sich aufnehmen. Der reine Charakter des Ich wäre der der Tätigkeit, allein dieser tritt nur in einzelnen Tätigkeiten zutage. Allerdings wäre ein Tun, das nichts täte, «reiner Akt», «bloßes Vermögen», «tote Kraft», ein Tun außer dem Tun, tatenlose Tat; keineswegs trifft dieser Tadel auch das in den empirischen Tätigkeiten erscheinende, vom Ich ausgehende Tätigsein. Sowie aber die Tätigkeit des Ich zutage tritt, scheint alsogleich ein fremdes Element, ein Element, welches dem Ich vollständig fremd und entgegengesetzt ist, in dasselbe einzutreten. Es fragt sich nun: wie kann ein solches fremdes Element in das Ich eintreten? Es erscheint dies völlig unbegreiflich und unseren obigen Erörterungen ganz entgegengesetzt. Denn tritt etwas Fremdes ein, so ist das Ich nicht mehr durch sich selbst, was es ist, sondern durch ein anderes. Wir wollen uns dieses Verhältnis einmal beim Vorstellen im engeren Sinne klarmachen. Zu jedem Vorstellen gehört ein Doppeltes, ein erkennendes Subjekt und ein zu erkennendes Objekt. Das erste ist das tätige, das zweite das leidende. Indem das eine vorstellt, wird das andere vorgestellt. Dass ein Objekt vorgestellt wird, ist Sache des Subjektes, dass ein Objekt vorgestellt wird, ist Sache des Objektes. Bin ich der Vorstellende und stelle ich eine Rose vor, so ist die Vorstellung der Rose mein Erzeugnis, die Vorstellung der Rose dagegen das Erzeugnis der Rose.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 20 ] 또 다른 예를 하나 들어 봅시다. 내가 «나는 느낀다»고 말할 때 나는 활동적이지만, 나는 어떤 특정한 것을 느껴야 하며 나의 감정의 대상을 가져야 합니다. 이 대상은 결코 단순한 «자아»를 통해 나에게 주어질 수 없습니다. 여기서 어디서나 다시 물음이 생겨납니다. 어떻게 완전히 이질적인 무언가가 자아의 활동 속으로 들어올 수 있는가?",
+      "de": "[ 20 ] Wir wollen noch ein anderes Beispiel wählen. Indem ich sage: ich fühle, bin ich tätig, aber ich muss etwas Bestimmtes fühlen, ich muss ein Objekt meines Gefühles haben. Dieses Objekt kann mir niemals durch das bloße «Ich» gegeben sein. Es entsteht hier überall wieder die Frage: Wie kann etwas ganz Fremdartiges in die Tätigkeit des Ich eintreten.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 21 ] 여기서 어떻게 해결할지는 오직 자아 자신만이 결정할 수 있으며, 그렇다면 자아의 관여 없이 어떤 낯선 요소가 자아 속으로 들어온다는 것은 불가능함이 즉시 명백해집니다. 따라서 그것은 자아를 통해 들어와야 하며, 자아가 자기 스스로를 만들어 내는 바의 것으로 남아 있을 수 있도록 자아에 의해 자신의 가장 고유한 본질로 변환되어야 합니다. 이것이 규정함(Bestimmen) 속에서 일어납니다. 이제 규정(Bestimmung) 속에는 서로 완전히 대립하는 이 두 요소가 결합되어 있습니다. 여기서 정확히 구별되어야 할 것은 1. 규정하는 행위, 2. 규정하는 항(項)들입니다. 규정하는 항은 매번 둘인데, 곧 «자아»와 «비자아»입니다. 활동적인 것은 언제나 자아입니다. 우리는 여기서 무엇보다 두 가지를 구별해야 합니다. 이것은 도식을 통해 가장 잘 분명해질 것입니다.",
+      "de": "[ 21 ] Hier kann nur das Ich selbst entscheiden, wie abzuhelfen ist, und da ist es denn alsogleich klar, dass es unmöglich ist, dass ohne Zutun des Ich ein fremdes Element in dasselbe eintrete. Es muss also durch das Ich eintreten, es muss umgewandelt werden von dem Ich zu seinem eigensten Wesen, damit das Ich bleiben könne, zu was es sich selbst macht. Dies geschieht in dem Bestimmen. In der Bestimmung sind nun diese zwei einander ganz entgegengesetzten Elemente vereinigt. Hier muss nun genau unterschieden werden: 1. Die Handlung des Bestimmens, 2. Die bestimmenden Glieder. Der bestimmenden Glieder sind jedesmal zwei: ein «Ich» und ein «Nicht-Ich». Das, welches tätig ist, ist immer das Ich. Wir müssen hier vor allem zweierlei unterscheiden. Dies wird wohl am besten durch ein Schema deutlich gemacht.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 22 ] 규정하는 것을 활동적인 규정자로서의 자아라고 가정합시다. 받아들여진 낯선 대상을 A라 하면, 이 A는 곧 하나의 비자아이며, 규정을 통해 생겨났습니다. 즉, 그것이 자아의 활동을 통해, 그리고 자신의 전체 범위 A에 걸쳐 생겨나고 규정된 한에서는 자아 측의 규정을 통해 생겨났으며, 그것이 자아의 활동을 통해 바로 A가 된 한에서는 자아가 아닌 다른 것 측의—자아를 도외시한—규정을 통해 생겨났습니다. 용어를 정하기 위해 우리는 첫 번째 종류의 규정을 활동적 규정, 두 번째 종류를 수동적 규정이라 부르고자 합니다. 실제로 이 두 종류의 규정은 본질적으로 서로 다르며 혼동되어서는 안 됩니다.",
+      "de": "[ 22 ] Nehmen wir an, das Bestimmende sei das Ich, als tätiges Bestimmendes. Das aufgenommene fremde Objekt sei A; das A ist also ein Nicht-Ich, es ist entstanden durch Bestimmung, und zwar durch Bestimmung seitens des Ich, insoferne es durch die Tätigkeit desselben, und zwar in seiner ganzen Ausdehnung A entstanden, das ist bestimmt ist, durch Bestimmung seitens eines anderen als das Ich und abgesehen vom Ich, insoferne es durch die Tätigkeit des Ich gerade A geworden ist. Wir wollen, um Worte zu haben, die erste Art der Bestimmung die tätige, die zweite die leidende nennen. In der Tat sind beide Arten der Bestimmung wesentlich voneinander verschieden und dürfen nicht miteinander verwechselt werden.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 23 ] 위에서 자아가 그를 통해 자신을 규정해야 하는 다른 어떤 것에 대해 이야기했는데, 이것은 아직 더 논의가 필요합니다.",
+      "de": "[ 23 ] Es wurde oben von einem andern gesprochen, durch welches das Ich sich solle bestimmen, und das bedarf noch einer Erörterung.",
+      "en": ""
+    }
+  ]
+}

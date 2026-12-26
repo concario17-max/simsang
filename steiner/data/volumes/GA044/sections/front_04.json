@@ -1,0 +1,39 @@
+{
+  "ga": "GA044",
+  "section_id": "front_04",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "4. 제3장면의 정신의 목소리",
+    "de": "Portal_0103",
+    "en": "Portal_0103"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "4. 제3장면의 정신의 목소리",
+      "de": "4. Geistesstimme im dritten Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "극에 수록되지 않은 장면",
+      "de": "Nicht in das Drama aufgenommenes Bild",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[정신의 목소리]\n그의 생각들이 태초의 세계 바닥으로 내려가네.\n그가 그림자로 사유했던 것,\n그가 환영으로 체험했던 것이\n형상의 세계로부터 떠올라 사라지네.\n그 충만함으로부터 인간들은 사유하며 그림자를 꿈꾸고,\n그 충만함으로부터 인간들은 보며 환영을 살아가네.",
+      "de": "[Geistesstimme] Es steigen seine Gedanken In Urweltgründe. Was als Schatten er gedacht, Was als Schemen er erlebt, Entschwebt der Gestaltenwelt, Von deren Fülle Menschen denkend Schatten träumen, Von deren Fülle Menschen sehend Schemen leben.",
+      "en": ""
+    }
+  ]
+}

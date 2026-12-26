@@ -1,0 +1,326 @@
+{
+  "ga": "GA044",
+  "section_id": "front_22",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "22. 신전. 단편. 제11장",
+    "de": "Portal_0214",
+    "en": "Portal_0214"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "22. 신전. 단편. 제11장",
+      "de": "22. Tempel. Fragment. Elftes Bild",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "신전",
+      "de": "Tempel",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "베네딕투스: 오 지혜의 빛이여, 나의 본질인 그대여, 한 인간의 길을 비추라. 깨어난 자 요하네스가 나와 맺어졌노라. 나는 그를 정신세계의 문까지 인도해야만 했노라. 그 문이 그에게 열렸느니라. 입문을 통해 그에게 정신 체험이, 운명의 힘을 통해 자기인식이 주어졌노라.",
+      "de": "BENEDICTUS: O Licht der Weisheit, Du meine Wesenheit, Erleuchte einen Menschenpfad. Johannes, der Erweckte, Er hat sich mir verbunden. Ich mußte ihn geleiten Bis an das Tor der Geisteswelt. Es hat sich ihm geöffnet. Ihm ward durch Weihe Geisterfahrung Und Selbsterkenntnis durch die Schicksalsmacht.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "신전",
+      "de": "Tempel",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "베네딕투스: 지혜의 빛이여, 나를 지탱하는 그대여, 한 인간의 길을 비추라.",
+      "de": "BENEDICTUS: Du Licht der Weisheit, Du mich Erhaltendes, Erleuchte einen Menschenpfad.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "테오도시우스: 빛의 정신이여, 나를 데워 주는 그대여, 한 인간의 영혼을 소생시키라.",
+      "de": "THEODOSIUS: Du Geist des Lichtes, Du mich Erwarmender, Belebe eine Menschenseele.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "로만: 정신의 힘이여, 나를 움직이는 그대여, 한 인간의 정신을 관통하라.",
+      "de": "ROMANUS: Du Kraft des Geistes, Du mich Bewegende, Durchdringe einen Menschengeist.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "레타르두스: 힘들의 의미여, 나를 이끄는 그대여, 한 인간의 형상을 보존하라.",
+      "de": "RETARDUS: Du Sinn der Kräfte, Du mich Geleitender, Erhalte eine Menschenform.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "베네딕투스: 지혜는 어디에 사는가?",
+      "de": "BENEDICTUS: Wo lebt die Weisheit?",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "요하네스: 당신 안에 있습니다.",
+      "de": "JOHANNES: In dir.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "베네딕투스: 나는 어디에 사는가?",
+      "de": "BENEDICTUS: Wo lebe ich?",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "마리아: (요하네스를 가리키며) 그의 사유 안에 있습니다.",
+      "de": "MARIA: (auf Johannes weisend) In seinem Denken.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "테오도시우스: 정신의 빛은 어떻게 빛나는가?",
+      "de": "THEODOSIUS: Wie leuchtet Geisteslicht?",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "요하네스: 당신의 사랑에 빛납니다.",
+      "de": "JOHANNES: Es leuchtet deiner Liebe.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "테오도시우스: 나는 내 사랑의 빛을 어디에 지펴야 하는가?",
+      "de": "THEODOSIUS: Wo soll ich meiner Liebe Licht entzünden?",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "마리아: (요하네스를 가리키며) 그의 느낌 안에 지피십시오.",
+      "de": "MARIA: (auf Johannes zeigend) In seinem Fühlen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "로만: 정신의 힘은 무엇을 통해 일깨우는가?",
+      "de": "ROMANUS: Wodurch erregt die Kraft des Geistes?",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "요하네스: 당신을 강해지게 합니다.",
+      "de": "JOHANNES: Sie läßt dich erstarken.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "로만: 나는 그 강인함을 어디로 보내야 하는가?",
+      "de": "ROMANUS: Wohin entsende ich die Stärke?",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "마리아: (요하네스를 가리키며) 그의 의지 안으로 보내십시오.",
+      "de": "MARIA: (auf Johannes weisend) In seinen Willen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "레타르두스: 나는 얼마나 오래 작용하는가?",
+      "de": "RETARDUS: Wie lange wirke ich?",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "요하네스: 인간이 자기인식을 기다려야 하는 동안입니다.",
+      "de": "JOHANNES: So lang der Mensch Auf Selbsterkenntnis warten muß.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "레타르두스: 그것은 얼마나 오래 계속되는가?",
+      "de": "RETARDUS: Wie lange dauert das?",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "마리아: 인간이 당신 형제들의 본질을 인식하는 순간, 그것은 끝납니다.",
+      "de": "MARIA: Es ist beendet, Sobald der Mensch Erkennt das Wesen deiner Brüder.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "베네딕투스: 인간은 나를 어떻게 찾는가?",
+      "de": "BENEDICTUS: Wie findet mich der Mensch?",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "요하네스: 그는 당신을 자기 지혜의 이상으로 알게 되며, 그 이상을 살아냅니다.",
+      "de": "JOHANNES: Er lernt dich kennen Als Ideal seiner Weisheit Und lebt das Ideal.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "테오도시우스: 나는 인간을 위해 무엇을 할 수 있는가?",
+      "de": "THEODOSIUS: Was kann ich für den Menschen tun?",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "요하네스: 당신은 그의 곁에 서서 그에게 사랑을 주고, 그가 사랑을 돌려줄 때까지 기다립니다.",
+      "de": "JOHANNES: Du stellst dich ihm zur Seite Und gibst ihm Liebe Und wartest, bis er Liebe wiedergibt.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "로만: 나는 인간 안에서 어떻게 작용해야 하는가?",
+      "de": "ROMANUS: Wie soll ich in dem Menschen wirken?",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "요하네스: 당신은 베네딕투스가 다스리게 두고 의지에 힘을 줍니다. 그러나 당신 스스로는 의욕하지 말아야 합니다...",
+      "de": "JOHANNES: Du läßt Benedictus walten Und gibst dem Wollen Kraft; Doch sollst du selbst nicht wollen...",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "신전",
+      "de": "Tempel",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "베네딕투스: 그대들의 모임 안에, 카르마가 세계 생성 속에서 자아내는 실들로 이루어진 매듭이 형성되었노라. 그대들이 알면서 그 실들에게 질서를 부여할 때, 그 매듭은 풀리리라. 그리고 앎을 얻기 위해 그대들은 신전에 들어섰노라. 누구도 혼자서는 참되게 길을 찾을 수 없기에, 우리는 그대들을 하나로 모아야만 했노라. 요하네스와 마리아는 자신들과 함께 이 궤도를 걸어갈 준비가 된 존재들을 찾아야만 했노라. 그대들은 신전 안의 형제들인 우리를 찾았노라. 우리는 우리의 존재를 그대들의 영혼 속에 넣어 두노니, 우리가 신전 안에서 작용하는 것처럼 그대들의 가장 높은 힘들이 그대들의 내면에서 작용하리라. 지혜의 빛을 작용하게 할 임무를 맡은 나는 나의 빛줄기 하나를 희생하여 그대들의 영혼 속으로 이끌겠노라. 그리하여 내가 이 신전에서 다스리듯, 그대들의 내면에서 나 자신의 본질이 다스리게 되리라.",
+      "de": "BENEDICTUS:\tGeformt hat sich in eurem Kreise Ein Knoten aus den Fäden, Die Karma spinnt im Weltenwerden. Er wird sich lösen, Wenn wissend ihr Den Fäden ihre Ordnung weist. Und Wissen euch zu holen, Betratet ihr den Tempel. Wir mußten euch vereinen, Weil keiner für sich allein Den Weg in Wahrheit finden kann. Johannes und Maria mußten finden Die Wesen, die bereit Mit ihnen sind, die Bahn zu wandeln. Ihr habt gefunden uns, Die Brüder in dem Tempel. Wir legen unser Sein in eure Seelen, Und wie wir wirken in dem Tempel, So werden eure höchsten Kräfte In eurem Innern wirken. Ich, dem obliegt zu wirken Weisheitslicht, Will opfern einen meiner Strahlen Und ihn in eure Seelen lenken. Und so wird in eurem Innern Mein eignes Wesen walten, Wie ich in diesem Tempel walte.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "테오도시우스: 그대들은 나의 아우 베네딕투스로부터 지혜의 빛을 받았노라. 그는 감각의 영역에서 그것을 그대들에게 가르쳤고, 태양 신전에서 그것을 그대들에게 부여했노라. 그대들이 그의 가르침을 따랐기에, 그는 가르침의 원천을 그대들에게 건네줄 수 있었노라. 내가 줄 수 있는 것은 더 오래된 기원을 지니고 있노라. 베네딕투스가 이미 도달한 것이 내게는 아직 허락되지 않았다는 점에서 그대들은 그것을 알 수 있으리라. 그는 인간으로서 감각의 나라에 거할 수 있고, 인간들은 그를 인간으로 볼 수 있노라. 나는 미래에야 비로소 감각의 나라에서 인간의 형상을 지닐 수 있게 되리라. 그대들은 이 영역에서 나의 희미한 그림자 형상만을 보노라. 그들은 오직 느낌만으로 정신의 빛을 쟁취하려는 인간들이니라. 그들은 오직 하나의 영혼 은사만으로 인간 영혼의 높이에 이르려 하노라. 그들이 내가 지상의 영역으로 들어서는 것을 막고 있노라. 그러므로 나는 내 본질의 모상을 스스로 인간의 영혼들 속에 넣어 둘 수 없노라. 나는 오직 신전 안에서만 발견될 수 있노라. 나의 빛이 감각 세계로 떨어지자마자, 나의 이름은 취하되 내 본질의 내용은 취하지 않는 저 인간들을 통해 어둠이 그 빛에 섞여 드느니라. 베네딕투스가 누구인지는 그대들이 우리 신전에 들어오기 전에 이미 인식했노라. 테오도시우스는 비로소 여기서 그대들 앞에 나서노라. 나는 오직 다른 한 인간 존재가 자신의 운명으로 그대들과 맺어질 때에만, 내 본질의 빛줄기를 그대들의 영혼 속에 넣어 둘 수 있노라.",
+      "de": "THEODOSIUS: Ihr habt empfangen Weisheitslicht Von Benedictus, meinem Jüngern Bruder. Er hat es euch gelehrt im Sinnenreich, Er hat es euch erteilt im Sonnentempel, Ihr folgtet seinen Lehren, So durft' er euch der Lehren Quelle reichen. Was ich zu geben habe, Ist ältern Ursprungs. Ihr könnt es daran erkennen, Daß mir versagt noch ist, Was Benedictus schon geworden ist. Er kann als Mensch im Sinnenlande wohnen Und Menschen können ihn als Menschen sehn. Ich werde erst in Zukunft die Menschenform Im Sinnenlande tragen können. Ihr seht von mir in diesem Reich Nur schwache Schattenbilder. Es sind die Menschen, die nur fühlend Das Licht des Geistes sich erringen wollen. Sie wollen nur mit einer Seelengabe Der Menschenseele Höhe finden. Sie wehren mir den Eintritt ins Erdenreich. So kann ich meines Wesens Abbild Nicht selber in die Menschenseelen legen. Ich kann im Tempel nur mich finden lassen. Sobald mein Licht in Sinnenwelten fällt, Mischt Finsternis sich ihm bei durch jene Menschen, Die wohl den Namen von mir nehmen, Nicht aber meines Wesens Inhalt. Was Benedictus ist, ihr erkanntet es, Bevor ihr in unsern Tempel treten durftet. Es tritt Theodosius erst hier euch entgegen. Ich kann den Strahl von meinem Wesen In eure Seelen dann nur legen, Wenn euch ein andres Menschenwesen Mit seinem Schicksal sich verbindet.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "또 다른 마리아: 나의 더 높은 자매 마리아여, 그대에게는 정신의 빛이 빛나고 있소. 나는 기꺼이 나의 운명을 그대의 운명과 굳게 맺겠소.",
+      "de": "DIE ANDRE MARIA: Du, meine höhere Schwester, Maria, Es leuchtet dir das Geisteslicht. Mein Schicksal will ich freudig Mit deinem eng verbinden.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "마리아: 나의 희생 자매 마리아여, 나는 그대의 선물이 내 영혼 안에서 불꽃으로 살아 있음을 느낍니다. 나의 빛이 그대의 온기를 비추고, 그대의 온기가 나의 빛을 풍요롭게 할 때, 우리는 그렇게 세계의 과업을 섬기게 될 것입니다.",
+      "de": "MARIA: Maria, meine Opferschwester, Ich fühle deine Gabe Als Feuer in der eignen Seele leben. So werden wir dem Weltenwerke dienen, Wenn mein Licht erleuchtet deine Wärme, Wenn deine Wärme mir das Licht befruchtet.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "필리아: 그 선물은 나 역시 축복할 수 있으리니, 나는 그것을 자매에게 건네줄 수 있으리라.",
+      "de": "PHILIA: Es kann die Gabe auch mich beglücken; Ich werde sie der Schwester reichen können.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "아스트리드: 그 선물은 나에게도 주어졌으니, 나는 자매를 위해 그것을 예비할 수 있어야 하리라.",
+      "de": "ASTRID: Es ist die Gabe auch mir erteilt; Ich muß der Schwester sie bereiten können.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "루나: 그 선물은 또한 나의 것이 되리니, 나는 자매를 위해 그것을 지켜 낼 수 있으리라.",
+      "de": "LUNA: Es soll die Gabe auch die meine sein; Ich werde sie der Schwester wahren können.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "발데 부인: 내가 가진 것을 기꺼이 드리겠습니다. 신전에서 멀리 떨어진 이들에게도 그것은 그토록 소중했으니, 신전의 봉사자에게도 소중하기를 바랍니다.",
+      "de": "FRAU BALDE: Ich gebe freudig, was ich habe: Es war so manchem wert, Der fern dem Tempel ist, So sei es wert auch einem Tempeldiener.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "요하네스: 영혼의 깊은 밑바탕으로부터 빛을 퍼뜨리는 밝힘의 여인 펠리시아여, 나는 당신의 선물을 구하겠습니다. 그리하여 미지의 영역에 놓인 그 샘이 나의 밝은 앎으로 언제나 흘러들 수 있도록.",
+      "de": "JOHANNES: Felicia, du Erleuchterin, Die Licht verbreitet aus Seelenuntergründen, Ich werde deine Gabe suchen, Daß meinem hellen Wissen stets erfließen kann Der Quell, der in dem Unbekannten liegt.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "로만: 그대들은 지혜의 빛을 받았고, 사랑의 운명의 실들을 그대들의 영혼 속에 엮어 넣었노라. 그대들은 행위 속에서 빛을 비추고자 하며, 존재들에게 사랑을 쏟고자 하노라. 의지가 그것들을 불태워 주지 못한다면, 가장 높은 빛도 꺼져 버릴 것이며 모든 사랑도 사그라들고 말리라. 그러나 나 역시 오직 신전 안에서만 작용할 수 있노라. 내가 지상에서 인간의 형상을 얻기 위해서는, 신전을 찾는 이들에게 앞으로도 수많은 의지의 빛줄기를 나누어 주어야만 하노라. 나의 선물이 열매를 맺으려면, 세계 생성 속에서 아주 특별한 종류의 운명의 실들이 서로 얽혀야만 하느니라.",
+      "de": "ROMANUS: Ihr habt empfangen Weisheitslicht, Ihr habt der Liebe Schicksalsfäden In eure Seelen eingesponnen. Ihr wollet Licht in Taten leuchten lassen. Ihr wollet Liebe an die Wesen wenden. Es müßte höchstes Licht verlöschen, Es müßte alle Liebe sich verzehren, Wenn Wille sie nicht befeuern könnte. Doch kann auch ich nur im Tempel wirken. Ich werde noch so manchen Willensstrahl Den Tempelsuchern zu verleihen haben, Um mir die Menschenform auf Erden zu erwerben. Es müssen Schicksalsfäden ganz besondrer Art Im Weltenwerden sich verschlingen, Wenn meine Gabe Früchte tragen soll.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "펠릭스 발데: 당신의 아들이 자신의 창조주 앞에 나섭니다. 나는 나의 운명을 이 두 사람에게 묶겠습니다. 요하네스와 마리아여, 나는 의지에서 비롯된 앎을 내 안에 지니고 있었소. 그것이 그대들 곁에서 다시 의지로 변화될 수 있을 것이오.",
+      "de": "FELIX BALDE: Es tritt dein Sohn vor seinen Schöpfer. Ich will mein Schicksal an die beiden binden. Johannes und Maria, ich trug in mir Ein Wissen, das aus Willen stammt; Es kann bei euch sich wieder zu ihm wandeln.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "요하네스: 나의 의지 안에서 나는 당신에게 고유한 관조를 느낍니다. 그리고 당신에게 고귀하게 빛나는 것이 나의 본질 안에서 힘이 됩니다.",
+      "de": "JOHANNES: In meinem Willen fühle ich Das Schauen, das dir eigen ist. Und was dir edel leuchtet, Es wird zur Kraft in meinem Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "마리아: 나의 영혼 안에서 나는 평온을 체험할 수 있습니다, 그... — — — — — — — — —",
+      "de": "MARIA: In meiner Seele kann ich erleben Die Ruhe, die... — — — — — — — — —",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "ga": "GA044",
+  "section_id": "front_50",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "50. 제1장면과 제2장면을 위한 연속 초고, 산문",
+    "de": "Awaken_04",
+    "en": "Awaken_04"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "50. 제1장면과 제2장면을 위한 연속 초고, 산문",
+      "de": "50. Zusammenhängende Entwürfe zum ersten und zweiten Bild, Prosa",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "비서: X 지역의 고객들도 거래 관계를 중단했습니다.",
+      "de": "SEKRETÄR: Auch die Kunden in X haben die Geschäftsverbindung eingestellt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "사무국장: 그렇다면 벌써 다섯 번째 큰 고객이군요. 그리고 늘 똑같은 이유가 제시되는 모양입니다.",
+      "de": "BÜROCHEF: Das wäre also der fünfte große Kunde. Und stets scheinen dieselben Gründe angegeben zu werden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "비서: 납품 지연입니다. 사방에서 그렇게 편지가 옵니다. 제가 출장 중에 거래처 분들을 찾아뵈면, 한때 우리 회사에 그토록 두터웠던 신뢰가 사라졌다고들 말합니다. 예전에는 그토록 꼼꼼하고 정확하던 힐라리우스 고트게트로이가 공상가들과 몽상가들의 무리에 빠져들었다는 것입니다. 그 일이 이미 널리 소문이 났습니다.",
+      "de": "SEKRETÄR: Die Unpünktlichkeit der Lieferungen. So schreibt man von allen Seiten. Und wenn ich auf meinen Reisen die Geschäftsfreunde besuche, dann sprechen sie mir davon, daß ihr Vertrauen, das einst so groß zu unserem Haus war, geschwunden ist. Der einstmals so sorgfältige, pünktliche Hilarius Gottgetreu sei einem Einzug von Phantasten und Träumern verfallen. Es hat sich ja die Sache schon weithin herumgesprochen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "사무국장: 고객들 사이에서도 벌써 그 사람들이 들어온 사실을 알고 있단 말입니까?",
+      "de": "BÜROCHEF: So weiß man in der Kundschaft schon von dem Einzug dieser Leute?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "(힐라리우스 고트게트로이가 들어온다.)",
+      "de": "(Hilarius Gottgetreu tritt ein).",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "사무국장 (비서에게): 사장님과 잠시 단둘이 있게 자리를 비켜 주시겠습니까?",
+      "de": "BÜROCHEF (zum Sekretär): Darf ich Sie bitten, mich mit dem Chef ein wenig allein zu lassen?",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "(비서가 나간다.)",
+      "de": "(Der Sekretär geht hinaus).",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "사무국장: 제가 마음 깊이 아끼는 우리 사업에 대한 염려 때문에 오늘 진지한 면담을 청해야 할 의무를 느끼게 되었습니다.",
+      "de": "BÜROCHEF: Die Sorge um unser mir am Herzen liegendes Geschäft ist, welche mir heute die Pflicht zu ernster Unterredung auferlegt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "힐라리우스: 나의 충실한 조언자가 내게 하려는 말이 무엇입니까?",
+      "de": "HILARIUS: Was ist es, das mein treuer Ratgeber mir zu sagen hat?",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "사무국장: 이제 사태를 전체적으로 파악할 수 있게 되었습니다. 우리는 적지 않은 고객들로부터 더 이상 온전한 신뢰를 받지 못하고 있습니다. 사방에서 주문이 취소되고 있습니다. 사람들은 납품이 제때 이루어지지 않는다고 불평합니다.",
+      "de": "BÜROCHEF: Es ist mir nun möglich, die Ereignisse zu überschauen. Wir genießen nicht mehr das volle Vertrauen einer Anzahl unsrer Kunden. Von vielen Seiten wird abbestellt. Die Leute klagen über Unpünktlichkeit der Lieferungen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "힐라리우스: 그것은 이미 예견한 바입니다. 그리고 그것이 나를 흔들지는 못합니다. 내가 이미 당신에게 나의 새로운 계획들에 대해 말하지 않았습니까. 내가 염두에 둔 바가 실현되려면, 사업은 완전히 새로운 토대 위에 세워져야 합니다. 우리는 생산 방식 전체를 바꿀 것입니다.",
+      "de": "HILARIUS: Das habe ich vorausgesehen. Und es beirrt mich nicht weiter. Ich habe Ihnen ja bereits von meinen neuen Plänen gesprochen. Soll sich verwirklichen, was ich im Sinne habe, so muß das Geschäft auf ganz neuer Grundlage auferbaut wer-den. Wir werden die ganze Art der Erzeugung ändern.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "사무국장: 그러려면 결실 있는 아이디어가 필요합니다. 우리는 지금까지 선대께서 닦아 놓으신 기반 위에서 일해 왔습니다. 짧은 시간 안에 대담한 전환을 이룰 가능성이 도대체 어디서 나온단 말입니까?",
+      "de": "BÜROCHEF: Dazu bedarf es fruchtbarer Ideen. Wir arbeiten bisher mit einer Lage, die noch von Ihren Vätern geschaffen worden ist. Woher soll die Möglichkeit eines kühnen Umschwunges in kurzer Zeit kommen?",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "힐라리우스: 내 사업은 슈트라더의 구상을 통해 새로운 토대 위에 놓일 것입니다. 그로 인해 낡은 조건들은 모두 자연히 무너져 내릴 것입니다. 그러나 바로 이 시대가 새로운 활동을 요구하고 있습니다. 그리고 나는 그 시대의 도구가 되고자 합니다.",
+      "de": "HILARIUS: Es wird mein Geschäft durch die Ideen Straders auf eine neue Grundlage gestellt. Alle alten Bedingungen werden dadurch naturgemäß abbröckeln. Doch erfordert eben die Zeit neue Wirksamkeiten. Und ich will ihr Werkzeug werden.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "사무국장: 그러니까 슈트라더의 머리에서 이 새로운 것이 나온다는 말씀이군요. 존경하는 사장님, 저는 제가 이상주의의 적이 아님을 여러 번 보여 드렸습니다. 그러나 이상주의는 그것이 속한 자리에 놓여야 합니다. 예술과 시의 영역에 말입니다. 사업의 세계에 그것은 몰락을 가져올 뿐입니다.",
+      "de": "BÜROCHEF: Also aus Straders Kopf soll dies Neue entspringen. Verehrter Chef, ich habe Ihnen oft gezeigt, daß ich kein Feind des Idealismus bin. Doch muß er dahin gestellt werden, wohin er gehört. In die Kunst, in die Dichtung. Dem Geschäftsleben bringt er den Untergang.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "힐라리우스: 그러나 참된 정신적 체험에 근거한 새로운 이상주의의 고유한 특징은, 그것이 실제 삶 속에 결실 있게 개입한다는 데 있습니다.",
+      "de": "HILARIUS: Das aber wird eben dem neuen Idealismus eigen sein, der auf den wirklichen Geisterlebnissen beruht, daß er in das praktische Leben fruchtbar eingreifen wird.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "사무국장: 슈트라더는 자신의 구상이 결실이 없다는 것을 이미 충분히 보여 주지 않았습니까. 그는 사회 생활 전체를 변혁할 발명품을 만들었다고 했습니다. 세상을 뒤바꿀 자신의 기계 장치의 모형까지는 도달했지요. 거기서 그는 멈춰 설 수밖에 없었습니다. 그리고 그 일은 그 이상 나아가지 못할 것입니다. 그는 가능성을 생각해 낼 수는 있어도, 현실에까지는 결코 이르지 못할 것입니다. 한 세기쯤 뒤에는 그의 발명이 세상을 행복하게 해 줄지도 모릅니다. 그러나 존경하는 사장님께서 오늘 당장 그의 생각을 받아들이신다면, 고트게트로이 상사는 머지않아 몰락의 운명을 맞게 될 것입니다.",
+      "de": "BÜROCHEF: Genügend hat doch bereits Strader die Unfruchtbarkeit seiner Ideen gezeigt. Er hat doch eine Erfindung gemacht, welche das ganze soziale Leben umgestalten sollte. Bis zu den Modellen seiner weltumwälzenden Mechanismen ist er gelangt. Dabei mußte er stehen bleiben. Und darüber wird die Sache auch nicht hinausgelangen. Er kann Möglichkeiten ausdenken; bis zu Wirklichkeiten wird er nie gelangen. In einem Jahrhundert mögen seine Erfindungen vielleicht die Welt beglük-ken; wenn heute schon mein verehrter Chef auf seine Gedanken eingehen wird, dann wird die Firma Gottgetreu in kurzer Zeit dem Untergang geweiht sein.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "힐라리우스: 물론 그가 자신의 힘 분배 장치로 의도했던 바는 현재로서는 아직 결실을 맺지 못했습니다. 그것을 실현하기 위해서는 아직 시간의 품속에 잠들어 있는 부차적인 발명들이 더 이루어져야 합니다.",
+      "de": "HILARIUS: Gewiß, was er mit seinem Kräfteverteilungsme-chanismus gewollt, ist gegenwärtig noch nicht fruchtbar. Um das zu verwirklichen, müssen noch untergeordnete Erfindungen gemacht werden, die noch in der Zeiten Schoß ruhen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "사무국장: 그렇다면 그가 우리 회사에서 무엇을 하겠다는 것입니까? 제가 보기에는 사장님께서 그를 우리 공장의 핵심 책임자로 삼으시려는 것 같습니다!",
+      "de": "BÜROCHEF: Was soll er aber dann bei uns? Sie wollen ihn doch, wie mir scheint, zur leitenden Kraft unseres Werkes machen!",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "힐라리우스: 내가 그와 함께 큰 계획을 품고 있다는 것은 부인할 수 없습니다. 지금까지 그의 의지가 그의 능력을 훨씬 넘어섰던 것은 사실입니다. 그러나 바로 그렇기 때문에 그는 내 공장에 새로운 활력을 불어넣을 것입니다. 그는 기존의 생산 방식에 새로운 정신을 불어넣을 것입니다.",
+      "de": "HILARIUS: Nicht leugnen kann ich, daß ich große Pläne mit ihm habe. Sein Wollen ging gewiß bisher weit über sein Können hinaus. Aber gerade dadurch wird er meinem Werke einen neuen Schwung geben. Er wird in die bisherigen Erzeugnisweisen einen neuen Geist gießen.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "사무국장: 우리는 참으로 시대에 발맞추어 나아갔습니다. 기술의 모든 진보를 함께했습니다. 존경하는 사장님의 머릿속에 지금까지 오직 공상과 몽상 속에서만 살아온 한 무리의 사람들을 이곳으로 옮겨 놓아야 한다는 생각이 들지 않았더라면, 모든 것이 최선으로 흘러갔을 것입니다.",
+      "de": "BÜROCHEF: Wir sind doch wahrlich mit der Zeit vorangeschritten. Jeden Fortschritt der Technik haben wir mitgemacht. Und wenn in meines verehrten Chefs Gehirn nicht die Idee gefahren wäre, daß er eine Anzahl von Menschen hieher verpflanzen müsse, die bisher nur in Phantasien und Träumereien gelebt haben, so wäre alles auf das beste gegangen.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "힐라리우스: 당신에게는 물론 그렇겠지요, 존경하는 벗이여. 그러나 나에게는 기술에 발맞추는 것만으로는 충분하지 않습니다. 미래의 기술은 인간 창조의 어떤 오래된 토대들과 다시 이어져야 한다는 것이 나에게는 명백합니다. 인간이 자신의 기계 장치로 자연으로부터 아직 그리 멀어지지 않았던 그런 토대들 말입니다. 지금과 같은 의미의 모든 추가적인 진보는 삶 전체를 기계화할 위험을 안고 있습니다.",
+      "de": "HILARIUS: Für Sie gewiß, mein Verehrtester. Mir aber genügt nicht das Mitgehen mit der Technik. Mir leuchtet ein, daß die Technik der Zukunft wieder anknüpfen müsse an gewisse ältere Grundlagen des menschlichen Schaffens. An solche, da der Mensch mit seiner Mechanik sich noch nicht so weit von der Natur entfernt hatte, daß aller weitre Fortschritt im gegenwärtigen Sinn droht, das ganze Leben zu mechanisieren.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "사무국장: 그동안 나눈 다른 대화들을 통해 이것이 어디로 향하는지 압니다. 공장 전체를 슈트라더의 구상에 따라 개조하려는 것이지요. 그러나 그가 여기서 하려는 일은 그의 힘 분배 기계를 실현하는 것만큼이나 불가능할 것입니다. 옛것은 파괴되고, 새로운 것은 나오지 않을 것입니다. 무엇보다 이른바 이 새로운 생산 방식을 위한 새 고객층을 땅에서 솟아나게 할 수는 없을 것입니다.",
+      "de": "BÜROCHEF: Aus unsren sonstigen Gesprächen weiß ich, worauf dies hinausläuft. Das ganze Werk soll nach Straders Ideen umgestaltet werden. Doch was er hier will, wird ebenso unmöglich sein wie die Verwirklichung seiner Kraftverteilungsmaschine. Das Alte wird zerstört sein. Neues wird sich nicht ergeben. Am wenigsten wird sich für diese sogenannte neue Erzeugnisweise ein neuer Kundenkreis aus dem Boden stampfen lassen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "힐라리우스: 당신은 이 계획이 얼마나 포괄적인지 아직 잘 모르시는군요. 지금까지 일종의 원재료만 공급하던 공장에 예술 공방이 이어질 것이며, 그 책임자는 요하네스 토마시우스가 될 것입니다. 우리의 목재 제품들은 이 공방으로 옮겨져 그곳에서 예술적인 가구 등으로 가공될 것입니다.",
+      "de": "HILARIUS: Sie wissen wohl noch nicht, wie umfassend der Plan ist. An das Werk, das bisher nur eine Art Roherzeugnisse lieferte, wird sich eine künstlerische Werkstätte anschließen, deren Leiter Johannes Thomasius sein wird. Unsere Holzprodukte werden in diese Werkstätte wandern und dort zu kunstvollen Möbeln und ähnlichem verarbeitet werden.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "사무국장: 그렇다면 두 번째 몽상가의 자리도 마련된 셈이군요. 이제 이 공동체 전체의 일종의 정신적 지도자인 저 베네딕투스가 남았습니다. 그리고 본래 교사로서는 한때 쓸모 있는 사람이었으나, 교직을 떠난 뒤로 베네딕투스, 토마시우스, 슈트라더와 함께 공상에 빠져 있는 저 카페시우스도 남아 있습니다. 그들까지 이 거대한 계획에 포함된다면, 존경하는 사장님께서는 공장을 망치실 뿐만 아니라, 물려받고 우리가 여러 해 동안 애써 불린 재산도 곧 바닥나고 말 것입니다.",
+      "de": "BÜROCHEF: Damit wäre also auch für den zweiten Schwärmer gesorgt. Es bleibt nun noch dieser Benedictus, welcher eine Art geistiger Führer der ganzen Kolonie ist. Es bleibt auch dieser Capesius, der im Grunde als Schulmeister einst ein nützlicher Mensch war, jetzt aber seit Verlassen seiner lehr-amtlichen Tätigkeit mit Benedictus, Thomasius und Strader mitschwärmt. Wenn auch sie noch in den großen Plan miteinbezogen werden sollen, dann wird mein verehrter Chef nicht nur sein Werk vernichten, sondern auch mit dem vererbten und durch unser jahrelanges Bemühen vermehrten Vermögen bald am Ende sein.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "힐라리우스: 내 공장과 내 예술 공방에는 참된 인간적 이념들을 증진하기 위한 배움의 터전이 결합될 것입니다. 일종의 학당으로서, 그곳에서 베네딕투스가 카페시우스 및 마리아와 함께, 오늘날의 과학적 학업을 마친 뒤 더 높은 정신 영역의 인식을 닦고자 하는 모든 이들을 위해 고귀한 앎을 가꿀 것입니다. 이리하여 나의 미래 사업은 하나의 전체가 될 것이며, 나의 재산은 삶의 실천이 참된 정신생활의 파괴가 아니라 그 육성과 결합될 수 있음을 하나의 본보기로 세상에 보여 주는 데 쓰일 것입니다.",
+      "de": "HILARIUS: An mein Werk und meine Kunstwerkstätte wird sich eine Pflegestätte zur Beförderung echter menschlicher Ideen angliedern. Eine Art Lehrstätte, in welcher Benedictus mit Capesius und mit Maria ein edles Wissen pflegen werden für alle diejenigen, welche nach Vollendung der gegenwärtigen wissenschaftlichen Studien die Erkenntnis der höheren Geistgebiete pflegen wollen. So soll meine künftige Unternehmung ein Ganzes sein; und mein Vermögen soll dazu verwendet werden, der Welt an einem Beispiele zu zeigen, daß Lebenspraxis mit der Pflege echten Geisteslebens und nicht bloß mit dessen Vernichtung zu vereinigen ist.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "사무국장: 존경하는 사장님. 이 말씀을 들으니 현기증이 납니다. 앞으로 무슨 일이 벌어질지 제가 어떻게 내다보고 있는지 굳이 말씀드릴 필요도 없겠습니다. 이 기이한 계획에 대한 이야기는 이미 세상에 충분히 퍼졌습니다. 사방에서 가장 혹독한 비판과 거부가 쏟아지고 있습니다. 완전히 시대의 흐름을 거슬러 헤엄치는 일이 될 것입니다. 이제 제가 단순히 귀사의 최고 직원이 아니라, 오랫동안 이곳에서 일하며 사장님께 늘 벗으로 대우받아 온 친구로서 말씀드려도 된다면, 저는 사장님의 이른바 새로운 구상을 거부하는 이들의 입장에 전적으로 서 있다고 말씀드려야 하겠습니다. 사장님 자신이 이상주의자이십니다. 그런 사람의 영혼 앞에는 너무나 강하게 작용하는 생각들이 나타나, 그 실현을 필연적이라고 여기게 됩니다. 그러면 전혀 다른 필연성에서 나오는 반론들은 그의 정신에 아무런 효력을 미치지 못합니다. 저 역시 사업에만 완전히 매몰되어 있지는 않습니다. 저도 세계와 인류의 발전에 대해 생각해 보았습니다. 이 삶의 기계화, 기술에 의한 자유 정신의 예속이 결코 반가운 일이 아님을 저는 압니다. 그러나 그것은 올 수밖에 없습니다. 사장님께서 말씀하시는 것과 같은 생각들은, 낙관적으로 정신의 고향을 우러러볼 수 있도록 세상을 빚고 싶어 하는 인간 마음의 경련일 뿐입니다. 저는 이 방향에서는 체념만이 유일하게 가능한 길임을 압니다. 우리 인간은 우리의 문화를 통해 인간의 행위가 신들의 의도에 잇닿을 수 있었던 저 옛 시대들로부터 멀어졌습니다. 우리는 순응해야 합니다.",
+      "de": "BÜROCHEF: Verehrter Chef. Mir schwindelt bei dieser Rede. Und ich brauche nicht zu sagen, wie ich selbst voraussehe, was da kommen muß. Es ist genug von diesem merkwürdigen Plan in die Welt gedrungen. Auf allen Seiten machen sich herbste Kritik und Zurückweisung geltend. Man würde es mit einem völligen Schwimmen gegen den Strom zu tun haben. Und wenn ich jetzt nicht allein als oberster Angestellter Ihres Werkes, sondern als Freund, der schon so lange hier wirkt und von Ihnen immer als Freund behandelt worden ist, reden darf, so muß ich sagen, daß ich ganz auf dem Boden der Ablehner Ihrer sogenannten neuen Ideen stehe. Sie sind selbst ein Idealist. Einem solchen treten Gedanken vor die Seele, die mit solcher Stärke wirken, daß er ihre Verwirklichung für notwendig hält. Und dann haben die Einwände, die aus ganz andern Notwendigkeiten kommen, keine Wirkung auf seinen Geist. Ich gehe durchaus auch nicht ganz im Ge-schäftsleben auf. Ich habe mir Gedanken gemacht über die Welt- und Menschheitsentwickelung. Ich weiß, daß die Mechanisierung dieses Lebens, die Unterjochung des freien Geistes durch die Technik nichts Erfreuliches hat. Doch sie muß kommen. Und Ideen, wie Sie sie äußern, sind Zukkungen des Menschensinnes, der die Welt so gestalten möchte, daß man optimistisch zur Heimat des Geistes aufsehen könnte. Ich weiß, daß Entsagung in dieser Richtung das einzig Mögliche ist. Wir Menschen haben uns mit unsrer Kultur von jenen alten Zeiten entfernt, in denen Menschentaten an Götterabsichten geknüpft werden konnten. Wir müssen uns ergeben.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "힐라리우스: 나의 벗이여, 나는 옛 사업에 당신이 필요했듯 이 새로운 과업에도 당신이 필요합니다. 그러나 당신이 지금까지처럼 앞으로도 마음을 다해 내 일에 함께하지 않을 것이라 생각해야 하니 마음이 무겁습니다. 당신이 내게 한 말은 앞으로 당신이 내면의 거부감을 안고 내 곁에서 일하게 되리라는 것을 보여 줍니다. 벗이 비관론자로 내 곁에 서 있다면 어찌 이 일이 성공할 수 있겠습니까. —",
+      "de": "HILARIUS: Mein Freund, ich brauche Sie auch zu dem neuen Werk, wie ich Sie zu dem alten gebraucht habe. Doch wird es mir schwer, denken zu müssen, daß Sie ferner nicht mit Ihrem Herzen bei meiner Sache sein werden, wie Sie es bisher waren. Was Sie mir sagten, zeigt mir, daß Sie künftig mit innrem Widerstreben bei mir arbeiten werden. Wie soll die Tat gelingen, wenn der Freund als Pessimist an meiner Seite steht. —",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "(슈트라더가 들어온다.)",
+      "de": "(Strader tritt ein):",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "힐라리우스: 나의 오랜 벗이 내 공장의 개조와 확장에 대한 우려를 말하고 있습니다. 우리 일에 대한 변호는 앞으로 기술적 지휘를 맡길 사람에게 맡기고 싶습니다.",
+      "de": "HILARIUS: Mein alter Freund trägt mir seine Bedenken gegen die Umgestaltung und Erweiterung meiner Werkstätten vor. Ich möchte gerne die Verteidigung unsrer Sache dem Manne überlassen, dem ich künftig die technische Führung anheimstelle.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "슈트라더: 나의 의도에 우선 불신이 제기되는 것은 이해할 만합니다. 그것은 지금까지 그저 관념의 무게만 지닌 것처럼 보이는 반면, 당신께서는 기존의 관점 아래 고트게트로이 사업이 어떻게 가장 넓은 범위에서 명성을 얻고 그 제품이 무엇보다 높이 평가받는 일류 기업으로 발전했는지를 내세울 수 있으니까요.",
+      "de": "STRADER: Begreiflich scheint es mir, daß meinen Absichten zunächst Mißtrauen entgegengebracht wird. Sie scheinen doch bisher nur das Gewicht von Ideen zu haben, während Sie für sich anführen können, wie unter den bisherigen Gesichtspunkten die Unternehmung Gottgetreu zum Meisterbetrieb [sich] entwickelte, welcher in weitesten Kreisen be-rühmt ist und dessen Erzeugnisse vor allen geschätzt werden.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "사무국장: 저는 당신 눈에 소심하고 인습에 얽매인 사람처럼 보일지도 모릅니다. 그러나 그렇게 생각하신다면 제 관점을 오해하시는 것입니다. 저는 단지 일정한 실무만을 익힌 것이 아닙니다. 저는 인류 삶의 필연성들을 사유하며 고찰해 왔습니다. 우리가 도달한 산업 문화의 수준이 인간 자의의 산물이라고 저는 믿지 않습니다. 그러나 또한 우리가 걸어온 이 행로가 이성의 법정 앞에서 정당한지 아닌지를 묻는 것조차 불가능하다고 생각합니다. 제게는 그것이 모든 생성의 법칙이라는 훨씬 더 높은 법정 앞에서 정당해 보입니다. 그리고 인류가 이상주의를 구하고자 한다면, 필연적인 기술 진보에 마비시키는 개입을 하지 않으면서도 영혼의 진보를 이끌어 낼 수 있는 영역을 이상주의를 위해 찾아야 합니다.",
+      "de": "BÜROCHEF: Ich mag Ihnen als kleinlich erscheinen, als eingesponnen in das Hergebrachte. Doch verkennen Sie meine Gesichtspunkte, wenn Sie so denken. Ich habe mir nicht nur eine gewisse Praxis angeeignet; ich habe auch die Lebensnotwendigkeiten der Menschheit denkend betrachtet. Ich glaube nicht, daß die gewerbliche Kulturhöhe, zu der wir es gebracht haben, ein Werk der menschlichen Willkür ist. Ich glaube aber auch, daß es unmöglich ist, die Frage aufzuwerfen, ob dieser Gang, den wir genommen haben, vor dem Richterstuhle der Vernunft berechtigt ist oder nicht. Mir erscheint er vor dem viel höhern Richterstuhle der Gesetze alles Werdens berechtigt. Und will die Menschheit den Idealismus retten, so muß sie für diesen ein Gebiet suchen, auf dem er den Seelenfortschritt bewirkt, ohne in die notwendigen technischen Fortschritte lähmend einzugreifen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "슈트라더: 인간의 영혼이 두 개의 분리된 궤도 위에서 움직일 수 있다면 당신의 말씀이 옳을 것입니다. 그러나 인간의 사유는 통일적인 것입니다. 정신적인 삶의 영위를 위해 우리에게 초감각적 영역을 확보해 줄 바로 그 사유의 힘은, 우리가 자연 창조물 속에서 작용하는 바로 그 의미를 기술적 활동 속에서도 찾을 수 있도록 삶의 실천을 형성할 때에도 우리를 인도할 수 있습니다.",
+      "de": "STRADER: Sie hätten Recht, wenn die menschliche Seele sich auf zwei getrennten Bahnen bewegen könnte. Doch ist das Denken des Menschen ein einheitliches. Und dieselbe Kraft dieses Denkens, die uns ein übersinnliches Gebiet für die geistige Lebensführung sichern wird, sie kann uns auch leiten, wenn wir die Lebenspraxis so gestalten, daß derselbe Sinn, der in den Naturschöpfungen waltet, auch in der technischen Betriebsamkeit zu finden ist.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "사무국장: 삶의 법칙이 그에 모순됩니다. 시대의 흐름은 기술적 문화 창조물이 당신이 자연 창조물의 의미라고 부르는 것으로부터 분리될 것을 요구합니다. 유력한 동시대인들도 이미 그 사실을 받아들였습니다. 정신생활에 적합한 마음가짐을 실제 사업에 옮겨 놓으려 할 때 사람들이 품는 불신은 전적으로 정당합니다.",
+      "de": "BÜROCHEF: Die Gesetze des Lebens widersprechen dem. Der Zug der Zeit erfordert, daß die technischen Kulturschöpfungen sich loslösen von dem, was Sie den Sinn der Naturschöpfungen nennen. Damit haben sich die maßgebenden Zeitgenossen auch bereits abgefunden. Das Mißtrauen, das man hat, wenn eine Gesinnung, welche für das geistige Le-ben entsprechend ist, auf die Praxis überträgt, ist durchaus berechtigt.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "슈트라더: 그런 불신이 존재하는 것은 사실입니다. 그리고 지금까지 드러난 조건들만을 눈여겨본다면 그것은 전적으로 정당해 보입니다. 하지만 바로 그 때문에, 한 사람이 온전한 이해로 우리의 일에 호응해 주는 이곳에서 하나의 전체를 창조하는 것이 우리의 과제가 되어야 할 것입니다. 그 불신은 지금까지 형성된 문화적 조건들을 필연적인 것으로 여기는 데 익숙해졌기 때문에 비롯된 것입니다. 기술적 활동의 전환과 더불어 기존의 사유 방식에 맞서 싸우는 것이 관건이 될 것입니다. 요하네스 토마시우스가 자신의 예술적 감각으로 내 곁을 지켜, 이곳에서 더 이상 단순한 원목 제품만 생산되는 것이 아니라 그것이 우리에게서 곧바로 우리의 뜻에 따라 일하는 예술가의 손으로 넘어가게 되는 동안, 나의 정신적 세계관을 함께하는 다른 동료들은 오늘날 존재하는 가능성들에 따라 정신과학을 대변하여 우리의 지향에 대한 이해가 싹트도록 할 것입니다. 나의 신뢰는 이 일의 내적 진리에 바탕을 두고 있습니다. 그것을 절망적으로 포기하려 한다면, 인간의 모든 노력에 대해 절망해야만 할 것입니다.",
+      "de": "STRADER: Dieses Mißtrauen ist wohl vorhanden. Und es erscheint durchaus berechtigt, wenn nur die Bedingungen ins Auge gefaßt werden, welche bisher zu Tage getreten sind. Allein eben aus diesem Grunde wird es unsre Sorge sein müssen, hier, wo ein Mann mit vollem Verständnisse unsrer Sache entgegenkommt, ein Ganzes zu schaffen. Das Mißtrauen rührt davon her, daß man sich gewöhnt hat, die bisher herausgebildeten Kulturverhältnisse als notwendig zu betrachten. Es wird sich darum handeln, mit der Umkehrung in der technischen Betriebsamkeit zugleich gegen die hergebrachte Art des Denkens anzukämpfen. Während mir Johannes Thomasius mit seinem künstlerischen Sinn zur Seite stehen wird, so daß hier an dieser Stätte nicht mehr bloß Roh-Holz-Produkte erzeugt werden, sondern diese unmittelbar von uns in die Hand des in unsrem Sinne arbeitenden Künstlers übergehen, werden die andern Genossen meiner geistigen Weltanschauung die Geisteswissenschaften nach den heute bestehenden Möglichkeiten so vertreten, daß Verständnis für unsre Gesinnung geschaffen werde. Mein Vertrauen beruht auf der innern Wahrheit der Sache; und wollte man an der verzweifeln, so müßte man es an allem menschlichen Streben.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "사무국장: 제가 당신의 정신적 역량을 얼마나 높이 평가하는지, 그것이 제 몫의 영역에서 활동할 때 제게 얼마나 의미 깊게 보이는지 당신도 아실 것입니다. 그러므로 솔직하고 거침없는 한마디를 서운하게 여기지 않으시리라 믿습니다. 저는 당신께서 그 뛰어난 재능을 자연과학과 정신과학 사이의 연결 고리를 찾는 데 쓰신다면 인류에게 가장 큰 봉사를 하실 것이라 생각합니다. 그 재능을 이 시대의 실제 산업 활동에 바치려 할 때 당신이 시대의 흐름에 맞는 방향으로 일하고 있지 않다는 것은, 당신의 그토록 기발한 발명품이 이미 가르쳐 주었을 것입니다. 그것이 우리의 기술적 수단으로 지금 당장 실행될 수만 있다면, 그것은 우리가 갈망하는 가장 위대한 것이 되었을 것입니다.",
+      "de": "BÜROCHEF: Sie wissen, wie hoch ich Ihre Geisteskräfte schätze; wie bedeutungsvoll sie mir erscheinen, wenn sie sich auf dem ihnen zugemessenen Gebiet betätigen. Deshalb werden Sie mir ein freies, offenes Wort nicht übel nehmen. Ich glaube, Sie würden der Menschheit den größten Dienst leisten, wenn Sie Ihre hohen Gaben verwendeten, um das Band zu finden zwischen Natur- und Geisteswissenschaft. Daß Sie nicht in der Richtung des Zuges der Zeit arbeiten, wenn Sie diese Gaben der wirklichen Betriebsamkeit dieses Zeitalters widmen wollen, das hat Ihre so geistvolle Erfindung Sie lehren können. Sie wäre das gewaltigste, was wir ersehnen, wenn sie mit unsren technischen Mitteln schon gegenwärtig ausgeführt werden könnte.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "슈트라더: 그 발명품이 나의 현재 노력을 반박하는 근거로도 인용될 수 있음을 나는 압니다. 현재로서는 내가 그 실행을 모형 이상으로 이끌고 나갈 수 없다는 것은 너무나 명백합니다. 어쩌면 오늘날에는 아직 상상하기조차 어려운 전제들로부터 기술적 보조 도구들을 더 발명해야 할 것입니다. 하지만 바로 그 일이, 거기에 온 힘을 바친 나에게 오늘날 무엇이 가능하며 또한 무엇이 필요한지에 대한 가르침을 주었다고 나는 생각합니다. 힐라리우스 고트게트로이가 인류의 영혼 발전에 관한 이념으로 기술에 목표를 제시하려는 사람에게 자신의 공장을 맡김으로써 시대 상황을 올바로 꿰뚫어 보았음이 드러날 것입니다. 나는 오늘날 아직 실행할 수 없는 것을 통해 실행할 수 있는 것을 보는 안목을 얻었다고 믿습니다. 그리고 우리 모임 전체도 같은 방식으로 스스로를 입증할 수 있을 것입니다. 사람들이 우리 모임을 두고 삶에서 등을 돌린 채 지금까지 정신적 재화만을 추구했다고 비난한다면, 바로 지금 고트게트로이의 원대한 안목 덕분에 실제적인 활동의 장을 얻게 되는 이 시점에, 이념과 무관한 실무가 아니라 삶과의 괴리만 벗어 던진다면 정신을 지향하는 영혼의 내면성이야말로 참된 삶을 형성하는 힘을 지니고 있음을 보여 줄 수 있을 것입니다.",
+      "de": "STRADER: Ich weiß, daß man diese Erfindung auch gegen meine gegenwärtigen Bestrebungen anführen kann. Es ist ja so klar, daß die Ausführung gegenwärtig von mir nicht über das Modell hinausgeführt werden kann. Man wird aus vielleicht heute noch kaum ausdenkbaren Voraussetzungen heraus die technischen Hilfswerkzeuge noch erfinden müssen. Allein es scheint mir richtig, daß gerade diese Sache mir, der ihr seine Kraft gewidmet hat, die Lehre hat zu Teil werden lassen, was heute möglich, aber auch notwendig ist. Es wird sich ergeben, daß Hilarius Gottgetreu den richtigen Blick für die Zeitverhältnisse erwiesen hat, dadurch, daß er seine Werkstätte einem Manne anvertraut, der mit Ideen von Seelenentwickelung der Menschheit der Technik Ziele setzen will. Ich glaube an dem heute noch nicht Ausführbaren den Blick für das Ausführbare gewonnen zu haben. Und unsre ganze Gesellschaft wird in gleicher Art sich bewähren können. Wenn man ihr vorwirft, daß sie vom Leben abgewandt bisher nur den geistigen Gütern nachgestrebt hat, so wird sich eben jetzt, wo sie durch Gottgetreus Weitschauigkeit ein praktisches Wirkungsfeld gewinnen soll, zeigen können, daß nicht die ideenfremde Praxis, sondern die geisterstrebende Seeleninnigkeit die wahre lebengestaltende Kraft hat, wenn sie nur die Lebensfremdheit abstreift.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "힐라리우스: 나의 벗은 앞으로도 자신의 검증된 힘을 우리를 위해 지켜 주리라 생각합니다. 무엇이 성공할지는 세계 법칙에 맡기고, 우선은 우리에게 절실한 이념의 명령에 따라 행동합시다.",
+      "de": "HILARIUS: Ich denke, mein Freund wird uns seine bewährte Kraft auch weiter bewahren. Überlassen wir den Weltgesetzen, was gelingen mag, und handeln wir vorläufig nach dem Gebot der Ideen, die für uns zwingend sind.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "사무국장: 오랜 우정 때문에 저는 존경하는 사장님 곁을 지킬 것입니다. 그러나 믿을 수 없는 곳에서 행동해야만 하겠군요. —",
+      "de": "BÜROCHEF: Aus alter Freundschaft werde ich bei meinem verehrten Chef ausharren; doch werde ich handeln müssen, wo ich werde nicht glauben können. —",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "토마시우스가 자연 앞에 섭니다. 그는 자연 속에서 자신에게 원소적인 것의 원천을 여전히 줄 수 있는 무언가를 찾기를 희망합니다. 자연령들이 나타납니다. 그는 그들을 알고 있습니다. 그들은 그를 불안하게 하지 않지만, 그의 순수한 자연 향유를 망쳐 놓습니다. 그들이 자기 때문에 거기 있다는 것을 알기에 그들이 그를 방해합니다. — 마리아가 그의 가까이에 있으면 그들은 물러납니다. 마리아는 자연을 자유롭게 유지하면서도 원소 존재들이 자신에게 작용하게 하는 재능을 지니고 있습니다. 그녀에게 그들은 자연 이해를 높여 줍니다. 이것은 그 자신의 원소적 본성을 다시 일깨우기 위한 우회로입니다. — 여기에는 아리만적 영향의 가능성이 있습니다. 베네딕투스가 예고됩니다. 토마시우스는 그에게서 등을 돌리기 시작합니다.",
+      "de": "Thomasius stellt sich der Natur gegenüber. Er hofft in ihr etwas zu finden, was ihm den Quell des Elementaren noch geben kann. Die Naturgeister treten auf. Er kennt sie; sie beunruhigen ihn nicht; doch verderben sie ihm den reinen Naturgenuß. Sie stören ihn, weil er weiß, daß sie seinetwegen da sind. — Wenn M[aria] in seiner Nähe ist, treten sie zurück. M. hat die Gabe, sich die Natur freizuhalten und die Elementarwesen auf sich wirken zu lassen. Ihr erhöhen sie das Naturverständnis. Dies ist der Umweg, um seine eigene elementare Natur noch rege zu machen. — Es ist dies die Möglichkeit eines ahr. Einflusses. Benedictus wird angekündigt. TK beginnt sich von ihm abzuwenden.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "토마시우스는 베네딕투스가 자신을 놓아주기를 요구합니다. 그것은 오직 옛 시대로 되돌려 보내는 것을 통해서만 가능합니다. 마리아를 통해 토마시우스는 정신이 그에게서 마리아를 빼앗아 갔음을 알게 됩니다. 그것은 영혼적-정신적 불확실성의 시대입니다. 그 속박은 토마시우스에게 환멸을 불러일으킵니다.",
+      "de": "Th. verlangt, daß B. ihn freigibt. Das kann nur durch zurückführen auf alte Zeiten sein. Durch M. erfährt Th., daß der Geist ihm M. genommen. Es ist das Zeitalter der seelisch-geistigen Unsicherheit. Die Bindung wirkt auf Th. ernüchternd.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "원소령들의 합창 I과 II. 필리아, 아스트리드, 루나 — 또 다른 필리아",
+      "de": "Chor der Elementargeister 1 und II Philia, Astrid, Luna — Andre Philia",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "요하네스: 나는 자연을 직접 바라보기를 얼마나 갈망하는가. 자연은 한때 내게 그토록 수수께끼 같았지. 비록 여신이라 부르지는 않았어도, 그 수수께끼 같은 모습 속에서 자연은 내게 신처럼 숭배받는 존재였소. 지금은 마치 자연이 나에게서 멀리 물러나 버린 것 같구려. 나와 자연 사이에 늘 어떤 세계가 가로막고 서서, 내게서 자연을 빼앗고, 그로써 나 자신마저 나에게서 빼앗아 가는 것 같소. 방금도 이 풍경의 신비로움에서 위안을 찾으려 했는데, 그 풍경 속에서 작용하고는 있지만 그 순수한 매력은 모조리 앗아 가 버리는 마법 같은 존재들의 무리가 내 앞에 우뚝 서 있었소.",
+      "de": "JOHANNES: Wie sehne ich mich doch nach einem unmittelbaren Anblick der Natur. Sie war mir einst so rätselhaft. In ihrer Rätselhaftigkeit war sie mir eine göttlich verehrte Wesenheit, wenn ich sie als Göttin auch nicht ansprach. Es ist, als ob sie jetzt weit von mir gewichen wäre; und eine Welt stets zwischen mir und ihr stünde, das [die] mir sie, aber damit auch mich mir selbst nimmt. Eben wollte ich Labung suchen an dem Geheimnisvollen dieser Landschaft; da stand vor mir ein Heer von Zauberwesen, welche in ihr zwar wirksam sind, doch ihr allen Zauber der Unbefangenheit rauben.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "마리아: 그대가 그렇게 말하게 하는 것은 그대의 조급함입니다, 나의 요하네스. 오늘날 아직 그대를 괴롭히는 것이 언젠가는 그대에게 지복을 주는 인식의 원천이 될 것입니다. 그대가 보는 법을 배운 그 존재들은 언젠가 말없는 자연을 그대에게 말하게 해 줄 것이지만, 그대가 감각의 순수한 향유를 누리는 데 방해가 될 때에는 그대의 투시하는 시선 앞에서 사라질 것입니다.",
+      "de": "MARIA: Es ist deine Ungeduld, mein Johannes, welche dich so sprechen läßt. Was dich heute noch peinigt, wird dir dereinst ein Quell der beseligenden Erkenntnis sein. Die Wesen, welche du schauen gelernt hast, werden dir einmal die stumme Natur zwar zum Sprechen bringen; doch werden sie vor deinem Seherblick verschwinden, wenn sie dich stören im reinen Genusse deiner Sinne.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "요하네스: 그대는 내게 이런 말을 이미 여러 번 했소. 그리고 나는 정신적 존재가 그대에게 어떻게 작용하는지 아오. 그대는 원할 때 정신적 힘들을 불러낼 수 있는 권능을 지녔고, 그대의 감각이 영들과 무관한 존재의 장엄함 속에서 위안을 얻고자 할 때에는 그 힘들을 물리칠 수도 있소. 나는 그런 상태가 얼마나 지복스러울지 짐작할 수 있소. 그러나 내가 베네딕투스에게 나의 현재 상태를 넘어설 수단을 보여 달라고 간청할 때마다, 그는 늘 망설이는 듯했소. 그리고 그의 그런 태도 때문에 내 영혼이 그에 대해 혼란스러워졌음을 부인할 수 없소.",
+      "de": "JOHANNES: Du hast mir dieses schon öfter gesagt. Und ich weiß, wie das geistige Wesen auf dich wirkt. Du hast es in deiner Gewalt, die geistigen Kräfte zu rufen, wenn du sie haben willst; doch vermagst du es auch, sie zu bannen, wenn sich deine Sinne erlaben wollen an der Majestät des geisterfremden Seins. Ich kann ahnen, wie dieser Zustand beseligen muß; doch stets, wenn ich Benedictus anflehte, mir die Mittel zu zeigen, über meinen gegenwärtigen hinauszugelangen, schien er mir bedenklich zu werden. Und leugnen kann ich nicht, daß durch sein Verhalten meine Seele an ihm irre geworden ist.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "마리아: 그대가 베네딕투스에 대해 혼란스럽다니요?",
+      "de": "MARIA: Du, an Benedictus irre?",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "요하네스: 그렇소, 그리고 이 혼란은 내 영혼 속에 무서운 믿음을 불러일으키고 있소.",
+      "de": "JOHANNES: Ja, und dieses Irrewerden: es läßt einen furchtbaren Glauben in meiner Seele aufsteigen.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "마리아: 나의 요하네스의 영혼 속에 도대체 어떤 믿음이 싹트고 있다는 것입니까? 그 영혼은 뒤얽힌 오솔길들을 용감하게 헤쳐 나오지 않았습니까. 이제는 때아닌 때에 자신의 자아에 정신세계를 강요하는 속박이 풀리고 초감각적인 것과의 자유로운 관계가 열리기를 온전한 내적 평정 속에서 기다릴 수 있을 만큼 성숙해 있어야 합니다.",
+      "de": "MARIA: Welcher Glaube sollte dies in meines Johannes' Seele sein? Hat doch diese Seele sich wacker hin-durchgekämpft durch verschlungene Pfade. Sie muß so weit sein, daß sie jetzt in völliger innerer Gelassenheit erwarten kann, wie der Zwang, dem eignen Ich die Geisteswelt zur Unzeit aufzudrängen, sich löst und das freie Verhältnis zum Übersinnlichen sich ergibt.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "요하네스: 그것은 베네딕투스의 잘못으로 내가 이번 지상 생애를 잘못 사용했다는 믿음이오. 이 삶을 되돌아보면, 내 본질이 그대의 본질 곁에서 실제로 일어난 것과는 다른 방식으로 나아갔어야 했다는 것이 거의 명백해지오. 나는 젊은 시절, 내 본성의 온전한 싱그러움을 지닌 채 그대를 만났어야 했다고 느끼오. 이번 육화는 온전히 삶을 향해 있었어야 했소. 나는 내 안의 정신적 투시가 파괴해 버린 그 따뜻함으로 그대를 사랑했어야 했소. 내 안에서 얼마나 많은 것이 정화되지 못한 채 질식해 버렸는지 나는 느끼오. 쓰이지 못한 힘들을 나는 내 안에 품고 있소. 그대는 직접적인 인간적 함께함 속에서 내게 주어졌어야 했소. 그런데 정신적 존재가 우리 사이에 놓이고 말았소. 오늘날에는 이래야만 한다는 것을 나는 느낄 수 있소. 하지만 25년 전에는 달라졌어야 했소. 내게 주어진 그 훌륭한 정신의 열매들을 안타까워하지 않고서는 내 안의 기억을 되살릴 수가 없소. 그것들은 내 운명이 요구하지도 않은 방식으로 벗을 내게 안겨 주었소.",
+      "de": "JOHANNES: Es ist der Glaube, daß ich durch Benedictus' Schuld mein diesmaliges Erdenleben schlecht angewandt habe. Blick ich in dieses Leben zurück, so wird mir fast klar, daß mein Wesen an dem deinen in andrer Art hätte fortschreiten sollen, als es geschehen ist. Ich fühle, daß ich in jungen Jahren dich hätte finden müssen mit der ganzen Frische meiner Natur. Diese Verkörperung hätte voll dem Leben zugewandt sein müssen. Ich hätte dich lieben müssen mit der Wärme, welche die Geistesschau in mir zerstört hat. Ich fühle, wie viel in mir erstickt, aber nicht geläutert ist. Unverbrauchte Kräfte trage ich in mir. Du hättest mir gegeben werden sollen in unmittelbarem menschlichen Zusammensein. So wurde das Geisteswesen zwischen uns gestellt. Ich kann fühlen, daß dies heute so sein muß ; doch vor 25 Jahren hätte es anders werden müssen. Ich kann die Erinnerung in mir nicht beleben, ohne daß ich die herrlichen Geistesfrüchte, die mir geworden sind, bedauern muß. Sie haben mir die Freundin so gegeben, wie es mein Schicksal doch nicht verlangt hat.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "마리아: 요하네스, 운명은 우리를 정신적 창조를 위해 맺어 주었습니다. 운명은 선과 악이 뿌리내린 저 깊은 곳을 향해 우리의 눈을 열어 주었고, 정신세계가 어떻게 인간 존재 속으로 들어와 작용하는지를 보여 주었습니다. 이제 우리는 한정된 활동 영역 안에서 결실 있는 일을 시작해야 합니다. 그러나 우리는 우리의 말과 행위가 지상 인류를 대개 아직 무의식적으로 이끄는 바로 그 힘들의 작용이 되도록 함으로써 이 일에 의미를 부여해야 합니다. 우리는 정신의 종이 되어야 합니다. 그대의 정신의 눈앞에 맑게 빛나야 할 이러한 인식 속에, 어찌 방금 그대가 말한 것과 같은 감정이 섞여 들 수 있습니까. 그대는 그 감정으로 말미암아, 그대가 의무로서 환히 인식해야 할 모든 것을 향한 힘을 그대 안에서 꺼뜨리고 있습니다. 밖으로는 세상을 섬기고, 안으로는 자기 자아의 발전을 위해 힘쓰겠다고 신전에서 했던 그대의 서약은 어디로 갔습니까?",
+      "de": "MARIA: Johannes, uns hat das Schicksal zu geistigem Schaffen verbunden. Es hat uns den Blick geöffnet in jene Tiefen, in denen das Gute und das Böse die Wurzeln haben; es hat uns gezeigt, wie Geisteswelten in das Menschensein hereinragen. In engumgrenztem Wirkungskreis sollen wir jetzt mit fruchtbarer Arbeit beginnen. Wir sollen aber dieser Arbeit Sinn verleihn dadurch, daß unsre Worte, unsre Taten von uns zur Wirkung gemacht werden derjenigen Kräfte, von welchen die Erdenmenschheit zumeist noch unbewußt gelenkt wird. Diener des Geistes sollen wir werden. Wie vermag sich in solche Erkenntnis, die klar vor deinem Geistesauge leuchten soll, Empfindung zu mischen, wie du sie eben ausgesprochen. Du löschest durch sie in dir die Kraft aus zu allem, was du als Pflicht hell erkennen solltest. Wo ist dein Gelöbnis, das du im Tempel getan, daß du im Äußern der Welt dienen; im Innern an deines Selbstes Entwickelung arbeiten willst?",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "요하네스: 오, 그대는 어찌 이리 잔인하게 말할 수 있소. 내가 감히 내 것이라 부를 수 있는 유일한 진리가 지금 나를 마치 무서운 깨어남으로 부르고 있는 이 순간에 말이오. 나를 그 서약으로 이끈 모든 일은 마치 잠결에 겪은 것처럼 느껴지오. 그러나 전에는 현재의 체험이었던 것이 이제는 기억이 되었소. 그리고 기억 속에서 그것이 얼마나 변해 버렸는지. 마리아, 지워지고 싶어 하는 기억의 고통을 그대는 아오? 이해받지 못한 자아와 함께 도망치려 하는 어떤 존재를 삶 속에 끼워 넣고, 그 사이에 참된 자아, 작고 연약한 인간 존재는 스스로 파괴되었다고 느끼게 만들기 때문에 지워지고 싶어 하는 기억 말이오. 그렇소, 나는 더 높은 세계들을 단지 예감하는 것이 아니라 바라보고 있소. 나는 영혼을 깨워 자신이 정신적 존재의 권능들 앞에서 무엇인지 인식하게 만드는 그 문지기를 알고 있소. 나는 이 정신적 권능들에게 온전한 인간 생애를 바칠 수도 있겠지. 그러나 그리하려면 나는 내 본질을 잃어야만 하오. — 아니, 나는 그것을 원할 수 없소. 나는 사소한 것을 잃었소 — 그러나 그 사소한 것은 어떤 인간도 잃어서는 안 되는 것이오. 결코 그래서는 안 될 방식으로 그대가 내게 주어졌다는 사실에서 나는 그것을 보오. 내가 그대 곁에 다가섰을 때 맑게 보았더라면, 나는 그대의 정신이 내게 주었고 우리 영혼들 사이에 심연을 만든 것을 물리쳤을 것이오.",
+      "de": "JOHANNES: O, wie grausam kannst du sprechen; jetzt da die einzige Wahrheit, die ich noch mein eigen zu nennen wage, mich wie zu einem furchtbaren Erwachen ruft. Denn wie in einem Schlafe scheint mir alles durchlebt, was mich zu diesem Gelöbnis gebracht hat. Doch jetzt wird Erinnerung, was vorher gegenwärtiges Erlebnis war. Und wie verändert es sich in der Erinnerung. Maria, kennst du die Qualen einer Erinnerung, die ausgelöscht sein will. Ausgelöscht, weil sie dem Leben ein Wesen einfügt, das mit einem unverstandenen Selbst zu entfliehen trachtet, während das echte Selbst, das kleine, schwache Menschenwesen sich vernichtet fühlt. Ja, ich ahne nicht nur höhere Welten; ich schaue sie; ich kenne ihn, den Hüter, der auf-wachen macht die Seele, so daß sie erkennt, was sie vor den geistigen Daseinsmächten ist. Ich könnte bringen diesen geistigen Mächten ein vol-les Menschenleben; doch mein Wesen muß ich doch verlieren, will ich dies. — Nein, ich kann es nicht wollen. Ich habe ein Geringes verloren —doch dies Geringe darf kein Mensch verlieren. Ich seh es daran, daß du mir gegeben warst, wie es niemals sein durfte. Hätte ich klar gesehn, als ich in deine Nähe trat, so hätte ich von mir gewiesen, was deinen Geist mir gab und einen Abgrund zwischen unseren Seelen bildete.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "마리아: 요하네스, 그대에게는 우리의 참된 운명적 상황에 대한 이해가 부족합니다. 혼란스럽게 들리는 그대의 말로 미루어 보면, 그대는 이 생이 우리를 순전히 인간적인 결합으로 맺어 주었어야 한다고 믿는 것 같습니다. 그리고 그 결합이 이제 그대의 삶에 빠져 있다는 것이지요. 지금 그대가 정신생활 안에 너무나 굳건히 서 있어서 그 결합을 더 이상 욕망할 수 없다는 것을 나는 압니다. 그러나 그대는 자신이 그것을 욕망하지 않은 것을 운명의 오류로 여기고 있습니다. 그대는 자신에게 허락되지 않은 듯한 과거를 요구하고 있습니다. 요하네스, 그대는 이미 일어난 일에 반역하고 있습니다. 이 불경한 죄의 의미를 그대는 전혀 모르십니까.",
+      "de": "MARIA: Es fehlt dir Verständnis Johannes für unsre wahre Schicksalslage. Aus deinen Reden, welche wie wirr klingen, scheint zu folgen, daß du glaubst: dieses Leben hätte uns in einem rein menschlichen Bündnis vereinigen müssen. Und dieses Bündnis fehlte nun in deinem Leben. Ich weiß, jetzt stehst du zu fest im Geistesleben, als daß du dieses Bündnis noch begehren könntest. Doch hältst du es für einen Fehler deines Schicksals, daß du es nicht begehrt hast. Du forderst eine Vergangenheit, die dir versagt zu sein scheint. Johannes, du lehnst dich wider Geschehenes auf. Ist dir dieses Frevels Bedeutung ganz unbekannt.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "요하네스: 나는 그 의미를 아오. 그러면서도 그 죄를 범하지 않을 수 없소. 나는 미래가 결코 지울 수 없는 것을 내게서 없애 주기를 미래에 요구해야만 하오. 나는 오늘 안으로 이것을 베네딕투스에게 밝히겠소. 나는 내가 그의 강력한 정신에 이끌려 왔음을 느끼오. 나는 그로부터 자유로워지고 싶소. 나는 그를 떠나겠소. 오직 그렇게 해야만 나를 구할 수 있소.",
+      "de": "JOHANNES: Ich kenne sie; und muß den Frevel doch begehn. Ich muß von der Zukunft fordern, daß sie mir vernichte, was sie nimmermehr verlöschen kann. Ich will dies heute noch Benedictus offenbaren. Ich fühle, wie ich von seinem mächtigen Geiste gezogen worden bin; frei will ich von ihm sein. Verlassen will ich ihn, nur so kann ich mich retten.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "마리아: 그렇게 하면 나 역시 떠나야 한다는 것을 그대는 모르십니까. 나의 존재는 그의 존재와 굳게 맺어져 있으니까요. 그리고 그가 그대의 영혼에 심어 놓은 것이 언젠가 그대를 떠날 것이라 생각하십니까?",
+      "de": "MARIA: Und weißt du nicht, daß du so auch mich verlassen mußt. Denn mein Dasein ist dem seinen eng verbunden. Und meinst du, daß dich je verlassen wird, was er in deine Seele gepflanzt?",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "요하네스: 나를 그대에게 묶어 주는 유대는 결코 파괴될 수 없음을 나는 아오. 그러니 그대를 그에게 얽매는 것은 거짓임에 틀림없소. 마리아, 나의 이탈이 그대를 그에게서 떼어 놓을 것이오.",
+      "de": "JOHANNES: Das Band, das mich an dich bindet, weiß ich unzerstörbar. Deshalb muß falsch sein, was dich an ihn kettet. Maria, mein Abfall wird dich von ihm reißen.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "마리아: 엄격한 문지기가 그대 앞에 섰음을 그대는 알고 있습니까. 그대가 스스로 입구를 열어 놓은 그 정신 영역을 떠나려 하십니까? 그런 일을 체험한 자는 정신적 권능들에게 붙잡혀 정신의 포로가 되지 않고서는 결코 지상 삶으로 돌아갈 수 없습니다. 요하네스, 벗의 힘은 그대가 서 있는 그 자리에서 그대의 힘과 하나가 될 수 있을 것입니다 — 그러나 그대가 이미 얻은 것을 버린다면, 그 힘은 그대를 구하지 못할 것입니다. —",
+      "de": "MARIA: Weißt du, daß der strenge Hüter vor dir gestanden hat. Willst du verlassen das Geistgebiet, in das du den Eingang dir eröffnet? Nimmer kann doch ins Erdenleben zurück, wer solches erlebt, ohne von Geistgewalten ergriffen und zum Geistgefangnen zu werden. Johannes, der Freundin Kraft wird deiner Kraft sich einen können da, wo du bist — doch sie wird dich nicht retten können, wenn du verlässest, was dir geworden. —",
+      "en": ""
+    }
+  ]
+}

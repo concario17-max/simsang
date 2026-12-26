@@ -1,0 +1,32 @@
+{
+  "ga": "GA044",
+  "section_id": "front_47",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "47. 시나리오",
+    "de": "Awaken_01",
+    "en": "Awaken_01"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "47. 시나리오",
+      "de": "47. Szenarium",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "I. 대형 제재소 소유주의 사무실. II. 제재소 소유주의 집이 자리한 풍경. III. 데바찬 영역. IV. 피라미드 내부. V. 지구 내부. 아리만의 작업장. VI. 방. 응접실 겸 사교실. VII. 보다 아늑한 방.",
+      "de": "I. Comptoir des Besitzers eines großen Sägewerkes. II. Landschaft, in welcher das Haus des Sägewerkbesitzers liegt. III. Devachanisches Gebiet. IV. Pyramiden-Inneres. V. Erd-Inneres. Werkstätte Ahrimans. VI. Raum. Empfangs- und Gesellschaftsraum. VII. Intimerer Raum.",
+      "en": ""
+    }
+  ]
+}
