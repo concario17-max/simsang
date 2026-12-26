@@ -1,0 +1,193 @@
+{
+  "ga": "GA108",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "1908-10-20",
+  "location": "",
+  "title": {
+    "ko": "제4강. 형식 논리학 I (원전 제12강)",
+    "de": "",
+    "en": "12. Formale Logik I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "12. 형식 논리학 I",
+      "de": "12. Formale Logik I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 인지학과 철학의 관계에 대해서는 일종의 삽화처럼 이미 이야기한 바 있습니다. 오늘은 이른바 형식 논리학의 상당히 기초적인 사항들에 대해 이야기하고자 합니다. 오늘 고찰이 아무리 기초적인 것이라 하더라도, 더 높은 세계들을 전망하는 사이에 한 번쯤 철학적 장(章)으로 들어가 보는 것이 아마 무익하지는 않을 것입니다. 이러한 강연이 더 높은 세계들로 파고드는 데 직접적으로 무언가를 제공할 수 있다는 뜻은 아닙니다. 논리적 고찰이 그것을 할 수 없는 것은, 형식 논리학이 감각적 영역에서의 경험을 풍부하게 할 수 없는 것과 마찬가지입니다. 예를 들어 고래를 한 번도 본 적이 없는 사람은 고래가 존재한다는 것을 논리적으로 증명받을 수 없습니다. 그는 직접 관찰을 해야 합니다. 그러나 바로 경계 영역에 대한 인식은, 마치 논리학이 스콜라 철학자들에게 유익했던 것처럼 인지학에도 유익할 것입니다. 오늘날 스콜라 철학자라는 이름으로 다소 경멸적으로 묶여 불리는 중세 철학자들 역시 논리학을 자기목적으로 여기지 않았습니다. 논리학은 어떤 내용적인 것을 배우는 데 쓰이지 않았습니다. 교리, 즉 가르침의 내용은 오히려 감각적 관찰이거나 신적 은총을 통해 얻어지는 계시였습니다. 그러나 스콜라 철학자들의 견해에 따르면 논리학이 경험을 풍부하게 하는 데는 완전히 무력했지만, 그럼에도 그들은 논리학을 방어를 위한 중요한 도구로 여겼습니다. 우리에게도 논리학은 그러한 도구가 되어야 합니다.",
+      "de": "[ 1 ] Es ist gleichsam als Episode schon über die Beziehung zwischen Anthroposophie und Philosophie gesprochen worden; heute wollen wir sprechen über ziemlich elementare Dinge der sogenannten formalen Logik. Es wird trotz alles Elementaren unserer heutigen Betrachtung vielleicht nicht unnütz sein, wenn wir zwischen unsere Ausblicke in höhere Welten uns auch einmal in ein philosophisches Kapitel einlassen. Es ist nicht gemeint, daß ein solcher Vortrag direkt etwas bieten könnte für das Eindringen in die höheren Welten. Das kann eine logische Betrachtung ebensowenig, wie die formale Logik die Erfahrung auf sinnlichen Gebieten bereichern kann. Jemand, der zum Beispiel noch nie einen Walfisch gesehen hat, kann sich nicht beweisen lassen, daß es einen solchen gibt. Er muß die Beobachtung selber machen. Aber gerade die Erkenntnis der Grenzgebiete wird der Anthroposophie nützlich sein, wie die Logik etwa beispielsweise nützlich war den Scholastikern. Die Philosophen des Mittelalters, die man heute etwas verächtlich unter dem Namen der Scholastiker zusammenfaßt, betrachteten die Logik auch nicht als Selbstzweck, sie diente nicht dazu, etwas Inhaltliches zu erlernen. Lehrgut, Lehrinhalt war vielmehr entweder die Sinnesbeobachtung oder die Offenbarung, welche durch göttliche Gnade gewonnen wird. Aber obgleich nach Meinung der Scholastiker die Logik ganz ohnmächtig war, die Erfahrung zu bereichern, so wurde sie doch von ihnen angesehen als ein wichtiges Instrument zur Verteidigung. So soll sie auch für uns ein solches Instrument sein.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 사람들은 실질 논리학과 형식 논리학을 구별합니다. 실질적이고 내용이 풍부한 무언가를 논리학 그 자체는 자신의 대상으로 파악할 수 없습니다. 예를 들어 시간, 수, 신 같은 개념들은 논리적 추론을 통해 생겨나지 않는 내용을 제공합니다. 반면 사유의 형식은 논리학의 과제이며, 논리학은 사유에 질서를 부여하고 올바른 결론으로 이끄는 개념들을 우리가 어떻게 결합해야 하는지를 가르칩니다. 논리학은 오늘날보다 과거에 더 높이 평가되었다고 말할 수 있습니다. 과거 김나지움에서는 철학 입문, 논리학, 심리학을 가르쳤습니다. 이 수업은 젊은이들을 훈련되고 정돈된 사유로 이끄는 것을 목표로 했습니다. 프로페도이티크(Propädeutik)는 예비 교육이라는 뜻입니다. 오늘날에는 논리학을 더 이상 충분히 존중하지 않기 때문에 이러한 예비 교육 전체를 없애고 문체론에 편입시키려 합니다. 사유는 인간에게 타고난 것이므로 왜 굳이 특별한 수업 과목으로 사유를 가르쳐야 하느냐고 말합니다. 그러나 바로 우리 시대에 여기서 자기 성찰을 행하고 다시금 형식 논리학에 더 많이 종사하는 것이 매우 필요합니다.",
+      "de": "[ 2 ] Man unterscheidet zwischen materieller und formaler Logik. Etwas Materielles, Inhaltvolles kann die Logik als solche gar nicht als ihren Gegenstand begreifen. Begriffe wie zum Beispiel Zeit, Zahl, Gott geben einen Inhalt, der nicht durch logische Schlüsse entsteht. Dagegen ist die Form des Denkens Aufgabe der Logik, sie bringt Ordnung in die Gedanken, sie lehrt, wie wir Begriffe verbinden müssen, die zu richtigen Schlüssen führen. Man darf wohl sagen, daß die Logik in früheren Zeiten mehr geschätzt worden ist als heute. In den Gymnasien wurde früher philosophische Propädeutik, Logik und Psychologie getrieben. Der Unterricht zielte darauf hin, die Jünglinge zu einem disziplinierten, geordneten Denken zu führen; Propädeutik heißt Vorbereitung. Heute strebt man danach, diese ganze Art der Vorbereitung auszumerzen und sie an die Stillehre anzugliedern, weil man die Logik nicht mehr genügend respektiert. Das Denken, sagt man, sei dem Menschen angeboren; warum also in einem besonderen Unterrichtszweig erst noch das Denken lehren? Aber gerade in unserer Zeit ist es sehr nötig, hier Selbstbesinnung zu üben und sich wieder mehr mit formaler Logik zu beschäftigen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 형식 논리학의 창시자는 아리스토텔레스입니다. 그리고 아리스토텔레스가 논리학을 위해 이룬 업적은 언제나 인정받아 왔으며, 형식 논리학은 아리스토텔레스 이래 크게 더 나아가지 못했다고 말한 칸트 역시 이를 인정했습니다. 근대의 사유가들은 여기에 무언가를 덧붙이려 했습니다. 오늘 우리는 그러한 덧붙임이 필요하고 정당했는지 아닌지를 검토하지는 않을 것입니다. 여기서 우리는 다만 논리학의 영향 범위를 인식해야 합니다.",
+      "de": "[ 3 ] Der Begründer der formalen Logik ist Aristoteles. Und was Aristoteles für die Logik getan hat, ist immer anerkannt worden, auch von Kant, der sagt, daß die formale Logik seit Aristoteles nicht viel weiter gekommen sei. Neuere Denker haben etwas hinzuzufügen gesucht. Wir wollen heute nicht prüfen, ob solche Hinzufügungen notwendig und berechtigt waren oder nicht. Wir müssen hier nur die Tragweite der Logik erkennen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 인지학자들은 종종 논리적이지 않다는 비난을 받습니다. 이는 매우 자주 그 비난을 하는 당사자가 논리적 사유가 무엇인지, 논리적 사유의 법칙이 무엇인지 전혀 알지 못하기 때문에 생기는 일입니다. 논리학은 우리 개념들의 올바르고 조화로운 결합에 관한 학문입니다. 그것은 우리가 내면에 현실의 올바른 관계들을 비추는 거울을 가질 수 있도록 우리 사유를 규율해야 하는 법칙들을 포괄합니다.",
+      "de": "[ 4 ] Es wird den Anthroposophen oft der Vorwurf gemacht, daß sie nicht logisch seien. Das kommt sehr oft daher, daß der Betreffende, der den Vorwurf macht, gar nicht weiß, was logisches Denken ist und welches die Gesetze logischen Denkens sind. Logik ist die Lehre von der richtigen, harmonischen Verbindung unserer Begriffe. Sie umfaßt die Gesetze, nach denen wir unsere Gedanken regeln müssen, damit wir im Inneren einen Spiegel der richtigen Verhältnisse des Wirklichen haben.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 여기서 우리는 먼저 개념이 무엇인지 분명히 해야 합니다. 사람들이 개념이 무엇인지 그토록 알지 못하는 것은 역시 학계 쪽에서 논리학에 깊이 침잠하지 못한 탓입니다. 우리가 어떤 대상과 마주할 때 가장 먼저 일어나는 것은 감각(Empfindung)입니다. 우리는 색깔, 맛, 냄새를 알아차리며, 인간과 대상 사이에서 일어나는 이 사실 관계를 우선 감각으로 특징지어지는 것으로 보아야 합니다. \"무언가가 따뜻하다, 차갑다\" 등의 진술 속에 들어 있는 것이 바로 감각입니다. 그러나 일상생활에서 우리는 사실 이러한 순수한 감각을 전혀 가지지 않습니다. 우리는 붉은 장미에서 붉은 색깔만 감각하는 것이 아니라, 대상들과 상호작용에 들어가면 항상 곧바로 한 무리의 감각들을 가집니다. '붉음, 향기, 공간적 퍼짐, 형태'라는 감각들의 결합을 우리는 '장미'라 부릅니다. 우리는 사실 개별 감각을 가지는 것이 아니라 감각들의 무리만을 가집니다. 이러한 무리를 '지각(Wahrnehmung)'이라 부를 수 있습니다.",
+      "de": "[ 5 ] Da müssen wir uns zuerst darüber klar werden, was ein Begriff ist. Daß die Menschen sich so wenig darüber klar sind, was ein Begriff ist, daran ist wieder schuld der Mangel an Vertiefung in die Logik auf seiten der Gelehrsamkeit. Wenn wir einem Gegenstand gegenübertreten, so ist das, was sich zuerst abspielt, die Empfindung. Wir bemerken eine Farbe, einen Geschmack oder Geruch, und diesen Tatbestand, der sich da zwischen Mensch und Gegenstand abspielt, müssen wir zunächst als durch die Empfindung charakterisiert betrachten. Was in der Aussage liegt: Etwas ist warm, kalt und so weiter, ist eine Empfindung. Diese reine Empfindung haben wir aber eigentlich im gewöhnlichen Leben gar nicht. Wir empfinden an einer roten Rose nicht nur die rote Farbe, sondern wenn wir in Wechselwirkung treten mit den Gegenständen, so haben wir immer gleich eine Gruppe von Empfindungen. Die Verbindung der Empfindungen «Rot, Duft, Ausdehnung, Form» nennen wir «Rose». Einzelne Empfindungen haben wir eigentlich nicht, sondern nur Gruppen von Empfindungen. Eine solche Gruppe kann man eine «Wahrnehmung» nennen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 형식 논리학에서는 지각과 감각을 엄격히 구별해야 합니다. 지각과 감각은 전혀 다른 것입니다. 지각은 우리에게 가장 먼저 다가오는 것이며, 하나의 감각을 얻기 위해서는 지각이 먼저 분해되어야 합니다. 그러나 우리에게 영혼 내용을 주는 것은 이것만이 아닙니다. 예를 들어 장미는 우리에게 붉음, 향기, 형태, 퍼짐이라는 인상을 줍니다. 우리가 장미로부터 고개를 돌리면 영혼 속에는 붉음, 향기, 퍼짐 등의 빛바랜 잔여물 같은 것이 남습니다. 이 빛바랜 잔여물이 바로 표상(Vorstellung)입니다. 지각과 표상을 혼동해서는 안 됩니다. 사물의 표상은 그 사물이 더 이상 곁에 없을 때 있는 것입니다. 표상은 이미 지각의 기억 상(像)입니다.",
+      "de": "[ 6 ] In der formalen Logik muß man scharf unterscheiden zwischen Wahrnehmung und Empfindung. Wahrnehmung und Empfindung sind etwas durchaus Verschiedenes. Die Wahrnehmung ist das erste, was uns entgegentritt, sie muß erst zergliedert werden, um eine Empfindung zu haben. Das, was uns einen Seeleninhalt gibt, ist aber nicht das einzige. Die Rose zum Beispiel übt einen Eindruck auf uns aus: Rot, Duft, Form, Ausdehnung. Wenden wir uns ab von der Rose, so behalten wir in der Seele etwas zurück wie einen abgeblaßten Rest des Roten, des Duftes, der Ausdehnung, und so weiter. Dieser abgeblaßte Rest ist die Vorstellung. Man sollte nicht verwechseln Wahrnehmung und Vorstellung. Die Vorstellung eines Dinges ist das, wo das Ding nicht mehr dabei ist. Die Vorstellung ist schon ein Erinnerungsbild der Wahrnehmung.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그러나 우리는 여전히 개념에 도달하지 못했습니다. 표상은 우리가 외적 세계의 인상에 스스로를 노출함으로써 얻습니다. 그러면 우리는 상으로서 표상을 간직합니다. 대부분의 사람들은 평생 동안 표상을 넘어서지 못하며 진정한 개념으로 나아가지 못합니다. 개념이 무엇이며 그것이 표상과 어떤 관계에 있는지는 수학의 예로 가장 잘 보여줄 수 있습니다. 원을 생각해 봅시다. 우리가 작은 배를 타고 바다로 나가 마침내 바다 표면과 하늘 외에는 아무것도 보이지 않는 곳에 이르면, 바다가 아주 고요할 때 수평선을 하나의 원으로 지각할 수 있습니다. 그런 다음 눈을 감으면 우리는 이 지각으로부터 기억 상으로서 원의 표상을 간직하게 됩니다. 그러나 원의 개념에 도달하려면 다른 길을 가야 합니다. 표상을 위한 외적 계기를 찾아서는 안 되며, 정신 속에서 어떤 정해진 고정점으로부터 같은 거리에 있는 한 평면 위의 모든 점들을 구성합니다. 이것을 셀 수 없이 반복하여 정신 속에서 이 점들을 선으로 연결하면, 우리 정신 앞에 원의 상이 세워집니다. 우리는 또한 칠판에 분필로 이 정신적 상의 삽화를 그려볼 수도 있습니다. 이제 외적 인상이 아니라 내면적 구성을 통해 생겨난 이 원의 상을 눈앞에 두고, 외적 지각에 나타난 바다 표면과 수평선의 상과 비교해 보면, 내면적으로 구성된 원이 외적 지각의 상과 완전히 일치한다는 것을 발견할 수 있습니다.",
+      "de": "[ 7 ] Wir sind aber immer noch nicht zum Begriff gekommen. Die Vorstellung erhalten wir, indem wir uns den Eindrücken der Außenwelt aussetzen. Wir behalten dann als Bild die Vorstellung zurück. Die meisten Menschen kommen Zeit ihres Lebens nicht über die Vorstellung hinaus, sie dringen nicht vor zum eigentlichen Begriff. Was ein Begriff ist und wie er sich verhält zur Vorstellung, wird am besten gezeigt an einem Beispiel aus der Mathematik. Nehmen wir den Kreis. Wenn wir mit einem Kahn auf das Meer hinausfahren, bis dort, wo wir schließlich nichts weiter sehen als die Meeresfläche und den Himmel, so können wir, wenn es ganz ruhig ist, den Horizont wahrnehmen als einen Kreis. Schließen wir dann die Augen, so behalten wir von dieser Wahrnehmung als Erinnerungsbild die Vorstellung des Kreises zurück. Um zum Begriff des Kreises zu kommen, müssen wir einen anderen Weg einschlagen. Wir dürfen keinen äußeren Anlaß für die Vorstellung suchen, sondern wir konstruieren im Geiste alle Punkte einer Fläche, welche von einem bestimmten festen Punkte gleich weit entfernt sind; wiederholen wir dies unzählige Male und verbinden im Geiste diese Punkte durch eine Linie, so baut sich vor unserem Geiste das Bild eines Kreises auf. Wir können auch mit Kreide an der Tafel eine Illustration dieses geistigen Bildes geben. Wenn wir uns nun dieses nicht durch äußere Eindrücke, sondern durch inneres Konstruieren entstandene Bild des Kreises vor Augen stellen und es vergleichen mit dem Bild der Meeresfläche und des Horizontes, das sich der äußeren Wahrnehmung darbot, so können wir finden, daß der innerlich konstruierte Kreis dem Bild der äußeren Wahrnehmung durchaus entspricht.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이제 인간이 참으로 논리적으로, 엄격한 논리적 의미에서 사유할 때, 그들은 외적으로 지각하고 지각된 것을 다시 떠올리는 것과는 다른 일을 합니다. 후자는 단지 표상일 뿐입니다. 그러나 논리적 사유에서는 모든 사유가 내면적으로 구성되어야 하며, 방금 원의 예로 설명한 것과 유사하게 창조되어야 합니다. 이 내면적 사유 상을 가지고 인간은 비로소 외적 현실에 다가가며, 내면적 상과 외적 현실 사이의 조화를 발견합니다. 표상은 외적 지각과 연결되어 있고, 개념은 내면적 구성을 통해 생겨납니다. 참으로 논리적으로 사유한 사람들은 언제나 이렇게 내면적으로 구성했습니다. 케플러가 자신의 법칙들을 세웠을 때도 그는 그것들을 내면적으로 구성했으며, 그다음에 그것들이 외적 현실과 조화를 이룬다는 것을 발견했습니다.",
+      "de": "[ 8 ] Wenn nun die Menschen wirklich logisch denken, im strengen logischen Sinne denken, so tun sie etwas anderes als äußerlich wahrnehmen und das Wahrgenommene sich wieder vergegenwärtigen; dies ist nur eine Vorstellung. Beim logischen Denken aber muß jeder Gedanke innerlich konstruiert sein, er muß ähnlich geschaffen sein, wie ich es eben am Beispiele des Kreises erklärt habe. Mit diesem inneren Gedankenbilde geht der Mensch dann erst an die äußere Wirklichkeit heran und findet Harmonie zwischen dem inneren Bilde und der äußeren Wirklichkeit. Die Vorstellung steht mit der äußeren Wahrnehmung in Verbindung, der Begriff ist entstanden durch inneres Konstruieren. Immer haben die Menschen so innerlich konstruiert, die wirklich logisch dachten. So hat Kepler, als er seine Gesetze aufstellte, diese innerlich konstruiert, und er fand sie dann in Harmonie mit der äußeren Wirklichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 따라서 개념은 사유 상에 다름 아니며, 사유 속에 그 발생, 즉 기원을 두고 있습니다. 외적 삽화는 개념을 직관적으로 만들기 위한 목발, 즉 보조 수단일 뿐입니다. 개념은 외적 지각을 통해 얻어지는 것이 아니며, 우선 순수한 내면성 속에서만 살아 있습니다.",
+      "de": "[ 9 ] Der Begriff ist also nichts anderes als ein Gedankenbild, er hat seine Genesis, seinen Ursprung im Gedanken. Eine äußere Illustration ist nur eine Krücke, ein Hilfsmittel, um den Begriff anschaulich zu machen. Nicht durch äußere Wahrnehmung wird der Begriff gewonnen, er lebt zunächst nur in der reinen Innerlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 우리 오늘날의 정신문화는 그 사유에 있어서 사실상 수학을 제외하면 아직 단순한 표상을 넘어서지 못했습니다. 정신 탐구자에게는 사람들이 단순한 표상을 얼마나 넘어서지 못하고 있는지를 보는 것이 때로 기괴하게 느껴집니다. 사람들은 대개 개념이 표상에서 유래하며 표상보다 단지 더 흐릿하고 내용이 적은 것일 뿐이라고 믿습니다. 예를 들어 그들은 지각 속에 크고 작은 말, 갈색·흰색·검은색 말들이 차례로 나타나는 것을 보고, \"이제 나는 이 여러 말들의 지각에서 모든 말에 공통된 것을 뽑아내고 차이나는 것을 버림으로써 말의 개념을 얻는다\"고 판단합니다. 그러나 그렇게 해서는 단지 추상적 표상을 얻을 뿐, 엄격한 의미에서 말의 개념에는 결코 도달하지 못합니다. 모든 종류의 삼각형을 취해 공통된 것을 취하고 차이나는 것을 버린다고 해서 삼각형의 개념에 도달하지 못하는 것과 마찬가지입니다. 삼각형의 개념에는 오직 서로 교차하는 세 직선의 도형을 내면적으로 구성할 때에만 도달합니다. 이 내면적으로 구성된 개념을 가지고 우리는 외적 삼각형에 다가가 그것이 내면적으로 구성된 상과 조화를 이루는 것을 발견합니다.",
+      "de": "[ 10 ] Unsere heutige Geisteskultur ist in ihrem Denken eigentlich außer in der Mathematik - noch nicht über das bloße Vorstellen hinausgekommen. Für den Geistesforscher ist es manchmal grotesk zu sehen, wie wenig die Menschen hinausgekommen sind über das bloße Vorstellen. Die Menschen glauben meistens, der Begriff stamme aus der Vorstellung und sei nur blasser, weniger inhaltsvoll als diese. Sie glauben zum Beispiel zum Begriff des Pferdes zu gelangen, indem sie nacheinander große, kleine, braune, weiße und schwarze Pferde in ihrer Wahrnehmung auftauchen sehen; und nun nehme ich mir - so urteilen die Menschen weiter - aus der Wahrnehmung dieser verschiedenen Pferde das allen Pferden Gemeinsame heraus und lasse das Trennende weg, und so gewinne ich den Begriff des Pferdes. - Man bekommt so aber nur eine abstrakte Vorstellung, niemals aber gelangt man so im strengen Sinne des Wortes zu dem Begriff des Pferdes. Ebensowenig kommt man zu einem Begriff des Dreiecks, wenn mann alle Arten von Dreiecken nimmt, das Gemeinsame nimmt und das Trennende wegläßt. Zu einem Begriff des Dreiecks kommt man nur, wenn man sich innerlich konstruiert die Figur dreier sich schneidender Linien. Mit diesem innerlich konstruierten Begriff treten wir an das äußere Dreieck heran und finden es dann mit dem innerlich konstruierten Bilde harmonierend.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 우리 오늘날 문화의 사람들은 오직 수학적인 것들에 관해서만 개념으로 도약할 수 있습니다. 예를 들어 삼각형 내각의 합이 180도와 같다는 것을 내면적 구성을 통해 증명합니다. 그러나 누군가가 다른 사물들의 개념도 내면적으로 구성하기 시작하면 우리 철학자들의 대다수는 그것을 전혀 인정하지 않습니다. 괴테는 '원식물', '원동물'이라는 개념을 내면적 구성을 통해 창조했습니다. 앞서 말의 예에서 말한 것처럼 다른 것을 버리고 같은 것만 붙잡은 것이 아닙니다. 원식물과 원동물은 그러한 내면적 정신 구성물입니다. 그러나 오늘날 그것을 인정하는 사람이 얼마나 적습니까. 내면적 구성을 통해 말, 식물, 삼각형 등의 개념을 스스로 구축할 수 있고 이것이 외적 지각과 일치할 때에야 비로소 사물의 개념에 도달합니다. 오늘날 대부분의 사람들은 개념적 사유라고 말할 때 무엇이 문제인지 거의 알지 못합니다.",
+      "de": "[ 11 ] Nur in bezug auf mathematische Dinge können die Menschen unserer heutigen Kultur sich aufschwingen zum Begriff. Zum Beispiel beweist man durch innerliche Konstruktion, daß die Winkelsumme im Dreieck gleich hundertachtzig Grad ist. Wenn aber einmal jemand anfängt, Begriffe auch anderer Dinge innerlich zu konstruieren, so erkennt ein großer Teil unserer Philosophen das gar nicht an. Goethe hat die Begriffe «Urpflanze», «Urtier» durch inneres Konstruieren geschaffen; nicht das Verschiedene wurde nur weggelassen, das Gleiche festgehalten, - wie vorhin am Beispiel des Pferdes gesagt. Die Urpflanze und das Urtier sind solche innerliche Geisteskonstruktionen. Aber wie wenige erkennen das heute an. Erst wenn man durch innerliche Konstruktion sich den Begriff des Pferdes, der Pflanze, des Dreiecks und so weiter aufbauen kann, und wenn dies sich mit der äußeren Wahrnehmung deckt, erst dann kommt man zum Begriff einer Sache. Die meisten Menschen wissen heute kaum mehr, worum es sich handelt, wenn man von begrifflichem Denken spricht.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 이번에는 수학적 개념도 아니고, 괴테가 참으로 웅장한 방식으로 개념들을 창조한 그의 유기체학도 아니라, '덕(Tugend)'이라는 개념을 생각해 봅시다. 우리는 덕에 대해 흐릿하고 일반적인 표상을 가질 수 있습니다. 그러나 덕의 개념에 도달하려면 내면적으로 구성해야 하며, 개체성(Individualität)의 개념을 도움으로 삼아야 합니다. 원의 개념을 구성하듯 덕의 개념을 구성해야 합니다. 여기에는 약간의 노력이 필요하고 여러 요소들이 모아져야 하지만, 그것은 수학적 개념을 구성하는 것만큼이나 가능합니다. 도덕 철학자들은 늘 감각에서 자유로운 덕의 개념을 제시하려 시도했습니다. 얼마 전 어떤 철학자는 감각에서 자유로운 덕의 개념을 도무지 표상할 수 없었고, 그런 것을 주장하는 이들을 공상가로 여겼습니다. 그는 자신이 덕을 생각할 때 덕을 아름다운 여성으로 표상한다고 말했습니다. 그는 여전히 감각적인 것을 비감각적 개념 속으로 끌어들였던 것입니다. 그리고 자신이 감각에서 자유로운 덕의 개념을 표상할 수 없었기 때문에 다른 사람들에게도 그것을 부인했습니다.",
+      "de": "[ 12 ] Nehmen wir einmal nicht mathematische Begriffe, und nehmen wir auch nicht Goethes Organik, wo er in wahrhaft grandioser Weise Begriffe geschaffen hat, sondern nehmen wir einmal den Begriff der Tugend. Man kann ja eine blasse allgemeine Vorstellung von der Tugend haben. Will man aber zu einem Begriffe der Tugend kommen, so muß man innerlich konstruieren, und man muß zu Hilfe nehmen den Begriff der Individualität. Man muß den Begriff der Tugend so konstruieren, wie man den Begriff des Kreises konstruiert. Es ist einige Mühe dazu notwendig, und es müssen verschiedene Elemente zusammengetragen werden, aber es ist ebenso möglich, wie das Konstruieren von mathematischen Begriffen. Die Moralphilosophen haben stets versucht, einen sinnlichkeitsfreien Begriff der Tugend zu geben. Es hat vor einiger Zeit einen Philosophen gegeben, der sich einen sinnlichkeitsfreien Begriff der Tugend nicht vorstellen konnte, und der diejenigen für Phantasten hielt, die derartiges behaupteten. Er erklärte, wenn er an die Tugend denke, so stelle er sich die Tugend vor als eine schöne Frau. Er trug also noch Sinnliches in den un-sinnlichen Begriff hinein. Und weil er sich keinen sinnlichkeitsfreien Begriff der Tugend vorstellen konnte, sprach er dies auch anderen ab.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 헤르바르트의 윤리학에 깊이 들어가 보시면, 그에게서 '선의(Wohlwollen)'나 '자유(Freiheit)' 같은 윤리적 개념들은 공통된 것을 취하고 차이나는 것을 버림으로써 형성된 것이 아니라, 예를 들어 그는 선의란 자기 자신의 의지 충동과 표상된 타인의 의지 충동 사이의 관계를 포괄한다고 말합니다. 즉 그는 순수한 개념 규정을 제시하는 것입니다. 이처럼 수학처럼, 그리고 괴테가 자신의 유기체학에서 시도했듯, 도덕 전체를 순수 개념들로 구축할 수 있을 것입니다. 따라서 덕에 대한 일반적 표상을 덕의 개념과 혼동해서는 안 됩니다. 인간은 내면적 구성의 길을 통해 점차 개념에 도달합니다.",
+      "de": "[ 13 ] Vertiefen Sie sich in die Ethik von Herbart, so finden Sie, daß bei ihm «Wohlwollen» und «Freiheit», diese ethischen Begriffe, nicht dadurch gebildet sind, daß man das Gemeinsame nimmt und das Trennende wegläßt, sondern er sagt zum Beispiel, das Wohlwollen umfasse das Verhältnis zwischen den eigenen Willensimpulsen und den vorgestellten Willensimpulsen einer anderen Person. - Er gibt also eine reine Begriffsbestimmung. So könnte man die ganze Moral durch reine Begriffe aufbauen wie die Mathematik, und wie es Goethe mit seiner Organik versuchte. Die allgemeine Vorstellung von der Tugend darf also nicht verwechselt werden mit dem Begriff der Tugend. Zu dem Begriff kommen die Menschen nach und nach auf dem Wege innerlicher Konstruktion.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 개념의 개념을 우리 앞에 세움으로써 우리는 표상의 모든 자의성으로부터 벗어납니다. 이를 위해 순수한 표상의 진행과 순수한 개념의 진행을 한 번 살펴보아야 합니다. 인간이 삼각형의 표상을 가질 때는 언제나 이 삼각형이나 저 삼각형만을 표상할 수 있다는 것은 말할 필요도 없습니다. 이제 우리는 단순한 표상들의 결합 방식과 순수 개념들의 결합 방식을 고려해야 합니다. 무엇이 우리의 표상 생활을 규율합니까? 우리가 장미의 표상을 가질 때, 저절로 우리에게 장미를 선물한 사람의 표상이 떠오를 수 있습니다. 거기에 아마 그 사람이 입었던 파란 옷의 표상 등이 이어질 것입니다. 이러한 연관을 '표상의 연상(Assoziation)'이라 부릅니다. 그러나 이것은 인간이 표상들을 서로 결합하는 한 가지 방식일 뿐입니다. 그것은 인간이 자신을 표상 생활에 완전히 내맡길 때 가장 순수하게 나타납니다. 그러나 다른 법칙들에 따라서도 표상들의 연결이 가능합니다. 하나의 예로 보여드리겠습니다. 한 소년이 숲속 큰 나무들 아래에 앉아 있습니다. 한 사람이 지나가며 좋은 건축용 목재라고 감탄합니다. 영리한 소년이 말합니다. \"안녕하세요, 목수 아저씨.\" 다른 사람이 지나가며 나무껍질을 감탄합니다. 영리한 소년이 말합니다. \"안녕하세요, 무두장이 아저씨.\" 또 세 번째 사람이 지나가며 나무들의 멋진 자태를 감탄합니다. 소년이 말합니다. \"안녕하세요, 화가 아저씨.\" 여기서 세 사람은 똑같은 것—나무들—을 보고 있지만, 목수, 무두장이, 화가 각자에게서 서로 다른 표상들이 떠오릅니다. 그것은 단순한 연상이 아니라 표상들의 서로 다른 연결입니다. 그것은 인간이 표상들에 외적으로만 자신을 내맡기는 것이 아니라, 자신의 내면적 요소, 자신의 영혼 구조에 따라 이 외적 표상이나 저 외적 표상을 다른 것과 결합하기 때문입니다. 여기서 인간은 자신의 내면에서 솟아오르는 힘을 작용하게 합니다. 이를 그 안에서 통각(Apperzeption)이 작용한다고 부릅니다. 통각과 연상은 외적인 동기나 주관적·내면적 동기를 통해 단순한 표상들을 연결하는 힘입니다. 통각과 연상 둘 다 단순한 표상 생활에서 작용합니다. 그러나 개념 생활에서는 전혀 다릅니다. 만약 사람들이 개념 생활에서도 오직 주체의 통각과 우연한 연상에만 따른다면 어디에 이르게 되겠습니까? 여기서 인간은 표상의 연상과 주체의 통각으로부터 독립된 아주 특정한 법칙들에 따라야 합니다. 단순한 외적 연관에만 매달리면 개념들의 내면적 소속 관계를 발견하지 못합니다. 개념들에는 내면적 소속 관계가 있으며, 우리는 이에 대한 법칙성을 형식 논리학에서 발견합니다.",
+      "de": "[ 14 ] Indem wir den Begriff des Begriffs vor uns hinstellen, bringen wir uns fort von allem Willkürlichen des Vorstellens. Dazu müssen wir einmal ins Auge fassen den reinen Vorstellungsverlauf und den reinen Begriffsverlauf. Ich brauche nicht zu sagen, daß der Mensch bei einer Vorstellung von einem Dreieck immer nur dieses oder jenes Dreieck sich vorzustellen vermag. Wir müssen jetzt Rücksicht nehmen auf die Art der Verbindung bloßer Vorstellungen und die Art der Verbindung reiner Begriffe. Was regelt denn unser Vorstellungsleben? Wenn wir die Vorstellung einer Rose haben, so kann ganz von selbst die Vorstellung einer Person auftreten, die uns eine Rose geschenkt hat. Daran schließt sich vielleicht die Vorstellung von einem blauen Kleide, das die betreffende Person trug und so weiter. Solche Zusammenhänge nennt man: Assoziation der Vorstellungen. Dies ist aber nur die eine Art, wie die Menschen Vorstellungen miteinander verknüpfen. Sie tritt am reinsten da auf, wo der Mensch sich dem Vorstellungsleben ganz und gar überläßt. Aber auch noch nach anderen Gesetzen ist ein Aneinanderreihen von Vorstellungen möglich. Das sei an einem Beispiel gezeigt: Ein Junge sitzt im Walde unter hohen Bäumen. Ein Mensch kommt des Weges und bewundert das gute Bauholz. Guten Morgen, Zimmermann -, sagt der aufgeweckte Knabe. Ein anderer kommt und bewundert die Borke. Guten Morgen, Lohgerber -, sagt der aufgeweckte Knabe. Noch ein dritter kommt vorüber und bewundert den herrlichen Wuchs der Bäume. Guten Morgen, Maler -, sagt der Knabe. - Hier sehen also drei Menschen dasselbe, - die Bäume -, und bei jedem dieser drei Menschen treten Vorstellungen auf, die aber verschieden sind beim Zimmermann, beim Lohgerber und beim Maler. Es sind verschiedene Aneinandergliederungen der Vorstellungen, nicht bloße Assoziationen. Das kommt daher, daß der Mensch nach seinem inneren Elemente, seinem Seelengefüge, diese oder jene äußere Vorstellung mit einer anderen verbinden, nicht sich nur äußerlich den Vorstellungen überläßt. Der Mensch läßt hier die Kraft wirken, die aus seinem Inneren aufsteigt. Man nennt das: es arbeitet in ihm die Apperzeption. Apperzeption und Assoziation sind die Kräfte, die die bloßen Vorstellungen aneinandergliedern durch äußerliche oder durch subjektive innere Beweggründe. Beide, Apperzeption und Assoziation wirken im bloßen Vorstellungsleben. Ganz anders ist es im Begriffsleben. Wohin würden die Menschen kommen, wenn sie sich im Begriffsleben nur nach der Apperzeption des Subjekts und der zufälligen Assoziation richteten? Hier müssen sich die Menschen nach ganz bestimmten Gesetzen richten, die unabhängig sind von der Assoziation der Vorstellungen und von der Apperzeption des Subjektes. Wenn wir auf den bloßen äußerlichen Zusammenhang eingehen, finden wir nicht das innere Zusammengehören der Begriffe. Es gibt ein inneres Zusammengehören der Begriffe, und wir finden die Gesetzmäßigkeit hierfür in der formalen Logik.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 우선 이제 우리는 두 개념의 결합을 바라보아야 합니다. 우리가 \"말이 달린다\"고 말할 때, 우리는 말이라는 개념과 달린다는 개념을 결합합니다. 이러한 개념 결합을 '판단(Urteil)'이라 부릅니다. 이제 중요한 것은 오직 올바른 판단들만 생겨날 수 있도록 개념 결합이 이루어지는 것입니다. 여기서 우리는 우선 연상과 통각과는 전혀 무관한 두 개념의 결합만을 가집니다. 우리가 두 개념을 그 내용을 통해 서로 연결할 때 우리는 하나의 판단을 형성합니다. 연상은 판단이 아닌데, 왜냐하면 연상으로부터는 예를 들어 황소와 말을 서로 결합할 수도 있기 때문입니다. 그러나 개념들의 결합은 더 복잡한 방식으로도 일어날 수 있습니다. 우리는 판단에 판단을 이어 붙여 '추론(Schluß)'에 도달할 수 있습니다. 이에 대한 유명한 옛 예는 다음과 같습니다. 모든 인간은 죽는다. 카이우스는 인간이다. 그러므로 카이우스는 죽는다. 이 문장들에서 두 판단이 옳으므로, 그로부터 도출된 세 번째 판단 \"카이우스는 죽는다\" 역시 옳습니다. 판단은 주어와 술어라는 두 개념의 결합입니다. 두 판단이 결합되어 그로부터 세 번째 판단이 도출될 때, 그것이 바로 추론입니다. 이제 이를 위한 일반적 도식을 만들 수 있습니다. '카이우스'가 주어 \\(S\\)이고 '죽는다'가 술어 \\(P\\)라면, \"카이우스는 죽는다\"라는 판단에서 우리는 주어 \\(S\\)와 술어 \\(P\\)의 결합 \\(S = P\\)를 가집니다. 이 도식에 따라 우리는 수천 개의 판단을 만들 수 있습니다. 그러나 추론에 도달하려면 매개 개념 \\(M\\), 우리의 예에서는 '인간', '모든 인간'이 하나 더 있어야 합니다. 그리하여 우리는 추론에 대해 다음과 같은 도식을 세울 수 있습니다.",
+      "de": "[ 15 ] Zunächst müssen wir jetzt hinschauen auf die Verbindung von zwei Begriffen. Wir verbinden den Begriff des Pferdes und den des Laufens, wenn wir sagen: Das Pferd läuft. - Solche Begriffsverbindung nennen wir ein «Urteil. Es handelt sich nun darum, daß die Begriffsverbindung so vorgenommen wird, daß nur richtige Urteile entstehen können. Hier haben wir zunächst nur eine Verbindung von zwei Begriffen, ganz unabhängig von der Assoziation und der Apperzeption. Wenn wir durch ihren Inhalt zwei Begriffe aneinanderfügen, so bilden wir ein Urteil. Eine Assoziation ist kein Urteil, denn man könnte zum Beispiel auch Stier und Pferd aus einer solchen heraus miteinander verbinden. Die Verbindung von Begriffen kann aber auch noch auf kompliziertere Weise geschehen. Wir können Urteil an Urteil fügen und kommen so zu einem «Schluß». Ein berühmtes altes Beispiel hierfür ist folgendes: Alle Menschen sind sterblich. Cajus ist ein Mensch. Also ist Cajus sterblich. - Zwei Urteile sind in diesen Sätzen richtig, also ist das aus ihnen gefolgerte dritte «Cajus ist sterblich» ebenfalls richtig. Ein Urteil ist die Zusammenfügung zweier Begriffe, eines Subjektes mit dem Prädikat. Wenn zwei Urteile zusammengefügt werden und daraus ein drittes folgt, so ist das ein Schluß. Man kann nun ein allgemeines Schema hierfür bilden: Ist «Cajus» das Subjekt \\(S\\) und «sterblich» das Prädikat \\(P\\), so haben wir in dem Urteil «Cajus ist sterblich» die Verbindung des Subjektes \\(S\\) mit dem Prädikat \\(P: S = P\\). Nach diesem Schema können wir Tausende von Urteilen bilden. Um aber zu einem Schluß zu kommen, müssen wir noch einen Mittelbegriff \\(M\\) haben, in unserem Beispiele «Mensch», «Alle Menschen». So können wir für einen Schluß das Schema aufstellen:",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "\\(M = P\\) 모든 인간은 죽는다 \\(S = M\\) 카이우스는 인간이다 \\(S = P\\) 그러므로 카이우스는 죽는다",
+      "de": "\\(M = P\\) Alle Menschen sind sterblich \\(S = M\\) Cajus ist ein Mensch \\(S = P\\) Also ist Cajus sterblich",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이 추론이 옳으려면 개념들이 정확히 이런 방식으로 서로 연결되어 있어야 하며, 결코 아무것도 뒤바뀌어서는 안 됩니다. 예를 들어 \"초상화는 인간과 닮았다 — 초상화는 예술 작품이다\"라는 판단의 연속을 만든다 해도, 이제 우리는 \"그러므로 예술 작품은 인간과 닮았다\"고 추론해서는 안 됩니다. 이 마지막 추론은 틀렸습니다. 여기서 오류는 어디에 기인합니까? 여기서 우리는 다음과 같은 도식을 갖게 됩니다.",
+      "de": "[ 16 ] Wenn dieser Schluß richtig sein soll, müssen die Begriffe genau so miteinander in Verbindung stehen, es darf niemals etwas vertauscht werden. Bilden wir zum Beispiel die Folge von Urteilen: Das Porträt ist einem Menschen ähnlich - Das Porträt ist ein Kunstwerk -, so dürfen wir nun nicht schließen: Also ist das Kunstwerk einem Menschen ähnlich. Dieser letztere Schluß wäre falsch. Worauf beruht nun hier der Fehler? Wir hätten hier das Schema:",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "quote",
+      "ko": "\\(M = P\\) 초상화는 인간과 닮았다 \\(M = S\\) 초상화는 예술 작품이다 그러나 \\(S\\)는 \\(P\\)와 같지 않다: 예술 작품은 인간과 닮지 않았다",
+      "de": "\\(M = P\\) Das Porträt ist einem Menschen ähnlich \\(M = S\\) Das Porträt ist ein Kunstwerk Aber \\(S\\) ist nicht gleich \\(P\\): Das Kunstwerk ist nicht einem Menschen ähnlich",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 17 ] 여기서 우리는 보편타당한 도식을 거꾸로 뒤집었습니다. 따라서 첫 번째 추론 격식은 옳고 두 번째는 틀렸다는 것을 알기 위해서는 도식의 형식, 즉 결합의 방식이 중요합니다. 우리 사유 속에서 개념들의 결합이 그 밖에 어떻게 진행되든 상관없지만, 그것이 옳기 위해서는 첫 번째 공식과 같아야 합니다.",
+      "de": "[ 17 ] Wir haben hier das allgemeingültige Schema verkehrt. Es kommt also auf die Form des Schemas an, auf die Art und Weise der Verknüpfung, um zu wissen: Die erste Schlußfigur ist richtig, die zweite ist falsch. Es ist gleichgültig, wie die Verknüpfung der Begriffe sonst in unseren Gedanken vor sich geht; sie muß sein wie die erste Formel, um richtig zu sein.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 18 ] 이제 우리는 그러한 격식들을 여럿 찾아내기 위해 어떻게 일정한 합법칙적 연관을 알게 되는지 보게 될 것입니다. 올바른 사유는 아주 특정한 그러한 추론 격식들에 따라 진행되며, 그렇지 않으면 잘못된 사유입니다. 그러나 사태가 항상 이 예에서처럼 쉽지는 않습니다. 오늘날에도 순전히 추론 격식이 틀렸다는 사실만으로도 가장 학술적인 책들에서 말해지는 바가 맞을 수 없음을 종종 밝혀낼 수 있습니다. 이처럼 수학의 법칙들과 같은 사유의 내면적 법칙들이 존재하며, 이를 사유의 산술이라 부를 수도 있습니다. 이제 여러분은 올바른 사유의 이상적 상을 그려볼 수 있습니다. 모든 개념은 형식 논리학의 법칙들에 따라 형성되어야 합니다. 그러나 형식 논리학에는 일정한 한계가 있습니다. 이 한계는 인간의 정신생활에 적용되어야 합니다. 그렇게 함으로써 올바른 통찰에 도달하고 오류 추론(궤변)의 본질을 인식하게 될 것입니다. 논리학의 모든 규칙에 따르면 우리가 다음과 같이 말하는 것은 논리학의 법칙에 부합할 것입니다.",
+      "de": "[ 18 ] Wir werden nun sehen, wie man einen gewissen gesetzmäßigen Zusammenhang kennenlernt, um eine Anzahl von solchen Figuren herausfinden zu können. Ein richtiges Denken verläuft nach ganz bestimmten solchen Schlußfiguren; sonst ist es eben ein falsches Denken. So leicht wie in diesem Beispiele liegen die Dinge aber nicht immer. Rein aus der Tatsache heraus, daß die Schlußfiguren falsch sind, könnte man heute oft aus den gelehrtesten Büchern herausfinden, daß das Gesagte nicht stimmen kann. So gibt es innere Gesetze des Denkens wie die Gesetze der Mathematik; man könnte sagen eine Arithmetik des Denkens. Jetzt können Sie sich das Idealbild des richtigen Denkens vorstellen: alle Begriffe müssen nach den Gesetzen der formalen Logik gebildet werden. Die formale Logik hat aber gewisse Grenzen. Diese Grenzen müssen angewendet werden auf das menschliche Geistesleben. Dadurch würde man zu richtigen Einsichten gelangen und erkennen das Wesen der Trugschlüsse. Nach allen Regeln der Logik würde es den Gesetzen der Logik entsprechen, wenn wir sagten:",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "quote",
+      "ko": "모든 크레타인은 거짓말쟁이다 \\(M = P\\) 이 사람은 크레타인이다 \\(S = M\\) 그러므로 그는 거짓말쟁이다, 즉 \\(S = P\\)",
+      "de": "Alle Kretenser sind Lügner \\(M = P\\) Dieser ist ein Kretenser \\(S = M\\) Also ist er ein Lügner, also \\(S = P\\)",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 19 ] 그런데 이미 고대 논리학자들은 이것이 모든 경우에 맞지만 오직 크레타인 스스로가 그렇게 말하는 경우에는 맞지 않는다는 것을 알아차렸습니다. 이 경우에는 추론이 확실히 틀렸습니다. 왜냐하면 한 크레타인이 \"모든 크레타인은 거짓말을 한다, 그러므로 나는 거짓말쟁이다\"라고 말한다면, 크레타인들이 거짓말쟁이라는 것이 참이 아니게 되어, 결국 그는 참을 말한 것이 되기 때문입니다. 이런 식으로 계속 이어집니다.",
+      "de": "[ 19 ] Nun haben schon die alten Logiker bemerkt, daß das für alle Fälle stimmt, nur nicht für den Fall, daß es ein Kretenser selber sagt. In diesem Falle ist der Schluß ganz gewiß falsch. Denn wenn ein Kreter sagt «Alle Kreter lügen, also bin ich ein Lügner» -, so wäre das ja nicht wahr, daß die Kreter Lügner sind, und also sagte er die Wahrheit; und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 20 ] 모든 오류 추론, 예를 들어 이른바 '악어의 추론'에서도 비슷한 일이 일어납니다. 한 이집트 여인이 나일강에서 놀던 자기 아이가 악어에게 붙잡히는 것을 보았습니다. 어머니의 간청에 악어는 만약 자신이 지금 무엇을 할지 어머니가 맞히면 아이를 돌려주겠다고 약속합니다. 그러자 어머니는 이렇게 말합니다. \"너는 내 아이를 돌려주지 않을 것이다.\" 이에 악어가 말합니다. \"네가 참을 말했든 거짓을 말했든 나는 아이를 돌려줄 필요가 없다. 왜냐하면 네 말이 참이라면 네 자신의 말대로 아이를 돌려받지 못할 것이고, 네 말이 거짓이라면 우리의 약속대로 돌려주지 않을 것이기 때문이다.\" 어머니가 말합니다. \"내가 참을 말했든 거짓을 말했든 너는 내 아이를 돌려주어야 한다. 왜냐하면 내 말이 참이라면 우리의 약속대로 돌려주어야 하고, 내 말이 거짓이라면 그 반대가 참이어야 하므로 너는 내 아이를 돌려줄 것이기 때문이다.\" 한 스승과 제자에 관한 추론도 마찬가지입니다. 스승이 제자에게 법학을 가르쳤습니다. 제자는 자신의 첫 소송에서 이겼을 때 비로소 수업료의 나머지 절반을 지불하기로 했습니다. 수업을 마친 뒤 제자는 법률 실무 시작을 미루며 지불도 미루었습니다. 마침내 스승이 그를 고소하며 말했습니다. \"어리석은 젊은이여! 어떤 경우든 너는 이제 지불해야 한다. 내가 소송에서 이기면 판사의 판결에 따라 지불해야 하고, 네가 이기면 첫 소송에서 이겼으므로 계약에 따라 지불해야 한다.\" 그러나 제자가 말했습니다. \"지혜로운 스승님! 어떤 경우에도 저는 지불할 필요가 없습니다. 판사가 제 편을 들어주면 판결에 따라 지불할 필요가 없고, 제게 불리하게 판결하면 우리 계약에 따라 아무것도 지불하지 않기 때문입니다.\"",
+      "de": "[ 20 ] Etwas Ähnliches ist es mit allen Trugschlüssen, zum Beispiel mit dem sogenannten Krokodilschluß: Eine Ägypterin sah, wie ihr am Nil spielendes Kind von einem Krokodil ergriffen wurde. Auf die Bitten der Mutter verspricht das Krokodil, das Kind zurückzugeben, wenn die Mutter errät, was es jetzt tun werde. Die Mutter tut nun den Ausspruch: Du wirst mir mein Kind nicht wiedergeben. - Darauf das Krokodil: Du magst wahr oder falsch gesprochen haben, so habe ich das Kind nicht zurückzugeben. Denn ist deine Rede wahr, so erhältst du es nicht wieder nach deinem eigenen Ausspruch. Ist sie aber falsch, so gebe ich es nicht zurück laut unserer Übereinkunft. - Die Mutter: Ich mag wahr oder falsch gesprochen haben, so mußt du mir mein Kind wiedergeben. Denn ist meine Rede wahr, so mußt du mir es geben laut unserer Übereinkunft; ist sie aber falsch, so muß das Gegenteil wahr sein. Du wirst mir mein Kind zurückgeben. Ebenso ist es mit dem Schluß, der einen Lehrer und einen Schüler betroffen hat. Der Lehrer hat den Schüler die Rechtswissenschaft gelehrt. Der Schüler soll die letzte Hälfte des Honorars erst zahlen, wenn er seinen ersten Prozeß gewonnen hat. Nach vollendetem Unterricht zögert der Schüler mit dem Beginn der Rechtspraxis und darum auch mit der Bezahlung. Endlich verklagt ihn der Lehrer und sagt dabei zu ihm: Törichter Jüngling! Auf jeden Fall mußt du jetzt zahlen. Denn gewinne ich den Prözeß, so mußt du zahlen laut richterlicher Erkenntnis; gewinnst du, so mußt du zahlen laut Vertrag, denn du hast deinen ersten Rechtsstreit gewonnen. - Der Schüler aber: Weiser Lehrer! Auf keinen Fall brauche ich zu bezahlen. Denn sprechen die Richter für mich, so habe ich nichts zu zahlen gemäß richterlicher Erkenntnis; entscheiden sie aber gegen mich, so bezahle ich nichts laut unserem Vertrag.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 21 ] 이처럼 형식적으로는 완전히 옳은 오류 추론들이 셀 수 없이 많습니다. 핵심은 논리학이 자기 자신을 제외한 모든 것에 적용될 수 있다는 데 있습니다. 주체 자신에게로 되돌아가는 순간 형식 논리학은 해체됩니다. 이것은 다른 무언가의 거울상입니다. 우리가 인간의 세 체에서 자아로 넘어갈 때 모든 사물이 달라집니다. 자아는 논리학의 무대이지만, 논리학은 오직 다른 것에만 적용되어야 하며 자기 자신에게는 적용되어서는 안 됩니다. 논리학을 통해서는 결코 어떤 경험도 얻을 수 없으며, 논리학을 통해서는 오직 경험들 속에 질서를 부여할 수 있을 뿐입니다.",
+      "de": "[ 21 ] So gibt es unzählige solcher Trugschlüsse, die formal ganz richtig sind. Die Sache liegt darin, daß die Logik auf alles anwendbar ist, nur nicht auf sich selber. In dem Augenblicke, wo auf das Subjekt selber zurückgegriffen wird, löst sich die formale Logik auf. Es ist das ein Spiegelbild für etwas anderes: Wenn wir übergehen von den drei Leibern des Menschen zum Ich, werden alle Dinge anders. Das Ich ist der Schauplatz der Logik, die aber nur auf anderes angewendet werden darf, nicht auf sich selbst. Es kann nie irgendeine Erfahrung durch die Logik gemacht, sondern durch die Logik kann nur Ordnung in die Erfahrungen gebracht werden.",
+      "en": ""
+    }
+  ]
+}

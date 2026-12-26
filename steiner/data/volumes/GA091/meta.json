@@ -1,0 +1,847 @@
+{
+  "ga": "GA091",
+  "title": {
+    "ko": "우주론과 인류 진화 · 색채론",
+    "de": "Kosmologie und Menschheitsentwicklung / Farbenlehre",
+    "en": "Cosmology and Human Evolution: Color Theory"
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1903-08-02",
+      "title": {
+        "ko": "제1강. 색채론과 광학에 관하여 I",
+        "de": "",
+        "en": "Lecture One"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1903-08-03",
+      "title": {
+        "ko": "제2강. 색채론과 광학에 관하여 II",
+        "de": "",
+        "en": "Lecture Two"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1903-08-04",
+      "title": {
+        "ko": "제3강. 색채론과 광학 III",
+        "de": "",
+        "en": "Lecture Three"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1903-08-06",
+      "title": {
+        "ko": "제4강. 색채론과 광학 IV",
+        "de": "",
+        "en": "Lecture Four"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1903-08-08",
+      "title": {
+        "ko": "제5강. 색채론과 광학 V",
+        "de": "",
+        "en": "Lecture Five"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1903-08-09",
+      "title": {
+        "ko": "제6강. 색채론과 광학 VI",
+        "de": "",
+        "en": "Lecture Six"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1903-08-10",
+      "title": {
+        "ko": "제7강. 색채론과 광학 VII",
+        "de": "",
+        "en": "Lecture Seven"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1904-08-17",
+      "title": {
+        "ko": "제8강. 명상에 관하여 I (원전 제1강)",
+        "de": "",
+        "en": "1. Über Meditation I"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1904-08-18",
+      "title": {
+        "ko": "제9강. 명상에 관하여 II (원전 제2강)",
+        "de": "",
+        "en": "2. Über Meditation II"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1904-08-19",
+      "title": {
+        "ko": "제10강. 보조 개념들; 신약성서와 신화 (원전 제3강)",
+        "de": "",
+        "en": "3. Hilfsbegriffe; Neues Testament und Sagen"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1904-08-20",
+      "title": {
+        "ko": "제11강. 보조 개념들, 신약성서 (원전 제4강)",
+        "de": "",
+        "en": "4. Hilfsbegriffe, Neues Testament"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1904-08-21",
+      "title": {
+        "ko": "제12강. 요일들, 몇 가지 보조 개념들 (원전 제5강)",
+        "de": "",
+        "en": "5. Die Wochentage, Einige Hilfsbegriffe"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1904-08-22",
+      "title": {
+        "ko": "제13강. 형태, 생명, 의식 (원전 제6강)",
+        "de": "",
+        "en": "6. Form, Leben, Bewusstsein"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1904-08-26",
+      "title": {
+        "ko": "제14강. 세 자연계 (원전 제7강)",
+        "de": "",
+        "en": "7. Die drei Naturreiche"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1904-08-30",
+      "title": {
+        "ko": "제15강. 진화(에볼루치온)와 내포(인볼루치온) (원전 제8강)",
+        "de": "",
+        "en": "8. Evolution und Involution"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1904-08-31",
+      "title": {
+        "ko": "제16강. 의식 상태들 (원전 제9강)",
+        "de": "",
+        "en": "9. Bewusstseinszustände"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1904-09-03",
+      "title": {
+        "ko": "제17강. 빛과 사랑으로서의 마나스 (원전 제10강)",
+        "de": "",
+        "en": "10. Manas als Licht und Liebe"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1904-09-04",
+      "title": {
+        "ko": "제18강. 레무리아 시대 이후의 내적 진화 (원전 제11강)",
+        "de": "",
+        "en": "11. Die innere Evolution seit der lemurischen Zeit"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1904-09-05",
+      "title": {
+        "ko": "제19강. 물질로의 타락 (원전 제12강)",
+        "de": "",
+        "en": "12. Der Fall in die Materie"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1904-09-06",
+      "title": {
+        "ko": "제20강. 아라한에서 마하트마까지 (원전 제13강)",
+        "de": "",
+        "en": "13. Von den Arhats bis zu den Mahatmas"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1904-09-08",
+      "title": {
+        "ko": "제21강. 이른바 대홍수 이후 (원전 제14강)",
+        "de": "",
+        "en": "14. Nach der sogenannten Sündflut"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1904-09-10",
+      "title": {
+        "ko": "제22강. 아틀란티스 인종에서 우리 인종으로의 이행에 관한 개념들 (원전 제15강)",
+        "de": "",
+        "en": "15. Begriffe von Übergängen von der atlantischen zu unserer Rasse"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1904-10-19",
+      "title": {
+        "ko": "제23강. 계산과 연산의 차이 (원전 제1강)",
+        "de": "",
+        "en": "1. Unterschied Zwischen Rechnung [und] Operation"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1904-10-26",
+      "title": {
+        "ko": "제24강. 타원, 쌍곡선, 렘니스케이트, 원 (원전 제2강)",
+        "de": "",
+        "en": "2. Ellipse, Hyperbel, Lemniskate, Kreis"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1904-11-04",
+      "title": {
+        "ko": "제25강. 삼각형 기하학 (원전 제3강)",
+        "de": "",
+        "en": "3. Dreiecksgeometrie"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1904-11-09",
+      "title": {
+        "ko": "제26강. 사인, 코사인, 탄젠트, 코탄젠트 (원전 제4강)",
+        "de": "",
+        "en": "4. Sinus, Cosinus, Tangens, Kotangens"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1905-06-17",
+      "title": {
+        "ko": "제27강. 세 세계 (원전 제1강)",
+        "de": "",
+        "en": "1. Die drei Welten"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1905-06-18",
+      "title": {
+        "ko": "제28강. 우리 우주에 속하는 존재들 (원전 제2강)",
+        "de": "",
+        "en": "2. Die Wesen, die zu unserem Kosmos Gehören"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1905-06-20",
+      "title": {
+        "ko": "제29강. 내적 연관성의 측면에서 본 일곱 가지 근본 원리 (원전 제3강)",
+        "de": "",
+        "en": "3. Die sieben Grundprinzipien von der Seite ihres inneren Zusammenhanges"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1905-06-21",
+      "title": {
+        "ko": "제30강. 요일의 명명 (원전 제4강)",
+        "de": "",
+        "en": "4. Die Benennung der Wochentage"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1905-06-23",
+      "title": {
+        "ko": "제31강. 우주론과 연관된 연간 축제들 (원전 제5강)",
+        "de": "",
+        "en": "5. Die Jahresfeste im Zusammenhang mit der Kosmologie"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1905-06-25",
+      "title": {
+        "ko": "제32강. 천체 관계와 연관된 육화 과정 (원전 제6강)",
+        "de": "",
+        "en": "6. Der Inkarnationsprozess im Zusammenhang mit den Himmelsverhältnissen"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1905-06-27",
+      "title": {
+        "ko": "제33강. 내적 카르마의 진화 법칙들 (원전 제7강)",
+        "de": "",
+        "en": "7. Evolutionsgesetze des inneren Karmas"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1905-06-28",
+      "title": {
+        "ko": "제34강. 의식혼 (원전 제8강)",
+        "de": "",
+        "en": "8. Bewusstseinsseele"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1905-08-06",
+      "title": {
+        "ko": "제35강. 색채와 소리 (원전 제9강)",
+        "de": "",
+        "en": "9. Farben Und Töne"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1905-08-07",
+      "title": {
+        "ko": "제36강. 원소계들 (원전 제10강)",
+        "de": "",
+        "en": "10. Elementarreiche"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1905-08-08",
+      "title": {
+        "ko": "제37강. 달의 감각 기관들 (원전 제11강)",
+        "de": "",
+        "en": "11. Mond-Sinnesorgane"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1905-08-09",
+      "title": {
+        "ko": "제38강. 원소 존재들 (원전 제12강)",
+        "de": "",
+        "en": "12. Elementarwesen"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1905-08-10",
+      "title": {
+        "ko": "제39강. 현자의 돌 (원전 제13강)",
+        "de": "",
+        "en": "13. Der Stein der Weisen"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1905-08-11",
+      "title": {
+        "ko": "제40강. 진화와 위계들 (원전 제14강)",
+        "de": "",
+        "en": "14. Evolution und Hierarchien"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1905-08-12",
+      "title": {
+        "ko": "제41강. 의식의 형태들 (원전 제15강)",
+        "de": "",
+        "en": "15. Bewusstseinsformen"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1905-08-13",
+      "title": {
+        "ko": "제42강. 에테르체와 관련한 열두 의식 단계 (원전 제16강)",
+        "de": "",
+        "en": "16. Zwölf Bewusstseinsstufen im Verhältnis zum Ätherleib"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1905-08-14",
+      "title": {
+        "ko": "제43강. 윤회(환생) (원전 제17강)",
+        "de": "",
+        "en": "17. Reinkarnation"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "1905-08-15",
+      "title": {
+        "ko": "제44강. 그리스도 (원전 제18강)",
+        "de": "",
+        "en": "18. Christus"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "1905-08-26",
+      "title": {
+        "ko": "제45강. 빛, 열, 소리 (원전 제19강)",
+        "de": "",
+        "en": "19. Licht, Wärme, Ton"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "1905-08-27",
+      "title": {
+        "ko": "제46강. 눈과 귀 (원전 제20강)",
+        "de": "",
+        "en": "20. Auge Und Ohr"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "1905-08-28",
+      "title": {
+        "ko": "제47강. 눈, 귀, 촉각의 미래 (원전 제21강)",
+        "de": "",
+        "en": "21. Die Zukunft von Auge, Ohr Und Tastsinn"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "1905-08-29",
+      "title": {
+        "ko": "제48강. 자연계들과 에테르 종류들과의 관계 (원전 제22강)",
+        "de": "",
+        "en": "22. Die Naturreiche und ihr Verhältnis zu den Ätherarten"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "1905-09-02",
+      "title": {
+        "ko": "제49강. 인간 자아의 형성에 미치는 화성, 수성, 목성의 작용 (원전 제23강)",
+        "de": "",
+        "en": "23. Mars-, Merkur- und Jupiterwirkung auf die Ausbildung des Menschen-Ich"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "1905-09-04",
+      "title": {
+        "ko": "제50강. 인간의 7분절 (원전 제24강)",
+        "de": "",
+        "en": "24. Die Siebengliederung des Menschen"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "1906-08-21",
+      "title": {
+        "ko": "제51강. 4차원에 관하여 I (원전 제5강)",
+        "de": "",
+        "en": "5. Über die vierte Dimension I"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "1906-08-23",
+      "title": {
+        "ko": "제52강. 4차원에 관하여 II (원전 제6강)",
+        "de": "",
+        "en": "6. Über Die Vierte Dimension II"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "1906-08-25",
+      "title": {
+        "ko": "제53강. 4차원에 관하여 III (원전 제7강)",
+        "de": "",
+        "en": "7. Über Die Vierte Dimension III"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "1906-08-27",
+      "title": {
+        "ko": "제54강. 4차원에 관하여 IV (원전 제8강)",
+        "de": "",
+        "en": "8. Über Die Vierte Dimension IV"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "1906-08-31",
+      "title": {
+        "ko": "제55강. 그리스도와 루시퍼 (원전 제9강)",
+        "de": "",
+        "en": "9. Christus und Luzifer"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "1906-08-31",
+      "title": {
+        "ko": "제56강. 놋바다 (원전 제10강)",
+        "de": "",
+        "en": "10. Das eherne Meer"
+      }
+    },
+    {
+      "section_id": "lecture_57",
+      "group": "lecture",
+      "date": "1906-09-01",
+      "title": {
+        "ko": "제57강. 세 세계와 자연계들의 연관성에 대하여 (원전 제11강)",
+        "de": "",
+        "en": "11. Über den Zusammenhang der drei Welten und der Naturreiche"
+      }
+    },
+    {
+      "section_id": "lecture_58",
+      "group": "lecture",
+      "date": "1906-09-03",
+      "title": {
+        "ko": "제58강. 인간의 하강 (원전 제12강)",
+        "de": "",
+        "en": "12. Der Abstieg des Menschen"
+      }
+    },
+    {
+      "section_id": "lecture_59",
+      "group": "lecture",
+      "date": "1906-09-04",
+      "title": {
+        "ko": "제59강. 길 위의 빛 I (원전 제13강)",
+        "de": "",
+        "en": "13. Licht auf den Weg I"
+      }
+    },
+    {
+      "section_id": "lecture_60",
+      "group": "lecture",
+      "date": "1906-09-05",
+      "title": {
+        "ko": "제60강. 길 위의 빛 II (원전 제14강)",
+        "de": "",
+        "en": "14. Licht auf den Weg II"
+      }
+    },
+    {
+      "section_id": "lecture_61",
+      "group": "lecture",
+      "date": "1906-09-05",
+      "title": {
+        "ko": "제61강. 엘리야 (원전 제15강)",
+        "de": "",
+        "en": "15. Elias"
+      }
+    },
+    {
+      "section_id": "lecture_62",
+      "group": "lecture",
+      "date": "1906-09-10",
+      "title": {
+        "ko": "제62강. 세계와 인간 안의 신의 힘 (원전 제16강)",
+        "de": "",
+        "en": "16. Die Gotteskräfte in der Welt und im Menschen"
+      }
+    },
+    {
+      "section_id": "lecture_63",
+      "group": "lecture",
+      "date": "1906-09-11",
+      "title": {
+        "ko": "제63강. 창조의 말씀에 대하여 (원전 제17강)",
+        "de": "",
+        "en": "17. Über das Schöpferwort"
+      }
+    },
+    {
+      "section_id": "lecture_64",
+      "group": "lecture",
+      "date": "1906-09-12",
+      "title": {
+        "ko": "제64강. 그리스도 예수의 의미 (원전 제18강)",
+        "de": "",
+        "en": "18. Die Bedeutung des Christus-Jesus"
+      }
+    },
+    {
+      "section_id": "lecture_65",
+      "group": "lecture",
+      "date": "1906-09-13",
+      "title": {
+        "ko": "제65강. 세계의 중심, 그리스도, 자아 (원전 제19강)",
+        "de": "",
+        "en": "19. Das Weltenzentrum, Christus, Das Ich"
+      }
+    },
+    {
+      "section_id": "lecture_66",
+      "group": "lecture",
+      "date": "1906-09-14",
+      "title": {
+        "ko": "제66강. 정신 세계와 물리적 세계의 연관성 (원전 제20강)",
+        "de": "",
+        "en": "20. Der Zusammenhang der Geistigen und der physischen Welt"
+      }
+    },
+    {
+      "section_id": "lecture_67",
+      "group": "lecture",
+      "date": "1906-09-15",
+      "title": {
+        "ko": "제67강. 삼각형 각의 의미 (원전 제21강)",
+        "de": "",
+        "en": "21. Bedeutung des Winkels des Dreiecks"
+      }
+    },
+    {
+      "section_id": "lecture_68",
+      "group": "lecture",
+      "date": "1906-09-16",
+      "title": {
+        "ko": "제68강. 신적인 숨결 (원전 제22강)",
+        "de": "",
+        "en": "22. Der göttliche Atem"
+      }
+    },
+    {
+      "section_id": "lecture_69",
+      "group": "lecture",
+      "date": "1906-09-16",
+      "title": {
+        "ko": "제69강. 진화(Evolution)와 내화(Involution) (원전 제23강)",
+        "de": "",
+        "en": "23. Evolution und Involution"
+      }
+    },
+    {
+      "section_id": "lecture_70",
+      "group": "lecture",
+      "date": "1906-09-18",
+      "title": {
+        "ko": "제70강. 실체와 힘 (원전 제24강)",
+        "de": "",
+        "en": "24. Substanz und Kraft"
+      }
+    },
+    {
+      "section_id": "lecture_71",
+      "group": "lecture",
+      "date": "1906-09-19",
+      "title": {
+        "ko": "제71강. 힘과 실체 (원전 제25강)",
+        "de": "",
+        "en": "25. Kraft und Substanz"
+      }
+    },
+    {
+      "section_id": "lecture_72",
+      "group": "lecture",
+      "date": "1906-09-20",
+      "title": {
+        "ko": "제72강. 지구, 심장, 원자 (원전 제26강)",
+        "de": "",
+        "en": "26. Erde, Herz, Atom"
+      }
+    },
+    {
+      "section_id": "lecture_73",
+      "group": "lecture",
+      "date": "1906-09-21",
+      "title": {
+        "ko": "제73강. 수와 계시 I (원전 제27강)",
+        "de": "",
+        "en": "27. Zahl und Offenbarung I"
+      }
+    },
+    {
+      "section_id": "lecture_74",
+      "group": "lecture",
+      "date": "1906-09-22",
+      "title": {
+        "ko": "제74강. 수와 계시 II (원전 제28강)",
+        "de": "",
+        "en": "28. Zahl und Offenbarung II"
+      }
+    },
+    {
+      "section_id": "lecture_75",
+      "group": "lecture",
+      "date": "1906-09-23",
+      "title": {
+        "ko": "제75강. 나선과 이원성, 힘과 계시 (원전 제29강)",
+        "de": "",
+        "en": "29. Die Spirale und die Dualität, Kraft und Offenbarung"
+      }
+    },
+    {
+      "section_id": "lecture_76",
+      "group": "lecture",
+      "date": "1906-09-24",
+      "title": {
+        "ko": "제76강. 황도 12궁과 인간에 대하여 (원전 제30강)",
+        "de": "",
+        "en": "30. Über den Tierkreis und den Menschen"
+      }
+    },
+    {
+      "section_id": "lecture_77",
+      "group": "lecture",
+      "date": "1906-09-24",
+      "title": {
+        "ko": "제77강. 생명, 계시, 지혜, 사랑 (원전 제31강)",
+        "de": "",
+        "en": "31. Leben, Offenbarung, Weisheit, Liebe"
+      }
+    },
+    {
+      "section_id": "lecture_78",
+      "group": "lecture",
+      "date": "1906-09-25",
+      "title": {
+        "ko": "제78강. 프라나(생명력), 불 (원전 제32강)",
+        "de": "",
+        "en": "32. Prâna (Die Lebenskraft), Das Feuer"
+      }
+    },
+    {
+      "section_id": "lecture_79",
+      "group": "lecture",
+      "date": "1906-09-26",
+      "title": {
+        "ko": "제79강. 프라나와 그 밖의 것들 (원전 제33강)",
+        "de": "",
+        "en": "33. Prâna und Weiteres"
+      }
+    },
+    {
+      "section_id": "lecture_80",
+      "group": "lecture",
+      "date": "1906-09-27",
+      "title": {
+        "ko": "제80강. 나선과 수 3.1415 (원전 제34강)",
+        "de": "",
+        "en": "34. Die Spirale Die Zahl 3,1415"
+      }
+    },
+    {
+      "section_id": "lecture_81",
+      "group": "lecture",
+      "date": "1906-09-30",
+      "title": {
+        "ko": "제81강. 세 세계 (원전 제35강)",
+        "de": "",
+        "en": "35. Die Drei Welten"
+      }
+    },
+    {
+      "section_id": "lecture_82",
+      "group": "lecture",
+      "date": "1906-10-02",
+      "title": {
+        "ko": "제82강. 인간과 그의 영양 (원전 제36강)",
+        "de": "",
+        "en": "36. Mensch der Mensch und seine Ernährung"
+      }
+    },
+    {
+      "section_id": "lecture_83",
+      "group": "lecture",
+      "date": "1906-10-04",
+      "title": {
+        "ko": "제83강. 열한 번째와 열두 번째 계명 (원전 제37강)",
+        "de": "",
+        "en": "37. Das Elfte und Zwölfte Gebot"
+      }
+    }
+  ]
+}

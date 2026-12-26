@@ -1,0 +1,190 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_24",
+  "group": "lecture",
+  "date": "1904-10-26",
+  "location": "",
+  "title": {
+    "ko": "제24강. 타원, 쌍곡선, 렘니스케이트, 원 (원전 제2강)",
+    "de": "",
+    "en": "2. Ellipse, Hyperbel, Lemniskate, Kreis"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "2. 타원, 쌍곡선, 렘니스케이트, 원",
+      "de": "2. Ellipse, Hyperbel, Lemniskate, Kreis",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-21.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 1 — 타원, 쌍곡선, 렘니스케이트, 원"
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 타원은 두 점으로부터의 거리의 합이 모든 점에서 같은 그러한 곡선입니다. 두 개의 초점이 있습니다.",
+      "de": "[ 1 ] Eine Ellipse ist eine solche krumme Linie, bei welcher alle Punkte von zwei Punkten zusammen gleich weit entfernt sind. Zwei Brennpunkte.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-22.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 2 — 두 개의 초점이 있습니다"
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 2 ] 타원은 합쳐서 언제나 같은 길이의 선을 이루는 두 부분의 덧셈에 의해 생겨납니다.",
+      "de": "[ 2 ] Die Ellipse entsteht durch Addition zweier Teile, die zusammen immer die gleich lange Linie bilden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-23.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 3 — 타원은 합쳐서 언제나 같은 길이의 선을 이루는 두 부분의 덧셈에 의해 생겨납…"
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 3 ] 타원은 그 형태로 물리적 생명을 표현합니다.",
+      "de": "[ 3 ] Die Ellipse drückt in ihrer Form das physische Leben aus.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 4 ] 쌍곡선은 직선 전체에서 한 부분을 빼는 뺄셈에 의해 생겨납니다.",
+      "de": "[ 4 ] Die Hyperbel entsteht durch Subtraktion eines Teiles einer geraden Linie von der ganzen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 5 ] 두 초점으로부터의 거리의 차는 \\(a - b\\), 곧 \\(c\\)와 같습니다.",
+      "de": "[ 5 ] Die Entfernung von den beiden Brennpunkten ist so viel wie \\(a - b\\), also \\(c\\).",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-24.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 4 — 두 초점으로부터의 거리의 차는 \\(a - b\\), 곧 \\(c\\)와 같습니다"
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 6 ] 쌍곡선은 프라나, 곧 에테르의 선입니다.",
+      "de": "[ 6 ] Die Hyperbel ist die Linie des Prâna, des Äthers.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-25.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 5 — 쌍곡선은 프라나, 곧 에테르의 선입니다"
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 7 ] 렘니스케이트는 곱셈에 의해 생겨납니다.",
+      "de": "[ 7 ] Die Lemniskate entsteht durch Multiplikation.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-26.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 6 — 렘니스케이트는 곱셈에 의해 생겨납니다"
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 8 ] 렘니스케이트는 아스트랄체, 곧 카마에 상응하며, 카마가 그리는 선입니다.",
+      "de": "[ 8 ] Die Lemniskate entspricht dem Astralkörper, dem Kama; sie ist die Linie, die Kama beschreibt.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-27.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 7 — 렘니스케이트는 아스트랄체, 곧 카마에 상응하며, 카마가 그리는 선입니다"
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 9 ] 원은 나눗셈에 의해 생겨납니다: \\(a\\)를 \\(b\\)로 나눕니다.",
+      "de": "[ 9 ] Der Kreis entsteht durch Division: \\(a\\) wird durch \\(b\\) dividiert.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-28.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 8 — 원은 나눗셈에 의해 생겨납니다: \\(a\\)를 \\(b\\)로 나눕니다"
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 10 ] 원은 정신의 선입니다.",
+      "de": "[ 10 ] Der Kreis ist die Linie des Geistes.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-29.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 9 — 원은 정신의 선입니다"
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 11 ] 타원에는 두 개의 초점이 있습니다. 태양은 행성들이 그리는 타원의 한 초점에 서 있으며, 행성들에 대한 인력을 형성합니다. 쌍곡선에도 두 개의 초점이 있습니다.",
+      "de": "[ 11 ] Für die Ellipse haben wir zwei Brennpunkte. Die Sonne steht in einem Brennpunkt der Ellipse, welche die Planeten beschreiben. Sie bildet die Anziehungskraft für diese. Bei der Hyperbel sind auch zwei Brennpunkte.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 12 ] 프라나는 밖에서 인간 안으로, 그리고 안에서 밖으로 흘러갑니다. 서로 마주 흐르는 두 세계입니다.",
+      "de": "[ 12 ] Prâna flutet von außen in den Menschen und von innen nach außen. Zwei Welten, die sich entgegenströmen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 13 ] 아스트랄체 속의 렘니스케이트는 더 발달한 인간에게서 일부는 아래로, 일부는 위로 흘러갑니다. 인간이 영적으로 변화할 때 그것은 차츰 윗부분으로 흡수되어 갑니다.",
+      "de": "[ 13 ] Die Lemniskate im Astralkörper flutet zum Teil nach unten, zum Teil nach oben bei entwickelteren Menschen. Sie geht allmählich in dem oberen Teil auf, wenn der Mensch sich vergeistigt.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 14 ] 원은 오직 자기 안에서만 변화하고 자신의 온 생명을 자기 안에 지니며(마나스), 움직일 수 있으므로 자기 자신으로부터 다양하게 형상화될 수 있습니다.",
+      "de": "[ 14 ] Der Kreis verändert sich nur in sich, hat sein ganzes Leben in sich (Manas), kann wohl aus sich sich verschieden gestalten, da er beweglich ist.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-30.webp",
+      "alt": "타원, 쌍곡선, 렘니스케이트, 원 도판 10 — 원은 오직 자기 안에서만 변화하고 자신의 온 생명을 자기 안에 지니며(마나스…"
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 15 ] 혜성의 궤도인 포물선은 무한히 뻗어 나가는 두 변을 지니며, 물질의 다른 밀도 단계로 넘어감을 암시합니다. 혜성은 용해되어 영적인 것으로 넘어가고, 영적인 것으로부터 다시 새로이 형성됩니다.",
+      "de": "[ 15 ] Die Parabel, die Bahn der Kometen, mit zwei ins Unendliche verlaufenden Seiten, deuten ein Übergehen in andere Dichtigkeitsgrade der Materie an. Der Komet löst sich auf und geht ins Spirituelle über und bildet sich aus dem Spirituellen wieder neu.",
+      "en": ""
+    }
+  ]
+}

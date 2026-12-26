@@ -1,0 +1,673 @@
+{
+  "ga": "GA076",
+  "section_id": "lecture_05",
+  "group": "lecture",
+  "date": "1921-04-07",
+  "location": "",
+  "title": {
+    "ko": "제5강. 언어학",
+    "de": "",
+    "en": "Linguistics"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "5. 언어학",
+      "de": "5. Sprachwissenschaft",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 요 며칠 이곳에서 이 자리로부터 말씀드린 바, 곧 주관적인 것과 객관적인 것의 조화로운 울림이 — 말하자면 하나의 감정으로부터 출발하여 — 오늘 제 강연의 서론으로 저절로 자리 잡게 됩니다. 어제 오전 이곳의 고찰은 뢰머 교수의 강연으로 마무리되었는데, 그것은 제게 큰 만족을 주었습니다 — 이것이 주관적인 것입니다. 왜냐하면 그 강연으로부터 자신의 분야에 철저하고 온전히 서 있는 한 전문가에게서 정신과학이 할 수 있는 바를 가지고 그러한 개별 전문 분야 속을 비추어 보려는 욕구가 어떻게 생겨날 수 있는지를 볼 수 있었기 때문입니다. 여러분 역시 오늘 뢰머 교수가 자신의 전문 분야에서 이미 제시할 수 있었던 바로부터, 무엇보다도 이러한 상호 협력을 위해서는 해당 정신과학 쪽 자체에서 강하고 힘찬 작업이 전개되어야 함을 아셨을 것입니다. 왜냐하면 지금까지 주어질 수 있었던 것은 — 이는 물론 온전히 인정되어야 합니다만 — 우선 외적 학문과 관련하여 검증을 필요로 하는 개별 지침들이기 때문입니다.",
+      "de": "[ 1 ] Es ergibt sich mir heute wie etwas Selbstverständliches, daß sich dasjenige, wovon hier, von dieser Stelle aus, in diesen Tagen gesprochen worden ist, das Zusammenklingen des Subjektiven und Objektiven, daß sich das jetzt — gewissermaßen auch ausgehend von einer Empfindung — als Einleitung zu meinem Vortrage einstellt. Gestern vormittag schlossen hier die Betrachtungen mit der Rede des Professor Römer, die mir große Befriedigung gemacht hat — das ist das Subjektive — aus dem Grunde, weil aus ihr gesehen werden konnte, wie bei einem Fachmanne, der gründlich und voll in seinem Gebiete drinnensteht, das Bedürfnis entstehen kann, mit dem, was Geisteswissenschaft vermag, hineinzuleuchten in solch ein einzelnes Fach. Es wird Ihnen auch aus dem, was Professor Römer heute schon aus seinem Fachgebiet anführen konnte, hervorgegangen sein, daß vor allen Dingen für dieses Ineinanderarbeiten starke, kräftige Arbeit auf seiten der einschlägigen Geisteswissenschaft selber entwickelt werden muß. Denn was bis jetzt gegeben werden konnte — es soll das durchaus voll anerkannt werden —, das sind zunächst einzelne Richtlinien, die der Verifizierung mit Bezug auf die äußere Wissenschaft bedürfen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 이 강연을 통해 제게 일종의 주관적 만족으로 다가온 모든 내용 속에는 치아에 관한 고찰이 담겨 있었습니다. 그러니 어제는 치아로 마무리되었습니다 — 이제 객관적인 것으로 들어가겠습니다. 그리고 오늘 제가 다시 치아로 시작하는 것을 허락해 주십시오. 다만 우선 제가 치아에 대해 여러분께 들려드리고자 하는 것이 아니라, 11세기 당시 중부 유럽에 존재했던 학식에서 나온 한 구절로 시작하고자 합니다. 이 구절은 다음과 같습니다.",
+      "de": "[ 2 ] In alledem, was durch diesen Vortrag zu einer gewissen subjektiven Befriedigung an mich herangetreten ist, war enthalten eine Betrachtung über die Zähne. Mit den Zähnen also ist gestern geschlossen worden — jetzt komme ich ins Objektive. Und gestatten Sie, daß ich heute wiederum mit den Zähnen beginne, allerdings zunächst nicht mit etwas, was ich Ihnen von mir aus über die Zähne erzählen will, sondern mit einem Ausspruch, der aus der Gelehrsamkeit des 11. Jahrhunderts, wie sie damals in Mitteleuropa war, hervorgegangen ist. Dieser Ausspruch heißt:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "혀가 바람을 붙잡아 입 안으로 끌어들일 때, 치아에서 그것은 자신이 말하는 단어를 길어 올린다.",
+      "de": "Swenne diu zunge den wint fähet unt in in den munt ziuhet, an den zanen si scephet daz wort daz si sprichet.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 즉 이 뜻은, 혀가 주위로부터 바람을 붙잡아 입 안으로 끌어들이듯, 치아로부터 자신이 말하는 단어를 길어 올린다는 것입니다.",
+      "de": "[ 3 ] Das heißt also: So wie die Zunge den Wind aus ihrer Umgebung abfängt und ihn in den Mund zieht, so schöpft sie aus den Zähnen das Wort heraus, das sie spricht.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 자, 이것은 11세기 중부 유럽 학식의 산물입니다. 그것은 혀가 외계에서 공기를 입 안으로 끌어들이듯 치아에서 단어를 끌어낸다고 생각합니다.",
+      "de": "[ 4 ] Nun, das ist ein Produkt der Gelehrsamkeit Mitteleuropas im 11. Jahrhundert. Die meint also, daß die Zunge aus den Zähnen das Wort hervorzieht wie aus der Außenwelt die Luft, die sie in den Mund hineinzieht.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 이제 19세기 마지막 3분의 1 시기의 학식에서 나온 한 사례를 보겠습니다. 수많은 제자 무리에 의해 현대의 우상으로 숭배받는 문헌학자 빌헬름 셰러가 한 말로, 그의 『독일어사』에 기록되어 있으며, 거기서 그 역시 제가 방금 읽어 드린 이 구절을 인용하고 있습니다. 그가 이 구절에 맞세운 말은 다음과 같습니다. '그러한 말에 대해 우리는 현재 웃는다.'",
+      "de": "[ 5 ] Jetzt eine Probe aus der Gelehrsamkeit des 19. Jahrhunderts, letztes Drittel, ein Wort, welches der als moderner Abgott von einer zahlreichen Schülerschar verehrte Philologe Wilhelm Scherer ausgesprochen hat, und das Sie verzeichnet finden in seiner «Deutschen Sprachgeschichte», wo er auch dieses Wort, das ich Ihnen eben vorgelesen habe, heranzieht. Das Wort, das er diesem entgegensetzt, das ist dieses: «Über ein solches Wort lachen wir in der Gegenwart».",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이것이 11세기의 이 구절에 대한 19세기의 학문적 고백입니다. 그것은 오늘날에도 가장 넓은 범위에서 지배하고 있으며 해당 분야의 대표자들이 더 넓은 언급 속에서 아마 오늘날에도 여전히 말하고 있을 학문 정신을 표현하고 있습니다.",
+      "de": "[ 6 ] Das ist das wissenschaftlihe Bekenntnis aus dem 19. Jahrhundert über dieses Wort aus dem 11. Jahrhundert; es drückt die Wissenschaftsgesinnung aus, die im weitesten Umkreise auch heute noch waltet und von den Vertretern des entsprechenden Faches in weiteren Hinweisen wohl auch heute noch ausgesprochen wird.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 15세기 초 이래 인간의 영혼 상태에 완전한 전환이 일어났다는, 여기서 여러 번 취해진 관점에서 이 전체 대립을 먼저 직시해 보면, 처음 인용한 구절과 빌헬름 셰러의 구절 사이에 놓인 시간 안에는 15세기 초까지 존재했던 그 영혼 상태가 저물어 간 이래로 흐른 시간과 그 이후 떠올라 지금까지 일정한 발전을 이룬 방향이 대략 정확히 담겨 있습니다.",
+      "de": "[ 7 ] Wenn man diesen ganzen Gegensatz zunächst ins Auge faßt von dem Gesichtspunkte aus, der hier öfter eingenommen worden ist, daß ein völliger Umschwung stattgefunden hat in bezug auf die Seelenverfassung der Menschen seit dem ersten Drittel des 15. Jahrhunderts, dann haben wir in der Zeit, die zwischen dem erstzitierten Ausspruch und dem Ausspruch Wilhelm Scherers liegt, ungefähr gerade das enthalten, was an Zeit verflossen ist seit dem Hinunterdämmern jener Seelenverfassung, die bis zum Beginn des 15. Jahrhunderts vorhanden war, und der Richtung, die seither heraufgekommen ist und bisher eine gewisse Ausbildung erfahren hat.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이제 빌헬름 셰러는 11세기의 그러한 말에 대해 웃을 수밖에 없다는 말로 시작한 문장들을 대략 다음과 같은 내용을 담은 고찰로 이어 갑니다. 그는 현재 언어학과 관련된 모든 노력은, 생리학자들이 인간의 생리적 조직으로부터 말하기와 단어 형성에 대해 말해야 할 바를, 문헌학자들이 옛 시대부터 우리 현재에 이르기까지 언어의 발전에 대해 말해야 할 바와 결합하는 데로 향해야 한다고 말합니다. 다시 말해, 학문의 이 영역에서 생리학과 문헌학은 서로 손을 잡아야 한다는 것입니다. 그리고 빌헬름 셰러는 덧붙이기를, 안타깝게도 문헌학자들이 아주, 아주 뒤처져 있으며, 생리학자들이 말하기의 형성을 위해 육체적 조직으로부터 말해야 할 바에 대해 문헌학자들 쪽에서 그리 빨리 화답하리라고 기대할 수는 없다고 고백할 수밖에 없다고 합니다. 그리하여 생리학과 문헌학은 두 학문 분야인데, 동시대인들로부터 권위자로 인정받는 인물이 이 둘이 서로 이해하지 못하고 있음을 날카롭게 인정하고 있는 것입니다.",
+      "de": "[ 8 ] Wilhelm Scherer setzt nun die Sätze, die er damit begonnen hat, daß er über ein solches Wort aus dem i1. Jahrhundert lachen müsse, mit einer Betrachtung fort, die etwa folgendes enthält. Er sagt, alles Bestreben in der Gegenwart müsse mit Bezug auf die Sprachwissenschaft darauf gerichtet sein, dasjenige, was aus der physiologischen Organisation des Menschen heraus die Physiologen über das Sprechen, über das Wortebilden zu sagen haben, mit dem zusammenzubringen, was die Philologen über die Entwickelung der Sprache seit älteren Zeiten bis in unsere Gegenwart zu sagen haben. Mit anderen Worten: Physiologie und Philologie müßten sich auf diesem Gebiete der Wissenschaft die Hände reichen. Und Wilhelm Scherer fügt hinzu, er müsse leider gestehen, daß die Philologen sehr, sehr weit zurückgeblieben seien, und daß von ihrer Seite noch nicht so bald zu hoffen sei, daß sie den Physiologen in bezug auf das, was sie aus der physischen Organisation heraus für die Gestaltung des Sprechens zu sagen haben, entgegenkommen werden. So daß also Physiologie und Philologie zwei Wissenschaftszweige sind, deren Sich-Nichtverstehen ein von seiner Zeitgenossenschaft als berufen angesehener Mann in scharfer Weise zugesteht.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이로써 우리 시대에 전반적으로 지배적인 한 현상이 암시됩니다. 곧 개별 학문들이 각자의 방법으로는 서로를 전혀 이해하지 못하고, 서로 나란히 각자 떠들어 대며, 이제 이 학문 운영 속에 놓여 한편으로는 생리학자들이, 다른 한편으로는 문헌학자들이 자신에게 하는 말을 듣는 사람은 — 다소 대담한 비유를 용서해 주십시오 — 양쪽에서 개념 형성들에 의해 자기 영혼이 꿰뚫리는 것 외에는 그것으로 아무것도 할 줄 모른다는 현상입니다.",
+      "de": "[ 9 ] Damit ist hingedeutet auf ein Phänomen, das überhaupt in unserer Zeit ein tonangebendes ist: daß sich die einzelnen Wissenschaften mit ihren Methoden durchaus nicht verstehen, daß sie nebeneinander reden, ohne daß derjenige, der nun hineingestellt wird in diesen Wissenschaftsbetrieb und das hört, was ihm auf der einen Seite die Physiologen und auf der anderen Seite die Philologen zu sagen haben, damit — verzeihen Sie den vielleicht etwas gewagten Vergleich — etwas anderes anzufangen weiß, als daß er von zwei Seiten in bezug auf seine Seele durch die Begriffsbildungen aufgespießt wird.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 어떤 의미에서는 — 비록 이것으로 유비적인 것 이상을 말하려는 것은 아니지만 — 근대 학문 조류들에 의해 말하자면 무의식적으로 진지하게 받아들여지는 명칭 자체 안에 이미 일종의 대립이 표현되어 있습니다. '생리학(Physiologie)'이라는 명칭 안에는 그것이 인간의 물리적 육체(Physis)에 관한 로고스(Logos), 즉 말하자면 물리적인 것을 논리적·지성적으로 파악하는 것이 되고자 함이 표현되어 있습니다. '문헌학(Philologie)'이라는 말 안에는 지혜에 대한 사랑, 로고스에 대한 사랑, 말씀에 대한 사랑이 담겨 있습니다. 그러므로 이 명칭은 감정 체험에서 취해진 것입니다. 한쪽의 명칭은 오성 체험에서 취해졌고, 다른 쪽의 명칭은 감정 체험에서 취해졌습니다. 그리고 생리학자가 인간의 물리적 육체에 관한 일종의 지성적 로고스로서 산출하고자 하는 바로 그것 — 곧 로고스 — 을 문헌학자는 사실상 사랑하고자 합니다. 말씀드렸듯 저는 이것으로 우선 유비적으로만 무언가를 가리키고자 하지만, 그럼에도 이것을 더 추적하고 특히 역사적으로 추적하면 일정한 의의를 지닙니다. 저는 이 사안을 역사적으로 더 정확히 추적해 보시기를 권합니다.",
+      "de": "[ 10 ] In einem gewissen Sinne, obwohl ich auch damit nicht viel mehr sagen will als etwas Analogisches, liegt schon in der Wortbezeichnung, die, ich möchte sagen, unbewußt ernst genommen wird von den neueren Wissenschaftsströmungen, ein gewisser Gegensatz ausgedrückt. In der Wortbezeichnung «Physiologie» liegt ausgedrückt, daß sie sein will ein Logos über das Physische des Menschen, also gewissermaßen dasjenige, was logisch, intellektualistisch erfaßt das Physische; in dem Wort «Philologie» liegt: Liebe zur Weisheit, Liebe zum Logos, Liebe zum Worte; es ist also die Wortbezeichnung hergenommen von einem Gefühlserlebnis. Das eine Mal ist die Wortbezeichnung hergenommen von einem Verstandeserlebnis, das andere Mal von einem Gefühlserlebnis. Und was der Physiologe als eine Art intellektuellen Logos über die menschliche Physis erzeugen will, das — nämlich den Logos — will eigentlich der Philologe lieben. Wie gesagt, ich will damit zunächst nur analogisch auf etwas hinweisen, was aber dennoch, wenn es weiter verfolgt wird, wenn es namentlich geschichtlich verfolgt wird, eine gewisse Bedeutung hat; und ich rate dazu, die Sache geschichtlich genauer zu verfolgen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 그러나 우리는 여기서 15세기 초 이래 인류 의식에 나타난 것의 전사(前史), 곧 선구적 시기에서 우리에게 다가오는 또 다른 점도 지적할 수 있습니다. 우리가 논리학이라 부르며 어떤 면에서 언어 안에 그 모상을 지니고 있는 것은 적어도 본질적으로 아리스토텔레스의 창조물이라는 사실을 우리는 알고 있습니다. 그리고 논리학을 공부하지 않은 오늘날의 인간에게도 논리학이 그의 영혼 활동 속에 살아 있듯이 아리스토텔레스 이전에도 논리학이 인간들의 영혼 활동 속에 살아 있었다고 주장하려 한다면, 무의식적인 것이 의식적인 것으로 변환되는 일이 인간사의 경과에서 그럼에도 더 깊은 의미를 지닌다는 사실을 간과하는 것입니다. 논리적인 것이 의식 위로 끌어올려짐으로써 인류의 영혼 발전 속에 하나의 실재적 과정 — 물론 내면적으로 실재적인 과정 — 이 주어졌습니다. 옛 시대에는 개념과 단어 사이에 긴밀한 관계가 존재했습니다. 저의 『철학의 수수께끼』에서 서술된 바와 같이 개념이나 표상과 지각 사이에 그러한 긴밀한 관계가 존재했던 것처럼, 단어와 표상 사이에도 긴밀한 연관, 제가 말하자면 서로 안에 들어 있음이 존재했습니다.",
+      "de": "[ 11 ] Aber wir können da noch auf etwas anderes hinweisen, welches uns aus der Vorgeschichte, aus der Vorläuferschaft desjenigen, was dann im Menschheitsbewußtsein seit dem Beginne des i5. Jahrhunderts aufgetreten ist, entgegentritt. Man weiß, daß das, was man Logik nennt und was doch in einer gewissen Beziehung in der Sprache sein Abbild hat, im wesentlichen wenigstens, eine Schöpfung des Aristoteles ist. Und wenn man sich darauf berufen wollte, daß selbstverständlich — so wie bei einem heutigen Menschen, der nicht Logik studiert hat, doch die Logik in seiner Seelenbetätigung lebt — auch vor Aristoteles die Logik in der Seelenbetätigung der Menschen gelebt habe, so übersieht man, daß die Umwandlung des Unbewußten in Bewußtes dennoch eine tiefere Bedeutung in dem Verlaufe des menschlichen Geschehens hat. Damit, daß das Logische ins Bewußtsein heraufgehoben worden ist, ist auch ein realer Vorgang, allerdings ein innerlich realer Vorgang, in in der menschheitlichen Seelenentwickelung gegeben: zwischen dem Begriff und dem Worte bestand in älteren Zeiten eine innige Beziehung. Wie eine solche innige Beziehung zwischen dem Begriff oder der Vorstellung und der Wahrnehmung bestand, wie Sie das ausgeführt finden in meinen «Rätseln der Philosophie», ebenso bestand ein inniger Bezug, ein, ich möchte sagen, Ineinandersein von Worten und Vorstellungen.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 오늘날 우리가 심리학적으로 단어와 표상의 내용 사이에 수행해야만 하는 그 분리 — 특히 수학적 사유를 고찰할 때 이것이 온전히 명료하게 드러납니다 — 는 옛 시대에는 이루어지지 않았습니다. 그리고 바로 이 구별에 최초로 도달한 이가 아리스토텔레스였습니다. 그는 영혼의 삶 내부에서 표상과 개념인 것을 언어의 짜임새로부터 끌어내어, 인식을 위해 따로 분리되어 놓인 무언가로 만들었습니다. 그러나 이로써 그는 다시금 언어 안에 살아 있는 것을 이전보다 더 깊이 무의식 속으로 밀어 내렸습니다. 인식을 위해 개념이나 표상과 단어 사이에 말하자면 하나의 심연이 만들어진 것입니다.",
+      "de": "[ 12 ] Jene Trennung, die wir heute psychologisch vollziehen müssen zwischen dem Worte und dem Inhalte der Vorstellung — besonders bei Betrachtung des Mathematisierens tritt das mit aller Klarheit hervor —, ist in älteren Zeiten nicht gemacht worden. Und gerade auf diese Unterscheidung kam zuerst Aristoteles. Er hob innerhalb des Seelenlebens dasjenige, was Vorstellung, Begriff ist, aus dem Gewebe der Sprache heraus, machte es für die Erkenntnis zu etwas abgesondert Vorliegendem. Dadurch aber drängte er wiederum dasjenige, was in der Sprache lebt, weiter in das Unbewußte hinunter, als es vorher war. Es wurde gewissermaßen ein Abgrund für die Erkenntnis geschaffen zwischen dem Begriff oder der Vorstellung und dem Worte.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 실제로 인간 언어에 대한 고찰에서 더 멀리 거슬러 올라갈수록, 인간의 이해 속에서 단어와 개념 또는 표상이 하나로 체험되며, 인간은 말하자면 자신이 사유하는 것을 내면적으로 듣고, 사상 이미지라기보다는 단어 이미지를 지닌다는 사실을 더욱더 발견하게 됩니다. 사상은 바깥으로는 감각 지각에, 안으로는 단어에 결부됩니다. 그러나 이로써 이 옛 시대에는 대략 다음과 같이 특징지을 수 있는 일정한 감정이 존재했습니다. 인간들은 자신들의 단어로 말할 때, 자신들의 단어 속에 울려 퍼지는 것이 본능적인 것 안에 숨겨진 무의식적 방식으로 사물들로부터 직접 자신들의 언어 안으로 들어온 것처럼 느꼈습니다. 그들은 말하자면 사물들, 특히 사실들 안에 살아 있는 것과 내면적으로 단어가 울려 퍼지도록 충동을 형성하는 것 사이에 하나의 실재적 과정이 일어나고 있음을 느꼈습니다. 그들은 오늘날에도 인간이 바깥에 있는 물질들 — 가령 달걀, 송아지 고기, 샐러드 — 과 자신이 소화할 때 이 물질들의 내용을 가지고 자기 내면에서 일어나는 일 사이에 느끼는 것과 같은 실재적 연관성을 느꼈습니다. 인간은 물질이 바깥에 있는 상태에서 안쪽의 소화에서 일어나는 일로 이어지는 이 과정 속에서 하나의 실재적 과정을 볼 것입니다. 그는 이 실재적 과정을 무의식적으로 체험합니다. 비록 훨씬 더 분명하고 이미 일정한 어스름한 의식이 관통하고 있기는 했지만, 언어에서 체험한 것도 그처럼 무의식적이었습니다. 사람들은 사물들 안에 살아 있는 무언가가 소리, 곧 단어와 친연성이 있다는 감정을 지녔습니다. 우리가 먹는 음식의 물질들이 인간 내면의 신진대사에서 일어나는 일과 연관되듯이, 사람들은 사물과 사실 안에서 일어나는 단어와 유사한 것과 내면에서 단어로 울려 퍼지는 것 사이의 내면적 연관성을 느꼈습니다. 그리고 아리스토텔레스가 거기서 실재적 과정으로 느껴지던 것을 개념들이 활동하는 의식 위로 끌어올렸을 때, 언어에 대해 이루어진 일은 음식의 물질들이 자기 유기체 안에서 무엇을 시작하는지 사유하는 인간이 행하는 일과 같았습니다. 물론 소화에 대한 사유는 사유와 언어의 거리보다 실재적 소화 과정 자체로부터 다소 더 멀리 떨어져 있습니다. 그러나 더 가까운 것에서 더 멀고 그 거리 속에서 더 분명해지는 것으로 넘어감으로써 상응하는 관계에 대한 표상을 분명히 얻을 수 있습니다.",
+      "de": "[ 13 ] Je weiter wir nämlich zurückgehen in der Betrachtung der menschlichen Sprache, desto mehr finden wir, daß in der Auffassung des Menschen Wort und Begriff oder Vorstellung als eines erlebt werden, daß der Mensch gewissermaßen das, was er denkt, innerlich hört, daß er ein Wortbild, nicht so sehr ein Gedankenbild hat. Der Gedanke wird draußen an die Sinneswahrnehmungen und drinnen an das Wort geknüpft. Dadurch aber war auch für diese älteren Zeiten eine gewisse Empfindung vorhanden, die sich etwa so charakterisieren läßt: Indem die Menschen sich in ihren Worten aussprachen, fühlten sie, als ob das, was in ihren Worten widerklingt, unmittelbar auf eine im Instinktiven verborgene, unterbewußte Art von den Dingen in ihre Sprache hineingelangt wäre. Sie fühlten gewissermaßen, daß ein realer Vorgang sich abspielt zwischen dem, was in den Dingen und namentlich in den Tatsachen lebt, und dem, was innerlich den Impuls zum Erklingen des Wortes bildet. Sie fühlten einen solchen realen Zusammenhang, wie der Mensch heute noch einen realen Zusammenhang zwischen den Stoffen fühlt, die draußen sind, sagen wir Ei, Kalbfleisch, Salat, und dem, was dann in seinem Inneren mit dem Inhalte dieser Stoffe sich abspielt, wenn er verdaut. Er wird in diesem Vorgang, der sich abspielt vom Draußensein der Stoffe zu dem, was drinnen in der Verdauung geschieht, einen realen Vorgang sehen. Diesen realen Vorgang erlebt er unterbewußt. So unterbewußt — wenn auch viel deutlicher, von einem gewissen dämmerigen Bewußtsein schon durchzogen — war dasjenige, was man an der Sprache erlebte. Man hatte die Empfindung, daß etwas, was in den Dingen lebt, mit den Lauten, mit den Worten verwandt ist. Wie die Substanzen der Stoffe, die man ißt, mit dem, was innerlich im Menschen im Stoffwechsel geschieht, zusammenhängen, so empfand man einen inneren Zusammenhang zwischen dem, was in den Dingen und Tatsachen vorgeht, was wortähnlich ist, und dem, was innerlich als Wort erklingt. Und indem Aristoteles das, was man da als einen realen Vorgang empfand, ins Bewußtsein heraufhob, wo die Begriffe spielen, war für die Sprache dasselbe geleistet, was ein Mensch leistet, der darüber nachdenkt, was die Substanzen der Stoffe in seinem Organismus anfangen. Etwas weiter voneinander entfernt ist allerdings das Denken über die Verdauung von dem realen Verdauungsvorgange selbst als das Denken von der Sprache. Aber eine Vorstellung von dem entsprechenden Verhältnis kann man gewinnen, wenn man sich diese Vorstellung dadurch verdeutlicht, daß man von einem Naheliegenderen zu einem Entfernteren und in der Entfernung Deutlicherwerdenden übergeht.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 자, 오늘날의 추상적 역사 고찰 대신 더 구체적인 고찰을 세워 보면, 우리에게는 그리스에서 기원전 시대, 그리고 아리스토텔레스 이전 시대에 일어났던 일들이 — 그리스인들이 여전히 야만적이라고, 즉 더 낮은 문화 단계에 있다고 느꼈던 — 중부 유럽 민족들에게는 더 나중에 일어났다는 사실이 드러납니다. 그리고 우리가 '혀는 외적 공기를 입 안으로 끌어들이듯 치아에서 단어를 끌어낸다'고 감정적으로 말하는 정신 상태, 이 기묘하게 이미지적으로 표현되는 직관 방식이 그리스 내부에서도 아리스토텔레스 이전 시대에 지배했던 것과 대략 같았으며, 그 자리에 논리학, 곧 로고스의 분리, 언어에서 표현되는 것으로부터 사상적인 것의 분리를 통해 들어설 수밖에 없었던 것이 들어섰다고 표상한다면, 우리는 옳은 지점을 맞히는 것이며, 정신과학은 이 감정을 올바로 확실성으로 끌어올릴 안내를 제공합니다.",
+      "de": "[ 14 ] Nun, für uns liegt ja, wenn wir an die Stelle der heutigen abstrakten Geschichtsbetrachtung eine mehr konkrete setzen, dieses vor, daß Dinge, die sich in Griechenland in der vorchristlichen Zeit, auch in der voraristotelischen Zeit abgespielt haben, für die mitteleuropäische Bevölkerung — die die Griechen durchaus noch als barbarisch, das heißt auf einer niedrigeren Kulturstufe empfunden haben — sich später abspielten. Und wir werden das Richtige treffen, und Geisteswissenschaft gibt dazu die Anleitung, dieses Gefühl richtig zur Gewißheit zu erheben, wenn wir uns vorstellen, daß die Geistesverfassung, aus der gesprochen wird, gefühlsmäßig gesprochen wird, «die Zunge ziehet die äußere Luft in den Mund, so wie sie aus den Zähnen ziehet das Wort», daß diese Anschauungsweise, diese merkwürdig bildhaft sich aussprechende Anschauungsweise ungefähr diejenige auch war, die in der voraristotelischen Zeit auch geherrscht hat innerhalb Griechenlands, und an deren Stelle das getreten ist, was eben treten mußte durch die Abtrennung der Logik, des Logos, durch die Abtrennung des Gedankenhaften von dem, was in der Sprache zur Darstellung kommt.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 여러분도 아시다시피, 15세기 이후 우선 발전하여 개별 전문 학문들의 다양한 분야가 나온 그 학식 속에는 후기 그리스 문화로서 작용한 것이 교양으로서 많이 함께 작용했습니다. 바로 문헌학자들, 곧 로고스를 사랑해야 할 이들이 후기 그리스 문화에서 나온 것에 철저히 영향을 받았습니다. 그리고 빌헬름 셰러처럼 게르만학 연구자인 그러한 후기 그리스풍의 학자가 초기 그리스적 감각과 마주 서서, 그쪽에서 '혀가 치아에서 언어를 끌어낸다'고 말하는 장면을 한번 상상해 보십시오. 그러면 그는 당연히 그것을 물리치고, 자기 관점에서는 그것에 대해 아무것도 알고 싶어 하지 않을 것입니다. 이러한 사실들은 외적 정치사나 문화사 영역에서뿐만 아니라 언어사 영역에서도 오늘날 통상적인 일반 역사학에 흔히 존재하는 것보다 역사적 연관성 속을 조금 더 깊이 비추어 보려는 빛 속에서 한 번쯤 고찰해야 합니다.",
+      "de": "[ 15 ] Sie wissen ja, daß in jener Gelehrsamkeit, welche sich zunächst entwickelt hat seit dem i5. Jahrhundert und aus welcher die verschiedenen Zweige der einzelnen Fachwissenschaften hervorgegangen sind, daß in dieser Gelehrsamkeit als Bildung viel mitgewirkt hat, was sich als spätgriechische Kultur geltend gemacht hat. Gerade die Philologen, diejenigen also, die den Logos lieben sollen, sie wurden durchaus beeinflußt von dem, was aus der spätgriechischen Kultur hervorgegangen ist. Und man denke sich nur einmal einen solchen Spätgriechling als germanistischen Forscher, wie Wilhelm Scherer, der Frühgriechik gegenübergestellt, und die sagt ihm: Die Zunge ziehet die Sprache aus den Zähnen —, dann weist er das selbstverständlich zurück, dann will er von seinem Gesichtspunkte aus davon nichts wissen. Man muß solche Tatsachen schon einmal in einem Lichte betrachten, das etwas tiefer in die historischen Zusammenhänge hinunterzuleuchten bemüht ist als dasjenige, was in der gewöhnlichen landläufigen Geschichtswissenschaft heute vielfach vorhanden ist, sowohl auf dem Gebiete der äußeren politischen oder Kulturgeschichte wie auch auf dem Gebiete der Sprachgeschichte.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이제 중요한 것은 — 제가 그렇게 표현해도 된다면 — 언어 유기체의 구조 자체 안으로 학문적으로 들어가기 위해 어떤 길을 찾아야 하는가 하는 점입니다.",
+      "de": "[ 16 ] Nun handelt es sich darum, welche Wege gesucht werden müssen, um in das Gefüge des Sprachorganismus — wenn ich mich so ausdrücken darf — selber wissenschaftlich hineinzukommen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 영혼을 점차 추상적 개념들의 영역으로 끌어올린 그 고찰 방식이 아리스토텔레스 이전 시대에 언어에 대해 느껴졌던 바로부터 얼마나 멀어졌는지는 이미 외적인 면에서도 드러납니다. 예를 들어 아리스토텔레스주의의 징표 아래 서 있는 이 연구는 언어의 기원에 관한 견해로서 무엇을 산출했습니까? 자, 이 연구는 영혼을 추상적인 것 위로 끌어올림으로써, 사물들 안에서 형성된 단어에 실재적으로 상응하는 것을 체험할 수 있게 해 주던 외계와의 직접적 연관성으로부터 소외되었습니다. 그것은 거기서 소외되었으면서도 그러한 연관성이 어떻게 생겼는지 찾으려 했고, 이제 이 연관성을 온갖 추상들로 번역해 놓았습니다. 내면에서 느껴졌던 것을 감각적 관찰이나 기타 외적 관찰에 따라 외적으로 개념을 형성하는 영역으로 옮겨 놓은 것입니다. 단어가 사물들로부터 나와 인간 조직 안으로 어떻게 작용하는지 그 과정을 찾기 위해 사물들 속으로 잠겨 드는 것이 불가능했기 때문에, 그러한 파악 대신 추상적 개념을, 예를 들어 이른바 멍멍설(Wauwau-Theorie)이나 땡땡설(Bimbam-Theorie)을 세워 놓았습니다. 멍멍설은 결국 유기적인 것에서 외적으로 음향이나 소리로 드러나는 것을 모방한다는 말 외에 아무것도 아닙니다. 그것은 추상적 개념들의 도움을 받아 외적 사실을 완전히 외적으로 고찰하는 것입니다. 땡땡설이 멍멍설과 다른 점은, 무기적인 것이 말하자면 자기 안에서 소리를 방출하는 방식을 고려한다는 것뿐입니다. 그런 다음 이 소리는 외적 자연과 마주 서서 그 영향을 받는 인간에 의해 다시 외적인 방식으로 모방됩니다. 그리고 — 물론 어디서나가 아니라 좁게 한정된 지구 영역에서만 — 아이들이 개 짖는 소리를 듣고 외치는 '멍멍(wau-wau)'이나 종소리를 듣고 언어 감각 속에 들어오는 '땡땡(bim-bam-bum)'이 변형되는 과정을 기묘한 방법으로 추적합니다. 그리하여 언어의 유기체로 형성된 것을 방금 암시한 이론들 속에서 바라보며, 이 이론들은 오늘날까지도 그다지 더 나은 이론으로 대체되지 않았습니다.",
+      "de": "[ 17 ] Schon in Außerlichkeiten drückt sich aus, wie diejenige Betrachtungsweise, die die Seele allmählich heraufgehoben hat ins Gebiet der abstrakten Begriffe, sich entfernt hat von dem, was in der voraristotelischen Zeit über die Sprache empfunden worden ist. Was hat zum Beispiel hervorgebracht, als Meinung über die Entstehung der Sprache, diese in dem Zeichen des Aristotelismus stehende Forschung? Nun, sie wurde dadurch, daß sie die Seele heraufhob in das Abstrakte, dem unmittelbaren Zusammenhang mit der Außenwelt entfremdet, durch den man erleben konnte, was real in den Dingen dem gebildeten Worte entspricht. Sie wurde dem entfremdet, suchte aber doch, wie ein solcher Zusammenhang aussehen kann, und sie übersetzte sich diesen Zusammenhang nun auch in allerlei Abstraktionen. Was im Inneren gefühlt worden ist, das versetzte sie in das Gebiet, wo man äußerlich, nach den Sinnes- oder sonstigen äußeren Beobachtungen sich Begriffe formt. Weil es unmöglich war, unterzutauchen in die Dinge, um den Vorgang zu suchen, wie das Wort aus den Dingen heraus in die menschliche Organisation wirkt, setzte man an die Stelle einer solchen Erfassung einen abstrakten Begriff, zum Beispiel in der sogenannten Wauwau-Theorie oder in der Bimbam-Theorie. Die Wauwau-Theorie besagt zum Schlusse nichts anderes, als daß dasjenige, was äußerlich im Organischen als Ton, Laut zutage tritt, nachgeahmt wird. Es ist eine vollständig äußerliche Betrachtung eines äußerlichen Tatbestandes mit Hilfe von abstrakten Begriffen. Die Bimbam-Theorie unterscheidet sich von der Wauwau-Theorie nur dadurch, daß bei ihr Rücksicht genommen wird auf das Unorganische, wie es gewissermaßen den Ton aus sich entbindet. Dieser Ton wird dann wiederum auf eine äußerliche Weise von dem Menschen, der der äußeren Natur gegenübersteht und sich von ihr beeinflussen läßt, nachgeahmt. Und die Umbildung desjenigen also, was — allerdings nicht überall, sondern nur auf einem engbegrenzten Erdengebiete — die Kinder rufen, wenn sie den Hund bellen hören: wau-wau, oder desjenigen, was ihnen in das Sprachgefühl hineinkommt, wenn sie die Glocke ertönen hören: bim-bam-bum, diese Umbildung wird dann durch eine merkwürdige Methode verfolgt. So sieht man das, was dann zum Organismus der Sprache sich gebildet hat, in den angedeuteten 'Theorien an, die ja durch nicht viel bessere bis heute ersetzt sind.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] 그러므로 우리는 언어에 관한 고찰이 내면화되는 일을 다루고 있습니다. 무엇보다도 여기서 뜻하는 정신과학을 통해 추구해야 할 것은, 언어 고찰이 다시금 내면적인 것이 되도록 하고, 감각적 인식에서 초감각적 인식으로 올라감으로써 달성될 수 있는 바를 통해, 한때 언어에 대해 감정적·본능적으로 사유되었던 것을 — 다만 이제는 진보한 인류에 걸맞은 모습으로 — 독자적으로 다시 발견할 수 있게 하는 것입니다. 그리고 여기서 저는 — 시간이 짧아 경험적 사실들을 추적해야 할 방향만을 가리킬 수 있습니다 — 인간이 어린 시절부터 일정한 연령에 이르기까지 어떻게 발전하는지를 이해하고자 할 때 정신과학이 얼마나 엄격히 구체적인 길을 걷는지에 주의를 환기해야 합니다. 제가 여기서 어느 정도 암시하고자 하는 내용은 예를 들어 저의 작은 책 『정신과학의 관점에서 본 아동 교육』에 서술되어 있습니다.",
+      "de": "[ 18 ] Wir haben es also zu tun mit einem Innerlichwerden der Betrachtung über die Sprache. Vor allen Dingen ist anzustreben durch Geisteswissenschaft, wie sie hier gemeint ist, daß die Sprachbetrachtung wiederum eine innerliche werde, daß durch das, was erreicht werden kann im Aufsteigen von der sinnlichen zur übersinnlichen Erkenntnis, dasjenige, allerdings jetzt in einer der vorgerückten Menschheit entsprechenden Gestalt, selbständig wiederum gefunden werden könne, was einstmals gefühls- und instinktmäßig über die Sprache gedacht worden ist. Und da muß ich — ich kann wegen der Kürze der Zeit nur auf die Richtungen hinweisen, in denen die empirischen Tatsachen zu verfolgen sind — darauf aufmerksam machen, wie Geisteswissenschaft einen streng konkreten Weg einschlägt, wenn sie verstehen will, wie der Mensch sich von seiner Kindheit bis zu einem gewissen Lebensalter entwickelt. Sie finden das, was ich hier einigermaßen andeuten möchte, dargestellt zum Beispiel in meinem Büchelchen «Die Erziehung des Kindes vom Gesichtspunkte der Geisteswissenschaft».",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 여기서 먼저 지적해야 할 것은, 이갈이 이전 시기의 인간의 전체 영혼-신체 구조가 이갈이 이후의 구조와 본질적으로 다르다는 점입니다. 이 사실에 대한 관찰력을 체득한 사람은 첫 번째 치아 자리에 두 번째 치아가 들어서는 시기에 영혼-신체적 삶에서 얼마나 많은 것이 변형되는지를 압니다. 그리고 심신 평행론의 지지자들처럼 추상들을 통해 육체, 영혼, 정신의 관계를 찾지 않고, 구체적 현상들 속에서, 진정으로 더 발전된 자연과학적 방법에 따라 그것을 찾으며, 영혼 생활의 내면 구조를 구체적으로 파악할 수 있는 사람은, 나중에 더 영혼적으로 개념 생활의 고유한 구조 속에서, 그리고 개념적으로 경험되는 것에 의지 충동이 관통하여 판단 형성으로 이어지는 과정에서 나타나는 것이 이갈이까지는 육체적 조직 안에서 작용했던 무언가임을 발견하게 될 것입니다. 그리고 그는 출생에서 이갈이까지 육체적 조직 안에서 무엇이 '영혼적으로 작용할' 수 있는지 사변하지 않을 것입니다. 오히려 그는 그때 이갈이에서 자유로워지는 것, 곧 이전에는 잠재해 있던 신체로부터 자유로워지는 것이 이전에는 인간의 육체적 조직 안에 잠재하고 묶여 작용하고 있었다고 스스로에게 말할 것입니다. 그리고 나중에 영혼적으로 관찰될 것이 작용하는 이 특수한 방식의 육체적 조직은, 어제 여러분도 주의를 기울이셨던 두 번째 치아가 밀려 나옴으로써 그 마무리를 짓습니다.",
+      "de": "[ 19 ] Da muß zunächst darauf hingewiesen werden, wie die ganze seelisch-körperliche Konfiguration des Menschen in der Zeit vor dem Zahnwechsel eine wesentlich andere ist, als sie nach dem Zahnwechsel wird. Wer sich Beobachtungen für diese Tatsache angeeignet hat, der weiß, wieviel im seelisch-leiblichen Leben metamorphosiert wird in der Zeit, in der an die Stelle der ersten Zähne die zweiten treten. Und wer nicht durch Abstraktionen wie etwa die Anhänger des psychophysischen Parallelismus die Beziehungen von Leib, Seele und Geist sucht, sondern wer sie sucht in konkreten Erscheinungen, wer sie sucht nach einer wirklichen weitergebildeten naturwissenschaftlichen Methode, wer die innere Struktur des Seelenlebens im Konkreten erfassen kann, der wird eben finden, wie das, was später mehr seelisch in der eigentümlichen Konfiguration des Begriffslebens, in der Durchsetzung desjenigen, was begrifflich erfahren wird, mit Willensimpulsen, die dann zu der Bildung des Urteiles führen, wie das etwas ist, das bis zum Zahnwechsel in der physischen Organisation gewirkt hat. Und er wird nicht darüber spekulieren, was von der Geburt bis zum Zahnwechsel in der physischen Organisation «seelisch wirken» kann. Sondern er wird sich sagen, was dann im Zahnwechsel frei wird, frei wird aus einem Körper, in dem es vorher latent war, das hat vorher latent und gebunden in der physischen Organisation des Menschen gewirkt. Und diese besondere Art der physischen Organisation, in der das später seelisch zu Beobachtende wirkt, findet mit dem Herausstoßen der zweiten Zähne, auf das Sie auch gestern aufmerksam gemacht worden sind, seinen Abschluß.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이제 여기에 놓여 있는 사실들을 일방적으로 생리학적으로만 고찰할 것이 아니라, 생리학자가 자신의 감각과 거기에 묶인 오성으로 인간 유기체의 육체적 과정들 속으로 파고들듯, 똑같이 이마기나치온과 인스피라치온을 가지고 영혼적 과정들 속으로 파고들어, 오늘날의 심리학이 하듯 단순히 말로만 덮어씌우는 것이 아니라 실제로 그것들을 인식하도록 고찰해야 합니다. 이 과정들 속으로 진정으로 파고들면, 먼저 출생에서 이갈이까지 잠재해 있다가 그때 자유로워지는 그 실재적인 것 안에서 표상적으로도, 인식적으로도 하나의 실재적인 것을 보아야 합니다. 그러므로 저의 저작 『정신과학의 관점에서 본 아동 교육』은 이 과정을 공식처럼 요약하여, 이갈이와 함께 이전에는 육체 안에서 작용하던 인간의 에테르체가 비로소 영혼 생활에서의 활동을 위해 자유롭게 탄생한다고 말합니다. 이 '에테르체의 탄생'이 이갈이로 표현되는 것입니다.",
+      "de": "[ 20 ] Nun muß man die Tatsachen, die hier vorliegen, nicht einseitig physiologisch, sondern so betrachten, daß man, wie der Physiologe mit seinen Sinnen und dem an sie gebundenen Verstand in die physischen Vorgänge des menschlichen Organismus, ebenso mit dem, was Imagination und Inspiration ist, in die seelischen Vorgänge eindringt, so daß man sie wirklich erkennt, nicht bloß, wie es die heutige Psychologie macht, mit Worten belegt. Wenn man wirklich in diese Vorgänge eindringt, dann muß man in dem Realen, das zuerst von der Geburt bis zum Zahnwechsel latent ist, das dann frei wird, auch vorstellungsgemäß, erkenntnisgemäß ein Reales schauen. Deshalb spricht meine Schrift über «Die Erziehung des Kindes vom Gesichtspunkte der Geisteswissenschaft», indem sie diesen Vorgang formelhaft zusammenfaßt, davon, daß mit dem Zahnwechsel der Atherleib des Menschen, der vorher im physischen Leib gewirkt hat, erst frei zur Betätigung im Seelenleben geboren werde. Dieses «Geborenwerden des Ätherleibes» drückt sich aus im Zahnwechsel.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] 인지학적·정신과학적 고찰의 출발점에 말하자면 '육체로부터의 에테르체의 탄생'과 같은 공식적인 표현을 지니는 것은 필요하며, 이는 실제로 일어나는 사건에 상응합니다. 그러나 이제 좁은 의미의 이 정신과학 — 주로 인간의 직접적인 일상 체험에 대한 고찰에 머무르는 — 에서 개별 전문 학문들의 고찰 방식으로의 이행을 찾고자 할 때, 처음에 그렇게 공식적인 방식으로 표현된 것은 수학의 공식과 유사한 무언가가 됩니다. 곧 그것은 방법, 사실들을 다루기 위한 방법이 됩니다. 그러므로 이 정신과학은, 비록 출발점에서는 인간이 육체, 에테르체 등으로 구성되어 있다는 사실을 분명히 직시해야 하지만, 언제나 그것만을 개별 학문들 안으로 계속 이어 붙이지 않고도 개별 학문들에 비옥하게 작용할 수 있습니다. 그러한 것은 처음에는 당연히 알 수 있고 또 알아야 합니다. 그러나 정신과학을 통한 비옥화가 일어나려면 그것은 행위가 되어야 하고, 방법이 되어야 하며, 감각적·경험적으로 주어진 사실들까지도 다루는 방식이 되어야 합니다. 그리고 이러한 측면에서 정신과학은 — 아직 할 수 있는 일이 적은 무기 영역에서 올라와 유기 영역을 거쳐 정신 영역으로 올라오기 때문에 — 제가 말하자면 단순히 '어떻게'에서만 개별 학문들을 비옥하게 할 수 있는 것이 아니라, 자신의 탐구 결과로부터 다른 쪽에서 감각적·육체적 관찰을 통해 얻어지고 오성으로 꿰뚫어 본 바 위로 빛을 비추는 사실 확인들을 개별 학문들에 직접 건네주게 될 것입니다. 정신적 연구와 감각적·육체적 연구가 만나야 합니다. 그리고 이 정신적 연구와 감각적·육체적 연구가 만나는 것은 미래의 가장 중요한 과제들 중 하나입니다.",
+      "de": "[ 21 ] Es ist notwendig, daß man gewissermaßen am Ausgangspunkte anthroposophisch-geisteswissenschaftlicher Betrachtung solches Formelhafte habe, wie zum Beispiel «Geburt des Ätherleibes aus dem physischen Leibe», was ja einem tatsächlichen Geschehen entspricht. Aber dann, wenn der Übergang gesucht werden soll von dieser Geisteswissenschaft im engeren Sinne — die sich namentlich an die Betrachtung des menschlichen unmittelbaren Tageserlebens hält — zu der Betrachtungsweise in einzelnen Fachwissenschaften, dann wird dasjenige, was in solch formelhafter Weise zunächst ausgesprochen wird, etwas Ähnliches wie die Formel der Mathematik: es wird Methode, Methode für die Behandlung der Tatsachen. Und deshalb kann diese Geisteswissenschaft befruchtend auf die einzelnen Wissenschaften wirken, ohne daß immer bloß dasjenige in die einzelnen Wissenschaften hinein fortgesetzt wird, was allerdings beim Ausgangspunkte klar ins Auge gefaßt werden muß: daß der Mensch gegliedert ist in physischen Leib, Ätherleib und so weiter. So etwas kann man im Anfange durchaus wissen, und muß es wissen; es muß aber, wenn die Befruchtung durch Geisteswissenschaft eintreten soll, Tun werden, es muß Methode werden, Art und Weise der Behandlung auch der sinnlich empirisch gegebenen Tatsachen. Und in dieser Beziehung wird Geisteswissenschaft, weil sie, aufsteigend vom Unorganischen, wo sie noch wenig tun kann, durch das Organische heraufkommt in das geistige Gebiet, ich möchte sagen, nicht nur in dem Wie die einzelnen Wissenschaften befruchten können, sondern sie wird ihnen geradezu aus ihrem Befunde heraus Tatsachenbestätigungen zu übergeben haben, welche Licht verbreiten über dasjenige, was von der anderen Seite durch sinnlich-physische Beobachtung gewonnen und dann mit dem Verstande durchschaut wird. Es müssen sich begegnen geistige und sinnlichphysische Forschung. Und es ist eine der wichtigsten Aufgaben für die Zukunft, daß sich diese geistige Forschung und diese sinnlich-physische Forschung begegnen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] 이갈이에서 특히 외적으로 드러나는 과정 속에서는, — 단순한 언어적 개념이 아니라 구체적 직관을 영혼의 눈앞에 세울 때 — 에테르체라 부르는 것이 이전에는 육체 안에서 조직화하며 작용하다가 이제 인간 유기체 전체를 위해 자유롭게 활동하게 됨이 드러납니다. 이제 그것은 영혼적인 것으로 올라와 자유로워지며, 그런 다음 어느 정도 의식적으로 인간 전체에 되작용합니다.",
+      "de": "[ 22 ] Im Vorgang, der sich an dem Zahnwechsel besonders äußerlich offenbart, zeigt sich, daß dasjenige, was man — indem man aber eine konkrete Anschauung, nicht einen Wortbegriff ins Seelenauge faßt — als Ätherleib bezeichnet, für den ganzen menschlichen Organismus frei tätig wird, nachdem es vorher organisierend im physischen Leibe gewirkt hatte. Jetzt steigt es herauf ins Seelische, wird frei und wirkt dann in gewissem Grade bewußt auf den ganzen Menschen zurück.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] 외적으로 성적 성숙(사춘기)으로 드러나는 시기에 다시금 유사한 일이 일어납니다. 거기서 우리는 다시금 인간 체험 속에 한편으로는 육체적 유기체의 일정한 변형으로, 다른 한편으로는 정신적인 것의 변형으로 표현되는 무언가가 서 있음을 봅니다. 그리고 정신 연구자에게 본질적인 점은, 오직 외적 직관에서만 자신을 훈련하고자 하는 이가 눈으로 보고 오성으로 결합할 수 있는 것에 대해 구체적 직관을 체득하듯, 그렇게 정신-영혼적인 것 속에 나타나는 것에 대해서도 똑같은 구체적 직관을 체득한다는 데 있습니다. 영혼적인 것은 그런 방식으로 직관될 수 없으며, 그 현실성 속에서 오직 이마기나치온적으로만 직관될 수 있습니다. 이마기나치온적 직관으로 시작하지 않는 참된 심리학은 없으며, 육체와 영혼 또는 신체와 정신영혼의 상호 관계를 발견할 가능성은, 외적인 육체-감각적 직관에 신체적인 것으로 주어진 것과 이 직관에서 빠져나가 오직 초감각적 인식으로 올라갈 때에만 현실로 주어질 수 있는 정신-영혼적인 것 사이에 다리를 놓는 것 외에는 없습니다.",
+      "de": "[ 23 ] Ein Ähnliches tritt wiederum ein mit dem, was äußerlich sich offenbart als die Geschlechtsreife. Da sehen wir, wie wiederum im menschlichen Erleben etwas dasteht, was sich ausdrückt auf der einen Seite in einem gewissen Metamorphosieren des physischen Organismus, auf der anderen Seite in einem Metamorphosieren des Geistigen. Und ein Wesentliches beim Geistesforscher besteht ja darin, daß er sich ein ebensolches konkretes Anschauen für das aneignet, was so im Geistig-Seelischen auftritt, wie sich derjenige, der sich nur an der äußeren Anschauung bilden will, ein konkretes Anschauen aneignet für das, was er mit Augen sehen und mit dem Verstande kombinieren kann. Seelisches läßt sich nicht in dieser Weise anschauen, sondern läßt sich in seiner Wirklichkeit nur imaginativ anschauen. Es gibt keine wahre Psychologie, die nicht mit imaginativem Anschauen beginnt, und es gibt keine Möglichkeit, das Wechselverhältnis von Leib und Seele oder Körperleib und Geistseele zu finden, als die Brücke zu schlagen zwischen dem, was der äußeren physisch-sinnlichen Anschauung gegeben ist als das Körperlich-Leibliche, und dem, was herausfällt aus dieser Anschauung, was nur im Aufsteigen zur übersinnlichen Erkenntnis gegeben sein kann als Wirklichkeit, dem Geistig-Seelischen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] 이제 성적 성숙 단계에서 일어나는 일을 다시 고찰해 보면, 우리는 스스로에게 이렇게 말하지 않을 수 없습니다. 거기서 우리는 어떤 의미에서 이갈이 때 일어난 과정의 반대 과정을 봅니다. 우리는 인간 안에서 욕구 능력으로 작용하는 것, 곧 그의 의지의 본능적 성격이 이전에는 유기체를 붙잡지 않았던 방식으로 유기체를 붙잡는 모습을 봅니다. 이로써 직시되는 광범위한 사실 복합체 전체를 다시 공식처럼 요약하면, 특히 욕구 본성이 잠들어 있는 인간의 아스트랄체가 성적 성숙이 시작될 때 자유로워진다고 말하게 됩니다. 바로 이 아스트랄체가 이제 — 제가 그렇게 표현해도 된다면 — 자유롭게 육체적 유기체 안으로 내려와 그것을 붙잡고 관통함으로써 욕구를 신체화하며, 이것이 성적 성숙으로 표현되는 것입니다.",
+      "de": "[ 24 ] Wenn man nun dasjenige wiederum betrachtet, was im Stadium der Geschlechtsreife eintritt, dann wird man sich sagen müssen: Da sehen wir in gewissem Sinne den umgekehrten Vorgang von dem, der beim Zahnwechsel sich abgespielt hat. Wir sehen, wie das, was als Begehrungsvermögen im Menschen spielt, was der instinktive Charakter seines Willens ist, den Organismus in einer Weise ergreift, wie es ihn früher nicht ergriffen hat. Indem man wiederum den ganzen breiten Tatsachenkomplex, der damit ins Auge gefaßt wird, formelhaft zusammenfaßt, kommt es dazu, daß man sagt: dasjenige, in dem namentlich die Begierdenatur schlummert, der astralische Leib des Menschen wird frei, wenn die Geschlechtsreife eintritt. Er ist es, der sich nun — wenn ich mich so ausdrücken darf - als frei in den physischen Organismus hineinsenkt, diesen ergreift, durchsetzt und so die Begierde körperhaft macht, was in dem Geschlechtsreifwerden seinen Ausdruck findet.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 자, 그러면 이 두 과정을 사리에 맞게 비교해 보면 무엇이 도출됩니까? 이갈이가 일어날 때 우리는 말하자면 인간의 에테르체가 자유로워지는 모습을 봅니다. 거기서 일어나는 일은 실제로 어떻게 표현됩니까? 그것은 인간이 이로써 이전에는 자신의 유기체 전체에 더 묶여 있던 개념 형성, 곧 표상 생활에서의 움직임을 머리 조직에 묶어 계속 수행할 수 있게 되는 방식으로 표현됩니다. 말하자면 우리는 — 그리고 정신과학은 단순히 말하자면이 아니라 그 현실성 속에서 봅니다 — 우리가 인간에게 에테르체로 귀속시키는 에테르적인 것이 이갈이와 함께 인간 유기체의 리듬 체계와 신진대사-사지 유기체 안에만 머무르는 것으로 물러나고, 머리의 형성, 곧 머리의 조형적 형성에서 인간의 표상 속 의식 생활이 참여하는 자유로운 활동을 전개함을 봅니다. 말하자면 이 시기에 머리 조직이 해방됩니다. 그리고 엄연히 존재하는 현실에 대해 이미지적으로 표현해도 된다면, 두 번째 치아 속에서 인간의 전체 조직으로부터 표면으로 밀려 나오는 것은 이전에는 전체 신체 조직을 관통하다가 그때 자유로워지는 그 영혼-정신적 작용이라고 말해야 합니다. 이전에는 그것이 머리 속까지 인간 전체를 관통했습니다. 그것은 점차 머리로부터 물러납니다. 그리고 그것은 더 이상 머리까지 작용하지 않음을 멈춰 서서 두 번째 치아를 산출함으로써 드러내며 자신이 어떻게 물러나는지를 보여 줍니다. 여러분은 이것을 아주 도식적으로 직관할 수 있습니다. 제가 인간의 육체적 조직을 흰 분필로 도식적으로 표시하고, 에테르적 조직을 빨간 분필로 표시하면, 도식적으로 다음과 같은 모습이 나옵니다(그림 참조).",
+      "de": "[ 25 ] Nun, was ergibt aber die sachgemäße Vergleichung dieser beiden Vorgänge? Wir sehen gewissermaßen, wenn der Zahnwechsel eintritt, ein Freiwerden des ätherischen Leibes des Menschen. Wie drückt sich das, was da geschieht, eigentlich aus? Es drückt sich so aus, daß der Mensch dadurch fähig wird, die Begriffsbildung, überhaupt das Bewegen im Vorstellungsleben, das früher mehr an seinen ganzen Organismus gebunden war, gebunden an die Kopforganisation weiter auszuführen. Gewissermaßen sehen wir — und Geisteswissenschaft sieht es nicht nur gewissermaßen, sondern in seiner Wirklichkeit —, daß das Ätherische, was wir dem Menschen als Ätherleib zuschreiben, sich mit dem Zahnwechsel zurückzieht auf dasjenige, was nur noch im Rhythmischen des menschlichen Organismus und im Stoffwechsel-Gliedmaßenorganismus lebt, und daß es an der Ausgestaltung des Hauptes, an der plastischen Gestaltung des Hauptes eine freie Tätigkeit entwickelt, an der das Bewußtseinsleben des Menschen im Vorstellen teilnimmt. Es wird gewissermaßen die Kopforganisation in dieser Zeit freigelegt. Und wenn ich mich bildhaft ausdrücken darf über eine Wirklichkeit, die durchaus besteht, so muß ich sagen, was in den zweiten Zähnen aus der ganzen Organisation des Menschen sich an die Oberfläche treibt, das ist dasjenige seelisch-geistige Wirken, das vorher die ganze Körperorganisation durchzieht und dann frei wird. Vorher durchzog es den ganzen Menschen bis in das Haupt hinein. Es zieht sich allmählich vom Haupte zurück; und es zeigt, wie es sich zurückzieht, indem es sein Nicht-mehr-bis-zum-Haupte-Wirken dadurch offenbart, daß es haltmacht und die zweiten Zähne hervorbringt. Sie können sich das geradezu schematisch zur Anschauung bringen. Wenn ich das, was menschliche physische Organisation ist, mit der weißen Kreide schematisch andeute, und das, was ätherische Organisation ist, mit der roten Kreide, dann würde sich folgendes schematisch ergeben (siehe Abbildung):",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-T03.webp",
+      "alt": "칠판 도판 3 (76-T03)"
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 26 ] 여러분은 왼쪽 그림에서 이갈이 전까지 여러분 앞에 서 있는 정신-영혼-육체적 활동 속의 인간을 봅니다. 여러분은 오른쪽에 있는 두 번째 그림에서 에테르적인 것이 그 직접적 활동에서 머리 조직으로부터 어떻게 물러났는지, 어떤 면에서 자유로워져 거기로부터 인간의 머리 유기체에 자유롭게 작용하는지를 봅니다. 그리고 육체적 유기체 안에서의 이 영혼-정신적인 것의 작용에서 마지막으로 일어나는 일이 두 번째 치아를 밀어내는 것입니다. 여러분은 여기서 정신적 직관으로 전해 드리는 바를, 어제 뢰머 교수가 보여 드린 두개골들을 가지고 첫 번째 치아의 발생과 두 번째 치아의 발생을 비교해 봄으로써 말하자면 그 모상 속에서 관찰할 수 있습니다. 그것을 의미에 맞게 추적하고자 한다면, 여기서 정신과학으로부터 얻어진 것을 토대로 삼아야 합니다. 그러면 여러분은 첫 번째 치아는 그 안에 표현되는 모든 것과 함께 머리 조직을 포함한 인간의 전체 조직에서 이끌어 내어진 것이며, 두 번째 치아에 표현되는 것은 내면의 영혼 조직이 — 에테르체에 관한 한 — 서서히 리듬 및 신진대사 유기체로 물러나고 머리 조직을 위해 자유로워진 뒤에 이끌어 내어진 것이라고 스스로에게 말해야 합니다. 유사한 방식으로 우리는 — 말씀드렸듯 지침만 제시할 수 있습니다 — 성적 성숙에서 무언가가 일어난다고 말할 수 있습니다. 거기서는 우리가 공식적으로 아스트랄체라 부르는 것이 육체 안으로 가라앉아 마침내 육체를 붙잡고 바로 성적 성숙을 이루는 바를 일으킵니다.",
+      "de": "[ 26 ] Sie sehen in der linksstehenden Figur den Menschen in seiner geistig-seelisch-leiblichen Wirksamkeit, wie er bis zum Zahnwechsel vor Ihnen steht. Sie sehen in der zweiten Figur, die rechts von Ihnen ist, wie sich zurückgezogen hat das Ätherische in seiner unmittelbaren Wirksamkeit von der Kopforganisation, wie es frei geworden ist in einer gewissen Beziehung, so daß es von da aus frei auf den menschlichen Kopforganismus wirkt. Und was als letztes geschieht aus diesem Wirken des Seeelisch-Geistigen in dem physischen Organismus, das ist das Heraustreiben der zweiten Zähne. Sie können, was Ihnen hier als geistige Anschauung mitgeteilt wird, ich möchte sagen, in seinem Abbilde beobachten, wenn Sie die Schädel, die Ihnen gestern Herr Professor Römer gezeigt hat, nehmen, indem Sie vergleichen können den Ansatz der ersten Zähne mit dem Ansatz der zweiten Zähne. Wenn Sie das sinngemäß verfolgen wollen, dann müssen Sie zugrunde legen, was hier aus der Geisteswissenschaft gewonnen ist. Dann müssen Sie sich sagen, die ersten Zähne, mit alledem was sich in ihnen ausspricht, sind aus der ganzen menschlichen Organisation, einschließlich der Kopforganisation, herausgeholt. Was sich in den zweiten Zähnen ausspricht, ist herausgeholt, nachdem sich langsam die innere seelische Organisation, insofern sie den Ätherleib betrifft, in den rhythmischen und Stoffwechselorganismus zurückgezogen hat und für die Hauptesorganisation frei geworden ist. In einer ähnlichen Weise können wir uns sagen — wie gesagt, ich kann nur Richtlinien anführen -, daß etwas vorgeht mit der Geschlechtsreife. Da wird dasjenige, was wir astralischen Leib formelhaft nennen, hineinversenkt in den physischen Leib, so daß es ihn schließlich ergreift und eben das bewirkt, was die Geschlechtsreife ausmacht.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그런데 인간에게 일어나는 일은 가장 다양한 변형들 속에서 일어납니다. 인간 발전에서, 곧 외계에 대한 인간의 발전에서 어떤 새로운 관계를 일으키는 성적 성숙으로 표현되는 것과 같은 과정을 한 번 진정으로 이해한 사람은, 그 과정이 어떤 변형 속에서 나타날 때에도 그것을 알아봅니다. 인간 전체를 붙잡아 말하자면 인간 전체와 그 환경의 관계를 형성하는 성적 성숙에서 나타나는 것은, 제가 말하자면 아이에게 언어가 발달하는 순간에 다른 변형 속에서 미리 앞당겨집니다. 다만 성적 성숙에서 일어나는 일이 아이의 언어 형성에서는 다른 변형 속에서 일어날 뿐입니다. 거기서는 성적 성숙 때 인간 전체를 붙잡아 외계와의 관계 속으로 쏟아져 들어가는 것이 리듬 및 사지 인간과 인간의 머리 조직 사이에서 일어납니다. 말하자면 성적 성숙 때 인간 전체를 붙잡아 외계와의 관계를 지휘하는 동일한 힘들이 하부 인간과 상부 인간 사이에서 작용하는 것입니다. 그리고 하부 인간이, 인간이 훗날 외계를 느끼는 법을 배우듯이 상부 인간을 느끼는 법을 배움으로써, 아이는 말하는 법을 배웁니다. 더 나중의 연령에서 인간에게 외적으로 관찰할 수 있는 과정, 곧 평소 인간 전체에게 성적 성숙에서 나타나는 과정을, 그것이 인간 유기체 내부에서 일어나는 변형으로서 바로 말하기를 배우는 과정에서 나타나는 지점까지 그 변형 속에서 추적할 수 있어야 합니다.",
+      "de": "[ 27 ] Nun aber geschieht, was sich am Menschen ereignet, in den mannigfaltigsten Metamorphosen. Wer einmal einen solchen Vorgang wirklich verstanden hat wie den, der sich mit der Geschlechtsreife ausdrückt, der ein gewisses neues Verhältnis in der menschlichen Entwickelung, in der Entwickelung des Menschen zur Außenwelt bewirkt, wer einen solchen Vorgang wirklich innerlich versteht, der erkennt ihn dann auch, wenn er in einer gewissen Metamorphose auftritt. Was mit der Geschlechtsreife auftritt, indem es den ganzen Menschen ergreift, indem es gewissermaßen ein Verhältnis herausbildet des ganzen Menschen zu seiner Umgebung, das wird, ich möchte sagen, in einer anderen Metamorphose vorausgenommen in dem Augenblicke, wo sich die Sprache in dem Kinde entwickelt. Nur findet das, was eben mit der Geschlechtsreife stattfindet, beim Kinde in der Sprachbildung in einer anderen Metamorphose statt. Da spielt sich das, was mit der Geschlechtsreife den ganzen Menschen ergreift und sich hineinergießt in sein Verhältnis zur Außenwelt, zwischen dem rhythmischen und Gliedmaßenmenschen und der Kopforganisation des Menschen ab. Gewissermaßen dieselben Kräfte, die beim Geschlechtsreifwerden den ganzen Menschen ergreifen und dirigierend wirken auf sein Verhältnis zur Außenwelt, machen sich geltend zwischen dem unteren und oberen Menschen. Und indem der untere Mensch lernt den oberen so empfinden, wie sonst der Mensch im späteren Alter die Außenwelt empfinden lernt, lernt er sprechen. Ein Vorgang, den man äußerlich am Menschen beobachten kann in einem späteren Lebensalter, den muß man in der Lage sein zu verfolgen in seiner Metamorphose bis dahin, wo er als eine innerlich im menschlichen Organismus sich abspielende Metamorphose, im Sprechenlernen eben, erscheint: der Vorgang, der sonst beim ganzen Menschen in der Geschlechtsreife auftritt.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 28 ] 그리고 이 일을 파악하고 나면, 하부 인간 — 리듬 인간과 사지 인간 — 의 상호 작용이 우리를 둘러싼 자연에 외적으로도 존재하는 무언가에 대한 내면적 체험을 어떻게 형성하는지를 이해할 가능성이 다가옵니다. 외적으로 존재하는 것을 내면적인 방식으로 이렇게 체험하는 것은, 사물들 안에서 그 사물들 자신의 언어로서 외적으로 침묵하고 있는 것이 인간의 내면에서 인간의 언어로서 울려 퍼지기 시작하게 만듭니다. 부디 원하신다면 이 명제를 하나의 규제적 원리로 삼아 출발해 보십시오. 사물들이 외적인 것이 되고 물질적인 것이 되면서 사물들 안에서 침묵해 버린 것이 탈물질화 속에서 인간의 내면에서 들릴 수 있게 되고 말하기에 이른다는 이 명제로부터 출발해 보십시오. 그러면 여러분은 멍멍설이나 땡땡설을 발전시키지 않고, 사물들에 외적으로 붙어 있는 것 — 그리고 침묵해 버려 오직 초감각적인 방식으로만 존재하기에 외적 관찰로는 지각될 수 없는 것 — 이 인간의 내면에서 언어로 피어오르는 것을 보는 길을 발견하게 될 것입니다.",
+      "de": "[ 28 ] Und hat man diese Sache erfaßt, dann tritt einem die Möglichkeit entgegen, zu begreifen, wie das Zusammenspielen des unteren Menschen — des rhythmischen und des Gliedmaßenmenschen — in seiner Wechselwirkung ein innerliches Erleben von etwas ausbildet, was auch äußerlich vorhanden ist in der uns umgebenden Natur. Dieses Erleben auf innerliche Art desjenigen, was äußerlich vorhanden ist, führt dazu, daß das, was äußerlich stumm in den Dingen als deren eigene Sprache bleibt, anfängt zu klingen als die Menschensprache im menschlichen Inneren. Bitte, gehen Sie meinetwillen von diesem Satze wie von einem regulativen Prinzipe aus. Gehen Sie aus von diesem Satze, daß dasjenige, was in den Dingen, indem sie äußerlich werden, materiell werden, verstummt, daß das in der Entmaterialisierung innerlich im Menschen hörbar wird und zum Sprechen kommt. Dann werden Sie den Weg finden, auf dem Sie nicht eine Wauwau- oder Bimbam-Theorie ausbilden, sondern auf dem Sie dasjenige, was äußerlich an den Dingen ist — und da eben für die äußere Beobachtung nicht wahrgenommen werden kann, weil es ja verstummt und nur noch auf übersinnliche Art vorhanden ist —, aufgehen sehen als Sprache in des Menschen Inneren.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 29 ] 제가 이것으로 말씀드리는 것은, 사실은 널리 펼쳐진 그림을 그리고 싶지만 하나의 선을 그어 방향만을 제시하는 것과 같습니다. 저는 외계의 사물과 사실들이 내면에서의 인간 언어의 발생과 맺는 관계에 관한 이 다소 추상적인 명제만을 여러분 앞에 세워 놓을 수 있습니다. 그리고 여러분은 처음에는 공식처럼 들리는 이 추상적으로 가정된 명제로부터 사실들을 의미에 맞게 연결해 주는 것으로 가는 길을 찾을 때, 언어에 관해 감지할 수 있는 모든 것이 새로운 빛 속에 놓이는 것을 보게 될 것입니다. 그리고 이러한 방식으로 문헌학적으로 얻어진 것을 생리학에 가져다 대고자 한다면, 남아 있는 잔여물로서 존재하는 사실들 — 곧 소년의 목소리 변화, 즉 후두의 변화 속에 나타나는 성적 성숙 변형의 언어적 잔여물과 여성에게 나타나는 여러 다른 현상들 — 을 연구함으로써 외적 성 변형과 언어 변형의 연관성에 대해 배울 수 있을 것입니다. 여러분이 사실들 속으로 들어가 한 사실 계열에서 다른 사실 계열로 실을 잇고자 하는 의지만 지니고, 불모의 전문 학문들 안에 자신을 가두지 않으며, 한 학문에 사실로 존재하는 것을 다른 학문들을 통해 드러나는 사실들로 진정으로 비추고자 한다면, 개별 전문 학문들은 인간이 자신의 인식의 길에서뿐만 아니라 의지의 길에서도 나아가고자 할 때 그 안에서 찾아야만 하는 것이 될 수 있습니다.",
+      "de": "[ 29 ] Was ich damit ausspreche, ist, wie wenn man eine Linie hinzeichnet und damit eine Richtung angibt, in der man eigentlich am liebsten ein weit ausgesponnenes Gemälde malen möchte. Ich kann nur diesen mehr abstrakten Satz über die Beziehung der Dinge und Tatsachen der Außenwelt zur Entstehung der menschlichen Sprache im Inneren vor Sie hinstellen. Und sie werden alles, was Sie über die Sprache spüren können, in ein neues Licht gerückt sehen, wenn Sie den Weg finden von diesem abstrakt angenommenen Satze, der zunächst formelhaft klingt, bis zu demjenigen, was Ihnen die Tatsachen sinngemäß verbindet. Und wenn Sie dann das, was auf diese Art philologisch gewonnen wird, an die Physiologie heranbringen wollen, dann werden Sie sich belehren lassen können über den Zusammenhang der äußeren Geschlechtsmetamorphose mit der Sprachmetamorphose, in dem Sie Tatsachen studieren, die vorliegen als ein noch zurückgebliebener Rest: als der sprachliche Rest der Geschlechtsreife-Metamorphose in dem Verändern der Stimme, das heißt des Kehlkopfes beim Knaben, und in manchen anderen Erscheinungen, die beim Weibe auftreten. Wenn Sie nur den Willen haben, einzugehen auf die Tatsachen und die Fäden ziehen von einer Tatsachenreihe zur anderen, sich nicht einkapseln in unfruchtbare Spezialwissenschaften, sondern dasjenige wirklich beleuchten wollen, was in der einen Wissenschaft vorhanden ist als Tatsache, durch die Tatsachen, die durch andere Wissenschaften zutage treten, dann werden die einzelnen Spezialwissenschaften das werden können, was der Mensch in ihnen suchen muß, wenn er eben weiterkommen will auf der Bahn seines Erkennens sowohl wie auf der Bahn seines Wollens.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 30 ] 내일 얼핏 보기에는 전혀 관련이 없어 보일 수도 있는 맥락에서, 이제 우리가 어떻게 이갈이에서 언어 현상으로, 그리고 더 거슬러 올라가 이 역행하는 길 위의 세 번째 것으로 나아갈 수 있는지가 아주 자연스럽게 드러날 것입니다. 우리는 말하자면 이갈이에서 표현되는 것 속에서 육체와 에테르체 사이의 상호 작용을 봅니다. 우리는 다시 언어에서 표현되는 것 속에서 아스트랄체와 에테르체 사이의 상호 작용을 봅니다. 그리고 우리는 세 번째로 자아와 인간 안에 아스트랄체로 살아 있는 것 사이의 상호 관계를 찾아야 하며, 거기서 이 역행적 고찰의 세 번째 것, 곧 정신-영혼적인 것의 육화(Einkörperung), 정신-영혼적인 것 안에서 태어나는 것으로 이끌리게 됩니다. 이갈이에서 언어 발생을 거쳐 길을 찾으면, 세 번째 단계는 선재하는 인간의 정신-영혼적인 것이 육체적인 것과 결합하는 단계입니다.",
+      "de": "[ 30 ] Es wird sich uns morgen in einem Zusammenhang, der, wie es scheinen könnte, gar nicht hineingehört, sehr naturgemäß ergeben, wie wir nun von dem Zahnwechsel zur Spracherscheinung und dann weiter zurückgehen können zu dem, was das dritte ist auf dieser rückläufigen Bahn: Wir sehen gewissermaßen in dem, was sich im Zahnwechsel ausdrückt, eine Wechselwirkung zwischen physischem Leib und Ätherleib. Wir sehen wiederum in dem, was sich in der Sprache ausdrückt, eine Wechselwirkung zwischen astralischem Leib und Ätherleib. Und wir müssen suchen als drittes ein Wechselverhältnis zwischen dem Ich und dem, was im Menschen als astralischer Leib lebt, und werden da geführt werden auf dasjenige, was das dritte ist in dieser rückläufigen Betrachtung: auf die Einkörperung des Geistig-Seelischen, auf dasjenige, was in dem GeistigSeelischen geboren wird. Sucht man den Weg vom Zahnwechsel durch das Sprachentstehen, so ist die dritte Etappe die Etappe des Vereinens des präexistierenden menschlichen Geistig-Seelischen mit dem Leiblichen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 31 ] 아리스토텔레스가 자신의 추상을 통해 이갈이 고찰에서 언어 고찰로 나아가는 출구를 벽으로 막아 버림으로써, 그는 새로운 인간 존재마다 새로운 정신-영혼적인 것이 태어난다는 도그마로 피신할 수밖에 없었습니다. 인식의 길을 더 나아가려는 의지의 결핍으로 인해 인간의 선재에 관한 인식과, 그와 함께 인간 영혼의 인식으로 참되게 이끄는 모든 것이 사라져 버렸습니다.",
+      "de": "[ 31 ] Indem Aristoteles den Ausweg von der Betrachtung des Zahnwechsels zu der Betrachtung der Sprache durch seine Abstraktion vermauert hat, war er genötigt, zu dem Dogma seine Zuflucht zu nehmen, daß mit jedem neuen Menschenwesen ein neues Geistig-Seelisches geboren werde. Aus einem Mangel an Wille zum Weitergehen eines Erkenntnisweges ist die Erkenntnis von der menschlichen Präexistenz abhandengekommen und damit von alledem, was in wahrer Weise zur Erkenntnis der menschlichen Seele führt.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 32 ] 우리는 어떤 문제들의 처리 속에서 표출되는 하나의 역사적 연관성을 보며, 끝으로 이렇게 말할 수 있습니다. 오늘날 현대적 의미에서 매우 뛰어난 한 문헌학자의 말에 따르면, 문헌학과 생리학은 서로 이해할 수 없도록 마주 서 있습니다. 왜 그럴까요? 생리학은 인간의 신체를 연구하면서 이 연구에서 역행하여 정신으로 나아가지 않기 때문입니다. 참된 생리학을 추구하면 생리학적 고찰의 신체적인 것을 넘어 다시금 인간 안의 정신-영혼적인 것을 발견합니다. 그러면 참된 문헌학을 추구하면 어떻게 될까요? 참된 문헌학을 추구하면 로고스가 추상물이 되어 자연과학적 방법으로 그 모상들을 꿰뚫어 보려 하는 것이 아니라, '필로(사랑하는)'-로고스 학자로서 자신이 사랑한다고 주장하는 바로 그것 속으로 이마기나치온적 및 기타 고찰을 통해 파고들려 하게 됩니다. 그때 오늘날의 문헌학에게 그림자 같고 모호한 것이 되어 버린 것, 곧 언어의 천재(Sprachgenius), 창조적 언어 정신 속으로 파고들면, 정신을 통해 외적 신체성으로 파고들게 됩니다.",
+      "de": "[ 32 ] Wir sehen einen geschichtlichen Zusammenhang, der sich aber auslebt in der Behandlung gewisser Probleme, und wir können zum Schlusse sagen: Es stehen sich heute, nach dem Ausspruche eines im gegenwärtigen Sinne ganz bedeutenden Philologen, Philologie und Physiologie so gegenüber, daß sie sich nicht verstehen können. Warum dieses? Weil Physiologie den Körper des Menschen studiert und bei diesem Studium nicht rückläufig zum Geiste kommt. Verfolgt man eine wahre Physiologie, dann findet man über das Körperliche der physiologischen Betrachtung wiederum das Geistig-Seelische im Menschen. Wie nun, wenn man eine wahre Philologie verfolgt? Wenn man eine wahre Philologie verfolgt, so wird einem nicht der Logos ein Abstraktum, für das man dann sucht Nachbilder zu durchschauen, Nachbilder in naturwissenschaftlicher Methode, sondern man sucht einzudringen in dasjenige, was man als «Philo»-loge angeblich liebt, durch imaginative und sonstige Betrachtung. Dann aber, wenn man in das eindringt, was für die heutige Philologie ein Schattenhaftes, Nebuloses geworden ist, nämlich den Sprachgenius, den schöpferischen Sprachgenius, wenn man in ihn eindringt, dann dringt man durch den Geist zu der äußeren Körperlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 33 ] 생리학은 내면의 물리적 육체(Physis)를 통하는 길에서 정신을 발견합니다. 올바로 고찰된 문헌학은 언어 정신을 통해 바깥으로 나아가는 길에서 사물들 안에 있는 것, 곧 사물들 자체로부터 말하다가 침묵해 버린 것을 발견합니다. 문헌학은 멍멍이나 땡땡을 발견하는 것이 아니라, 우리를 신체적으로 둘러싼 사물들 안에서 우리 안에 단어와 언어가 생겨나게 하는 계기를 발견합니다. 생리학은 신체에 머물러 신체를 통해 내면적으로 정신으로 나아가지 않음으로써 자신의 목표로 가는 길을 잃었습니다. 문헌학은 그때 오직 추상적으로만 파악하는 언어 정신에 머물러, 단어 안에 살아 있는 것이 울려 나오는 외적 사물들의 내면으로 나아가지 않음으로써 길을 잃었습니다. 문헌학이 인간이 외적·추상적 방식으로 멍멍이나 땡땡을 흉내 낸다는 식으로 말하지 않고, 이 외적 신체성으로부터 내면에서 메아리처럼 울려 퍼지는 단어가 어떻게 솟아나는지를 이마기나치온 속에서 분명히 알게 되도록 외적 신체성에 대해 말하게 될 때 — 곧 생리학이 정신을 발견하고 문헌학이 신체성을 발견하게 될 때 — 이 둘은 서로를 만나게 될 것입니다.",
+      "de": "[ 33 ] Physiologie findet auf dem Wege durch die innere Physis den Geist. Philologie, richtig betrachtet, finder auf dem Weg nach außen durch den Sprachgenius das in den Dingen, was aus den Dingen selber spricht und verstummt ist. Sie findet nicht Wauwau und Bimbam, sondern sie findet in den körperlich uns umgebenden Dingen die Veranlassung dazu, daß Worte, daß die Sprache in uns entstehen. Die Physiologie hat den Weg verloren zu ihrem Ziel, indem sie beim Körper stehenbleibt und nicht durch den Körper zum Geist innerlich vordringt. Die Philologie hat den Weg verloren, weil sie beim Sprachgenius, den sie dann nur abstrakt faßt, stehenbleibt und nicht vordringt in das Innere der äußeren Dinge, aus denen das erklingt, was im Worte lebt. Wenn Philologie nicht so reden wird, als ob das Wauwau und Bimbam in äußerlich abstrakter Weise nachgemacht werde durch den Menschen, sondern so reden wird über die äußerliche Körperlichkeit, daß ihr klar werden wird in Imaginationen, wie aus dieser äußerlichen Körperlichkeit das Wort entspringt, das im Inneren echohaft widertönt, wenn also Physiologie den Geist, Philologie die Körperlichkeit gefunden haben wird, dann werden sie sich finden.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 34 ] 이로써 인지학적 의미의 정신과학이 양심적인 작업을 통해 이끌고자 하는 길의 실마리를 그어 보았습니다. 저는 언어학 입문이라는 이 특수한 영역에서 몇 가지 암시만을 드렸습니다.",
+      "de": "[ 34 ] Damit habe ich den Weg, den in gewissenhafter Arbeit die Geisteswissenschaft im anthroposophischen Sinne leiten will, fadengezogen. Ich habe nur einige Andeutungen auf diesem besonderen Gebiete der einleitenden Sprachwissenschaft gegeben.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 35 ] 자, 이러한 일들이 우리 사이에서 논의되고 있으며, 이러한 일들이 우리에 의해 추구되고 있습니다. 이러한 일들이 온전히 우리 시대의 정신으로부터 인식의 길 위에서 추구되는 바의 증인이 될 수 있도록 우리에 의해 추구되고 있는 동안, 그리고 여러분이 추구되는 바로부터 삶의 다른 영역에 존재하는 진지함에 견줄 만한 일정한 진지함을 아마도 보실 수 있는 동안, 어제 슈투트가르트에서는 한 집회가 날뛰며 우리 연사들을 상당 부분 짓밟아 버렸습니다. 그 집회는 무엇이든 귀 기울여 들으려는 의지가 전혀 없었고, 우리가 말해야 할 바에 들어가려 하지 않았으며, 발 구르기와 유사한 행위들로 진지하게 추구되는 것을 짓눌러 버리려고만 애썼습니다. 그리고 학우 여러분을 향해 말씀드리자면, 어젯밤 슈투트가르트에는 — 다른 학부가 아니라 다른 성향의 — 여러분의 동료들이 빠지지 않았습니다. 그들은 그 짓밟는 현장에 버젓이 있었습니다.",
+      "de": "[ 35 ] Nun, diese Dinge werden unter uns besprochen, diese Dinge werden von uns erstrebt. Während diese Dinge von uns erstrebt werden, daß sie Zeugen sein können für dasjenige, was auf einem Erkenntniswege ganz aus dem Geiste unserer Zeit heraus erstrebt wird, und während Sie sehen können aus dem, was erstrebt wird, wahrscheinlich doch einen gewissen Ernst, der sich messen kann mit dem Ernste, der in anderen Gebieten des Lebens besteht, tobte gestern in Stuttgart eine Versammlung, die unsere Redner zum großen Teile niedertrampelte, die gar nicht den Willen hatte, auf irgend etwas hinzuhören, die nicht eingehen wollte auf dasjenige, was wir zu sagen haben, sondern die durch Getrampel und ähnliche Dinge dasjenige niederzuringen bestrebt war, was in ernster Weise angestrebt wird. Und, indem ich mich an die Kommilitonen wende, so darf ich sagen: am gestrigen Abend fehlten in Stuttgart Ihre Kollegen — nicht von der anderen Fakultät, sondern von der anderen Gesinnung -, die fehlten da nicht, die waren bei dem Niedertrampeln wohl vorhanden.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 36 ] 존경하는 내빈 여러분, 사랑하는 학우 여러분! 이미 수명이 다한 옛것을 게으르게 이어 가며 아예 새로운 것에 들어가려 하지 않기에 반박할 의지가 없어 반박할 수 없는 것을, 어떤 쪽에서는 외적 폭력으로 짓밟아 버리려 한다는 사실이 점점 더 분명해질 것입니다. 자, 저는 다만 여러분에게 다음과 같은 방식으로 호소하고자 합니다. 곧 저는 여러분이 어쩌면 마음속으로 '이 짓밟는 절차에 대해서는 우리도 한마디 해야겠다!'고 말씀하실 것이라는 믿음을 여러분께 품고 있습니다. 부디 이 말이 행동이 되기를 바랍니다.",
+      "de": "[ 36 ] Meine sehr verehrten Anwesenden, meine lieben Kommilitonen! Es wird immer deutlicher und deutlicher werden, wie von einer gewissen Seite her dasjenige, das man nicht widerlegen kann, weil man es nicht widerlegen will, weil man sich durch träges Fortsetzen eines Alten, das sich überlebt hat, überhaupt auf das Neue nicht einlassen will, daß man das durch äußere Gewalt wird niedertrampeln wollen. Nun, ich möchte nur an Sie hier appellieren in der Weise, daß ich allerdings zu Ihnen den Glauben habe, daß Sie sich vielleicht in Ihrem Inneren sagen: Bei dieser Prozedur des Niedertrampelns haben wir auch noch ein Wort mitzureden! — Möge aber dieses Wort zur Tat werden.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "heading",
+      "ko": "제3차 토론회",
+      "de": "Dritter Disputationsabend",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 37 ] 질문들은 그날의 주제인 '언어학'에 관한 것이 아니라 앞서 다루어진 문제들로 되돌아갔다.",
+      "de": "[ 37 ] Die Fragen bezogen sich nicht auf das Thema des Tages «Sprachwissenschaft», sondern griffen auf früher behandelte Probleme zurück.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 38 ] 슈타이너 박사: 여기 질문이 있습니다.",
+      "de": "[ 38 ] Dr. Steiner. Hier ist die Frage:",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 39 ] 공간의 세 차원은 그 구조에서 같지 않다고 했는데 — 그 차이는 어디에 있습니까?",
+      "de": "[ 39 ] Es ist gesagt, die drei Dimensionen des Raumes wären nicht gleich in ihrer Struktur — worinnen liegt der Unterschied?",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 40 ] 어쨌든 '공간의 세 차원은 그 구조에서 같지 않다'는 식으로는 결코 정식화되지 않았습니다. 아마도 여기서 가리키고 있는 바는 다음과 같습니다. 먼저 우리에게는 수학적 공간이 있습니다. 즉 우리가 그것에 대해 정확한 표상을 형성한다면, 서로 수직인 세 차원 방향을 표상하는 공간, 그러므로 대략 서로 수직인 세 좌표축으로 정의하는 공간입니다.",
+      "de": "[ 40 ] Es ist jedenfalls der Satz in dieser Weise niemals gefaßt worden: Die drei Dimensionen des Raumes seien «nicht gleich in ihrer Struktur», sondern dasjenige, auf das wahrscheinlich hier hingewiesen ist, ist das Folgende. Wir haben zunächst den mathematischen Raum, den Raum, den wir uns so vorstellen — wenn wir uns überhaupt eine exakte Vorstellung davon machen -, daß wir uns drei aufeinander senkrecht stehende Dimensionsrichtungen vorstellen, den wir uns also etwa definieren durch die drei aufeinander senkrecht stehenden Koordinatenachsen.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 41 ] 우리가 보통 수학적으로 이 공간을 고찰할 때에는 세 차원에 대한 절대적인 동등 취급이 존재합니다. 우리는 위-아래, 오른쪽-왼쪽, 앞-뒤라는 차원들 사이에 너무나 차이를 두지 않아서 심지어 이 세 차원을 서로 바꿀 수 있다고 생각할 수도 있습니다. 단순한 수학적 공간에서는 X축과 Z축이 서로 수직이고 Y축이 거기에 다시 수직일 때, Y축이 서 있는 평면이나 이 축 자체를 '수평'이라 부르든 '수직'이라 부르든 결국 아무 상관이 없습니다. 마찬가지로 우리는 이 공간에서 말하자면 그 유한성(경계 있음)에도 신경 쓰지 않습니다. 우리가 공간을 무한계(무경계)로 표상한다는 뜻이 아닙니다. 보통은 그런 표상까지 올라가지 않고, 그 경계에 신경 쓰지 않은 채 오히려 가령 X방향의 어느 점에서든 출발하여 이미 X방향으로 잰 것에 또 한 토막을 덧붙이고 거기에 또 한 토막을 덧붙이는 식으로 계속해도 결코 어딘가 끝에 도달하지 않을 것이라고 암묵적으로 가정합니다. 유클리드 기하학의 의미에 놓인 이 공간 표상에 대해서는 이미 19세기 동안 메타기하학 쪽에서 여러 반론이 제기되었습니다. 저는 예를 들어 리만이 공간의 '무한계성(Unbegrenztheit)'과 공간의 '무한성(Unendlichkeit)'을 구별했던 것만 상기시키고자 합니다. 그리고 우선 순수히 개념적인 표상에서도 '무한계성'이라는 개념과 '무한성'이라는 개념을 동일한 것으로 가정해야 할 필연성은 전혀 없습니다. 예를 들어 구의 표면을 생각해 보십시오. 구의 표면 위에 그림을 그리면, 여러분은 그림을 계속 그려 나가는 것을 막는 공간적 경계에 결코 부딪히지 않음을 알게 될 것입니다. 계속 그리면 물론 아까 그린 그림 속으로 다시 들어가게 되겠지만, 구의 표면 위에 머무르는 한 경계 때문에 그리기를 멈추어야 할 일은 결코 없습니다. 그리하여 여러분은 스스로에게 '구의 표면은 그 위에 그림을 그리는 나의 능력에 관한 한 경계가 없다(무한계하다)'고 말할 수 있습니다. 그러나 그렇다고 해서 구의 표면이 무한하다고 주장할 사람은 아무도 없습니다. 그러므로 순수히 개념적으로 무한계성과 무한성을 구별할 수 있습니다.",
+      "de": "[ 41 ] So wie wir gewöhnlich mathematisch diesen Raum betrachten, ist eine absolute Gleichbehandlung der drei Dimensionen vorhanden. Wir machen so sehr keinen Unterschied zwischen den Dimensionen oben-unten, rechts-links, vorne-rückwärts, daß wir uns eventuell sogar diese drei Dimensionen als vertauschbar denken können. Es kommt schließlich beim bloßen mathematischen Raum gar nicht darauf an, ob wir, wenn wir die X-Achse und die Z-Achse aufeinander senkrecht stehend, und die Y-Achse darauf wieder senkrecht stehend haben, nun die Ebene, auf der die Y-Achse steht, oder ob wir diese Achse selbst «horizontal» oder «vertikal» nennen oder dergleichen. Ebenso kümmern wir uns bei diesem Raum sozusagen nicht um seine Begrenztheit. Nicht etwa, daß wir ihn grenzenlos vorstellten. Bis zu dieser Vorstellung steigt man ja gewöhnlich nicht auf, sondern man stellt ihn so vor, daß man sich um seine Grenzen nicht kümmert, vielmehr stillschweigend die Annahme macht, man könne von jedem Punkte — sagen wir zum Beispiel der X-Richtung — ausgehen und ein weiteres Stück an dasjenige, was man bereits nach der X-Richtung abgemessen hat, dazufügen, zu diesem wieder ein Stück und so weiter, und man würde niemals veranlaßt sein, irgendwo ans Ende zu kommen. Gegen diese im Sinne der euklidischen Geometrie liegende Vorstellung vom Raume ist schon von seiten der Metageometrie im Laufe des 19. Jahrhunderts manches aufgestellt worden. Ich will nur daran erinnern, wie zum Beispiel Riemann unterschieden hat zwischen der «Unbegrenztheit» des Raumes und der «Unendlichkeit» des Raumes. Und zunächst ist auch für das rein begriffliche Vorstellen gar keine Nötigung vorhanden, den Begriff der «Unbegrenztheit» und den der «Unendlichkeit» als identisch anzunehmen. Nehmen Sie zum Beispiel eine Kugeloberfläche. Wenn Sie auf eine Kugeloberfläche zeichnen, so werden Sie finden, daß Sie nirgends an eine Raumgrenze kommen, durch die Sie gewissermaßen im Fortführen Ihrer Zeichnung gehindert werden können. Sie werden gewiß, wenn Sie weiterzeichnen, in Ihre letzte Zeichnung wieder hineinfahren; aber Sie werden niemals, wenn Sie auf der Kugeloberfläche bleiben, genötigt sein, sich durch eine Grenze im Zeichnen aufhalten zu lassen. So daß Sie sich also sagen können: Die Kugeloberfläche ist in bezug auf meine Fähigkeit, darauf zu zeichnen, unbegrenzt. — Aber niemand wird deshalb behaupten, daß die Kugeloberfläche unendlich ist. Also man kann unterscheiden, rein begrifflich, zwischen der Unbegrenztheit und der Unendlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 42 ] 이제 이것은 일정한 수학적 전제 아래 공간에도 확장될 수 있습니다. 즉 제가 X축이나 Y축으로 한 선분을 덧붙이고 또 하나를 덧붙여도 계속 더 많은 선분을 덧붙이는 데 결코 방해받지 않는다면, 공간의 이 성질은 공간의 무한계성을 말해 줄 수는 있어도 공간의 무한성을 말해 주지는 않는다고 표상할 수 있습니다. 제가 계속 새로운 토막을 이어 붙일 수 있다는 이 사실에도 불구하고 공간은 결코 무한할 필요가 없으며, 무한계할 수 있습니다. 그러므로 이 두 개념은 구분되어야 합니다. 그리하여 공간이 무한계하지만 무한하지 않다면, 이제 공간으로서 동일한 방식으로 내면적 곡률을 지녀, 마치 구의 표면이 자기 자신 안으로 되돌아오듯 어떤 방식으로 자기 자신 안으로 되돌아온다고 가정할 수 있습니다.",
+      "de": "[ 42 ] Das kann nun unter gewissen mathematischen Voraussetzungen auch auf den Raum ausgedehnt werden, kann so auf den Raum ausgedehnt werden, daß man sich vorstellt: wenn ich in der X- oder Y-Achse eine Strecke dazusetze, und dann wieder eine und so weiter, und da niemals gehindert werde, immer weitere Strecken anzusetzen, so könnte diese Eigenschaft des Raumes zwar für seine Unbegrenztheit sprechen, aber nicht für die Unendlichkeit des Raumes. Es brauchte trotz dieser Tatsache, daß ich immer neue Stücke anstückeln kann, der Raum durchaus nicht unendlich zu sein, er könnte unbegrenzt sein. Also diese beiden Begriffe müssen auseinandergehalten werden. So daß man also annehmen könnte, daß der Raum dann, wenn er zwar unbegrenzt, aber nicht unendlich wäre, in derselben Weise, als Raum aber jetzt, eine innerliche Krümmung hätte, daß er also in irgendeiner Weise ebenso in sich wiederum zurückkehren würde, wie eine Kugeloberfläche in sich zurückkehrt.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 43 ] 근대 메타기하학의 특정 표상들은 철저히 이러한 가정들을 계산에 넣습니다. 사실상 이러한 가정들에 대해 특별히 크게 반론할 수 있다고 말할 사람은 아무도 없습니다. 왜냐하면 말씀드렸듯 우리가 공간에서 경험하는 바로부터 공간의 무한성을 어떤 식으로든 도출할 가능성은 전혀 없기 때문입니다. 공간은 얼마든지 자기 안으로 휘어져 있으면서 유한할 수 있습니다.",
+      "de": "[ 43 ] Gewisse Vorstellungen der neueren Metageometrie rechnen durchaus mit solchen Annahmen. Niemand kann eigentlich sagen, daß gegen solche Annahmen sich sonderlich viel einwenden läßt; denn, wie gesagt, es gibt gar keine Möglichkeit, aus dem, was wir am Raume erfahren, etwa seine Unendlichkeit in irgendeiner Weise abzuleiten. Er könnte ganz gut in sich gekrümmt und dann endlich sein.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 44 ] 물론 저는 이 사유 과정을 다 펼칠 수는 없습니다. 그것은 거의 근대 메타기하학 전체를 관통하는 사유 과정이기 때문입니다. 그러나 쉽게 구할 수 있는 리만, 가우스 등의 논문들에서, 만약 그러한 수학적 표상들에 가치를 두신다면 그 안으로 들어갈 충분한 단서들을 찾으실 수 있습니다.",
+      "de": "[ 44 ] Ich kann diesen Gedankengang natürlich nicht ausführen, denn er ist fast der durchgehende Gedankengang der ganzen neueren Metageometrie. Sie finden aber in Abhandlungen von Riemann, Gauß und so weiter, die ja leicht erhältlich sind, genügend Anhaltspunkte, um, wenn Sie auf solche mathematischen Vorstellungen Wert legen, auf sie einzugehen.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 45 ] 이것이 우선 순수히 수학적인 측면에서 유클리드 기하학의 — 제가 말하자면 경직되고 모든 방향으로 중립적인 — 공간 안에 바로 '무한계성'으로부터 도출된 반론들을 들여놓은 바입니다. 그러나 질문에서 암시된 바는 또 다른 것에 뿌리를 두고 있습니다. 곧 우리가 우선 계산에 사용하고 예를 들어 해석 기하학에서 서로 수직인 세 좌표축을 다룰 때 우리 앞에 놓여 있는 공간이 우선 하나의 추상물, 하나의 추상이라는 사실입니다. 그렇다면 무엇으로부터의 추상입니까? 이것이 먼저 제기되어야 할 물음입니다.",
+      "de": "[ 45 ] Das ist also zunächst von der rein mathematischen Seite her das, was in den, ich möchte sagen starren, nach allen Seiten neutralen Raum der euklidischen Geometrie Einwände hineingebracht hat, die eben nur abgeleitet waren aus der «Unbegrenztheit». Aber dasjenige, auf das in der Frage hingedeutet wird, wurzelt noch in etwas anderem. Nämlich darinnen, daß der Raum, mit dem wir zunächst rechnen und der uns zum Beispiel in der analytischen Geometrie vorliegt, wenn wir uns eben mit den drei aufeinander senkrecht stehenden Koordinatenachsen zu tun machen, daß der Raum zunächst ein Abstraktum ist, eine Abstraktion. Und eine Abstraktion — aus was? Das ist die Frage, die noch zuerst aufgeworfen werden muß.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 46 ] 중요한 것은 '공간'이라는 이 추상에 머물러야 하는지, 아니면 그렇지 않은지입니다. 이 공간의 추상에 머물러야 합니까? 이것이 우리가 말할 수 있는 유일한 공간입니까? 더 정확히 말해, 이 추상적 공간 개념이 우리가 정당하게 말할 수 있는 유일한 개념이라면, 사실상 리만 기하학이나 다른 메타기하학에서 충분히 제기되는 그 한 가지 반론만 제기할 수 있을 뿐입니다. 실제로 예를 들어 칸트의 공간 정의들은 무한계성이나 무한성에 우선 신경 쓰지 않는 아주 추상적인 공간 개념 위에 세워져 있으며, 그 뒤 19세기를 거치며 이 공간 개념은 내면적으로도, 그 표상 내용에 있어서도 바로 수학에 의해 흔들렸습니다. 칸트의 정의들이 무한하지 않으면서 무한계한 공간에 대해서도 여전히 타당하다고는 결코 말할 수 없습니다. 애초에 무한계하고 자기 안으로 휘어진 공간이라는 개념으로 넘어가야 한다면, 『순수이성비판』의 뒷부분, 예를 들어 오류추리론(Paralogismenlehre) 등에서도 많은 부분이 흔들리게 될 것입니다.",
+      "de": "[ 46 ] Es handelt sich darum, ob man bei dieser Abstraktion «Raum» stehenzubleiben hat, oder ob das nicht der Fall ist. Hat man bei dieser Abstraktion des Raumes stehenzubleiben? Ist das der einzige Raum, von dem man sprechen kann? Besser gesagt: Ist dieser abstrakte Begriff des Raumes der einzige, von dem man berechtigterweise sprechen kann, dann kann man eigentlich nur das eine einwenden, dasjenige, was eben in der Riemannschen oder einer anderen Metageometrie genügend eingewendet wird. Die Sache liegt ja so, daß zum Beispiel die Kantschen Raumdefinitionen durchaus auf dem ganz abstrakten Raumbegriff, bei dem man sich um Unbegrenztheit oder Unendlichkeit zunächst nicht kümmert, aufgestellt sind, und daß dann im Laufe des i9. Jahrhunderts auch innerlich, in bezug auf seinen Vorstellungsgehalt, dieser Raumbegriff eben von der Mathematik erschüttert worden ist. Es kann keine Rede davon sein, daß etwa die Kantschen Definitionen auch noch gelten würden für einen Raum, der zwar nicht unendlich, aber unbegrenzt ist. Überhaupt würde da noch manches im weiteren Verlaufe der «Kritik der reinen Vernunft», die Paralogismenlehre zum Beispiel, ins Wanken kommen, wenn man eben genötigt wäre, überzugehen zu dem Begriff des unbegrenzten, in sich gekrümmten Raumes.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 47 ] 평범한 표상에게 이 휘어진 공간이라는 개념이 어려움을 준다는 것은 저도 압니다. 하지만 순수히 수학적·기하학적 관점에서는 거기서 가정된 바에 대해, 우선 현실과 아주 동떨어진 순수 추상의 영역에서 움직이고 있다는 것 외에는 다른 반론을 제기할 수 없습니다. 그리고 더 정확히 들여다보는 사람은 현대 메타기하학의 도출들 안에 근본적으로 기묘한 순환논리(Circulus)가 놓여 있음을 발견하게 될 것입니다. 그것은 우선 공간의 유한성에 신경 쓰지 않는 유클리드 기하학의 표상에서 출발한다는 것입니다. 거기서 일정한 파생 표상들, 가령 구면 같은 것에 관련된 표상들을 얻어 냅니다. 그런 다음 거기서 얻어진 형태들에 일정한 전이 또는 재해석을 가함으로써 거기로부터 공간에 대한 해석들을 만들어 냅니다. 사실상 모든 것을 유클리드 좌표 기하학을 전제로 말합니다. 이 전제 아래 일정한 곡률 척도를 얻어 냅니다. 도출에까지 이릅니다. 모든 것이 철저히 유클리드 기하학의 표상들로 이루어집니다. 그런데 그때 말하자면 방향을 뒤집습니다. 비로소 유클리드 기하학의 도움으로만 나올 수 있는 이 표상들, 예를 들어 곡률 척도를 이제 다시 다른 표상에 도달하기 위해 사용하여, 휘어진 형태들로부터 얻은 것에 대해 다시 하나의 해석을 내놓는 것입니다. 근본적으로 거기서는 추상으로부터 추상을 끌어냄으로써 현실과 동떨어진 영역에서 움직이고 있습니다. 이 일이 정당화될 수 있는 것은 오직 경험적 사실들이 그러한 방식으로 얻어 낸 것을 이 사실들의 표상에 맞추도록 필연적으로 요구할 때뿐입니다.",
+      "de": "[ 47 ] Ich weiß ja, daß für das gewöhnliche Vorstellen dieser Begriff des gekrümmten Raumes Schwierigkeiten macht. Allein vom rein mathematisch-geometrischen Standpunkte aus läßt sich gegen das, was da angenommen ist, nichts anderes einwenden, als daß man sich eben in einem zunächst ganz wirklichkeitsfernen Gebiet der reinen Abstraktion bewegt. Und wer genauer zusieht, wird finden, daß in den Ableitungen moderner Metageometrie im Grunde genommen ein merkwürdiger Circulus liegt. Es ist dieser, daß man zunächst ausgeht von dem Vorstellen der euklidischen Geometrie, die sich also nicht kümmert um eine Begrenztheit des Raumes. Daraus bekommt man dann gewisse abgeleitete Vorstellungen, also sagen wir Vorstellungen, die sich eben auf so etwas wie eine Kugelfläche beziehen. Und dann kann man wiederum, indem man mit den Formen, die sich da ergeben, gewisse Relegierungen oder Umdeutungen vornimmt, von da aus Interpretationen des Raumes machen. Man sagt alles eigentlich unter Voraussetzung der euklidischen Koordinatengeometrie. Man bekommt unter dieser Voraussetzung ein gewisses Krümmungsmaß heraus. Man kommt bis zu den Ableitungen. Alles durchaus mit den Vorstellungen der euklidischen Geometrie. Dann aber wendet man sozusagen um: man benützt nun diese Vorstellungen, die sich erst mit Hilfe der euklidischen Geometrie ergeben können, also zum Beispiel das Krümmungsmaß, um nun wiederum zu einer anderen Vorstellung zu kommen, die zu einer Relegierung führen und für das von den krummen Formen Gewonnene eben wiederum eine Deutung ergeben kann. Im Grunde genommen bewegt man sich da in einem wirklichkeitsfremden Gebiet, indem man Abstraktionen aus Abstraktionen herausholt. Berechtigt wäre die Sache nur dann, wenn empirische Tatbestände notwendig machten, sich mit dem, was man durch so etwas herausbekommt, nach den Vorstellungen dieser Tatbestände zu richten.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 48 ] 그러므로 중요한 것은 이것입니다. '공간'이라는 추상이 실제로 무엇인지에 대한 경험에 부합하는 토대는 어디에 놓여 있습니까? 유클리드에서 표상되는 그대로의 공간은 하나의 추상이기 때문입니다. 체험 가능하고 지각 가능한 것은 어디에 놓여 있습니까?",
+      "de": "[ 48 ] Es handelt sich also darum: Wo liegt das Erfahrungsgemäße für dasjenige, was die Abstraktion «Raum» eigentlich ist? Denn der Raum als solcher, wie er bei Euklid vorgestellt wird, ist eine Abstraktion. Worinnen liegt das, was erlebbar, was wahrnehmbar ist?",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 49 ] 여기서 우리는 먼저 이렇게 말해야 합니다. 우리는 인간의 공간 경험에서 출발해야 합니다. 세계 속에 놓인 인간은 자신의 경험 활동을 통해 사실상 오직 하나의 공간 차원만을 실제로 지각하며, 그것은 깊이 차원입니다. 인간이 노력해 얻는 깊이 차원의 이 지각은 매우 자주 간과되는 하나의 의식 과정에 근거합니다. 그러나 이 노력해 얻은 지각은 평면적인 것의 표상, 곧 두 차원으로의 연장 표상과는 전혀 다른 것입니다. 우리가 두 눈으로, 즉 우리의 전체 시야로 세계를 바라볼 때, 우리는 이 두 차원이 고유한 활동, 곧 영혼으로 활동함을 통해 성립한다는 사실을 결코 알지 못합니다. 그것들은 말하자면 두 차원으로 거기에 있습니다. 반면 세 번째 차원은 — 비록 이 활동적인 것이 보통 의식 위로 끌어올려지지는 않지만 — 그러한 일정한 활동을 통해 성립합니다. 어떤 형태가 공간 안으로 얼마나 깊이, 우리로부터 얼마나 멀리 떨어져 있는지에 대한 지식과 인식은 사실상 우리가 먼저 노력해 얻어야 합니다. 면의 연장은 우리가 노력해 얻는 것이 아니라 직관을 통해 주어집니다. 그러나 우리의 두 눈을 통해 우리는 실제로 깊이 차원을 노력해 얻습니다. 그리하여 우리가 깊이 차원을 체험하는 방식은 비록 의식과 무의식의 경계에 바짝 붙어 있기는 하지만, 그러한 일에 주의를 기울이는 법을 배운 사람은 반쯤 무의식적이거나 3분의 1쯤 무의식적이고 결코 온전히 의식적이지 않게 성립하는 깊이 차원 추정의 활동이 평면에서만 직관되는 모든 것보다 훨씬 더 오성 활동, 곧 능동적 영혼 활동과 유사하다는 것을 압니다.",
+      "de": "[ 49 ] Da müssen wir zunächst sagen: Wir müssen von der menschlichen Erfahrung des Raumes ausgehen. Der Mensch, hineingestellt in die Welt, nimmt durch seine eigene Tätigkeit der Erfahrung eigentlich nur eine Raumdimension wirklich wahr, und das ist die Tiefendimension. Dieses Wahrnehmen, dieses erarbeitete Wahrnehmen der Tiefendimension durch den Menschen beruht auf einem Bewußtseinsvorgang, der sehr häufig nicht beachtet wird. Allein dieses erarbeitete Wahrnehmen ist doch etwas ganz anderes als die Vorstellung des Ebenenmäßigen, die Vorstellung der Ausdehnung in zwei Dimensionen. Wenn wir mit unseren beiden Augen, also mit unserem Totalgesicht in die Welt sehen, so wissen wir nie etwas davon, daß diese zwei Dimensionen durch eine eigene Tätigkeit, durch ein Sich-mit-der-Seele-Betätigen zustande kommen. Sie sind sozusagen da als zwei Dimensionen. Während die dritte Dimension — wenn auch durchaus dies Tätige gewöhnlich nicht ins Bewußtsein heraufgehoben wird — durch eine solche gewisse Betätigung zustande kommt. Wir müssen uns eigentlich erst das Wissen, die Erkenntnis darüber erarbeiten, wie tief im Raume darinnen, wie weit entfernt von uns irgendein Gebilde liegt. Die Ausdehnung der Fläche, die erarbeiten wir uns nicht, die ist durch die Anschauung gegeben. Aber durch unsere zwei Augen erarbeiten wir uns tatsächlich die Tiefendimension. So daß die Art und Weise, wie wir die Tiefendimension erleben, zwar hart an der Grenze des Bewußten und des Unbewußten liegt; aber wer gelernt hat, auf solche Sachen seine Aufmerksamkeit zu richten, der weiß, daß die halb unbewußt oder drittels unbewußt, nirgends bewußt, zustande kommende Tätigkeit der Abschätzung der Tiefendimension viel mehr einer Verstandes-, überhaupt einer seelischen Tätigkeit, einer aktiven Seelentätigkeit ähnlich ist als all dasjenige, was nur in der Ebene angeschaut wird.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 50 ] 그러므로 삼차원 공간의 한 차원은 이미 우리의 대상적 의식을 위해 능동적으로 정복된 것입니다. 그리고 우리는 이렇게 말할 수밖에 없습니다. 직립한 인간의 자세를 고찰할 때, 이 깊이 차원 — 앞-뒤 — 과 관련하여 다른 차원과 바꿀 수 없는 무언가가 주어져 있습니다. 왜냐하면 단순히 인간이 세계 속에 서서 어떤 방식으로 활동하며 이 차원을 체험함으로써, 그가 거기서 체험하는 것은 다른 어떤 방향과도 바꿀 수 없기 때문입니다. 개별 인간에게 이 깊이 차원은 다른 차원과 바꿀 수 없는 것입니다. 또한 이차원성 — 곧 위-아래, 오른쪽-왼쪽, 물론 우리 앞에 있을 때에도 — 을 파악하는 것은 보는 과정, 즉 감각적 직관 과정 안에 놓여 있으므로 다른 뇌 부위에 묶여 있는 반면, 뇌 속의 국소화와 관련하여 세 번째 차원의 성립은 오성 활동을 위해 고려해야 할 중추들에 아주 가까이 놓여 있습니다. 그러므로 여기서 우리는 이미 이 세 번째 차원이 성립할 때 체험과 관련해서조차 다른 두 차원과 본질적인 차이가 있음을 봅니다.",
+      "de": "[ 50 ] Es ist also die eine Dimension des dreidimensionalen Raumes schon für unser gegenständliches Bewußtsein tätig erobert. Und wir können nicht anders sagen als: Indem wir die Stellung des aufrechten Menschen betrachten, ist damit etwas gegeben in bezug auf diese Tiefendimension — vorne-rückwärts —, was nicht vertauschbar ist mit einer anderen Dimension. Denn einfach dadurch, daß der Mensch in der Welt dasteht und in einer gewissen Weise sich betätigend, diese Dimension erlebt, ist das, was er da erlebt, nicht mit irgendeiner anderen Richtung vertauschbar. Für den einzelnen Menschen ist diese Tiefendimension etwas, was mit einer anderen Dimension nicht vertauschbar ist. Es ist durchaus auch so, daß das Erfassen der Zweidimensionalität — also das oben-unten, rechtslinks, natürlich auch wenn es vor uns ist — auch an andere Hirnpartien gebunden ist, da es im Sehvorgang, also im sinnlichen Anschauungsvorgang drinnen liegt; während mit Bezug auf die Lokalisation im Hirn das Zustandekommen der dritten Dimension durchaus jenen Zentren naheliegt, die für die Verstandestätigkeit in Betracht zu ziehen sind. Also hier sehen wir schon, daß beim Zustandekommen dieser dritten Dimension sogar in bezug auf das Erleben ein wesentlicher Unterschied ist gegenüber den zwei anderen Dimensionen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 51 ] 그런데 우리가 이마기나치온까지 올라가면, 우리는 세 번째 차원에서 체험하는 것으로부터 아예 벗어나게 됩니다. 이마기나치온에서 우리는 사실상 이차원적 표상으로 넘어갑니다. 그리고 이제 우리는 — 물론 대상적 표상에서 세 번째 차원을 노력해 얻는 것과 똑같이 미세하게 암시되지만 — 다른 표상, 곧 오른쪽-왼쪽의 표상도 더 노력해 얻어야 합니다. 그리하여 거기서 다시 오른쪽-왼쪽 안에 특정한 체험이 놓이게 됩니다. 그리고 마지막으로 우리가 인스피라치온으로 올라가면, 위-아래에 대해서도 똑같은 일이 성립합니다.",
+      "de": "[ 51 ] Steigen wir dann aber auf bis zur Imagination, dann kommen wir überhaupt heraus aus dem, was wir da in der dritten Dimension erleben: Wir gehen in der Imagination eigentlich zur zweidimensionalen Vorstellung über. Und wir haben uns jetzt — allerdings ebenso leise angedeutet wie das Erarbeiten der dritten Dimension im gegenständlichen Vorstellen — auch die andere Vorstellung, die Vorstellung des rechts-links, noch zu erarbeiten; so daß da wiederum ein bestimmtes Erlebnis liegt im rechts-links. Und endlich: wenn wir zur Inspiration aufsteigen, so gilt dasselbe für das oben-unten.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 52 ] 우리의 신경-감각 체계에 묶여 있는 평범한 표상을 위해 우리는 세 번째 차원을 노력해 얻습니다. 그러나 우리가 신경-감각 체계의 평범한 활동을 배제하고 직접 리듬 체계로 향하면 — 이는 이마기나치온으로 올라갈 때 어떤 면에서 일어나는 일이며, 아주 정확히 말한 것은 아니지만 지금은 상관없습니다 — 그때 우리는 두 번째 차원의 체험을 갖습니다. 그리고 첫 번째 차원의 체험은 우리가 인스피라치온으로 올라갈 때, 즉 인간 조직의 세 번째 지체까지 나아갈 때 갖게 됩니다.",
+      "de": "[ 52 ] Für das gewöhnliche Vorstellen, das an unser NervenSinnessystem gebunden ist, erarbeiten wir uns die dritte Dimension. Wenn wir uns aber mit Ausschaltung der gewöhnlichen Tätigkeit des Nerven-Sinnessystems direkt ans rhythmische System wenden — was in einer gewissen Beziehung beim Aufsteigen zur Imagination stattfindet, es ist das nicht ganz genau gesprochen, aber das tut für jetzt nichts —, dann haben wir das Erleben der zweiten Dimension. Und das Erleben der ersten Dimension haben wir, wenn wir zur Inspiration aufsteigen, das heißt, wenn wir vorrücken bis zu dem dritten Glied der menschlichen Organisation.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 53 ] 그리하여 우리가 추상적 공간 속에서 눈앞에 지니고 있는 것은, 우리가 수학에서 정복하는 모든 것을 우리 자신으로부터 끌어내기 때문에 정확한 것으로 드러납니다. 수학에서 삼중 공간으로 도출되는 것은 사실상 우리가 우리 자신으로부터 꺼낸 것입니다. 그러나 초감각적 표상들을 통해 우리 안으로 내려가면, 동등한 세 차원을 지닌 추상적 공간이 아니라 세 가지 다른 차원 — 앞-뒤, 오른쪽-왼쪽, 위-아래 — 에 대한 세 가지 다른 가치가 드러납니다. 그것들은 서로 바꿀 수 없습니다. 거기서 또 다른 점이 따릅니다. 이 셋이 서로 바꿀 수 없다면, 그것들을 같은 강도로 표상할 필요도 없습니다. X축, Y축, Z축을 — 기하학적 계산을 위해서는 이를 전제해야 합니다만 — 같은 강도로 표상하는 것이 유클리드 공간의 본질입니다.",
+      "de": "[ 53 ] So erweist sich dasjenige, was wir im abstrakten Raume vor uns haben, als genau, weil wir ja alles, was wir uns in der Mathematik erobern, aus uns selbst herausholen. Was sich in der Mathematik ergibt als der dreifache Raum, das ist eigentlich etwas, was wir aus uns selbst heraus haben. Steigen wir aber in uns hinunter durch die übersinnlichen Vorstellungen, so ergibt sich nicht der abstrakte Raum mit seinen drei gleich gültigen Dimensionen, sondern es ergeben sich drei verschiedene Wertigkeiten für die drei verschiedenen Dimensionen: vorne-hinten, rechts-links, oben-unten; sie sind nicht miteinander vertauschbar. Daraus folgt noch ein anderes: Wenn diese drei nicht miteinander vertauschbar sind, ist auch nicht nötig, sie sich mit der gleichen Intensität vorzustellen. Das ist das Wesentliche des euklidischen Raumes, daß wir die X-, Y-, Z-Achse — es ist das ja vorauszusetzen für jede Berechnung eines Geometrischen — mit gleicher Intensität vorstellen.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 54 ] 우리가 X축, Y축, Z축을 눈앞에 세울 때, 해석 기하학의 방정식들이 우리에게 말하는 바에 머무르면서도 세 축의 내면적 강도를 가정하고자 한다면, 이 강도를 동등하게 표상해야 합니다. 가령 우리가 X축을 어떤 강도로 탄력 있게 늘린다면, Y축과 Z축도 같은 강도로 늘어나야 합니다. 즉 제가 늘리는 것을 이제 강도적으로 파악하면, 제가 말하자면 늘리는 힘은 X축, Y축, Z축, 곧 유클리드 공간의 세 차원에 대해 같습니다. 그러므로 저는 — 물론 공간 개념을 이런 방식으로 적용하여 — 이 공간을 경직된 공간(starrer Raum)이라 부르고 싶습니다.",
+      "de": "[ 54 ] Wenn wir die X-, Y-, Z-Achse uns vorhalten, so müssen wir — wenn wir bei dem bleiben wollen, was uns unsere Gleichungen sagen in der analytischen Geometrie, aber eine innere Intensität der drei Achsen annehmen — diese Intensität gleichwertig vorstellen. Wenn wir etwa die X-Achse elastisch vergrößern würden mit einer gewissen Intensität, so müßten sich die Y- und Z-Achsen mit gleicher Intensität vergrößern. Das heißt, wenn ich dasjenige, was ich ausdehne, nun intensiv fasse, so ist die Kraft des Ausdehnens, wenn ich so sagen darf, für die X-, Y-, Z-Achse, also für die drei Dimensionen des euklidischen Raumes, gleich. Deshalb möchte ich — den Begriff Raum in dieser Weise natürlich anwendend — diesen Raum den starren Raum nennen.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 55 ] 자, 이 경직된 공간이 그로부터 추상된 실재적 공간, 곧 인간으로부터 끌어낸 방식으로 얻어진 공간을 취할 때에는 더 이상 그렇지 않습니다. 그때 우리는 이 세 연장 강도가 같다고 더 이상 말할 수 없습니다. 오히려 본질적으로 그 강도는 인간에게서 발견되는 바에 달려 있습니다. 인간의 크기 비율은 철저히 공간 연장 강도들의 결과입니다. 그리고 예를 들어 우리가 위-아래를 Y축이라 부른다면, 이것을 가령 오른쪽-왼쪽에 상응할 X축보다 더 큰 연장 강도로 표상해야 합니다. 이 실재적 공간을 위한 공식적 표현을 찾는다면, 즉 거기서 실재적으로 뜻하는 바를 다시 공식적으로 표현한다면 — 그러니 다시 추상이며, 이 추상이 어디까지나 추상임을 의식하고 있어야 합니다 — 우리는 세 축을 가진 타원체를 얻게 될 것입니다.",
+      "de": "[ 55 ] Nun, das ist nicht mehr der Fall, wenn wir den realen Raum nehmen, von dem dieser starre Raum eine Abstraktion ist, wenn wir den Raum nehmen, der auf die Weise gewonnen ist, daß er eben aus dem Menschen herausgeholt ist. Dann können wir nicht mehr davon sprechen, daß diese drei Ausdehnungsintensitäten gleich sind. Sondern im wesentlichen ist die Intensität abhängig von dem, was sich am Menschen vorfindet: des Menschen Größenverhältnisse sind durchaus das Ergebnis der Raumausdehnungsintensitäten. Und wir müssen zum Beispiel, wenn wir das oben-unten die Y-Achse nennen, uns diese mit einer größeren Ausdehnungsintensität vorstellen als zum Beispiel die X-Achse, die entsprechen würde dem rechtslinks. Wenn wir nach einem formelhaften Ausdruck für diesen realen Raum suchen, wenn wir also wiederum, was da real gemeint ist, formelhaft ausdrücken würden — also wiederum Abstraktion; wir müssen uns nur bewußt bleiben, daß diese Abstraktion eben eine Abstraktion ist -, bekämen wir dann ein dreiachsiges Ellipsoid.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 56 ] 그런데 이제 초감각적 표상이 그 안에서 살아야 하는 이 세 축의 공간을 그 세 가지 완전히 다른 연장 가능성 속에서 표상할 때, 우리 육체와 함께 주어지는 실재적 X, Y, Z축 체험을 가지고 이 공간을 동시에 이 공간 안에 있는 천체들의 작용 관계를 표현하는 것으로도 인식할 계기가 존재합니다.",
+      "de": "[ 56 ] Nun liegt aber auch die Veranlassung vor, diesen dreiachsigen Raum, in dem das übersinnliche Vorstellen leben muß, in seinen drei ganz verschiedenen Ausdehnungsmöglichkeiten so vorzustellen, daß wir mit dem realen X-, Y-, Z-Achsenerleben, das uns mit unserem physischen Körper gegeben ist, diesen Raum auch als dasjenige erkennen, was dann gleichzeitig das Wirkungsverhältnis der in diesem Raum befindlichen Weltenkörper zum Ausdruck bringt.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 57 ] 이것을 표상할 때 우리는 어떤 면에서, 저 바깥 이 삼차원 우주 공간에서 생각하는 모든 것 역시 유클리드 공간에서처럼 여러 방향으로 단순히 X, Y, Z축의 같은 연장 강도로 생각할 것이 아니라, 우주 공간 자체가 역시 세 축을 가진 타원체로 표상될 수 있는 구조를 지닌다고 생각해야 합니다. 그리고 특정 별들의 배열이 이를 분명히 뒷받침합니다. 보통 우리의 은하수 체계를 렌즈 등으로 부릅니다. 그것을 구면으로 표상하는 것은 결코 불가능하며, 순수히 물리적인 사실에 머무르더라도 우리는 그것을 다른 방식으로 표상해야 합니다.",
+      "de": "[ 57 ] Wenn wir uns das vorstellen, so müssen wir in einer gewissen Weise bedenken, daß auch alles, was wir uns da draußen in diesem dreidimensionalen Weltenraume denken, nach verschiedenen Richtungen hin nicht einfach mit gleicher Ausdehnungsintensität der X-, Y-, Z-Achse zu denken ist, wie das bei dem euklidischen Raum der Fall ist, sondern wir müssen uns denken, daß der Weltenraum an sich eine Konfiguration hat, die auch durch ein dreiachsiges Ellipsoid vorzustellen wäre. Und dafür spricht durchaus die Anordnung gewisser Sterne. Man nennt gewöhnlich unser Milchstraßensystem eine Linse und so weiter. Es ist durchaus nicht möglich, es sich als eine Kugelfläche vorzustellen; wir müssen es uns in einer anderen Weise vorstellen, wenn wir schon bei einer rein physischen Tatsache bleiben.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 58 ] 바로 공간을 다루는 데서 근대 사유가 얼마나 자연스럽지 못한지 보실 수 있습니다. 옛 시대, 옛 문화에서는 아무도 경직된 공간이 된 그러한 표상에 자신을 내맡기지 않았습니다. 유클리드 기하학에서도 세 같은 연장 강도, 심지어 서로 수직인 세 직선을 지닌 이 경직된 공간에 대한 명확한 표상이 이미 존재했다고조차 말할 수 없습니다. 오히려 유클리드의 공간을 계산적으로 다루기 시작했을 때 — 바로 근대에 추상화가 사유의 본질적 근본 특징이 되면서 — 비로소 이 추상적 공간 표상이 생겨났습니다. 옛 시대에는 제가 지금 막 초감각적 인식의 본성으로부터 다시 전개한 것과 매우 유사한 인식들을 지니고 있었습니다. 거기로부터 여러분은 오늘날 사람들이 그토록 끝없이 의지하고 자명한 것으로 여기는 일들이, 근본적으로 현실과 동떨어진 영역에서 벌어지기 때문에만 그러한 의미를 지닌다는 것을 알 수 있습니다. 오늘날 계산에 쓰는 공간은 추상이며, 철저히 현실과 동떨어진 영역에서 작동합니다. 그것은 물론 우리가 실재적 체험을 통해 알 수 있는 경험들로부터 추상된 것입니다. 그러나 오늘날 사람들은 흔히 추상인 것들로 만족합니다. 그토록 경험을 강조하는 우리 시대에 사람들은 가장 자주 추상에 호소합니다. 그러면서도 그것을 알아차리지 못합니다. 사람들은 자신이 사물들과 함께 현실 속에서 움직이고 있다고 믿습니다. 그러나 보시다시피, 이 점에서 우리의 표상들은 얼마나 큰 교정을 필요로 하는지 모릅니다.",
+      "de": "[ 58 ] Sie sehen gerade bei der Behandlung des Raumes, wie wenig naturgemäß das neuere Denken ist. In den älteren Zeiten, den älteren Kulturen, hat sich niemand einer solchen Vorstellung hingegeben, wie es die des starren Raumes geworden ist. Man kann noch nicht einmal sagen, daß in der euklidischen Geometrie schon eine klare Vorstellung von diesem starren Raume mit den drei gleichen Ausdehnungsintensitäten, auch den drei aufeinander senkrecht stehenden Linien, vorlag. Sondern erst, als man anfing den Raum Euklids rechnend zu behandeln — indem eben das Abstrahieren in der neueren Zeit ein wesentlicher Grundzug des Denkens geworden ist —, ist eigentlich diese abstrakte Vorstellung des Raumes entstanden. In älteren Zeiten hatte man durchaus ähnliche Erkenntnisse, wie ich sie jetzt eben wiederum aus der Natur des übersinnlichen Erkennens heraus entwickelt habe. Sie können daraus ersehen, daß Dinge, auf die man heute so unendlich stark baut, die man als Selbstverständlichkeit betrachtet, im Grunde genommen eine solche Bedeutung nur aus dem Grunde haben, weil sie in einer wirklichkeitsfremden Sphäre spielen. Der Raum, mit dem man heute rechnet, ist eine Abstraktion; er spielt durchaus in einer wirklichkeitsfremden Sphäre. Er ist abstrahiert von Erfahrungen, von denen wir allerdings durch reales Erleben wissen können. Aber man begnügt sich heute vielfach mit dem, was Abstraktionen sind. In unserer Zeit, wo man so viel auf Empirie pocht, beruft man sich am alleröftesten auf Abstraktionen. Und man merkt es nicht. Man glaubt, sich in der Wirklichkeit mit den Dingen zu bewegen. Aber Sie sehen, wie sehr unsere Vorstellungen in dieser Beziehung der Rektifizierung bedürfen.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 59 ] 정신 연구자는 모든 표상에 대해 그것이 논리적인지만 묻지 않습니다. 리만 공간 역시 — 비록 어떤 면에서는 유클리드 공간의 종속물에 불과하지만 — 철저히 논리적입니다. 그러나 그것이 표상 속에서 실제로 수행될 수 없는 이유는, 사람들이 아주 추상적인 사유를 가지고 거기에 도달하여 자신이 도달한 하나의 결론을 근거로 말하자면 자기 사유 전체를 뒤집어 버리기 때문입니다. 정신 연구자는 표상함에 있어 그것이 논리적인지뿐만 아니라 현실에 부합하는지도 묻습니다. 그것이 그에게는 어떤 표상을 받아들일지 말지를 결정하는 기준입니다. 그 표상이 현실에 부합할 때에만 비로소 그는 그것을 받아들입니다.",
+      "de": "[ 59 ] Der Geistesforscher frägt bei jeder Vorstellung nicht bloß, ob sie logisch ist. Logisch ist durchaus der Riemannsche Raum auch, obwohl er in gewisser Beziehung nur eine Dependance des euklidischen Raumes ist; aber aus dem Grunde ist er im Vorstellen eigentlich doch nicht zu vollziehen, weil man zu ihm kommt mit einem ganz abstrakten Denken, indem man auf Grund einer Schlußfolgerung, zu der man gekommen ist, gewissermaßen mit seinem ganzen Denken umkippt. Der Geistesforscher frägt beim Vorstellen nicht bloß, ob es logisch ist, sondern ob es auch wirklichkeitsgemäß ist. Das ist für ihn das Entscheidende, eine Vorstellung anzunehmen oder nicht. Erst dann nimmt er eine Vorstellung an, wenn diese Vorstellung wirklichkeitsgemäß ist.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 60 ] 그리고 이 현실 부합성이야말로 예를 들어 상대성 이론 같은 것의 정당성이 무엇인지 사리에 맞게 들어가 볼 때 기준으로 주어질 것입니다. 상대성 이론은 그 자체로는 — 논리적 추상의 영역 내부에서만 파악하기 때문에 — 세상 어떤 것만큼이나 논리적입니다. 상대성 이론보다 더 논리적인 것은 있을 수 없습니다! 그러나 다른 물음은 그 표상들이 수행 가능한가 하는 것입니다. 거기서 유비적으로 제시되는 표상들만 보아도 여러분은 그것들이 사실상 현실과 완전히 동떨어진 표상들이며 그저 마구 던져지고 있을 뿐임을 발견할 것입니다. 사람들은 먼저 그것이 그저 감각적 이해를 돕기 위한 것일 뿐이라고 말합니다. 그러나 그것은 결코 감각적 이해를 돕기 위한 것만은 아닙니다. 그렇지 않다면 전체 절차가 다시 허공에 뜨고 말 것입니다.",
+      "de": "[ 60 ] Und dieses Wirklichkeitsgemäßsein wird als Kriterium gegeben sein, wenn man überhaupt einmal sachgemäß auf solche Vorstellungen eingehen wird, welches die Berechtigung zum Beispiel von so etwas wie die Relativitätstheorie ist. Sie ist für sich, möchte ich sagen, weil sie sich nur innerhalb des Gebietes der logischen Abstraktion erfaßt, so logisch, wie nur irgend etwas logisch sein kann. Es kann schon nichts logischer sein als die Relativitätstheorie! Aber die andere Frage ist diese, ob ihre Vorstellungen vollziehbar sind. Und da brauchen Sie nur die Vorstellungen, die dort als analoge aufgeführt werden, anzusehen, so werden Sie finden: Das sind eigentlich ganz wirklichkeitsfremde Vorstellungen, mit denen nur so herumgeworfen wird. Das sei nur zum Versinnlichen da —, sagt man zuvor. Aber es ist eben doch nicht nur zur Versinnbildlichung da. Sonst würde wiederum die ganze Prozedur in der Luft hängen.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 61 ] 이것이 질문이 가리키는 바에 대해 제가 말씀드리고자 하는 내용입니다. 보시다시피, 그러한 영역으로 향하는 질문들에 아주 쉽게 대답하는 것은 불가능합니다. 이제 다음 문장에 관한 질문이 있습니다.",
+      "de": "[ 61 ] Das also möchte ich sagen über das, worauf sich die Frage bezieht. Sie sehen, es ist nicht möglich, Fragen, die auf solche Gebiete hingehen, so ganz leicht zu beantworten. Nun liegt eine Frage vor in bezug auf den Satz:",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 62 ] 고대 이집트인이나 그리스인의 유기체는 현대인의 유기체와 완전히 달랐다.",
+      "de": "[ 62 ] Der Organismus eines alten Ägypters oder Griechen war ganz anders als der des modernen Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 63 ] 존경하는 내빈 여러분, 저는 당연히 그렇게 말하지 않았습니다! 그리고 이 자리에서 저는 제가 자주 — 정말로 겸손하지 못해서가 아니라 — 주의를 환기하는 점을 분명히 지적해야 하겠습니다. 저는 가능한 한 가장 정확하게 표현하는 습관이 있습니다. 그리고 제가 실제 사실 관계를 가능한 한 가장 적절하게 포착하기 위해 온갖 예방 조치를 다 써서 정식화한 여러 내용에 대해, 온갖 일이 벌어지고 온갖 말이 만들어져 그 주장들이 '진정한 인지학 교리'로서 세상에 퍼져 나가는 것은 — 제 개인적으로는 견딜 수 있지만 인지학 정신 운동의 관점에서는 — 대단히 고통스러운 사실입니다. 제가 '고대 이집트인이나 그리스인의 유기체는 현대인의 유기체와 완전히 달랐다'고 말했다는 것도 그러한 주장들에 속합니다.",
+      "de": "[ 63 ] Sehr verehrte Anwesende, das habe ich selbstverständlich nicht gesagt! Und da muß ich an dieser Stelle durchaus auf etwas aufmerksam machen, auf das ich oftmals, und zwar wirklich nicht aus Unbescheidenheit aufmerksam mache: Ich pflege mich so genau, wie mir irgend möglich ist, auszudrücken. Und es ist eigentlich eine — nicht gerade mir persönlich, da ist es ja zu ertragen, aber vom Gesichtspunkt der anthroposophischen Geistesbewegung — außerordentlich schmerzliche Tatsache, daß gegenüber mancherlei Dingen, zu deren Formulierung ich alle möglichen Vorsichtsmaßregeln gebraucht habe, um dasjenige, was eigentlich der Tatbestand ist, so adäquat als nur irgend möglich zu treffen, dann alles mögliche gemacht, alles mögliche gesagt wird, und dann diese Behauptungen als «echte anthroposophische Lehre» in die Welt hinausgesandt werden. Zu diesen Behauptungen gehört, ich hätte gesagt, «der Organismus eines alten Ägypters oder Griechen war ganz anders als der des modernen Menschen».",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 64 ] 그것은 다음과 같은 내용으로 귀결됩니다. 저는 현대적 표상 방식이 인간이 전체 존재로서 내면 깊숙이까지 근본적으로 심지어 역사 시대의 어느 시점까지 거슬러 올라가도 언제나 오늘날과 같았다고 너무 강하게 표상한다고 말했습니다. 저는 큰 차이가 존재하여 인간이 어떤 면에서 '완전히 달라지는' 선사 시대에 대해서야 비로소 '완전히 다르다'거나 인간 자체의 변형에 대해 말하곤 합니다. 그러나 가장 깊은 구조의 섬세함까지 들어갈 수 있는 사람은 — 정신과학에서 인간이 그렇게 할 수 있듯이 — 인간의 변형이 끊임없이 일어나고 있으며, 따라서 예를 들어 현대인이 이집트인이나 그리스인과 구별된다는 사실을 발견한다고 저는 말했습니다. 물론 외적 인상(관상) 등과 같은 외적으로 눈에 띄는 특징들에서가 아닙니다. 질문에서는 아마 그것을 뜻한 것 같지만 그것은 제 견해가 아닙니다. 왜냐하면 눈에 띄는 특징들에서는 당연히 현대인이 이집트인과 '완전히 다르지' 않기 때문입니다. 그러나 더 섬세한 내면적 구조 관계에서는 예를 들어 정신과학이 다음과 같은 결론에 이릅니다. 15세기 초 이래 인류는 특히 추상적으로 사유하게 되었고 점점 더 추상적 사유 과정으로 넘어가게 되었다고 말해야 합니다. 이것은 본질적으로 뇌 관계의 다른 구조에도 근거합니다. 그리고 정신과학의 방법을 통해 정신 연구자는 이 사안을 인식할 수 있습니다. 그러면 실제로 뇌가 가장 섬세한 구조들에서 이집트 시대 이래 매우 크게 변했음이 드러납니다. 이집트인의 뇌는 — 예를 들어 보자면 — 후제만 박사가 이야기한 사람들에 속하여, 고대 이집트인 역시 파란색의 색조 등에 대한 감각이 없도록 구성되어 있었습니다. 전반적으로 추상에 대한 감각은 단순한 어둠으로부터 파랑이 미묘하게 분화되어 나오는 것과 똑같은 정도로 나타남을 볼 수 있습니다. 영혼 생활에서 나타나는 바는 철저히 육체적 변형에도 상응합니다. 제가 말씀드렸듯, 인간에 대해 가령 역사 이전의 긴 시대로 거슬러 올라갈 때나 마주하게 되는 그런 조악한 차이들에만 머무르지 않는 것이 대단히 중요합니다. 오히려 인간을 인류로서 고찰하고자 할 때에는 역사적 존재 기간 동안에도 더 섬세한 구조 변화 관계에 주목해야 합니다.",
+      "de": "[ 64 ] Es reduziert sich das auf das Folgende. Ich sagte: Die moderne Vorstellungsart stelle sich zu stark vor, daß der Mensch als ganzes Wesen, bis ins Innere, im Grunde genommen immer so gewesen sei, wie er heute ist, bis in eine gewisse sogar historische Zeit zurück. — Ich pflege erst von da ab von «ganz anders», von Metamorphosen des Menschen als solchem zu sprechen, wo große Unterschiede vorliegen, wo der Mensch in gewisser Beziehung «ganz anders» wird: in vorhistorischen Zeiten. Aber derjenige, sagte ich, der auf die Feinheit in der Struktur bis in das innerste Gefüge einzugehen vermag — wie das wohl in der Geisteswissenschaft der Mensch kann -, der findet, daß fortwährend ein Metamorphosieren des Menschen stattfindet, daß also zum Beispiel der moderne Mensch sich vom Ägypter oder Griechen unterscheide. Selbstverständlich nicht in bezug auf äußere auffallende Eigenschaften, die so auffallend sind etwa wie äußere Physiognomie und dergleichen. Das ist ja wohl in der Frage gemeint, aber das ist nicht meine Meinung, denn in bezug auf die auffallenden Eigenschaften ist natürlich der moderne Mensch nicht «ganz anders» als der Ägypter. Aber in bezug auf feinere innere Strukturverhältnisse kommt zum Beispiel die Geisteswissenschaft zu folgendem. Sie muß sich sagen, daß seit dem ersten Drittel des i5. Jahrhunderts die Menschheit besonders dazu gekommen ist, abstrakt zu denken, immer mehr und mehr überzugehen zu den abstrakten Gedankengängen. Das beruht auch im wesentlichen auf einer anderen Struktur der Gehirnverhältnisse. Und durch die Methode der Geisteswissenschaft kann der Geistesforscher die Sache erkennnen. Dann stellt sich allerdings heraus, daß es wirklich so ist, daß das Gehirn in den feinsten Strukturen sich seit der ägyptischen Zeit sehr wohl umgeändert hat. Das Gehirn des Ägypters war so beschaffen, daß er, nehmen wir das Beispiel, auch zu denen gehört hat, von denen Dr. Husemann gesprochen hat, daß auch der alte Ägypter keinen Sinn gehabt habe für die blaue Farbennuance und so weiter. Überhaupt kann man sehen: der Sinn für Abstraktion tritt auch in demselben Maße auf, wie sich aus der bloßen Dunkelheit das Blau herausnuanciert. Was da im Seelenleben auftritt, das entspricht eben durchaus auch einer physischen Metamorphosierung. Das ist außerordentlich wichtig, daß man für den Menschen nicht bloß bei jenen Grobheiten, sagte ich, stehenbleibt, die man dann sich vorlegt, wenn man nun meinetwillen in lange Zeiträume, die vor der Geschichte liegen, zurückgeht. Sondern man muß sich beim Menschen, wenn man ihn als Menschheit betrachten will, auch während des geschichtlichen Daseins an die feineren StrukturUmänderungsverhältnisse halten.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 65 ] 질문: 이 사실이 어떻게 이루어지는지 좀 더 친밀한(구체적인) 방식으로 들으면 흥미로울 것입니다.",
+      "de": "[ 65 ] Frage: Es wäre interessant zu hören, in einer mehr intimeren Weise, wie diese Tatsache sich verhält.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 66 ] 자, 실제로 바로 요 며칠 동안 가령 후제만 박사가 제시한 내용들을 통해서도 이 사실이 어떻게 이루어지는지에 관해 매우 많은 구체적인 이야기가 나왔습니다. 그리고 물론 다른 사실 분야들로 더 들어간다면, 인간의 이 다른 아주 섬세하고 내밀한 구조 관계들에 대해서도 많은 이야기가 나올 수 있을 것입니다.",
+      "de": "[ 66 ] Nun, es ist tatsächlich gerade in diesen Tagen, sagen wir, auch durch diejenigen Dinge, die Dr. Husemann vorgebracht hat, recht viel Intimes gesagt worden, wie sich diese Tatsache verhält. Und es könnte natürlich, wenn noch auf andere Tatsachenfelder eingegangen werden sollte, durchaus auch noch für diese anderen, sehr feineren, intimeren Strukturverhältnisse des Menschen manches gesagt werden.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 67 ] 질문: 모든 학자들이 놀랄 정도로 모든 산수 문제와 수학 문제를 어려움 없이 풀다가, 시험관 앞에서 쪽지에 문제를 적어 보여 주자 비로소 완전히 실패했던 그 유명한 말의 현상은 어떻게 설명합니까? 방 안에 있는 사람들 중 아무도 문제를 볼 수 없을 때 말에게 그런 일이 일어난다면, 그것은 동물의 강한 암시성(피암시성)에 근거하는 것입니까? 그리고 그것은 어떻게 성립합니까?",
+      "de": "[ 67 ] Frage: Wie erklärt man das Phänomen des bekannten Pferdes, das zum Erstaunen aller Gelehrten alle Rechenaufgaben und die mathematischen Aufgaben ohne Schwierigkeit löste, und erst dann vollkommen versagte, als man ihm die Aufgaben vor dem Prüfenden auf Zettel schreiben ließ? Wenn es nun beim Pferd sich so verhält, daß keiner der im Raume Anwesenden die Aufgabe sehen konnte, beruht das auf einer starken Suggestivität des Tieres? Und wie kommt das zustande?",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 68 ] 저는 저 자신이 직접 조사한 것 외에는 결코 말하고 싶지 않습니다. 그러므로 이 질문에 대한 대답에서도 제가 직접 체험한 것만 말씀드리겠습니다. 예를 들어 저는 유명한 엘버펠트의 말들을 알지 못합니다. 롤프라는 개도 알지 못하며, 그 개를 만날 영광을 누린 적도 없습니다. 자, 그러한 일들과 관련하여 저는 언제나, 그것을 실제로 꿰뚫어 보고 실제로 알게 될 곤경에 처하지 않을수록 이야기가 더욱 경이로워진다는 사실을 확인할 수 있었습니다. 그러나 폰 오스텐 씨의 말은 옛날 베를린에서 본 적이 있습니다. 폰 오스텐 씨가 말에게 제시한 산수 문제들이 그리 대단히 복잡했다고는 말할 수 없습니다. 그러나 저는 거기서 일어난 일 — 이를 위해서는 오직 정확히 쳐다보기만 하면 되었습니다 — 로부터 실제로 무엇이 문제인지 즉각적인 표상을 얻을 수 있었습니다.",
+      "de": "[ 68 ] Ich möchte niemals über etwas anderes sprechen als über dasjenige, was ich selber untersucht habe. Und daher möchte ich in der Antwort auf diese Frage auch nur geben, was ich selber erlebt habe. Ich kenne zum Beispiel die berühmten Elberfelder Pferde nicht. Ich kenne auch nicht den Hund Rolf, habe nie die Ehre gehabt, ihn kennenzulernen. Nun, mit Bezug auf solche Sachen konnte ich immer konstatieren, daß die Geschichte um so wunderbarer ist, je weniger man in die Verlegenheit kommt, sie wirklich zu durchschauen, sie wirklich kennenzulernen. Aber das Pferd des Herrn von Osten habe ich einstmals gesehen in Berlin. Ich kann nicht gerade sagen, daß die Rechenaufgaben, die der Herr von Osten dem Pferd vorlegte, so außerordentlich komplizierte waren. Aber ich konnte mir aus dem, was da vorging — wozu man allerdings einzig genau hinzuschauen brauchte -, eine augenblickliche Vorstellung von dem machen, um was es sich eigentlich handelt.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 69 ] 다만 이 일에 대해 얼마나 기묘한 이론들이 제기되었는지에 대해서는 놀랄 수밖에 없었습니다. 어떤 강사가 있었는데, 아마 폭스인가 하는 이름이었던 것 같습니다. 그 역시 말에 관한 이 전체 이야기를 검증해야 했는데, 그는 폰 오스텐 씨가 어떤 문제를 낼 때마다 눈에 아주 지독하게 작은 움직임 같은 것이 일어난다는 이론을 세웠습니다. 폰 오스텐 씨가 '삼'을 이렇게 말할 때와 저렇게 말할 때 다른 작은 움직임이 일어나고, '이'를 발음할 때 또 다른 움직임이 일어난다는 것입니다. 그리하여 폰 오스텐 씨가 '삼 곱하기 이'라고 말하면 일정한 미세한 움직임 계열이 일어나고, 그러면 다시 그 움직임의 같은 신호인 '육'이 나온다는 것입니다! 그리고 폰 오스텐 씨의 말은 해당 강사가 자기는 전혀 지각하지 못하지만 가설적으로 전제할 뿐이라고 말한 바로 그 미세한 움직임들을 알아맞히는 데 아주 특별한 소질을 타고났다는 것입니다. 그러므로 결국 전체 이론은 폰 오스텐 씨의 말이 이 이론을 세운 강사님보다 현실에서 지각 능력이 훨씬, 훨씬 더 똑똑했다는 데 근거하고 있었습니다.",
+      "de": "[ 69 ] Ich konnte mich allerdings nur wundern darüber, welch merkwürdige Theorien über diese Dinge aufgeworfen worden sind. Es war da ein Dozent, ich glaube Fox oder so ähnlich heißt er, der sollte nun auch diese ganze Geschichte mit dem Pferd prüfen; und er stellte nun die Theorie auf, daß jedesmal, wenn der Herr von Osten irgendeine Aufgabe gebe, ganz furchtbar kleine Bewegungen im Auge oder irgend etwas dergleichen zustande kämen. Eine andere kleine Bewegung käme zustande, wenn der Herr von Osten «drei» sagt so, oder wenn er es mal so sagt; eine andere Bewegung käme zustande, wenn er «zwei» ausspreche. So daß also eine gewisse feine Bewegungsreihe zustande käme, wenn Herr von Osten sagte, «drei mal zwei»; dann käme wieder das gleiche Zeichen dieser Bewegung, sechs! Und das Pferd des Herrn von Osten sollte nun ganz besonders dazu veranlagt sein, diese feinen Bewegungen — von denen der betreffende Dozent sagte, daß er sie nicht irgendwie wahrnehme, sondern daß er sie nur hypothetisch voraussetze — zu erraten. Also es beruhte schließlich die ganze \"Theorie doch darauf, daß das Roß des Herrn von Osten viel gescheiter war in der Wahrnehmung, in einem viel stärkeren Maße in der Wirklichkeit, als der Herr Dozent, der diese Theorie aufstellte.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 70 ] 가설을 세울 때 터무니없는 사유에 매달리면 온갖 다양한 방식으로 가설을 세울 수 있습니다. 그런 일들을 조금 들여다볼 수 있는 사람에게는 어떤 정황들이 대단히 큰 가치를 지녔습니다. 곧 폰 오스텐 씨가 놀라는 청중에게 자기 말과 함께 실험을 보여 주는 내내, 그는 — 외투 뒤쪽 안주머니가 엄청나게 컸습니다 — 말에게 온갖 달콤한 간식을 주었습니다. 그리고 말은 끊임없이 그것을 핥아 먹었고, 그렇게 이 문제들을 풀었습니다.",
+      "de": "[ 70 ] Man kann, wenn man sich an das blitzblaue Denken im Hypothesenaufstellen hält, Hypothesen in der allerverschiedensten Weise aufstellen. Für den, der in solche Sachen ein bißchen hineinschauen kann, hatten manche Umstände einen außerordentlich großen Wert, nämlich während der ganzen Zeit, während welcher der Herr von Osten dem staunenden Publikum seine Versuche vorführte mit seinem Roß, gab er — er hatte riesige Taschen da rückwärts drinnen im Rock — dem Pferd lauter Süßigkeiten. Und das Pferd schleckte eben fortwährend, und so löste es diese Aufgaben auf.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 71 ] 이제 이로 인해 말과 폰 오스텐 씨 자신 사이에 전혀 다른 영혼적 관계가 존재하게 된다고 생각해 보십시오. 폰 오스텐 씨가 말에게 끊임없이 설탕을 주면, 아주 특별한 사랑과 친밀한 관계가 생겨납니다. 그런데 동물의 본성은 동물에서 인간으로, 그리고 인간에서 동물로 형성되는 관계의 친밀함에 의해 대단히 강하게 변화할 수 있습니다. 그리고 그때 흔히 진부하게 이해되는 의미에서 '독심술'이라 부르면 사실상 잘못 명명하는 것이지만, 그럼에도 한 사강사가 가설적으로 세워 놓고 자기도 못 본다고 말하는 '미세한 경련'이 아닌 무언가를 매개하는 작용들이 성립합니다! 해답을 매개하는 데에는 미세한 경련이 필요하지 않습니다. 그것은 다음과 같은 데로 거슬러 올라갑니다. 자극을 즐기는 청중들 사이에서 긴장감이 믿기 어려운 곡선을 그리는 것을 알아차릴 때 폰 오스텐 씨가 당연히 느꼈던 허영심을 생각해 보십시오. 그리고 그가 문제의 해답 앞에 섰을 때, 그는 말에게 설탕 한 조각을 주었습니다. 거기에 더해 영혼적 관계를 통해 말에게 작용한 바를 생각해 보십시오. 그것은 말이나 경련을 통해서가 아니라, 그가 말에게 달콤한 것을 먹일 때마다 폰 오스텐 씨로부터 말에게로 나간 참으로 내밀하게 내려진 명령이었습니다. 암시(Suggestion)는 아마 올바른 말이 아닐 것입니다. 인간과 인간 사이에서 일어나는 관계들을 모든 생명체에 그대로 옮겨서는 안 됩니다.",
+      "de": "[ 71 ] Nun denken Sie sich, daß dadurch ein ganz anderes Seelenverhältnis besteht zwischen dem Roß und dem Herrn von Osten selber. Wenn der Herr von Osten dem Pferd fortwährend Zucker gibt, entsteht ein ganz besonderes Verhältnis der Liebe, der Innigkeit der Beziehungen. Nun ist die tierische Natur so, daß sie außerordentlich stark variabel ist durch die Innigkeit der Beziehung, die sich herausbildet, sowohl vom 'Tier zum Menschen wie auch vom Menschen zum Tier. Und da kommen dann Wirkungen zustande, die tatsächlich falsch bezeichnet werden, wenn man sie ein «Gedankenlesen» nennt, in dem Sinne, wie das Wort trivial oftmals aufgefaßt wird, aber die doch Vermittler sind für dasjenige, was keine «feinen Zuckungen» sind, die ein Privatdozent hypothetisch aufstellt, von denen er aber selbst sagt, daß er sie nicht sieht! Zur Vermittlung der Lösungen braucht es keine feinen Zuckungen. Sie ist auf folgendes zurückzuführen: denken Sie sich, was in dem Herrn von Osten vorging, indem er natürlich die Eitelkeit hatte, daß im Publikum, sensationslüsternen Leuten, die Spannung, in der es da stand, die unglaublichsten Kurven durchmachte, wenn er das bemerkte, und wenn er dann stand vor der Lösung der Aufgabe, so gab er dem Pferd ein Stück Zucker. Und nehmen Sie noch dazu, was durch das seelische Verhältnis auf das Pferd wirkte. Es war wirklich ein nicht durch Worte oder durch Zuckungen, sondern allerdings intim erteilter Befehl, der immer von Herrn von Osten an das Pferd ausging, wenn er ihm von den Süßigkeiten zu fressen gab. Suggestion ist wohl nicht das richtige Wort. Beziehungen, die zwischen Mensch und Mensch stattfinden, dürfen nicht auf jedes Lebewesen übertragen werden.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 72 ] 저는 많은 이들이 부수적인 것으로 여길 한 정황, 곧 끊임없이 설탕을 주는 행위를 대단히 본질적인 것으로 강조함으로써 이 일들을 구체적으로 보여 드리고자 했습니다.",
+      "de": "[ 72 ] Diese Dinge habe ich einmal im Konkreten zu zeigen versucht, indem ich Ihnen einen Umstand, den viele als nebensächlich ansehen werden: das fortwährende Zuckergeben eben als etwas außerordentlich Wesentliches hervorheben mußte.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 73 ] 질문: 광물학과 결정학 영역에서도, 식물학에서 원식물의 이념으로 주어지거나 화학에서 원소 주기율표에 대한 새로운 이해에서 주어지는 것과 똑같이 체계학을 생동하게 만드는 관점을 가리킬 가능성이 있습니까?",
+      "de": "[ 73 ] Frage: Besteht die Möglichkeit, für das Gebiet der Mineralogie und Kristallogie auf einen ebenso die Systematik belebenden Gesichtspunkt hinzuweisen, wie ein solcher für die Botanik gegeben ist mit der Idee der Urpflanze oder für die Chemie bei einem neuartigen Auffassen des periodischen Systems der Elemente?",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 74 ] 우리가 결정 형태들에 대해 말할 때 — 지금 저는 구성을 통해 덧붙여진 것이 아니라 실재적 결정 형태들을 뜻합니다 — 우리는 우주와의 전체 관계에서, 세계 속의 전체 위치에서, 원식물과 다시 원식물로부터 도출된 가령 식물 형태들이 실재적 존속의 가능성 속에 표상될 수 있는 형태들과는 실재적으로 다른 형태들을 대하고 있습니다. 예를 들어 원식물의 형성에 적용되는 원리는 결코 광물학이나 결정학 영역에 적용될 수 없을 것입니다. 왜냐하면 거기서는 전혀 다른 측면에서 다가가야 하는 무언가를 대하고 있기 때문입니다. 즉 우선 다면체 결정 형태들의 영역으로 다가감으로써 접근해야 합니다. 그리고 이 다가감은 지금 제가 암시만 할 수 있습니다. 저는 언젠가 작은 모임을 위해 열었던 강연 강좌에서 개별 서술들을 더 정확히 전개한 바 있습니다. 이 다가감은 물질 상태(응집 상태)에 대한 내면적·역학적 고찰, 가령 먼저 기체 상태에서 아래로 고체 상태로 내려가는 고찰에서 출발할 때 만납니다. 지금 저는 선만 그을 수 있습니다. 일일이 설명하자면 너무 오래 걸리겠지만 암시해 보겠습니다. 기체 상태에서 액체 상태로 — 제가 그렇게 표현해도 된다면 — 내려오면, 액체 상태는 자연의 전체 응집 속에서 그것에 알맞은 것으로서 하나의 구면인 수평 경계면이 우리에게 다가온다는 점에서 드러난다고 말해야 합니다. 그리고 그 표면의 어느 점에서든 그 점의 접선으로 넘어감으로써 곡률 척도를 얻게 됩니다. 그러므로 거기서 얻게 되는 것은 구면 안에 그 외적 둘레를 지니고, 이 구면으로부터 어디로든 같은 거리에 떨어져 있는 하나의 점을 내부에 지닌 형태를 포함합니다.",
+      "de": "[ 74 ] Wir haben es allerdings, wenn wir von Kristallformen sprechen, ich meine jetzt nicht von den durch Konstruktionen hinzugekommenen, sondern von den realen Kristallformen, mit Formen zu tun, welche real anders sind in ihrem ganzen Verhältnisse zum Kosmos, in ihrer ganzen Stellung in der Welt, als die Formen, die man sich in der Urpflanze und wiederum in den von der Urpflanze abgeleiteten, sagen wir also, Pflanzengestalten in der Möglichkeit des realen Bestehens vorstellen kann. Es könnte zum Beispiel durchaus nicht das Prinzip, welches angewendet wird für die Ausgestaltung der Urpflanze, auf das Gebiet der Mineralogie oder der Kristallogie angewendet werden. Denn man hat es da zu tun mit etwas, dem man sich von einer ganz anderen Seite her nähern muß. Und zwar muß man sich ihm zunächst dadurch nähern, daß man eigentlich erst an das Gebiet der polyedrischen Kristallformen heranrückt. Und dieses Heranrücken, ich kann es jetzt nur andeuten. Ich habe es einmal in einem Vortragskurs, den ich für einen kleineren Kreis gehalten habe, genauer ausgeführt in seinen einzelnen Darstellungen. Dieses Annähern, das trifft man, wenn man ausgeht von der Betrachtung, einer innerlichen dynamischen Betrachtung des Aggregatzustandes, sagen wir zunächst vom gasförmigen Zustand nach abwärts zum festen. Ich kann jetzt nur die Linien ziehen, es würde zu lang dauern, wenn ich es im einzelnen ausführen sollte, aber ich will es andeuten. Wenn man hinabsteigt — wenn ich mich so ausdrücken darf — vom gasförmigen Aggregatzustand zum flüssigen, so muß man sagen: der flüssige Aggregatzustand, der zeigt sich darin, daß einem bei ihm, als das ihm im ganzen Zusammenhalt der Natur Angemessene, eine Niveaubegrenzungsoberfläche entgegentritt, welche eine Kugelfläche ist, und deren Krümmungsmaß von irgendeinem Punkt der Oberfläche man vom Übergang zu der Tangente an diesem Punkt bekommt. Was man da bekommt also, das schließt ein die Form, die ihren äußeren Umfang in der Kugelfläche hat, und einen Punkt im Inneren, der von dieser Kugelfläche überallhin gleich weit absteht.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 75 ] 이제 물방울이 — 무한히가 아니라 — 무한계하게 커진다고 생각하면, 수평면에 가까워지는 수평 경계면을 얻게 되며, 이 수평 경계면에 수직인 선의 의미에서 일정한 관계들을 판단해야 합니다.",
+      "de": "[ 75 ] Denkt man sich nun den Tropfen in unbegrenzter Art, ich sage nicht in unendlicher, sondern in unbegrenzter Art vergrößert, so bekommt man eine sich der Horizontalen nähernde Niveaufläche, und man hat gewisse Verhältnisse im Sinne der auf diese Niveaufläche Senkrechten zu beurteilen.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 76 ] 그런데 우리 지구를 단순히 자기와 단단히 결합되지 않은 주위의 물체들을 끌어당길 수 있는 힘의 연관체로 볼 때 나오는 연관성들을 고찰함으로써 똑같은 표상을 얻어 냅니다. 지구를 중력 중심점이 아니라 중력 구면으로 고찰하면, 이 제가 말하자면 중력 도형에 대해 다른 면에서 물방울의 물질적 구성을 위해 필요한 것과 똑같은 것이 도출됩니다. 그러므로 순수한 힘의 연관체에 대해 물질적 연관체에 상응하는 무언가를 얻게 됩니다. 그리고 이러한 방식으로 무기 영역의 형태 관계들을 연구할 가능성에 이르게 됩니다.",
+      "de": "[ 76 ] Dieselbe Vorstellung aber bekommt man heraus, indem man die Zusammenhänge betrachtet, die sich ergeben, wenn man unsere Erde einfach als einen Kraftzusammenhang ansieht, der die Gegenstände der Umgebung, die nicht fest mit ihr verbunden sind, anziehen kann. Wenn man die Erde nicht als Gravitationsmittelpunkt, sondern als Gravitations-Kugeloberfläche betrachtet, dann ergibt sich für diese, ich möchte sagen, Gravitationsfigur ganz dasselbe, was man in anderer Beziehung braucht für die materielle Konstitution des Tropfens. Man bekommt also für einen reinen Kraftzusammenhang etwas, was entspricht einem materiellen Zusammenhange. Und man kommt auf diese Weise zu einer Möglichkeit, Formverhältnisse im Anorganischen zu studieren.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-13.webp",
+      "alt": "도판 13 (76-13)"
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 77 ] 그리하여 지구 전체에 놓여 있는 이 힘의 연관체 안에서는 언제나 수평 경계면(수평면)을 대하게 된다고 말할 수 있습니다. 이제 이 힘의 상태에서, 가령 물방울에서 하나의 중심점에 대해 수평 경계면이 관계하듯 가운데에 한 점이 아니라 여러 점이 있는 상태로 넘어가면, 기묘하게 합성된 표면을 발견하게 될 것입니다. 이 '중심점들'에 대한 선의 관계들을 저는 도표에서 대략 다음과 같은 방식으로 그려야 할 것입니다. 그러나 이제 — 지금 저는 잘 근거 지어진 큰 도약을 합니다만 짧은 시간 안에 참된 내용만 암시할 수 있습니다 — 이 점들을 우리가 다루는 체계의 내부가 아니라 외부에 가정하는 것으로 넘어가면, 어쩌면 도식적으로 다음과 같이 그릴 수 있는 그림을 얻게 될 것입니다. 그 점들을 무한한 먼 곳이 아니라 헤아릴 수 없이 먼 곳, 아주 먼 곳으로 옮기면, 여기서 곡선들로 암시된 이 휘어진 면들이 평면으로 넘어가고, 우리는 잘 알려진 결정 형태들에서 우리 앞에 놓여 있는 것에 가까워지는 다면체 형태를 얻게 될 것입니다.",
+      "de": "[ 77 ] So daß man also sagen kann, in diesem Kräftezusammenhang, der einem im ganzen Erdkörper vorliegt, hat man es immer zu tun mit der Horizontal-Niveauebene. Geht man von diesem Kräftezustand nun zu einem solchen über, bei dem, sagen wir, in der Mitte nicht ein Punkt wäre, auf den sich die Niveaufläche so bezieht wie beim 'Tropfen auf den einen Mittelpunkt, sondern mehrere Punkte, so würde man eine merkwürdig zusammengesetzte Oberfläche finden. Diese Beziehungen der Linie auf diese «Mittelpunkte» müßte ich im Diagramm etwa in der folgenden Weise zeichnen: Aber geht man jetzt dazu über — und jetzt mache ich einen großen Sprung, der allerdings gut begründet ist, aber ich kann ja jetzt in der kurzen Zeit nur hindeuten auf den wahren inhalt —, geht man dazu über, diese Punkte nicht innen anzunehmen, innerhalb des Systems, mit dem man es zu tun hat, sondern außerhalb, dann würde man vielleicht eine Zeichnung bekommen, die man diagrammatisch in der folgenden Weise machen kann: Verlegt man die Punkte in unermeßliche Weiten, nicht in unendliche Weiten, sondern in sehr große Weiten, dann gehen diese gekrümmten Flächen, die hier durch die gekrümmten Linien, durch die Kurven, angedeutet sind, in Ebenen über, und wir würden eine polyedrische Form bekommen, welche sich dem nähert, was wir in den bekannten Kristallgestalten vor uns haben.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-14.webp",
+      "alt": "도판 14 (76-14)"
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "[ 78 ] 그리고 실제로 정신과학적 고찰은 우리로 하여금 결정을 단순히 어떤 물질적 실체 안의 내면적 형성력들로부터 도출하는 것이 아니라 우주의 외부와 관련짓고, 우주 속에서 그 출발점들의 분포를 통해 개별 결정 형태를 산출하는 방향들을 찾도록 결정을 바라보게 합니다. 실제로 우리는 개별 결정 형태 속에서 말하자면 거대한 우주적 관계들의 자취(각인)를 얻습니다. 이 모든 것은 세밀히 연구되어야 합니다. 제가 지금 아주 빈약한 몇 줄로 암시할 수밖에 없었던 내용이 여러분께 이미 매우 대담한 것으로 보이지 않을까 염려됩니다. 그러나 오늘날 사람들은 자신들의 표상 세계를 아주 좁은 영역 안에 가두어 놓았으며, 그러므로 오늘날 보통 모든 학문의 토대가 되는 개념 세계에 머무르지 않으면 그토록 불편해한다는 사실을 말하지 않을 수 없습니다. 정신과학은 — 경험이 필연적으로 요구하듯이 — 오늘날의 상태에 비해 개념들의 헤아릴 수 없는 확장을 요구합니다. 그리고 그것이 바로 어떤 이들에게 불편한 것입니다. 그는 말하자면 기슭이 보이지 않아 끝없는 곳으로 빠져든다고 믿습니다. 그러나 그는 넓이를 통해 잃는 것을 다시금 일종의 내면적 견고함과 확실성으로 얻게 된다는 것을 알아차리게 될 것이며, 따라서 끝없는 확장처럼 나타나는 것을 그리 두려워할 필요가 없습니다.",
+      "de": "[ 78 ] Und in der Tat führt uns die geisteswissenschaftliche Betrachtung dazu, den Kristall in einer solchen Weise anzusehen, so daß wir ihn nicht bloß etwa aus gewissen inneren figurierenden Kräften in irgendeiner materiellen Substanz ableiten, sondern daß wir ihn auf das Äußere des Kosmos beziehen, und daß wir im Kosmos die Richtungen suchen, die dann durch die Verteilung ihrer Ausgangspunkte eben das ergeben, was die einzelne Kristallform ist. Wir bekommen in der Tat in der einzelnen Kristallform gewissermaßen Abdrücke großer kosmischer Verhältnisse. Das alles will im einzelnen studiert sein. Ich fürchte, es erscheine Ihnen schon als etwas sehr Waghalsiges, was ich jetzt, allerdings nur in einzelnen, ganz spärlichen Linien, andeuten konnte. Aber man muß eben schon sagen, daß sich heute die Menschen mit ihrer Vorstellungswelt in einem sehr engen Gebiete eingekapselt haben, und daß es ihnen deshalb so unbehaglich wird, wenn man nicht bei der Begriffswelt bleibt, die gewöhnlich heute zugrunde gelegt wird, ich möchte sagen, in allen Wissenschaften zugrunde gelegt wird. Geisteswissenschaft fordert eben eine — wie es ja die Erfahrung notwendig macht — gegenüber dem heutigen Zustand unermeßliche Erweiterung der Begriffe. Und das ist eben manchem unbehaglich. Er sieht sozusagen nicht das Ufer, glaubt, ins Uferlose zu kommen. Er würde aber merken, daß man dasjenige, was man durch die Weite verliert, doch wiederum als eine gewisse innere Festigkeit und Sicherheit gewinnt, so daß man sich nicht so stark zu fürchten braucht vor dem, was da wie eine Erweiterung ins Uferlose auftritt.",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "[ 79 ] 물론 오늘 어떤 질문에서도 언급되었듯이, 어떤 모델을 하나 만들어 내는 것이 그러한 표상들로 나아가는 것보다 훨씬 쉽습니다. '참된 것은 단순해야 한다!'고 말하기는 더 쉽습니다. 사람들이 '참된 것은 단순해야 한다'고 말하는 이유는 참된 것이 정말로 단순해야 하기 때문이 아니라 — 예를 들어 인간 유기체는 헤아릴 수 없을 정도로 복잡합니다 — 단순한 것이 사유하기에 편하기 때문입니다. 그것이 전부입니다. 그리고 현실을 차차 진정으로 이해하고자 한다면, 무엇보다도 내용이 더 풍부한 것으로 나아가는 것이 필요합니다.",
+      "de": "[ 79 ] Es ist natürlich viel einfacher, sich irgendein Modell zu machen — wie es heute auch erwähnt worden ist in einer bestimmten Frage —, als zu solchen Vorstellungen vorzurücken. Es ist leichter zu sagen: Das Wahre muß einfach sein! — Der Grund, warum man sagt, das Wahre muß einfach sein, ist nämlich nicht der, daß das Wahre wirklich einfach sein muß, denn der menschliche Organismus ist zum Beispiel in unermeßlichster Weise kompliziert. Sondern der Grund, warum man sagt: Das Wahre muß einfach sein! — ist, daß das Einfache bequem ist im Denken. Das ist der ganze Witz. Und das ist eben nötig, daß man zum Inhaltsvolleren vor allem vorrückt, wenn man nach und nach die Wirklichkeit wirklich begreifen will.",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[ 80 ] 여기서 또 제기된 질문은 3시간 동안 이론을 강연해야 할 내용입니다. 태양에 대해서는 '질문에 대한 짧은 답변'으로 말할 수 없는데, 왜냐하면 완전히 오해받을 것이기 때문입니다. 저는 그것을 원치 않습니다. — 그리하여 우선 대답할 수 있는 질문들은 대략적으로나마 답변되었습니다.",
+      "de": "[ 80 ] Die Frage, die hier noch aufgeworfen worden ist, erforderte, daß man drei Stunden Theorie vortragen müßte. Über die Sonne kann man nicht durch «eine kurze Beantwortung der Frage» sprechen, weil man eben vollständig mißverstanden würde. Und das möchte ich nicht. — So sind ja zunächst die beantwortbaren Fragen notdürftig beantwortet.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 81 ] 질문: 정신과학은 그리스도 영이 지구로 들어옴과 함께 물질적 지구의 변화를 발견합니까? 그리스도 힘의 작용이 근대에 발견된 원소들 중 하나에서 특별히 표현될 수도 있습니까?",
+      "de": "[ 81 ] Frage: Findet Geisteswissenschaft eine Umwandlung der materiellen Erde mit dem Einzuge des Christus-Geistes in die Erde? Drückt sich die Wirkung der Christus-Kraft in einem der in der neueren Zeit gefundenen Elemente vielleicht besonders aus?",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "[ 82 ] 그 질문이 무슨 뜻입니까? — 그렇지요, 그러한 질문이 어떤 관점에서 제기될 수 있는지를 생각해 보아야 합니다. '물질적 지구 안에 그리스도 힘의 작용이 표현되는가?'라는 질문이 제기되었습니다. 여러분은 정신과학이 자신의 연구로부터 지구에 관해 아주 특정한 표상을 지니고 있으며, 그것은 오늘날 '물질적'이라는 말의 의미로 '물질적 지구'를 말할 때 지구에 대해 표상하는 바와 일치하지 않는다는 점을 염두에 두셔야 합니다. 그러므로 사실상 이 질문은 실제 내용이 없습니다. '지구에 대한 그리스도 힘의 작용' 같은 것을 말한다면 — 이 표상 자체가 말하자면 정신과학에서 빌려 온 것이므로 — 지구에 대해서도 인지학, 곧 정신과학에 타당한 그 표상을 지녀야 합니다. 그리고 거기서 그리스도 힘이 지구의 전체 변형과 어떤 관계를 맺고 있는지는, 제가 『신비학 개론』에서 제시한 전체 맥락 속에서만 서술될 수 있습니다. 그리고 거기서 이 질문이 올바로 정식화될 때 뜻하는 바에 대한 답변에 필요한 내용도 찾을 수 있습니다.",
+      "de": "[ 82 ] Was soll die Frage? — Nicht wahr, man muß nur bedenken, von welchem Gesichtspunkt aus eine solche Frage gestellt sein kann. Es ist die Frage gestellt: Drückt sich in der materiellen Erde die Wirkung der Christus-Kraft aus? — Sie müssen nur bedenken, daß doch für die Geisteswissenschaft aus ihrer Forschung heraus eine ganz bestimmte Vorstellung vorliegt über die Erde, die nicht zusammentrifft mit dem, was man sich von der Erde vorstellt, wenn man im Sinne des heutigen Wortes «materiell» von der «materiellen Erde» spricht. Es ist also eigentlich die Frage ohne einen wirklichen Inhalt. Wenn man von so etwas wie einer «Einwirkung der Christus-Kraft auf die Erde» spricht, so muß man — da wiederum diese Vorstellung gewissermaßen der Geisteswissenschaft entlehnt ist - dann auch über die Erde diejenige Vorstellung haben, welche für die Anthroposophie, für die Geisteswissenschaft gilt. Und wie da die Christus-Kraft in einem gewissen Verhältnisse steht zu der ganzen Metamorphose der Erde, das läßt sich auch wiederum nur darstellen im ganzen Zusammenhang, den ich in der «Geheimwissenschaft im Umriß» gegeben habe. Und dort findet man dann auch das Nötige zur Beantwortung desjenigen, was mit dieser Frage gemeint ist, wenn sie richtig formuliert wird.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "[ 83 ] 많은 강좌 참가자들의 요청에 따라, 한 슈투트가르트 신사가 전날 저녁 범독일주의자 폰 글라이히 장군이 슈투트가르트 대중 집회에서 행한 '미심쩍은 교리의 예언자 루돌프 슈타이너'에 관한 강연(오전 강연 말미의 루돌프 슈타이너의 언급 참조)에 대해 간략히 보고하였다.",
+      "de": "[ 83 ] Auf Wunsch vieler Kursteilnehmer gibt darauf ein Stuttgarter Herr einen kurzen Bericht über den am Abend vorher vom alldeutschen General v. Gleich in einer Stuttgarter Massenversammlung gehaltenen Vortrag über «Rudolf Steiner als Prophet einer bedenklichen Lehre» (siehe den Hinweis Rudolf Steiners darauf am Schluß des Vormit tagvortrags, S. 139/140).",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 84 ] 저는 한 가지만 덧붙이고자 합니다. 앞서 말한 폰 글라이히 장군은 자신의 강연과 소책자 집필에 나서기 꽤 오래전, 몇 주 전에 걱정하는 아버지로서 우리 친구 몰트 씨에게 편지를 보냈습니다. 40년 된 귀족 작위의 소유자로서 자기 아들을 인지학에 '넘겨주었을' 뿐만 아니라 인지학자인 완전히 평민 여성에게도 넘겨주게 된 불행을 걱정한 것입니다! 걱정하는 아버지로서 그는 우리 친구 몰트 씨에게 자신을 방문해 달라고 편지를 썼습니다. 몰트 씨는 그렇게 했지만, 그와 도무지 어찌할 바를 모르겠다고 말했습니다. 특히 그는 폰 글라이히 씨가 우리 '삼원화 운동' 쪽에 요구한 바에서 그것을 보았는데, 곧 우리에게 고용된 폰 글라이히 장군의 아들에게 앞으로 보수를 아주 형편없이 주어 그 젊은이가 결혼할 수 없게 해 달라는 것, 적어도 이 형편없는 보수를 통해 폰 글라이히 장군을 자기 아들의 이 결혼으로부터 지켜 달라는 요구였습니다. 이러한 전말을 보면 폰 글라이히 장군의 강연에서 그리 좋은 것을 기대할 수 없었다는 점이 이해됩니다. 그리고 우리는 실제로 최악의 예상마저 뛰어넘는 광경을 보았습니다! 이 강연에서 글라이히는 본질적으로 루트비히스부르크에서 동시에 출간된 소책자의 내용을 — 말하자면 조금 더 자극적으로 꾸며서 — 제시했습니다. 이 소책자가 강연과 동시에 나오기로 이미 짜여 있었던 것입니다. 이 소책자에서 그는 가장 무지한 방식으로, 자신이 하는 말에 대해 아무런 증거도 제시하지 않은 채 — 이 소책자를 읽는 사람이라면 누구나 이를 확인할 수 있습니다 — 사실상 인지학의 반대자들만 이용하여 인지학에 반대하는 온갖 주장을 늘어놓습니다. 그것은 소책자의 목차만 보아도 드러납니다. 인지학에 대해 정보를 얻을 수 있는 문헌 안내가 몇 개 나오는데, 먼저 인지학 서적들이리라 생각할 것입니다. 하지만 천만에요, 거기에는 약 스무 명의 반대자들이 적혀 있고, 그중에서도 가장 저질인 막스 자일링이 맨 앞에 나와 있습니다! 폰 글라이히는 본질적으로 자일링의 소책자 같은 모든 반대자들에게서 찾을 수 있는 것 외에 아무것도 제시하지 않으며, 다만 폰 글라이히 장군이 강연하는 특유의 방식으로 말할 뿐입니다. 그리고 이 강연은 '토론 없음'으로 예고되었습니다. 안에는 인지학 운동의 지지자들이 다수 있었습니다. 가장 신랄한 표현과 부분적으로는 가장 조악한 비방으로 이루어진 강연을 끝마친 뒤, 그는 어떤 토론에도 응하지 않고 그냥 홀을 떠나 버렸습니다. 그리고 사람들이 발언하려 했고, 그 자리에 있었으며 강연에서도 여러 번 인신공격을 당한 몰트 씨가 폰 글라이히 씨 지지자들의 날뛰는 무리가 가득한 홀을 향해 '나는 여기서 공개적으로 폰 글라이히 씨를 거짓말쟁이로 선언하며 공개적으로 그의 명예를 박탈한다'고 외쳤을 때, 폰 글라이히 씨는 아무런 대답도 할 가치가 없다고 여겼습니다. 그는 이미 홀을 떠나 버렸던 것입니다. 반면 호루라기와 기타 소음 도구를 갖춘 지지자들은 이에 반박하려는 인지학자들을 고함으로 짓누르려 했습니다. 그리고 거의 난투극 직전까지 갔습니다. 집회 전체가 즉각 위협적인 성격을 띠었고 주먹다짐으로 번질 것이 분명했으므로, 가장 심한 비방에 대해 야유로라도 항의하기가 매우 어려웠습니다.",
+      "de": "[ 84 ] Ich möchte nur das eine einfügen, daß besagter General v. Gleich ziemlich lang vorher, wochenlang vorher, bevor er zu seinem Vortrag und zur Abfassung seiner Broschüre geschritten ist, einen Brief an unseren Freund Herrn Molt richtete, als besorgter Vater, besorgt über das Unglück, daß er, als Besitzer eines vierzigjährigen Adels, seinen Sohn nicht nur «abgegeben» hat an die Anthroposophie, sondern auch an eine vollständig unadelige Dame, die Anthroposophin ist! Als besorgter Vater schrieb er an unseren Freund Molt, er möge ihn besuchen. Herr Molt tat das auch, sagte aber, daß er mit ihm nichts anzufangen wisse. Namentlich sah er das aus dem Umstand, daß Herr v. Gleich die Forderung aufstellte, wir «von der Dreigliederungsbewegung» sollten den bei uns angestellten Sohn des Herrn General v. Gleich künftighin so schlecht honorieren, daß der junge Mann nicht imstande sei, sich zu verheiraten, wir sollten wenigstens durch dieses schlechte Honorieren den General v. Gleich vor dieser Heirat seines Sohnes schützen. — Nach diesen Vorgängen war es begreiflich, daß man von dem Vortrag des Generals v. Gleich nicht gerade das Beste erwarten konnte. Wir sahen dann tatsächlich auch die schlimmsten Erwartungen übertroffen! Es war bei diesem Vortrag so, daß Gleich im wesentlichen den Inhalt einer Broschüre vorgebracht hat — noch etwas saftiger, sagen wir, ausgestattet -, die zugleich in Ludwigsburg erschien. Es war das eben schon ausgemacht, daß diese Broschüre zugleich erscheinen sollte mit dem Vortrag. In dieser Broschüre bringt er in der unorientiertesten Weise, ohne irgendwie Beweise für das, was er sagt, zu liefern —- davon kann sich jeder überzeugen, der diese Broschüre liest —, gegen Anthroposophie verschiedenes vor, indem er eigentlich nur die Gegner der Anthroposophie benützte. Es geht das schon aus dem Inhaltsverzeichnis der Broschüre hervor: einige Hinweise auf die Literatur, wo man sich über die Anthroposophie informieren kann. Das wären zunächst die anthroposophischen Bücher, sollte man denken. Aber nein, da stehen zirka zwanzig Gegner, und zwar der allerschofelste gleich voran: Max Seiling! v. Gleich bringt im wesentlichen nichts anderes, als was man bei allen Gegnern in der Art der Broschüre von Seiling finden kann, nur noch in der Art und Weise, wie eben der General v. Gleich seinen Vortrag zu halten pflegte. Und es war so, daß dieser Vortrag «ohne Diskussion» angesagt war. Es waren zahlreiche Anhänger der anthroposophischen Bewegung drinnen. Nachdem er ihn zu Ende gesprochen hatte, den Vortrag, der in den allerschärfsten Ausdrücken, teilweise mit den gröbsten Verleumdungen vorging, verließ er einfach, ohne auf irgendeine Diskussion einzugehen, den Saal. Und als man versuchte, darauf zu Wort zu kommen, und als Herr Molt, der da war und auch in dem Vortrag mehrfach persönlich angegriffen wurde, rief: Er erkläre hiermit öffentlich er rief das in den Saal hinein, in dem sich eine tobende Menge der Anhänger des Herrn v. Gleich befand -, er erkläre den Herrn v. Gleich öffentlich als einen Lügner und spreche ihm öffentlich seine Ehre ab — fand Herr v. Gleich es nicht der Mühe wert, irgend etwas zu antworten. Er hatte bereits den Saal verlassen. Dagegen versuchten die Anhänger, die mit Pfeifen und anderen Lärminstrumenten ausgerüstet waren, die Anthroposophen, die dagegen etwas vorbringen wollten, niederzuschreien. Und es war ziemlich nahe an einer Schlägerei. Es war ja auch sehr schwer möglich, auch nur mit Zwischenrufen gegen die schwersten Verleumdungen zu protestieren, da die ganze Versammlung sofort einen bedrohlichen Charakter annahm, und man sah, daß es zu einer Prügelei kommen würde.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "[ 85 ] 이어서 루트비히스부르크에서 있었던 폰 글라이히의 이전 강연에 관한 몇몇 보고가 뒤따랐다. 마지막으로 폰 글라이히 장군이 아들에게 보낸 편지가 낭독되었다.",
+      "de": "[ 85 ] Es folgten einige Berichte über den vorangegangenen Vortrag v. Gleichs in Ludwigsburg. Schließlich wurde ein von General v. Gleich an seinen Sohn gerichteter Brief vorgelesen.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "[ 86 ] 저는 몇 마디만 더 덧붙이겠습니다. 그 편지를 다시 한 번 볼 수 있을까요? 저는 사안 자체에 관한 것이 아니라 형식적인 언급만 하나 하고자 합니다. 자, 폰 글라이히 씨가 아들에게 보낸 편지에 이렇게 적혀 있습니다. '... 신께서 원하셨다면 네가 번듯한 그리스도교 귀족으로서 조국을 위해 전사했더라면, 그러면 적어도 내가 자랑스럽게 너를 애도할 수 있었을 텐데... 나는 신께 네게서 그 눈멂을 다시 거두어 네가 거기서 다시 깨어나게 해 주시기를 기도한다...' (속기록 누락.)",
+      "de": "[ 86 ] Ich möchte nur noch ein paar Worte sagen. Kann ich diesen Brief nochmals haben? Ich möchte nur eine formale Bemerkung machen, eine Bemerkung, die ja nicht die Sache selbst betrifft. Da steht also in dem Brief des Herrn v. Gleich an seinen Sohn: «... Wollte Gott, Du wärst als anständiger christlicher Adliger fürs Vaterland gefallen, dann könnte ich wenigstens in Stolz um Dich trauern... Ich bitte zu Gott, die Verblendung wieder von Dir zu nehmen, daß Du aus ihr wieder erwachen mögest.. .» (Lücke in der Nachschrift.)",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "[ 87 ] 보시다시피 폰 글라이히 씨 자신의 그리스도교적 신앙에 대해 많은 말이 나와 있습니다. 저는 '자신의 그리스도교적 신앙'을 강조하고자 합니다. 아들이 결혼하지 못하도록 보수를 아주 형편없이 주라고 우리에게 요구한 부당한 청탁과 비교해 보십시오. 참으로 그리스도교적인 행위인 듯합니다! 그리고 지금 저는 이 프로그램에도 들어 있는 이러한 '작은 풍자거리'들로 인해 사태의 심각성에서 벗어나려 하지 않겠습니다. 왜냐하면 어제 슈투트가르트에서 일어난 일이 끝이 아니라 시작이며, 그 배후에 강력한 조직이 서 있다는 것을 제가 아주 잘 알기 때문입니다. 그리고 바로 이러한 감정으로부터, 인지학이 적어도 무엇이 되고자 하는지에 대한 진정한 내면적 감정으로부터 방금 말씀해 주신 그런 분께 진심으로 감사드립니다. 그러나 저는 사태의 심각성과 이 심각한 사태에 걸맞게 행동해야 할 필요성을 분명히 지적하고자 합니다.",
+      "de": "[ 87 ] Sie sehen, es ist viel über die eigene Christlichkeit des Herrn v. Gleich gesagt; ich möchte dies betonen: die eigene Christlichkeit, zum Vergleich mit der Zumutung, die an uns gestellt worden ist, den Sohn so schlecht zu bezahlen, daß er nun ja nicht heiraten kann. Das scheint mir eine recht christliche Tat zu sein! Und ich möchte jetzt nicht durch diese «kleinen Pikanterien», die ja auch in diesem Programm sind, wegführen etwa über den Ernst der Lage. Denn ich weiß sehr gut, daß dasjenige, was gestern in Stuttgart geschehen ist, nicht etwa ein Ende ist, sondern ein Anfang, daß dahinter eine starke Organisation steht. Und gerade aus diesem Gefühl heraus darf ich wohl einer solchen Persönlichkeit, wie sie eben gesprochen hat — aus einem wirklichen inneren Gefühl für dasjenige, was Anthroposophie wenigstens sein möchte -, herzlichst danken. Ich möchte aber durchaus hinweisen auf den Ernst der Situation und auf die Notwendigkeit, im Sinne dieser ernsten Situation sich zu verhalten.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "[ 88 ] 제가 말씀드리고자 하는 것은, 예를 들어 폰 글라이히 장군 같은 그리스도교인에 대해서도 어쨌든 가질 수 있는 일종의 이해와는 당연히 구별되어야 합니다! 저는 비교, 형식적인 비교를 하려는 것이 아니라, 이런 종류의 그리스도교적 신앙을 보며 떠오르지 않을 수 없었던 한 이야기를 말씀드리고자 합니다. 그리스도교적 신앙에도, 심지어 정통 그리스도교에도 아주 다양한 종류가 있기 때문입니다. 범죄인류학자 모리츠 베네딕트가 범죄인류학을 연구하고 집필하기 시작했을 때, 그는 처음에 빈에서는 이해를 거의 얻지 못했습니다. 그러다 헝가리의 중범죄자 교도소 소장에게서 대단한 이해를 얻었습니다. 그에게 범죄자들의 두개골, 심지어 가장 흉악한 헝가리 범죄자들의 두개골을 조사할 기회가 주어졌습니다. 그들 가운데는 아주 기묘한 사람들이 있었는데, 그중에는 아주 뚜렷한 정통 그리스도교인도 한 명 있었습니다. 물론 그는 베네딕트 교수에 대해 자신의 그리스도교적 의도에 걸맞게 행동할 수는 없었습니다. 그는 교수가 자기 두개골을 조사할 수 있게 된 것에 몹시 화가 나 있었습니다. 그리고 특히 교도소 소장이 베네딕트 교수가 사후에 특히 특징적인 범죄자 두개골들을 연구할 수 있도록 허락했다는 소식을 듣고 몹시 분노했습니다. 그 교도소에서 그가 자유롭게 베네딕트 교수에게 달려들 수는 없었으므로, 그는 적어도 결박된 채로라도 이 베네딕트 앞에 끌려 나가기를 원했습니다. 그렇게 끌려 나와서 그는 말하기를, 자신의 그리스도교적 신념상 자기 두개골이 사후에 빈의 베네딕트 교수에게 보내지는 것을 결코 허락할 수 없다고 했습니다. 그러면 자기는 여기에 묻힐 텐데 자기 두개골은 빈에 굴러다니게 될 것이기 때문이었습니다! 그리고 그는 부활할 때 자기 몸과 자기 두개골이 도대체 어떻게 합쳐질 수 있는지 알고 싶다고 했습니다. 그는 그토록 육체의 부활을 굳게 믿고 있었습니다 — 그는 완전히 진짜 범죄자였고, 제 기억으로는 살인자이기까지 했습니다.",
+      "de": "[ 88 ] Was ich sagen möchte, das muß natürlich unterschieden werden von einem gewissen Verständnisse, das man immerhin auch solchen Christen gegenüber haben kann, wie zum Beispiel der Herr General v. Gleich ein Christ ist! Ich will ja nicht einen Vergleich, nicht einen formellen Vergleich machen, sondern ich möchte nur etwas sagen, an das ich mich bei dieser Art von Christlichkeit erinnern mußte. Es gibt nämlich ganz verschiedene Arten von Christlichkeit, sogar von orthodoxem Christentum. Als der Kriminalanthropologe Moritz Benedikt daran ging, in der Kriminalanthropologie zu arbeiten und zu schreiben, fand er zunächst in Wien wenig Verständnis. Er fand dann bei einem Anstaltsleiter für Schwerverbrecher in Ungarn außerordentliches Verständnis. Es wurde ihm die Möglichkeit gegeben, Verbrecherschädel zu untersuchen, auch von den schwersten ungarischen Verbrechern die Schädel zu untersuchen. Unter diesen waren die merkwürdigsten Leute, unter anderem auch ein ganz ausgeprägter orthodoxer Christ, welcher sich zwar freilich nicht dem Professor Benedikt gegenüber seinen christlichen Intentionen gemäß verhalten konnte. Über den war er sehr wütend, weil er seinen Schädel untersuchen durfte. Und ganz besonders war er darüber wütend, weil er gehört hatte, daß der Gefängnisdirektor damit einverstanden war, daß der Professor Benedikt besonders charakteristische Verbrecherschädel nach dem Tode werde zu studieren bekommen. Und da er in dieser Anstalt nicht in Freiheit auf den Professor Benedikt losgelassen wurde, so wollte er wenigstens gefesselt diesem Benedikt vorgeführt werden. Bei dieser Vorführung sagte er, er könne durchaus nicht zugeben, daß er bei seiner christlichen Gesinnung es erlauben müsse, daß sein Schädel nach dem Tode dem Professor Benedikt nach Wien geschickt werde; er würde dann doch hier begraben werden, und sein Schädel werde in Wien herumliegen! Und er möchte wissen, wie nun bei der Auferstehung sein Leib und sein Schädel zusammengebracht werden sollen. So gut glaubte der an seine leibliche Auferstehung — er war ein ganz richtiger Verbrecher, ich glaube sogar ein Mörder.",
+      "en": ""
+    }
+  ]
+}

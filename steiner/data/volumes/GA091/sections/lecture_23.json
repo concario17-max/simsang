@@ -1,0 +1,817 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_23",
+  "group": "lecture",
+  "date": "1904-10-19",
+  "location": "",
+  "title": {
+    "ko": "제23강. 계산과 연산의 차이 (원전 제1강)",
+    "de": "",
+    "en": "1. Unterschied Zwischen Rechnung [und] Operation"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "1. 계산과 연산의 차이",
+      "de": "1. Unterschied Zwischen Rechnung [und] Operation",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 우리가 크기들 사이의 관계를 파악할 때 일반 산술을 갖게 됩니다. 특수 산술은 특정한 단위의 양들을 다룹니다. 대수학(Algebra)은 “알게베르”(아랍 수학자)의 이름을 딴 것입니다.",
+      "de": "[ 1 ] Wenn wir die Beziehungen zwischen Größen auffassen, haben wir allgemeine Arithmetik. [Die] besondere Arithmetik beschäftigt sich mit bestimmten Mengen von Einheiten. Algebra ist nach «Algeber» (arabischem Mathematiker) benannt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 수들 사이의 첫 번째 관계: 덧셈. 하나의 수에 다른 수를 더합니다: \\(a + b\\) 등. 이는 하나의 수열로 확장됩니다.",
+      "de": "[ 2 ] Erste Beziehung zwischen den Zahlen: Addition. Eine Zahl wird um die andere vermehrt: \\(a + b\\) und so weiter. Dies wird auf eine Reihe ausgedehnt:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "\\(a + b + c + d + e + f\\) 등.",
+      "de": "\\(a + b + c + d + e + f\\) und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 두 번째 관계:",
+      "de": "[ 3 ] Zweite Beziehung:",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 뺄셈; 하나의 수에서 다른 수를 뺍니다: \\(a - b\\). 이를 확장하면: \\(a - b - c - d - e\\) 등.",
+      "de": "[ 4 ] Subtraktion; man nimmt von einer Zahl eine andere weg: \\(a - b\\). Dies erweitert: \\(a - b - c - d - e\\) und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 여기서 하나의 전제가 필요한데, 곧 \\(a\\)가 \\(b\\)보다 크다는 것입니다.",
+      "de": "[ 5 ] Eine Voraussetzung hierbei ist notwendig, nämlich dass \\(a\\) größer ist als \\(b\\).",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "quote",
+      "ko": "\\(a \\gt b\\) (그러면 \\(a\\)는 \\(b\\)보다 크다) \\(a = b\\) (그러면 \\(a\\)는 \\(b\\)와 같다) \\(a \\lt b\\) (그러면 \\(a\\)는 \\(b\\)보다 작다) \\(c =\\) 결과: \\(a - b = c\\).",
+      "de": "\\(a \\gt b\\) (dann ist \\(a\\) größer als \\(b\\)) \\(a = b\\) (dann ist \\(a\\) gleich b) \\(a \\lt b\\) (dann ist \\(a\\) kleiner als \\(b\\)) \\(c =\\) das Resultat: \\(a - b = c\\).",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 6 ] \\(a\\)가 \\(b\\)보다 크다면, \\(a\\)에서 \\(b\\)를 뺐을 때 얼마나 남는가가 문제입니다. \\(c\\)가 남습니다. \\(c\\)는 \\(a\\)가 \\(b\\)보다 얼마나 큰지를 나타내는 수입니다. \\(a\\)가 \\(b\\)와 같으면 \\(c = 0\\)입니다. \\(a\\)가 \\(b\\)보다 작아도 여전히 \\(c\\)가 남습니다. 예를 들어 \\(3 - 5 = ?\\) 이때 \\(a\\)가 \\(b\\)만큼 크지 않을 때 \\(a\\)에 몇 단위가 부족한지를 묻습니다.",
+      "de": "[ 6 ] Wenn \\(a\\) größer ist als \\(b\\), dann ist die Frage, wie viel bleibt übrig, wenn ich \\(b\\) von \\(a\\) wegnehme? \\(c\\) bleibt übrig. \\(c\\) ist die Zahl, um welche a größer ist als \\(b\\). Wenn \\(a\\) gleich \\(b\\) ist, dann ist \\(c = 0\\). Wenn \\(a\\) kleiner ist als \\(b\\), dann bleibt auch ein \\(c\\), zum Beispiel: \\(3 - 5 = ?\\) Hierbei fragt man, wie viele Einheiten fehlen dem \\(a\\), wenn \\(a\\) nicht so groß ist wie \\(b\\).",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[표 1행 1열] \\(3 - 5 = -2\\)",
+      "de": "\\(3 - 5 = -2\\)",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[표 1행 2열] \\(a - b = -c\\) 음의 관계 (1행 3열 빈칸)",
+      "de": "\\(a - b = -c\\) das negative Verhältnis",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[표 2행 1열] \\(5 - 3 =\\) 양수",
+      "de": "\\(5 - 3 =\\) positiv",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[표 2행 2열] \\(5 - 3 = +2\\)",
+      "de": "\\(5 - 3 = +2\\)",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[표 2행 3열] \\(a - b = +c\\)",
+      "de": "\\(a - b = +c\\)",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[표 3행 1열] \\(3 - 5 =\\) 음수",
+      "de": "\\(3 - 5 =\\) negativ",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[표 3행 2열] \\(3 - 5 = -2\\)",
+      "de": "\\(3 - 5 = -2\\)",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[표 3행 3열] \\(a - b = -c\\)",
+      "de": "\\(a - b = -c\\)",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 7 ] [이는 다음을 뜻합니다.] 마이너스인 수의 경우 뺄셈이 있었으며, 이 뺄셈에서 피감수가 너무 작았다는 뜻입니다. 음수는 오직 계산 연산의 결과로서만 이해할 수 있습니다.",
+      "de": "[ 7 ] [Das bedeutet: Für] eine Zahl, die minus ist, heißt [das]: Es lag eine Subtraktion vor; bei dieser Subtraktion war der Minuend zu klein. — Eine negative Zahl kann man nur als Ergebnis einer Rechnungsoperation verstehen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-01.webp",
+      "alt": "계산과 연산의 차이 도판 1 — 음수는 오직 계산 연산의 결과로서만 이해할 수 있습니다"
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 8 ] 덧셈은 몇몇 수가 서로 같거나 모든 수가 서로 같을 수 있습니다.",
+      "de": "[ 8 ] Die Addition kann so sein, dass einige Zahlen einander gleich sind oder alle sich gleich sind.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "quote",
+      "ko": "\\(a + b + a + c\\) 등, 또는 \\(a + a + a + a + a + a\\) 등",
+      "de": "\\(a + b + a + c\\) und so weiter, oder \\(a + a + a + a + a + a\\) und so weiter",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 9 ] 덧셈에서 모든 수가 서로 같을 때 우리는 곱셈을 갖게 됩니다. 같은 수가 몇 번 놓이는지를 말해 주는 수를 승수라 부릅니다.",
+      "de": "[ 9 ] Wenn bei der Addition alle Zahlen einander gleich sind, haben wir Multiplikation. Die Zahl, die sagt, wie oft die gleiche Zahl steht, heißt Multiplikator.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "quote",
+      "ko": "\\(a \\times b\\)는 \\(a\\)를 \\(b\\)번 더한다는 뜻입니다.",
+      "de": "\\(a \\times b\\) heißt: \\(a\\) ist \\(b\\) mal zu addieren.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "quote",
+      "ko": "또는 \\(a \\cdot b\\): \\(a\\)에 \\(b\\)를 곱한다는 뜻입니다.",
+      "de": "oder \\(a \\cdot b\\): \\(a\\) ist mit \\(b\\) zu multiplizieren.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "quote",
+      "ko": "\\(a \\cdot b \\cdot c \\cdot d\\) (\\(a\\)에 \\(b\\), \\(c\\), \\(d\\) 등을 차례로 곱한다는 뜻입니다.)",
+      "de": "\\(a \\cdot b \\cdot c \\cdot d\\) (heißt: \\(a\\) wird mit \\(b\\), \\(c\\), \\(d\\) und so weiter nacheinander multipliziert.)",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 10 ] 뺄셈에서는 서로 다른 수들을 뺄 수도 있고(\\(a - b - c - d - e - f\\) 등), 같은 수들을 뺄 수도 있습니다(예를 들어 \\(a - b - b - b - b - b\\) 등).",
+      "de": "[ 10 ] Bei der Subtraktion kann es sein, dass man verschiedene Zahlen abzieht: \\(a - b - c - d - e - f\\) und so weiter, oder gleiche, zum Beispiel \\(a - b - b - b - b - b\\) und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 11 ] 질문은 다음과 같습니다. \\(a\\)에서 \\(b\\)를 몇 번 뺄 수 있는가? \\(a : b\\)는 나눗셈(또는 숨겨진 뺄셈)입니다.",
+      "de": "[ 11 ] Die Frage ist: Wie oft kann ich b von a abziehen? \\(a : b\\) ist Division (oder eine versteckte Subtraktion)",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 12 ] 제수는 사실상 피감수이고, 피제수는 사실상 감수입니다.",
+      "de": "[ 12 ] Der Divisor ist eigentlich ein Minuend. Der Dividend ist eigentlich ein Subtrahend.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 13 ] 이는 뺄셈의 특수한 경우입니다.",
+      "de": "[ 13 ] Es ist ein spezieller Fall der Subtraktion.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 14 ] \\(a \\cdot b \\cdot c \\cdot d \\cdot e \\cdot f\\) \\(a \\cdot a \\cdot\\) 등 \\(m\\)번(같은 수를 자기 자신과 거듭 곱한다는 뜻)은 \\(a^m\\)(\\(a\\)를 \\(m\\)번)으로 표기합니다. \\(a \\cdot a \\cdot a \\cdot a \\cdot a \\cdot a\\) 등 \\(m\\)번(같은 수를 자기 자신과 거듭 곱한다는 뜻)은 \\(a^m\\)(\\(a\\)를 \\(m\\)번)으로 표기합니다.",
+      "de": "[ 14 ] \\(a \\cdot b \\cdot c \\cdot d \\cdot e \\cdot f\\) \\(a \\cdot a \\cdot\\) undso weiter, m mal (heißt: dieselbe Zahl immer wieder mit sich selbst multipliziert), wird bezeichnet durch \\(a^m\\) (\\(a m\\) mal) \\(a \\cdot a \\cdot a \\cdot a \\cdot a \\cdot a\\) und so weiter, \\(m\\) mal (heißt: dieselbe Zahl immer wieder mit sich selbst multipliziert), wird bezeichnet durch \\(a^m\\) ( \\(a m\\) mal)",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 15 ] \\(a^m = P\\) (\\(a\\)를 \\(m\\)번 취하면 \\(P\\)가 됨 = 거듭제곱.) \\(a\\)의 \\(m\\)제곱 \\(= P\\)",
+      "de": "[ 15 ] \\(a^m = P\\) (\\(a m\\) mal genommen gibt \\(P\\) = Potenzierung.) \\(a\\) zur mten [Potenz] \\(=\\) P",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 16 ] \\(a =\\) 근, 기수 또는 밑. \\(m =\\) 지수. \\(P =\\) 거듭제곱.",
+      "de": "[ 16 ] \\(a =\\) Wurzel, Grundzahl oder Basis. \\(m =\\) der Exponent. \\(P =\\) die Potenz.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 17 ] 다섯 번째 계산 연산은 거듭제곱입니다.",
+      "de": "[ 17 ] Die fünfte Rechnungsoperation ist Potenzieren.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 18 ] \\(P\\)가 알려져 있고 \\(m\\)이 알려져 있으며 \\(a\\)를 구할 때: \\(\\sqrt[m]{P} = x\\) 개방 또는 거듭제곱근 구하기.",
+      "de": "[ 18 ] Wenn P bekannt ist und m bekannt ist und a gesucht wird: \\(\\sqrt[m]{P} = x\\) Radizieren oder Wurzel ziehen.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 19 ] 축약된 나눗셈: \\(P\\) = 피개방수, \\(m =\\) 근지수, \\(x(a) =\\) 근(Radix)",
+      "de": "[ 19 ] abgekürztes Dividieren: \\(P\\) = Radikant \\(m =\\) Wurzelexponent \\(x(a) =\\) Radix",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 20 ] \\(m\\)이 미지수일 때는 \\(a^x = P\\)라 씁니다. \\(P\\)를 얻기 위해 \\(a\\)를 몇 제곱해야 하는가? \\(x = log_a P\\)(들여쓴 지수가 로그입니다) \\(2 = log_3 9\\)(2는 밑 3에 대한 9의 로그와 같습니다).",
+      "de": "[ 20 ] Wenn \\(m\\) unbekannt ist, schreibt man \\(a^x = P\\). Zu welcher Zahlpotenz muss man a erheben, um \\(P\\) zu bekommen? \\(x = log_a P\\) (eingerückter Exponent ist Logarithmus) \\(2 = log_3 9\\) (\\(2\\) ist gleich log von \\(9\\) in Bezug auf die Wurzel \\(3\\))",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 21 ] 로그 구하기가 일곱 번째 계산 연산입니다.",
+      "de": "[ 21 ] Logarithmieren ist die siebte Rechnungsoperation.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 22 ] \\(a \\cdot b\\) \\(+a \\cdot +b\\) \\(+a \\cdot +a \\cdot +a \\cdot +a\\) \\(+b\\)번 \\(+a \\cdot +b = +ab\\) \\(-a \\cdot +b = -ab\\) \\(+a \\cdot -b = -ab\\) \\(-a \\cdot -b = +ab\\)",
+      "de": "[ 22 ] \\(a \\cdot b\\) \\(+a \\cdot +b\\) \\(+a \\cdot +a \\cdot +a \\cdot +a + b - mal\\) \\(+a \\cdot +b = +ab\\) \\(-a \\cdot +b = -ab\\) \\(+a \\cdot -b = -ab\\) \\(-a \\cdot -b = +ab\\)",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 23 ] 같은 부호의 수들을 서로 곱하면 양의 결과가 나오고, 다른 부호의 수들을 곱하면 음의 결과가 나옵니다.",
+      "de": "[ 23 ] Gleichwertige Zahlen miteinander multipliziert geben ein positives Resultat; ungleichwertige geben ein negatives Resultat.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 24 ] \\(+a \\cdot -b = -c\\) \\(+a \\cdot +b = +c\\) \\(-a \\cdot +b = -c\\) \\(-a \\cdot -b = +c\\)",
+      "de": "[ 24 ] \\(+a \\cdot -b = -c\\) \\(+a \\cdot +b = +c\\) \\(-a \\cdot +b = -c\\) \\(-a \\cdot -b = +c\\)",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 25 ] 같은 종류의 수들을 서로 나누면 양의 결과가 나오고, 다른 종류의 수들을 서로 나누면 음의 결과가 나옵니다.",
+      "de": "[ 25 ] Gleichartige Zahlen durch einander dividiert geben ein positives, ungleichartige durch einander dividiert geben ein negatives Resultat.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 26 ] \\(a^b = c\\), 여기서 \\(+a\\)와 \\(+c\\)",
+      "de": "[ 26 ] \\(a^b = c\\) where \\(+a\\) und \\(+c\\)",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 27 ] 또는 \\(-a\\)와 \\(+c\\)",
+      "de": "[ 27 ] oder \\(-a\\) und \\(+c\\)",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 28 ] \\(\\sqrt[b]{c} = a\\)",
+      "de": "[ 28 ] \\(\\sqrt[b]{c} = a\\)",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 29 ] \\((+a)^{+b} = +c\\)",
+      "de": "[ 29 ] \\((+a)^+b = +c\\)",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 30 ] \\((-a)^{+b} = +c\\)",
+      "de": "[ 30 ] \\((-a)^+b = +c\\)",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 31 ] \\(c\\)가 음수 \\(= -c\\) \\(a^x = -c\\) \\(\\sqrt[x]{-c} = a\\)",
+      "de": "[ 31 ] \\(c\\) negative \\(= -c\\) \\(a^x = -c\\) \\(\\sqrt[x] - c = a\\)",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 32 ] 음의 거듭제곱을 표기하기 위해서는 양수도 음수도 아닌 허수를 찾아야 합니다.",
+      "de": "[ 32 ] Um eine negative Potenz zu bezeichnen, müssen imaginäre Zahlen gefunden werden, die weder positiv noch negativ sind.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 33 ] 삼각형은 세 직선으로 둘러싸인 도형입니다. 삼각형은 변의 크기와 각의 크기에 따라 구별해야 합니다. 먼저 세 변이 모두 같은 삼각형을 구별하여 정삼각형이라 부르며, 이는 세 각도 모두 같습니다. 두 변만 같고 세 번째 변이 다른 삼각형을 이등변삼각형이라 부릅니다. 이는 다른 변에 인접한 두 각이 같습니다. 그다음 부등변삼각형이 있는데, 여기서는 모든 변과 각이 서로 다릅니다. 삼각형의 각의 크기 관계.",
+      "de": "[ 33 ] Ein Dreieck ist eine von drei geraden Linien begrenzte Figur. Man hat zu unterscheiden die Dreiecke nach Größe ihrer Seite und ihrer Winkel. Wir unterscheiden zunächst ein Dreieck, bei dem alle drei Seiten gleich sind, nennen es gleichseitiges Dreieck, das auch alle drei Winkel gleich hat. Ein Dreieck, bei dem nur zwei Seiten gleich sind und die dritte ungleich, heißt gleichschenkliges Dreieck. Es hat zwei Winkel gleich, die der ungleichen Seite anliegen. Dann eins, das ungleichseitig ist; dabei sind alle Seiten und Winkel ungleich. Größenverhältnisse der Winkel eines Dreieckes.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 34 ] 2. 이웃각(인접보각)",
+      "de": "[ 34 ] 2. Nebenwinkel",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-02.webp",
+      "alt": "계산과 연산의 차이 도판 2 — 이웃각(인접보각)"
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 35 ] 각의 측정: 각은 원호의 비례적 크기에 따라 측정됩니다. 각 주위에 원을 그려 각을 측정합니다.",
+      "de": "[ 35 ] Messen des Winkels: Die Winkel werden gemessen nach der verhältnismäßigen Größe des Kreisbogens. Man misst einen Winkel, indem man um den Winkel einen Kreis zieht.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-03.webp",
+      "alt": "계산과 연산의 차이 도판 3 — 각 주위에 원을 그려 각을 측정합니다"
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 36 ] 먼저 원을 4등분하고, 다시 2등분하고, 그 각각을 5등분하고, 또 그 각각을 9등분합니다 = \\(4 \\times 2 \\times 5 \\times 9 = 360°\\)(도). 각이 \\(360°\\) 중 차지하는 만큼이 그 각의 크기입니다.",
+      "de": "[ 36 ] Man teilt den Kreis zuerst in vier Teile, dann nochmal in zwei Teile, dann jeden derselben in fünf und davon jeden in \\(9\\) Teile = \\(4 \\times 2 \\times 5 \\times 9 = 360°\\) (Grad). So viel der Winkel von den \\(360°\\) hat, so groß ist er.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-04.webp",
+      "alt": "계산과 연산의 차이 도판 4 — 각이 \\(360°\\) 중 차지하는 만큼이 그 각의 크기입니다"
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 37 ] 두 이웃각은 언제나 합쳐서 \\(180°\\)를 이룹니다.",
+      "de": "[ 37 ] Zwei Nebenwinkel machen immer zusammen \\(180°\\).",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-05.webp",
+      "alt": "계산과 연산의 차이 도판 5 — 두 이웃각은 언제나 합쳐서 \\(180°\\)를 이룹니다"
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 38 ] 두 맞꼭지각.",
+      "de": "[ 38 ] Zwei Scheitelwinkel.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-06.webp",
+      "alt": "계산과 연산의 차이 도판 6 — 두 맞꼭지각"
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 39 ] 각 안에 문자를 적어 넣어 각에 이름을 붙입니다.",
+      "de": "[ 39 ] Man benennt den Winkel, indem man einen Buchstaben hineinschreibt.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 40 ] \\(\\angle a\\)는 각 \\(a\\)를 뜻합니다.",
+      "de": "[ 40 ] \\(\\angle a\\) heißt Winkel \\(a\\)",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 41 ] \\(\\angle a = \\angle b\\) (맞꼭지각으로서)",
+      "de": "[ 41 ] \\(\\angle a = \\angle b\\) als Scheitelwinkel",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-07.webp",
+      "alt": "계산과 연산의 차이 도판 7 — \\(\\angle a = \\angle b\\) (맞꼭지각으로서)"
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 42 ] \\(\\angle a + \\angle b = 180°\\) (이웃각으로서)",
+      "de": "[ 42 ] \\(\\angle a + \\angle b = 180°\\) als Nebenwinkel",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 43 ] 네 쌍의 동위각",
+      "de": "[ 43 ] Vier Paar Gegenwinkel",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 44 ] \\(x\\)는 자르는 직선, \\(y\\), \\(z\\)는 잘리는 직선들",
+      "de": "[ 44 ] \\(x\\) die schneidende Linie \\(y\\), \\(z\\) die geschnittenen Linien",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-08.webp",
+      "alt": "계산과 연산의 차이 도판 8 — \\(x\\)는 자르는 직선, \\(y\\), \\(z\\)는 잘리는 직선들"
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 45 ] 두 직선이 세 번째 직선에 의해 잘릴 때 네 쌍의 동위각이 생기는데, 곧 자르는 직선의 같은 쪽과 잘리는 직선의 같은 쪽에 놓인 각들입니다.",
+      "de": "[ 45 ] Wenn zwei gerade Linien von einer dritten geschnitten werden, so entstehen vier Paar Gegenwinkel, nämlich solche, die auf derselben Seite der schneidenden und auf derselben Seite der geschnittenen Linie liegen.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 46 ] 엇각은 자르는 직선의 서로 다른 쪽과 잘리는 직선의 서로 다른 쪽에 놓인 각들입니다. 네 쌍의 엇각.",
+      "de": "[ 46 ] Wechselwinkel sind solche, die auf verschiedenen Seiten der schneidenden und auf verschiedenen Seiten der geschnittenen Linien liegen. Vier Paar Wechselwinkel.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 47 ] 동측내각(인접각)은 자르는 직선의 같은 쪽과 잘리는 직선의 서로 다른 쪽에 놓인 각들입니다. 네 쌍의 동측내각.",
+      "de": "[ 47 ] Anwinkel sind diejenigen, welche auf derselben Seite der schneidenden und auf verschiedenen Seiten der geschnittenen Linie liegen. Vier Paar Anwinkel.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 48 ] \\(a\\)와 \\(b\\)는 동위각입니다.",
+      "de": "[ 48 ] \\(a\\) und \\(b\\) sind Gegenwinkel",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-09.webp",
+      "alt": "계산과 연산의 차이 도판 9 — \\(a\\)와 \\(b\\)는 동위각입니다"
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 49 ] 두 평행선이 세 번째 직선에 의해 잘릴 때 동위각들은 모두 서로 같습니다.",
+      "de": "[ 49 ] Wenn zwei Parallele von einer dritten geschnitten werden, so sind die Gegenwinkel alle einander gleich.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-10.webp",
+      "alt": "계산과 연산의 차이 도판 10 — 두 평행선이 세 번째 직선에 의해 잘릴 때 동위각들은 모두 서로 같습니다"
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 50 ] \\(b\\)와 \\(a\\)는 엇각입니다.",
+      "de": "[ 50 ] \\(b\\) und \\(a\\) sind Wechselwinkel.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 51 ] 전제: \\(b\\)와 \\(a\\)가 [잘린 두 평행선]에서의 엇각이라고 합시다.",
+      "de": "[ 51 ] Voraussetzung sei: \\(b\\) und \\(a\\) seien Wechselwinkel bei [zwei geschnittenen Parallelen].",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 52 ] 평행한 직선들 사이의 엇각은 언제나 서로 같아야 합니다.",
+      "de": "[ 52 ] Wechselwinkel zwischen parallelen Geraden müssen immer einander gleich sein.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 53 ] \\(b\\)와 \\(a\\)가 엇각 \\(=\\) 전제.",
+      "de": "[ 53 ] \\(b\\) und \\(a\\) Wechselwinkel \\(=\\) Voraussetzung.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 54 ] 증명:",
+      "de": "[ 54 ] Beweis:",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 55 ] \\((\\angle b = \\angle c)\\) \\(\\angle b = \\angle c\\) (동위각으로서), \\(\\angle a = \\angle c\\) (맞꼭지각으로서), 그러므로 \\(\\angle a = \\angle b\\)",
+      "de": "[ 55 ] \\((\\angle b = \\angle c)\\) \\(\\angle b = \\angle c\\) als Gegenwinkel \\(\\angle a = \\angle c\\) als Scheitelwinkelergo: \\(\\angle a = \\angle b\\)",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[ 56 ] 두 크기가 제3의 크기와 같으면 그 둘도 서로 같습니다.",
+      "de": "[ 56 ] Wenn zwei Größen einer Dritten gleich sind, sind sie auch untereinander gleich.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 57 ] 이것이 증명이 의지하는 공리입니다. 공리란 증명이 가능하지도 필요하지도 않은 명제입니다.",
+      "de": "[ 57 ] Dies ist ein Axiom, worauf sich der Beweis stützt. Ein Axiom ist ein Satz, der eines Beweises weder fähig noch bedürftig ist.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "[ 58 ]",
+      "de": "[ 58 ]",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-11.webp",
+      "alt": "계산과 연산의 차이 도판 11"
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "[ 59 ] \\(a\\)와 \\(b\\)는 동측내각입니다.",
+      "de": "[ 59 ] \\(a\\) und \\(b\\) sind Anwinkel",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "[ 60 ] 증명:",
+      "de": "[ 60 ] Beweis:",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 61 ] \\(\\angle a\\)와 \\(\\angle b\\)는 동측내각(전제), \\(\\angle a = \\angle c\\) (동위각으로서), \\(\\angle b + \\angle c = 180°\\) (이웃각으로서), 그러므로 \\(\\angle b + \\angle c = 180°\\). 두 동측내각의 합이 언제나 \\(180°\\)라는 증명입니다.",
+      "de": "[ 61 ] \\(\\angle a\\) und \\(\\angle b\\) sind Anwinkel (Voraussetzung) \\(\\angle a = \\angle c\\) als Gegenwinkel \\(\\angle b + \\angle c = 180\\)° als Nebenwinkel ergo: \\(\\angle b + \\angle c = 180°\\) Beweis, dass zwei Anwinkel immer \\(180°\\) sind.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "[ 62 ] 공리: 모든 계산 연산에서 어떤 크기는 그것과 같은 크기로 대체될 수 있으며, 그로 인해 계산 연산에서 아무것도 변하지 않습니다.",
+      "de": "[ 62 ] Axiom: In jeder Rechnungsoperation kann eine Größe durch eine ihr gleiche ersetzt werden, ohne dass in der Rechnungsoperation dadurch etwas geändert wird.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-12.webp",
+      "alt": "계산과 연산의 차이 도판 12 — 공리: 모든 계산 연산에서 어떤 크기는 그것과 같은 크기로 대체될 수 있으며…"
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "[ 63 ] \\(ABC\\)는 삼각형(전제), \\(DE || AC\\), \\(\\angle a = \\angle d\\) (엇각으로서), \\(\\angle c = \\angle e\\) (엇각으로서), \\(\\angle b = \\angle b\\)",
+      "de": "[ 63 ] \\(ABC\\) ein Dreieck (Voraussetzung) \\(DE || AC\\) \\(\\angle a = \\angle d\\) als Wechselwinkel \\(\\angle c = \\angle e\\) als Wechselwinkel \\(\\angle b = \\angle b\\)",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "[ 64 ] \\(\\angle d + \\angle b + \\angle e = 180°\\), 그러므로 \\(\\angle a + \\angle b + \\angle c = 180°\\)",
+      "de": "[ 64 ] \\(\\angle d + \\angle b + \\angle e = 180°\\) ergo: \\(\\angle a + \\angle b + \\angle c = 180°\\)",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "[ 65 ] 임의의 삼각형에서 세 각의 합은 [\\(180°\\)]입니다.",
+      "de": "[ 65 ] Die Summe der drei Winkel eines beliebigen Dreiecks ist [\\(180°\\)].",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-13.webp",
+      "alt": "계산과 연산의 차이 도판 13 — 임의의 삼각형에서 세 각의 합은 [\\(180°\\)]입니다"
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "[ 66 ] \\(ABCD\\) 사각형(전제). \\(\\angle e + \\angle a + \\angle g = 180°\\), \\(\\angle f + \\angle h + \\angle c = 180°\\), \\(\\angle e + \\angle a + \\angle g + \\angle f + \\angle h + \\angle c = 360°\\), \\(\\angle a + \\angle b + \\angle d + \\angle c = 360°\\), 그러므로 모든 사각형에서 네 각의 합은 \\(360°\\)입니다.",
+      "de": "[ 66 ] \\(A B C D\\) Viereck. Voraussetzung \\(\\angle e + \\angle a + \\angle g = 180°\\) \\(\\angle f + \\angle h + \\angle c = 180°\\) \\(\\angle c + \\angle a + \\angle g + \\angle f + \\angle h + \\angle c = 360°\\) \\(\\angle a + \\angle b + \\angle d + \\angle c = 360°\\) ergo: In jedem Viereck ist die Summe der \\(4\\) Winkel \\(360°\\)",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "[ 67 ] 선: 1차원의 공간 크기 — 길이 / 면: 2차원의 공간 크기 — 길이 + 너비 / 입체: 3차원의 공간 크기 — 길이 + 너비 + 두께 / ?: 4차원의 공간 크기",
+      "de": "[ 67 ] Linie: Raumgröße von einer Dimension - Länge Fläche: Raumgröße von zwei Dimensionen — Länge + Breite Körper: Raumgröße von drei Dimensionen - Länge + Breite + Dicke ?: Raumgröße von vier Dimensionen",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "[ 68 ] 경계 지어진 2차원 공간이 면입니다. 직각은 두 변 사이에 1/4 원호를 가집니다.",
+      "de": "[ 68 ] Ein zweidimensionaler Raum abgegrenzt ist eine Fläche. Ein rechter Winkel hat zwischen den Schenkeln ¼ Kreisbogen.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-14.webp",
+      "alt": "계산과 연산의 차이 도판 14 — 직각은 두 변 사이에 1/4 원호를 가집니다"
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "[ 69 ] 정사각형은 네 개의 같은 선으로 둘러싸이고 네 개의 직각을 가진 면입니다.",
+      "de": "[ 69 ] Ein Quadrat ist eine Fläche, die begrenzt ist von vier gleichen Linien und die vier rechte Winkel hat.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-15.webp",
+      "alt": "계산과 연산의 차이 도판 15 — 정사각형은 네 개의 같은 선으로 둘러싸이고 네 개의 직각을 가진 면입니다"
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "[ 70 ] 네 개의 측정 단위를 가진 선, \\(e\\)는 길이 단위, \\(ab = 4 \\times e\\)(단위의 4배), \\(AB = 4 \\times e\\)",
+      "de": "[ 70 ] Linie mit vier Maßeinheiten, \\(e\\) eine Längeneinheit, \\(ab = 4 \\times e\\) (\\(4 \\times\\) die Einheit), \\(A B = 4 \\times e\\)",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-16.webp",
+      "alt": "계산과 연산의 차이 도판 16 — 네 개의 측정 단위를 가진 선, \\(e\\)는 길이 단위, \\(ab = 4 \\…"
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "[ 71 ] 길이는 단위가 그 위에 몇 번 포함되는지를 재어 측정할 수 있습니다.",
+      "de": "[ 71 ] Man kann eine Länge messen, indem man ausmisst, wie oft die Einheit darauf enthalten ist.",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "[ 72 ] \\(e\\)(크기 \\(e\\))를 정사각형으로 보완한 것이 넓이 단위입니다. 넓이 단위는 길이 단위 위에 그려진 정사각형입니다.",
+      "de": "[ 72 ] \\(e\\) (Größe \\(e\\)) zum Quadrat ergänzt ist Flächeneinheit. Flächeneinheit ist ein c, das über die Längeneinheit beschrieben ist.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "[ 73 ] 넓이 단위. 질문: 한 변이 길이 단위보다 4배 클 때 전체 정사각형은 넓이 단위보다 몇 배 더 큰가?",
+      "de": "[ 73 ] Flächeneinheit. Frage: Wievielmal größer als die Flächeneinheit ist das ganze Quadrat, wenn die Seite viermal größer ist als die Längeneinheit?",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-17.webp",
+      "alt": "계산과 연산의 차이 도판 17 — 질문: 한 변이 길이 단위보다 4배 클 때 전체 정사각형은 넓이 단위보다 몇…"
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "[ 74 ] \\(ABCD = AB^2\\)",
+      "de": "[ 74 ] \\(A B C D = AB^2\\)",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "[ 75 ] 정사각형의 넓이는 한 변을 자기 자신과 곱하여 제곱함으로써 구합니다.",
+      "de": "[ 75 ] Man findet die Fläche eines Quadrates, indem man eine Seite mit sich selbst multipliziert und zum Quadrat erhebt.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "quote",
+      "ko": "\\(1^2 = 1\\) \\(2^2 = 4\\) \\(3^2 = 9\\) \\(4^2 = 16\\) \\(5^2 = 25\\) \\(6^2 = 36\\) \\(7^2 = 49\\) \\(8^2 = 64\\) \\(9^2 = 81\\) \\(10^2 = 100\\)",
+      "de": "\\(1^2 = 1\\) \\(2^2 = 4\\) \\(3^2 = 9\\) \\(4^2 = 16\\) \\(5^2 = 25\\) \\(6^2 = 36\\) \\(7^2 = 49\\) \\(8^2 = 67\\) \\(9^2 = 81\\) \\(10^2 = 100\\)",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "[ 76 ] 직각을 이루는 두 변이 직각변(Katheten)을 이루고, 맞은편 선이 빗변(Hypotenuse)입니다.",
+      "de": "[ 76 ] Die zwei Seiten eines rechten Winkels bilden die Katheten. Die gegenüberliegende Linie ist die Hypotenuse.",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-18.webp",
+      "alt": "계산과 연산의 차이 도판 18 — 직각을 이루는 두 변이 직각변(Katheten)을 이루고, 맞은편 선이 빗변…"
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "[ 77 ] \\(3^2 + 4^2 = 5^2\\)",
+      "de": "[ 77 ] \\(3^2 = 4^2 = 5^2\\)",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-19.webp",
+      "alt": "계산과 연산의 차이 도판 19 — \\(3^2 + 4^2 = 5^2\\)"
+    },
+    {
+      "id": "b112",
+      "type": "quote",
+      "ko": "\\(BDEC = BC^2\\) \\(HEFJ = \\angle ABC + HJCE\\) \\(CE = BC\\) \\(HEFJ = \\angle ABC + HJCE\\) \\(CE = BC\\) \\(ABC = BDG\\) \\(JKC = BGK\\) \\(BDEC = BGHECB + BGD + HCE\\) \\(HEFJ = HJCE + CEF\\) \\(HJGB = HBJK + BGK\\) \\(HJCE + EEF + BGK + ABKJ =\\)",
+      "de": "\\(BDEC = BC^2\\) \\(HEFJ = \\angle ABC + HJCE\\) \\(CE =BC\\) \\(HEFJ = \\angle ABC + HJCE\\) \\(CE =BC\\) \\(ABC = BDG\\) \\(JKC = BGK\\) \\(BDEC = BGHECB + BGD + HCE\\) \\(HEFJ = HJCE + CEF\\) \\(HJGB = HBJK + BGK\\) \\(HJCE + EEF + BGK + ABKJ =\\)",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "quote",
+      "ko": "\\(BGHECJKB + ABC + ABKJ\\) \\(BGHEC + ABC + ABJK + JKC\\)",
+      "de": "\\(BGHECJKB + ABC + ABKJ\\) \\(BGHEC + ABC + ABJK + JKC\\)",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-20.webp",
+      "alt": "계산과 연산의 차이 도판 20 — \\(BGHECJKB + ABC + ABKJ\\) \\(BGHEC + ABC +…"
+    },
+    {
+      "id": "b115",
+      "type": "quote",
+      "ko": "\\(BEDC = BC^2\\) \\(BGE = DCF\\) \\(EHD = BAC\\) \\(BKCDHG = BKCDHG\\) \\(BGK = JKC\\) 따라서 \\(BKCDHG + ABC + DFC = BKCDHG + BGE + EHD\\)",
+      "de": "\\(BEDC = BC^2\\) \\(BGE = DCF\\) \\(EHD = BAC\\) \\(BKCDHG = BKCDHG BGK = JKC\\) folglich \\(BKCDHG + ABC + DFC =\\) \\(KKCDHG + BGE + EHD\\)",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "[ 78 ] \\(EB = BC\\), \\(ED = BC\\), \\(CD = BC\\). \\(ABC\\), \\(BGE\\), \\(EHD\\), \\(DFC\\)는 같은 빗변 위의 직각삼각형들이므로 모든 각이 서로 상응하여 같고, 따라서 삼각형 \\(EGB = DCF\\), \\(EHD = ABC\\)이며, [판독 불가] \\(BGHD:CK\\)는 자기 자신과 같습니다.",
+      "de": "[ 78 ] \\(EB = BC\\), \\(ED = BC\\), \\(CD = BC\\) \\(ABC\\), \\(BGE\\), \\(EHD\\), \\(DFC\\) sind rechtwinklige Dreiecke auf gleichen Hypotenusen, folglich gleich, da alle Winkel sich entsprechen; folglich Dreieck \\(EGB = DCF\\) und \\(EHD = ABC\\); [unleserlich] \\(BGHD:CK\\) ist sich selbst gleich.",
+      "en": ""
+    }
+  ]
+}

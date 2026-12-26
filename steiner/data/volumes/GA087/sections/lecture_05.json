@@ -1,0 +1,480 @@
+{
+  "ga": "GA087",
+  "section_id": "lecture_05",
+  "group": "lecture",
+  "date": "1901-11-16",
+  "location": "",
+  "title": {
+    "ko": "제5강. 피타고라스주의자",
+    "de": "",
+    "en": "The Pythagorean"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "5. 피타고라스주의자",
+      "de": "5. Der Pythagoreer",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[존경하는 청중 여러분!]",
+      "de": "[Sehr verehrte Anwesende!]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 감기에 걸려 죄송합니다. 제 목소리를 듣기가 어려우실 것입니다.",
+      "de": "[ 1 ] Ich muss um Entschuldigung bitten wegen meiner Erkältung; es wird schwierig sein, mich anzuhören.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 저는 기원전 6세기 남부 이탈리아에 살았던 이 피타고라스주의 — 엄격하게 폐쇄되어 있으면서도 또 폐쇄되어 있지 않았던 이 학파 — 가 피타고라스주의 이후의 모든 세기에 걸쳐 큰 영향을 미쳤으며, 여러 해에 걸친 어려운 교육 과정을 통해 이 전체 방향을 습득했음을 보여 주고자 애썼습니다. 사물들을 순수하게 정신적인 방식으로 파악하는 데 이르기까지는 실제로 많은 훈련을 해야만 했습니다. 저는 오늘날 그러한 학파가 없다는 것이 안타깝다는 점을 보여 주고자 [했습니다]. 저는 피타고라스주의자가 그렇게 고립되어 있는 것이 아니라, 노발리스에게서 완전히 그와 똑같이 사유했던 한 인격을 우리가 가지고 있음을 보여 주고자 [했습니다]. 그런데 또 다른 것이 있습니다.",
+      "de": "[ 2 ] Ich habe mich ja bemüht zu zeigen, dass dieser im sechsten Jahrhundert vor Christi Geburt in Süditalien lebende Pythagoreismus — diese streng in sich abgeschlossene und doch wieder nicht in sich abgeschlossene Schule — in allen auf den Pythagoreismus folgenden Jahrhunderten einen großen Einfluss hatte, und dass man diese ganze Richtung sich aneignete in einem schwierigen Lehrgang, der viele Jahre dauerte. Man musste tatsächlich viele Übungen machen, bis man dahin gekommen war, Dinge auf rein geistige Weise zu erfassen. Ich [wollte] zeigen, dass es schade ist, heute keine solche Schule zu haben. Ich [wollte] zeigen, dass der Pythagoreer nicht so vereinzelt steht, sondern dass wir in Novalis eine Persönlichkeit haben, die ganz so gedacht hat. Es ist aber noch etwas anderes.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 피타고라스 학파가 수들의 기이한 조화 안에서, 수들과 수들의 결합 안에서 사물들의 근원을 표현하는 무언가를 찾았다는 말을 들으면 다소 기이하게 보일 수 있습니다. 우리의 학문, 즉 일상적인 자연과학이 오늘날 물리학과 화학인 한에서 피타고라스주의가 되어 가는 길 위에 있다는 주장을 세운다고 해도 우리는 놀라지 않을 것입니다. 19세기 동안 오직 특정한 감각적 견해들의 무리가 자연과학이 피타고라스주의로 합류하는 것을 가로막았을 뿐입니다. 오늘날 우리는 자연과학의 개혁 앞에 서 있습니다. 우리는 오직 자연과학적 관념들만을 받아들였기 때문에 화학과 물리학이 완전히 유물론적으로 되어 가는 상황 앞에 서 있습니다. 그러나 어쩌면 불과 몇 년 안에 사람들은 화학적·물리적 사안들에 대해 오직 유물론적으로만 사유할 수 없게 될지도 모릅니다. 헬름홀츠는 자신의 업적들과 엄청난 발명들에도 불구하고, 그리고 평생 일정한 유물론적 서술을 넘어서지 못했음에도 불구하고 생애 말년에 일종의 관념론을 받아들였습니다. 자연연구자 대회에서 그는 ‘가상적 실체와 참된 운동’에 관한 강연을 예고했습니다. 안타깝게도 유고에는 기록이 남아 있지 않습니다. 그러나 우리는 헬름홀츠가 무엇을 말하고자 했는지 생각해 볼 수 있습니다. 물리학자는 [그러한 제목의] 강연을 어쩔 수 없을 때만 합니다. ‘가상적 실체와 참된 운동’에 관해, 즉 모든 실체적인 것은 단지 가상적으로만 존재하고 정신적인 것, 곧 운동이 참된 것이라는 강연을 해야만 한다는 것은 큰 의미를 지닙니다. 물리학자에게는 단번에 정신까지 올라가는 것이 가능하지 않기 때문입니다. 그러나 물리학자가 물질을 현실적인 것이 아니라 단지 가상적인 어떤 것으로 본다는 것만으로도 이미 대단한 일입니다. 그것은 하나의 징후입니다.",
+      "de": "[ 3 ] Es kann etwas sonderbar erscheinen, wenn wir hören, dass die Pythagoreer in der merkwürdigen Harmonie der Zahlen, in den Zahlen und in der Verknüpfung der Zahlen etwas gesucht haben, was die Urgründe der Dinge darstellt. Es wird uns nicht wundern, wenn wir die Behauptung aufstellen, dass unsere Wissenschaft, die gewöhnliche Naturwissenschaft, insofern sie heute Physik, Chemie ist, auf dem Wege ist, Pythagoreismus zu werden. Im Laufe des neunzehnten Jahrhunderts hat nur eine gewisse Gruppe sinnlicher Anschauungen gehindert, die Naturwissenschaft in den Pythagoreismus einmünden zu lassen. Wir stehen heute vor der Reformation der Naturwissenschaft. Wir stehen davor, dass Chemie und Physik — weil man nur naturwissenschaftliche Ideen aufgenommen hat —, ganz materialistisch werden. Vielleicht wird man aber auch in wenigen Jahren nicht mehr imstande sein, über chemische und physikalische Sachen nur materialistisch zu denken. Helmholtz hat trotz seiner Verdienste und ungeheuren Erfindungen und obgleich er in seinem ganzen Leben nicht hinausgekommen ist über eine gewisse materialistische Darstellung am Ende seines Lebens eine Art Idealismus angenommen. Auf der Naturforscher-Versammlung hat er einen Vortrag angekündigt über «Scheinbare Substanz und wahrhafte Bewegung». Leider sind im Nachlass keine Aufzeichnungen vorhanden geblieben. Wir können uns aber denken, was Helmholtz sagen wollte. Der Physiker hält einen Vortrag [mit einem solchen Titel] nur dann, wenn er muss. Einen Vortrag halten zu müssen über «Scheinbare Substanz und wahrhafte Bewegung», darüber, dass alles Substanzielle nur scheinbar da ist, und dann das Geistige, die Bewegung das Wahrhafte ist, ist von großer Bedeutung. Denn dem Physiker ist es nicht gleich möglich, bis zum Geiste aufzusteigen. Es ist aber schon etwas, wenn der Physiker die Materie nicht als das Wirkliche, sondern nur als etwas Scheinbares ansieht. Das ist ein Symptom.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 우리의 자연과학 전체는 근본적으로 공간 안에 존재하는 모든 것이 수의 비율들로 환원될 수 있다는 오래된 피타고라스적 명제를 확증하는 데로 나아가고 있습니다. 제가 자연과학이 피타고라스주의이며 바로 수 안에서 결정적인 것을 보는 길 위에 있다고 말할 때 무엇을 의미하는지 지적하기 위해, 화학 물질들을 예로 들어 봅시다. 산소, 수소, 질소, 납, 혹은 여러 다른 원소들 중 아무것이나 들어 보십시오. 우리가 알다시피 그것들은 화합물을 이룹니다. 예를 들어 납과 산소가 결합할 때 결정적인 것은 무엇입니까? 수입니다! 이 두 물질이 산화납으로 결합할 때 결정적인 것은 바로 수입니다. 너무 길어지므로 그것을 더 자세히 설명하거나 두 물질을 다시 분리하는 방법까지 다룰 수는 없습니다. 그러나 우리에게는 납과 산소가 결합할 때 언제나 특정한 수의 비율에 따라 결합한다는 것을 아는 것으로 충분합니다.",
+      "de": "[ 4 ] Unsere ganze Naturwissenschaft ist im Grunde genommen darauf aus, den alten pythagoreischen Lehrsatz zu bestätigen, dass alles, was im Raume existiert, zurückführbar ist auf Zahlenverhältnisse. Um hinweisen zu können auf das, was ich meine, wenn ich sage, dass die Naturwissenschaft Pythagoreismus ist, dass sie auf dem Wege ist, gerade in der Zahl das Maßgebende zu sehen, nehmen wir die chemischen Stoffe: Sauerstoff, Wasserstoff, Stickstoff, Blei oder irgendeines der verschiedenen anderen Elemente. Sie gehen Verbindungen ein, wie wir wissen. Wenn sich zum Beispiel Blei und Sauerstoff verbinden, was ist dann das Maßgebende? Die Zahl! Die Zahl ist das Maßgebende, wenn sich diese beiden Stoffe zu Bleioxyd verbinden. Ich kann das nicht näher ausführen, auch nicht darauf eingehen, wie man die beiden Stoffe wieder trennen kann, weil es zu weit führte. Für uns genügt es indessen zu wissen, dass, wenn sich Blei und Sauerstoff verbinden, sie sich immer nach einem bestimmten Zahlenverhältnis verbinden.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 그러나 그것은 더 나아갑니다. 수은이 산소와 결합한다고 가정해 보십시오. 그러면 수은 103그램은 오직 산소 8그램과만 결합합니다. 여러분은 산소 8그램을 결합시키고자 한다면 거기에 수은 103그램이 필요하다는 것을 미리 알게 됩니다.",
+      "de": "[ 5 ] Aber das geht noch weiter. Nehmen Sie an, es verbindet sich Quecksilber mit Sauerstoff. So verbinden sich 103 Gramm Quecksilber nur mit 8 Gramm Sauerstoff. Sie sehen vorher, dass, wenn Sie 8 Gramm Sauerstoff verbinden wollen, Sie dazu 103 Gramm Quecksilber benötigen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 그런데 이제 이렇습니다. 산소는 다른 모든 원소들과 결합할 때 언제나 다른 원소들의 일정한 중량부가 산소 8중량부와 결합하는 방식으로 결합합니다. 모든 원소가 다 그렇습니다. 알려진 73개의 원소 각각에 대해, 그 원소가 다른 모든 원소와 결합할 때의 중량부를 나타내는 하나의 수가 존재합니다. 화학자는 풍부한 사실들로부터 이를 인정해야 합니다. 바로 이것입니다. 우리는 고대인들보다 훨씬 더 많은 사실들을 가지고 있습니다. 그들은 동일한 사상을 가졌으나 사실들이 더 적었던 것입니다!",
+      "de": "[ 6 ] Jetzt ist es aber so: Der Sauerstoff verbindet sich mit allen anderen Elementen immer so, dass sich gewisse Gewichtteile von anderen Elementen mit acht Gewichtteilen Sauerstoff verbinden. So ist es mit allen Elementen. Für jedes Element von den dreiundsiebzig bekannten existiert eine Zahl, welche den Gewichtteil angibt, mit welchem sich dieses mit allen anderen verbindet. Das muss der Chemiker anerkennen aus einer reichen Fülle von Tatsachen. Das ist es eben: Wir haben viel mehr Tatsachen als die Alten. Sie haben dieselben Gedanken gehabt, aber weniger Tatsachen!",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 산화납에서는 납 103중량부가 산소 8중량부와 결합합니다. 납을 황과 결합시키면, 납 103중량부가 황 16중량부와 결합합니다.",
+      "de": "[ 7 ] Es verbinden sich beim Bleioxyd 103 Gewichtteile Blei mit 8 Gewichtteilen Sauerstoff. Verbinden wir Blei mit Schwefel, so verbinden sich 103 Gewichtteile Blei mit 16 Gewichtteilen Schwefel.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이처럼 여러분이 온 세계를 물질적으로 구성하고 형성해 볼 때, 여러분이 얻는 것은 혼돈스럽고 자의적인 어떤 것이 아니라 — 피타고라스 학파가 생각했던 것처럼 — 수들의 조화에 따라 질서 지어진 어떤 것입니다.",
+      "de": "[ 8 ] So haben Sie, wenn Sie sich die ganze Welt stofflich konstruieren, bilden, nicht etwas chaotisch Willkürliches, sondern — wie die Pythagoreer es sich dachten — etwas nach der Harmonie der Zahlen Geordnetes.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그리고 우리가 학문 속으로 더 깊이 들어갈수록, [자연의] 조직과 구조가 수들로 표현될 수 있음을 더욱더 많이 보게 됩니다. 오늘날의 학문은 우리가 자연 속에서 수들을 다루고 있다는 피타고라스 학파의 정신적 구성의 정당성에 대한 확증을 제공합니다.",
+      "de": "[ 9 ] Und je weiter wir in der Wissenschaft dringen, desto mehr sehen wir, dass die Organisation und Konstruktion [der Natur] durch Zahlen ausdrückbar ist. Die heutige Wissenschaft liefert eine Bestätigung für die Richtigkeit der geistigen Konstruktion der Pythagoreer, dass wir es mit Zahlen in der Natur zu tun haben.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 헬름홀츠 역시 자신의 강연에서 같은 말을 하고자 했던 것으로 보입니다. 그러므로 우리는 결국 정신을 다루고 있는 것입니다. 정신이 수들로 표현되든 다른 방식으로 직관되든, 그것은 우선 제쳐 둡시다. 우리가 실체 속에 잠들어 있는 모든 것을 끌어내면, 우리는 결국 우리가 정신을 다루고 있다는 결론에 도달합니다.",
+      "de": "[ 10 ] Helmholtz hat; wie es scheint, in seinem Vortrage dasselbe sagen wollen. Wir haben es zuletzt also mit dem Geist zu tun. Ob der Geist durch Zahlen ausgedrückt oder in anderer Weise angeschaut wird, das wollen wir zunächst außer Acht lassen. Wenn wir alles das, was in der Substanz schlummert, herausholen, dann kommen wir zuletzt darauf, dass wir es mit Geist zu tun haben.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 이에 대해서도 자연과학이 우리에게 증거를 제공합니다. 자연과학은 날이 갈수록 더욱더 유물론을 반박합니다. 자연과학이 유물론을 필요로 한다는 견해가 어쩌면 몇몇 머릿속에는 여전히 존재할지 모르지만, 진실로 자연과학만큼 유물론을 반박하는 것은 없습니다. 저는 오늘날의 자연과학에서 한 가지 예를 들어, 이 자연과학이 어떻게 날마다 한 조각씩 유물론을 극복하고 있는지 보여 드리고자 합니다.",
+      "de": "[ 11 ] Auch dafür liefert uns die Naturwissenschaft den Beweis. Die Naturwissenschaft widerlegt Tag für Tag mehr den Materialismus. Die Meinung, dass die Naturwissenschaft den Materialismus braucht, existiert vielleicht noch in einigen Köpfen, aber in Wahrheit widerlegt nichts mehr als die Naturwissenschaft den Materialismus. Ich möchte Ihnen ein Beispiel aus der Naturwissenschaft der Gegenwart anführen, um Ihnen zu zeigen, wie diese Naturwissenschaft den Materialismus Tag für Tag Stück für Stück überwindet.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 여러분은 인간의 눈이 비스듬한 구형의 껍질이나 막으로 이루어져 있고, 그 안이 유리 같고 물 같은 액체인 유리체로 채워져 있으며, 사물을 보는 것은 이 덩어리 속에 박혀 있는 작은 수정체가 상을 배경(망막)에 맺어 줌으로써 가능해진다는 것을 아실 것입니다. 눈의 검은 부분을 통해 빛이 들어옵니다. 이 빛은 수정체에서 굴절되어 작은 상을 만들어 내고, 이 작은 상이 우리가 보는 원인이 됩니다. 이와 유사한 구조의 눈은 여러 동물들, 척추동물들, 그리고 상당수의 무척추동물들도 가지고 있습니다.",
+      "de": "[ 12 ] Sie wissen, dass das menschliche Auge aus einer verschoben kugelförmigen Hülle oder Schale besteht, die ausgefüllt ist mit einer glasartigen, wässerigen Flüssigkeit, dem Glaskörper, und dass das Sehen eines Gegenstandes dadurch ermöglicht ist, dass eingebettet in dieser Masse eine kleine Kristall—Linse enthalten ist, die das Bild abbildet auf dem Hintergrund. Durch das Schwarze im Auge dringt das Licht ein. Dieses wird in der Linse gebrochen, erzeugt ein kleines Bildchen, und dieses Bildchen wird die Ursache unseres Sehens. Ähnlich gebaute Augen haben auch die verschiedenen Tiere, Wirbeltiere und auch eine Anzahl wirbelloser Tiere.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 인간의 눈과 겉보기에 유사한 구조의 눈은 오징어도 가지고 있습니다. 오징어는 유리체를 가진 눈을 가지고 있으며, 유리체 속에 박혀 있는 수정체가 시각을 매개합니다. 그런데 여기서 흥미로운 점은, 둘 다 수정체임에도 불구하고 인간에게서 수정체가 자라나는 방식은 오징어에게서와 전혀 다르다는 것입니다. 오징어에게서는 눈의 수성 액체 안에서 [분비와 농축을 통해] 수정체가 자라남으로써 수정체가 생겨납니다. 이제 여러분은 수성 액체와 수정체를 가진 눈이 암실(카메라 옵스쿠라)과 같다고 생각할 수 있습니다. 그러나 인간에게서 수정체는 분비와 농축을 통해 생겨나는 것이 아니라, 표면이 자기 자신으로부터 수정체를 끌어내어 그것이 눈 안으로 함입됨으로써 생겨납니다. 이 수정체는 한쪽에서는 눈 안에서 생겨났고, 다른 쪽에서는 다른 방식으로 바깥에서 생겨나 유리체 안으로 함입된 것입니다!",
+      "de": "[ 13 ] Ein scheinbar ähnlich gebautes Auge wie das des Menschen hat auch der Tintenfisch. Er hat ein Auge mit einem Glaskörper, eingebettet in den Glaskörper ist eine Linse, die das Sehen vermittelt. Dabei ist nämlich das Interessante, dass beim Menschen wächst die Kristalllinse auf eine ganz andere Art wie beim Tintenfisch, obgleich es sich bei beiden um Kristalllinsen handelt. Beim Tintenfisch entsteht die Kristalllinse dadurch, dass innerhalb der wässerigen Flüssigkeit des Auges die Kristalllinse gewachsen ist [durch Ausscheidung und Verdickung]. Nun können Sie sich sagen: Das Auge mit der Wasserflüssigkeit und der Linse gleicht einer Camera obscura. Beim Menschen entsteht aber die Linse nicht durch Ausscheidung und Verdickung, sondern dadurch, dass die Oberfläche die Linse aus sich herauszieht und dass diese dann ins Auge hineingestülpt wird. Diese Kristalllinse ist einmal entstanden aus dem Auge heraus und das andere Mal auf andere Weise von außen und wurde dann eingestülpt in den Glaskörper hinein!",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 하나의 물질적 형상이 이토록 서로 다른 방식으로 생겨날 수 있는 것을 볼 때, 우리가 여전히 자연을 형성하는 것이 물질적인 것이라고 말할 수 있겠습니까? 자연은 물질적인 힘들이 아니라 순수하게 정신적인 힘들에 따라 스스로를 구축한다고 말해야 하지 않겠습니까? 거기서 자연 물질은 전혀 상관없습니다. 한 번은 내면으로부터, 다른 한 번은 외면으로부터 형성됩니다. 그러므로 물질 그 자체는 유기체들의 구축에 있어서 근본적으로 전혀 상관없습니다. 정신이 사물들을 구성하는 것입니다.",
+      "de": "[ 14 ] Können wir da noch sagen, wenn wir sehen, wie ein stoffliches Gebilde auf so verschiedene Weise entstehen kann, dass es das Stoffliche ist, das die Natur bildet? Muss man da nicht sagen, dass die Natur sich nicht nach stofflichen, sondern nach rein geistigen Mächten aufbaut? Der Naturstoff ist dabei ganz egal. Das eine Mal wird er aus dem Inneren, das andere Mal aus dem Äußeren gestaltet. Der Stoff als solcher ist daher für den Aufbau der Organismen im Grunde genommen ganz gleich. Der Geist konstruiert die Dinge.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 우리가 자연과학에서 더 멀리 나아갈수록, [오직] 물질만을 고려한다면 무엇이 생겨날지 결코 말할 수 없다는 것을 더욱더 많이 발견하게 됩니다. 형태들을 창조하기 위해 물질을 사용하는 것은 바로 정신입니다. 그러므로 피타고라스 학파는 세계를 이 두 구성 요소로 분리합니다. 한쪽에서는 세계를 지각 가능하게 만드는 것으로 파악하고, 다른 한쪽에서는 세계 안에서 지각 불가능한 것, 더 정확히 말하자면 오직 정신에게만 지각 가능하고 인식 가능한 것으로 파악합니다. 그들은 인간과 동물의 눈에서 이 두 가지를 명확히 갈라놓았습니다. 그들은 한 경우와 다른 경우에 동일한 눈이 어떻게 구축되는지를 봅니다.",
+      "de": "[ 15 ] Je weiter wir in der Naturwissenschaft kommen, desto mehr finden wir, dass wir niemals sagen können, was entstehen würde, wenn wir [nur] auf den Stoff Rücksicht nähmen. Der Geist ist es, der den Stoff benützt, um die Formen zu schaffen. Deshalb trennen die Pythagoreer die Welt in diese zwei Bestandteile: Einmal fassen sie die Welt auf als dasjenige, was sie wahrnehmbar mache/und dann wieder als dasjenige, was nicht wahrnehmbar in der Welt ist, oder sagen wir besser, was nur wahrnehmbar, erkennbar ist für den Geist; sie haben da zwei Dinge im menschlichen und tierischen Auge klar auseinandergelegt; sie sehen, wie dasselbe Auge aufgebaut ist in dem einen und in dem anderen Fall.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이 법칙 — 즉 물질적인 것을 이용하는 정신적인 것 전체 — 은 감각으로 지각될 수 없으며, 오직 정신적인 방식으로만 지각될 수 있습니다. 그러나 정신이 지각 가능한 것을 이용할 수 없다면 공간은 채워질 수 없을 것입니다.",
+      "de": "[ 16 ] Dieses Gesetz — überhaupt das ganze Geistige, das sich des Stofflichen bedient — kann nicht mit den Sinnen wahrgenommen werden, das kann nur auf geistige Weise wahrgenommen werden. Aber der Raum könnte sich nicht erfüllen, wenn nicht der Geist sich des Wahrnehmbaren bedienen könnte.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 피타고라스주의자는 이 두 가지를 벗겨 내어 구분합니다. 한편에는 무수한 형태들을 창조하기 위해 물질을 이용하는 영원히 창조하는 것, 즉 정신적인 것이 있고, 다른 한편에는 스스로 활동하는 것이 아니라 오직 감각적으로 지각할 수 없는 어떤 것을 가시적으로 만들기 위해서만 존재하는 물질이 있습니다.",
+      "de": "[ 17 ] Diese zwei Dinge schält der Pythagoreer auseinander: Auf der einen Seite hat er das ewig Schaffende, das Geistige, das sich der Materie bedient, um unzählige Formen zu schaffen; dann auf der anderen Seite die Materie, die nicht für sich tätig ist, sondern nur, um etwas, was nicht sinnlich wahrnehmbar ist, sichtbar zu machen.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] 지각 가능한 것과 지각 불가능한 것으로부터 피타고라스주의자는 온 세계를 조합합니다. 그에게 하나(1)는 숫자 1입니다. 그것은 그에게 경계를 이룹니다. 우리에게 어떤 것이 존재하는 것은 그것이 1이 됨으로써, 즉 개별적이 됨으로써입니다. 그러나 이것은 단지 겉보기에만 그러할 뿐, 그것은 세계의 나머지 모든 사물들과 연결되어 있습니다. 그리고 그 ‘어떻게’를 수 상징과 수의 연관이 매개합니다. 그리하여 피타고라스 학파는 이러한 연관을 지니고 있었기 때문에, 물질적인 사물들과 형상들이 문제 될 때 수가 얼마나 지배적인지를 그들이 보았음을 우리는 이해할 수 있습니다. 그러나 여러분은 또한 피타고라스주의자가 수들 안의 경이로운 연관을 찾아 모으고, 자신이 내적으로 발견한 것이 외적으로도 진실임을 확인하고자 얼마나 애쓰는지도 보았습니다.",
+      "de": "[ 18 ] Aus dem Wahrnehmbaren und dem Unwahrnehmbaren setzt der Pythagoreer die ganze Welt zusammen. Das Eine ist für ihn die Zahl Eins. Sie bildet für ihn die Grenze. Es besteht für uns etwas dadurch, dass es zur Eins wird dadurch, dass es individuell wird. Dies ist aber nur scheinbar, es steht in Verbindung mit allen übrigen Dingen der Welt. Und das «Wie vermitteln die Zahlensymbolik und der Zahlenzusammenhang. Und so können wir es begreifen, weil die Pythagoreer diesen Zusammenhang hatten, dass sie es gesehen haben, wie sehr die Zahl regiert, wenn es sich um stoffliche Sachen und Gebilde handelt. Sie haben aber auch gesehen, wie der Pythagoreer bestrebt ist, den wunderbaren Zusammenhang innerhalb der Zahlen zusammenzusuchen, und das, was er innerlich gefunden hat, äußerlich bewahrheitet zu finden.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 이것에 주의를 기울이지 않는 자, 그것이 내면과 외면의 조화였음을 분명히 알지 못하는 자, 그것이 피타고라스주의자에게 황홀경이었음을 고려하지 않는 자는 피타고라스 학파의 수론에서 아주 쉽게 말장난만을 발견할 수 있습니다. 그러나 그것은 오직 그 정신들이 내적 황홀경을 감지할 수 없을 때, 우리가 10에 도달했을 때 피타고라스 학파에게 셈하는 것 전체가 어떻게 달라지는지를 이해하고 파악할 수 없을 때만 그렇게 보일 뿐입니다.",
+      "de": "[ 19 ] Wer dieses nicht beachtet, wer sich nicht darüber klar ist, dass es die Harmonie des Inneren und Äußeren war, wer das nicht berücksichtigt, dass es das Entzücken war für den Pythagoreer, der kann sehr leicht in den pythagoreischen Zahlenlehren Spielereien finden. Aber das lebt nur dann in den Geistern, wenn sie nicht das innere Entzücken gewahr werden können, wenn sie nicht verstehen, wenn sie nicht fassen können, wie für die Pythagoreer das ganze Zählen ein anderes wird, wenn wir bei der Zehn angekommen sind.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이것을 피타고라스 학파가 파악했던 대로 순수하게 파악하지 않으면, 피타고라스 학파가 무엇을 의미했는지 알아낼 수 없습니다. 우리가 10까지 셀 동안 우리는 하나의 수에 다른 수를 덧붙이는 단위들을 다룹니다. 그러나 10에 도달하면 우리는 계속 셉니다. 이때 우리는 단위들만 세는 것이 아니라 10의 묶음들을 셉니다. 10 = 1 × 10, 20 = 2 × 10, 30 = 3 × 10. 우리가 10을 가지고 있을 때 다른 10을 거기에 더합니다. 즉, 이전에 물질적으로 셌던 것을 우리는 정신적인 방식으로 세는 것입니다. 10부터는 수 자체를 세므로, 실제로 피타고라스적 의미에서 우리가 10까지 셀 때는 물질적으로 세는 것입니다. 그러나 10의 묶음들을 계속 셀 때 우리는 물질적인 것을 배제할 수 있습니다. 우리는 1 × 10, 2 × 10 등이라고 말함으로써 그렇게 합니다. 그리고 그다음 100의 자리로 나아갑니다. 우리가 더 높이 셀수록 우리는 물질적 토대와 이전에 세는 데 사용했던 것을 더욱더 잊어버립니다. 피타고라스주의자는 바로 셈하는 것 안에서 우리 자신을 점점 더 정신적인 것으로 끌어올리는 수단을 가지고 있다고 생각합니다.",
+      "de": "[ 20 ] Wenn man dies nicht rein so auffasst, wie die Pythagoreer es aufgefasst haben, so kommt man nicht dahinter, was die Pythagoreer meinten. Solange wir bis zehn zählen, haben wir es mit Einheiten zu tun, wo wir eine Zahl zur anderen fügen. Wenn wir aber bei zehn angelangt sind, zählen wir weiter. Wir zählen aber nicht nur Einheiten, sondern die Zehner: 10 = 1 x 10, 20 = 2 x 10,30 = 3 x 10. Während wir 10 haben, zählen wir 10 andere dazu. Wir zählen also das, was wir früher materiell gezählt haben, auf geistige Art. Wir zählen von 10 ab die Zahlen selber, sodass wir tatsächlich im pythagoreischen Sinne, wenn wir bis 10 zählen, materiell zählen. Wenn wir aber die Zehner weiterzählen, so können wir von dem Materiellen absehen. Das tun wir, indem wir sagen: 1 x 10, 2 x 10 und so weiter. Und dann kommen wir zu den Hunderten. Je weiter wir hinaufzählen, umso mehr vergessen wir die materielle Grundlage und das, was uns früher zum Zählen gedient hat. Gerade im Zählen, meint der Pythagoreer, haben wir ein Mittel, uns immer mehr und mehr hinaufzuheben in das Geistige.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] 그가 이른바 ‘그노몬(Gnomon)’으로 무엇을 이해하는지를 고려해야 합니다. 그는 그것으로 우리가 이 수의 세계를 올바른 방식으로 연구할 때 우리의 수의 세계를 지배하는 내적 법칙성 외에 다른 아무것도 이해하지 않습니다.",
+      "de": "[ 21 ] Man muss berücksichtigen, was er unter den sogenannten «Gnomonen» versteht. Er versteht darunter nichts anderes als die innere Gesetzmäßigkeit, die in unserer Zahlenwelt herrscht, wenn wir diese Zahlenwelt in der richtigen Weise studieren.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] 다음을 보십시오. 연속하는 수들을 취해 각 수를 자기 자신과 곱하면 이른바 제곱수를 얻습니다. 2 × 2 = 4, 3 × 3 = 9, 4 × 4 = 16, 5 × 5 = 25.",
+      "de": "[ 22 ] Nehmen Sie das Folgende: Wenn Sie die aufeinanderfolgenden Zahlen nehmen und sie vervielfältigen, jede Zahl mit sich selbst, so bekommen Sie die sogenannten Quadratzahlen: 2 x 2 = 4, 3 x 3 = 9, 4 x 4 = 16, 5 x 5 = 25.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] 이처럼 개별 수들을 자기 자신과 곱하면 제곱수를 얻습니다. 그런데 수들과 제곱수들 사이에는 기이한 연관이 존재합니다. 이 연관을 피타고라스 학파가 처음으로 탐구했습니다.",
+      "de": "[ 23 ] Wenn wir also die einzelnen Zahlen mit sich selbst multiplizieren, so bekommen wir die Quadratzahlen. Nun besteht aber ein merkwürdiger Zusammenhang zwischen den Zahlen und den Quadratzahlen. Diesen Zusammenhang haben die Pythagoreer zuerst erforscht.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] 이제 2 × 2 안에 아직 들어 있지 않은 것, 4에 대해 새로운 수인 5를 취해 거기에 더하면 두 번째 제곱수를 얻습니다. 이 법칙은 기이하게도 전체 제곱수들을 통해 계속해서 적용됩니다. 4는 첫 번째 제곱수, 9는 두 번째, 16은 세 번째입니다.",
+      "de": "[ 24 ] Nehmen Sie jetzt das, was in 2x2 noch nicht darinnen ist, nehmen Sie das, was für die 4 neu ist; die 5, und zählen Sie dazu, so bekommen Sie die zweite Quadratzahl. Dieses Gesetz macht sich merkwürdigerweise durch die ganzen Quadratzahlen fortlaufend geltend. 4 ist die erste Quadratzahl, 9 ist die zweite, 16 ist die dritte.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 2 + 2 = 4이고, 그다음 새로운 수는 5이므로, 4 더하기 5는 9입니다.",
+      "de": "[ 25 ] 2 + 2 = 4; die nächste neue Zahl ist 5, also plus 5 = 9.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 26 ] 3 + 3 = 6을 취하면, 그다음 새로운 수는 7이므로, 3 × 3 = 9 더하기 7은 16입니다.",
+      "de": "[ 26 ] Nehmen wir 3 + 3 = 6, die nächste neue Zahl ist 7, also 3 x 3 = 9, plus 7 = 16.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 27 ] 이제 이것을 계속 이어 나갈 수 있습니다. 그리고 이것을 피타고라스 학파는 ‘그노몬’이라고 불렀습니다.",
+      "de": "[ 27 ] Das kann man nun so fortsetzen. Und das nannten die Pythagoreer die «Gnomone».",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 28 ] 4를 취해 보십시오. 4 × 4 = 16. 16 + (4 + 4 + 1 = 9) = 25, 곧 5의 제곱수입니다.",
+      "de": "[ 28 ] Nehmen Sie die 4: 4 x 4 = 16.16 + ( 4 + 4 + 1 =9 ) = 25, die Quadratzahl von 5.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 29 ] 5를 취해 보십시오. 5 × 5 = 25. 25 + (5 + 5 + 1 = 11) = 36, 곧 6의 제곱수입니다.",
+      "de": "[ 29 ] Nehmen Sie die 5: 5 x 5 = 25. 25 + ( 5 + 5 + 1 = 11) = 36, die Quadratzahl von 6.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 30 ] 6을 취해 보십시오. 6 × 6 = 36. 36 + (6 + 6 + 1 = 13) = 49[, 곧 7의 제곱수입니다].",
+      "de": "[ 30 ] Nehmen Sie die 6: 6x 6 = 36. 36 + ( 6 +6 + 1 = 13 ) = 49[, also die Quadratzahl von 7].",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 31 ] 이러한 내적 규칙성을 여러분은 수의 공간 전체를 통해 발견할 수 있습니다. 여러분은 여기서 연관 자체에 대한 내적 통찰을 얻게 됩니다. 피타고라스주의자에게 수적인 것이 그 자체로 내적 법칙성을 지니고 있다고 믿게 만든 것이 바로 이것이었습니다. 그는 그것을 사물들 속에서 그노몬처럼 발견했고, 그리하여 피타고라스주의자는 스스로에게 이렇게 말할 수 있었습니다. 내가 내 정신 안에서 형성하는 바로 그것을 나는 바깥의 우주에서도 발견하며, 내적 연관을 이루는 바로 그것이 우주와 함께 내적 조화 속에 서 있습니다. 우리가 바깥[의 우주]에 3 × 3개의 사물을 가지고 있고 그것들을 그렇게 배열했다면, 그것들은 우리가 정신 안에서 도출해 낸 것과 [일치합니다]. 우리는 정신 안에서 전체 수학을 형성할 수 있고, 전체 수론을 완성할 수 있으며, 외계에 대해 아무것도 알 필요가 없습니다. 그런 다음 눈을 감아도 외계는 우리가 사유해 낸 법칙들에 복종할 것입니다!",
+      "de": "[ 31 ] Diese innere Regelmäßigkeit können Sie durch den ganzen Zahlenraum hindurch finden. Sie bekommen hier einen inneren Einblick in den Zusammenhang selber. Das war dasjenige für den Pythagoreer, was ihn dazu zwang zu glauben, dass das Zahlenmäßige für sich selbst eine innere Gesetzmäßigkeit hat. Die fand er in den Dingen wie Gnomone, sodass der Pythagoreer sich sagen konnte: Dasselbe, was ich innerhalb meines Geistes ausbilde, finde ich draußen im Kosmos, und dasselbe, was den inneren Zusammenhang bildet, das steht mit dem Kosmos zusammen in einer inneren Harmonie. Wenn wir draußen [im Kosmos] 3 x 3 Dinge haben und sie so angeordnet haben, so stimmen sie mit dem [überein], was wir im Geiste herausgebracht haben. Wir können im Geiste die ganze Mathematik ausbilden, die ganze Zahlenlehre könnten wir ausgestalten, wir brauchten nichts zu wissen von der Außenwelt. Machen wir dann die Augen zu, dann wird die Außenwelt den Gesetzen gehorchen, die wir ausgedacht haben!",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 32 ] 이것이 피타고라스로 하여금 수적 법칙성과 — 그 안에 담긴 모든 것을 — 인정하게 이끌었던 바입니다.",
+      "de": "[ 32 ] Dies ist dasjenige, was Pythagoras zur Anerkennung einer zahlenmäßigen Gesetzmäßigkeit— und was noch alles darin liegt — verleitete.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 33 ] 저는 단지 로타어 마이어와 러시아인 멘델레예프의 위대한 화학적 발견들에 주의를 환기하고자 합니다. 그것들은 피타고라스주의자가 자신의 견해들로 의도했던 바에 대한 완전한 확증입니다. 저는 원소들이 모두 특정한 수의 비율로 결합한다고 말씀드렸습니다. 수소는 언제나 산소와 8 혹은 8의 배수 비율로 결합합니다. 이제 우리가 주어진 개별 수들 사이의 간격을 조사하면 완전한 규칙성을 얻게 됩니다. 우리는 16을 가진 산소로부터, 혹은 7을 가진 원소로부터 올라갑니다. 원소들은 자신에게 고유한 수의 비율 외의 다른 비율로는 다른 원소들과 결합할 수 없으며, 이러한 결합들 안에는 하나의 법칙성이 존재합니다.",
+      "de": "[ 33 ] Ich möchte nur aufmerksam machen auf die großen chemischen Entdeckungen von Lothar Meyer und dem Russen Mendelejew, die eine völlige Bestätigung dessen sind, was der Pythagoreer mit seinen Anschauungen wollte. Ich habe gesagt, dass sich die Elemente alle verbinden in bestimmten Zahlenverhältnissen: Der Wasserstoff verbindet sich immer mit dem Sauerstoff so, dass es in einem Verhältnis von 8 oder einem Vielfachen von 8 ist. Wenn wir jetzt untersuchen den Zwischenraum zwischen den einzelnen gegebenen Zahlen, so bekommen wir eine völlige Regelmäßigkeit. Wir steigen auf von dem Sauerstoff mit 16 oder auch von dem Element, welches 7 hat. Nicht können die Elemente sich mit anderen verbinden nach einem anderen als dem ihnen eigenen Zahlenverhältnisse, sondern in diesen Verbindungen besteht eine Gesetzmäßigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 34 ] 로타어 마이어는 한 자연연구자 대회에서 리튬, 칼륨, 나트륨에 관해 흥미로운 강연을 했는데, 이것들은 다음과 같은 중량비로 다른 원소들과 결합합니다.",
+      "de": "[ 34 ] Lothar Meyer hat einen interessanten Vortrag über diese Dinge in einer Naturforscher—Versammlung gehalten über das Lithium, Kalium und Natrium, welche sich in den folgenden Gewichtsverhältnissen mit den anderen Elementen verbinden:",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "quote",
+      "ko": "— 리튬은 7의 중량비로, — 나트륨은 23의 중량비로, — 칼륨은 39의 중량비로.",
+      "de": "— Lithium im Gewichtsverhältnis von 7, — Natrium im Gewichtsverhältnis von 23, — Kalium im Gewichtsverhältnis von 39.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 35 ] 이 수들을 함께 모아 보면 기이한 연관들이 나옵니다. 7에서 23까지의 중량비를 취하면 16의 차이를 얻습니다. 23에서 39까지를 취하면 다시 16의 차이를 얻습니다. 이렇게 연달아 서 있는 세 물질의 삼조(三組, Triaden)가 화학에서는 수없이 구축됩니다. 우리가 다른 세 원소를 취해 보더라도 그것들 사이에 동일한 수의 간격이 나타남을 발견할 것입니다.",
+      "de": "[ 35 ] Wenn man diese Zahlen zusammennimmt, bekommt man merkwürdige Zusammenhänge heraus. Nehmen wir das Gewichtsverhältnis von 7 zu 23, so bekommen wir eine Differenz von 16. Nehmen wir die von 23 zu 39, so bekommen wir wieder eine Differenz von 16. Solche hintereinander stehenden Triaden von drei hintereinander stehenden Stoffen bauen sich in der Chemie zahlreich auf. Wir könnten auch andere drei Elemente nehmen und wir würden finden, dass sich zwischen ihnen die gleichen Zahlenzwischenräume ergeben.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 36 ] 우리가 전체 원소들을 취해 보면, 언제나 수로 표현될 수 있는 간격들을 발견할 것입니다. 아주 예쁘게 연달아 배열되는 특정 물질들이 있습니다. 그런데 그 중간에 하나의 수가 빠져 있습니다. 우리가 리튬과 나트륨을 가지고 있고, 다른 물질들도 가지고 있으며 그것들 사이에 일정한 간격이 있음을 안다고 가정해 봅시다. 그런데 그 중간에 무언가가 빠져 있습니다! 이제 화학자는 이미 한 가지에 익숙해졌습니다. 그는 더 이상 ‘여기에 불규칙성이 있다’고 말하지 않고, ‘그것은 우리가 이 수의 비율을 가진 물질을 아직 알지 못하기 때문이다’라고 말합니다. 최근에 많은 물질들이 발견되었습니다. 처음에는 그것들이 존재해야만 한다고 짐작했을 뿐입니다. 그러나 나중에 그것들을 발견했습니다. 정신이 그것을 찾아낼 것이라는 신뢰가 정신으로 하여금 실제로 그것을 찾아내게 이끌었던 것입니다.",
+      "de": "[ 36 ] Wenn wir die ganzen Elemente nähmen, so fänden wir immer Zwischenräume, die sich in Zahlen ausdrücken lassen. Wir haben gewisse Stoffe, die gruppieren sich ganz schön hintereinander. Aber dazwischen drinnen fehlt eine Zahl. Nehmen wir an, wir hätten Lithium und Natrium, wir hätten auch noch andere Stoffe und wissen, dass zwischen ihnen ein gewisser Zwischenraum ist; dann aber fehlt uns dazwischen etwas! Nun hat sich der Chemiker schon an etwas gewöhnt; er sagt nicht mehr: Hier ist eine Unregelmäßigkeit, sondern er sagt: Es liegt daran, dass wir den Stoff, der dieses Zahlenverhältnis hat, noch nicht kennen. Man hat neuerdings viele Stoffe gefunden. Zuerst hat man nur geahnt, dass sie existieren müssten. Später aber hat man sie gefunden. Das Vertrauen darauf, dass der Geist es finden wird, führte dazu, dass der Geist es wirklich herausfand.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 37 ] [천왕성은 관찰을 통해 발견했습니다. 해왕성은 계산에 근거하여 예언되었습니다.] 사람들은 행성들이 어떤 법칙에 따라 움직이는지 보았습니다. 그런데 이 법칙들이 천왕성에는 맞지 않았고, 사람들은 스스로에게 말했습니다. 공간의 특정 위치에 [천왕성을 계산된 궤도에서 벗어나게 하는] 또 하나의 천체가 있어야만 한다고 말입니다. 사람들은 감각적 현실보다 정신적 법칙을 더 신뢰했고, 이것이 정신을 완전히 확증하며 정신이 옳았음을 증명해 주었습니다.",
+      "de": "[ 37 ] [Den Uranus hat man durch die Beobachtung gefunden. Der Neptun ist aufgrund von Berechnungen vorausgesagt worden.] Man hat gesehen, nach welchen Gesetzen sich die Planeten bewegen. Diese Gesetze haben dann für den Uranus nicht gestimmt, und man hat sich gesagt: Da muss an einer bestimmten Stelle des Raumes noch ein Körper sein [der den Uranus von seiner berechneten Bahn ablenkt]. Man hat mehr Vertrauen zu dem geistigen Gesetz als zu der sinnlichen Wirklichkeit, und dieses hat den Geist vollständig bestätigt, hat dem Geiste recht gegeben.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 38 ] 피타고라스 학파가 확립한 정신과 물질 사이의 이러한 조화는 자연과학을 통해 한 조각씩 확증되고 있습니다. 우리가 자연과학에서 보는 물질적인 것을 자연과학은 점점 더 극복할 것입니다. 자연과학은 가상적 실체가 정신적 관계들로 해소되는 데로 점점 더 나아갈 것입니다.",
+      "de": "[ 38 ] Diese Harmonie zwischen dem Geist und der Materie, wie die Pythagoreer sie festgelegt haben, wird durch die Naturwissenschaft Stück für Stück bestätigt. Das, was wir Materielles an ihr sehen, wird sie immer mehr überwinden. Sie wird immer mehr dazu kommen, dass die scheinbare Substanz sich löst in geistige Verhältnisse.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 39 ] 물질은 단지 얼어붙은 정신이나 나타나는 정신에 불과한 것이 아닙니다. 물질은 한 조각씩 [해소되어], 정신이 다른 어떤 것을 지각하는 것이 아니라 자기 자신을 지각하게 됩니다. 그러므로 오늘날 여러 측면에서 강조되는 바에 대해 자연과학이 우리에게 증거를 제공하고 있는 것입니다.",
+      "de": "[ 39 ] Materie ist nicht bloß gefrorener Geist, ist nicht bloß erscheinender Geist. Sie löst sich Stück für Stück [auf], sodass der Geist nicht etwas anderes wahrnimmt, sondern sich selbst. Was also von den verschiedensten Seiten heute betont wird, dafür liefert die Naturwissenschaft uns den Beweis.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 40 ] 애니 베전트도 자신의 견해들과 자연과학 사이의 유사한 관계들에 주의를 환기한 바 있습니다. 이러한 근본 견해들로부터 출발하여 피타고라스주의자는 세계 속으로 깊이 들어갔으며, 이제 우리에게 특히 가치 있을 수밖에 없는 하나의 견해에 도달했습니다. 왜냐하면 괴테 역시 가장 최근의 시대에 자신의 자연과학적 원칙들로부터 출발하여 유사한 견해에 도달했기 때문입니다!",
+      "de": "[ 40 ] Annie Besant hat auf ähnliche Beziehungen zwischen ihren Anschauungen und der Naturwissenschaft aufmerksam gemacht. Von diesen Grundanschauungen ausgehend, vertiefte sich der Pythagoreer in die Welt und kam nun zu einer Anschauung, die uns besonders deshalb wertvoll sein muss, weil Goethe wiederum in der neuesten Zeit zu einer ähnlichen Anschauung, von seinen naturwissenschaftlichen Grundsätzen ausgehend, gekommen ist!",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 41 ] 피타고라스 학파는 세계의 구성을 다음과 같이 표상했습니다. 그들이 수 안에서 붙잡고자 했던 이 정신이 무제한적인 것에 의해 제한되며, 제한됨으로써 지각 가능해진다는 것입니다.",
+      "de": "[ 41 ] Die Pythagoreer stellten sich die Konstitution der Welt so vor, dass dieser Geist, den sie in der Zahl festzuhalten suchten, durch das Unbegrenzte begrenzt wird und dadurch, dass er begrenzt wird, wahrnehmbar wird.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 42 ] 이제 피타고라스 학파는 이 전체 생성이 제한된 것과 무제한적인 것의 끊임없는 상호 관통이라고 표상했습니다. 무제한적인 것이 경계로 나타나는 것을 [그들은] 일종의 물질처럼 [표상했습니다]. 물질은 오직 정신이 가시적이 되도록 만드는 것 외에는 아무것도 하지 않는 무심한 것입니다. 물질로부터 존재들을 형성해 내기 위해, 정신은 물질을 들이마시고 다시 우주 공간으로 내쉽니다. 그러므로 정신은 끊임없는 들숨과 날숨[속에서], 하나의 호흡 과정으로 [작용합니다].",
+      "de": "[ 42 ] Nun stellten sich die Pythagoreer vor, dass dieses ganze Werden das fortwährende Durchdringen von Begrenztem und Unbegrenztem ist. Das Auftreten des Unbegrenzten als Grenze [stellten sie] sich vor wie eine Art Materie. Materie ist das Gleichgültige, das nichts anderes bewirkt, als dass der Geist sichtbar wird. Um die Wesenheiten aus der Materie herauszubilden, atmet der Geist Materie ein und atmet sie wieder in den Weltenraum aus. Daher [wirkt] der Geist [in] einem fortwährenden Ein- und Ausatmen, zu einem Atmungsprozess.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이 이미지는 괴테도 사용하는데, 그는 이 과정을 대기 공간을 들이마시고 내쉬는 것으로 표상합니다. 괴테는 지구가 대기 공간과 더불어 바깥으로부터 스스로에게 영향을 미치며, 문자 그대로 자기 안으로 수축하여 우주 공간에서 필요한 것을 들이마시고, 그런 다음 자기 안에서 가공한 것을 다시 내쉰다고 생각합니다. 들이마실 때와 내쉴 때 기압이 달라지며, 강해졌다가 약해집니다. 사람들은 그렇게 규칙적인 표상들을 믿고 싶어 하지 않았기 때문에 이 길을 버렸습니다. [괴테]는 기압계의 변동이 자의적인 것이 아니라 본질적으로 근본 변동, 즉 전적으로 규칙적인 어떤 것을 가리킨다는 점을 보여 주고자 했습니다. 겉보기에 불규칙한 과정들 속에서도 지구가 공기를 들이마시고 다시 내쉬는 데서 비롯되는 규칙성, 그리하여 지구에서 들숨과 날숨을 다루고 있음을 가리키는 규칙적인 변동을 낳는 규칙성을 볼 수 있다는 것입니다.",
+      "de": "[ 43 ] Dieses Bild gebraucht auch Goethe, der sich diesen Vorgang als den Luftraum ein- und ausatmend vorstellt. Goethe denkt sich, dass die Erde mit dem Luftraum sich selbst von außen her beeinflusst, sich förmlich in sich selbst zusammenzieht, einatmet, was sie an Weltenraum braucht, und dann wieder ausatmet, was sie in sich selbst verarbeitet hat. Es ist ein verschiedener Luftdruck, wenn man einatmet und ausatmet, ein Stärker-Werden und auch ein SchwächerWerden. Man hat diesen Weg verlassen, weil man nicht glauben wollte an so regelmäßige Vorstellungen. [Goethe] hat zeigen wollen, dass die Schwankungen des Barometers nicht willkürlich sind, sondern im Wesentlichen auf Grundschwankungen zurückweisen, auf etwas, was ganz regelmäßig ist. In den scheinbar unregelmäßigen Vorgängen kann man Regelmäßigkeit sehen, die davon herrührt, dass die Erde Luft einatmet und dann sie wieder ausatmet, eine Regelmäßigkeit, die dann regelmäßige Schwankungen hervorbringt, die darauf hindeuten, dass man es mit einem Ein- und Ausatmen auf der Erde zu tun hat.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 44 ] 괴테에게서 이것은 흥미로운 방식으로 우리 눈앞에 나타납니다. 저는 이것을 하찮은 것으로 보지 않으며, 그러한 표상들을 통해 우리의 표상들이 정신화되는 것이 엄청나게 중요하다고 생각합니다. 우리는 예를 들어 기압계 변동과 같은 외계의 과정들을 계속 추적할 수 있습니다. 우리가 적어도 방향만이라도 그것을 파악하지 않았다면, 우리는 그것을 전혀 알아차리지 못할 것입니다. 우리가 불규칙한 것을 조사하고 거기서 규칙적인 것을 빼낼 때에도 그러한 규칙적인 변동들이 발견됩니다. 그러면 남는 것이 불규칙한 것입니다.",
+      "de": "[ 44 ] Bei Goethe tritt uns dies in einer interessanten Weise vor Augen. Ich betrachte dies nicht als gleichgültig, sondern mir scheint es, dass es ungeheuer wichtig ist, dass unsere Vorstellungen durch solche Vorstellungen vergeistigt werden. Wir können die Vorgänge in der AuRenwelt immerzu verfolgen, wie zum Beispiel die Barometerschwankungen. Wenn wir nicht, wenigstens der Richtung nach, sie erfasst haben, so werden wir sie gar nicht gewahr werden. So regelmäßige Schwankungen finden sich auch dann, wenn wir das Unregelmäßige untersuchen und das Regelmäßige dann abziehen. Das Übrigbleibende ist dann unregelmäßig.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 45 ] 저는 이를 통해 피타고라스 학파가 가르친 것이 시대에 뒤떨어진 것이 아니라 바로 오늘날의 자연 연구에서 적용되고 있음을 지적하고자 했습니다. [피타고라스 학파는 천문학에서 제한된 것과 무제한적인 것에 관한 공간적 직관을 우주에도 적용하는 방식으로 나아갔습니다.]",
+      "de": "[ 45 ] Ich wollte damit darauf hingewiesen haben, dass das, was die Pythagoreer gelehrt haben, nicht etwas Veraltetes ist, sondern dass es gerade in der heutigen Naturforschung Anwendung findet. [Die Pythagoreer gingen in der Astronomie so vor, dass sie die räumliche Anschauung vom Begrenzten und Unbegrenzten auch auf den Kosmos anwendeten.]",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 46 ] 모든 시대는 다양한 지각된 사물들을 오직 그 시대의 해당 지각 학문 — 예를 들어 천문학 등 — 의 수준에 따라서만 파악할 수 있습니다. 탐구는 경험의 영역에서 이루어집니다. 피타고라스 학파 역시 [자기 시대의 표상들을] 고려해야 했습니다. 그들은 통일성, 즉 세계의 근원을 나타내는 중앙의 불을 표상했습니다. 그것은 끊임없이 물질을 들이마시고 내쉼으로써 세계를 성립시키는 것입니다. 규칙적으로 움직이는 별들은 그들에게 수의 비율들로 표현되는 규칙적인 다양성을 나타냈습니다. 그리고 달 아래에 놓인 영역에서 일어나는 일은 불규칙해지는 것, 즉 제한된 것과 무제한적인 것의 끊임없는 투쟁이었습니다. 그러나 그 위에 놓인 영역에서는 그 투쟁이 거대한 조화로 균형을 이루고 있습니다. 거기서는 천체들이 규칙적인 궤도를 따라 운행합니다. 이로써 점, 즉 날카롭게 제한된 1의 자리에 규칙적인 궤도들이 들어서는 일이 일어났습니다. 거기서 우리는 더 이상 숫자 1이 아니라 통일성을 다루게 됩니다. 우리 눈앞에서 끊임없이 펼쳐지는 이 투쟁은 지구와 달 사이에서 펼쳐지며, 영원한 투쟁으로 펼쳐집니다. 지구 위에서는 조화와 부조화가 끊임없이 교차합니다. 인간은 하나의 통일체이기 때문에 이 투쟁 속에 서 있습니다. 인간은 세계조화로부터 떨어져 나왔기 때문에, 피타고라스주의자가 덕이라 부르는 것을 통해 다시 세계와 조화를 이루고자 함으로써 연결을 되찾으려 합니다. 여러분은 피타고라스주의자가 가장 낮은 현상들에서부터 인간 삶의 현상들에 이르기까지 수적인 표상들을 가지고 그 안으로 침투해 들어가고 있음을 보실 수 있습니다.",
+      "de": "[ 46 ] Jede Zeit kann die verschiedenen wahrgenommenen Dinge nur so auffassen, wie der Stand der betreffenden Wahrnehmungswissenschaft — der Astronomie zum Beispiel und so weiter — zu dieser Zeit ist. Die Erforschungen werden im Felde der Erfahrung gemacht. Auch die Pythagoreer hatten mit [den Vorstellungen ihrer Zeit] zu rechnen. Sie stellten sich vor das Zentralfeuer, das die Einheit darstellt, den Urgrund der Welt; das, was fortwährend Materie ein- und ausatmet und daher die Welt zustande bringt. Die Sterne mit ihrer regelmäßigen Bewegung stellten ihnen eine regelmäßige Mannigfaltigkeit dar, die sich in den Zahlenverhältnissen zum Ausdruck brachte. Und das, was in der unter dem Monde gelegenen Sphäre vorging, war ein Unregelmäßigwerden, ein fortwährender Kampf des Begrenzten mit dem Unbegrenzten. In dem aber, was darüber liegt, ist der Kampf zu einer großen Harmonie ausgeglichen. Da ziehen die Weltkörper in regelmäßigen Bahnen. Dadurch ist das eingetreten, dass an Stelle des Punktes, des scharf begrenzten Eins die regelmäßigen Bahnen treten. Wir haben es da nicht mehr mit der Eins, sondern mit der Einheit zu tun. Dieser Kampf, der fortwährend sich vor unseren Augen abspielt, der spielt sich zwischen der Erde und dem Monde ab, spielt sich ab als ein ewiger Kampf. Auf der Erde ist Harmonie und Disharmonie fortwährend wechselnd. Der Mensch steht in diesem Kampfe, da er eine Einheit ist. Er sucht den Anschluss wiederzufinden, da er herausgerissen ist aus der Weltenharmonie, indem er durch das, was der Pythagoreer Tugend nennt, wieder in Harmonie zur Welt zu kommen sucht. Sie sehen, dass der Pythagoreer von den untersten Erscheinungen bis zu denen des Menschenlebens mit zahlenmäßigen Vorstellungen in dieselben hineindringt.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 47 ] 이제 피타고라스적 표상 세계에서 우리에게는 가장 중요한 것들이 남아 있습니다. 곧 정신이 자기 자신의 내면으로 가장 깊이 침잠하고자 시도함으로써 윤리적 영역이 고양되어 도달하는 정신생활의 요소들입니다. 이에 대해서도 피타고라스 학파는 우주론적 표상들로부터 가져온 특정한 견해들을 가지고 있었습니다.",
+      "de": "[ 47 ] Nun bleiben uns noch aus der pythagoreischen Vorstellungswelt die allerwichtigsten Dinge übrig, nämlich diejenigen Elemente des Geisteslebens, zu denen sich die ethische Sphäre erhebt dadurch, dass der Geist die tiefste Versenkung ins eigene Innere versucht. Auch darüber hatten die Pythagoreer bestimmte Anschauungen, die hergenommen waren aus kosmologischen Vorstellungen.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 48 ] 피타고라스주의자는 인간을 온 우주로부터 분리시키는 것에 대해 세계 속으로 지극히 깊이 이끄는 조화를 수립하고자 애쓰면서, 윤회(재육화), 즉 모든 존재들의 다양한 육화들의 연관이라는 표상에 도달했습니다.",
+      "de": "[ 48 ] Indem der Pythagoreer eine außerordentlich tief in die Welt führende Harmonie herzustellen suchte zu dem, was den Menschen abtrennt vom ganzen Weltall, kam er zu der Vorstellung der Reinkarnation, von dem Zusammenhang von den verschiedenen Verkörperungen aller Wesen.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이것은 다음 시간에 특히 우리를 다루게 될 주제입니다. 저는 거기서 방금 묘사된 것과 같은 표상 세계를 통해 형성된 피타고라스적 물리학과 윤리학을 거쳐 오랜 훈련 뒤에야 비로소 전달되었던 근본 물음을 논의하고자 합니다. 윤회나 재육화에 관한 전달이 곧바로 이루어졌다고 표상해서는 안 됩니다! 제자는 먼저 수의 세계의 규칙성 속에 표현되어 그를 사안 속으로 깊이 인도하는 것들을 통해 훈련받았습니다. 그런 다음 그에게는 세계조화를 얻기 위해, 이른바 원죄를 세계에서 없애기 위해 무엇을 해야 하는지도 제시되었습니다. ‘개별 영혼이 우주로부터 떨어져 나온 것을 어떻게 정당화할 것인가?’ 하는 문제가 위대한 피타고라스적 물음이 되었습니다.",
+      "de": "[ 49 ] Das ist eine Sache, die uns im Besonderen das nächste Mal beschäftigen wird. Ich wollte da die Grundfrage besprechen, die durch die pythagoreische Physik und Ethik, die ausgebildet wurde durch eine solche Vorstellungswelt, wie sie eben geschildert wurde, nach langer Schulung erst mitgeteilt wurde. Man darf sich nicht vorstellen, dass die Mitteilung von der Reinkarnation oder Wiederverkörperung gleich erfolgte! Der Schüler wurde erst geschult durch Dinge, wie sie sich in der Regelmäßigkeit der Zahlenwelt ausdrückten und die ihn dann tief in die Sache hineinführten. Dann wurde ihm auch gezeigt, was er zu tun hat, um die Weltharmonie zu erlangen, um die sogenannte Ursünde aus der Welt zu schaffen. Das Problem: Wie ist das Lostrennen der einzelnen Seele vom All zu rechtfertigen? — wurde die große pythagoreische Frage.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 50 ] 그리고 이 물음은 피타고라스주의자로 하여금 피타고라스주의 안에서 그것을 해결하도록 이끌었으며, 이것이 바로 우리가 다음 시간에 이야기하고자 하는 피타고라스적 훈련의 근본 특징입니다.",
+      "de": "[ 50 ] Und diese Frage führte den Pythagoreer dazu, sie innerhalb des Pythagoreismus zu lösen, und das ist der Grundzug der pythagoreischen Schulung, von der wir das nächste Mal sprechen wollen.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "heading",
+      "ko": "질의응답:",
+      "de": "Fragenbeantwortung:",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "질문: [?]",
+      "de": "Frage: [?]",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 51 ] 슈타이너 박사의 답변: 인간이 호흡하는 방식은 인간이 말할 수 있다는 사실과 밀접하게 연관되어 있습니다. 인간에게 수직으로 서 있는 폐와 수직으로 서 있는 후두가 없다면 인간은 말할 수 없을 것입니다. 개는 결코 말을 할 수 없습니다. 일반적으로 개가 앵무새나 찌르레기보다 지능이 높지만, 그럼에도 앵무새와 찌르레기가 개보다 더 쉽게 말을 하도록 훈련될 수 있습니다. 그것은 인간의 폐와 후두의 전체 구성, 특히 폐와 후두가 직립해 있다는 사실과 연관되어 있습니다. 분절된 음을 산출하는 것은 오직 직립한 후두와 직립한 폐로만 일어날 수 있습니다. 유인원은 다소 직립 보행을 하도록 훈련될 수 있더라도 분절된 음에 이를 수는 없습니다. 유기체가 그렇게 구성되어 있지 않습니다. 직립한 후두는 독특한 방식으로 공기를 내쉬고 들이마십니다. 이 날숨과 들숨이 분절된 언어를 일으킵니다. 그리고 우리가 분절된 언어가 정신과 연관되어 있음을 알 때, 우리는 정신이 유기체 안에 자리를 잡는 가능성이 자연과학적으로 주어져 있음을 보게 됩니다. 이 가능성은 오직 직립 보행하는 존재들에게만 주어져 있습니다. 육체가 직립하여 [걸을 줄 알게 된] 뒤에야 비로소 정신이 자리를 잡을 수 있었습니다. 앞다리를 여전히 앞으로 나아가는 데 사용하는 존재들은 정신을 품을 수 없습니다. 제3기, 즉 홍적세에 우리 지역에는 지극히 지능적인 존재인 긴팔원숭이들이 살았습니다. 날씨가 추워지자 그들은 이주했다가 다시 돌아왔는데, 식물계가 그리 풍족하지 않은 더 추운 기후에서 살아야만 했습니다. 그들은 앞다리를 도구로 사용해야만 했고, 점차 직립 보행을 배웠으며, 그리하여 정신이 뇌를 소유할 수 있게 되었습니다.",
+      "de": "[ 51 ] Antwort Dr. Steiners: Die Art und Weise, wie der Mensch atmet, hängt innig zusammen damit, dass der Mensch sprechen kann. Wenn der Mensch nicht eine vertikal stehende Lunge und einen vertikal stehenden Kehlkopf hätte, könnte er nicht sprechen. Niemals könnte ein Hund Worte sprechen. Im Allgemeinen sind die Hunde ja intelligenter als die Papageien und Stare, dennoch können die Papageien und Stare leichter zum Sprechen gebracht werden als Hunde. Das hängt zusammen mit der ganzen Konstitution der menschlichen Lunge und des menschlichen Kehlkopfes, und zwar besonders damit, dass Lunge und Kehlkopf aufrecht stehen. Das Hervorbringen von artikulierten Lauten kann nur mit aufrecht stehendem Kehlkopf und aufrecht stehender Lunge stattfinden. Affen können es nicht zu artikulierten Lauten bringen, auch wenn sie dazu gebracht werden können, etwas aufrecht zu gehen. Der Organismus ist nicht so gebaut. Der aufrecht stehende Kehlkopf atmet in einer eigentümlichen Weise die Luft aus und ein. Diese Aus- und Einatmung bewirkt die artikulierte Sprache. Und wenn wir wissen, dass die artikulierte Sprache mit dem Geist in Zusammenhang steht, so haben wir die Möglichkeit naturwissenschaftlich gegeben, dass der Geist Platz greift im Organismus. Diese Möglichkeit ist nur gegeben bei aufrecht gehenden Wesen. Erst als der Körper aufrecht [zu gehen wusste], konnte der Geist Platz greifen. Die Wesen, welche die vorderen Gliedmaßen noch dazu benutzen, um sich vorwärts zu bewegen, können keinen Geist beherbergen. In der Tertiärperiode, und zwar in der Diluvialzeit, haben bei uns Gibbons gelebt, höchst intelligente Wesen. Nachdem es kälter geworden war, sind sie ausgewandert, sind aber wieder zurückgekommen und haben dann in kälteren Klimaten leben müssen, wo die Pflanzenwelt nicht so ausgiebig war. Sie haben die Vorderbeine zu Werkzeugen benutzen müssen, haben dann nach und nach aufrecht gehen gelernt, und der Geist hat dann Besitz ergreifen können von dem Gehirn.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "질문: 오징어도 인간처럼 봅니까?",
+      "de": "Frage: Ob ein Tintenfisch so sieht wie ein Mensch?",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 52 ] 답변: 쿠르트 라스비츠가 이 물음을 내용으로 하는 동화를 하나 썼습니다. 인간의 눈에서 성립하는 것이 오징어의 눈에서도 성립할 가능성이 매우 높습니다. 한쪽은 수정체를 유리로 만들고 다른 쪽은 수정이나 그와 유사한 다른 물질로 만들더라도, 수정체를 통해 동일한 것이 성립합니다. 인간에게서는 오징어에게서와 다른 물질 속에 동일한 것이 각인됩니다. 그러나 오징어가 인간과 동일한 상을 가지고 있다 하더라도, 그 상은 먼저 정신화되고 가공되어야 합니다. 눈 안에 빨간색으로 경계 지어진 원을 가지고 있다고 해서 아직 대상을 가진 것은 아닙니다. 그것은 다른 표상들과 결합되어야 합니다. 오징어가 그것을 할 수 있는지는 우리는 알지 못합니다.",
+      "de": "[ 52 ] Antwort: Kurd Laßwitz hat ein Märchen geschrieben, das diese Frage zum Inhalt hat. Es ist höchstwahrscheinlich, dass dasjenige, was im Auge eines Menschen zustande kommt, auch im Auge eines Tintenfisches zustande kommt. Der eine macht die Kristall-Linse aus Glas, der andere aus Bergkristall oder einem anderen ähnlichen Stoffe, und es kommt dasselbe durch die Kristall-Linse zustande. Beim Menschen prägt sich dasselbe in einem anderen Stoff aus wie beim Tintenfisch. Wenn aber auch der Tintenfisch dasselbe Bild hat wie der Mensch, das Bild muss erst durchgeistigt, verarbeitet werden. Dadurch dass Sie einen rot begrenzten Kreis im Auge haben, haben Sie noch keinen Gegenstand. Er muss verbunden werden mit anderen Vorstellungen. Ob der Tintenfisch das machen kann, wissen wir nicht.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 53 ] 동일한 동물이 전혀 다른 방식으로 성립한다고 가정할 수도 있습니다. 개에게서는 유기적으로 구축되고 법칙들로 관통된 물질을 다룹니다. 물질의 무심함은 물리학자들이 힘이나 물질의 보존에서 보는 바입니다. 오늘 눈에 사용되는 것이 내일은 다른 것에 쓰일 수 있습니다. 물질은 규정됨이 없는 것입니다. 물질이 자기 안에 법칙들을 가지고 있다면 사정은 다를 것입니다. 동일한 것이 서로 다른 물질적 전제 조건들로 이루어질 수 있습니다. 법칙성은 물질에 달려 있는 것이 아니라 우리에 의해 사유될 수 있습니다. 이것이 피타고라스 학파에게 황홀한 점입니다. 눈의 물질은 귀의 물질과 같습니다. 반면에 무엇으로부터나 무엇이든 만들 수 있다면, 귀로 보고 눈으로 들을 수 있어야 한다고 요구해야 할 것입니다! 부조화가 생겨났다가 다시 균형을 이룹니다.",
+      "de": "[ 53 ] Man könnte annehmen, dass dasselbe Tier auf ganz verschiedene Weise zustande kommt. Beim Hund hat man es mit einer organisch aufgebauten, von Gesetzen durchdrungenen Materie zu tun. Die Gleichgültigkeit der Materie ist das, was die Physiker in der Erhaltung der Kraft oder des Stoffes sehen. Das, was heute zum Auge verwendet wird, kann morgen zu etwas anderem dienen. Die Materie ist das Bestimmungslose. Anders wäre es, wenn die Materie die Gesetze in sich hätte. Das Gleiche kann aus verschiedenen materiellen Vorbedingungen bestehen. Die Gesetzmäßigkeit hängt nicht an der Materie, sondern sie kann von uns ausgedacht werden. Das ist das Entzückende für die Pythagoreer. Die Materie des Auges ist dieselbe wie die Materie des Ohres. Wenn man andererseits aus jedem jedes machen könnte, müsste man verlangen, dass man mit den Ohren sehen und mit den Augen hören könnte! Es entstehen Disharmonien, die sich wieder ausgleichen.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "질문: [2] 답변: 달 아래의 영역(월하계)은 오늘날 우리가 더 이상 알지 못합니다.",
+      "de": "Frage: [2] Antwort: Den sublunarischen Kreis kennen wir heute nicht mehr.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 54 ] [질문:] 인간들이 어떻게 그토록 완전히 조화로부터 떨어져 나가게 됩니까?",
+      "de": "[ 54 ] [Frage:] Wie kommt es, dass die Menschen so ganz aus der Harmonie herausfallen?",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 55 ] [답변:] 피타고라스주의자는 지구 위에는 완전한 조화가 존재하는 것이 아니라 부조화로부터 조화로운 것이 생성되는 과정이 존재한다는 견해를 가지고 있습니다. 오직 끊임없는 떨어져 나감과 조화 속으로의 다시 끌어들여짐만이 있을 뿐입니다. 그것이 개별 존재를 형성합니다. 개별 존재 안에서 우리는 다시 조화로 돌아가기를 그리워하는 떨어져 나온 존재를 봅니다. 천체들은 전체로서 서로 방해하지 않는 궤도를 그립니다. 그것은 완성된 조화입니다. 굶주림과 포만에서도 조화와 부조화가 있습니다. 그 균형이 바로 삶입니다. 자기 안에서 움직이는 존재들과 대조적으로 자기 안에서 쉬고 있는 존재들이 있습니다. [개인주의자들]은 자기 안에 불안을 지니고 있습니다. 그리스도는 말씀하십니다. ‘두세 사람이 모인 곳에 나도 그들 가운데 있다.’ 이것은 피타고라스적 표상입니다. 그것은 이렇습니다. 피타고라스주의자는 1에서 시작을 보고, 2에서 불확정적인 것이 더해지는 것을 보며, 완성된 존재는 3이 더해지는 곳에 있습니다. 두 점을 생각해 보십시오. 그것들을 연결하면 선이 됩니다. 세 점이 있으면 평면, 곧 삼각형이 됩니다. 면적인 어떤 것은 비로소 3을 통해 규정됩니다. 3은 중심을 가지고 있지만, 2는 단지 나란히 놓임만을 가집니다. 3은 균형을 이루어야 합니다. 3은 그것들을 서로 결합하는 정신입니다.",
+      "de": "[ 55 ] [Antwort:] Der Pythagoreer ist der Anschauung, dass auf der Erde keine vollkommene Harmonie besteht, sondern ein Werden des Harmonischen aus der Disharmonie. Es gibt nur ein fortwährendes Herausfallen und ein Wieder-Hineinziehen in die Harmonie. Das ist das, was das Einzelwesen bildet. Im Einzelwesen haben wir das losgelöste Wesen, das sich wieder zur Harmonie zurücksehnt. Die Weltkörper als Ganzes beschreiben ihre Bahnen, die einander nicht stören. Das ist eine vollendete Harmonie. Auch beim Hunger und bei der Sättigung gibt es Harmonie und Disharmonie: Der Ausgleich ist das Leben. Es gibt in sich ruhende Wesen im Gegensatz zu den in sich bewegten. Die [Individualisten] haben Unruhe in sich. Christus sagt: «Wo zwei oder drei beieinander sind, bin Ich mitten unter ihnen.» Das ist eine pythagoreische Vorstellung. Und die ist diese: Der Pythagoreer sieht in der Eins den Anfang, in der Zwei sieht er das Unbestimmte dazukommen, und das vollendete Wesen ist da, wo die Drei dazukommt. Denken Sie sich zwei Punkte, verbinden Sie dieselben und Sie haben eine Linie. Bei drei Punkten haben Sie eine Ebene, das Dreieck. Etwas Flächenhaftes ist bestimmt erst durch die Drei. Die Drei hat eine Mitte, die Zwei hat nur ein Nebeneinander. Die Drei hat den Ausgleich zu vollziehen. Sie ist der Geist, der sie miteinander verbindet.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "질문: [?]",
+      "de": "Frage: [?]",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 56 ] 답변: 성경은 온 세계로부터 조합된 것입니다. 성경을 해석하는 것보다 쉬운 일은 없습니다. 비의적 해석으로 대략 올바른 것에 닿을 수는 있지만, 역사적으로 [올바른] 것에 닿았는지는 알 수 없습니다.",
+      "de": "[ 56 ] Antwort: Die Bibel ist zusammengesetzt aus der ganzen Welt. Nichts ist leichter, als die Bibel zu deuten. Mit der esoterischen Deutung kann man ungefähr das Richtige treffen, aber man kann nicht wissen, ob man das historisch [Richtige] trifft.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "질문: [2]",
+      "de": "Frage: [2]",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 57 ] 답변: 해왕성이 마지막 행성은 아닐 것입니다. 1839년에 [도스]가 이미 그것을 전한 바 있습니다. 쿠노프스키는 반가운 인물입니다.",
+      "de": "[ 57 ] Antwort: Neptun wäre nicht der letzte Planet. Im Jahre 1839 hat [Dawes] das schon mitgeteilt. Kunowsky ist eine erfreuliche Erscheinung.",
+      "en": ""
+    }
+  ]
+}

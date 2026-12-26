@@ -1,0 +1,147 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_26",
+  "group": "lecture",
+  "date": "1904-11-09",
+  "location": "",
+  "title": {
+    "ko": "제26강. 사인, 코사인, 탄젠트, 코탄젠트 (원전 제4강)",
+    "de": "",
+    "en": "4. Sinus, Cosinus, Tangens, Kotangens"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "4. 사인, 코사인, 탄젠트, 코탄젠트",
+      "de": "4. Sinus, Cosinus, Tangens, Kotangens",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "각 알파에는 \\(a\\)도를 그릴 수 있습니다.",
+      "de": "Es lassen sich im Winkel Alpha a Grade auftragen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-38.webp",
+      "alt": "사인, 코사인, 탄젠트, 코탄젠트 도판 1 — 각 알파에는 \\(a\\)도를 그릴 수 있습니다"
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "\\(BC:AC\\) — \\(BC:AC\\)라는 비율로 각 알파의 비율이 표시됩니다. 이 비율을 각의 사인(\\(\\sin\\))이라 부릅니다. (\\(AC:AB =\\) 알파에 대한 코사인) \\(BC:AC = \\sin(\\alpha)\\) \\(AB:AC = \\cos(\\alpha)\\) \\(BC:AB = \\tan(\\alpha) = \\text{tg}\\,\\alpha\\) (\\(BC:AB =\\) 탄젠트 \\(\\alpha\\)) \\(AB:BC = \\cot(\\alpha)\\) (\\(AB:BC =\\) 코탄젠트 \\(\\alpha\\))",
+      "de": "\\(BC:AC\\) — Durch das Verhältnis \\(BC:AC\\) ist das Verhältnis des Winkels Alpha bezeichnet. Das Verhältnis wird der sin. (Sinus) des Winkels genannt. (\\(AC:AB =\\) Cosinus zu Alpha) \\(BC:AC = \\sin(\\alpha)\\) \\(AB:AC = \\cos(\\alpha)\\) \\(BC:AB \\tan(\\alpha) = tg \\alpha\\)(\\(BC:AB = \\)Tangens \\(a\\)) \\(AB:BC \\cot(\\alpha)\\) (\\(AB:BC =\\) Kotangens \\(a\\))",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-39.webp",
+      "alt": "사인, 코사인, 탄젠트, 코탄젠트 도판 2 — (\\(AC:AB =\\) 알파에 대한 코사인) \\(BC:AC = \\sin(\\a…"
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 1 ] 평면 위의 곡선은 그것을 두 직선에 관계시켜 거리를 계산함으로써 규정할 수 있습니다. 이 방법은 최근 몇 세기 동안 데카르트로부터 비로소 적용되었습니다. 이 방법을 해석기하학이라 부릅니다.",
+      "de": "[ 1 ] Man kann eine krumme Linie in der Ebene bestimmen, wenn man, sie auf zwei gerade Linien beziehend, die Abstände berechnet. Diese Methode ist zuerst in den letzten Jahrhunderten angewendet worden, von Cartesius an. Diese Methode nennt man analytische Geometrie.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 2 ] \\(x^2 + y^2 = r^2 =\\) 원의 방정식.",
+      "de": "[ 2 ] \\(x^2 + y^2 = r^2 =\\) die Gleichung des Kreises.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 3 ] 교차하는 직선들의 특정한 체계 위에서 거리의 합법칙성을 규정함으로써 원을 얻게 됩니다.",
+      "de": "[ 3 ] Indem man auf ein bestimmtes System von schneidenden Graden die Gesetzmäßigkeit der Entfernung bestimmt, bekommt man den Kreis.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 4 ] \\(0\\)은 좌표축 체계의 중심입니다. 고대인들(프톨레마이오스)은 지구의 중심을 가정했지만 코페르니쿠스는 태양을 가정했습니다. 그는 모든 것을 태양에 관계시켰습니다. 그러나 그는 지구가 태양 주위의 운동과 더불어 고유한 운동을 지니고 있음도 고려했습니다. 학교에서는 코페르니쿠스의 제3법칙을 대개 생략합니다. 코페르니쿠스의 의미에서 지구는 실제로 나선형 선(헤르메스의 지팡이)을 그리며 움직입니다.",
+      "de": "[ 4 ] \\(0\\) ist der Mittelpunkt des Koordinaten-Achsensystems. Die Alten (Ptolemäus) haben den Mittelpunkt der Erde angenommen, Kopernikus aber die Sonne. Er hat alles auf die Sonne bezogen. Er hat aber noch berücksichtigt, dass die Erde eine Eigenbewegung hat zu einer Bewegung um die Sonne und eine wie die Bewegung der Erde um die Sonne. In der Schule wird der dritte Satz des Kopernikus gewöhnlich ausgelassen. Im Sinne des Kopernikus bewegt sich die Erde in Wirklichkeit in einer Schraubenlinie (Stab des Hermes).",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 5 ] 프톨레마이오스의 체계는 아스트랄 차원에 관계된 것이었습니다. 코페르니쿠스의 업적은 행성계의 상대적 운동을 다른 출발점(물리적 출발점)에 관계시켰음을 의미합니다.",
+      "de": "[ 5 ] Das System des Ptolemäus bezog sich auf den Astralplan. Die Tat des Kopernikus bedeutet ein Beziehen der relativen Bewegung des Planetensystems auf einen anderen Ausgangspunkt (den physischen Ausgangspunkt).",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 6 ] 단테의 『신곡』에서는 모든 것이 아스트랄 차원에 관계되어 있으며, 거기서는 지구가 중심입니다.",
+      "de": "[ 6 ] In Dantes Göttlicher Komödie ist alles auf den Astralplan bezogen; da ist die Erde der Mittelpunkt.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-40.webp",
+      "alt": "사인, 코사인, 탄젠트, 코탄젠트 도판 3 — 단테의 『신곡』에서는 모든 것이 아스트랄 차원에 관계되어 있으며, 거기서는…"
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 7 ] 각을 통해 선의 곡률을 인식할 수 있습니다. 수학자는 접선에 따라 각을 규정합니다. 새로운 거리마다 접선은 달라져 더 커지거나 더 작아집니다.",
+      "de": "[ 7 ] An dem Winkel kann man erkennen die Krümmung der Linie. Der Mathematiker bestimmt den Winkel nach der Tangente. Mit jedem neuen Abstand wird die Tangente anders, größer oder kleiner.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 8 ] \\(\\tan \\alpha\\)는 매우 작은 거리에서 곡선과 관련하여 절대적으로 가변적입니다. 이때 \\(\\tan \\alpha\\)를 미분계수라 부릅니다. 유한한 크기에서 무한히 작은 크기로 이행하는 것입니다. 뉴턴은 이를 유율법(운동 계산)이라고도 불렀습니다. 라이프니츠는 같은 시기에 이 발견을 했습니다. 물리적 차원 자체에서 무한한 것을 발견할 필요가 있었던 것입니다.",
+      "de": "[ 8 ] tan a ist bei sehr kleinen Abständen absolut variabel in Bezug auf die Kurve. Dann heißt tan a ein Differentialquotient. Man geht über von endlichen Größen zu unendlich kleinen Größen. Newton nannte es auch Flexionsrechnung (Bewegungsrechnung). Leibniz machte die Entdeckung zu gleicher Zeit. Es war notwendig, auf dem physischen Plan selbst das Unendliche zu finden.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 9 ] \\(\\tan(\\alpha) = \\frac{x}{y}\\) (\\(a\\)와 \\(b\\)가 변할 때)",
+      "de": "[ 9 ] \\(\\tan(\\alpha) = \\frac{x}{y}\\) (wenn \\(a\\) und \\(b\\) veränderlich sind)",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-41.webp",
+      "alt": "사인, 코사인, 탄젠트, 코탄젠트 도판 4 — \\(\\tan(\\alpha) = \\frac{x}{y}\\) (\\(a\\)와 \\(b…"
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 10 ] 무한히 나아가는 두 직선과 그 사이의 무한히 큰 면적.",
+      "de": "[ 10 ] Zwei ins Unendliche gehende Linien, dazwischen eine unendlich große Fläche.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "면적 \\((ab) = \\infty\\) (무한히 큼), 면적 \\((ac) = \\infty = 2\\infty\\) (한 무한대를 다른 무한대로 나누면 2가 됨) \\(\\frac{\\infty}{\\infty} = 2\\)",
+      "de": "Fl. \\((ab) = \\infty\\) (unendlich groß) Fl. \\((ac)= \\infty =2 \\infty\\) (Die eine Unendlichkeit durch die andere dividiert gibt \\(2\\)) \\(\\frac{\\infty}{\\infty} = 2\\)",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 11 ] 무한한 직선은 원입니다. 그러나 3차원 공간에서는 이를 위해 무한한 시간이 필요하므로 불가능합니다. 3차원 공간이 아니라 2차원 공간을 다룰 때는 사정이 다릅니다. 그러면 시간 자체가 제4차원이 됩니다. 그때는 이 방향으로의 운동뿐만 아니라 다른 변화도 일어납니다. 한 방향으로 움직인다고 가정해 봅시다(점점 더 커지는 구체). 그러면 구체가 일정한 크기에 도달했을 때 구체가 반대쪽에서 흩어져 나갈 수 있게 됩니다. 그러나 그때는 그것을 하나로 붙잡아 둔 힘들이 있었어야 합니다. 아스트랄 공간에서는 작용이 제4차원으로 덧붙습니다.",
+      "de": "[ 11 ] Eine unendliche gerade Linie ist ein Kreis. Dies ist aber im dreidimensionalen Raum nicht möglich, weil dazu eine unendliche Zeit gehörte. Wenn es sich nicht um einen dreidimensionalen, sondern um einen zweidimensionalen Raum handelt, dann ist die Sache anders. Dann ist die Zeit selbst die vierte Dimension. Dann findet nicht nur ein Bewegen nach dieser Richtung statt, sondern auch eine andere Veränderung. Man nehme an, man bewege sich in einer Richtung (eine Kugel, die immer größer und größer wird). Dann wird, wenn die Kugel eine bestimmte Größe erreicht hat, es möglich sein, dass die Kugel auf der anderen Seite auseinanderläuft. Dann müssen aber Kräfte dagewesen sein, die sie zusammengehalten haben. Im Astralraum kommt die Wirkung als vierte Dimension hinzu.",
+      "en": ""
+    }
+  ]
+}

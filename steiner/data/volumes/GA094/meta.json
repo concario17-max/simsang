@@ -1,0 +1,447 @@
+{
+  "ga": "GA094",
+  "title": {
+    "ko": "우주론",
+    "de": "Kosmogonie",
+    "en": "Cosmology"
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1906-02-19",
+      "title": {
+        "ko": "제1강. 요한복음 I",
+        "de": "",
+        "en": "Das Johannes-Evangelium I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1906-02-26",
+      "title": {
+        "ko": "제2강. 요한복음 II",
+        "de": "",
+        "en": "Das Johannes-Evangelium II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1906-03-05",
+      "title": {
+        "ko": "제3강. 요한복음 III",
+        "de": "",
+        "en": "Das Johannes-Evangelium III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1906-05-25",
+      "title": {
+        "ko": "제4강. : 지성의 탄생과 그리스도교의 사명",
+        "de": "",
+        "en": "The Birth of the Intellect and the Mission of Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1906-05-26",
+      "title": {
+        "ko": "제5강. : 마니교의 사명",
+        "de": "",
+        "en": "The Mission of Manicheism"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1906-05-27",
+      "title": {
+        "ko": "제6강. : 신, 인간, 자연",
+        "de": "",
+        "en": "God, Man, Nature"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1906-05-28",
+      "title": {
+        "ko": "제7강. : 내화(內化)와 진화",
+        "de": "",
+        "en": "Involution and Evolution"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1906-05-29",
+      "title": {
+        "ko": "제8강. 동양과 서양의 요가 I",
+        "de": "",
+        "en": "Yoga In East and West I"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1906-05-30",
+      "title": {
+        "ko": "제9강. 동양과 서양의 요가 II",
+        "de": "",
+        "en": "Yoga In East and West II"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1906-05-31",
+      "title": {
+        "ko": "제10강. 오컬티즘과 요한복음",
+        "de": "",
+        "en": "Occultism and the Gospel of St. John"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1906-06-01",
+      "title": {
+        "ko": "제11강. 그리스도교 밀의",
+        "de": "",
+        "en": "The Christian Mystery"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1906-06-02",
+      "title": {
+        "ko": "제12강. 아스트랄 세계 I",
+        "de": "",
+        "en": "The Astral World I"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1906-06-06",
+      "title": {
+        "ko": "제13강. 아스트랄 세계 II",
+        "de": "",
+        "en": "The Astral World II"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1906-06-07",
+      "title": {
+        "ko": "제14강. 데바찬 세계(천국) I",
+        "de": "",
+        "en": "The Devachanic World (Heaven) I"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1906-06-08",
+      "title": {
+        "ko": "제15강. 데바찬 세계(천국) II",
+        "de": "",
+        "en": "The Devachanic World (Heaven) II"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1906-06-09",
+      "title": {
+        "ko": "제16강. 로고스와 말씀",
+        "de": "",
+        "en": "The Logos and the Word"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1906-06-10",
+      "title": {
+        "ko": "제17강. 로고스와 인간",
+        "de": "",
+        "en": "The Logos and Man"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1906-06-11",
+      "title": {
+        "ko": "제18강. 행성과 지구의 진화",
+        "de": "",
+        "en": "The Evolution of Planets and Earth"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1906-06-12",
+      "title": {
+        "ko": "제19강. 지진, 화산, 그리고 인간의 의지",
+        "de": "",
+        "en": "Earthquakes, Volcanoes, and Human Will"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1906-06-13",
+      "title": {
+        "ko": "제20강. 구원과 해방",
+        "de": "",
+        "en": "Redemption and Liberation"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1906-06-14",
+      "title": {
+        "ko": "제21강. 요한계시록",
+        "de": "",
+        "en": "The Apocalypse"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1906-06-28",
+      "title": {
+        "ko": "제22강. 대중적 오컬티즘 I",
+        "de": "",
+        "en": "Populärer Okkultismus I"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1906-06-29",
+      "title": {
+        "ko": "제23강. 대중적 신비학 II",
+        "de": "",
+        "en": "Populärer Okkultismus II"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1906-06-30",
+      "title": {
+        "ko": "제24강. 대중적 신비학 III",
+        "de": "",
+        "en": "Populärer Okkultismus III"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1906-07-01",
+      "title": {
+        "ko": "제25강. 대중적 신비학 IV",
+        "de": "",
+        "en": "Populärer Okkultismus IV"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1906-07-02",
+      "title": {
+        "ko": "제26강. 대중적 신비학 V",
+        "de": "",
+        "en": "Populärer Okkultismus V"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1906-07-03",
+      "title": {
+        "ko": "제27강. 대중적 오컬티즘 VI",
+        "de": "",
+        "en": "Populärer Okkultismus VI"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1906-07-04",
+      "title": {
+        "ko": "제28강. 대중적 오컬티즘 VII",
+        "de": "",
+        "en": "Populärer Okkultismus VII"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1906-07-05",
+      "title": {
+        "ko": "제29강. 대중적 오컬티즘 VIII",
+        "de": "",
+        "en": "Populärer Okkultismus VIII"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1906-07-06",
+      "title": {
+        "ko": "제30강. 대중적 오컬티즘 IX",
+        "de": "",
+        "en": "Populärer Okkultismus IX"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1906-07-07",
+      "title": {
+        "ko": "제31강. 대중적 오컬티즘 X",
+        "de": "",
+        "en": "Populärer Okkultismus X"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1906-07-08",
+      "title": {
+        "ko": "제32강. 대중적 오컬티즘 XI",
+        "de": "",
+        "en": "Populärer Okkultismus XI"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1906-07-09",
+      "title": {
+        "ko": "제33강. 대중적 오컬티즘 XII",
+        "de": "",
+        "en": "Populärer Okkultismus XII"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1906-07-10",
+      "title": {
+        "ko": "제34강. 대중적 오컬티즘 XIII",
+        "de": "",
+        "en": "Populärer Okkultismus XIII"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1906-07-11",
+      "title": {
+        "ko": "제35강. 대중적 오컬티즘 XIV",
+        "de": "",
+        "en": "Populärer Okkultismus XIV"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1906-10-27",
+      "title": {
+        "ko": "제36강. 요한복음을 통해 본 신지학 I",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium I"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1906-10-28",
+      "title": {
+        "ko": "제37강. 요한복음을 통해 본 신지학 II",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium II"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1906-10-31",
+      "title": {
+        "ko": "제38강. 요한복음을 통해 본 신지학 III",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium III"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1906-11-02",
+      "title": {
+        "ko": "제39강. 요한복음을 통해 본 신지학 IV",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium IV"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1906-11-03",
+      "title": {
+        "ko": "제40강. 요한복음을 통해 본 신지학 V",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium V"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1906-11-04",
+      "title": {
+        "ko": "제41강. 요한복음을 통해 본 신지학 VI",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium VI"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1906-11-05",
+      "title": {
+        "ko": "제42강. 요한복음을 통해 본 신지학 VII",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium VII"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1906-11-06",
+      "title": {
+        "ko": "제43강. 요한복음을 통해 본 신지학 VIII",
+        "de": "",
+        "en": "Die Theosophie anhand des Johannes-Evangelium VIII"
+      }
+    }
+  ]
+}

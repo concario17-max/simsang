@@ -1,0 +1,94 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_02",
+  "group": "lecture",
+  "date": "1903-08-03",
+  "location": "",
+  "title": {
+    "ko": "제2강. 색채론과 광학에 관하여 II",
+    "de": "",
+    "en": "Lecture Two"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "색채론과 광학에 관하여 II",
+      "de": "Zur Farben- und Lichtlehre II",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 태양 광선이 프리즘을 통해 굴절되어 맞은편 벽에 포착되면 태양 원반의 원은 길게 늘어나며 그 가장자리에 빨강에서 보라에 이르는 태양 스펙트럼의 모든 색채를 보여줍니다. 이 스펙트럼은 열, 빛, 그리고 화학적 작용이라는 세 가지 작용을 행사합니다. 즉 빨강이 가장 많은 열을 방출하며 이는 노랑 쪽으로 갈수록 점차 감소합니다. 노랑과 초록의 한가운데가 빛의 띠(가장 강한 빛의 작용을 지닌 띠)가 됩니다. 파랑 계열의 뉘앙스들, 특히 가장 강하게는 보라가 화학적 작용을 일으킵니다.",
+      "de": "[ 1 ] Wenn die Sonnenstrahlen durch ein Prisma gebrochen auf einer gegenüberliegenden Wand aufgefangen werden, so wird der Kreis der Sonnenscheibe in die Länge gezogen und ergibt an ihren Rändern alle Farben des Sonnenspektrums von Rot bis Violett. Dieses Spektrum übt eine dreifache Wirkung aus: als Wärme, als Licht und chemische Wirkung. Und zwar so, dass Rot am meisten Wärme ausstrahlt, die allmählich nach Gelb zu abnimmt. In der Mitte zwischen Gelb und Grün wäre das Lichtband (der Streifen mit der stärksten Lichtwirkung). Die blauen Nuancen, am stärksten Violett, bringen chemische Wirkungen hervor.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-02-01.png",
+      "alt": "색채론과 광학에 관하여 II 도판 1 — 색채 스펙트럼과 세 힘의 관계"
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 광선이 백반 용액을 담은 유리구를 통과하면 포착된 빛의 점은 밝게 빛나지만 열은 방출하지 않습니다. 백반 용액이 열을 흡수하고 빛만 통과시켰기 때문입니다.",
+      "de": "[ 2 ] Wenn die Strahlen durch eine Glaskugel hindurchgehen, die eine Alaunlösung enthält, so wird der aufgefangene Lichtpunkt wohl leuchten, aber keine Wärme abgeben, weil die Alaunlösung sie aufgesogen hat und das Licht durchlässt.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이황화탄소에 녹인 요오드는 빛의 점을 어두운 점으로 나타나게 하지만, 그 점은 열기를 지니고 있어 물질에 불을 붙일 수 있습니다. 이처럼 이 용액은 빛을 붙잡아 두고 열을 내보낸 것입니다.",
+      "de": "[ 3 ] Jod in Schwefelkohlenstoff aufgelöst würde den Lichtpunkt als dunklen Punkt erscheinen lassen, der aber Hitze enthält und Stoffe entzünden kann. So hätte diese Lösung das Licht behalten und die Wärme abgegeben.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이는 물질이 특정한 성질을 부여받은 존재이며, 자유로운 방식으로 끌어당기고 밀어낸다는 것을 증명합니다.",
+      "de": "[ 4 ] Dies beweist, dass die Materie eine mit bestimmen Eigenschaften begabte Wesenheit ist, die in freier Weise anzieht und abstößt.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 암염 용액이나 암염으로 만든 프리즘은 가장 강한 열 발생이 빨강을 넘어선 영역까지 이어진다는 것을 보여주며, 그리하여 우리 눈으로는 지각할 수 없는 광선이 여전히 존재한다는 증거를 제공합니다. 이 보이지 않는 열선이 바로 적외선입니다. 보라를 넘어선 영역에서는 화학적 작용을 통해 보이지 않는 자외선을 인식할 수 있습니다.",
+      "de": "[ 5 ] Ein Prisma mit Steinsalzlösung oder aus Steinsalz würde zeigen, dass die stärkste Wärmeentwicklung noch über das Rote hinausgeht, und so den Beweis liefern, dass noch Strahlen vorhanden sind, die wir mit unserem Auge nicht wahrnehmen können. Diese unsichtbaren Wärmestrahlen sind die ultraroten. Über das Violette hinaus lassen die chemischen Wirkungen noch unsichtbare ultraviolette Strahlen erkennen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이처럼 하나의 스펙트럼은 이 세 가지 서로 다른 힘의 장으로 구성됩니다. 한쪽에서는 중앙을 향해 감소하는 열의 선이 있고, 거기서부터 자외선에서 가장 강해지는 화학적 힘의 선이 상승합니다. 이 둘의 한가운데로 빛의 선이 솟아 있습니다.",
+      "de": "[ 6 ] So würde ein Spektrum sich aus diesen drei verschiedenen Kräftefeldern zusammensetzen. Von der einen Seite die Wärmelinie, die nach der Mitte zu abnimmt; und von da das Aufsteigen der chemischen Kräftelinie, die im Ultravioletten am stärksten [ist]. In die Mitte von beiden ragt die Lichtlinie hinein.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 눈이 색채를 지각하는 것은 눈 자체가 색채를 산출하도록 구성되어 있기 때문입니다. 눈이 흰 바탕 위의 빨간 물체를 지각했다가 시선을 돌리면, 바로 그 물체가 착시 속에서 흰 바탕 위의 초록으로 나타납니다. 빨강을 본 눈은 초록을 요구합니다. 노랑은 남색을, 연두는 보라를 요구합니다. 이처럼 보충을 요구하는 색채들을 보색이라 부릅니다. 이들은 합쳐져서 흰색을 이루는 색채들이며 서로를 요구합니다.",
+      "de": "[ 7 ] Das Auge nimmt Farben wahr, weil es so konstruiert ist, dass es Farben erzeugt. Wenn das Auge auf weißem Grunde einen roten Gegenstand wahrnimmt und nun fortsieht, so wird derselbe Gegenstand in der Illusion als Grün auf weißem Grunde erscheinen. Das Auge, das Rot gesehen [hat], verlangt nach Grün. Gelb verlangt Indigo, Gelbgrün [verlangt] Violett. Man nennt diese Farben, die nach Ergänzung verlangen, Komplementärfarben. Es sind Farben, die zusammen Weiß ergeben - sie fordern sich gegenseitig.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 파란색을 산출할 수 없는 눈은 숲을 노랗게 볼 것이며, 보라는 빨갛게 보일 것입니다[판독 불가].",
+      "de": "[ 8 ] Ein Auge, das keine blaue Farben erzeugen kann, würde den Wald gelb sehen, und Violett würde ihm rot erscheinen /unleserlich].",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 모든 색채는 자신의 대극을 요구하며, 서로 보완하는 색채들은 미적 작용을 행사합니다.",
+      "de": "[ 9 ] Jede Farbe fordert ihren Gegenpol, und ergänzende Farben üben eine ästhetische Wirkung aus.",
+      "en": ""
+    }
+  ]
+}

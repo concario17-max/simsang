@@ -1,0 +1,146 @@
+{
+  "ga": "GA246",
+  "section_id": "lecture_65",
+  "group": "lecture",
+  "date": "1914-08-13",
+  "location": "",
+  "title": {
+    "ko": "제65강. 구급 강좌 붕대법 강좌 I",
+    "de": "",
+    "en": "65. Samariterkurs Verbandkurs I"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "65. 구급 강좌 붕대법 강좌 I",
+      "de": "65. Samariterkurs Verbandkurs I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 피가 나는 상처에는 두 종류가 있습니다.",
+      "de": "[ 1 ] Es gibt zweierlei Arten blutender Wunden:",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 1. 동맥혈입니다. 이 피는 선홍색이며 물줄기처럼 뿜어져 나오거나 분출하며 튑니다. 이 경우에는 상처에서 심장 유기체 쪽을 향해, 곧 사지에서는 아래에서 위로 붕대를 감아야 합니다. 붕대의 끝을 가르고 매듭을 지은 뒤 두 갈래의 가장 바깥 끝을 붕대 둘레로 돌려 단단히 묶습니다. 단, 상처 위에서 묶어서는 안 됩니다!",
+      "de": "[ 2 ] 1. Arterielles Blut. Dieses ist hellrot und kommt in Strömen oder Güssen, es spritzt. Hier muss verbunden werden von der Wunde zum Herz-Organismus hin, also an den Gliedmaßen von unten nach oben. Das Ende des Verbandes wird [gespalten], geknotet und die beiden äußersten Spitzen um den Verband herum gelegt und festgebunden - nicht auf der Wunde!",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-13.webp",
+      "alt": "도판 246-13: 동맥 출혈 지혈 붕대법 도해"
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 2. 정맥혈입니다. 이 피는 암적색이거나 푸르스름합니다. 이 경우에는 첫째로 상처 자체를 감싸고(위와 같으나 상처 부위 자체에만 머무릅니다), 둘째로 혈액 순환을 차단해야 하는데, 상처가 이 첫 번째 붕대와 유기체(몸통) 사이에 놓이도록(곧 팔의 경우 상처 아래쪽을) 묶습니다. 너무 오래 해서는 안 되며, 손가락이 뻣뻣해지거나 파래지는 증상이 나타나서는 안 됩니다. 그런 증상이 나타나면 붕대를 느슨하게 풀어 주어야 합니다.",
+      "de": "[ 3 ] 2. Venöses Blut. Dieses ist dunkelrot oder bläulich. Dann muss erstens die Wunde selbst verbunden werden (wie oben, aber nur an der Stelle der Wunde selbst bleibend), und zweitens muss der Blutumlauf abgeschlossen werden, und zwar so, dass die Wunde zwischen diesem ersten Verband und dem Organismus ist [(also beim Arm unter der Wunde)]. Es darf nicht allzu lang geschehen, es darf keine Steifheit oder Bläue der Finger auftreten; dann sollte er gelockert werden.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-14.webp",
+      "alt": "도판 246-14: 정맥 출혈 지혈 붕대법 도해"
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 4 ] 3. 머리 상처입니다. 붕대를 머리 둘레로 몇 차례 감은 뒤 붕대를 직각으로 접어 다른 방향으로 돌립니다. 접히는 부위는 이어지는 붕대 감기로 고정합니다. 상처에 직각으로 지나는 횟수보다 상처 위로 지나가는 횟수가 더 많도록 감아야 합니다! 마지막으로 안전핀으로 고정하되, 가급적 머리 꼭대기에 꽂습니다(절대 상처 위에는 꽂지 마십시오!).",
+      "de": "[ 4 ] 3. Kopfwunde. Der Verband wird einige Male um das Haupt gelegt und dann mit einem senkrechten Umschlagen des Verbandes in die andere Richtung gebracht. Die Stelle, wo dieses geschieht, wird festgehalten durch die folgenden Windungen. Mehr Windungen über die Wunde hinübergehend als senkrecht darauf! Zum Schluss mit einer Sicherheitsnadel abschließen, am besten oben auf dem Kopf (nur nicht auf der Wunde!).",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-15.webp",
+      "alt": "도판 246-15: 머리 상처 붕대법 도해"
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 5 ] 세 가지 경우 모두 먼저 거즈(면포)를 대고 그 위에 탈지면(솜)을 상처에 올려야 합니다. [먼저 거즈, 그다음 탈지면이 가장 좋습니다.]",
+      "de": "[ 5 ] In allen drei Fällen soll zuerst Mull, dann Watte auf die Wunde gelegt werden. [Am besten ist zuerst Mull, dann Watte.]",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 6 ] 첫 번째와 두 번째 경우, 또는 팔이 부러졌을 때에는 먼저 팔을 천(삼각건)에 올려놓습니다. 삼각형 천을 쓰거나, 사각형 천이라면 대각선으로 두 겹 접어 씁니다. 해당 팔의 손을 천의 꼭짓점 쪽에 두고 천을 접어 올린 뒤, 나머지 두 꼭짓점 가운데 하나는 어깨 위로(왼팔의 경우 오른쪽 어깨 위로) 넘기고 다른 하나는 반대쪽 어깨(즉 여기서는 왼쪽 어깨) 위로 넘깁니다. 등 뒤에서 묶습니다. 마지막 꼭짓점의 끝은 먼저 손 주위로 조금 접어 감쌉니다. 손이나 팔을 높이 들어 올릴 수 있도록 손과 함께 천을 안전핀으로 고정할 수 있습니다.",
+      "de": "[ 6 ] Beim ersten und zweiten Fall oder bei einem gebrochenen Arm, diesen zuerst in ein Tuch legen. Dreieckiges Tuch oder wenn viereckig, dieses doppelt falten. Die Hand des betreffenden Armes wird auf die Spitze des Tuches gelegt, dieses umgeschlagen, von den beiden anderen Spitzen wird eine über die Schulter (beim linken Arm über die rechte Schulter) gelegt, die andere über die andere Schulter [(also hier linke Schulter)]. Auf dem Rücken zusammenbinden. Das Ende der letzten Spitze wird zuerst ein wenig um die Hand herübergeschlagen. Man kann die Hand mitsamt dem Tuch mit einer Sicherheitsnadel feststecken, damit man die Hand oder den Arm hochbekommt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 7 ] 동맥혈이 나는 상처의 경우 붕대를 감는 동안 팔을 높이 들고 있어야 합니다. 곁에서 이를 도와줄 사람이 없다면 팔을 어딘가에 받쳐 두어야 합니다.",
+      "de": "[ 7 ] Bei der Wunde mit arteriellem Blut muss der Arm während des Verbindens hochgehalten werden. Wenn niemand in der Nähe ist, der dabei behilflich sein kann, dann sollte der Arm auf etwas aufgestützt werden.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 8 ] 상처는 가만히 두어야 하며, 물에 너무 많이 닿게 해서도 안 됩니다! 상처가 더러워졌다면 먼저 소독제나 무균제로 씻어 내야 합니다(손을 먼저 5분간 무균 세척하고, 기구 등은 끓여 소독하십시오!). 상처가 더럽지 않다면 완전히 그대로 두어야 합니다. 상처 주위는 깨끗이 닦아 주어도 좋습니다. 모든 소독제 등은 치유력을 크게 억제합니다. 주된 치유력은 어쨌든 유기체 자체에서 나오기 때문입니다. 4. 지혈할 붕대가 없을 때에는 상처 위쪽의 동맥(손목 맥박 동맥, 위팔 동맥, 목동맥)을 아마 10분에서 15분가량 단단히 눌러 막고 있어야 합니다.",
+      "de": "[ 8 ] Wunden müssen in Ruhe gehalten werden; auch nicht zu viel mit Wasser berühren! Wenn sie schmutzig werden, so sollen sie zuerst mit einem anti- oder aseptischen Mitteln gereinigt werden (Hände zuerst fünf Minuten aseptisch waschen, Instrumente und so weiter auskochen!). Ist die Wunde nicht schmutzig, dann sol] man sie ganz in Ruhe lassen. Um die Wunde herum kann man gut reinigen. Alle antiseptischen Mittel und so weiter halten sehr die Heilkraft zurück. Die hauptsächlichen Heilkräfte kommen doch aus dem Organismus selbst. 4. Wenn kein Verbandszeug zum Abbinden vorhanden ist, soll man die Arterie über der Wunde (Puls-, Oberarm-, Halsarterie) steif zuhalten, vielleicht 10 bis 15 Minuten.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 9 ] 5. 손목이 부러졌을 때에는 꽤 넓고 튼튼한 붕대를 사용합니다. 손을 잘 펴십시오. 감을 때는 손에서 시작합니다. 첫 번째 감기는 엄지손가락 위로 비스듬히 감고, 그다음에는 엄지손가락을 빼고 손을 감습니다. 위로 올라갈 때마다 매번 붕대를 접어 돌려 감습니다. 팔꿈치는 자유롭게 두고 팔꿈치 위쪽까지 약간 더 감아 준 뒤 [안전핀으로 마무리합니다]. 비상시에는 어떤 천으로든 할 수 있습니다.",
+      "de": "[ 9 ] 5. Bei gebrochenem Handgelenk nehme man ziemlich breiten, starken Verband. Die Hand gut ausstrecken. Beim Winden mit der Hand anfangen. Die erste Windung über den Daumen schief wickeln, dann die Hand ohne Daumen. Beim Höherhinaufkommen jedes Mal den Verband umschlagen. Den Ellbogen freilassen und noch etwas über den Ellbogen hinaus verbinden[; mit Sicherheitsnadeln abschließen]. Im Notfalle kann es mit jedem Tuch gemacht werden.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-16.webp",
+      "alt": "도판 246-16: 손목 골절 붕대법 도해"
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 10 ] 6. 정강이(하퇴) 골절입니다. 신발과 양말을 아래쪽을 향해 재빨리 잘라 냅니다. 발쪽에서 다리를 단단히 붙잡게 하고 다리를 잘 펴 줍니다. 큰 탈지면 뭉치로 다리를 감쌉니다. 그다음 나무판자, 지팡이, 우산 등 가능한 한 평평한 물건을 다리 아래쪽과 오른쪽, 왼쪽에 댑니다. 이것을 띠 모양으로 자른 붕대로 세 곳에서 묶어 고정합니다(1. 무릎 위쪽, 2. 발목 부위, 3. 가운데—단, 골절 부위 위는 절대 묶지 마십시오). 매듭은 다리가 아니라 나무 위에 짓습니다.",
+      "de": "[ 10 ] 6. Gebrochener Unterschenkel. Schuh und Strumpf werden rasch nach unten zu durchgeschnitten. Das Bein beim Fuß festhalten lassen und gut ausstrecken. Großes Stück Watte um das Bein herum legen. Dann ein Stück Holz, Stock oder Regenschirm oder was auch so flach ist wie möglich unterhalb und rechts und links vom Bein legen. Dieses wird an drei verschiedenen Stellen mit in Streifen geschnittenem Verbandszeug zusammengebunden (1. oberhalb des Knies, 2. beim Knöchel, 3. in der Mitte - nur nicht an der Bruchstelle). Die Knoten auf das Holz, nicht auf das Bein.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 11 ] 다리를 높이 들어 올립니다. 베개나 그와 비슷한 것을 다리 아래에 받쳐 둡니다.",
+      "de": "[ 11 ] Das Bein hochhalten. Kissen oder dergleichen unter das Bein legen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 12 ] 7. 두개골 분쇄 골절입니다. 머리카락을 잘라 내거나 비상시에는 옆으로 빗어 넘깁니다. 왼쪽과 오른쪽을 갈라 놓은 천을 머리 위에 얹고, 앞쪽 끝들은 머리 뒤에서 교차하여 묶고, 뒤쪽 끝들은 머리 앞에서 묶습니다. 단단히 고정되도록 먼저 뒤쪽 끝들을 앞에서 묶어야 합니다. 붕대가 없을 때 머리 상처에도 같은 방법을 쓸 수 있으나, 그때도 당연히 먼저 거즈나 탈지면을 대야 합니다. 턱 부상에도 사용할 수 있습니다. 맨 위쪽 끝들은 그냥 머리 뒤로 넘기고, 맨 아래쪽 끝들은 머리 위로 (그러나 교차하여) 넘깁니다.",
+      "de": "[ 12 ] 7. Zersplitterte Schädeldecke. Die Haare wegschneiden oder im Not fall wegkämmen. Ein links und rechts aufgeschnittenes Tuch wird über den Kopf gelegt, die vorderen Spitzen hinter dem Kopf kreuzweise zusammengeknotet, die hinteren vor dem Kopfe. Zuerst müssen die hinteren Spitzen vorn zusammengebunden werden, da das Festigkeit gibt. Dasselbe kann man auch im Falle einer Kopfwunde anwenden, wenn Verbandszeug fehlt, dann aber selbstverständlich zuerst Gaze oder Watte auflegen. Auch bei Kinnbeschädigungen zu gebrauchen. Die obersten Spitzen werden einfach hinter das Haupt gelegt, die untersten über das Haupt (aber kreuzweise).",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-17.webp",
+      "alt": "도판 246-17: 두개골 분쇄 골절 붕대법 도해"
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 13 ] 8. 코의 외상이나 손상입니다. 거즈와 탈지면을 댄 뒤 코 위로, 그리고 그에 직각으로 붕대를 감습니다. 귀 위로 감아 머리 상처 때처럼 처리하거나, 위에서처럼 끝을 가른 붕대로 감습니다.",
+      "de": "[ 13 ] 8. Nasenverwundung oder -beschädigung. Gaze, Watte, dann Verband über die Nase und senkrecht darauf. Über die Ohren, wie bei der Kopfwunde oder auch mit verspaltenem Verband wie oben.",
+      "en": ""
+    }
+  ]
+}

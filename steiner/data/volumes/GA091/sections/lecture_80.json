@@ -1,0 +1,700 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_80",
+  "group": "lecture",
+  "date": "1906-09-27",
+  "location": "",
+  "title": {
+    "ko": "제80강. 나선과 수 3.1415 (원전 제34강)",
+    "de": "",
+    "en": "34. Die Spirale Die Zahl 3,1415"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "34. 나선과 수 3.1415",
+      "de": "34. Die Spirale Die Zahl 3,1415",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 모든 진화의 선은 나선입니다. 나선의 고리들은 언제나 똑같은 법칙을 따릅니다. 우리는 나선을 지름과 원의 비율을 살아 있게 나타내는 것으로 보아야 합니다. 모든 나선의 첫 번째 고리는 한 선이 원을 그리되 완전한 원이 아니라, 다시 닫히기 전에 끝점에서 벗어나 다시 원을 그리는 식으로 계속됨으로써 생겨납니다. 이 도형을 길게 잡아당겼다고 생각하면 우리가 나선을 얻게 됩니다.",
+      "de": "[ 1 ] Die Linie aller Entwicklung ist die Spirale. Ihre Schleifen folgen immer denselben Gesetzen. Die Spirale haben wir anzusehen als dasjenige, was das Verhältnis des Durchmessers zum Kreise lebendig darstellt. Die erste Schleife jeder Spirale entsteht dadurch, dass eine Linie einen Kreis beschreibt, aber nicht einen vollkommenen Kreis, sondern ehe sie sich wieder schließt, wendet sie sich ab vom Endpunkt, um wieder einen Kreis zu beschreiben und so weiter in dieser Weise. Wenn wir uns diese Figur auseinandergezogen denken, haben wir eine Spirale.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-78.webp",
+      "alt": "나선과 수 3.1415 도판 1 — 이 도형을 길게 잡아당겼다고 생각하면 우리가 나선을 얻게 됩니다"
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 종이 나선에서 그 전개를 관찰할 수 있습니다. 따라서 나선의 각 호는 직선이 구부러지되 완전히 자기 자신 안으로 돌아오는 것이 아니라 이 구부러진 직선이 동시에 길어짐으로써 생겨난 것입니다. 따라서 나선의 각 호는 구부러지는 직선에 대해 정확히 원이 지름에 대해 서 있는 비율, 곧 수 \\(\\pi\\)의 비율로 서 있습니다.",
+      "de": "[ 2 ] An einer Papierspirale lässt sich die Entwicklung derselben beobachten. Jeder Bogen einer Spirale ist also entstanden durch Krümmung einer geraden Linie, aber nicht ganz in sich selbst zurück, sondern indem diese gekrümmte gerade Linie zugleich sich verlängert. Also steht jeder Bogen der Spirale zu der geraden Linie, die sich krümmt genau in dem Verhältnis wie der Kreis zum Durchmesser, wie die Zahl \\(\\pi\\).",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이제 모든 원의 지름은 약간의 나머지를 남기고 원 위에 세 번 놓일 수 있습니다. 따라서 지름은 세 번 길어지고 구부러짐으로써 거의 원으로 닫힐 수 있지만 완전히는 아니며, 수 \\(\\pi\\)에 상응하는 빈틈이 남습니다. 그 빈틈은 \\(3\\) 뒤에 이어지는 것, 곧 \\(1\\), \\(4\\), \\(1\\), \\(5\\) 등입니다. 따라서 원을 완성하기 위해 남는 것은 수 \\(\\pi\\)에서 소수점 뒤에 있는 수들, 곧 \\(1415\\) 등입니다. 이제 이것들은 그 값으로 보아 원래 지름의 \\(1/10\\), \\(4/100\\), \\(1/1000\\), \\(5/10000\\)이지만, 수 \\(\\pi\\)는 무한하므로 지름의 얼마만큼이 원 위에 놓일 수 있는지를 정확히 표현하는 수는 없습니다. 이제 우리는 지름이 거의 닫힐 때까지 원으로 구부러지고 오직 \\(0.1415\\) 등의 수를 담고 있는 작은 빈틈만 열려 있는 과정을 생각해 볼 수 있습니다. 여기서 수 \\(1\\)은 지름의 \\(1/10\\)을 가리킵니다.",
+      "de": "[ 3 ] Nun kann jeder Kreisdurchmesser dreimal mit einem Rest auf den Kreis gelegt werden, also kann der Durchmesser, indem er dreimal sich verlängert und krümmt, sich beinahe zum Kreise schließen, aber nicht ganz, eine Lücke bleibt, und zwar entsprechend der Zahl \\(\\pi\\); die Lücke ist das, was nach der \\(3\\) folgt, nämlich die \\(1\\), die \\(4\\), die \\(1\\), die \\(5\\) und so weiter. Es bleiben also übrig, um den Kreis abzuschließen, die Zahlen, die hinter dem Komma stehen bei der Zahl \\(\\pi\\), also \\(1415\\) etc. Nun sind die ihrem Werte nach \\(1/10\\), \\(4/100\\), \\(1/1000\\), \\(5/1000\\) des ursprünglichen Durchmessers, aber da die Zahl x unendlich ist, so gibt es keine Zahl, die ausdrückt, wie viel vom Durchmesser auf den Kreis gelegt werden kann. Wir können uns nun einen Vorgang denken, wo der Durchmesser zum Kreise so weit gekrümmt wird, bis er sich fast schließt, und wo nur die kleine Lücke offen bleibt, die die Zahlen \\(0,1415\\) und so weiter enthält. Die Zahl \\(1\\) bezeichnet hier \\(1/10\\) des Durchmessers.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이제 지름이 빈틈에 도달한 지점에서, 즉 원주 위에 세 번 놓인 뒤에 똑같은 비율로 계속 이어진다면, 그것은 전체 지름에 대해 \\(1/10\\), \\(4/100\\), \\(1/1000\\), \\(5/10000\\) 등의 비율로 서 있는 선을 그립니다. 동시에 이 선이 시작되는 지점에서 완전한 첫 번째 원으로부터 벗어난다면, 그것은 계속해서 다시 나선을 이룹니다.",
+      "de": "[ 4 ] Wenn nun der Durchmesser da, wo er bei der Lücke angelangt ist, also nachdem er dreimal auf den Kreisumfang gelegt worden ist, im selben Verhältnis sich fortsetzt, beschreibt er also eine Linie, die im Verhältnis zu dem ganzen Durchmesser steht mit \\(1/10\\), \\(4/100\\), \\(1/1000\\), \\(5/10000\\) und so weiter. Wenn er zugleich an der Stelle, wo diese Linie beginnt von dem vollkommenen ersten Kreise abweicht, so bildet er fortgesetzt wieder eine Spirale.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 이것이 첫 번째 진동의 지름이라면,",
+      "de": "[ 5 ] Wenn dies der Durchmesser der ersten Schwingung ist,",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-79.webp",
+      "alt": "나선과 수 3.1415 도판 2 — 이것이 첫 번째 진동의 지름이라면,"
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 6 ] 그것은 다음과 같은 원을 그리며, 나선으로 벗어나면 다음과 같은 나선을 그립니다.",
+      "de": "[ 6 ] so beschreibt er folgenden Kreis; und wenn er sich zur Spirale abwendet, folgende Spirale.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-80.webp",
+      "alt": "나선과 수 3.1415 도판 3 — 그것은 다음과 같은 원을 그리며, 나선으로 벗어나면 다음과 같은 나선을 그립…"
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 7 ] 나선은 지름이 한 길이에 대해 \\(1/10\\), \\(4/100\\), \\(1/1000\\), \\(5/10000\\)의 비율로 원 형성에서 벗어남으로써 생겨납니다. 이제 지름이 원으로부터 나올 때, 그것은 오직 수 \\(\\pi\\)의 비율로만, 즉 그것이 원 안에 들어 있는 횟수만큼만 원으로부터 나올 수 있습니다. 우리는 원이 예를 들어 [판독 불가]로 이루어진 원이나 띠처럼 움직일 수 있다고 상상해 볼 수 있습니다. 한 지점에서 띠의 한쪽 끝을 중심을 통과해 원의 지름 방향으로 똑바로 잡아당기면, 그것은 원주로부터 이 방향으로 계속 움직입니다.",
+      "de": "[ 7 ] Die Spirale entsteht aus der Abweichung des Durchmessers von der Kreisbildung im Verhältnis von \\(1/10\\), \\(4/100\\), \\(1/1000\\), \\(5/10000\\) zu einer Länge. - Wenn nun der Durchmesser aus einem Kreise hervortritt, so kann er auch nur in dem Verhältnis der Zahl \\(\\pi\\) aus dem Kreise hervortreten, nämlich so oft er im Kreise enthalten ist. — Wir können uns vorstellen, der Kreis sei beweglich wie zum Beispiel ein durch eine [unleserlich] gebildeter Kreis oder ein Band. Zieht man das Band von einer Stelle an mit einem Ende durch die Mitte gerade durch in der Richtung des Kreisdurchmessers, so bewegt es sich von dem Umfang her weiter in dieser Richtung.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 8 ] 점점 더 작아지는 움직이는 반원이 형성됩니다. 띠 자체를 원 속에서 계속 잡아당길 수도 있으며, 그러면 나선이 형성될 것입니다.",
+      "de": "[ 8 ] Es bildet sich ein beweglicher Halbkreis, der immer kleiner wird. Man könnte das Band auch selbst im Kreise weiterziehen, dann bildete sich eine Spirale.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-81.webp",
+      "alt": "나선과 수 3.1415 도판 4 — 띠 자체를 원 속에서 계속 잡아당길 수도 있으며, 그러면 나선이 형성될 것입…"
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이처럼 모든 나선은 [원주와 원의 지름의] 비율, 혹은 원선에서 직선으로의 무한히 작은 벗어남을 표현하는 수 \\(\\pi\\)를 통해 생겨납니다. 따라서 나선은 원으로부터 지름이 나옴으로써 [생겨나는] 선입니다.",
+      "de": "[ 9 ] So entsteht jede Spirale durch die Zahl \\(\\pi\\), welche das Verhältnis vom [Kreisumfang zum Kreisdurchmesser] ausdrückt oder die unendliche kleine Abweichung von der Kreislinie zur geraden Linie. Eine Spirale ist also die Linie, die durch das Heraustreten des Durchmessers aus dem Kreise [entsteht].",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 10 ] 수 \\(\\pi\\)는 지름이 원에 대해 서 있는 비율을 표현합니다. 이 비율의 수들에 상응하여 지름은 이제 원으로부터 나올 수도 있는데, 왜냐하면 모든 진화는 이 비율 속에서 하나의 힘이 수 \\(3.1415\\)에 따라 표현됨으로써 생겨나기 때문입니다.",
+      "de": "[ 10 ] Die Zahl \\(\\pi\\) drückt das Verhältnis aus, in dem der Durchmesser zum Kreise steht. Entsprechend den Zahlen dieses Verhältnisses kann er auch nun aus dem Kreise heraustreten, da nun alle Entwicklung entsteht dadurch, dass in diesem Verhältnis eine Kraft sich äußert nach der Zahl \\(3,1415\\).",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 11 ] 만약 한 힘이 자기 안에 닫혀 머물러 있다면 어떤 계시도 불가능할 것입니다. 자신을 계시한다는 것은 자신을 열어젖힌다는 뜻입니다. 모든 닫힌 힘은 오직 자신의 지름과 원주의 이 비율을 통해서만 자신을 열어젖힐 수 있습니다. 원주는 전체 힘을 둘러싸고, 지름은 전체 힘을 두 반쪽으로 나눕니다. 전체를 두 반쪽으로 나누는 힘은 전체 안에 완전히 담겨 있지 않으며, 전체에 대해 수 \\(\\pi\\)와 같은 비율로 서 있습니다. 따라서 나누는 힘, 곧 계시하는 힘의 작용은 수 \\(3.1415\\)에 따라 드러납니다.",
+      "de": "[ 11 ] Würde eine Kraft in sich geschlossen bleiben, so wäre keine Offenbarung möglich. Sich offenbaren heißt sich aufschließen. Jede geschlossene Kraft kann sich nur aufschließen durch dieses Verhältnis ihres Durchmessers zum Umkreis. Der Umkreis umschreibt die ganze Kraft, der Durchmesser teilt die ganze Kraft in zwei Hälften. Die Kraft, welche die ganze in zwei Hälften teilt, ist nicht ganz in ihr enthalten, sie steht zu ihr in dem Verhältnis wie die Zahl \\(\\pi\\). Die Wirkung der teilenden, der offenbarenden Kraft tritt also hervor nach den Zahlen \\(3,1415\\).",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 12 ] 그것은 첫 번째 힘 안에서 다시 하나의 전체로 닫히려는 노력을 얻었으므로, 다시 원을 그리려 할 것입니다. 그러나 그것은 자기 안에 닫혀 있음을 극복하려는 노력을 품고 있으므로, 다시 원선에서 벗어나 그렇게 나선을 그립니다.",
+      "de": "[ 12 ] Da sie in der ersten Kraft das Bestreben erhalten hat, sich wieder zu einem Ganzen abzuschließen, wird sie wieder versuchen, einen Kreis zu beschreiben. Da sie aber in sich das Bestreben hat, die Geschlossenheit zu überwinden, weicht sie wieder von der Kreislinie ab und beschreibt so eine Spirale.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 13 ] 두 번째 나선의 힘은 첫 번째 힘에서 멀어지는 것과 똑같은 정도로, 곧 수 \\(\\pi\\)의 비율로 감겨 있습니다. 이제 첫 번째 원이 힘 \\(3.1415\\)라면, 두 번째 힘의 원은 첫 번째 원 안에 수 \\(\\pi\\)만큼 들어 있고, 세 번째는 두 번째 안에 다시 수 \\(\\pi\\)만큼 들어 있습니다. 힘의 두 번째 나선은 첫 번째로부터 \\(3.1415\\)번 나올 수 있습니다. 두 번째로부터 세 번째 힘이 \\(3.1415\\)번 나올 수 있고, 세 번째로부터 네 번째가 나오는 식입니다. 이 비율로 힘은 나선을 따라 아래로 내려갑니다. 힘이 나오는 것은 5까지의 산술적 수들의 비율로 일어납니다. 우리가 한 힘에 수 \\(3.1415\\)를 곱하면 그것은 그다음으로 높은 힘이 됩니다. 낮은 힘은 언제나 높은 힘의 지름을 가리키며, 높은 힘은 낮은 힘의 둘레의 \\(3.1415\\)배입니다. 높은 힘의 지름은 언제나 낮은 힘의 둘레입니다. 한 힘의 작용은 그 거리의 제곱에 반비례하여 줄어듭니다. 따라서 힘의 감소는 첫 번째 힘으로부터의 거리를 제곱함으로써 계산할 수 있습니다.",
+      "de": "[ 13 ] Die Kraft der zweiten Spirallinie ist im selben Maße verwunden, wie sie sich von der ersten Kraft entfernt, und zwar im Verhältnis der Zahl \\(\\pi\\). Wenn nun der erste Kreis die Kraft \\(3,1415\\) ist, dann ist der zweite Kreis der Kraft so oft im ersten enthalten wie die Zahl \\(\\pi\\), der dritte im zweiten wieder wie die Zahl \\(\\pi\\). Die zweite Spirallinie der Kraft kann aus der ersten \\(3,1415\\)-mal hervortreten. Aus der zweiten kann die dritte Kraft 3,1415-mal hervortreten, aus der dritten die vierte und so fort. - In diesem Verhältnis steigt die Kraft auf Spirallinien abwärts. Das Hervortreten der Kraft geschieht im Verhältnis der arithmetischen Zahlen bis zur 5. Wenn wir eine Kraft multiplizieren mit der Zahl \\(3,1415\\), dann wird sie die nächsthöhere Kraft; die niedere Kraft zeigt immer den Durchmesser der höheren Kraft an, die höhere Kraft ist \\(3,1415\\)-mal der Umfang der niederen Kraft. Der Durchmesser der höheren Kraft ist immer der Umfang der niederen Kraft. Eine Kraftwirkung nimmt ab im Verhältnis der Quadrate ihrer Entfernung. Die Kraftverminderung kann man also berechnen dadurch, dass man die Entfernung von der ersten Kraft ins Quadrat erhebt.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 14 ] 힘의 중심점으로부터의 거리는 원에서 반지름, 곧 지름의 절반이 가리킵니다. 중심점의 힘이 둘레에 얼마나 강하게 작용하는지를 알기 위해 이것을 제곱해야 합니다. 지름이 \\(4\\)이면 반지름은 \\(2\\)이고 제곱은 \\(4\\)이므로, 둘레에서의 힘 작용은 중심의 \\(1/4\\)입니다. 반지름이 \\(100\\)이면 제곱은 \\(10,000\\)이므로, 둘레에 대한 힘 작용은 중심력의 \\(1/10,000\\)입니다. 우리는 서로 뒤따르는 힘들과 그 힘 작용들을 하나의 비율로 묶을 수 있습니다.",
+      "de": "[ 14 ] Die Entfernung von Mittelpunkt der Kraft zeigt bei dem Kreise der Halbmesser an, die Hälfte des Durchmessers. Diese muss man in das Quadrat erheben, um zu wissen, wie stark die Kraft im Mittelpunkt auf den Umfang wirkt. Ist der Durchmesser \\(4\\), so ist der Halbmesser \\(2\\), das Quadrat \\(4\\) - die Kraftwirkung im Umfang also \\(1/4\\) von der in der Mitte. Ist der Halbmesser \\(1\\)00, so ist das Quadrat \\(10 000\\), also die Kraftwirkung auf den Umfang \\(1/10 000\\) der Zentralkraft. Wir können in ein Verhältnis bringen die Kräfte, wie sie aus einander folgen, und die Kraftwirkungen.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 15 ] 둘레가 \\(18\\)이면 지름은 그 안에 \\(3.1415\\)번 들어 있으므로 \\(6\\)보다 약간 [작습니다]. 그것이 \\(6\\)이라고 가정하면 반지름은 \\(3\\), 제곱은 \\(9\\)이므로, 둘레에서의 힘 작용은 내부 힘의 \\(1/9\\), 정확히는 \\(1/9\\)보다 약간 작습니다.",
+      "de": "[ 15 ] Ist der Umfang \\(18\\) so ist der Durchmesser darin \\(3,1415\\)-mal enthalten, also etwas [weniger] als \\(6\\). Wir nehmen an, es wäre \\(6\\)- dann wäre der Halbmesser \\(3\\), das Quadrat \\(9\\) - die Kraftwirkung im Umfang \\(1/9\\) der Kraft im Innern, aber etwas weniger als \\(1/9\\).",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 16 ] 이처럼 한 힘 다음에 다른 힘이 수 \\(\\pi\\)의 비율로 나오며 — 그러나 뒤따르는 각 힘은 앞선 힘의 \\(1/3.1415\\) 크기일 뿐입니다 —, 각 힘 작용은 중심점으로부터 원주까지의 거리를 가리키는 반지름을 제곱한 비율로 서 있습니다.",
+      "de": "[ 16 ] So geht eine Kraft nach der andern hervor in dem Verhältnis der Zahl \\(\\pi\\) - aber jede folgende Kraft ist nur den \\(3,1415\\)ten Teil der vorhergehenden groß - und jede Kraftwirkung steht im Verhältnis des ins Quadrat erhobenen Halbmessers, welcher die Entfernung des Umkreises vom Mittelpunkt angibt.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 17 ] 모든 우주적 힘은 이 방식으로 연관되어 있습니다. 하강은 \\(3.1415\\)로 드러나는 끊임없는 계시이며, [이때] 안쪽에서 높은 힘의 지름이 다음 힘의 둘레가 됨으로써, 다음 고리가 언제나 앞선 고리의 \\(1/3.1415\\)만을 이루는 나선이 생겨납니다. 높은 힘의 지름이 더 작은 힘의 둘레를 이룹니다. 따라서 더 작은 힘의 둘레가 높은 힘의 지름입니다. 전체 힘의 둘레가 높은 힘의 지름과 똑같이 크므로, 더 작은 힘의 반둘레는 높은 힘의 반지름과 같습니다. 따라서 더 작은 힘의 반둘레는 중심점으로부터 높은 힘의 둘레까지의 거리를 가리키며, 결과적으로 한 힘의 반둘레를 제곱하기만 하면 더 높은 힘의 힘 작용을 알 수 있습니다.",
+      "de": "[ 17 ] Alle kosmischen Kräfte sind in der Weise im Zusammenhang. Der Abstieg ist eine beständige Offenbarung, die sich zeigt als \\(3,1415\\) [wobei] der innere der Durchmesser der hohen Kraft zum Umfang der nächsten wird und wodurch eine Spirale entsteht, bei der die nächste Schleife immer nur den \\(3,1415\\)ten Teil der vorhergehenden bildet. Der Durchmesser der höheren Kraft bildet den Umfang der geringeren. Der Umfang der geringeren ist also der Durchmesser der höheren. Da der Umfang der ganzen Kraft ebenso groß ist wie der Durchmesser der höheren Kraft, so ist der halbe Umfang der geringeren Kraft gleich dem Halbmesser der höheren Kraft. Der halbe Umfang der geringeren Kraft gibt also die Entfernung des höheren Kraftumfanges vom Mittelpunkt an - folglich braucht man nur den halben Umfang einer Kraft ins Quadrat zu setzen, um die Kraftwirkung einer höheren Kraft zu erfahren.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 18 ] 한 힘의 둘레가 \\(10\\)이면 반둘레는 \\(5\\)이고, 그러면 더 높은 힘의 힘 작용은 \\(5^2 = 25\\)입니다.",
+      "de": "[ 18 ] Ist der Umfang eine Kraft \\(10\\), dann ist der halbe Umfang \\(5\\) — dann ist die Kraftwirkung der höheren Kraft \\(5^2 = 25\\).",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 19 ] 반대로 우리는 더 높은 힘의 힘 작용으로부터 낮은 힘의 둘레를 계산할 수 있습니다. 한 힘의 힘 작용이 \\(25\\)이면 그 반지름은 \\(5\\), 지름은 \\(10\\)이며, 결과적으로 \\(10\\)이 그로부터 나오는 가장 낮은 힘의 둘레를 이룹니다. 따라서 \\(10\\)은 높은 힘의 지름이자 그다음 힘의 둘레입니다. 이제 \\(10\\)으로부터 수 \\(\\pi\\)에 상응하여 지름이 \\(10\\)의 \\(1/3\\)보다 약간 작은 값으로 나와 그다음 힘의 둘레를 이룹니다. 따라서 그 [뒤따르는] 힘은 대략 \\(3\\)을 가집니다.",
+      "de": "[ 19 ] Umgekehrt können wir aus der Kraftwirkung der höheren Kraft den Umfang der niederen Kraft berechnen. Ist die Kraftwirkung einer Kraft \\(25\\), so ist ihr Halbmesser \\(5\\), ihr Durchmesser \\(10\\), folglich bildet \\(10\\) den Umfang der untersten daraus hervorgehenden Kraft. \\(10\\) ist also der Durchmesser der höheren und der Umfang der nächstfolgenden Kraft. Aus der \\(10\\) geht nun entsprechend der Zahl \\(\\pi\\) der Durchmesser hervor als etwas weniger als \\(1/3\\) von \\(10\\) — um den Umfang der darauffolgenden Kraft zu bilden. Die darauf [folgende] Kraft hat also ungefähr \\(3\\).",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이처럼 수 \\(\\pi\\)를 매개로 서로로부터 나오는 힘들과 그 작용들의 모든 비율을 계산할 수 있습니다. 이처럼 우주적 실체들과 힘들이 서로 밀려 들어가고 나선형으로 서로 주위를 소용돌이치며, 이때 한편으로는 지름이 원으로부터 \\(3.1415\\)번 나옴으로써 힘의 변모가 일어나고, 다른 한편으로는 원이 더 높은 힘의 지름이 됨으로써 힘의 고양이 일어납니다. 나아가 한편으로는 반지름이 거듭제곱(제곱)되어 힘이 되고, 다른 한편으로는 힘의 제곱에 거듭제곱근을 취하여 그것이 그리는 원의 반지름이 됩니다. 힘의 둘레",
+      "de": "[ 20 ] So kann man vermittels der Zahl \\(\\pi\\) alle Verhältnisse der auseinander hervorgehenden Kräfte und ihrer Wirkungen berechnen. So schieben sich die kosmischen Substanzen und Kräfte ineinander und wirbeln umeinander in Spirallinien, wobei immer wieder einerseits Kraftverwandlung eintritt, indem der Durchmesser aus dem Kreise hervortritt \\(3,1415\\)-mal -, oder in der andererseits Krafterhöhung eintritt, indem der Kreis zum Durchmesser einer höheren Kraft wird. Ferner werden einerseits die Halbmesser potenziert, ins Quadrat erhoben zur Kraft und — oder andererseits wird das Quadrat der Kraft radiziert zum Halbmesser des Kreises, den sie beschreibt. Kraftumfang",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-82.webp",
+      "alt": "나선과 수 3.1415 도판 5 — 힘의 둘레"
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 21 ] 힘 작용 — 원의 구적법(Quadratur des Kreises)?",
+      "de": "[ 21 ] Kraftwirkung Quadratur des Kreises?",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-83.webp",
+      "alt": "나선과 수 3.1415 도판 6 — 힘 작용 — 원의 구적법(Quadratur des Kreises)"
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 22 ] 지름은 힘 작용에 대해 반지름 \\(\\times 2\\)가 반지름의 제곱에 대해 서 있는 비율로 서 있습니다. [반지름]이 \\(x\\)이면 지름은 \\(x \\times 2\\)이고 힘 작용은 \\(x^2\\)입니다. 따라서 지름은 힘 작용에 대해 \\(2 \\times x\\) 대 \\(x^2\\)의 비율로 서 있거나, 지름은 \\(\\sqrt{x^2} \\times 2\\)입니다.",
+      "de": "[ 22 ] Der Durchmesser steht zur Kraftwirkung in dem Verhältnis wie der Halbkreis \\(\\times 2\\) zu dem Halbkreis ins Quadrat gesetzt. Ist der [Halbmesser] \\(x\\), so ist der Diameter \\(x \\times 2\\) und die Kraftwirkung \\(x^2\\). Also steht der Durchmesser zur Kraftwirkung im Verhältnis von \\(2 \\times x\\) zu \\(x^2\\) oder der Durchmesser ist \\(\\sqrt{x^2} \\times 2\\).",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "quote",
+      "ko": "[ 23 ] \\(x^2\\): 힘 작용 / \\(\\sqrt{x^2} =\\) 반지름 \\(= x\\) / \\(x \\times 2 =\\) 지름(Diameter)",
+      "de": "[ 23 ] \\(x^2\\) Kraftwirkung \\(\\sqrt{x^2} =\\) Halbmesser \\(= x\\) \\(x \\times 2 =\\) Durchmesser (Diameter)",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 24 ] 따라서 \\(\\sqrt{x^2}\\)은 반지름을 가리키고, \\(\\sqrt{x^2} \\times 2\\)는 둘레에서의 힘 작용이 \\(x^2\\)에 의한 힘 형상의 내용과 같은 한 힘의 [지름]을 가리킵니다. 작용은 중심으로부터 원의 둘레로 갈수록 반지름을 제곱한 \\(x^2\\)의 비율로 줄어듭니다.",
+      "de": "[ 24 ] \\(\\sqrt{x^2}\\) gibt also den Halbmesser an und \\(\\sqrt{x^2} \\times 2\\) den [Durchmesser] einer Kraft, deren Kraftwirkung am Umfang gleich dem Inhalt der Kraftgestalt durch \\(x^2\\) ist. Die Wirkung nimmt vom Zentrum nach dem Umfange des Kreises hin ab im Verhältnis von \\(x^2\\) vom Halbmesser ins Quadrat erhoben.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 25 ] 이제 한 힘의 지름이 그로부터 나오는 다음 힘의 둘레를 이루므로, \\(x \\times 2\\)는 또한 다음으로 작은 힘의 둘레입니다.",
+      "de": "[ 25 ] Da nun der Durchmesser einer Kraft den Umfang der nächsten daraus hervorgehenden bildet, so ist also \\(x \\times 2\\) auch der Umfang der nächsten geringeren Kraft.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 26 ] 한 힘 작용이 \\(9\\)이면 반지름은 \\(3\\), 지름은 \\(6\\)이고, 그로부터 나오는 힘은 다시 둘레가 \\(6\\), 반지름은 대략 \\(1/3 = 2\\)입니다. 반지름이 \\(1\\)이면 힘 작용은 \\(1\\)과 같습니다(\\(1^2 = 1\\)). 따라서 지름이 \\(2\\)이면 힘 작용은 \\(1\\)입니다.",
+      "de": "[ 26 ] Ist eine Kraftwirkung \\(9\\), dann ist der Halbmesser \\(3\\), der Durchmesser \\(6\\), die daraus hervorgehende Kraft ist dann wieder dem Umfang nach \\(6\\), der Radius ungefähr \\(1/3 = 2\\). [Ist] der Halbmesser \\(1\\), [dann ist] die Kraftwirkung gleich \\(1\\), denn \\(1^2 = 1\\). Also wenn der Durchmesser \\(2\\) ist, ist die Kraftwirkung \\(1\\).",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 27 ] 원은 수 \\(10\\)을 나타냅니다. 그다음 수는 \\(3\\)의 제곱인 \\(9\\)입니다. 따라서 \\(3^2 = 9\\)는 거의 \\(10\\)이며 \\(10\\)에 가장 가깝습니다. 원에 가장 가까운 근사는 원 안에 그려진 정사각형입니다. 정사각형과 원의 비율은 \\(9\\) 대 \\(10\\) 또는 \\(3 \\times 3\\) 대 \\(3 \\times 3.1415\\)와 같습니다. 따라서 원은 같은 지름을 가진 정사각형보다 힘이 \\(1/10, 4/100, 1/1000, 5/10000\\) 등만큼 더 많습니다.",
+      "de": "[ 27 ] Der Kreis stellt dar die Zahl \\(10\\). Die nächste Zahl ist \\(9\\), das Quadrat von \\(3\\). \\(3^2 =\\) also \\(9\\), beinahe \\(10\\), der \\(10\\) am nächsten. Die nächste Annäherung an den Kreis bildet das in den Kreis gezeichnete Quadrat. Das Verhältnis vom Quadrat zum Kreis ist wie \\(9\\) zu \\(10\\) oder wie \\(3 \\times 3\\) zu \\(3 \\times 3,1415\\). Der Kreis ist also um \\(1/10\\), \\(4/100\\), \\(1/000\\), \\(5/10000\\) etc. mehr an Kraft als das Quadrat, welches denselben Durchmesser hat.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-84.webp",
+      "alt": "나선과 수 3.1415 도판 7 — 따라서 원은 같은 지름을 가진 정사각형보다 힘이 \\(1/10, 4/100,…"
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 28 ] 원주의 \\(1/3\\)이 그로부터 나오는 다음 힘의 둘레, 곧 대략 \\(1/3\\)을 이룹니다. 둘레는 다음으로 나오는 힘을 형성하기 위해 대략 셋으로 나뉘어야 합니다. 이로써 힘의 삼분(三分)이 생겨나며 — 이는 다음으로 표시됩니다:",
+      "de": "[ 28 ] \\(1/3\\) des Kreisumfangs bildet den Umfang der nächsten aus ihm hervorgehenden Kraft, also ungefähr \\(1/3\\). Der Umfang muss sich ungefähr in drei teilen, um die nächste hervorgehende Kraft zu bilden. Dadurch entsteht die Dreiteilung der Kraft — die bezeichnet wird durch das",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "image",
+      "src": "data/volumes/GA091/images/triangle16.png",
+      "alt": "나선과 수 3.1415 도판 8 — 이로써 힘의 삼분(三分)이 생겨나며 — 이는 다음으로 표시됩니다:"
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": ".",
+      "de": ".",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 29 ] 이제 원주 안에 \\(3.1415\\)번 들어 있는 힘의 지름을 제곱하면",
+      "de": "[ 29 ] Wenn wir nun den Durchmesser der Kraft, die 3 x 3,1415 im Kreisumfang enthalten ist, ins Quadrat erheben, so entsteht das",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "image",
+      "src": "data/volumes/GA091/images/square16.png",
+      "alt": "나선과 수 3.1415 도판 9 — 이제 원주 안에 \\(3.1415\\)번 들어 있는 힘의 지름을 제곱하면"
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "이 생겨나고, 또한 \\(9\\)도 생겨납니다.",
+      "de": ", aber auch die \\(9\\).",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 30 ] \\(9\\)가 완전성의 전 단계이듯이, 정사각형은 이 의미에서 \\(3 \\times 3\\), 곧 완전성으로, 원 곧 \\(10\\)으로 넘어가는 가장 가까운 단계를 상징합니다. 왜냐하면 정사각형 안의 원은 \\(9\\) 안의 \\(10\\)이기 때문입니다.",
+      "de": "[ 30 ] Wie die \\(9\\) die Vorstufe zur Vollkommenheit ist, so symbolisiert das Quadrat in diesem Sinne \\(3 \\times 3\\), die nächste Stufe zur Vollkommenheit, zum Übergang in die \\(10\\), den Kreis, denn der Kreis im Quadrat ist die \\(10\\) in der \\(9\\).",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-85.webp",
+      "alt": "나선과 수 3.1415 도판 10 — 왜냐하면 정사각형 안의 원은 \\(9\\) 안의 \\(10\\)이기 때문입니다"
+    },
+    {
+      "id": "b043",
+      "type": "quote",
+      "ko": "[ 31 ] \\(3 \\times 3 = 9\\) / \\(3 \\times 3.1415 = 10\\)",
+      "de": "[ 31 ] \\(3 \\times 3 = 9\\) \\(3 \\times 3,1415 = 10\\)",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 32 ] 원래 \\(3 \\times 3\\)은 다음과 같이 표현해야 합니다:",
+      "de": "[ 32 ] Eigentlich ist \\(3 x 3\\) so darzustellen:",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 33 ] \\(||\\)은 오직 한 방향만을 이룹니다 — 제곱된 지름",
+      "de": "[ 33 ] \\(||\\) bilden nur eine Richtung - Durchmesser ins Quadrat erhoben",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "image",
+      "src": "data/volumes/GA091/images/square16.png",
+      "alt": "나선과 수 3.1415 도판 11 — \\(||\\)은 오직 한 방향만을 이룹니다 — 제곱된 지름"
+    },
+    {
+      "id": "b047",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-86.webp",
+      "alt": "나선과 수 3.1415 도판 12 — \\(||\\)은 오직 한 방향만을 이룹니다 — 제곱된 지름"
+    },
+    {
+      "id": "b048",
+      "type": "quote",
+      "ko": "[ 34 ] 태양 / 성전 안의 원 / 물리적 인간 안의 정신적 인간",
+      "de": "[ 34 ] Sonne Kreis im Tempel geistiger Mensch im physischen Menschen",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 35 ] 또는 다음과 같이도",
+      "de": "[ 35 ] oder auch",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-87.webp",
+      "alt": "나선과 수 3.1415 도판 13 — 또는 다음과 같이도"
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 36 ] \\(3 \\times 3\\)은 인간의 완성으로 가는 상승의 단계들, 곧 제곱된 세 인간의 힘을 나타냅니다. 완성에는 오직 [세 번의] \\(0.1415\\)만 더 필요할 뿐입니다. 정신적 인간은 닫힌 원이고, 물리적 인간은 원으로부터 나오는 정사각형이며 — 정신적 인간은 \\(10\\), 물리적 인간은 \\(9\\)입니다. (정사각형의 변들 위에 황도 12궁을 배열하면 \\(12\\)가 됩니다.)",
+      "de": "[ 36 ] Die \\(3 \\times 3\\) stellen die Stufen des Aufstiegs zur Vollendung des Menschen dar - die drei menschlichen Kräfte ins Quadrat erhoben; zur Vollendung fehlt nur noch [dreimal] die \\(0,1415\\). - Der geistige Mensch ist der abgeschlossene Kreis, der physische Mensch das aus dem Kreise hervortretende Quadrat — der geistige Mensch die \\(10\\), der physischen Mensch die \\(9\\). (Tierkreis auf den Seiten des Quadrats angeordnet gibt die \\(12\\).)",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 37 ] 정사각형 안의 원은 성전에서 비쳐 나오는 태양으로서 물리적인 것으로부터 나오는 정신 인간입니다.",
+      "de": "[ 37 ] Der Kreis im Quadrat ist der aus dem Physischen hervorgehende Geistmensch als die Sonne, die aus dem Tempel hervorleuchtet.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 38 ] 원과 정사각형은 같은 지름을 가집니다. 원의 힘 작용은 지름을 반으로 나누고 그것을 거듭제곱함으로써 찾습니다.",
+      "de": "[ 38 ] Kreis und Quadrat haben denselben Durchmesser; die Kraftwirkung des Kreises finden wir durch die Halbierung des Durchmessers und Potenzierung derselben.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 39 ] 반지름을 제곱한 것이 힘 작용이며, 따라서 힘 감소의 비율이기도 합니다. 물리적 정사각형에서도 힘 작용은 원 안의 반지름의 제곱에 상응하여 분포되어 있습니다. 따라서 물리적 영역에서의 힘 작용을 찾으려면 정사각형 주위에 원을 하나 더 그리고 이 원의 반지름을 제곱해야 합니다. 즉:",
+      "de": "[ 39 ] Der Halbmesser ins Quadrat gesetzt ist die Kraftwirkung, also auch das Verhältnis der Kraftverminderung. Die Kraftwirkung ist im physischen Quadrat auch entsprechend dem Quadrat des Halbmessers im Kreis verteilt. Um also die Kraftwirkung im Physischen zu finden, muss man noch einen Kreis um das Quadrat herumzichen und den Halbmesser dieses Kreises ins Quadrat erheben, also:",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-88.webp",
+      "alt": "나선과 수 3.1415 도판 14 — 즉:"
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 40 ] 물리적 힘 작용은 바깥 원의 반지름의 제곱이 안쪽 원의 반지름의 제곱보다 큰 만큼 그만큼 더 작습니다.",
+      "de": "[ 40 ] Die physische Kraftwirkung ist umso vieles geringer, als das Quadrat des Halbmessers im äußeren Kreise größer ist als das Quadrat des Halbmessers im inneren Kreise.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 41 ] 자기 자신으로부터 나오는 나선은 그 선의 모든 지점에서 원의 방향으로부터 \\(0.1415\\) 등만큼 벗어납니다. 한 선이 모든 지점에서 원선에 대해 \\(0.1415\\)의 비율로 계속 벗어남으로써 나선이 생겨납니다. 혹은 한 직선이 반대의 비율로 원선을 향해 돌아설 때 직선으로부터 나선이 생겨납니다.",
+      "de": "[ 41 ] Die aus sich heraustretende Spirale weicht in allen Punkten ihrer Linie um \\(0,1415\\) und so weiter von der Richtung des Kreises ab. Durch diese fortgesetzte Abweichung einer Linie in jedem Punkte im Verhältnis von \\(0,1415\\) im Verhältnis zur Kreislinie entsteht die Spirale. Oder aus einer geraden Linie entsteht eine Spirale, wenn sie sich im umgekehrten Verhältnis der Kreislinie zuwendet.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 42 ] 나선은 직선과 원 사이의 비율을 이루며, 직선 방향과 원선의 결합입니다. 나선이 닫혀 있을 때는 힘이 온전히 그 안에 머물러 있고, 나선이 풀려 나가면 힘이 밖으로 드러납니다. 힘은 밖으로 드러나는 정도만큼 — 나선의 끝점이 시작점으로부터 떨어진 거리의 제곱에 반비례하여 — 작아집니다.",
+      "de": "[ 42 ] Die Spirale bildet das Verhältnis zwischen gerader Linie und Kreis, sie ist die Vereinigung einer geraden Richtung und einer Kreislinie. Wenn eine Spiral geschlossen ist, so ruht die Kraft ganz in ihr, wenn sie sich aufrollt, tritt die Kraft hervor. Sie wird in dem Grade geringer, wie sie hervortritt- im Verhältnis des Quadrates der Entfernung des Endpunktes der Spirale vom Anfang.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-89.webp",
+      "alt": "나선과 수 3.1415 도판 15 — 힘은 밖으로 드러나는 정도만큼 — 나선의 끝점이 시작점으로부터 떨어진 거리의…"
+    },
+    {
+      "id": "b060",
+      "type": "quote",
+      "ko": "[ 43 ] 힘 \\(a\\)는 \\(10\\)까지 \\(4/4\\)로 나뉘고 / 힘 \\(b\\)는 \\(x\\)에서 \\(1/100\\)로 나뉨 / 힘 \\(a = b = 4 \\cdot 100 \\cdot 25\\) / 따라서 \\(b\\)는 힘 \\(a\\)의 20배 크기임",
+      "de": "[ 43 ] Kraft \\(a\\) ist bis \\(10\\) geteilt in \\(4/4\\) Kraft \\(b\\) ist bei \\(x\\) geteilt in \\(1/100\\) Kraft \\(a = b\\) \\(= 4 \\cdot 100 \\cdot 25\\) also ist \\(b 20x\\) so groß als Kraft \\(a\\)",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-90.webp",
+      "alt": "나선과 수 3.1415 도판 16 — 힘 \\(a\\)는 \\(10\\)까지 \\(4/4\\)로 나뉘고 / 힘 \\(b\\)는…"
+    },
+    {
+      "id": "b062",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-91.webp",
+      "alt": "나선과 수 3.1415 도판 17 — 힘 \\(a\\)는 \\(10\\)까지 \\(4/4\\)로 나뉘고 / 힘 \\(b\\)는…"
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 44 ] 하나의 힘은 언제나 직각으로 교차하는 두 힘의 빗변과 똑같은 방향으로 작용합니다.",
+      "de": "[ 44 ] Eine Kraft wirkt immer in derselben Richtung wie die Hypotenuse von zwei Kräften, die sich im rechten Winkel schneiden.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 45 ] 우리가 하나의 힘을 두 힘으로 분해할 때, 이 두 힘은 직각으로 교차해야 합니다.",
+      "de": "[ 45 ] Wenn wir eine Kraft in zwei Kräfte auflösen, müssen diese Kräfte sich im rechten Winkel schneiden.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-92.webp",
+      "alt": "나선과 수 3.1415 도판 18 — 우리가 하나의 힘을 두 힘으로 분해할 때, 이 두 힘은 직각으로 교차해야 합…"
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 46 ] 빗변 \\(a\\)의 힘 제곱은 두 변 \\(b^2\\)과 \\(c^2\\)의 힘 제곱의 합과 같습니다. 직각은 언제나 하나의 힘으로부터 나오는 두 힘, 곧 하나의 힘과 같은 두 힘의 투영입니다.",
+      "de": "[ 46 ] Das Kraftquadrat der Hypotenuse a ist gleich der Summe der Kraftquadrate b’ und c?. Der rechte Winkel ist immer die Projizierung von zwei Kräften, die aus einer Kraft hervorgehen, von zwei Kräften, die der einen Kraft gleich sind.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-93.webp",
+      "alt": "나선과 수 3.1415 도판 19 — 직각은 언제나 하나의 힘으로부터 나오는 두 힘, 곧 하나의 힘과 같은 두 힘…"
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 47 ] 꼭짓점이 원주에 닿고 두 변이 원의 지름과 원주에 닿는 모든 각은 직각입니다.",
+      "de": "[ 47 ] Jeder Winkel, der mit der Spitze die Peripherie, mit den Seiten den Durchmesser und die Peripherie eines Kreises berührt, ist ein rechter.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-94.webp",
+      "alt": "나선과 수 3.1415 도판 20 — 꼭짓점이 원주에 닿고 두 변이 원의 지름과 원주에 닿는 모든 각은 직각입니다"
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 48 ] 정사각형은 원 안에서 서로 마주 보는 두 각이 그 변들로 지름과 원주를 자르도록 세워짐으로써 생겨납니다.",
+      "de": "[ 48 ] Ein Quadrat entsteht, indem zwei sich gegenüberliegende Winkel in einem Kreis so aufgebaut werden, dass sie mit den Seiten den Durchmesser und die Peripherie schneiden.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-95.webp",
+      "alt": "나선과 수 3.1415 도판 21 — 정사각형은 원 안에서 서로 마주 보는 두 각이 그 변들로 지름과 원주를 자르…"
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 49 ] 두 직각변 원은 같은 중심점을 가집니다. 빗변 원은 큰 원의 중심점에서 작은 원과, 그리고 원주에서 큰 원과 접합니다.",
+      "de": "[ 49 ] Die beiden Katheten-Kreise haben denselben Mittelpunkt. Der Hypotenusen-Kreis berührt den kleinen Kreis im Mittelpunkt des großen an der Peripherie.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-96.webp",
+      "alt": "나선과 수 3.1415 도판 22 — 빗변 원은 큰 원의 중심점에서 작은 원과, 그리고 원주에서 큰 원과 접합니다"
+    },
+    {
+      "id": "b074",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-97.webp",
+      "alt": "나선과 수 3.1415 도판 23 — 빗변 원은 큰 원의 중심점에서 작은 원과, 그리고 원주에서 큰 원과 접합니다"
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 50 ] 힘의 제곱. — 마하파라-니르바나 차원에서 물리적 차원까지의 힘의 감소",
+      "de": "[ 50 ] Quadrat der Kraft. — Abnahme der Kraft vom Mahapara-Nirvanaplan bis zum physischen Plan",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 51 ] 혜성: 새로운 형성 없이 특수성 속에 있는 더 높은 존재들의 삶",
+      "de": "[ 51 ] Komet: das Leben höherer Wesen in der Sonderheit ohne Neubildung",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-98.webp",
+      "alt": "나선과 수 3.1415 도판 24 — 혜성: 새로운 형성 없이 특수성 속에 있는 더 높은 존재들의 삶"
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 52 ] 포물선 — 전체로부터 떨어져 나와 아무것과도 보완하지 않음. 새로운 생명의 형태들은",
+      "de": "[ 52 ] Parabel - losgelöst von dem Ganzen und sich mit nichts ergänzend Die Formen neuen Lebens sind",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-103.webp",
+      "alt": "나선과 수 3.1415 도판 25 — 새로운 생명의 형태들은"
+    },
+    {
+      "id": "b080",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-104.webp",
+      "alt": "나선과 수 3.1415 도판 26 — 새로운 생명의 형태들은"
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 53 ] 모든 황도 12궁 별자리는 나선에서 잘라 낸 조각들입니다. 수 \\(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\) 역시 마찬가지입니다.",
+      "de": "[ 53 ] Alle Tierkreiszeichen sind aus der Spirale herausgeschnittene Stücke. Dasselbe sind auch die Zahlen \\(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\).",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "[ 54 ] 로마 숫자는 오직 단일성과 이원성, 원뿔, 곧 전체 진화 과정을 나타냅니다. \\(I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII\\).",
+      "de": "[ 54 ] Die römischen Zahlen stellen nur die Einheit und Dualität, den Kegel dar, den Entwicklungsvorgang im Ganzen. \\(I, II, III, IV, V, VI, VII, VII, IX, X, XI, XII\\).",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "[ 55 ] 거기서 독립된 기호는 오직 \\(I\\)과 \\(X\\)뿐입니다. 다른 모든 것은 이것들로 조합됩니다. \\(V\\)는 \\(X\\)를 반으로 나눈 것입니다. \\(I\\)은 시작, 곧 근원 힘입니다. \\(V\\)는 계시, 곧 가장 깊은 하강입니다. \\(X\\)는 완성, 곧 반으로 나뉜 힘 \\(V\\)가 다른 반쪽과 다시 합쳐진 것입니다: \\(X\\).",
+      "de": "[ 55 ] Selbstständige Zeichen sind da nur \\(I\\) und \\(X\\). Alle anderen sind aus diesen zusammengesetzt. \\(V\\) ist die \\(X\\) halbiert. Die \\(I\\) ist Anfang, die Urkraft. \\(V\\) ist Offenbarung, der tiefste Abstieg. \\(X\\) ist Vollendung, wo die halbierte Kraft \\(V\\) sich mit der anderen Hälfte wieder zusammengeschlossen hat: \\(X\\).",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "7행성",
+      "de": "Die 7 Planeten",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-99.webp",
+      "alt": "나선과 수 3.1415 도판 27 — 7행성"
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "[ 56 ] 인간이 물리적 영역에서 사는 한, 그의 의식은 정신으로부터 돌아서 있습니다. 거기서 정신적인 것은 타원의 한 초점이고, 물리적인 것은 다른 초점입니다.",
+      "de": "[ 56 ] Solange der Mensch im Physischen lebt, ist sein Bewusstsein vom Geiste abgewandt. Das Geistige ist da ein Brennpunkt in einer Ellipse, das Physische der andere.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-100.webp",
+      "alt": "나선과 수 3.1415 도판 28 — 거기서 정신적인 것은 타원의 한 초점이고, 물리적인 것은 다른 초점입니다"
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "[ 57 ] 그러나 정신적인 것은 물리적인 것을 포괄합니다. 프라나를 지닌 에테르체의 생명은 물리적인 것을 향한 이 방향을 극복하고 그것을 정신적인 것으로 돌리며, 그동안 정신적인 것이 그를 향해 마주 흘러옵니다.",
+      "de": "[ 57 ] Das Geistige umfasst aber das Physische. Das Leben des Ätherkörper mit Präna überwindet diese Richtung aufs Physische und wendet sie dem Geistigen zu, während das Geistige ihm entgegenströmt.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-101.webp",
+      "alt": "나선과 수 3.1415 도판 29 — 프라나를 지닌 에테르체의 생명은 물리적인 것을 향한 이 방향을 극복하고 그것…"
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "[ 58 ] 아스트랄체 카마의 의식은 정신적인 것과의 연결을 찾으며, 거기서 물리적인 것과 정신적인 것이 서로 녹아듭니다.",
+      "de": "[ 58 ] Das Bewusstsein des Astralkörpers Kama, findet die Verbindung mit dem Geistigen, da strömen Physisches und Geistiges ineinander über.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-102.webp",
+      "alt": "나선과 수 3.1415 도판 30 — 아스트랄체 카마의 의식은 정신적인 것과의 연결을 찾으며, 거기서 물리적인 것…"
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "[ 59 ] 아스트랄 의식 속에서 인간은 이 두 흐름이 교차하는 곳에 서 있습니다. 마치 그가 대칭면의 양쪽 한가운데에 서 있는 것과 같습니다. 그는 더 이상 우리가 보는 것처럼 물리적인 것을 보지 않고 반대편에서 봅니다. 그러나 그는 아직 정신 의식처럼 정신적인 것을 보지도 못하고 — 역시 반대편에서 — 그것이 영혼적인 것 속에서 어떻게 표현되는지를 봅니다.",
+      "de": "[ 59 ] Im astralen Bewusstsein steht der Mensch da, wo diese beiden Strömungen sich kreuzen. - So als ob er in der Mitte stände zwischen zwei Seiten einer Symmetrieebene. Er sieht nicht mehr das Physische, wie wir es sehen, sondern von der anderen Seite. Aber er sieht auch noch nicht das Geistige wie das geistige Bewusstsein, sondern - auch von der andern Seite — wie es sich im Seelischen äußert.",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "[ 60 ] 인간이 정신적으로 의식할 때, 그는 정신 자체의 중심점에 서 있으며 그의 의식은 이 중심점으로부터 사방으로 나아갑니다. 물리적 의식은 한 방향으로 작용하고, 영혼적 의식은 두 방향으로 작용합니다. 정신적 의식은 중심점으로부터 사방으로 작용합니다. 물리적 의식은 바깥에서의 삶이고, 영혼적 의식은 내면에서의 삶이며, 정신적 의식은 중심으로의 진입입니다.",
+      "de": "[ 60 ] Wenn der Mensch geistig bewusst ist, so steht er im Mittelpunkt des Geistes selbst, und sein Bewusstsein geht von diesem Mittelpunkt nach allen Seiten. Das physische Bewusstsein wirkt nach einer Richtung, das seelische Bewusstsein wirkt nach zwei Richtungen. Das geistige Bewusstsein wirkt nach allen Richtungen wie vom Mittelpunkt aus. Das physische Bewusstsein ist Leben im Außen, das seelische Bewusstsein ist Leben im Innern, das geistige Bewusstsein ist Eindringen ins Zentrum.",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-105.webp",
+      "alt": "나선과 수 3.1415 도판 31 — 물리적 의식은 바깥에서의 삶이고, 영혼적 의식은 내면에서의 삶이며, 정신적…"
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "정신의 의식",
+      "de": "Bewusstsein des Geistes",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "[ 61 ] 물리적 영역의 의식에서 인간은 물리적 세계의 일부가 되도록 물리적 세계와 관계합니다. 영혼적 영역에서 그는 세계로부터 떨어져 나와 자기 안에서 삽니다. 정신적 영역에서 그는 다시 세계 안으로 들어가되, 세계의 다른 면으로 들어갑니다. 이제 그는 세계의 일부일 뿐만 아니라, 중심점으로부터 정신 세계의 모든 부분과 결합합니다. 그것은 마치 그가 물리적으로는 지구 위에서 살고, 영혼적으로는 자기 안에서 살며, 정신적으로는 지구 안에서 사는 것과 같습니다. 물리적으로 그는 사물들을 지각하고, 영혼적으로는 사물들과 관계를 맺으며, 정신적으로는 사물들 안에서 삽니다. 물리적으로 그는 사물들로부터 분리되어 있고, 영혼적으로는 사물들이 자신을 관통해 지나가게 하며(\\(\\infty\\)), 정신적으로는 사물들 안으로 들어갑니다.",
+      "de": "[ 61 ] Bei dem Bewusstsein im Physischen steht der Mensch im Verhältnis zur physischen Welt, sodass er ein Teil von ihr ist. Im Seelischen lebt er in sich, losgelöst von der Welt; im Geistigen zieht er wieder in die Welt ein, aber in die andere Seite derselben. Nun ist er nicht nur ein Teil der Welt, sondern vereinigt sich vom Mittelpunkt mit allen Teilen der Geisteswelt. Es ist so, als ob er im Physischen auf der Erde lebte, im Seelischen in sich, im Geistigen in der Erde. Physisch nimmt er die Dinge wahr, seelisch setzt er sich dazu in Beziehung, geistig lebt er in ihnen. Physisch ist er von den Dingen getrennt, seelisch lässt er sie durch sich hindurchziehen \\(\\infty\\), geistig zieht er in die Dinge ein.",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "[ 62 ] 그 주변의 모든 사물은 인간의 영혼을 통과하여 정신적인 것에서 물리적인 것으로 반대 과정을 겪은 물리적으로 형성된 정신적 원형들입니다. 물리적 형상들의 다양성은 그것들이 정신으로부터 받아들여 자신을 관통해 지나가게 하고 물리적으로 분리해 낸 인간의 영혼 속에서 변주되었기 때문입니다. 우리가 서로 다른 육화에서 서로 다른 형상으로 나타나는 것은, 우리의 정신적 원형이 영혼을 통과하면서 매 육화마다 다른 변주로 물리적으로 형성되어 나타나게 하는 색채를 받기 때문입니다. 원형은 언제나 똑같으며, 그것은 인간의 진정한 이름입니다. 영혼이 정신을 향해 [판독 불가]할수록, 물리적 육화는 정신적 원형과 더욱 닮아집니다.",
+      "de": "[ 62 ] Alle Dinge um ihn herum sind physisch gestaltete, geistige Urbilder, die den umgekehrten Prozess durchgemacht haben aus dem Geistigen ins Physische, durch die Seele des Menschen hindurch. Die physischen Gestalten verdanken ihre Mannigfaltigkeit dem, dass sie variiert sind in der Seele des Menschen, der sie aus dem Geiste empfing, durch sich hindurchziehen ließ und physisch heraussonderte. Dass wir in verschiedenen Inkarnationen in verschiedenen Gestalten erscheinen, kommt daher, weil unser geistiges Urbild durch die Seele hindurchgeht und dadurch den Einschlag empfängt, der es bei jeder Inkarnation in einer anderen Variation physisch gestaltet erscheinen lässt. Das Urbild ist immer dasselbe, es ist der eigentliche Name des Menschen. Je mehr die Seele sich zum Geiste hin[unleserlich], desto ähnlicher wird die physische Inkarnation dem geistigen Urbild.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "[ 63 ] 인간의 정신적 원형은 황도 12궁의 12별자리와 태양 및 그로부터 나오는 힘들과 연관되어 있습니다. 인간 안의 영혼적인 것은 달 및 7행성과 관계합니다. 이 힘들이 정신적 힘들을 변형합니다. \\(12 + 1\\)가지 정신적 힘과 \\(7 + 1\\)가지 영혼적 힘의 물리적 표현이 오망성 속에 편입된 물리적 인간이며, 따라서 그는 7가지 영혼적 힘과 12가지 정신적 힘을 표현합니다.",
+      "de": "[ 63 ] Das geistige Urbild des Menschen steht im Zusammenhang mit den zwölf Tierkreiszeichen und mit der Sonne und den daraus hervorgehenden Kräften. Das Seelische im Menschen steht in Beziehung zu dem Monde und zu den sieben Planeten. Diese Kräfte modifizieren die geistigen. Der physische Ausdruck der \\(12 + 1\\) geistigen und der \\(7 + 1\\) seelischen Kräfte ist der ins Pentagramm eingeordnete physische Mensch, der also sieben seelische, zwölf geistige Kräfte ausdrückt.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "[ 64 ] 7가지 영혼 힘과 5가지 감각 힘이 서로 엮여 12가지 정신적 힘을 이룹니다.",
+      "de": "[ 64 ] Die sieben Seelenkräfte und fünf Sinnenkräfte verweben sich zu den zwölf geistigen Kräften.",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-106.webp",
+      "alt": "나선과 수 3.1415 도판 32 — 7가지 영혼 힘과 5가지 감각 힘이 서로 엮여 12가지 정신적 힘을 이룹니다"
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "파스칼의 신비 육망성(Mystisches Hexagramm des Pascal)",
+      "de": "Mystisches Hexagramm des Pascal",
+      "en": ""
+    }
+  ]
+}

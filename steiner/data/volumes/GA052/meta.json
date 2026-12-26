@@ -1,0 +1,197 @@
+{
+  "ga": "GA052",
+  "title": {
+    "ko": "영적 영혼학과 세계 고찰",
+    "de": "Spirituelle Seelenlehre und Weltbetrachtung",
+    "en": "Spiritual Teachings Concerning the Soul"
+  },
+  "date_range": "1903–1904",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1903-09-06",
+      "title": {
+        "ko": "제1강. 인간 안의 영원한 것과 덧없는 것",
+        "de": "",
+        "en": "The Transitory and the Eternal in Man"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1903-10-03",
+      "title": {
+        "ko": "제2강. 영혼의 기원",
+        "de": "",
+        "en": "The Origin of the Soul"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1903-11-07",
+      "title": {
+        "ko": "제3강. 신지학적 관점에서 본 신성의 본질",
+        "de": "",
+        "en": "The Concept of God from the Standpoint of Theosophy"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1903-11-27",
+      "title": {
+        "ko": "제4강. 신지학의 인식론적 토대 I",
+        "de": "",
+        "en": "Epistemological Foundation of Theosophy I"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1903-12-04",
+      "title": {
+        "ko": "제5강. 신지학의 인식론적 토대 II",
+        "de": "",
+        "en": "Epistemological Foundation of Theosophy II"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1903-12-17",
+      "title": {
+        "ko": "제6강. 신지학의 인식론적 토대 III",
+        "de": "",
+        "en": "Epistemological Foundation of Theosophy III"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1904-01-04",
+      "title": {
+        "ko": "제7강. 신지학과 그리스도교",
+        "de": "",
+        "en": "Theosophy and Christianity"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1904-02-01",
+      "title": {
+        "ko": "제8강. 신지학과 강신술",
+        "de": "",
+        "en": "Theosophy and Spiritualism"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1904-03-07",
+      "title": {
+        "ko": "제9강. 신지학과 몽유 현상",
+        "de": "",
+        "en": "Theosophy and Somnambulism"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1904-03-08",
+      "title": {
+        "ko": "제10강. 현대인은 신지학에서 무엇을 찾는가?",
+        "de": "",
+        "en": "What Does Mankind of Today Find in Theosophy?"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1904-03-16",
+      "title": {
+        "ko": "제11강. 신지학적 영혼론 I: 신체와 영혼",
+        "de": "",
+        "en": "Theosophical Doctrine of the Soul I"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1904-03-23",
+      "title": {
+        "ko": "제12강. 신지학적 영혼론 II: 영혼과 인간의 운명",
+        "de": "",
+        "en": "Theosophical Doctrine of the Soul II"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1904-03-30",
+      "title": {
+        "ko": "제13강. 신지학적 영혼론 III: 영혼과 정신",
+        "de": "",
+        "en": "Theosophical Doctrine of the Soul III"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1904-04-28",
+      "title": {
+        "ko": "제14강. 우리의 학자들은 신지학에 대해 무엇을 알고 있는가?",
+        "de": "",
+        "en": "What Do Intellectuals Make of Theosophy?"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1904-05-30",
+      "title": {
+        "ko": "제15강. 심령주의의 역사",
+        "de": "",
+        "en": "The History of Spiritism"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1904-06-06",
+      "title": {
+        "ko": "제16강. 최면술과 몽유병의 역사",
+        "de": "",
+        "en": "The History of Hypnotism and Somnambulism"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1904-10-06",
+      "title": {
+        "ko": "제17강. 신지학은 비과학적인가?",
+        "de": "",
+        "en": "Is Theosophy Unscientific?"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1904-12-08",
+      "title": {
+        "ko": "제18강. 신지학은 불교 선전인가?",
+        "de": "",
+        "en": "Is Theosophy Buddhist Propaganda?"
+      }
+    }
+  ]
+}

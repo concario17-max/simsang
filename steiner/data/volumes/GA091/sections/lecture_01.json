@@ -1,0 +1,285 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_01",
+  "group": "lecture",
+  "date": "1903-08-02",
+  "location": "",
+  "title": {
+    "ko": "제1강. 색채론과 광학에 관하여 I",
+    "de": "",
+    "en": "Lecture One"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "색채론과 광학에 관하여 I",
+      "de": "Zur Farben- und Lichtlehre I",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "명제: 어둠을 통해 본 밝음은 노랑으로 나타납니다. 밝음을 통해 본 어둠은 파랑으로 나타납니다. 밝음과 어둠의 경계에서 색채가 생겨납니다.",
+      "de": "Lehrsatz: Hell durch Dunkel gesehen, erscheint gelb. Dunkel durch Hell gesehen, erscheint blau. An der Grenze zwischen Hell und Dunkel entstehen die Farben.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-01.png",
+      "alt": "색채론과 광학에 관하여 I 도판 1 — 밝음과 어둠의 경계에서 색채가 생겨납니다"
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "그림 1",
+      "de": "Figure 1",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "1. 흰 바탕 위의 검은 원을 볼록하게 연마된 유리로 [바라보면] 원이 확대되고 그 주위에 [노란] 테두리가 보입니다.",
+      "de": "1. Wenn man einen schwarzen Kreis auf einem weißen Feld durch ein konvex geschliffenes Glas [anschaut], so vergrößert sich der Kreis, und um ihn herum sieht man einen [gelben] Rand.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "따라서 어둠이 밝음 속으로 퍼져 나갈 때 노랑이 나타납니다 — 명제를 보십시오.",
+      "de": "Also: Bei Ausbreitung des Dunklen ins Helle erscheint Gelb — siehe Lehrsatz.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "2. 어두운 바탕 위의 흰 원을 볼록하게 연마된 유리로 확대하면 [파란] 테두리가 보입니다(30쪽 그림 참조).",
+      "de": "2. Wenn man einen weißen Kreis auf dunklem Feld durch ein konvex geschliffenes Glas vergrößert, sieht man einen [blauen] Rand (Abb. S. 30).",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "3. 검은 바탕 위의 흰 원을 오목하게 연마된 유리로 관찰하면 축소된 원이 노란 테두리로 둘러싸인 것이 보입니다 — 명제를 보십시오.",
+      "de": "3. Wenn man einen weißen Kreis auf schwarzem Grund durch ein konkav geschliffenes Glas betrachtet, dann sicht [man] den verkleinerten Kreis von einem gelben Rand umgeben - siehe Lehrsatz.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-02.png",
+      "alt": "색채론과 광학에 관하여 I 도판 2 — 검은 바탕 위의 흰 원을 오목하게 연마된 유리로 관찰하면 축소된 원이 노란…"
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "그림 2",
+      "de": "Figure 2",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-03.png",
+      "alt": "색채론과 광학에 관하여 I 도판 3 — 그림 2"
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "그림 3",
+      "de": "Figure 3",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "4. 흰 바탕 위의 검은 원을 오목하게 연마된 유리로 관찰하면 파란 테두리로 둘러싸인 것이 보입니다. 왜냐하면 흰색이 어둠 속으로 퍼져 나갈 때 파랑이 나타나기 때문입니다.",
+      "de": "4. Wenn man einen schwarzen Kreis auf weißem Grund durch ein konkav geschliffenes Glas betrachtet, sieht man ihn von einem blauen Rand umgeben, denn bei der Ausbreitung des Weißen ins Dunkle erscheint Blau.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "흰색과 검은색은 빛의 두 극입니다.",
+      "de": "Weiß und Schwarz sind die beiden Lichtpole.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "노랑과 파랑[은] 색채의 두 극입니다.",
+      "de": "Gelb und Blau [sind] die beiden Farbenpole.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "초록은 노랑과 파랑의 혼합입니다.",
+      "de": "Grün ist die Mischung von Gelb und Blau.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "(회색은 흰색과 검은색의 혼합입니다.)",
+      "de": "(Grau ist die Mischung von Weiß und Schwarz.)",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "다른 모든 색채는 뉘앙스입니다.",
+      "de": "Alle anderen Farben sind Nuancen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "색채는 밝음과 어둠이 서로 섞이지 않으면서 그 경계에서 함께 작용함으로써 생겨납니다. 섞일 때는 회백색이나 흐림이 생겨납니다.",
+      "de": "Die Farbe entsteht, indem Hell und Dunkel an ihren Grenzen zusammenwirken, ohne sich zu vermischen. Beim Vermischen entsteht Weißgrau oder Trüb.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "검은 원을 프리즘을 통해 바라보면 형태가 길어져 타원이 됩니다. 노란색과 파란색 두 테두리가 생기는데, 좁은 쪽에는 노란 테두리가, 넓은 쪽에는 파란 테두리가 생깁니다. 반대 경우에는 이와 상응하게 나타납니다.",
+      "de": "Wenn ich den schwarzen Kreis durch ein Prisma ansehe, so verlängert sich die Form und wird zur Ellipse. Es entstehen zwei Ränder, ein gelber und [ein] blauer; da, wo es schmal ist, entsteht der gelbe, da, wo es breit ist, der blaue Rand. Im andern Falle - analog.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-04.png",
+      "alt": "색채론과 광학에 관하여 I 도판 4 — 반대 경우에는 이와 상응하게 나타납니다"
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "그림 4",
+      "de": "Figure 4",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-05.webp",
+      "alt": "색채론과 광학에 관하여 I 도판 5 — 그림 4"
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "그림 5",
+      "de": "Figure 5",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "흰 띠를 프리즘을 통해 바라보면 위치가 이동하여, 한쪽에서는 밝음이 어둠 위로, 다른 쪽에서는 어둠이 밝음 위로 이끌려[갑니다]. 따라서 첫 번째 경우에는 파란 테두리 띠가, 두 번째 경우에는 노란 테두리 띠가 생깁니다.",
+      "de": "Ein weißer Streifen, durch das Prisma angesehen, wird verschoben, sodass auf der einen Seite Hell über Dunkel, auf der andern Dunkel über Hell geführt [wird]; also im ersten Fall ein blauer Randstreifen, im zweiten ein gelber entsteht.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-06.png",
+      "alt": "색채론과 광학에 관하여 I 도판 6 — 좁은 프리즘을 통과하는 빛의 작용 I"
+    },
+    {
+      "id": "b026",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-07.png",
+      "alt": "색채론과 광학에 관하여 I 도판 7 — 좁은 프리즘을 통과하는 빛의 작용 II"
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "더 넓은 프리즘을 사용하면 바깥쪽에서 노란 띠에는 빨강이, 파란 띠에는 보라가 덧붙습니다.",
+      "de": "Wenn ich ein breiteres Prisma nehme, tritt zum gelben Streifen ein roter, zum blauen ein violetter an der Außenseite hinzu.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-08.png",
+      "alt": "색채론과 광학에 관하여 I 도판 8 — 빛의 작용 도판 (더 넓은 프리즘을 사용하면 바깥쪽에서 노란 띠에는 빨강이, 파란 띠에는 보라…)"
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "프리즘이 더욱 [넓으면] 그 사이에 한쪽에는 주황이, 다른 쪽에는 남색이 추가로 생깁니다.",
+      "de": "Ist das Prisma noch [breiter], entstehen noch dazwischen auf der einen Seite Orange und auf der andern Indigo.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-09.png",
+      "alt": "색채론과 광학에 관하여 I 도판 9 — 빛의 작용 도판 (프리즘이 더욱 [넓으면] 그 사이에 한쪽에는 주황이, 다른 쪽에는 남색이 추…)"
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "프리즘이 두 색채의 극이 서로 섞일 만큼 넓으면 초록이 생깁니다.",
+      "de": "Ist das Prisma so breit, dass sich die beiden Farbenpole vermischen, entsteht Grün.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-10.png",
+      "alt": "색채론과 광학에 관하여 I 도판 10 — 빛의 작용 도판 (프리즘이 두 색채의 극이 서로 섞일 만큼 넓으면 초록이 생깁니다)"
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "이러한 방식으로 프리즘을 통해 보이는 모든 색채는 주관적입니다.",
+      "de": "Alle auf eine solche Art durch ein Prisma gesehenen Farben sind subjektiv.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "이제 객관적인 [색채]로 넘어가겠습니다 — 암실 안에서입니다.",
+      "de": "Gehen wir nun zu den objektiven [Farben] über - in einer Dunkelkammer.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "빛줄기를 프리즘에 통과시키면 스크린 위에 형성된 흰 원이 굴절되어 길게 늘어나고 [색채] 테두리를 얻게 됩니다.",
+      "de": "Indem wir die Lichtstrahlen durch ein Prisma hindurchgehen lassen, lenken wir den auf dem Schirm gebildeten weißen Kreis ab, ziehen ihn in die Länge, und er erhält [farbige] Ränder.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-11a.png",
+      "alt": "색채론과 광학에 관하여 I 도판 11 — 빛의 작용 도판 (빛줄기를 프리즘에 통과시키면 스크린 위에 형성된 흰 원이 굴절되어 길게 늘어…)"
+    },
+    {
+      "id": "b037",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-11b.png",
+      "alt": "색채론과 광학에 관하여 I 도판 12 — 빛의 작용 도판 (빛줄기를 프리즘에 통과시키면 스크린 위에 형성된 흰 원이 굴절되어 길게 늘어…)"
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "앞서 주관적으로 보았던 것이 정확히 객관적인 색채로서 스크린 위에 생겨납니다.",
+      "de": "Es entsteht genau in objektiven Farben auf dem Schirm, was früher subjektiv gesehen [worden] ist.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-01-12.png",
+      "alt": "색채론과 광학에 관하여 I 도판 13 — 빛의 작용 도판 (앞서 주관적으로 보았던 것이 정확히 객관적인 색채로서 스크린 위에 생겨납니다)"
+    }
+  ]
+}

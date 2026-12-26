@@ -1,0 +1,67 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_06",
+  "group": "lecture",
+  "date": "1903-08-09",
+  "location": "",
+  "title": {
+    "ko": "제6강. 색채론과 광학 VI",
+    "de": "",
+    "en": "Lecture Six"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "색채론과 광학 VI",
+      "de": "Farben- und Lichtlehre VI",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 양초의 빛줄기가 어떤 물체에서 되비치면 평면 위에 그 물체의 어두운 그림자 상이 생겨납니다. 촛불 광선 사이로 태양 광선을 통과시키면, 밝음을 통해 본 어둠은 파랑이 된다는 법칙에 따라 그 어두운 그림자가 파랗게 물듭니다. 겉보기 색채는 밝음과 어둠이 맞닿는 경계에서 색채를 산출한다는 법칙에 따라 성립합니다.",
+      "de": "[ 1 ] Wenn die Lichtstrahlen einer Kerze von einem Objekt zurückgeworfen werden, so entsteht von dem Objekt ein dunkles Schattenbild auf der Fläche. Lässt man durch die Kerzenstrahlen die Sonnenstrahlen hindurchgehen, so färbt sich der dunkle Schatten blau, nach dem Gesetz, dass das Dunkle durch Hell gesehen Blau ergibt. Die apparenten Farben kommen zustande nach dem Gesetz, dass Hell und Dunkel an ihren Grenzen, wo sie aneinandertreffen, Farben erzeugen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 그러나 눈은 객관적으로는 전혀 존재하지 않는 곳에서도 스스로 색채를 산출합니다. 여러 동심원이 대부분 검게 칠해져 있어 검은 톱니들이 희게 남은 반쪽 안으로 뻗어 들어가 그 반원들의 길이가 서로 다른 원반으로 실험을 해볼 수 있습니다. 이 원반을 매우 빠르게 돌리면 다양한 뉘앙스의 색채가 생겨납니다. 원반의 [속도]가 아주 빠르면 모든 무지개 색채를 불러일으킬 수 있습니다. 색채는 밝음과 어둠의 빠른 연속적 충돌을 통해 눈 안에서 주관적으로 색채 뉘앙스로 감각될 뿐입니다. 눈은 하나의 색채 인상을 잠시 붙잡아 둡니다. 방금 흰색을 받아들인 눈은 회전하는 바퀴가 요구하는 만큼 빠르게 검은색에 반응하지 못하므로, 곧 밝음을 통해 검은색을 온갖 뉘앙스의 파랑으로 보게 되고, 곧 검은 인상을 통해 흰색을 온갖 뉘앙스의 노랑으로 보게 됩니다. 이처럼 눈은 객관적으로 존재하지 않는 색채 감각을 지닙니다.",
+      "de": "[ 2 ] Das Auge erzeugt aber auch selbst Farben, wo objektiv gar keine vorhanden sind. Man kann das Experiment mit einer Scheibe machen, deren verschiedenen Kreise zum größten Teil schwarz gefärbt sind, sodass schwarze Zacken in die weiß gebliebene Hälfte hineinragen, deren Halbkreise dadurch von ungleicher Länge sind. Dreht man diese Scheibe sehr rasch, so werden Farben in verschiedenen Nuancen entstehen. Bei großer [Geschwindigkeit] der Scheibe könnte man alle Regenbogenfarben hervorrufen. Die Farben werden nur durch die schnellen Aufeinanderstöße von Hell und Dunkel subjektiv im Auge als Farbennuancen empfunden. Das Auge hält einen Farbeneindruck eine Weile fest: Es hat eben Weiß empfangen und reagiert nicht so schnell auf Schwarz, wie das gedrehte Rad es verlangt, es wird bald Schwarz durch Hell in allen Nuancen blau sehen, und bald durch den schwarzen Eindruck Weiß in allen Nuancen gelb sehen. So hat das Auge Farbenempfindungen, die nicht objektiv vorhanden sind.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이는 지금 우리에게 합법칙적으로 색채로 나타나는 것이 일찍이 헤아릴 수 없는 시대에 실제로 체험되었기 때문입니다. 우리가 물질에서 지각하는 색채는 물질의 분화일 뿐이며, 살아 있는 카르마이자 노동의 결과입니다. 프라나가 빛줄기에서 자신의 물질을 가공하는 데 필요한 모든 것을 취하고, 사용할 수 없는 것은 되던짐으로써 색채를 창조했습니다. 물질에 의해 흡수되지 않고 되던져진 이 광선들이 우리에게 겉보기 색채로 보이게 된 것입니다. 예를 들어 프라나는 열을 필요로 하여 붉은 광선과 화학적 목적을 위한 화학적 광선을 흡수하고, 쓸모없는 초록 광선을 되던졌기에 이제 우리는 식물계를 초록으로 보게 됩니다. 어떤 물체가 모든 광선을 되던질 때만 우리에게 흰색으로 나타나고, 모든 광선을 빨아들이고 흡수할 때 검은색으로 나타납니다. 그래서 흰 옷은 더 시원하게 느껴지고 검은 옷은 더 따뜻하게 느껴집니다.",
+      "de": "[ 3 ] Das kommt daher, weil das, was uns jetzt gesetzmäßig als Farbe erscheint, einst vor ungezählten Zeiträumen wirklich erlebt wurde. Die Farben, die wir an den Stoffen wahrnehmen, sind nur Differenzierungen der Materie, sie sind lebendiges Karma, das Ergebnis von Arbeit. Prâna schuf sie, indem sie den Lichtstrahlen alles entnahm, was sie zur Verarbeitung ihrer Stoffe brauchte; und die sie nicht verwenden konnte, warf sie zurück, und diese von dem Stoffe zurückgeworfenen Strahlen, die nicht absorbiert wurden, wurden uns sichtbar als apparente Farbe. Zum Beispiel: Prâna brauchte die Wärme, absorbierte ihre roten Strahlen und ihre chemischen Strahlen für chemische Zwecke und warf die grünen als unbrauchbar zurück, und nun sehen wir die Pflanzenwelt grün. Als weiße Farbe erscheint uns nur ein Gegenstand, wenn er alle Strahlen zurück wirft, als Schwarz, so wie er alle Strahlen aufsaugt, absorbiert. Darum wird ein weißes Gewand als kühler empfunden, ein schwarzes als wärmender.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 인간이 헤아릴 수 없는 시대에 오직 카마적인 것 속에서만 살았을 때에는 아직 사물들을 자신과 분리하여 관찰할 수 없었습니다. 인간은 사물들 안에 있었고 사물들과 결합되어 있었습니다. 인간은 빨강을 직접 느꼈으며, 그것은 열기로서 인간을 관통해 흘렀습니다. 그리하여 하나의 기억처럼 붉은 색채는 따뜻함의 느낌을 일깨우고, 색채의 대극인 파랑과 보라는 차가움의 느낌을 [일으킵니다]. 이제 눈이 어떤 색채를 지각하면 무의식적으로 그 대조색, 즉 보색을 요구합니다. 빨강은 초록을, 노랑은 남색을 요구하는 식입니다. 이들은 흰색으로 해소되는 색채들이며, 오직 이러한 색채들만이 눈에 쾌적하고 다른 모든 색채는 불쾌하게 느껴집니다.",
+      "de": "[ 4 ] Als der Mensch vor unzählbaren Zeiträumen nur im Kamischen lebte, konnte er noch nicht die Dinge gesondert von sich betrachten. Er war in ihnen, er verband sich mit ihnen. Er fühlte das Rot unmittelbar, es durchströmte ihn als Wärme. Und so erweckt, wie eine Erinnerung, die rote Farbe das Gefühl von Wärme; die blauen und violetten als farbiger Gegenpol [erzeugen] das Gefühl von Kälte. Unwillkürlich verlangt nun das Auge, wenn es eine Farbe wahrnimmt, ihre Kontrastfarbe, ihre Komplementärfarbe: Rot fordert Grün, Gelb Indigo und so weiter. Es sind die Farben, die sich in Weiß auflösen, und nur solche Farben sind dem Auge wohlgefällig, alle anderen missfällig.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 색채의 미적 작용은 인간 본성에 깊이 뿌리내리고 있습니다. 우리가 카마적으로 합법칙적이고 주관적으로 느끼는 것은, 인간이 참여하고 있는 외부 존재 속의 객관적 법칙에 대한 기억이며, 인간이 아직 개별 존재가 아니라 전체 우주와 하나였던 시대부터 자기 안에 지니고 있는 것입니다.",
+      "de": "[ 5 ] Die ästhetische Wirkung der Farben ist tiefbegründet in der menschlichen Natur. Was wir kamisch als gesetzmäßig subjektiv empfinden, ist Erinnerung an ein objektives Gesetz im äußeren Dasein, an dem der Mensch teilhat, das er in sich trägt aus Zeiten, wo er selbst noch nicht ein Sonderwesen war, sondern eins mit dem ganzen Kosmos.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 지금 우리에게 합법칙적으로 색채로 나타나는 것은 일찍이 헤아릴 수 없는 시대에 실제로 체험되었습니다. 우리가 물질에서 지각하는 색채는 물질의 분화일 뿐이며, 살아 있는 카마이자 노동의 결과입니다. 프라나[생명력]가 그것을 창조했습니다.",
+      "de": "[ 6 ] Was uns jetzt gesetzmäßig als Farbe erscheint, wurde einst vor ungezählten Zeiträumen wirklich erlebt. Die Farben, die wir an den Stoffen wahrnehmen, sind nur Differenzierungen der Materie, sie sind lebendiges Kama, das Ergebnis von Arbeit. Prâna [Lebenskraft] schuf sie.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "ga": "GA076",
+  "title": {
+    "ko": "학문에 대한 인지학의 열매 맺는 작용",
+    "de": "Die befruchtende Wirkung der Anthroposophie auf die Fachwissenschaften",
+    "en": "The Stimulating Effect of Anthroposophy on the Sciences"
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1921-04-03",
+      "title": {
+        "ko": "제1강. 개회사",
+        "de": "",
+        "en": "Opening Address"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1921-04-04",
+      "title": {
+        "ko": "제2강. 철학",
+        "de": "",
+        "en": "Philosophy"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1921-04-05",
+      "title": {
+        "ko": "제3강. 수학과 무기 자연과학",
+        "de": "",
+        "en": "Mathematics and the Inorganic Natural Sciences"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1921-04-06",
+      "title": {
+        "ko": "제4강. 유기 자연과학과 의학",
+        "de": "",
+        "en": "Organic Natural Science and Medicine"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1921-04-07",
+      "title": {
+        "ko": "제5강. 언어학",
+        "de": "",
+        "en": "Linguistics"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1921-04-08",
+      "title": {
+        "ko": "제6강. 사회과학과 사회 실천",
+        "de": "",
+        "en": "Social Science and Social Practice"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1921-04-10",
+      "title": {
+        "ko": "제7강. 폐회사",
+        "de": "",
+        "en": "Closing Address"
+      }
+    }
+  ]
+}

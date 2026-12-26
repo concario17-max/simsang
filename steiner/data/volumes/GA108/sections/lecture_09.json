@@ -1,0 +1,333 @@
+{
+  "ga": "GA108",
+  "section_id": "lecture_09",
+  "group": "lecture",
+  "date": "1908-11-13",
+  "location": "",
+  "title": {
+    "ko": "제9강. 개념의 형성과 헤겔의 범주론 (원전 제15강)",
+    "de": "",
+    "en": "15. Das Bilden von Begriffen und die Kategorienlehre Hegels"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "15. 개념의 형성과 헤겔의 범주론",
+      "de": "15. Das Bilden von Begriffen und die Kategorienlehre Hegels",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 오늘 강연도 그중 하나인 이 철학에 관한 강연들은 전적으로 하나의 삽화, 즉 삽입된 부분으로만 보아 주십시오. 이 강연들은 말하자면 인지학적 세계 고찰과 순수하게 철학적인 세계 고찰 사이에 연결 다리를 놓기 위해 존재합니다. 저는 특히 오늘 강연을 통해, 설명에 덧붙여지는 개별적인 언급들을 통해 철학과 인지학 사이에 어떻게 다리를 놓아야 하는지, 그리고 특정한 철학적 인식들과 개념들이 인지학자가 실제로 실천에 들어설 때 어떻게 중요해질 수 있는지를 여러분이 보실 수 있도록 구성하고자 합니다. 먼저 전체 철학적 개념 건축물을 인지학의 길을 통해 초감각적 경험으로 우리에게 전해지는 것과 올바른 관계 속에 놓기 위해 유익한 한 가지를 미리 말씀드리겠습니다.",
+      "de": "[ 1 ] Diese Vorträge über Philosophie, von denen der heutige einer ist, betrachten Sie durchaus nur als Episode, als Einschiebsel. Sie sind da, um sozusagen eine Verbindungsbrücke zu bauen zwischen der anthroposophischen Weltbetrachtung und der rein philosophischen. Ich möchte gerade den heutigen Vortrag so gestalten, daß Sie durch einzelne an die Ausführungen angefügte Bemerkungen werden sehen können, wie die Brücke zu schlagen ist zwischen Philosophie und Anthroposophie, und wie gewisse philosophische Erkenntnisse und Begriffe dem Anthroposophen eigentlich dann, wenn er in die Praxis hineintritt, wichtig werden können. Gleich vorausgeschickt sei etwas, was uns nützlich sein wird, um überhaupt das ganze philosophische Begriffsgebäude in einer richtigen Weise in ein Verhältnis zu bringen zu dem, was uns durch übersinnliche Erfahrung als Mitteilung auf dem Wege der Anthroposophie zukommt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 여러분은 오늘의 설명을 위한 일종의 준비로서 총회 기간 중에 제가 행한 기초 논리학 강연들을 들으실 수 있었으며, 또한 여러분 중 많은 분들은 우리의 친애하는 발터 선생이 인식론과 철학적 사유에 관해 진행한 강좌를 통해 훌륭한 준비를 갖추셨습니다. 거기서 우리는 사유를 개념 기술을 가지고 세계와 마주하는 능력으로 인식했으며, 순수한 형식 논리학에 대한 이념을 얻으려 시도한 곳에서 그것을 어느 정도 특징지었습니다. 우리는 사유가 개념들 속에서 진행될 때에야 비로소 참된 사유에 대해 말한다는 것을 보았고, 당시 지각, 표상, 개념을 엄격히 구별했습니다. 평소에 매우 기쁘고 헌신적으로 인지학적 논의에 참여하는 분들에게 그러한 구별이 어렵게 느껴진다 하더라도, 우선 인지학의 토대 위에서는 우연히 주워 모은 개념들로 만족하지 않고 날카롭고 힘찬 개념적 윤곽으로 올라가고자 하는 엄격한 영혼 작업에 대한 의무로 우리가 인식해야 할 것이 자라나야 한다는 점을 염두에 두어야 합니다.",
+      "de": "[ 2 ] Sie haben, gewissermaßen als Vorbereitung zu den heutigen Ausführungen, die Vorträge über elementare Logik hören können, die von mir während der Generalversammlungszeit gehalten worden sind, und viele von Ihnen haben ja eine gute Vorbereitung durch den Kurs, den unser lieber Herr Walther über Erkenntnistheorie und philosophisches Denken abgehalten hat. Das Denken haben wir da erkannt als das Vermögen, mit einer Begriffstechnik sich der Welt gegenüberzustellen, wir haben es in gewisser Beziehung da charakterisiert, wo wir versuchten, eine Idee zu bekommen von der rein formalen Logik. Wir haben da gesehen, wie wir erst dann vom wirklichen Denken sprechen, wenn dieses in Begriffen abläuft, und wir haben damals streng unterschieden zwischen der Wahrnehmung, der Vorstellung und dem Begriff. Wenn solche Unterscheidung denen, die sonst sehr gern und mit Hingebung an anthroposophischen Auseinandersetzungen teilnehmen, schwierig vorkommen sollte, so soll doch zunächst bedacht werden, daß auf dem Boden der Anthroposophie das erwachsen muß, was wir als Verpflichtung zu einem strengen seelischen Arbeiten erkennen müssen, das sich nicht mit zufällig aufgelesenen Begriffen zufriedenstellt, sondern aufsteigen will zu scharfen und energischen Begriffskonturen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 우리는 개념 자체를 순전히 우리 정신 내부에서 구성되는 무언가로 알게 되었으며, 이러한 개념 구성이 하나의 실재이자 진리라는 점, 그리고 개념을 오직 우리가 표상으로 얻는 것의 추상을 통해 생겨나는 희미한 그림자로만 보는 모든 철학적 논의는 절반, 아니 어쩌면 4분의 1의 길에서 멈추어 선다는 점을 분명히 했습니다. 개념은 표상으로부터 추상을 통해 얻어지는 것이 아니라—수학적 도형, 즉 원의 개념과 삼각형의 개념에서 분명히 했듯이—내면적 구성을 통해 얻어지는 것입니다.",
+      "de": "[ 3 ] Wir haben den Begriff selber als etwas kennengelernt, was rein innerhalb unseres Geistes selbst konstruiert wird, und wir haben uns klar gemacht, daß diese Begriffskonstruktion eine Realität, eine Wahrheit ist, daß alle philosophischen Erörterungen auf halbem, vielleicht auf einem viertel Wege stehenbleiben, die in dem Begriff nur eine durch Abstraktion entstehende Abschattierung dessen sehen, was wir als Vorstellung gewinnen. Der Begriff ist etwas, was nicht aus der Vorstellung durch Abstraktion gewonnen wird, sondern der Begriff ist etwas - und das wurde an mathematischen Figuren, am Begriff des Kreises und dem des Dreiecks klargemacht -, das in innerlicher Konstruktion gewonnen wird.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이제 개념과 개념 체계, 즉 우리 개념들의 유기체의 본성에 대한 상을 얻기 위해, 이 개념 세계가 한편으로는 우리 주위에 펼쳐진 감각적으로 지각되는 세계에 대해, 그리고 다른 한편으로는 초감각적 관찰을 통해 인지학에서 우리에게 주어지는 현실에 대해 어떤 관계를 차지하는지 한 번 표상해 봅시다. 수학적 크기와 수 개념에서 시작하여 괴테가 자신의 「변태론」에서 시작을 열었지만 우리 서양 문화에서는 아직 완전히 초기 단계에 머물러 있는 복잡한 개념들에 이르기까지, 인간이 가지고 있는 개념들의 구조, 즉 개념의 그물 전체를 한편으로는 감각 세계와 다른 한편으로는 정신세계 사이의 경계를 이루는 하나의 판(板)처럼 표상해 보실 수 있습니다. 이처럼 우리는 바로 개념의 그물에 의해 경계 지어진 것으로, 한쪽에는 초감각적 현실의 영역을, 다른 한쪽에는 감각적 현실의 영역을 생각해 볼 수 있습니다.",
+      "de": "[ 4 ] Um nun ein Bild zu bekommen von der Natur des Begriffes und des Begriffssystems, des Organismus unserer Begriffe, stellen wir uns einmal vor, welches Verhältnis diese Begriffswelt einnimmt auf der einen Seite zu der um uns ausgebreiteten Welt des sinnlich Wahrgenommenen, und auf der anderen Seite zu der Wirklichkeit, die durch übersinnliche Beobachtung uns in der Anthroposophie zukommt. Sie können sich das Gefüge, das Netz von Begriffen, das der Mensch hat - von den mathematischen Größen und Zahlenbegriffen angefangen bis zu den komplizierten Begriffen, mit denen Goethe in seiner «Metamorphose» einen Anfang gemacht hat, die aber in unserer abendländischen Kultur noch ganz in den Anfängen ruhen -, Sie können sich dieses ganze Begriffsnetz wie eine Tafel vorstellen, die die Grenze bildet zwischen der sinnlichen Welt auf der einen und der geistigen Welt auf der anderen Seite. So also können wir uns gerade durch das Begriffsnetz begrenzt denken: auf der einen Seite die Sphäre der übersinnlichen und auf der anderen Seite die Sphäre der sinnlichen Wirklichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 만약 인간이 사물의 감각적 관찰자로서 자신의 눈이나 다른 지각 기관을 오직 외적 환경에만 향한다면, 그는 단지 표상들만을 체험할 것입니다. 이는 다음의 예로 보여드린 바 있습니다. 어떤 사람이 바다 멀리 나가 주위에 바다 표면과 그 바다 표면 위에 얹힌 듯한 하늘의 반구 외에는 아무것도 보이지 않는 곳에 이른다면, 그는 자기 주위에 수평선으로 놓인 원을 외적 지각을 통해 얻었을 것입니다. 즉 그는 외적 지각을 통해 원의 표상을 형성했을 것입니다. 반면 그가 그러한 외적 지각 없이 오직 정신 속에서, 한 선 위의 모든 점들이 한 고정점인 중심점으로부터 같은 거리에 있을 때 생겨나는 그 상을 구성한다면, 그는 표상과 대조되는 원의 개념을 갖게 됩니다. 이와 마찬가지로 우리는 다른 수학적 개념들, 예를 들어 정사각형, 삼각형, 사각형, 타원, 쌍곡선 등의 개념도 내면적으로 구성할 수 있습니다. 더 나아가 우리는 마침내 괴테의 형태학에 대한 참된 인식으로, 유기체학의 개념들로, 원동물과 원식물로 고양될 수 있는데, 이것들의 개념은 원의 개념과 똑같이 생겨난 것이며 괴테가 말하듯 수학적 공식들과 똑같이 적용될 수 있습니다.",
+      "de": "[ 5 ] Wenn der Mensch als sinnlicher Beobachter der Dinge sein Auge oder seine anderen Wahrnehmungsorgane bloß richten würde auf die äußere Umwelt, so würde er bloß Vorstellungen erleben. Es war das gezeigt worden an dem Beispiel: Wenn ein Mensch so weit hinausfahren würde auf ein Meer, daß er um sich nichts anderes sieht als die Meeresoberfläche und eine scheinbare Himmelshalbkugel, gestützt auf diese Meeresoberfläche, dann würde er den Kreis, den er als Horizontlinie um sich hat, durch äußere Wahrnehmung gewonnen haben; er würde die Vorstellung des Kreises sich durch äußere Wahrnehmung gebildet haben. Wenn er dagegen keine solche äußere Wahrnehmung hat, sich bloß im Geiste jenes Bild konstruiert, das entsteht, wenn alle Punkte einer Linie, von einem festen Punkte, dem Mittelpunkte, gleich weit entfernt sind, dann hat er - im Gegensatz zur Vorstellung - den Begriff des Kreises. So könnten wir auch andere mathematische Begriffe, zum Beispiel den Begriff des Quadrats, des Dreiecks, des Vierkants, der Ellipse, der Hyperbel und so weiter innerlich konstruieren. Wir könnten noch weiter gehen, und wir könnten uns endlich erheben zu einer wirklichen Erkenntnis der Goetheschen Morphologie, zu den Begriffen der Organik, zum Urtier, zur Urpflanze, deren Begriffe ebenso entstanden sind wie der Begriff des Kreises, und die - wie Goethe sagt ebenso angewendet werden können, wie die mathematischen Formeln.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 인간이 그렇게 감각적 현실에 다가가면, 이 감각적 현실이 자신이 개념으로 구성한 것과 일치한다는 것을 발견할 것입니다. 예를 들어 그는 자신이 내면적으로 구성한 원의 개념이 바다로 나아가 감각적 관찰을 통해 얻은 원과 일치한다는 것을 발견할 수 있습니다. 그러면 그는 자신이 스스로 개념으로 형성한 것과 비교하여 지각 속에 나타나는 것을 이해하기 시작합니다. 따라서 개념은 지각을 통해 얻어지는 것이 아닙니다. 그것은 오늘날 매우 널리 퍼진 편견입니다. 개념은 내면적 구성을 통해 얻어집니다. 개념은 말하자면 인간이 바로 모든 외적·감각적 현실을 배제할 때 도달하는 것입니다. 그리고 이제 그는 자신이 내면적으로 구성한 것을 외적으로 감각적 현실로서 자신에게 나타나는 것과 함께 작용하게 할 수 있습니다. 이로써 우리는 외적·감각적 현실에 대한 개념 그물의 위치를 확정했습니다. 그러나 이제 우리는 또한 이렇게 물어야 합니다. 초감각적 현실에 대한 우리 개념 그물의 위치는 어떠한가? 우선 그것은 감각적 현실의 경우와 다르지 않습니다. 누군가가 여기서 자주 논의된 투시의 방법들을 통해 자신에게 초감각적 현실을 열고 이제 자신의 개념들을 가지고 이 현실에 다가간다면, 그는 역시 이 개념 그물이 초감각적 현실과 일치함을 발견할 것입니다. 똑같이 초감각적 사실들과 존재들이—단지 반대편에서—그의 개념 그물에 작용할 것이며, 그는 그것이 개념 그물과 일치함을 발견할 것입니다. 그리하여 우리는 이렇게 말할 수 있습니다. 말하자면 초감각적 현실들이 개념 그물 위로 자신들의 빛줄기를 던지는 것은, 반대편에서 감각적 현실이 그렇게 하는 것과 같습니다. 개념 그물에서 감각적 현실과 초감각적 현실이 만납니다.",
+      "de": "[ 6 ] Wenn der Mensch so an die sinnliche Wirklichkeit herantritt, wird er finden, daß diese sinnliche Wirklichkeit übereinstimmt mit dem, was er sich als Begriff konstruiert hat. Er kann zum Beispiel finden, daß sein innerlich konstruierter Begriff des Kreises zusammenfällt mit dem Kreis, der sich der sinnlichen Beobachtung ergibt durch das Hinausfahren aufs Meer. Er fängt dann an zu verstehen, was sich ihm in der Wahrnehmung darbietet im Vergleich zu dem, was er sich selbst als Begriff gebildet hat. Begriffe werden also nicht durch Wahrnehmung gewonnen. Das ist ein Vorurteil, das heute sehr verbreitet ist. Begriffe werden gewonnen durch innerliche Konstruktion. Der Begriff ist sozusagen dasjenige, wozu der Mensch kommt, gerade wenn er absieht von aller äußeren, sinnlichen Wirklichkeit. Und nun kann er zusammenwirken lassen, was er innerlich konstruiert hat, mit dem, was sich ihm äußerlich als sinnliche Wirklichkeit darstellt. Damit hätten wir fixiert die Stellung des Begriffsnetzes zu der äuReren, sinnlichen Wirklichkeit. Jetzt aber müssen wir uns auch fragen: Wie ist die Stellung unseres Begriffsnetzes zu der übersinnlichen Wirklichkeit? - Zunächst ist es nicht anders als bei der sinnlichen Wirklichkeit. Wenn jemand - durch die öfters hier besprochenen Methoden des Hellsehens - sich die übersinnliche Wirklichkeit eröffnet und nun mit seinen Begriffen an diese Wirklichkeit herantritt, so wird er ebenso dieses Begriffsnetz zusammenfallend finden mit der übersinnlichen Wirklichkeit. Genau ebenso werden die übersinnlichen Tatsachen und Wesen, nur von der anderen Seite her, auf sein Begriffsnetz wirken, und er wird es damit zusammenfallend finden. So daß wir sagen können: Es werfen gewissermaßen die übersinnlichen Wirklichkeiten ihre Strahlen auf das Begriffsnetz, wie auf der anderen Seite die sinnliche Wirklichkeit dies tut. Am Begriffsnetz treffen sich sinnliche und übersinnliche Wirklichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 그러나 이것으로 우리는 우리 영혼 안에서 개념 그물 자체가 어디서 오는가 하는 물음에는 아직 답하지 못했습니다. 오늘 우리는 이 물음을 말하자면 하나의 사실로서 제시하고자 합니다. 왜냐하면 이 물음에 대한 답은 사실상 우리가 이 강연들을 계속할 수 있다면 아마도 함께 걸어갈 수 있을 논리적·형이상학적 길을 인내심 있게 추적함으로써만 얻어질 수 있기 때문입니다. 그러면 우리는 점점 더 초감각적 실재 속으로 들어가게 될 것입니다. 오늘은 인간이 말하자면 정신 속에서 내면적으로 자아낸다고—이 표현을 허락해 주십시오—알고 있는 이 개념 그물이 실제로 어디서 유래하는지를 하나의 비유로 분명히 해보고자 합니다. 벽에 드리워진 그림자의 비유를 표상해 보면 가장 잘 이해할 수 있습니다. 여러분이 손이 벽에 그림자 상을 드리우는 것을 볼 때, 여러분은 '손이 없다면 그림자 상도 생겨나지 않을 것이다'라고 말할 것입니다. 그림자 상은 그 원형과 닮았지만, 특별한 고유성을 지니고 있으니, 그것은 사실상 아무것도 아니라는 점입니다! 왜냐하면 바로 손이 빛을 가로막아 빛의 자리에 비(非)-빛이 들어서기 때문에 그림자 상이 생겨나기 때문입니다. 즉 손에 의해 빛이 소멸됨으로써 그림자 상이 생겨납니다. 우리의 개념들도 실제로는 꼭 이와 같이 생겨납니다. 우리는 다만 우리가 개념들을 우리 자신에게서 자아낸다고 생각할 뿐입니다. 개념들은 우리의 사유하는 영혼 뒤에 초감각적 현실이 서 있어서 이 영혼 위로 자신의 그림자 상들을 드리움으로써 생겨납니다. 그리고 개념은 사실상 우리 영혼의 벽 위에서 초감각적 현실이 소멸(가려짐)된 것에 다름 아닙니다. 그리고 손의 그림자 상이 그 원형과 닮았듯 우리 개념들이 초감각적 세계의 원형들과 닮았기 때문에, 개념들은 인간 안에 초감각적 현실들에 대한 예감을 불러일으킬 수 있는 무언가가 됩니다. 인간이 개념 그물을 자기 자신에게서 자아낸다고 생각하는 이유는, 그가 우선 이 초감각적 세계에 대한 직관을 가지고 있지 않기 때문입니다. 그러나 그 세계는 거기에 있고 작용하며, 자신의 그림자 상들을 드리웁니다. 그것이 감각적인 것의 지각과 부딪히는 곳에서 이 그림자 상들이 생겨나며, 개념들은 이 그림자 상들에 다름 아닙니다. 따라서 우리는 손의 그림자 상 속에 손 자체를 가지고 있지 않은 것과 마찬가지로 개념들 속에 초감각적 현실 자체를 가지고 있지는 않지만, 말하자면 그것의 그림자 상들을 가지고 있습니다. 이로써 우리는 개념 그물을 말하자면 감각적 현실과 초감각적 현실 사이의 경계로 정의했고, 그러면서 개념들이 감각 세계가 아니라 초감각적 세계로부터 영혼 안으로 흘러 들어온다는 것을 인식했습니다. 사실이 그러합니다.",
+      "de": "[ 7 ] Damit haben wir noch nicht die Frage beantwortet, woher in unserer Seele das Begriffsnetz selber kommt. Diese Frage wollen wir heute sozusagen als Tatsache hinstellen, denn die Antwort auf diese Frage kann sich eigentlich nur durch geduldiges Verfolgen des logisch-metaphysischen Weges ergeben, den wir, wenn wir diese Vorträge fortsetzen können, vielleicht noch zusammen gehen können. Wir werden dann immer mehr und mehr in die übersinnliche Realität hineinkommen. Heute wollen wir uns durch ein Bild klarmachen, woher dieses Begriffsnetz, von dem der Mensch weiß, daß er es gewissermaßen im Geiste innerlich spinnt - gestatten Sie den Ausdruck -, woher dieses Begriffsnetz eigentlich stammt. Wir können es uns am besten dadurch klarmachen, wenn wir uns das Bild eines Schattens, der an die Wand geworfen wird, vorstellen. Wenn Sie sehen, daß die Hand ein Schattenbild an die Wand wirft, so werden Sie sagen: Wenn die Hand nicht da wäre, so würde auch das Schattenbild nicht entstehen. Das Schattenbild ist seinem Urbilde ähnlich, aber es hat eine besondere Eigentümlichkeit, es ist eigentlich nichts! Denn gerade weil die Hand das Licht abhält, dadurch, daß an die Stelle des Lichtes das Nicht-Licht tritt, dadurch entsteht das Schattenbild. Also durch Auslöschung das Lichtes durch die Hand entsteht das Schattenbild. Genau ebenso entstehen unsere Begriffe in Wirklichkeit. Wir meinen nur, daß wir sie aus uns herausspinnen. Sie entstehen dadurch, daß hinter unserer denkenden Seele die übersinnliche Wirklichkeit steht und auf diese Seele ihre Schattenbilder wirft. Und der Begriff ist eigentlich nichts anderes als das Auslöschen der übersinnlichen Wirklichkeit auf der Wand unserer Seele. Und weil unsere Begriffe den Urbildern der übersinnlichen Welt ähnlich sind - wie das Schattenbild der Hand seinem Urbilde ähnlich ist -, darum sind die Begriffe etwas, was im Menschen eine Ahnung hervorrufen kann von den übersinnlichen Wirklichkeiten. Daß der Mensch meint, das Begriffsnetz aus sich herauszuspinnen, kommt daher, weil er zunächst keine Anschauung hat von dieser übersinnlichen Welt. Aber sie ist da und wirkt, sie wirft ihre Schattenbilder. Wo sie auftrifft auf die Wahrnehmung des Sinnlichen, da entstehen diese Schattenbilder, und die Begriffe sind nichts anderes als diese Schattenbilder. Wir haben also in den Begriffen keine übersinnliche Wirklichkeit, ebensowenig, wie wir im Schattenbilde der Hand die Hand selbst haben, aber wir haben sozusagen Schattenbilder davon. Damit haben wir das Begriffsnetz sozusagen als die Grenze zwischen sinnlicher und übersinnlicher Wirklichkeit definiert, dabei aber erkannt, daß die Begriffe nicht aus der sinnlichen, sondern aus der übersinnlichen Welt in die Seele einströmen. So ist die Tatsache.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이제 우리는 스스로에게 물어야 합니다. 인간이 초감각적 현실에 대한 직관을 가지고 있지 않을 때도 어떻게 참된 개념들에 도달할 수 있는가? 만약 그에게 오직 외적 감각 현실만 있고 그것을 바라보기만 한다면, 그는 오직 표상들에만 도달할 뿐 결코 개념들에는 도달하지 못할 것입니다. 개념들은 영혼 안에서 구성되어 외적·감각적 현실이 주는 표상들에 덧붙여져야 합니다. 사람은 초감각적 현실로 올라가지 않고도 충분히 개념들 속에서 살 수 있습니다. 그러나 초감각적 현실로 올라갈 수 있는 투시자는 흘러 들어와 개념들을 일으키는 힘들을 알게 되므로 실제로 완전한 개념 세계에 더 쉽게 도달할 수 있습니다. 지금 제가 철학적으로 말씀드리는 것에 대한 정신과학적 지지점은 제 책 『신지학』에서 데바찬에 대해 다루는 부분, 즉 그림자 상들의 데바찬적 삶이 자세히 서술된 곳에서 찾으실 수 있습니다. 인간은 개념들이 문자 그대로 자기 위로 흘러 내려오게 함으로써 개념 그물에 도달합니다. 투시자의 경우에는 실재가 있는 저 위 원형들을 우러러볼 수 있습니다. 그렇다면 스스로 초감각적 현실을 우러러볼 수 없는 인간이 어떻게 자신에게 개념 그물을 만들어낼 수 있을까요? 대다수의 사람들은 오직 수학에서만 순수 개념에 도달했습니다. 대부분의 사람들은 지각을 갖고, 거기서 표상 상들을 얻으며, 표상에서 지각을 빼내어 보편적인 것인 개념을 찾는 방식, 즉 추상을 통해서만 개념에 도달할 수 있다고 생각합니다. 물론 그것은 개념의 발생이 아닙니다. 사유하는 사람들조차도 이러한 개념 형성에 대해 명확히 알지 못합니다.",
+      "de": "[ 8 ] Nun müssen wir uns fragen: Wie kann der Mensch denn eigentlich zu wirklichen Begriffen kommen, auch wenn er keine Anschauung hat von der übersinnlichen Wirklichkeit? Wenn er bloß die äußere sinnliche Wirklichkeit hätte und sie anschauen würde, würde er bloß zu Vorstellungen kommen, niemals zu Begriffen. Begriffe müssen in der Seele konstruiert werden und hinzukommen zu den Vorstellungen, die die äußere, sinnliche Wirklichkeit gibt. Man kann durchaus in Begriffen leben und doch nicht in die übersinnliche Wirklichkeit hinaufsteigen. Der Seher, der in die übersinnliche Wirklichkeit hinaufsteigen kann, kann aber in der Tat leichter zu einer vollständigen Begriffswelt kommen, weil er die Kräfte kennenlernt, die hereinströmen und die Begriffe hervorrufen. Den geisteswissenschaftlichen Anhaltspunkt zu dem, was ich jetzt einmal philosophisch sage, haben Sie in meinem Buche «Theosophie», wo von dem Devachan gesprochen wird, wo über das devachanische Leben der Schattenbilder genau abgehandelt wird. Der Mensch kommt zu dem Begriffsnetz dadurch, daß er die Begriffe förmlich auf sich herunterströmen läßt. Für den Seher ist es so, daß er zu den Urbildern hinaufschauen kann, da wo die Realität ist. Wie ist es nun für den Menschen möglich, sich ein Begriffsnetz zu schaffen, der [nicht selbst zu der übersinnlichen Wirklichkeit aufschauen kann]? Der größte Teil der Menschen ist ja nur in der Mathematik zu reinen Begriffen gekommen. Die meisten Menschen meinen, daß man nur zu Begriffen kommen könne, wenn man Wahrnehmungen hat, aus diesen Vorstellungsbilder [gewinnt], von der Vorstellung die Wahrnehmung abzieht und dann das Allgemeine, den Begriff, findet, also durch Abstraktion. Das ist natürlich nicht die Entstehung des Begriffs. Selbst denkende Leute sind sich über dieses Bilden des Begriffes im Unklaren.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 제가 저의 『자유의 철학』에서 개념 구성의 필연성을 밝히려 시도했을 때, 매우 독특한 경험을 할 수 있었습니다. 여러분은 제 『자유의 철학』에서 스펜서와 대조적으로, 오직 외적·감각적 사실 세계에서만 출발하여 개념의 개념을 형성하려 시도하는 것이 얼마나 불충분한 철학적 고찰 방식인지 서술해 놓은 것을 보실 수 있습니다.",
+      "de": "[ 9 ] Als ich in meiner «Philosophie der Freiheit» versuchte, die Notwendigkeit des Konstruierens der Begriffe klarzumachen, konnte ich etwas sehr Eigentümliches erleben. Sie finden in meiner «Philosophie der Freiheit» in gegensätzlicher Anlehnung an Spencer ausgeführt, wie es eine ganz ungenügende philosophische Betrachtungsweise ist, wenn man versucht, den Begriff des Begriffes nur von der äußeren, sinnlichen Tatsachenwelt ausgehend zu bilden.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] '개념은 관찰로부터 얻어질 수 없다. 이는 성장하는 인간이 자신을 둘러싼 대상들에 대한 개념을 느리고 점진적으로야 비로소 형성한다는 사실에서도 이미 드러난다. 개념은 관찰에 덧붙여지는 것이다.",
+      "de": "[ 10 ] «Der Begriff kann nicht aus der Beobachtung gewonnen werden. Das geht schon aus dem Umstande hervor, daß der heranwachsende Mensch sich langsam und allmählich erst die Begriffe zu den Gegenständen bildet, die ihn umgeben. Die Begriffe werden zu der Beobachtung hinzugefügt.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 오늘날 널리 읽히는 철학자 허버트 스펜서는 우리가 관찰 앞에서 수행하는 정신적 과정을 다음과 같이 묘사한다.",
+      "de": "[ 11 ] Ein vielgelesener Philosoph der Gegenwart, Herbert Spencer, schildert den geistigen Prozeß, den wir gegenüber der Beobachtung vollziehen, folgendermaßen:",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] '우리가 9월의 어느 날 들판을 거닐다 몇 걸음 앞에서 어떤 소리를 듣고, 그 소리가 나는 듯한 도랑 옆에서 풀이 움직이는 것을 본다면, 우리는 아마 그 소리와 움직임을 일으킨 것이 무엇인지 알아보기 위해 그곳으로 다가갈 것이다. 우리가 다가가자 자고새 한 마리가 도랑으로 날아들고, 이로써 우리의 호기심은 충족된다. 우리는 현상들에 대한 설명이라 부르는 것을 얻은 것이다. 이 설명은 주의 깊게 보면 다음과 같이 귀결된다. 우리는 삶 속에서 작은 물체들의 정지 상태가 방해받는 것이 그 사이에 있는 다른 물체들의 움직임을 동반한다는 것을 무한히 자주 경험했기 때문에, 그리고 그러한 방해와 그러한 움직임 사이의 관계를 일반화했기 때문에, 이 특수한 방해가 바로 이 관계의 한 사례를 제시한다는 것을 발견하자마자 그것이 설명되었다고 여기는 것이다.' 그러나 더 자세히 보면 사태는 여기 묘사된 것과 전혀 다르게 나타난다. 내가 어떤 소리를 들을 때, 나는 우선 이 관찰에 대한 개념을 찾는다. 이 개념이 비로소 나를 소리 너머로 인도한다. 더 이상 숙고하지 않는 사람은 그저 소리를 듣고 그것으로 만족한다. 그러나 나의 숙고를 통해 나는 소리를 하나의 결과(작용)로 파악해야 한다는 점이 분명해진다. 즉 내가 결과라는 개념을 소리의 지각과 결합할 때에야 비로소 개별 관찰을 넘어서 원인을 찾도록 촉발되는 것이다. 결과의 개념이 원인의 개념을 불러일으키고, 그러면 나는 원인을 일으키는 대상을 찾아 자고새의 모습으로 그것을 발견한다. 그러나 원인과 결과라는 이 개념들은 아무리 많은 사례에 걸쳐 관찰한다 해도 단순한 관찰을 통해서는 결코 얻을 수 없다. 관찰은 사유를 촉발하며, 개별 체험을 다른 체험에 연결하는 길을 내게 가리켜 주는 것은 비로소 이 사유이다.",
+      "de": "[ 12 ] «Wenn wir an einem Septembertag durch die Felder wandelnd, wenige Schritte vor uns ein Geräusch hören und an der Seite des Grabens, von dem es herzukommen schien, das Gras in Bewegung sehen, so werden wir wahrscheinlich auf die Stelle losgehen, um zu erfahren, was das Geräusch und die Bewegung hervorbrachte. Bei unserer Annäherung flattert ein Rebhuhn in den Graben, und damit ist unsere Neugierde befriedigt: wir haben, was wir eine Erklärung der Erscheinungen nennen. Diese Erklärung läuft, wohlgemerkt, auf folgendes hinaus: weil wir im Leben unendlich oft erfahren haben, daß eine Störung der ruhigen Lage kleiner Körper die Bewegung anderer zwischen ihnen befindlicher Körper begleitet, und weil wir deshalb die Beziehungen zwischen solchen Störungen und solchen Bewegungen verallgemeinert haben, so halten wir diese besondere Störung für erklärt, sobald wir finden, daß sie ein Beispiel eben dieser Beziehung darbietet.» Genauer besehen stellt sich die Sache ganz anders dar, als sie hier beschrieben ist. Wenn ich ein Geräusch höre, so suche ich zunächst den Begriff für diese Beobachtung. Dieser Begriff erst weist mich über das Geräusch hinaus. Wer nicht weiter nachdenkt, der hört eben das Geräusch und gibt sich damit zufrieden. Durch mein Nachdenken aber ist mir klar, daß ich ein Geräusch als Wirkung aufzufassen habe. Also erst wenn ich den Begriff der Wirkung mit der Wahrnehmung des Geräusches verbinde, werde ich veranlaßt, über die Einzelbeobachtung hinauszugehen und nach der Ursache zu suchen. Der Begriff der Wirkung ruft den der Ursache hervor, und ich suche dann nach dem verursachenden Gegenstande, den ich in der Gestalt des Rebhuhns finde. Diese Begriffe, Ursache und Wirkung, kann ich aber niemals durch bloße Beobachtung, und erstrecke sie sich auf noch so viele Fälle, gewinnen. Die Beobachtung fordert das Denken heraus, und erst dieses ist es, das mir den Weg weist, das einzelne Erlebnis an ein anderes anzuschließen.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 만약 '엄격히 객관적인 과학'에 대해 그 내용을 오직 관찰에서만 취할 것을 요구한다면, 동시에 모든 사유를 포기할 것을 요구해야 한다. 왜냐하면 사유는 그 본성상 관찰된 것을 넘어서기 때문이다.' [『자유의 철학』 제14판 1978년, 58/59쪽]",
+      "de": "[ 13 ] Wenn man von einer «streng objektiven Wissenschaft» fordert, daß sie ihren Inhalt nur der Beobachtung entnehme, so muß man zugleich fordern, daß sie auf alles Denken verzichte. Denn dieses geht seiner Natur nach über das Beobachtete hinaus.» [«Philosophie der Freiheit» Seite 58/59 der 14. Auflg. 1978]",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 14 ] 스펜서의 사유 과정을 따라가면, 개념은 오직 관찰의 특수한 것들로부터 보편적인 것을 결정화해 냄으로써만 생겨난다는 결론에 이르게 됩니다. 내가 소리에 대해 스펜서가 묘사한 대로만 행동하는 한, 나는 결코 인식에 도달할 수 없습니다. 거기에는 무언가 다른 것이 덧붙여져야 합니다.",
+      "de": "[ 14 ] Wenn man den Spencerschen Gedankengang verfolgen würde, so würde man dahin kommen, daß Begriffe nur durch Herauskristallisieren des Allgemeinen aus dem Besonderen der Beobachtungen entstehen. So lange ich mich dem Geräusch gegenüber nur so verhalte, wie Spencer es beschreibt, kann ich gar nicht zu einer Erkennntnis kommen. Es muß noch etwas hinzukommen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 15 ] 당시 저는 이 책의 저자 증정본을 오늘날 매우 저명한 한 철학자에게도 보냈는데, 그는 제게 편지를 보내 이 책의 내용에 대해 할 말이 너무 많아서 편지에 다 쓰지 않고 대신 모든 논평을 여백에 적어 두었다고 했습니다. 소리의 개념을 다루는 바로 이 문장 옆 여백에 그는 '토끼는 확실히 그렇게 하지 않는다!'라고 적어 놓고 책을 제게 돌려보냈습니다. 그러나 이러한 탐구에서 문제 되는 것은 토끼의 철학이 아니라 인간의 철학입니다. [속기록 누락.]",
+      "de": "[ 15 ] Von diesem Buche habe ich damals unter anderem auch ein Autorenexemplar einem sehr bedeutenden Philosophen der Gegenwart verehrt, der mir dann schrieb, er hätte so viel zu sagen über den Inhalt des Buches, daß er dies nicht in einem Brief schreiben wolle, er hätte vielmehr alle seine Bemerkungen an den Rand geschrieben. Bei diesem betreffenden Satz, wo es sich um den Begriff des Geräusches handelt, hat er an den Rand geschrieben: «Das tut der Hase sicher nicht!» - und sandte mir das Buch zurück. Nun handelt es sich aber bei einer solchen Untersuchung ja nicht um die Philosophie des Hasen, sondern um die des Menschen. [Lücke in der Nachschrift.]",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 16 ] 우리는 우리의 영혼이 세계에 대한 직접적 직관으로부터 개념 그물을 눈앞에 가지지 못하는 경우에도 그것을 획득할 수 있어야 한다는 점을 분명히 해야 합니다. 외적 지각들과 그로부터 형성된 표상들에 기대어서는 그것을 획득할 수 없습니다. 영혼이 오직 외적 지각 밖으로만 시선을 향하고 그로부터 표상들을 형성한다면 결코 개념들에 도달하지 못할 것입니다. 외적 경험을 통해 세계에 관한 표상들을 형성하기 위해 적용하는 방법들은—설령 가장 과학적인 방법이라 하더라도—모두 인간 영혼 안에서 개념 그물을 내면적으로 스스로 구성하는 데는 쓰일 수 없습니다.",
+      "de": "[ 16 ] Wir müssen uns darüber klar werden, daß unsere Seele imstande sein muß, auch dann das Begriffsnetz zu gewinnen, wenn sie nicht in der Lage ist, es aus der unmittelbaren Anschauung der Welt vor sich zu haben. So kann sie es nicht gewinnen, daß sie an äußere Wahrnehmungen und daraus gebildete Vorstellungen sich anlehnt. Niemals würde die Seele zu Begriffen kommen, wenn sie bloß in die äußere Wahrnehmung hinaus den Blick richten und daraus Vorstellungen bilden würde. Die Methoden, auch wenn sie die wissenschaftlichsten Methoden sind, die man anwendet, um durch äußere Erfahrung sich Vorstellungen zu bilden über die Welt, diese Methoden alle können nicht dazu dienen, um in der Menschenseele das Begriffsnetz innerlich selber zu konstruieren.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 17 ] 따라서 한편으로는 외적 관찰로부터 독립되어 있고 다른 한편으로는 투시적 관찰로부터도 독립되어 있는 하나의 방법이 존재해야 합니다. 왜냐하면 우리가 전제하듯 인간 영혼은 투시로 올라가기 전에도 이미 개념들을 형성할 수 있어야 하기 때문입니다. [속기록 누락.]",
+      "de": "[ 17 ] Es muß also eine Methode geben, dieauf der einen Seite unabhängig ist von der äußeren Beobachtung und auf der anderen Seite auch unabhängig ist von der hellseherischen Beobachtung. Denn die Menschenseele soll ja, wie wir voraussetzen, schon Begriffe sich bilden können, bevor sie zum Hellsehen aufsteigt. [Lücke in der Nachschrift.]",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 18 ] 그러므로 그는 한 개념에서 다른 개념으로 움직이며, 개념들의 영역 안에 머물면서 개념 그물 안에서 한 개념으로부터 다른 개념으로 움직일 수 있습니다. 그것이 일어날 수 있다는 것, 즉 영혼이 한 개념에서 다른 개념으로 움직인다는 것은 우리가 외적 감각 관찰과도 무관하고 오직 검증에만 쓰이는 투시적 관찰과도 무관한 하나의 방법을 전제하게 만듭니다.",
+      "de": "[ 18 ] Er bewegt sich also von einem Begriff zum anderen, er bleibt im Felde der Begriffe und kann sich nun vom einen Begriff zum anderen bewegen innerhalb des Begriffsnetzes. Daß das stattfinden kann, daß sich die Seele von einem Begriff zum anderen bewegt, macht notwendig, daß wir eine Methode voraussetzen, die nichts zu tun hat mit der äußeren sinnlichen Beobachtung und nichts mit der hellseherischen Beobachtung, die nur zur Verifizierung dienen soll.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 19 ] 순수 개념들 속에서의 이러한 움직임을 위대한 철학자 헤겔의 의미에서 '변증법적 방법'이라 부릅니다. 여기서 인간은 오직 개념들 속에서만 살며, 한 개념이 다른 개념으로부터 나오도록, 말하자면 자라 나오도록 할 능력을 기릅니다. 이렇게 인간은 외적·감각적 세계를 배제하고 그 뒤에 서 있는 초감각적 세계도 배제하는 영역 속에 삽니다. 영혼은 개념에서 개념으로 움직이며, 그를 개념에서 개념으로 몰고 가는 힘이 한 개념을 다른 개념으로부터 나오게 합니다. 이 방법을 변증법적 방법, 즉 자기 스스로 움직이는 개념의 방법이라 부릅니다.",
+      "de": "[ 19 ] Dieses Bewegen in reinen Begriffen nennt man nun im Sinne des großen Philosophen Hegel die «dialektische Methode», wobei der Mensch nur in Begriffen lebt und sich fähig macht, einen Begriff aus dem anderen hervorgehen, gleichsam hervorwachsen zu lassen. So lebt der Mensch in einer Sphäre, in der er absieht von der äußeren, sinnlichen Welt, und wo er absieht von dem, was hinter ihr steht, von der übersinnlichen Welt. Es bewegt sich die Seele von Begriff zu Begriff, und die Kraft, die ihn forttreibt von Begriff zu Begriff, läßt den einen Begriff aus dem anderen hervorgehen. Diese Methode nennt man die dialektische Methode, die Methode des sich selbst bewegenden Begriffes.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 20 ] 이로써 우리는 영혼이 자신의 개념 그물 속에서 앞으로 나아가며 무엇을 하는지 지적했습니다. 영혼은 개념에 개념을 이어 자아냅니다—변증법적 방법의 의미에서 그것이 무엇인지 곧 더 자세히 표상할 수 있을 것입니다. 이 변증법적 방법은 영혼을 개념에서 개념으로 인도합니다. 우리는 이 스스로 나아가는 개념들에서 어딘가 출발점을 잡아야 하지만, 일단 출발하면 계속 개념에서 개념으로 인도됨을 보게 될 것입니다. 그러면 거기서 무엇이 나와야 할까요? 만약 영혼이 그렇게 어딘가에서 시작하여 한 개념을 꺼내어 놓고 그다음 개념에서 개념이 자라 나오게 한다면, 영혼은 모든 개념의 총합을 구성하게 될 것이며, 우주 속에서 아래로는 감각 세계에, 위로는 초감각적 세계에 적합하게 맞추어진 모든 개념의 총합을 이런 방식으로 형성하게 될 것입니다.",
+      "de": "[ 20 ] Damit haben wir hingewiesen auf das, was die Seele tut, indem sie sich in ihrem Begriffsnetz weiterbewegt. Sie spinnt Begriff an Begriff an - wir werden gleich Genaueres uns darunter vorstellen können im Sinne der dialektischen Methode. Diese dialektische Methode führt die Seele von Begriff zu Begriff. Wir werden sehen, daß wir irgendwo ansetzen müssen bei diesen sich selbst fortbewegenden Begriffen, dann aber werden wir weiter von Begriff zu Begriff geführt. Was müßte denn dabei herauskommen? Wenn so die Seele irgendwo anfängt, einen Begriff herauszusetzen, und dann Begriff aus Begriff hervorwachsen läßt, dann würde sie die Summe aller Begriffe konstruieren, sie würde die Summe aller im Weltall sowohl nach unten an die sinnliche Welt als auch nach oben an die übersinnliche Welt angepaßten Begriffe auf diese Weise sich bilden.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 21 ] 스스로 움직임으로써, 즉 한 개념이 다른 개념으로부터 스스로 나옴으로써 형성되며, 그러면서 감각 세계에도 초감각적 세계에도 적합한 것을 우리에게 제시하는 이 모든 개념들을 가장 넓은 의미에서 '범주(Kategorien)'라 부릅니다. 따라서 범주는 변증법적 방법을 통해, 즉 한 개념이 다른 개념으로부터 자라 나옴으로써 얻어지는 개념들입니다. 그러므로 근본적으로 개념 그물 전체는 범주들로 구성되어 있습니다. 모든 범주는 개념이라고 말할 수 있는 것과 똑같이 모든 개념은 범주라고 말할 수 있습니다. 물론 사람들은 '범주'라는 개념을 주요 개념들, 즉 매듭점들, 가장 중요한 근본 개념들에 적용하는 데 익숙해졌는데, 이는 특히 형식 논리학이 최초로 범주에 대해 말하고 열 개의 그러한 '매듭점'을 제시한 아리스토텔레스에 언제나 연결되었기 때문입니다. 그러나 엄격한 의미에서는 '개념'과 '범주'라는 말을 서로 바꾸어 쓸 수 있으며, 그리하여 우리 앞에 올바른 개념 구성물들이 놓여 있을 때—즉 개념들이 자기 운동을 통해 내면적으로 구성되고 발전되어 개념들이 자기 자신으로부터 자라 나왔을 때—우리의 모든 개념의 총합을 '범주론'이라 부를 수 있습니다. 그리고 헤겔이 자신의 철학 제1부에서 '논리학(Wissenschaft der Logik)'이라 부르는 것—논리학은 역시 개념을 뜻하는 로고스(Logos)에서 유래합니다—은 사실상 하나의 범주론입니다. 우리가 개별 개념들만 형성한다면 우리는 모든 범주를 가지지 못하지만, 내면적으로 개념 그물을 자아내어 개념들의 전체 유기체 속에서 모든 개념을 올바른 자리에 놓으면 그때 우리는 모든 범주를 갖게 됩니다. 이미 헤겔 자신도 말했습니다. 이처럼 개념 그물의 전체 범위를 확정하면, 그 안에 세계가 창조되기 전 신적 존재의 사유 속에 있던 세계의 내용을 갖게 된다고 말입니다. 우리가 세계 안에서 개념들을 발견하므로, 그것들은 본래 거기에 놓여 있었음에 틀림없습니다. 우리가 개념들을 추적하면 그 안에서 신성의 사유들을 발견합니다. 변증법적 방법에 따라 내면적 구성 속에서 올바르게 사유할 때, 우리는 개념 내용, 즉 범주 내용 속에서 세계를 발견합니다.",
+      "de": "[ 21 ] Alle solche Begriffe, die durch Sich-selbst-Bewegen, durch Selbsthervorgehen eines Begriffes aus einem anderen gebildet werden und uns darstellen dabei, was sowohl der sinnlichen Welt angepaßt ist wie auch der übersinnlichen Welt, alle solche Begriffe nennt man im weitesten Umfange des Wortes «Kategorien». Kategorien sind also diejenigen Begriffe, welche durch die dialektische Methode, also durch Hervorwachsen eines Begriffes aus dem anderen, gewonnen werden. So ist also im Grunde genommen das ganze Begriffsnetz zusammmengesetzt aus Kategorien. Man könnte ebensogut sagen, alle Begriffe sind Kategorien, wie man sagen könnte, alle Kategorien sind Begriffe. Man ist freilich gewöhnt worden, den Begriff «Kategorien» für die Hauptbegriffe anzuwenden, für die Knotenpunkte, für die wichtigsten, die Stammbegriffe, namentlich weil die formale Logik immer angeknüpft hat an Aristoteles, der [als erster von Kategorien gesprochen und zehn solcher «Knotenpunkte» angegeben hat]. Im strengen Sinne kann man aber die Worte «Begriff» und «Kategorie» wechselweise gebrauchen, so daß wir die Summe aller unserer Begriffe - wenn wir richtige Begriffskonstruktionen vor uns haben, das heißt, wenn die Begriffe innerlich konstruiert und fortgebildet sind durch Selbstbewegung, wenn die Begriffe aus sich selbst herausgewachsen sind - die «Kategorienlehre» nennen können. Und das, was Hegel im ersten Teil seiner Philosophie die «Wissenschaft der Logik» nennt - Logik, von Logos herkommend, was ja auch Begriff heißt -, ist eigentlich eine Kategorienlehre. Wenn wir nur einzelne Begriffe bilden, so haben wir nicht alle Kategorien, wenn wir aber innerlich das Begriffsnetz spinnen, jeden Begriff an die richtige Stelle setzen im Gesamtorganismus der Begriffe, dann haben wir alle Kategorien. Nun hat ja Hegel selber schon gesagt: Wenn man so den ganzen Umfang des Begriffsnetzes feststelle, so habe man darin den Inhalt der Welt, wie er im Gedanken der göttlichen Wesenheit vor der Erschaffung der Welt ist. - Da wir die Begriffe in der Welt darinnen finden, müssen sie ursprünglich hineingelegt worden sein. Wenn wir den Begriffen nachgehen, so finden wir darin die Gedanken der Gottheit. Wenn wir richtig denken in innerlichem [Konstruieren] nach dialektischer Methode, so finden wir im Begriffsinhalt, im Kategorien-Inhalt die Welt.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 22 ] 오늘 저는 아리스토텔레스가 범주론을 어떻게 발전시켰고 칸트가 그것을 어떻게 더 발전시켰는지 그 역사적 전개에 대해서는 들어갈 수 없지만, 범주론의 위대한 거장 헤겔이 개념론을 어떻게 발전시켰는지에 대해 말씀드리고자 합니다. 헤겔은 오늘날 아마도 가장 적게 이해받는 철학자일 것입니다. 학계 문헌에서 이를 알 수 있는데, 거기서 헤겔에 대해 쓰인 글들은 실로 끔찍합니다. 그리하여 오늘날에도 여전히 그의 생전에 이미 했던 말, 즉 그가 개념들로부터 세계 전체를 전개하려 한다는 말을 되풀이합니다. 특히 영리했던 인물로 철학 서적 한 도서관 분량을 써낸 라이프치히의 철학자 빌헬름 트라우고트 크루크가 있었습니다. 그는 헤겔이 마치 개념들로부터 세계를 자아내려 하는 것처럼, 예를 들어 개념으로부터 장미를, 어떤 이념으로부터 사물을 연역해 내려 하는 것처럼 이해했습니다. 그래서 크루크는 언젠가 헤겔을 향해 날카롭게, 개념으로부터 자신의 필기용 깃펜을 한 번 연역해 보라고 말했습니다. 헤겔은 이렇게 대답했습니다. '크루크 씨는 이런 면에서, 그리고 동시에 다른 면에서도 지극히 순진한 의미로 언젠가 자연철학에 대해 겨우 자신의 깃펜을 연역하는 재주를 부려보라고 요구했다. 언젠가 학문이 너무나 진보하여 현재와 과거의 하늘과 땅에 있는 더 중요한 모든 것을 다 해결해서 더 이상 파악할 더 중요한 것이 아무것도 남지 않게 된다면, 그에게 이러한 업적과 그에 따른 그의 깃펜의 찬양에 대한 희망을 걸어볼 수도 있을 것이다.'",
+      "de": "[ 22 ] Ich kann heute nicht auf die geschichtliche Entwickelung der Kategorienlehre eingehen, wie Aristoteles sie ausgebildet hat und wie Kant sie weiter ausgebildet hat, ich will aber zu dem, wie der große Meister der Kategorienlehre, Hegel, die Begriffslehre ausgebildet hat, etwas sagen. Hegel ist heute vielleicht der am wenigsten verstandene Philosoph. Man erkennt das in der akademischen Literatur; was da über Hegel geschrieben wird, ist geradezu furchtbar. So sagt man heute immer noch, was man schon zu seinen Lebzeiten gesagt hat: er wolle aus den Begriffen heraus die ganze Welt entwickeln. Ein besonders gescheiter Herr war der Leipziger Philosoph Wilhelm Traugott Krug, der eine ganze Bibliothek von philosophischen Schriften geschrieben hat. Er verstand Hegel so, als ob er die Welt aus den Begriffen herausspinnen wolle, zum Beispiel aus dem Begriff die Rose deduzieren, ableiten wolle, aus einer Idee. Da sagte Krug einmal spitz gegen Hegel, er möge doch einmal aus dem Begriff seine Schreibfeder deduzieren. Hegel antwortete: «Herr Krug hat in diesem und zugleich nach anderer Seite hin ganz naiven Sinne einst die Naturphilosophie aufgefordert, das Kunststück zu machen, nur seine Schreibfeder zu deducieren. Man hätte ihm etwa zu dieser Leistung und respectiven Verherrlichung seiner Schreibfeder Hoffnung machen können, wenn dereinst die Wissenschaft so weit vorgeschritten und mit allem Wichtigern im Himmel und auf Erden in der Gegenwart und Vergangenheit im Reinen sey, daß es nichts Wichtigeres mehr zu begreifen gebe.»",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 23 ] 인지학자에게는 단계에서 단계로 전체 개념 그물을 획득해 가는 이 순수 개념들 속으로 파고들어 작업하는 것이 대단히 중요합니다. 헤겔의 수정처럼 맑은 개념들 속에서 사는 것은 대단히 유익하며 극도로 결실 있는 명상을 이루며, 영혼을 위한 중요한 교육 수단입니다. 동시에 그것은 개념의 모든 태만함과 엉성함에 맞서는 교육 수단이며, 그러한 것들은 헤겔 변증법을 통해 철저히 몰아내어집니다. 헤겔 변증법으로 정신을 훈련하고 나면, 현대 작가들의 책을 읽을 때 엉성한 개념들이라는 인상을 자주 받게 됩니다.",
+      "de": "[ 23 ] Es ist für den Anthroposophen außerordentlich wichtig, sich in diese reinen Begriffe hineinzuarbeiten, durch die man von Stufe zu Stufe [das gesamte Begriffsnetz gewinnt]. Es ist außerordentlich nützlich und stellt eine außerordentlich fruchtbare Meditation dar, in den kristallklaren Begriffen Hegels zu leben, es ist ein wichtiges Erziehungsmittel für die Seele. Zugleich ist es ein Erziehungsmittel gegen alle Lässigkeit und Lottrigkeit der Begriffe, die werden gründlich ausgetrieben durch die Hegelsche Dialektik. Wenn man den Geist an der Hegelschen Dialektik trainiert hat, so hat man bei der Lektüre von Büchern moderner Schriftsteller häufig den Eindruck lottriger Begriffe.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 24 ] 물론 출발점은 하나 있어야 합니다. 무언가에서 시작해야 합니다. 그것은 당연히 가장 단순한 개념, 즉 내포가 가장 적고 외연이 가장 큰 개념이어야 합니다. 형식 논리학에서 왜 개념의 내포가 외연과 반비례하는지가 도출됩니다. 내포가 가장 적고 외연이 가장 큰 개념은 '존재(Sein)'의 개념입니다. 그것은 실제로 우리 세계의 전체 범위에 적용 가능한 개념이며, 가장 큰 외연과 가장 적은 내포를 지닙니다. 우리가 단순히 존재에 대해 말할 때는 존재의 종류에 대해 아무것도 진술되지 않습니다. 헤겔은 존재의 개념에서 출발합니다. 이제 물음이 제기됩니다. 이 존재의 개념을 어떻게 넘어서는가? 우리는 이 개념에 머물러 있을 수 없으며, 그렇지 않으면 개념 체계를 얻지 못합니다. 우리는 개념에서 개념이 자라 나오게 함으로써 개념 체계를 획득할 가능성을 가져야 합니다. 이를 위한 지지점을 어디서 찾을까요? 바로 변증법적 방법에서 찾습니다. 즉 모든 개념이 자기 자신 안에 처음 나타나는 것 외에 또 다른 무언가를 포함하고 있다는 점을 분명히 할 때입니다. 개념은 뿌리와 같습니다. 뿌리는 아직 밖으로 자라 나오지는 않았지만 여전히 자기 안에 들어 있는 식물 전체를 사실상 포함하고 있습니다. 우리가 뿌리를 바라볼 때 거기에 있는 모든 것을 다 보는 것은 아닙니다. 뿌리 안에 들어 있는 식물 자체는 보지 못합니다. 외적 눈으로만 뿌리를 바라보면 식물이 뿌리에서 무엇을 밀어내는지 정확히 보지 못합니다. 마찬가지로 뿌리 안에 그로부터 자라 나올 수 있는 무언가가 들어 있듯, 모든 개념 안에도 그로부터 자라 나올 수 있는 무언가가 들어 있으며, 바로 존재의 개념 안에는 그 반대인 '무(Nichts)'가 들어 있습니다. 우리가 존재의 개념을 파악할 때 그것은 감각 세계와 초감각적 세계에 나타날 수 있는 모든 가능한 것을 포괄합니다. 모든 것을 포괄함으로써 그것은 동시에 '무'를 포괄합니다. '무'는 '존재' 안에 들어 있으며, '존재'로부터 싹터 나옵니다. 우리가 '존재'를 내면적으로 고찰하면, 여기서 이미 '존재'의 개념으로부터 '무'의 개념이 자라 나오는 것을 봅니다. 우리가 무의 개념에 대한 표상을 만들고자 한다면, 그것은 중요한 만큼이나 어렵습니다. 철학자들을 포함한 많은 사람들은 무에 대한 표상을 만드는 것이 도대체 불가능하다고 말할 것입니다. 그러나 이것은 개념 세계 안에서 인지학자에게 엄청나게 중요한 것이며, 인지학이 개념들 속으로 더 깊이 들어가는 시대가 오면 바로 '무'의 개념을 올바른 방식으로 파악하는 데 많은 것이 달려 있게 될 것입니다. 신지학은 '무'의 개념이 불명확하게 파악되어 있다는 점 때문에 어려움을 겪고 있습니다. 바로 그 때문에 신지학이 일종의 '유출설'이 되어 [속기록 누락] 마치 나중의 것이 이전의 것으로부터 흘러나온 것처럼 여겨지게 된 것입니다.",
+      "de": "[ 24 ] Einen Ausgangspunkt muß man freilich haben, man muß bei irgendetwas anfangen. Das muß natürlich nur der einfachste Begriff sein, der den geringsten Inhalt und den größten Umfang hat. Aus der formalen Logik ergibt sich, warum der Inhalt des Begriffs im Gegensatz zum Umfang ist. Der Begriff, der den geringsten Inhalt und den größten Umfang hat, ist der Begriff des Seins. Er ist in der Tat derjenige Begriff, der im ganzen Umkreis unserer Welt anwendbar ist, er hat den größten Umfang und den geringsten Inhalt. Wenn wir vom Sein schlechtweg sprechen, ist nichts ausgesagt von der Art des Seins. Von dem Begriff des Seins geht Hegel aus. Nun frägt es sich: Wie kommt man hinaus über diesen Begriff des Seins? Wir können nicht stehenbleiben bei diesem Begriff, sonst bekommen wir kein Begriffssystem. Wir müssen die Möglichkeit haben, ein Begriffssystem zu gewinnen, indem wir Begriff aus Begriff herauswachsen lassen. Wie finden wir einen Anhaltspunkt dazu? Diesen Anhaltspunkt finden wir eben in der dialektischen Methode, und zwar wenn wir uns darüber klar werden, wie ein jeder Begriff in sich selber noch etwas anderes enthält, als das, als was er zunächst erscheint. Es ist mit dem Begriff wie mit einer Wurzel. Die Wurzel enthält eigentlich die ganze Pflanze, die noch nicht herausgewachsen, sondern noch in ihr drinnen ist. Wenn wir die Wurzel anschauen, haben wir noch nicht alles, was da ist. Die Pflanze selber, die drin ist in der Wurzel, sehen wir nicht. Wenn wir nur mit äußeren Augen die Wurzel anschauen, sehen wir gerade nicht, was die Pflanze aus der Wurzel heraustreibt. So steckt auch in jedem Begriff etwas drin, was aus ihm herauswachsen kann, ebenso wie in der Wurzel etwas steckt, was aus ihr herauswachsen kann, und zwar steckt im Begriff des Seins das Gegenteil, das Nichts drin. Wenn wir den Begriff des Seins fassen, so umfaßt er alles Mögliche, was in der sinnlichen und in der übersinnlichen Welt auftauchen kann. Dadurch, daß er alles umfaßt, umfaßt er zugleich das «Nichts». Das «Nichts» steckt darinnen im «Sein», es sproßt heraus aus dem «Sein». Wenn wir das «Sein» innerlich betrachten, so sehen wir hier schon den Begriff des «Nichts» aus dem Begriff des «Seins» herauswachsen. Wenn wir uns eine Vorstellung von dem Begriff des Nichts machen wollen, so ist das ebenso schwer als es wichtig ist. Viele Leute, auch Philosophen, werden sagen, es sei überhaupt unmöglich, sich von dem Nichts eine Vorstellung zu machen. Das ist aber etwas, was innerhalb der Begriffswelt für den Anthroposophen ungeheuer wichtig ist, und es wird eine Zeit kommen, wenn die Anthroposophie mehr eingehen wird auf die Begriffe, da wird viel davon abhängen, daß gerade der Begriff des «Nichts» in der richtigen Weise gefaßt wird. Es leidet die Theosophie daran, daß der Begriff des «Nichts» unklar gefaßt wird. Deshalb ist ja die Theosophie zu einer Art «Emanationslehre» geworden, [Lücke in der Nachschrift] so als ob das Spätere aus dem Früheren hervorgegangen sei.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 25 ] 여러분 자신이 어떤 외적 현실, 예를 들어 두 사람 앞에 서 있다고 생각해 보시고, 오직 여러분 자신에게만 달려 있는 관점에 따라 그들을 고찰해 보십시오. 예를 들어 키가 큰 사람과 작은 사람 두 명을 고찰하며 그들에 대해 무언가를 생각해 내어, 여러분이 그들과 마주하지 않았다면 결코 파악되지 않았을 하나의 개념을 형성해 보십시오. 여러분이 이 두 사람에 대해 무엇을 생각하든 상관없지만, 그들이 여러분 앞에 나타나지 않았다면 그 개념은 파악되지 않았을 것입니다. 그 두 사람이 아메리카에 살았다고 가정하면, 유럽인인 여러분은 그들을 결코 만나지 못했을 것입니다. 그러나 여러분이 그들을 만났기 때문에 여러분 안에 '크다'와 '작다'라는 개념이 떠올랐습니다. 따라서 큰 사람과 작은 사람이라는 개념이 형성된 것은 여러분 때문이 아닙니다. 여러분 자신 안에서는 '크다'와 '작다'라는 개념으로 이어져야 할 아무것도 찾지 못할 것입니다. 다른 한편으로 그 두 사람 안에서도 그 개념으로 이어져야 할 근원을 찾지 못할 것입니다. 여러분이 먼저 그 두 사람과 마주해야 했습니다. 이처럼 거기서 개념으로 형성된 것은 여러분 때문도 아니고 큰 사람이나 작은 사람 때문도 아니며, 순전히 사물들의 상호 관계, 즉 그들의 배치(Konstellation)를 통해 초래된 무언가입니다. 그러나 이제 무(無)에서 생겨난 이 개념은 여러분 안에서 계속 작용하는 하나의 요인이 됩니다. 여러분은 이 개념이 사물들의 상호 관계, 즉 배치를 통해 무에서 나올 수 있다는 것 외에는 달리 생각할 수 없습니다. 관계로부터, 배치로부터 이처럼 지속적인 힘이 무언가를 형성해 내고, 그것은 그다음에 계속 작용합니다. 즉 무로부터 어떤 무언가가 생겨나는 것입니다. 이처럼 무는 우주 사건 속에서 완전히 실재적인 요인이며, 여러분이 무를 이러한 실재적 의미에서 파악하지 못했다면 이 우주 사건을 결코 이해할 수 없습니다. 또한 여러분이 무에 대한 명확한 개념을 가지고 있다면, 완전히 작용하는 무언가인 무의 개념에 대해 한 번 명상해 보았다면, '니르바나(열반)'의 개념도 더 잘 이해하게 될 것입니다.",
+      "de": "[ 25 ] Denken Sie sich selbst einer äußeren Wirklichkeit gegenübergestellt, zum Beispiel zwei Menschen, und betrachten Sie diese nach einem Gesichtspunkt, der nur von Ihnen selbst abhängt. Und betrachten Sie zum Beispiel zwei Menschen, einen großen und einen kleinen, und denken Sie sich etwas über sie aus, bilden Sie sich einen Begriff, der nie gefaßt worden wäre, wenn Sie ihnen nicht gegenübergetreten wären. Es ist ganz gleich, was Sie sich da über diese beiden Menschen denken, aber der Begriff wäre nicht gefaßt worden, wenn sie Ihnen nicht gegenübergetreten wären. Nehmen wir an, die beiden hätten in Amerika gelebt, dann wären Sie als Europäer ihnen niemals begegnet. Dadurch aber, daß Sie ihnen begegnet sind, ist der Begriff «groß» und «klein» in Ihnen aufgetaucht. Es liegt also nicht an Ihnen, daß sich der Begriff des großen und des kleinen Menschen gebildet hat; Sie werden in sich selbst nichts finden, das zu Ihrem Begriff von «groß» und «klein» hätte führen müssen. Auf der anderen Seite werden Sie die Urgründe, die zu dem Begriff hätten führen müssen, auch in den beiden Menschen nicht finden. Sie mußten erst den beiden Menschen gegenübertreten. So also liegt es nicht an Ihnen, was sich da als Begriff gebildet hat, und es liegt auch nicht an dem großen oder kleinen Menschen; es ist etwas, was rein durch die Beziehung der Dinge zueinander, durch ihre Konstellation herbeigeführt worden ist. Jetzt aber wird dieser Begriff, der aus dem Nichts entstanden ist, ein Faktor, der in Ihnen fortwirkt. Sie können es sich nicht anders denken, als daß dieser Begriff aus dem Nichts durch die Beziehung der Dinge zueinander, durch die Konstellation hervorgehen kann. Aus der Beziehung, aus der Konstellation bildet so eine fortwährende Kraft etwas heraus, was dann fortwirkt. Das heißt, es entsteht ein Etwas aus dem Nichts. Das Nichts ist so durchaus ein reeller Faktor im Weltengeschehen, und Sie können dieses Weltengeschehen nie begreifen, wenn Sie das Nichts in dieser realen Bedeutung nicht erfaßt haben. Sie würden auch den Begriff des «Nirwana» besser verstehen, wenn Sie einen klaren Begriff vom Nichts hätten, wenn Sie einmal über den Begriff des Nichts meditiert hätten, was etwas durchaus Wirksames ist.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 26 ] 그리하여 우리는 존재의 개념에서 무의 개념을 자아냈습니다. 이제 다음 개념은 이 두 개념을 서로 결합함으로써 찾습니다. '존재'와 '비존재'를 서로 결합하면 '생성(Werden)'이 생겨납니다. '생성'은 앞의 두 개념을 이미 자기 안에 포함하고 있는 더 풍부한 개념입니다. '생성'은 비존재에서 존재로의 끊임없는 이행이며, 앞의 것은 사라지고 다음의 것이 생겨납니다. 이처럼 여러분은 '생성'이라는 개념 안에 '존재'와 '무'라는 두 개념의 상호작용을 가지고 있습니다. 생성의 개념에서 출발하여 여러분은 이제 '현존재(Dasein)'의 개념에 도달합니다. 그것은 생성 바로 다음에 이어지는 것, 즉 생성이 굳어짐이 바로 '현존재', 완결된 생성입니다. '현존재'에는 생성이 선행해야 합니다. 이제 우리가 이러한 네 가지 개념을 내면적으로 형성하고 그렇게 획득했다면, 우리에게 어떤 유익이 있을까요? 매우 큰 유익이 있습니다. 이제 우리는 생성의 개념에서 우리가 여기서 개념의 내용으로 알게 된 것 외에는 아무것도 사유하지 않습니다. 우리는 그 개념에 속하지 않는 모든 것을 배제해야 합니다. 올바르게 변증법적으로 훈련된 사람은 '생성'이 말해질 때 이 개념 안에 '존재'와 '무'의 상호작용 외에는 아무것도 넣지 않습니다. 변증법적으로 훈련된 사유가가 '생성'에 대해 말할 때, 그것은 그가 '삼각형'의 개념에 대해 말할 때만큼이나 명확히 규정된 개념입니다. 이처럼 변증법은 바로 사유의 가장 경이로운 훈련입니다.",
+      "de": "[ 26 ] Wir haben also aus dem Begriff des Seins den Begriff des Nichts herausgesponnen. Den nächsten Begriff findet man nun dadurch, daß man diese beiden Begriffe miteinander verbindet. Wenn man «Sein» und «Nichtsein» miteinander verbindet, entsteht das «Werden». Das «Werden» ist ein reicherer Begriff, der die beiden anderen schon in sich enthält. «Werden» ist ein fortwährender Übergang von Nichtsein zu Sein, das Vorhergehende vergeht, das Folgende entsteht. So haben Sie in dem Begriff «Werden» das Spiel der beiden Begriffe «Sein» und «Nichts». Von dem Begriff des Werdens ausgehend kommen Sie dann zu dem Begriff «Dasein». Es ist das, was als das Nächste an das Werden sich anschließt: das Starrwerden des Werdens ist das «Dasein», ein abgeschlossenes Werden. Dem «Dasein» muß ein Werden vorangehen. Was haben wir nun davon, wenn wir solche vier Begriffe innerlich uns ausgestaltet und sie so gewonnen haben? Wir haben sehr viel davon. Wir denken nun bei dem Begriff des Werdens nichts anderes, als was wir hier als Inhalt das Begriffs kennengelernt haben. Wir müssen alles ausschließen, was nicht zu dem Begriff gehört. Wer richtig dialektisch geschult ist, der hat, wenn von «Werden» gesprochen wird, in diesem Begriff nichts anderes als das Ineinanderspielen von «Sein» und «Nichts». Wenn der dialektisch geschulte Denker vom «Werden» spricht, so ist das ein ebenso bestimmter Begriff, wie wenn er von dem Begriff «Dreieck» spricht. So ist die Dialektik gerade die wunderbarste Zucht des Denkens.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 27 ] 존재 -> 무 -> 생성 -> 현존재",
+      "de": "[ 27 ] Sein -> Nichts -> Werden -> Dasein",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 28 ] 여기서 우리는 이미 연속하는 네 개의 범주, 즉 '존재', '무', '생성', '현존재'라는 범주를 형성했습니다. 이제 우리는 더 나아가 '현존재'의 개념에서 온갖 개념들이 싹터 나오게 할 수 있으며, 그러면 한 선을 따라 '현존재'의 개념으로부터 풍부하게 분절된 개념 체계를 얻게 될 것입니다. 그러나 우리는 다른 방식으로도 나아갈 수 있습니다. '존재'는 두 방향으로 자기 자신으로부터 개념들을 자라 나오게 합니다. 그것은 매우 생산적입니다. 존재가 실재 속으로 뻗어 나가기 전에 이미 거기에 있는 무언가가 있습니다. 존재가 사유로부터 실재 속으로 뻗어 나가기 전에 순수한 존재의 사유가 이미 주어져 있습니다. 존재가 자기 자신 안에서 되고 자기 자신 안에서 내용이 되는 순간, 그 순간 우리가 파악하는 것을 '본질(Wesen)'이라 지칭해야 하며, 그리하여 우리는 이런 방식으로 '존재'의 개념에서 '본질'의 개념을 형성했습니다. 따라서 우리는 한편으로는 '존재'의 개념에서 '무', '생성', '현존재'라는 개념들을 형성했고, 다른 한편으로는 '존재'의 개념에서 '본질'의 개념을 형성했습니다.",
+      "de": "[ 28 ] Wir haben hier schon vier aufeinanderfolgende Kategorien ausgebildet, die Kategorien «Sein», «Nichts», «Werden» und «Dasein». Nun könnten wir weitergehen und könnten aus dem Begriff «Dasein» alle möglichen Begriffe heraussprießen lassen, und wir würden ein reichgegliedertes Begriffssystem aus dem Begriff «Dasein» nach der einen Linie erhalten. Wir können aber auch in anderer Weise vorgehen. Das «Sein» läßt Begriffe nach zwei Seiten aus sich herauswachsen. Es ist etwas sehr Fruchtbares. Es ist etwas da, was vor dem Hineinschießen des Seins in die Realität schon da ist. Es ist der reine Gedanke des Seins schon gegeben, bevor das Sein aus dem Gedanken hinausgeschossen ist in die Realität. In dem Augenblick, wo das Sein in sich selbst wird, in sich selbst Inhalt wird, in dem Augenblick müssen wir das, was wir dann erfassen, als das «Wesen» bezeichnen, so daß wir auf diese Weise aus dem Begriff «Sein» den Begriff «Wesen» gebildet haben. Wir haben also auf der einen Seite aus dem Begriff «Sein» die Begriffe «Nichts», «Werden», «Dasein» gebildet, und auf der anderen Seite aus dem Begriff «Sein» den Begriff «Wesen».",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 29 ] 존재 -> 본질",
+      "de": "[ 29 ] Sein -> Wesen",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 30 ] 본질은 자기 안에 머물러 있는 존재, 자기 자신을 관통하는 존재입니다. 어떤 사물에서 무엇이 본질적이고 무엇이 비본질적인지 숙고해 보면 사물의 '본질'에 대한 개념을 가장 쉽게 얻습니다. 본질은 내면에서 작업하는 존재, 작업을 통해 스스로를 확고히 하는 존재입니다. 그것을 우리는 '본질'이라 부릅니다. 우리는 인간의 높은 구성체들을 낮은 구성체들과 함께 열거할 때 인간의 '본질'에 대해 말하며, '본질'의 개념을 '존재'에 직접 이어지는 개념으로 봅니다.",
+      "de": "[ 30 ] Das Wesen ist das in sich aufgehaltene Sein, das sich selber durchdringende Sein. Sie bekommen am leichtesten einen Begriff vom «Wesen» einer Sache, wenn Sie nachdenken, was wesentlich und was unwesentlich an der Sache ist. Das Wesen ist das im Inneren arbeitende Sein, daß überhaupt durch Arbeit sich erhärtende Sein. Das bezeichnen wir als das «Wesen». Wir sprechen vom «Wesen» des Menschen, wenn wir seine höheren Glieder mit den niederen zusammen anführen, und wir betrachten den Begriff des «Wesens» als den sich unmittelbar an das «Sein» angliedernden Begriff.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 31 ] '본질'의 개념에서 여러분은 유기적으로 그다음 개념인 '현상(Erscheinung)'의 개념을 얻는데, 이는 밖을 향해 자신을 드러내는 것, 즉 '본질'의 반대, 본질이 자기 안에 지니고 있는 것의 반대입니다. '본질'과 '현상'은 '존재'와 '무'의 개념과 유사한 관계에 있는 두 모순 개념입니다. 이제 우리가 '본질'과 '현상'이라는 두 개념을 서로 결합하면, 본질을 다시 자기 안에 포함하고 있는 현상을 얻게 됩니다. [속기록 누락.] 어떤 면에서 내적 본질과 외적 현상 사이에는 모순이 있습니다. 그러나 내적 본질이 현상으로 흘러넘쳐 현상 자체가 본질을 포함하게 될 때, 우리는 '현실(Wirklichkeit)'에 대해 말합니다.",
+      "de": "[ 31 ] Aus dem Begriff «Wesen» gewinnen Sie [organisch als nächsten] den Begriff der «Erscheinung», das Sich-nach-außen-hin-Manifestieren, das Gegenteil des «Wesens», das Gegenteil dessen, was das Wesen in sich hat. «Wesen» und «Erscheinung» sind zwei kontradiktorische Begriffe, die sich ähnlich zueinander verhalten wie die Begriffe «Sein» und «Nichts». Wenn wir nun die beiden Begriffe «Wesen» und «Erscheinung» miteinander verbinden, so bekommen wir die Erscheinung, die das Wesen wiederum selbst in sich enthält. [Lücke in der Nachschrift.] Es ist in gewisser Beziehung ein Widerspruch zwischen innerem Wesen und äußerer Erscheinung. Wenn aber inneres Wesen überfließt in Erscheinung, so daß die Erscheinung selbst das Wesen enthält, so sprechen wir von «Wirklichkeit».",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 32 ] 본질 -> 현상 -> 현실",
+      "de": "[ 32 ] Wesen -> Erscheinung -> Wirklichkeit",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 33 ] 변증법적으로 훈련된 사람이라면 누구도 '현실'의 개념에 대해 \"현실의 개념 속에는 본질에 의해 관통된 현상이 살아 있다\"고 말하는 것 외에 달리 말하지 않을 것입니다. '본질'과 '현상'의 합류가 '현실'이라는 개념을 낳습니다. 따라서 현실에 관한 모든 말은 저 개념들에 의해 관통되어 있어야 합니다.",
+      "de": "[ 33 ] Kein dialektisch geschulter Mensch wird vom Begriff der «Wirklichkeit» anders sprechen, als daß er sagt: In dem Begriff der Wirklichkeit lebt Erscheinung, die durchdrungen ist vom Wesen. - Das Zusammenfließen von «Wesen» und «Erscheinung» ergibt den Begriff «Wirklichkeit». So muß also alles Sprechen über die Wirklichkeit durchdrungen sein von jenen Begriffen.1Lückenhafter Text in den Nachschriften, siehe Hinweis.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 34 ] 이제 우리는 더 나아가 더욱 풍부한 개념들로 올라갈 수 있습니다. 그러면 우리는 이렇게 말하게 됩니다. '본질'은 자기 자신 안에 있는 '존재', 자기 자신 안에서 자기에게로 돌아온 존재, 자신을 드러낸 존재이다. 이제 이 존재가 자기 자신만을 드러내는 것이 아니라, 그에 더해 자신의 선들을 주위 환경으로 뻗어 나가 말하자면 내면에서 자기 자신만을 표현하는 것이 아니라 다른 무언가도 표현하려 시도할 때, 우리는 변증법적 길 위에서 '개념' 자체의 개념을 얻게 됩니다. 그리하여 우리는 '존재'에서 '본질'을 거쳐 '개념'으로 올라갑니다.",
+      "de": "[ 34 ] Wir können nun noch weitergehen und zu noch reicheren Begriffen aufsteigen. Da kommen wir dazu, zu sagen: «Wesen» ist das «Sein», das in sich selber ist, das in sich selber zu sich gekommen ist, das sich manifestiert hat. - Wenn nun dieses Sein nicht nur sich selber manifestiert, sondern dieses Sein außerdem noch seine Linien hinzieht zu der Umgebung, sozusagen im Innern nicht nur sich selber ausdrückt, sondern noch etwas anderes auszudrücken versucht, dann bekommen wir auf dialektischem Wege den Begriff des «Begriffs» selber. So daß wir aufsteigen vom «Sein» durch das «Wesen» zum «Begriff».",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 35 ] 존재 -> 본질 -> 개념",
+      "de": "[ 35 ] Sein -> Wesen -> Begriff",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 36 ] 이제 제가 순수하게 형식 논리적인 측면에서 개념에 대해 말씀드렸던 것을 상기해 보십시오. 우리가 우리 자신의 '본질'을 고찰할 때, 그것은 우리에게 타당하며 우리 안에서 작용합니다. 그러나 우리가 우리 안에서 '개념'이 작용하게 할 때, 우리는 그 안에 밖을 가리키며 다른 것, 즉 외적 세계를 포괄하는 무언가를 갖습니다. 이처럼 우리는 내면적 구성을 통해 '존재'에서 '본질'을 거쳐 '개념'으로 나아갈 수 있었습니다.",
+      "de": "[ 36 ] Erinnern Sie sich jetzt, was ich gesagt habe von dem Begriff aus dem rein Formal-Logischen heraus. Wenn wir unser eigenes «Wesen» betrachten, so gilt das für uns, es waltet in uns. Wenn wir aber den «Begriff» in uns walten lassen, so haben wir etwas in ihm, was nach außen weist und das andere, die Außenwelt, umspannt. So haben wir also durch innere Konstruktion vom «Sein» durch das «Wesen» zum «Begriff» vorschreiten können.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 37 ] 존재 -> 무 -> 생성 -> 현존재",
+      "de": "[ 37 ] Sein -> Nichts -> Werden -> Dasein",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 38 ] 그리고",
+      "de": "[ 38 ] und aus",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 39 ] 본질 -> 현상 -> 현실",
+      "de": "[ 39 ] Wesen -> Erscheinung -> Wirklichkeit",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 40 ] 이제 우리가 앞의 것들에서 나오게 했던 것과 똑같이 '개념'으로부터 더 나아간 것들을 나오게 하면 다음과 같은 것을 얻습니다. 우리는 방금 추론 격식 속에서 '개념'이 어떻게 형식 논리적으로 작용하는지 보았습니다. 거기서는 개념이 자기 자신 안에 머뭅니다. 그러나 이제 개념은 자기 밖으로 나갈 수 있으며, 그때 우리는 사물들의 본성을 우리에게 재현해 주는 개념에 대해 말합니다. 우리는 '객관성(Objektivität)'에 도달합니다. 사유 기술에 종속되는 주관적 개념들과 대조하여 이제 우리는 객관적 개념들을 갖습니다. '현상'이 '본질'에 대해 갖는 관계와 똑같이 '객관성'은 '개념'에 대해 그러한 관계를 갖습니다. '객관성'을 이런 방식으로 '개념'으로부터 나오는 것으로 사유할 때에야 비로소 '객관성'의 개념을 참으로 파악한 것입니다. 그리고 이제 우리가 '개념'을 '객관성'과 결합하면, 우리에게 내면적인 개념이면서도 동시에 자기 자신의 실재를 자기 안에 포함하는 것, 주관적 개념이면서 동시에 그 자체로 객관적인 것에 도달합니다. 그것이 바로 '이념(Idee)'입니다. '현실'이 '현상'에 대해 갖는 관계와 똑같이 '이념'은 '객관성'에 대해 그러한 관계를 갖습니다.",
+      "de": "[ 40 ] Wenn wir nun ebenso, wie wir aus haben hervorgehen lassen, weiteres aus dem «Begriff» hervorgehen lassen, so bekommen wir folgendes: Wir haben jetzt gesehen, wie formal-logisch in der Schlußfigur der «Begriff» waltet. Da bleibt der Begriff in sich selber. Jetzt aber kann er aus sich herausgehen, und wir sprechen dann von einem Begriff, der uns die Natur der Dinge wiedergibt. Wir kommen zur «Objektivität». Im Gegensatz zu den subjektiven Begriffen, die der Denktechnik unterliegen, haben wir nun objektive Begriffe. Wie «Erscheinung» zu «Wesen», so verhält sich «Objektivität» zu «Begriffs. Nur dann hat man den Begriff «Objektivität» wirklich erfaßt, wenn man ihn in dieser Weise aus dem «Begriff» hervorgehend denkt. Und nun, wenn wir «Begriff» mit «Objektivität» verbinden, kommen wir zu dem, was ein uns innerlicher Begriff ist, was aber zugleich seine eigene Realität in sich enthält, was zugleich subjektiver Begriff ist und als solcher objektiv ist. Das ist die «Idee». So wie sich die «Wirklichkeit» zur «Erscheinung» verhält, so verhält sich die «Idee» zur «Objektivität».",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 41 ] 개념 -> 객관성 -> 이념",
+      "de": "[ 41 ] Begriff -> Objektivität -> Idee",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 42 ] 여기에 변증법에서 우리가 어떻게 근원적 개념 '존재'로부터 개념들을 자라 나오게 할 수 있는지 보여주는 작은 예가 있습니다. 우리는 이런 식으로 '존재'로부터 훨씬 더 많은 다른 개념들을 형성해 낼 수도 있었을 것입니다.",
+      "de": "[ 42 ] Da haben Sie ein kleines Beispiel, wie wir in der Dialektik Begriffe aus dem Urstammbegriff «Sein» herauswachsen lassen können. Wir hätten so noch viele andere Begriffe aus dem «Sein» herausbilden können.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이처럼 우리는 개념들의 운동을 통해 이 투명하고 다이아몬드처럼 맑으며 수정 같은 정신적 개념 세계가 도출됨을 보며, 정확한 개념들로 훈련된 이 인식 능력을 갖춘 뒤에야 인간이 비로소 다시 감각 세계에 다가가야 함을 봅니다. 그러면 변증법에서 획득된 개념들이 한편으로는 감각적 현실과, 다른 한편으로는 초감각적 현실과 어떻게 일치하는지, 그리고 인간이 어떻게 진정한 인식이 비로소 성립하는 개념과 현실 사이의 일치에 도달하는지가 드러납니다.",
+      "de": "[ 43 ] So sehen wir, wie sich durch die Bewegung der Begriffe diese durchsichtige, diamantklare, kristallene, geistige Begriffswelt ergibt, und daß der Mensch mit dieser an genauen Begriffen geschulten Erkenntnisfähigkeit ausgerüstet erst wieder an die sinnliche Welt herantreten soll. Dann zeigt es sich, wie die in der Dialektik gewonnenen Begriffe sich decken auf der einen Seite mit der sinnlichen und auf der anderen Seite mit der übersinnlichen Wirklichkeit, und wie der Mensch kommt zu der Konkordanz zwischen Begriff und Wirklichkeit, in welcher das wahre Erkennen erst besteht.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 44 ] 어떤 사람들은 '그러면 우리는 차갑고 얼어붙은 세계로 들어가게 됩니다'라고 말합니다. 그래서 끝으로 작은 체험 하나를 들려드리고 싶습니다. 여러 해 전에 저는 매우 추상적인 학문인 도식 정역학도 공부해야 했습니다. 거기서는 오직 선들로만 가능한 운동과 평형을 추적합니다. 그런데 저는 칠판에 선 하나를 그을 때 다른 학생들은 졸고 대개 교수조차 졸고 있는데도 끝없는 열광을 품고 그것을 강의하던 한 사람을 알았습니다. 저는 서정시를 낭송하면서도 그런 열광을 갖지 못한 사람들을 본 적이 있습니다. 그들은 바로 수학을 위대한 시라 부른 노발리스처럼 느끼지 못하는 사람들입니다. 수학은 우리가 어떻게 개념 세계를 아름다운 명료함과 밝은 빛 속에서 느낄 수 있는지에 대한 예감을 우리에게 줄 수 있는 하나의 가능성입니다.",
+      "de": "[ 44 ] Manche Menschen sagen: Da kommen wir in eine Welt, die kalt und frostig ist. Ich möchte deshalb zum Schluß ein kleines Erlebnis erzählen. Ich hatte vor vielen Jahren auch graphische Statik zu studieren, eine sehr abstrakte Wissenschaft ... Es werden da nur in Linien die möglichen Bewegungen und Gleichgewichte verfolgt. Aber ich kannte einen Menschen, der sie mit einer unendlichen Begeisterung vortrug, wenn er an der Tafel eine Linie zog, während die anderen Studenten schliefen und meistens auch der Lehrer schlief. Ich habe schon Leute lyrische Gedichte vortragen hören, die nicht diese Begeisterung hatten. Das sind eben Menschen, die nicht so fühlen können wie Novalis, der die Mathematik ein großes Gedicht nennt. Die Mathematik ist eine Möglichkeit, uns eine Ahnung davon zu geben, wie man die Begriffswelt in schöner Klarheit und hellem Licht fühlen kann.",
+      "en": ""
+    }
+  ]
+}

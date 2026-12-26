@@ -1,0 +1,317 @@
+{
+  "ga": "GA051",
+  "title": {
+    "ko": "철학·역사·문학에 관한 강연 (1901–1905)",
+    "de": "Über Philosophie, Geschichte und Literatur",
+    "en": "On Philosophy, History and Literature"
+  },
+  "date_range": "1901–1905",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1902-03-31",
+      "title": {
+        "ko": "제1강. 세계의 통일성",
+        "de": "",
+        "en": "27. Die Einheit der Welt"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1902-05-06",
+      "title": {
+        "ko": "제2강. 윌리엄 셰익스피어",
+        "de": "",
+        "en": "William Shakespeare"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1902-05-07",
+      "title": {
+        "ko": "제3강. 진리와 과학",
+        "de": "",
+        "en": "28. Wahrheit und Wissenschaft"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1902-10-08",
+      "title": {
+        "ko": "제4강. 일원론과 신지학",
+        "de": "",
+        "en": "29. Monismus und Theosophie"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1902-10-15",
+      "title": {
+        "ko": "제5강. 루돌프 슈타이너의 발언이 포함된 토론",
+        "de": "",
+        "en": "30. Diskussion mit Voten Rudolf Steiners"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1904-07-19",
+      "title": {
+        "ko": "제6강. 로마사에 대하여",
+        "de": "",
+        "en": "3. Über römische Geschichte"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1904-10-18",
+      "title": {
+        "ko": "제7강. 위대한 발명과 발견에 이르기까지의 중세사 I",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen I"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1904-10-25",
+      "title": {
+        "ko": "제8강. 위대한 발명과 발견에 이르기까지의 중세사 II",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen II"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1904-10-29",
+      "title": {
+        "ko": "제9강. 플라톤주의 신비가들과 무지의 지 I",
+        "de": "",
+        "en": "Platonic Mystics and Docta Ignorantia I"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1904-11-01",
+      "title": {
+        "ko": "제10강. 위대한 발명과 발견에 이르기까지의 중세사 III",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen III"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1904-11-05",
+      "title": {
+        "ko": "제11강. 플라톤적 신비가들과 박식한 무지 II",
+        "de": "",
+        "en": "Platonic Mystics and Docta Ignorantia II"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1904-11-08",
+      "title": {
+        "ko": "제12강. 위대한 발명과 발견에 이르기까지의 중세사 IV",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen IV"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1904-11-12",
+      "title": {
+        "ko": "제13강. 플라톤적 신비주의와 학식 있는 무지 III",
+        "de": "",
+        "en": "Platonic Mystics and Docta Ignorantia III"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1904-11-15",
+      "title": {
+        "ko": "제14강. 위대한 발명과 발견에 이르기까지의 중세사 V",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen V"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1904-12-06",
+      "title": {
+        "ko": "제15강. 위대한 발명과 발견에 이르기까지의 중세사 VI",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen VI"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1904-12-13",
+      "title": {
+        "ko": "제16강. 위대한 발명과 발견에 이르기까지의 중세사 VII",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen VII"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1904-12-20",
+      "title": {
+        "ko": "제17강. 위대한 발명과 발견에 이르기까지의 중세사 VIII",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen VIII"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1904-12-28",
+      "title": {
+        "ko": "제18강. 위대한 발명과 발견에 이르기까지의 중세사 IX",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen IX"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1904-12-29",
+      "title": {
+        "ko": "제19강. 위대한 발명과 발견에 이르기까지의 중세사 X",
+        "de": "",
+        "en": "Geschichte Des Mittelalters bis zu den großen Erfindungen und Entdeckungen X"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1905-01-21",
+      "title": {
+        "ko": "제20강. 실러의 삶과 고유성",
+        "de": "",
+        "en": "18. Schillers Leben und Eigenart"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1905-01-28",
+      "title": {
+        "ko": "제21강. 실러의 창작과 그 변모",
+        "de": "",
+        "en": "19. Schillers Schaffen und seine Wandlungen"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1905-02-04",
+      "title": {
+        "ko": "제22강. 실러와 괴테",
+        "de": "",
+        "en": "20. Schiller und Goethe"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1905-02-11",
+      "title": {
+        "ko": "제23강. 실러의 세계관과 그의 《발렌슈타인》",
+        "de": "",
+        "en": "21. Schillers Weltanschauung und sein Wallenstein"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1905-02-18",
+      "title": {
+        "ko": "제24강. 실러, 그리스 비극 그리고 니체",
+        "de": "",
+        "en": "22. Schiller, das griechische Drama und Nietzsche"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1905-02-25",
+      "title": {
+        "ko": "제25강. 실러의 후기 희곡들",
+        "de": "",
+        "en": "23. Schillers spätere Dramen"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1905-03-04",
+      "title": {
+        "ko": "제26강. 19세기에 미친 실러의 영향",
+        "de": "",
+        "en": "24. Schillers Wirkungen im 19. Jahrhundert"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1905-03-05",
+      "title": {
+        "ko": "제27강. 현재는 실러에게서 무엇을 배울 수 있는가?",
+        "de": "",
+        "en": "25. Was kann die Gegenwart von Schiller lernen?"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1905-03-25",
+      "title": {
+        "ko": "제28강. 실러와 이상주의(미학과 도덕)",
+        "de": "",
+        "en": "26. Schiller und der Idealismus (Ästhetik und Moral)"
+      }
+    },
+    {
+      "section_id": "front_29",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "독자에게 드리는 몇 마디",
+        "de": "",
+        "en": "17. Einige Worte an den Leser"
+      }
+    },
+    {
+      "section_id": "front_30",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "고대부터 현재까지의 세계관과 인생관",
+        "de": "",
+        "en": "1. Welt- und Lebensanschauungen von den Ältesten Zeiten bis zur Gegenwart"
+      }
+    }
+  ]
+}

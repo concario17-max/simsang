@@ -1,0 +1,179 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_25",
+  "group": "lecture",
+  "date": "1904-11-04",
+  "location": "",
+  "title": {
+    "ko": "제25강. 삼각형 기하학 (원전 제3강)",
+    "de": "",
+    "en": "3. Dreiecksgeometrie"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "3. 삼각형 기하학",
+      "de": "3. Dreiecksgeometrie",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-31.webp",
+      "alt": "삼각형 기하학 도판 1 — 삼각형 기하학"
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 서로 정확히 포개어질 수 있는 삼각형들을 합동이라 부릅니다. 정확히 포개어지지는 않지만 하나를 다른 하나 위에 올려놓을 수 있으되 크기가 같지 않고, 세 번째 선들이 평행하며 부분적으로 겹칠 때 닮음이라 부릅니다.",
+      "de": "[ 1 ] Dreiecke, die sich genau übereinanderlegen lassen, nennt man kongruent. Wenn sie sich nicht genau übereinanderlegen lassen, sondern sich so verhalten, dass man eins auf das andere legen kann, aber nicht gleich groß, heißen sie ähnlich, wenn die dritten Linien parallel sind und sich teilweise decken.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-32.webp",
+      "alt": "삼각형 기하학 도판 2 — 정확히 포개어지지는 않지만 하나를 다른 하나 위에 올려놓을 수 있으되 크기가…"
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 2 ] 한 변은 5단위 길이, 다른 한 변은 7단위 길이입니다.",
+      "de": "[ 2 ] Eine Seite fünf Einheiten lang. Eine Seite sieben Einheiten lang.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 3 ] 닮은 삼각형을 얻기 위해 세 번째 점과 다섯 번째 점을 연결하면 두 개의 평행선을 얻게 됩니다.",
+      "de": "[ 3 ] Um ein ähnliches Dreieck zu bekommen, verbinde ich den dritten Punkt und den fünften Punkt, dann bekomme ich zwei parallele Linien.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-33.webp",
+      "alt": "삼각형 기하학 도판 3 — 닮은 삼각형을 얻기 위해 세 번째 점과 다섯 번째 점을 연결하면 두 개의 평…"
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "\\(BDE \\sim BAC\\)",
+      "de": "\\(BDE \\sim BAC\\)",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 4 ] 두 삼각형은 포개어 놓았을 때 한 각에서 겹치고 두 변이 평행하게 달리면 닮음입니다.",
+      "de": "[ 4 ] Zwei Dreiecke sind ähnlich, wenn sie übereinander gelegt sich so decken, dass sie in einem Winkel sich decken und zwei Seiten parallel laufen.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-34.webp",
+      "alt": "삼각형 기하학 도판 4 — 두 삼각형은 포개어 놓았을 때 한 각에서 겹치고 두 변이 평행하게 달리면 닮…"
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "\\(AD:AB = AE:AC\\)",
+      "de": "\\(AD:AB = AE:AC\\)",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 5 ] 두 삼각형은 모든 각이 같으면 닮음입니다. 닮은 삼각형에서는 같은 각에 마주 보는 변들이 같은 비율을 이룹니다.",
+      "de": "[ 5 ] Zwei Dreiecke sind ähnlich, wenn sie alle Winkel gleich haben. Bei ähnlichen Dreiecken sind die dem gleichen Winkel gegenüberliegenden Seiten in den gleichen Verhältnissen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 6 ] \\(2:5 = 4:10\\) 비례식 \\(a:b = c:d\\)",
+      "de": "[ 6 ] \\(2:5 = 4:10\\) eine Proportion \\(a:b = c:d\\)",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 7 ] 두 외항을 곱하거나 두 내항을 곱하면 같은 곱을 얻습니다. 즉 \\(a \\times d = b \\times c\\)입니다.",
+      "de": "[ 7 ] Wenn man die zwei äußeren Glieder oder die zwei inneren Glieder multipliziert, so bekommt man das gleiche Produkt: Dann ist \\(a \\times d = b \\times c\\).",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-35.webp",
+      "alt": "삼각형 기하학 도판 5 — 즉 \\(a \\times d = b \\times c\\)입니다"
+    },
+    {
+      "id": "b015",
+      "type": "quote",
+      "ko": "[ 8 ] \\(a + b = 90°\\) \\(c + d = 90°\\) \\(d + b = 90°\\) \\(c + a = 90°\\)",
+      "de": "[ 8 ] \\(a + b = 90°\\) \\(c + d = 90°\\) \\(d + b = 90°\\) \\(c + a = 90°\\)",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 9 ] 수선의 제곱은 빗변의 두 부분의 곱과 같습니다.",
+      "de": "[ 9 ] Das Quadrat des Lots ist gleich dem Produkt aus den zwei Teilen der Hypotenuse.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "quote",
+      "ko": "[ 10 ] \\(ABD \\sim BDC\\) \\(AD:BD = BD:DC\\) \\(BD \\times BD = AD \\times DC\\) \\(P^2 = d \\times D\\) \\(P^2 = d' \\times D'\\)",
+      "de": "[ 10 ] \\(ABD ~ BDC\\) \\(AD:BD = BD:DC\\) \\(BD \\times BD =AD \\times DC\\) \\(P^2 = d \\times D\\) \\(P^2 = d' \\times D'\\)",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-36.webp",
+      "alt": "삼각형 기하학 도판 6 — \\(ABD \\sim BDC\\) \\(AD:BD = BD:DC\\) \\(BD \\t…"
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "렘니스케이트(곱셈)",
+      "de": "Lemniskate (Multiplikation)",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-37.webp",
+      "alt": "삼각형 기하학 도판 7 — 렘니스케이트(곱셈)"
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "원(나눗셈)",
+      "de": "Kreis (Division)",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 11 ] 지름을 원주 위에 세 번 놓을 수 있고 그러면 나머지가 남는데, 이 나머지는 지름의 약 \\(\\frac{1}{7}\\)에 해당합니다. 따라서 원의 둘레는 지름의 \\(3 \\frac{1}{7}\\)배입니다.",
+      "de": "[ 11 ] Man kann den Durchmesser auf dem Umfang dreimal hinüberlegen und dann bleibt ein Rest, dieser Rest geht ungefähr \\(\\frac{1}{7}\\) vom Durchmesser. Also der Umfang des Kreises ist \\(3 \\frac{1}{7}\\)-mal so groß wie der Durchmesser.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 12 ] \\(U = 3 \\frac{1}{7}\\) \\(U = 3.14159[D] = \\pi[D]\\)",
+      "de": "[ 12 ] \\(U = 3 \\frac{1}{7}\\) \\(U = 3,14159[D] = \\pi[D]\\)",
+      "en": ""
+    }
+  ]
+}

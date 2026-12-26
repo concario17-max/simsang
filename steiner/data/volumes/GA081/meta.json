@@ -1,0 +1,87 @@
+{
+  "ga": "GA081",
+  "title": {
+    "ko": "문화와 학문의 쇄신을 위한 충동: 베를린 대학 강좌",
+    "de": "Erneuerungs-Impulse für Kultur und Wissenschaft. Berliner Hochschulkurs",
+    "en": "An Impetus for Renewal in Culture and Science"
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1922-03-06",
+      "title": {
+        "ko": "제1강. 인지학과 자연과학",
+        "de": "",
+        "en": "The Human and the Animal Organisation"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1922-03-06",
+      "title": {
+        "ko": "제2강. 인간의 조직과 동물의 조직",
+        "de": "",
+        "en": "The Human and the Animal Organisation"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1922-03-07",
+      "title": {
+        "ko": "제3강. 인지학과 철학",
+        "de": "",
+        "en": "Anthroposophy and Philosophy"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1922-03-08",
+      "title": {
+        "ko": "제4강. 인지학과 교육학",
+        "de": "",
+        "en": "Anthroposophy and Pedagogy"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1922-03-09",
+      "title": {
+        "ko": "제5강. 인지학과 사회과학",
+        "de": "",
+        "en": "Anthroposophy and Social Science"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1922-03-10",
+      "title": {
+        "ko": "제6강. 인지학과 신학",
+        "de": "",
+        "en": "Anthroposophy and Theology"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1922-03-11",
+      "title": {
+        "ko": "제7강. 인지학과 언어학",
+        "de": "",
+        "en": "Anthroposophy and the Science of Speech"
+      }
+    }
+  ]
+}

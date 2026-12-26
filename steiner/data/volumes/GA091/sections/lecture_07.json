@@ -1,0 +1,60 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_07",
+  "group": "lecture",
+  "date": "1903-08-10",
+  "location": "",
+  "title": {
+    "ko": "제7강. 색채론과 광학 VII",
+    "de": "",
+    "en": "Lecture Seven"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "색채론과 광학 VII",
+      "de": "Farben- und Lichtlehre VII",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 물질은 죽은 것이 아니라 그 자체로 살아 있는 것이며, 우리는 물질이 다른 물질과 상호작용하며 활동하는 것을 볼 때 비로소 이 살아 있는 성격을 알아차리게 됩니다. 방해석 결정을 그저 바라보기만 해서는 지나가는 사람의 본성을 알 수 없듯 그 진정한 본성을 인식할 수 없습니다. 둘 다 그 가장 내면의 본성이 작용 속에서 드러나는 상태에 놓여 판단되어야 합니다. 그리하여 방해석을 두 장의 전기석 판 사이에 넣으면—그중 하나는 빛과 평행한 위치에서 진동하며 빛을 반사하고 다른 하나는 수직 [위치]에서 빛을 지워버립니다—방해석은 자신의 고유한 진동을 통해 빛의 진동에 다시 영향을 미쳐, 방해석 안에서 가장 아름다운 색채의 유희를 띤 규칙적인 도형들이 불러일으켜집니다. 이는 어둠을 통해 본 밝음은 노랑으로 나타나고 밝음을 통해 본 어둠은 파랑으로 나타난다는 법칙에 기초합니다. 이제 밝음과 어둠이 다양한 방향의 진동을 통해 번갈아 겹치고 그 경계에서 만날 때 관찰되는 색채와 도형들이 생겨나는 것입니다.",
+      "de": "[ 1 ] Die Materie ist nichts Totes, sondern etwas in sich Lebendiges, und man wird dieses Lebendige erst dann bemerken, wenn man sie tätig, in Wechselwirkung mit einer anderen Materie sieht. Wenn man einen Kalkspat-Kristall betrachtet, so wird man seine eigentliche Natur ebenso wenig erkennen als die eines vorübergehenden Menschen. Beide müssen in Zuständen beurteilt werden, wo sich ihre innerste Natur in ihren Wirkungen zeigt. So wird der Kalkspat zwischen zwei Turmalinblättchen gebracht - wovon das eine in paralleler Stellung mit dem Lichte schwingt und es widerspiegelt, und das andere in senkrechter [Stellung] es auslöscht -, die Lichtschwingungen durch seine eigenen Vibrationen wiederum so beeinflussen, dass in dem Kalkspat regelmäßige Figuren in den schönsten Farbenspielen hervorgerufen werden. Das beruht auf dem Gesetz, dass Hell durch Dunkel gesehen gelb erscheint und Dunkel durch Hell blau. Wenn nun Hell und Dunkel sich abwechselnd decken durch Vibrationen nach verschiedenen Richtungen und an ihren Grenzen zusammentreffen, so kommen die Farben und Figuren zustande, die man beobachtet hat.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 빛의 회절 현상도 동일한 법칙으로 거슬러 올라갑니다. 빛은 공간 속으로 흘러가며, 우리가 그 안에서 지각하는 모든 것은 빛을 받아들여 다시 되돌려 보냅니다. 오직 이를 통해서만 우리는 개별 물체들을 지각할 수 있습니다. 우리는 빛을 되비치는 것만을 보며, 우리 눈은 이 광선들을 받아들여 다시 그림자를 드리우는 물체로 되돌려 보냅니다. 그 그림자는 빛이 사방에서 서로 겹쳐 비추기 때문에 종종 노랑과 파랑의 뉘앙스를 보여줍니다.",
+      "de": "[ 2 ] Auf dasselbe Gesetz sind die Beugungserscheinungen des Lichtes zurückzuführen. Das Licht flutet durch den Raum, und alles, was wir in demselben wahrnehmen, empfängt Licht und wirft es wieder zurück. Nur dadurch können wir die einzelnen Objekte wahrnehmen. Wir sehen nur das, was Licht zurückstrahlt; und diese Strahlen empfängt unser Auge und wirft sie wiederum zurück auf das Objekt, das seinen Schatten wirft, der oft gelbe und blaue Nuancen zeigt, weil das Licht von allen Seiten sich überstrahlt.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 빛이 구멍을 통해 암실 안으로 떨어지면 먼저 맞은편 벽에 흰 원반이 생기고 그 주위의 반그림자 속에 색채 고리들이 생깁니다. 이는 구멍의 양쪽 지점에서 광선들이 포착되어 되돌아오고 빛의 중첩이 일어나기 때문입니다. 어두운 그림자 주위로 밝은 빛이 떨어져 밝음을 통해 어둠이 색채를 띠며 비쳐 나오게 됩니다. 마찬가지로 광선 위에 광선이 떨어지는 곳에서는 더 밝은 빛줄기들이 더 어두운 편광된 중첩 광선들을 뚫고 비추며 역시 색채를 산출합니다.",
+      "de": "[ 3 ] Wenn das Licht durch eine Öffnung in die Dunkelkammer fällt, so entsteht erst eine weiße Scheibe auf der gegenüberliegenden Wand und im Halbschatten rings umher Farbenringe. Das kommt daher, weil an den beiden Punkten der Öffnung die Strahlen aufgefangen und zurückgeworfen werden und Überstrahlungen stattfinden. Auf die dunklen Schattenumgebungen wird helles Licht fallen und Dunkel durch Hell farbig durchscheinen lassen. Und ebenso werden da, wo Strahlen auf Strahlen fallen, die helleren Lichtstrahlen durch die dunkleren polarisierten Überstrahlungen durchleuchten und auch Farben erzeugen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 물질은 또한 빛을 변화시키는 성질을 지니고 있으며, 물질과 상호작용하는 빛이 색채를 산출합니다. 방해석은 자신을 통과하는 빛을 두 줄기의 광선으로 나누고 이 광선들을 변화시키며 서로 다르게 편광시키는 성질을 지니고 있습니다. 한 광선은 다른 광선의 평행한 진동에 수직으로 진동하게 되며, 장석을 통해 본 점은 눈에 이중으로 나타납니다.",
+      "de": "[ 4 ] Die Materie hat auch die Eigenschaft, Licht zu verändern, und Licht in Wechselspiel mit der Materie erzeugt die Farben. Der Kalkspat hat die Eigenschaft, das Licht, das durch ihn hindurchgeht, in doppelte Strahlen zu spalten und diese Strahlen zu verändern und verschieden zu polarisieren. Der eine Strahl wird senkrecht zu den parallelen Schwingungen des andern schwingen, und ein durch den Feldspat gesehener Punkt wird dem Auge doppelt erscheinen.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 빛이 평행한 벽면을 가진 물체를 통과할 때는 색채가 생기지 않습니다. 기울어진 벽면을 가진 물체를 통과할 때 색채가 생깁니다. 예를 들어 위로 갈수록 좁아지는 프리즘은 광선들을 더 짧거나 더 긴 시간 동안 붙잡아 두며, 프리즘의 다양한 두께에 비례하여 언제나 한 광선이 다른 광선보다 먼저 통과하게 됩니다. 굴절 시의 서로 다른 시간 간격으로 인해 어둠을 통한 밝음과 밝음을 통한 어둠이 교차하며, 다양한 뉘앙스의 파랑과 노랑의 교대가 색채의 유희를 만들어 냅니다. 또 아닐린은 프리즘 색채를 다른 순서로 나타나게 하는 성질을 지니고 있습니다. 이처럼 물질들이 그 작용 속에서 서로 영향을 주고받는 것은 물질 속의 살아 있는 생명을 증명합니다. 가장 다양한 에테르 진동들이 물질 안에서 끊임없는 운동을 불러일으키며, 끌어당김과 밀어냄이 그 행태를 규정합니다.",
+      "de": "[ 5 ] Geht das Licht durch einen Körper mit parallelen Wänden, so entstehen keine Farben. Geht es durch einen Körper mit geneigten Wänden, so entstehen Farben. Zum Beispiel ein Prisma, das sich oben verjüngt, wird die Strahlen kürzere oder längere Zeit aufhalten, und immer verhältnismäßig nach den verschiedenen Breiten des Prismas wird der eine Strahl früher als der andere durchkommen. Durch die verschiedenen Zeiträume bei der Brechung wird auch Hell durch Dunkel und Dunkel durch Hell wechseln und die Abwechslung von Blau und Gelb in verschiedenen Nuancen das Farbenspiel geben. So hat wiederum das Anilin die Eigenschaft, die prismatischen Farben in einer anderen Reihenfolge erscheinen zu lassen. Diese gegenseitige Beeinflussung der Materie in ihren Wirkungen beweist das lebendige Leben im Stoff. Die verschiedensten Ätherschwingungen bringen in ihm eine unaufhörliche Bewegung hervor, und Anziehen und Abstoßen bestimmen sein Verhalten.",
+      "en": ""
+    }
+  ]
+}

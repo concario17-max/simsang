@@ -1,0 +1,318 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_05",
+  "group": "lecture",
+  "date": "1903-08-08",
+  "location": "",
+  "title": {
+    "ko": "제5강. 색채론과 광학 V",
+    "de": "",
+    "en": "Lecture Five"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "색채론과 광학 V",
+      "de": "Farben- und Lichtlehre V",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 물질에 대한 빛줄기의 다양한 작용들은 분리될 수 있습니다. 백반 용액을 통해 열을 발광력으로부터 분리할 수 있으며, 반대로 이황화탄소를 통하면 빛의 작용 없이 열이 작용합니다. 어떤 빛줄기들은 다른 광선들과 분리되어, 물질 속에 잠들어 있는 능력을 활동하도록 자극하거나 완전히 없앨 수 있습니다. 예를 들어 보라색과 자외선처럼 화학적 작용도 일으키는 광선들은 황화칼슘—황과 흰 금속인 칼슘의 혼합물—을 빛나게 하는 능력을 지니고 있습니다. 그러나 이 광선들을 먼저 에스쿨린 용액에 통과시키면 이 작용은 사라지고, 그러한 칼슘 조각은 발광 능력을 완전히 잃게 됩니다. 황화칼슘을 빛나게 하는 능력은 오직 화학적 작용도 일으키는 종류의 광선들만이 지니고 있습니다.",
+      "de": "[ 1 ] Die verschiedenen Wirkungen der Lichtstrahlen auf die Materie lassen sich isolieren. Man kann durch Alaunlösung die Wärme von der Leuchtkraft trennen; und umgekehrt durch Schwefelkohlenstoff wirkt die Wärme ohne Lichtwirkung. Gewisse Lichtstrahlen können, getrennt von den andern, in einem Stoff schlummernde Fähigkeiten zur Tätigkeit anregen oder ganz aufheben. Zum Beispiel haben die Strahlen, die auch chemische Wirkungen erzeugen, wie die violetten und ultravioletten, die Fähigkeit, Schwefelcalcium - eine Mischung von Schwefel und einem weißen Metall: Calcium - leuchtend zu machen. Lässt man aber diese Strahlen erst durch eine Äsculin-Lösung hindurchgehen, so wird diese Wirkung aufgehoben, und ein solches Stück Calcium wird seine Fähigkeit der Leuchtkraft ganz verlieren. Die Fähigkeit, Schwefel-Calcium leuchtend zu machen, haben nur diejenigen Strahlenarten, die auch chemische Wirkungen hervorbringen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 붉은 열선은 화학적으로 작용하는 보라색 광선보다 더 느린 진동을 가집니다. 붉은 광선은 초당 400조 번 진동하고, 청보라 광선은 760조 번, 그리고 자외선은 그 이상 진동합니다. 한가운데의 밝은 빛줄기들은 중간 속도를 가집니다.",
+      "de": "[ 2 ] Die roten Wärmestrahlen haben eine langsamere Schwingung als die violetten, chemisch wirkenden Strahlen. Die roten haben 400 Billionen Vibrationen in der Sekunde, die blauvioletten 760 Billionen, und mehr noch die ultravioletten; die in der Mitte hellen Lichtstrahlen haben eine mittlere Geschwindigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 붉은 열선의 자체 진동이 더 느린 것이 아니라, 밝은 광선들이 통과하여 빨강을 만들어 내는 어두운 물질이 더 둔하고 수동적이어서 빛을 어둡게 하고 밝은 광선의 속도 능력을 늦추는 것입니다.",
+      "de": "[ 3 ] Nicht etwa die Autovibration der roten Wärmestrahlen ist eine langsamere, nur die dunkle Materie, durch welche die hellen Strahlen hindurchleuchten und Rot erzeugen, ist träger und passiv, sie verdunkelt das Licht und verlangsamt die Geschwindigkeitsfähigkeit der hellen Strahlen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 보라색 광선은 어두운 물질이 더 밝은 색조를 띠게 하여 스스로 움직이고 변화를 겪게 만듭니다. 그러므로 그것은 빛의 진동을 방해하지 않고 통과시킵니다. 어둠은 밝은 빛줄기를 변화시켜 그 위에 작용을 행사하고 그것을 어둡게 합니다. 반대로 어두운 광선들은 어두운 물질을 밝게 하고 그 위에 작용하여 그것을 움직이게 하고 변화시킵니다.",
+      "de": "[ 4 ] Die violetten Strahlen bewirken, dass die dunkle Materie eine hellere Färbung annimmt, also selbst bewegt wird, und eine Veränderung erleidet und darum die Vibrationen des Lichtes nicht stört, sondern durchlässt. Das Dunkle verändert die hellen Lichtstrahlen, es übt eine Wirkung auf sie aus und verdunkelt sie. Im Gegensatz erhellen die dunklen Strahlen die dunkle Materie und wirken auf dieselbe, bringen sie in Bewegung und verändern sie.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 빛줄기가 어떤 물체에 의해 가로막히면 빛을 받은 물체 뒤에 어둠이 생기고, 그 물체는 맞은편에 있는 스크린 위에 자신의 그림자를 드리우게 됩니다.",
+      "de": "[ 5 ] Wenn die Lichtstrahlen von einem Gegenstande aufgefangen werden, so entsteht Dunkelheit hinter dem beleuchteten Gegenstand, und dieser wird dann auf einen gegenüber befindlichen Schirm seinen Schatten werfen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 우리가 어떤 물체의 색채를 지각할 수 있는 가능성은, 예를 들어 붉은 꽃이 자신과 우리 눈 사이의 빛 에테르를 초당 400조 번 진동시키고, 똑같은 진동 상태에 놓인 우리 눈 속의 빛 에테르가 망막의 적색 원추세포에 도달하여, 망막에 비친 붉은 꽃의 상이 시신경을 통해 뇌로 전신처럼 전달됨으로써 그 거울상이 의식적으로 지각된다는 데서 생겨납니다.",
+      "de": "[ 6 ] Die Möglichkeit, dass wir von einem Gegenstand seine Farbe wahrnehmen, ist dadurch erzeugt, dass zum Beispiel eine rote Blume den Lichtäther zwischen sich und unserem Auge 400 Billionen Mal in der Sekunde in Vibrationen versetzt, dass der Lichtäther in unserem Auge, in gleiche Vibrationen versetzt, das rote Zäpfchen in unserer Netzhaut erreicht und durch den Sehnerv das auf der Netzhaut abgespiegelte Bild der roten Blume dem Gehirn telegrafiert wird, wodurch dann das Spiegelbild bewusst wahrgenommen wird.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 아스트랄적인 것은 원래 사물 속으로 감정이입함으로써 직접 지각하는 능력을 지니고 있습니다. 사물로부터 분리됨으로써 [인간은] 이러한 직접 지각의 능력을 잃고 사물 바깥에 서게 됩니다. 그때 인간은 자기 안에서 기관들을 만들어 내어, 이 기관들 안에 사물들의 상을 산출하고 그 상들을 지각함으로써 사물들을 간접적으로 지각하게 됩니다.",
+      "de": "[ 7 ] Das Astrale hat erst die Fähigkeit, unmittelbar wahrzunehmen durch Einfühlen in die Dinge. Durch Sonderung von den Dingen verliert [der Mensch] diese Fähigkeit der unmittelbaren Wahrnehmung, er stellt sich außerhalb der Dinge. Da erzeugt er aus sich die Organe, um in diesen Organen die Bilder der Dinge zu erzeugen und dann diese Bilder wahrzunehmen, also eben die Dinge mittelbar wahrzunehmen.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이제 빛 에테르가 매질이 되고 눈은 지각 기관으로 발달했습니다. 눈은 둥근 안구로 이루어져 있으며, 그 안쪽은 간상세포와 원추세포로 이루어진 망막으로 덮여 있고 바깥쪽은 각막으로 둘러싸여 있습니다. 바깥쪽에는 열린 동공이 있고 그 뒤에는 투명한 수정체를 붙잡고 있는 모양체근이 있습니다. 조절 능력은 어두운 곳에서는 빛의 구멍인 동공을 넓히고 밝은 곳에서는 너무 많은 빛이 들어오지 않도록 좁히며, 빛줄기를 한 초점에 모아 암실 안의 망막 위에 떨어지게 합니다. 거기서 거울상이 생성되고 눈이 매달려 있는 신경을 통해 뇌로 전달됩니다. 에테르 속의 진동을 통해 빛과 색채가 산출됩니다. 초당 400조 번의 진동이 빨강이며, 760조 번 및 그 이상의 [진동]이 청보라입니다.",
+      "de": "[ 8 ] Der Lichtäther ist nun das Medium, und das Auge hat sich als Wahrnehmungsorgan entwickelt. Das Auge besteht aus dem runden Augapfel, der von der Netzhaut innen ausgekleidet ist, die aus Stäbchen und Zapfen besteht und noch von einer äußeren Hornhaut umschlossen wird. Nach außen ist die offene Pupille und hinter ihr der Ziliarmuskel, der eine durchsichtige Linse hält. Die Akkommodationsfähigkeit bewirkt, im Dunkeln die Lichtöffnung - Pupille- zu erweitern, im Hellen sie zu verkleinern, damit nicht zu viel Licht einströmt, und die Lichtstrahlen in einem Brennpunkt zu sammeln; sie in die Dunkelkammer auf die Netzhaut fallen zu lassen, wo das Spiegelbild erzeugt wird und durch den Nerv, an dem das Auge hängt, nach dem Gehirn telegrafiert wird. Durch Schwingungen im Äther werden Licht und Farbe erzeugt. 400 Billionen Schwingungen rot, bis 760 Billionen [Schwingungen] und darüber in der Sekunde blauviolett.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 공기의 진동은 소리를 만들어 내는데, 공기 파동은 에테르 파동보다 수조 배 더 느리게 진동합니다.",
+      "de": "[ 9 ] Die Schwingungen der Luft bringen den Ton hervor, nur billionenmal langsamer schwingen die Luftwellen als die Ätherwellen.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 공기 진동을 소리로 지각하는 범위는 초당 16.5회에서 40,000회 이상 사이에 있습니다. 16.5회 미만과 40,000회 초과의 진동은 더 이상 소리로 지각되지 않습니다.",
+      "de": "[ 10 ] Die Wahrnehmung der Luftvibration als Ton liegt zwischen 16,5 und über 40000 Schwingungen in der Sekunde. Unter 16,5 und über 40000 Schwingungen werden als Ton nicht mehr wahrgenommen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 초당 40회에서 40,000회 사이의 진동이 음악적 음으로 지각됩니다.",
+      "de": "[ 11 ] Zwischen 40 und 40000 Schwingungen in der Sekunde wird der musikalische Ton wahrgenommen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 12 ] 공기의 음향 진동을 측정하기 위해 우리는 구멍이 뚫린 회전 원반인 사이렌을 사용합니다. 원반이 회전하여 초당 16.5회 미만으로 진동하면, 즉 회전 시 공기가 초당 16개 미만의 구멍을 통과하게 되면 우리는 음이 아니라 충격음만 듣게 됩니다. 음계는 공기 진동의 측정을 통해 숫자로 정확히 규정될 수 있습니다. 기본음 C를 한 옥타브 위의 C'와 비교하면 두 C의 비율은 1:2가 되며, 옥타브 안에서 나머지 음들의 진동 비율도 규정할 수 있습니다.",
+      "de": "[ 12 ] Für die Messung der Tonschwingung der Luft bedienen wir uns einer Drehscheibe mit Löchern versehen: die Sirene. Wird die Scheibe gedreht und schwingt unter sechzehneinhalbmal, das heißt, die Luft wird beim Drehen durch weniger als sechzehn Löcher in der Sekunde getrieben, so werden wir nur Stoßgeräusch, aber nicht Ton vernehmen. Die Tonskala lässt sich fest durch Messungen der Luftschwingungen in Zahlen bestimmen. Wenn wir das Prim C mit dem gestrichenen € vergleichen, so würde sich das eine C zu dem anderen wie 1:2 verhalten, und innerhalb der Oktave könnte man die Schwingungsverhältnisse der übrigen Töne bestimmen.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 13 ] 음계의 초당 진동수가 다음과 같다고 가정해 보겠습니다.",
+      "de": "[ 13 ] Nehmen wir an, dass die Schwingungen der Tonskala in der Sekunde folgende wären:",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-05-01.png",
+      "alt": "색채론과 광학 V 도판 1 — 음계 도식"
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 그러면 다음과 같은 비율을 얻게 됩니다.",
+      "de": "[ 14 ] so bekommen wir folgendes Verhältnis:",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "quote",
+      "ko": "1도 대 옥타브 = 1:2 = 1. 1도 / 1도 대 2도 = 8:9 = 9/8 2도 / 1도 대 3도 = 5/4 3도 / 1도 대 4도 = 3:4 = 4/3 4도 / 1도 대 5도 = 2:3 = 3/2 5도 / 1도 대 6도 = 3:5 = 5/3 6도 / 1도 대 7도 = 8:15 = 15/8 7도 / 1도 대 1도 = 2 옥타브",
+      "de": "Die Prim zur Oktave = 1:2 = 1. Prim Die Prim zur Sekunde = 8:9 = 9/8 Sekunde Die Prim zur Terz = 5/4 Terz Die Prim zur Quart = 3:4 = 4/3 Quart Die Prim zur Quint = 2:3 = 3/2 Quint Die Prim zur Sext = 3:5 = 5/3 Sext Die Prim zur Septim = 8:15 = 15/8 Septime Die Prim zur Prim = 2 Octave",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 15 ] 색채 음계 안에서 색채 뉘앙스들의 비율은 음계 안에서 음높이들의 비율과 같습니다. 그 비율은 동일하며 다만 빛 에테르가 수조 배 더 빠르게 진동할 뿐입니다.",
+      "de": "[ 15 ] Es verhalten sich die Farbnuancen innerhalb der Farbenskala, wie sich die Tonhöhen innerhalb der Tonskala verhalten; das Verhältnis ist dasselbe, nur schwingt der Lichtäther billionenmal schneller.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "quote",
+      "ko": "400조 진동 빨강 / 450조 진동 주황 / 500조 진동 노랑 / 532조 진동 초록 / 600조 진동 청록 / 665조 진동 청남색 / 750조 진동 남색 / 760조 진동 보라 / 700조 진동 자외선",
+      "de": "400 Billionen Schwingungen rot 450 Billionen Schwingungen orange 500 Billionen Schwingungen gelb 532 Billionen Schwingungen grün 600 Billionen Schwingungen blaugrün 665 Billionen Schwingungen blauindigo 750 Billionen Schwingungen indigo 760 Billionen Schwingungen violett 700 Billionen Schwingungen ultraviolett",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 16 ] 자외선은 대략 1도인 빨강의 옥타브에 해당합니다. 760조 번 진동하는 우리의 보라는 음계에서 7도보다 약간 위에 있는 음에 상응합니다.",
+      "de": "[ 16 ] Ein Ultraviolett wäre etwa die Oktave der Prim = Rot. Unser Violett mit 760 Billionen Schwingungen entspricht in der Tonskala einem Ton, der etwas über der Septim liegt.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 17 ] 빛이 공간을 통해 전파되는 데에는 일정한 시간이 필요합니다. 빛의 전파 속도는 초당 약 300,000킬로미터입니다. 이는 천문학적으로도 지상에서도 계산되었으며 계산 결과는 동일한 수치를 내놓았습니다. 우주적 계산은 올레 뢰머에 의해 이루어졌는데, 다음과 같은 관찰이 그 계기가 되었습니다. 네 개의 위성이 목성 주위를 도는 데 걸리는 시간을 계산하고 망원경으로 목성 뒤 그림자 속으로 들어간 두 위성이 다시 모습을 드러낼 때까지 기다렸습니다. 그때 위성들이 이따금 예상보다 최대 996초까지 늦게 나타나는 불규칙성이 드러났습니다. 그 지연의 원인을 찾던 중 빛의 전파 속도 법칙을 발견하게 된 것입니다.",
+      "de": "[ 17 ] Es ist eine gewisse Zeit notwendig, die das Licht braucht, um sich durch den Raum fortzupflanzen. Die Fortpflanzungsgeschwindigkeit des Lichtes beträgt circa 300.000 Kilometer in der Sekunde. Dies ist sowohl astronomisch wie terrestrisch ausgerechnet worden, und die Resultate der Berechnung haben dasselbe Ergebnis gebracht. Die kosmische Berechnung ist von Olaf Romer gemacht worden, und zwar nachdem folgende Beobachtung dazu geführt hat: Man hat die Zeit berechnet, welche die vier Monde brauchen, um sich um den Jupiter zu drehen, und mit dem Fernrohr gewartet, bis die beiden Monde, welche in den Schatten hinter den Jupiter getreten, wieder zum Vorschein kommen. Dabei hat sich die Unregelmäßigkeit ergeben, dass sich die Monde zuweilen verspätet haben - und bis zu 996 Sekunden länger, als sie erwartet wurden. Man hat die Ursache der Verspätung gesucht und dabei die Entdeckung der Gesetze der Lichtfortpflanzungsgeschwindigkeit gemacht.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 18 ] 지구가 태양 주위를 그리는 타원 궤도의 지름은 2억 9,900만 킬로미터입니다. 목성이 태양 주위를 그리는 타원은 훨씬 더 큰 둘레를 가집니다.",
+      "de": "[ 18 ] Die Ellipse des Umkreises, den die Erde um die Sonne beschreibt, beträgt 299 Millionen Kilometer. Einen viel größeren Umkreis umschreibt die Ellipse des Jupiters um die Sonne.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 19 ] 이제 지구가 태양과 목성 사이의 일직선상에 있을 때는 위성들이 언제나 정확히 제시간에 그림자에서 나온다는 사실이 관찰되었습니다.",
+      "de": "[ 19 ] Man hat nun beobachtet, dass die Monde immer genau zur rechten Zeit aus dem Schatten treten, wenn die Erde zwischen Sonne und Jupiter in gerader Linie steht.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 20 ] 그다음 지구가 반대편 지점에 도달하여 자신의 타원 지름 전체를 가로지르고 태양을 자신과 목성 사이에 두게 되는 시점을 기다렸습니다. 여기서 996초의 차이가 관찰되었습니다. 따라서 그 지연은 지구가 그 사이에 이동한 공간에 의해 야기된 것입니다. 즉 빛은 2억 9,900만 킬로미터의 공간을 전파하는 데 996초가 걸립니다. 1초에는 2억 9,900만 킬로미터의 996분의 1을 나아갈 것입니다. [299000000 : 996] = 300200. 즉 초당 약 300,000킬로미터입니다.",
+      "de": "[ 20 ] Nun wartete man den Zeitpunkt ab, wann die Erde am entgegengesetzten Punkt angekommen, die ganze Breite ihrer Ellipse durchschritten und die Sonne zwischen sich und Jupiter setzte. Hier ist die Differenz von 996 Sekunden beobachtet worden; folglich ist die Verspätung durch den Raum, welchen die Erde inzwischen zurückgelegt, bewirkt worden. Also braucht das Licht 996 Sekunden, um sich durch einen Raum von 299 Millionen Kilometern fortzupflanzen. In einer Sekunde würde es den 996sten Teil von 299 Millionen Kilometern dazu brauchen. [299000000 : 996] = 300200. Also circa 300000 Kilometer in einer Sekunde.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 21 ] 동일한 계산이 피조에 의해 톱니바퀴를 사용하여 이루어졌습니다. 등 뒤에 빛을 두고 그것이 아주 멀리 떨어진 거울에서 반사되어 눈에 비치게 한 다음, 눈과 거울 사이에 톱니바퀴를 두고 손잡이로 빠르게 회전시키면, 빛이 그 거리를 왕복하는 동안 톱니 사이 틈을 통해 빛을 보게 되고, 그다음에는 막힌 톱니에 의해 장애, 즉 어두워짐이 일어납니다. 이제 눈에서 거울까지의 거리를 두 배로 측정하고 빛이 틈에서 톱니로 이동할 때까지 바퀴가 돌아야 하는 시간을 계산하면, 빛이 공간을 통해 전파되어 되돌아오는 데 걸리는 시간도 계산할 수 있습니다. 이 계산은 천문학적 계산과 정확히 일치합니다.",
+      "de": "[ 21 ] Die gleiche Berechnung ist von Fizeau mit einem Zahnrad gemacht worden. Wenn man ein Licht hinter sich hat, dasselbe - [von] einem sehr weit entfernten Spiegel zurückgeworfen - im Auge sich reflektiert, und man nun ein Zahnrad zwischen Auge und Spiegel bringt und es durch eine Kurbel in schnelle Rotation setzt, so wird man das Licht durch die Zahnlücken so lange sehen, bis es die Strecke hin und her zurückgelegt hat, dann tritt durch den dichten Zahn das Hindernis, die Verdunklung ein. Wenn man nun die Strecke vom Auge zum Spiegel doppelt misst und die Zeit berechnet, wie lange das Rad sich drehen muss, bis das Licht von der Lücke zum Zahn gelangt, so kann man auch die Zeit berechnen, wie lange das Licht braucht, um sich durch den Raum fortzupflanzen und zurückzukehren. Diese Berechnung stimmt genau mit der astronomischen überein.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 22 ] 전파 속도는 태양빛이든 촛불이든 언제나 동일합니다. 빛이란 공간 속으로 전파되는 에테르 진동에 다름 아니기 때문입니다.",
+      "de": "[ 22 ] Die Fortpflanzungsgeschwindigkeit ist immer dieselbe, ob Sonnen- oder Kerzenlicht. Das Licht ist eben nichts anderes als Ätherschwingungen, die sich im Raum fortpflanzen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 23 ] 석유와 양초에서 타는 것은 언제나 기체입니다. 액체나 고체는 열 에테르에 의해 증기나 기체로 변한 뒤 비로소 빛을 내기 시작합니다.",
+      "de": "[ 23 ] In dem Petroleum und der Kerze ist cs immer das Gas, welches brennt; der flüssige oder der feste Körper wird durch den Wärmeäther in Dampf oder Gas verwandelt und beginnt dann zu leuchten.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 24 ] 고체나 액체를 작열시켜 그 광선을 암실의 구멍과 프리즘을 통해 굴절시키면 연속 스펙트럼을 얻습니다. 작열하는 고체나 액체 구체 대신 특정한 기체 불꽃을 분광기에 통과시키면 프리즘을 통해 단색의 선 스펙트럼—불연속 스펙트럼—을 얻게 되며, 이는 정확히 해당 기체의 색채입니다.",
+      "de": "[ 24 ] Wenn man einen festen oder flüssigen Körper zum Glühen bringt und seine Strahlen durch die Öffnung einer Dunkelkammer, durch ein Prisma ablenkt, so erhält man das kontinuierliche Spektrum. Wenn man anstatt der glühenden, festen oder flüssigen Kugel eine bestimmte Gasflamme durch das Spektroskop leitet, so bekommt man durch das Prisma nur ein einfarbiges Linienspektrum - diskontinuierliches Spektrum - und genau von der Farbe des betreffenden Gases.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 25 ] 이제 액체에서 나오는 광선 속에 작열하는 증기, 예를 들어 나트륨 증기를 넣어 보았더니, 스펙트럼에서 노랑 대신 검은 선이 나타났습니다. 노랑이 지워지고 흡수된 것입니다. 이 기회에 키르히호프와 분젠은 1859년에 흡수 법칙을 발견했습니다. “작열하는 모든 증기는 자신이 스스로 산출하는 종류의 빛을 지워버리고 다른 모든 빛은 방해 없이 통과시킨다.”",
+      "de": "[ 25 ] Man hat nun versucht, in die Strahlen des flüssigen Körpers glühenden Dampf, zum Beispiel Natriumdampf, zu bringen, da fand man im Spektrum anstatt Gelb eine schwarze Linie; das Gelb war ausgelöscht, absorbiert. Bei dieser Gelegenheit entdeckten Kirchhoff und Bunsen 1859 das Absorptionsgesetz: «Jeder glühende Dampf löscht diejenige Lichtsorte aus, die es selbst erzeugt, und lässt alle anderen ungehindert durch sich hindurchgehen.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 26 ] 모든 물질은 기체로서 방출하고 다른 빛줄기로부터 흡수하여 되찾는 자신만의 고유한 색채를 지니고 있으므로, 이제 분광기를 통해 모든 물질을 분석할 수 있으며 심지어 공기 중의 아르곤처럼 알려지지 않은 물질도 발견할 수 있습니다.",
+      "de": "[ 26 ] Da nun ein jeder Stoff seine eigene Farbe hat, die er als Gas ausstrahlt und wieder ersetzt, indem er sie aus anderen Lichtstrahlen absorbiert, so kann man nun durch das Spektroskop jeden Stoff analysieren und sogar unbekannte Stoffe entdecken - zum Beispiel Argon in der Luft.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 27 ] 그리하여 태양 스펙트럼에서 발견된 어두운 선들, 이른바 프라운호퍼선의 발견에도 이르게 되었습니다. 이로써 태양의 물질 세계를 분석하고 그것이 우리 지구와 같은 성질임을 확인할 수 있었습니다. 작열하는 불덩어리는 작열하는 물질 덩어리의 증발로 생긴 대기로 둘러싸여 있으며, 액체 덩어리의 광선들이 기체 광선들을 통과할 때 기체가 자신의 색채를 흡수하여 스펙트럼에 어두운 선을 만들어 내는 것입니다.",
+      "de": "[ 27 ] So kam man auch zu der Entdeckung der dunklen Linien, die man im Sonnenspektrum fand - die sogenannten Fraunhofer’schen Linien. Man konnte so die Stoffwelt der Sonne analysieren und konstatieren, dass sie von gleicher Beschaffenheit als die unsrige ist. Der glühende Feuerball ist mit einer Atmosphäre umgeben, die durch Verdampfung der glühenden Stoffmassen erzeugt wird, und die Strahlen der flüssigen Massen gehen durch die Gasstrahlen hindurch, die ihre Farben absorbieren und dunkle Linien in dem Spektrum ergeben.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 28 ] 그러나 이 어두운 선들은 일식이 일어나 달이 불타는 태양 구체를 가리는 순간 빛나는 색채 띠로 나타납니다.",
+      "de": "[ 28 ] Diese dunklen Linien aber ergeben ein leuchtendes Farbenband, sobald Sonnenfinsternis eintritt und der Mond den feurigen Sonnenball verdeckt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 29 ] 분광기를 통해 별들의 발전 상태와 성운의 성격도 인식할 수 있습니다. 망원경의 불충분함 때문에 의심스러울 수 있는 성운들이 종종 멀리 떨어진 별 무리로 밝혀졌습니다.",
+      "de": "[ 29 ] Durch das Spektroskop wird auch der Entwicklungszustand der Sterne erkannt und der Charakter der Nebelflecken, der durch die Unzulänglichkeit des Fernrohrs zweifelhaft sein kann und die sich als weit entfernte Sterngruppen oft erwiesen haben.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 30 ] 오직 기체 상태의 물질만이 모든 색채를 통과시키고 자신의 고유한 색채만 붙잡아 둡니다. 고체와 액체는 모든 색채를 흡수하고 자연적인 것이든 염색으로 인위적으로 얻은 것이든 자신의 성질에 해당하는 색채만을 반사합니다.",
+      "de": "[ 30 ] Nur gasförmige Materie lässt jede Farbe durch und behält nur ihre eigene Farbe zurück. Feste und flüssige Körper absorbieren alle Farben und reflektieren nur die Farbe, welche ihre Eigenschaft ist, sei es eine natürliche oder künstlich erworbene durch Farben.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 31 ] 물질에서 우리에게 색채로 나타나는 것은 그 색채 성격에 상응하는 빛줄기만 되비치는 것이며, 다른 모든 광선은 흡수됩니다.",
+      "de": "[ 31 ] Was uns als Farbe an dem Stoff erscheint, ist nur das Zurückstrahlen derjenigen Lichtstrahlen, welche ihrem Farbencharakter entspricht, alle anderen werden absorbiert.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 32 ] 색채는 물질의 성질이며, 그것이 획득한 활동의 살아 있는 표현이자 그것의 카르마이며, 인간이 자신의 활동의 산물 곧 자신의 카르마인 것과 마찬가지로 세계 카르마에 속합니다. 왜냐하면 카르마는 삶이며 활동이고 획득된 것이기 때문입니다.",
+      "de": "[ 32 ] Farbe ist die Eigenschaft des Stoffes, der lebendige Ausdruck seiner erworbenen Tätigkeit, sein Karma, und gehört dem Weltenkarma an, wie der Mensch Produkt seiner Tätigkeit, sein Karma ist, denn Karma ist Leben, ist Tätigkeit, Erworbenes.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 33 ] 모든 물질이나 물체는 근본적으로 운동에 다름 아니며, 자신만의 고유한 진동 방식을 지니고 다른 물질에 행사하거나 그것으로부터 겪는 작용을 통해서만 자신을 드러냅니다. — 물질은 언제나 삶이며 역사를 지니고, 경험을 통해 변화하며 선택하고 고통받습니다. 우리가 지각하는 모든 단순한 물질은 그 자체로 매우 분화되어 있습니다.",
+      "de": "[ 33 ] Ein jeder Stoff oder Körper ist im Grunde nichts anderes als Bewegung, er hat seine eigene Vibrationsart und gibt sich nur durch seine Wirkungen kund, die er auf andere Stoffe ausübt oder durch sie erleidet. — Materie ist immer Leben und hat eine Geschichte, sie verändert sich durch Erfahrungen, wählt und leidet. Jeder einfache Stoff, den wir wahrnehmen, ist an sich sehr differenziert.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 34 ] 빛은 일차적인 것—스스로 빛나는 물체—이거나 반사에 의해 편광된 것일 수 있습니다. 첫 번째 경우 그것은 다른 물체와의 접촉을 통해 자신의 완전한 진동 능력을 아직 잃지 않았습니다. 두 거울을 서로 평행하게 세우고 촛불과 마주하게 하면 빛은 두 거울에서 두 번 반사됩니다. 그러나 한 거울을 다른 거울에 수직으로 세우고 촛불과 관계시키면 수직 거울 속의 거울상은 지워져 존재하지 않게 됩니다.",
+      "de": "[ 34 ] Das Licht kann entweder primär — ein selbstleuchtender Körper - oder durch Reflexion polarisiert sein. Im ersteren Falle hat er seine volle Vibrationsfähigkeit noch nicht durch Berührung mit einem anderen Körper eingebüßt. Wenn man zwei Spiegel parallel zueinander stellt und in Berührung mit einem Kerzenlicht bringt, so wird das Licht zweimal in beiden Spiegeln reflektiert werden. Wenn man aber den einen Spiegel senkrecht zu dem anderen stellt und in Beziehung mit einem Kerzenlicht bringt, so wird das Spiegelbild in dem senkrechten ausgelöscht, nicht vorhanden sein.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 35 ] 그 원인은 반사된 빛이 일차적인 빛과 다르게 진동하기 때문입니다. 일차적인 빛은 모든 방향으로 진동합니다. 그것이 거울에 포착되는 순간, 거울이 다른 모든 진동 방향을 통과시키고 흡수하며 자신의 진동 방식에 상응하는 평행한 것만 되비치게 함으로써 그 진동 방식이 변화합니다. 이제 한 방향으로만 진동하는 이 되비친 빛은 평행한 거울에서는 반사되지만 수직 거울에서는 반사되지 않습니다. 첫 번째 거울을 빛을 편광시킨다는 뜻에서 편광자라 부르고, 수직 거울을 편광된 것을 지움으로써 보여준다는 뜻에서 검광자라 부릅니다.",
+      "de": "[ 35 ] Die Ursache ist die, dass das reflektierte Licht anders vibriert als das primäre. Dies vibriert nach allen Richtungen; so wie es nun von einem Spiegelbild aufgefangen wird, verändert dasselbe seine Schwingungsart, indem er [- der Spiegel -] alle anderen Schwingungsrichtungen durchlässt, absorbiert, und nur die parallelen, die seiner Vibrationsart entsprechen, zurückstrahlen lässt. Dieses zurückgestrahlte Licht, das nur noch nach einer Richtung schwingt, wird von dem parallelen Spiegel zurückgeworfen, von dem senkrechten aber nicht. Man nennt den ersten Spiegel den Polariseur, weil er das Licht polarisiert, und den senkrechten Analyseur, weil er das Polarisierte zeigt, indem er es auslöscht.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 36 ] 빛나는 천체가 스스로 빛을 방출하는지 아니면 빛을 반사할 뿐인지 조사하기 위해 전기석 집게를 사용하기도 합니다. 편광된 빛은 전기석이 평행한 위치에 있을 때만 비치고, 수직 위치에서는 상이 나타나지 않으며, 비스듬히 돌린 위치에서는 빛줄기가 부분적으로 전기석과 함께 진동하여 진동의 다양한 방향들이 클라드니 음향 도형과 유사한 색채 도형을 형성합니다. 반면 일차적인 빛은 전기석 집게의 어떤 위치에서도 반사됩니다. 이러한 방식으로 행성과 항성을 그 빛으로 구별할 수 있습니다.",
+      "de": "[ 36 ] Man bedient sich auch einer Turmalinzange, um zu untersuchen, ob ein leuchtender Körper eigenes Licht ausstrahlt oder nur Licht reflektiert. Polarisiertes Licht würde nur bei paralleler Stellung des Turmalins sich spiegeln, bei senkrechter Stellung gäbe es kein Luftbild, und bei schräger gedrehter Stellung würden die Lichtstrahlen teilweise mit dem Turmalin vibrieren, und die verschiedenen Richtungen der Vibrationen würden farbige Figuren bilden, ähnlich den chladnischen Klangfiguren. Dagegen primäres Licht würde bei jeder Stellung der Turmalinzange reflektieren. Auf diese Weise kann man Planeten und Fixsterne an ihrem Licht erkennen.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 37 ] 집게의 두 금속판 사이에 어떤 물체를 넣으면 어두워졌던 빛이 다시 빛납니다. 빛의 진동이 그 물체 자체의 운동에 의해 다시 조절되기 때문입니다.",
+      "de": "[ 37 ] Wenn man einen Körper zwischen [die] beiden Metallplatten der Zange bringt, so wird das verdunkelte Licht wieder leuchten, denn die Lichtschwingungen werden durch die eigenen Bewegungen des Körpers wieder reguliert.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 38 ] 암실 안에서 프리즘을 통해 방해받지 않은 태양 광선을 포착하면 맞은편 벽에 더 어두운 둘레를 지닌 흰 원반이 나타나며, 이 반그림자는 프리즘 색채를 포함하고 있습니다. 좁은 구멍으로 들어오는 광선들이 서로 교차하여 밝음과 어둠의 경계에서 색채로 나타나는 것입니다. 거울 유리에서도 빛을 반사할 때 마찬가지로 색채가 보입니다.",
+      "de": "[ 38 ] Wenn man die Sonnenstrahlen ungehindert durch ein Prisma in einer Dunkelkammer auffängt, so zeigt sich auf der gegenüberliegenden Wand eine weiße Scheibe mit einem dunkleren Umkreis, und dieser Halbschatten enthält die prismatischen Farben. Die Strahlen, die durch die enge Öffnung eindringen, überschneiden sich und erscheinen an der Grenze zwischen Hell und Dunkel als Farben; so auch im Spiegelglas sieht man beim Reflektieren des Lichtes Farben.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 39 ] 색채[는] 빛의 육화이며, 빛줄기가 물질에 의해 가로막혀 되비칠 때 생겨납니다.",
+      "de": "[ 39 ] Farbe[n sind] die Inkarnation des Lichtes, die entstehen, wenn die Lichtstrahlen durch eine Materie aufgehalten und zurückgestrahlt werden.",
+      "en": ""
+    }
+  ]
+}

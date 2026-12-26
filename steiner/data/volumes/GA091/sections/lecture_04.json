@@ -1,0 +1,107 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "1903-08-06",
+  "location": "",
+  "title": {
+    "ko": "제4강. 색채론과 광학 IV",
+    "de": "",
+    "en": "Lecture Four"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "색채론과 광학 IV",
+      "de": "Farben- und Lichtlehre IV",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 19세기까지 빛 현상을 설명하는 데에는 물질설 또는 방출 가설—빛 물질의 유출—이 통용되었습니다. 이 이론을 물리학적으로 실험을 통해 반박할 수 없었기 때문입니다. 물질설의 타당성은 빛에 빛을 더하면 더 큰 밝기가 나온다는 데 달려 있습니다.",
+      "de": "[ 1 ] Bis zum neunzehnten Jahrhundert galt für die Erklärung der Lichtphänomene die Stofftheorie oder Emissionshypothese — Ausströmung eines Lichtstoffes -, weil man diese Theorie nicht physikalisch durch Experimente widerlegen konnte. Die Richtigkeit der Stofftheorie hängt davon ab, dass Licht zu Licht hinzugebracht größere Helligkeit gibt.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 19세기에 프레넬은 실험을 통해 빛이 하나의 운동, 즉 진동임을 증명했습니다. 빛은 진동하는 운동입니다. 그 증거는 빛에 빛을 더했을 때 어둠이 생겨날 수 있다는 데 있습니다.",
+      "de": "[ 2 ] Im neunzehnten Jahrhundert bewies Fresnel durch Experiment, dass Licht eine Bewegung, eine Vibration ist. Licht ist vibrierende Bewegung. Der Beweis liegt darin, dass Licht zu Licht gebracht Dunkelheit ergeben kann.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 반사의 법칙은 다음과 같습니다. 하나의 빛줄기는 거울과 같은 벽면에서 입사각과 반사각이 같도록 되돌아옵니다.",
+      "de": "[ 3 ] Das Gesetz der Reflexion ist: Ein Lichtstrahl wird von einer spiegelnden Wand so zurückgeworfen, dass der Einfallswinkel gleich dem Reflexionswinkel ist.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-04-01.png",
+      "alt": "색채론과 광학 IV 도판 1 — 반사된 빛"
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 이 법칙은 다음과 같이 발견됩니다. 거울 앞에 빛을 두고 반사된 광선을 우리 눈으로 받아들입니다. 나아가는 광선과 되돌아오는 광선의 선 사이에 수직선을 그으면 두 개의 예각을 얻게 됩니다. 첫 번째 각(각 A)을 입사각이라 부르고, 두 번째 각(각 B)을 반사각이라 부릅니다(주관적 실험).",
+      "de": "[ 4 ] Man findet dieses Gesetz folgendermaßen: Wir stellen ein Licht vor einen Spiegel und empfangen den zurückgeworfenen Strahl in unserem Auge. Zwischen den Linien des hin- und zurückgeworfenen Strahles ziehen wir eine senkrechte Linie und bekommen auf diese Art zwei spitze Winkel. Wir nennen den ersten Winkel (Winkel A) Einfallswinkel, den zweiten (Winkel B) Reflexionswinkel (subjektives Experiment).",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA091/images/091-04-02.png",
+      "alt": "색채론과 광학 IV 도판 2 — 첫 번째 각(각 A)을 입사각이라 부르고, 두 번째 각(각 B)을 반사각이라…"
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 5 ] 같은 법칙이 객관적 실험에도 적용됩니다. 구멍을 통해 빛줄기를 암실의 거울에 떨어뜨리면 맞은편 스크린 위에 반사된 태양 원반을 얻게 됩니다. 교차점에서 수직으로 그은 선은 입사각과 반사각이라는 두 개의 동일한 예각을 만들어 냅니다.",
+      "de": "[ 5 ] Dasselbe Gesetz gilt beim objektiven Experiment: Wir lassen durch eine Öffnung den Lichtstrahl auf den Spiegel einer Dunkelkammer fallen und erhalten auf dem Schirm gegenüber reflektiert die Sonnenscheibe: Am Schnittpunkt ergibt die senkrecht gezogene Linie die zwei gleichen spitzen Winkel: Einfalls- und Reflexionswinkel.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 6 ] 이제 서로 기울어진 각도로 두 개의 거울을 세우면, 두 거울에 의해 받아들여진 빛의 상이 한 [태양 원반]이 다른 것과 겹치도록 반사됩니다. 그러면 우리는 밝음이나 어둠 중 하나를 얻을 수 있습니다. 빛에 빛을 더하면 어둠이 생길 수 있습니다.",
+      "de": "[ 6 ] Stellen wir nun zwei Spiegel mit zueinander geneigten Winkeln auf, so wird [von] den beiden Spiegeln das empfangene Lichtbild so zurückgeworfen, dass eine [Sonnenscheibe] mit der anderen zusammenfällt. - Wir können dann entweder hell oder dunkel haben. Licht zu Licht hinzugebracht kann Dunkelheit geben.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 7 ] 이로부터 반박할 수 없는 증명력을 가지고 도출되는 결론은, 빛이 물질이 아니라—만약 물질이라면 물질 위에 물질을 더했을 때 더 많은 빛이 나올 것이므로—운동이라는 것입니다. 운동 속에서는 진동하는 입자들이 같은 방향의 새로운 충격에 의해 가속, 즉 강화될 수도 있고, 서로 부딪칠 때 저지되어 정지할 수도 있습니다. 빛은 진동하는 운동입니다.",
+      "de": "[ 7 ] Daraus folgt mit unwiderleglicher Beweiskraft, dass Licht nicht Stoff ist - denn dann würde Stoff auf Stoff gefügt mehr Licht geben -, sondern Bewegung: In der Bewegung können die vibrierenden Teilchen durch einen neuen Impuls in dieselbe Richtung beschleunigt, das heißt verstärkt werden oder gehemmt und zum Stillstand gebracht werden, wenn sic aneinander stoßen. Licht ist vibrierende Bewegung.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 8 ] 빛줄기를 격자를 통해 거울에 떨어뜨리면 스크린 위의 반사는 밝음과 어둠을 나란히 보여줍니다.",
+      "de": "[ 8 ] Lassen wir die Lichtstrahlen auf den Spiegel durch ein Gitter fallen, so ergibt die Reflexion auf dem Schirm Hell und Dunkel nebeneinander.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 9 ] 운동은 진동 상태에 놓이는 하나의 물질을 전제합니다. 이것이 바로 에테르입니다. 태양 광선은 네 가지 서로 다른 에테르 종류 속에서 진동합니다. 그것들은 열, 빛, 화학적 작용을 일으키며, 가장 미세한 단계에서는 생명 물질인 프라나입니다. 이처럼 우리의 물리적 물질 속에는 고체, 액체, 기체 그리고 네 가지 종류의 에테르가 있습니다. 우리는 이를 식물에서 발견합니다.",
+      "de": "[ 9 ] Die Bewegung setzt einen Stoff voraus, der in Schwingung gesetzt wird. Dies ist der Äther. Die Sonnenstrahlen schwingen in vier verschiedenen Ätherarten. Sie ergeben Wärme, Licht und chemische Wirkungen - in ihrer feinsten Rate sind sie der Lebensstoff, Prâna. So haben wir in unserer physischen Materie Festes, Flüssiges, Gas und vier Ätherarten. Wir finden sie in der Pflanze:",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "quote",
+      "ko": "1. 식물은 물질을 섭취하고 변화시킵니다: 화학적 작용. 2. 식물은 자신의 부분들이 채색된 모습을 보여줍니다: 빛 에테르. 3. 식물은 자신의 활동을 위해 필요로 합니다: 열 에테르.",
+      "de": "1. Die Pflanze nimmt Stoff auf und verwandelt sie: chemische Wirkung. 2. Die Pflanze zeigt ihre Teile gefärbt: Lichtäther. 3. Die Pflanze braucht zu ihrer Tätigkeit: Wärmeäther.",
+      "en": ""
+    }
+  ]
+}

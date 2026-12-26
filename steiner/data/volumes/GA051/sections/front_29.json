@@ -1,0 +1,39 @@
+{
+  "ga": "GA051",
+  "section_id": "front_29",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "독자에게 드리는 몇 마디",
+    "de": "",
+    "en": "17. Einige Worte an den Leser"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "17. 독자에게 드리는 몇 마디",
+      "de": "17. Einige Worte an den Leser",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 이하의 글은 제가 1월부터 3월까지 베를린의 ‘자유대학’에서 실러에 관해 행한 강연들을 옮긴 것입니다. 이 인쇄는 오로지 강연 중에 두 청중이 적어 둔 필기만을 바탕으로 이루어졌습니다. 저 자신은 그 기록들을 검토할 수 있는 형편이 전혀 되지 못했습니다. 제가 출간에 동의하는 것은 오직 간절한 요청에 부응하기 위해서입니다. 본래 저는 강연이 인쇄되어야 한다는 견해를 갖고 있지 않습니다. 말로 표현되는 것은 읽히기 위해서가 아니라 들리기 위해 문체가 다듬어져야 합니다. 말로 낭독하는 논문이나 책은 어불성설입니다. 마찬가지로 받아 적은 강연에서 생겨난 책들도 그러합니다. 문체 감각을 지닌 사람이라면 제 말에 동의할 것입니다. 개별적인 경우에는 이 법칙에 대한 예외가 허용될 수도 있을 것입니다. 바로 그러한 예외가 여기에 놓여 있습니다. 그것은 오히려 이 규칙을 확인해 주는 듯합니다.",
+      "de": "[ 1 ] Das folgende ist eine Wiedergabe der Vorträge, die ich in den Monaten Januar bis März an der Berliner «Freien Hochschule» über Schiller gehalten habe. Der Abdruck ist erfolgt lediglich nach Notizen, die sich zwei Zuhörer während der Vorträge gemacht haben. Ich selbst war gar nicht in der Lage, die Aufzeichnungen durchzusehen. Nur einem dringenden Wunsche entspreche ich, wenn ich meine Einwilligung zur Drucklegung gebe. Eigentlich bin ich nicht der Ansicht, daß Vorträge gedruckt werden sollen. Was gesprochen wird, ist auf das Gehört-werden und nicht auf das Gelesen-werden zu stilisieren. Gesprochene Abhandlungen oder Bücher sind ein Unding. Und ebenso Bücher, die aus nachgeschriebenen Vorträgen entspringen. Wer Stilgefühl hat, wird mir recht geben. Ausnahmen von diesem Gesetze mögen in einzelnen Fällen gemacht werden. Eine solche Ausnahme liegt hier vor. Sie scheint mir die Regel zu bestätigen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "베를린, 1905년 4월 루돌프 슈타이너 박사",
+      "de": "Berlin, April 1905 Dr. Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

@@ -888,6 +888,63 @@
       "cover": "data/volumes/GA043/cover.jpg"
     },
     {
+      "ga": "GA045",
+      "theme": "articles",
+      "title": {
+        "ko": "인지학: 1910년의 단편",
+        "de": "Anthroposophie. Ein Fragment aus dem Jahre 1910",
+        "en": "Anthroposophy: A Fragment"
+      },
+      "date_range": "1910",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 10,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA045/cover.jpg"
+    },
+    {
+      "ga": "GA051",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "철학·역사·문학에 관한 강연 (1901–1905)",
+        "de": "Über Philosophie, Geschichte und Literatur",
+        "en": "On Philosophy, History and Literature"
+      },
+      "date_range": "1901–1905",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 2,
+      "lecture_count": 28,
+      "exports": {},
+      "cover": "data/volumes/GA051/cover.jpg"
+    },
+    {
+      "ga": "GA052",
+      "theme": "public",
+      "title": {
+        "ko": "영적 영혼학과 세계 고찰",
+        "de": "Spirituelle Seelenlehre und Weltbetrachtung",
+        "en": "Spiritual Teachings Concerning the Soul"
+      },
+      "date_range": "1903–1904",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {},
+      "cover": "data/volumes/GA052/cover.jpg"
+    },
+    {
       "ga": "GA053",
       "theme": "public",
       "title": {
@@ -1461,6 +1518,462 @@
       "cover": "data/volumes/GA073/cover.jpg"
     },
     {
+      "ga": "GA073a",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "개별 학문 분야와 인지학",
+        "de": "Fachwissenschaften und Anthroposophie",
+        "en": "Scientific Disciplines and Anthroposophy"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 21,
+      "exports": {},
+      "cover": "data/volumes/GA073a/cover.jpg"
+    },
+    {
+      "ga": "GA074",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "토마스 아퀴나스의 철학",
+        "de": "Die Philosophie des Thomas von Aquino",
+        "en": "The Philosophy of Thomas Aquinas"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 3,
+      "exports": {},
+      "cover": "data/volumes/GA074/cover.jpg"
+    },
+    {
+      "ga": "GA075",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "자연과학에 대한 인지학의 관계: 토대와 방법",
+        "de": "Das Verhältnis der Anthroposophie zur Naturwissenschaft. Grundlagen und Methoden",
+        "en": "The Relationship of Anthroposophy to Natural Science"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 6,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA075/cover.jpg"
+    },
+    {
+      "ga": "GA076",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "학문에 대한 인지학의 열매 맺는 작용",
+        "de": "Die befruchtende Wirkung der Anthroposophie auf die Fachwissenschaften",
+        "en": "The Stimulating Effect of Anthroposophy on the Sciences"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA076/cover.jpg"
+    },
+    {
+      "ga": "GA077a",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "학문과 삶의 맥락에서 본 인지학의 과제",
+        "de": "Die Aufgabe der Anthroposophie gegenüber Wissenschaft und Leben",
+        "en": "The Task of Anthroposophy in the Context of Science and Life"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA077a/cover.jpg"
+    },
+    {
+      "ga": "GA077b",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "예술과 인지학: 1921년 여름 예술 강좌",
+        "de": "Zur Geschichte und aus den Inhalten der erkenntniskultischen Abteilung der Esoterischen Schule / Sommer-Kunstkurs 1921",
+        "en": "Art and Anthroposophy: The Goetheanum Impulse"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA077b/cover.jpg"
+    },
+    {
+      "ga": "GA078",
+      "theme": "public",
+      "title": {
+        "ko": "인지학: 그 인식의 뿌리와 삶의 열매",
+        "de": "Anthroposophie, ihre Erkenntniswurzeln und Lebensfrüchte",
+        "en": "Anthroposophy: Its Roots of Knowledge and Fruits of Life"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 8,
+      "exports": {},
+      "cover": "data/volumes/GA078/cover.jpg"
+    },
+    {
+      "ga": "GA079",
+      "theme": "public",
+      "title": {
+        "ko": "고차 세계의 실재",
+        "de": "Die Wirklichkeit der höheren Welten",
+        "en": "The Reality of the Higher Worlds"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 8,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA079/cover.jpg"
+    },
+    {
+      "ga": "GA080a",
+      "theme": "public",
+      "title": {
+        "ko": "인지학의 본질",
+        "de": "Das Wesen der Anthroposophie",
+        "en": "The Essence of Anthroposophy"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 13,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA080a/cover.jpg"
+    },
+    {
+      "ga": "GA080b",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인간 영혼의 내적 본성과 본질",
+        "de": "Das innere Wesen des Menschen und das Leben zwischen Tod und neuer Geburt / Das Innere der Natur und das Wesen der Menschenseele",
+        "en": "The Inner Nature and Essence of the Human Soul"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 13,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA080b/cover.jpg"
+    },
+    {
+      "ga": "GA080c",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인지학적 정신과학과 현대 문명의 큰 물음들",
+        "de": "Die anthroposophische Geisteswissenschaft und die großen Fragen der Gegenwart",
+        "en": "Anthroposophical Spiritual Science and the Big Questions of Contemporary Civilization"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 9,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA080c/cover.jpg"
+    },
+    {
+      "ga": "GA081",
+      "theme": "public",
+      "title": {
+        "ko": "문화와 학문의 쇄신을 위한 충동: 베를린 대학 강좌",
+        "de": "Erneuerungs-Impulse für Kultur und Wissenschaft. Berliner Hochschulkurs",
+        "en": "An Impetus for Renewal in Culture and Science"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA081/cover.jpg"
+    },
+    {
+      "ga": "GA082",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "인간이 온전한 인간이 되도록: 현대 정신생활에서 인지학의 의의",
+        "de": "Damit der Mensch ganz Mensch werde",
+        "en": "So That Man May Become Fully Human"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 6,
+      "exports": {},
+      "cover": "data/volumes/GA082/cover.jpg"
+    },
+    {
+      "ga": "GA083",
+      "theme": "public",
+      "title": {
+        "ko": "서양과 동양 문화의 대조",
+        "de": "Westliche und östliche Weltgegensätzlichkeit",
+        "en": "Contrasts Between Western and Eastern Cultures"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 10,
+      "exports": {},
+      "cover": "data/volumes/GA083/cover.jpg"
+    },
+    {
+      "ga": "GA084",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "괴테아눔은 무엇을 이루고자 했으며 인지학의 목적은 무엇인가",
+        "de": "Was wollte das Goetheanum und was soll die Anthroposophie?",
+        "en": "What did the Goetheanum Want to Accomplish and What is the Purpose of Anthroposophy?"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 11,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA084/cover.jpg"
+    },
+    {
+      "ga": "GA085",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "공개 강연 부록",
+        "de": "Nachträge zu den öffentlichen Vorträgen",
+        "en": "Appendix to the Public Lectures"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 116,
+      "exports": {},
+      "cover": "data/volumes/GA085/cover.jpeg"
+    },
+    {
+      "ga": "GA087",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "고대 밀의와 그리스도교",
+        "de": "Das Christentum als mystische Tatsache und die Mysterien des Altertums (Vorträge 1901/02)",
+        "en": "Ancient Mysteries and Christianity"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 23,
+      "exports": {},
+      "cover": "data/volumes/GA087/cover.jpg"
+    },
+    {
+      "ga": "GA088",
+      "theme": "cosmology",
+      "title": {
+        "ko": "아스트랄계와 데바찬에 관하여",
+        "de": "Über die astrale Welt und das Devachan",
+        "en": "The Astral World and Devachan"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 23,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA088/cover.jpg"
+    },
+    {
+      "ga": "GA089",
+      "theme": "cosmology",
+      "title": {
+        "ko": "의식 · 생명 · 형태",
+        "de": "Bewußtsein – Leben – Form",
+        "en": "Consciousness — Life — Form"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 2,
+      "lecture_count": 31,
+      "exports": {},
+      "cover": "data/volumes/GA089/cover.jpg"
+    },
+    {
+      "ga": "GA090a",
+      "theme": "cosmology",
+      "title": {
+        "ko": "자기인식과 신인식 I: 신지학, 그리스도론 그리고 신화학",
+        "de": "Selbsterkenntnis – Gotteserkenntnis I",
+        "en": "Self-Knowledge and God-Knowledge I"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 81,
+      "exports": {},
+      "cover": "data/volumes/GA090a/cover.jpg"
+    },
+    {
+      "ga": "GA090b",
+      "theme": "cosmology",
+      "title": {
+        "ko": "자기인식과 신인식 II",
+        "de": "Selbsterkenntnis – Gotteserkenntnis II",
+        "en": "Self-Knowledge and God-Knowledge II"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 38,
+      "exports": {},
+      "cover": "data/volumes/GA090b/cover.jpg"
+    },
+    {
+      "ga": "GA090c",
+      "theme": "cosmology",
+      "title": {
+        "ko": "신지학과 오컬티즘",
+        "de": "Theosophie und Okkultismus",
+        "en": "Theosophy and Occultism"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA090c/cover.jpg"
+    },
+    {
+      "ga": "GA091",
+      "theme": "cosmology",
+      "title": {
+        "ko": "우주론과 인류 진화 · 색채론",
+        "de": "Kosmologie und Menschheitsentwicklung / Farbenlehre",
+        "en": "Cosmology and Human Evolution: Color Theory"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 83,
+      "exports": {},
+      "cover": "data/volumes/GA091/cover.jpg"
+    },
+    {
+      "ga": "GA092",
+      "theme": "cosmology",
+      "title": {
+        "ko": "고대 신화와 전설의 비의적 진리",
+        "de": "Die okkulten Wahrheiten alter Mythen und Sagen",
+        "en": "Occult Truths of Old Myths and Legends"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA092/cover.jpg"
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {
@@ -1505,6 +2018,101 @@
       "cover": "data/volumes/GA093a/cover.jpg"
     },
     {
+      "ga": "GA094",
+      "theme": "cosmology",
+      "title": {
+        "ko": "우주론",
+        "de": "Kosmogonie",
+        "en": "Cosmology"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 43,
+      "exports": {},
+      "cover": "data/volumes/GA094/cover.jpg"
+    },
+    {
+      "ga": "GA095",
+      "theme": "cosmology",
+      "title": {
+        "ko": "신지학의 문 앞에서",
+        "de": "Vor dem Tore der Theosophie",
+        "en": "At the Gates of Theosophy"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 14,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA095/cover.jpg"
+    },
+    {
+      "ga": "GA096",
+      "theme": "cosmology",
+      "title": {
+        "ko": "정신과학의 근원적 충동",
+        "de": "Ursprungsimpulse der Geisteswissenschaft",
+        "en": "Original Impulses of Spiritual Science"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 20,
+      "exports": {},
+      "cover": "data/volumes/GA096/cover.jpg"
+    },
+    {
+      "ga": "GA097",
+      "theme": "cosmology",
+      "title": {
+        "ko": "그리스도교의 신비",
+        "de": "Das christliche Mysterium",
+        "en": "The Christian Mystery"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 31,
+      "exports": {},
+      "cover": "data/volumes/GA097/cover.jpg"
+    },
+    {
+      "ga": "GA098",
+      "theme": "cosmology",
+      "title": {
+        "ko": "자연 존재와 영적 존재들: 우리의 가시적 세계에 미치는 그 작용",
+        "de": "Natur- und Geistwesen – ihr Wirken in unserer sichtbaren Welt",
+        "en": "Nature and Spirit Beings: Their Influence on Our Visible World"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {},
+      "cover": "data/volumes/GA098/cover.jpg"
+    },
+    {
       "ga": "GA099",
       "theme": "rosicrucian",
       "title": {
@@ -1525,6 +2133,63 @@
         "pdf": "data/volumes/GA099/exports/GA099_장미십자회의_신지학_완역본.pdf"
       },
       "cover": "data/volumes/GA099/cover.jpg"
+    },
+    {
+      "ga": "GA100",
+      "theme": "christology",
+      "title": {
+        "ko": "인류 발전과 그리스도 인식",
+        "de": "Menschheitsentwickelung und Christus-Erkenntnis",
+        "en": "Human Development and Christ-Knowledge"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 22,
+      "exports": {},
+      "cover": "data/volumes/GA100/cover.jpg"
+    },
+    {
+      "ga": "GA101",
+      "theme": "cosmology",
+      "title": {
+        "ko": "신화와 전설 · 비의적 표징과 상징",
+        "de": "Mythen und Sagen. Okkulte Zeichen und Symbole",
+        "en": "Myths and Legends: Occult Signs and Symbols"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA101/cover.jpg"
+    },
+    {
+      "ga": "GA102",
+      "theme": "cosmology",
+      "title": {
+        "ko": "인간에 대한 영적 존재들의 영향",
+        "de": "Das Hereinwirken geistiger Wesenheiten in den Menschen",
+        "en": "The Influence of Spiritual Beings upon Man"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA102/cover.jpg"
     },
     {
       "ga": "GA103",
@@ -1549,6 +2214,82 @@
       "cover": "data/volumes/GA103/cover.jpg"
     },
     {
+      "ga": "GA104",
+      "theme": "christology",
+      "title": {
+        "ko": "요한의 묵시록",
+        "de": "Die Apokalypse des Johannes",
+        "en": "The Apocalypse of John"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 13,
+      "exports": {},
+      "cover": "data/volumes/GA104/cover.jpg"
+    },
+    {
+      "ga": "GA104a",
+      "theme": "christology",
+      "title": {
+        "ko": "요한계시록의 그림 문자에서",
+        "de": "Aus der Bilderschrift der Apokalypse des Johannes",
+        "en": "From the Pictorial Script of the Apocalypse of John"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA104a/cover.jpg"
+    },
+    {
+      "ga": "GA105",
+      "theme": "cosmology",
+      "title": {
+        "ko": "우주, 지구 그리고 인간",
+        "de": "Welt, Erde und Mensch",
+        "en": "Cosmos, Earth and Man"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA105/cover.jpg"
+    },
+    {
+      "ga": "GA106",
+      "theme": "cosmology",
+      "title": {
+        "ko": "이집트 신화와 밀의",
+        "de": "Ägyptische Mythen und Mysterien",
+        "en": "Egyptian Myths and Mysteries"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA106/cover.jpg"
+    },
+    {
       "ga": "GA107",
       "theme": "cosmology",
       "title": {
@@ -1569,6 +2310,25 @@
         "pdf": "data/volumes/GA107/exports/GA107_영적_과학의_관점에서_본_인간의_본질_완역본.pdf"
       },
       "cover": "data/volumes/GA107/cover.jpg"
+    },
+    {
+      "ga": "GA108",
+      "theme": "cosmology",
+      "title": {
+        "ko": "인류와 우주의 물음에 대한 정신과학의 대답",
+        "de": "Die Beantwortung von Welt- und Lebensfragen durch Anthroposophie",
+        "en": "Anthroposophy's Response to Universal Questions"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 21,
+      "exports": {},
+      "cover": "data/volumes/GA108/cover.jpg"
     },
     {
       "ga": "GA109",
@@ -1615,6 +2375,63 @@
       "cover": "data/volumes/GA110/cover.jpg"
     },
     {
+      "ga": "GA111",
+      "theme": "cosmology",
+      "title": {
+        "ko": "신지학의 기초 입문",
+        "de": "Einführung in die Grundlagen der Theosophie",
+        "en": "Introduction to the Basics of Theosophy"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 32,
+      "exports": {},
+      "cover": "data/volumes/GA111/cover.jpg"
+    },
+    {
+      "ga": "GA112",
+      "theme": "christology",
+      "title": {
+        "ko": "다른 세 복음서, 특히 누가복음과 비교한 요한복음",
+        "de": "Das Johannes-Evangelium im Verhältnis zu den drei anderen Evangelien, besonders zu dem Lukas-Evangelium",
+        "en": "The Gospel of John in Comparison with the Other Three Gospels"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 14,
+      "exports": {},
+      "cover": "data/volumes/GA112/cover.jpg"
+    },
+    {
+      "ga": "GA113",
+      "theme": "christology",
+      "title": {
+        "ko": "서양의 빛 속에서 본 동양: 루시퍼의 자녀들과 그리스도의 형제들",
+        "de": "Der Orient im Lichte des Okzidents. Die Kinder des Luzifer und die Brüder Christi",
+        "en": "The East in the Light of the West"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 1,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA113/cover.jpg"
+    },
+    {
       "ga": "GA114",
       "theme": "christology",
       "title": {
@@ -1659,6 +2476,44 @@
       "cover": "data/volumes/GA115/cover.jpg"
     },
     {
+      "ga": "GA116",
+      "theme": "cosmology",
+      "title": {
+        "ko": "그리스도 충동과 자아의식의 발전",
+        "de": "Der Christus-Impuls und die Entwickelung des Ich-Bewußtseins",
+        "en": "The Christ Impulse and the Development of Self-Awareness"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 7,
+      "exports": {},
+      "cover": "data/volumes/GA116/cover.jpg"
+    },
+    {
+      "ga": "GA117",
+      "theme": "christology",
+      "title": {
+        "ko": "복음서의 빛 속에서 본 인류 발전의 깊은 비밀",
+        "de": "Die tieferen Geheimnisse des Menschheitswerdens im Lichte der Evangelien",
+        "en": "The Deeper Mysteries of Human Development in the Light of the Gospels"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA117/cover.jpg"
+    },
+    {
       "ga": "GA120",
       "theme": "karma",
       "title": {
@@ -1679,6 +2534,44 @@
         "pdf": "data/volumes/GA120/exports/GA120_카르마의_드러남_완역본.pdf"
       },
       "cover": "data/volumes/GA120/cover.jpg"
+    },
+    {
+      "ga": "GA121",
+      "theme": "cosmology",
+      "title": {
+        "ko": "게르만·북유럽 신화와 연관된 각 민족혼의 사명",
+        "de": "Die Mission einzelner Volksseelen im Zusammenhange mit der germanisch-nordischen Mythologie",
+        "en": "The Mission of Individual Folk-Souls"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA121/cover.jpg"
+    },
+    {
+      "ga": "GA122",
+      "theme": "cosmology",
+      "title": {
+        "ko": "성서 창조 이야기의 비밀",
+        "de": "Die Geheimnisse der biblischen Schöpfungsgeschichte",
+        "en": "Secrets of the Biblical Creation Story"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA122/cover.jpg"
     },
     {
       "ga": "GA126",
@@ -1703,6 +2596,25 @@
       "cover": "data/volumes/GA126/cover.jpg"
     },
     {
+      "ga": "GA127",
+      "theme": "cosmology",
+      "title": {
+        "ko": "새로운 정신 계시의 사명",
+        "de": "Die Mission der neuen Geistesoffenbarung",
+        "en": "The Mission of the New Spirit Revelation"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 17,
+      "exports": {},
+      "cover": "data/volumes/GA127/cover.jpg"
+    },
+    {
       "ga": "GA128",
       "theme": "cosmology",
       "title": {
@@ -1723,6 +2635,25 @@
         "pdf": "data/volumes/GA128/exports/GA128_오컬트_생리학_완역본.pdf"
       },
       "cover": "data/volumes/GA128/cover.jpg"
+    },
+    {
+      "ga": "GA129",
+      "theme": "cosmology",
+      "title": {
+        "ko": "세계의 경이, 영혼의 시련 그리고 정신의 계시",
+        "de": "Weltenwunder, Seelenprüfungen und Geistesoffenbarungen",
+        "en": "Wonders of the World, Trials of the Soul, and Revelations of the Spirit"
+      },
+      "date_range": "",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA129/cover.jpg"
     },
     {
       "ga": "GA130",
@@ -3938,6 +4869,25 @@
         "pdf": "data/volumes/GA245/exports/GA245_비의적_수행을_위한_지침_완역본.pdf"
       },
       "cover": "data/volumes/GA245/cover.jpg"
+    },
+    {
+      "ga": "GA246",
+      "theme": "karma",
+      "title": {
+        "ko": "회원 강연 보충편 (1904–1924)",
+        "de": "Nachträge zur Abteilung Mitgliedervorträge",
+        "en": "Addenda to the Members' Lectures"
+      },
+      "date_range": "1904–1924",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 86,
+      "exports": {},
+      "cover": "data/volumes/GA246/cover.jpg"
     },
     {
       "ga": "GA250",

@@ -1,0 +1,431 @@
+{
+  "ga": "GA087",
+  "section_id": "lecture_04",
+  "group": "lecture",
+  "date": "1901-11-09",
+  "location": "",
+  "title": {
+    "ko": "제4강. 피타고라스의 가르침",
+    "de": "",
+    "en": "The Pythagorean Doctrine"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "4. 피타고라스의 가르침",
+      "de": "4. Die Pythagoreische Lehre",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[존경하는 청중 여러분!]",
+      "de": "[Sehr verehrte Anwesende!]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 지난번에 저는 피타고라스의 가르침에 대해 말씀드리겠다고 예고한 바 있습니다. 피타고라스는 남부 이탈리아에 하나의 학파를 세웠습니다. 그것은 학파라기보다는 오히려 피타고라스가 정신적 지도자였던 제자 공동체에 가까웠습니다. 그는 하나의 가르침을 형성했습니다. 그 가운데 얼마만큼이 피타고라스 자신의 것이고 얼마만큼이 그의 제자들의 것인지는 우리가 더 이상 말할 수 없습니다.",
+      "de": "[ 1 ] Das letzte Mal habe ich darauf aufmerksam gemacht, dass ich von der pythagoreischen Lehre sprechen wollte. Pythagoras hatte in Unteritalien eine Schule gegründet. Es handelte sich dabei weniger um eine Schule, sondern vielmehr um eine Jüngerschaft, deren geistiger Führer Pythagoras war. Dieser bildete eine Lehre aus. Wie viel davon dem Pythagoras und wie viel seinen Schülern gehört, das können wir gar nicht mehr sagen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 우리 앞에 피타고라스 학파의 세계상이 떠오르며, 이것은 우리가 가진 가장 깊은 세계상들 가운데 하나로 우리에게 나타납니다. 우리에게는 여기서 다루는 사안들 속으로 진정으로 인도하는 것이 매우 중요하므로, 피타고라스 자신을 언급하기 전에 한 사람의 현대 피타고라스주의자를 소개하고자 합니다. 그는 독일에서 직접 살았던 피타고라스주의자로서, 그의 세계관은 저에게 언제나 피타고라스로 들어가는 앞뜰처럼 여겨집니다.",
+      "de": "[ 2 ] Vor uns taucht das Weltbild der Pythagoreer auf, und dieses zeigt sich uns als eines der tiefsten Weltbilder, die wir haben. Da es uns sehr darauf ankommt, wirklich in die Dinge, um die es sich handelt, einzuführen, so möchte ich, bevor ich Pythagoras selbst anführe, einen modernen Pythagoreer vorführen, einen Pythagoreer, welcher in Deutschland selbst gelebt hat und dessen Weltanschauung sich mir immer ausnimmt wie ein Vorhof zum Pythagoras.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 철저히 신비주의적 성품을 지닌 시인인 프리드리히 폰 하르덴베르크 남작, 곧 노발리스의 저작과 견해를 알 때 이 세계관을 훨씬 더 잘 이해할 수 있기 때문입니다. 그의 저술을 아는 사람이라면 누구나 이를 의심하지 않을 것입니다.",
+      "de": "[ 3 ] Man versteht nämlich diese Weltanschauung viel besser, wenn man die Werke und die Anschauung des Freiherrn von Hardenberg — Novalis, eines Dichters von einer durch und durch mystischen Natur — kennt. Das wird keiner bezweifeln, der seine Schriften kennt.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 그의 『사이스의 제자들』을 보십시오. 그것은 오직 비의적 의미에서만 이해될 수 있는 작품입니다. 그러나 노발리스의 인격을 아는 자 — 그는 1772년에 태어나 1801년에 세상을 떠났으니, 곧 29세까지 살았습니다 — 라면 그것을 이해할 것입니다. 이 노발리스는 평생 가장 순수한 청년으로 남아 있었던 것처럼 보입니다. 그는 지상적 인격이라기보다는 오히려 비지상적 개체성의 계시처럼 우리에게 다가옵니다. 이 엄청나게 젊은 나이에 이러한 심화와 침잠이 어떻게 획득될 수 있었는지는 정상적인 방식으로는 도무지 이해할 수 없습니다.",
+      "de": "[ 4 ] Nehmen wir seine «Lehrlinge zu Sais». Das ist etwas, das nur in seiner esoterischen Bedeutung verstanden werden kann. Wer aber die Persönlichkeit des Novalis kennt — er ist 1772 geboren und 1801 gestorben, also 29 Jahre alt geworden —, der wird das begreifen. Dieser Novalis scheint während seines Lebens der unschuldigste Jüngling geblieben zu sein. Er erscheint uns mehr wie die Offenbarung einer unirdischen Individualität als wie eine irdische Persönlichkeit. Es ist mit rechten Dingen gar nicht zu begreifen, dass diese Vertiefung, diese Versenkung, in der ungeheuren Jugend erworben werden konnte.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 우리가 그의 『하인리히 폰 오프터딩겐』을 읽으면, 그가 직접적인 원천들, 즉 신비주의의 원천들로부터 길어 올렸음을 발견합니다. 그는 이것을 자신의 소설 『하인리히 폰 오프터딩겐』 속에서 가공함으로써 자신이 12세기와 13세기의 신비주의를 이해했음을 보여 주었습니다. 그의 근본 사상들을 살펴보면 다른 신비주의자들과의 일정한 유사성을 발견하게 됩니다.",
+      "de": "[ 5 ] Wenn wir seinen «Heinrich von Ofterdingen» lesen, so finden wir, dass er aus unmittelbaren Quellen, aus den Quellen der Mystik geschöpft hat. Diese hat er dann in seinem Roman «Heinrich von Ofterdingen» verarbeitet und damit gezeigt, dass er die Mystik des zwölften und dreizehnten Jahrhunderts verstand. Wenn wir seine Grundideen uns vorhalten, so werden wir eine gewisse Ähnlichkeit mit anderen Mystikern finden.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 그는 ‘푸른 꽃’을 찾았습니다. 사람들은 종종 이 ‘푸른 꽃’을 조롱했습니다. 괴테의 『바키스의 예언』을 떠올리면 우리는 서로를 더 잘 이해할 수 있을 것입니다. 그곳에서 괴테는 뱀의 똬리와 꽃에 대해 말하며, 인간이 길고 좁은 길을 걸어갈 수 있다고 말합니다. 인간이 이 길을 걸어갈 때, 그는 자기 앞에 매듭들을 봅니다. 또한 삶들이 하나로 묶이는 매듭을 봅니다. 자기 뒤로는 뱀 한 마리를 끌고 갑니다. 그 뱀이 사라지고, 그 매듭이 그의 앞에서 꽃으로 변합니다.",
+      "de": "[ 6 ] Er suchte nach der ‹Blauen Blume›. Man hat oft gespottet über diese ‹Blaue Blume›. Wir werden uns besser verstehen, wenn wir uns erinnern an Goethes «Weissagungen des Bakis», wo er spricht von dem Schlangengewinde und der Blume, wo er davon spricht, dass der Mensch den Weg gehen kann, der lang und schmal ist. Wenn der Mensch diesen Weg dann geht, so sieht er vor sich Verknotungen. Er sieht auch den Knoten, in dem sich Leben zusammenschürzen. Hinter sich zieht er eine Schlange nach. Die Schlange verschwindet, und der Knoten verwandelt sich vor ihm zur Blume.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 괴테가 거듭 끌어오는 이 이미지는 이기심, 그리고 최고의 정신성 혹은 가장 깊은 인식에 대한 접근입니다. 그 상징으로 통용되는 것이 ‘푸른 꽃’입니다. 인간이 인식의 길을 앞으로 나아갈 때 삶의 얽힘으로 나타나는 것의 상징이기도 합니다. 바로 이 ‘푸른 꽃’을 노발리스는 자신의 하인리히 폰 오프터딩겐의 눈앞에 아른거리게 하는 것입니다.",
+      "de": "[ 7 ] Dieses Bild, welches Goethe immer wieder heranzieht, ist der Egoismus, die Annäherung an die höchste Geistigkeit oder auch tiefste Erkenntnis. Dafür gilt als Symbol die «Blaue Blume. Auch für das, was sich dem Menschen als Verwicklung des Lebens ergibt, wenn er den Weg der Erkenntnis vorwärts schreitet. Diese «Blaue Blume ist es, die Novalis seinem Heinrich von Ofterdingen vorschweben lässt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이 꽃은 예언할 수 있는 거장 클링소어에게서도 발견됩니다. 그 앞에는 미래가 열려 있습니다. 괴테는 말합니다. 과거를 진정으로 남김없이 꿰뚫어 보는 자 앞에는 미래 또한 열려 있다고 말입니다. […] — 거장 클링소어는 하인리히 폰 오프터딩겐에게 미래를 계시합니다. 이것이 그를 충분히 만족시켜, 그는 딸 안에서 개체화된 푸른 꽃을 볼 수 있게 됩니다. 왜냐하면 그는 여성적 존재 안에서 가장 높은 것을 볼 수 있을 만큼 멀리 나아갔기 때문입니다.",
+      "de": "[ 8 ] Diese Blume finden wir auch bei dem Meister Klingsohr, der weissagen kann. Es liegt die Zukunft vor ihm offen. Goethe sagt: Vor dem, der wirklich restlos die Vergangenheit überschaut, liegt auch die Zukunft offen. [...] — Meister Klingsohr offenbart dem Heinrich von Ofterdingen die Zukunft. Dies befriedigt diesen so weit, dass er in der Tochter die individualisierte Blaue Blume zu sehen vermag, da er so weit fortgeschritten ist, dass er in dem weiblichen Wesen ein Höchstes sehen kann.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 하인리히 폰 오프터딩겐에게는 마틸데가 세상을 떠납니다. 그는 사랑하는 연인을 따라 죽기로 결심합니다. 그에게 현실은 꿈으로 변합니다. 이전에 그가 꿈으로 여기기 쉬웠던 것, 즉 더 높은 정신계가 이제 현실이 됩니다. 이제 그는 이 가장 높은 것을 더 이상 개별 존재 안에서만 찾지 않고 다른 존재들 안에서도 발견합니다. 그는 두 번째 소녀를 만납니다. 그에게는 동일한 존재입니다. 그는 치아네 안에서 마틸데를 다시 발견합니다. 그녀는 마치 마틸데의 새로운 화신과 같습니다. 그는 피안의 삶을 살아갑니다.",
+      "de": "[ 9 ] Dem Heinrich von Ofterdingen stirbt die Mathilde weg. Er beschließt, der Geliebten nachzusterben. Es verwandelt sich für ihn die Wirklichkeit in einen Traum. Was er früher als Traum anzusehen geneigt war, die höhere geistige Welt, ist jetzt Wirklichkeit. Er findet jetzt dieses Höchste nicht mehr im einzelnen Wesen, sondern er findet dasselbe auch in anderen Wesen. Er findet ein zweites Mädchen. Es ist für ihn dasselbe. Er findet in Cyane die Mathilde wieder. Sie ist wie eine neue Verkörperung derselben. Er lebt ein Leben des Jenseits.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 이에 대한 사상을 우리는 그의 『사이스의 제자들』에서 발견합니다. 그곳에는 로젠블뤼테라는 소녀를 사랑하는 소년 히아친트에 관한 아름다운 동화가 엮여 들어 있습니다. 오직 숲의 나무들과 새들만이 이 사랑을 압니다. 그런데 히아친트가 변한 모습을 보게 됩니다. 그에게 더 깊은 무언가를 찾고자 하는 그리움이 엄습합니다. 그는 충분한 이유도 없이 로젠블뤼테를 떠납니다. 그러다 사악한 노인을 만나는데, 그 노인은 그 안에 만물의 어머니 혹은 베일 쓴 처녀를 찾고자 하는 그리움을 심어 줍니다. 그는 이시스 신전으로 여행을 떠나 그곳에서 한 신상 앞에 이르러 베일을 벗겼을 때, 오직 로젠[블뤼테] 외에는 아무것도 발견하지 못합니다. [동일한 하나의 존재 안에서 일치가 그에게 드러났습니다.] 그는 수수께끼의 해답으로서, 사이스의 베일 쓴 신상으로서 사랑하는 연인을 발견한 것입니다.",
+      "de": "[ 10 ] Die Idee davon finden wir in seinen «Lehrlingen zu Sais». Ein schönes Märchen ist da eingewebt vom Knaben Hyazinth, welcher das Mädchen Rosenblüthe liebt. Nur die Bäume und Vögel des Waldes wissen von dieser Liebe. Dann finden wir Hyazinth verändert. Es überkommt ihn die Sehnsucht, etwas Tieferes zu suchen. Er verlässt Rosenblüthe, ohne genügenden Grund. Dann kommt er zu dem bösen Alten, welcher die Sehnsucht in ihn pflanzt, die Mutter aller Dinge oder auch die verschleierte Jungfrau zu suchen. Er tritt die Reise nach dem Isis-Tempel an, kommt da an ein Bild, und als er es entschleiert, findet er nichts als Rosen[blüthe]. [Übereinstimmung zeigte sich ihm in ein und demselben Wesen.] Er findet die Geliebte als die Lösung des Rätsels, als das verschleierte Bild zu Sais.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 이것은 그가 한 경구에서 표현한 ‘너 자신을 알라’의 더 높은 파악을 떠올리게 합니다. 그는 사이스의 베일 쓴 신상 앞에 서 있습니다. 그가 베일을 들어 올리자 — 기적 중의 기적 — 그는 자기 자신을 발견합니다. 주술적 개인주의란 유한한 것 안에서 무한한 것을 발견할 수 있다는 데, [정신을 직접적인 현실로 만들 수 있다는 데] 있습니다.",
+      "de": "[ 11 ] Das erinnert an die höhere Auffassung des «Erkenne dich selbst», wie er es ausgedrückt hat in einem Epigramm. Er steht vor dem verschleierten Bilde zu Sais. Er hebt den Schleier und — Wunder über Wunder — er findet sich selbst. Ein magischer Individualismus besteht darin, dass man in dem Endlichen das Unendliche finden kann, [dass man den Geist zu unmittelbarer Wirklichkeit machen kann].",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 그러므로 노발리스에게서 우리는 의심할 여지 없이 한 사람의 신비주의적 인격을 발견합니다. 따라서 우리가 노발리스에게서 깊이 뿌리내린 신비주의적 성품을 전제하고 그를 알게 될 때, 그는 우리에게 방금 묘사된 것과 같은 신비주의자가 아니라 다시 살아난 고대 피타고라스 학파의 제자로 나타납니다.",
+      "de": "[ 12 ] Also bei Novalis finden wir zweifellos eine mystische Persönlichkeit. Wenn wir also voraussetzen, dass wir es bei Novalis mit einer tief angelegten, mystischen Natur zu tun haben, und wenn wir ihn dann kennenlernen, so erscheint er uns nicht als Mystiker, wie er eben geschildert worden ist, sondern als ein wieder auflebender alter Pythagoreer-Schüler.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 노발리스를 우리 눈앞에 지나가게 해 보고, 그가 마치 하나의 기억처럼 느껴지며, 이 지상적인 숨결, 이 인격이 그럼에도 삶 속에 굳건히 서 있고 그토록 낭만적인 성품을 지닌 사람에게서 가장 기대하기 어려운 성향들을 지니고 있음을 볼 때, 우리는 마치 덧없는 유령을 대하듯 피타고라스 학파를 떠올리게 됩니다.",
+      "de": "[ 13 ] Wenn wir Novalis an uns vorüberziehen lassen, wenn er sich dann mehr wie eine Erinnerung ausnimmt, und wenn wir dann sehen, wie dieser Hauch des Irdischen, wie diese Persönlichkeit doch fest im Leben steht, Neigungen hat, die wir am allerwenigsten bei so romantisch veranlagten Naturen zu finden vermuten, dann werden wir auf die Pythagoreer verwiesen, wie auf flüchtige Gespenster.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 우리는 그에게서 볼 수 있는 낭만주의에 대한 이러한 파악과 철학적 고찰을, 어떤 심화도 결여되어 있는 다른 낭만주의자들, 곧 그의 동시대인들의 파악과 결코 동일시해서는 안 됩니다. 프리드리히 빌헬름 슐레겔이나 티크, [E.T.A.] 호프만 등과 [그를] 혼동해서는 안 됩니다. 그러나 노발리스의 영향에 자신을 맡기는 자라면 그러한 혼동에 빠지지 않을 것입니다. 노발리스에게서 놀라운 점은 — 그의 [시적인] 성품에도 불구하고 — 그가 모든 수학적인 것을 가장 열렬히 숭배하는 자들 가운데 하나라는 사실입니다. 그는 철저하게 도야된 수학적 영혼을 지니고 있으며, 그가 자연 속의 주술적인 것이라 부르는 바의 직접적인 계시를 지니고 있습니다. 거기서 그는 정신의 법칙을 발견합니다. 더 높은 영역으로 나아가고자 하는 자가 거들떠보지 않으려는 바로 그것을 우리는 노발리스에게서 핵심적인 것으로, 그의 [관념론]에서 주술적인 것을 강조하게 만든 바로 그것으로 발견합니다. 수학적 근본 표상들의 연쇄 속에서 그는 세계 비밀의 가장 매혹적인 계시를 봅니다. 그는 사물들의 근저에서 자유로운 물질을 봅니다. 수학은 존재가 놓여 있는 토대이며, 따라서 정신성의 가장 높은 형태, 가장 순수한 형태 외에 다른 아무것도 아닙니다.",
+      "de": "[ 14 ] Wir dürfen diese Auffassung und philosophische Betrachtung, wie wir sie von der Romantik bei ihm haben, durchaus nicht gleichstellen mit der Auffassung der anderen Romantiker, mit Zeitgenossen von ihm, denen jede Vertiefung fehlt. Friedrich Wilhelm Schlegel oder Tieck, [E-T.A.] Hoffmann und so weiter dürfen nicht [mit ihm] verwechselt werden. Wer aber Novalis auf sich wirken lässt, wird nicht verführt werden zu einer solchen Verwechslung. Bei Novalis setzt in Erstaunen — trotz seiner [poetisch] angelegten Natur —, dass er einer der enthusiastischsten Verehrer alles Mathematischen ist. Er hat eine durch und durch gebildete, mathematische Psyche, eine unmittelbare Offenbarung dessen, was er das Magische in der Natur nennt. Darin findet er das Gesetz des Geistes. Das, was der, welcher sich in die höheren Regionen begeben will, links liegen lassen möchte, das finden wir gerade bei Novalis als Hauptsache, als dasjenige, was ihn zur Betonung des Magischen in seinem [Idealismus] geführt hat. In der Verkettung der mathematischen Grundvorstellungen sieht er die bestrickendste Offenbarung des Weltgeheimnisses. Er sieht auf dem Grunde der Dinge die freie Materie. Die Mathematik ist der Grund, auf dem das Dasein ruht, sie ist daher nichts anderes als die höchste Form, die reinste Form der Geistigkeit.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 우리가 이것을 그의 견해의 토대로 발견할 때, 그는 우리에게 피타고라스주의의 대표자로 나타납니다. 우리는 피타고라스주의를 노발리스처럼 표상할 때 훨씬 더 잘 이해할 수 있습니다. 피타고라스적 영혼을 그렇게 표상해야만 비로소 우리는 노발리스가 서 있는 곳에 도달합니다. [마치 이미] 피타고라스가 수의 크기들과 공간의 크기들의 연관, 이 조화 속에 실제로 우주의 근본 구조, 근본 본질, 근본 정신이 주어져 있다는 견해에 도달할 수 있었던 것처럼 말입니다.",
+      "de": "[ 15 ] Wenn wir dies als Grundlage seiner Auffassung finden, dann erscheint er uns als Vertreter des Pythagoreismus. Wir können den Pythagoreismus viel besser begreifen, wenn wir ihn uns vorstellen wie Novalis. Die pythagoreische Seele muss man sich so vorstellen, dann kommen wir dahin, wo Novalis steht; [so wie schon] Pythagoras zu der Anschauung hat kommen können, dass in dem Zusammenhang von Zahlengrößen und Raumgrößen in dieser Harmonie tatsächlich die Grundstruktur, die Grundwesenheit, der Grundgeist des Weltalls gegeben sei.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 우리가 최초의 초보적 기초로부터 피타고라스적으로 조율된 영혼에 대한 통찰을 얻고자 한다면, 그것을 다음과 같은 방식으로 표상해야 합니다. 단계적인 순서에 따라 제자는 자신이 도달해야 할 인식들로 이끌어 올려졌습니다. 매우 세심한 방식으로 그는 인도되었습니다. 첫 번째는 수학적 인식들이었고, 두 번째는 천문학적 인식들이었습니다. 천문학은 주로 수학적인 것이었습니다. 규칙성은 우주 공간 속의 수의 비율에서 드러났습니다. 그는 먼저 이 수의 비율들 속으로 인도되었습니다. 그런 다음 그는 단계적으로 인간 자신의 인식으로 더 나아갔습니다. ‘너 자신을 알라’는 그리움의 충족이 마지막에 [왔습니다]. 먼저 그는 수학적인 것 속으로 인도되었던 것입니다.",
+      "de": "[ 16 ] Wenn wir einen Einblick von den ersten elementaren Anfangsgründen aus gewinnen wollen in eine pythagoreisch gestimmte Seele, so müssen wir uns das auf folgende Weise vorstellen. In stufenweiser Folge wurde der Schüler zu den Erkenntnissen hinaufgeführt, zu denen er kommen sollte. In einer sehr sorgfältigen Weise wurde er geführt. Das Erste waren die mathematischen Erkenntnisse, das Zweite die astronomischen. Astronomie wurde vorzugsweise das Mathematische. Die Regelmäßigkeit ergab sich im Zahlenverhältnis im Weltenraum. In diese Zahlenverhältnisse ist er zunächst eingeführt worden. Dann wurde er stufenweise weitergeleitet zur Erkenntnis des Menschen selbst. Die Erfüllung der Sehnsucht «Erkenne dich selbst» [kam] zuletzt. Zuerst wurde er in das Mathematische eingeführt.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 실제로 인간이 어떻게 수학이 온 우주의 정신적 토대라는 표상에 도달할 수 있다고 표상할 수 있습니까? 이것이 공간과 시간 속에 형성된 조화의 형태로 어떻게 표상될 수 있습니까? 우리가 예를 들어 천체들의 운동처럼 바깥으로 이미 규칙적인 배열을 보여 주는 공간과 시간 영역 속으로 깊이 들어가 보면, 우리가 우리 정신 안에서 세워 올리는 이 천구의 구조물 안에는 근본적으로 구현된 수학, 구현된 계산 외에 다른 아무것도 주어져 있지 않습니다.",
+      "de": "[ 17 ] Wie kann man sich vorstellen, dass tatsächlich der Mensch zu der Vorstellung kommen kann, dass die Mathematik die geistige Grundlage des ganzen Weltalls sei? Wie kann diese in Form von Harmonie, in Raum und Zeit gebildet, vorgestellt werden? Wenn wir uns in diejenigen Raum- und Zeitgebiete vertiefen, welche nach außen hin schon eine regelmäßige Gruppierung zeigen, wie zum Beispiel die Bewegung der Gestirne, wenn wir uns in das vertiefen, dann haben wir in diesem Bau des Himmelsgewölbes, den wir in unserem Geiste aufführen, im Grunde nichts anderes gegeben als eine verkörperte Mathematik, ein verkörpertes Rechnen.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] 어떤 인간도 먼저 자신의 정신 안에서 이러한 수학적 도형들을 형성해 놓지 않았다면, 실제로 세계와 현실 속에서 수학적 형상이나 기하학적 도형의 공간 형상을 결코 발견할 수 없습니다. 누군가 원이나 타원을 그린다면, 우리는 그가 대상으로서 무엇을 그리고 있는지 알지 못할 것입니다. 우리는 공간의 여러 위치에서 선을 따라가고 그 위치들을 연결할 수는 있을 것입니다. 그러나 우리가 이미 그 개념을 형성해 놓지 않았다면, 대상을 묘사하는 전체 선과 하나의 개념을 결부시킬 수는 없을 것입니다. 우리는 별을 보고 그 별이 어떤 선을 그리는지 사유할 수 있습니다. 그러나 우리가 이미 정신 안에 그 도형을 가지고 있을 때 비로소 그 도형을 발견할 수 있습니다. 다른 것들의 경우에도 마찬가지이며, 수의 비율을 취할 때에도 그러합니다. 우리가 공간 바깥의 대상들을 그들의 일정한 상호 수적 비율 속에서, 그들의 수적 다양성 속에서 인식하는 것은 오직 우리가 우리 정신 안에서 이러한 비율들을 형성해 놓았을 때뿐입니다. 우리가 2 × 2 = 4임을 알 때 비로소 우리는 그것을 공간 바깥에서도 인식할 수 있습니다. 우리가 순수하게 정신적인 방식으로 우리 영혼 안에 그 이미지들을 형성해 놓지 않았다면, 우리는 현실과 어떤 개념도 결부시킬 수 없을 것이고, 현실을 전혀 파악할 수 없을 것이며, 현실은 마치 무(無)처럼 우리 곁을 스쳐 지나가 우리에게는 전혀 존재하지 않을 것입니다.",
+      "de": "[ 18 ] Kein Mensch kann ja tatsächlich irgendetwas von einem mathematischen Gebilde, von einem Raumgebilde geometrischer Figuren in der Welt und in der Wirklichkeit finden, wenn er nicht diese mathematischen Figuren erst in seinem Geiste ausgebildet hat. Wenn jemand einen Kreis oder eine Ellipse beschriebe, wir würden nicht wissen, was es ist, was er als Gegenstand beschreibt. Wir würden die Linie in den verschiedenen Orten des Raumes verfolgen und diese Orte verbinden können. Aber mit der ganzen Linie, welche den Gegenstand beschreibt, würden wir einen Begriff nicht verbinden können, wenn wir nicht schon den Begriff gebildet hätten. Wir können einen Stern schen und dann nachdenken, was der Stern für eine Linie beschreibt. Aber erst dann können wir die Figur finden, wenn wir sie schon im Geiste haben. Dasselbe ist auch bei anderen Sachen der Fall, auch wenn wir die Zahlenverhältnisse nehmen. Wir werden die Gegenstände draußen im Raume in ihren gewissen gegenseitigen Zahlenverhältnissen, in ihrer zahlenmäßigen Mannigfaltigkeit nur dann erkennen, wenn wir uns diese Verhältnisse in unserem Geiste ausgebildet haben. Wenn wir wissen, 2 x 2 = 4, dann können wir es auch draußen im Raume erkennen. Wir könnten gar keine Begriffe mit der Wirklichkeit verbinden, wir könnten sie gar nicht auffassen, sie würden wie ein Nichts an uns vorüberhuschen, gar nicht da sein für uns, wenn wir nicht die Bilder in rein geistiger Weise in unserer Psyche ausgebildet hätten.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 그러므로 피타고라스 학파는 이렇게 말할 수 있었습니다. 내가 바깥에서 보는 것은 어떤 방식으로든 내 정신 안에도 포함되어 있어야 합니다. 내 영혼의 원천에서 나오는 것은 내가 바깥에서 세계 자체의 근원으로 지각하는 바로 그것입니다. 피타고라스 학파는 이에 대해 더 깊이 사유하며 스스로에게 말했습니다. 서로 완전히 분리되어 있는 두 사물, 즉 바깥의 정신과 안의 세계가 [일치하지 않고 단지] 나란히 존재한다는 것은 불가능합니다. 일치가 의미를 가지려면, 오직 정신 안에 있는 것이 공간 바깥에 있는 것과 정확히 동일할 때뿐입니다. 내가 내 안에서 지각하는 원과 타원, 수의 비율들이 바깥에 있는 것, 내가 외계에서 바라보는 것과 동일하다면, [피타고라스주의자가] 자기 안에서 형성하는 무언가를 가지고 있지 않다면 그것은 전혀 의미가 없습니다. 그가 사물들의 정신을 보고 자기 안에 가지고 있을 때 비로소 그것은 의미를 지닙니다.",
+      "de": "[ 19 ] Es ist also so, dass die Pythagoreer sagen konnten: Das, was ich draußen sehe, muss auch in gewisser Weise in meinem Geiste enthalten sein. Das, was aus dem Quellpunkt meiner Seele hervorgeht, ist dasselbe, was ich draußen als Urgrund der Welt selbst wahrnehme. Die Pythagoreer dachten über dieses tiefer nach und sagten sich: Es ist unmöglich, dass zwei Dinge, die völlig voneinander geschieden sind, Geist draußen und Welt drinnen, [bloß] nebeneinander existieren [und nicht übereinstimmen]. Eine Bedeutung hätte das Zusammenstimmen nur, wenn das, was im Geiste ist, genau dasselbe ist, wie das, was draußen im Raume ist. Wenn der Kreis, die Ellipse, die ich in mir wahrnehme, die Zahlenverhältnisse, dieselben sind, die draußen sind, die ich in der äußeren Welt erblicke, dann hat das gar keinen Sinn, wenn [der Pythagoreer] da nicht irgendetwas, was er in sich ausbildet, hat. Wenn er den Geist der Dinge sieht und in sich hat, dann hat das nur eine Bedeutung.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] 그러므로 피타고라스주의자는 우선 칸트의 영향 아래 있던 19세기 철학자들처럼 사유하지 않았습니다. 그는 ‘내 안의 표상이 어떻게 바깥의 사물들과 일치하게 되는가?’라고 묻지 않았습니다. 나의 체험은 전혀 다릅니다. 그것은 바깥에 있는 것과 내 정신 안에 있는 것의 나에게 지극히 의심할 여지 없는 동일성입니다. 피타고라스주의자는 그렇게 사유합니다.",
+      "de": "[ 20 ] Daher dachte der Pythagoreer zunächst nicht so wie die Philosophen des neunzehnten Jahrhunderts unter dem Einfluss von Kant. Er fragte nicht so: Wie kommt es, dass meine Vorstellung in mir mit den Dingen draußen übereinstimmt? Mein Erlebnis ist ein ganz anderes. Das ist die für mich ganz unzweifelhafte Einerleiheit dessen, was draußen und was in meinem Geiste ist. So denkt der Pythagoreer.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] 내가 피타고라스 학파의 천문학 표상을 취하든 새로운 표상을 적용하든 그것은 상관없습니다. 그것은 전혀 중요하지 않습니다. 따라서 피타고라스주의자가 천체가 타원 형태의 궤도를 그리는 것을 볼 때, 피타고라스주의자에게는 자신이 자기 안에서 지각하는 타원과 바깥에 별의 궤도로 존재하는 타원이 두 개의 타원이 아니라 단 하나의 타원이라는 것이 직접적인 체험입니다. 그리고 그것이 바로 체험입니다.",
+      "de": "[ 21 ] Es ist gleichgültig, ob ich die Vorstellungen der Astronomie der Pythagoreer nehme oder die neuen anwende. Das ist ganz egal. Wenn also der Pythagoreer den Himmelskörper eine Bahn in Form einer Ellipse beschreiben sieht, so ist das für den Pythagoreer unmittelbares Erlebnis, dass die Ellipse, die er in sich wahrnimmt, und die Ellipse, die draußen als Bahn eines Sternes vorhanden ist, nicht zwei Ellipsen sind, sondern nur eine. Und das ist Erlebnis.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] 셸링도 이것을 말했으며, 그것은 가장 단순한 방식으로 이 문제를 명료하게 해 줍니다. 그는 물리학자들이 언제나 [알고] 있던 ‘인력(끌어당기는 힘)’과 연결 지었습니다. 사람들은 물체들이 서로에게 인력을 행사한다고 표상했습니다. 지구는 달을 끌어당기고, 태양은 지구를 끌어당깁니다. 태양이 지구를 끌어당긴다면, 태양은 지구 위에서 작용하는 것입니다. 여기서 어떤 물체가 전혀 존재하지 않는 곳에 그 물체의 작용을 귀속시킨다는 것은 어렵습니다. 그러나 사실은 이렇습니다. 어떤 물체가 지구 위에서 작용한다면, 그 물체는 지구 위에 있는 것입니다. 물체는 그것이 작용하는 곳에 있습니다. 빛의 경계는 실제 태양의 경계가 아닙니다. 태양은 자신의 인력을 행사하는 전체 공간 안에 있습니다. 지구가 채우고 있는 공간도 태양의 공간에 함께 속합니다.",
+      "de": "[ 22 ] Schelling hat dies auch ausgesprochen, und das macht in der einfachsten Weise die Sache klar. Angeknüpft hat er an die «Anziehungskraft», welche die Physiker immer [gekannt] haben. Man stellte sich vor, dass die Gegenstände eine Anziehungskraft aufeinander ausüben. Die Erde zieht den Mond an, die Sonne die Erde. Wenn die Sonne die Erde anzieht, so wirkt sie auf der Erde. Da ist es schwierig, dass Sie einem Körper Wirkung zuschreiben sollen da, wo er gar nicht ist. Es ist aber so: Wenn ein Körper auf der Erde wirkt, so ist er auf der Erde. Ein Körper ist da, wo er wirkt. Die Lichtgrenze ist nicht die Grenze der wirklichen Sonne. Die Sonne ist in dem ganzen Raume, wo sie ihre Anziehungskraft ausübt. Der Raum, den die Erde ausfüllt, gehört mit zum Sonnenraum.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] 이 셸링의 표상이 [이미] 피타고라스의 가르침 근저에 놓여 있다고 표상해 보십시오. 인간의 정신은 온 우주 공간을 채우고 있습니다. 정신은 하나의 개별 유기체 안에 갇혀 있지 않습니다. 정신은 그것이 지각하는 곳에 있습니다.",
+      "de": "[ 23 ] Diese Schelling’sche Vorstellung stellen Sie sich vor als [schon] der pythagoreischen Lehre zugrunde liegend. Der Menschengeist füllt den ganzen Weltenraum aus. Er ist nicht eingeschlossen in einen einzelnen Organismus. Der Geist ist da, wo er wahrnimmt.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] 칸트를 따르는 19세기 철학자들에게 물음은 이것입니다. 정신이 자기 바깥에 있는 것을 어떻게 지각하게 되는가? — 피타고라스주의자는 결코 ‘정신이 자기 바깥에 있는 것을 어떻게 지각하게 되는가?’라고 말하지 않습니다. 피타고라스주의자는 말합니다. 정신이 하늘에서 타원을 지각할 때, 정신이 유기체 안에 갇혀 있지 않다는 것, 정신이 감각으로 지각하는 곳에 있는 것이 아니라 [정신적으로] 지각하는 곳에 있다는 것은 하나의 사실입니다. 정신의 경계는 감각이 아니라, 정신은 그것이 지각하는 곳에 있습니다. — 공간 안에 존재하는 수의 비율들과 우리 머릿속에 수의 비율들로 존재하는 것 사이에는 피타고라스 학파에게는 존재하지 않는 분리가 있습니다. 인간이 우선 감각적이고 유한한 존재로서 영혼과 함께 감각들을 외계와 연결하는 조직체 안에 갇혀 있다는 표상을 피타고라스주의자는 알지 못합니다. 이로 인해 현대인에게는 정신 또한 [하나의] 껍질 안에 갇혀 있다는 가상이 생겨나는 것입니다.",
+      "de": "[ 24 ] Für die Philosophen des neunzehnten Jahrhunderts, die an Kant sich anschließen, ist die Frage diese: Wie kommt es, dass der Geist das wahrnimmt, was außer ihm ist? — Der Pythagoreer sagt gar nicht das: Wie kommt es, dass der Geist das wahrnimmt, was außer ihm ist? Der Pythagoreer sagt: Wenn der Geist eine Ellipse am Himmel wahrnimmt, so ist es eine Tatsache, dass der Geist nicht in den Organismus eingeschlossen ist, dass er nicht da ist, wo er mit den Sinnen wahrnimmt, sondern dass er da ist, wo er [geistig] wahrnimmt. Die Grenze des Geistes ist nicht der Sinn, sondern der Geist ist da, wo er wahrnimmt. — Zwischen den im Raume befindlichen Zahlenverhältnissen und dem, was in unserem Kopfe als Zahlenverhältnisse besteht, ist eine Trennung, die für die Pythagoreer nicht besteht. Die Vorstellung, dass der Mensch zunächst ein sinnliches, endliches Wesen ist, eingeschlossen mit der Psyche in ein Gewebe, das die Sinne mit der Außenwelt verbindet, kennt der Pythagoreer nicht. Dadurch entsteht für den heutigen Menschen der Schein, dass auch der Geist eingeschlossen sei in [ein] Gehäuse.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 이제 다른 철학자들이 이것을 현실로 받아들이고 ‘우리가 어떻게 외적인 사물들을 지각하게 되는가’라고 묻는다면, 피타고라스 학파에서는 사정이 정반대입니다. 그들은 ‘정신이 어떻게 그러한 유기체 안에 갇혀 있게 되는가?’라고 묻지 않습니다. — 아마도 제가 ‘개인’이라고 말하지 않고 ‘개별 존재’라고 말하는 것이 더 나을 것입니다. 그것이 바로 피타고라스적인 세계 파악의 이해로 이끕니다. 그것은 수학적인 것 안에서 우주의 근본 구조를 이루는 것을 보고, 나아가 온 세계가 정신으로 충만해 있다고 생각할 때 정신 자체의 근본 구조를 이루는 것을 볼 때 비로소 이해될 수 있는 파악으로 이끕니다.",
+      "de": "[ 25 ] Wenn nun andere Philosophen das für Wirklichkeit nehmen und fragen: «Wie kommt es, dass wir äußerliche Dinge wahrnehmen», so liegt bei den Pythagoreern die Sache umgekehrt. Sie fragen nicht: Wie kommt es, dass der Geist in einen solchen Organismus eingeschlossen ist? — Es ist vielleicht besser, dass ich nicht «Individuum» sage, sondern «Einzelwesen». Das führt dann zum Verständnis einer Weltauffassung, wie es die pythagoreische ist. Sie führt zu einer Auffassung, die nur dann begriffen werden kann, wenn man in dem Mathematischen das sieht, was im Weltall die Grundstruktur ausmacht, und was dann, wenn man die ganze Welt vom Geiste erfüllt denkt, die Grundstruktur des Geistes selbst ausmacht.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 26 ] 그리하여 우리는 실제로 저 아래, 낮은 단계에서 감각으로 지각할 수 있는 사물의 토대, 곧 우주의 시공간적인 것 속에서 공간의 크기들과 수의 비율들로 표현할 수 있는 공통성들 안에서, 더 높은 단계에서 정신에게 나타나는 것을 가지고 있습니다. 정신은 수적이고 기하학적인 토대를 가지고 있습니다. 정신은 규칙적으로 진행되는 곳에 그 기원을 두고 있습니다. 정신은 수학적으로 구성된 세계로부터 자라납니다. 그러므로 [피타고라스주의자]는 수학적으로 구성된 세계 속에서 존재의 근원들을 찾는 것입니다.",
+      "de": "[ 26 ] So haben wir tatsächlich in der Grundlage des tief unten, auf einer unteren Stufe mit den Sinnen wahrnehmbaren Dinges in dem Räumlich-Zeitlichen des Weltenalls, durch Raumgrößen und Zahlenverhältnisse ausdrückbaren Gemeinsamkeiten das, was dem Geiste auf höherer Stufe erscheint. Der Geist hat eine zahlenmäßige, geometrische Grundlage. Der Geist hat seinen Ursprung da, wo es regelmäßig zugeht. Der Geist wächst aus der mathematisch konstruierten Welt heraus. Daher sucht [der Pythagoreer] in der mathematisch konstruierten Welt die Urgründe des Daseins.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 27 ] 저는 헤라클레이토스에게서 대표되는 그리스 세계관과 피타고라스 세계관 사이에 차이가 있다고 지적한 바 있습니다. 저는 앞서 제 설명을 괴테의 근본 견해로 되돌아오도록 구성했습니다. 그때 저는 괴테가 씨앗과 식물이 동일한 하나의 존재라고 말한다고 했습니다. 물질적인 작은 씨앗 알갱이는 아직 그 안에 들어 있는 모든 것을 완전히 숨겨진 상태로 담고 있습니다. 그것은 완전히 발달한 식물과 동일한 것입니다. 물론 식물이 그 안에 들어 있는 것은 아니지만, 정신적인 방식으로 식물은 어떤 형태에서나 다른 형태에서와 동일하므로, 잎과 꽃잎, 전체 열매와 그 안에 있는 모든 것을 지닌 식물은 씨앗 안에 이념적인 방식으로 들어 있는 것이 물질적·질료적으로 된 것으로 보아야 한다는 의미를 지닙니다. 그러므로 괴테는 씨앗이 전체 식물이며 다만 그 배후에 정신이 아직 숨어 있을 뿐이라고 말합니다. 씨앗 안에서 이념적인 것이 전체 식물 안에서 물질적 현실이 되는 것입니다.",
+      "de": "[ 27 ] Ich habe darauf hingewiesen, dass zwischen der griechischen Weltanschauung, wie wir sie bei Heraklit repräsentiert finden, und der pythagoreischen ein Unterschied sei. Ich habe seinerzeit meine Ausführungen so konstruiert, dass sie auf die Goethe’sche Grundanschauung zurückkamen. Ich sagte da, dass Goethe sagt, dass das Samenkorn und die Pflanze ein und dasselbe Wesen seien. Das materielle Samenkügelchen enthält alles, was noch in ihm ist, in vollständiger Verborgenheit. Es ist dasselbe, was die voll entwickelte Pflanze ist. Die Pflanze steckt zwar nicht darin, aber es hat doch den Sinn, dass auf geistige Weise die Pflanze in jeder Gestalt dasselbe ist wie in einer anderen Gestaltung, sodass also die Pflanze mit ihrem Laub und ihren Blütenblättern, mit ihrer ganzen Frucht und mit allem, was in ihr ist, als das materiell, stofflich Gewordene anzusehen ist, was im Samenkorn auf ideelle Weise darinnen ist. Goethe sagt daher, das Samenkorn ist die ganze Pflanze, nur dass hinter demselben sich der Geist noch verbirgt. Das, was im Samenkorn ideell ist, wird stoffliche Wirklichkeit in der ganzen Pflanze.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 28 ] 동일한 이미지를 온 세계에 적용할 수 있습니다. 세계를 가장 높은 상태에서 관찰함으로써, 즉 세계의 꽃이자 열매인 인간 영혼 속으로 깊이 들어가고 ‘너 자신을 알라’를 연구하며 인간에게 직접 다가가함으로써 세계를 이해할 수 있습니다. 순수하게 정신적·영혼적인 것이 직접 나타나는 곳, 즉 심화 속에서, 자아로의 직접적인 침잠 속에서 우선 세계상과 세계관을 찾을 수 있습니다. 그러나 씨앗을 조사할 수도 있습니다. 씨앗을 조사할 수단과 방법을 찾을 수 있습니다. 거기서 씨앗 안에 놓여 있는 것이 이미 암시되어 있음을 발견하고, 인간으로부터 얻어지는 세계상이 가장 높은 것임을 짐작할 수 있습니다. 피타고라스 학파는 인간을 영혼인 곳에서도, 정신으로 드러나는 곳에서도 찾지 않고, 겉보기에는 전혀 정신이 아닌 곳, 겉보기에는 전혀 존재하지 않는 곳에서 찾습니다. 무심한 수들을 통해 피타고라스주의자는 특정한 현실을 찾습니다. 그리고 그렇기 때문에 그는 이미 그곳에서 정신을 알고 있기에 그곳에서 정신을 찾는 것입니다. 그러므로 그는 수학 안에서 존재의 근원, 근본 구조를 발견하는 것입니다.",
+      "de": "[ 28 ] Dasselbe Bild lässt sich anwenden auf die ganze Welt. Man kann die Welt dadurch verstehen, dass man sie in ihrem höchsten Zustande beobachtet, dass man sich vertieft in ihre Blüte und Frucht, in die menschliche Seele, dass man das «Erkenne dich selbst» studiert und auf den Menschen losgeht. Da, wo dann das rein Geistig-Seelische unmittelbar auftritt, also in der Vertiefung, in der unmittelbaren Versenkung in das Selbst, kann man zunächst sich ein Weltbild, eine Weltanschauung suchen. Man kann aber auch ein Samenkorn untersuchen. Man kann Mittel und Wege finden, um das Samenkorn zu untersuchen. Man kann da vermuten, dass man das, was in dem Samenkorn liegt, schon angedeutet findet, und dass das Weltbild, welches gewonnen wird aus dem Menschen, das höchste ist. Die Pythagoreer suchen nicht den Menschen da auf, wo er Seele ist, auch nicht da, wo er als Geist zum Vorschein kommt, sondern da, wo er scheinbar gar nicht Geist ist, wo er scheinbar gar nicht ist. Durch gleichgültige Zahlen sucht der Pythagoreer bestimmte Wirklichkeit. Und deshalb sucht er da den Geist, wo er den Geist da bereits kennt. Deshalb findet er auch in der Mathematik den Urquell, die Grundstruktur des Daseins.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 29 ] 저는 이를 통해 피타고라스 학파의 이 세계관은 오직 수학적으로 이해되어야 하는 노발리스의 침잠을 이해할 때만 이해될 수 있다는 점을 말씀드리고 싶었을 뿐입니다. 노발리스는 철저히 시적인 성품이었고 그 때문에 문학사가 ‘낭만주의자’라 부르는 인물이었으면서도, 엄밀한 수학을 존재의 근원으로 볼 수 있을 만큼 그러한 법칙들에 뿌리를 내리고 있었습니다. 마찬가지로 피타고라스 학파 역시 그들의 정신이 충분히 강력했기 때문에 수의 비율들 안에서 이미 정신을 발견할 수 있었습니다. 그들은 정신적인 것의 가장 낮은 단계에서 출발했습니다. 씨앗이 아직 식물은 아니지만 식물이 될 수 있듯이, 그들은 겉보기에 비정신적인 것에서 정신적인 것으로 [올라갔습니다].",
+      "de": "[ 29 ] Ich wollte damit nur sagen, dass diese Weltanschauung der Pythagoreer nur verstanden werden kann, wenn man die Versenkung des Novalis, die mathematisch verstanden werden muss, versteht — des Novalis, der ja durchaus poetischer Natur war und als solche das war, was die Literaturgeschichte «Romantiker> nennt, dabei doch in solchen Gesetzen wurzelte, dass er die strenge Mathematik als Urquell des Daseins ansehen konnte. Deshalb konnten auch die Pythagoreer, weil ihr Geist gewaltig genug war, in den Zahlenverhältnissen schon Geist finden. Sie gingen von der untersten Stufe des Geistigen aus. So wie das Samenkorn noch nicht Pflanze ist, aber Pflanze werden kann, so stiegen sie vom scheinbar Ungeistigen zum Geistigen [hinauf].",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이것이 우리에게 피타고라스 학파의 세계관 전체를 이해 가능하게 해 줄 수 있는 바입니다. 흔히 피타고라스 세계관은 마치 세계 속의 수적인 것이 피타고라스 학파로 하여금 수를 사물들의 기원으로 보게 만든 것처럼 서술됩니다. 그러면 그들이 무엇을 의미했는지 제대로 표상할 수 없습니다. 고백하건대, 교과서에 적혀 있는 것을 따라가며 피타고라스 학파가 수를 만물의 기원으로 보았다고 읽을 때, 그것은 저에게 무의미하게 보일 것입니다. 오직 그것이 실제로 어떠한지를 표상하고, 그들이 전혀 다른 인식론 속에서 자라났다고 가정할 때만 저는 그들이 무엇을 의미했는지 이해할 수 있습니다. 그들의 견해는 다음의 말로 간단히 특징지을 수 있습니다. 피타고라스주의자는 정신을 그것이 겉보기에 감각적 형상인 곳에서 찾지 않고, 그것을 온 공간을 채우는 어떤 것으로 지각하는 곳에서 찾았습니다.",
+      "de": "[ 30 ] Das ist es, was uns die ganze Weltanschauung der Pythagoreer verständlich machen kann. Gewöhnlich wird die pythagoreische Weltanschauung so dargestellt, als ob es das Zahlenmäßige in der Welt wäre, das die Pythagoreer dazu bewog, die Zahl als den Ursprung der Dinge anzusehen. Und man kann sich nicht recht vorstellen, was sie damit meinten. Ich muss gestehen, wenn wir das, was in den Lehrbüchern steht, verfolgen und lesen, dass die Pythagoreer die Zahl als den Ursprung aller Dinge ansehen, so würde mir das als bedeutungslos erscheinen. Nur wenn ich mir vorstelle, wie es in Wirklichkeit ist, wenn ich annehme, dass sie in einer ganz anderen Erkenntnislehre aufwuchsen, kann ich verstehen, was sie meinten. Ihre Anschauung wird einfach bezeichnet durch das Wort: Der Pythagoreer suchte den Geist nicht dort, wo er scheinbar ein sinnliches Gebilde ist, sondern dort, wo er ihn wahrnimmt, als etwas, was den ganzen Raum erfüllt.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 31 ] 이것이 피타고라스 세계관의 한 측면이며, 그들이 수와 기하학적 형상들까지 내려간 이유입니다. 다른 한편으로 그 이유는 그들이 이 수와 기하학적 도형들 안에서 정신이라 부를 수 있는 무언가를 발견했기 때문입니다.",
+      "de": "[ 31 ] Das ist die eine Seite der pythagoreischen Weltanschauung, das ist der Grund, warum sie bis zu den Zahlen und den geometrischen Gebilden herunterstiegen. Auf der anderen Seite ist der Grund auch der, weil sie in diesen Zahlen und geometrischen Figuren etwas fanden, was sie als Geist ansprechen konnten.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 32 ] 기하학적 혹은 수학적 관계란 무엇을 뜻합니까? 칠판에 그려져 있을 때만 원이나 타원을 표상할 수 있는 사람에 대해서는, 그가 실제 기하학적 혹은 수학적 관계에 대한 표상을 가지고 있다고 말할 수 없습니다. 숫자 ‘5’를 표상하고자 할 때 식탁 위에 완두콩이나 강낭콩 다섯 알을 놓아야만 하는 사람에 대해서는, 그가 실제 수에 대한 표상을 가지고 있다고 말할 수 없습니다.",
+      "de": "[ 32 ] Was heißt geometrische oder mathematische Verhältnisse? Wer sich einen Kreis oder eine Ellipse nur dann vorstellen kann, wenn sie an die Tafel gezeichnet sind, von dem können wir nicht sagen, dass er eine Vorstellung von den wirklichen geometrischen oder mathematischen Verhältnissen hat. Wenn er fünf Erbsen oder Bohnen auf den Tisch legen muss, wenn er sich die Zahl ‹5› vorstellen will, von dem können wir nicht sagen, dass er eine Vorstellung von den wirklichen Zahlen hat.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 33 ] 오히려 우리는 우리가 원이라 부르고 타원이라 부르는 것이 물질적 현실에서는 오직 근사적으로만 표현될 수 있음을 분명히 알고 있습니다. 우리가 그리는 물질적 원에 대해 우리는 그것이 우리 정신 안에서 창조할 수 있는 바의 근사적 형상화에 불과하다는 것을 압니다. 우리는 또한 천체들이 우주 공간에서 그리는 궤도가 오직 근사적으로만 원이라는 것을 압니다. 그러나 세계의 생성을 지배하는 법칙은, 우리가 더 이상 정신적인 것을 감각적인 것으로부터 본뜰 필요가 없이 우리 정신 안에서 원을 표상할 때 우리를 지배하는 법칙과 동일한 법칙입니다. 그러므로 수학은 우리를 정신적인 것 속으로 인도할 수 있는 최선의 것일 것입니다. 그렇기 때문에 피타고라스 학파도 수학에 최고의 가치를 두었습니다. 따라서 정신을 진정으로 인식하고자 하는 자는 모든 감각적인 것을 배제할 수 있어야 합니다. 칠판에 분필로 그린 것이 실제 원이 아니라, 칠판의 분필 그림 없이 정신에 남아 있는 것이 실제 원임을 스스로에게 분명히 할 수 있어야 합니다. 소금 결정 정육면체를 통해 정육면체가 [소금] 정육면체와는 전혀 다른 것임을 보여 줄 수 있었습니다. 그리하여 제자들에게 다른 사물들의 정신적인 것 역시 감각적인 것이 사라질 때만 파악될 수 있음을 보여 줄 수 있었습니다. 소금 정육면체에서는 그것을 쉽게 보여 줄 수 있습니다. 정신적 내용은 외적인 정육면체와 동일한 것이 아닙니다.",
+      "de": "[ 33 ] Wir sind uns vielmehr klar darüber, dass das, was wir Kreis nennen, was wir Ellipse nennen, nur annähernd in der materiellen Wirklichkeit dargestellt werden kann. Von dem materiellen Kreis, den wir zeichnen, wissen wir, dass er nur eine annähernde Ausgestaltung dessen ist, was wir in unserem Geist uns erschaffen können. Wir wissen auch, dass dasjenige, was die Himmelskörper im Weltenraume beschreiben, nur annähernd ein Kreis ist. Jedoch ist es dasselbe Gesetz, welches das Weltenwerden beherrscht, wie das Gesetz, welches uns beherrscht, wenn wir einen Kreis uns im Geiste vorstellen, wenn wir nicht mehr nötig haben, das Geistige von dem Sinnlichen abzuschauen. Deshalb wäre die Mathematik auch das Beste, was uns in das Geistige einführen könnte. Deshalb legten auch die Pythagoreer auf die Mathematik den höchsten Wert. Wer also den Geist wirklich erkennen will, muss absehen können von allem Sinnlichen. Man muss sich klarmachen können, dass nicht das, was man mit der Kreide auf die Tafel zeichnet, ein wirklicher Kreis ist, sondern das, was dem Geiste verbleibt, ohne die Kreidezeichnung auf der Tafel. Am Salzwürfel konnte man zeigen, dass der Würfel etwas ganz anderes ist als der [Salz}würfel. So konnte dann den Schülern gezeigt werden, dass das Geistige — auch der anderen Dinge — nur dann zu begreifen ist, wenn das Sinnliche wegbleibt. Beim Salzwürfel ist das leicht zu zeigen. Der geistige Inhalt ist nicht dasselbe wie der äußere Würfel.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 34 ] 그러나 우리가 이것을 세계 현상들의 총합 전체에 대해 이해하고, 정신적인 것이 물질적인 것으로부터 분리될 수 있음을 이해한다면, 그것은 우리를 더 높은 단계들로 이끌어 올립니다. 누구나 수학이 세계의 사물들과 관계하는 것이 아니라 정신적인 것과 관계한다는 것을 인정합니다. 그러나 그것이 더 위로 올라가면 사람들은 정신을 현실과 혼동합니다.",
+      "de": "[ 34 ] Wenn wir aber das für die ganze Summe der Welterscheinungen begreifen, wenn wir begreifen, dass das Geistige losgelöst werden kann von dem Materiellen, so führt uns das zu höheren Stufen empor. Jedermann gibt zu, dass die Mathematik nichts mit den Dingen der Welt zu tun hat, sondern mit dem Geistigen. Wenn aber das weiter hinaufgeht, so verwechseln die Menschen den Geist mit der Wirkliche",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 35 ] 바로 우리 시대에 정신을 현실과 혼동한 기이한 문서가 하나 나왔습니다. 프리츠 마우트너의 『언어 비판』이라는 제목의 책이 출간되었는데, 거기서는 우리의 모든 지식이 공중에 떠 있으며, 우리에게 주어진 것은 감각세계뿐이고, 감각세계를 배제하면 우리의 표상 세계에는 공허한 말들 외에 아무것도 남지 않는다는 것을 보여 주고자 합니다.",
+      "de": "[ 35 ] Gerade in unseren Tagen ist ein merkwürdiges Dokument der Verwechslung des Geistes mit der Wirklichkeit herausgekommen. Es ist ein Buch erschienen unter dem Titel «Kritik der Sprache» von Fritz Mauthner, in welchem gezeigt werden soll, wie unser ganzes Wissen in der Luft schwebt, wie uns nichts gegeben ist als die Sinneswelt, und wenn wir von der Sinneswelt absehen, so haben wir nichts mehr in unserer Vorstellungswelt als leere Worte.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 36 ] 자, 존경하는 청중 여러분, 이것은 수학적 형상들에서 할 수 있는 것처럼 더 높은 현실 단계에서 사물들의 정신을 분리해 낼 수 없는 사람이라면 아주 쉽게 도달할 수 있는 결론입니다. 인투이치온이 없는 자, 자기 정신의 원천으로부터 사물들에 맞세울 수 있는 것을 실제로 지니고 있지 못한 자, 불모이고 메마른 자, 자신의 영혼을 정신적 현실들로 채울 수 없는 자는, [감각세계를] 넘어설 때 자신에게 말들 외에는 아무것도 없다고 믿습니다. 그는 ‘인식 비판’ 대신 ‘언어 비판’을 쓰는 것입니다.",
+      "de": "[ 36 ] Nun, meine verehrten Anwesenden, das ist etwas, worauf jemand, der nicht imstande ist, den Geist der Dinge auf einer höheren Stufe der Wirklichkeit loszulösen, wie er es bei den mathematischen Gebilden tun kann, sehr leicht kommen kann. Wer keine Intuition hat, wer nicht aus dem Quellpunkt seines Geistes heraus wirklich das hat, was er den Dingen entgegenzuhalten hat, wer steril und unfruchtbar ist, wer seine Seele nicht mit geistigen Wirklichkeiten ausfüllen kann, der glaubt, dass er nichts weiter hat, wenn er über [die Sinneswelt] hinausgeht, als Worte. Statt einer «Kritik der Erkenntnis schreibt er eine «Kritik der Sprache.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 37 ] 그 책은 두 권으로 이루어져 있습니다. 그것은 마치 누군가 비판을 쓰고 싶어 하면서도 자신이 비판하고자 하는 것을 다루지 못하는 것처럼 저에게 보입니다. 그는 정신이 형상들에 덧붙이는 것을 혼동합니다. 마우트너가 제시하는 것은 — 정신적 내용이 줄 수 있고 주어야만 하는 것과 비교해 볼 때 — 연필 데생에 대한 비판일 것입니다. 그것은 연필이 원을 얼마나 잘 그릴 수 있는지를 서술하는 격입니다. 이처럼 참된 내용을 감지하지 못하는 자에게는 불모의 견해들이 들러붙습니다. 그는 정신이 단계적으로 존재의 더 높은 영역들로 올라가는 능력을 획득하며, 정신적 삶의 매 단계에서 물질적 사물들과의 차이를 의식한다는 사실을 알지 못합니다. 마치 수학자가 사물들로부터 정신적인 것, 영혼적인 것을 분리해 내어, 아직 전혀 정신이 아닌 것에서 세계 속의 직접적인 신으로 나아갈 수 있는 것과 꼭 같습니다.",
+      "de": "[ 37 ] Das Buch umfasst zwei Bände. Es kommt mir vor, wie wenn einer eine Kritik schreiben wollte und das, was er kritisieren wollte, nicht beherrscht. Er verwechselt dasjenige, was der Geist zu den Gebilden dazugibt. Das, was Mauthner gibt, würde — verglichen mit dem, was geistiger Inhalt zu geben vermag und geben müsste — eine Kritik des Bleistiftzeichnens sein. Es stellt dar, wie viel der Bleistift fähig ist, Kreise darzustellen. So haften sterile Anschauungen an dem, der nicht den wahren Inhalt zu erfühlen vermag. Er weiß nicht, dass der Geist stufenweise die Fähigkeit erlangt, um hinaufzukommen in die höheren Gebiete des Daseins, und sich bei jeder Stufe des geistigen Lebens der Verschiedenheit von den materiellen Dingen bewusst ist, genauso wie der Mathematiker imstande ist, das Geistige, das Seelische von den Dingen loszulösen, also vorzudringen von dem, was noch gar nicht Geist ist, zu dem unmittelbaren Gott in der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 38 ] 이것이 피타고라스 학파가 제자를 낮은 곳에서 높은 곳으로 인도함으로써 단계적으로 도달하고자 했던 바입니다. 그들은 인간이 낮은 곳에서 높은 곳으로 올라감으로써 단지 자기 안에서 체험을 갖는 데 그치지 않고 우주 자체 안에서 하나의 과제를 수행한다고 확신했습니다. 그들은 인간이 세계에 무언가를 보탠다고 확신했으며, 너무나 굳게 확신했기에 그 상승마저도 수의 비율들 자체와 비교했습니다. 그들은 스스로에게 말했습니다. 지각하는 개별 인간은 겉보기에 이원성(둘)입니다. 지각하는 자와 지각되는 것입니다. 이 두 거대한 대립이 피타고라스 학파의 인식표의 기본 단계에 서 있었습니다.",
+      "de": "[ 38 ] Das war etwas, was die Pythagoreer stufenweise zu erreichen suchten, indem sie versuchten, den Schüler vom Niederen zum Höheren zu führen. Sie waren überzeugt, dass der Mensch, indem er vom Niederen zum Höheren aufstieg, nicht bloß ein Erlebnis in sich hatte, sondern eine Aufgabe im Weltall selbst erfüllte. Sie waren davon überzeugt, dass er etwas dazu tut in der Welt, sie waren so davon überzeugt, dass sie auch das Aufsteigen nur verglichen mit den Zahlenverhältnissen selbst. Sie sagten sich: Der einzelne Mensch, der wahrnimmt, ist scheinbar eine Zweiheit. Der Wahrnehmende und das Wahrgenommene. Diese zwei großen Gegensätze standen für die Pythagoreer auf der Grundstufe ihrer Erkenntnistafel.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 39 ] 그러나 그들은 스스로에게 말했습니다. 이 모든 것은 오직 인간이 완성의 가장 높은 단계가 아니라 낮은 단계들에 서 있기 때문에 겉보기에만 그러할 뿐입니다. 통일성이 이루어지려면 지각하는 자와 지각되는 것이 극복되어야 합니다. 그리하여 피타고라스주의자는 이제 인간의 인식에서 통일성이 이원성, 즉 세계 안의 분리된 것에 대해 승리를 거두듯이, 모든 것을 수의 비율들에 따라, 그리고 특히 분리되어 이원성인 것이 자신에게 통일성으로 나타나도록 표상해야 한다고 생각합니다.",
+      "de": "[ 39 ] Aber sie sagten sich: Das alles ist nur scheinbar deshalb, weil der Mensch nicht auf der höchsten Stufe der Vollendung, sondern auf den unteren Stufen steht. Das Wahrnehmende und das Wahrgenommene muss überwunden werden, wenn eine Einheit werden soll. So stellt sich der Pythagoreer vor, dass, so wie jetzt in der menschlichen Erkenntnis, die Einheit über die Zweiheit, über das Getrennte in der Welt den Sieg davonträgt, der Pythagoreer sich alles nach den Zahlenverhältnissen und speziell wieder so vorstellen muss, dass das, was getrennt eine Zweiheit ist, sich ihm als Einheit darstellt.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 40 ] 이제 피타고라스주의자는 세계의 전체 다양성, 즉 세계에 많은 사물들이 존재한다는 사실이 오직 인간이 처음에는 사물이 아니라 가상을 보기 때문에, 자기 자신의 존재의 제한성 때문에 사물들을 있는 그대로 보지 않고 있지 않은 대로 보기 때문에 생겨난다고 확신합니다. 그는 자신이 가상을 극복할 때 이 다양성이 현실 속에서, 진리 속에서 통일성으로 나타난다는 것을 봅니다. 인간이 마지막에 도달하는 것은 근원적 통일성, 세계의 근원적 하나이며, 피타고라스주의자는 그것을 동시에 모든 것이 솟아나는 토대로 봅니다.",
+      "de": "[ 40 ] Nun ist der Pythagoreer davon überzeugt, dass überhaupt die ganze Mannigfaltigkeit der Welt, die Tatsache, dass in der Welt viele Dinge sind, nur davon herrührt, dass der Mensch zunächst den Schein sieht, nicht das Ding, dass er nicht die Dinge sieht, wie sie sind, sondern dass er sie sieht, wie sie nicht sind, wegen der Begrenztheit seines eigenen Daseins. Er sieht, dass sich diese Vielheit, wenn er den Schein überwindet, sich dann in der Wirklichkeit, in der Wahrheit als Einheit darstellt. Das, was der Mensch zuletzt erreicht, ist die Ureinheit, ist das Ur-Eine der Welt, und das sieht der Pythagoreer zugleich als die Grundlage dessen an, aus dem alles entspringt.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 41 ] 이것이 인간으로 하여금 공간 안에서 무언가를 지각할 수 있게 만드는 것입니다. 이것이 바로 인간이 점차적으로만 올라갈 수 있는 보편적인 세계통일성입니다. 마지막에 계시되는 것이 처음에 존재하는데, 바로 그것이 이 다양성의 한 구성원이기 때문입니다. 한동안 구석에 놓여 있다가 그것은 세계구조 안으로 편입되어 세계조화와 하나가 됩니다. 세계상의 수적 조화, 기하학적 규칙성은 인간도 함께 포괄합니다. 그리하여 인간은 자신이 수의 구조 안으로 편입됨으로써 그것을 발견합니다. 그러므로 피타고라스주의자는 모든 선, 모든 덕은 인간이 가상을 극복하고 수적·기하학적 규칙성을 발견하여 이로써 거대한 세계존재 안으로 편입되는 데 있다고 말할 수 있습니다.",
+      "de": "[ 41 ] Das ist es, was es macht, dass der Mensch im Raume etwas wahrnehmen kann. Das ist die allgemeine Welteinheit, zu der aber der Mensch nur nach und nach hinaufsteigen kann. Was zuletzt enthüllt wird, ist zuerst da, und zwar weil es ein Glied dieser Mannigfaltigkeit ist. Nachdem es eine Zeit lang in die Ecke gestellt war, gliedert es sich in den Weltenbau ein, wird eins mit der Weltharmonie. Die zahlenmäßige Harmonie, die geometrische Regelmäßigkeit des Weltbildes umfasst den Menschen mit. Und so findet er sie dadurch, dass er sich dem Zahlenbau eingliedert. Daher kann der Pythagoreer sagen, dass alles Gute, alle Tugend darin besteht, dass der Mensch den Schein überwindet und die zahlenmäßige, geometrische Regelmäßigkeit findet, wodurch er sich in das große Weltendasein eingliedert.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 42 ] 이로써 인간은 스스로에게 조화 속의 하나의 음처럼 나타나며, 조화 속의 하나의 음처럼 나타나기 때문에 자신에게 올바른 음과 올바른 비율을 부여해야 합니다. 그는 자신을 위한 과제를 수행하는 것이 아니라 도덕적 과제를 수행합니다. 그가 그것을 수행하지 않으면 그는 올바른 수의 비율 안에 있지 못합니다. 그는 자신이 아니라 온 세계구조에 무언가를 [기여해야] 합니다. 모든 과오를 통해 인간은 무한한 책임을 짊어지게 되며, 이를 인식하면서 그는 거대한 세계음악 속에서 자신이 채워야 할 조율을 얻기 위해 점점 더 노력해야만 합니다.",
+      "de": "[ 42 ] Dadurch erscheint sich der Mensch wie ein Ton in der Harmonie, und weil er sich wie ein Ton in der Harmonie erscheint, so hat er sich den rechten Ton und das rechte Verhältnis zu geben. Er erfüllt nicht eine Aufgabe für sich, sondern erfüllt eine sittliche Aufgabe. Erfüllt er sie nicht, dann ist er nicht im richtigen Zahlenverhältnis. Er hat nicht sich, sondern dem ganzen Weltenbau etwas [zuzuführen]. Durch jede Verfehlung lädt der Mensch eine unbegrenzte Verantwortlichkeit auf sich, und, dies erkennend, müsste er mehr und mehr danach streben, die Stimmung zu bekommen, die er in der großen Weltenmusik zu erfüllen hat.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이처럼 피타고라스주의자에게는 공간과 시간 속에 펼쳐져 있는 것이 그 자체로 도덕적 과제로 나타납니다. 피타고라스 학파에게 도덕적 과제는 더 높은 단계의 수학적 과제로 파악되는 것이 아닙니다. 수학적 과제는 그가 우주 공간을 발견하되, 그 안에서 자신이 세계음악 속의 하나의 음처럼, 수들의 법칙성 속의 하나의 수처럼 편입되도록 자신을 자리매김하는 것입니다. 그러면 그는 자신이 어떤 일을 할 때 — 그는 단지 자기 자신의 구원자만은 아니기 때문에 — 그것이 자신에게만 의미가 있는 것이 아니라 온 우주와 관계된 일임을 발견합니다. 정신은 내 안에만 있는 것이 아니라 그것이 작용하는 곳에도 있습니다. 그러면 그는 정신이 단지 자신의 도덕적 완성만을 위해 일해야 하는 것이 아니라 온 우주의 조화를 위해 일해야 함을 봅니다. 피타고라스주의자가 우주의 조화를 표상할 때, 음악 자체와 유사하게 음악적 음들, 천구의 음악이 세계를 관통하고 있다고 생각하는 것은 음악이 음의 비율들에 기초하고 있기 때문입니다.",
+      "de": "[ 43 ] So erscheint dem Pythagoreer das, was draußen ausgebreitet ist in Raum und Zeit, selbst als sittliche Aufgabe. Die sittliche Aufgabe ist für die Pythagoreer nicht als eine mathematische auf höherer Stufe aufzufassen. Die mathematische Aufgabe ist, dass er den Weltenraum entdeckt, aber so, dass er sich dabei einfasst, dass er dabei eingegliedert sein soll wie ein Ton in der Weltenmusik, wie eine Zahl in der Gesetzmäßigkeit der Zahlen. Er entdeckt dann, dass, wenn er etwas tut — weil er nicht bloß sein eigener Erlöser ist —, dies nicht bloß für sich von Bedeutung ist, sondern etwas ist, was das ganze Weltenall angeht. Der Geist ist nicht nur in mir, sondern auch da, wo er wirkt. Er sieht dann: Der Geist hat nicht nur an seiner sittlichen Vervollkommnung zu arbeiten, sondern er hat an der Harmonisierung des ganzen Weltenalls zu arbeiten. Wenn der Pythagoreer sich die Harmonie des Weltenalls so vorstellt, dass er sich die Welt durchdrungen denkt von musikalischen Tönen, von Sphärenmusik analog der Musik selbst, so geschieht das, weil die Musik auf Tonverhältnissen beruht.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 44 ] 피타고라스주의자는 그것을 옮겨 놓으며 말합니다. 음의 비율들이 우리 감각에 음들의 화음으로 지각될 수 있듯이, 세계 안에도 음들의 화음, 천구의 음악이 존재하여 세계 속의 수의 비율들처럼 작용합니다. 그러나 그가 자기 안에서 세계에 대한 올바른 수의 비율, 올바른 음의 비율을 찾지 못하면, 그는 세계의 조화를 깨뜨립니다.",
+      "de": "[ 44 ] Der Pythagoreer überträgt das, indem er sagt: Geradeso wie die Tonverhältnisse für unsere Sinne wahrnehmbar werden als ein Zusammenklang von Tönen, so ist auch ein Zusammenklang von Tönen, eine Sphärenmusik in der Welt vorhanden, die wie die Zahlenverhältnisse in der Welt wirkt. Wenn er aber nicht das richtige Zahlenverhältnis, das richtige Tonverhältnis zur Welt in sich findet, dann stört er die Harmonie der Welt.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 45 ] 그러므로 피타고라스 학파의 인식들은 가장 엄격한 교육 체계로 이어질 수밖에 없었습니다. 피타고라스주의자는 개별 인간에게 이것저것을 가르칠 때, 자신이 그 사람에 대해서뿐만 아니라 온 우주에 대해 책임을 짊어지고 있음을 의식합니다.",
+      "de": "[ 45 ] Daher haben die Erkenntnisse der Pythagoreer zu dem strengsten Erziehungssystem führen müssen. Der Pythagoreer ist sich bewusst, wenn er den Einzelnen das oder jenes lehrt, dass er eine Verantwortlichkeit auf sich lädt, nicht nur gegenüber jenem Menschen, sondern gegenüber dem ganzen Weltall.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "heading",
+      "ko": "질의응답:",
+      "de": "Fragenbeantwortung:",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 46 ] 누구나 자신의 특별한 소질을 통해 정신인식에 도달할 수 있는 능력을 지니고 있습니다. 피타고라스 학파는 모든 이에게 이 가능성을 열어 주고자 애썼습니다.",
+      "de": "[ 46 ] Jeder ist durch seine besondere Veranlagung befähigt, zur Geisterkenntnis zu kommen. Die Pythagoreer waren bemüht, für jeden diese Möglichkeit zu schaffen.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 47 ] [수학적 표상들이 증명하기 쉬운 까닭은 오직 그것들이 단순하고 내용이 거의 없기 때문입니다.]",
+      "de": "[ 47 ] [Mathematische Vorstellungen sind nur deshalb leicht zu beweisen, weil sie einfach sind, fast ohne Inhalt.]",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 48 ] 그러나 애초에 세계의 내용 속으로 깊이 들어가기에 적합하지 않은 사람에게는 수학을 거치는 것이 가장 좋고 확실한 학교가 될 것입니다. 그러므로 플라톤은 제자들에게 수학에 대한 철저한 지식을 요구했습니다. 그렇지 않았다면 모든 이에게 가능하지 않았을지도 모릅니다. 피타고라스 학파를 거친 사람을 저는 다음과 같이 설명해 보고 싶습니다. 오직 만질 수만 있는 인간을 생각해 봅시다. 그러한 유기체는 기하학적 형상들을 지각할 수 있고 수의 표상에도 도달할 수 있을 것입니다. 실제로 맹인들과 농아들에게 이러한 관계들을 가르쳐 완벽한 수학자로 만든 바 있습니다. 그런 사람은 수학적인 방식으로 음악에도 도달할 수 있습니다. 수의 비율들은 그에게 단지 윤곽적인 방식으로만 표상됩니다. 이제 그런 사람이 갑자기 듣게 된다고 상상해 봅시다. 그러면 그는 이전에 개념적으로 파악했던 바로 그것을 지각하게 될 것입니다. 그는 이제 그것을 귀로 지각합니다. 맹인의 경우도 마찬가지입니다. 세계 진동에 대한 설명을 통해 그는 수의 비율들로 색깔에 대한 표상을 얻을 수 있습니다. 이제 피타고라스주의자는 더 높은 감각들도 깨어나게 해야 합니다. 그것은 마치 자신의 작품을 스스로 구축하는 음악가에게 수학자가 찾아와 그의 작품을 수학적으로 계산해 보이는 것과 같습니다. 그러면 음악가는 ‘그런 건 나한테서 치워 주시오’라고 말할 수 있습니다. 필요한 수용성을 지니고 있다면 수학적 서술 없이도 지각을 가질 수 있습니다.",
+      "de": "[ 48 ] Für denjenigen aber, der gar nicht von vornherein geeignet ist, sich in den Welteninhalt zu vertiefen, wird die beste und sicherste Schule sein, durch die Mathematik zu gehen. Platon hat daher von seinen Schülern gründliche Kenntnisse in der Mathematik verlangt. Sonst wäre es vielleicht nicht bei jedem gegangen. Den, der durch die pythagoreische Schule durchgegangen ist, möchte ich mir so klarmachen: Denken wir uns einen Menschen, der nur tasten kann. Ein solcher Organismus könnte geometrische Gebilde wahrnehmen und auch zur Vorstellung von Zahlen kommen. Tatsächlich hat man Blinden und Tauben diese Verhältnisse beigebracht und sie zu vollendeten Mathematikern gemacht. Ein solcher kann auf mathematische Weise auch zur Musik kommen. Die Zahlenverhältnisse stellen sich ihm nur in schemenhafter Weise vor. Nun stellen wir uns vor, ein solcher würde plötzlich hören. Er wird dann dasselbe wahrnehmen, was er früher begriffen hatte. Er nimmt es nun mit den Ohren wahr. Ebenso ist es beim Blinden. Durch eine Erklärung der Weltschwingungen kann er eine Vorstellung von den Farben durch die Zahlenverhältnisse bekommen. Der Pythagoreer soll nun aber auch die höheren Sinne zum Aufgang bringen. Es ist dieselbe Sache, wie wenn zu einem Tonkünstler, der sein Werk selber aufbaut, ein Mathematiker kommt und ihm die Sache nachrechnet. Dann kann der Tonkünstler sagen: Damit bleibe mir vom Leibe. Wenn man die nötige Empfänglichkeit hat, so kann man Wahrnehmungen haben auch ohne die mathematische Darstellung.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 49 ] 저는 두 흐름을 대조해 보았습니다. 헬레니즘 안에서 헤라클레이토스로부터 출발하는 한 흐름과, 피타고라스로부터 출발하는 다른 한 흐름입니다. 헤라클레이토스와 피타고라스는 동일한 대상을 가진 두 사람으로 우리 앞에 서 있습니다. 헤라클레이토스는 말하자면 작곡가이고, 피타고라스는 그의 작품을 수학적으로 계산해 보는 사람입니다. 우리에게서도 피타고라스주의에서와 마찬가지입니다. 먼저 맹인과 농아를 가르쳐야 하고, 그다음 그들을 더 높은 단계로 인도할 수 있습니다.",
+      "de": "[ 49 ] Ich habe zwei Strömungen gegenübergestellt. Die eine Strömung innerhalb des Hellenismus, die von Heraklit ausgeht, und die andere, die von Pythagoras ihren Ausgang nimmt. Heraklit und Pythagoras stehen vor einem als zwei, die denselben Gegenstand haben. Heraklit gleichsam als Komponist, Pythagoras als derjenige, welcher ihm seine Sache mathematisch nachrechnet. Es ist bei uns wie im Pythagoreismus. Man muss zuerst Blinde und Taube lehren und kann sie dann zu höheren Stufen führen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 50 ] 인간이 사유해 낸 수학적 형상들은 종종 외계에서 확증됩니다. 전기의 경우 이것저것이 이러저러해야 한다고 계산해 냅니다. 그런 다음 그것을 현실에서 실험으로 실행하면 [계산과] 일치해야 합니다.",
+      "de": "[ 50 ] Mathematische Gebilde, die von Menschen ausgedacht sind, finden oft in der Außenwelt ihre Bestätigung. Bei der Elektrizität rechnet man aus, dass dieses oder jenes so oder so sein muss. Wenn man es dann in der Wirklichkeit als Experiment ausführt, so muss es [mit der Berechnung] übereinstimmen.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 51 ] 여기서 저는 실러와 괴테 사이의 유명한 대화를 인용하고자 합니다. 괴테와 실러는 함께 한 자연과학 강연장을 나오면서 들은 내용에 관해 대화를 나누게 되었습니다. 대화 도중 괴테는 종이 한 장을 꺼내 상징적인 식물, 즉 이상적인 식물을 그리며 말했습니다. ‘이 식물은 본래 모든 식물 안에 들어 있습니다. 모든 식물은 본래 이 보편적인 식물의 개별적인 형상화입니다.’ 그러자 실러가 대답했습니다. ‘그렇지만 그것은 단지 이념일 뿐입니다!’ 이에 괴테가 대답했습니다. ‘그렇다면 저는 제 이념들을 눈으로 보고 있는 셈입니다.’",
+      "de": "[ 51 ] Ich möchte hier ein berühmtes Gespräch zwischen Schiller und Goethe anführen. Goethe und Schiller verließen zusammen einen naturwissenschaftlichen Vortrag und kamen bezüglich des Gehörten in ein Gespräch. Goethe nahm im Verlaufe desselben ein Stück Papier und zeichnete eine symbolische Pflanze, eine Idealpflanze, indem er sagte: Diese Pflanze liegt eigentlich in jeder Pflanze. Jede Pflanze ist eigentlich eine individuelle Ausgestaltung dieser allgemeinen Pflanze. Darauf erwiderte Schiller: Ja, das ist aber nur eine Idee! Worauf Goethe antwortete: Dann sehe ich aber meine Ideen mit Augen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 52 ] [또는 하나의] 삼각형을 [들어 봅시다(아마도 그려졌을 것입니다)]. 내각의 합은 180도입니다. 우리는 삼각형을 보았기 때문에 파란색과 초록색을 연결하여 사각형을 만들 수 있습니다. 그것은 정신 안에서 확장될 수 있습니다. 삼각형에서 우리는 사각형으로 넘어갈 수 있습니다. 그러나 한 색조에서 다른 색조로는 넘어갈 수 없습니다. 감각세계에 속하는 것은 오직 감각적으로만 지각할 수 있습니다. 수학적인 것에서 정신적인 것이 가장 쉽게 파악됩니다. 수학적인 것이 가장 정신적인 것입니다.",
+      "de": "[ 52 ] [Oder nehmen wir ein] Dreieck [es wird vermutlich gezeichnet]: Die Winkel betragen zusammen 180 Grad. Wir können uns dadurch, dass wir ein Dreieck gesehen haben, ein Viereck bilden, indem wir das blaue mit dem grünen verbinden. Das kann ausgedehnt werden im Geiste. Vom Dreieck können wir auf das Viereck übergehen. Wir können aber nicht übergehen von einer Farbennuance zur anderen. Was der Sinnenwelt angehört, das können wir nur sinnlich wahrnehmen. Beim Mathematischen ist das Geistige am allereinfachsten zu erfassen. Das Mathematische ist das Geistigste.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 53 ] 수의 비율들로부터 어떻게 음들을 지각할 수 있는지 모르시겠습니까? 음들은 [귀로] 지각되는 것이 아니라 단지 사유될 뿐입니다. 그러므로 귀가 먼 작곡가들은 단지 대용품만을 가지고 있습니다. 그것은 마치 우리가 하나의 수학적 형상에서 다른 수학적 형상으로 추론하는 것과 같습니다. 그것은 [감각적] 지각이 아니라 정신적 체험입니다.",
+      "de": "[ 53 ] Sie wissen nicht, wie man aus den Zahlenverhältnissen die Töne wahrnehmen kann? Die Töne werden nicht [mit den Ohren] wahrgenommen, nur gedacht. Komponisten, die taub werden, haben daher nur ein Surrogat. Es ist das so, wie wenn wir von einem mathematischen Gebilde auf ein anderes schließen. Es ist kein [sinnliches] Wahrnehmen, sondern ein geistiges Erleben.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 54 ] 감각적인 것은 [정신적인 것으로] 변형되며, 고양됩니다.",
+      "de": "[ 54 ] Das Sinnliche wird umgewandelt [in Geistiges], es wird erhoben.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 55 ] 여기서 수학을 공부하는 것은 아무 상관이 없으며, 수학의 본질을 인식하는 것이 중요합니다. 가장 피상적인 사람도 근원적 존재 속에서 그저 첨벙거리기만 할 뿐입니다. 그런 가운데 수학을 공부한 사람도 있을 수 있습니다. 괴테는 수학을 거의 공부하지 않았습니다. 그러나 그보다 더 수학의 본질을 이해한 사람은 아무도 없었습니다. 괴테가 비록 수학에서는 [속기록 누락] 정리 정도밖에 해내지 못했음에도, 자신의 위대한 변태의 세계에 도달한 것은 바로 수학의 본질에 대해 그토록 위대한 표상을 지니고 있었기 때문입니다.",
+      "de": "[ 55 ] Das Mathematik-Studieren macht dabei nichts aus, sondern das Erkennen des Wesens der Mathematik. Der oberflächlichste Mensch panscht und planscht nur so im Urwesen herum. Dabei kann auch einer Mathematik studiert haben. Goethe hat wenig Mathematik studiert. Aber keiner hat mehr als er das Wesen der Mathematik verstanden. Goethe ist zu seiner großartigen Metamorphosenwelt gerade dadurch gekommen, dass er eine so großartige Vorstellung vom Wesen der Mathematik gehabt hat, obgleich er es darin nur zu dem [Lücke in der Mitschrift]-Lehrsatz hat bringen können.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 56 ] 면도칼을 만들 수 있는 사람이 면도는 못할 수도 있고, 면도를 할 수 있는 사람은 보통 면도칼을 만들지 못합니다. 마찬가지로 수학을 [단지] 형식적으로만 아는 수학자는 수학의 의미와 근원적 존재에 대한 수학의 적용을 알지 못할 수 있습니다.",
+      "de": "[ 56 ] Wer Rasiermesser machen kann, der kann vielleicht nicht rasieren, und wer rasieren kann, kann gewöhnlich keine Rasiermesser machen. So braucht der Mathematiker, der die Mathematik [nur] der Form nach kennt, nicht ihre Bedeutung und ihre Anwendung auf das Urwesen zu kennen.",
+      "en": ""
+    }
+  ]
+}

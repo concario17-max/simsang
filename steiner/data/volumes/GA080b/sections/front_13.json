@@ -1,0 +1,564 @@
+{
+  "ga": "GA080b",
+  "section_id": "front_13",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "13. 인지학의 관점에서 본 인간의 발달과 교육",
+    "de": "13. Entwicklung und Erziehung des Menschen vom Gesichtspunkt der Anthroposophie",
+    "en": "front_13"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 오늘도 어제 가져온 감기가 아직 완전히 낫지 않아, 강연 내내 제 목소리가 잘 버텨 줄지 모르겠기에 양해를 구해야겠습니다.",
+      "de": "Meine sehr verehrten Anwesenden! Ich muss auch heute um Entschuldigung bitten wegen der Erkältung, die ich mir gestern mitgebracht habe und die noch nicht ganz überwunden ist, sodass ich nicht weiß, wie ich mit der Stimme den Vortrag hindurch ausreichen werde.",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "자, 존경하는 청중 여러분, 인류 발달 안에서 존재했으며 인간 본질 자체와 이 인간 본질에 대한 인식 추구와 관련하여 우리에게 들려오는 태고의 목소리들에 귀를 기울여 보면, 예컨대 고대 그리스에서 울려 나오는 \"너 자신을 알라\"라는 말은 의심할 여지 없이 가장 의미심장한 격언 중 하나입니다. 옛 지혜의 터전들에서 인간을 향해 던져진 이 요청은 결코 단지 육체적인 내면 체험만을 일종의 자기 인식으로 끌어올리라는 뜻이 아니라, 인간이 자기 자신의 본질, 곧 인간으로서의 자신의 존엄성이 어디에 있고 인간으로서의 자신의 사명이 어디에 있는지를 규명하고자 노력해야 한다는 뜻입니다. 그리고 이 말이 인류 발달사 속에 울려 퍼진 이래, 고대 그리스 시대를 거쳐, 모든 방황에도 불구하고 중세를 거쳐 최근세에 이르기까지 이 말은 하나의 지침이 되었다고 말할 수 있습니다. 인간 정신 추구의 상당 부분, 그리고 영혼의 삶의 가장 깊은 밑바닥으로부터 길어 올려진 것의 상당 부분이 세계 본질 및 세계 발달과의 연관 속에서 인간 본질 자체를 규명하는 데서 정점을 이루었습니다.",
+      "de": "Nun — meine sehr verehrten Anwesenden —, wenn wir hinhorchen auf urälteste Stimmen, die innerhalb der Entwicklung der Menschheit waren, zu uns heraufdringen mit Bezug auf das Wesen des Menschen selbst und das Streben nach der Erkenntnis dieses Menschenwesens, so ist es ohne Zweifel einer der bedeutsamsten Aussprüche, die wir da hören herauftönen aus dem griechischen Altertum zum Beispiel der: «Erkenne dich selbst». Indem diese Aufforderung von den alten Weisheitsstätten an den Menschen gerichtet wird, ist ja ganz gewiss damit nicht gemeint, man solle nur die leiblichen Innenerlebnisse zu einer Art von Selbsterkenntnis bringen; sondern es ist damit gemeint, der Mensch solle sich bemühen, sein eigenes Wesen, dasjenige, worinnen seine Würde als Mensch besteht, worinnen seine Bestimmung als Mensch liegt, zu ergründen. Und man kann schon sagen: Seit dieses Wort in die menschliche Entwicklungsgeschichte hineingetönt hat, das alte Griechentum hindurch, im Mittelalter hindurch, trotz aller seiner Verirrungen, bis in die neueste Zeit, ist dieses Wort ein Richtwort geworden. Und ein großer Teil des Umfanges menschlicher Geistesbestrebungen, ein großer Teil desjenigen, was heraufgeholt worden ist aus dem tiefsten Untergrunde des seelischen Lebens, all das hat darinnen gegipfelt, das Menschenwesen selbst im Zusammenhange mit dem Weltwesen und mit der Weltenentwicklung zu ergründen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "그런데 바로 자연과학적 발달의 전성기, 곧 19세기 동안 자연과학을 통해 아무리 높이 평가해도 지나치지 않을 위대한 성과들이 쟁취된 그 시대에, 인류는 바로 그 가장 계몽된 정신들 속에서 그러한 자기 인식, 그러한 인간 인식의 가능성에 점점 더 절망하게 되었습니다. 사람들은 인간 인식에 접근 가능한 것은 오직 물질적이고 감각적으로 가시적인 경험으로부터 말하자면 표출되는 것뿐이라고 여기게 되었습니다. 인간 본질 안에 영혼이나 정신 같은 것이 엮이고 살아 있음을 인정해야 하는 한에서 — 사람들은 자연 인식의 한계를 올바른 방식으로 바라보고 있다고 여겼기 때문에 — 스스로에게 이렇게 말했습니다. 이 본래적인 인간 본질, 곧 인간 의식에는 결국 자연 인식일 수밖에 없는 참된 인식이 다가갈 수 없다고 말입니다. 그리하여 옛 지혜의 터전들이 \"너 자신을 알라!\"라는 말로 인류 앞에 세운 최고 요청의 달성에 대한 의심이 점점 더 커졌습니다.",
+      "de": "Und gerade in der Glanzzeit naturwissenschaftlicher Entwicklung, in jener Zeit im Laufe des neunzehnten Jahrhunderts, in der die großen, die nicht genug zu würdigenden Erfolge durch die Naturwissenschaft errungen worden sind, in der Zeit kam die Menschheit gerade in ihren erleuchtesten Geistern immer mehr und mehr dazu, zu verzweifeln an der Möglichkeit einer solchen Selbsterkenntnis, einer solchen Menschenerkenntnis. Man kam dazu, der menschlichen Erkenntnis nur mehr zugänglich zu halten dasjenige, was sich aus materiellen, sinnlichsichtbaren Erfahrungen gewissermaßen ausspricht, insofern man anerkennen muss, dass im Menschenwesen etwas webt und lebt wie Seele, wie Geist — so sagte man sich gerade, weil man meinte, die Grenzen der Naturerkenntnis in der richtigen Weise zu schauen —, so sagte man sich: An dieses eigentliche Menschenwesen, an das Menschenbewusstsein, kann eine wirkliche Erkenntnis, die ja doch nur Naturerkenntnis sein könne, nicht heran. Und so entstand denn immer mehr und mehr der Zweifel an der Erreichung desjenigen, was als eine höchste Forderung in dem «Erkenne dich selbst!» der alten Weisheitsstätten vor die Menschheit hingestellt worden ist.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "만약 실제로 그러하여 인간이 저 옛 요청의 충족을 포기해야 한다면, 인간이 자신의 영혼의 삶을 위해 발밑에 확실한 토대를 둘 가능성도 함께 상실될 것이라고 말할 수 있습니다. 자신의 존엄성과 본질과 사명에 대한 인식이 상실될 것이기 때문에 인간에게는 그것이 상실될 것이며, 또한 세상 속에서 확실한 목표 설정과 기쁘고 즐겁고 실행력 넘치는 노동 의욕을 계발할 가능성도 인간에게 상실될 것입니다.",
+      "de": "Man kann schon sagen: Wäre es so, müsste der Mensch verzichten auf Erfüllung jener alten Forderung, es würde damit verloren gehen die Möglichkeit, dass der Mensch sicheren Boden für sein Seelenleben unter seinen Füßen habe. Es würde verloren gehen für den Menschen, weil die Erkenntnis seiner Würde und seines Wesens, seiner Bestimmung, verloren gehen würde; es würde verloren gehen für den Menschen auch die Möglichkeit, eine sichere Zielsetzung und eine frohe, freudige, aber auch tatkräftige Arbeitslust in der Welt zu entwickeln.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "그러므로 한편으로 자연과학이 — 스스로를 유일하게 가능한 학문적 인식이라 믿으면서 — 자기 자신이 참된 인간 인식에 도달할 수 없음을 점점 더 강조하던 시대에, 인간들은 사실상 그러한 자기 인식 없이는 진정으로 살 수 없기 때문에 영혼의 깊은 동경으로부터 학문의 길이 아닌 다른 길들을 통해 그러한 자기 인식과 세계와의 연관에 대한 인식을 추구한 것은 결코 놀라운 일이 아니었습니다.",
+      "de": "Daher war es kein Wunder, dass in der Zeit, in der auf der einen Seite Naturwissenschaft immer mehr und mehr darauf aufmerksam machte, wie sie selbst — und sie glaubte, die einzig mögliche, wissenschaftliche Erkenntnis zu sein —, wie sie selbst zu einer wirklichen Menschenerkenntnis nicht kommen könne, dass da die Menschen doch, weil sie eigentlich ohne eine solche Selbsterkenntnis in Wahrheit nicht leben können, aus der tiefen Sehnsucht ihrer Seele heraus auf anderen Wegen als auf dem Weg der Wissenschaft nach einer solchen Selbsterkenntnis und einer Erkenntnis des Zusammenhanges mit der Welt strebten.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그리하여 근대에 들어 자연과학 자체에 대한 불만족으로부터 많은 이들에게 신비주의를 바라보는 일이 점점 더 절실한 요구가 되었습니다. 한편으로 자연과학이 자신의 한계를 세웠을 때, 신비가는 내면의 인간 본질 속으로 침잠함으로써 이 본질의 영원한 핵심에 — 그리하여 인간이 신적·정신적인 것과 연결되고 도덕적 세계 질서 등과 연결되는 인간 본질의 지점에 — 파고들 수 있다고 믿었습니다.",
+      "de": "Und so wurde es vielen Menschen aus der Unbefriedigtheit gegenüber der Naturwissenschaft selber in der neueren Zeit immer mehr und mehr Bedürfnis, nach der Mystik auszuschauen. Wenn auf der einen Seite die Naturwissenschaft ihre Grenzen aufrichtete, glaubte der Mystiker durch die Versenkung in das innere Menschenwesen vorzudringen zu dem ewigen Kern dieses Wesens, — damit auch zu dem Punkte im Menschenwesen, wo der Mensch zusammenhängt mit dem Göttlich-Geistigen, wo der Mensch zusammenhängt mit der moralischen Weltenordnung und so weiter und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "내면 체험에 대한 경이로운 묘사들이 종종 이러한 신비적 침잠의 성과임을 인정해야 합니다. 신비가들은 이러한 방식과 그 밖의 여러 방식을 통해 실제로 명료한 자연과학적 인식 방법을 필요로 하지 않고, 오직 인간 자신의 내면으로 침잠함으로써 인간과 세계의 관계에 대한 만족스러운 견해에 도달할 수 있다고 믿습니다.",
+      "de": "Man muss schon sagen: Wunderbare Beschreibungen innerer Erlebnisse sind oftmals das Ergebnis dieser mystischen Versenkung. Die Mystiker glauben ja, auf diese Weise und noch manche andere Weise dazu zu kommen in der Tat, die klare naturwissenschaftliche Erkenntnismethode entbehren zu können, nur durch die Versenkung in das Innere des Menschen selber zu einer befriedigenden Auffassung über das Verhältnis des Menschen zur Welt zu kommen.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 어제 제가 그 탐구와 추구의 원리를 설명해 드린 세계 연구는 바로 이 두 암초 — 한편의 자연과학적 암초와 다른 한편의 신비주의적 암초 — 사이에 놓여 있습니다.",
+      "de": "Zwischen die zwei Klippen — die naturwissenschaftliche auf der einen Seite, die mystische auf der andern Seite — sieht sich diejenige Weltenforschung hineingestellt, von der ich Ihnen gestern — meine sehr verehrten Anwesenden — die Prinzipien ihres Suchens, ihres Strebens auseinandersetzen durfte.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "이 세계관 연구는 — 어제 강조했듯이 가장 엄밀한 형태의 자연과학으로부터 인식 규율과 학문적 책임감을 철저히 배우고자 함에도 불구하고 — 단순한 자연과학이 아닙니다. 그러나 이 정신 연구는 신비주의도 아닙니다. 왜냐하면 어제 제가 묘사한 길들을 따라 참된 인간 자기 인식으로 나아갈 때, 오늘날 거의 전적으로 신비주의라 불리는 것이 근본적으로 일상적인 인간의 기억력 또는 회상력을 더 깊이 파고든 것에 불과하다는 사실도 함께 규명하기 때문입니다. 다만 신비가들은 이해할 만하게도 이것을 더 정확히 꿰뚫어 보지 못합니다. 신비가가 내면에서 길어 올리는 것을 자기 자신의 내면에서 얻든, 혹은 다른 사람들의 종종 매우 의심스러운 영매적 소질의 길을 통해 얻든, 그것은 일상적인 지상적 삶에서 외적 관찰을 통해 — 아무리 숨겨진 방식이었든, 아무리 무의식적으로 남았든 — 언젠가 영혼 안으로 들어와 영혼 안에서 발전했다가 육체적 조직 속으로 잠겨 든 것을 끌어올리는 것에 지나지 않습니다. 그리하여 신비가는 자기 자신의 기억 표상들이 육체적·에테르적 인간 본질의 유기적 힘들을 통해 어떻게 변형되었는지를 규명하는 것 외에 다른 어떤 것도 규명하지 못합니다. 어제 묘사한 방식으로 정직하게 참된 영혼 및 정신 연구를 수행하는 사람이 바로 이 사실을 깨닫게 됩니다.",
+      "de": "Diese Weltanschauungsforschung ist weder bloße Naturwissenschaft, obwohl sie — wie ich gestern betonte — durchaus ihre Erkenntnisdisziplin, ihre wissenschaftliche Verantwortlichkeit von der Naturwissenschaft in ihrer exaktesten Gestalt lernen will. Diese Geistesforschung ist aber auch nicht Mystik; denn gerade dann, wenn man auf jenen Wegen, die ich gestern geschildert habe, vordringt zu einer wirklichen menschlichen Selbsterkenntnis, dann ergründet man zugleich, dass dasjenige, was man heute fast ausschließlich Mystik nennt, im Grunde genommen nur eine weitere Vertiefung des gewöhnlichen menschlichen Gedächtnis- oder Erinnerungsvermögens ist. Das durchschauen nur die Mystiker begreiflicherweise nicht genauer. Ob der Mystiker dasjenige, was aus dem Innern herausgeschöpft ist, aus dem eigenen Inneren herausbekommt oder ob es herauskommt auf den ja oftmals sehr, sehr zweifelhaften Wegen der medialen Veranlagung durch andere Menschen, es ist nichts anderes als ein Heraufheben desjenigen, was doch irgendeinmal, wenn auch auf eine noch so verborgene Art, wenn es auch noch so unbewusst geblieben ist, durch äußere Beobachtung im gewöhnlichen Erdenleben, in die Seele hineingekommen ist und in der Seele sich entwickelt hat, dann aber untergetaucht ist in die physisch-leibliche Organisation; sodass der Mystiker nichts anderes ergründet, als wie seine eigenen Gedächtnisvorstellungen sich umgewandelt haben durch die organischen Kräfte des physisch-leiblich-ätherischen, menschlichen Wesens. Darauf kommt gerade derjenige, der in der gestern geschilderten Art in ehrlicher Weise wahre Seelen- und Geistesforschung treibt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "어제 제가 묘사한 바를 계속 추적해 나가면, 한편으로는 자연과학의 암초를, 다른 한편으로는 단순한 신비주의의 암초를 비켜 지나가게 됩니다. 자연과학은 자신의 관점에서 정당하게 우리에게 말합니다. 자연과학적 방법, 결합하는 오성, 측정, 계수, 계산, 저울을 이용한 연구로는 넘을 수 없는 일정한 한계가 있다고 말입니다. 자연과학이 자신의 관점에서 이 한계를 주장할 때 우리는 자연과학이 옳다고 인정해야 합니다. 다만 자연과학이 '자연 인식의 일상적 한계를 존중하는 이 길 위에서 찾을 수 있는 모든 것을 가지고는 인간에게 다가갈 수 없다'는 주장에 머무르는 한에서만 옳다고 인정해야 합니다.",
+      "de": "Wenn dasjenige, was ich gestern geschildert habe, weiter verfolgt wird, dann kommt es vorbei auf der einen Seite an der Klippe der Naturwissenschaft, auf der anderen Seite aber auch an der Klippe der bloßen Mystik. Die Naturwissenschaft sagt uns mit Recht von ihrem Gesichtspunkte aus: Da sind gewisse Grenzen, die kann man mit der naturwissenschaftlichen Methode, mit dem kombinierenden Verstande, mit dem Messen, dem Zählen, dem Rechnen, mit dem Forschen mit der Waage, nicht überschreiten. Man muss, wenn die Naturwissenschaft von ihrem Gesichtspunkte aus diese Grenzen geltend macht, man muss ihr durchaus recht geben, aber recht geben nur, wenn sie bei der Behauptung bleibt: Mit alledem, was man auf diesem Wege, der die gewöhnlichen Grenzen des Naturerkennens achtet, finden kann, kommt man nicht an den Menschen heran.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 우선 우리는 이러한 경험을 합니다. 자연과학은 외적 자연이 순수하게 자연법칙적인 본질을 품고 있는 한에서 우리를 외적 자연의 왕국들 속으로 경이롭게 안내합니다. 자연과학은 또한 인간이 외적 자연과 자신의 조직으로부터 자신 안에 지니고 있으며 이 외적 자연으로부터 받아들이는 것에까지 우리를 이끌어 올립니다. 다만 이 외적 자연과학은 우리를 인간으로부터 멀어지게 합니다. 그것은 우리가 인간의 참된 본질에 다가가지 못하게 합니다.",
+      "de": "Diese Erfahrung, meine sehr verehrten Anwesenden, macht man zunächst. Die Naturwissenschaft führt uns in wunderbarer Weise ein in die Reiche der äußeren Natur, insofern diese die rein naturgesetzlichen Wesenhaftigkeiten in sich tragen. Naturwissenschaft führt uns auch herauf bis zu demjenigen, was der Mensch von der äußeren Natur, von seiner Organisation in sich trägt, was er von dieser äußeren Natur aufnimmt. Nur, diese äußere Naturwissenschaft entfernt uns von dem Menschen. Sie lässt uns nicht an das wahre Wesen des Menschen herankommen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 이 일이 어떻게 되어 있는지, 즉 우리가 본래 왜 자연과학적 인식의 한계를 지니고 있는지는 비로소 깨닫게 됩니다. 우리가 자연과학적 인식을 가지고는 넘어설 수 없는 일정한 지점에 이르게 되는 것은 도대체 왜입니까?",
+      "de": "Wie es sich mit dieser Sache verhält, darauf, meine sehr verehrten Anwesenden, kommt man erst, warum wir eigentlich naturwissenschaftliche Grenzen des Erkennens haben. Wie kommt es denn, dass wir da an gewisse Punkte kommen, über die wir nicht hinauskönnen mit dem naturwissenschaftlichen Erkennen?",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "어제 제가 — 아마도 순수한 학자들에게 가벼운 소름을 돋게 했겠지만 — 지적했듯이, 인간 영혼의 한 힘은 어제 특징지은 의미로 계속해서 더 발전시키면 인식력이 될 수 있습니다. 그것은 바로 '인간 사랑의 힘'입니다. 사랑은 자연과학적 연구에 이어지도록 발전될 수 있습니다. 자연과학적 연구는 무엇을 원합니까? 그것은 사물과 과정을 객관적으로 검증하고자 합니다. 인간이 자신의 공상이나 편견으로부터 자연의 존재들과 자연의 과정에 아무것도 덧붙이지 않고, 인간이 자기 자신으로부터 완전히 벗어나 자연의 사물과 존재들 자체가 말하게 할 수 있기를 원합니다. 이것이 자연 연구의 이상입니다.",
+      "de": "Nun, ich habe gestern, wie ich schon sagte, wahrscheinlich um den reinen Wissenschaftern ein leises Gruseln zu verursachen, darauf aufmerksam gemacht, dass eine Kraft der menschlichen Seele Erkenntniskraft werden kann, wenn man sie weiter und immer weiter in dem Sinne entwickelt, wie ich es gestern charakterisiert habe: Das ist die Kraft der menschlichen Liebe. Liebe, sie kann nämlich so entwickelt werden, dass sie sich anschließt an das naturwissenschaftliche Forschen. Was will denn das naturwissenschaftliche Forschen? Es will objektiv die Dinge und Vorgänge prüfen. Es will, dass der Mensch aus seiner Phantasie, aus seinen Vorurteilen nichts hinzusage zu den Wesenheiten der Natur, zu den Vorgängen der Natur, dass der Mensch ganz von sich absehen könne und die Dinge und Wesenheiten der Natur selbst sprechen lassen könne. Das ist das Ideal der Naturforschung.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "다음 걸음은 더 이상 이론적으로나 관찰을 통해 내디딜 수 없으며, 오직 더욱 큰 자기 부인 속에서만 보일 수 있습니다. 자연 연구에서 모든 편견, 모든 주관적 소망, 모든 주관적인 것을 배제할 때 이미 자기 부인을 실천하는 것입니다. 거기서 한 걸음 더 나아가면 바로 인식력으로서의 사랑에 도달하는데, 거기서는 자기 자신을 완전히 포기하고 자신이 탐구하고자 하는 사물과 과정과 온전히 하나가 됩니다. 그때 사랑을 인식력으로 만듦으로써 우리는 자연 연구를 본질적인 한 걸음만큼 정신적인 영역 안으로 더 밀고 나아가게 됩니다.",
+      "de": "Der nächste Schritt kann nicht mehr theoretisch, nicht mehr durch Beobachtung gemacht werden; der nächste Schritt kann nur in einer noch größeren Selbstverleugnung gesehen werden. Man übt schon Selbstverleugnung, wenn man alle Vorurteile, alle subjektiven Wünsche, überhaupt alles Subjektive, beim Naturforschen ausschaltet. Geht man noch ein Stück weiter, dann kommt man eben zu der Liebe als einer Erkenntniskraft, wo man sich völlig aufgibt und ganz sich identifiziert mit den Dingen und Vorgängen, die man erforschen will. Dann treibt man, indem man die Liebe zur Erkenntniskraft macht, die Naturforschung ein wesentliches Stück ins Geistige hinein weiter.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "그러나 존경하는 청중 여러분, 이것은 또한 한계에 대한 모든 이야기가 여전히 인간 이기심의 마지막 잔재, 그렇습니다, 어쩌면 매우 숨겨진 인간 이기심에서 비롯된다는 사실을 인식하게 해 줍니다. 인간은 자기 자신 밖으로 나오고 싶어 하지 않습니다. 인간은 자기 자신을 주장하고 싶어 합니다. 인간은 자신의 에고(Ego) 안에 아주 단단히 서 있고 싶어 합니다. 그렇기 때문에 인간은 자신이 넘어서려 하지 않는 인식의 한계를 스스로 설정하는 것입니다. 만약 인간이 '넘어서겠다'고 말한다면, 그는 자기 자신 밖으로 나와야 하고, 세계 안으로 들어가야 하며, 사랑을 인식력으로 만들어야 합니다.",
+      "de": "Das, meine sehr verehrten Anwesenden, führt aber auch dazu, zu erkennen, dass alles Sprechen von der Grenze noch herrührt von einem letzten Rest des menschlichen Egoismus, ja vielleicht sogar von einem sehr versteckten menschlichen Egoismus. Der Mensch will nicht aus sich heraus. Er will sich selbst behaupten. Er will recht fest in seinem Ego stehen bleiben. Daher setzt er sich Grenzen der Erkenntnis, die er nicht überschreiten will dann; wenn er sagt: «Er will», muss er aus sich herausgehen, muss in die Welt hineingehen, muss die Liebe zur Erkenntniskraft machen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "19세기 내내 인식의 한계에 대해 떠들던 모든 이야기는 '우리는 인간으로서 인식할 때에도 이기적으로 남고 싶다, 우리는 자기 자신 밖으로 나오고 싶지 않으며, 사물의 본질 안으로 넘어서지 않을 한계를 우리 본질에 설정하고 싶다'는 사실을 알아차리지 못한 채 강조한 것에 불과했습니다.",
+      "de": "Alles Reden von Erkenntnisgrenzen im Laufe des neunzehnten Jahrhunderts war nichts anderes als das unbemerkte Betonen: Wir wollen als Menschen auch erkennend egoistisch bleiben; wir wollen nicht aus uns herausgehen, wollen uns Grenzen setzen, die unser [Wesen] begrenzen, die wir nicht überschreiten wollen, in das Wesen der Dinge hinein.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "자, 존경하는 청중 여러분, '인식의 한계에 대한 이야기는 인간 이기심의 마지막 잔재이자 매우 숨겨진 이기심의 관철이다'라는 이 인식이 올바른 정서와 깊은 감정과 필요한 의지 충동을 가지고 인류 속에 떠오를 때에야 비로소, 정신적인 것과 관련하여 자연과학의 한계를 더 이상 넘을 수 없는 것으로 보지 않는 위대한 충동이 생겨날 것입니다. 왜냐하면 이 한계를 넘어서는 것은 이제 알아차리지 못했기에 더욱 완강하게 옹호되던 인간의 마지막 이기적 힘들을 벗어던지는 것 외에 다른 어떤 것도 뜻하지 않기 때문입니다.",
+      "de": "Nun, meine sehr verehrten Anwesenden, wenn einmal diese Erkenntnis mit rechter Empfindung, im tiefen Fühlen und mit den nötigen Willensimpulsen in der Menschheit auftaucht: Das Reden von Erkenntnisgrenzen ist der letzte Rest des menschlichen Egoismus, aber es ist die Geltendmachung eines recht versteckten Egoismus, dann wird eigentlich erst der große Impuls da sein, die Grenzen der Naturwissenschaft in Bezug auf das Geistige als nicht mehr unübersteiglich zu betrachten. Denn das Übersteigen dieser Grenzen bedeutet ja dann nichts anderes mehr als das Abwerfen der letzten unbemerkten und damit umso hartnäckiger verfochtenen, menschlichen egoistischen Kräfte.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "따라서 한편의 암초인 자연과학 앞에는 정신 연구의 빛나는 이상처럼 일종의 학문적·윤리적 면모가 서 있습니다. 그리고 다른 한편의 신비주의적 암초는 유혹적이고 현혹적입니다. 왜냐하면 그것은 인간이 삶 속에서 하나의 고유한 존재로 서 있기 위해 필요로 하는 것과 다시금 결합되어 있기 때문입니다.",
+      "de": "Es ist also, ich möchte sagen ein wissenschaftlich-ethischer Zug, der auf der einen Seite da steht wie ein leuchtendes Ideal [der] Geistesforschung gegenüber der einen Klippe — der Naturwissenschaft. Und, ich möchte sagen: Versucherisch und verführerisch ist die andere — die mystische — Klippe, denn die ist wiederum verbunden mit demjenigen, was der Mensch ja braucht, um überhaupt im Leben als ein Eigenwesen dazustehen.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "인간은 지상적 삶 동안 자신의 기억을 필요로 합니다. 이 기억은 육체적 유기체 속으로 잠겨 들어야 합니다. 기억 사유는 육체적 유기체를 사용합니다. 거기서 인간은 자신의 고유한 존재 안에 있음을 느낍니다. 그리고 신비가로서 변형된 기억 표상을 끌어올리거나 영매를 통해 변형된 기억 표상을 끌어올리게 할 때, 그는 자기 자신의 본질에 의해 변형된 것과 너무나 큰 내적 쾌락, 너무나 큰 내적 만족을 결합하기 때문에 거기에 머무르기를 좋아하고 기꺼이 다음과 같은 환상에 빠집니다. 곧 자기 자신의 본질의 깊은 곳으로부터 자신을 거의 관능적이라 할 만큼 만족시키는 그것이 세상에서 가장 가치 있는 것과도 연결되어 있어야 하며, 인간이 존재의 영원한 원천과 연결되는 지점을 가리키고 있어야 한다는 환상입니다.",
+      "de": "Der Mensch braucht ja während seines Erdenlebens seine Erinnerung. Diese Erinnerung muss untertauchen in den physischen Organismus. Die Erinnerungsgedanken bedienen sich ja des physischen Organismus. Da fühlt sich der Mensch in seinem Eigenwesen. Und wenn er als Mystiker dann heraufzaubert die umgewandelte Erinnerungsvorstellung oder wenn er sich durch ein Medium heraufzaubern lässt die umgewandelte Erinnerungsvorstellung, dann verbindet er mit dem, was durch sein eigenes Wesen umgewandelt worden ist, eine solche innere Lust, eine solche innere Befriedigung, dass er gerne dabei stehen bleibt und gern sich der Illusion hingibt: Dasjenige, was ihn so aus der Tiefe des eigenen Wesens heraus — ich möchte fast sagen — wollüstig befriedigt, das muss auch zusammenhängen mit dem Wertvollsten in der Welt, das muss hindeuten auf dasjenige, wo der Mensch mit den ewigen Quellen des Daseins zusammenhängt.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "보십시오, 존경하는 청중 여러분. 이것이 바로 여기서 말하는 정신 연구, 제가 여러분 앞에서 대변해야 할 정신 연구가 단순한 자연 연구에 머무를 수도 없고 신비주의에 빠져서도 안 되는 이유입니다. 오히려 이 정신 연구는 단순한 자연 연구가 결코 인간에게 다가가지 못함을 통찰합니다. 단순한 자연 연구는 외적이고 인간 없는, 인간이 비어 있는 세계를 탐구하며, 오직 무기적·식물적·동물적 조직의 이 세계에서 인간은 고유한 존재가 아니라 최고로 발달한 동물, 곧 인간 외적 발달의 종착점이라는 점만 인정할 뿐입니다.",
+      "de": "Sehen Sie — sehr verehrte Anwesende —, das sind die Gründe, aus denen die Geistesforschung, wie sie hier gemeint ist, wie ich sie vor Ihnen zu vertreten habe, weder bei der bloßen Naturforschung stehen bleiben kann noch in die Mystik verfallen darf; sondern diese Geistesforschung sieht ein, dass die bloße Naturforschung niemals an den Menschen herankommt. Die bloße Naturforschung erforscht die äußere, menschenlose, menschenleere Welt, kommt nur dazu, anzuerkennen: In dieser Welt der tierischen — der anorganischen, der pflanzlichen, der tierischen — Organisation ist der Mensch der Schlusspunkt — nicht ein Eigenwesen —, das höchstentwickelte Tier, der Schlusspunkt der außermenschlichen Entwicklung.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "자연 연구는 세계 밖으로 나와 인간에게로 가지 못합니다. 그리고 신비주의는 인간 안으로 들어가지만 다시 인간 밖으로 나오지 못하며 인간에서 세계로 가지 못합니다. 자연 연구가 세계에서 인간으로 가지 못하듯, 신비주의는 인간에서 세계로 가지 못합니다!",
+      "de": "Die Naturforschung kommt aus der Welt nicht heraus, nicht zum Menschen hin. Und die Mystik kommt in den Menschen hinein, aber sie kommt nicht wieder aus dem Menschen heraus; sie kommt nicht vom Menschen zur Welt; wie die Naturforschung nicht von der Welt zum Menschen kommt, kommt die Mystik nicht vom Menschen zur Welt!",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "영혼 문화와 영혼 규율과 학문적 책임감으로 습득한 바를 가지고 한편으로는 자연과학의 한계와 씨름하고, 다른 한편으로는 진정한 신비가처럼 잠겨 들되 — 이제는 꿈꾸듯 자기 자신의 기억 속으로가 아니라 — 어제 제가 묘사했듯이 강화되고 활성화된 사유 속에서 자신이 헌신하는 명료한 개념들을 가지고 잠겨 듦으로써 세계 인식과 인간 인식을 가꾸는 것입니다. 이를 통해 우리는 어제 제가 묘사한 인식에 먼저 도달합니다. 즉 처음에는 외적 세계 인식도 아니고, 신비주의에서 언제나 그렇듯 육체가 관여하는 자기 인간 본질의 내적 규명도 아닌, 정신 세계에서 내려와 물질적·지상적 육체를 입은 이래 하나의 시간체로서 자기 안에서 작용해 온 것을 마치 단 한순간에 조망하는 저 삶의 회상도(Lebenstableau)에 도달합니다. 거기서 인간의 자기 인식으로 나타나는 것, 곧 자신의 지상적 삶의 경과 속에서 자신의 내적 힘들, 공감과 반감의 힘들로부터 이 사람 저 사람에게로, 이 삶의 사건 저 삶의 사건으로 어떻게 길을 찾았는지 보는 저 거대한 삶의 회상도 속에서, 인간은 처음으로 자신의 육체로부터 끌어올려졌다고 느낍니다. 인간은 아직 가장 높은 인간은 아니지만 더 높은 인간을 파악하며, 이 인식의 순간들 동안에는 물론 언제나 거듭 되돌아와야 하는 육체 조직을 잊습니다.",
+      "de": "Welterkenntnis und Menschenerkenntnis dadurch zu pflegen, dass man mit demjenigen, was man sich angeeignet hat als Seelenkultur und Seelendisziplin und wissenschaftliche Verantwortlichkeit, ringt mit den Grenzen der Naturwissenschaft auf der einen Seite und dann untertaucht, [auf der anderen Seite] wie der rechte Mystiker, aber jetzt nicht in träumerischer Weise in die eigene Erinnerung, sondern untertaucht mit klaren Begriffen, denen man sich hingibt — wie ich es gestern geschildert habe — in einem verstärkten und aktivierten Denken. Dadurch gelangt man zuerst zu einer Erkenntnis dessen, was ich gestern geschildert habe, nicht zunächst zu einer äußeren Welterkenntnis, nicht zu einer inneren Ergründung des eigenen Menschenwesens — insofern der physische Leib daran beteiligt ist, wie es bei der Mystik doch immer der Fall ist —, sondern man gelangt zu demjenigen Lebenstableau, wo man wie in einem einzigen Augenblick übersieht dasjenige, was in einem gewirkt hat als in einem Zeitleib, seitdem man heruntergestiegen ist von der geistigen Welt und mit einem physischen, irdischen Leib überkleidet worden ist; dasjenige, was da als menschliche Selbsterkenntnis auftritt, jenes gewaltige Lebenstableau, in dem man sieht, wie man im Verlaufe seines Erdenlebens aus seinen inneren Kräften, aus den Kräften der Sympathie und Antipathie zu diesem oder jenem Menschen den Weg gefunden hat, zu diesem oder jenem sonstigen Lebensereignis den Weg gefunden hat, in diesem Lebenstableau fühlt man sich zum ersten Mal aus seinem physischen Leib herausgehoben. Man erfasst den höheren Menschen, noch nicht den höchsten, aber den höheren Menschen, und man vergisst für die Augenblicke dieses Erkennens die physische Organisation, zu der man natürlich immer wieder und wiederum zurückkommen muss.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "그런데 존경하는 청중 여러분, 어제 저는 동시에 우리가 더 높은 인식 단계로 상승할 수 있으며, 이 자기 인식, 이 삶의 회상도를 지워 버릴 수 있다고 설명했습니다.",
+      "de": "Nun, meine sehr verehrten Anwesenden, ich habe gestern aber zu gleicher Zeit ausgeführt, dass man in der Lage ist, zu einer höheren Stufe des Erkennens aufzusteigen, dass man in der Lage ist, diese Selbsterkenntnis, dieses Lebenstableau auszutilgen.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "그리하여 지상적 삶의 과정을 이루는 것까지 포함하여 모든 것이 우선 지워져 버린 인간 영혼의 깊은 침묵으로부터 주어지는 인식에 도달합니다. 어제 설명했듯이 나머지 모든 표상뿐만 아니라 자기 자신의 영혼 내용까지 지워 버린 뒤 영혼의 내적 침묵과 더불어 깨어 있는 의식을 유지하면, 우리는 더욱 높은 인간, 곧 정신적·영혼적 세계에서 물질적 지상 세계로 내려오기 전에 우리가 그러했던 인간에 대한 통찰에 도달합니다. 우리는 여기 지상적 존재에서 사람들 및 자연계들의 다른 존재들과 함께 살듯, 지상적 존재를 시작하기 전에 순수한 정신적·영혼적 세계에서 정신적·영혼적 존재들 가운데 살았을 때 우리가 무엇이었는지에 대한 직관에 도달합니다.",
+      "de": "Dass man dann aber kommt zu der Erkenntnis desjenigen, was sich einem aus dem tiefen Schweigen der menschlichen Seele ergibt, wo alles zunächst ausgetilgt ist, auch dasjenige, was den irdischen Lebenslauf ausmacht. Dann aber, wenn man ein waches Bewusstsein mit dem inneren Schweigen der Seele behält, nachdem man getilgt hat nicht nur alles übrige Vorstellen, sondern den eigenen Seeleninhalt — wie ich es gestern ausgeführt habe —, dann gelangt man zu der Einsicht seines noch höheren Menschen: desjenigen Menschen, der man war, bevor man heruntergestiegen ist aus der geistig-seelischen Welt in die physische Erdenwelt. Man gelangt zu der Anschauung dessen, was man war in einer rein geistig-seelischen Welt unter geistig-seelischen Wesenheiten, unter denen man gelebt hat, bevor man das Erdendasein angetreten hat, wie man hier im Erdendasein unter Menschen und unter den anderen Wesenheiten der Naturreiche lebt.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "자, 존경하는 청중 여러분, 이러한 인식은 인간의 인식력만 채우는 것이 아니며 인간의 머리만 채우는 것도 아닙니다. 어제 제가 암시했듯이 그것은 온 인간으로부터 나옵니다. 그러므로 그것은 다시금 온 인간에게로 파고듭니다. 그것은 우리에게 발달 과정 속의 인간을 알게 해 주며, 지상적 삶에서 인간의 발달을 올바른 방식으로 이끌 토대를 우리에게 제시합니다. 왜냐하면 이러한 인식으로 우리의 온 영혼 본질을 관통함으로써, 우리는 아이 안으로 들어온 것, 곧 우선 육체 조직으로 우리 앞에 나타나는 아이의 이 육체 조직 안으로 부모로부터 지상적·육체적 외피를 받아들인 영혼적·정신적 존재로서 들어온 인간 안의 그 존재를 올려다보기 때문입니다.",
+      "de": "Nun, meine sehr verehrten Anwesenden, eine solche Erkenntnis, die füllt nicht nur die menschlichen Erkenntniskräfte aus, die füllt nicht nur den menschlichen Kopf aus. Ich habe gestern angedeutet, wie sie aus dem ganzen Menschen kommt. Daher dringt sie auch wiederum zu dem ganzen Menschen vor. Sie lehrt uns den Menschen in seiner Entwicklung kennen; sie gibt uns die Grundlage, um die Entwicklung des Menschen im Erdenleben in der richtigen Weise zu führen, an. Denn wir blicken, indem wir unser ganzes Seelenwesen durchdringen mit solcher Erkenntnis, wir blicken empor zu demjenigen im Menschen, was eingezogen ist in das Kind, also in dasjenige, das uns zunächst in seiner physischen Organisation erscheint, was eingezogen ist in diese physische Organisation des Kindes, eingezogen ist als ein seelisch-geistiges Wesen, das von den Eltern empfangen hat die irdische, physisch-leibliche Umkleidung.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "예컨대 우리는 교육자로서 발달하는 인간 앞에 서서, 이 발달하는 인간 안에서 그가 지상적 존재 이전에 그러했던 이 정신적·영혼적 존재가 하루하루, 매주, 해마다 점점 더 물리적·감각적인 영역 속에 계시되고 있다는 의식을 지니게 됩니다. 거기서 우리는 발달하는 인간 앞에 새로운 방식으로 서는 법을 배웁니다.",
+      "de": "Wir stehen zum Beispiel als Erzieher dann vor dem sich entwickelnden Menschen mit dem Bewusstsein, dass in diesem sich entwickelnden Menschen dieses GeistigSeelische, das er war vor seinem Erdendasein, von Tag zu Tag, von Woche zu Woche, von Jahr zu Jahr immer mehr und mehr im Physisch-Sinnlichen sich offenbart. Da lernt man auf eine neue Weise stehen vor dem sich entwickelnden Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "실제로 아이의 불분명한 이목구비가 점차 점점 더 분명해지고, 아이가 자신의 가장 내밀한 본질로부터 세상 속으로 내보내는 무질서한 움직임들이 점점 더 분명해지는 모습을 보는 것은 경이로운 일입니다. 자라나는 아이를 관찰할 때 우리는 가장 커다란 세계의 수수께끼 앞에 서게 됩니다. 그리고 이 아이의 육체 조직 안에서 정신적·영혼적 세계로부터 내려온 존재가 어떻게 점점 더 육체적인 것을 관통하고 조형하며, 말하자면 도덕적이고 위생적인 것으로 관통하는지를 바라볼 때, 이 수수께끼가 서서히 밝아지고 빛나기 시작합니다. 우리는 인간의 발달을 새로운 방식으로 바라보는 법을 배웁니다.",
+      "de": "Es ist ja in der Tat etwas Wunderbares, zu sehen, wie aus den unbestimmten Zügen des Kindes nach und nach immer bestimmtere werden, wie aus den chaotischen Bewegungen, die das Kind aus seinem innersten Wesen in die Welt hineinführt, immer bestimmtere und bestimmtere werden. Dem größten Weltenrätsel steht man gegenüber, wenn man das werdende Kind beobachtet. Und dieses Rätsel, es dämmert, es leuchtet allmählich auf, wenn man schaut, wie in dieser kindlich-physischen Organisation dasjenige, was heruntergestiegen ist aus geistig-seelischen Welten, immer mehr und mehr das Physische durchdringt, durchplastiziert, möchte ich sagen wie mit Moralischem, Hygienischem durchdringt. Man lernt in einer neuen Weise hinschauen auf die menschliche Entwicklung.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 인간의 발달을 이처럼 직관하기 위해서는 무엇보다도 일상적 자연과학이나 일상적 신비주의는 주지 않지만, 어제 제가 묘사한 대로 한편으로는 활성화된 사유를 펼치고 다른 한편으로는 영혼의 깊은 침묵을 펼치며, 마지막으로 사랑을 인식력으로 펼칠 때 계발하는 법을 배우게 되는 저 내적인 영혼의 용기가 필요합니다. 그러면 자연과학이 외적 자연 사물을 판단하듯 인간도 그렇게 판단하게 해 주는 저 용기가 생겨납니다. 다만 일상적 자연과학의 한계를 넘어서기에 참으로 자연에 부합하는 — 이 역설을 써도 된다면 — '자연과학적 정신 연구'를 통해서는 전혀 다른 결과가 나옵니다.",
+      "de": "Zu einem solchen Anschauen der menschlichen Entwicklung gehört — wenn ich mich so ausdrücken darf, meine sehr verehrten Anwesenden — vor allen Dingen jener innere Seelenmut, den die gewöhnliche Naturwissenschaft und auch die gewöhnliche Mystik nicht geben, den man aber entwickeln lernt, wenn man auf der einen Seite das aktivierte Denken entfaltet, wie ich es gestern geschildert habe, auf der andern Seite aber entfaltet das tiefe Schweigen der Seele. Und zuletzt die Liebe als eine Erkenntniskraft. Dann wird einem jener Mut, der einen den Menschen auch so beurteilen lässt, wie die Naturwissenschaft die äußeren Naturdinge beurteilt. Nur kommt etwas ganz anderes heraus durch eine solche, ich möchte sagen wahrhaft naturgemäße, weil die Grenzen der gewöhnlichen Naturwissenschaft überschreitende — wenn ich das Paradoxon gebrauchen darf — naturwissenschaftliche Geistesforschung.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "거기서 우리는 아이를 바라보며, 아이 안에서 특정한 삶의 시기들이 어떻게 나타나는지 아주 정확히 인식합니다. 우리는 아이가 대략 7세 무렵의 이갈이(치아 교체)라는 중대한 삶의 마디까지 어떻게 발달하는지 바라봅니다.",
+      "de": "Da schauen wir das Kind an, erkennen ganz genau, wie sich bestimmte Lebensepochen im Kinde ergeben. Wir schauen hin, wie das Kind sich entwickelt bis zu dem bedeutsamen Lebensabschnitte des Zahnwechsels um das siebente Lebensjahr herum.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 인간의 첫 번째 삶의 시기 이후에 이갈이와 더불어 얼마나 기이한 일이 일어나는지 한번 분명히 해 봅시다. 생각해 보십시오, 이갈이는 무언가를 완결 짓는 사건입니다. 인간이 영구치를 얻으면서 내면으로부터 싹트고 자라나게 하는 힘들은 그에게 영구치를 부여하고 영구치와 더불어 종결점에 이릅니다. 인간은 더 이상 또 다른 이갈이를 겪지 않기 때문입니다. 그것은 그 종류에서 마지막 사건입니다. 이러한 일들을 올바른 방식으로 바라보기만 하면 됩니다.",
+      "de": "Meine sehr verehrten Anwesenden! Mache man sich doch einmal klar, was mit dem Zahnwechsel eigentlich ganz Merkwürdiges nach der ersten Lebensepoche des Menschen auftritt. Denken Sie doch, der Zahnwechsel ist etwas Abschließendes. Der Mensch, indem er die zweiten Zähne bekommt, sprosst und sprießt Kräfte aus seinem Inneren heraus, die ihm die zweiten Zähne geben, die mit seinen zweiten Zähnen zum Schlusspunkt kommen. Denn der Mensch macht keinen weiteren Zahnwechsel mehr durch. Es ist ein letztes Ereignis in seiner Art. Man muss auf solche Dinge nur in der richtigen Weise hinschauen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "그리고 다른 한편으로 우리는 다음을 분명히 알아야 합니다. 거기 치아에서 밀고 나오고 싹터 나오는 것은 결국 전체 인간 유기체 안에 근거하고 있습니다. 그것은 첫 7년 동안 온 인간을 엮고 살아가는 힘들과 충동들입니다. 외적인 증상으로 이갈이가 서 있을 뿐입니다. 그러나 전체 인간 유기체, 전체 인간 본질이 이 이갈이라는 사건과 더불어 무언가를 완결 짓습니다. 거기서 무엇이 완결됩니까? 제가 어제와 오늘 묘사한 것과 같은 세계 인식과 인간 인식으로부터 우리는 바로 이 일들을 올바른 방식으로 탐구할 용기를 얻습니다. 그러면 스스로에게 이렇게 말하게 됩니다. 그렇습니다, 이 이갈이와 더불어 인간의 영혼 본질과 관련해서도 엄청난 변화가 일어납니다.",
+      "de": "Und man muss sich auf der anderen Seite klar sein: Dasjenige, was da in den Zähnen heraustreibt und heraussprosst, das ist doch im ganzen menschlichen Organismus drinnen begründet. Das sind Kräfte, Impulse, welche in den ersten sieben Lebensjahren den ganzen Menschen durchweben und durchleben. Als Äußeres, als Symptom steht der Zahnwechsel da. Aber der ganze menschliche Organismus, das ganze Menschenwesen schließt mit diesem Ereignis des Zahnwechsels etwas ab. Was wird da abgeschlossen? Aus einer solchen Welt- und Menschenerkenntnis, wie ich sie gestern und heute geschildert habe, bekommt man eben den Mut, nun in der rechten Weise zu erforschen diese Dinge. Da sagt man sich das Folgende: Ja, aber es ändert sich doch auch mit diesem Zahnwechsel ein Ungeheures in Bezug auf das menschliche Seelenwesen.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "그것을 관찰하는 법을 배운 사람은 볼 수 있듯이, 7세 무렵에 이갈이가 일어남과 더불어 비로소 진정으로 기억력, 회상이라 부를 수 있는 것이 점점 더 나타납니다. 물론 여기서 곧바로 현대 심리학으로 매우 똑똑해진 누군가가 나타나 말할 것입니다. \"아니, 아이가 7세 이전에도 기억력, 회상을 가지고 있으며 오히려 그때 기억력이 특히 강하게 발달해 있다는 것을 우리가 다 알지 않습니까?\" 이것은 언뜻 옳아 보입니다. 그러나 이렇게 주장하는 사람은 사실 자신이 실제로 이해하지 못하는 것들에 기대고 있을 뿐입니다. 왜냐하면 진실로 7세 무렵에는 우리가 이미 그 이전에도 기억이라 부르는 것으로부터 전혀 다른 무언가, 곧 7세 이후에야 비로소 기억이라 불러야 할 무언가가 생겨나기 때문입니다.",
+      "de": "So tritt immer mehr und mehr — derjenige, der das beobachten gelernt hat, der kann es eben schauen —, es tritt, indem der Zahnwechsel um das siebente Jahr herum eintritt, immer mehr und mehr dasjenige auf, was man erst wirklich Gedächtnis, Erinnerung nennen kann. Nun wird gleich wieder jemand kommen, der ganz gescheit geworden ist aus der modernen Psychologie und wird sagen: Ja, aber wir wissen doch, dass das Kind sein Gedächtnis, seine Erinnerung auch vor dem siebten Jahre hat, dass da gerade die Erinnerung eine besonders stark ausgebildete ist. Das scheint zunächst richtig zu sein. Aber derjenige, der dieses behauptet, stützt sich doch nur auf Dinge, die er eigentlich nicht in Wirklichkeit versteht, denn in Wahrheit wird um das siebente Jahr herum aus demjenigen, was wir schon früher Gedächtnis nennen, etwas ganz anderes, was wir dann erst Gedächtnis nennen sollten nach dem siebenten Lebensjahre.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "그렇다면 7세까지의 아이에게 그것은 무엇입니까? 그것은 아이가 주위 환경으로부터 모방하며 익혀 온 똑같은 영혼 과정들을 습관적으로 수행하는 것입니다. 아이에게 어떤 일정한 표상이 거듭거듭 나타나는 것은, 익혀 둔 특정한 손동작이 습관적으로 거듭거듭 실행되는 것과 똑같은 이유를 가집니다.",
+      "de": "Denn, was ist das beim Kinde bis zum siebenten Jahre? Es ist ein gewohnheitsmäßiges Verrichten derselben Seelenvorgänge, die es sich eingeübt hat, die es nachahmend einübt von seiner Umgebung heraus. Dass beim Kinde eine ständige Vorstellung immer wieder eintritt, das hat denselben Grund wie, dass eine bestimmte, eingeübte Handbewegung aus Gewohnheit immer wieder und wieder ausgeführt wird.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 7세까지 우리가 기억이라 부르는 모든 것은 실제로는 기억이 아니라 '영혼의 습관들(Seelengewohnheiten)'입니다. 7세가 되면서 이 습관들, 이 영혼의 습관들이 섬세해져 우리가 본래의 의미에서 기억이라 부르는 것, 곧 삶의 현상들 위로 표상적으로 내면에서 움직이는 것이 됩니다. 그때까지 여전히 온전히 유기체에 매여 유기체와 함께 영혼의 습관으로 기능하던 것이 7세가 되면서 분리되어 비로소 정신적·영혼적인 것이 됩니다.",
+      "de": "Alles, meine sehr verehrten Anwesenden, was wir als Gedächtnis ansprechen bis zum siebenten Jahr, ist nicht in Wirklichkeit Gedächtnis, sondern sind Seelengewohnheiten. Mit dem siebenten Jahre verfeinern sich diese Gewohnheiten, diese Seelengewohnheiten, und es wird dasjenige, was wir im eigentlichen Sinne Gedächtnis nennen, vorstellungsgemäßes, inneres Sich-Bewegen über die Lebenserscheinungen hin. Das erst, was da noch ganz an den Organismus gebunden war, als Gewohnheiten der Seele fungierte mit dem Organismus zusammen, das löst sich mit dem siebenten Jahr ab und wird erst geistigseelisch.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "보십시오, 존경하는 청중 여러분. 여기서 우리는 이제 이렇게 말할 수 있게 됩니다. 그렇다면 이갈이까지의 첫 번째 삶의 시기 동안 아이 안에서, 예컨대 아이가 7세까지 뇌를 가장 조형적으로 형성할 때 — 그때가 되면 뇌는 사실상 그 내적 요구에 따라 본질적으로 이미 형성되어 있습니다 — 육체 아래에서 살아 있던 것은 무엇입니까? 존경하는 청중 여러분, 나중에 육체로부터 해방되어 자립적인 영혼의 표상력, 기억력이 되는 바로 그것이 육체 아래에서 살아 있던 것입니다.",
+      "de": "Sehen Sie, meine sehr verehrten Anwesenden, da ergibt sich uns die Möglichkeit nun zu sagen: Ja, was lebte denn in der ersten Lebensepoche bis zum Zahnwechsel hin in dem Kinde, indem das Kind zum Beispiel das Hirn am meisten plastisch ausbildet bis zum siebenten Jahre, — dann ist es eigentlich schon im Wesentlichen seinen inneren Forderungen nach ausgebildet —, was lebt denn da im Körper unten? Das, meine sehr verehrten Anwesenden, lebt unten im Körper, was später sich vom Körper emanzipiert und selbstständige seelische Vorstellungskraft, Erinnerungskraft wird.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "오늘날 외적 자연과학에서 우리는 이렇게 말할 용기를 가지고 있습니다. 물체 안의 일정한 과정에서는 열이 숨겨져 있으며 — 잠열이라 부릅니다 — 일정한 과정을 통해 이 열이 자유로워져 온도계로 측정할 수 있다고 말합니다. 우리는 결합열과 자유열에 대해 말합니다. 결합열은 온도계로 측정할 수 없고 자유열은 온도계로 측정할 수 있습니다. 물리학자는 외적 과정에 대해 이러한 탐구의 용기를 지니고 있습니다. 정신 연구자도 그 용기를 얻어야 하며 그것을 삶의 실천에 적용할 수 있게 만들어야 합니다.",
+      "de": "Wir haben bei der äußeren Naturwissenschaft heute den Mut, davon zu sprechen: Bei gewissen Vorgängen in den Körpern bleibt Wärme verborgen — latente Wärme, sagen wir —, denn durch gewisse Vorgänge wird diese Wärme frei. Wir können sie mit dem Thermometer messen. Wir reden ja von gebundener und freier Wärme. Gebundene Wärme können wir nicht mit dem Thermometer messen; freie Wärme können wir mit dem Thermometer messen. Der Physiker hat für die äußeren Vorgänge diesen Mut des Erforschens. Der Geistesforscher muss ihn bekommen und er muss ihn für die Praxis des Lebens anwendbar machen.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "7세부터, 곧 우리가 아이를 바로 초등학교에 받아들이는 그 나이부터 아이 안에서 점점 더 영혼적이고 자립적으로 영혼적이 되어 가는 것을 우리가 보는 바로 그것은, 첫 7년 동안에는 아직 그렇게 자립적이지 않았습니다. 그것은 육체 안에서 성장력으로 살아 있었습니다. 그것은 육체 안에서 형성하고 조형하는 힘으로 살아 있었으며, 이갈이가 일어나면 전체로서 육체 안에 사는 것을 멈춥니다.",
+      "de": "Dasjenige, was wir im Kinde vom siebenten Jahre ab, von dem Jahre ab eben, wo wir es gerade in die Volksschule hineinbekommen, immer seelischer und seelischer, selbstständig seelischer werden sehen, das war in den ersten sieben Lebensjahren noch nicht so selbstständig. Es lebte als Wachstumskräfte im physischen Körper drinnen. Es lebte als formende, plastische Kräfte im physischen Körper drinnen und hört auf, als Ganzes, im physischen Leibe zu leben, wenn der Zahnwechsel eintritt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "보십시오, 존경하는 청중 여러분. 이토록 중요한 이행, 인간 체험 속의 이토록 중대한 변태에 한 번 주목하게 되면, 우리는 더 나아가게 됩니다. 그러면 이 이갈이까지 아이가 어떤 상태인지 바라보게 됩니다. 그리고 이 아이 안에서 대단히 기이한 무언가를 발견합니다. 이 이갈이까지 아이는 사실상 말하자면 '온몸이 감각 기관'이라는 사실을 발견합니다. 아이는 주위 환경에 온전히 헌신해 있습니다!",
+      "de": "Sehen Sie — meine sehr verehrten Anwesenden —, wenn man einmal aufmerksam wird auf einen so wichtigen Übergang, auf eine so bedeutsame Metamorphose im menschlichen Erleben, dann geht man auch weiter. Dann schaut man sich an, wie das Kind ist bis zu diesem Zahnwechsel. Und dann entdeckt man in diesem Kinde etwas höchst Merkwürdiges. Man entdeckt, wie das Kind eigentlich bis zu diesem Zahnwechsel, ich möchte sagen ganz Sinnesorgan ist. Es ist ganz hingegeben an die Umgebung, das Kind!",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "첫 번째 삶의 시기의 이 아이의 조직 속에 있는 것을 무언가에 비유하고자 한다면, 우리는 예컨대 인간의 눈이나 인간의 귀 — 요컨대 하나의 감각 기관 — 를 가리켜야 합니다. 아이는 온몸이 눈이고 온몸이 귀이되, 다만 더 영혼적·정신적인 방식일 뿐입니다! 눈이 주위 환경에서 자신에게 작용하는 것을 그대로 받아들여 내면적으로 모방하듯, 아이는 모든 몸짓, 모든 말, 주위 환경이 일으키는 모든 일을 하나의 온전한 감각 기관처럼 자기 안으로 받아들여 내면에서 모방합니다. 그러므로 첫 7년 동안 아이의 주위 환경 속에 살아 있는 것은 아이의 전체 육체 조직 안으로 들어갑니다. 아이는 영혼적·정신적으로 모든 것을 받아들이며, 그것이 육체 조직 안으로 들어갑니다.",
+      "de": "Und wenn wir es mit etwas vergleichen wollen, was da in dieser kindlichen Organisation der ersten Lebensepoche vorhanden ist, dann müssen wir zum Beispiel auf das menschliche Auge oder das menschliche Ohr deuten, — kurz, auf ein Sinnesorgan. Das Kind ist nämlich ganz Auge, ganz Ohr, in einer seelisch-geistigeren Art nur! So wie das Auge einfach dasjenige, was in seiner Umgebung auf es wirkt, aufnimmt und innerlich nachahmt, so nimmt das Kind jede Geste, jedes Wort, alles dasjenige, was seine Umgebung geschehen lässt, nimmt das Kind in sich auf, wie ein ganzes Sinnesorgan, und ahmt es in sich nach. Daher geht dasjenige, was in der Umgebung des Kindes lebt, in den ersten sieben Jahren in die ganze physische Organisation des Kindes hinein. Seelisch-geistig nimmt das Kind alles auf, in die physische Organisation geht es hinein.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "상상해 봅시다. 아이 곁에 불같이 화를 잘 내는 아버지가 살고 있다고 합시다. 이 일들을 관찰할 수 있는 사람은, 아이 곁에 사는 이 성급한 아버지가 아이에게 단지 성급함의 몸짓을 보고 그 성급함에서 나오는 모든 것에 어떤 반감을 느끼는 식으로만 파악되는 것이 아니라, 성급함의 도덕적 질, 성급함이 도덕적 가치로서 품고 있는 바를 아이가 느낀다는 것을 볼 수 있습니다! 아이는 몸짓과 자신이 내면적으로 체험하고 모방하는 것을 통해 주위 환경의 도덕적 질을 느낍니다.",
+      "de": "Stellen wir uns vor: Neben dem Kinde lebt ein jähzorniger Vater. Derjenige, der diese Dinge beobachten kann, der kann schauen, wie dieser jähzornige Vater, der neben dem Kinde lebt, nicht nur so aufgefasst wird von dem Kinde, dass das Kind die Geste des Jähzornes sieht, dass es irgendwie antipathisch berührt wird von alldem, was aus dem Jähzorn herauskommt, sondern die moralische Qualität des Jähzornes, dasjenige, was der Jähzorn moralisch als Wert in sich trägt, das fühlt das Kind! Das Kind empfindet die moralischen Qualitäten seiner Umgebung, mit den Gesten, mit demjenigen, was es innerlich erlebt und nachahmt.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "물론 이것은 우리로 하여금 아이가 주위 환경의 도덕적인 것과 사유적인 것도 실제로 함께 체험한다는 점에 어떻게 주목해야 하는지 일깨워 줍니다. 우리는 거기서 얼마나 측량할 수 없는 힘들이 펼쳐지는지 분명히 알아야 하며, 아이 근처에서는 불순하거나 비도덕적인 생각조차 품지 않도록 해야 합니다. 왜냐하면 우리의 거친 어른의 지성으로는 전혀 짐작조차 못 하는 가장 미세한 몸짓, 눈 깜빡임, 말의 억양, 수많은 세부 사항을 통해 아이는 바로 첫 7년 동안 작용하는 것을 지각하고 그것을 자신의 육체 조직 아래로 내려 보내기 때문입니다.",
+      "de": "Das allerdings macht uns dann aufmerksam, wie wir hinzuschauen haben darauf, wie das Kind wirklich auch das Moralische, das Gedankliche seiner Umgebung miterlebt. Wir sollten uns klar sein darüber, welche imponderablen Kräfte sich da entfalten, dass wir uns gar nicht einmal gestatten sollten, unreine oder unmoralische Gedanken in der Nähe des Kindes zu haben. Denn an den feinsten Gesten, an dem Augenzwinkern, an der Betonung des Wortes, an unzähligen Einzelheiten, von denen wir uns mit unserem groben Erwachsenenintellekt gar keinen Begriff machen, nimmt das Kind wahr gerade dasjenige, was wirkt, gerade in den ersten sieben Jahren, und trägt es hinunter in seine physische Organisation.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "아버지의 성급함이나 어머니의 부주의에서 자라나는 것은 아이 안에서 단지 어떤 영혼적 특성이 되는 데 그치지 않고, 아이 안에서 혈관 벽의 치밀함, 혈액 순환과 호흡의 건전함 또는 부실함, 가장 미세한 분기와 가장 미세한 활동이 됩니다. 첫 7년 동안 아이가 주위 환경으로부터 모방하며 습득하는 것은 바로 기억마저도 육체적 유기체에 함께 매인 습관에 불과한 그 육체적 유기체 안으로 들어갑니다. 정신적·영혼적인 것은 이갈이와 더불어 해방됩니다. 그리고 우리가 아이를 학교로 받아들일 때, 제가 묘사한 아이의 이 전체 삶은 또 다른 변태로 넘어갑니다.",
+      "de": "Dasjenige, was aus dem Jähzorn des Vaters, aus der Nachlässigkeit der Mutter wächst, das wird nicht etwa bloß irgendeine seelische Qualität im Kinde, das wird im Kinde Dichtigkeit der Gefäßwände, Tüchtigkeit oder Untüchtigkeit der Blutzirkulation, in der Atmung, in den feinsten Verzweigungen, in den feinsten Betätigungen. Dasjenige, was das Kind in den ersten sieben Lebensjahren nachahmend aus der Umgebung sich erwirbt, geht eben in den physischen Organismus hinein, in dem selbst das Gedächtnis erst eine Gewohnheit ist, das an den physischen Organismus mitgebunden ist. Das Geistig-Seelische emanzipiert sich mit dem Zahnwechsel. Und indem wir das Kind zur Schule hereinbekommen, da geht dieses ganze Leben des Kindes, wie ich es geschildert habe, in eine andere Metamorphose über.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "첫 몇 해 동안 아이는 온몸이 감각 기관입니다. 그때 아이는 주위 환경에서 몸짓이나 이런저런 행위 속에 작용하는 것을 주의 깊게 받아들입니다. 아이는 주위 환경의 행위에 감각적으로뿐만 아니라 도덕적으로 헌신해 있습니다! 그러나 이갈이와 더불어 아이는 이제 더 이상 몸짓과 행위만이 아니라, 몸짓과 행위 속에서 대화적으로 계시되는 것에 점점 더 헌신하기 시작합니다.",
+      "de": "In den ersten Lebensjahren ist das Kind ganz Sinnesorgan. Da nimmt es aufmerksam dasjenige auf, was in der Umgebung wirkt, wirkt in Gesten oder in diesen oder jenen Handlungen. Das Kind ist an die Handlungen seiner Umgebung, aber nicht nur sinnesgemäß, sondern moralisch hingegeben! Mit dem Zahnwechsel aber beginnt das Kind immer mehr und mehr, an dasjenige hingegeben zu sein, was jetzt nicht mehr Geste, Handlung allein ist, sondern was in der Geste, in der Handlung sich gesprächsgemäß offenbart.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 언어를 — 비록 그것이 주된 언어이기는 하지만 — 단지 우리가 말로, 음성 언어로 외적으로 계시하는 것으로만 파악하지 말고, 우리가 삶에서 처신하는 모든 방식 — 우리가 행하는 것이 우리 인간 성격의 표현이 되므로 — 곧 인간이 언어를 통해 계시하듯 자기 자신의 본질로 계시하는 모든 것을 언어로 파악해 봅시다. 그러면 아이는 이갈이부터 성적 성숙(사춘기)까지 다른 사람, 특히 교육하는 사람과 가르치는 사람의 이러한 언어적 표현에 수용적이 된다고 말해야 합니다. 묘사된 방식으로 이갈이까지의 아이가 모방하는 존재라면, 이갈이부터 성적 성숙까지의 아이는 주위 환경에서 자신을 향해 언어적으로 표출하는 이의 당연한 권위 아래 온전히 살아가는 존재가 됩니다.",
+      "de": "Meine sehr verehrten Anwesenden! Fassen wir die Sprache nicht nur auf — obwohl das die hauptsächlichste Sprache ist — in demjenigen, was wir mit Worten, durch die Lautsprache äußerlich offenbaren, sondern fassen wir als Sprache auf alles dasjenige, wie wir uns im Leben verhalten — indem dasjenige, was wir tun, Ausdruck wird für unsern Menschencharakter —, fassen wir alles dasjenige, was der Mensch als sein eigenes Wesen offenbart, wie er es durch die Sprache offenbart, fassen wir das auf, so müssen wir sagen, dass das Kind von dem Zahnwechsel bis zur Geschlechtsreife für diesen sprachlichen Ausdruck des andern Menschen, namentlich des erzieherischen Menschen, des Unterrichtenden, empfänglich wird. Ein nachahmendes Wesen in der geschilderten Art ist das Kind bis zum Zahnwechsel; ein Wesen, das ganz und gar unter der selbstverständlichen Autorität desjenigen lebt, der in seiner Umgebung sich ihm gegenüber sprachlich äußert, wird das Kind vom Zahnwechsel bis zur Geschlechtsreife.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 30년 전에 『자유의 철학』을 썼고 지금 여러분 앞에 서서 말하고 있는 저에게, 어떤 부당한 방식으로 반동적이고 수동적인 욕구를 펼치려 한다거나 부당한 방식으로 권위를 말하려 한다고 생각하지는 않으실 것입니다. 그러나 제가 이미 90년대 초 『자유의 철학』에서 서술하고자 했던 방식으로 인간 삶 속의 자유가 대변되기를 바라는 바로 그 사람은, 이 올바른 자유의 감정과 올바른 자유의 체험이 이갈이와 성적 성숙 사이에 아이 안에서 교사와 교육자에 대한 당연한 권위가 존재할 때에만 인간에게 찾아올 수 있음을 압니다.",
+      "de": "Meine sehr verehrten Anwesenden! Sie werden demjenigen, der vor dreißig Jahren die «Philosophie der Freiheit» geschrieben hat und jetzt vor Ihnen spricht, nicht zumuten, dass er in irgendeiner unberechtigten Weise ein reaktionär-passives Gelüste vor Ihnen entwickeln will, dass er daher von Autorität sprechen will in einer unberechtigten Weise. Aber gerade derjenige, der so die Freiheit im menschlichem Leben vertreten wissen will, wie ich das versucht habe darzustellen in meiner «Philosophie der Freiheit» bereits im Beginn der Neunzigerjahre, der weiß, dass dieses rechte Gefühl der Freiheit, das rechte Erlebnis der Freiheit den Menschen nur kommen kann, wenn zwischen dem Zahnwechsel und der Geschlechtsreife die selbstverständliche Autorität gegenüber Lehrern und Erziehern im Kinde vorhanden ist.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "오늘날 사람들은 한 교육자의 인격 속에서 자신에게 주어진 진리, 아름다움, 선함을 향해 깊은 경외심으로 우러러보았던 것이 후기 인생 전체에 얼마나 큰 의미를 지니는지 올바른 방식으로 평가할 줄 모릅니다. 대략 7세와 14세 사이의 인간은 참, 아름다움, 선함이 그 자체로 자신에게 나타날 수 있도록 조직되어 있지 않습니다. 그 시기의 인간은 참과 선과 아름다움이 바로 어른 인간을 통해 자신에게 나타나야 하도록 조직되어 있습니다!",
+      "de": "Man weiß gar nicht heute in der richtigen Weise zu schätzen, was es bedeutet für das ganze spätere Leben, wenn man in tiefer Ehrfurcht aufgeschaut hat gegen dasjenige, was einem in der Person eines Erziehers gegeben war an Wahrheit, Schönheit, Güte. Zwischen dem siebenten und vierzehnten Lebensjahr ungefähr ist der Mensch nicht so organisiert, dass ihm das Wahre, Schöne, Gute an sich erscheinen kann. Da ist der Mensch so organisiert, dass es ihm eben durch den erwachsenen Menschen erscheinen muss, das Wahre, das Gute und Schöne!",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "이 나이에 당연한 권위 앞에 서서 '이 권위가 참되다고 인정하기 때문에 이것은 참되다, 이 권위가 선하다고 인정하고 살아 보이기 때문에 이것은 선하다, 이 권위가 아름답다고 여기기 때문에 이것은 아름답다!'라고 당연하게 말했던 사람은 후기 인생에서 많은 것을 지니게 됩니다. 세계는 인간이라는 매개를 통해 아이에게 다가가야 합니다.",
+      "de": "Man hat viel im späteren Leben, wenn man einer selbstverständlichen Autorität in diesem Lebensalter gegenübergestanden hat, wie selbstverständlich gesagt hat: Etwas ist wahr, weil diese Autorität es als wahr anerkennt; etwas ist gut, weil diese Autorität es als gut anerkennt und darlebt; etwas ist schön, weil diese Autorität es schön findet! Die Welt muss durch das Medium des Menschen an das Kind herankommen.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 이처럼 어제 제가 묘사하고 오늘은 단지 암시만 할 수 있었던 연구 방법을 통해, 인간이 수태를 통해 지상적 인간이 되기 전에 하나의 정신적·영혼적 존재로 살았다는 사실을 의식하게 될 때, 우리는 지상적 삶 속의 인간을 점차 올바르게 바라보는 법을 배웁니다. 우리 모두는 지상적 삶으로 내려오기 전에 다른 정신적·영혼적 존재들 가운데 있던 하나의 정신적·영혼적 존재였습니다. 발달하는 지상적 인간 안에서 태어나기 전, 지상 이전의 존재였던 것을 올바른 방식으로 바라볼 때, 우리는 또한 자라나는 인간 곧 아이 안에서 하루하루, 매주 그토록 경이롭고 수수께끼처럼 드러나고 발달하며 계시되는 것에 대해 올바른 경건함과 올바른 경외심을 가지고 서게 됩니다.",
+      "de": "Meine sehr verehrten Anwesenden! So lernt man allmählich hinschauen auf den Menschen im Erdenleben, wenn man sich bewusst wird durch die Forschungsmethode, wie ich sie gestern geschildert habe — wie ich sie heute nur noch andeuten konnte —, wenn man sich bewusst wird, dass gelebt hat ein geistig-seelisches Wesen vom Menschen, bevor er Erdenmensch durch die Empfängnis geworden ist. Wir alle waren ein geistig-seelisches Wesen unter anderen geistig-seelischen Wesenheiten, bevor wir heruntergestiegen sind ins Erdenleben. Schauen wir einmal im sich entwickelnden Erdenmenschen in der richtigen Weise dasjenige, was vorgeburtliches, vorirdisches Dasein war, so stehen wir auch, ich möchte sagen mit der richtigen Pietät, aber auch mit der richtigen Verehrung gegenüber demjenigen, was sich von Tag zu Tag, von Woche zu Woche in dem werdenden Menschen, in dem Kinde, so wunderbar und so rätselhaft enthüllt und entwickelt und offenbart.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "그리고 그때 우리는 인간의 정신적·초감각적 삶과 물리적·감각적 삶 사이의 연관으로 드러나는 것도 바라보게 됩니다. 우리는 아이가 주위 환경에 헌신하여 이 주위 환경을 모방하는 모습을 봅니다. 그리고 이제 인간이 사랑 어린 헌신, 곧 인식력으로서의 사랑의 계발을 통해 쟁취할 수 있는 정신적 존재의 최고 형태에 오직 다음과 같은 이유로만 도달할 수 있음을 떠올리게 됩니다. 즉 인간은 지상적 존재 이전과 죽음 이후에 정신적·영혼적 세계에 머무르며, 여기 지상에서 이기적인 것과는 달리 거기서는 다른 정신적 존재들에게 헌신해 있어야 함을 알기 때문입니다.",
+      "de": "Dann aber schaut man auch auf dasjenige, was sich einem dann ergibt als einen Zusammenhang zwischen dem geistig-übersinnlichen Leben des Menschen und dem physisch-sinnlichen Leben. Man sieht das Kind, wie es, hingegeben an die Umgebung, nachahmt diese Umgebung. Und nun erinnert man sich daran, dass man die höchste Form des geistigen Daseins, die der Mensch erringen kann durch die liebevolle Hingabe, durch die Entwicklung der Liebe als Erkenntniskraft, nur erreichen kann, weil der Mensch, indem er vor seinem irdischen Dasein und indem er nach seinem Tode in einer geistigseelischen Welt ist, weiß, wie er hier auf der Erde egoistisch ist, so muss er dann hingegeben sein an die anderen geistigen Wesenheiten.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "초감각적 존재에서 인간이 이처럼 정신적·영혼적 세계에 헌신해 있음을 꿰뚫어 보면, 인간이 이갈이나 성적 성숙을 거치며 점점 더 이기적으로 변하기 전에 지상 이전의 존재에서 그러했던 바를 아이의 존재 속으로 가져와 육체적으로 살아 내고 있음을 이해하게 됩니다. 그리하여 이제 우리는 아이를 올바른 방식으로 바라보는 법을 배웁니다. 아이는 본래 세상 속에서 어떻게 살고 있습니까? 역설적으로 들리더라도 이렇게 말할 수 있습니다. 아이는 자신의 주위 환경에 온전히 헌신해 살고 있습니다! 그런데 바로 그것이 종교적 감정입니다. 즉 아이는 말하자면 '육체적-종교적으로(leiblich-religiös)' 살고 있으며, 자신의 본성과 자기 조직의 원초적 특성을 통해 아이는 자신의 주위 환경에 육체적-종교적으로 헌신해 있습니다. 이것이 이갈이까지입니다. 그때 아이는 자신의 육체 조직 안에서 온전히 주위 환경에 대한 종교적 헌신 속에 있습니다. 보십시오, 이것이 이갈이와 성적 성숙 사이의 두 번째 삶의 시기에는 정신적·영혼적인 것이 됩니다.",
+      "de": "Durchschaut man das, wie da der Mensch hingegeben ist an die geistig-seelische Welt im übersinnlichen Dasein, so begreift man, wie der Mensch sich mitgebracht hat in das kindliche Dasein, bevor er dieses umändert im Zahnwechsel oder in der Geschlechtsreife, wo er immer egoistischer und egoistischer wird, wie er da physisch nachlebt dasjenige, was er im vorirdischen Dasein war. Und man lernt in der richtigen Weise jetzt auf das Kind hinschauen: Wie lebt eigentlich das Kind in der Welt? Wenn es auch paradox klingt, man darf sagen: Das Kind lebt ganz hingegeben an seine Umgebung! Das aber ist das religiöse Gefühl. Das heißt: Das Kind lebt, ich möchte sagen leiblich-religiös; durch seine Natur, durch das Elementarische seiner Organisation ist das Kind an seine Umgebung leiblich-religiös hingegeben. Das ist bis zum Zahnwechsel; da ist das Kind ganz in einer religiösen Hingabe in seiner physischen Organisation, in einer religiösen Hingabe an seine Umgebung. Sehen Sie, die wird geistig-seelisch im zweiten Lebensalter zwischen dem Zahnwechsel und der Geschlechtsreife.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "거기서 우리는 당연하게도 — 이 역설을 써도 된다면 — 육체적-종교적 미조직 상태였던 것을 이제 교사와 교육자로서 정신적·영혼적인 영역으로 끌어올려야 함을 분명히 알아야 합니다. 우리가 아이 앞에서 진리, 아름다움, 선함에 대한 당연한 권위로 서 있을 때 우리는 그것을 교육하는 것입니다. 그러면 이갈이까지 처음에 아이의 육체 아래에 있던 것이 점차 정신적·영혼적인 영역으로 작용해 올라오게 합니다. 그러고 나면 아이가 성적 성숙에 이르면서 그것은 온전히 정신이 됩니다. 그것은 사회적 인간 삶에서 우리가 종교라 부르는 것으로 우리 앞에 나타납니다.",
+      "de": "Da müssen wir uns klar sein, dass dasjenige, was selbstverständlich, möchte ich sagen — wenn ich das Paradoxon gebrauchen darf — leiblich-religiöse Unorganisation war, das müssen wir nun als Lehrer und Erzieher hereinbringen ins Geistig-Seelische. Das erziehen wir, wenn wir selber dastehen als die selbstverständliche Autorität für Wahrheit, Schönheit, Güte vor dem Kinde. Dann bringen wir allmählich es dahin, dass dasjenige, was zuerst im Leibe unten bei dem Kinde war, bis zum Zahnwechsel, heraufwirkt in das Geistig-Seelische. Dann wird es, indem das Kind geschlechtsreif wird, ganz Geist. Es tritt uns entgegen als dasjenige, was wir im sozialen Menschenleben Religion nennen.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "이처럼 인간의 교육을 꿰뚫어 볼 때, 우리는 사회적 삶 속에서 이 종교를 어떻게 가장 잘 근거 지울 수 있습니까? 첫 몇 해부터 이갈이까지 아이가 올바른 것을 올바른 방식으로 모방하게 하고, 아이에게 계명을 주려 하지 않으며, 이갈이까지는 아이가 우리를 모방하고 이갈이 이후 성적 성숙까지는 아이가 우리를 진리, 아름다움, 선함의 모범으로 바라볼 수 있도록 아이 앞에 서 있을 때 가장 잘 근거 지울 수 있습니다. 그러면 이갈이와 더불어 육체적인 것에서 영혼적인 것이 깨어나듯, 성적 성숙과 더불어 영혼적인 것에서 정신적인 것이 깨어나면서 아이는 온전한 자유 속에서 종교적 인간을 발전시킵니다. 이처럼 우리는 인간이 어떻게 발달하는지 점차 꿰뚫어 보고, 그러한 인간 발달을 교육적·교수법적 원리로 다루는 법도 배우게 됩니다.",
+      "de": "Wie begründen wir diese Religion im sozialen Leben am besten, wenn wir so die Erziehung des Menschen durchschauen? Wir begründen sie am besten, wenn wir das Kind in der richtigen Weise von den ersten Lebensjahren bis zum Zahnwechsel das Richtige nachahmen lassen, wenn wir ihm nicht Gebote geben wollen, sondern wenn wir vor ihm stehen so, dass es bis zum Zahnwechsel uns nachahmen, nach dem Zahnwechsel bis zur Geschlechtsreife uns als das Vorbild für Wahrheit, Schönheit, Güte betrachten kann. Dann entwickelt das Kind in voller Freiheit den religiösen Menschen, indem aus dem Seelischen das Geistige erwacht mit der Geschlechtsreife, wie aus dem Physischen das Seelische erwacht mit dem Zahnwechsel. So lernen wir allmählich durchschauen, wie der Mensch sich entwickelt, und lernen auch handhaben solche Menschheitsentwicklung als erzieherisches, als pädagogisches Prinzip.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 여기서 묘사되는 정신 연구는 이론이 아닙니다. 이론은 단순한 자연과학과 오늘날 충분히 이해할 만한 토대로부터 정신과학의 반대자가 되어 스스로를 실용적인 사람이라 여기는 이들에게 맡겨 둡니다. 그들의 이유는 잘 알고 있습니다. 왜냐하면 정신 연구자는 먼저 반대자들이 말할 수 있는 바를 숙지하기 때문입니다. 그것을 충분히 잘 알게 된 뒤에야 비로소 그는 정신 연구 자체의 토대에서 자라나는 바를 대변할 온전한 책임감을 느낍니다.",
+      "de": "Meine sehr verehrten Anwesenden! Geistesforschung, wie sie hier geschildert wird, ist nicht eine Theorie, das überlässt sie der bloßen Naturwissenschaft, das überlässt sie denjenigen, die heute aus ganz begreiflichen Untergründen heraus Gegner der Geisteswissenschaft sind, die sich für praktische Leute halten. Ihre Gründe kennt man ganz gut. Denn der Geistesforscher macht sich zuerst mit demjenigen bekannt, was die Gegner sagen können. Erst wenn er das hinlänglich gut kennengelernt hat, dann fühlt er die volle Verantwortlichkeit, das zu vertreten, was aus dem Boden der Geistesforschung selbst herauswächst.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "정신 연구는 철저히 실용적이 되고자 하며, 온전한 삶을 실천 속으로 도입하고자 합니다. 그러나 온전한 삶 앞에서 오늘날 특히 유물론적 의미에서 스스로 똑똑하다고 여기는 사람들은, 말발굽 모양의 쇠 조각을 주운 농부와 대략 비슷합니다. 누군가 그에게 말합니다. \"이보게, 그건 자석이야. 다른 쇠를 끌어당기지. 온갖 중요한 일에 아주 잘 쓸 수 있다네!\" \"흥, 무슨 소리!\" 농부가 말합니다. \"자석이라고? 내 눈엔 자석 같은 건 안 보여. 이걸로 내 말에 편자나 박아야겠어!\" 정신 연구에 대해 알고 싶어 하지 않는 이론적 유물론자들도 그와 비슷해 보입니다. 그들은 자석에 대해서는 아무것도 보지 못하기 때문에 모든 것을 말발굽으로만 여깁니다! 초감각적인 것은 오직 외적인 유물론적인 것만 보려 하는 이들에게만 숨겨져 있을 뿐입니다. 진정으로 실용적이 되고자 하고 문화와 문명의 진보 속에서 세계의 힘들을 올바른 방식으로 사용하고자 한다면, 암시된 방식으로 물리적·물질적인 것 속을 진정으로 비추어 볼 수 있어야 합니다.",
+      "de": "Geistesforschung will durchaus praktisch sein, will das volle Leben in die Praxis einführen. Aber dem vollen Leben gegenüber sind ja gerade die Menschen, die sich heute ganz besonders im materialistischen Sinne gescheit dünken, die sind ja so ungefähr wie der Bauer, der ein hufeisenförmiges Eisenstück findet. Da sagt einer zu ihm: «Ja, sieh mal, das ist ein Magnet, das zieht ein anderes Eisen an, das kann man sehr gut verwenden zu allerlei wichtigen Dingen!» «Ach was», sagt der Bauer, «Magnet? Ich sehe nichts von einem Magneten, ich beschlage damit mein Pferd!» So kommen einem ähnlich die theoretischen Materialisten vor, die nichts von Geistesforschung wissen wollen. Die sehen alles für ein Hufeisen an, weil sie vom Magneten nichts sehen! Das Übersinnliche ist nur für diejenigen verborgen, die eben nur das äußerlich Materialistische sehen wollen. Will man wirklich praktisch sein, will man die Kräfte der Welt in der richtigen Weise im Kultur- und Zivilisationsfortschritt gebrauchen, dann muss man in der angedeuteten Weise wirklich hineinleuchten können in das PhysischMaterielle.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "그렇기 때문에 정신 연구는 말하자면 그 운명상 이론에 머무르지 않았습니다. 우리는 슈투트가르트의 에밀 몰트가 사회적 사유로부터 발전시킨 힘들을 통해 슈투트가르트에 발도르프 학교를 설립할 수 있었습니다. 거기서는 온전한 정신적·도덕적·종교적 인간 본성에 대한 의식으로부터, 인간의 발달을 다면적인 것으로 진정히 고려하는 교육 실천이 어떻게 발전될 수 있는지가 실제로 입증되고 있습니다.",
+      "de": "Deshalb blieb auch die Geistesforschung, ich möchte sagen durch ihr Schicksal, nicht in der Theorie stecken. Wir konnten durch die Kräfte, die entwickelt worden sind aus dem sozialen Denken heraus durch Emil Molt in Stuttgart — wir konnten die Waldorfschule in Stuttgart begründen, in der wirklich gezeigt wird, wie aus dem Bewusstsein heraus der vollen, geistig-moralisch-religiösen Menschennatur eine pädagogische Praxis entwickelt werden kann, die mit der Entwicklung des Menschen als einer allseitigen wirklich rechnet.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "이 발도르프 학교는 3년 남짓 전에 약 150명의 아이들로 설립되었습니다. 오늘날에는 6개 학년에 700명이 훨씬 넘는 아이들이 다니고 있으며, 대부분의 학년을 병설 학급으로 운영해야 합니다. 그리고 이제 많은 남녀 교사들로 늘어난 교사진에 의해, 인간 발달과 이 발달·인식·교육 원칙의 토대 위에 서야 할 바를 바탕으로 인간 인식을 다면적으로 가꾸어 인간을 교육함으로써, 인간이 온전한 인간성으로부터 실천적 삶 속으로 자라 들어갈 수 있도록 노력하고 있습니다.",
+      "de": "Diese Waldorfschule, sie ist mit etwa 150 Kindern vor etwas mehr als drei Jahren begründet worden. Sie hat heute reichlich mehr als 700 Kinder in sechs Klassen, und die meisten Klassen müssen wir in Parallelklassen führen. Und es wird da versucht von einer Lehrerschaft — die nun schon auf viele Lehrer und Lehrerinnen angewachsen ist —, die menschliche Erkenntnis allseitig auf Grundlage der menschlichen Entwicklung und desjenigen, was auf Grundlage dieser Entwicklungs-, Erkenntnis- und Erziehungsmaximen sein [muss], — den Menschen zu erziehen, sodass der Mensch dann aus der vollen Menschlichkeit heraus in das praktische Leben hineinwachsen kann.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "왜냐하면 여기서 대변되는 정신과학은 — 어제도 말씀드렸듯 — 온전한 인간 본성으로부터 자라나며, 그러므로 이론적인 묘사에 머무르지 않고 말하자면 삶 속으로 직접 흘러 들어가고자 하기 때문입니다.",
+      "de": "Denn die Geisteswissenschaft, die hier vertreten wird — ich sagte schon gestern von ihr —, sie wächst aus der vollen Menschennatur heraus, und daher will sie auch nicht bei Schilderungen von Theoretischem stehen bleiben, sondern unmittelbar in das Leben, ich möchte sagen hineinströmen.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "끝으로 몇 문장으로 이것을 한 가지 특별한 예를 들어 설명해 보겠습니다. 여기서 대변되는 정신과학은 제가 이미 20년 넘게 대변해 오고 있습니다. 이곳 크리스티아니아(오슬로)에서도 저는 여러 해 동안 이 정신과학의 가장 다양한 주제들에 대해 거듭 말씀드릴 수 있었습니다.",
+      "de": "Lassen Sie mich das mit ein paar Sätzen zum Schlusse noch an einem besonderen Beispiel erläutern. Geisteswissenschaft, wie sie hier vertreten wird, sie wird ja von mir schon vertreten seit mehr als zwei Jahrzehnten. Ich durfte ja auch hier in Kristiania seit vielen Jahren immer wiederum über die verschiedensten Gegenstände dieser Geisteswissenschaft sprechen.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "정신과학이 10년 동안 작용한 뒤, 건강한 상식으로 이 정신과학의 진리에 온전히 헌신한 몇몇 인물들에게 이 정신과학을 위한 고유한 건축물을 세우자는 구상이 떠올랐습니다. 특히 제가 어떤 메마른 상징주의나 우의가 아니라 참된 예술적 원천 — 그러나 정신과학의 이념과 같은 원천 — 에서 흘러나오는 바를 예술적으로도 표현하고자 시도한 제 밀의극들을 상연하기 위함이었습니다. 이 밀의극들은 처음에는 일반 극장에서 상연되어야 했습니다. 그러나 묘사된 방식으로 정신과학에 헌신하고 고유한 건축물을 세우기 위해 기꺼이 희생하고자 한 이 인물들을 통해 사정이 달라지게 되었습니다. 이 정신과학의 배양과 특히 제 밀의극의 상연을 위해 이 건축물이 세워져야 했습니다. 운명은 이 건축물을 스위스 바젤 근교 도르나흐 — 스위스 북서부 지역, 바젤 근교의 도르나흐 — 로 이끌었습니다.",
+      "de": "Nun trat, nachdem Geisteswissenschaft ein Jahrzehnt gewirkt hatte, in einzelnen Persönlichkeiten, die ganz hingegeben waren mit ihrem gesunden Menschenverstand an die Wahrheit dieser Geisteswissenschaft, es trat an diese Persönlichkeiten die Idee heran, dieser Geisteswissenschaft einen eigenen Bau zu errichten. Namentlich sollten meine Mysterien, in denen ich auch künstlerisch zum Ausdrucke habe zu bringen gesucht dasjenige, was nun nicht etwa in irgendeiner strohernen Symbolik oder Allegorie, sondern aus einem wirklich künstlerischen Quell fließt, aber aus demselben Quell wie die Idee der Geisteswissenschaft — das versuchte ich in meinen Mysterien darzustellen. Sie mussten zuerst in gewöhnlichen Theatern aufgeführt werden. Das aber sollte sich ändern durch diese Persönlichkeiten, die sich in der geschilderten Weise der Geisteswissenschaft gewidmet haben und ihre Opfer bringen wollten, um einen eigenen Bau ihr zu errichten. Für die Pflege dieser Geisteswissenschaft und namentlich die Aufführung meiner Mysteriendramen sollte dieser Bau errichtet werden. Das Schicksal brachte diesen Bau in die Nähe von Basel in die Schweiz, nach Dornach — das nordwestliche Gebiet der Schweiz: Dornach, in der Nähe von Basel.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 다른 어떤 정신 운동이 세상에서 자신이 가꾸고자 하는 것을 위한 집, 보금자리를 세우고자 하는 처지에 놓였다면, 아무 건축가에게나 가서 고대 양식이나 르네상스 양식이나 로코코 양식 — 요컨대 어떤 양식이든 — 으로 건물을 짓게 하고 그 안에서 자신의 세계관을 대변했을 것입니다. 그러나 인지학적 정신과학에서는 온 인간으로 거기에 충실하다면 결코 그렇게 할 수 없었습니다. 왜 그랬습니까?",
+      "de": "Meine sehr verehrten Anwesenden! Wenn irgendeine andere geistige Bewegung in einer solchen Lage gewesen wäre, dass sie ein Haus, ein Heim hätte errichten wollen für die Pflege desjenigen, was sie pflegen will in der Welt, so wäre sie zu irgendeinem Baumeister gegangen und hätte sich in einem antiken oder Renaissance-Stil oder Rokoko-Stil — kurz in irgendeinem — ein Gebäude aufführen lassen, und in dem hätte man eben seine Weltanschauung vertreten. Das konnte bei der anthroposophischen Geisteswissenschaft nimmermehr geschehen, wenn man ihr mit seinem ganzen Menschen treu war. Warum nicht?",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "정신과학은 한편으로만 이념 속에서 펼쳐지는 무언가가 되고자 하지만, 이론에 발을 딛고 있는 것도 아니고 이념에 발을 딛고 있는 것도 아니며, 살아 있는 정신적 삶, 곧 어제와 오늘 제가 묘사한 세계와 인간에 대한 저 살아 있는 정신적 직관에 발을 딛고 있기 때문입니다.",
+      "de": "Nun, Geisteswissenschaft will etwas sein, was in Ideen sich nur entfaltet nach der einen Seite hin; aber es fußt nicht in Theorien, es fußt nicht in Ideen, es fußt im lebendigen geistigen Leben, in jenem lebendigen geistigen Anschauen von Welt und Menschen, wie ich es gestern und heute geschildert habe.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 바로 같은 원천으로부터 세 가지 가지가 뻗어 나옵니다. 첫 번째 가지는 이념으로 자신을 표현하는 '인식'입니다. 두 번째 가지는 형태, 곧 소리의 형태, 색채의 형태, 조형적 형태, 건축적 형태로 자신을 표현하는 '예술'입니다. 세 번째 가지는 종교적·윤리적, 곧 도덕적 가지입니다.",
+      "de": "Da kommen, meine sehr verehrten Anwesenden, drei Zweige heraus aus demselben Quell: Da kommt der eine Zweig heraus — Erkenntnis —, der sich in Ideen ausspricht. Da kommt der zweite Zweig heraus — Kunst —, der sich ausspricht in Formen, in Form der Töne, des Farbigen, des Plastischen, in architektonischen Formen. Da kommt hervor der dritte Zweig — der religiös-ethische, der sittliche Zweig.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "학문으로서의 인지학은 종파 설립이나 종교 창설이 되고자 하지 않습니다. 그러나 인지학은 종교적 삶도 흘러나오는 원천으로 이끌어 주며, 예술적인 것 역시 같은 원천에서 흘러나옵니다. 저는 종종 다음의 이미지를 사용해 왔습니다.",
+      "de": "Dasjenige, was Anthroposophie als Wissenschaft ist, will nicht eine Sektengründung, nicht eine Religionsbegründung sein. Aber es führt hin zu dem Quell, aus dem auch religiöses Leben fließt, und es fließt das Künstlerische aus demselben Quell heraus. Ich habe oftmals das folgende Bild gebraucht:",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 껍데기 안에 들어 있는 호두 하나를 떠올려 보십시오. 여러분은 호두가 호두 주위에 외적으로 세워진 껍데기에 둘러싸여 있다고는 상상할 수 없습니다. 오히려 호두를 이루는 바로 그 힘과 형태 법칙으로부터 주위의 껍데기도 만들어져야 합니다. 호두 껍데기를 보면 알 수 있습니다. 그것은 호두 자체가 형성된 바로 그 형태 법칙에 따라 형성되어 있습니다.",
+      "de": "Stellen Sie sich vor — meine sehr verehrten Anwesenden — eine Nuss in einer Schale. Sie können sich nicht vorstellen, dass die Nuss von einer Schale umgeben sei, die äußerlich errichtet ist, um die Nuss herum; sondern aus denselben Kräften und Formgesetzen, aus denen die Nuss ist, muss auch ringsherum die Schale sein. Sie können es der Nussschale ansehen: Sie ist schon nach denselben Formgesetzen gebildet, nach denen die Nuss selber gebildet ist.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "생겨나는 모든 것이 똑같은 충동과 똑같은 형태 법칙으로부터 생겨나는 곳, 그것이 바로 삶입니다.",
+      "de": "Das ist Leben, wo alles, was entsteht, aus denselben Impulsen, aus denselben Formgesetzen entsteht.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "인지학적 정신과학은 추상이 아니라, 제가 묘사했듯 교육 속에서 살아나고, 사회적인 것 속에서 살아나며, 종교적인 것 속에서 살아나는 삶입니다. 인지학을 위해 집을 세울 때 인지학은 호두이며, 그 집은 똑같은 형태 법칙으로부터 세워져야 하고 고유한 양식을 가져야 합니다. 그것은 이념을 예술적 형태로 상징적으로 옮겨 놓은 것 — 그것은 메마른 상징주의일 것입니다 — 이 아니라 참되고 진정한 예술적 창조여야 합니다. 그리고 그것은 인지학이 자신의 이념에 도달하는 바로 그 원천으로부터 두 번째 가지로서 나올 수 있습니다.",
+      "de": "Anthroposophische Geisteswissenschaft ist nicht Abstraktion, ist Leben, das sich auslebt, wie ich es geschildert habe, in der Erziehung; das sich auslebt im Sozialen; das sich auslebt im Religiösen. Indem ihr ein Haus errichtet werden soll, ist sie die Nuss, und das Haus muss aus denselben Formgesetzen heraus errichtet werden, muss seinen eigenen Stil haben, der nicht etwa in künstlerische Formen symbolisch umgesetzte Idee ist — das wäre strohernes Symbolistentum —, sondern es muss sein wirkliches, echtes künstlerisches Schaffen. Das aber kann als der zweite Zweig aus denselben Quellen kommen, wie die Anthroposophie [zu] ihren Ideen kommt.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "그리하여 저 자신이 연구의 토대를 괴테로부터 얻었다는 점과 연결 지어, 바젤 근교 도르나흐에 괴테아눔이 — 10년의 작업 끝에 — 세워졌습니다. 그 형태는 모든 기둥과 원주, 모든 아키트레이브 조각, 모든 색채, 눈에 보이는 모든 것 속에서, 900명을 수용하도록 설계된 이 건물의 연단에서 펼쳐지는 일을 위한 올바른 예술적 환경을 볼 수 있도록 지어졌습니다.",
+      "de": "Und so wurde denn in Dornach bei Basel in Anknüpfung daran, dass ich selber die Grundlage zu meinem Forschen aus Goethe gewonnen habe, so wurde denn in der Nähe von Basel das Goetheanum gebaut — die Arbeit von zehn Jahren —, in seinen Formen so gebaut, dass man mit jedem Pfeiler, in jeder Säule, in jedem Architrav-Stück, in jeder Farbgebung, in allem, was man sah, die richtige künstlerische Umgebung für dasjenige sehen konnte, was da vom Podium aus in diesem, für 900 Menschen berechneten Gebäude getrieben wurde.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "거기 연단에 서서 말할 때, 정신적 직관을 청중 앞에 전하기 위해 빚어내야 했던 말이 이념으로부터 이념으로 빚어지는 방식이 — 도르나흐에 지어진 모든 세부 사항을 밀랍 모형으로 직접 작업한 사람으로서 이렇게 말할 수 있습니다 — 형태와 색채 속에서 외적으로 가시화되어 사람들에게 다가가는 것과 완전히 같은 방식임을 느꼈습니다. 이 괴테아눔 안에서 연단의 말을 듣고, 오이리트미 예술가들이 움직임의 예술을 펼치는 것을 보며, 낭송을 듣고, 다른 공연을 본 사람은, 무대와 연단에서 일어나고 말해지는 것이 바로 건축 형태와 건축적·회화적 형태들이 보여 주는 것의 또 다른 형태일 뿐임을 보았습니다. 그리고 저쪽 끝 오르간에서 음악이 울려 퍼질 때, 공간을 가로지르는 음악적 소리들은 다시금 기둥의 형태들과 전체 건축물 속에서 형태와 색채로 표현된 것의 연장선일 뿐이었습니다. 요컨대 인지학적 세계관을 위한 이 건축물은 외적인 르네상스나 로코코나 고대나 고딕의 외피로 지어질 수 없었습니다. 인지학은 일면적인 이론이 아니라 한편으로 모든 인식 이념 속에서 드러날 수 있고 예술로도 드러날 수 있는 것이기 때문에 새로운 건축 양식이 생겨나야만 했습니다. 그리고 예술로서, 표현 예술로서 인지학은 자신의 고유한 보금자리 안에 표현되어야 했습니다.",
+      "de": "Da fühlte man, wenn man auf dem Podium stand und sprach, wie das Wort, das man zu prägen hatte, um das geistige Schauen vor die Zuhörer zu bringen, da fühlte man, wie dieses Wort als Idee aus der Idee geprägt wird, ganz in derselben Weise wie — derjenige, der im Modell alles Einzelne ausgearbeitet hat in Wachs, was in Dornach gebaut worden ist, darf das sagen —, wie dasjenige, was in Formen und Farben äußerlich sichtbar den Menschen entgegengetreten ist; [wer] in diesem Goetheanum selber hörte die Worte vom Podium, wer sah dort die eurythmischen Künstlerinnen ihre Bewegungskünste entfalten, wer dort rezitieren hörte, wer dort irgendetwas anderes aufführen sah, der sah, das, was auf Bühne und Podium vorging und gesprochen wurde, eben nur ist die andere Form desjenigen, was die Bauformen, die architektonischen, die malerischen Formen zeigten. Und wenn von der Orgel herunter vom anderen Ende ertönte das Musikalische, dann waren die musikalischen Töne, die durch den Raum gingen, nur wiederum dasjenige, was sich fortsetzte in den Säulenformen, in demjenigen, was in Form und Farben in dem ganzen Bau zum Ausdrucke gekommen war. Kurz, dieser Bau für die anthroposophische Weltanschauung konnte nicht als eine äußerliche Renaissance- oder Rokoko- oder antike Hülle oder gotische Hülle gebaut werden. Es musste ein neuer Baustil entstehen, weil Anthroposophie nicht eine einseitige Theorie ist, sondern dasjenige ist, was auf [der einen] Seite in allen Erkenntnis-Ideen zutage treten kann, was als Kunst zutage treten kann. Und als Kunst, als darstellende Kunst sollte sie nun doch in dem eigenen Heim zum Ausdrucke kommen.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "언제나 거듭 강조되어야 합니다. 인지학은 새로운 종교를 창설하려 하지 않으며, 어떤 종파적인 것도 지니려 하지 않고, 그 어떤 학문적 방향과도 똑같이 순수하게 객관적이고 순수하게 법칙적인 방식으로 나아가고자 합니다. 그러나 참된 학문적 엄밀성을 가지고 정신과학적 직관으로 전진함으로써, 인지학은 종교성의 원천에도 다가가게 됩니다.",
+      "de": "Immer wieder muss betont werden: Anthroposophie will nicht eine neue Religion begründen, will nichts Sektiererisches haben, will durchaus in derselben rein objektiven, rein gesetzlichen Weise vorgehen wie nur irgendeine wissenschaftliche Richtung. Aber dadurch, dass sie mit wirklicher wissenschaftlicher Exaktheit, aber mit geisteswissenschaftlicher Anschauung vordringt, dringt sie auch zu dem Quell der Religiosität heran.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "그리하여 괴테아눔의 가장 돋보이는 지점 중 한 곳에 언젠가 9.5미터 높이의 목조 조각군을 세우고자 했으며, 그 중심 인물은 바로 그리스도 예수 자신이었습니다. 이처럼 존경하는 청중 여러분, 자신의 보금자리의 가장 돋보이는 지점에 골고다의 인간 비밀을 구현하는 것을 자신의 이상으로 인정하는 세계관이 인지학을 통해 주어지고자 했습니다. 이것은 비록 스스로 종파나 종교를 세우려 하지 않고 예술의 토대와 인식의 토대 위에 머무르고자 함에도 불구하고, 바로 그 목표 설정 속에 종교적인 것을 품고 있는 인식입니다.",
+      "de": "Dadurch gelangte man dazu, an einem der hervorragendsten Punkte in dem Goetheanum einstmals platzieren zu wollen eine [neuneinhalb] Meter hohe Holzgruppe, deren Mittelpunktsfigur der Christus-Jesus selbst ist. So sollte nun — meine sehr verehrten Anwesenden — eine Weltanschauung, die es als ihr Ideal anerkennt, in ihrem Heim an einem der hervorragendsten Punkte das Menschengeheimnis von Golgatha zu verkörpern, durch die Anthroposophie gegeben sein. Das ist eine Erkenntnis gerade, die in ihren Zielsetzungen das Religiöse hat, obwohl sie selber nicht sekten- und religionenbildend auftreten will, sondern auf dem Boden des Künstlerischen, auf dem Boden des Erkennenden stehen bleiben will.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분! 제가 마지막으로 이곳 크리스티아니아에서 말씀드릴 수 있었을 때에는 다른 생각을 가지고 도르나흐의 정신 연구 보금자리를 떠올릴 수 있었습니다. 왜냐하면 이 보금자리는 그사이 1922년에서 1923년으로 넘어가는 섣달그믐날 밤에 화염에 휩싸여 콘크리트 토대만 남기고 모두 불타 버렸기 때문입니다. 그리하여 수년 동안 수천 수만의 방문객들에게 인간의 영원성, 지상에서의 인간 발달, 인간 본질과 세계 본질 및 세계 인식에 대해 가장 깊은 마음으로부터 말로 표현할 수 있었던 바를 그 외적 형태 속에서 계시해 주던 자리에, 이제는 괴테아눔을 사랑했던 이들의 가슴을 찢는 끔찍한 폐허가 서 있습니다.",
+      "de": "Meine sehr verehrten Anwesenden! Als ich das letzte Mal in Kristiania hier sprechen durfte, da konnte ich mit anderen Gedanken an das Heim der Geistesforschung in Dornach denken, denn dieses Heim ist mittlerweile in der Silvesternacht von 1922 auf 1923 ein Raub der Flammen geworden, ist abgebrannt bis auf die Betongrundlage, und eine, demjenigen, der das Goetheanum lieb gehabt hat, furchtbar zu Herzen sprechende, schreckliche Ruine steht nunmehr an der Stelle, wo einstmals gestanden hat dasjenige, was in seinen äußeren Formen für Tausende und Abertausende von Besuchern im Laufe der Jahre zur Offenbarung gebracht hat dasjenige, was man aus dem tiefsten Herzen heraus über Menschenewigkeit, Menschenentwicklung auf Erden, über Menschenwesenheit und Weltenwesenheit und Weltenerkenntnis mit Worten sagen konnte.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "도르나흐 화재에 대한 사법 조사가 끝난 뒤 우리가 어쩌면 받게 될 소액의 보험금만으로는 이 건축물인 괴테아눔을 다시 세우기에 충분하지 않으리라는 것은 당연합니다. 그리고 오늘날 우리는 괴테아눔 건립을 가능하게 하기 위해 수많은 인지학적 정신 연구의 지지자들이 참으로 깊은 희생정신으로 뜻을 모았던 전쟁 이전과는 다른 상황 속에 살고 있습니다. 그리고 언제나 거듭 그러한 친구들이 나타나 도움을 주었습니다. 괴테아눔이 어떻게 다시 세워질 수 있을지는, 이토록 어려운 현재의 세계 정세 속에서 이전에 가능했던 것과 같은 희생이 다시금 가능할지에 달려 있을 것입니다. 어떤 형태로든 그것은 다시 세워져야 합니다. 왜냐하면 이를 통해 오늘날 인지학적 정신 연구가 현재 인간의 가장 깊은 동경을 향해 말하고자 하는 바를 눈에 보이게 표현하고자 했기 때문입니다.",
+      "de": "Es ist ja selbstverständlich, dass die kleinen Versicherungssummen, die wir vielleicht erhalten werden, nachdem die gerichtlichen Untersuchungen über den Dornacher Brand zu Ende gekommen sein werden, nicht hinreichend sein werden, diesen Bau, das Goetheanum, wiederum aufzurichten. Und wir leben heute in anderen Verhältnissen als vor dem Kriege, wo sich zahlreiche Bekenner anthroposophischer Geistesforschung in wirklich tiefer Opferwilligkeit gefunden haben, um dem Aufbau des Goetheanums die Möglichkeit zu geben. Und immer wieder und wiederum haben sich solche Freunde gefunden, um zu helfen. Wie das Goetheanum wieder entstehen kann, das wird eben davon abhängen, ob in der gegenwärtigen, so schwierigen Weltenlage wiederum dieselben Opfer möglich sein werden, die vorher möglich waren. In irgendeiner Form muss es ja wieder entstehen; denn man wollte dadurch sichtbarlich zum Ausdrucke bringen dasjenige, was von anthroposophischer Geistesforschung heute gesagt werden will zu den tiefsten Sehnsuchten des gegenwärtigen Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "어제도 이미 말씀드렸습니다. 현재의 사람들, 수많은 현재의 사람들 안에는 — 비록 그들이 알지 못하고 단지 잠재의식적인 감정과 정서 속에서만 존재할지라도 — 가장 깊은 동경으로서 정신적인 것을 다시 찾고 신앙을 지식과 다시 화해시키려는 충동이 살아 있습니다. 바로 이것을 괴테아눔의 형태를 통해 외적으로 표현하고자 했던 것입니다.",
+      "de": "Ich sagte es auch schon gestern: In den Menschen der Gegenwart, in zahlreichen Menschen der Gegenwart — denn doch als eine tiefste Sehnsucht, wenn sie es auch nicht wissen, wenn es auch nur in unterbewussten Gefühlen und Empfindungen west —, es lebt der Drang, das Geistige wiederzufinden, den Glauben wieder zu versöhnen mit dem Wissen. Das wollte man äußerlich ausdrücken durch die Formen schon des Goetheanums.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "물론 그것은 인간 자신의 형태 속에도 외적으로 표현되어 있습니다. 그러나 존경하는 청중 여러분, 물리적·감각적인 것은 물질적 화염에 사로잡혀 도르나흐의 괴테아눔처럼 소멸할 수 있습니다. 인간의 물리적·감각적 외피 역시 그렇게 소멸합니다. 그러나 바로 정신과학은 인간의 영원한 본질 핵심이 정신적·영혼적 세계로부터 내려와 단지 육체적 외피를 걸쳤다가, 죽음의 문을 다시 통과하여 정신 속에서 계속 살아가는 모습을 직관적으로 보여 줍니다.",
+      "de": "Nun, es ist das ja auch äußerlich ausgedrückt in den Formen des Menschen selber. Aber dasjenige, was physisch-sinnlich ist — meine sehr verehrten Anwesenden —, kann erfasst werden von den materiellen Flammen und so zugrunde gehen wie das Dornacher Goetheanum. So gehen ja auch des Menschen physisch-sinnliche Hüllen zugrunde. Aber gerade Geisteswissenschaft zeigt uns anschauend, wie ein ewiger Wesenskern des Menschen aus geistig-seelischen Welten heruntersteigt, sich mit der physischen Hülle nur umkleidet, durch die Pforte des Todes wieder geht, um im Geiste weiterzuleben.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "정신적 인간을 다루는 것은 마찬가지로 정신적이 되고자 하는 인지학의 사유들 속에 표현됩니다. 그것은 — 이 건물, 이 건축물을 그토록 사랑했던 우리에게 그 소멸이 너무나 고통스럽고 애달픈 — 덧없는 건물 안에 자신의 덧없는 외적 작품을 지니고 있었으니, 마치 인간 자신이 자신의 참된 본질과 관련하여 지상적 육체 안에 자신의 덧없는 외적 작품을 지니고 있는 것과 같습니다.",
+      "de": "Dasjenige, was über den geistigen Menschen handelt, das drückt sich in den ebenfalls geistig sein wollenden Gedanken der Anthroposophie aus. Das hatte in dem vergänglichen Gebäude — dessen Hingang uns so schmerzlich ist, uns so wehmütig macht, uns, die wir dieses Gebäude, diesen Bau so lieb gewonnen haben —, das hatte sein vergängliches Außenwerk, wie der Mensch selbst in Bezug auf sein wahres Wesen in seinem irdischen Leibe sein vergängliches Außenwerk hat.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "그러나 인지학은 인간의 영원한 것에 대해 말하고자 하되, 바로 이 영원한 것이 오늘 제가 어느 한 지점에 대해 암시했듯 삶의 가장 다양한 영역에서 진정으로 실용적인 방식으로 관철되도록 말하고자 합니다. 영원한 것을 시간적인 것 속에 온전히 형상화하는 것, 온갖 정신성 속에서도 실용적이 되는 것, 바로 이것이 참된 인지학적 정신 인식이 추구하는 바입니다.",
+      "de": "Anthroposophie aber möchte sprechen von dem Ewigen des Menschen, aber so sprechen, dass gerade dieses Ewige in wirklich praktischer Weise — wie ich es heute angedeutet habe für einen gewissen Punkt — auf den verschiedensten Gebieten des Lebens durchaus zur Geltung komme. Das Ewige voll zur Gestaltung zu bringen im Zeitlichen, praktisch zu sein bei aller Geistigkeit, das ist dasjenige, wonach gerade die wirkliche anthroposophische Geisteserkenntnis strebt.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "시간이 흐르면서 인간 영혼의 가장 깊은 동경들이 점점 더 충족될 수 있음을 인지학은 분명히 보여 줄 것입니다. 그리고 이 정신 인식은 기다릴 수 있습니다. 인지학은 코페르니쿠스의 세계 체계 역시 처음에는 어리석은 짓이었다가 나중에는 당연한 것이 되었음을 알고 있습니다. 마찬가지로 인지학은 자신이 오늘날 많은 이들에게 어리석은 짓으로 여겨질 수 있음을 잘 알고 있습니다. 인지학은 기다릴 것이며 기다릴 수 있습니다! 인지학 역시 당연한 것이 될 것입니다. 왜냐하면 인지학은 인간이 진정으로 자신을 느끼며 태고의, 말하자면 신성한 요청인 \"너 자신을 알라!\"로 다시 몸을 돌리고자 할 때 인간에게 가까이 놓여 있을 수밖에 없는 것을 말하기 때문입니다. 인간이 이 장대하고 거대한 진리이자 경고의 말을 현대적 모습으로 어떻게든 발전시키고자 한다면, 인간은 초감각적 직관을 통해 자연의 모든 왕국에서, 구름과 별에서, 구름의 움직임과 별의 움직임에서 정신적인 것이 어떻게 말하는지 보여 주는 세계 인식에 도달해야 합니다. 오직 정신 속에서 인식할 때에만 진정으로 인식되는 이 세계는 마침내 이렇게 말합니다. \"인간 본질 안에 나의 목표가 있다.\" 세계 인식은 오직 인간 인식 속에서만 완성됩니다. 그리고 인간 인식은 신비주의적 혼란과 신비주의적 환상 속에서가 아니라 제가 어제와 오늘 묘사한 대로 인간의 본질을 규명하기 위해 인간을 바라봄으로써 이루어집니다. 그리하여 인간을 규명함으로써 우리는 인간이 지상에서보다 더 높은 자기의식을 지니면서도 세계 속으로 쏟아져 나와 있는 인간의 정신적·영혼적, 지상 이전 및 죽음 이후의 본질을 인정하게 되며, 올바른 인간 인식 속에서 인간 안의 세계 본질을 발견하게 됩니다. 세계가 자신의 목표가 인간임을 보여 주기에 인간 인식 없는 참된 세계 인식이 없는 것과 마찬가지로, 인간 안에서 온 세계의 모상을 바라보지 않고, 인간 인식을 통해 정신 속의 세계 인식으로 뚫고 나아가지 않고서는 참된 인간 인식도 없습니다.",
+      "de": "Sie wird schon zeigen, dass die tiefsten Sehnsuchten der Menschenseelen doch im Laufe der Zeit immer mehr und mehr erfüllt werden können. Und diese Geisteserkenntnis kann warten. Sie weiß, dass das kopernikanische Weltensystem auch zuerst eine Narrheit war, nachher eine Selbstverständlichkeit. So weiß Anthroposophie, dass sie gut heute für viele Menschen eine Narrheit sein kann. Sie wird auch warten und sie kann warten! Sie wird auch eine Selbstverständlichkeit werden. Denn sie spricht von dem, was dem Menschen naheliegen muss, wenn er, sich wirklich erfühlend, wenden will wiederum zu der uralten, ich möchte sagen heiligen Forderung: «Erkenne dich selbst!» Wenn er dieses großartige, gewaltige Wahrund Warnwort in irgendeiner Weise entwickeln will in moderner Gestalt, dann muss der Mensch kommen eben zu einer Welterkenntnis, die zeigt durch übersinnliches Schauen, wie aus allen Reichen der Natur, aus Wolken und Sternen, aus Wolkenbewegungen und Sternbewegungen das Geistige spricht, wie diese Welt, die man in Wahrheit nur erkennt, wenn man sie im Geiste erkennt, zuletzt sagt: Im Menschenwesen habe ich meine Ziele. Weltenerkenntnis vollendet sich erst in Menschenerkenntnis. Und Menschenerkenntnis schaut man nicht in mystischer Verworrenheit und mit mystischen Illusionen, sondern so wie ich es gestern und heute geschildert habe, auf den Menschen hin, um sein Wesen zu ergründen. So kommt man, indem man den Menschen ergründet, zu der Anerkenntnis des geistig-seelisch, vorirdischen und nachtodlichen Wesens des Menschen, wo der Mensch in die Welt hinaus ergossen ist, trotzdem er ein höheres Selbstbewusstsein hat als hier auf Erden; da entdeckt man im Menschen in rechter Menschenerkenntnis Weltenwesen. So wie es keine wahre Weltenerkenntnis gibt ohne Menschenerkenntnis, weil die Welt zeigt: ihr Ziel ist der Mensch — so gibt es keine wahre Menschenerkenntnis, ohne dass man im Menschen ein Abbild der ganzen Welt erblickt, ohne dass man durch Menschenerkenntnis zur Welterkenntnis im Geiste durchdringt.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "이것이 바로 오늘날 이미 많은 인간 영혼의 밑바닥에서 무의식적인 학문적·도덕적·종교적 추구로 보이는 바입니다. 이것이 바로 오늘날 많은 인간 영혼들이 스스로 알지 못한 채 불안해하는 이유입니다. 이것이 바로 인지학적 인간 인식과 세계 인식이 인간에게 말하고자 하는 바이며, 그리하여 현재의 인간, 그리고 특히 가까운 미래의 인간이 필요로 할 바가 진정으로 이루어지기를 바랍니다. 곧 참된 정신적 세계 인식을 통한 진정하고 참된 인간 인식, 그리고 정신 속에서 파악된 진정하고 참된 인간 인식을 통한, 사회적 작용과 종교적 감정에 적합한 진정하고 참된 세계 인식입니다.",
+      "de": "Das ist das, was man heute schon als ein wissenschaftlich-sittlich-religiöses Streben unbewusst auf dem Grunde vieler Menschenseelen sieht. Das ist dasjenige, was viele Menschenseelen heute beunruhigt, ohne dass sie es wissen. Das ist dasjenige, von dem anthroposophische Menschen- und Welterkenntnis zu dem Menschen sprechen möchte, sodass dasjenige sich wirklich ergebe, was der Mensch der Gegenwart, was aber insbesondere der Mensch der nächsten Zukunft brauchen wird: wirklich echte Menschenerkenntnis durch wahre geistige Welterkenntnis, wirkliche, echte, zum sozialen Wirken und religiösen Fühlen taugende Weltenerkenntnis, durch echte, wahre, im Geiste ergriffene Menschenerkenntnis.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "ga": "GA087",
+  "section_id": "lecture_09",
+  "group": "lecture",
+  "date": "1902-01-04",
+  "location": "",
+  "title": {
+    "ko": "제9강. 신비주의의 관점에서 본 플라톤 철학",
+    "de": "",
+    "en": "Platonic Philosophy from the Standpoint of Mysticism"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "9. 신비주의의 관점에서 본 플라톤 철학",
+      "de": "9. Die Platonische Philosophie Vom Standpunkte Der Mystik",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[존경하는 청중 여러분!]",
+      "de": "[Sehr verehrte Anwesende!]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 저는 일주일 전에 사물들에 대한 신비주의적 관점에서 밀의 제도, 곧 밀의의 비밀들이 플라톤-소크라테스적 신비주의로 발전해 나간 이 거대한 이행을 특징지어 보았습니다. 그리고 이제 소크라테스의 인격이 일련의 위대한 이념들의 담지자로서 그 중심에 서 있는 플라톤 철학을 다루면서, 제가 플라톤 신비주의로서 전개하고자 하는 모든 것은 제가 플라톤 신비주의로 보는 바를 플라톤주의로부터 전개하는 것으로 철저히 이해해 주시기를 미리 부탁드립니다.",
+      "de": "[ 1 ] Ich habe mir vor acht Tagen erlaubt, diesen großen Übergang zu charakterisieren, welcher sich für eine mystische Anschauung der Dinge ausdrückt in der Fortentwicklung des Mysterienwesens, der Mysteriengeheimnisse zu der platonisch-sokratischen Mystik, und ich bitte, von vornherein zu berücksichtigen, wenn ich mir gestatte, die platonische Philosophie, in deren Mittelpunkt die Persönlichkeit des Sokrates als der Träger einer Reihe von gewaltigen Ideen erscheint, dass alles dasjenige, was ich als platonische Mystik mir zu entwickeln erlaube, durchaus so aufgefasst werden soll, dass ich alles aus dem Platonismus heraus entwickle, was mir als platonische Mystik erscheint.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 학자적인 방식으로 플라톤 철학을 고찰하는 사람에게는 플라톤의 사상 세계를 이른바 신비주의적 관점에서 조명하는 것이 애초에 불가능하거나 무모한 시도처럼 보일 수도 있을 것입니다. 제가 그리스 철학, 특히 플라톤 철학에서 발견하는 많은 것들이 바로 역사가에게는 비역사적인 것으로 보일 수밖에 없을 것입니다. 그러나 저를 여기로 이끈 원천들은 저로 하여금 플라톤주의 역시 단호하게 신비주의적 가르침으로 파악하게 했으며, 저는 제가 서둘러 나아가고자 하는 신플라톤주의와 초기 그리스도교의 가르침들의 예비 단계로서 이를 피해 갈 수도, 빠뜨릴 수도 없습니다.",
+      "de": "[ 2 ] Es wird demjenigen, welcher in gelehrter Weise die platonische Philosophie betrachtet, von vornherein vielleicht überhaupt als ein unmögliches, vielleicht als ein gewagtes Unternehmen erscheinen, die platonische Gedankenwelt vom sogenannten mystischen Standpunkte aus zu beleuchten. Es wird manches gerade dem Historiker als ungeschichtlich erscheinen müssen, was ich in der griechischen, speziell in der platonischen Philosophie finde. Die Quellen, die mich dazu führten, veranlassten mich indessen, auch den Platonismus als eine entschieden mystische Lehre aufzufassen, die ich nicht umgehen kann, die ich nicht entbehren kann als Vorstufe des Neuplatonismus und der Lehren des ersten Christentums, zu denen ich eilen will.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이러한 견해들은 저에게는 의심할 여지 없이 서구 신비주의 발전의 구성 요소들이며, 그러므로 여러분께서도 이것들을 순수하게 학자적인 플라톤 철학 파악에 대한 어떤 기여로 보지 마시고 신비주의의 필연적인 구성 요소들로 보아 주시기를 부탁드립니다.",
+      "de": "[ 3 ] Diese Anschauungen sind für mich zweifellos Bestandteile der mystischen Entwicklung im Abendland, und deshalb bitte ich Sie, sie anzusehen als notwendige Bestandteile der Mystik, nicht aber sie anzusehen als irgendwelchen Beitrag zu einer rein gelehrten Auffassung der platonischen Philosophie.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 지난번에 저는 아직 예술과 아름다움, 지혜와 진리로 분리되지 않았던 [밀의 제도의] 근본 견해로부터 한편으로는 예술이 자라나고 다른 한편으로는 철학이라 불리는 것이 자라났으며, 높고 낮은 형태의 논리학 속에서 일면적인 진리 추구, 일면적인 인식 추구가 생겨났음을 보여 드리고자 했습니다. 그러나 말씀드렸듯이 그것은 인간을 정신화하려는 [원래 통일된] 추구로부터 자라난 것 외에 다른 아무것도 아닙니다.",
+      "de": "[ 4 ] Ich habe mir das letzte Mal gestattet zu zeigen, wie aus der Grundanschauung [des Mysterienwesens] heraus, [das] noch nicht getrennt war in Kunst und Schönheit, in Weisheit und Wahrheit, auf der einen Seite erwachsen ist die Kunst und auf der anderen Seite erwachsen ist das, was man Philosophie nennt, dass ein einseitiges Wahrheitsstreben, ein einseitiges Erkenntnisstreben entstand in der höheren und niederen Form der Logik, was aber, wie gesagt, nichts anderes ist, als herausgewachsen aus einem [ursprünglich einheitlichen] Streben nach einem Vergeistigen des Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 저는 아리스토텔레스의 저작이 오직 그리스 신비주의의 이 근원적 확신의 희미한 여운, 그림자로 고찰될 때만 이해될 수 있음을 보여 주고자 애썼습니다. 즉, 밀의 제의에서는 일상적인 진리 추구인 논리학의 길 위에서는 지혜에 도달할 수 없고, 아직 예술 추구와 진리 추구를 섞이지 않은 채 담고 있는 방법을 통해서만 이 지혜에 도달할 수 있다는 근본 확신이 있었던 것입니다.",
+      "de": "[ 5 ] Ich habe mich bemüht zu zeigen, dass das Werk des Aristoteles nur zu verstehen ist, wenn es als ein schwacher Nachklang, als ein Schatten betrachtet wird von dieser ursprünglichen Überzeugung der griechischen Mystik, wie im Mysterienkult diese Grundüberzeugung war, dass man nicht auf dem Wege des gewöhnlichen Wahrheitsstrebens, der Logik zur Weisheit langen kann, sondern dass man durch eine Methode zu dieser Weisheit gelangen kann, welche noch ungemischt das Kunststreben und das Wahrheitsstreben enthält.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 우리는 소크라테스를 통해 예술 추구가 인간의 정신화로부터 분리되어, 한편으로는 그리스 예술과 비극으로 표현되고 다른 한편으로는 소크라테스와 플라톤에게서 개체적으로 우리 앞에 나타나는 일면적인 진리 추구로 표현되는 그리스 발전의 지점에 서 있습니다.",
+      "de": "[ 6 ] Wir stehen an dem Punkte der griechischen Entwicklung, an dem sich durch Sokrates das Kunststreben abhebt von der menschlichen Vergeistigung und sich ausdrückt einerseits in der griechischen Kunst und der Tragödie und andererseits in dem einseitigen Wahrheitsstreben, wie es uns individuell entgegentritt bei Sokrates und Platon.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 앞선 강연들의 과정에서 저는 밀의 제의로부터 이해되어야 할 것은 신화의 가장 높은 의미에서의 진리 핵심에 대한 파악 외에 다른 아무것도 아니며, 그리스 신화적 표상들의 그러한 심화가 어떻게 가능한지, 그리하여 밀의 제의를 통한 그리스 신화의 파악이 우리에게는 그리스 철학 안에서 원래 존재하던 진리 핵심을 끄집어내는 것으로 나타난다고 말해야 함을 보여 주고자 시도했습니다.",
+      "de": "[ 7 ] Im Verlaufe der vorhergegangenen Vorträge habe ich zu zeigen versucht, dass aus den Mysterienkulten nichts anderes zu verstehen war als eine Auffassung des Wahrheitskernes im höchsten Sinne des Mythos, und wie eine solche Vertiefung der griechischen mythologischen Vorstellungen möglich ist, dass wir uns sagen müssen, die Erfassung der griechischen Mythologie durch den Mysterienkult erscheint uns als die Herauslösung des ursprünglich vorhandenen Wahrheitskernes innerhalb der griechischen Philosophie.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이제 논리적 토대 위에서의 인식이 본래적인 근원적 신비주의로부터 갈라져 나왔던 그 시기에, 도대체 신화가 일상적 의미에서 진리라 부르는 것과 어떤 관계에 있는지 분명히 할 필요가 생겨나야만 했던 것은 자연스러운 일입니다. 우리는 그것이 전혀 다른 진리 추구였으며, 전혀 다르게 표현되었고, 곧바로 일종의 상징적 서술 방식으로 뛰어넘는 일종의 불의 혀로 표현되었음을 보았습니다. 우리는 그것들이 우리가 학문적 작업이라 부르는 것에서 완전히 벗어나 있음을 보았습니다. 우리는 산문적인 진리 욕구가 신화적-우의적 서술 방식으로 뛰어넘어, 한편에는 옷이 있고 다른 한편에는 신화의 핵심이 있었음을 보았습니다.",
+      "de": "[ 8 ] Nun ist es natürlich, dass in jener Zeit, als die Erkenntnis auf logischer Grundlage sich abzweigte von der eigentlichen ursprünglichen Mystik, das Bedürfnis entstehen musste, sich klarzuwerden darüber, wie eigentlich der Mythos sich zu dem, was man im gewöhnlichen Sinne Wahrheit nennt, verhält. Wir haben ja gesehen, dass es ein ganz anderes Wahrheitsstreben war, welches sich ganz anders ausdrückt, sich ausdrückt in einer Art von Feuerzunge, welche sofort überspringt in eine Art symbolischer Darstellungsweise. Wir haben gesehen, dass sie ganz abwichen von dem, was wir wissenschaftliche Arbeit nennen. Wir haben gesehen, dass das prosaische Wahrheitsbedürfnis übergesprungen ist in die mythologisch-allegorische Darstellungsart, sodass wir auf der einen Seite das Kleid und auf der anderen Seite den Kern der Mythe hatten.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 소크라테스와 그의 제자들이 오직 순수하게 오성적이고 이성적인 방식으로 진리를 추구하고자 애쓴 뒤에, 다음과 같은 물음이 형성되어야만 했습니다. 신화들 속에 형성된 것이 우리의 추상적인 진리 추구와 어떤 관계에 있는가? 처음에 인간인식 외에는 다른 아무것에도 관심이 없었던 소크라테스는 신화들의 해석에 대해 거부적인 태도를 취했습니다. 그는 그것을 거부하고 자신을 비입문자로 여겼습니다. 우리는 이것이 플라톤의 서술 안에서 더 깊은 의미를 지니고 있음을 보게 될 것입니다.",
+      "de": "[ 9 ] Nachdem Sokrates und seine Schüler die Wahrheit nur auf rein verstandesmäßige, vernünftige Weise zu verfolgen sich bestrebten, da musste sich die Frage herausbilden: Wie verhält sich das, was in den Mythen sich herausgebildet hat, zu unserem abstrakten Wahrheitsstreben? Sokrates, dem es zunächst auf nichts anderes ankam als auf Menschenerkenntnis, verhielt sich ablehnend gegenüber der Auslegung der Mythen. Er lehnte es ab und betrachtete sich als Uneingeweihten. Wir werden sehen, dass dies seine tiefere Bedeutung hat in der platonischen Darstellung.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 그러나 그는 신화의 문제에 대해 입장을 취해야만 했습니다. 이 문제를 피상적으로 고찰하는 자에게 그는 지극히 독특한 입장을 취했습니다. 우리가 플라톤 철학에 대해 말할 때 두 저작에서 그것을 볼 수 있습니다. 이 두 저작은 『파이드로스』와 『파이돈』입니다. 두 저작 모두 유한한 것의 고찰에 무한한 것의 고찰을 대립시키거나, 시간적인 것의 고찰에서 영원한 것의 고찰로 고양되는 영역들을 다룹니다.",
+      "de": "[ 10 ] Er musste aber Stellung nehmen zu der Frage des Mythos. Er nahm für den, der die Sache oberflächlich betrachtet, eine höchst eigentümliche Stellung ein. Das sieht man aus zwei Werken, wenn wir von der platonischen Philosophie sprechen. Diese beiden Werke sind der «Phaidros» und der «Phaidon». Beide handeln über Gebiete, welche der Betrachtung des Endlichen die Betrachtung des Unendlichen entgegensetzten, oder welche sich von der Betrachtung des Zeitlichen zu der Betrachtung des Ewigen erheben.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 그러므로 우리가 이것, 즉 무한한 것과의 관계 속에서의 유한한 것의 고찰을 붙잡는다면, 플라톤에게서 한편으로는 그가 신화에 대한 모든 합리주의적 해석에 대해 매우 단호하게 거부적인 태도를 취한다는 기이한 점이 우리 앞에 나타납니다. 특히 이것은 사랑에 관한 대화편인 『파이드로스』에서 우리 앞에 나타납니다.",
+      "de": "[ 11 ] Wenn wir also dies festhalten, die Betrachtung des Endlichen im Verhältnis zum Unendlichen, so tritt uns bei Platon auf der einen Seite das Merkwürdige entgegen, dass er sich in ganz entschiedener Weise ablehnend verhält gegen jede rationalistische Auslegung des Mythos. Besonders tritt uns dies gerade im «Phaidros» entgegen, in dem Gespräch über die Liebe.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 이제 또 다른 기이한 점은, 플라톤이 신화의 합리적 해석에 대해서는 [비록] 거부적인 태도를 취하면서도, [동시에] 유한한 진리들에서 무한한 진리들로 넘어가는 곳에서는 스스로 신화 시인이 된다는 것입니다. 플라톤은 우리가 눈으로 볼 수 없고 귀로 들을 수 없는 것에 대해 말하고자 하는 곳에서는 상징적·우의적으로 표현합니다. 그리하여 그는 『파이드로스』에서 말하는 곳에서는 철저히 신화적으로 표현하는 반면, 다른 한편으로 소피스트들에 의해 가꾸어졌던 신화의 의미, 즉 신화가 단순히 순수한 이성적 근거들과 오성적 규칙들로 설명되어야 한다는 견해 — 예를 들어 바람이 왕녀를 데려간 것을 단순한 자연 사건으로 해석하는 것 같은 — 는 [『파이드로스』에서 소크라테스를 통해] 단호히 거부됩니다.",
+      "de": "[ 12 ] Das andere Merkwürdige ist nun, dass sich Platon [zwar] ablehnend verhält gegen eine rationale Deutung des Mythos, [dass er zu gleicher Zeit aber] da, wo er übergeht von den endlichen Wahrheiten zu den unendlichen Wahrheiten, selbst zum Mythendichter wird. Platon drückt sich da, wo er sprechen will von dem, was wir nicht mit Augen sehen, nicht mit Ohren hören können, symbolischallegorisch aus. So drückt er sich da, wo er über den «Phaidros» spricht, durchaus mythologisch aus, während auf der anderen Seite die Bedeutung des Mythos, wie sie durch die Sophisten gepflogen wurde, so aufgefasst wird, dass der Mythos einfach aus reinen Vernunftgründen und Verstandesregeln erklärt werden muss, wie zum Beispiel das Hinwegholen der Königstochter durch den Wind als einfaches Naturereignis gedeutet wird. Das wird [im «Phaidros» durch Sokrates] einfach abgelehnt.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 그러나 고찰이 삶의 일상적인 사물들로부터 고양되는 바로 그 순간, 플라톤은 스스로 신화 시인이 됩니다. 이것의 더 깊은 이유는 다름 아닌, 플라톤이 감각 관찰을 넘어서고 오성 관찰을 넘어서는 모든 것은 인간에게 신화를 통하지 않고서는 도저히 달리 표현될 수 없다는 단호한 감정을 지니고 있다는 데 있습니다. 그에게는 우리가 감각으로 보고 듣고 오성으로 결합하고 논리적으로 분리하는 등의 일상적이고 산문적인 언어를 신화적으로 사용하는 것 외에는 어떤 전승의 형식도 줄 수 없는 것입니다. 거기서는 우리에게 언어가 없으며, 스스로 신화에 의지할 수밖에 없습니다.",
+      "de": "[ 13 ] In demselben Augenblicke aber, wo sich die Betrachtung erhebt von den gewöhnlichen Dingen des Lebens, wird Platon selbst zum Mythendichter. Der tiefere Grund hiervon ist eben kein anderer, als dass Platon die entschiedene Empfindung davon hat, dass alles dasjenige, was über die Sinnesbeobachtung hinausgeht, über die Verstandesbeobachtung hinausgeht, unmöglich anders für den Menschen auszusprechen ist als durch den Mythos. Ihm ist es unmöglich, eine Form der Überlieferung zu geben als dadurch, dass er das gewöhnliche, prosaische Wort, wie wir es mit den Sinnen sehen und hören, mit dem Verstande verbinden, logisch trennen und so weiter, mythologisch verwendet. Da haben wir keine Sprache und sind genötigt, selbst zum Mythos zu greifen.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 이제 플라톤이 영혼론 자체에 대해 무엇을 말하는지 살펴봅시다. 플라톤의 『파이드로스』는 우리가 모든 그리스 사유의 중심으로 보았던 주제를 다룹니다. 그것은 의식의 하위 단계들에서 의식의 상위 단계들로 가는 길을 다룹니다. 그것은 밀의가 실행했던 고찰에 비해 플라톤이 실행하는, 더 논리적인 쪽으로 끌어오고 더 오성에 가까워진 고찰 외에 다른 아무것도 아닙니다.",
+      "de": "[ 14 ] Nun wollen wir sehen, was Platon über die Seelenlehre selbst sagt. Der platonische «Phaidros» handelt über den Gegenstand, den wir als Mittelpunkt alles griechischen Denkens gesehen haben. Er handelt über den Weg von untergeordneten Stufen des Bewusstseins zu den übergeordneten Stufen des Bewusstseins. Es ist nichts anderes, als eine mehr ins Logische herübergezerrte, eine mehr dem Verstande genäherte Betrachtung, welche Platon übt, gegenüber derjenigen, welche die Mysterien geübt haben.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 이러한 고찰 방식은 인간에게, 논리적으로 사유하는 사람, 주로 이성에 호소하는 사람에게 우선 더 가깝다는 큰 장점을 의심할 여지 없이 지니고 있습니다. 그러나 그것은 또한 아주 소수만이 플라톤과 함께 감각적·오성적 고찰에서 참된 신화의 더 높은 고찰로 고양될 수 있다는 단점도 지니고 있습니다. 참된 신화라는 말로 제가 이해하는 것은 기적을 포함해야 하는 신화가 아니라, 우리가 신화의 담지자로 알게 된 저 더 높은 진리 개념에 의해 지탱되는 신화입니다.",
+      "de": "[ 15 ] Diese Betrachtungsweise hat zweifellos den großen Vorteil für den Menschen, dass sie dem logisch Denkenden, dem vorzugsweise an die Vernunft appellierenden Menschen zunächst näher liegt. Dann aber hat auch sie den Nachteil, dass sich nur sehr wenige erheben können mit Platon von der sinnesmäßigen, verstandesmäßigen Betrachtung zu der höheren Betrachtung eines wahren Mythos. Unter einem wahren Mythos verstehe ich nicht einen solchen, welcher ein Wunder einschließen soll, sondern einen solchen, welcher getragen wird von jenem höheren Wahrheitsbegriff, den wir als den Träger der Mythologie, als den Träger des Mythos kennengelernt haben.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 제 생각에 우리는 플라톤의 제자가 소크라테스 같은 인격의 인도 아래 걸었을 길을, 비록 정확히는 아니더라도 대략적으로 플라톤의 전개에 따라 걸어가야 합니다. 거기서 우리는 바로 『파이드로스』 안에서 인간 안의 저 원리, 그를 하위의 영혼 상태들에서 더 높은 상태들로 밀어 올리는 저 힘으로 인도됩니다. 그리고 그를 하위 상태에서 상위 상태로 이끄는 이 추동력이 플라톤에게는 사랑, 곧 에로스이며, 원소적인 힘으로 인간을 일상적인 삶에서 더 높은 정신적 삶으로 이끌어 올리는 것입니다.",
+      "de": "[ 16 ] Ich meine, wir müssen den Weg gehen, ungefähr, wenn auch nicht genau, in der platonischen Ausführung, den ein Platon-Schüler gemacht haben würde unter der Führung einer Persönlichkeit wie Sokrates. Da werden wir gerade im «Phaidros» geführt auf jenes Prinzip im Menschen, auf jene Kraft, die ihn hinauftreibt von den untergeordneten Seelenzuständen zu den höheren. Und diese treibende Kraft, die ihn führt von den untergeordneten zu den höheren Zuständen, das ist für Platon die Liebe, das ist der Eros, das ist dasjenige, was mit elementarischer Gewalt den Menschen von einem alltäglichen Leben zu einem höheren geistigen Leben hinaufführt.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 그리고 이제 『파이드로스』를 바탕으로 그 과정을 눈앞에 그려 보면, 우리는 도덕적 삶의 세 가지 상태가 특징지어져 있음을 발견합니다. 그것들은 다음과 같습니다.",
+      "de": "[ 17 ] Und wenn wir uns nun den Vorgang anhand des «Phaidros» vergegenwärtigen, so finden wir drei Zustände des sittlichen Lebens charakterisiert. Diese sind:",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] 첫째는 인간이 사랑의 가장 낮은 형태들에 전적으로 지배당하며, 자신의 쾌락 감정의 욕구들을 전적으로 추구하고, 전적으로 자신의 쾌락 감정에서 출발하는 상태입니다. 그는 쾌적한 것을 향한 추구에 지배당하며, 이것은 일상성 속에 완전히 잠겨 있습니다. 그는 전적으로 자신의 감각을 통해 주어진 삶 속에서 살아갑니다. 그는 오직 자신의 감각을 통해서만 일깨워질 수 있는 감정들 속에서 살아갑니다. 따라서 그것은 다양성 속으로, 그리고 [유한한 것 속으로], 그를 둘러싸고 있으며 그 역시 속해 있는 것 속으로 녹아 흘러 버립니다. 이 다양성 속의 개별 구성원으로서 인간이 가진 힘은 그의 쾌락 감정을 불러일으키고 그 충족을 향해 추구하게 하는 감각성입니다.",
+      "de": "[ 18 ] Erstens der Zustand, in dem der Mensch ganz und gar beherrscht wird von den niedrigsten Formen der Liebe, in dem er ganz nachstrebt den Bedürfnissen seiner Lustgefühle, in dem er ganz und gar ausgeht von seinem Lustgefühle. Er wird beherrscht von dem Streben nach dem Angenehmen, und dieses ist ganz eingetaucht in die Alltäglichkeit. Er lebt ganz im Leben, das ihm durch seine Sinne gegeben ist. Er lebt ganz in den Gefühlen, die nur erweckt werden können durch seine Sinne. Das also zerfließt in dem Mannigfaltigen und [im Endlichen,] in dem, was ihn umgibt und zu dem er auch gehört. Die Kraft im Menschen, die er hat als einzelnes Glied in dieser Mannigfaltigkeit, ist die Sinnlichkeit, die seine Lustgefühle hervorruft und nach deren Befriedigung er strebt.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 인간이 고양될 수 있는 바로 다음의 더 높은 단계는 인간이 전적으로 감각세계의 토대 위에만 서 있지 않은 단계입니다. 그것은 절제(사려 깊음)의 형태입니다. 거기서 그는 감각세계를 넘어 자신의 본래적인 정신력을 사용하는 데로 자신을 끌어올립니다. 이제 그는 자신의 욕구들을 [더 이상 단순히 쾌락에 따라서가 아니라] 유용성[의 원리]에 따라, 즉 자신에게 유용해 보이는 것에 따라 규제합니다. 자신의 시간적 존재와 자신의 견해에 따른 영원한 존재에 유용해 보이는 것이 그의 인생관의 내용이 되며, 그는 자신의 다음번 더 높은 단계에서 그것을 충족시킵니다.",
+      "de": "[ 19 ] Die nächsthöhere Stufe, zu der der Mensch sich erheben kann, ist diejenige, auf der der Mensch nicht ausschließlich auf dem Boden der sinnlichen Welt steht. Das ist die Form der Besonnenheit. Er hebt sich da über die Sinnenwelt hinaus zum Gebrauch seiner eigentlichen geistigen Kraft. Er regelt nun seine Bedürfnisse [nicht mehr bloß nach der Lust, sondern nach dem Prinzip] der Nützlichkeit, nach dem, was ihm nützlich erscheint. Das, was ihm für sein zeitliches und nach seiner Ansicht ewiges Dasein nützlich erscheint, das wird der Inhalt seiner Lebensanschauung und das befriedigt er auf seiner nächsten, höheren Stufe.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] 인간이 자신의 욕구들을 충족시키도록 이끌고 인도하는 인간 안의 이 힘은 삶 속의 모든 사물을 유용한 것과 해로운 것으로 나누는 인간의 오성입니다. 자신의 윤리적 삶과 관련하여 오성의 인도를 받는 인간은 비록 쾌락을 주겠지만 유용해 보이지 않는 많은 것을 자신의 삶의 궤도에서 밀어낼 것입니다. 그러므로 인간은 언제나 고양되는 것이 아니라 종종 아래로 끌어내려지기도 합니다. 절제가 그것을 보여 줍니다. 절제하는 자는 쾌락을 주는 많은 것을 삼가겠지만, 유용한 것이 종종 자신의 쾌락을 충족시키기 위한 숨겨진 수단에 불과하다는 사실을 스스로에게 숨기지 않을 것입니다. 그러므로 그것은 더 높은 단계일 수 있습니다. 그러나 우리는 거기서 인간이 쾌락과 감각성을 결코 아직 완전히 벗어 버려서는 안 된다고 가정해야 합니다. 그것은 인간 본성의 약점을 의미할 것입니다. 왜냐하면 인간이 자신의 감각을 완전히 억눌러야 한다면, 그는 절제를 통해 이 감각세계를 끌어올릴 수 없다는 것을 알게 될 것이기 때문입니다.",
+      "de": "[ 20 ] Diese Kraft im Menschen, welche ihn leiten und führen wird, um seine Bedürfnisse zu befriedigen, das ist der menschliche Verstand, der alle Dinge einteilt in nützliche und schädliche im Leben. Ein Mensch, der sich mit Bezug auf sein ethisches Leben vom Verstande leiten lässt, der wird manches hinwegweisen von seiner Lebensbahn, was ihm zwar Lust machen würde, aber nicht nützlich erscheint. Daher wird der Mensch nicht immer erhoben, sondern auch oft heruntergezogen. Die Besonnenheit zeigt es. Der Besonnene wird manches, was Lust macht, unterlassen, und er wird sich nicht verhehlen, dass das Nützliche oft nur ein verstecktes Mittel ist, seine Lust zu befriedigen. Es mag also eine höhere Stufe sein. Wir müssen aber annehmen, dass der Mensch da die Lust, die Sinnlichkeit keineswegs schon ganz abstreifen darf. Das würde eine Schwäche der menschlichen Natur bedeuten, weil der Mensch, wenn er seine Sinne ganz übertönen müsste, finden würde, dass er diese Sinnenwelt nicht durch Besonnenheit heraufzuheben vermöchte.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] [셋째:] 절제는 감각적 삶의 정신화, 즉 사랑이 열광(엔투지아스무스)의 형태를 취하는 단계 외에 다른 어떤 것도 나타내지 말아야 합니다. 열광은 유한한 것에 관계된 어떤 것이 아니라, 인간을 유한한 것에서 무한한 것으로 끌어올리는 어떤 것입니다. 그러므로 감각적인 것을 피하는 것 곁에서 영원하고 불멸하며 지속되는 것[또한] 파악할 수 없는 자는 아무도 열광할 능력이 없습니다. 그리고 여기서, 그가 비로소 자신의 영혼을 발견하고, 비로소 밖으로 자라나며, 다양성 속의 한 구성원으로 자신을 느껴야 하는 이곳에서, 그리고 존재의 순간 속에 더 높은 무언가가 제시되고 있음을 자기 안에서 느끼는 이곳에서, 그는 유한성으로부터 고양됩니다.",
+      "de": "[ 21 ] [Drittens:] Die Besonnenheit soll nichts anderes darstellen als eine Durchgeistigung des Sinnenlebens, die Stufe, wo die Liebe die Form des Enthusiasmus annimmt. Der Enthusiasmus ist nicht etwas, was sich auf das Endliche bezieht, sondern etwas, was erhebt den Menschen vom Endlichen auf das Unendliche. Deshalb ist niemand des Enthusiasmus fähig, der nicht neben der Vermeidung des Sinnlichen [auch] das Ewige, Unvergängliche, das Bleibende aufzufassen vermöchte. Und hier, wo er seine Seele erst entdeckt, wo er erst hinauswächst und wo er sich fühlen muss als Glied in der Mannigfaltigkeit, und hier, wo er in sich fühlt, dass im Momente des Daseins etwas Höheres sich darbietet, da erhebt er sich von der Endlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] 여기서 플라톤은 우리가 신비주의적·상징적·우의적이라고 불러야만 하는 서술 형식으로 들어갑니다. 즉, 여기서 그는 이 영역에 대해 오성 형식으로 표현하는 것이 불가능한 무언가를 다루고 있다고 믿습니다. 여기서 그는 오성으로부터 시를 짓는 자처럼 시를 짓는 것이 아니라, 무한의 바다 속으로 가라앉은 자처럼 시를 짓습니다. 그는 오직 논리적 형식만을 재현할 수 있는 자처럼 시를 짓는 것이 아니라, 논리적 진리에 비해 더 높은 진리를 나타내는 새롭고 더 높은 서술 형식을 지닌 자처럼 시를 짓습니다.",
+      "de": "[ 22 ] Hier fällt Platon in eine Darstellungsform, die wir als eine mystische, eine symbolische, eine allegorische bezeichnen müssen. Hier glaubt er also, dass es sich um etwas handelt, wo es unmöglich ist, sich in Verstandesformen über dieses Gebiet ausdrücken zu können. Hier dichtet er nicht so, wie man aus dem Verstande heraus dichtet, sondern wie einer, der sich eingesenkt hat in das Meer des Unendlichen. Er dichtet nicht wie einer, der nur die logische Form wiedergeben kann, sondern er dichtet wie einer, der eine neue, höhere Darstellungsform hat, die nichts anderes darstellt als eine höhere Wahrheit gegenüber der logischen Wahrheit.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] 이것을 이렇게 고찰하지 않으면, 영혼 신화는 다른 모든 신화와 다를 바 없는 것으로 보입니다. 그러나 자신을 고양시켜 보면, 플라톤이 — 자신의 선구자들과 대조적으로 — 이른바 입문자(이니시에이트)였다는 것, 즉 자신에게 계시된 더 깊은 진리들을 이미지로 재현할 수 있었던 인간이었음을 발견하게 됩니다. 이 이미지, 이 밀의의 비밀을 밝혀낼 수 있는 자는 플라톤이 무엇을 의도하는지도 알 수 있습니다. 그것은 사람마다 다를 것입니다. 어떤 이는 이미지 속에 숨겨진 것을 단지 예감할 수 있을 뿐이며, 그 비밀은 오직 단계적으로만 그에게 열릴 수 있습니다. 어쨌든 그것은 더 깊은 진리들을 오성 앞에 무자비하게 외적으로 세워 놓는 것이 중요하지 않기 때문에 그것들을 표현하기 위한 상징법입니다.",
+      "de": "[ 23 ] Wenn man dies nicht so betrachtet, so erscheint einem der Seelenmythos als nichts anderes wie jeder andere. Wenn man sich aber erhebt, so findet man, dass Platon - im Gegensatz zu seinen Vorgängern — das war, was man einen Initiierten nennt, das heißt, er war ein Mensch, der imstande war, die tieferen Wahrheiten, die sich ihm enthüllt haben, im Bilde wiederzugeben. Derjenige, welcher das Geheimnis dieses Bildes, dieses Mysteriums zu enthüllen imstande ist, der kann auch wissen, was Platon will. Das wird bei den verschiedenen Menschen auch verschieden sein. Der eine wird nur ahnen können, was im Bilde verborgen ist, und stufenweise kann ihm das Geheimnis nur aufgehen. Jedenfalls ist es aber eine Symbolik, die tieferen Wahrheiten damit auszudrücken, weil es nicht darauf ankommt, sie brutal äußerlich vor den Verstand hinzustellen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] 그렇게 무자비하게 세워 놓은 진리는 그 전체 깊이에서 인식되지 않으며 그 전체 깊이에서 인식될 수도 없습니다. 이것은 괴테로 하여금 『녹색 뱀과 아름다운 백합의 동화』나 『파우스트』 제2부에서 그렇게 말하도록 강제했던 바로 그것입니다. 이것은 인간 본성, 그리고 더 깊은 진리 앞에서의 저 경외로운 두려움과 연관된 욕구입니다.",
+      "de": "[ 24 ] Eine solche brutal hingestellte Wahrheit wird nicht in ihrer ganzen Tiefe erkannt und kann nicht in deren ganzer Tiefe erkannt werden. Das ist dasselbe, was Goethe gezwungen hat, so zu sprechen, wie er in seinem «Märchen» von der grünen Schlange und der schönen Lilie oder im zweiten Teile seines «Faust» gesprochen hat. Es ist dies ein Bedürfnis, welches zusammenhängt mit der menschlichen Natur und jener ehrfurchtsvollen Scheu vor der tieferen Wahrhe:",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 그러한 진리들이 지닌 무한한 무게를 예감하는 자는 이 진리들의 내용을 직접 살아 내야 할 필요를 발견할 것이며, 이 내용이 논리적으로 표현될 수 없다는 것을 발견할 것입니다. 그러므로 플라톤은 가장 깊은 대목들에서 언제나 신비주의적이고 우의적이 됩니다.",
+      "de": "[ 25 ] Der, welcher eine Ahnung von der unendlichen Tragfähigkeit solcher Wahrheiten hat, wird finden, dass es nötig ist, den Inhalt dieser Wahrheiten zu durchleben, der wird finden, dass es unmöglich ist, dass dieser Inhalt logisch ausgedrückt werden kann. Deshalb wird Platon an den tiefsten Stellen immer mystisch, allegorisch.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 26 ] 플라톤은 처녀 영혼을 신비주의적 형태로 묘사하여 그로부터 하나의 신화를 만듭니다. 그것은 영혼에 대한 그의 파악을 서술하기 위한 것입니다. 이 플라톤 신화는 여러분이 온 세계의 신지학 문헌, 심지어 불교의 문헌에서도 발견하는 것입니다. 그리고 만약 이 신화가 여러분이 ‘비의적 불교’로 알고 있는 것과 일치하지 않더라도, 플라톤 철학과 비의적 불교 사이의 더 깊은 일치를 보여 줄 기회는 여전히 있을 것입니다.",
+      "de": "[ 26 ] Die jungfräuliche Seele schildert Platon in mystischer Form so, dass er einen Mythos daraus bildet. Er ist dazu bestimmt, seine Auffassung von der Seele darzustellen. Dieser platonische Mythos ist etwas, was Sie in der theosophischen Literatur aller Herren Länder, auch in der des Buddhismus, finden. Und wenn dieser Mythos nicht mit dem übereinstimmt, was Sie als «esoterischen Buddhismus» kennen, so wird sich doch noch Gelegenheit finden, eine tiefere Übereinstimmung zwischen der platonischen Philosophie und dem esoterischen Buddhismus aufzuzeigen.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 27 ] 다른 결과가 나왔다고 해서 계산이 언제나 틀린 것은 아닙니다. 애초에 전혀 다른 전제들로 계산한 것은 아닌지 알아야 합니다. 우리는 십진법으로 계산합니다. 그러나 5까지만 세는 체계도 있을 수 있습니다. 거기서는 이미 새로운 질서가 성립하여 모든 계산 방식이 우리에게 다르게 나타날 것입니다. 많은 것이 다르게 보일 것이며, 저는 비의적 불교에 대한 밀의의 가르침의 관계를 그렇게 특징짓고 싶습니다.",
+      "de": "[ 27 ] Eine Rechnung ist nicht immer falsch, weil etwas anderes herauskommt. Man muss wissen, ob nicht vielleicht von vornherein mit ganz anderen Voraussetzungen gerechnet ist. Wir rechnen mit dekadischen Zahlen. Es kann aber auch Systeme geben, wo nur bis fünf gezählt wird. Da würde schon eine neue Ordnung stattfinden, sodass sich uns alle Rechnungsarten anders darstellen. Manches wird sich anders ausnehmen, und so möchte ich die Lehre der Mysterien im Verhältnis zum esoterischen Buddhismus charakterisieren.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 28 ] 그러므로 플라톤에게는 사람이 세 단계에 걸쳐 무한의 세계로 올라가거나 잠겨 들어가는 것입니다. 그리고 더 이상 우리 감각이 전하는 것과 동일한 속성들을 전하지 않는, 우리 오성이 계산하고 분리하고 결합하는 감각들과 다른 이 무한의 세계는 파악 가능합니다. 인간이 올라가서 감각에서 자유로운 형태로 정신을 파악하는 곳에서 우리는 ‘인투이치온’이라는 말을 사용합니다. 즉, 인간이 정신을 감각적인 것을 가공하는 데 사용하지 않고, 감각이 감각적인 것을 지각하듯 정신적인 것을 지각하는 곳에서 우리는 인투이치온이라는 말을 사용합니다. 감각이 감각적인 것을 지각하듯, 정신이 정신적인 것을 지각합니다. 그리고 그것은 영원한 것의 반영입니다.",
+      "de": "[ 28 ] Für Platon ist es also so, dass man auf drei Stufen aufsteigt oder untertaucht in die Welt der Unendlichkeit. Und diese Welt des Unendlichen, die nicht mehr dieselben Eigenschaften überliefert wie unsere Sinne, mit denen unser Verstand rechnet, trennt und verbindet, ist erfassbar. Da, wo der Mensch aufsteigt, wo er den Geist in seiner sinnenfreien Form erfasst, gebrauchen wir das Wort «Intuitiom. Wir gebrauchen also das Wort Intuition da, wo der Mensch den Geist nicht dazu verwendet, das Sinnliche zu verarbeiten, sondern das Geistige wahrnimmt wie der Sinn das Sinnliche. Wie der Sinn das Sinnliche wahrnimmt, so nimmt der Geist das Geistige wahr. Und so ist es ein Abglanz des Ewigen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 29 ] 그러므로 여기서 플라톤은 시간적인 것의 지각에서 영원한 것의 지각으로 고양됩니다. 여기서 플라톤은 인간이 일상적인 감각세계를 파악하는 모든 사물들, 모든 형식들이 더 이상 타당성을 갖지 못하여, 더 이상 공간과 시간에 대해 말할 수 없는 지점에 도달했습니다. 무엇보다 인간이 절제에서 열광으로 고양되는 이 순간, 그의 영혼 안에는 새로운 세계로의 전망이 열립니다.",
+      "de": "[ 29 ] Hier also erhebt sich Platon von der Wahrnehmung des Zeitlichen zu der Wahrnehmung des Ewigen. Hier hat Platon den Punkt erreicht, wo alle die Dinge, alle die Formen, in denen der Mensch die gewöhnliche Sinneswelt auffasst, keine Gültigkeit mehr haben, sodass man nicht mehr über Raum und Zeit sprechen kann. Vor allen Dingen eröffnet sich mit diesem Augenblick, wo der Mensch von der Besonnenheit zum Enthusiasmus sich erhebt, in seiner Seele der Ausblick in eine neue Welt.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 30 ] 플라톤이 단순히 믿은 것이 아니라 알았다는 점이 굳게 붙잡혀야 합니다. 우리는 플라톤이 믿음과 앎의 차이를 알았다는 것을 압니다. 믿음은 사라집니다. 그러므로 플라톤에게는 세 번째 단계에서 인간에게 주어지는 사물들이 영원한 본성을 지니고 있다는 것이 단순히 자명한 사실입니다. 자기 눈앞에 무언가가 서 있다는 것이 그에게 분명하듯이, 세 번째 단계에서 인간에게 주어지는 사물들이 영원한 본성을 지니고 있다는 것도 그에게 분명합니다. 그러나 색깔을 볼 수 있는 자가 색맹인 사람에게 색깔의 다양성에 대한 진정한 통찰을 줄 수 없고 — 그는 그에게 [오직] 대용품만을 제공할 수 있을 뿐 — 그에게 색깔을 보여 줄 수 없는 것과 마찬가지로, 정신적으로 보는 자도 정신적으로 눈먼 자에게 이것을 가르쳐 줄 수 없습니다. 자신의 외적 감각세계를 오성세계로, 나아가 사물들이 시간적인 것에서 영원한 것으로 변형되는 정신계로까지 발전시켜 올릴 수 없는 자는 플라톤과 함께 이 지점까지 따라갈 수 없습니다. 여기서 일상적인 방식으로 물리적 표상 방식이 가두어 놓았던 것이 끝납니다.",
+      "de": "[ 30 ] Es muss festgehalten werden, dass Platon wusste, nicht bloß glaubte. Wir wissen, dass Platon den Unterschied kannte zwischen Glauben und Wissen. Der Glaube verschwindet. Daher ist es für Platon einfach eine ausgemachte Sache, dass die Dinge, die sich einem Menschen auf der dritten Stufe bieten, ewiger Natur sind. So wie es ihm klar ist, dass etwas vor seinem Auge steht, so ist es für ihn klar, dass die Dinge, die sich einem Menschen auf der dritten Stufe bieten, ewiger Natur sind. Aber ebenso wenig wie derjenige, welcher Farben sehen kann, imstande ist, einem Farbenblinden wirklich einen Einblick in die Mannigfaltigkeit der Farben zu gewähren - er kann ihm [nur] ein Surrogat dafür bieten —, ebenso wenig wie er imstande ist, ihm die Farben zu zeigen, ebenso wenig ist der geistig Sehende imstande, dem geistig Blinden dieses beizubringen. Derjenige, welcher nicht imstande ist, seine äußere Sinnenwelt in die Verstandeswelt hinaufzuentwickeln bis zur geistigen Welt, wo sich die Dinge verwandeln aus dem Zeitlichen ins Ewige, der ist nicht imstande, mit Platon bis zu diesem Punkte mitzugehen. Hier hört das auf, was die physische Vorstellungsweise auf die gewöhnliche Weise eingeschlossen hat.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 31 ] 탄생과 죽음 사이에 갇혀 있는 자도 여기서 탄생과 죽음 사이에 갇혀 있지 않은 것에 대한 전망을 얻습니다. 플라톤이 그러한 개념들로 연결하는 것에 대해서는, 그것이 현교적(외적)으로 빙 둘러 말하는 것임을 우리는 분명히 알아야 합니다. 영혼을 아무리 육체적인 것과 희미하게 닮은 감각적 사물처럼 표상하더라도, 그것은 아직 비의적 견해가 아닙니다.",
+      "de": "[ 31 ] Wer auch eingeschlossen ist zwischen Geburt und Tod, gewinnt hier einen Ausblick in das, was nicht eingeschlossen ist zwischen Geburt und Tod. Was Platon von solchen Begriffen verbindet, müssen wir uns klar sein, dass es ein exoterisches Herumreden ist. Das Vorstellen der Seele wie ein sinnliches Ding, wenn auch in noch so verdünnter Ähnlichkeit mit einem Körperlichen, ist noch keine esoterische Anschauung.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 32 ] 우리는 본래적인 플라톤적 사유 방식 앞에서는 영혼의 영원성에 대한 본래적인 증명을 말하는 것이 불가능하다는 점을 분명히 해야 합니다. 그것은 단순히 무의미합니다. 증명할 수 있는 것은 논리를 통해 도달할 수 있는 사물들입니다. 예컨대 어떤 수학적 정리를 증명한다고 합시다. 그것을 증명할 때 우리는 복잡한 다양성을 눈앞에 두고 그것을 부분들로 분해한 다음 증명하고자 하는 것을 다시 조합합니다. 증명이 관계하는 전체 토대는 직관을 통해 주어져 있어야 합니다. 다른 어떤 증명도 아무것도 증명할 수 없습니다. 그러므로 플라톤에게도 영혼의 불멸성을 증명하는 것이 문제가 아닙니다.",
+      "de": "[ 32 ] Wir müssen uns klar werden darüber, dass es vor einer eigentlichen platonischen Denkweise unmöglich ist, zu sprechen von einem eigentlichen Beweis einer Ewigkeit der Seele. Das ist einfach unsinnig. Beweisen wird man Dinge, die durch die Logik erreichbar sind. Man beweist meinetwillen irgendeinen mathematischen Lehrsatz. Wenn man ihn beweist, so hat man im Auge eine komplizierte Mannigfaltigkeit, die man in Teile zerlegt und dann zusammenfügt das, was man beweisen will. Die gesamte Grundlage dessen, worauf ein Beweis sich bezieht, muss durch die Anschauung gegeben sein. Ein anderer Beweis kann auch nichts beweisen. Daher handelt es sich für Platon auch nicht darum, die Unsterblichkeit der Seele zu beweisen.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 33 ] 그러한 증명은 플라톤에게는 아예 자리 잡을 수 없었습니다. 그에게 문제 되는 것은 인간을 고양시켜 그가 정신적인 것을 감각에서 자유롭게 보도록 하는 것입니다. 그리고 그것이 다름 아닌 플라톤의 이데아 세계입니다. 감각적 속성들로부터 자유롭게 그것들을 보는 자, 사물들을 정신에게 나타나는 대로 보는 자는 플라톤의 이데아 세계에 대한 관념을 지니고 있습니다. 그러므로 이것은 ‘영혼이 이데아 세계에 참여하게 되는 것’이라고도 부를 수 있습니다. 이 순간 영혼은 이데아 세계 속으로 침잠합니다. 영혼은 그것을 관통하여 영원한 흐름에 편입되며, 단순한 시간적 삶에 속하기를 멈춥니다. 영혼은 더 높은 관점에서 시간적인 것을 내려다봅니다. 이처럼 플라톤에게 감각세계를 넘어 본래적인 정신계, 즉 영혼의 인식으로 고양되는 것이 바로 그러합니다.",
+      "de": "[ 33 ] Ein solcher Beweis hat für Platon gar nicht Platz greifen können. Für ihn handelt es sich darum, den Menschen zu erheben, sodass er das Geistige sinnenfrei sieht. Und das ist nichts anderes als die platonische Ideenwelt. Wer sie frei sieht von den sinnlichen Eigenschaften, wer die Dinge so sieht, wie sie dem Geiste erscheinen, der hat eine Idee von der platonischen Ideenwelt. Das kann man also auch nennen ein «Teilhaftigwerden der Seele an der Ideenwelt». In diesem Momente versenkt sich die Seele in die Ideenwelt. Sie durchdringt dieselbe, sodass sie einverleibt wird einem ewigen Strom und aufhört, dem bloß zeitlichen Leben anzugehören. Sie überschaut aus einem höheren Gesichtspunkte das Zeitliche. So also ist für Platon das Erheben über die Sinnenwelt zu der eigentlichen Geisteswelt oder der Erkenntnis der Seele.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 34 ] 본래적인 정신계, 즉 영혼의 인식으로의 고양은 플라톤에게 논리적 과정이 아니라 실제적인 영혼 과정입니다. 인간은 다른 존재가 되며, 올라가서 자신의 영혼을 쟁취합니다. 그가 이것을 행하여 세계의 감각적 속성들을 배제할 수 있는 그 순간, 그는 공간과 시간이 적용될 수 없는 것, 더 이상 발생과 소멸을 말할 수 없는 것에 도달한 것입니다. 그는 탄생과 죽음을 초월해 있는 것에 도달했습니다. 그는 영원에 참여하게 되었으며, 그리하여 플라톤이 ‘영원에 참여하게 됨’으로 이해하는 것은 쟁취되어야만 하는 어떤 것입니다.",
+      "de": "[ 34 ] Die Erhebung zu der eigentlichen Geisteswelt oder der Erkenntnis der Seele ist für Platon nicht ein logischer Prozess, sondern ein wirklicher Seelenprozess. Der Mensch wird ein anderer, er steigt auf und erobert sich seine Seele. In dem Augenblicke, wo er dies getan hat, wo er absehen kann von den sinnlichen Eigenschaften der Welt, hat er erreicht das, auf was Raum und Zeit nicht anwendbar sind, wo nicht mehr von einem Entstehen und Vergehen gesprochen werden kann. Er hat das erreicht, was erhaben ist über Geburt und Tod; er ist der Ewigkeit teilhaftig geworden, sodass das, was Platon unter «Der-Ewigkeit-teilhaftig-Werden» versteht, etwas ist, was erobert werden muss.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 35 ] 플라톤적 파악에서는 ‘우리는 우리 안에 영원한 영혼을 지니고 있으므로 우리 자신을 인식하기만 하면 영원한 영혼을 인식하게 될 것이다’라고 말할 수 없습니다. 그것은 올바르게 이해된 그리스도교 이론도 아닙니다. 그러나 통속적인 그리스도교 이론은 그러합니다. 영혼이 인간 안에 존재한다. 마치 문 뒤에 숨겨진 무언가처럼 그것을 찾으러 갈 수 있다. 그것은 거기에 있다. 우리가 인식의 [단계들을] 통과하지 않고서도 인식은 거기에 있다는 것입니다.",
+      "de": "[ 35 ] Man kann nicht sagen bei der platonischen Auffassung: Wir tragen eine ewige Seele in uns, und wir brauchen uns nur zu erkennen und wir werden die ewige Seele erkennen. Das wäre die richtig verstandene christliche Theorie nicht. Aber so ist die christliche triviale Theorie. Die Seele ist in dem Menschen vorhanden. Man kann sie suchen gehen wie etwas, das hinter einer Tür versteckt ist. Es ist da. Die Erkenntnis ist da, ohne dass wir die [Stufen der] Erkenntnis durchlaufen.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 36 ] 이러한 파악은 플라톤의 파악과 같지 않습니다. 발전의 과정을 거치려 하지 않고 이미 자기 안에 지니고 있는 무언가를 인식하고자 하는 자는 감각적인 것, 오성적인 것 안에 갇혀 머뭅니다. 그는 감각적인 것에 머물며 저 새로운 것에 도달하지 못합니다. 이것이 우리 현대 인식론의 고질병입니다.",
+      "de": "[ 36 ] Diese Auffassung ist nicht so wie die platonische. Wer den Prozess der Entwicklung nicht durchmachen will, sondern etwas erkennen will, was er schon in sich trägt, der bleibt im Sinnlichen, im Verstandesmäßigen stecken. Er bleibt im Sinnlichen und gelangt nicht zu jenem Neuen. Das ist der Krebsschaden unserer modernen Erkenntnistheorie.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 37 ] 이 재앙을 불러일으킨 것이 칸트 철학입니다. 칸트 철학은 모든 진리가 완성되어 있고, 모든 진리가 이미 거기에 있으며, 인간은 단지 진리를 발견하고 베일을 걷어내기만 하면 되며, 인간은 본래 세계라는 수레바퀴의 다섯 번째 바퀴(불필요한 존재)라는 관점에서 출발합니다. 인간은 필연적으로 거기에 속합니다. 그리고 플라톤이 신성에 대해 말할 때, 인간이 신성에 의존하는 것만큼이나 신성도 인간에게 의존합니다. 바로 인간이 함께 활동하지 않으면 신성이 완성에 이를 수 없기 때문입니다. 인간이 신성으로 하여금 그 목표에 도달하도록 돕지 않는다면, 신성은 낮은 단계에 머물러 있을 것입니다. 인간이 정신 안에서 발전시키는 것이 세계 과정에 속합니다.",
+      "de": "[ 37 ] Dieses Unheil hat die Kant’sche Philosophie angerichtet, welche von dem Gesichtspunkte ausgeht, dass alle Wahrheit fertig ist, dass alle Wahrheit schon da ist und der Mensch die Wahrheit nur zu entdecken hat, dass er nur den Schleier wegzuziehen hat und dass er eigentlich das fünfte Rad im Weltgetriebe ist. Der Mensch gehört notwendigerweise dazu. Und wenn Platon von der Gottheit spricht, so ist die Gottheit ebenso auf den Menschen angewiesen wie der Mensch auf die Gottheit, und zwar deshalb, weil es die Gottheit nicht zur Vollendung bringen könnte, wenn der Mensch nicht mit tätig wäre. Sie bliebe auf niederer Stufe stehen, wenn der Mensch ihr nicht zur Erreichung ihres Zieles verhelfen würde. Was der Mensch im Geiste entwickelt, das gehört zum Weltprozess.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 38 ] 이것이 또한 플라톤의 발전 사상이 우리의 자연과학적 진화론에도 ‘예’라고 말할 수 있는 지점입니다. 진화론을 단순히 무한하고 결코 완결되지 않는 일련의 지각들로 파악하고, 감각적 단계들을 하나의 사슬로 보며, 인간을 자연의 정점으로 보아 인간이 자기 자신으로부터 그 동일한 발전을 자기 쪽에서 계속 이어 나감으로써 발전의 한 고리를 이룬다고 본다면, 우리는 현대 안에서 플라톤에게서도 마주하는 바를 마주하게 되는 것입니다.",
+      "de": "[ 38 ] Das ist auch der Punkt, wo die platonische Entwicklung auch zu unserer naturwissenschaftlichen Entwicklungstheorie Ja sagen kann. Wenn man dieselbe einfach als eine Reihe von Wahrnehmungen auffasst, die aber unendlich, niemals abgeschlossen ist, wenn wir die sinnlichen Stufen als eine Kette betrachten und den Menschen ansehen als den Gipfel der Natur, der aus sich heraus dieselbe Entwicklung seinerseits fortsetzt, sodass er ein Glied der Entwicklung darstellt, dann haben wir im Modernen das vor uns, was wir im Platonischen auch vor uns haben.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 39 ] 감각성을 단순히 분해하고 해석하는 데 그치지 않고 그 인식 과정이 실제적인 인간은, 인식 과정에서 단순히 인식하기만 하는 것이 아니라 무언가를 행하며, 영혼을 변형시켜 시간적인 영혼에서 신적인 영혼으로 바꿉니다. 발견되어야만 하는 것이 바로 그 이행입니다. 그리고 신적인 것을 마법처럼 불러내고, 인간을 감각적 쾌락에서 열광으로 끌어올려 그의 영혼적 충동이 그 이행을 찾게 하는 추동력이 바로 에로스이며, 그가 더 높은 입장을 쟁취하고 조망을 얻는 곳입니다.",
+      "de": "[ 39 ] Der Mensch, welcher die Sinnlichkeit nicht bloß zergliedert und interpretiert, dessen Erkenntnisprozess ein wirklicher ist, der erkennt nicht bloß im Erkenntnisprozess, sondern der tut etwas, der gestaltet die Seele um, verwandelt sie aus einer zeitlichen in eine göttliche Seele. Es ist der Übergang, der gefunden werden muss. Und die treibende Kraft, welche das Göttliche hervorzaubert, welche den Menschen erhebt von der Sinneslust bis zum Enthusiasmus, wo sein seelischer Trieb den Übergang findet, das ist Eros, das ist da, wo er den höheren Standpunkt erringt und den Überblick gewinnt.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 40 ] 그때 그는 이러한 충동들을 시간성에서 취하지 않고 영원한 이데아 세계에서 빌려 옵니다. 시간과 공간이 없는 이 세계를 우리가 이데아 세계라고 부르는 까닭은, 모든 공간적이고 시간적인 것이 벗어 버려졌고 여기서 정신이 문제 됨을 알기 때문입니다. 이 단계에서는 유한성 안에 갇힌 영혼에 대해 말하기를 멈추고, 오직 영원한 것에 대해서만 말할 수 있습니다. 인간이 시간성 안에서 얻는 모든 것은 영원한 세계가 시간적 세계로 비추어 들어오는 것 외에 다른 아무것도 아니며, 시간적 세계는 시간성 속에서의 영원한 세계의 반영 외에 다른 아무것도 아닙니다.",
+      "de": "[ 40 ] Diese Antriebe entnimmt er dann nicht der Zeitlichkeit, sie sind der ewigen Ideenwelt entlehnt. Diese zeit- und raumlose Welt nennen wir Ideenwelt deshalb, weil alles Raum- und Zeithafte abgelegt ist, weil man weiß, dass es sich hier um den Geist handelt. Auf dieser Stufe hört man auf, von der in die Endlichkeit eingeschlossenen Seele zu sprechen, sondern man kann da nur noch von dem Ewigen sprechen. Alles, was der Mensch in der Zeitlichkeit gewinnt, ist nichts anderes als ein Herüberleuchten der ewigen Welt in die zeitliche, und die zeitliche Welt ist nichts anderes als ein Abglanz der ewigen in der Zeitlichkeit.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 41 ] 우리가 이것을 거꾸로 번역하면, 우리의 표상 생활 속에 그러한 반영이 나타납니다. 우리가 사물들을 영원의 빛 속에서 보게 될 때, 그것은 이전에 존재하지 않았다고 말할 수 있는 생겨난 표상이 아닙니다. 그것은 언제나 존재해 왔지만, 단지 인간의 의식 속에 놓여 있지 않았을 뿐입니다. 그것은 어제 의식 속에 자리 잡았다가 생각하지 않고 있었는데 오늘 다시 의식 속으로 들어오는 표상과 꼭 같습니다. 영원한 표상들이 의식 속으로 들어오는 것도 그러한 의식으로의 진입입니다. 그것은 기억해 낼 수 있음입니다.",
+      "de": "[ 41 ] Wenn wir dies zurückübersetzen, so tritt in unserem Vorstellungsleben ein solcher Abglanz auf. Wird die Sache so, dass wir die Dinge im Lichte der Ewigkeit sehen, so ist das nicht eine entstandene Vorstellung, von der wir sagen können, dass sie nicht da war. Sie ist immer da gewesen, nur hat sie nicht im Bewusstsein des Menschen gelegen. Es ist geradeso wie mit einer Vorstellung, die sich gestern im Bewusstsein festgesetzt hat, an die man nicht gedacht hat, die aber heute wieder ins Bewusstsein eintritt. Ein solches Eintreten in das Bewusstsein ist auch das Eintreten der ewigen Vorstellungen in das Bewusstsein. Es ist ein Sich-erinnern-Können.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 42 ] 이처럼 플라톤은 [시간적인 것을 영원한 것으로] 거꾸로 번역함으로써 전체의 더 높은 인식을 하나의 회상으로 파악할 수 있습니다. 그리하여 그는 말할 수 있습니다. 우리가 우리의 표상 생활 속에서 표상하는 모든 것은 이전의 순수하게 정신적인 삶에 대한 회상입니다. 그리고 그렇게 비추어 들어오는 것은 파멸할 수도 없습니다. 그것은 지속되는 것이며, 죽음 너머와 탄생 너머에 놓여 있는 것입니다.",
+      "de": "[ 42 ] So kann Platon die ganze höhere Erkenntnis als eine Erinnerung auffassen, indem er zurückübersetzt das [Zeitliche ins Ewige]. Und so kann er sagen: Alles, was wir in unserem Vorstellungsleben uns vorstellen, ist die Rückerinnerung an ein früheres, rein geistiges Leben. Und das, was so hineinleuchtet, kann auch nicht zugrunde gehen. Es ist das Bleibende, es ist das, was jenseits des Todes und jenseits der Geburt liegt.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[ 43 ] 그러므로 이것이 [시간적인 것에서 영원한 것으로의] 이행입니다. 이제 플라톤이 ‘영혼은 탄생 이전의 상태들을 기억한다’고 말하며 영혼에 대해 이야기하는 방식을 생각해 보십시오. 그가 표현하는 방식은 다시 시간성으로 거꾸로 번역된 무한의 언어입니다. 그러나 바로 그것이 플라톤으로 하여금 감각적 표상을 불러일으키지 않기 위해 그 표상을 신비주의적 방식으로 표현하게 만듭니다.",
+      "de": "[ 43 ] Das ist also der Übergang vom [Zeitlichen zu dem Ewigen]. Denken Sie sich nun, wie Platon spricht von der Seele, indem er sagt: Die Seele erinnert sich an die früheren Zustände vor der Geburt. Die Art und Weise, wie er sich ausdrückt, ist wieder eine in Zeitlichkeit zurückübersetzte Sprache der Unendlichkeit. Das veranlasst aber Platon, um nicht die sinnliche Vorstellung hervorzurufen, die Vorstellung in mystischer Weise zum Ausdruck zu bringen.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 44 ] 그리고 이제 플라톤에게서는 모든 신화 형성에서 일어났던 과정, 우리가 신화들을 사실주의적 방식으로 해석하는 것을 언제나 막아 줄 과정이 일어납니다. 논리적인 것과 작별해야 할 때 모든 인간 안에서 형성되어야만 하는 과정이 일어납니다. 여기가 논리의 경계입니다.",
+      "de": "[ 44 ] Und jetzt vollzieht sich bei Platon der Prozess, der sich bei aller Mythenbildung vollzogen hat, ein Prozess, der uns immer verhindern wird, die Mythen in realistischer Weise auszudeuten. Es vollzieht sich der Prozess, der bei jedem Menschen sich ausbilden muss, wenn er von dem Logischen Abschied nehmen muss. Hier sind die Grenzen der Logik.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 45 ] 칸트는 오직 오성 인식만을 압니다. 인간이 오성 인식에서 경험 인식으로 나아가는 출구를 찾을 때, 그는 저 더 높은 인식이 존재한다는 것을 압니다. 인간이 요한 고틀리프 피히테처럼 인식할 수 있을 때 — [즉] 정신적인 것으로부터 직관 가능한 것을 느끼는 방식으로 인식할 수 있을 때 — 정신적인 것이 너무나 희박해지므로 그는 신화에 의지할 수밖에 없다고 느낍니다.",
+      "de": "[ 45 ] Kant weiß nur von der Verstandeserkenntnis. Wenn der Mensch den Ausweg findet von der Verstandeserkenntnis zu der Erfahrungserkenntnis, dann weiß er, dass es jene höhere Erkenntnis gibt. Wenn der Mensch imstande ist, so wie Johann Gottlieb Fichte zu erkennen [ das heißt] in einer Weise, dass er das Schaubare von dem Geistigen empfindet, weil also das Geistige so dünnflüssig wird, dann fühlt er sich genötigt, zum Mythos zu greifen.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 46 ] 플라톤이 처녀 영혼을 위해 선택한 신화는 영혼을 두 마리의 말이 끄는 마차로 우리에게 제시합니다. 한 마리는 그저 마구 내달리고, 다른 한 마리는 하늘을 향해 있습니다. 그것들은 세계를 통과하는 길 위에서 한 마부에 의해 조종됩니다. 먼저 그들은 하늘의 영역에 이르고, 그다음 초천상(하늘 너머)의 영역에 이릅니다.",
+      "de": "[ 46 ] Der Mythos, welchen Platon für die jungfräuliche Seele gewählt hat, stellt uns die Seele als ein Gespann von zwei Rossen vor, das eine nur so dahinstürmend, das andere dem Himmel zu gerichtet. Sie werden von einem Führer gelenkt auf ihrem Gang durch die Welt. Zunächst kommen sie in die Region des Himmels und dann in die Region des Überhimmels.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 47 ] 세계의 이 영역들을 통과하여 마부에게 조종되는 영혼은 이 플라톤 신화의 의미에서 매 1만 년이 지날 때마다 초천상에 도달합니다. 세속적인 것의 영역에서 신적인 것의 영역으로 전환할 때 영혼은 가장 큰 장애물들을 극복해야 합니다. 거기서 영혼에게 가장 큰 위험이 닥칩니다. 감각성에 기울어진 말이 놀라 날뛰려 합니다. 감각들이 초천상적인 것에 대한 통찰을 얻지 못하면 [영혼은] 다시 내동댕이쳐질 수 있습니다. 그러나 영혼이 돌아오면 하늘과의 결혼을 치를 수 있습니다. 1만 년 동안 영혼은 매 천 년마다 한 번씩 열 번의 육화를 겪습니다. 영혼은 매 천 년마다 한 번씩 자신의 육체를 선택할 자유가 있으며, 이로써 자신의 길을 단축할 수 있습니다. 1만 년은 3천 년으로 단축될 수 있습니다.",
+      "de": "[ 47 ] Durch diese Regionen der Welt gelangt nun die von ihrem Führer gelenkte Seele im Sinne dieses platonischen Mythos nach Verlauf von je zehntausend Jahren in den Überhimmel. Bei dem Umschwung aus der Sphäre des Weltlichen in die Sphäre des Göttlichen hat sie die größten Hindernisse zu überwinden. Da droht ihr die größte Gefahr. Das der Sinnlichkeit zugeneigte Ross droht zu scheuen. Wenn die Sinne nicht imstande sind, einen Einblick zu gewinnen in das Überhimmlische, so kann [die Seele] zurückgeschleudert werden. Wenn sie aber zurückkommt, dann kann sie die Vermählung mit dem Himmel durchmachen. Innerhalb von zehntausend Jahren macht sie zehn Verkörperungen in je einem Jahrtausend durch. Die Seele ist jedes Jahrtausend einmal frei, ihren Körper zu wählen, und fähig dadurch, ihren Weg abzukürzen. Die zehntausend Jahre können auf dreitausend Jahre abgekürzt werden.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 48 ] 영혼이 철학, 신지학, 신비주의적인 것으로 스스로를 관통함으로써 영혼은 길을 단축할 수 있습니다. 이로써 영혼은 삶을 더 적은 횟수의 육체적 육화로 제한할 수 있습니다. 육체적 삶은 한편으로는 — 정신적인 것과 물질적인 것의 결혼이라고 말해서는 안 되고 — 영혼과 감각적인 것의 결혼입니다. 그것은 정신적인 것의 감각적 반영입니다. 그리고 이 결혼은 우주의 영원한 법칙들에 따라 필연적으로 이루어집니다. 인간은 일련의 해가 지난 뒤 필연적으로 저 거대한 전환을 수행하도록 강제되며, 그곳에서 이데아 세계라는 순수하게 정신적인 왕국을 통과해야 합니다. 그는 아래에서도 위에서도 수행하는 이 길 위에서 동시에 스스로에게 자신의 육화를 부여할 자유가 있습니다. 그는 자유와 필연 사이를 떠다니며, 자유와 필연 사이에서 자신의 삶을 수행하는 존재입니다. 이처럼 플라톤은 시간적인 것 속에서의 삶을 자신이 초시간적인 것 속에서 체험했던 삶에 대한 회상처럼 파악할 수 있습니다. 인간이 인식의 더 높은 단계들로 고양되고자 한다면, 이데아 세계를 향한 이 회고에 참여해야만 합니다.",
+      "de": "[ 48 ] Dadurch, dass die Seele sich durchdringt mit Philosophie, Theosophie und Mystischem, ist sie imstande, den Weg abzukürzen. Dadurch ist sie imstande, das Leben auf eine kleinere Reihe physischer Verkörperungen zu beschränken. Das physische Leben ist auf der einen Seite - ich darf nicht sagen, eine Vermählung des Geistigen mit dem Materiellen —, sondern eine Vermählung der Seele mit dem Sinnlichen. Das ist ein sinnlicher Abglanz des Geistigen. Und diese Vermählung vollzieht sich notwendig nach den ewigen Gesetzen des Universums. Der Mensch ist notwendigerweise gezwungen, nach einer Reihe von Jahren jenen großen Umschwung zu vollziehen, wo er den Durchgang gewinnen muss durch das rein geistige Reich der Ideenwelt. Er ist gleichzeitig frei auf diesem Wege, den er sowohl unterhalb wie oberhalb vollzieht, sich selbst seine Verkörperung zu geben. Er ist ein Wesen, welches zwischen Freiheit und Notwendigkeit dahinschwebt, welches sein Leben zwischen Freiheit und Notwendigkeit vollzieht. So kann Platon das Leben im Zeitlichen auffassen wie ein Rückerinnern an das Leben, das er im Außerzeitlichen erlebte. Dieser Rückschau nach der Ideenwelt muss der Mensch teilhaftig werden, wenn er sich auf die höheren Stufen der Erkenntnis erheben will.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 49 ] 이것이 유한한 것에서 영원한 것으로의 이행에 관한 플라톤의 시입니다. 그는 마치 여행에 대해 말하듯, 지어낸 감각세계에 대해 말하듯 이에 대해 말합니다. 그러나 이것은 신화를 통해 표상을 일깨우는 예술 외에 다른 아무것도 아닙니다. 그것은 우리가 이러한 사안들에 대해 무엇을 말하든 더 깊은 토대들이 영혼 앞에 나타나는 것을 보게 되며, 따라서 모든 오성적 제한, 모든 개념적 표현으로는 이 사안들을 단지 좁히고 제한할 뿐이라는 사실과 연관되어 있습니다.",
+      "de": "[ 49 ] Das ist die Dichtung Platons über den Übergang des Endlichen zum Ewigen. Er spricht davon, wie wenn er von einer Wanderung sprechen würde, er spricht davon wie von einer erdichteten Sinnenwelt. Aber es ist dies nichts anderes als die Kunst, durch den Mythos die Vorstellung zu erwecken. Das hängt zusammen damit, dass, was man auch immer über diese Dinge sprechen mag, man noch tiefere Grundlagen vor die Seele treten sieht, und dass man daher mit jeder verstandesmäßigen Begrenzung, mit jedem begrifflichen Ausdruck diese Dinge nur einengen, nur begrenzen würde.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 50 ] 반면 그것들을 상징적인 방식으로 표현하고, 그 상징이 더 높은 의미로 파악되어 너무 메마르거나 단의적이지 않다면, 누구나 그 상징 속으로 침투해 들어감으로써 상징으로 말하는 자보다 어쩌면 더 높고 더 의미심장한 것을 그 상징으로부터 길어 올릴 수 있을 것입니다. 상징으로 말하는 자는 청중들이 그 안에 불어넣을 수 있는 모든 것을 자신이 이미 다 사유했다고 주장하지 않습니다.",
+      "de": "[ 50 ] Wenn man sie dagegen in symbolischer Weise zum Ausdruck bringt und das Symbol in einem höheren Sinne gefasst ist und nicht zu nüchtern und eindeutig ist, dann wird jeder durch ein Eindringen in das Symbol aus diesem Symbol vielleicht Höheres, Bedeutungsvolleres schöpfen können als derjenige, welcher in Symbolen redet. Derjenige, welcher in Symbolen spricht, macht nicht den Anspruch darauf, dass er alles das schon gedacht hat, was die Zuhörer hineinlegen können.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 51 ] 그렇다면 ‘그도 자신이 말하는 대로 그렇게 의도했는가?’라는 물음은 어떻게 됩니까? 바로 그는 자신이 어쩌면 그 안에서 바라볼 수 있었던 것보다 더 많은 것을 사람들이 자신의 상징 안에 불어넣을 수 있기를 원합니다. 이것이 상징에 대한 현교적 파악과 비의적 파악입니다. 비의주의자는 모든 인간이 아무리 높은 인식 단계에 도달하더라도 여전히 개별적 인식만을 지니고 있으며, 인간의 정신을 통과하여 개별 인간 의식이 다 퍼낼 수 없는 것에 이르는 통과점을 찾는 것이 가능함을 의식합니다. 그는 인간이 시를 지으면서 그 진리들 안에 무엇이 다 들어 있는지 알지 못한 채 진리들을 말할 수 있음을 의식합니다. 그리고 나중에 오는 다른 이가 그 안에 담긴 것을 비로소 벗겨 낼 수 있는 경우도 있을 수 있습니다.",
+      "de": "[ 51 ] Wie ist es dann aber mit der Frage: Hat er auch das so gemeint, wie er sagt? Nun, er will gerade, dass man in sein Symbol mehr hineinlegen kann, als er selbst vielleicht darin zu erblicken vermochte. Das ist die exoterische und die esoterische Auffassung des Symbols. Der Esoteriker ist sich bewusst, dass jeder Mensch, mag er auch eine noch so hohe Stufe der Erkenntnis erreichen, doch nur wieder eine individuelle Erkenntnis hat, und dass es möglich ist, dass durch den menschlichen Geist hindurch er den Durchgangspunkt zu dem findet, was das einzelne menschliche Bewusstsein nicht ausschöpfen kann. Er ist sich bewusst, dass der Mensch dichtend Wahrheiten aussprechen kann, ohne zu wissen, was alles in diesen Wahrheiten liegt. Und es kann so sein, dass ein anderer, der nachher kommt, das, was darin enthalten ist, erst herausschälen kann.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 52 ] 이 구별은 철저히 붙잡혀야 하며, 따라서 우리는 ‘내면생활의 신화를 창조한 자가 이 사안들을 신화 속에 불어넣었는가?’라고 물어서는 안 됩니다. 아닙니다. 인간적인 것을 넘어서는 사안들에 이르렀을 때 신화적으로 표현하는 것은 인간의 욕구입니다. 우리가 그러한 신비주의적 사안, 우의, 혹은 상징에 부딪힐 때, 그것은 이제 다른 해석이 시작된다는 신호이며, 이제 우리가 ‘유한한’ 해석이 아니라 ‘무한한 해석’을 적용해야 한다는 증거입니다.",
+      "de": "[ 52 ] Dieser Unterschied muss durchaus festgehalten werden, sodass wir nicht fragen dürfen: Hat der, welcher einen Mythos des inneren Lebens geschaffen hat, diese Dinge in den Mythos hineingelegt? Nein, es ist ein Bedürfnis für den Menschen, sich mythisch auszudrücken, wenn er an die Dinge kommt, welche über das Menschliche hinausgehen. Wenn wir auf eine solche mystische Sache, auf eine Allegorie oder auf ein Symbol stoßen, so ist das ein Zeichen dafür, dass nun eine andere Deutung eintritt, und ein Beweis dafür, dass wir nun keine «endliche, sondern eine «unendliche Interpretation» anwenden dürfen.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 53 ] 그것은 인간 삶의 일상적인 견해들 앞에 서 있는 자의 경우와 꼭 같습니다. 그런 사람은 우리에게 산맥을 오직 유한한 형태로만 묘사할 수 있습니다. 그는 산맥이 우리에게 보여 준 모든 것을 우리에게 말해 줄 수 없습니다. 그는 동일한 인상을 전달할 수 없습니다. 그러나 플라톤이 한 것처럼 하는 자는 우리에게 묘사를 주려는 것이 아니며, ‘너를 올바른 길로 인도할 이 묘사를 사용하라’고 말하지 않을 것입니다. 플라톤의 저술은 더 높은 파악에 의해 마치 ‘정신적 여행 안내서(베데커)’ 역할을 할 때 비로소 더 높은 방식으로 사용될 것입니다. 그것들은 해석되어야 하는 것이 아니라 정신계의 여행기여야 하며 사물 그 자체 앞으로 인도해야 합니다. 그러면 바로 특정한 사물들을 일종의 불확정성 속으로 사라지게 하는 신화의 언어가 적합할 것입니다. 왜냐하면 그것은 엄격한 윤곽으로 사물 자체가 완결되어야 한다는 인상을 불러일으키지 않기 때문입니다. 아닙니다. 우리에게 전승되는 것은 해당 인물이 무엇을 보았는지에 대한 암시일 뿐이어야 합니다. 그것은 역사가 아니라 안내자, 역사적으로 연구하는 방법에 대한 지침이어야 합니다.",
+      "de": "[ 53 ] Es ist ganz genauso wie bei demjenigen, der vor den gewöhnlichen Anschauungen des menschlichen Lebens steht. Ein solcher kann uns das Gebirge nur in der endlichen Form beschreiben. Er kann uns nicht alles sagen, was uns das Gebirge gezeigt hat. Er kann nicht denselben Eindruck vermitteln. Derjenige aber, welcher es macht, wie es Platon gemacht hat, der will uns nicht eine Beschreibung geben, der wird nicht sagen: Benütze diese Beschreibung, die dich auf den richtigen Weg führen wird. Die platonischen Schriften werden von einer höheren Auffassung erst dann in einer höheren Weise gebraucht werden, wenn sie gleichsam als «geistige Baedeker dienen. Sie sollen nicht interpretiert werden, sie sollen Reisebeschreibungen sein im Reiche des Geistigen und vor die Sachen selbst hinführen. Dann aber wird gerade die Sprache des Mythos, welche gewisse Dinge in einer Art von Unbestimmtheit verschwinden lässt, angebracht sein, weil sie nicht den Eindruck hervorruft, dass mit den strengen Konturen das Ding selbst abgeschlossen sein soll. Nein, dasjenige, was uns überliefert wird, soll nur eine Andeutung dafür sein, was der Betreffende gesehen hat. Es soll ein Führer, nicht eine Geschichte, eine Anleitung sein, wie man historisch studiert.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "heading",
+      "ko": "질의응답:",
+      "de": "Fragenbeantwortung:",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 54 ] 재육화의 시간 표시로서의 숫자 10,000.",
+      "de": "[ 54 ] Die Zahl 10 000 als Zeitangabe der Wiederverkörperung.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 55 ] 『비의적 불교』에 담긴 모든 것은 바로 모든 것을 현교적(외적)으로 해석하도록 유혹합니다.",
+      "de": "[ 55 ] Alles, was im «Esoterischen Buddhismus» enthalten ist, verleitet gerade dazu, alles exoterisch zu deuten.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 56 ] 상징은 진리가 아니라 우리를 진리로 인도할 수 있는 길입니다.",
+      "de": "[ 56 ] Das Symbol ist nicht eine Wahrheit, sondern ein Weg, der uns zur Wahrheit führen kann.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 57 ] 우의들. 모든 우의가 독창적인 것은 아닙니다. 많은 것이 전승되어 받아들여졌을 것입니다. 그 외에 모든 우의는 하나의 정신적인 것에 상응합니다. 사람은 그것을 자신의 내면생활로부터 길어 올립니다.",
+      "de": "[ 57 ] Allegorien. Nicht alle Allegorien sind original. Viele werden übernommen sein. Sonst entspricht jede Allegorie einem Geistigen. Man schöpft sie aus seinem inneren Leben.",
+      "en": ""
+    }
+  ]
+}

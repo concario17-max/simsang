@@ -1,0 +1,602 @@
+{
+  "ga": "GA076",
+  "section_id": "lecture_03",
+  "group": "lecture",
+  "date": "1921-04-05",
+  "location": "",
+  "title": {
+    "ko": "제3강. 수학과 무기 자연과학",
+    "de": "",
+    "en": "Mathematics and the Inorganic Natural Sciences"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "3. 수학과 무기 자연과학",
+      "de": "3. Mathematik und anorganische Naturwissenschaften",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 오늘 제가 본래의 철학 영역에서 개별 전문 학문 영역으로 넘어가는 이행을 시도하고자 할 때, 우리 현대 시대에는 수학적 영역과 물리학적·화학적 영역, 곧 무기 자연 영역에 대한 직관을 거쳐 이 이행을 이루는 것이 지극히 자연스럽습니다. 왜냐하면 현대 철학적 표상들의 압도적 다수는 철학자들이 오늘날 가장 확실한 것으로 여겨지는 학문 영역, 즉 수학 및 무기 자연과학 영역에서 얻은 개념과 이념들을 토대로 삼아 구축되어 있기 때문입니다.",
+      "de": "[ 1 ] Wenn ich heute versuche, den Übergang zu machen vom eigentlichen philosophischen Gebiete in das Gebiet der speziellen Fachwissenschaften, so ist dieser Übergang in unserer gegenwärtigen Zeitepoche ganz naturgemäß über eine Anschauung des mathematischen und des physikalischen, chemischen, das heißt des anorganischen Naturgebietes zu bewerkstelligen: weil weitaus die meisten der gegenwärtigen philosophischen Vorstellungen so aufgebaut sind, daß die Philosophen ihnen das zugrunde legen, was sie an Begriffen und Ideen aus jenem Wissenschaftsgebiet gewonnen haben, das heute als das sicherste gilt, aus dem mathematischen und dem der anorganischen Naturwissenschaft.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 오늘날 그토록 선호되는 무기 자연과학 영역의 수학적 처리를 논하고자 한다면, 이미 개회사에서도 언급된 바 있는 사실, 곧 현대 사유가 바로 수학을 무기 자연과학에, 나아가 학문 일반에 도입함으로써 칸트와 연결될 수 있다고 믿는다는 사실을 거듭 상기해야 합니다.",
+      "de": "[ 2 ] Wenn man die heute so beliebte mathematische Behandlung des Gebietes der anorganischen Naturwissenschaften besprechen will, muß immer wiederum an etwas erinnert werden, das schon in der Eröffnungsrede erwähnt worden ist: an die Anknüpfung, welche das gegenwärtige Denken glaubt an Kant machen zu können gerade mit der Einführung der Mathematik in die anorganischen Naturwissenschaften, ja, in die Wissenschaft überhaupt.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이러한 맥락과 이후의 맥락에서 부정적인 측면으로부터 — 저는 분명히 부정적인 측면으로부터라고 말씀드립니다 — 주의를 기울여야 할 점은 초감각적 인식의 사용과는 아주 멀리 떨어져 있는 몇몇 사상가들에 의해서도 이미 주목된 바 있습니다. 그리하여 부정적인 면, 즉 자연과학을 순수하게 수학적으로만 다루는 태도를 물리치는 일은 예를 들어 프리츠 마우트너 같은 사상가에게서도 아주 훌륭하게 발견됩니다. 그는 일종의 예리함을 가지고 부정적인 측면에서, 즉 그릇된 학문성의 부당한 요구로서 나타나는 것을 물리치는 데에서는 결코 불운하지 않습니다. 그리고 '현대 학문이 할 수 없는 것은 무엇인가?'라는 물음과 관련해서는 바로 프리츠 마우트너 같은 사상가로부터 많은 것을 배울 수 있습니다. 그가 제시하는 부정적인 것을 통해 배우고, 그가 이 부정적인 것에 머무르며 결코 긍정적인 인식으로 나아가려 하지 않는다는 사실을 통해 배울 수 있습니다.",
+      "de": "[ 3 ] Worauf in diesem und auch in einem späteren Zusammenhange von der negativen Seite her, ich sage ausdrücklich von der negativen Seite her, wird aufmerksam gemacht werden müssen, das wurde auch schon bemerkt von einzelnen Denkern, die sehr weit abstehen von dem Gebrauche übersinnlicher Erkenntnisse. So wird man das Negative, das heißt das Zurückweisen des rein mathematischen Behandelns der Naturwissenschaft, zum Beispiel selbst bei einem Denker wie Fritz Mauthner, ganz trefflich finden, wie er aus einem gewissen Scharfsinn heraus in negativer Beziehung, das heißt im Zurückweisen desjenigen, was als falsche Ansprüche einer falschen Wissenschaftlichkeit auftritt, durchaus nicht unglücklich ist. Und in bezug auf die Frage: Was kann die gegenwärtige Wissenschaft nicht? — kann man gerade von einem Denker wie Fritz Mauthner viel lernen, lernen durch das Negative, das er vorbringt, und lernen durch die Tatsache, daß er bei diesem Negativen stehenbleiben, durchaus nicht vorwärtsdringen möchte zu einer positiven Erkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 왜 그러한 부정적인 사상가로부터도 배우지 않겠습니까? 어제 제가 루트비히 할러의 말, 즉 그의 견해에 따르면 칸트가 빛의 무기고에서 무기를 꺼내어 어둠의 봉사에 사용했다는 말을 인용할 수 있었다면, 왜 여러분 역시 어둠의 무기고, 심지어 프리츠 마우트너에게서 발견되는 의도된 인식의 어둠의 무기고에서 무기를 빌려 와 빛의 봉사에 사용하지 않겠습니까?",
+      "de": "[ 4 ] Warum sollten Sie nicht auch von einem solchen negativen Denker lernen? Wenn ich gestern den Ausspruch Ludwig Hallers anführen konnte, daß nach seiner Meinung Kant dem Arsenal des Lichtes die Waffen entnommen habe, um sie im Dienste der Finsternis zu verwenden, warum sollten Sie nicht auch dem Arsenal der Finsternis, sogar der gewollten Finsternis des Erkennens, wie sie sich bei Fritz Mauthner findet, die Waffen entlehnen, um sie im Dienste des Lichtes zu verwenden?",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 5 ] 말씀드렸듯, 모든 개별 학문 분야에는 그 안에 수학이 발견되는 만큼만 본래의 학문이 들어 있다는 칸트의 그 유명한 말에 주의를 기울여야 합니다.",
+      "de": "[ 5 ] Aufmerksam ist, wie gesagt, auf jenen Ausspruch Kants zu machen, der lautet, es finde sich in jeder einzelnen Disziplin nur soviel eigentliche Wissenschaft, als Mathematik darin anzutreffen ist.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 6 ] 칸트의 이 말이 우리 시대에 이르기까지 사용되어 온 역사를 연구해 보면, 근대에 도대체 어떻게 칸트주의자가 되는가라는 물음에 답하는 흥미로운 사례를 얻게 됩니다. 왜냐하면 이 말을 인용하는 사람들은 개별 학문마다 그 안에 수학이 들어 있는 만큼 참된 학문성이 그 안으로 흘러 들어간다고 생각하기 때문입니다. 그러나 칸트는 전혀 다른 뜻을 말했습니다. 칸트의 뜻은, 학문 안으로 수학을 들여오는 만큼만 바로 수학, 곧 참된 학문이 그 안에 있을 뿐이며, 개별 학문 속의 나머지 부분은 애초에 학문이 전혀 아니라는 것입니다.",
+      "de": "[ 6 ] Wenn man die Geschichte der Verwendung dieses Kantischen Ausspruches bis in unsere Tage herein studiert, dann bekommt man ein interessantes Beispiel zur Beantwortung der Frage, wie man überhaupt in der neueren Zeit Kantianer ist. Denn die Leute, die sich auf diesen Ausspruch berufen, meinen, daß in jede einzelne Wissenschaft so viel wirkliche Wissenschaftlichkeit hineingetragen werde, als Mathematik darinnen ist. Kant meint aber etwas ganz anderes. Kant meint: so viel er Mathematik in die Wissenschaft hineinträgt, so viel ist eben Mathematik, das heißt wirkliche Wissenschaft drinnen, und das andere ist eben in den einzelnen Wissenschaften überhaupt gar keine Wissenschaft.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 7 ] 보시다시피, 칸트의 말을 철저히 오해할 때 칸트주의자가 됩니다. 왜냐하면 이 영역에서의 칸트주의는 대략 다음과 같은 논리를 지니기 때문입니다. 만약 제가 천 명의 사람이 모인 집회에 세 명의 천재적인 사람이 가져온 만큼의 천재성이 들어 있다고 말한다면, 저는 결코 그 천 명의 사람들이 이제 그 세 사람의 천재성을 옮겨 받았다는 뜻으로 말하는 것이 아닙니다. 마찬가지로 칸트 역시 학문의 나머지 부분이 수학의 학문성을 얻게 되었다고 말하는 것이 아니라, 학문 안에서도 여전히 수학으로 남아 있는 그 작은 부분만이 참된 학문이고, 나머지는 애초에 학문이 전혀 아니라고 말하는 것입니다.",
+      "de": "[ 7 ] Sie sehen, man wird Kantianer, wenn man einen Kantischen Ausspruch gründlich mißversteht. Denn die Kantschaft auf diesem Gebiete hat etwa die folgende Logik: Wenn ich sage, in einer Versammlung, in der tausend Menschen sind, ist so viel Genialität darinnen, als drei geniale Menschen hineingetragen haben, so meine ich ganz gewiß nicht, daß die tausend Menschen nun die Genialität der drei Menschen übertragen bekommen haben. Ebensowenig meint Kant, daß das übrige in der Wissenschaft die Wissenschaftlichkeit der Mathematik bekommen habe; sondern er meint eben, daß nur der kleine Teil, der auch in den Wissenschaften Mathematik geblieben ist, wirkliche Wissenschaft, das andere aber überhaupt keine Wissenschaft ist.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 8 ] 이러한 일들은 진지하게 — 그리고 경험적인 시대에는 선험적이 아니라 경험적으로 — 연구해야 합니다. 그래야 그러한 물음들이 오늘날 흔히 그러하듯 대답되지 않고 진리의 자취를 찾을 수 있게 됩니다.",
+      "de": "[ 8 ] Man muß solche Dinge im Ernste — und in einem empirischen Zeitalter sollte man das empirisch, nicht a priori tun — studieren, damit sich solche Fragen nicht so beantworten, wie es heute vielfach geschieht, sondern damit man der Wahrheit auf die Spuren kommt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이제 또 다른 점도 지적할 수 있습니다. 근대의 가장 뛰어난 수학 사상가들은 수학을 대략 '크기(양)에 관한 학문'으로 정의합니다. 그렇습니다, 오늘날 수학은 크기에 관한 학문입니다. 그러나 데카르트와 스피노자가 그들의 말대로 자신의 철학을 '수학적 방법에 따라' 서술하는 데서 큰 만족을 찾았던 몇 세기 전으로만 거슬러 올라가 보아도, 데카르트와 스피노자가 수학적 방법으로서 자신의 철학에 들여오고자 했던 것은 근대에 수학으로서 자연과학에 들여오고자 하는 것과는 전혀 다른 것임을 알게 될 것입니다.",
+      "de": "[ 9 ] Nun kann man aber noch auf etwas anderes hinweisen: Die hervorragendsten mathematischen Denker der neueren Zeit definieren die Mathematik etwa so: sie wäre die «Wissenschaft von den Größen». Nun ja, heute ist sie die Wissenschaft von den Größen. Aber man gehe nur ein paar Jahrhunderte zurück in die Zeit, in welcher Cartesius und Spinoza eine große Befriedigung daran gefunden haben, ihre Philosophie «nach mathematischer Methode» darzustellen, wie sie sagen, und man wird finden, daß es etwas ganz anderes ist, was Cartesius und Spinoza als mathematische Methode in ihre Philosophie hineinbringen wollten als dasjenige, was in der neueren Zeit als Mathematik in die Naturwissenschaft hineingetragen werden soll.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 10 ] 데카르트와 스피노자까지 거슬러 올라가면, 이 두 철학자가 한 명제에서 다른 명제로 넘어가는 이행에 수학에서 지배하는 것과 똑같은 큰 확실성이 지배하도록 자신들의 철학 체계를 세우고자 했음을 발견합니다. 즉 그들은 이 수학적 방법의 본보기에 따라 자신들의 철학을 구축하고자 했지, 오늘날 우리가 수학이라 이해하는 것을 자신들의 철학 안으로 들여오고자 한 것이 아닙니다. 그러므로 이렇게 데카르트와 스피노자로 거슬러 올라감으로써 우리는 '수학'이라는 말에 이미 전혀 다른 의미를 결부시켰습니다. 단순히 크기에만 관련되는 것을 도외시하고, 판단에서 판단으로, 추론에서 추론으로 내면적으로 확실하게 넘어가는 의미를 결부시킨 것입니다. 우리가 크기 학문이라 부를 수 있는 것이 아니라 수학적 사유의 방식을 직시한 것입니다.",
+      "de": "[ 10 ] Gehen wir bis zu Cartesius und Spinoza zurück, dann finden wir, daß diese beiden Philosophen ihr philosophisches System so aufstellen wollen, daß eine ebenso große Sicherheit im Übergang von einem Satz zum anderen herrscht, wie sie in der Mathematik herrscht. Das heißt, sie wollen ihre Philosophie aufbauen nach dem Muster dieser mathematischen Methoden; aber nicht, sie wollen in ihre Philosophie das hineintragen, was man heute unter Mathematik versteht. Da haben wir also bereits, indem wir so zu Cartesius und Spinoza zurückgehen, mit dem Worte Mathematik einen ganz anderen Sinn verknüpft. Wir haben — mit Absehen von dem, was sich bloß auf Größen bezieht — den Sinn verknüpft des inneren sicheren Übergehens von Urteil zu Urteil, von Schluß zu Schluß. Wir haben die Art des mathematischen Denkens ins Auge gefaßt, nicht das, was wir eine Größenwissenschaft nennen können.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 11 ] 그리고 더 멀리 거슬러 올라가 보십시오. 그러면 옛 시대에는 '수학'이라는 말 자체가 전혀 다른 의미를 지니게 됩니다. 그때 그것은 '학문'이라는 말과 동일합니다. 즉 사람들이 '학문'을 뜻할 때 '마테시스(Mathesis)' 또는 '수학(Mathematik)'이라 말했는데, 왜냐하면 수학적 사유 속에서 의식 안에 존재하는 사실 관계를 내면적으로 꿰뚫어 보는 확실성을 발견했기 때문입니다. 사람들은 이 말에 '지식'과 '학문'이라는 의미를 결부시켰습니다. 그리하여 훨씬 더 보편적인 개념이 크기론이라는 좁은 영역으로 옮겨진 것입니다. 오늘날 우리는 이러한 사실들을 기억해야 할 충분한 이유가 있습니다. 왜냐하면 수학적 사유 속에 실제로 무엇이 놓여 있는지 다시금 바라보아야 할 필연성 속에 놓여 있기 때문입니다. 수학적 사유의 본질은 무엇입니까? 수학적 사유의 본질은 바로 수학적 의식 내용들의 투시 가능성(Durchschaubarkeit)입니다. 제가 삼각형을 하나 그리고 그 세 각 알파, 베타, 감마를 직시하며, 이 세 각의 합이 180도임을 증명하고자 한다면 다음과 같이 합니다(그림 1 참조). 저는 삼각형의 꼭짓점을 지나 밑변에 평행한 선을 긋고, 각 알파와 감마가 그 평행선에서 생기는 엇각들과 이루는 관계를 고찰합니다. 그리고 평행선 위에서 생기는 세 각 감마', 알파', 베타가 어떻게 나란히 놓여 180도의 각을 이루는지를 한눈에 꿰뚫어 봄으로써, 삼각형의 세 각 역시 180도라는 증명을 얻게 됩니다. 즉 수학에서 증명 과정에 이르기까지 의식 사실로서 존재하는 것은 한눈에 꿰뚫어 볼 수 있으며, 처음부터 끝까지 내면적 체험이 동반됩니다. 그리고 수학적 사유에서 느끼는 확실성은 바로 의식 내용으로 존재하는 모든 것이 판단과 증명에 이르기까지 내면적 체험을 동반한다는 사실에 근거합니다.",
+      "de": "[ 11 ] Und gehen wir noch weiter zurück. Dann bekommt in älteren Zeiten das Wort «Mathematik» überhaupt einen ganz anderen Sinn. Dann ist es identisch mit dem Worte Wissenschaft. Das heißt, man hat, wenn man «Wissenschaft» gemeint hat, von «Mathesis» oder «Mathematik» gesprochen, weil man im Mathematisieren die Sicherheit des inneren Durchschauens eines im Bewußtsein vorhandenen 'Tatbestandes fand. Man verband mit diesem Worte den Sinn «Wissen» und «Wissenschaft». Und so ist ein viel allgemeinerer Begriff auf das enge Gebiet der Größenlehre übertragen worden. Heute haben wir alle Veranlassung, uns an solche Dinge zu erinnern, weil wir in die Notwendigkeit versetzt sind, wiederum auf das hinzuschauen, was im mathematischen Denken eigentlich vorliegt. Was ist das Wesentliche des mathematischen Denkens? Das Wesentliche des mathematischen Denkens ist eben die Durchschaubarkeit der mathematischen Bewußtseinsinhalte. Wenn ich ein Dreieck aufzeichne, seine drei Winkel ins Auge fasse, Alpha, Beta, Gamma, und den Beweis liefern will, daß die Summe dieser drei Winkel i8o Grad ist, dann mache ich das Folgende (siehe Abbildung r): Ich ziehe zur Grundlinie eine Parallele durch den obersten Punkt des Dreiecks, betrachte mir das Verhältnis der Winkel Alpha und Gamma zu den an der Parallele entstehenden Wechselwinkeln und habe dann, indem ich überschaue, wie sich die drei Winkel, welche an der Parallele entstehen — Gamma’, Alpha’, und Beta —, aneinander lagern, und wie sie einen Winkel von i80 Grad bilden, den Beweis, daß auch die drei Winkel des Dreiecks 180 Grad sind. Das heißt, was bis in die Beweisgänge hinein im Mathematischen als Bewußtseinstatbestand vorhanden ist, das ist überschaubar, das wird vom Anfang bis zum Ende von innerlichem Erleben begleitet. Und darauf beruht die Sicherheit, die man im Mathematisieren fühlt: daß alles, was als Bewußtseinsbestand vorliegt, von innerlichem Erleben begleitet wird bis zum Urteil und bis zum Beweis hin.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-01.webp",
+      "alt": "도판 1 (76-01)"
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 그리고 그러한 투시 가능성을 가지고는 그 물질적 토대 속으로 파고들 수 없는 외적 자연을 고찰할 때, 적어도 자연의 현상들을 처음에 투시 가능성 속에서 우리에게 다가왔던 그 체험 안에서 추적할 수 있다면, 우리는 외적 자연을 고찰하면서도 여전히 만족감을 느끼게 됩니다.",
+      "de": "[ 12 ] Und wenn man dann die äußere Natur betrachtet, in deren materielle Grundlagen man mit einer solchen Überschaubarkeit nicht hineindringen kann, dann fühlt man sich im Betrachten der äußeren Natur dennoch befriedigt, wenn man wenigstens ihre Erscheinungen in dem Erleben verfolgen kann, das einem zuerst in der Überschaulichkeit entgegengetreten ist.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 수학에서 의식 내용의 이러한 투시 가능성 속에 느껴지는 확실성은, 19세기 수학의 위대한 진보로 모든 측면에서 간주되는 것, 즉 로바쳅스키, 보야이, 르장드르 등에게서 나타난 '비유클리드 기하학', '메타기하학'으로 들어가 볼 때 특히 분명히 드러납니다.",
+      "de": "[ 13 ] Die Sicherheit, die man in dieser Überschaubarkeit des Bewußtseinsbestandes beim Mathematischen fühlt, tritt besonders dann zutage, wenn man auf das eingeht, was von allen Seiten als ein großer Fortschritt im Mathematischen innerhalb des i9. Jahrhunderts angesehen wird: was als «nichteuklidische Geometrie», als «Metageometrie» bei Lobatschewskij, Bolyai, Legendre und so weiter hervorgetreten ist.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 거기서 우리는 — 근본적으로는 역시 직관의 내면적 확실성에 의지하여 — 먼저 유클리드 공리들을 변형하고, 유클리드 공리들을 변형함으로써 유클리드 기하학 외의 다른 가능한 기하학들을 구축하며, 그런 다음 직관 가능성의 확장으로서 구축한 것을 가지고 꿰뚫어 볼 수 없는 현실에 맞서 대처하려는 시도를 보게 됩니다. 이 '메타기하학'을 통해 현대 사유 안으로 들어온 모든 표상들은 근본적으로 수학적 사유의 투시 가능성 속에서 느끼는 확실성에 대한 사실적 증거입니다.",
+      "de": "[ 14 ] Da sehen wir, wie man — im Grunde genommen doch bauend auf die innere Sicherheit des Anschauens — zuerst die euklidischen Axiome abändert und durch Abänderung der euklidischen Axiome mögliche andere Geometrien als die euklidische aufbaut, und wie man dann versucht, mit dem, was man da als eine Erweiterung der Anschaulichkeit aufgebaut hat, gegenüber einer undurchschaubaren Wirklichkeit zurechtzukommen. Alle Vorstellungen, die durch diese «Metageometrie» in das moderne Denken eingezogen sind, sind im Grunde genommen ein Tatsachenbeweis für die Sicherheit, die man in dem Überschaubaren des Mathematisierens fühlt.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 그리고 서로 수직인 세 좌표축이 무한대까지 그 방향이 서로 수직으로 놓여 있다고 생각해야 하는 유클리드 공간과 관련하여 — 다른 기하학들의 공간은 말 그대로 다른 공간들이므로 — 여기서 삼각형 세 각의 합이 180도라는 증명으로 제시된 바가 이 유클리드 공간에 대해 타당하다는 사실을 의심할 사람은 아무도 없을 것입니다. 그리고 유클리드 공리들을 변형할 때 이것이 아마도 우리가 그 안에 있는 우리 공간 — 그렇다면 그것은 유클리드 공간이 아니라 아마도 내면적으로 휘어진 공간일 것입니다 — 과 관련이 있을지는 몰라도, 유클리드적으로 투시 가능한 공간에 대해서는 유클리드적 결과들이 그 투시 가능성 때문에 확실한 것으로 받아들여져야 한다는 점을 누구나 분명히 알 것입니다. 그 누구도 이를 의심하지 않을 것입니다.",
+      "de": "[ 15 ] Und niemand wird mit Bezug auf den euklidischen Raum — denn die Räume der anderen Geometrien sind eben andere Räume —, der ja dadurch charakterisiert ist, daß drei aufeinander senkrecht stehende Koordinatenachsen bis in die Unendlichkeit hinein in ihren Richtungen aufeinander senkrecht gestellt gedacht werden müssen, daran zweifeln, daß für diesen euklidischen Raum gilt, was hier als Beweis für die 180-Gradigkeit der drei Winkel eines Dreiecks hingestellt worden ist. Und jeder wird sich klar sein darüber, daß, wenn er die euklidischen Axiome abändert, dies vielleicht Beziehung habe auf unseren Raum, in dem wir sind — der ist eben dann nicht der euklidischa Raum, der ist vielleicht ein innerlich gekrümmter Raum —, aber daß für den euklidisch überschaubaren Raum die euklidischen Resultate wegen ihrer Durchschaubarkeit als sicher angenommen werden müssen. Daran wird niemand zweifeln.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] 그리고 바로 이러한 사실 관계들을 꿰뚫어 볼 때 다음을 발견하게 됩니다. 자연과학 영역에 수학을 적용하는 것은 우리가 먼저 내면적으로 발견한 것을 외계에서 다시 발견한다는 데에, 즉 말하자면 외계의 사실들이 우리가 이 외계와 무관하게 내면적 직관 속에서 먼저 발견한 수학적 결과들에 상응하게 행동한다는 데에 근거합니다.",
+      "de": "[ 16 ] Und gerade wenn man diese Tatbestände durchschaut, dann wird man finden: die Anwendung der Mathematik auf das Gebiet der Naturwissenschaft beruht darauf, daß man in der Außenwelt das erst innerlich Gefundene wieder findet, daß gewissermaßen die Tatsachen der Außenwelt sich so verhalten, wie es den mathematischen Ergebnissen entspricht, die wir erst unabhängig von dieser Außenwelt in innerer Anschauung gefunden haben.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 그러나 한 가지는 분명히 확인해야 합니다. 수학적인 것에 대한 이 내면적 직관의 말하자면 전제 조건은, 이 수학적인 것이 우리에게 먼저 이미지(Bild)로서 다가온다는 것입니다. 우리가 수학적 사유 속에서 체험하는 구성의 그 내면적이고 자유로운 활동은, 예를 들어 우리가 본능을 따라 의지하거나 할 때 우리 인간 본질 안에서 작용하는 것들이 그 안에 전혀 작용하지 않음으로써만 그러한 내면적이고 자유로운 활동이 됩니다. 수학적 사유에서 의식 내용으로 나타나는 것은 그로부터 말하자면 이미지성에 이르기까지 들어 올려져 있습니다. 수학적인 것은 '외적 자연 현실'에 비추어 볼 때 비현실성입니다. 그리고 우리는 수학적인 것을 자연인식에 적용할 때, 이미지성 속에서 자유롭게 파악한 것을 존재의 영역에서 다시 알아볼 수 있다는 바로 그 사실로 인해 만족감을 느끼는 것입니다.",
+      "de": "[ 17 ] Aber eines ist durchaus zu konstatieren: Die, ich möchte sagen, Vorausbedingung für diese innerliche Anschauung des Mathematischen ist, daß dieses Mathematische uns zuerst als Bild entgegentritt. Jene innere freie Tätigkeit des Konstruterens, die wir im Mathematisieren erleben, ist eine solche innere freie Tätigkeit nur dadurch, daß in ihr nichts waltet von dem, was sonst innerhalb unserer menschlichen Wesenheit waltet, wenn wir zum Beispiel, einem Instinkt folgend, wollen oder dergleichen. Aus diesem ist gewissermaßen bis zur Bildhaftigkeit herausgehoben, was als Bewußtseinsbestand im Mathematisieren auftritt. Das Mathematische ist in bezug auf das, was «äußerliche Naturwirklichkeit» ist, Unwirklichkeit. Und wir fühlen die Befriedigung in der Anwendung des Mathematischen auf die Naturerkenntnis gerade dadurch, daß wir das frei in Bildlichkeit Erfaßte im Reiche des Seins wieder erkennen können.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] 그러나 바로 이로부터 한편으로는 자연 현실 그 자체가 인간 직관 속에서 현실적인 것으로 보여 주는 것에만 머무르지 않고 괴테처럼 현실의 온전하고 전체적인 것을 추구하고자 하는 정신들이 — 괴테는 특히 『색채론』을 다루면서 이를 분명히 보여 주었습니다 — 수학적인 것을 외적 현실 전체에 전면적으로 적용하기를 원치 않는 것이 정당하다는 점을 인정해야 합니다. 괴테가 수학을 거부한 것은, 수학을 통해 외적 자연에서 수학적인 것의 이미지적 직관 가능성에 상응하는 것은 찾을 수 있지만, 그와 동시에 모든 질적인 것으로부터 거리를 두게 된다는 인식에서 바로 비롯되었습니다. 괴테는 외적 자연을 다룰 때 양적인 것뿐만 아니라 질적인 것도 포함시키고자 했습니다.",
+      "de": "[ 18 ] Aber gerade daraus wird man zugeben müssen, daß es auf der einen Seite berechtigt ist, wenn solche Geister, die nicht bloß auf das gehen wollen, was die Naturwirklichkeit als solche in der menschlichen Anschauung als wirklich zeigt, sondern die auf das Volle, Totale der Wirklichkeit gehen wollen, wie Goethe, wenn solche Geister — das hat Goethe besonders bei der Behandlung der «Farbenlehre» klar gezeigt — nicht eine totale Anwendung des Mathematischen auf die ganze äußere Wirklichkeit wollen. Goethes Ablehnen der Mathematik ging gerade aus der Erkenntnis hervor, daß man zwar dasjenige, was der bildhaften Anschaulichkeit des Mathematischen entspricht, in der äußeren Natur durch Mathematik finden kann, daß man aber damit zu gleicher Zeit Abstand nimmt von allem Qualitativen. Goethe wollte bei der Behandlung der äußeren Natur nicht bloß das Quantitative, er wollte auch das Qualitative einbezogen haben.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 그러나 다른 한편으로, 수학의 내면적 위대함 전체는 그 이미지성에 근거하며, 수학에 순수히 내면적 직관을 통해 발견될 수 있는 선험적 학문의 성격을 부여하는 것도 바로 이 이미지성 안에서 찾아야 한다고 말해야 합니다.",
+      "de": "[ 19 ] Auf der anderen Seite aber muß man sagen, daß die ganze innerliche Größe der Mathematik auf ihrer Bildlichkeit beruht, und daß gerade in dieser Bildlichkeit dasjenige zu suchen ist, was ihr den Charakter einer apriorischen Wissenschaft gibt, einer Wissenschaft, die rein durch innere Anschauung zu finden ist.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] 그러나 그와 동시에 우리는 수학적 사유를 함으로써, 수학이 특히 관심을 두는 자연 존재의 바로 바깥에 사실상 서 있게 됩니다. 우리는 결코 자기 안에서 작용하는 실체를 붙잡는 것이 아니라, 오직 수학적 공식으로 표현될 수 있는 이 작용 실체의 관계들만을 붙잡을 뿐입니다. 여러분이 수학적 공식으로 미래의 월식을 계산하거나, 상응하는 크기를 음의 형태로 대입하여 과거에 지나간 월식을 계산할 때, 여러분은 거기서 일어나는 일의 내면 본질 속으로 결코 파고드는 것이 아니라 오직 특정한 관점에서 관계들의 양을 수학적 공식으로 포괄할 뿐임을 의식해야 합니다. 즉 수학적인 것을 오늘날 여전히 흔히 파악되는 좁은 의미로 파악하는 한, 수학적인 것을 통해 내면적으로 본질적으로 분화된 것 속으로 결코 파고들 수 없음을 분명히 알아야 합니다.",
+      "de": "[ 20 ] Aber damit ist man zu gleicher Zeit, indem man mathematisiert, gerade aus dem Natursein, demgegenüber die Mathematik einen ganz besonders interessiert, eigentlich draußen. Man ergreift nirgends ein In-sich-Wirksames, sondern nur die durch die mathematischen Formeln ausdrückbaren Beziehungen dieses Wirksamen. Wenn Sie in mathematischen Formeln eine zukünftige Mondenfinsternis oder, mit Einsetzung entsprechender Größen in negativer Form, eine in früherer Zeit vorübergegangene Mondenfinsternis errechnen, so müssen Sie sich bewußt sein, daß Sie niemals in das innere Wesen desjenigen eindringen, was da geschieht, sondern nur von einem gewissen Gesichtspunkte aus die Quanten von Verhältnissen mit mathematischen Formeln umfassen. Das heißt, man muß sich klar sein, daß man niemals in das innerlich wesenhaft Differenzierte durch das Mathematische hineindringen kann, wenn man dieses Mathematische in dem engen Sinne faßt, in dem es noch heute vielfach gefaßt wird.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] 그러나 우리는 이미 수학적인 것의 내부에서도 수학적인 것 자체로부터 밖으로 이끄는 일종의 길을 봅니다. 제가 방금 말씀드린 바로부터 여러분은 수학적인 것으로부터 밖으로 이끄는 이 길이, 우리가 온전히 이미지적인 수학적인 것, 곧 힘으로 관통되지 않고 작용력이 없는 이미지적 수학적인 것을 가지고 힘으로 관통되어 있으며 힘으로 관통하는 자연 속으로 잠겨 들 때 걷게 되는 길과 유사해야 함을 알 수 있을 것입니다. 그때 우리는 우리의 자유로운 수학적 활동을 말하자면 붙잡아 세우고 수학적 공식들을 자기 안에서 작용하는 사건, 곧 자기 안에서 무언가인 사건 속으로 밀어 넣는 것 안으로 잠겨 듭니다. 그 앞에서 우리는 스스로에게 이렇게 말할 수밖에 없습니다. 우리는 수학적인 것으로는 완전히 다가갈 수 없으며, 사물은 수학적인 것의 내면적 투시 가능성에 맞서 자신의 본질적 독자성과 본질적 내재성을 주장한다고 말입니다.",
+      "de": "[ 21 ] Aber schon sehen wir auch innerhalb des Mathematischen eine Art Weg, der aus dem Mathematischen selber herausführt. Aus dem, was ich eben gesagt habe, können Sie entnehmen, daß dieser Weg, der aus dem Mathematischen herausführt, ähnlich sein müßte dem Weg, den wir durchlaufen, wenn wir mit dem ganz bildhaft Mathematischen, mit dem undurchkrafteten, unwirksam bildhaften Mathematischen nun untertauchen in die durchkraftete und durchkraftende Natur. Da tauchen wir in etwas unter, was uns gewissermaßen mit unserer freien mathematisierenden Tätigkeit abfängt und die mathematischen Formeln in ein Geschehen einzwängt, das in sich wirksam ist, das in sich etwas ist, von dem wir uns sagen müssen: wir kommen nicht vollständig heran mit dem Mathematischen; das Ding behauptet gegenüber der innerlichen Durchschaubarkeit des Mathematischen seine wesenhafte Selbständigkeit und sein wesenhaftes Innensein.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] 비실재적인 수학적 사유 방식에서 실재적인 자연과학적 사유 방식으로의 이행을 단순히 찾을 때 걷게 되는 이 길은, 오늘날 이미 어떤 면에서는 수학적인 것 자체의 내부에서도 일정한 측면에서 발견될 수 있습니다. 그리고 우리는 근대 학문이 제시하는 것처럼 단순한 해석 기하학에서 사영 기하학 또는 종합 기하학으로 넘어갈 때 사유가 행한 시도들을 외적으로가 아니라 내면적으로 고찰할 때, 그 길이 어떻게 발견될 수 있는지 보게 됩니다. 방금 말씀드린 문장이 무엇을 뜻하는지 종합 기하학의 아주 초보적이고 가장 잘 알려진 예를 통해 설명하고자 합니다.",
+      "de": "[ 22 ] Dieser Weg, der da gegangen wird, wenn man einfach den Übergang sucht von der irrealen mathematischen Denkungsart zu der realen naturwissenschaftlichen Denkungsart, kann in einer gewissen Weise heute schon innerhalb des Mathematischen selber in einer gewissen Beziehung gefunden werden. Und wir sehen, wie er gefunden werden kann, wenn wir nicht äußerlich, sondern innerlich die Versuche betrachten, welche das Denken gemacht hat beim Übergang von der bloß analytischen Geometrie zu der projektivischen oder synthetischen Geometrie, wie sie die neuere Wissenschaft vorstellt. Ich möchte an einem ganz elementaren, an einem allerelementarsten und bekanntesten Beispiel der synthetischen Geometrie erläutern, was ich mit dem eben ausgesprochenen Satze meine.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] 종합 기하학, 곧 근대의 사영 기하학을 할 때에는, 해석 기하학자가 수학적 공식으로 계산하고 셈하는 것과 구별됩니다. 종합 기하학자로서는 — 물론 지금 저는 이념적으로 말합니다 — 오직 자와 컴퍼스, 그리고 자와 컴퍼스를 통해 의식 안에 사실 관계로서 나타날 수 있는 것, 곧 우선 직관에서 나오는 것만을 사용합니다. 그러나 그것이 순수하게 직관의 내부에만 머무르는지 자문해 봅시다.",
+      "de": "[ 23 ] Wenn man synthetische, neuere projektivische Geometrie treibt, so unterscheidet man sich von dem analytischen Geometer dadurch, daß der analytische Geometer mit mathematischen Formeln rechnet, daß er also rechnet, daß er zählt und so weiter. Als synthetischer Geometer benützt man — ich meine das jetzt natürlich ideell — nur das Lineal, den Zirkel und das, was durch Lineal und Zirkel im Bewußtsein als Tatbestand auftreten kann, was aus der Anschauung zunächst hervorgeht. Fragen wir uns aber, ob es auch rein innerhalb der Anschauung verbleibt.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] 보통 기하학에서 직선이라 부르는 하나의 선과 이 선 위의 세 점을 생각해 봅시다. 그러면 우리는 다음과 같은 수학적 도형을 얻습니다(그림 2 참조). 세 점 I, II, III이 놓여 있는 하나의 직선입니다.",
+      "de": "[ 24 ] Denken wir uns eine Linie — was man in der gewöhnlichen Geometrie eine Linie nennt — und auf dieser Linie drei Punkte. Dann haben wir das folgende mathematische Gebilde (siehe Abbildung 2): eine Linie, auf der sich die drei Punkte I, II, III befinden.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 이제 — 제가 여기서 제시해야 할 바는 물론 여러분이 이 사안에 대해 이미 알고 계신 것에 호소하며 큰 줄기만 암시할 수 있습니다 — 방금 그린 이 수학적 도형에 그 전체 구성에 있어 어떤 방식으로 상응하는 또 다른 도형이 있습니다. 그리고 이 다른 도형은 제가 여기서 세 점을 다룬 것과 유사한 방식으로 세 직선을 다루고, 여기서 직선을 다룬 것과 유사한 방식으로 한 점을 다룸으로써 생겨납니다. 그러니 제가 세 점 I, II, III 대신 칠판에 세 직선을 그리고, 세 점을 지나는 직선 대신 한 점을 그린다고 생각해 보십시오(그림 3 참조). 그리고 상응 관계가 생기도록 그 세 직선이 교차하는 점을 취합니다. 저는 여기에 또 다른 도형을 그렸습니다(그림 3). 제가 위쪽에 작은 동그라미로 그린 점은 왼쪽의 직선에 상응하고, 한 점에서 교차하며 제가 I, II, III으로 표시한 이른바 세 광선(직선)은 왼쪽 직선 위에 놓인 세 점 I, II, III에 상응합니다(그림 2).",
+      "de": "[ 25 ] Es gibt nun — ich kann, was ich hier anzuführen habe, natürlich nur in den Hauptlinien andeuten, gewissermaßen appellierend an das, was Sie über die Sache schon wissen — ein anderes Gebilde, welches in einer gewissen Weise in seiner ganzen Konfiguration entsprechend ist diesem eben aufgezeichneten mathematischen Gebilde Und dieses andere Gebilde entsteht dadurch, daß ich drei Linien in einer ähnlichen Weise behandle, wie ich diese drei Punkte hier behandelt habe, und daß ich einen Punkt in einer ähnlichen Weise behandle, wie ich hier die Linie behandelt habe. Denken Sie sich also, ich zeichne statt der drei Punkte ], II, III, drei Linien an die Tafel, und statt der Linie, welche durch die drei Punkte geht, zeichne ich einen Punkt (siehe Abbildung 3); und damit eine Entsprechung entstehe, nehme ich den Punkt, in dem sich die drei Linien schneiden: Ich habe hier ein anderes Gebilde gezeichnet (Abb. 3). Der Punkt, den ich oben mit einem kleinen Ringelchen gezeichnet habe, entspricht der Linie links, die drei, wie man sie nennt, Strahlen, die sich in einem Punkt schneiden, und die ich mit I, II, III bezeichne, die entsprechen den drei Punkten I, II, III, die auf der Linie links liegen (Abb. 2).",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-02.webp",
+      "alt": "도판 2 (76-02)"
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 26 ] 방금 말한 이 판단의 온전한 무게를 느끼고자 한다면, 제가 방금 발음한 그대로의 표현을 정확히 받아들여야 합니다. 여러분은 이렇게 말해야 합니다. 위쪽에 작은 동그라미로 표시한 오른쪽의 점(그림 3)은 세 점이 놓여 있는 왼쪽의 직선(그림 2)에 상응하고, 오른쪽의 광선 I, II, III은 왼쪽의 점 I, II, III에 상응한다. 그리고 오른쪽의 세 광선 I, II, III이 위쪽의 한 점에서 교차하는 것은 왼쪽의 세 점 I, II, III이 왼쪽에 그려진 직선 위에 놓여 있는 것에 상응한다.",
+      "de": "[ 26 ] Sie müssen, wenn Sie das ganze Gewicht dieses eben ausgesprochenen Urteiles empfinden wollen, genau den Wortlaut nehmen, wie ich ihn eben ausgesprochen habe. Sie müssen sagen: der Punkt rechts (Abbildung 3), den ich oben mit einem kleinen Ringelchen bezeichnet habe, entspricht der Linie links (Abbildung 2), auf der die drei Punkte liegen; und die Strahlen I, II, III rechts entsprechen den Punkten ], II, III links. Und indem sich die drei Strahlen I, II, III rechts in dem einen Punkt oben schneiden, entspricht dieses ihr Schneiden dem Liegen der drei Punkte links I, II, III auf der links gezeichneten geraden Linie.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-03.webp",
+      "alt": "도판 3 (76-03)"
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 27 ] 이렇게 표현할 때, 아주 특정한 의식 사실과 오른쪽 도형에 마주하는 왼쪽의 상응 도형이 존재하게 됩니다.",
+      "de": "[ 27 ] So ausgesprochen, liegt ein ganz bestimmter Bewußtseinstatbestand vor und ein entsprechendes Gebilde links gegenüber dem Gebilde rechts.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 28 ] 이제 우선 직관적인 것의 내부에 순수히 머무르면서 — 즉 계산이 필요 없이 자와 컴퍼스로 작도할 수 있는 것 안에 머무르면서 — 다음과 같은 의식 사실로 넘어갈 수 있습니다. 저는 왼쪽에 다시 한 번 직선을 그리고, 이 직선 위에 다시 한 번 세 점을 그립니다(그림 4의 아래쪽 직선).",
+      "de": "[ 28 ] Man kann nun — indem man zunächst rein innerhalb desjenigen bleibt, was anschaulich ist, was sich also konstruieren läßt mit Zirkel und Lineal, wozu kein Rechnen nötig ist— zu dem folgenden Bewußtseinstatbestande übergehen: Ich zeichne links noch einmal eine Linie, und noch einmal auf dieser Linie drei Punkte (die untere Linie in Abbildung 4).",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-04.webp",
+      "alt": "도판 4 (76-04)"
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 29 ] 이제 저는 — 지금 제가 따를 표현 방식을 이 사실 관계의 기준이 되는 것으로 아주 정확히 여겨 주시기 바랍니다 — 왼쪽에 세 점 1, 2, 3이 놓여 있는 직선을 그렸습니다. 저는 더 나아가 가정하겠습니다 — 제가 말하는 '가정하겠습니다'라는 말을 잘 유의해 주십시오 —, 저는 다음과 같이 행하고 그런 다음 무언가를 가정하겠습니다. 저는 어떤 방식으로 왼쪽의 한 직선 위의 점들을 다른 직선 위의 점들과 연결하여 서로 교차하는 연결선들을 얻게 될 것입니다(그림 5 참조). 제 왼쪽 도형에서 점 I과 점 3을, 점 III과 점 1을, 점 I과 점 2를, 점 II와 점 1을, 점 III과 점 2를, 점 II와 점 3을 연결할 것이며, 이 선들을 통해 교점들을 얻게 되고, 그 교점들을 다시 — 지금 저는 그렇게 가정합니다 — 하나의 직선으로 연결할 수 있습니다. 즉 저의 작도가 지금 제시한 바를 실제로 수행할 수 있도록 직관적 투명성 속에서 실행되었다고 합시다. 실제로 이 작도는 이렇게 실행될 수 있습니다(그림 5의 점선). 보시다시피, 앞서 설명한 방식으로 얻은 세 교점을 통해 여기에 일점쇄선으로 된 직선을 그을 수 있도록 얻어 냈습니다.",
+      "de": "[ 29 ] Ich habe nun — ich bitte, jetzt ganz genau die Ausdrucksweise, die ich befolgen werde, als maßgeblich zu betrachten für den Tatbestand -, ich habe nun links die Linie gezeichnet, auf welcher sich die drei Punkte 1, 2, 3 liegend befinden. Ich werde weitergehen und nehme an — bitte wohl zu beachten das Wort, das ich ausspreche: «und nehme an» —, ich werde weiter das Folgende tun und nehme dann etwas an. Ich werde in einer gewissen Weise die Punkte links von der einen Linie mit den Punkten von der anderen Linie verbinden und werde dadurch Verbindungslinien bekommen, die sich schneiden werden (siehe Abbildung 5). Ich werde verbinden links in meinem Gebilde den Punkt I mit dem Punkt 3, den Punkt III mit dem Punkt i, den Punkt I mit dem Punkt 2, den Punkt II mit dem Punkt 1, den Punkt III mit dem Punkt 2, den Punkt II mit dem Punkt 3, und werde durch diese Linien Schnittpunkte bekommen, die ich dann wiederum — ich nehme es jetzt an — durch eine gerade Linie verbinden kann. Also meine Konstruktion sei in anschaulicher Durchsichtigkeit so ausgeführt, daß ich das wirklich vollziehen könne, was ich jetzt angegeben habe. Man kann nämlich diese Konstruktion so ausführen (punktierte Linie in Abbildung 5): Sie sehen, ich habe die drei Schnittpunkte, die ich auf die vorhin beschriebene Weise bekommen habe, so bekommen, daß ich durch sie die hier strichpunktierte Gerade ziehen kann.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-05.webp",
+      "alt": "도판 5 (76-05)"
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 30 ] 이제 저는 오른쪽의 광선 다발(그림 3) — 그렇게 부릅니다 — 에 또 다른 광선 다발을 덧붙임으로써, 그 방사 비율 속에 왼쪽 직선 위에 놓인 점들의 거리 비율과 동일한 비율을 지니게 된다고 가정합니다. 그러므로 저는 오른쪽에 두 번째 광선 다발을 그려 넣을 것이며(그림 6), 이것은 그 방사 비율에 있어 왼쪽 직선들 위의 점들의 위치 관계에 상응합니다. 그리하여 저는 여기에(그림 6) 또 다른 광선 다발을 그려 넣고 1, 2, 3이라 부르며, 오른쪽 광선들에 관한 1, 2, 3이 왼쪽 점들에 관한 1, 2, 3에 상응한다고 가정합니다.",
+      "de": "[ 30 ] Ich nehme nun an, daß ich, indem ich zu dem rechten Strahlenbüschel (Abbildung 3), so nennt man es, ein anderes hinzufüge, daß ich in dem Verhältnis der Ausstrahlung dasselbe Verhältnis drinnen habe wie in der Entfernung der auf der linken Geraden liegenden Punkte. Ich werde also ein zweites Strahlenbüschel rechts hineinzeichnen (Abbildung 6), das in bezug auf seine Ausstrahlungsverhältnisse den Lagenverhältnissen der Punkte auf den Linien links entspricht. Ich habe also hier (Abbildung 6) ein anderes Strahlenbüschel hineingezeichnet und nenne es 1, 2, 3, indem ich annehme, daß 1, 2, 3 in bezug auf die Strahlen rechts entspricht 1, 2, 3 in bezug auf die Punkte links.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-06.webp",
+      "alt": "도판 6 (76-06)"
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 31 ] 그리고 이제 저는 왼쪽(그림 5)의 직선과 점 도형에서 실행한 것과 상응하는 절차를 오른쪽의 두 광선 도형에서 실행할 것입니다. 다만 왼쪽의 직선 하나에 오른쪽의 점 하나가 상응한다는 점을 고려해야 합니다. 왼쪽에서는 두 점을 연결하는 직선을 찾았지만, 오른쪽에서는 두 광선이 교차함으로써 생기는 점을 찾아야 합니다. 오른쪽의 교차는 왼쪽의 연결에 상응해야 합니다(그림 6의 교점들을 작은 원으로 표시함, 그림 7 참조). 제가 무엇을 했는지 보십시오. 왼쪽에서 점으로서 III과 1을, 3과 I을 연결했다면, 여기 오른쪽에서는 직선으로서 I과 3을, 1과 III을 교차시켰습니다.",
+      "de": "[ 31 ] Und ich werde jetzt die entsprechende Prozedur bei meinen zwei Strahlengebilden rechts ausführen, die ich links (Abbildung 5) bei meinen Linien- und Punktgebilden ausgeführt habe, nur muß ich berücksichtigen, daß einer Linie links ein Punkt rechts entspricht: während ich links eine Linie gesucht habe, die zwei Punkte verbindet, muß ich rechts einen Punkt suchen, der entsteht, indem zwei Strahlen sich schneiden. Das Schneiden rechts soll entsprechen dem Verbinden links (die Schnittpunkte in Abbildung 6 werden durch kleine Kreise markiert, siehe Abbildung 7). Sie sehen, was ich gemacht habe: wenn ich links III mit i und 3 mit I als Punkte verbunden habe, habe ich hier rechts I mit 3 und i mit III als Linien zum Schnitt gebracht.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-07.webp",
+      "alt": "도판 7 (76-07)"
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 32 ] 그리고 왼쪽에서 점들로부터 두 직선을 그어 한 점에서 교차시켰다면, 이제 오른쪽에서는 그에 상응하게 제가 얻은 두 점을 지나는 직선을 그을 것이며(그림 7의 파선), 이제 다른 광선들에 대해서도 동일한 절차를 실행할 것입니다. 즉 [강연자는 그림 7의 동그라미 친 교점들이 그림 5의 연결선들에 상응함을 다시 한 번 분명히 함] 저는 II와 1을, I과 2를, III과 2를, II와 3을 교차시킬 것입니다. 그러므로 저는 왼쪽에서 연결선들을 찾았던 것처럼 오른쪽에서는 교점들을 찾을 것입니다. 그리고 보시다시피, 왼쪽에서 점들을 연결함으로써 직선들을 찾아 이 교차하는 직선들의 교점들(그림 5의 동그라미)을 얻어 낸 것처럼, 오른쪽에서는 광선들을 교차시킴으로써 이 교점들을 찾아 이 교점들을 지나는 직선들(그림 7의 파선)을 그었습니다.",
+      "de": "[ 32 ] Und wenn ich links zwei Linien gezogen habe von Punkten aus und sie zum Schnitt gebracht habe in einem Punkt, so werde ich jetzt entsprechend rechts durch die beiden Punkte, die ich bekommen habe, eine Linie ziehen (strichliert in Abbildung 7), und ich werde dieselbe Prozedur mit Bezug auf die anderen Strahlen jetzt ausführen. Das heißt [der Vortragende verdeutlicht nochmals die Entsprechung der geringelten Schnittpunkte von Abbildung 7 mit den Verbindungslinien von Abbildung 5], ich werde II mit i zum Schnitt bringen, I mit 2, III mit 2, II mit 3; ich werde also rechts die Schnittpunkte suchen, wie ich links die Verbindungslinien gesucht habe; und, wie Sie sehen, habe ich rechts durch das Zum-Schnitt-Bringen der Strahlen diese Schnittpunkte gesucht, um Linien durch diese Schnittpunkte zu ziehen (strichliert in Abbildung 7), wie ich links durch das Verbinden der Punkte Linien gesucht habe, um die Schnittpunkte dieser sich schneidenden Linien zu gewinnen (geringelt in Abbildung 5).",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 33 ] 그런데 제가 오른쪽에서 얻은 교점들의 연결선들은 왼쪽에서 얻은 세 점이 한 직선(그림 5의 파선) 위에 놓여 있는 것과 똑같이 위쪽의 동그라미로 표시된 한 점(그림 7의 P)에서 교차합니다. 즉 점 대신 직선이, 연결선 대신 교점이 있는 오른쪽 도형에서, 왼쪽에서 세 점을 지나는 한 직선을 얻은 것처럼 세 직선이 교차하는 한 점을 얻게 됩니다. 왼쪽의 직선에 대해 오른쪽에서 다시 한 점을 얻는 것입니다.",
+      "de": "[ 33 ] Die Verbindungslinien- aber der Schnittpunkte, die ich rechts gewonnen habe, schneiden sich ebenso in einem hier durch ein Ringelchen bezeichneten Punkt oben (P in Abbildung 7), wie die drei Punkte, die ich links bekommen habe, in einer geraden Linie liegen (strichliert in Abbildung 5). Das heißt, im Gebilde rechts, wo statt der Punkte Linien, statt der Verbindungslinien Schnittpunkte sind, bekomme ich, wie ich links eine Linie bekommen habe, die durch die drei Punkte geht, einen Punkt, in dem sich die drei Geraden schneiden. Ich bekomme rechts wiederum einen Punkt für die Linie links.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 34 ] 여기서 저는 순수히 직관적인 영역에서 출발함으로써 비록 직관에서 출발하는 것의 내부에 머무르기는 하지만, 그럼에도 다른 무언가로 이끌리게 됩니다. 다음을 고려해 주시기 바랍니다. 왼쪽에서 세 교점 알파, 베타, 감마를 지나는 (파선) 직선이 가리키는 방향으로 그 직선을 따라 바라본다고 가정해 보십시오. 그러면 여러분은 다른 점들을 가리고 있으며 다른 점들이 그 뒤에 놓여 있는 하나의 교점을 바라보게 될 것입니다(그림 8). 여기서는 직선 위에 펼쳐진 단순한 '세 점'만 있는 것이 아닙니다. 현실적 관계로 넘어가자마자 이 세 점에 대해 아주 직관적인 무언가가 나타납니다. 즉 점 감마가 앞쪽에 있고 그 뒤에 점 베타와 알파가 있다는 것입니다. 왼쪽 그림에서는 이것이 직관 속에 명료하게 펼쳐져 있습니다.",
+      "de": "[ 34 ] Hier bleibe ich, indem ich rein vom Gebiete des Anschaulichen ausgehe, zwar innerhalb desjenigen, was von der Anschauung ausgeht, was aber doch zu etwas anderem führt. Und ich bitte Sie, das Folgende zu berücksichtigen. Nehmen Sie an, Sie schauen in der Linie, in der Richtung, die angegeben wird durch die (gestrichelte) Linie links, die durch die drei Schnittpunkte — Alpha, Beta, Gamma geht, dann werden Sie auf einen Schnittpunkt aufschauen, der die anderen verdeckt, gegenüber dem die anderen hinter ihm sind (Abbildung 8). Sie haben hier, in der Linie auseinandergelegt, nicht nur «drei Punkte». Sondern sobald man zu einem Wirklichkeitsverhältnis übergeht, tritt gegenüber diesen drei Punkten etwas auf, was ganz anschaulich ist: der Punkt Gamma ist der Vordere, und hinter ihm sind die Punkte Beta und Alpha. Das haben Sie in der linken Figur klar auseinandergelegt in der Anschauung.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-08.webp",
+      "alt": "도판 8 (76-08)"
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[ 35 ] 이제 제가 설명한 아주 법칙적인 절차를 통해 오른쪽의 상응하는 도형으로 넘어가면, 우리는 직선 대신 한 점(그림 9의 P)을 직시해야 합니다. 이 점을 직시할 때 우리는 이렇게 말해야 합니다. 왼쪽에서 III과 2의 연결 및 3과 II의 연결을 통해 다른 교점들을 가리는 교점 감마가 생겨나 '감마가 앞이고 알파가 뒤'라는 관계가 생겨나듯, 오른쪽에서는 다음과 같이 표상해야 할 필연성이 생겨나며 이로써 연결 법칙을 통해 직관적인 것에서 비직관적인 것으로 넘어가게 됩니다. 오른쪽(그림 9)에서는 직선 III과 2, II와 3의 교점들을 연결하여 생기는 광선(감마)이 먼저 앞선 관계(III과 1, I과 3)로 생기는 광선(베타)과 그 동그라미 친 점(P)에서 교차하도록 그 동그라미 친 점(P)을 표상해야 할 필연성이 생겨납니다. 그리고 우리는 이 동그라미 친 점 안에서 세 파선 광선으로 생기는 교차들이 마치 왼쪽 일점쇄선 위의 세 점 감마, 베타, 알파처럼 내면적으로 분화된 세 실체로 놓여 있다고 표상해야 합니다. 즉 저는 오른쪽의 단일한 점 안에서 그 교차들이 서로 겹쳐 덮이도록 배치되어 있음을 발견해야 합니다.",
+      "de": "[ 35 ] Gehen wir jetzt durch eine ganz gesetzmäßige Prozedur, die ich beschrieben habe, über zu dem rechts entsprechenden Gebilde, so haben wir statt der Linie einen Punkt ins Auge zu fassen (P in Abbildung 9). Wenn wir ihn ins Auge fassen, so müssen wir sagen, geradeso wie links durch die Verbindung von III mit 2 und die Verbindung von 3 mit II ein Schnittpunkt entsteht, Gamma, der die anderen Schnittpunkte zudeckt, so daß das Verhältnis entsteht: Gamma ist vorn, Alpha ist hinten, so entsteht rechts die Notwendigkeit, das Folgende vorzustellen und damit, durch das Verbindungsgesetz, aus dem Anschaulichen ins Unanschauliche überzutreten: Rechts (Abbildung 9) entsteht die Notwendigkeit, den geringelten Punkt (P) so vorzustellen, daß der Strahl (Gamma), der durch die Verbindung der Schnittpunkte der Linien III und 2, II und 3, entsteht, sich zunächst in dem geringelten Punkt mit demjenigen Strahl (Beta) schneidet, der durch das voranliegende Verhältnis (III mit 1, I mit 3) entsteht; und wir müssen uns vorstellen, daß innerhalb dieses geringelten Punktes die Schnitte, die durch die drei strichlierten Strah 76 len entstehen, ebenso als drei innerlich differenzierte Entitäten liegen wie links auf der strichpunktierten Linie die drei Punkte Gamma, Beta, Alpha. Das heißt, ich muß die Schnitte rechts im einzelnen Punkt so angeordnet finden, daß sie sich übereinander decken.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-09.webp",
+      "alt": "도판 9 (76-09)"
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 36 ] 이는 다른 말로 하면 다음과 같은 중대한 의미에 다름 아닙니다. 바라보는 눈을 위해 왼쪽의 일점쇄선을 점 감마, 베타, 알파에 대해 앞과 뒤가 생기도록 사유해야 하는 것과 똑같이, 저는 점의 내부, 즉 공간적 연장이 0인 것의 내부에서 세 차원 모두에 걸친 분화를 사유해야 합니다. 저는 이 점 안에서 — 그것이 이 도형으로부터 생겨난 방식으로부터 바라볼 때 — 분화되지 않은 무언가가 아니라 앞과 뒤를 사유해야 합니다. 여기서 저는 한 점을 모든 방향으로 중립적으로 사유하는 것이 아니라 앞과 뒤를 지닌 점으로 사유해야 할 필연성을 얻게 됩니다.",
+      "de": "[ 36 ] Das heißt mit anderen Worten nichts Geringeres als: Geradeso wie ich für ein hinschauendes Auge die strichpunktierte Linie links so zu denken habe, daß für die Punkte Gamma, Beta, Alpha ein Vorne und Hinten entsteht, so habe ich innerhalb des Punktes, das heißt einer Raumausdehnung von Null, nach allen drei Dimensionen eine Differenzierung zu denken. Ich habe in diesem Punkte — angeschaut aus der Art heraus, wie er aus diesem Gebilde entstanden ist — nicht etwas Undifferenziertes, sondern ein Vorne und Hinten zu denken. Ich bekomme hier die Notwendigkeit, einen Punkt nicht neutral nach allen Seiten zu denken, sondern den Punkt zu denken mit einem Vorne und Hinten.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 37 ] 저는 여기서 수학적인 것의 자유로운 형성으로부터 객관적인 것이 자기 규정, 곧 내재성으로 넘어가는 무언가 속으로 강제되어 들어가는 길을 걷고 있습니다. 보시다시피, 이 길은 제가 수학적으로 자유로운 형성으로부터 자연 질서 안에서의 내면적 규정성에 의해 이 형성이 받아들여지는 단계로 넘어가는 길과 유사합니다. 그리고 저는 해석 기하학에서 종합 기하학으로 넘어감으로써, 수학에서 무기 자연과학으로 저에게 제시되는 길의 시작을 얻게 됩니다.",
+      "de": "[ 37 ] Ich mache hier einen Weg, durch den ich aus dem freien Bilden des Mathematischen hineingezwungen werde in etwas, wo das Objektive zu einer Eigenbestimmung, zu einem Innensein übergeht. Sie sehen, dieser Weg ist ähnlich demjenigen, durch den ich übergehe von dem mathematisch freien Bilden zu dem In-Empfang-Nehmen dieses Bildens vom innerlichen Bestimmtsein innerhalb der Naturordnung. Und ich bekomme, indem ich von der analytischen zu der synthetischen Geometrie übergehe, den Anfang des Weges, der mir gezeigt wird von der Mathematik zur anorganischen Naturwissenschaft.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 38 ] 그러면 근본적으로 다른 무언가로 가는 길은 이제 아주 짧은 거리뿐입니다. 지금 제가 암시한 이 숙고들을 계속 이어 가면, 다음과 같은 의식 사실 역시 내면적으로 이해하는 데 이를 수 있습니다. 순수히 사영 기하학, 곧 종합 기하학의 도움으로 쌍곡선이 점근선에 대해 어떻게 행동하는지를 추적해 보면, 순수히 직관적으로 한쪽, 가령 오른쪽 위에서는 점근선이 쌍곡선의 가지에 다가가지만 결코 거기에 도달하지 못한다는 것을 얻어 내면서도, 그럼에도 쌍곡선은 다른 가지를 가지고 왼쪽 아래에서 다시 돌아오며 점근선 역시 자신의 다른 면을 가지고 왼쪽 아래에서 다시 돌아온다는 표상을 얻게 됩니다. 다시 말해, 점근선과 쌍곡선의 이 관계를 통해 저는 칠판에 대략 다음과 같은 방식으로 그릴 수 있는 무언가를 얻게 됩니다(그림 10). 오른쪽 위에서는 직선인 점근선이 쌍곡선에 점점 더 가까이 다가갑니다. 점근선이 쌍곡선 가지에 대해 실제로 어떤 관계를 맺고 있는지를 표현하기 위해 저는 거기에 빗금을 덧붙였습니다. 점근선은 쌍곡선에 점점 더 가까이 다가가며, 거기에 닿고 싶어 하고, 쌍곡선과의 관계의 존재 속으로 점점 더 깊이 들어갑니다. 이제 이 관계를 오른쪽 위로 추적해 나가면, 마침내 순수한 사영적 사유를 통해 — 여기서는 암시만 할 수 있습니다 — 오른쪽 위로 향하던 선의 방향이 쌍곡선이든 점근선이든 왼쪽 아래에서 다시 올라오는 것을 발견하게 되며, 이때 점근선은 빗금으로 암시된 자신의 존재를 가지고 쌍곡선 가지로부터 점점 더 멀어져 갑니다.",
+      "de": "[ 38 ] Es ist dann im Grunde genommen nur noch ein kleiner Weg zu etwas anderem. Man kann, indem man diese Erwägungen, auf die ich jetzt hingedeutet habe, fortsetzt, zum innerlichen Begreifen auch des folgenden Bewußtseinstatbestandes kommen: Wenn man rein mit Hilfe der projektiven, der synthetischen Geometrie verfolgt, wie sich ein Hyperbel zu einer Asymptote verhält, so bekommt man rein anschaulich heraus, daß nach der einen Seite, sagen wir rechts oben, die Asymptote sich dem Hyperbelast nähert, aber ihn niemals erreicht, daß man aber dennoch die Vorstellung bekommt, die Hyperbel komme wiederum von links unten zurück mit dem anderen Ast, und die Asymptote komme ebenfalls von links unten zurück mit ihrer anderen Seite. Mit anderen Worten: ich bekomme durch dieses Verhältnis von Asymptote zur Hyperbel etwas, was ich etwa in der folgenden Art Ihnen auf die Tafel zeichnen könnte (Abbildung 10): Rechts oben geht die Asymptote, die gerade Linie, immer näher an die Hyperbel heran. Ich habe dort eine Schraffierung hinzugefügt, um auszudrücken, was für ein Verhältnis die Asymptote eigentlich zum Hyperbelast hat. Sie kommt ihm immer näher, sie will an ihn heran, sie kommt immer näher und näher in das Sein ihres Verhältnisses zu ihm hinein. Wenn man nun dieses Verhältnis verfolgt nach rechts oben, so kommt man zuletzt durch rein projektives Denken — ich kann das hier nur andeuten — dazu, die Richtung der Linie, die man nach rechts oben hat, sei es die Hyperbel, sei es die Asymptote, von links unten wieder herkommend, zu finden, den Hyperbelast und die Asymptote, und diese so, daß sie mit ihrem Sein in der schraffierten Andeutung den Hyperbelast immer mehr und mehr verläßt.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-10.webp",
+      "alt": "도판 10 (76-10)"
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 39 ] 그리하여 우리는 이렇게 말할 수 있습니다. 이 점근선은 기묘한 성질을 지니고 있습니다. 오른쪽 위로 올라갈 때 그것은 쌍곡선과의 관계에서 쌍곡선을 향해 돌아서고, 왼쪽 아래에서 다시 올라올 때 그것은 쌍곡선과의 관계에서 쌍곡선으로부터 등을 돌립니다. 이 선, 곧 점근선은 제가 그것을 온전한 전체성 속에서 고찰할 때 다시금 앞과 뒤를 지닙니다. 그러므로 제가 빗금을 한 번은 한쪽에, 다른 한 번은 다른 쪽에 그릴 수 있었던 것입니다. 저는 순수히 수학적이고 이미지적인 것을 자연 사건의 영역 안으로 밀어 넣을 때 내면적 분화 속으로 들어가듯, 다시금 선적인 것의 내면적 분화 속으로 들어가게 됩니다. 즉 제가 사영 기하학의 도움을 받아 수학적 도형 자체를 올바른 방식으로 파악하고자 할 때, 저는 자연 사건에서 분화로 나타나는 것에 다가가게 됩니다.",
+      "de": "[ 39 ] So daß wir sagen können: diese Asymptote hat eine merkwürdige Eigenschaft. Indem sie nach rechts oben hinansteigt, wendet sie sich mit ihrem Verhältnis zur Hyperbel der Hyperbel zu, indem sie von links unten wieder heraufkommt, wendet sie sich mit ihrem Verhältnis zur Hyperbel von der Hyperbel ab. Diese Linie, die Asymptote, hat, wenn ich sie in ihrer Vollständigkeit, Totalität betrachte, wiederum ein Vorne und Hinten. Deshalb konnte ich auch die Schraffierung das eine Mal auf der einen Seite, das andere Mal auf der anderen Seite zeichnen. Ich komme wiederum in eine innere Differenzierung des Linearen hinein, wie ich in eine innere Differenzierung hineinkomme, wenn ich das rein mathematisch Bildhafte in das Gebiet des Naturgeschehens hineindränge. Das heißt, ich nähere mich dem, was als Differenzierung im Naturgeschehen auftritt, wenn ich in richtiger Weise mit Hilfe der projektiven Geometrie die mathematischen Gebilde selbst erfassen will.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[ 40 ] 사영 기하학을 통해 거기서 일어나는 일은 단순한 해석 기하학을 통해서는 결코 동일한 방식으로 이루어질 수 없습니다. 왜냐하면 단순한 해석 기하학은 좌표로 구성하고 그 계산 형식 속에서 가로좌표와 세로좌표의 끝점을 찾아냄으로써, 자신이 구성하는 것과 함께 그 형식상 곡선이나 도형 자체의 완전히 바깥에 머무르기 때문입니다. 사영 기하학은 곡선과 도형의 바깥에 머무르지 않고 도형의 내면적 분화 속으로 파고듭니다. 앞과 뒤를 구별해야 하는 점에까지, 마찬가지로 앞과 뒤를 구별해야 하는 직선에까지 파고듭니다. 시간이 짧아 저는 이 성질들만 언급했지만, 다른 성질들, 예를 들어 세 공간 차원으로 펼쳐진 점이 자기 안에 지니고 있는 특정한 곡률 관계 등도 제시할 수 있을 것입니다.",
+      "de": "[ 40 ] Was da durch die projektive Geometrie geschieht, das kann niemals in derselben Weise durch die bloße analytische Geometrie gemacht werden. Denn die bloße analytische Geometrie bleibt, indem sie also in Koordinaten konstruiert und dann in ihrer Rechnungsform die Endpunkte der Abszissen und Ordinaten aufsucht, mit dem, was sie konstruiert, in ihrer Form ganz außerhalb der Kurve oder außerhalb des Gebildes selber stehen. Die projektive Geometrie bleibt nicht außerhalb der Kurve und des Gebildes stehen, sondern sie dringt in die innere Differenzierung des Gebildes: bis zum Punkte, bei dem man unterscheiden muß ein Vorne und Hinten — bis zur Geraden, bei der man ebenfalls unterscheiden muß ein Vorne und Hinten. Ich habe nur diese Eigenschaften wegen der Kürze der Zeit angegeben, ich könnte noch andere Eigenschaften angeben, zum Beispiel ein gewisses Krümmungsverhältnis, das der nach den drei Raumdimensionen ausgedehnte Punkt in sich hat und so weiter.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[ 41 ] 해석 기하학에서 종합 기하학으로 이끌어 주는 이 길을 진정으로 내면의 영혼적 참여를 가지고 추적하고, 거기서 우리가 말하자면 외적 자연 존재 속에 있는 현실에 이미 다가가고 있는 무언가에 의해 붙잡히는 모습을 본다면, 그때 우리는 평범한 오성 개념, 평범한 논리로부터 이마기나치온적인 것으로 올라갈 때 겪는 것과 똑같은 내면 체험, 정확히 똑같은 내면 체험을 하게 됩니다. 이마기나치온적 인식에서는 다만 더 나아가야 할 뿐입니다. 그러나 해석 기하학에서 종합 기하학으로 넘어가기 시작할 때 그 시작은 이미 주어져 있습니다. 거기서 우리는 결과를 파악하는 기준이 되는 외적 현실의 규정성으로부터 비롯되는 것에 의해 붙잡힘을 느끼며, 이마기나치온적 인식에서도 똑같이 그것을 느낍니다.",
+      "de": "[ 41 ] Wenn man wirklich mit innerem Seelenanteil den Weg verfolgt, der da von der analytischen Geometrie in die synthetische Geometrie hineinführt, wenn man sieht, wie man da, ich möchte sagen, aufgefangen wird von etwas, was schon der Realität sich nähert, wie diese Realität im äußeren Naturdasein vorhanden ist, dann hat man dasselbe innere Erlebnis, genau dasselbe innere Erlebnis, das man hat, wenn man aufsteigt von dem gewöhnlichen Verstandesbegriff, von der gewöhnlichen Logik, zu dem Imaginativen. Man muß im imaginativen Erkennen nur weitergehen. Aber den Anfang hat man gegeben, wenn man anfängt, von der analytischen Geometrie zu der synthetischen überzugehen. Man merkt da das Abgefangenwerden von dem, was sich aus der Bestimmtheit durch die äußere Realität ergibt, nach der man das Resultat gefaßt hat, und man merkt das ebenso im imaginativen Erkennen.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[ 42 ] 그리고 이제 평범한 대상적 인식에서 이마기나치온적 인식으로 이끄는 길에 대해 정신과학 내부의 반대 방향 길은 무엇입니까? 그것은 위쪽의 인투이치온에서 인스피라치온적 인식으로 내려오는 길일 것입니다. 그런데 거기서 우리는 이미 우리가 실재적인 것 안에 서 있음을 발견합니다. 왜냐하면 인투이치온과 함께 우리는 실재적인 것 안에 서 있기 때문입니다. 그리고 우리는 실재적인 것으로부터 멀어져 갑니다. 인투이치온에서 인스피라치온으로 내려오면서 우리는 다시금 실재적인 것으로부터 멀어집니다. 그리고 이마기나치온까지 내려오면, 우리는 오직 내면적으로 실재적인 것의 이미지만을 지니게 됩니다.",
+      "de": "[ 42 ] Und nun, welches ist der entgegengesetzte Weg innerhalb der Geisteswissenschaft gegenüber demjenigen, der vom gewöhnlichen gegenständlichen Erkennen ins imaginative Erkennen hineinführt? Es wäre derjenige, der von der Intuition oben zur inspirierten Erkenntnis hinunterführte. Da finden wir aber bereits, daß wir drinnenstehen im Realen. Denn mit der Intuition stehen wir im Realen drinnen. Und wir gehen weg vom Realen. Indem wir von der Intuition heruntersteigen zu der Inspiration, entfernen wir uns wiederum von dem Realen. Und wenn wir bis zur Imagination herunterkommen, haben wir nur noch das Bild des innerlich Realen.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이 길은 동시에 실재적인 것이 우리의 인식 대상이 되기 위해 거치는 길입니다. 물론 인투이치온 속에서 우리는 현실 안에 서 있습니다. 우리는 현실로부터 떠나 인스피라치온으로, 이마기나치온으로 가며, 우리의 대상적 인식들에 도달합니다. 그것이 바로 오늘날 우리의 인식 속에 우리가 지니고 있는 것입니다. 우리는 현실로부터 우리의 인식 안으로 들어오는 길을 걷습니다. 우리는 말하자면 먼저 현실 안에 서 있다가 이 현실로부터 벗어나 비실재적인 인식으로 오는 것입니다. 해석 기하학에서 사영 기하학 또는 종합 기하학으로 나아가는 길에서, 우리는 다시금 반대 방향으로, 곧 순수히 오성적인 해석 기하학에서 무언가에라도 도달하고자 한다면 실재적으로 사유하기 시작할 수 있는 영역으로 움직이고자 시도합니다. 우리는 비실재적인 인식을 실재화함으로써, 자연이 인식이 되고자 할 때 거치는 자연의 비실재화에 맞서 나아가는 것입니다.",
+      "de": "[ 43 ] Dieser Weg, der ist zu gleicher Zeit derjenige, den das Reale durchmacht, um unser Erkenntnisobjekt zu werden. Natürlich, in der Intuition stehen wir in der Realität drinnen. Wir gehen von der Realität ab, zu der Inspiration, zu der Imagination, und kommen zu unseren gegenständlichen Erkenntnissen. Die haben wir dann in unserem heutigen Erkennen. Wir machen den Weg von der Realität zu unserem Erkennen herein. Wir stehen gewissermaßen zuerst innerhalb der Realität und kommen von dieser Realität ab zu dem irrealen Erkennen. Auf dem Weg, den wir zurücklegen von der analytischen Geometrie in die projektive oder synthetische Geometrie hinein, versuchen wir uns wiederum nach der entgegengesetzten Richtung zu bewegen, von der rein verstandesmäßigen analytischen Geometrie in dasjenige, wo wir anfangen können real zu denken, wenn wir überhaupt zu etwas kommen wollen. Wir gehen der Entrealisierung der Natur, die sie durchmacht, indem sie Erkenntnis werden will, entgegen, indem wir realisieren die irreale Erkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 44 ] 보시다시피, 여기서 제시되는 우리의 현대 정신과학이 — 수학자들이 그저 자기들의 의미에서 올바르게 수학적 사유를 한다면 — 수학자들이 하는 것과 다르게 수학을 하려 한다고 가정할 필요는 전혀 없습니다. 양적인 것에서 질적인 것으로 이끌어 주는 특별한 실험 장치를 찾는 것 외에는, 오늘날 양적 자연과학이 이미 발을 디딘 영역들에서 크게 다른 일을 할 필요조차 없습니다. 그리고 오늘날 이 외적 양적 자연과학이 현대 인지학에 맞서 자신의 '건전한 결과들'을 내세울 때, 그것은 마치 누군가 전혀 다른 영역으로 나아가는 시를 낭송했는데 어떤 사람이 와서 '글쎄, 내 영혼 상태로는 시 안에서 살 수 있는지 결정할 수 없지만, 나는 한 가지 아주 확실한 것을 알고 있네. 이 곱하기 이는 사라는 걸 말이야!'라고 말하는 것과 비슷합니다. 이 곱하기 이가 사라는 것을 의심하는 사람은 아무도 없습니다. 마찬가지로 정신과학으로 올라가고자 하는 사람 역시 현대 무기 자연과학이 주는 것을 의심하지 않습니다. 그러나 예를 들어 시의 내용에 대해 '이 곱하기 이는 사'라고 반박하는 것은 딱히 특별한 반론이 되지 못합니다.",
+      "de": "[ 44 ] Sie sehen, man hat nicht etwa nötig, anzunehmen, daß unsere moderne Geisteswissenschaft, wie sie hier auftritt, anders mathematisieren wollte, als es die Mathematiker tun, wenn sie nur recht in ihrem Sinne mathematisieren. Man hat nicht einmal nötig — außer dem Aufsuchen von besonderen Versuchsanordnungen, die aus dem Quantitativen ins Qualitative hineinführen — viel anderes zu tun auf den Gebieten, die ja eine quantitative Naturwissenschaft heute schon betreten hat. Und wenn diese äußere quantitative Naturwissenschaft heute der modernen Anthroposophie ihre «gesunden Ergebnisse» entgegenhält, dann ist es ungefähr so, wie wenn jemand ein Gedicht vorgelesen hat, das in ganz andere Regionen geht, und einer kommt: Ja, da kann ich ja nicht entscheiden durch meine Seelenverfassung, ob man in einem Gedichte leben kann, ich aber weiß etwas ganz gewiß: daß zwei mal zwei vier ist! — Niemand bezweifelt, daß zwei mal zwei vier ist; ebensowenig bezweifelt dasjenige, was die moderne anorganische Naturwissenschaft gibt, wer zur Geisteswissenschaft aufrücken will. Aber es ist gegen den Inhalt eines Gedichtes zum Beispiel just kein besonderer Einwand, wenn man ihm entgegenhält: zwei mal zwei ist vier.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 45 ] 그러나 중요한 것은, 개별 학문들이 이미 특별히 지향하고 있고 나아가고자 하는 바를 인지학이 참된 현실 인식으로 가는 길로서 진지하고 용감하게 착수한다는 점입니다. 그리고 오늘날 많은 이들이 결실 없는 회의주의 속에서 — 종종 정당하게 — 자연인식의 한계라고 느끼는 것 위에 어둠을 세우고자 하는 반면, 인지학은 자연과학이 어두워지는 바로 그곳에서 정신적 인식의 빛을 밝히기 시작하고자 합니다.",
+      "de": "[ 45 ] Es handelt sich aber darum, daß dasjenige, wohin die einzelnen Wissenschaften schon besonders tendieren, wohin sie wollen, daß das ernst und mutig als Weg zu einer wahren Wirklichkeitserkenntnis von Anthroposophie in Angriff genommen wird. Und während manche Leute heute in fruchtlosem Skeptizismus eine Finsternis errichten wollen über dem, was sie, oftmals mit Recht, als Grenzen des Naturerkennens empfinden, möchte Anthroposophie da, wo Naturwissenschaft finster wird, beginnen, das Licht des geistigen Erkennens zu entzünden.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 46 ] 그리하여 인지학은 오늘 언급된 학문들과 관련하여 어쩌면 크게 다른 방법을 택하지는 않을 것입니다. 그러나 인지학은 오늘 이야기한 학문들의 의미와 내면적 존재 가치를 인류 앞에 세워 놓을 것이며, 이를 통해 우리가 수학으로 단순히 어떤 확실성에 도달하는 이유뿐만 아니라 왜 수학으로 존재 속으로 파고드는지를 알게 만들 것입니다. 왜냐하면 결국 중요한 것은 단순한 확실성의 산물들을 발전시키는 것이 아니기 때문입니다. 만약 우리가 오직 '가장 확실한 것'만을 붙잡으려 한다면, 우리는 가장 좁은 원 안에 스스로를 가두고 거듭거듭 그 좁은 원 안에서만 맴돌 수 있을 것입니다. 중요한 것은 인식의 확장입니다. 그러나 그것은 내면적 체험에서 외적인, 자기 안에서 분화된 존재로 나아가는 길을 꺼린다면 발견될 수 없습니다. 이 길은 오늘날의 수학과 수리 자연과학에서도 여러모로 암시되고 있습니다. 우리는 다만 그것을 인식하고 그런 다음 이 인식의 의미에서 학문적으로 행동하기만 하면 됩니다.",
+      "de": "[ 46 ] Und so wird sie vielleicht mit Bezug auf diejenigen Wissenschaften, die heute erwähnt worden sind, nicht gerade groß andere Methoden einschlagen; aber sie wird die Bedeutung, den inneren Seinswert der Wissenschaften, von denen heute gesprochen worden ist, vor die Menschheit hinstellen und wird dadurch bewirken, daß man weiß, warum man mit Mathematik ins Sein eindringt, nicht bloß, warum man mit Mathematik zu einer gewissen Sicherheit kommt. Denn zum Schluß kommt es ja nicht darauf an, bloße Gewißheitsprodukte zu entwickeln. Da könnten wir unsim engsten Kreis abschließen und immer und immer wieder im engsten Kreise drehen, wenn wir bloß «das Gewisseste» festhalten wollten. Sondern es handelt sich um Erweiterung des Erkennens. Die aber kann nicht gefunden werden, wenn man den Weg scheut aus dem inneren Erleben in das äußere, in sich selber differenzierte Sein. Dieser Weg wird vielfach sogar in der Mathematik und mathematischen Naturwissenschaft der Gegenwart angedeutet. Man muß ihn nur erkennen und dann im Sinne dieser Erkentnis wissenschaftlich handeln.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 47 ] 토론에 대한 맺음말",
+      "de": "[ 47 ] Schlußwort zur Disputation",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 48 ] 존경하는 내빈 여러분! 한편으로는 시간이 늦어졌기 때문에, 다른 한편으로는 다른 이유들 때문에, 저는 오늘 저녁에 제기되고 일어난 일들과 관련된 몇 마디의 언급만 하고자 합니다.",
+      "de": "[ 48 ] Meine sehr verehrten Anwesenden! Ich will, zum Teil wegen der vorgerückten Zeit und zum Teil aus anderen Gründen, nicht mehr als ein paar Bemerkungen machen, die mit am heutigen Abend Vorgebrachtem, Vorgekommenem, zusammenhängen.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 49 ] 먼저 라인 교수에 관한 물음으로 아주 짧게 돌아가고자 합니다. 바로 이 사안에서 한 가지 사정이 날카롭게 강조되어야 하기 때문입니다.",
+      "de": "[ 49 ] Da möchte ich zunächst auf die Frage betreffend Professor Rein ganz kurz zurückkommen aus dem Grunde, weil ein Umstand gerade in dieser Angelegenheit doch scharf hervorgehoben werden sollte.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 50 ] 헤르바르트 학파, 특히 역사학파를 거친 헤르바르트 학파의 입장에서 저의 『자유의 철학』에 대해 그다지 찬성하는 말이 나올 수 없다는 것은 저도 아주 잘 알고 있습니다. 그것은 1894년 『자유의 철학』이 출간된 직후에도 이미 드러났습니다. 왜냐하면 『자유의 철학』에 대해 나온 최초의 서평들 중 하나가 헤르바르트 학파인 로베르트 치머만의 서평이었기 때문입니다. 그러나 그 서평이 대단히 대립적이었음에도 불구하고 저는 기뻤다고 말씀드려야 하겠습니다. 왜냐하면 당시 그 대립 속에서 실로 몇몇 위대한 관점들이 제시되었기 때문입니다. 그러므로 헤르바르트 학파의 평가와 제 『자유의 철학』이 담고 있는 내용 사이의 관계가 필연적으로 어떠해야 하는지에 대해 저는 추호의 의심도 품지 않습니다. 다만 지금 제가 라인 교수의 『자유의 철학』 서평을 여기에 가지고 있지 않아서 제가 원하는 대로 인용구를 증명해 보이지 못하는 것이 유감입니다. — 아, 지금 막 제게 가져다주셨군요. 그러므로 이 서평을 토대로 그렇지 않았을 때보다 많은 것을 더 정확히 말씀드릴 수 있겠습니다. 자, 이 서평은 먼저 다음과 같은 말로 시작합니다. '독일 민족이 아직 경험해 본 적이 없을 듯한 도덕적 저점의 시대에, 칸트와 헤르바르트에 의해 세워진 도덕의 위대한 이정표들을 방어하고 그것들이 상대주의적 경향들을 위해 옮겨지지 않도록 하는 것이 두 배로 절실하다. 한 민족은 오직 자신을 위대하게 만든 미덕들을 통해서만 강하게 남을 수 있다는 슈타인 남작의 말씀을 살아 있게 유지하는 것은, 모든 도덕적 개념들이 해체되는 한가운데서 오늘날 첫 번째 과제에 속해야 한다.'",
+      "de": "[ 50 ] Daß von seiten eines Herbartianers, namentlich eines Herbartianers, der durch die historische Schule gegangen ist, über meine «Philosophie der Freiheit» nicht sonderlich viel Zustimmendes gesagt werden kann, das weiß ich sehr gut. Das hat sich ja auch gleich nach dem Erscheinen der «Philosophie der Freiheit» 1894 gezeigt. Denn eine der ersten Besprechungen, die erschienen sind über die «Philosophie der Freiheit», war die des Herbartianers Robert Zimmermann. Aber ich muß sagen, trotzdem diese Besprechung außerordentlich gegensätzlich war, hat sie mich gefreut aus dem Grunde, weil damals im Gegensatz einige wirklich große Gesichtspunkte angeschlagen worden sind. Wie also notwendig das Verhältnis sein muß zwischen einer Herbartianer-Beurteilung und dem, was meine «Philosophie der Freiheit» enthält, darüber gebe ich mich nicht dem geringsten Zweifel hin. Allein, es ist schade, daß ich jetzt die Besprechung der «Philosophie der Freiheit» durch Professor Rein nicht hier habe und das Zitat so belegen könnte, wie ich es gern tun würde. — Es ist mir nun soeben gebracht worden, und ich kann daher an der Hand der Besprechung manches noch genauer sagen, als es sonst möglich wäre. Da beginnt also diese Besprechung zunächst mit den Worten: «In Zeiten eines moralischen Tiefstandes, wie ihn das deutsche Volk wohl noch nicht erlebt hat, ist es doppelt not, die großen Landmarken der Moral, wie sie von Kant und Herbart aufgerichtet worden sind, zu verteidigen und sie nicht zugunsten relativistischer Neigungen verrücken zu lassen. Das Wort des Freiherrn v. Stein, daß ein Volk nur stark bleiben kann durch die Tugenden, durch welche es groß geworden ist, lebendig zu halten, muß heute zu den ersten Aufgaben inmitten der Auflösung aller moralischen Begriffe gerechnet werden.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 51 ] '이러한 해체에 독일 인지학자들의 지도자인 R. 슈타이너 박사의 저작이 관여하고 있다는 사실은 특히 개탄스러운데, 개별 인간의 강한 내면화를 지향하는 이 운동의 이상주의적 근본 성격을 부정할 수 없고 그의 사회 유기체 삼원화 계획에서도 민족의 복리를 증진하는 건전한 사상들을 찾을 수 있기 때문이다. 그러나 『자유의 철학』(베를린 1918)에서 그는 자신의 개인주의적 태도를 사회적 공동체의 해체로 이끌 정도로 과도하게 밀어붙이고 있으며, 따라서 이는 투쟁해야 할 대상이다.'",
+      "de": "[ 51 ] Daß an dieser Auflösung eine Schrift des Führers der Anthroposophen in Deutschland, des Dr. R. Steiner, beteiligt ist, muß besonders beklagt werden, da man den idealistischen Grundzug dieser Bewegung, die auf eine starke Verinnerlichung des Einzelmenschen hinzielt, nicht leugnen und in seinem Plan der Dreigliederung des sozialen Körpers gesunde, das Volkswohl fördernde Gedanken finden kann. Aber in der Schrift «Die Philosophie der Freiheit (Berlin 1918) überspannt er seine individualistische Einstellung in einer Weise, die zur Auflösung der sozialen Gemeinschaft führen und deshalb bekämpft werden muß.»",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 52 ] 보시다시피 여기서 『자유의 철학』이 모든 도덕적 표상들의 해체 등에서 비롯되었다고 분명히 말하고 있습니다. 그리고 그것이 한 남자의 의견일 수 있다는 것은 믿을 수도 있습니다.",
+      "de": "[ 52 ] Sie sehen hier deutlich gesagt, daß die «Philosophie der Freiheit» herausentstanden sei aus der Auflösung aller moralischen Vorstellungen und so weiter — und das kann man ja auch glauben, daß es die Meinung eines Mannes sein kann.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 53 ] 자, 여기 계신 분들의 상당수는 학문적 정확성과 학문적 양심에 관한 저의 견해를 알고 계시며, 무엇보다도 자신이 글을 쓰는 대상에 대해 먼저 제대로 알아보아야 한다는 저의 견해를 알고 계십니다. 1894년에 출간된 『자유의 철학』을 문체적으로나마 이 첫 문장들에서 암시된 것과 연관 짓는 것은 경솔함입니다. 그리고 대학의 교육학 교수로 활동하는 이가 — 아마 그렇게 말씀하신 것 같습니다만 — '진정으로 객관적인 평가의 한계를 넘어서지 않았다'고 하여 그러한 경솔함이 변명되어서는 안 됩니다. 오늘 저녁 여기서 아주 솔직하게 논의된 바로 그러한 상황들의 치유를 우리가 이끌어 낼 수 있는 것은, 우리가 똑같은 경솔함의 죄를 짓지 않고 직무상 젊은이들에게 교육적으로 작용할 소명을 지닌 바로 그들에게 학문적 양심을 엄격히 요구할 때뿐입니다. 이 소명을 지닌 사람에게 자신이 평가하고자 하는 저작이 어떤 상황과 어떤 시대에 생겨났는지 간과하는 것을 허용해서는 안 됩니다. 이것이 제가 말씀드려야 할 첫 번째 점입니다.",
+      "de": "[ 53 ] Nun, ein großer Teil der hier Anwesenden kennt meine Ansichten in bezug auf wissenschaftliche Genauigkeit, auf wissenschaftliche Gewissenhaftigkeit, und vor allen Dingen darüber, daß man sich über das, worüber man schreibt, zunächst ordentlich unterrichten soll. Die «Philosophie der Freiheit», die 1894 erschienen ist, auch nur stilistisch in Zusammenhang zu bringen mit dem, worauf hier gedeutet ist in den ersten Sätzen, ist eine Leichtfertigkeit. Und eine solche Leichtfertigkeit darf nicht damit entschuldigt werden, daß derjenige, der als ein Professor der Pädagogik an einer Hochschule wirkt, durchaus — wie ich glaube, daß es gesagt wurde — «nicht über die Grenze einer wirklich objektiven Beurteilung hinausgegangen» sei. Es handelt sich darum, daß wir eine Gesundung gerade derjenigen Verhältnisse, die heute abend hier in einer recht herzhaften Weise besprochen worden sind, nur dann herbeiführen können, wenn wir uns derselben Leichtfertigkeit nicht schuldig machen, sondern wenn wir wissenschaftliche Gewissenhaftigkeit streng ausüben gerade denen gegenüber, die von Amts wegen den Beruf haben, erzieherisch auf die Jugend zu wirken. Da darf man dem, der diesen Beruf hat, nicht erlauben, zu übersehen, aus welchen Verhältnissen heraus und in welchen Zeiten eine Schrift, die man beurteilen will, entstanden ist. Das ist das erste, was ich zu sagen habe.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 54 ] 다음은 인용하는 방식입니다. 여러분은 이 글에서 문장들을 맥락에서 뜯어내고, 그렇게 뜯어낸 문장들에 제 『자유의 철학』에 적혀 있는 내용을 연결하는 것이 아니라, 기고자가 자기 자신의 의견에 따라 연결해야 한다고 생각하는 것, 즉 자신이 뜯어낸 문장들의 해석으로부터 자기 의견에 따라 추론될 수 있는 것을 연결하는 믿기 어려운 방식을 보게 됩니다.",
+      "de": "[ 54 ] Dann die Art und Weise des Zitierens. Sie finden in diesem Artikel eine unglaubliche Art, Sätze aus dem Zusammenhange herauszureißen und an herausgerissene Sätze dann nicht das anzuknüpfen, was in meiner «Philosophie der Freiheit» steht, sondern das, was der Artikelschreiber meint, nach seiner eigenen Meinung anknüpfen zu sollen, was aus der Deutung der Sätze, die er herausgerissen, nach seiner Meinung gefolgert werden kann.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "[ 55 ] 『자유의 철학』을 실제로 읽는 수고를 들이는 사람이라면, 라인 교수가 맥락에서 임의로 뜯어낸 문장들에 대해 오해로 비난하는 바를 어떻게 피할 수 있는지가 『자유의 철학』 곳곳에 완전히 명료하게 설명되어 있음을 보게 될 것입니다.",
+      "de": "[ 55 ] Wer sich die Mühe nimmt, die «Philosophie der Freiheit» wirklich durchzunehmen, der wird sehen, daß überall in dieser «Philosophie der Freiheit» in vollständig klarer Weise auseinandergesetzt ist, wie das vermieden werden kann, was durch Professor Rein aus Mißverständnis an in beliebiger Weise aus dem Zusammenhang herausgerissenen Sätzen moniert wird.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "[ 56 ] 그가 『자유의 철학』을 시대적 상황으로부터 떼어 내어 쓰는 것에 상응하여, 불가능한 맥락 속으로 밀어 넣는 일이 뒤따릅니다. '슈타이너 박사가 이렇게 말하는 것을 들으면, 그를 윤리적 방종주의의 사도라 부르고 싶은 유혹을 느낄 수 있다. 그 역시 이를 느꼈고 다음과 같은 반론에 맞섰다. 만약 모든 인간이 오직 자기 마음대로 살고 원하는 대로 행하기만을 추구한다면, 선한 행위와 범죄 사이에 아무런 차이가 없을 것이다. 내 안에 있는 모든 사기 행각도 공공의 선에 봉사하려는 의도와 똑같이 발현될 권리를 갖게 된다. 슈타이너 박사는 인간이 세계의 직관적 이념 내용으로 올라갈 능력을 획득했을 때 비로소 요구된 자유에 대한 권리를 주장할 수 있다는 지적을 통해 이 반론을 무력화하려 한다. 이 능력을 습득하는 것은 윤리적 개인주의의 입장으로 올라서야 할 인지학자의 과제이다.'",
+      "de": "[ 56 ] Dem, was er über das Herausholen der «Philosophie der Freiheit» aus den Zeitverhältnissen schreibt, entspricht das Hineinstellen in unmögliche Zusammenhänge: «Hören wir so Herrn Dr. Steiner reden, so könnte man versucht sein, ihn als Apostel des ethischen Libertinismus anzusprechen. Er hat dies auch gefühlt und ist dem Einwand begegnet, der dahin geht: Wenn jeder Mensch nur danach strebt, sich auszuleben und zu tun, was ihm beliebt, dann gibt es keinen Unterschied zwischen guter Handlung und Verbrechen. Jede Gaunerei, die in mir liegt, hat gleichen Anspruch, sich auszuleben, wie die Intention, dem allgemeinen Besten zu dienen. Diesen Einwand sucht Dr. Steiner durch den Hinweis zu entkräften, daß der Mensch erst dann auf die geforderte Freiheit Anspruch erheben darf, wenn er die Fähigkeit erworben hat, sich zum intuitiven Ideengehalt der Welt zu erheben. Diese Fähigkeit sich anzueignen, ist Aufgabe des Anthroposophen, der sich auf den Standpunkt des ethischen Individualismus erheben soll.»",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "[ 57 ] 자, 부디 『자유의 철학』에 대한 평가로서 누군가 이런 문장들을 써 내려가도 되는지 자문해 보십시오. 『자유의 철학』은 아직 '인지학자'가 존재하지도 않았던 1894년에 출간되었습니다. 그러므로 라인 교수는 『자유의 철학』을 그 출간 당시에는 도저히 불가능했던 환경 속으로 밀어 넣고 있는 것입니다. 그 뒤에 이어지는, 이것이 인지학자와 천사들 등을 위한 윤리학이라는 식의 진부한 말들은 차치하고서라도 말입니다.",
+      "de": "[ 57 ] Nun, bitte, legen Sie sich die Frage vor, ob jemand als Beurteilung der «Philosophie der Freiheit» solche Sätze hinschreiben darf. Die «Philosophie der Freiheit» ist 1894 veröffentlicht, wo es noch keine «Anthroposophen» gegeben hat. Also Professor Rein stellt die «Philosophie der Freiheit» auch in ein Milieu hinein, das überhaupt für die «Philosophie der Freiheit» zur Zeit ihres Erscheinens ein unmögliches war, abgesehen von den Trivialitäten, die dann kommen, wo er davon spricht, daß das eine Ethik für Anthroposophen und Engel und dergleichen wäre und so fort.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "[ 58 ] 여기서 중요한 것은 정말로 어떤 식으로든 말하자면 '반대 입장'에 삐딱한 빛을 비추려는 것이 아니라, 정신적인 사물을 판단하는 이러한 방식이야말로 오늘 여기서 논의하고자 했던 상황들이 나아지려면 우리 문화에서 반드시 사라져야 할 세계 전체에 속한다는 사실입니다. 결국 이 말을 여기서 해야 할지 말아야 할지 제가 깊이 고민했다고 말씀드릴 수 있습니다. 그러나 이 사안은 충분히 중요하다고 생각하며, 제가 객관성의 한계를 넘어서지 않았고 사실상 본질적으로 여러분 앞에서 '입장'이 아니라 판단하는 방식을 특징짓는 데 국한했다고 믿습니다. 온갖 친인척 관계가 거론될 때면 언제나 말하자면 살얼음판을 걷게 된다는 것을 저도 압니다. 하지만 저는 거기에 맞출 수 없으며, 게다가 저는 달리 얽매인 바도 없습니다. 왜냐하면 저는 교수단 안에 장인이 없기 때문입니다!",
+      "de": "[ 58 ] Es handelt sich wirklich hier nicht darum, in irgendeiner Weise auf, ich möchte sagen, einen «gegenteiligen Standpunkt» irgendwie ein schiefes Licht werfen zu wollen, sondern darum, daß diese Art, geistige Dinge zu beurteilen, durchaus in die ganze Welt desjenigen hineingehört, was aus unserer Kultur heraus muß, wenn die Zustände, die heute hier besprochen werden sollten, besser werden sollen. Ich darf wohl sagen, daß ich mir gut überlegt habe, ob ich schließlich diese Worte hier aussprechen solle oder nicht. Aber mir scheint die Sache denn doch wichtig genug zu sein, und ich glaube, daß ich die Grenze der Objektivität nicht überschritten habe, daß ich mich eigentlich im wesentlichen darauf beschränkt habe, die Art und Weise des Urteilens und nicht den «Standpunkt» vor Ihnen hier zu charakterisieren. Ich weiß, daß man immer gewissermaßen auf dünnes Eis tritt, wenn allerlei Verwandtschaftliches vorgeführt wird. Allein, ich kann mich darnach nicht richten, obzwar ich ja auch sonst nicht gebunden bin, denn ich habe innerhalb der Professorenschaft keinen Schwiegervater!",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "[ 59 ] 이제 몇 가지 다른 언급을 덧붙이고자 하며, 이를 위해 오늘 여기서 역시 논의된 한 문장과 연결 짓고자 합니다. 정말로 증상적으로만 말씀드리기 위해, 그저 예시가 될 작은 체험 하나를 말씀드리고자 합니다.",
+      "de": "[ 59 ] Nun möchte ich noch einige andere Bemerkungen machen und dazu an einen Satz anknüpfen, der heute auch hier besprochen worden ist. Wirklich nur, um symptomatisch zu sprechen, möchte ich da ein kleines Erlebnis vorbringen, das aber nur illustrieren soll.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "[ 60 ] 대학이나 고등교육기관에 오는 모든 학생이 이 대학에 들어올 준비가 되어 있는 것은 아니라는 말이 맞지만, 이에 대해 대학 교수들은 어쩔 수 없으며 이 학생들은 그저 상급 학교(김나지움)에서 보내온 것일 뿐이라는 말이 나왔습니다. 그렇습니다. 그러나 그 말을 듣자 저는 언젠가 독일 대학의 가장 유명한 문학사가 중 한 사람과 제가 있는 자리에서 나누었던 대화가 떠오르지 않을 수 없었습니다. 이 문학사가는 김나지움 교사 자격시험 위원회에도 속해 있었습니다. — 저는 사실 이런 이야기를 내키지 않아 합니다. 그러나 오늘날 시대가 너무나 엄중하므로 이런 일도 꺼내야만 합니다. — 그는 이렇게 말했습니다. '그래, 이 김나지움 교사들 말이야, 우리가 그들을 잘 알지, 우리가 시험을 치러야 하니까. 하지만 이 낙타(바보)들을 김나지움 교사로 김나지움에 내보내야 할 때면 가끔 아주 기묘한 생각이 든단 말이야!'",
+      "de": "[ 60 ] Es ist gesagt worden, es sei richtig, daß nicht alle Studenten, die an eine Universität oder Hochschule kommen, auch reif seien für diese Hochschule; allein dafür könnten ja die Professoren an den Hochschulen nichts, sondern diese Studenten würden ihnen eben zugeschickt von den höheren Schulen. Ja, aber da konnte ich wirklich nicht anders, als mir ein Gespräch einfallen lassen, das einmal mit einem der berühmtesten Literaturhistoriker an deutschen Universitäten in meiner Gegenwart geführt worden war. Dieser Literaturhistoriker war auch in der Prüfungskommission für das Gymnasiallehramt. — Ich tue es eigentlich ungern; aber heute sind die Zeiten so ernst, daß man schon auch solche Dinge vorbringen muß. — Er sagte: Ja, mit diesen Gymnasiallehrern, wir kennen sie ja, wir müssen sie ja prüfen, aber wir haben manchmal ganz sonderbare Gedanken, wenn wir diese Kamele als Gymnasiallehrer auf die Gymnasien hinauslassen müssen!",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "[ 61 ] 자, 말씀드렸듯 이는 제가 이 체험을 통해 드리고자 하는 하나의 예시일 뿐입니다. 한 시험 위원이자 유명한 대학 교수가 김나지움으로 내보내는 젊은이들의 교사들을 '낙타'라 부르는 것이 대학 교수들에게 그다지 유리한 이야기인지는 모르겠습니다. 제가 그렇게 말하는 것이 아니라 해당 인물이 그렇게 말했습니다. 저는 인용할 뿐입니다. 자, 모든 생각은 끝까지 생각해 보아야 합니다. 그리고 그 생각을 끝까지 생각해 보면, 무능한 김나지움 졸업생들이 대학의 문턱을 넘는다고 해서 대학 교수들이 불평해서는 안 된다고 생각합니다. 왜냐하면 이 졸업생들을 그렇게 길러 낸 김나지움 교사들을 내보낸 것이 바로 대학 교수들이기 때문입니다. 그러므로 결국 말씀드렸듯 생각을 끝까지 밀고 나가는 것이 필요합니다. 그리고 그것은 우리가 비록 약간의 관용을 베풀더라도 어떤 면에서는 이미 책임이라는 개념을 적용해도 됨을 보여 줍니다.",
+      "de": "[ 61 ] Nun, es ist nur, wie gesagt, eine Illustration, die ich durch dieses Erlebnis geben möchte. Ich weiß nicht, ob es sehr stark für die Universitätslehrer spricht, wenn ein Prüfungskommissar und berühmter Universitätslehrer sich dazu herbeiläßt, diejenigen Lehrer der Jugend, die an die Gymnasien hinausgeschickt werden, «Kamele» zu nennen. Ich sage es nicht, aber der betreffende Mann hat es gesagt. Ich zitiere nur. — Nun, es muß schon jeder Gedanke zu Ende gedacht werden. Und da glaube ich, wenn der Gedanke zu Ende gedacht wird, daß sich die Universitätslehrer nicht beklagen dürfen, wenn unfähige Gymnasial-Abiturienten die Pforte der Universität betreten; denn die Universitätslehrer haben ja erst die Gymnasiallehrer hinausgeschickt, die ihnen diese Absolventen zugerichtet haben. Also schließlich ist es doch notwendig, wie gesagt, den Gedanken zu Ende zu denken. Und der zeigt uns, daß wir, wenn auch mit einiger Nachsicht, in einer gewissen Beziehung schon den Schuldbegriff anwenden dürfen.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "[ 62 ] 그런데 오늘 아주 기묘한 말들이 나왔습니다. 보십시오, 그중 가장 기묘한 말 중 하나, 거의 작은 풍자거리에 가까운 말은 한 대학 교수가 '우리는 학생들로부터 구원을 기대한다!'고 말했다는 것이었습니다. 저는 그가 그때 '우리가 학생 의자에 앉고 학생들을 강단 위로 올려보내는 그 순간부터 말이다'라고 덧붙이지 않은 것이 이상할 따름입니다. 보시다시피, 현재를 떠돌며 그럼에도 어디서나 우리 오늘날의 상황의 원인이 되고 있는, 도처에서 낡아 빠지고 있는 판단들의 그 허술함을 좀 추적해 볼 필요가 있습니다. 물론 그렇게 한다고 해서 어디에나 예외적 상황과 예외들이 존재한다는 사실을 간과하는 것은 아니며, 예를 들어 아카데미의 미술 교육에 관해 언급된 많은 내용, 아주 많은 내용에는 동의할 수 있습니다. 그러나 전반적으로 이렇게 말하지 않을 수 없습니다. 단지 외적으로 어떤 협회 따위를 통해 뭉쳐서 어떤 불확실한 것을 향해 나아가려 할 뿐, 우리 정신생활 자체의 철저한 갱신과 재활성화에 진정으로 들어갈 준비가 되어 있지 않다면 — 오직 그럴 준비가 되어 있을 때에만 가능합니다 — 미래에 좋은 희망을 보낼 근거는 그리 많지 않습니다. 본래의 폐해들은 이미 우리 정신생활 자체 안으로 파고들어 있습니다. 그리고 예를 들어 이 자유정신과학대학으로 이어진 인지학적 삶의 전체 구조를 아는 사람이라면, 우리에게는 결코 '누구에게나 자신의 세계관을 대변하고 자신의 자유로운 확신으로부터 말할 자유가 있어야 한다!'고 말할 필요가 없습니다. 인지학 운동과 그에 관련된 것들에 대해 온갖 사실과 다른 말을 퍼뜨리려 오늘날 도처에 있는 많은 악의적인 본성들은 거기서 곧바로 또 이익을 챙기며 '이 인지학자들은 자기들의 세계관이 어디서나 대변되기를 원한다'고 말할 것입니다.",
+      "de": "[ 62 ] Aber es sind heute so sonderbare Worte gefallen, sehen Sie. Und da muß ich sagen, eines der sonderbarsten Worte, schon fast eine von den kleinen Pikanterien, war doch dies, daß gesagt worden ist, ein Universitätslehrer hätte gesagt: Wir erwarten die Erlösung von der Studentenschaft! — Ich wundere mich nur, daß er dann nicht auch noch gesagt hat: Von dem Augenblicke, wo wir uns auf die Schulbänke setzen und die Studenten auf das Katheder hinauf befördern. — Sehen Sie, es ist schon notwendig, daß man den überall schleißig werdenden Urteilen, die so die Gegenwart durchschwirren und die dennoch überall die Veranlassung sind zu unseren heutigen Zuständen, daß man der Schleißigkeit dieser Urteile etwas nachgeht. Selbstverständlich verkennt man dann, wenn man das tut, doch nicht, daß überall Ausnahmezustände und Ausnahmen vorhanden sind, und man kann zum Beispiel vieles, sehr vieles von dem unterschreiben, was in bezug auf den Kunstunterricht an den Akademien gesagt worden ist. Aber im ganzen und großen muß man schon sagen: Es ist doch nicht so außerordentlich viel Grund dazu vorhanden, gute Hoffnungen in die Zukunft zu senden, wenn man nicht bereit ist, nicht bloß im Außeren, durch irgendwelche Verbände oder dergleichen, sich zusammenscharen zu wollen, um irgendeinem Unbestimmten entgegenzugehen, sondern wenn man bereit ist — nur, wenn man bereit ist —, wirklich einzugehen auf eine gründliche Erneuerung und Wiederbelebung unseres Geisteslebens selbst. Es greift schon das, was die eigentlichen Schäden sind, in unser Geistesleben selbst hinein. Und wer das ganze Gefüge des anthroposophischen Lebens kennt, wie es zum Beispiel geführt hat zu dieser Freien Hochschule für Geisteswissenschaft: uns braucht man ganz gewiß nicht zu sagen, daß «jedem es frei stehen müsse, seine Weltanschauung zu vertreten und aus seiner freien Überzeugung heraus zu reden!» Die vielen böswilligen Naturen, die heute da sind, um alles mögliche Unzutreffende über die anthroposophische Bewegung und was damit zusammenhängt, zu sagen, die werden daraus gleich wieder Kapital schlagen und sagen: Diese Anthroposophen wollen, daß ihre Weltanschauung überall vertreten ist.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "[ 63 ] 자, 발도르프 학교는 어떤 식으로든 세계관 학교를 세우려는 것이 아니라 우리 가운데서 설립되었습니다. 바로 세계관 학교의 정반대를 세우고자 했습니다. 이는 거듭거듭 강조되었습니다. 그리고 발도르프 학교가 '인지학 학교'라고 믿는 사람은 그 학교를 전혀 알지 못하는 것입니다. 마찬가지로 여기 괴테아눔에서 일어나는 모든 일에서도 누군가 자기 본연의 확신을 자유롭게 고백하는 데 방해를 받는다고는 결코 말할 수 없습니다.",
+      "de": "[ 63 ] Nun, die Waldorfschule ist aus unserer Mitte heraus begründet worden, ohne daß damit in irgendeiner Weise eine Weltanschauungsschule gegründet worden ist. Gerade das Gegenteil einer Weltanschaungsschule sollte begründet werden. Das ist immer wieder und wieder betont worden. Und wer da glaubt, die Waldorfschule sei «eine anthroposophische Schule», der kennt sie eben ganz und gar nicht. Und ebensowenig kann irgendwie hier am Goetheanum gesagt werden, daß in alledem, was geschieht, irgend jemand beeinträchtigt werde in dem freien Bekenntnis seiner ureigensten Überzeugung.",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "[ 64 ] 그러나 적어도 제가 언제나 투쟁할 대상은, 온갖 자유와 온갖 개성과 지성 속에서도 지켜야 할 학문적 양심, 철저함, 자신이 쓰는 대상에 대해 제대로 알고 있음입니다. 실제로 이해하려고 노력하지도 않으면서 어떤 해악이 생길 수도 있다고 믿고 기사 하나를 쓰기 위해 몇 문장만 뜯어내어 자기 의견만 늘어놓는 태도가 아닙니다.",
+      "de": "[ 64 ] Aber dasjenige, wofür ich wenigstens immer kämpfen werde, das ist, bei aller Freiheit, bei aller Individualität und Intellektualität: wissenschaftliche Gewissenhaftigkeit, Gründlichkeit, Unterrrichtetsein von dem, über das man eben schreibt —, nicht ein bloßes Hinstellen der eigenen Meinung, weil man glaubt, es könnten unter Umständen auch irgendwelche Schäden entstehen aus demjenigen, das man sich in Wirklichkeit nicht bemüht zu verstehen, und aus dem man einige Sätze herausreißt, um einen Artikel zu schreiben.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "[ 65 ] 저는 이를 아무런 격정 없이 말씀드립니다. 아시다시피, 저는 보통 인지학에 달려드는 '서평' 같은 것들을 사실상 일반적인 상황을 특징짓기 위한 가까운 계기로만 사용합니다. 개인적인 공격은 근본적으로 제게 아무런 관심이 없으며, 오직 그것들이 우리 상황에서 사라져야 할 것을 가리키는 한에서만 관심이 있습니다. 그리고 저는 본에서 온 학우가 솔직한 방식으로 올바른 어조를 맞혔다고 생각합니다. 그가 뜻한 학생들이 실제로 오늘날 대학이나 고등교육기관에서 자신들이 찾는 것을 발견할 수 없다는 점에서 올바른 어조였습니다.",
+      "de": "[ 65 ] Ich sage das ganz ohne Leidenschaft. Sie wissen, ich benütze gewöhnlich die Dinge, die als «Besprechungen» sich über Anthroposophie hermachen, eigentlich nur als einen hier naheliegenden Anlaß, um allgemeine Zustände zu charakterisieren. Die persönlichen Angriffe interessieren mich im Grunde genommen gar nicht, nur insofern, als sie hinweisen auf das, was aus unseren Zuständen hinaus muß. Und da glaube ich doch, daß der Kommilitone aus Bonn in seiner herzhaften Weise einen richtigen Ton getroffen hat, einen richtigen Ton insofern, als die Studenten, die er gemeint hat, tatsächlich heute an den Universitäten oder an den Hochschulen das nicht finden können, was sie suchen.",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "[ 66 ] 그러나 그것은 '교과과정 때문'도 아니고 '올바른 방식으로 선발하지 않기 때문'도 아니며, 오늘날의 젊은이들이 아주 본능적으로 — 그들은 이를 완전히 의식하지는 못하지만 — 가장 깊은 내면으로부터 일반적인 학문성 안에는 아직 없지만 일반적인 학문성 안에서 창조되어야만 하는 무언가를 갈망하기 때문입니다. 젊은이들은 그것을 기대하고 있습니다. 이 젊은이들은 자신들이 실제로 원하는 것, 곧 진정으로 새로운 정신이 실제로 제공된다면 결코 두 손 가득 붙잡기를 주저하지 않을 것입니다. 왜냐하면 현재는 그러한 새로운 정신을 필요로 하기 때문입니다.",
+      "de": "[ 66 ] Aber nicht «wegen des Lehrplanes», nicht «weil man nicht in der richtigen Weise auswählt», sondern weil die heutige Jugend ganz instinktiv — sie ist sich dessen nicht voll bewußt — aus dem tiefsten Inneren heraus doch nach etwas verlangt, was innerhalb der allgemeinen Wissenschaftlichkeit noch nicht da ist, was aber geschaffen werden muß innerhalb der allgemeinen Wissenschaftlichkeit. Das erwartet die Jugend. Diese Jugend wird ganz gewiß nicht ermangeln, mit vollen Händen zuzugreifen, wenn ihr wirklich geboten wird — was sie eigentlich will — ein wirklich neuer Geist. Denn einen solchen neuen Geist braucht die Gegenwart.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "[ 67 ] 이것이 근본적으로, 입으로는 '모든 새로운 것을 반기고자 한다'는 상투어를 뇌까리면서도 인지학적 정신과학에서 나오는 것에 대해 반감을 갖는 이유이기도 합니다. 그것이 실제로 나타나면 그들은 그렇게 하지 않습니다. 근본적으로 그렇게 할 수도 없기 때문입니다. 이러한 일들을 어떤 식으로든 감추는 것은 아무 소용이 없으며, 날카롭고 명백하고 분명하게 이 일들을 지적해야 합니다.",
+      "de": "[ 67 ] Das ist im Grunde genommen auch der Grund der Abneigung gegen das, was von anthroposophischer Geisteswissenschaft ausgeht, auch wenn man die Phrase im Munde führt, «man wolle jedem Neuen entgegenkommen». Wenn es sich geltend macht, dann tut man es doch nicht. Weil man es im Grunde genommen auch gar nicht kann. Es würde nichts nützen, diese Dinge in irgendeiner Weise zu kaschieren, sondern es muß scharf, klipp und klar auf diese Dinge hingewiesen werden.",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "[ 68 ] 그다음 여기서 세계학교협회(Weltschulverein)에 관한 질문이 제기되었습니다. 이 세계학교협회의 의도와 관련하여 제가 말씀드릴 바는 지난해 가을 여기서 열린 지난 대학 강좌 말미에 온전한 명료함으로 말씀드렸다고 생각합니다. 그 뒤 저는 헤이그, 암스테르담, 위트레흐트, 로테르담, 힐베르쉼에서도 대략 같은 방식으로 그러한 보편적 세계학교협회 설립의 필요성을 말씀드렸습니다. 즉 세계학교협회에서 활동할 가능성은 일반 학교 제도 안으로 새로운 정신이 들어가야 한다는 확신이 가능한 한 많은 사람들에게 퍼지는 데 달려 있다는 것입니다. 저는 오늘날 여기저기 고립되어 서 있고 이런저런 면에서 널리 퍼진 방법을 적용하는 학교들을 세우는 것이 중요한 것이 아니라, 스스로 지탱하고 자기 안에서 해방된 정신생활이라는 사상으로부터 근대 문명의 학교 제도, 곧 모든 범주와 모든 교과의 학교 제도를 손에 쥐어야 함을 지적했습니다.",
+      "de": "[ 68 ] Dann ist hier die Frage des Weltschulvereins gestellt worden. Was ich über diesen Weltschulverein zu sagen habe in bezug auf seine Absichten, habe ich, wie ich glaube, mit voller Deutlichkeit ausgesprochen am Ende unserer letzten Hochschulkurse im Herbst hier. Ich habe dann wiederum ungefähr in derselben Weise die Notwendigkeit der Begründung eines solchen allgemeinen Weltschulvereins im Haag, in Amsterdam, in Utrecht, in Rotterdam und in Hilversum ausgesprochen: daß die Möglichkeit, in einem Weltschulverein zu wirken, davon abhänge, daß sich die Überzeugung, daß ein neuer Geist in das allgemeine Schulwesen einziehen müsse, in einer möglichst großen Anzahl von Menschen verbreitet. Ich habe darauf hingewiesen, daß es heute gar nicht darauf ankommen könne, da oder dort Schulen zu begründen, die vereinzelt dastehen würden, und in denen man eine in dieser oder jener Hinsicht verbreitete Methode anwendet, sondern daß aus dem Gedanken des sich selbsttragenden, in sich befreiten Geistesleben heraus das Schulwesen der neueren Zivilisation in die Hand genommen werden müsse, das Schulwesen aller Kategorien, aller Stoffe.",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "[ 69 ] 제가 알기로는 지금까지 제가 말씀드린 말과 촉구가 근본적으로 제가 보고할 수 있는 전부입니다. 이 말들은 현대의 문명인들 사이에서 메아리를 불러일으키도록 의도된 것이었습니다. 저는 그러한 메아리에 대해 보고할 것이 없습니다. 그리고 본에서 온 학우가 결국 자신이 여기서 대변한 학생층이 소수임을 지적한 것은 옳은 말이었다고 생각합니다. 저는 그들이 특히 독일에서 아주, 아주 소수라고 생각합니다. 하지만 다른 곳에서도 — 누구에게도 불친절한 말을 하고 싶지는 않지만 — 여기서 그리 멀지 않은 다른 곳에서도 마찬가지입니다. 이 대학 강좌의 참석 현황이 그것을 보여 줍니다. 그는 '학생들의 대다수가 잠들어 있다!'고 말했습니다. 그렇습니다, 그들은 때때로 날뛰기도 합니다. 하지만 여기서 문제되는 사안들과 관련해서는 날뛰면서도 잠들어 있을 수 있습니다.",
+      "de": "[ 69 ] Soviel mir bekanntgeworden ist, sind die Worte und Aufforderungen, die ich bis jetzt gesprochen habe, das einzige, worüber ich im Grunde genommen zu berichten habe. Diese Worte waren darauf berechnet, in der zivilisierten Bevölkerung der Gegenwart ein Echo zu finden. Ich habe von keinem solchen Echo zu berichten. Und ich glaube, ein richtiges Wort hat der Kommilitone aus Bonn gesprochen, indem er darauf hingewiesen hat, daß schließlich doch diejenige Studentenschaft, aus deren Herzen heraus er hier geredet hat, in der Minderzahl ist. Ich glaube, sie ist sehr, sehr in der Minderzahl, insbesondere in Deutschland. Aber auch sonst — ich will niemandem Unfreundlichkeiten sagen —, sonst, von wo wir gar nicht weit weg sind. Das zeigt der Besuch dieses Hochschulkurses. Er sagte: Der größte Teil der Studentenschaft schläft! Ja, er tobt zuweilen auch. Aber man kann auch tobend schlafen in bezug auf die Dinge, um die es sich da handelt.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "[ 70 ] 그리고 이 세계학교협회에 대한 요구가 제기된 사안들과 관련해서는, 가장 넓은 계층에서도 모두가 달콤한 잠을 자고 있습니다. 그리고 한 번은 분명히 말해야 합니다. 사람들은 인지학적 활동을 현대 문명 속으로 가져나가는 것이 얼마나 필요한지에 아직 제대로 익숙해지지 않았습니다. 이에 익숙해져야 하며, 저는 세계학교협회에 대한 질문에 더 풍부하게 보고할 수 있는 날을 고대합니다. 오늘 저는, 제가 말씀드린 바가 오늘 그에 대해 전혀 다른 보고를 할 수 있도록 의도된 것이었음에도 불구하고, 지난해 가을 여기서 열린 대학 강좌 말미에 말씀드린 것보다 여전히 크게 더 많은 말씀을 드릴 수 없습니다.",
+      "de": "[ 70 ] Und in bezug auf die Angelegenheiten, in bezug auf welche diese Forderung nach dem Weltschulverein erhoben worden ist, schläft alles auch in weitesten Kreisen einen sanften Schlaf. Und es muß schon einmal gesagt werden: Man hat sich noch nicht recht daran gewöhnt, wie sehr es notwendig ist, anthroposophisches Wirken in die moderne Zivilisation hineinzutragen. — Man sollte sich daran gewöhnen, und ich sehne den Tag herbei, an dem ich Reichlicheres berichten kann auf die Frage hin nach dem Weltschulverein. Heute könnte ich noch immer nicht viel mehr sagen, als was ich am Ende der Hochschulkurse hier im vorigen Herbst gesagt habe, obwohl das, was ich gesagt habe, darauf berechnet war, daß heute etwas ganz anderes darüber berichtet werden könnte.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "[ 71 ] 그러나 다른 일들도 마찬가지이며, 오늘날의 시대에 실제로 중요한 바로 그 지점들을 오늘날의 세상에 의식시키는 것은 매우 어렵습니다.",
+      "de": "[ 71 ] Aber so geht es auch mit anderen Dingen, und es ist sehr schwierig, gerade die Punkte, auf die es eigentlich ankommt in der heutigen Zeit, der heutigen Welt zum Bewußtsein zu bringen.",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "[ 72 ] 저는 영국에서 이미 파업이 일어난 뒤 로이드 조지가 대충 봉합했을 때, 한 베를린 강연에서 그런 방식으로는 아무것도 이루지 못하며 그것은 단지 연기일 뿐이라고 지적한 바 있습니다. 당시 사람들은 그것을 빈말로 여긴 듯합니다. 자, 부디 오늘 확인해 보십시오 — 이미 며칠 전부터 확인하실 수 있었을 것입니다 — 제가 그때 말한 것이 단순한 빈말이었는지, 아니면 사회적 연관성과 사회적 연관성의 필연성에 대한 더 깊은 인식에서 나온 것이었는지 말입니다.",
+      "de": "[ 72 ] Ich habe in einem Berliner Vortrage, nachdem Lloyd George nach einem Streik in England, der schon ausgebrochen war, ein Zusammenleimen gemacht hat, darauf hingewiesen, daß man mit solchen Dingen nichts erreicht, daß das nur eine Vertagung ist. Die Leute haben es, wie es scheint, dazumal für eine Phrase genommen. Nun, bitte, überzeugen Sie sich heute, Sie könnten das schon seit einigen Tagen tun, ob das, was ich dazumal gesprochen habe, eine bloße Phrase war, oder ob es nicht vielleicht doch aus einer tieferen Erkenntnis der sozialen Zusammenhänge und der Notwendigkeit der sozialen Zusammenhänge hervorgegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "[ 73 ] 어려운 점은, 오늘날 사람들이 어쨌든 기꺼이 듣기는 하는 내용에 진정으로 내면적으로 참여하게 만드는 그러한 열정을 지닌 이들을 너무나 적게 만난다는 것입니다. 그러므로 저는 자신이 찾는 이것저것을 여기저기서 여전히 어떻게 찾고 있는지 말할 줄 아는 젊은이들을 만날 때마다 언제나 기쁩니다. 왜냐하면 그러한 충동으로부터 우리가 모든 통찰과 모든 이해를 위해 필요로 하는 것, 즉 내면적 참여가 나올 것이라고 믿기 때문입니다. 낡은 문명의 몰락의 힘으로부터 새로운 문명의 충동으로 우리를 이끄는 변모가 얼마나 강해야 하는지를 아는 내면적 참여 말입니다. 그렇습니다, 우리는 양심적인 이해를 필요로 하고 깊이 있는 통찰을 필요로 합니다. 그러나 무엇보다도 우리는 젊은이들이 자신의 천성적 소질로부터 가져올 수 있는 것을 필요로 합니다. 그리고 우리는 젊은이들뿐만 아니라 현재의 문명화된 인류의 가장 넓은 계층에서 통찰이나 진리에 대한 깊이 있는 이해뿐만 아니라 진리에 대한 열정을 필요로 합니다!",
+      "de": "[ 73 ] Das ist das Schwierige, daß man heute so wenige Menschen mit jener Begeisterung findet, die ein wirkliches inneres Dabeisein bewirkt mit dem, was sie ja immerhin auch gern hören. Und deshalb freue ich mich immer, wenn sich Jugend findet, die etwas darüber zu sagen hat, wie sie das oder jenes, was sie sucht, da oder dort noch findet. Denn ich glaube, aus solchen Impulsen wird doch das hervorgehen, was wir zu aller Einsicht, zu allem Verstehen brauchen: innerliches Dabeisein, innerliches Dabeisein, das weiß, wie stark die Metamorphose sein muß, die uns von den Niedergangskräften einer alten Zivilisation zu den Impulsen der neuen Zivilisation führt. Jawohl, wir brauchen gewissenhaftes Verständnis, wir brauchen eine eindringliche Einsicht. Wir brauchen aber auch vor allen Dingen das, was die Jugend aus ihren Naturanlagen heraus bringen könnte. Wir brauchen aber nicht nur in der Jugend, wir brauchen in den weitesten Kreisen der gegenwärtigen zivilisierten Menschheit nicht nur Einsicht, nicht nur eindringliches Verständnis der Wahrheit, wir brauchen Begeisterung für die Wahrheit!",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "image",
+      "src": "data/volumes/GA076/images/76-T01.webp",
+      "alt": "칠판 도판 1 (76-T01)"
+    }
+  ]
+}

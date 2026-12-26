@@ -1,0 +1,886 @@
+{
+  "ga": "GA075",
+  "section_id": "front_06",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "6. 과학에서의 불가지론과 인지학",
+    "de": "6. Agnostizismus in der Wissenschaft und Anthroposophie",
+    "en": "front_06"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너: 존경하는 청중 여러분! 먼저 오늘날의 특정한 과학적 고유성들과 인지학의 관계에 대해 방향을 잡는 강연을 할 기회를 주신 이곳 ‘인지학 대학 활동 연맹’에 진심으로 감사드립니다. 나아가 바로 오늘 여러분께 양해를 구해야 할 점은, 이러한 첫 번째 안내 강연에는 일정한 어려움이 따른다는 것입니다. 왜냐하면 포괄적인 주제에 대해 말해야 할 많은 것을 당연히 암시만 할 수밖에 없으며, 따라서 나중에 더 상세한 설명이 필요하고 필연적으로 산적할 수밖에 없는 많은 질문들을 고려하지 못한 채 단지 자극만 드릴 수밖에 없기 때문입니다.",
+      "de": "Rudolf Steiner: Meine sehr verehrten Anwesenden! Gestatten Sie mir zunächst, daß ich dem Bunde für Anthroposophische Hochschularbeit hier meinen herzlichsten Dank dafür ausspreche, daß er mir Gelegenheit gibt, in einem orientierenden Vortrage über das Verhältnis gewisser wissenschaftlicher Eigentümlichkeiten der Gegenwart zu der Anthroposophie zu sprechen. Weiter muß ich Sie gerade heute bitten zu berücksichtigen, daß in einem solchen ersten, orientierenden Vortrage eine gewisse Schwierigkeit vorliegt. Dies deshalb, weil ja selbstverständlich vieles von dem, was gerade über ein umfassendes Thema zu sagen ist, nur angedeutet werden kann und daher notwendigerweise nur Anregungen gegeben werden können, die ja später weiterer Ausführungen bedürfen werden und die naturgemäß manches, was sich an Fragen auftürmen muß, unberücksichtigt lassen müssen.",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "그러나 사안 자체와 관련해서도 바로 오늘의 주제에는 일정한 어려움이 놓여 있습니다. 첫 번째 어려움은, 오늘날 매우 넓은 계층에서 바로 이 주제—어떤 관계에서든 과학과 인지학의 관계—에 대해 이야기할 때 곧바로 널리 퍼진 편견이 떠오른다는 점입니다. 즉, 여기서 말하는 인지학이 과학—지난 수세기 동안 인류 역사 속에서 발전해 왔으며 적어도 사고방식과 방법론에 있어서는 19세기 마지막 3분의 1 시기에 정점에 도달한 이 과학—에 대해 어떤 반대 입장에 서고자 한다는 편견입니다. 그러나 그러한 반대 입장은 결코 존재하지 않습니다. 왜냐하면 제가 여기서 말하는 인지학은 바로 근대의 과학적 의지가 지닌 최선의 원리적 토대들을 발휘시키고자 애쓰기 때문입니다. 그리고 통상적인 과학에 대한 참된 의미의 인정을 발휘시키기 위해 인간의 직관과 과학적 인간 정신에서 전제되어야만 하는 것을 바로 더 확장해 나가고자 애쓰기 때문입니다.",
+      "de": "Aber auch in sachlicher Beziehung liegen ja gerade bei dem heutigen Thema gewisse Schwierigkeiten vor. Die erste besteht darin, daß in weitesten Kreisen heute, gerade wenn über das Thema gesprochen wird — über das Verhältnis von Wissenschaft und Anthroposophie in irgendeiner Beziehung —, dann sofort ein weit verbreitetes Vorurteil auftaucht, nämlich, daß die hier gemeinte Anthroposophie sich in irgendeine Oppositionsstellung begeben wolle zur Wissenschaft — zu dieser Wissenschaft wie sie sich heraufentwickelt hat in der Geschichte der Menschheit in den letzten Jahrhunderten, wie sie ihre Höhe ja erreicht hat im letzten Drittel des 19. Jahrhunderts, wenigstens in bezug auf die Denkweise und Methodologie. Es ist aber eben durchaus nicht der Fall, daß eine solche Oppositionsstellung vorliegt, denn diese Anthroposophie, wie ich sie hier meine, bemüht sich gerade darum, die besten prinzipiellen Grundlagen des wissenschaftlichen Wollens der neueren Zeit zur Geltung zu bringen. Und sie ist bemüht, daß gerade das weiter ausgebaut werde, was vorausgesetzt werden muß an menschlicher Anschauung, an wissenschaftlicher menschlicher Gesinnung, um im echten Sinne gerade die Anerkennung gebräuchlicher Wissenschaft zur Geltung zu bringen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "그리고 이러한 추가적 확장 속에서, 과학적 사고방식의 견고한 토대를 올바로 이해하고 단순히 그 논리적 귀결만이 아니라 살아 있는 귀결을 추적해 나가면, 인간의 본질이 바로 자신의 영원한 토대 속에서 연결되어 있음을 느낄 수밖에 없는 세계 현존의 저 초감각적 영역들로 가는 길도 발견된다는 점을 알게 됩니다. 이처럼 어떤 면에서 단순히 과학 속의 원리적인 것을 연장함으로써 인지학을 통해 초감각적 영역으로 가는 길을 찾고자 하는 것입니다.",
+      "de": "Und bei diesem weiteren Ausbau findet man, daß gerade von den sicheren Fundierungen der wissenschaftlichen Denkweise, wenn diese nur richtig verstanden und nicht bloß in ihren logischen, sondern in ihren lebendigen Konsequenzen verfolgt wird, dann auch der Weg gefunden wird zu jenen übersinnlichen Gebieten des Weltendaseins, mit denen sich die menschliche Wesenheit gerade in ihren ewigen Grundlagen verbunden fühlen muß. So soll in einer gewissen Beziehung einfach durch die Fortsetzung des Prinzipiellen in der Wissenschaft der Weg in die übersinnlichen Gebiete durch die Anthroposophie gefunden werden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "물론 여러분의 모임에서 인지학과 과학의 관계에 대해 말씀드려야 하므로, 저는 여러분이 과학적 양심과 사고방식으로 인정하는 데 익숙한 영역에서 말하자면 벗어나지 않도록 말씀드려야 할 것입니다. 그러나 저는 개별 분야에 대해 말씀드리는 것이 아니라 현재의 과학 건축물 전체에 대해 말씀드려야 합니다. 그리고 존경하는 학우 여러분 가운데에는 가장 다양한 학문 분야의 전공자들이 계시리라 전제해야 하므로, 당연히 개별적인 요구들을 다 충족시켜 드릴 수는 없으며, 많은 내용이 추상적으로 의도된 것은 아니지만 추상적으로 보이는 높이에서 움직일 수밖에 없을 것입니다. 따라서 제가 말씀드리는 바에서 각 개별 분야를 위한 귀결은 각자가 스스로 끌어내야 할 것입니다. 불가지론(Agnostizismus)은 오늘날에는 덜 자주 입에 오르내리는 단어이지만, 우리 과학적 사고방식의 토대와 철저히 연결되어 있는 무언가를 가리킵니다. 이 불가지론은 정당화될 수 있는 과학적 사고방식, 혹은 더 정확히 말해 철학적 사고방식으로서 허버트 스펜서(Herbert Spencer) 같은 인물들에 의해 근거 지어졌습니다. 이 용어 역시 주로 그에 의해 사용되었으며, 불가지론의 정의를 찾고자 한다면 그에게서 찾아야 할 것입니다. 그러나 하나의 토대로서, 말하자면 과학적 사유의 근본 기조로서 이 불가지론은 현재의 가장 넓은 인식 영역들에 존재합니다. 불가지론이 무엇을 의미하는지 우선 아주 추상적으로 말하자면 다음과 같이 말할 수 있습니다. 지난 수세기 동안 확실한 것으로 형성된 과학적 방법들을 인정하고, 오늘날 우리가 특정 영역에서 해야만 하듯이 관찰과 실험, 그리고 실험과 관찰 모두에 대한 사상적 가공을 통해 사안에 맞는 과학을 수행하는 것입니다.",
+      "de": "Ich werde aber selbstverständlich, wenn ich in Ihrem Kreise zu sprechen habe über das Verhältnis von Anthroposophie zur Wissenschaft, so zu sprechen haben, daß Sie gewissermaßen nicht herauskommen aus demjenigen, was Sie gewohnt sind, als wissenschaftliche Gewissenhaftigkeit und Denkweise anzuerkennen. Aber ich werde ja nicht über einzelne Gebiete zu sprechen haben, sondern ich werde zu sprechen haben gewissermaßen über den ganzen Bestand des Wissenschaftsgebäudes der Gegenwart. Und da ich vorauszusetzen habe, daß unter Ihnen, verehrte Kommilitonen, die Angehörigen der verschiedensten Wissenschaftsgebiete sind, so werde ich natürlich den einzelnen Bedürfnissen nicht gerecht werden können, und manches wird gewissermaßen in einer nicht abstrakt gemeinten, aber doch abstrakt ausschauenden Höhe sich bewegen müssen, so daß vielleicht aus dem, was ich zu sagen habe, für die einzelnen Gebiete der einzelne die Konsequenzen erst zu ziehen haben wird. Agnostizismus ist ja ein Wort, das heute weniger oft ausgesprochen wird, das aber etwas bezeichnet, was doch durchaus mit den Grundlagen unserer wissenschaftlichen Denkweise zusammenhängt. Es ist ja dieser Agnostizismus, ich möchte sagen als eine zu rechtfertigende wissenschaftliche Denkweise, besser gesagt vielleicht philosophische Denkweise von Persönlichkeiten wie Herbert Spencer begründet worden. Es ist ja auch vorzugsweise von ihm dieser Terminus gebraucht worden, und wenn wir die Definition des Agnostizismus suchen wollen, so werden wir sie bei ihm suchen müssen. Aber als eine Grundlage, gewissermaßen als eine Grundnote des wissenschaftlichen Denkens existiert ja dieser Agnostizismus in den weitesten Erkenntnisgebieten der Gegenwart. Wenn man zunächst ganz abstrakt sagen soll, was mit dem Agnostizismus gemeint ist, so könnte man etwa das folgende sagen: Man erkennt die wissenschaftliche Methoden an, die sich als sichere in den letzten Jahrhunderten herausgebildet haben, man treibt mit ihnen sachgemäße Wissenschaft, wie wir sie heute ja auf gewissen Gebieten treiben müssen — durch Beobachtung, durch das Experiment und durch dasjenige, was die gedankliche Verarbeitung sowohl des Experiments wie der Beobachtung ist.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이런 방식으로 과학을 수행하면서—특정 영역에서는 오늘날 절대적으로 정당하다는 점을 분명히 말씀드립니다—사람은 스스로에게 이렇게 말하게 됩니다. 물론 이 과학을 통해 세계의 토대가 되는 법칙성들의 인식에 관해 많은 것을 달성합니다. 그리고 이런 방식으로 법칙성으로 체화한 것을 인간 자신에게까지 확장하여, 건강한 사유를 지닌 사람이라면 결국 누구나 인식으로부터 얻고자 하는 바, 곧 우주 안에서의 인간의 위치와 우주 안에서의 인간의 사명에 대한 견해를 얻고자 노력합니다.",
+      "de": "Indem man in dieser Art Wissenschaft treibt — ich bemerke durchaus, für gewisse Gebiete heute absolut berechtigt —, kommt man dazu, sich zu sagen: Gewiß, mit dieser Wissenschaft erreicht man manches in bezug auf die Erkenntnis von Gesetzmäßigkeiten, die der Welt zugrunde liegen. Man bemüht sich dann, auch das, was man in dieser Art sich als Gesetzmäßigkeiten einverleibt hat, auf den Menschen selber auszudehnen, um so dasjenige zu gewinnen, was ja schließlich doch jeder von der Erkenntnis, wenn er gesundes Denken in sich trägt, haben will: eine Anschauung über die Stellung des Menschen im Weltall, über die Bestimmung des Menschen im Weltall.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "바로 이런 방식으로 과학을 수행할 때, 과학 자체의 진행 과정 속에서 사람은 스스로에게 이렇게 말하게 됩니다. “그래, 이러한 법칙성들은 발견되지만, 이 법칙성들은 본래 감각에 주어지는 외적 현상들의 종합, 혹은 감각에 주어지지 않는다 하더라도 감각 관찰로부터 나오는 자료를 토대로 추론될 수 있는 것들에만 관계한다. 그러나 이런 방식으로 자연과 인간에 대해 탐구하는 바는, 인간 인식의 이전 형태들에서 세계의 초감각적 토대—인간의 가장 깊은 본질, 그렇게 부를 수 있다면 그의 영원한 본질도 일정한 연관 속에 서 있어야만 하는—로 간주되었던 저 영역들에는 결코 미칠 수 없다.”",
+      "de": "Gerade wenn man in dieser Weise Wissenschaft treibt, so kommt man einfach im Verlaufe der Wissenschaft selbst dazu, sich zu sagen: Ja, diese Gesetzmäßigkeiten findet man, aber diese Gesetzmäßigkeiten beziehen sich eigentlich nur auf die Zusammenfassung der äußeren Phänomene, wie sie den Sinnen gegeben sind oder wie sie vielleicht, wenn sie nicht den Sinnen gegeben sind, auf der Grundlage des Materials, das sich aus der Sinnesbeobachtung ergibt, erschlossen werden können. Aber niemals kann sich dasjenige, was man auf diese Weise erkundet über die Natur und den Menschen, erstrecken auf jene Gebiete, die in älteren Formen der menschlichen Erkenntnis angesehen worden sind als die übersinnliche Grundlage der Welt, mit welcher das tiefste Wesen auch des Menschen, sein ewiges Wesen, wenn es so genannt werden darf, doch in einem gewissen Zusammenhang stehen muß.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "따라서 사람은 바로 과학적 고찰 방식을 통해 과학적으로 인식 불가능한 것의 인정에 도달하며, 과학적 연구의 일정한 경계에 도달합니다. 기껏해야 스스로에게 이렇게 말할 뿐입니다. “인간의 영혼, 인간의 내적 정신 존재는 이 과학만으로는 도달할 수 없는 무언가와 연결되어 있어야 한다. 그것과 그렇게 연결된 것은 단순히 과학적으로 연구될 수 없으며, 인식 불가능한 것의 영역에 속한다.” 거기서 사람은 그노시스주의(Gnostizismus)가 아니라 불가지론(Agnostizismus) 앞에 서게 됩니다. 그리고 이로써 현재의 정신생활은 바로 자신의 과학성 때문에, 그노시스주의가 인식 정신이었고 그노시스(Gnosis)라 불렸던 시대에 여전히 존재했던 것과 일종의 대립 관계에 서게 된 것입니다.",
+      "de": "Man kommt also gerade durch die wissenschaftliche Betrachtungsweise zu einem Anerkennen des wissenschaftlich Unerkennbaren — man kommt zu gewissen Grenzen des wissenschaftlichen Forschens. Man kommt höchstens dazu, sich zu sagen: Die menschliche Seele, das innere Geistwesen des Menschen muß mit etwas zusammenhängen, was sich nicht erreichen läßt durch diese Wissenschaft allein. Was mit dem so zusammenhängt, das ist eben einfach nicht wissenschaftlich zu erforschen, das gehört in das Gebiet des Unerkennbaren. — Da steht man nicht vor dem Gnostizismus, sondern vor einem Agnostizismus, Und damit hat sich das gegenwärtige Geistesleben gerade wegen seiner Wissenschaftlichkeit in einen gewissen Gegensatz gestellt gegen das, was noch etwa zu der Zeit vorhanden war, als der Gnostizismus die Erkenntnisgesinnung war und Gnosis genannt wurde.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "이제 여기서 인지학으로 대변되는 것은, 어떤 이들이 믿듯이 옛 그노시스를 다시 데워 내는 것이 결코 아닙니다—옛 그노시스는 다시 부활할 수 없습니다. 그것은 그 시대의 사고방식, 말하자면 그 시대의 전체 과학으로부터 태어난 것이었습니다. 오늘날 우리는 초감각적으로 과학을 근거 짓고자 한다면 코페르니쿠스, 갈릴레이 및 지금 거명하지 않는 다른 많은 정신들의 활동을 통해 인류 발전 속에 대두된 바를 고려해야만 하는 시대에 서 있습니다. 그리고 이를 말함으로써, 당연히 현대 과학을 전혀 지니지 못했던 그노시스의 입장에 서는 것은 불가능함을 암묵적으로 선언하는 것입니다. 그러나 이 그노시스적 입장이 어떤 면에서 오늘날 흔히 과학성의 근본 기조로 나타나는 것의 정반대였다는 점은 지적해도 좋을 것입니다. 이 그노시스적 입장은 인간이 일상생활에서 적용하지 않는 자신의 내적 인식력들에 의지한다면 초감각적 영역들로 올라가, 비록 종교는 아니지만 종교 생활의 인식 토대도 될 수 있는 것을 찾는 것이 충분히 가능하다는 입장이었습니다.",
+      "de": "Nun ist das, was hier als Anthroposophie vertreten wird, durchaus nicht etwa, wie manche glauben, eine Aufwärmung der alten Gnosis — die kann nicht wieder auferstehen. Die war aus der Denkweise ihrer Zeit, sozusagen aus der ganzen Wissenschaft ihrer Zeit herausgeboren. Wir stehen heute in einem Zeitalter, in dem wir, wenn wir eine Wissenschaft übersinnlich begründen wollen, dem Rechnung zu tragen haben, was durch das Wirken solcher Geister wie Kopernikus, Galilei und vieler anderer, die ich jetzt nicht nenne, in der Menschheitsentwicklung heraufgebracht worden ist. Und indem man dies ausspricht, erklärt man implizit, daß es unmöglich ist, sich auf den Standpunkt der Gnosis zu stellen, die ja natürlich nichts hatte von der modernen Wissenschaft. Aber darauf darf doch hingedeutet werden, daß dieser gnostische Standpunkt eben in einer gewissen Beziehung das Gegenteil war dessen, was heute vielfach als Grundnote der Wissenschaftlichkeit auftritt. Dieser gnostische Standpunkt war der, daß es dem Menschen sehr wohl möglich ist, wenn er sich an seine inneren, im gewöhnlichen Leben nicht angewendeten Erkenntniskräfte wendet, hinaufzudringen zu den übersinnlichen Gebieten und dasjenige zu finden, was dann zwar nicht Religion, aber Erkenntnisgrundlage auch des religiösen Lebens sein kann.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "자, 오늘 이 안내 강연에서 제가 본래 말씀드려야 할 바를 가장 쉽게 이해하기 위해서는, 우선 여러분께 이미 잘 알려진 사실이지만 인류 발전의 과정에서 인간 인식 과정이 겪은 변화를 가리킬 수 있는 점을 상기시켜 드리고자 합니다.",
+      "de": "Nun, wir werden am leichtesten zu einem Verständnis dessen kommen, was ich eigentlich heute in diesem orientierenden Vortrage zu sagen habe, wenn ich Sie zunächst an Altbekanntes erinnere, das aber hinweisen kann auf die Wandlung, die der menschliche Erkenntnisprozeß im Laufe der Menschheitsentwicklung durchgemacht hat.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "여러분 모두 단순히 외적 과학 생활과 관련하여 철학이 어떤 변화를 겪었는지 아실 것입니다. 철학은—본래 오늘날의 시대에도 여전히—과학적 인식이었던 것의 전 영역을 포괄합니다. 철학은 인간의 활동으로서 이미 그 이름 자체가 어느 정도 정당하게 가리키는 무언가였습니다. 철학은 지성, 관찰, 그리고 원시적 실험이 도달할 수 있었던 결과들에도 미쳤지만, 단순히 인간의 지성에서만 흘러나온 것도, 단순히 관찰과 실험에서만 흘러나온 것도 아니었습니다. 철학은 오늘날의 우리 과학보다 훨씬 더 높은 정도로—역시 정당한 방식으로—온전한 인간으로부터 나온 것이었습니다. 철학은 세계에 대한 인간의 일정한 마음과 감정의 관계로부터 나왔으며, 철학에 그 이름을 부여한 시대에는 인간이 단순히 실험과 관찰과 지성으로부터 인식을 찾을 때뿐만 아니라 다른 힘—우리가 무언가를 ‘사랑한다’고 표현할 때 쓰는 바로 그 단어로 표현될 수 있는 힘—을 적용할 때에도 인식에서 일정한 객관성에 도달할 수 있음을 의심하지 않았습니다.",
+      "de": "Sie alle wissen ja, welche Umwandlung einfach in bezug auf das äußere wissenschaftliche Leben die Philosophie durchgemacht hat. Sie umfaßt — eigentlich sogar noch im heutigen Zeitalter — den ganzen Umfang dessen, was wissenschaftlich Erkenntnis war. Die Philosophie war doch einfach als menschliche Betätigung etwas, auf das schon der Name mit einem gewissen Recht hindeutet. Philosophie war etwas, was nicht bloß aus dem menschlichen Intellekt herausfloß, was nicht bloß aus der Beobachtung und dem Experiment herausfloß, obwohl sich die Philosophie auch auf die Ergebnisse erstreckte, zu denen Intellekt, Beobachtung und auch das primitive Experiment kommen konnten. Philosophie war wirklich dasjenige, was in einem viel höheren Grade als unsere heutige Wissenschaft — wiederum in berechtigter Weise —, aus dem ganzen Menschen herauskam. Philosophie kam schon heraus aus einer gewissen Gemüts- und Gefühlsbeziehung des Menschen zur Welt, und man zweifelte in dem Zeitalter, das auch der Philosophie den Namen gegeben hat, nicht daran, daß der Mensch zu einer gewissen Objektivität in der Erkenntnis auch dann kommen kann, wenn er nun nicht bloß aus Experiment, Beobachtung und Intellekt heraus seine Erkenntnisse sucht, sondern wenn er andere Kräfte anwendet — Kräfte, die mit demselben Worte auszudrücken sind, mit dem wir das «Lieben» von etwas bezeichnen —, wenn er sich also dieser Kräfte bedient.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "그리고 그리스 시대에 철학은 오늘날 우리가 자연인식 속에 종합하는 모든 것도 포괄했습니다. 그 뒤 수세기에 걸쳐 철학적 추구로부터 오늘날 우리가 지닌 자연인식이 발전해 나왔습니다. 그러나 이 자연인식은 근대에 엄청난 변화를 겪었습니다. 오늘날 우리 삶 앞에 놓여 있는 기술 영역의 생활 실천을 위한 토대가 될 정도로 자연인식을 변화시킨 것입니다. 현재의 과학 생활을 편견 없이 둘러보는 사람이라면 스스로에게 이렇게 말하지 않을 수 없습니다. 최근 시대의 과학을 특히 위대하게 만든 것은 바로 기술 속에서 실천적 삶의 토대가 될 수 있었던 것입니다. 우리의 자연과학은 마침내 칸트의 한 말에 부응하는 것이 되었습니다—비록 제가 많은 영역에서 칸트의 반대자임을 도처에서 고백하지만, 칸트가 제가 인정할 수 있는 말을 했을 때는 인용합니다. 칸트는 과학 속에는 그 안에 들어 있는 수학만큼만 진정한 과학이 있다고 말했습니다. 과학적 실천, 특히 자연과학적 실천에서 이는 점점 더 널리 인정받게 되었습니다.",
+      "de": "Und Philosophie umfaßte in dem Zeitalter der Griechen ja auch alles, was wir heute in der Naturerkenntnis zusammenfassen. Aus philosophischem Streben hat sich dann im Laufe der Jahrhunderte doch das herausentwikkelt, was wir heute als Naturerkenntnis haben. Diese Naturerkenntnis aber hat in der neueren Zeit ja eine ungeheure Wandlung durchgemacht — eine Wandlung, die sie erst in dem Grade zur Grundlage für die Lebenspraxis auf dem Gebiete der Technik gemacht hat, die wir ja heute in unserem Leben vor uns haben. Wer unbefangen den Blick schweifen läßt über das wissenschaftliche Leben der Gegenwart, der muß sich doch sagen: Was die Wissenschaft der letzten Zeit ganz besonders groß gemacht hat, das ist dasjenige, was nun auch dem praktischen Leben in der Technik zugrunde gelegt werden konnte. Unsere Naturwissenschaft ist endlich das geworden, was einem Worte von Kant entspricht — ich führe Kant ja dann an, wenn er etwas ausgesprochen hat, was ich anerkennen kann, trotzdem ich durchaus überall bekenne, daß ich auf vielen Gebieten ein Gegner Kants bin. Kant hat gesagt, in der Wissenschaft finde sich nur so viel wirkliche Wissenschaft, als Mathematik darinnen sei. In der wissenschaftlichen Praxis, namentlich in der naturwissenschaftlichen Praxis, ist das ja immer mehr und mehr zur Anerkennung gekommen.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "오늘날 우리는 공간과 시간 속에서 관찰과 실험을 통해 탐구하는 것을, 수학이 순수한 내적 직관을 통해 우리에게 인식하게 해 주는 것과 결합한다는 의식을 가지고 자연과학을 수행합니다. 그리고 바로 수학적인 것처럼 지극히 인간의 내적 인식이자 인간의 내적 체험인 무언가를 관찰과 실험이 우리에게 주는 것과 엮어 낼 수 있다는 사실 덕분에 우리는 과학적 확실성 속에 있음을 느낍니다. 순수한 내적 체험 속에서 우리에게 주어지는 수학적 확실성을 통해 밖에서 우리에게 다가오는 것을 감싸 안음으로써, 우리는 인식 과정 속에서 이 외적인 것과 과학적 확실성을 체험하기에 충분한 결합 속에 서 있음을 느낍니다. 그리하여 우리는 바로 자연과학적 전제들에서 출발하여, 과학 작업에서 행하는 바를 수학적으로 정당화하는 데서 과학적인 것의 엄밀함을 보는 데 점점 더 이르게 되었습니다.",
+      "de": "Wir treiben heute Naturwissenschaft, indem wir uns bewußt sind, daß wir dasjenige, was wir im Raum und in der Zeit durch die Beobachtung und durch das Experiment erkunden, mit demjenigen verbinden, was uns die Mathematik durch reine Innenanschauung erkennen läßt. Und gerade dadurch fühlen wir uns in der wissenschaftlichen Gewißheit, daß wir imstande sind, etwas, was so sehr menschliche Innenerkenntnis, menschliches Innenerlebnis ist wie das Mathematische, zu verweben mit dem, was uns Beobachtung und Experiment gibt. Indem wir durch die mathematische Gewißheit, die uns gegeben ist im reinen Innenerleben, dasjenige umspannen, was uns von außen kommt, fühlen wir, daß wir im Erkenntnisprozeß mit diesem Äußeren in einer Verbindung stehen, die uns genügt, um wissenschaftliche Gewißheit zu erleben. Und so sind wir immer mehr und mehr dazu gelangt, gerade von naturwissenschaftlichen Voraussetzungen ausgehend, die Exaktheit des Wissenschaftlichen darinnen zu sehen, daß wir das, was wir in wissenschaftlicher Arbeit tun, mathematisch rechtfertigen.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "우리가 왜 그렇게 합니까? 존경하는 학우 여러분, 우리가 왜 그렇게 하는지는 방금 제가 말씀드린 바 속에 이미 들어 있습니다. 그것은 우리가 수학을 수행할 때 오직 우리 자신의 영혼적 체험 안에서만 활동하며 온전히 우리 안에 머문다는 데 있습니다. 특히 수학 연구에 몰두해 온 분들은 제가 다음과 같이 말할 때 제 말이 옳다고 하실 것입니다. 내적 체험과 관련하여 수학적인 것, 곧 수학화는 내적 능력과 소질, 말하자면 내적 열정을 가지고 그것을 수행하는 사람에게 외부 세계에 대한 다른 모든 인식보다 훨씬 더 큰 만족을 줄 수 있습니다. 왜냐하면 한 걸음 한 걸음 자신이 과학적 결과로 얻는 것과 직접 연결되어 있기 때문입니다. 그리고 밖에서 자신에게 다가오는 것을, 그 전체 구조를 자신이 알고 그 전체 구조를 자신이 직접 만든 것과 결합할 수 있을 때, 외적으로 주어진 것과 수학적으로 다듬어 낸 것이 엮여 과학적으로 도출되는 것 속에서 확실한 토대 위에 서 있다고 볼 수 있는 무언가를 느끼는 것입니다. 따라서 우리의 과학이 수학을 통해 외적인 것을 내적으로 체험된 것과 결합할 수 있게 해 주기 때문에, 우리는 그 안에 수학이 들어 있는 한에서 이를 칸트적 의미의 과학으로 인정하는 것입니다.",
+      "de": "Warum tun wir das? Warum wir es tun, meine sehr verehrten Kommilitonen, das liegt eigentlich schon im dem, was ich eben gesagt habe. Es liegt darinnen, daß wir uns, indem wir Mathematik treiben, lediglich innerhalb unseres eigenen seelischen Erlebens betätigen, daß wir ganz in uns bleiben. Ich glaube, daß diejenigen, welche sich im speziellen den mathematischen Studien ergeben haben, mir recht geben werden, wenn ich sage: In bezug auf das innere Erlebnis ist das Mathematische, das Mathematisieren etwas, was für den, der es aus innerer Fähigkeit und Anlage, aus innerem Enthusiasmus möchte ich sagen, betreibt, viel mehr Befriedigung geben kann als alles übrige Erkennen der Außenwelt, einfach aus dem Grunde, weil man Schritt für Schritt unmittelbar verbunden ist mit dem, was man als wissenschaftliches Ergebnis hat. Und wenn man dann in der Lage ist, das einem von außen Entgegentretende zu verbinden mit dem, dessen ganzen Aufbau man kennt, dessen ganzen Aufbau man selber gemacht hat, so fühlt man eben in dem, was sich aus dem Verwobensein von äußerlich Gegebenem und mathematisch Erarbeitetem wissenschaftlich ergibt, etwas, was man als auf sicherer Grundlage fußend ansehen kann. Deshalb also, weil unsere Wissenschaft uns gestattet, das Äußere mit einem innerlich Erlebten durch die Mathematik zu verbinden, erkennen wir dieses als wissenschaftlich im Kantischen Sinne an, insofern Mathematik darinnen ist.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "자, 그러나 이로써 동시에 자연과학적 세계관에 대한 아주 특정한 견해로 가는 길이 열렸으며, 자연과학적 세계관에 대한 이 견해는 바로 인지학적 연구에 의해 그 귀결까지 추적됩니다. 왜냐하면 우리가 과학적 인식에 대해 그러한 견해에 도달했다는 사실 속에 본래 무엇이 들어 있습니까? 거기에는 이미 우리가 우리의 사유를 내적으로 발전시키고자 하며, 내적으로 발전시킴으로써 확실성에 도달한 뒤 그것을 사용하여 외적 현상과 외적 사실들을 법칙적으로 추적한다는 인정이 들어 있습니다. 이제 바로 인지학이 이 원리가 적절한 영역에서 이를 추적하여, 외적 자연과학의 특정 영역—역학, 물리학, 화학, 곧 우선 생명에까지 이르지 않는 모든 영역—과 관련하여 제가 ‘순수 현상론(reiner Phänomenalismus)’이라 부르고 싶은 것으로 향합니다. 가장 극단적인 의미에서 이 현상론은 무생물 위에 놓인 영역들에 대해서도 우리에 의해 고수됩니다. 그러나 거기서는 본질적으로 다른 무언가에 의해 보충되어야 한다는 점을 곧 보게 될 것입니다.",
+      "de": "Nun, damit ist aber zu gleicher Zeit der Weg eröffnet für eine ganz bestimmte Auffassung der naturwissenschaftlichen Weltanschauung, und diese Auffassung der naturwissenschaftlichen Weltanschauung wird gerade vom anthroposophischen Forschen in ihren Konsequenzen verfolgt. Denn was liegt denn eigentlich darin, daß wir zu einer solchen Auffassung unseres wissenschaftlichen Erkennens gekommen sind? Darin liegt schon die Anerkennung dessen, daß wir unser Denken innerlich ausbilden wollen und, indem wir es innerlich ausbilden, zu einer Gewißheit kommen und es dann verwenden, um die äußeren Phänomene, um die äußeren Tatsachen gesetzmäßig zu verfolgen. Dieses Prinzip verfolgt nun auf dem Gebiete, wo es angemessen ist, gerade die Anthroposophie, indem sie sich hinwendet zu dem, was ich nennen möchte den reinen Phänomenalismus in bezug auf gewisse Gebiet der äußeren Naturwissenschaft, in bezug auf Mechanik, Physik, Chemie, in bezug auf alles, was zunächst nicht bis zum Leben heraufdringt. Im extremsten Sinne wird dieser Phänomenalismus von uns festgehalten für die Gebiete, die über dem Leblosen liegen. Aber wir werden gleich sehen, inwiefern er da eben ergänzt werden muß durch etwas wesentlich anderes.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "즉, 외부 세계에 대한 바로 이 수학적 관계를 분명히 떠올려 보면, 점차 무기 과학들에서는 사유가 우선 오직 봉사하는 성격만 지닐 수 있으며, 순수한 과학을 원한다면 우리 사상에서 나온 무언가를 스스로 세계 속에 들여놓을 권리가 어디에도 없다고 말하게 됩니다. 그러나 이는 현상론이라 불리는 것, 그리고 비록 세부적으로는 여러 차례 비난받을 수 있으나 그 나름대로 괴테가 가장 순수하게 추적했던 바로 그것으로 이끕니다.",
+      "de": "Man kommt nämlich, indem man gerade das mathematische Verhältnis zur Außenwelt sich vergegenwärtigt, nach und nach dazu, sich zu sagen, daß in unorganischen Wissenschaften das Denken überhaupt zunächst nur einen dienenden Charakter haben kann, daß wir nirgends berechtigt sind, von unseren Gedanken auch selber etwas in die Welt hineinzutragen, wenn wir reine Wissenschaft haben wollen. Das aber führt zu dem, was Phänomenalismus genannt wird und was in seiner Art, wenn es auch im einzelnen vielfach getadelt werden kann, am reinsten doch Goethe verfolgt hat.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "이 현상론이란 무엇입니까? 그것은 관찰을 통해서든 실험을 통해서든 현상들을 감각적으로 드러나는 그대로 순수하게 파악하고, 사유는 오직 현상들을 일정한 연관 속에서 직관하고 현상들이 스스로 자신을 설명하도록 현상들을 배열하는 데만 사용하는 것입니다. 이로써 우선 가설들을 단순한 보조 구성으로 파악하지 않고 마치 그것들이 현실적인 것에 대해 무언가를 줄 수 있는 것처럼 파악하는 모든 것이 순수 자연과학에서 배제됩니다. 순수 현상론에 머무른다면, 관찰과 실험으로부터 물질세계에서든 힘의 세계에서든 원자론적 구조를 가정할 권리는 물론 있지만, 원자론적 구조를 향한 이 경향은 현상학적으로 추적할 수 있고 현상들에 근거해 기술할 수 있는 한에서만 인정해야 합니다.",
+      "de": "Was ist dieser Phänomenalismus? Er besteht darin, daß man die Phänomene — gleichgültig ob durch Beobachtung oder durch Experiment — rein auffaßt, so wie sie sich sinnenfällig ergeben, und daß man das Denken nur dazu verwendet, um die Phänomene in einem gewissen Zusammenhang zu schauen, die Phänomene so aufzureihen, daß sich die Phänomene selber erklären. Damit wird aber zunächst ausgeschaltet aus der reinen Naturwissenschaft alles, was Hypothesen nicht bloß als Hilfskonstruktionen auffaßt, sondern sie so auffaßt, als ob sie etwas geben könnten über das Wirkliche. Wenn man bei dem reinen Phänomenalismus stehen bleibt, so ist man zwar berechtigt, aus der Beobachtung und aus dem Experiment heraus eine atomistische Struktur — sei es in der materiellen, sei es in der Kräftewelt — anzunehmen, aber diese Tendenz zur atomistischen Struktur darf man nur insoweit gelten lassen, als man sie phänomenologisch verfolgen kann, als man sie anhand der Phänomene beschreiben kann.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "이 원리에 위배되는 것은, 감각적으로 추적 가능한 현상들 배후에 현상 세계 자체 안으로 들어올 수 없는 사실적인 것을 상정하는 원자론을 구성하는 과학적 세계관입니다. 예를 들어 우리 앞에 펼쳐진 색채의 세계를 단순히 하나의 색채 현상을 다른 색채 현상에 이어 붙여 색채적인 것의 법칙적 연관에 도달하는 방식으로 추적하지 않고, 현상으로부터 단순한 보조 구성이 아니라 하나의 실재를 정립하려는 배후의 무언가로 나아갈 때, 곧 에테르 속의 진동 따위를 가정하는 단계로 넘어갈 때, 사람은 사유를 현상 너머로 확장하는 것입니다. 사유의 일종의 나태함으로부터 말하자면 감각의 융단을 뚫고 들어가, 감각의 융단 배후에 소용돌이치는 원자들의 세계 따위를 정립하는 것입니다. 그러나 자기 자신을 이해하는 사유—오직 현상들의 배열과 현상들 내부의 내재적·법칙적 연관을 위한 하인이 되고자 할 뿐, 외적 감각세계에 맞서 이 감각세계 배후에 놓여 있다는 것에 대해서는 아무것도 말할 수 없는 사유—에는 그럴 이유가 전혀 없습니다.",
+      "de": "Gegen dieses Prinzip sündigt jene wissenschaftliche Weltanschauung, welche eine Atomistik konstruiert, die hinter den sinnlich verfolgbaren Phänomenen Tatsächliches konstatiert, das nicht in die Welt der Phänomene selbst hereinfallen kann. In dem Augenblicke, wo man zum Beispiel die Welt der Farben, die vor uns ausgebreitet ist, nicht einfach so verfolgt, daß man die eine Farbenerscheinung an die andere reiht, um dadurch zum gesetzmäRigen Zusammenhang des Farbigen zu kommen, sondern wenn man von dem Phänomen auf etwas Dahinterliegendes geht, das eben nicht bloß etwa eine Hilfskonstruktion sein, sondern ein Reales statuieren soll, wenn man dazu übergeht, Schwingungen oder dergleichen im Äther anzunehmen, dann dehnt man das Denken aus — über das Phänomen hinaus. Man durchstößt gewissermaßen aus einer gewissen Trägheit des Denkens heraus den Sinnesteppich, und man statuiert hinter dem Sinnesteppich eine Welt von wirbelnden Atomen oder dergleichen, wozu gar keine Veranlassung bei einem sich selbst verstehenden Denken vorliegt, das nur Diener sein will für die Aufreihung der Phänomene, für den immanenten gesetzmäßigen Zusammenhang innerhalb der Phänomene, das aber gegenüber der äußeren Sinneswelt nichts aussagen kann über das, was hinter dieser Sinneswelt liegen soll.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "그러나 바로 인지학이 현대 자연과학에서 본래 모든 것이 지향하는 마지막 귀결을 끌어냅니다. 심지어 우리는 최근 현대 자연과학에서도 이론적으로는 아직 거의 인정되지 않았지만 실천적으로는 적용되는 이 현상론의 발전에 크게 도달하여, 가설적 원자 세계 따위에는 신경 쓰지 않고 현상들 안에 머무르고 있습니다. 그러나 현상들 안에 머무르면 아주 특정한 결과가 따릅니다. 실제로 불가지론에 도달하게 되는 것입니다. 사유를 통해 단순히 현상들을 나란히 배열하고 현상들 속에 질서를 부여하기만 한다면, 이러한 정돈과 법칙성 추적으로는 결코 인간 자신에게 도달할 수 없습니다. 그리고 현대 자연과학의 마지막의 전적으로 정당한 귀결을 끌어내어 순수 현상론까지 나아가고 감각세계의 융단 배후에 부당한 사유 가설들을 세우지 않는다면, 불가지론에 도달할 수밖에 없다는 점을 솔직히 고백해야 하는 것이 참으로 독특합니다. 그러나 이 불가지론은 인식이 인류 발전의 과정과 역사 속에서 본래 희망하고 인식을 통해 추구했던 것과는 전혀 다른 무언가입니다.",
+      "de": "So aber zieht gerade die Anthroposophie die letzte Konsequenz, zu der in der modernen Naturwissenschaft eigentlich alles hintendiert. Wir sind sogar in dieser modernen Naturwissenschaft in der letzten Zeit in hohem Maße zu einer zwar theoretisch noch wenig zugegebenen, aber praktisch angewandten Ausbildung dieses Phänomenalismus gekommen, indem man sich einfach um die hypothetischen Atomwelten und dergleichen nicht kümmert und innerhalb der Phänomene stehenbleibt. Aber das hat ja eine ganz bestimmte Folge, wenn man innerhalb der Phänomene stehen bleibt. Das hat die Folge, daß man dann wirklich zum Agnostizismus kommt. Wenn man durch das Denken bloß die Phänomene aneinanderreiht, Ordnung hineinbringt in die Phänomene, so kommt man niemals mit diesem Ordnen, mit diesem Verfolgen von Gesetzmäßigkeiten an den Menschen selbst heran. Und das ist das Eigentümliche, daß man sich einfach offen gestehen muß: Wenn man die letzte, vollberechtigte Konsequenz der modernen Naturwissenschaft zieht, wenn man bis zum reinen Phänomenalismus geht, wenn man nicht unberechtigte Denkhypothesen hinter den Teppich der Sinnenwelt setzt— man kann gar nicht anders als zum Agnostizismus kommen. Dieser Agnostizismus aber, der ist nun für das Erkennen etwas ganz anderes, als was die Menschheit innerhalb ihres Entwicklungsganges, innerhalb ihrer Geschichte vom Erkennen eigentlich erhofft und durch das Erkennen gesucht hat.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "곧바로—비록 나중에는 그것도 암시하겠지만—동떨어진 초감각적 영역으로 여러분을 이끌고 싶지는 않지만, 그럼에도 인식이 예를 들어 옛 시대에 오늘날 우리가 자연과학적 토대 위에서 양심적으로 계속 작업할 때 인식으로부터 될 수 있는 것과는 얼마나 전혀 다른 것으로 파악되었는지를 보여 줄 한 가지를 지적하고자 합니다. 여기서 저는 모든 과학이 여전히 철학 안에 통합되어 있던 저 그리스 시대를 다시 가리키고자 하며, 우리 각자가 그리스 예술—가령 하나만 들어 그리스 비극 속에 살아 있는 것—에 대해 깊은 경외심을 지니고 있을 것임을 지적하고자 합니다.",
+      "de": "Ich möchte Sie nicht gleich— obwohl ich auch das dann andeuten werde —, in entlegene übersinnliche Gebiete führen, aber ich möchte auf etwas hinweisen, was zeigen soll, wie Erkenntnis dennoch — zum Beispiel eben in alten Zeiten — als etwas ganz anderes aufgefaßt worden ist, als was heute, wenn wir gewissenhaft fortarbeiten auf unseren naturwissenschaftlichen Grundlagen, eben aus der Erkenntnis werden kann. Und da darf ich hinweisen wiederum auf jene Griechenzeit, welche alle Wissenschaften noch innerhalb der Philosophie vereinigt gehabt hat, da darf ich darauf hinweisen, daß ja jeder von uns wohl die tiefste Verehrung haben wird für griechische Kunst — sagen wir, um nur eines herauszuheben —, zum Beispiel für das, was in der griechischen Tragödie lebt.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "이제 그리스 비극과 관련하여 사람들은 그 안에 나타나는 카타르시스(Katharsis)를 비극에 속하는 가장 중요한 구성 요소로, 곧 비극 속에 살아 있는 결정적 요소인 위기(Krisis)로 이야기해 왔습니다. 그리고 바로 그리스인이 비극에서 체험한 것에 결부시켜 보면, 동시에 우리를 인식 과정의 본질 속으로 깊이 이끌어 줄 수 있는 중요한 질문이 제기됩니다. 카타르시스가 무엇인지 추상적으로 정의하면, 아리스토텔레스에 기대어 비극은 관객에게 공포와 연민을 불러일으켜 그러한 혹은 유사한 격정들이 영혼 속에 떠오르는 가운데 인간의 영혼이 이러한 종류의 격정으로부터 정화되도록 해야 한다고 말합니다. 그런데 그리스 비극 속에 놓여 있는 모든 것으로부터—여기서는 언급만 하겠지만 그 증거는 통상적인 과학을 통해서도 충분히 찾을 수 있습니다—이 카타르시스, 이 예술적 위기에 대한 사유가 그리스적 본질 속에서는 예를 들어 의학적 사유와 매우 밀접하게 연결되어 있었음을 보게 됩니다.",
+      "de": "Nun hat man bezüglich der griechischen Tragödie gesprochen von der in ihr vorkommenden Katharsis als von dem wichtigsten zu ihr gehörigen Bestandteil — von der Krisis, dem entscheidenden Element, das in der Tragödie lebt. Und eine wichtige Frage, die zu gleicher Zeit eine Frage ist, die uns tief in das Wesen des Erkenntnisprozesses hineinführen kann, wirft sich auf, wenn wir gerade an das anknüpfen, was der Grieche etwa an der Tragödie erlebt hat. Wenn man so abstrakt definiert, was die Katharsis ist, so wird ja gesagt in Anknüpfung an Aristoteles, die Tragödie solle beim Zuschauer Furcht und Mitleid erwecken, damit die menschliche Seele, indem solche oder ähnliche Leidenschaften in ihr auftauchen, diese menschliche Seele gereinigt werde von dieser Art Leidenschaftlichkeit. Nun sieht man aber — ich kann das hier nur anführen, die Beweise dafür können durchaus auch durch die gewöhnliche Wissenschaft gefunden werden —, aus allem, was in der griechischen Tragödie vorliegt, daß nämlich das Denken über diese Katharsis, über diese künstlerische Krisis, sehr eng verbunden war im griechischen Wesen zum Beispiel mit dem medizinischen Denken.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "비극의 작용을 통해 인간 영혼 속에 존재했던 것은, 인간 안에 있는 어떤 병적인 것을 위한, 보다 무대 위로 끌어올려진 치유 과정으로만 생각되었습니다. 따라서 예술적인 것에 대한 이 견해로부터 그리스인이 치료, 곧 치유 과정을 어떻게 파악했는지 건너다볼 수 있습니다. 그는 병든 유기체 속에 어떤 병리적인 것이 형성된다고 전제하는 방식으로 그것을 파악했습니다. 거기서 형성되는 것—물론 안내 강연에서는 아주 추상적으로 말해야 합니다—에 맞서 유기체가 투쟁을 벌입니다. 인간 유기체는 배출을 통해 질병 과정을 극복함으로써 자기 안의 병적인 것을 극복합니다. 병리학적·치료학적 영역에서 그렇게 사유했습니다. 예술적 과정에 대해서도 정확히 똑같이, 다만 더 높은 수준으로 끌어올려 사유했습니다. 비극이 행하는 바가 영혼을 위한 일종의 치유 과정이라고 단순하게 생각했습니다. 카타르(점막염)에서 질병의 잔여물이 유기체 밖으로 나오듯이, 영혼은 비극을 바라봄으로써 자기 안에 공포와 연민을 발전시키고, 이어서 이 배출 산물들에 맞서 투쟁을 벌여 그것들을 억제하는 가운데 회복 과정을 체험해야 한다는 것입니다.",
+      "de": "Was da durch die Wirkung der Tragödie in der menschlichen Seele vorhanden war, das dachte man sich nur als einen mehr ins szenische heraufgehobenen Heilungsprozeß für etwas im Menschen befindliches Krankhaftes. So kann man von dieser Auffassung des Künstlerischen hinübersehen in die Art, wie der Grieche die Therapie, den Heilungsprozeß aufgefaßt hat. Er hat ihn so aufgefaßt, daß er vorausgesetzt hat, in dem kranken Organismus bilde sich etwas Pathologisches. Was sich da bildet — ich muß natürlich in einem orientierenden Vortrage ganz abstrakt sprechen —, gegen das nimmt der Organismus seinen Kampf auf. Der menschliche Organismus überwindet das Krankhafte in sich, indem er durch die Ausscheidungen den Krankheitsprozeß überwindet. So dachte man auf pathologisch-therapeutischem Gebiete. Genauso, nur auf ein höheres Niveau heraufgehoben, dachte man in bezug auf den künstlerischen Prozeß. Man dachte sich einfach, daß das, was die Tragödie tut, für die Seele eine Art Heilungsprozeß ist. Wie beim Katarrh die Krankheitsreste aus dem Organismus herauskommen, so sollte die Seele durch das Anschauen der Tragödie Furcht und Mitleid in sich entwickeln, dann den Kampf gegen diese Ausscheidungsprodukte aufnehmen und in ihrer Unterdrückung den Gesundungsprozeß erleben.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "물론 이 사고방식의 근본적인 성격은, 이미 그리스 정신—특정 방향으로 건강한 이 그리스 정신—속에는 인간이 영혼적 발전과 관련하여 자신을 단순히 자연에만 내맡기면 본래 언제나 일종의 질병으로 이어지며, 인간 안의 정신생활은 끊임없는 회복 과정이어야 한다는 견해가 존재했음을 알 때에만 이해됩니다. 이 점에 대해 그리스 정신을 친밀하게 아는 사람이라면, 그리스인이 자신의 최고의 정신생활을 “그것은 영혼적인 것이 끊임없이 위축되려는 경향에 맞서는 치유 수단이며, 죽음에 맞서 작용하는 한 방식이다”라고 표상했음을 한순간도 주저하지 않고 인정할 것입니다. 영혼적인 것을 그 본질의 방향으로 되살리는 것—그것이 그리스인에게 정신생활이었습니다. 그리스인은 자신의 과학에서 단순한 추상적 인식을 본 것이 아니라, 자기 안에서 치유 과정을 자극하는 무언가를 보았습니다. 그리고 그것은 유대교에 더 기대어 타락과 원죄를 말하는 저 세계관들에서 다소 다른 색채로 사유된 특별한 방식이기도 했습니다. 그리스인들 역시—다만 다른 방식으로—인간의 영혼이 삶 속에서 지속적인 회복 과정에 자신을 내맡기는 것이 필요하다는 이 견해를 지니고 있었습니다. 이 그리스 정신생활 안에서는 인간이 자신이 몰두하는 활동들과 자신이 품는 사고방식들을 결코 나란히 분리해 놓지 않았습니다. 오히려 그것들은 그에게 하나로 흘러 들어갔으며, 그리하여 예를 들어 의술은 그에게 하나의 예술—다만 자연 안에 머무르는 예술—이었습니다. 그리고 바로 예술을—이 탁월하게 예술적인 소질을 지닌 인간인 그리스인은—인간 본질의 회복 과정과 비교한다고 해서 세속화되거나 낮은 영역으로 끌어내려지는 것으로 여기지 않았습니다.",
+      "de": "Man versteht das Fundamentale dieser Denkweise allerdings nur dann, wenn man weiß, daß schon im Griechentum — in diesem nach gewissen Richtungen hin gesunden Griechentum — die Ansicht vorhanden ist, daß es, wenn sich der Mensch bloß seiner Natur überläßt in bezug auf sein seelisches Entwickeln, eigentlich immerdar zu einer Art Erkrankung führt und daß das geistige Leben im Menschen ein fortwährender Gesundungsprozeß sein muß. Wer das Griechentum in dieser Beziehung intimer kennt, wird keinen Augenblick anstehen zuzugeben, daß der Grieche sich sein höchstes Geistesleben so vorstellte, daß er sich sagte: Das ist ein Heilmittel gegen die fortwährende Tendenz des Seelischen zu verkümmern; es ist eine Art, dem Tode entgegenzuwirken. Ein Wiederbeleben des Seelischen in der Richtung seines Wesens: Das war für den Griechen das geistige Leben. Nicht bloß ein abstraktes Erkennen sah der Grieche in seiner Wissenschaft; er sah in seiner Wissenschaft etwas, was in ihm einen Heilungsprozeß anregte. Und das war auch die besondere Art, wie dann in einer etwas anderen Färbung gedacht worden ist in jenen Weltanschauungen, die sich mehr auf das Judentum stützen, wo vom Sündenfall, von der Erbsünde gesprochen wird. Auch die Griechen hatten diese Anschauung — nur in einer anderen Weise —, daß es für die menschliche Seele notwendig ist, sich im Leben einem fortdauernden Gesundungsprozeß hinzugeben. Innerhalb dieses griechischen Geisteslebens war es überhaupt so, daß der Mensch keineswegs die Tätigkeiten, denen er sich hingab, und die Denkweisen, die er hegte, nebeneinanderstellte. Sie flossen bei ihm vielmehr zusammen, und so war ihm zum Beispiel die Heilkunst eben eine Kunst — nur eben eine Kunst, die innerhalb der Natur stehenblieb. Und gerade die Kunst betrachtete der Grieche — dieser eminent künstlerisch veranlagte Mensch — nicht als etwas, das profaniert oder in ein niederes Gebiet herabgezogen wird, wenn man es vergleicht mit demjenigen, was ein Gesundungsprozeß der menschlichen Wesenheit ist.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "이처럼 우리는 저 이전 시대들에 인식이 실제로 전체 인간 본성과 분리되어 있지 않았으며 모든 인간 활동을 포괄했음을 봅니다. 철학이 자연인식과 계속해서 발전하며 과학으로부터 나와야 할 모든 것을 포괄하듯이, 철학은 예술 생활도 포괄했습니다. 그리고 마침내 종교 생활에서는 인류의 포괄적인 위대한 회복 과정을 보았으므로, 옛 방식의 인식을 파악할 때 우리는 실제로 거기서는 인식이 온전한 인간으로부터 나오는 것으로 파악되었다고 말해야 합니다. 사유는 이미 거기 있었지만, 인류는 인식 발전의 이 단계에 머무를 수 없었습니다. 인식 발전의 이 단계에는 무엇이 필연적으로 결부되어 있었습니까? 그것은 오늘날의 과학적 정신으로 무장하고서 가령 13세기나 14세기에 자연과학 영역에서 과학으로 통용되던 어떤 저작에—말하자면 시험 삼아—몰두해 보면 아주 분명히 보입니다. 그러한 저작을 이해하려는 사람은 먼저 용어에 익숙해져야 할 뿐만 아니라 그 전체 정신 속으로 살아 들어가야 합니다.",
+      "de": "Und so sehen wir, wie in jenen älteren Zeiten Erkenntnis tatsächlich nicht getrennt war von der ganzen menschlichen Natur, wie sie alle menschlichen Tätigkeiten umfaßte. So wie die Philosophie die Naturerkenntnis umfaßt und alles, was sich nun aus der Wissenschaft ergeben sollte, indem es weiter und immer weiter entwickelt wurde, umfaßt sie auch das künstlerische Leben. Und im religiösen Leben schließlich sah man den zusammenfassenden großen Gesundungsprozeß der Menschheit, so daß wir, indem wir Erkenntnis im alten Stil auffassen, tatsächlich sagen müssen: Da ist die Erkenntnis aufgefaßt als etwas, was aus dem ganzen Menschen herauskommt. Das Denken war zwar schon da, aber die Menschheit konnte bei dieser Phase der Erkenntnisentwicklung eben nicht stehenbleiben. Was war denn mit dieser Phase der Erkenntnisentwicklung notwendig verbunden? Das sieht man so ganz klar, wenn man, ausgerüstet mit heutigem wissenschaftlichen Geiste, sich etwas — ich möchte sagen probeweise — vertieft in irgendein Werk, das damals, sagen wir im 13. oder 14. Jahrhundert, etwa auf naturwissenschaftlichem Gebiete als Wissenschaft galt. Wer solch ein Werk verstehen will, der muß sich nicht nur erst mit der Terminologie bekanntmachen, sondern er muß sich auch in den ganzen Geist hineinleben.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "저는 주저 없이 주장합니다. 오늘날의 과학 정신으로 관통되어 있으면서도 먼저 친밀하고 정직한 역사 연구를 하지 않았다면, 서기 13세기나 14세기 같은 시대의 자연과학 저작을 필연적으로 오해할 수밖에 없습니다. 그 단순한 이유는, 당시에도—그리고 인류 발전에서 더 거슬러 올라갈수록 더욱더 그러하지만—인간은 외부 세계 속으로 수학만 들여놓은 것이 아니라, 우리가 우리의 수학을 믿는 것과 똑같이 그들이 믿었던 풍부한 내적 체험들도 함께 들여놓았기 때문입니다. 그러므로 오늘날 우리가 화학자로서 황(Sulfur), 인(Phosphor), 소금(Salz)을 말할 때와 당시 사람들이 황이나 소금을 말했을 때는 자연을 전혀 다르게 부르는 것입니다. 오늘날의 개념들을 적용하면, 당시—역시 과학적으로 의도된—책에 들어 있던 의미를 조금도 맞추지 못합니다. 그 이유는 당시에는 수학적인 것이나 수학과 유사한 것보다 더 많고 다른 것이 외부 세계의 관찰 결과 속으로 들여놓아졌기 때문입니다. 인간은 양적인 것뿐만 아니라 질적으로도 내적으로 체험된 풍부한 내용을 외부 세계 속으로 들여놓았던 것입니다.",
+      "de": "Ich zögere nicht zu behaupten: Wenn man vom heutigen Wissenschaftsgeiste durchdrungen ist und nicht erst intime, ehrliche historische Studien gemacht hat, muß man notwendigerweise ein naturwissenschaftliches Werk aus einer Zeit wie dem 13. und 14. nachchristlichen Jahrhundert mißverstehen, aus dem einfachen Grunde, weil selbst zur damaligen Zeit— und je weiter wir zurückgehen in der Menschheitsentwicklung, desto mehr ist das der Fall—, der Mensch nicht nur Mathematik in die äußere Welt hineingetragen hat, sondern auch eine ganze Fülle von inneren Erlebnissen, an die er ebenso glaubte wie wir an unsere Mathematik. So sprechen wir die Natur ganz anders an, wenn wir heute als Chemiker von Sulfur, Phosphor oder Salz reden, als wenn die damaligen Menschen von Sulfur oder Salz gesprochen haben. Wenn wir die heutigen Begriffe anwenden, dann treffen wir nicht im allergeringsten den Sinn, der damals in einem — eben auch wissenschaftlich gemeinten — Buche war, und zwar aus dem Grunde, weil dazumal eben mehr und anderes als das Mathematische oder das der Mathematik Ähnliche in die Beobachtungsergebnisse der Außenwelt hineingetragen wurde. Der Mensch trug eine ganze Fülle von innerlich — auch qualitativ und nicht bloß quantitativ — Erlebtem in die Außenwelt hinein.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "그리고 우리가 자연과학적 결과를 수학 공식으로 표현하며 겉보기에 주체와 객체를 결합하듯이, 당시에는 더욱더 주체와 객체를 결합했지만, 그 주체는 오늘날 우리가 더 이상 상상조차 못 하고 똑같은 방식으로 다시 자연 속에 들여놓아서도 안 되는 풍요로움을 지니고 있었습니다. 당시 인간은 오늘날 우리가 수학을 자연 속에 들여놓듯이 자신이 스스로 자연 속에 들여놓은 많은 것을 외부 세계 속에서 보았습니다. 오늘날과 다른 의미에서 자연에 대해 사유한 것이 아니라, 많은 것을 자연 속으로 투사해 본 것입니다. 그런데 이로써 그는 도덕적인 것도 자연 속에서 보았습니다. 인간은 도덕적인 것을 자연 속에서 보았기에, 4천 년 동안 자신의 인식 속에 자연법칙이 생겨난 것과 똑같은 방식으로 도덕법칙이 생겨났습니다. 옛 시대에 소금, 황, 인 등으로 사유했던 것을 자연 밖으로 투사했던 인간은, 거기서 내적으로 전혀 다른 일을 수행한 것이 아니었기에 자신이 도덕적 충동으로 체험한 것도 자연 밖으로 투사할 수 있었습니다.",
+      "de": "Und ebenso wie wir ein naturwissenschaftliches Ergebnis mit einer mathematischen Formel aussprechen, ebenso wie wir scheinbar Subjekt mit Objekt verbinden, so verband man dazumal erst recht Subjekt mit Objekt, aber das Subjekt war eben von einer Fülle, von der wir heute keine Ahnung mehr haben und die wir uns auch gar nicht erlauben dürfen, in der selben Weise wiederum in die Natur hineinzutragen. Der Mensch sah damals in der Außenwelt vieles, was er selber in sie hineinlegte, so wie wir heute die Mathematik in die Natur hineinlegen. In keinem anderen Sinne als heute dachte er über die Natur, aber er sah vieles in sie hinein. Damit sah er aber auch das Moralische in die Natur hinein. Das Moralische sah der Mensch so in die Natur hinein, daß in vier Jahrtausenden in derselben Weise, wie ihm die Naturgesetze in seiner Erkenntnis erstanden, die Moralgesetze erstanden. Der Mensch, der das in die Natur hinausversetzte, was man in älteren Zeiten unter Salz, Sulfur, Phosphor und so weiter dachte, durfte, weil er dabei gar nichts anderes innerlich vollführte, auch dasjenige in die Natur hinausversetzen, was er als moralische Impulse erlebte.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "그러나 이제 우리는 정당하게—이 발전은 반드시 와야 했기 때문입니다—방금 암시한 모든 것을 외부 세계 속으로 들여놓는 그러한 외부 세계관과 결별했습니다. 우리는 이제 오직 수학적인 것만을 외부 세계 속으로 들여놓으며, 그렇기 때문에 우리의 과학은 기술적 실천의 매우 훌륭한 토대가 됩니다. 그러나 오직 수학적인 것만을 외부 세계 속으로 들여놓음으로써, 우리는 더 이상 우리 과학의 길 위에서 도덕적인 것을 객관성 속으로 옮겨 놓을 권리를 갖지 못하게 되었습니다. 그리고 우리는 필연적으로—바로 지난 수세기 동안 대두된 의미에서 매우 과학적일 때—도덕적 불가지론(moralischer Agnostizismus)에 빠질 수밖에 없습니다. 왜냐하면 도덕 원리들 속에서는 오직 주체만을 볼 수밖에 없으며, 그것이 자연 과정 자체의 경과와 똑같은 객관적 방식으로 자연으로부터 나온다고 주장할 수 없게 되었기 때문입니다.",
+      "de": "Nun aber haben wir uns mit Recht — denn diese Entwicklung mußte kommen — getrennt von einer solchen Auffassung der Außenwelt, durch die wir all das Angedeutete in sie hineintragen. Wir tragen nur mehr das Mathematische in die Außenwelt hinein, und unsere Wissenschaft wird deshalb zu einer sehr guten Grundlage der technischen Praxis. Aber indem wir also nur noch das Mathematische in die Außenwelt hineintragen, haben wir keine Berechtigung mehr, das Moralische auf dem Wege unserer Wissenschaft in die Objektivität hineinzuversetzen. Und wir müssen notwendigerweise — gerade, wenn wir recht wissenschaftlich sind in dem Sinne, der heraufgekommen ist in den letzten Jahrhunderten — einem moralischen Agnostizismus verfallen, denn es bleibt uns nichts anderes übrig, als in den Moralprinzipien nur noch das Subjektzu sehen, etwas zu sehen, wovon wir nichtbehaupten dürfen, daß es in derselben objektiven Weise aus der Natur kommt wie der Verlauf eines Naturprozesses selber.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "그리하여 우리는 스스로에게 다음과 같이 물어야 할 필연성에 직면합니다. 외적 자연에 대해 현상론을 정당하게 인정해야만 하는 시대에 우리는 어떻게 도덕과학, 그리고 그로써 모든 정신과학과 모든 사회과학의 토대를 근거 지을 수 있는가? 이것이 제가 『자유의 철학』을 쓰던 시기에 제게 놓였던 위대한 질문이었습니다. 저는 현대 자연과학의 토대 위에—온전히 그 토대 위에!—서 있었으며, 인식 과정을 통해 감각적 외부 세계로부터 탐구해야 할 바에 대해서는 현상론의 토대 위에 서 있었습니다. 그러나 온갖 정직함을 다해 그 귀결을 끝까지 추적해 보면 스스로에게 이렇게 말하지 않을 수 없습니다. 만약 도덕이 객관적으로 근거 지어져야 한다면, 현상론으로 그리고 그로써 불가지론으로 이끄는 이 인식 옆에 또 다른 인식이 설 수 있어야 합니다. 곧 감각의 현상들 배후에 가설적 세계들을 지어내기 위해 사유를 사용하는 것이 아니라, (수학적인 것을 제외하고는) 더 이상 옛 방식으로 세계 밖으로 투사되지 않게 된 정신적인 것을 직관 속에서 직접 파악할 수 있는 인식이 근거 지어져야 합니다. 바로 불가지론이야말로 한쪽에서는 자기 영역에서 그것을 온전히 인정하도록 우리를 강제하는 동시에, 다른 쪽에서는 우리가 단순히 주관적인 것에만 머무르지 않으려면 객관적 정신 관찰을 통해 도덕 원리들을 찾을 수 있는 정신세계를 파악하도록 우리 정신을 능동성으로 분발하게 만드는 것입니다.",
+      "de": "Und so haben wir denn die Notwendigkeit, uns zu fragen: Wie begründen wir Moralwissenschaft und damit die Grundlage aller Geisteswissenschaft, auch aller Sozialwissenschaft, wie begründen wir Moralwissenschaft in der Zeit, in der wir berechtigterweise für die äußere Natur den Phänomenalismus anerkennen müssen? Das war die große Frage für mich in der Zeit, als ich meine «Philosophie der Freiheit» schrieb. Ich stand auf dem Boden — völlig auf dem Boden! — der modernen Naturwissenschaft, ja, auf dem Boden eines Phänomenalismus gegenüber dem, was durch den Erkenntnisprozeß von der Sinnenaußenwelt zu ergründen ist. Dann aber muß man sich, wenn man die Konsequenz mit aller Ehrlichkeit bis zuletzt verfolgt, sagen: Wenn Moral objektiv begründet werden soll, dann muß sich neben diese Erkenntnis, die zum Phänomenalismus und damit zum Agnostizismus führt, eine andere hinstellen können — eine Erkenntnis, die nun nicht das Denken verwendet, um hypothetische Welten auszusinnen hinter den Phänomenen der Sinne, sondern es muß eine Erkenntnis begründet werden, die das Geistige unmittelbar in der Anschauung erfassen kann, nachdem es— außer dem Mathematischen — nicht mehr im alten Stile hinausgetragen wird in die Welt. Gerade der Agnostizismus ist es, der uns auf der einen Seite nötigt, ihn voll anzuerkennen auf seinem Gebiete, zugleich aber auf der anderen Seite auch nötigt, unseren Geist zur Aktivität aufzuraffen, um eine geistige Welt zu erfassen, aus welcher wir zunächst, wenn wir nicht bloß im Subjektiven bleiben wollen, durch objektive geistige Beobachtung die Moralprinzipien finden können.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "사람들은 저의 『자유의 철학』을 어느 정도 정당하게 ‘윤리적 개인주의’라 불렀지만, 그것은 한 측면만 파악한 것입니다. 도덕 원리로 직관되는 것은 각 개별 인간에 의해 자유 속에서 직관되어야 하므로 우리는 당연히 윤리적 개인주의에 도달해야 합니다. 그러나 내적이고 능동적인 정신 과정 속에서 수학적인 것이 순수 인식 속에서 다듬어지면서도 객관성 안에서 근거 있는 것으로 입증되듯이, 도덕적 충동들의 내용인 것도—단순한 믿음 속에서가 아니라—순수한 정신적 직관 속에서 파악될 수 있습니다. 그렇기 때문에 제가 『자유의 철학』에서 그랬듯이 “도덕과학은 도덕적 직관(moralische Intuition) 위에 근거 지어져야 한다”고 말하지 않을 수 없게 됩니다. 그리고 저는 당시 우리가 다음과 같은 점을 통찰할 때에만 현대적 방식으로 진정한 도덕적 직관에 도달할 수 있다고 말했습니다. 즉, 우리가 전체 자연으로부터 개별 자연현상들을 발라내듯이, 직관된 정신세계, 곧 초감각적 정신세계로부터 오직 정신적으로만 직관되지만 그럼에도 우리와 완전히 무관하게 객관적으로 파악되는 도덕 원리들을 길어 올려야 한다는 것입니다.",
+      "de": "Man hat meine «Philosophie der Freiheit» mit einem gewissen Recht einen ethischen Individualismus genannt, aber damit faßt man nur die eine Seite. Wir müssen selbstverständlich zum ethischen Individualismus kommen, weil das, was nun als Moralprinzip geschaut wird, von jedem einzelnen Menschen in Freiheit geschaut werden muß. Aber ebenso wie im inneren, aktiven Geistesprozeß das Mathematische in reiner Erkenntnis erarbeitet wird und dennoch innerhalb der Objektivität sich als begründet erweist, kann auch das, was Inhalt der moralischen Impulse ist, in rein geistiger Anschauung ergriffen werden — nicht bloß im Glauben, sondern in rein geistiger Anschauung. Und deshalb sieht man sich, wie es bei mir der Fall war in meiner «Philosophie der Freiheit», genötigt zu sagen: Moralwissenschaft muß begründet werden auf moralischer Intuition. — Und ich habe es dazumal ausgesprochen, daß wir nur dann im modernen Stile zu einer wirklichen moralischen Anschauung kommen können, wenn wir einsehen: Geradeso wie wir die einzelnen Naturphänomene aus der gesamten Natur herausschälen, müssen wir aus einer angeschauten geistigen Welt, aus einer übersinnlichen, geistigen Welt herausholen die nur geistig angeschauten, aber dennoch ganz unabhängig von uns objektiv erfaßten Moralprinzipien.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "이처럼 저는 우선 도덕적 직관(인투이치온)에 대해 말씀드렸습니다. 이로써 인식 과정은 일정한 선상에 놓이게 됩니다. 인식 과정을 통해—바로 그것이 참되게 자연과학적으로 남고자 할 때—영혼은 자신의 가장 깊은 내적 힘들을 분발시켜, 이제 실제로 정신세계에 대한 직관이 가능해지는 지점까지 이 분발을 밀고 나가도록 내몰립니다. 이제 질문이 생깁니다. 정신세계에서 직관될 수 있는 것은 오직 도덕 충동으로 파악되는 것뿐인가, 아니면 우리를 도덕적 직관으로 이끄는 것은 어쩌면 수많은 영역 중 하나일 뿐인가? 이에 대한 대답은 영혼 속에서 내적으로 체험된 것을 도덕적 직관으로 파악하고 이를 적절한 방식으로 계속 이어 나갈 때 도출됩니다.",
+      "de": "Ich habe also zunächst von moralischer Intuition gesprochen. Damit ist der Erkenntnisprozeß in eine gewisse Linie gebracht. Durch den Erkenntnisprozeß — gerade wenn er echt naturwissenschaftlich bleiben soll —, ist die Seele dazu hingetrieben, ihre innersten Kräfte aufzuraffen und dieses Aufraffen so weit zu treiben, daß nun wirklich die Anschauung einer geistigen Welt möglich wird. Nun entsteht die Frage: Ist nur das, was als Moralimpulse zu erfassen ist, in der geistigen Welt zu schauen oder ist vielleicht das, was uns zu unseren moralischen Intuitionen führt, bloß ein Gebiet von vielen? Die Antwort darauf ergibt sich aber, wenn man das, was innerlich in der Seele erlebt worden ist, als moralische Intuitionen erfaßt und dieses dann in entsprechender Weise fortsetzt.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "영혼이 도덕적인 것의 순수한 정신적 파악을 향해 분발하면서 체험하는 바로 그것—그것은 근대에 자연과학을 통해 비로소 필요해졌습니다—바로 거기서 겪어 내는 것은 이제 더 넓은 영역들을 위해서도 겪어 낼 수 있습니다. 따라서 도덕적 직관으로 이끄는 이 내적 체험에 대해 일단 자기 관찰을 수행한 사람은 실제로 이 내적 체험을 점점 더 발전시킬 수 있다고 말할 수 있습니다. 그리고 이 내적 체험의 발전을 위해 봉사하는 것이 바로 제 저서 『어떻게 고차 세계의 인식에 이르는가?』에 서술되어 있는 연습들입니다. 이 연습들은 사유에 머물러 사유로 가설을 형성하는 데 그치지 않고, 이 사유를 그 생동성 속에서 고찰하고 더 발전시켜—이제 강연의 제2부에서 더 자세히 설명할—초감각적 세계에 대한 엄밀한 직관이라 부를 수 있는 것으로 이끌어 갑니다. 여기서 의미하는 것은 사라져 버린 옛 시대의 신비적 직관이 아니라, 과학에 부합하는 초감각적 세계에 대한 엄밀한 직관, 곧 ‘엄밀한 투시(exaktes Hellsehen)’라 부를 수 있는 것입니다. 그리고 이를 통해 단계적으로 제가 얼마 전 이곳 공개 강연에서도 특성화한 인식 형태들, 곧 이마기나치온(Imagination), 인스피라치온(Inspiration), 그리고 고차의 인투이치온(Intuition)—내적 인간에게 빛나는 인식 형태들—에 도달하게 됩니다.",
+      "de": "Genau dasselbe, was die Seele erlebt, indem sie sich aufrafft zur rein geistigen Erfassung des Moralischen — sie ist erst notwendig geworden in der neueren Zeit durch die Naturwissenschaft —, genau dasselbe, was da durchlebt wird, das kann nun auch durchlebt werden für weitere Gebiete. So kann gesagt werden, daß derjenige, der einmal Selbstbeobachtung dieses inneren Erlebnisses, das zur moralischen Intuition führt, geleistet hat, in der Tat nun dieses innere Erlebnis immer mehr ausbilden kann. Und der Ausbildung dieses inneren Erlebnisses dienen jene Übungen, die sie dargestellt finden in meinem Buche «Wie erlangt man Erkenntnisse der höheren Welten?». Und diese Übungen führen dann dazu, daß man nicht beim Denken stehenbleibt und mit ihm Hypothesen bildet, sondern daß man dieses Denken in seiner Lebendigkeit betrachtet und weiterbildet — weiterbildet zu dem, was ich nun im zweiten Teile meines Vortrages weiter ausführen werde und was man nennen kann ein exaktes Schauen der übersinnlichen Welt. Gemeint ist nicht das verloren gegangene, mystische Schauen der älteren Zeit, sondern ein exaktes, ein der Wissenschaft gemäßes Schauen der übersinnlichen Welt, das man nennen kann ein exaktes Hellsehen. Und dadurch kommt man dann stufenweise zu denjenigen Erkenntnisformen, die ich erst vor kurzem hier auch in einem öffentlichen Vortrag charakterisiert habe: zu der Imagination, zu der Inspiration und zu der höheren Intuition — Erkenntnisformen, die dem inneren Menschen aufleuchten.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "이제 우리가 바로 자연과학의 토대 위에 굳건히 서면서도 어떻게 여전히 객관적으로 근거 지어진 도덕과학과 그로써 사회과학을 가질 수 있는가 묻는다면, 이 서론적 말씀에서 저는 우선 오늘날의 과학의 토대 위에 정직하게 서면서도 그럼에도 삶—내적 전체성에 도달해야 하는 인간에게 반드시 존재해야만 하는 삶—으로 향하고자 할 때 어떻게 정신적 연구 속으로 이끌리게 되는지를 보여 드리고자 했습니다. 이 정신적 연구는 통상적인 연구와 다음과 같이 구별됩니다. 통상적인 연구는 이미 존재하는 영혼력들을 그대로 사용하여 관찰과 실험의 넓은 들판으로 퍼져 나갑니다. 반면 인지학적 연구는 먼저 인간에게 향해, 그가 고차 영혼력들을 발전시키도록 하며, 이 힘들이 엄밀하게 발전되면 고차의 직관으로 이끌어 우리가 엄밀한 자연과학적 방법들을 통해 감각계에서 발견하는 것에 대한 초감각적 보충을 제공해 줍니다.",
+      "de": "Wenn man sich nun fragt, wie können wir noch eine objektiv begründete Moralwissenschaft und damit auch Sozialwissenschaft haben, gerade wenn wir uns fest auf den Boden der Naturwissenschaft stellen, so habe ich Ihnen in diesen einleitenden Worten zunächst zeigen wollen, wie man, indem man sich ehrlich auf den Boden der heutigen Wissenschaft stellen, aber trotzdem sich dem Leben zuwenden will— dem Leben, wie es einfach dasein muß für den Menschen, der zu einer innerlichen Ganzheit kommen soll —, wie man dadurch hineingerrieben wird in ein geistiges Forschen. Dieses unterscheidet sich nun von dem gewöhnlichen Forschen dadurch, daß das gewöhnliche Forschen sich einfach jener Seelenkräfte bedient, die schon da sind, um sich dann zu verbreiten über das weite Feld der Beobachtung und des Experimentes. Demgegenüber wendet sich das anthroposophische Forschen zuerst an den Menschen, damit er höhere Seelenkräfte ausbilde, die dann, wenn sie exakt ausgebildet sind, zu einem höheren Schauen führen, was im Übersinnlichen die Ergänzung zu dem liefert, was wir durch unsere exakten naturwissenschaftlichen Methoden im Sinnlichen finden.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "이 엄밀한 고차 직관이 어떻게 발전되는지, 그리고 도덕 영역 밖에서도 감각계에서 초감각계로 어떻게 더 나아갈 수 있는지는 휴식 시간 이후 제 설명의 주제가 될 것입니다.",
+      "de": "Wie dieses exakte höhere Schauen entwickelt wird, wie man nun aus dem Sinnlichen in das Übersinnliche außerhalb des moralischen Gebietes noch vordringen kann, das soll dann der Gegenstand meiner Auseinandersetzungen nach der Pause sein.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "짧은 휴식",
+      "de": "Kurze Pause",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너: 존경하는 청중 여러분! 초감각적 인식의 첫 번째 단계는 사상 생활의 일정한 집중과 결부된 명상이라 부를 수 있는 것을 통해 쟁취됩니다. 거기서 본질적으로 중요한 점은 제가 이곳 라이프치히에서 행한 지난 공개 강연에서 한 측면으로 묘사했습니다. 오늘 저는 그것을 다른 측면에서 특성화하고자 하며, 그리하여 그것을 넘어 세계의 과학적 파악으로 가는 길을 찾고자 합니다. 사상의 집중과 결부된 이 명상의 본질은, 인간이 유전과 통상적 교육 등을 통해 일단 형성된 저 내적 사유 조작에 머무르지 않고, 성숙한 삶의 어느 시점에서 자신이 습득한 이 사유를 비로소 추가적인 내적 발전의 출발점으로 삼는 데 있습니다.",
+      "de": "Rudolf Steiner: Meine sehr verehrten Anwesenden! Die erste Stufe der übersinnlichen Erkenntnis wird errungen durch das, was man Meditation nennen kann, verbunden mit einer gewissen Konzentration des Gedankenlebens. Das Wesentliche, worauf es dabei ankommt, habe ich in meinem letzten öffentlichen Vortrag hier in Leipzig von der einen Seite her geschildert. Heute will ich es von einer anderen Seite her charakterisieren, und zwar so, daß wir darüber hinaus den Weg zur wissenschaftlichen Erfassung der Welt finden. Das Wesentliche dieser Meditation, verbunden mit Konzentration der Gedanken, besteht eben darin, daß der Mensch nicht etwa stehenbleibt bei jener inneren Handhabung des Denkens, die sich einmal herausgebildet hat durch die Vererbung, durch die gewöhnliche Erziehung und so weiter, sondern daß er in einem gewissen Zeitpunkte seines reifen Lebens dieses Denken, das er sich angeeignet hat, erst als Ausgangspunkt betrachtet für eine weitere innere Entwicklung.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "여러분도 아시다시피 오늘날에는 사유에 대해 다소 경멸적으로 말하며, 통상적 사유가 도달할 수 없는 것을 포괄하는 일종의 세계관을 얻기 위해 보다 무의식 아래로 어른거리는 온갖 다른 인식력들에 의지하는 신비적 성향의 사람들이 있습니다. 병리적 영역으로 넘어가는 이 꿈같고 환상적인 내면 영혼 생활로의 침잠과는 인지학이 의미하는 바가 아무런 상관이 없습니다. 인지학은 정반대 방향으로 움직입니다. 즉, 사유를 더 발전시키고 더 높은 능력으로 변형하기 위해 내딛는 모든 개별 걸음이, 평소 수학자가 가꾸는 것과 같은 침착한 인식 활동 속에서 우리가 발전시키는 내적 영혼 체험들을 추적할 수 있는 것과 똑같은 내적이고 자유롭고 침착한 직관성으로 추적될 수 있는 방향으로 움직입니다.",
+      "de": "Nun wissen Sie ja, daß es in der Gegenwart mystische Naturen gibt, die etwas verächtlich vom Denken sprechen und die zu allerlei anderen, mehr ins unterbewußte hinunterschillernden Erkenntniskräften Zuflucht nehmen, um dadurch eine Art von Anschauung über die Welt zu gewinnen, die dasjenige umfassen soll, wozu das gewöhnliche Denken nicht kommen kann. Mit diesem doch in das pathologische Gebiet hinüberspielenden, traumhaft-phantastischen Versenken in ein inneres Seelenleben hat das, was mit der Anthroposophie gemeint ist, nichts zu tun. Es bewegt sich gerade in der entgegengesetzten Richtung, es bewegt sich in der Richtung, daß jeder einzelne Schritt, welcher unternommen wird, um das Denken weiter auszubilden, zu einer höheren Fähigkeit umzubilden, daß jeder solcher Schritt mit einer solchen inneren, freien und besonnenen Anschaulichkeit verfolgt werden kann, wie sonst nur die innerlichen Seelenerlebnisse verfolgt werden können, die wir bei einer so besonnenen Erkenntnistätigkeit entwickeln, wie sie der Mathematiker pflegt.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "그러므로 이렇게 말할 수 있습니다. 바로 현대인이 자신의 과학적 교양을 통해 길러 낸 것—수학적 사유—이 이제 단순히 어떤 외적 연관들을 찾는 데서뿐만 아니라 더 높은 사유 과정 자체를 발전시키는 데서 본보기로 삼아집니다. 수학이—비유적으로 표현하자면—수평면에서 수행하는 일을 수직 방향에서 수행하는 것입니다. 즉, 내적 영혼 활동, 영혼 연습 자체를 수행하되 수학의 단계들에서 스스로 해명하듯이 매 단계마다 내적으로 스스로 해명하며, 사상들을 통제하는 가운데 단순히 하나의 사상 내용인 특정 표상 내용을 의식의 중심에 세우는 것입니다. 내용은 전혀 중요하지 않으며, 그것을 가지고 무엇을 하는가가 중요합니다. 어떤 식으로든 스스로에게 무언가를 암시해서는 안 됩니다. 인지학적 연습은 이러한 보다 무의식적인 모든 영혼 활동의 정반대입니다.",
+      "de": "So kann man sagen: Gerade das, wofür sich der moderne Mensch erzogen hat durch seine wissenschaftliche Bildung— das mathematische Denken —, wird als ein Muster genommen, jetzt nicht bloß zum Aufsuchen von irgendwelchen äußeren Zusammenhängen, sondern zum Ausbilden eines höheren Denkprozesses selbst. Was von der Mathematik unternommen wird in der— wenn ich mich bildlich aussprechen darf — horizontalen Ebene, das wird in vertikaler Richtung — möchte ich sagen — unternommen, indem man eine innere Seelentätigkeit, eine Seelenübung selber so vollzieht, daß man bei jedem einzelnen Schritt sich innerlich so Rechenschaft gibt, wie man sich bei den Schritten der Mathematik Rechenschaft gibt, indem man also beim Kontrollieren der Gedanken einen gewissen Vorstellungsinhalt in den Mittelpunkt seines Bewußtseins stellt, der einfach ein Gedankeninhalt sein soll. Es kommt gar nicht auf den Inhalt an; es kommt darauf an, was man mit ihm tut. Man soll sich nicht irgendwie selber etwas suggerieren. Von allen diesen mehr unbewußten Seelentätigkeiten ist das anthroposophische Üben das Gegenteil.",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "그런데 이미 일정한 사유 형식으로 습득한 것을, 온 영혼 활동을 조망 가능한 내용 위에 머물게 함으로써 더 발전시키고, 평소 영혼 속으로 침투해 들어올 수 있는 다른 모든 것을 배제한 채 특정 영혼 활동 위에 머물며 그 영혼 활동에 주의를 기울이는 일을 거듭 수행하면, 사유 과정이 강건해집니다. 그리고 그때 비로소 유물론, 곧 유물론적 세계관의 말하자면 좋은 측면이었던 것을 깨닫게 됩니다. 왜냐하면 이제 일상생활에서 우선 지니는 모든 사유, 특히 기억 속에서 이어지는 사유—우리가 사상 속에서 체험한 것을 나중에 기억을 통해 다시 끌어올릴 수 있게 해 주는—가 탄생과 죽음 사이의 인간에 의해 오직 육체를 토대로—도구라고는 하지 않겠지만 토대로—삼음으로써만 수행될 수 있음을 깨닫기 때문입니다. 그리고 지금 내적 발전을 통해 사유를 더 밀고 나감으로써 바로 통상적 사유가 인간의 육체 조직, 곧 인간의 육체에 철저히 묶여 있으며, 특히 기억 과정은 더 미세한 생리학의 도움을 받지 않고서는 설명될 수 없다는 점을 깨닫게 됩니다. 왜냐하면 이제야 비로소 사유가 육체로부터 해방되고 육체로부터 점점 더 자유로워짐을 깨닫기 때문입니다.",
+      "de": "Wenn man aber das, was man sich schon angeeignet hat als eine gewisse Form des Denkens, dadurch weiter ausbildet, daß man nun mit seiner ganzen Seelentätigkeit auf einem überschaubaren Inhalt ruht, und wenn man dieses Ruhen auf einer gewissen Seelentätigkeit, dieses Aufmerksamsein auf diese Seelentätigkeit mit Ausschluß alles anderen, was sonst in die Seele hereindringen kann, immer wieder vornimmt, so erstarkt der Denkprozeß. Und dann erst merkt man das, was sozusagen die gute Seite des Materialismus, der materialistischen Weltanschauung war. Denn man merkt jetzt, daß alles Denken, das man zunächst im gewöhnlichen Leben hat, namentlich jenes Denken, das sich dann fortsetzt in der Erinnerung, uns dazu führt, daß das, was wir erlebt haben in Gedanken, durch das Gedächtnis später wiederum heraufgebracht werden kann. Man merkt, daß das alles von dem Menschen zwischen Geburt und Tod nur so vollzogen werden kann, daß er sich dabei seines Leibes als einer Grundlage — ich will nicht sagen als eines Werkzeuges, aber als einer Grundlage — bedient. Und man merkt gerade dadurch, daß man jetzt das Denken durch innere Entwicklung weitertreibt, daß das gewöhnliche Denken eben durchaus an den menschlichen Leibesorganismus, an den menschlichen Leib gebunden ist und wie insbesondere der Gedächtnisprozeß nicht erklärt werden kann, ohne daß man für ihn eine feinere Physiologie zu Hilfe nimmt, denn jetzt erst merkt man, daß das Denken sich vom Leib befreit, daß es immer freier und freier wird vom Leib.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "이제야 비로소 신체의 도움을 받아 진행되는 사유로부터 내적 영혼 과정 속에서 벌어지는 사유로 올라서게 되며, 이제야 비로소 아직 도래하지는 않았지만 말하자면 준비되고 있는 그러한 내적 체험으로 점차 이행하고 있음을 깨닫게 됩니다. 깨어 있는 통상적 의식 상태에서 수면 상태로 넘어가면, 우리 유기체는 표상 및 표상과 결부된 지각 속에서 발현되는 저 기능들을 더 이상 수행하지 않게 됩니다.",
+      "de": "Jetzt erst steigt man auf von dem mit Hilfe des Körpers vor sich gehenden Denken zu einem Denken, das in inneren seelischen Prozessen sich abspielt; jetzt erst merkt man, daß man allmählich übergeht in ein solches inneres Erleben, wie es nicht eintritt, aber — ich möchte sagen — wie es sich vorbereitet. Wenn man aus dem wachen, gewöhnlichen Bewußtseinszustande in den Schlafzustand hinübergeht, wird einfach unser Organismus so, daß er jene Funktionen nicht mehr vollzieht, die sich ausleben im Vorstellen und in dem mit dem Vorstellen verbundenen Wahrnehmen.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "그러나 일상생활에서 우리는 오직 육체의 도움을 받아서만 사유할 수 있기 때문에, 더 이상 육체의 도움을 받아 수행될 수 없는 순간—곧 잠들 때—사유는 꺼져 버립니다. 꿈꾸기의 상적(bildhaft) 사유 속에 마지막 잔재가 남을 뿐이지만, 내적이고 엄밀한 내적 연습을 통해—그래서 저는 어두운 신비적 투시와 대비하여 엄밀한 투시라 말합니다—엄밀한 연습을 통해 사유를 계속해서 더 밀고 나가면 육체성으로부터 독립된 사유의 가능성을 인식하게 됩니다. 바로 그렇기 때문에 인지학적 연구자는 그토록 내적 확신을 가지고 자신의 발전된 사유를 가리킬 수 있습니다. 왜냐하면 그는 유물론자보다도 더 잘 통상적 사유가 육체 조직에 의존함을 알고 있으며, 명상하고 연습하는 가운데 본래의 영혼적인 것이 육체에 대한 구속으로부터 어떻게 벗어나 올라오는지를 경험하기 때문입니다. 육체에서 자유롭게 사유하는 법을 배우고, 자신의 자아 본질로 육체에서 걸어 나오는 법을 배우며, 이전에는 주관성과 철저히 결부되어 있던 육체를 하나의 객체로 알게 되는 것입니다.",
+      "de": "Dadurch aber, daß wir im gewöhnlichen Leben nur in der Lage sind mit Hilfe unseres Leibes zu denken, erlischt das Denken in dem Augenblick, wo es eben nicht mehr mit Hilfe des Leibes vollzogen werden kann — das ist beim Einschlafen. Letzte Reste bleiben übrig in dem bildhaften Denken des Träumens, aber wenn man immer wieder und wiederum durch eine innere, eine exakte innere Übung — deshalb spreche ich von exaktem Hellsehen im Gegensatz zum dunklen, mystischen Hellsehen —, wenn man durch eine exakte Übung das Denken immer weiter und weiter treibt, lernt man die Möglichkeit eines Denkens erkennen, das unabhängig ist von der Leiblichkeit. Gerade dadurch darf der anthroposophische Forscher mit einer solchen inneren Sicherheit auf sein entwickeltes Denken hinweisen, weil er ja— besser noch als der Materialist — die Abhängigkeit des gewöhnlichen Denkens von der Leibesorganisation kennt und weil er erfährt, wie sich im Meditieren, im Üben das eigentliche Seelische heraushebt aus der Gebundenheit an den Leib. Man lernt eben leibfrei denken, man lernt, mit seiner IchWesenheit herauszutreten aus dem Leibe, man lernt den Leib als ein Objekt kennen, während er früher durchaus verbunden war mit der Subjektivität.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "바로 이것이 현재의 교양이 인정하기 어려워하는 점입니다. 왜냐하면 한쪽에서는 바로 인지학적 인식을 통해 점점 더 분명히 드러나는 바—표상이 육체적 기능들에 묶여 있다는 사실—를 현대 자연과학에서 꿰뚫어 보았기 때문입니다. 그러나 이 꿰뚫어 봄에도 불구하고 이 사유에 머무를 수 없으며, 명상의 길 위에서 내적으로 강건해짐으로써 이 사유가 육체로부터 떨어져 나올 수 있음을 분명히 알아야 합니다. 그러면 이 사유가 변환됩니다.",
+      "de": "Das ist es eben, was der gegenwärtigen Bildung schwer wird anzuerkennen, weil man auf der einen Seite das, was sich da ergibt und eigentlich immer mehr ergibt gerade durch anthroposophische Erkenntnis— das Gebundensein des Vorstellens an die Leibesfunktionen — in der modernen Naturwissenschaft durchschaut hat. Aber man muß sich klar sein darüber, daß trotz dieses Durchschauens nicht stehen geblieben werden kann bei diesem Denken, sondern daß dieses Denken losgelöst werden kann von dem Leibe dadurch, daß es innerlich erkraftet wird auf dem Wege der Meditation. Dann aber verwandelt sich dieses Denken.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "우선 이렇습니다. 이 육체에서 자유로운 사유가 번쩍일 때, 곧 “너는 지금 마치 단순히 육체에서 빠져나온 것처럼 수행하는 영혼 활동 속에 있다”는 체험이 번쩍일 때, 사유는 내적으로 더 강렬해집니다. 그것은 평소 감각적인 것을 지각할 때만 지니는 것과 똑같은 내적 충만함을 얻습니다. 사유가 상성(Bildhaftigkeit)을 얻는 것입니다. 사유는 육체에 묶인 어떤 사유 못지않게 여전히 침착함의 영역에 머무르지만, 이제 육체에서 자유로운 상태에서 상성을 얻습니다. 형상들 속에서 사유하게 됩니다. 그리고 이 형상들 속의 사유는 괴테가 자신의 형태학에서 발전시킨 것 속에도 그 시작이 존재했습니다. 그렇기 때문에 그는 자신의 이념들을 눈으로 볼 수 있다고 주장했습니다. 물론 그는 감각적 눈을 의미한 것이 아니라, 그에게는 말하자면 원초적·자연적 과정으로부터 생겨났으나 명상적 길 위에서도 발전될 수 있는 그것을 의미했습니다. 그는 평소에는 오직 감각적 직관만 지니는 것과 똑같이 상적이지만 그 내적 질에 있어서는 철저히 사상적인 것을 ‘정신적’ 눈으로 본다는 뜻이었습니다. 저는 사상이 아니라 ‘사상적(gedankenhaft)’이라고 말합니다. 왜냐하면 그것은 더 발전되고 변형된(메타모르포제된) 사상—곧 사상적인 것—이기 때문입니다.",
+      "de": "Zunächst ist es so: Wenn dieses leibfreie Denken aufblitzt, wenn das Erleben aufblitzt: du bist jetzt in einer Seelenbetätigung, die du so vollziehst, wie wenn du einfach aus deinem Leibe dich herausgezogen hättest —, wenn dieses innere Erlebnis aufblitzt, dann wird das Denken innerlich intensiver. Es erlangt dieselbe innere Sattheit, die man sonst nur beim Wahrnehmen eines Sinnlichen hat. Es erlangt das Denken Bildhaftigkeit. Das Denken bleibt ebenso in der Sphäre der Besonnenheit wie nur irgendein Denken, das an den Leib gebunden ist, aber es erlangt im leibfreien Zustande jetzt Bildhaftigkeit. Man denkt in Gebilden. Und dieses Denken in Gebilden, das war auch in seinem Anfang vorhanden in dem, was Goethe in seiner Morphologie ausgebildet hatte. Deshalb behauptet er, er könne seine Ideen mit Augen sehen. Er meinte natürlich nicht die sinnlichen Augen, sondern das, was bei ihm sozusagen aus einem elementar-natürlichen Prozeß entstand, was aber eben auch ausgebildet werden kann auf dem meditativen Wege. Er meinte damit, daß er mit dem «geistigen» Auge das schaut, was ebenso bildhaft ist wie sonst nur die sinnlichen Anschauungen, was aber durchaus seiner inneren Qualität nach gedankenhaft ist. Ich sage «gedankenhaft», nicht Gedanke, denn es ist ein fortgebildeter, ein metamorphosierter Gedanke — es ist gedankenhaft.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "그러나 이러한 방식으로 사람은 자신이 지상 생애에서 인간으로서 무엇인지—적어도 우선 자신이 지금 살고 있는 순간까지—에 대한 인식으로 올라서게 됩니다. 통상적 의식은 주변 환경의 모든 체험과 함께 현재 순간을 앞에 두고 있습니다. 통상적인 과학에서도 거기에 보충으로 더해지는 것—우리가 현재 순간의 체험들과 결합하는, 사상적으로 떠오르는 기억들—을 앞에 두고 있습니다. 그러나 방금 제가 말씀드린, 우리가 올라서게 되는 이 육체에서 자유로운 상적 사유—그것이 망상이기 때문이 아니라 추상 속이 아니라 상들 속에서 진행되기 때문에 제가 ‘이마기나치온적 사유’라 부르는—는 지금까지의 우리 지상 생애를 우리 앞에 서 있는 단 하나의 그림판(Tableau)처럼 하나의 통일체로 포괄합니다. 그리고 이제 우리는 우리 안에 공간 유기체 옆에 시간 유기체(Zeitorganismus)가 살고 있음을 인식합니다. 그 유기체에서는 이전과 이후가 우리가 지닌 외적·물리적 공간 유기체에서의 나란히 있음과 똑같은 유기적 연관 속에 서 있습니다. 사람은 이 유기체를 초감각적 유기체로 인식합니다—제 책들에서 저는 그것을 ‘에테르체(Ätherleib)’라 불렀으며, 생명체(Lebensleib)라 부를 수도 있습니다.",
+      "de": "Auf diese Weise erhebt man sich aber zu der Erkenntnis dessen, was man als Mensch in seinem Erdenleben ist— wenigstens zunächst bis zu dem Momente, in dem man gerade lebt. Das gewöhnliche Bewußtsein hat vor sich den gegenwärtigen Augenblick mit all den Erlebnissen, die in der Umwelt sind. Auch in der gewöhnlichen Wissenschaft hat man das vor sich, was dazu noch als Ergänzung kommt — es sind die gedankenmäßig auftauchenden Erinnerungen, die wir verbinden mit den Erlebnissen des gegenwärtigen Augenblicks. Dieses leibfreie, bildhafte Denken, zu dem wir uns erheben und von dem ich eben gesprochen habe und das ich das imaginative Denken nenne — nicht weil es eine Einbildung ist, sondern weil es eben in Bildern verläuft und nicht in Abstraktionen —, dieses Denken umfaßt unser bisheriges Erdenleben als eine Einheit wie in einem einzigen Tableau, das vor uns steht. Und wir erkennen jetzt, daß in uns eben neben dem Raumorganismus ein Zeitorganismus lebt — ein Organismus, bei dem das Vorher und Nachher in einem ebensolchen organischen Zusammenhang steht wie das Nebeneinander in dem äußeren, physischen Raumorganismus, den wir an uns tragen. Man erkennt diesen Organismus als einen übersinnlichen Organismus — in meinen Büchern habe ich ihn «Ätherleib» genannt, man kann ihn auch Lebensleib nennen.",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "그것이 포괄하는 것은, 오직 가설적인 길로만 ‘생명력(Lebenskraft)’에 도달했던 이전 과학의 부당한 가정과는 전혀 동일하지 않으며, 이 생명체는 발전된 이마기나치온적 사유 앞에 실제 직관으로 나타납니다. 그리하여 통상적 의식에는 내적 인간 본질 속에서 과거인 것—가령 내가 10년 전에 체험했고 지금 내 기억에 떠오르는 것—이 이제 과거로 나타나지 않고 직접적인 현재로 체험되며, 현재의 것을 바라보는 강도로 그것을 바라보게 됩니다. 이로써 평소에는 시간 속에서 흘러가는 것이 순간적인 통일체로 눈앞에 서게 됩니다. 전체 삶이 하나의 상—개별 부분들이 내적으로 서로 속해 있는 하나의 상—이 됩니다. 그리고 실제로는 과거가 현재이며, 다만 현재적 관찰에 맞추어진 우리의 인식이 이 순간 그것을 기억으로만 지니기 때문에 과거로 보일 뿐임을 깨닫게 됩니다. 객관성 속에서는 그것이 직접적인 현재이자 실재입니다.",
+      "de": "Was er umfaßt, ist durchaus nicht identisch mit der unberechtigten Annahme einer «Lebenskraft» durch eine frühere Wissenschaft, die zu dieser Lebenskraft bloß auf hypothetischem Wege gekommen ist, während dieser Lebensleib als eine wirkliche Anschauung vor das entwikkelte imaginative Denken tritt. So gelangt man dazu, daß gewissermaßen das, was in dem inneren Menschenwesen für das gewöhnliche Bewußtsein ein Vergangenes ist — als etwas, was ich zum Beispiel vor zehn Jahren erlebt habe und was jetzt in meiner Erinnerung auftaucht —, daß das jetzt nicht als ein Vergangenes auftritt, sondern man erlebt das als ein unmittelbar Gegenwärtiges, man schaut es an mit der Intensität, wie man ein Gegenwärtiges anschaut. Dadurch aber steht das sonst in der Zeit Verlaufende in einer augenblicklichen Einheit vor einem; das ganze Leben ist ein Bild — ein Bild, dessen einzelne Teile innerlich zusammengehören. Und man merkt, daß in Wirklichkeit das Vergangene ein Gegenwärtiges ist, daß es nur dadurch als Vergangenheit erscheint, daß wir es mit unserer auf die gegenwärtige Beobachtung eingestellten Erkenntnis in diesem Augenblick nur als Erinnerung haben. In der Objektivität ist es aber ein unmittelbar Gegenwärtiges, ein Reales.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "이로써 인간 안에 놓여 있는 첫 번째 초감각적인 것을 인정하게 됩니다. 그러나 이를 통해 무기 자연과학이 화학에 이르기까지 제공할 수 없는, 전체 생물계에도 존재하는 무언가를 인정하게 됩니다. 괴테 형태학의 연장 발전인 직관에 도달하게 되며, 개별 식물 형태가 다른 식물들 속에도 잠재해 있는 저 형태의 특수한 구현일 뿐이라는 직관에 도달합니다. 괴테가 ‘원식물(Urpflanze)’이라 부른 것—그것은 세포가 아니라 오직 이마기나치온적 인식으로만 파악할 수 있는 구체적으로 형성된 초감각적 형태로서, 변형되고 메타모르포제되어 모든 개별 식물 형태 속에 살 수 있는—에 도달합니다. 식물적인 것을 온전히 이해하고자 할 때 그 안에서 발견하는 것을 인정하게 되는 것입니다. 그리고 이 기회에 이렇게 말하지 않을 수 없습니다. 모든 식물적인 것 속에서 초감각적이고 역동적인 것을 보여 주는 이 이마기나치온적 인식을 발전시키지 않는다면, 식물 형태 속에서 진행되는 역학적·물리적·화학적 과정만 인식하게 될 뿐입니다.",
+      "de": "Dadurch also kommt man zu der Anerkennung dessen, was als das erste Übersinnliche im Menschen liegt. Aber man kommt dadurch auch zur Anerkennung von etwas, das nun in der gesamten Lebewelt außerdem noch vorhanden ist, was die unorganische Naturwissenschaft bis zur Chemie herauf nicht liefern kann: Man kommt zu der Anschauung, die die weitere Ausbildung ist der Goetheschen Morphologie; man kommt zu der Anschauung, wie die einzelne Pflanzenform nur eine besondere Ausgestaltung jener Form ist, die in anderen Pflanzen auch ruht; man kommt zu dem, was Goethe die Urpflanze nennt, die nun nicht etwa eine Zelle ist, sondern die eine konkret gestaltete, nur für das imaginative Erkennen zu erfassende übersinnliche Form ist, die aber in jeder einzelnen Pflanzengestalt leben kann — verändert, metamorphosiert leben kann. Man kommt zu der Anerkennung dessen, was wir im Vegetabilischen finden, wenn wir dieses voll verstehen wollen. Und man muß sich bei dieser Gelegenheit sagen: Bildet man diese imaginative Erkenntnis nicht aus, welche ein Übersinnliches, Dynamisches in allem Vegetabilischen zeigt, so lernt man nur das erkennen, was als mechanischer, physischer, chemischer Prozeß in der Pflanzengestalt vor sich geht.",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "근대 자연과학이 예를 들어 식물학으로서 지닌 공적은, 식물 형태 속에서—더 정확히 말해 식물 형태가 둘러싸고 있는 공간 부분 속에서—진행되는 역학적·물리적·화학적 과정들을 깔끔하게 추적한다는 점입니다. 이 과정들은 바깥에 있는 과정들과 다르지 않지만, 물리적·화학적 방법과 동일한 방법으로는 파악할 수 없는 무언가에 의해 붙잡혀 있습니다. 그것들은 실재적 초감각적인 것으로 살아 있으며 오직 이마기나치온 속에서만—우리가 동시에 탄생 이래 우리의 체험 속에서 인간적 전체성으로서 단 한 순간처럼 우리 앞에 서 있음을 발견하는 바로 그 이마기나치온 속에서만—인식될 수 있는 것에 의해 붙잡혀 있는 것입니다.",
+      "de": "Es ist das Verdienst der neueren Naturwissenschaft, insofern sie zum Beispiel Botanik ist, daß sie reinlich verfolgt das, was sich in der Pflanzengestalt abspielt oder besser gesagt in dem Raumesteil, der von der Pflanzengestalt umschlossen ist, was sich darin an mechanischen, physischen, chemischen Vorgängen abspielt. Diese Vorgänge sind keine anderen als diejenigen, die auch da draußen sind, aber sie werden erfaßt von etwas, was man nicht mit denselben Methoden, wie sie die physischen, die chemischen sind, erfassen kann. Sie werden erfaßt von dem, was als ein reales Übersinnliches lebt und nur in der Imagination erkannt werden kann — in jener Imagination, in der wir uns zugleich auch selber als menschliche Totalität in unserem Erleben seit unserer Geburt wie in einem einzigen Augenblick vor uns stehend finden.",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "이를 통해 우리는 한쪽에서, 발전해 온 현대의 엄밀한 자연과학적 방법들을 적용할 때 왜 식물적인 것의 파악과 관련하여 일정한 불가지론에 도달할 수밖에 없는지를 인식하게 됩니다. 이처럼 우리는 특정 분야에서 왜 불가지론이 존재해야 하는지를 통찰하며, 동시에 인지학이 이 불가지론에는 알려지지 않은 채 남을 수밖에 없는 바로 그것을 어떻게 덧붙이는지도 통찰합니다. 인지학이 불가지론을 자기 영역에서는 전적으로 정당한 것으로 남겨 두면서도 어떻게 불가지론 너머로 이끌어 가는지를 통찰하는 것입니다. 존경하는 청중 여러분, 이것이 한 가지입니다.",
+      "de": "Wir lernen dadurch auf der einen Seite erkennen, warum wir, gerade wenn wir die modernen, exakten naturwissenschaftlichen Methoden, wie sie sich ausgebildet haben, anwenden, zu einem gewissen Agnostizismus kommen müssen in bezug auf die Auffassung des Vegetabilischen. Und so sehen wir ein, warum auf einem gewissen Felde der Agnostizismus sein muß; und so sehen wir auch ein, inwiefern Anthroposophie gerade dasjenige hinzufügt, was diesem Agnostizismus unbekannt bleiben muß. Wir sehen ein, inwiefern Anthroposophie über den Agnostizismus hinausführt, während sie ihn auf seinem Gebiete als vollberechtigt bestehen läßt. Das, meine sehr verehrten Anwesenden, ist das eine.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "그러나 다른 한 가지는, 이 단계에서 인간 본질이 외부 세계와 더 가까이 함께 나아가는 태도를 습득하게 된다는 점입니다. 물리학, 역학, 화학은 오늘날 “모든 주관적인 것을 배제하는 것만 객관성을 지닌다”고 말하며 가능한 한 어떤 인간적인 것도 외부 세계 속으로 들여놓지 않는 방식으로 정당하게 발전되고 있습니다. 물론 특정 분야에서 이 방법이 지닌 정당성을 인지학은 공격하지 않으며 오히려 더욱 인정합니다. 그러나 우리가 이마기나치온 속에서 인식하는 것을 가지고 식물적인 것 속에 살아 있는 것도 파악하고 직관하게 되면, 한쪽에서는—적어도 탄생과 죽음 사이의—우리 자신의 초감각적 본질에 대한 친밀한 인식에 도달할 뿐만 아니라, 살아 있는 형태 세계 속에서 유동하고 변형(메타모르포제)하는 것에 대한 직관에도 도달합니다. 이로써 우리는 인간으로서 우선 첫 번째 단계인 이마기나치온 속에서 외부 세계와 결합합니다. 인간적인 것을 다시 우리 세계관 속에 편입시키는 것입니다.",
+      "de": "Das andere aber ist, daß man sich auf dieser Stufe aneignet ein näheres Zusammengehen des menschlichen Wesens mit der Außenwelt. Physik, Mechanik, Chemie sie werden in der Gegenwart mit Recht so ausgebildet, daß wir möglichst kein Menschliches in diese Außenwelt hineintragen, indem wir sagen: Nur das hat Objektivität, bei dem wir uns alles Subjektiven enthalten. — Gewiß, die Berechtigung dieser Methode auf einem gewissen Felde wird die Anthroposophie nicht bekämpfen, sondern erst recht anerkennen. Aber wenn wir nun mit dem, was wir auch in der Imagination erkennen, dasjenige erfassen, anschauen, was nun auch im Vegetabilischen lebt, dann bringen wir es auf der einen Seite zu einer intimen Erkenntnis unserer eigenen, übersinnlichen Wesenheit — wenigstens wie sie zwischen Geburt und Tod ist —, aber wir bringen es dadurch auch zu einer Anschauung des Fluktuierenden, des Sich-Metamorphosierenden in der lebendigen Gestaltenwelt. Dadurch verbinden wir uns als Menschen zunächst auf einer ersten Stufe, in der Imagination, mit der Außenwelt. Wir fügen das Menschliche wiederum in unsere Weltanschauung ein.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "초감각적 인식의 다음 단계는 인스피라치온(Inspiration)입니다. 그것은 말하자면 명상하고 집중하는 것의 대극을 점점 더 발전시킴으로써 쟁취됩니다. 명상하고 집중하는 데 어느 정도 숙련된 사람은, 사유를 강건하게 만들면 동시에 영혼의 한 부분으로서 강건해진 사유로 도출된 것에 머무르려는 내적 경향이 생겨남을 압니다. 강건해진 이 이마기나치온적 사상들을 떠날 때는 다른 사상을 떠날 때보다 더 많은 노력을 기울여야 합니다. 그러나 이제 이 강건해진 사상들—우선 습득한 이 전체 이마기나치온적 세계—을 의식에서 다시 내던질 수 있게 되면, 달리 말해 의식을 비울 수 있게 되면—통상적 입장에서 비우는 것이 아니라 먼저 내적으로 강건하게 만든 뒤에 비울 수 있게 되면—이 의식의 텅 빔은 일상생활에서의 의식의 텅 빔과는 전혀 다른 것이 됩니다. 일상생활에서 의식의 텅 빔은 수면입니다.",
+      "de": "Eine nächste Stufe der übersinnlichen Erkenntnis ist die Inspiration. Sie wird dadurch errungen, daß man immer mehr und mehr ausbildet, ich möchte sagen den Gegenpol des Meditierens und Sich-Konzentrierens. Wer eine gewisse Übung sich angeeignet hat im Meditieren und Konzentrieren, der weiß, daß man, wenn man das Denken erkrafter, zugleich die innere Neigung bekommt, in dem, was sich als ein Teil der Seele als erkraftetes Denken ergibt, stehenzubleiben. Man muß sich beim Verlassen dieser erkrafteten imaginativen Gedanken mehr anstrengen als beim Verlassen eines anderen Gedankens. Aber wenn man es dazu bringt, daß man nun wirklich aus dem Bewußtsein wiederum herauswerfen kann diese erkrafteten Gedanken — diese ganze imaginative Welt, die man sich zunächst angeeignet hat —, wenn man mit anderen Worten das Bewußtsein leer machen kann — nicht leer machen kann auf dem gewöhnlichen Standpunkt, sondern leer machen kann, nachdem man es zuerst innerlich erkraftet hat —, dann wird diese Leerheit des Bewußtseins etwas ganz anderes, als was die Leerheit des Bewußtseins im gewöhnlichen Leben ist. Da ist die Leerheit des Bewußtseins das Schlafen.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "그러나 의식을 먼저 강건하게 만든 뒤에 나타나는 의식의 텅 빔은 곧바로 이전에 인식했던 모든 것과는 전혀 다른 주변 세계의 현상들로 채워집니다. 이제 공간과 시간에 대한 우리의 통상적인 표상들이 더 이상 전혀 적용될 수 없는 세계를 알게 됩니다. 이제 진정한 영혼적·정신적 외부 세계인 세계를 알게 됩니다. 그것은 우리의 실재적 감각세계만큼이나 구체적입니다. 그러나 그것은 더 높은 단계에서 의식을 비웠기 때문에 비로소 우리 안으로 흘러 들어올 수 있습니다. 먼저 정신적 내용에 집중함으로써 이마기나치온에 도달하고, 통상적 의식에 존재하는 수동성이 아니라 자기 안에 능동성을 지니며 상응하는 준비 과정을 거쳤기 때문에 이제 육체 밖에서 지각할 수 있게 된 뒤에는, 자유로워진 의식의 발전된 능동성을 통해 마치 평소 색채 세계나 소리 세계의 현상들이 감각을 통해 들어오듯이 정신적 외부 세계가 들어오는 것입니다.",
+      "de": "Die Leerheit des Bewußstseins aber, die auftritt, nachdem man dieses Bewußtsein zuerst erkraftet hat, die wird sehr bald erfüllt von den Erscheinungen einer Umwelt, die jetzt ganz anders sind als all das, was man vorher erkannt hat. Jetzt lernt man eine Welt kennen, auf die unsere gewöhnlichen Vorstellungen von Raum und Zeit gar nicht mehr anwendbar sind. Jetzt lernt man eine Welt kennen, die eine wirkliche seelisch-geistige Außenwelt ist. Sie ist ebenso konkret wie unsere reale Sinnenwelt. Sie kann aber nur dadurch in uns hineinfließen, daß man auf einer höheren Stufe das Bewußtsein leer gemacht hat. Nachdem man erst zur Imagination gekommen ist, indem man sich auf einen geistigen Inhalt konzentriert und nun außerhalb seines Leibes wahrnehmen kann, weil man Aktivität in sich hat — nicht jene Passivität, die beim gewöhnlichen Bewußtsein vorhanden ist—, und indem man durch die entsprechenden Vorbereitungen gegangen ist, dringt jetzt durch die entwickelte Aktivität des freigewordenen Bewußtseins die geistige Außenwelt ein, ebenso wie sonst die Erscheinungen der Farbenwelt oder der Tonwelt durch die Sinne eindringen.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "이 정신적 외부 세계를 통해 사람은 한쪽에서, 우리가 정신적·영혼적 세계로부터 물리적 세계로 내려오기 전에, 수태를 통해 모태에서 물리적 인간 맹아로 준비된 것과 결합하기 전에 우리가 인간으로서 무엇이었는지에 대한 인식에 도달합니다. 먼저 정신적·영혼적 세계에서 살다가 물리적 인간 본질과 결합한 것에 대한 직관에 도달하는 것입니다. 즉, 탄생과 죽음 사이에서는 근본적으로 전혀 작용하지 않고 말하자면 우리의 감각적 인간으로부터 배제되어 있지만, 우리가 물리적 육화로 내려오기 전에는 우리 안에서 작용했고 그 순수함 속에서 작용했던 것을 자기 안에서 알게 됩니다. 이것이 한 가지입니다. 이마기나치온적 단계와 똑같이 엄밀하게 발전되는 초감각적 직관의 이 두 번째 단계로 올라섬으로써 우리는 심화된 인간 인식을 얻습니다. 그리고 마치 맑은 공기가 밖에서 우리 폐로 흘러 들어와 가공되듯이 정신세계가 우리 안으로 흘러 들어오는 이 인식—통상적 의식에는 무의식 속에서, 발전된 의식에는 완전히 의식적으로 우리 안에서 계속 가공하는 이 흘러 들어옴—을 저는 ‘인스피라치온적 인식’이라 부르고자 합니다.",
+      "de": "Durch diese geistige Außenwelt gelangt man auf der einen Seite zu der Erkenntnis dessen, was wir als Menschen waren, bevor wir aus einer geistig-seelischen Welt heruntergestiegen sind in die physische Welt, bevor wir uns vereinigt haben mit dem, was im Mutterleibe durch die Konzeption vorbereitet worden ist als der physische Menschenkeim. Man gelangt zu einer Anschauung dessen, was erst in einer geistig-seelischen Welt gelebt hat und sich dann verbunden hat mit dem physischen Menschenwesen. Man lernt also dasjenige in einem kennen, was im Grunde genommen ganz unwirksam ist zwischen Geburt und Tod, was gewissermaßen ausgeschlossen ist von unserem sinnlichen Menschen, was aber in uns wirksam war und was in seiner Reinheit wirkte, bevor wir heruntergestiegen sind zu einer physischen Verleiblichung. Das ist das eine: Wir bekommen vertiefte Menschenerkenntnis, indem wir zu dieser zweiten Stufe des übersinnlichen Schauens aufsteigen, die ebenso exakt entwickelt wird wie die andere, die imaginative Stufe. Und diese Erkenntnis, durch die eine geistige Welt in uns einströmt, so wie die reine Luft von außen in unsere Lunge strömt und dann weiter verarbeitet wird, diese Erkenntnis, die wir für das gewöhnliche Bewußtsein im Unterbewußten, für das entwickelte Bewußtsein aber vollbewußt in uns weiter verarbeiten, dieses Einströmen also, das habe ich mir gestattet, die inspirative Erkenntnis zu nennen.",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "이것이 두 번째 단계입니다. 이를 통해 우리는 우선 우리의 영원한 것을 선재하는 것으로 인식하게 됩니다. 그런데 이로써 우리는 외부 세계에서 단순히 살아 있을 뿐만 아니라 살고 감각(empfinden)하는 것, 곧 내면생활의 살아 있는 형성 속에서 이 내면생활이 감각 속에서 자기 자신에게 현재하게 되는 것 속으로 들어갈 가능성도 얻습니다. 이로써 비로소 우리 주변에 동물적인 것으로 살아 있는 것을 인식하게 됩니다. 우리는 물리학과 화학에서 발전시킨 통상적 직관으로는 결코 도달할 수 없는 것을 통해 우리의 인식을 보충합니다. 감각하는 존재 속에 더 높은 초감각적인 것으로 살아 있는 것을 직관하게 됩니다. 이제 오늘날 의미의 철학적 가설을 통해서가 아니라 직관을 통해 실제로 새로운 고차 세계, 곧 감각하는 물리적 존재 속의 정신적·영혼적인 것의 세계를 추적하게 됩니다. 이로써 우리는 다시금 불가지론으로부터 한 걸음 더 멀어집니다. 감각하는 생명체 속에서 화학적 과정만 추적한다면 불가지론이 존재할 수밖에 없습니다. 그것을 추적해야 하며 그것을 추적할 수 있게 된 것은 근대 자연과학의 위대한 공적이지만, 그로써 이 자연과학은 불가지론이 될 수밖에 없습니다. 이 불가지론은 자유로운 정신성 속에서 인스피라치온을 통해, 감각하는 생명의 완전한 실재에 도달하기 위해 보충되어야 할 바를 경험함으로써 보충되어야 합니다. 그런데 이를 통해 또 다른 한 가지도 달성하게 되는데, 그 예를 하나 들어 드리겠습니다. 예를 들어 인간적인 것 속에서 일어나는 과정—동물적인 것에서도 유사합니다—이 단순히 상승하는 과정일 뿐만 아니라 동시에 하강하는 과정이기도 함을 인식하게 됩니다. 이제야 비로소 자신을 제대로 내적으로 바라보는 법을 배우며, 이 인스피라치온적 인식으로 올라섬으로써 통상적 의식 속에서 본래 무슨 일이 일어나는지를 더 정확히 알게 됩니다. 거기서 무엇보다도, 통상적 의식—이마기나치온적 의식이 아닌—의 사유 과정이 진행될 때 우리가 다루는 것은 구축 과정이 아니라 분해 과정(Abbauprozeß)이며, 따라서 본질적으로 우리의 신경 생활은 분해 속의 삶임을 인식하게 됩니다. 우리의 신경이 분해될 수 없다면—그리고 물론 그 사이에 다시 구축되기도 합니다—우리는 통상적 사유를 발전시킬 수 없을 것입니다. 본래의 활력적 생명이 과도하게 나타나면, 모든 수면에서 일어나듯이 근본적으로 사유를 마비시키는 것입니다. 감각과 사유로 관통된 생명은 동시에 분해 과정, 말하자면 미분적인 사멸 과정(differentialer Sterbeprozeß)을 자기 안에 지니고 있어야 합니다.",
+      "de": "Das ist also die zweite Stufe. Durch sie gelangen wir zunächst dazu, unser Ewiges als Präexistierendes zu erkennen. Damit aber haben wir auch die Möglichkeit, in das einzudringen, was nun in der Außenwelt nicht bloß lebt, sondern was lebt und empfindet, was also in der lebendigen Gestaltung des Innenlebens sich so auslebt, daß dieses Innenleben sich selbst in der Empfindung gegenwärtig wird. Dadurch lernen wir erst das, was als Tierisches in unserer Umgebung lebt, erkennen. Wir ergänzen unsere Erkenntnis durch das, was wir nimmermehr erreichen können durch eine gewöhnliche Anschauung, wie wir sie ausgebildet haben in der Physik, in der Chemie. Wir gelangen dazu, das anzuschauen, was in dem Empfindenden lebt als ein höheres Übersinnliches. Wir lernen nun durch Anschauung, nicht durch philosophische Hypothesen im heutigen Sinne, tatsächlich eine neue, höhere Welt verfolgen: die Welt des Geistig-Seelischen in dem empfindenden Physischen. Damit aber bewegen wir uns wiederum ein Stück weiter fort vom Agnostizismus. Dieser muß dasein, wenn wir nur die chemischen Prozesse verfolgen in dem empfindenden Lebendigen. Die müssen wir verfolgen, und es ist das große Verdienst der neueren Naturwissenschaft, daß diese verfolgt werden können, aber damit muß diese Naturwissenschaft zum Agnostizismus werden. Dieser muß seine Ergänzung finden, daß man gerade nun in freier Geistigkeit durch die Inspiration dasjenige erfährt, was ergänzt werden muß, um zur vollen Realität des empfindenden Lebens zu gelangen. Dadurch aber erreicht man noch etwas anderes, wovon ich Ihnen ein Beispiel geben möchte. So gelangt man dazu zu erkennen, daß der Prozeß, der sich zum Beispiel in dem Menschlichen abspielt — für das Tierische ist es ähnlich —, daß dieser Prozeß nicht bloß ein aufsteigender, sondern zugleich auch ein absteigender ist. Man lernt eigentlich erst jetzt, sich recht innerlich anzuschauen; man lernt, indem man zu dieser inspirierten Erkenntnis aufsteigt, genauer kennen, was da eigentlich im gewöhnlichen Bewußtsein vor sich geht. Da lernt man vor allen Dingen erkennen, daß man es nicht, indem der Denkprozeß des gewöhnlichen — nicht des imaginativen — Bewußtseins vor sich geht, mit einem Aufbauprozeß zu tun hat, sondern mit einem Abbauprozeß, daß also im wesentlichen unser Nervenleben ein Leben im Abbau ist. Könnten nicht unsere Nerven abgebaut werden — und natürlich zwischendurch auch wieder aufgebaut werden —, so könnten wir nicht das gewöhnliche Denken entwikkeln. Das eigentliche, vitale Leben, wenn es im Übermaß erscheint, ist ja im Grunde ein Betäuben des Denkens, wie es bei jedem Schlaf auftritt. Dasjenige Leben, das durchsetzt ist von Empfinden und Denken, das muß zu gleicher Zeit einen Abbauprozeß, ich möchte sagen einen differentialen Sterbeprozeß in sich tragen.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "이 분해 과정을 우선 건강한 삶 속에서, 즉 통상적 의미의 인간 사유가 애초에 성립할 수 있도록 그것이 나타나는 삶 속에서 알게 됩니다. 일단 이 과정들의 본성을 습득하고 나면, 이 과정들이 비정상적으로 나타나는 경우도 알게 됩니다. 인간 유기체 안에는 통상적 사유와 평행한 과정들이 진행되는 특정 기관이나 기관 체계가 있습니다. 그런데 평소 사유의 물리적 토대인 이 분해 과정들이 말하자면 내적 감염—이 말은 본래의 의미로 쓴 것은 아닙니다—을 통해 평소 그것이 배당되지 않은 저 기관들로 확장되면, 그 기관들에 질병 상태가 생겨납니다.",
+      "de": "Diesen Abbauprozeß lernt man zunächst im gesunden Leben kennen, das heißt in dem Leben, wo er auftritt, damit das menschliche Denken im gewöhnlichen Sinne des Wortes überhaupt zustande kommen kann. Wenn man sich einmal die Natur dieser Prozesse angeeignet hat, dann lernt man auch das abnorme Auftreten dieser Prozesse kennen. Es gibt einfach gewisse Organe oder Organsysteme in dem menschlichen Organismus, in denen Parallelprozesse zum gewöhnlichen Denken verlaufen. Wenn sich aber die Abbauprozesse, die sonst die physischen Grundlagen des Denkens sind, sozusagen durch eine innerliche Infektion — das Wort ist nicht ganz im eigentlichem Sinne gebraucht —, wenn sich diese Abbauprozesse auf jene Organe ausdehnen, denen sie sonst nicht zugeordnet sind, dann entstehen in diesen Krankheitszustände.",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "생리학에서 인식하는 과정들을 병리학에서도 다시 발견할 수 있도록 병리학을 발전시키는 것이 절대적으로 필요합니다. 그러나 그것은 우리 인간 조직 속에서 이 과정들의 본질적인 성격을 통찰할 수 있을 때에만 가능합니다. 동물 조직에서는 유사하지만 역시 다소 다릅니다—오해받지 않기 위해 다시 말씀드립니다. 우리 인간 유기체 속의 과정들을 추적하여, 한 극단은 분해에 맞추어 조직된 조직으로, 다른 극단은 건강한 상태에서는 이 분해에 사로잡힐 수 없는 조직으로 인식함으로써, 우리는 인스피라치온적 인식 속에서 이 구축하는 것과 분해하는 것을 꿰뚫어 보게 됩니다.",
+      "de": "Es ist durchaus notwendig, daß man die Pathologie so ausbildet, daß wir die Prozesse, die wir in der Physiologie erkennen, auch in der Pathologie wiederfinden. Das ist aber nur möglich, wenn wir einsehen können das Wesenhafte dieser Prozesse in unserer menschlichen Organisation; bei der tierischen Organisation ist es ähnlich, aber doch etwas anders — ich sage das noch einmal, damit ich nicht mißverstanden werde. Indem wir die Prozesse in unserem menschlichen Organismus so verfolgen, daß wir die eine Polarität als eine auf Abbau angeordnete Organisation erkennen und die andere Polarität als eine, die im gesunden Zustande von diesem Abbau nicht ergriffen werden kann, lernen wir dieses Aufbauende und dieses Abbauende durchschauen in inspirierter Erkenntnis.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "이것을 꿰뚫어 보게 되고, 우리 자신의 유기체에 대한 이 꿰뚫어 봄을 외부 세계, 곧 식물계의 과정들에 대한 인스피라치온적 인식과 결합할 수 있으며, 이 광물계와 동물계도 인스피라치온적 인식을 통해 꿰뚫어 보게 되면, 인류 역사의 이전 단계에 이미 존재했던 것보다 훨씬 더 친밀한, 인간 내면 과정과 외부 세계의 친연성을 인식하게 됩니다. 이 이전 단계에서 인간이 가장 다양한 변형(메타모르포제) 속에 나타나는 모든 식물적인 것에서 자신이 영혼적으로, 탄생과 죽음 사이의 자기 삶 속에서 다시 발견하는 무언가를 봄으로써 외적 자연과 친연성을 느꼈음을 저는 보여 드렸습니다.",
+      "de": "Lernen wir dieses durchschauen und können wir dann dieses Durchschauen unseres eigenen Organismus verbinden mit einem inspirierten Erkennen der äußeren Welt, der Prozesse im Pflanzenreich, lernen wir dieses Mineralreich und auch das tierische Reich durch inspirierte Erkenntnis durchschauen, dann lernen wir eine Verwandtschaft der menschlichen Innenprozesse mit der äußeren Welt erkennen, die noch intimer ist als jene, die schon auf der früheren Stufe der Menschheitsgeschichte vorhanden war. Ich habe gezeigt, wie auf dieser früheren Stufe der Mensch sich verwandt fühlte mit der äußeren Natur, indem er in alledem, was vegetabilisch in den verschiedensten Metamorphosen auftritt, etwas sah, was er im Seelischen, in seinem eigenen Leben zwischen Geburt und Tod wiederfand.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "그러나 이제 인스피라치온적 인식을 통해 자신이 선재하는 삶에서 무엇이었는지까지 직관하게 되면, 동시에 외부 영역에서 감각 속에 살아 있을 뿐만 아니라 감각과 사유를 향해 지향된 인간 조직 속에 살아 있는 것과 일정한 관계를 맺고 있는 것도 꿰뚫어 봅니다. 그리하여 바깥의 과정들과 안의 과정들 사이의 연관, 그리고 감각 생활과의 연관도 인식하게 됩니다. 이 의미의 분해는 오직 사유 및 감각 과정의 토대만 되어야 하므로 본래 분해에 사로잡혀서는 안 되는 기관들이 분해에 사로잡힐 때 인간에게서 무엇이 산출되는지를 인식하게 됩니다. 사유와 감각을 위한 유기적 활동이 사로잡혀서는 안 되는 인간 유기체의 지체들을 사로잡을 때, 우리가 병리학에서 파악해야 할 것이 생겨납니다. 그러나 똑같은 성격의 인식으로 외부 세계를 파악하면, 치료학에서 파악해야 할 것을 발견합니다. 그때 극성적 반작용의 상응하는 과정, 곧 말하자면 내면의 정상적 분해를 발견합니다. 요컨대 내적 직관을 통해 병리학과 치료학, 곧 질병 과정과 치료 수단 사이의 연관을 발견하는 것입니다. 이로써 우리는 의학적 불가지론을 넘어서게 됩니다—현재의 의학을 부정함으로써가 아니라 그것이 무엇일 수 있는지 인정함으로써—그리고 동시에 현재의 의학이 스스로는 찾을 수 없는 것을 보충으로 덧붙일 길을 찾게 됩니다.",
+      "de": "Lernt er aber nun durch inspirierte Erkenntnis noch dasjenige schauen, was er war im präexistenten Leben, dann durchschaut er zugleich dasjenige in dem äußeren Reiche, was nicht nur in der Empfindung lebt, sondern was eine gewisse Relation, ein gewisses Verhältnis hat zu demjenigen, was da in der menschlichen Organisation, die auf die Empfindung, auf das Denken hin orientiert ist, lebt. Und man lernt erkennen die Zusammenhänge zwischen den Prozessen draußen und den Prozessen drinnen, auch die Zusammenhänge mit dem Empfindungsleben. Man lernt das erkennen, was beim Menschen hervorgebracht wird, wenn die Organe ergriffen werden vom Abbau, die eigentlich davon nicht ergriffen werden dürften, weil der Abbau in diesem Sinne eben nur die Grundlage für den Denk- und Empfindungsprozeß sein muß. Wenn gewissermaßen die organische Tätigkeit für das Denken und Empfinden Glieder des menschlichen Organismus ergreift, die nicht ergriffen werden sollen, dann entsteht dasjenige, was wir in der Pathologie erfassen müssen. Wenn wir aber mit der gleichgearteten Erkenntnis die äußere Welt erfassen, dann finden wir dasjenige, was durch die Therapie erfaßt werden muß. Dann finden wir den entsprechenden Prozeß der polarischen Gegenwirkung, den — ich möchte mich so ausdrücken — normalen Abbau im Inneren. Kurz, wir finden durch eine innere Anschauung den Zusammenhang zwischen Pathologie und Therapie, zwischen dem Krankheitsprozeß und dem Heilmittel. Dadurch kommen wir über den medizinischen Agnostizismus hinaus — nicht, indem wir die gegenwärtige Medizin negieren, sondern indem wir anerkennen, was sie sein kann —, und dadurch finden wir zu gleicher Zeit den Weg, um das als Ergänzung zu ihr hinzuzufügen, was sie durch sich selbst nicht finden kann.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "이제 인지학이 과학의 가장 다양한 영역에서 어떤 아마추어리즘을 발전시키려 한다고 믿는다면, 저는 그렇지 않다고 말씀드려야 합니다! 인지학은 오늘날 과학의 결과로 온전히 인정하는 바의 의식적인 연장이 되고자 하며, 다만 그것을 고차 인식 방법들을 통해 보충하고자 합니다. 즉, 실천적으로 활동하는 사람이라면 누구나 근본적으로 이미 느끼고 있는 단순한 시행착오적 치료의 결함을 넘어, 병리학과 내적·유기적 연관을 지니며 말하자면 병리학의 다른 한 측면일 뿐인 직관으로부터 얻어진 치료학으로 나아가고자 합니다. 묘사된 방식으로 병리학에서 단순히 생리학의 연장을 발견하는 데 성공하면, 인간과 자연 환경의 친연성을 알게 됨으로써 병리학을 다시 완전히 합리적인 방식으로 치료학으로 연장하는 데에도 성공하여, 미래에는 이 둘이 오늘날 보다 불가지론적 색채를 띤 과학에서처럼 서로 동떨어져 나란히 서 있을 필요가 없게 됩니다.",
+      "de": "Wenn man nun glaubt, daß Anthroposophie auf den verschiedensten Gebieten der Wissenschaft irgendeinen Dilettantismus ausbilden will, so muß ich sagen: Das ist nicht der Fall! Sie will bewußt die Fortsetzung dessen sein, was sie als Ergebnis der heutigen Wissenschaft voll anerkennt, aber sie will das durch höhere Erkenntnismethoden ergänzen. Sie will also über die ja im Grunde genommen von jedem, der auch praktisch tätig ist, schon empfundenen Mängel der bloß probierenden Therapie hinauskommen zu einer aus der Anschauung gewonnenen Therapie, die einen inneren, organischen Zusammenhang mit der Pathologie hat, die gewissermaßen nur die andere Seite der Pathologie ist. Gelingt es einem auf die geschilderte Weise, in der Pathologie einfach eine Fortsetzung der Physiologie zu finden, dann gelingt es einem auch — dadurch, daß man ja die Verwandtschaft des Menschen mit seiner natürlichen Umgebung kennenlernt —, die Pathologie wiederum auf eine ganz rationelle Weise in die Therapie hinein fortzusetzen, so daß diese beiden in der Zukunft nicht so nebeneinander zu stehen brauchen, wie sie heute nebeneinander stehen in einer mehr agnostisch gefärbten Wissenschaft.",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "이것은 단지 암시일 뿐이며—이러한 안내 강연에서는 얼마나 불완전할 수밖에 없는지 저도 압니다—인지학이 공인된 과학에 맞서 아마추어적으로 반대 입장에 서는 것과는 얼마나 거리가 먼지, 오히려 과학의 불가지론적 형식으로부터 마지막 귀결을 끌어내고 바로 그로써 이 과학에 보충으로 덧붙여져야 할 것에 대한 직관에 도달하는 것이 인지학에 얼마나 중요한지를 조금이나마 보여 드리고자 했습니다. 그것은 이미 느껴지고 있으며, 근본적으로 많은 사람들, 특히 젊은 세대의 많은 이들은 현재 존재하는 과학만으로는 충분하지 않음을 느끼고 “우리에게는 다른 무언가가 더 필요하다, 이 과학만으로는 부족하다. 우리가 과학을 정직하게 대할수록 바로 과학을 통해 다른 무언가에 도달해야 한다”고 느끼고 있습니다. 그리고 바로 과학을 단순한 대답으로만이 아니라 더 높은 의미의 질문으로 알게 되는 이들을 위해 인지학은 존재하고자 합니다—그들을 아마추어리즘으로 몰아넣기 위해서가 아니라, 과학을 일관되게 추적하기만 하면 과학 자체가 요구하는 바로 그것으로 올바르고 엄밀한 방식으로 나아가기 위해서입니다.",
+      "de": "Das sind nur Andeutungen, die ich in dem Sinne geben möchte, daß sie ein wenig zeigen könnten — ich weiß, wie unvollkommen man in einem solchen orientierenden Vortrage sein muß —, wie fern es der Anthroposophie liegt, sich in einer dilettantischen Weise in Opposition gegen die anerkannte Wissenschaft zu stellen, wie es ihr vielmehr gerade darauf ankommt, die letzte Konsequenz aus der agnostischen Form der Wissenschaft zu ziehen und dadurch gerade zu der Anschauung dessen zu kommen, was als Ergänzung hinzugefügt werden muß zu dieser Wissenschaft. Es wird das ja schon empfunden, und im Grunde genommen gibt es viele, insbesondere Angehörige der jüngeren Generation, die da fühlen lernen, daß die Wissenschaft, wie sie jetzt besteht, nicht genügt, die fühlen: Wir brauchen noch etwas anderes, denn sie genügt uns nicht. Gerade wenn wir es sonst ehrlich mit ihr meinen, dann müssen wir durch sie zu etwas anderem kommen. Und gerade für jene, die die Wissenschaft nicht bloß als Antwort, sondern in einem höheren Sinne als Frage kennenlernen, will Anthroposophie dasein — nicht um sie in einen Dilettantismus hineinzutreiben, sondern um gerade in der richtigen, exakten Weise von der Wissenschaft zu dem fortzuschreiten, was diese selber, wenn sie nur konsequent verfolgt wird, fordert.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "그런데 세 번째 고차 인식 단계가 있습니다. 그것은 우리가 연습을 의지 연습으로 확장할 때 얻어집니다. 의지를 통해 우리는 우선 주로 인간이 외부 세계에서 행할 수 있는 것을 수행합니다. 그러나 우리가 똑같은 의지의 에너지를 우리 자신의 내적 과정들에 적용하면, 이마기나치온과 인스피라치온의 토대 위에 초감각적 인식의 세 번째 단계가 생겨납니다. 우리가 자신에게 완전히 정직하다면 삶의 매 순간 스스로에게 이렇게 고백하지 않을 수 없을 것입니다. “우리는 오늘 10년이나 20년 전과는 완전히 다른 존재이다. 우리 영혼의 내용은 변했지만, 그것이 변하는 동안 우리는 사실상 외부 세계에 완전히 수동적으로 내맡겨져 있었다.” 바로 우리의 내적 변환과 관련하여 우리 안에는 일종의 수동성이 지배하고 있습니다.",
+      "de": "Dann aber gibt es eine dritte höhere Stufe der Erkenntnis. Die wird dann erlangt, wenn wir die Übungen auf Willensübungen ausdehnen. Durch den Willen vollführen wir zunächst hauptsächlich das, was der Mensch in der Außenwelt tun kann. Wenn wir aber dieselbe Energie des Willens anwenden auf unsere eigenen inneren Vorgänge, dann entsteht auf der Grundlage der Imagination und Inspiration eine dritte Stufe der übersinnlichen Erkenntnis. Wenn wir ganz ehrlich mit uns sind, werden wir uns in jedem Augenblick unseres Lebens gestehen müssen: Wir sind heute etwas ganz anderes, als wir vor zehn oder zwanzig Jahren waren. Der Inhalt unserer Seele hat sich verändert, aber indem er sich verändert hat, waren wir eigentlich ganz passiv der Außenwelt hingegeben. Gerade in bezug auf unsere innere Umwandlung herrscht in uns eine gewisse Passivität.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "그러나 우리가 이 변환을 스스로 손에 쥐고, 예를 들어 어떤 면에서 우리 안에 습관화된 것을—변화가 가능해 보이는 곳에서—한 번 근본적으로 바꾸어 놓는 데 이른다면, 즉 내적으로 자기 자신에 대해 처신하여 어떤 방향으로 자신의 의지를 통해 자신을 다른 인간으로 만든다면, 우리는 수년, 종종 수십 년에 걸쳐 우리의 내적 체험을 능동적으로 강화해야 합니다. 그러한 의지 연습은 시간이 걸리기 때문입니다. 사람은 스스로에게 “너는 어떤 성품이나 어떤 성품의 형식을 네 안에 길러 낸다”고 결심합니다. 몇 달이 지나면 평소 육체가 자신으로부터 만들어 내는 것을 스스로 자기 자신으로부터 만들어 내는 일이 얼마나 잘 안 되는지 깨닫습니다. 그러나 점점 더 애쓰면 자신의 내적·초감각적 인간을 직관할 뿐만 아니라, 이 내적 인간을 말하자면 완전히 투명하게 만드는 데 이릅니다. 우리 눈과 같은 감각기관은—이런 표현을 써도 된다면—무아적으로 자신의 실체성을 거두어들이지 않는다면 우리에게 시각기관으로 봉사할 수 없을 것입니다. 그렇기 때문에 눈은 투명하며, 물리적으로 투명합니다. 마찬가지로 우리는 의지 연습을 통해 말하자면 내적으로 영혼이 투명해집니다(seelendurchsichtig).",
+      "de": "Wenn wir aber diese Umwandlung selbst in die Hand nehmen, wenn wir es dazu bringen, dasjenige, was zum Beispiel in einer gewissen Beziehung in uns gewohnheitsmäßig ist, einmal radikal zu ändern — da, wo eine Änderung möglich erscheint —, wenn wir also innerlich uns gegen uns selbst so betragen, daß wir uns nach einer gewissen Richtung hin durch unseren eigenen Willen zu einem anderen Menschen machen, dann müssen wir unser inneres Erleben durch Jahre, oftmals durch Jahrzehnte aktiv verstärken, denn solche Willensübungen brauchen Zeit. Man nimmt sich vor: Du bildest eine gewisse Eigenschaft oder die Form einer Eigenschaft in dir aus. — Nach Monaten merkt man, wie wenig es einem gelingt, in dieser Weise das, was sonst der Leib aus einem macht, aus sich selbst zu machen. Aber wenn man sich immer mehr und mehr anstrengt, dann schaut man nicht nur seinen inneren, übersinnlichen Menschen an, sondern dann gelangt man dazu, diesen inneren Menschen gewissermaßen ganz durchsichtig zu machen. Ein Sinnesorgan wie unser Auge würde uns nicht als Sehorgan dienen können, wenn es nicht selbstlos — wenn ich mich des Ausdrucks bedienen darf — seine eigene Substantialität zurücknähme. Dadurch ist es durchsichtig, physisch durchsichtig. So werden wir durch Willensübungen sozusagen innerlich seelendurchsichtig.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "지금 저는 몇 가지만 암시했습니다. 이에 대해서는 제 저서 『어떻게 고차 세계의 인식에 이르는가?』에 아주 상세히 서술되어 있습니다. 우리는 실제로 우리 자신이 초감각계로 온전히 들어가는 데 방해물이 되지 않은 채 세계를 보는 상태에 도달합니다. 왜냐하면 본래 통상적 의식 속에서 우리가 언제나 우리 육체 안에 살고 있다는 사실 때문에 우리가 초감각적 세계 속으로 살아 들어가는 데 방해물이 되기 때문입니다. 육체는 우리에게 지상적인 것만 매개할 뿐 영혼적·정신적인 것은 매개하지 않기 때문입니다. 이제 우리는 우리 육체를 사상할 수 있음으로써 정신세계의 한 단계 속을 들여다보게 되며, 이를 통해 우리 영혼이 일단 죽음의 문을 통과하고 나면 어떻게 되는지가 정신적 시선 앞에 나타납니다. 앞서 묘사한 다른 방식을 통해 우리의 선재하는 삶을 알게 되듯이, 이제 사후 상태에서의 우리 삶을 알게 됩니다. 유기체를 더 이상 보지 않는 법을 배우고 나면, 이제 그것이 상적으로 우리 앞에 나타나는 가운데 우리가 이 물리적 유기체를 완전히 벗어 던지고 우리의 정신적·영혼적 유기체로 정신적·영혼적 세계 속으로 들어가는 바로 그 과정을 알게 됩니다. 우리 물리적 현존의 몰락과 정신적·영혼적 현존의 소생—이것을 우리는 초감각적 인식의 세 번째 단계, 곧 제가 ‘고차의 인투이치온적 인식(höhere intuitive Erkenntnis)’이라 부른 단계에서 체험합니다.",
+      "de": "Ich habe jetzt nur einiges angedeutet. Sie finden das ganz ausführlich dargestellt in meinem Buche «Wie erlangt man Erkenntnisse der höheren Welten?». Wir gelangen wirklich in einen Zustand, daß wir die Welt sehen, ohne daß wir selbst das Hindernis sind, voll in das Übersinnliche einzudringen. Denn eigentlich sind wir dadurch, daß wir im gewöhnlichen Bewußtsein immer in unserem Leibe leben, das Hindernis, in die übersinnliche Welt uns einzuleben, denn der Leib vermittelt uns nur das Irdische, nicht das Seelisch-Geistige. Wir schauen jetzt, indem wir von unserem Leibe absehen können, in eine Stufe der geistigen Welt hinein, durch die uns dasjenige erscheint vor dem geistigen Blicke, was aus unserer Seele wird, wenn sie einmal durch die Pforte des Todes durchgegangen ist. Wie wir durch die andere Art, die ich vorhin beschrieben habe, unser präexistentes Leben kennenlernen, so lernen wir jetzt unser Leben in dem Zustande nach dem Tode kennen. Wenn wir nun gelernt haben, den Organismus nicht mehr zu sehen, so lernen wir jetzt, indem er bildlich vor uns hintritt, denjenigen Vorgang kennen, in dem wir uns befinden, wenn wir diesen physischen Organismus ganz abwerfen und mit unserem geistig-seelischen Organismus in die geistig-seelische Welt hineingehen. Den Untergang unseres physischen Daseins, das Aufleben eines geistig-seelischen Daseins: Das erleben wir in der dritten Stufe der übersinnlichen Erkenntnis, in derjenigen Stufe, die ich die höhere intuitive Erkenntnis genannt habe.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "이 체험을 지니고 이제 우리의 주관성에 사로잡히지 않은 채 정신세계 속으로 자신을 옮겨 놓을 수 있게 됨으로써, 우리는 비로소 이 정신세계를 그 완전한 내면성 속에서 인식할 가능성을 얻습니다. 인스피라치온에서는 그것이 여전히 우리 안으로 흘러 들어오는 방식으로만 주어지지만, 이제 고차의 인투이치온에서는 그것을 그 완전한 내면성 속에서 알게 됩니다. 그리고 이제 우리는 처음에 우리에게 필연성으로 도출되었던 것, 곧 도덕적 직관(moralische Intuition)을 되돌아봅니다. 이 도덕적 직관은—제가 『자유의 철학』에서 서술했듯이—순수 사유에 대한 적절한 자기 성찰이 있을 때 정신세계로부터 나오는, 통상적 의식을 위한 유일한 것입니다. 그러나 이제 우리가 이마기나치온과 인스피라치온을 통과하여, 우리 자신을 완전히 사상하고 정신적·영혼적인 것의 최고 능동성을 발전시키면서도 주관적이 아니라 객관성 자체 안에 살아감으로써 객관적이 되도록 가르치는 연습들을 수행하여, 이 객관성 안에 서 있음을 쟁취하면, 그때 비로소 정신과학을 수행하는 것이 가능해집니다.",
+      "de": "Indem wir dieses Erleben haben, indem wir uns jetzt hineinversetzen können in eine geistige Welt, ohne durch unsere Subjektivität befangen zu sein, erlangen wir die Möglichkeit, diese geistige Welt erst in ihrer vollen Innerlichkeit zu erkennen. In der Inspiration ist sie noch so, wie sie in uns einströmt; jetzt aber, in der höheren Intuition, lernen wir sie in ihrer vollen Innerlichkeit kennen. Und jetzt blicken wir zurück auf dasjenige, was sich uns zuerst als eine Notwendigkeit ergeben hat: in die moralische Intuition. Diese moralische Intuition ist das einzige für das gewöhnliche Bewußtsein, das bei einer gehörigen Selbstbesinnung auf das reine Denken — ich habe das dargestellt in meiner «Philosophie der Freiheit» — aus der geistigen Welt heraus auftritt. Gehen wir aber jetzt durch Imagination und Inspiration durch, machen wir Übungen, die uns lehren, völlig abzusehen von uns, höchste Aktivität des Geistig-Seelischen zu entwickeln und dennoch nicht subjektiv, sondern objektiv zu sein, indem wir in der Objektivität selber drinnen leben, erringt man also dieses Drinnenstehen in der Objektivität, dann erst ist es möglich, Geisteswissenschaft zu treiben.",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "그때 비로소 물리적 세계 속에서 이미 정신적인 것으로 발현되는 것도 직관할 수 있게 되며, 그때 비로소 역사에 대한 진정한 이해를 얻게 됩니다. 외적 사실들을 나란히 배열하는 역사는 준비에 불과합니다. 역사적인 것 속에 정신적 원동력과 원동 존재로 살아 있는 것은 인투이치온적 인식을 통해서야 비로소 꿰뚫어 보게 됩니다. 그리고 이 인투이치온적 인식의 단계에서 비로소 우리 자신의 자아 본질이 무엇인지도 실제로 꿰뚫어 보게 됩니다. 우리 자신의 자아 본질은 우선 우리가 꿰뚫어 보지 못하는 무언가로 나타납니다. 밝음 안의 어두운 공간이 마치 우리가 어둠 속에서 우리 눈으로 밝음을 보는 것처럼 우리에게 나타나듯이, 우리는 우리 영혼을 되돌아보며 그 사상들을 보고, 다른 내적 과정들을 느끼며, 우리의 의지 충동들 속에 삽니다. 그러나 본래의 자아 본질은 말하자면 그 안의 어두운 공간과 같습니다. 그것이 이제 밝아집니다. 우리는 우리의 영원한 본질을 알게 됩니다. 그러나 이로써 비로소 인간을 사회적 존재로서도 온전히 꿰뚫어 볼 수 있을 만큼 인간을 알게 됩니다. 이제 우리는 사회적 불가지론(sozialer Agnostizismus)에 대한 보충이 나타나는 지점 앞에 서 있습니다.",
+      "de": "Dann erst ist es möglich, auch das, was sich schon in der physischen Welt als Geistiges auslebt, zu schauen; dann erst gewinnt man ein wirkliches Verständnis für die Geschichte. Die Geschichte als ein Aneinanderreihen äußerer Tatsachen ist erst die Vorbereitung. Was als geistige Triebkräfte und Triebwesenheiten in dem Geschichtlichen lebt, durchschaut man erst durch die intuitive Erkenntnis. Und auf dieser Stufe intuitiver Erkenntnis durchschaut man in Wirklichkeit auch erst das, was unser eigenes Ichwesen ist. Unser eigenes Ichwesen erscheint uns zunächst als etwas, was wir nicht durchschauen. Wie ein dunkler Raum innerhalb einer Helligkeit uns so erscheint, daß wir die Helligkeit aus dem Dunkel heraus mit unserem Auge sehen, so schauen wir auf unsere Seele zurück, sehen ihre Gedanken, fühlen weitere innere Vorgänge, leben in unseren Willensimpulsen. Das eigentliche Ichwesen aber ist sozusagen wie ein dunkler Raum darin. Das wird jetzt erhellt. Wir lernen unser ewiges Wesen kennen. Damit aber lernen wir erst den Menschen so kennen, daß wir ihn auch als soziales Wesen voll durchschauen können. Jetzt stehen wir vor dem Punkte, wo die Ergänzung zum sozialen Agnostizismus auftritt.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "여기서 사안은 아주 특별히 진지해지기 시작합니다. 사회적 불가지론이란 무엇입니까? 그것은 우리가 외적 자연현상들에 정당하게 적용하도록 배운 관찰을 이제 사회적 현상들에도 적용하려 할 때 생겨납니다. 그때 사회과학과 사회학의 여러 타협 이론들—우리가 생겨나는 것을 보아 온 사회 생활의 파악에 관한 온갖 이론들—이 대두됩니다. 그때 사회 생활의 파악에서 자연과학적으로 접근하지만, 그 때문에 사상에서 멀어지고 오직 본능 생활에만 존재하는 모든 인식 가능한 것을 도외시할 수밖에 없는 것이 대두됩니다. 그 극단적인 형태가 마르크스주의에서 나타났습니다. 마르크스주의는 정신적인 모든 것에서 이데올로기를 보며, 사회 생활의 충동들이 불가지론에 속하는 본능적인 것으로부터 발전할 때에만 실현된다고 보고자 합니다. 계급의식은 사실상 인간 인식에 뿌리내리지 않고 본능들로부터 나오는 것의 총합에 다름 아닙니다—다만 특정한 생활 조건 속에서 그러한 본능을 발전시키는 이들이 그것을 인식해야 할 뿐입니다.",
+      "de": "Hier beginnt die Sache ganz besonders ernst zu werden. Was ist sozialer Agnostizismus? Er entsteht dadurch, daß wir diejenige Beobachtung, die wir gelernt haben, mit Recht anzuwenden auf die äußeren, natürlichen Phänomene, daß wir diese uns angeschulte Beobachtung nun auch auf die sozialen Phänomene anwenden wollen. Da kommen dann die verschiedenen Kompromißtheorien in der Sozialwissenschaft und in der Soziologie herauf — überhaupt all die Theorien über die Auffassung des sozialen Lebens, die wir haben entstehen sehen. Da kommt dann dasjenige herauf, was in der Auffassung des sozialen Lebens naturwissenschaftlich ansetzt, was aber deshalb absehen muß von allem Erkennbaren, was sich dem Gedanken entfremdet und was nur im Instinktleben vorhanden ist. Das äußerste Extrem ist dann im Marxismus aufgetreten, der in alledem, was geistig ist, eine Ideologie sieht und der die Impulse des sozialen Lebens nur dann verwirklicht sehen will, wenn sich diese Impulse aus dem Instinktiven heraus entwickeln, das dem Agnostizismus angehört. Klassenbewußtsein ist eigentlich nichts anderes als die Summe dessen, was nicht in einer Erkenntnis des Menschen wurzelt, sondern was aus den Instinkten herauskommt — nur müssen es jene erkennen, die in bestimmten Lebensverhältnissen solche Instinkte entwickeln.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "편견 없는 눈으로 우리의 사회 생활을 바라보시면, 우리가 바로 사회적 영역에서 불가지론에 도달했음을 발견하실 것입니다. 오늘날의 인간에게는 여전히 기괴하고 역설적으로 보일지라도, 정신과학의 이 영역에서는 불가지론적인 이 인식 방식을 오직 진정한 인투이치온적 인식으로, 그리고 그로써 인간 본질의 체험으로 올라설 때에만 넘어설 수 있습니다. 오늘날 우리 인간들은 사실상 서로를 스쳐 지나가고 있습니다. 우리는 서로를 지극히 피상적으로 판단합니다. 바로 낡은 사회적 본능들을 가장 강하게 발전시키는 가운데 사회적 요구들이 제기됩니다. 그러나 내적인 사회적 영혼 기분은 오직 정신세계로부터 오는 인투이치온이 우리를 생명력 있게 관통할 때에만 도래할 것입니다. 우리는 불가지론적 시대에 필연적으로 모든 정신적인 것을 다소간 이념들 속에서만 보게 되었습니다. 그러나 통상적 의식 속에 있는 한 이념들은 살아 있지 않습니다. 오늘날의 철학자는 우리에게 논리적 이념, 미학적 이념, 윤리적 이념을 말합니다. 그것들은 모두 관찰할 수 있고 내적으로 이론적으로 체험할 수 있지만, 삶을 위한 충동력을 지니지 못합니다. 이념들은 정신적인 것의 인투이치온적 체험으로 분투해 올라갈 때에야 비로소 삶의 현실성을 얻습니다. 우리가 정신적인 것의 인투이치온적이고 생명력 있는 파악에 도달하지 않는다면, 우리는 사회적 구원과 해방에 도달할 수 없으며, 우리에게 걸맞은 종교성으로 우리 삶을 관통할 수도 없습니다.",
+      "de": "Wenn Sie mit unbefangenem Auge hinschauen auf unser soziales Leben, so werden Sie finden, daß wir gerade auf dem sozialen Gebiete zum Agnostizismus gekommen sind. So grotesk und paradox es dem heutigen Menschen noch erscheinen mag, auf diesem Gebiet der Geisteswissenschaft kommt man über diese Erkenntnisart, insofern sie agnostisch ist, nur hinaus, wenn man sich zur wirklich intuitiven Erkenntnis erhebt und damit zum Erleben des Menschenwesens. Wir Menschen gehen heute eigentlich aneinander vorbei. Wir beurteilen uns höchst äußerlich. Es treten soziale Forderungen auf, indem wir gerade die alten sozialen Instinkte am stärksten entwickeln. Aber eine innere, soziale Seelenstimmung wird nur dadurch kommen, daß uns die Intuitionen aus einer geistigen Welt lebensvoll durchdringen. Wir haben im agnostischen Zeitalter notwendigerweise dazu kommen müssen, alles Geistige mehr oder weniger nur in den Ideen zu sehen. Die Ideen, insofern sie im gewöhnlichen Bewußtsein sind, leben aber nicht. Der heutige Philosoph spricht uns von logischen Ideen, von ästhetischen Ideen, von ethischen Ideen. Sie alle können wir beobachten, sie alle können wir innerlich theoretisch erleben — sie haben aber keine Impulskraft für das Leben. Die Ideen bekommen erst Lebenswirklichkeit, indem sie sich aufringen zum intuitiven Erleben des Geistigen. Wir können nicht zu einer sozialen Erlösung und Befreiung kommen, und wir können auch unser Leben nicht mit einer uns angemessenen Religiosität durchdringen, wenn wir nicht zu einer intuitiven, lebensvollen Erfassung des Geistigen kommen.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "정신적인 것에 대한 이 생명력 있는 파악은 오늘날 우리가 정신생활이라 부르는 것과 본질적으로 구별될 것입니다. 오늘날 우리가 정신생활이라 부르는 것은 사실상 관념적 삶, 달리 말해 충동이 되지 못하는 추상적 이념들 속의 삶입니다. 그러나 인투이치온이 우리에게 제공하는 것은 인류로서 우리와 함께 사는 살아 있는 정신을 다시 우리에게 줄 것입니다. 우리에게는 이제 단지 사상들만 남아 있으며, 그것들은 단순한 사상일 뿐이기에 정신을 완전히 잃어버렸습니다. 우리는 사상들을 추상으로만 지니고 있습니다. 우리는 사상들의 생명을 다시 쟁취해야 합니다. 그런데 사상들의 생명은 우리가 그저 알기만 하는 정신이 아니라, 우리 가운데 살아 있는 정신입니다. 우리는 다시 정신이 우리 안에 살 때에만, 사회적 불가지론 속에 사는 무정신적인 것으로부터 사회를 형성하려 하지 않고 인투이치온을 통해 살아 있는 정신을 쟁취할 줄 아는 저 정신으로부터 사회를 형성할 때에만 사회 생활을 발전시킬 것입니다.",
+      "de": "Diese lebensvolle Erfassung des Geistigen wird sich wesentlich unterscheiden von dem, was wir heute geistiges Leben nennen. Geistiges Leben nennen wir heute eigentlich das ideelle Leben, anders gesagt das Leben in abstrakten Ideen, die keine Impulse sind. Was uns aber die Intuition liefert, wird uns als Menschheit wieder den lebendigen Geist geben, der mit uns lebt. Wir haben ja nur noch die Gedanken, die deshalb, weil sie bloß Gedanken sind, den Geist ganz verloren haben. Wir haben die Gedanken als Abstraktionen. Wir müssen uns wieder erringen das Leben der Gedanken. Das Leben der Gedanken aber ist der Geist, der unter uns lebt — und nicht der Geist, von dem wir bloß wissen. Ein soziales Leben werden wir nur entwickeln, wenn wiederum Geist in uns lebt, wenn wir nicht versuchen, aus dem Geistlosen heraus die Gesellschaft zu gestalten — aus dem heraus, was im sozialen Agnostizismus lebt —, sondern wenn wir sie gestalten aus jener Gesinnung, die durch Intuition versteht, den lebendigen Geist zu erringen.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "오늘날 우리는 이전 시대들을 되돌아볼 수 있습니다—물론 우리는 그것들을 극복했으며, 바로 인지학적 토대 위에 서 있는 사람이야말로 그것들이 옛 형태로 돌아오기를 가장 적게 바랄 것입니다. 그러나 오늘날 우리가 쉽게 비판할 수 있는 온갖 오류들에도 불구하고 이 이전 시대들이 지녔던 것은, 그들이 특정 시대에 단순한 사상 정신이 아니라 살아 있는 정신을 사람들 가운데로 가져왔다는 점입니다. 그로써 인식 토대로 존재했던 것이 세계의 예술적 파악으로, 본래 내면의 종교적 관통으로, 세계의 사회적 형성으로 확장될 수 있었습니다. 근본적으로 언제나 그것이 서 있던 인식의 토대 위에서 세계의 새로운 사회적 형성, 새로운 종교 생활, 새로운 예술 작품들을 우리는, 단순히 정신에서 나온 사상들만이 아니라 정신 자체가 인류 안에 살도록 살아 있는 인식을 다시 쟁취할 때에야 비로소 쟁취하게 될 것입니다. 바로 이 살아 있는 정신을 인지학은 찾고자 합니다. 인지학은 이론이나 이론적 세계관이 되고자 하지 않습니다. 인지학은 인간의 삶 속에서 정신을 그 생동성 속에 일깨울 수 있는 것, 인간을 단순히 정신에 대한 앎으로만이 아니라 정신 자체로 관통할 수 있는 것이 되고자 합니다.",
+      "de": "Wir mögen heute auf frühere Zeitalter zurückschauen — gewiß, wir haben sie überwunden, und gerade wer auf anthroposophischem Boden steht, wird sie am wenigsten in ihrer alten Form zurückwünschen. Was aber diese früheren Zeitalter gehabt haben trotz aller Fehler, die wir heute leicht kritisieren können, das ist, daß sie in gewissen Epochen den lebendigen Geist — nicht bloß den Gedankengeist — unter die Menschen gebracht haben. Dadurch konnte sich das, was als Erkenntnisgrundlage da war, ausdehnen zur künstlerischen Erfassung der Welt, zur religiösen Durchdringung des eigentlichen Inneren, zur sozialen Gestaltung der Welt. Neue soziale Gestaltung der Welt, neues religiöses Leben, neue künstlerische Werke auf der Grundlage der Erkenntnis, auf der sie im Grunde genommen immer gestanden haben, werden wir erst erringen, wenn wir uns wiederum eine lebendige Erkenntnis erringen, so daß nicht nur die Gedanken aus dem Geist, sondern der Geist selber in der Menschheit lebt. Diesen lebendigen Geist, den möchte die Anthroposophie suchen. Die Anthroposophie will nicht eine Theorie oder eine theoretische Weltanschauung sein; Anthroposophie will dasjenige sein, was im Leben des Menschen den Geist in seiner Lebendigkeit rege machen kann, was den Menschen nicht bloß mit Wissen vom Geist, sondern mit dem Geiste selbst durchdringen kann.",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "paragraph",
+      "ko": "이로써 우리는 현상론을 최고의 개화로 이끌었던 시대를 넘어서게 될 것입니다. 물론 현상론이 이런 방식으로 계속 꽃피기를 바랄 뿐이며, 자연과학적 사고방식이 뿌리내린 그 양심 속에서 계속 번성하기를 바랄 뿐입니다. 그러나 정신의 삶도 단순히 옛 전통들 속에서만 연명하는 방식으로 존재해서는 안 됩니다. 근본적으로 정신적인 것의 모든 체험들은 전통들, 곧 이전 인류가 쟁취한 정신적 유산 위에 세워져 있습니다.",
+      "de": "Dadurch werden wir hinausgelangen über das Zeitalter, das den Phänomenalismus bis zur höchsten Blüte gebracht hat. Gewiß, man kann nur wünschen, daß er in dieser Weise fortblüht, man kann nur wünschen, daß die naturwissenschaftliche Denkungsart in der Gewissenhaftigkeit, in der sie sich eingebürgert hat, weiter fortgedeiht. Aber es darf auch das Leben des Geistes nicht bloß dadurch vorhanden sein, daß es nur in den alten Traditionen weiterlebt. Im Grunde genommen sind alle Erlebnisse des Geistigen auf Traditionen aufgebaut, auf das, was sich eine frühere Menschheit an Geistigem errungen hat.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "근본적으로 오늘날 우리의 예술도 전통들, 곧 이전 인류가 쟁취한 것의 토대 위에 세워져 있습니다. 오늘날 의식 자체를 개조하지 않으면 새로운 건축 양식에 도달할 수 없으며, 그렇지 않으면 우리는 르네상스, 고딕, 고대 양식 형태로 계속 지을 뿐입니다. 우리는 창조적 생산에 도달하지 못합니다. 우리가 먼저 인식 자체를 내적으로 생동하게 만들어, 단순한 개념이 아니라 우리를 채우고 우리가 사상 속에서 파악하는 것과 온전한 삶 속에서 창조해야 하는 것 사이에 다리를 놓을 수 있는 내적 생명을 형성할 때 창조적 생산에 도달합니다. 무엇보다 삶의 토대로서 살아 있는 인식을 추구함으로써 우리는 생산적인 인간이 되어야 합니다.",
+      "de": "Im Grunde genommen ist auch unsere heutige Kunst auf Traditionen aufgebaut, auf der Grundlage desjenigen, was sich eine frühere Menschheit errungen hat. Heute kommt man nicht zu neuen Baustilen, wenn man nicht das Bewußtsein selber umbildet, denn sonst werden wir in Renaissance-, in Gotik-, in antiken Stilformen weiterbauen. Wir kommen nicht zur schöpferischen Produktion. Zur schöpferischen Produktion kommen wir, wenn wir die Erkenntnis selber erst innerlich verlebendigen, so daß wir nicht bloß Begriffe, sondern innerliches Leben gestalten, das uns erfüllt und das die Brücke bilden kann zwischen dem, was wir in Gedanken ergreifen, und dem, was wir im vollen Leben schaffen müssen. Produktive Menschen müssen wir werden dadurch, daß wir vor allen Dingen eine lebendige Erkenntnis als die Grundlage des Lebens suchen.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 존경하는 학우 여러분, 이것이 바로 인지학이 의도하는 바입니다. 인지학은 인간의 영혼과 인간의 정신에 생명을 불어넣고자 하며, 흔히 인지학에 덧씌워지는 것처럼 바로 인지학 자신이 현대 과학 정신 속에서 전적으로 정당한 것으로 인정하는 것에 맞서는 반대가 되고자 하지 않습니다. 인지학은 이 과학 정신이 외적이고 물질적이며 자연주의적인 것에서 벗어나 정신적·영혼적인 것 속으로 들어갈 수 있도록 이 과학 정신을 계속 이어 나가고자 합니다. 그리고 바로 이런 방식으로 오늘날 인간의 욕구들을 꿰뚫어 볼 수 있는 사람은, 오늘날 수많은 사람들 안에 이미 현재의 과학 정신을 이렇게 연장하고자 하는 내적이고 무의식적인 충동이 존재함을 확신합니다. 많은 이들 안에 어두운 충동으로 살아 있는 그것을 의식적으로 형상화하는 것—그것이 인지학이 의도하는 바입니다. 그리고 오늘날 일부에서 그려 내는 왜곡된 모습이 아니라 인지학의 진정한 빛 속에서 인지학을 알게 되는 사람만이 인지학을 올바른 빛과 과학과의 올바른 관계 속에서 보게 될 것입니다.",
+      "de": "Dies, meine sehr verehrten Anwesenden, meine sehr verehrten Kommilitonen, möchte die Anthroposophie. Leben möchte sie bringen in die menschliche Seele, in den menschlichen Geist — nicht eine ihr oftmals nachgesagte Opposition gegen das sein, was gerade sie als vollberechtigt im modernen Wissenschaftsgeist anerkennt. Fortführen möchte sie diesen Wissenschaftsgeist, damit er aus dem Äußerlichen, Materiellen, Naturalistischen in das Geistig-Seelische hineindringen kann. Und gerade wer in dieser Weise heute die Menschenbedürfnisse durchschauen kann, ist überzeugt, daß in zahlreichen Menschen der Gegenwart bereits der innere, unbewußte Drang nach einer solchen Fortführung des Wissenschaftsgeistes der Gegenwart besteht. Nur das bewußt ausgestalten, was in vielen als ein dunkler Drang lebt — das möchte die Anthroposophie. Und nur derjenige wird sie im richtigen Lichte und in ihrem Verhältnis zur Wissenschaft schauen, der sie in ihrem wahrem Lichte, nicht in den Entstellungen kennenlernt, die man in der heutigen Zeit zum Teil von ihr entwirft.",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "paragraph",
+      "ko": "질의응답",
+      "de": "Aussprache",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "발터 비르키히트(Walter Birkigt, 의장): 이곳에서 강연을 해 주신 슈타이너 박사님께 감사드리며, 이제 토론으로 들어가고자 합니다. 발언 신청과 질문은 이곳에 서면으로 제출해 주시기 바랍니다.",
+      "de": "Walter Birkigt, Vorsitzender: Ich danke Herrn Dr. Steiner für den Vortrag, den er hier gehalten hat, und ich möchte jetzt darauf hinweisen, daß in die Diskussion eingetreten werden soll. Wortmeldungen und Anfragen wollen bitte hier schriftlich abgegeben werden.",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "paragraph",
+      "ko": "도브리나(Dobrina) 박사: 존경하는 청중 여러분! 인류의 현재와 과거 정신사에 관해 이토록 웅대한 상이 제시된 뒤에 짧은 말로 날카로운 요약을 내놓기는 쉽지 않습니다. 하지만 제 생각에 비판으로 넘어가기 전에 먼저 전체 설명의 심오함을 평가해야 합니다. 엄밀한 사유 과정을 지닌 자연과학과 부분적으로 낡은 형식을 지닌 정신과학으로부터 하나의 종합이 추구되고 있다는 점을 평가하고 인정해야 합니다.",
+      "de": "Dr. Dobrina: Verehrte Anwesende! Nach einem so gewaltigen Bilde, was von der gegenwärtigen und von der vergangenen Geistesgeschichte der Menschheit vorgeführt worden ist, ist es nicht leicht, in kurzen Worten ein scharfes Resümee zu geben. Aber ich meine, ehe man zu einer Kritik übergeht, muß man erst einmal das Tiefsinnige der ganzen Ausführungen würdigen. Würdigen muß man und zugeben muß man, daß eine Synthese gesucht wird aus der Naturwissenschaft mit ihren exakten Gedankengängen und der Geisteswissenschaft mit ihren zum Teil antiquierten Formen.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "자연과학은 지난 수세기 동안 실제로 스스로를 왕좌에 올려놓았고, 심지어 철학까지도 부분적으로는 낡은 것으로 왕좌에서 밀어냈습니다. 이제 이처럼 추락하고 신성을 잃은 철학에 만족할 수 없는 이들은 철학을 그리스에서 서 있던 옛 단상으로 다시 올려놓을 자극을 찾고 있습니다. 그리고 저는 루돌프 슈타이너 박사가 우리 앞에 전개한 인지학이, 우선 예비 단계에서는 자연과학을 인정하고 그 엄밀함에 반대하지 않으려 애쓰면서도 그다음에는 그것을 넘어 초감각적 영역으로 들어가려는 방식으로 종합을 형성하려는 시도라고 믿습니다. 그러나 초감각적 세계로 내딛는 그 걸음은 제게는 매우 취약한 토대 위에 서 있는 것으로 보이며, 루돌프 슈타이너 박사가 선재(Präexistenz) 같은 개념들을 가지고 작업한다는 점에서 더욱 그러합니다. 시간이 더 있다면 그가 이 선재로 무엇을 생각하는지, 혹은 사후의 삶(‘post mortem’)에 대해 무슨 이야기를 늘어놓으려는지 더 날카롭게 물을 수 있을 것입니다.",
+      "de": "Die Naturwissenschaft hat es tatsächlich in den letzten Jahrhunderten verstanden, sich auf den Thron zu erheben und selbst die Philosophie zum Teil als antiquiert vom Throne herunterzustoßen. Nun suchen aber diejenigen, die sich nicht zufrieden geben können mit der so gestürzten und entgötterten Philosophie, wieder einen Anstoß, um die Philosophie zurückzutragen auf das alte Podium, auf dem sie in Griechenland gestanden hat. Und ich glaube, daß die Anthroposophie, wie sie Dr. Rudolf Steiner vor uns entwickelt hat, ein Versuch ist, die Synthese so zu gestalten, daß er zwar erst in den Vorstufen die Naturwissenschaft anerkennt und sich Mühe gibt, nichts gegen ihre Exaktheit einzuwenden, um aber dann über sie hinaus in das übersinnliche Gebiet einzudringen. Was nun der Schritt in die übersinnlichen Welten ist, scheint mir allerdings auf einer sehr schwachen Grundlage zu stehen, um so mehr, als Dr. Rudolf Steiner mit Begriffen arbeitet wie Präexistenz. Wer mehr Zeit hätte, könnte schärfer daraufhin fragen, was er sich unter dieser Präexistenz denkt oder was er über das «post mortem»-Leben, über das Leben nach dem Tode zu verzapfen hätte.",
+      "en": ""
+    },
+    {
+      "id": "b073",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b074",
+      "type": "paragraph",
+      "ko": "어쨌든 저는 이 입장에서 곧바로 그와 날카로운 토론을 시작할 수 있고 또 시작해야 한다고 믿으며, 그러면 근본적으로 루돌프 슈타이너 박사의 전체 개념 형성이 완전히 분리된 두 영역으로 갈라진다는 점이 드러날 것입니다. 한쪽에서는 치료학 속으로 뛰어들어 그리스 정신을 바로 치료학적 분석의 관점에서 고찰하려 애쓰는 반면, 다른 쪽에서는 옛 신지학의 도구에서 나온 개념들, 곧 정신생활의 낡은 형식들을 아주 강하게 연상시키는 개념들을 가지고 작업하고 있습니다.",
+      "de": "Jedenfalls glaube ich, daß wir von diesem Standpunkte aus sofort mit ihm eine scharfe Diskussion beginnen können und müssen, und da wird sich wohl zeigen, daß im Grunde genommen die ganze Begriffsbildung Dr. Rudolf Steiners in zwei ganz getrennte Gebiete zerfällt. Einmal gibt er sich Mühe, sich in die Therapie hineinzustürzen und das Griechentum gerade unter dem Gesichtspunkte therapeutischer Analyse zu betrachten, auf der anderen Seite arbeitet er mit Begriffen, die aus dem alten Rüstzeug der Theosophie herkommen und die sehr stark an antiquierte Formen des geistigen Lebens erinnern.",
+      "en": ""
+    },
+    {
+      "id": "b075",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b076",
+      "type": "paragraph",
+      "ko": "이러한 이유로 저는 아주 짧게 말씀드리고 싶습니다. 루돌프 슈타이너 박사가 이곳과 지난 공개 강연에서 전개한 전체 상은 제게 매우 불충분해 보이며, 이 토대 위에서는 현대 생활에 대한 비판도, 현대의 경제 투쟁에 대한 비판도, 오늘날 몰락에 빠진 정신적 권력들에 맞서 취해지는 태도에 대한 비판도 실제로 도달할 수 없다고 생각합니다.",
+      "de": "Aus diesem Grunde möchte ich in aller Kürze sagen, daß mir das ganze Bild, das Dr. Rudolf Steiner sowohl hier wie in dem vorigen öffentlichen Vortrag entwickelt hat, recht unzulänglich erscheint und daß man auf dieser Basis tatsächlich zu keiner Kritik des modernen Lebens und auch nicht der modernen Wirtschaftskämpfe, auch nicht der Stellungnahme, die heutzutage eingenommen wird gegen die in Verfall geratenen geistigen Mächte, gelangen kann.",
+      "en": ""
+    },
+    {
+      "id": "b077",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b078",
+      "type": "paragraph",
+      "ko": "아마 루돌프 슈타이너 박사께서 친절히 이에 대해",
+      "de": "Vielleicht hat Dr. Rudolf Steiner die Freundlichkeit, auf",
+      "en": ""
+    },
+    {
+      "id": "b079",
+      "type": "paragraph",
+      "ko": "짧게 답변해 주실 수 있을 것입니다.",
+      "de": "das in Kürze zu antworten.",
+      "en": ""
+    },
+    {
+      "id": "b080",
+      "type": "paragraph",
+      "ko": "발터 비르키히트: 이 발언을 청중 여러분께서 슈타이너 박사님이 곧바로 답변하셔야 할 질문으로 받아들이십니까? 그렇다면 슈타이너 박사님께 답변을 부탁드리겠습니다.",
+      "de": "Walter Birkigt: Wird die Ausführung von der Versammlung als Frage aufgefaßt, daß Herr Dr. Steiner gleich darauf antworten soll? So würde ich Herrn Dr. Steiner bitten, darauf zu antworten.",
+      "en": ""
+    },
+    {
+      "id": "b081",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b082",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너: 자, 존경하는 청중 여러분, 저는 제 강연에서 이 강연이 안내 강연이라고 말씀드렸습니다. 그리고 안내 강연은 더 상세한 설명이 필요한 특정 사안들을 암시만 할 수밖에 없기 때문에, 당연히 청중의 영혼 속에 첫 강연에서는 치워 버릴 수 없는 불만족스러운 점들이 쏟아져 나오는 어려움에 직면한다고 말씀드렸습니다. 존경하는 앞선 발언자의—반론이라고는 할 수 없고—발언에서 문제가 되는 것은, 제가 그가 낡은 개념이라고 여기는 단어들을 사용했다고 발견한 점입니다.",
+      "de": "Rudolf Steiner: Nun, sehr verehrte Anwesende, ich habe in meinem Vortrage ja gesagt, daß er ein orientierender sein soll. Und ich sagte, ein orientierender Vortrag stehe vor der Schwierigkeit, gewisse Dinge, die weiterer Ausführungen bedürften, nur andeuten zu können, so daß dadurch selbstverständlich eine ganze Flut von unbefriedigenden Dingen in der Seele der Zuhörer entstehen, die natürlich auch im ersten Vortrage nicht weggeräumt werden können. Es handelt sich bei den — ich kann nicht sagen Einwendungen, sondern — Ausführungen des verehrten Vorredners darum, daß er gefunden hat, ich hätte Worte gebraucht, die er für alte Begriffe hält.",
+      "en": ""
+    },
+    {
+      "id": "b083",
+      "type": "paragraph",
+      "ko": "자, 존경하는 청중 여러분, 우리의 모든 단어들—심지어 가장 평범한 단어들조차—은 이 범주에 집어넣을 수 있습니다. 우리가 자신을 표현하고 말하고자 한다면 단어를 사용해야 합니다. 물론 오늘날 이미 저 자신에게도 종종 엄청나게 보이는—그 분량 면에서 엄청나다는 뜻입니다—현재의 문헌에 나와 있는 것을 보려 하신다면, 예를 들어 저 자신이 쓴 것을 다 읽으려 한다면…",
+      "de": "Nun, meine sehr verehrten Anwesenden, alle unsere Worte können wir — selbst die allergewöhnlichsten — unter diese Kategorie schieben. Wir müssen ja, wenn wir uns ausdrücken, aussprechen wollen, Worte gebrauchen. Wenn Sie natürlich versuchen würden zu sehen, was ja heute schon in der mir selbst oftmals ungeheuerlich erscheinenden Literatur der Gegenwart zur Verfügung steht — ich meine ungeheuerlich in bezug auf ihre Fülle —, wenn man das alles lesen sollte, was zum Beispiel von mir selber geschrieben ist, ...",
+      "en": ""
+    },
+    {
+      "id": "b084",
+      "type": "paragraph",
+      "ko": "(웃음)",
+      "de": "Heiterkeit",
+      "en": ""
+    },
+    {
+      "id": "b085",
+      "type": "paragraph",
+      "ko": "…이 방대한 분량 앞에 서 있을 때 첫 번째 안내 강연에서 많은 것을 단지 지적만 할 수 있다는 것은 너무나 당연합니다. 그러니 존경하는 앞선 발언자가 방금 한 말을 좀 더 자세히 살펴봅시다. 그는 ‘선재(Präexistenz)’가 자신에게 낡은 개념들을 연상시킨다고 말했습니다. 그러나 그가 낡은 개념들을 연상하게 된 것은 단지 제가 이전에도 이미 존재했던 단어를 사용했기 때문일 뿐입니다. 물론 제가 특성화한 이마기나치온적 인식을 역시 제가 특성화한 인스피라치온적 인식으로 끌어올림으로써 선재의 직관에 도달한다고 말할 때, 중요한 것은 ‘선재’라는 표현 자체가 아니라, 이 인간 존재가—이렇게 표현해도 된다면—수태를 통해 어머니의 몸 안에서 준비되는 육체와 결합하기 전에 인간에게서 무엇이 존재했는지에 대한 직관에 도달하기 위해 어떻게 엄밀한 연습이 이루어지는지를 묘사하는 것입니다. 그러므로 저는 제가 묘사한 방식으로 초감각적 인식이 성립했을 때 비로소 바라볼 수 있는 무언가를 가리키기 위해 ‘선재’라는 단어를 사용했을 뿐입니다. 그노시스에서는 인식에 대한 일정한 정신을 발견합니다. 그노시스 자체는 오늘날 인지학이 의도하는 바와 아무런 상관이 없지만, 옛 그노시스에 존재했던 초감각적인 것을 다시 인식하고자 하는 이 인식 정신은 우리 시대—갈릴레이 이후, 코페르니쿠스 이후의 시대—에 바로 다른 형태로 되살아나고 있는 것입니다.",
+      "de": "... wenn man dieser Fülle gegenübersteht, so ist es ganz selbstverständlich, daß in einem ersten, orientierenden Vortrage auf manches nur hingewiesen werden kann. Fassen wir also das, was der verehrte Herr Vorredner eben gesagt hat, etwas genauer ins Auge. Er sagte, Präexistenz erinnere ihn an alte Begriffe. Nun aber, er ist ja nur dadurch an alte Begriffe erinnert worden, daß ich Worte gebraucht habe, die früher auch schon da waren. Natürlich, wenn ich davon spreche, daß man dadurch, daß man die imaginative Erkenntnis, die ich ja charakterisiert habe, zu einer inspirierten Erkenntnis erhebt, die ich auch charakterisiert habe, so komme ich zu der Anschauung der Präexistenz. Wenn ich nur schildere, daß man so zur Anschauung des präexistenten Lebens kommt, dann kommt es ja auf den Ausdruck «Präexistenz» gar nicht an, sondern es kommt nur darauf an, daß ich schildere, wie ein exaktes Üben stattfindet, um zu der Anschauung dessen zu kommen, was vom Menschen da war, bevor sich dieses Menschenwesen — wenn ich mich so ausdrükken darf— mit einem physischen Leibe, mit dem, was sich im Leibe der Mutter durch die Konzeption vorbereitet, verbindet. Also, ich habe das Wort Präexistenz nur gebraucht, um auf etwas hinzudeuten, worauf man erst schauen kann, wenn eine übersinnliche Erkenntnis auf die Art, wie ich es geschildert habe, zustande gekommen ist. Man findet in der Gnosis eine gewisse Gesinnung gegenüber der Erkenntnis. Gnosis als solche hat nichts zu tun mit dem, was heute die Anthroposophie will, aber diese Erkenntnisgesinnung, wie sie in der alten Gnosis vorhanden war und die darauf ausgeht, das Übersinnliche wieder zu erkennen, die lebt in unserem Zeitalter — im nachgalileischen, im nachkopernikanischen Zeitalter — eben in einer anderen Form wieder auf.",
+      "en": ""
+    },
+    {
+      "id": "b086",
+      "type": "paragraph",
+      "ko": "그리고 이제 거기에 무엇이 이어져야 하는지를 몇 문장으로 더 정확히 묘사해 드리겠습니다. 보십시오, 제가 말씀드린 방법들의 토대 위에서 추구되는 인식으로부터 그것과 매우 다른 더 오래된 인식을 바라보면, 진정으로 ‘신지학적(theosophisch)’이라 부를 수 있는 동양적 인식 형태에 도달합니다. 이전 시대에 이것이 발전한 뒤에야 비로소 신지학으로부터 철학이 생겨날 수 있었고, 그다음에야 철학으로부터 인지학이 생겨날 수 있었습니다. 물론 개념들을 핵심이 아니라 추상성 속에서만 붙잡는다면 모든 것을 뒤섞어 버리게 되고, 새로운 것이 단지 옛것을 다시 데워 낸 것처럼 보일 것입니다. 이 신지학은 제가 묘사한 것과는 전혀 다른 인식 방법들을 통해 쟁취되었습니다.",
+      "de": "Und nun will ich Ihnen genauer schildern, was sich noch anschließen müßte — in ein paar Sätzen will ich es schildern. Sehen Sie, wenn wir von einer Erkenntnis, die auf der Grundlage der Methoden angestrebt wird, von denen ich gesprochen habe, wenn wir von dieser Erkenntnisart hinschauen zu einer älteren, von ihr sehr verschiedenen, so kommen wir zu einer orientalischen Erkenntnisform, die in Wirklichkeit «theosophisch» genannt werden könnte. Erst nachdem sich diese in älteren Zeiten entwickelt hatte, konnte aus einer Theosophie eine Philosophie entstehen und dann erst aus einer Philosophie eine Anthroposophie. Natürlich, wenn man die Begriffe so nimmt, daß man sie nur in ihrer Abstraktheit festhält, nicht in dem, worauf es ankommt, dann wird man alles durcheinanderwerfen, und das Neue wird einem nur als eine Aufwärmung des Alten erscheinen. Diese Theosophie wurde errungen durch ganz andere Erkenntnismethoden als jene, die ich geschildert habe.",
+      "en": ""
+    },
+    {
+      "id": "b087",
+      "type": "paragraph",
+      "ko": "이 인식 방법의 본질은 무엇이었습니까? 지금 저는 전부가 아니라 그 특정한 한 국면만을 말합니다. 예를 들어 고대 인도의 요가 과정이 있는데, 그것은 인지학에서 결코 다시 데워져서는 안 됩니다. 제가 묘사하는 것이 처음에는 이 요가 과정과 매우 비슷해 보일 수 있다는 점에서 이를 알 수 있습니다. 그러나 스스로 그것을 억지로 끼워 넣지 않는다면, 제가 묘사하는 것이 요가 과정과 비슷하지 않음을 발견하실 것입니다. 요가 과정은 인간의 전체 삶이 오늘날보다 덜 분화되어 있던 인류 발전 단계에서, 리듬적인 호흡 과정이 사유 과정과 연관되어 있음이 느껴졌다는 데 바탕을 두었습니다. 오늘날 우리는 사안을 생리학적으로 봅니다. 오늘날 우리는 숨을 쉴 때, 숨을 들이마실 때 동시에 척수관을 통해 호흡력을, 곧 호흡 공기를 뇌 속으로 밀어 올린다는 것을 압니다. 뇌 속에서 변형된 방식으로 호흡 과정이 이어지므로, 생리학적으로 파악하면 우리는 호흡 과정과 사유 과정의 종합을 지니고 있습니다.",
+      "de": "Was war das Wesentliche dieser Erkenntnismethode? Ich meine jetzt nicht alles, sondern eben nur eine bestimmte Phase derselben. Da ist zum Beispiel der altindische Yogaprozeß, der wahrhaftig keine Aufwärmung in der Anthroposophie erfahren soll. Das können wir erfahren dadurch, daß das, was ich schildere, zunächst diesem Yogaprozeß sehr ähnlich zu sein scheint, nicht wahr. Wenn man das aber nicht selbst erst hineinlegt, so werden sie nicht finden, daß das, was ich schildere, dem Yogaprozeß ähnlich ist. Dieser bestand darin, daß auf einer Stufe der Menschheitsentwicklung, in der das ganze menschliche Leben weniger differenziert war als heute, empfunden wurde, wie der rhythmische Atmungsprozeß in einem Zusammenhange war mit dem Denkprozeß. Heute schauen wir die Sache physiologisch an. Heute wissen wir: Indem wir atmen, indem wir einatmen, drücken wir zu gleicher Zeit durch den Rückenmarkskanal die Atemkraft, also wir drücken die Atemluft in das Gehirn hinein. Im Gehirn setztsich in metamorphosierter Weise der Atmungsprozeß fort, so daß wir — physiologisch aufgefaßt — eine Synthese des Atmungsprozesses und des Denkprozesses haben.",
+      "en": ""
+    },
+    {
+      "id": "b088",
+      "type": "paragraph",
+      "ko": "요가는 통상적인 호흡을 다르게 조절된 호흡으로 개조하는 이 과정에 바탕을 두었습니다. 변화된 호흡 과정—곧 보다 육체적인 과정—을 통해 사유가 전환되었습니다. 사유가 옛 본능적 의미에서 일정한 직관을 산출하도록 만들어진 것입니다. 오늘날 우리는 분화된 인간 조직 속에 살고 있으며, 오늘날 우리는 직접 사유 과정으로 나아가야 하고, 이를 통해 전혀 다른 것에 도달합니다. 따라서 구체적인 것에 들어가면 인류 발전 속에서 잇달아 나타난 인식의 각 개별 국면을 분명히 정의할 수 있습니다. 그러면 현재에 적합한 고차 인식 획득 형식으로서 인지학에 존재하는 것이 이전 시대에 존재했던 것과 어떻게든 뒤섞일 수 있다는 생각은 전혀 들지 않을 것입니다. 그러므로 제가 안내 강연에서 말씀드린 것을 토대로 제가 아예 말하지도 않은 것에 대해 당연히 토론할 수는 없습니다. 물론 저는 선재하는 삶이 어떠한지 더 계속 이야기해야 할 것입니다. 저는 제 안내 강연에서, 역사상 내적 발전으로 나타난 어떤 것과도 실제로 다른 묘사된 과정들을 통해 선재하는 삶의 인식에 도달한다는 것 외에는 달리 말할 수 없었습니다.",
+      "de": "Auf diesem Vorgang fußte das Yoga, das das gewöhnliche Atmen zu einem anders geregelten Atmen umbildete. Durch den veränderten Atmungsprozeß — also durch einen mehr leiblichen Prozeß — wurde das Denken umgestellt. Es wurde zu dem gemacht, was eine gewisse Anschauung im alten, instinktiven Sinne ergab. Heute leben wir in einer differenzierten menschlichen Organisation, heute müssen wir direkt auf den Denkprozeß losgehen, heute kommen wir dadurch aber auch zu etwas ganz anderem. Wenn Sie also auf das Konkrete eingehen, dann werden Sie jede einzelne Phase des Erkennens, wie sie nacheinander in der Menschheitsentwicklung aufgetreten ist, klar definieren können. Und dann werden Sie gar nicht mehr darauf kommen, daß das, was jetzt mit der Anthroposophie da ist als die für die Gegenwart geeignete Form, höhere Erkenntnisse zu erlangen, irgendwie zusammengeworfen werden kann mit dem, was in älteren Zeiten da war. So können wir natürlich nicht über das, worüber ich gar nicht gesprochen habe, diskutieren — auf Grundlage dessen, was ich Ihnen in einem orientierenden Vortrage gesagt habe. Ich müßte selbstverständlich nun weiter fortfahren, wie das präexistente Leben ist. Ich habe nichts anderes sagen können in meinem orientierenden Vortrage, als daß durch die geschilderten Vorgänge, die in der Tat verschieden sind von dem, was in der Geschichte jemals an innerer Entwicklung hervorgetreten ist, die Erkenntnis des präexistenten Lebens erreicht wird.",
+      "en": ""
+    },
+    {
+      "id": "b089",
+      "type": "paragraph",
+      "ko": "그리고 이제 정말 묻고 싶습니다. 제가 누구나 이해할 수 있는 의미에서 ‘선재’라는 단어를 사용했다고 해서 어떤 비판의 정당성이 있습니까? 그것은 글자 그대로의 의미 외에 다른 아무것도 뜻하지 않습니다. 내가 ‘존재(Existenz)’를 감각을 통해 체험되는 것으로 파악하고서 ‘선재(Präexistenz)’를 말한다면, 그것은 감각적 존재 이전의 정신적·영혼적 삶 속의 존재일 뿐입니다. 이로써 어떤 옛 신지학을 가리킨 것이 아니라, 안내 강연을 넘어 나아갈 때 더 상세히 설명되어야 할 한 단어를 사용했을 뿐입니다. 그리하여 진정으로 신지학이라 불릴 수 있는 것—제가 『신지학』이라는 제목을 붙인 책에서도 서술한—을 취하면, 그것은 마치 우리의 화학이 연금술로 거슬러 올라가는 것과 똑같이 그 시초에서 옛 형식들로 거슬러 올라감을 발견하실 것입니다.",
+      "de": "Und nun möchte ich wirklich fragen, welche Berechtigung zur Kritik vorliegt, wenn ich das Wort Präexistenz gebrauche in dem Sinne, in dem es jeder verstehen kann. Es bedeutet nichts anderes als das, was es durch den Wortlaut sagt. Wenn ich Existenz auffasse als das, was durch die Sinne erlebt wird, und dann von Präexistenz spreche, so ist es eben die Existenz im geistig-seelischen Leben vor der sinnlichen Existenz. Damit ist nicht auf irgendeine alte Theosophie hingedeutet, sondern es ist ein Wort gebraucht, das weiter ausgeführt werden müßte, wenn man über einen orientierenden Vortrag hinausgeht. So werden Sie finden, wenn Sie wirklich das, was Theosophie genannt werden darf und was ich geschildert habe in meinem Buche, das ich auch mit «Theosophie» überschrieben habe —, wenn Sie das also nehmen, was Theosophie genannt werden darf, so führt das zurück in seinen Anfängen auf alte Formen — geradeso wie unsere Chemie zurückführt in die Alchimie.",
+      "en": ""
+    },
+    {
+      "id": "b090",
+      "type": "paragraph",
+      "ko": "그러나 오늘 제가 인식 과정으로 묘사한 것은 옛 시대의 어떤 인식 과정과도 전혀 비슷하지 않습니다. 따라서 “그래, 선재는 낡은 도구로 거슬러 올라간다”고 말하면서 오늘 제 강연에 이어질, 오늘 아직 말하지도 않은 내용을 토론의 대상으로 삼는 것은 전혀 불가능합니다. 추적해 보셨다면 그것은 결코 낡은 도구로 거슬러 올라가지 않으며, 다만 옛 도구가 사용되던 당시에 존재했고 오늘날에는 그 잔재만 남아 신앙 표상으로 우리 현재에 뻗어 있는 특정한 인식 정신들—이전에는 인식 과정 속에서 도달했던—을 이어 나갈 뿐입니다. 이제 우리는 다시금, 그것도 우리의 자연과학적 인식처럼 조직된 인식 과정들을 통해, 단순히 지성주의적으로 지향된 인간만이 아니라 온전한 인간을 채울 수 있는 직관들에 도달해야 합니다.",
+      "de": "Aber das, was heute als Erkenntnisprozeß von mir geschildert wurde, ist durchaus nicht ähnlich irgendeinem Erkenntnisprozeß der alten Zeit. Es ist also durchaus nicht möglich, das, was sich anschließen wird an meinen heutigen Vortrag und was heute noch nicht gesagt worden ist, zum Gegenstande einer Diskussion zu machen, indem man sagt: Ja, Präexistenz, das führt zurück in altes Rüstzeug. — Es führt ja, wenn Sie es verfolgt haben, gar nicht zurück in altes Rüstzeug, aber es setzt gewisse Erkenntnisgesinnungen fort, die damals vorhanden waren, als das alte Rüstzeug gebraucht wurde, und die heute nur noch in ihren Resten vorhanden sind und als Glaubensvorstellungen hereinragen in unsere Gegenwart, während man sie früher in Erkenntnisprozessen erreichte. Nun müssen wir wiederum, und zwar durch Erkenntnisprozesse, die jetzt so organisiert sind wie unser naturwissenschaftliches Erkennen, zu Anschauungen kommen, die den ganzen Menschen erfüllen können, nicht bloß den intellektualistisch orientierten.",
+      "en": ""
+    },
+    {
+      "id": "b091",
+      "type": "paragraph",
+      "ko": "존경하는 청중 여러분, 어떤 식으로든 비판하고자 한다면 직접 말해진 것을 비판해야지, 강연에서 말할 수 없었던 것을 두고 근거가 없다거나 하는 식으로 말해서는 안 됩니다. 단순한 묘사일 뿐인 것이 어떻게 근거가 없을 수 있습니까? 저는—바로 서론 강연들에서 그렇게 하듯이—묘사한 것 외에는 아무것도 하지 않았습니다. 이 사안들을 실제로 수행할 때 무슨 일이 일어나는지 아는 사람만이 무언가가 근거 없다고 말할 수 있을 것입니다. 이 사안들을 실제로 수행할 때, 즉 더 이상 밖에서만 이 사안들에 대해 말하지 않을 때, 그것들은 수학적 과정보다 영혼적인 것에 훨씬 더 가까이 다가가므로 어떤 수학 과학보다도 훨씬 더 깊이 근거 지어져 있음을 보게 될 것입니다. 따라서 바로 그러한 비판은 대단히 피상적인 것입니다. 그리고 인지학이 언제나 이런 피상적인 방식으로만 파악된다는 사실이 인지학의 등장을 그토록 어렵게 만듭니다. 다른 어떤 과학에서도 한 번의 강연에서 모든 것을 다 주라고 요구하지 않습니다. 오직 인지학에게만 한 번의 강연에서 모든 것을 다 주라고 요구합니다. 저는 처음부터 그렇게 할 수 없다고 말씀드렸습니다.",
+      "de": "Meine sehr verehrten Anwesenden, wenn man auf irgendeine Weise kritisieren will, so muß man das kritisieren, was unmittelbar gesagt worden ist, nicht das, wovon im Vortrage nicht gesprochen werden konnte und von dem man dann sagt, es sei nicht begründet oder dergleichen. Wie kann irgend etwas nicht begründet sein, was nur einfache Schilderung ist? Ich habe ja— das mache ich gerade in den einleitenden Vorträgen — nichts anderes getan als geschildert. Nur derjenige, der wüßte, was dann vorgeht, wenn man diese Dinge wirklich vornimmt, könnte sagen, etwas sei nicht begründet. Wenn man diese Dinge wirklich vornimmt, das heißt, wenn man nicht mehr bloß von außen über diese Dinge spricht, dann wird man sehen, daß sie viel tiefer begründet sind als irgendeine mathematische Wissenschaft, denn sie gehen viel näher an das Seelische heran als die mathematischen Prozesse. Und so ist gerade eine solche Kritik eine außerordentlich äußerliche. Und daß die Anthroposophie immer nur in dieser äußerlichen Weise aufgefaßt wird, macht ihr Auftreten ja so außerordentlich schwierig. Bei keiner anderen Wissenschaft verlangt man, daß man dann, wenn ein Vortrag gehalten wird, alles gibt. Nur von der Anthroposophie verlangt man, daß sie in einem Vortag alles gibt. Ich habe von Anfang an gesagt, daß ich das nicht kann.",
+      "en": ""
+    },
+    {
+      "id": "b092",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b093",
+      "type": "paragraph",
+      "ko": "중요한 것은 제가 낡은 도구로 존재하는 것, 예를 들어 그노시스가 내적 영혼 과정 속에서 어떻게 그러한 인식에 도달했는지 혹은 동양의 요가 학파가 어떻게 인식에 도달하는지를 묘사하는 것이 아닙니다. 이 도구를 단지 말로만 떠들지 않고 실제로 안다면…",
+      "de": "Es handelt sich aber nicht darum, daß ich das schildere, was als altes Rüstzeug vorhanden ist, zum Beispiel wie die Gnosis in inneren Seelenprozessen zu einer derartigen Erkenntnis gekommen ist oder wie etwa die orientalische Yogaschule zu einer Erkenntnis kommt. Wenn man dieses Rüstzeug kennt, wenn man nicht bloß von ihm redet, ...",
+      "en": ""
+    },
+    {
+      "id": "b094",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b095",
+      "type": "paragraph",
+      "ko": "…더 이상 인지학이 옛것을 연상시킨다고 주장하지 않을 것입니다. 사람들이 그렇게 주장하는 것은 오직 구체적인 것, 현실적인 것과 비교하지 않기 때문에 생겨나는 추상적 개념들의 형태로 회상이 떠오르게 내버려 두는 동안뿐입니다. 물론 아주 오래 더 이야기할 수도 있겠지만, 답변으로는 이 정도로 충분할 것입니다.",
+      "de": "... dann wird man eben nicht mehr behaupten, Anthroposophie erinnere einen an das Alte. Man behauptet das nur so lange, als man sich Reminiszenzen kommen läßt in Form von abstrakten Begriffen, die nur davon herrühren, daß man sie eben mit dem Konkreten, mit dem Wirklichen nicht vergleicht. Natürlich könnte ich noch sehr lange fortfahren, aber es mag das als Antwort genügen.",
+      "en": ""
+    },
+    {
+      "id": "b096",
+      "type": "paragraph",
+      "ko": "(열렬한 박수)",
+      "de": "Lebhafter Beifall",
+      "en": ""
+    },
+    {
+      "id": "b097",
+      "type": "paragraph",
+      "ko": "H. 슈미트(H. Schmidt) 씨: 신사 숙녀 여러분, 저는 한 가지를 비판하고, 아니 오히려 물음표를 붙이고자 합니다. 오늘 저녁 슈타이너 박사님은 모든 과학적 세계관은 직접적이고 확실한 것에 불확실한 것을 덧붙여야 한다는 의미에서 이원론이라고 말씀하셨습니다. 인지학에서 이 다른 것이 초감각적 세계임은 분명합니다. 그러나 한 철학의 과학적 가치는 그것이 초감각적인 것과 감각적인 것 사이의 내적 관계를 얼마나 잘 서술하는가에서 드러납니다—저는 일부러 문화적·심리적 가치가 아니라 ‘과학적’ 가치라고 말합니다. 예를 들어 이 점에 있어 이념과 현실 사이의 관계를 그리 자주 구성하는 데 성공하지 못했던 플라톤주의도 엄청난 문화적 의미를 지녔습니다.",
+      "de": "Herr H. Schmidt: Meine Damen und Herren, ich möchte etwas kritisieren, vielmehr mit einem Fragezeichen versehen: Herr Dr. Steiner hat heute abend gesagt, jede wissenschaftliche Weltanschauung sei in dem Sinne Dualismus, daß sie zu dem, was unmittelbar und gewiß ist, ein Ungewisses hinzusetzen muß. Es leuchtet ein, daß dieses andere in der Anthroposophie die übersinnliche Welt ist. Der wissenschaftliche Wert einer Philosophie zeigt sich uns aber darin, wieweit es ihr gelingt, die innere Beziehung zwischen dem Übersinnlichen und dem Sinnlichen darzustellen — ich sage mit Absicht der «wissenschaftliche» Wert, nicht der kulturelle oder psychologische. Der Platonismus etwa, dem es in dieser Hinsicht gar nicht so oft gelungen ist, das Verhältnis zwischen Idee und Wirklichkeit zu konstruieren, hatte eine ungeheure kulturelle Bedeutung.",
+      "en": ""
+    },
+    {
+      "id": "b098",
+      "type": "paragraph",
+      "ko": "이제 인지학에서 슈타이너 박사님은 초감각성과 감각성 사이의 관계를 서술하고자 합니다. 즉, 직접적인 감각세계에서 초감각적 세계로의, 혹은 주관적 측면에서 보면 경험적·합리적 인식, 곧 과학적 인식에서 말하자면 초과학적 인식으로의 필연적 이행을 입증하고자 합니다. 그는 이를 위해 인지학을 사용했습니다. 저는 오직 슈타이너 박사님의 강연, 그것도 제1부에만 근거하겠습니다—솔직히 제2부를 따라갈 힘은 부족했습니다.",
+      "de": "Nun, in der Anthroposophie versucht Herr Dr. Steiner, die Beziehung zwischen Übersinnlichkeit und Sinnlichkeit darzustellen, das heißt, er versucht, den notwendigen Übergang zu erweisen von der unmittelbaren Sinnenwelt zur übersinnlichen Welt, oder — auf das Subjektive gesehen — von der empirischen und rationalen Erkenntnis, von der wissenschaftlichen Erkenntnis, zu der meinetwegen überwissenschaftlichen Erkenntnis. Er hat dazu die Anthroposophie benutzt. Ich stütze mich nur auf den Vortrag von Herrn Dr. Steiner, und zwar auf den ersten Teil — für den zweiten reichte meine Kraft offengestanden nicht aus.",
+      "en": ""
+    },
+    {
+      "id": "b099",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b100",
+      "type": "paragraph",
+      "ko": "인지학은 수학의 유비(Analogie)에 근거하고 있습니다. 슈타이너 박사님은 우리가 수학을 자연 속으로 투사하는 방식을 설명하셨습니다. 이는 이미 그리스 과학에서도 확인된 바이며, 실제로 수학적 자연과학의 이상은 적어도 고대에 이미 말했듯이 자연을 수학화하는 데 있습니다. 그러나 도대체 어떤 의미에서 그것을 말할 수 있는가? 바로 그것이 문제입니다.",
+      "de": "Die Anthroposophie stützt sich auf die Analogie der Mathematik. Herr Dr. Steiner führte aus, wie wir die Mathematik in die Natur hinprojizieren. Dies hat man schon bekanntlich in der griechischen Wissenschaft festgestellt, und tatsächlich besteht auch das Ideal der mathematischen Naturwissenschaft zum mindesten darin, eben die Natur, wie man schon in der Antike sagte, zu mathematisieren. In welchem Sinne aber kann davon überhaupt die Rede sein? Das ist eben das Problem.",
+      "en": ""
+    },
+    {
+      "id": "b101",
+      "type": "paragraph",
+      "ko": "슈타이너 박사님은 개별 수학자가 어떤 정서, 어떤 열정, 어떤 참여를 가지고 개념적 사물들에 관한 자신의 이념을 경험적 현실 속에서 관철하는지를 설명하셨습니다. 그러나 수학자가 다루는 형상물들은 본래 무엇입니까? 그것들은 결코 그의 표상들이 아닙니다. 예를 들어 수학자가 기하학 정리를 논증하기 위해 칠판에 그리는 원은 그의 표상이 아닙니다. 인간으로서 그는 그 원과 조금도 상관이 없습니다—아니 수학자로서 그것과 상관이 없고, 인간으로서는 두 눈을 사용하여 그 원을 지각하므로 상관이 있겠지요. (술렁임)",
+      "de": "Herr Dr. Steiner führte aus, mit welchem Affekt, mit welcher Leidenschaft, mit welcher Anteilnahme der einzelne Mathematiker seine Ideen von den begrifflichen Dingen in der empirischen Wirklichkeit durchsetzt. Was aber sind nun die Gebilde, mit denen es der Mathematiker zu tun hat? Das sind durchaus nicht seine Vorstellungen. Der Kreis etwa, den ein Mathematiker an die Tafel zeichnet, um daran seine geometrischen Sätze zu demonstrieren, das ist nicht seine Vorstellung. Mit dem Kreis hat er als Mensch nicht das mindeste zu tun — vielmehr hat er als Mathematiker nichts damit zu tun, als Mensch wohl, indem er seine beiden Augen benutzt, um den Kreis wahrzunehmen. Unruhe",
+      "en": ""
+    },
+    {
+      "id": "b102",
+      "type": "paragraph",
+      "ko": "수학자가 다루는 원의 개념은 애초에 현실 속에 표현될 수 없으며, 결코 감각지각의 대상이 아닙니다. 원의 개념은 오히려 보편적인 것입니다.",
+      "de": "Der Begriff des Kreises, mit der es der Mathematiker doch wohl zu tun hat, ist überhaupt nicht in der Wirklichkeit darstellbar; er ist niemals Gegenstand der sinnlichen Wahrnehmung. Der Begriff des Kreises ist vielmehr das Allgemeine.",
+      "en": ""
+    },
+    {
+      "id": "b103",
+      "type": "paragraph",
+      "ko": "그런데 인지학은 바로 자연 속으로 투사하고자 하는 개인적으로 현실적인 무언가를 필요로 합니다. 내가 말하자면 수학적 머릿속에 지닌 보편적인 것은 현실 속에 존재하지 않습니다. 따라서 만약 초감각적 세계가 주체로부터 객체로 추론할 수 있는 방식으로 감각적 세계 위에 세워져야 한다면, 그것은 결코 주관적 표상들을 수학의 방식으로 자연 속으로 투사하는 식으로 일어날 수 없습니다. 제 생각에 거기에는 수학의 유비가 전혀 적합하지 않습니다. 왜냐하면 수학은 그 자체로는 현실 속에 결코 나타나지 않는 개념적 사물들을 다루기 때문입니다. 제 견해로는 이것이 인지학 일반에 대한 하나의 반론입니다. 반면 바로 오늘 강연은 초감각적 사물들의 실재성을 강조하고 있습니다.",
+      "de": "Nun braucht ja gerade die Anthroposophie etwas persönlich Wirkliches, das sie ja in die Natur hinprojizieren will. Das Allgemeine, das ich sozusagen im mathematischen Kopf habe, das existiert in der Wirklichkeit nicht. Wenn also die übersinnliche Welt auf die sinnliche gegründet werden soll in der Weise, daß vom Subjekt auf das Objekt geschlossen werden kann, dann kann das niemals in der Weise geschehen, daß subjektive Vorstellungen eben in der Art der Mathematik in die Natur hineinprojiziert werden. Dazu ist gerade die Analogie der Mathematik meines Erachtens gar nicht angebracht, denn die Mathematik hat es mit begrifflichen Dingen zu tun, die als solche in der Wirklichkeit niemals vorkommen. Das ist meiner Ansicht nach ein Einwand gegen die Anthroposophie überhaupt. Andererseits aber betont gerade der heutige Vortrag die Realität der übersinnlichen Dinge.",
+      "en": ""
+    },
+    {
+      "id": "b104",
+      "type": "paragraph",
+      "ko": "그러므로 제게 중요한 점은 이렇습니다. 감각적인 것에서 초감각적인 것으로 가는 다리를 설명하는 데 여기서 수학이 어떻게 봉사할 수 있는지 이해할 수 없습니다. 강연의 주된 가치는 분명 개인적 체험, 개인적 흥분, 개인적 체험의 전체성이 사유 속에서 함께 활동해야 한다는 데 있었습니다. 그러나 거기서는 누구나 곧바로 우려를 품게 됩니다. 바로 개인적이고 개별적인 것은 필연성이 결여되어 있습니다. 내가 개인적으로 표상하는 것에 대해서는 누구나 “그건 네 환상이고 네 표상일 뿐 나와는 상관없다”고 말할 수 있습니다. 제 견해로는 이것이 인지학 일반에 대한 하나의 반론입니다.",
+      "de": "Also, worauf es mir ankommt: Ich kann nicht einsehen, inwiefern die Mathematik hier dienen soll, die Brükke vom Sinnlichen zum Übersinnlichen zu erklären. Der Hauptwert lag nun in dem Vortrage offenbar darin, daß das persönliche Erlebnis, die persönliche Erregtheit, die Gesamtheit des persönlichen Erlebens mittätig sein soll im Denken. Aber da muß jedem sofort ein Bedenken kommen. Gerade das Persönliche, das Individuelle entbehrt der Notwendigkeit. Das, was ich mir persönlich vorstelle —ja, da kann mir jeder sagen: Das ist deine Phantasie, das ist deine Vorstellung, mit der habe ich nichts zu tun. — Dies ist meiner Ansicht nach ein Einwand gegen die Anthroposophie überhaupt.",
+      "en": ""
+    },
+    {
+      "id": "b105",
+      "type": "paragraph",
+      "ko": "(박수)",
+      "de": "Beifall",
+      "en": ""
+    },
+    {
+      "id": "b106",
+      "type": "paragraph",
+      "ko": "그리고 슈타이너 박사님이 특히 중시하셨고 바로 이 대목에서 강연에 담긴 내적 참여가 반대자에게조차 실제로 감동적이었던 점: 슈타이너 박사님에게 고차 인식의 출발점은 도덕적 직관입니다. 인지학은 도덕 원리들을 도출하기 위해 초감각적인 것을 필요로 하며, 초감각적인 것을 직관함으로써 이 도출을 얻습니다. 솔직히 이것은 제 머릿속에 도무지 들어오지 않습니다. 가령 우리 평범한 필멸자들이 아직 갖지 못한 초감각적 인식 능력이나 인식 재능이 존재하고, 이 고차 인식 능력으로 실제로 초감각적인 것—존재하는 것으로서의 초감각적인 것—을 직관하는 것이 가능하다고 가정해 봅시다. 거기서 내가 무엇을 해야 하는지를 어떻게 알 수 있습니까? 존재하는 것(Sein)으로부터는 내가 무엇을 해야 하는지(Sollen)가 결코 도출될 수 없습니다. 존재의 영역에서 당위의 영역으로는 결코 다리를 놓을 수 없습니다.",
+      "de": "Dann, worauf es Herrn Dr. Steiner noch besonders ankam, bei der inneren Anteilnahme, die sein Vortrag gerade an dieser Stelle hatte und die tatsächlich ergreifend war auch für den Gegner: Der Ausgangspunkt für die höhere Erkenntnis ist für Dr. Steiner die moralische Intuition. Die Anthroposophie bedarf eines Übersinnlichen, um moralische Prinzipien aus ihm abzuleiten, und zwar gewinnt sie diese Ableitung dadurch, daß sie das Übersinnliche anschaut. Das will mir nun — offen gestanden — absolut nicht in den Kopf. Gesetzt einmal, es gäbe übersinnliches Erkenntnisvermögen oder vielmehr solche Erkenntnisfähigkeiten, die wir gewöhnlichen Sterblichen noch nicht haben, und es wäre auch möglich, mit diesem höheren Erkenntnisvermögen tatsächlich das Übersinnliche anzuschauen — das Übersinnliche als ein Existierendes: Wie kann ich daraus ersehen, was ich tun soll? Aus dem, was ist, ist niemals abzuleiten, was ich tun soll. Aus der Sphäre des Seins ist niemals eine Brücke zu schlagen in die Sphäre des Sollens.",
+      "en": ""
+    },
+    {
+      "id": "b107",
+      "type": "paragraph",
+      "ko": "발터 비르키히트: 당장 추가 발언 신청이 없으므로 슈타이너 박사님께 답변을 부탁드리겠습니다. 루돌프 슈타이너: 존경하는 청중 여러분, 저는 우선 다음과 같이 말씀드리고 싶습니다. 오늘 저녁 제가 행한 설명의 전체 성격상, 제가 수학에 대해 말한 대목에서 유비(Analogie)를 말하는 것은 금지되어 있었으며, 제가 ‘유비’라는 단어를 사용하지 않았음을 정확히 기억해 주시기 바랍니다. 그것은 우연이 아니라 철저히 의식적인 일이었습니다. 제가 ‘유비’라는 단어를 사용할 수 없었던 이유는, 수학과의 유비가 전혀 문제 된 것이 아니라 내적 확실성 체험의 특성화에 도달하기 위해 수학적 사유가 사용되었기 때문입니다. 그리고 수학에서 어떻게 내적 확실성 체험에 도달하는지를 분명히 밝히고자 함으로써, 똑같은 방식으로 확실성에 도달하고자 노력하는 전혀 다른 영역에서도 바로 이 정도의 확실성을 획득할 수 있음을 보여 주고자 했습니다. 따라서 수학과의 유비가 아니라, 오직 내적 확실성의 획득을 가리키는 점 외에는 다른 어떤 점에서도 비교되지 않는 두 가지 실재적 영혼 체험 방식을 제시한 것입니다. 존경하는 청중 여러분, 그러므로 존경하는 앞선 발언자께서 하신 말씀은 제 강연에 이어진 것이 아닙니다. 그랬다면 ‘유비’라는 단어를 사용할 수 없었을 것이기 때문입니다. 저는 그것이 여기에 속하지 않기 때문에 피했던 것입니다.",
+      "de": "Walter Birkigt: Da vorläufig keine weiteren Wortmeldungen vorliegen, bitte ich Herrn Dr. Steiner, darauf zu antworten. Rudolf Steiner: Meine sehr verehrten Anwesenden, ich möchte zunächst das folgende sagen: Die ganze Natur der Ausführungen, die ich heute abend gemacht habe, verbot mir, an der Stelle, wo ich von Mathematik sprach, von Analogie zu sprechen, und ich bitte Sie, sich genau darauf zu besinnen, daß ich das Wort Analogie nicht gebraucht habe. Das ist kein Zufall, sondern das ist eine durchaus bewußte Sache. Ich konnte auch das Wort Analogie nicht gebrauchen, weil gar nicht die Rede war von einer Analogie mit der Mathematik, sondern es wurde das mathematische Denken verwendet, um zu einer Charakteristik des inneren Gewißheitserlebnisses zu kommen. Und indem ich versuchte klarzulegen, wie man in der Mathematik zu einem inneren Gewißheitserlebnis kommt, wollte ich zeigen, wie man sich auf einem ganz anderen Gebiete, wo man in derselben Weise zur Gewißheit zu kommen versucht, eben diesen Grad der Gewißheit auch erwerben kann. Es handelt sich also nicht um eine Analogie mit der Mathematik, sondern es handelt sich darum, zwei reale Seelenerlebnisarten anzuführen, die in nichts anderem miteinander verglichen werden sollen, als daß hingewiesen wird auf das Erlangen von innerer Gewißheit. Meine sehr verehrten Anwesenden, es ist also dasjenige, was der verehrte Vorredner gesagt hat, nicht eine Anknüpfung an meinen Vortrag, denn er hätte ja dann nicht das Wort Analogie brauchen können. Ich habe es vermieden, weil es nicht hineingehört.",
+      "en": ""
+    },
+    {
+      "id": "b108",
+      "type": "paragraph",
+      "ko": "나아가 제가 개별 수학자의 열정에 대해 말했다고 하셨습니다. 그것 역시 저는 할 수 없었습니다. 왜냐하면 저는 단순히 수학에 정통하고 훈련된 사람이 아는 수학적 체험의 본성을 끌어왔을 뿐이기 때문입니다. 도대체 어떻게 수학 속으로 어떤 개인적인 간섭을 끌어들이는 이야기를 할 수 있는지 저로서는 이해할 수 없습니다. 반면 저는 다음과 같이 말씀드리고 싶습니다. “내가 칠판에 그리는 원과 원의 내적 개념은 전혀 상관이 없다”고 말하면 아주 그럴듯하게 들립니다. 저 역시 그것이 상관이 있다고 주장하지 않을 것입니다. 원의 내적 개념이 분필로 되어 있다고 말할 생각은 전혀 없기 때문입니다. 제 생각에 그것은 그리 깊은 진리를 말한 것이 아닙니다.",
+      "de": "Ferner ist gesagt worden, daß ich geredet hätte von der Leidenschaft des einzelnen Mathematikers. Auch das konnte ich nicht tun, weil ich einfach heranzog die Natur des mathematischen Erlebens, wie sie derjenige kennt, der in Mathematik eingeweiht, geschult ist. Wie man überhaupt darauf kommen kann, von irgendeinem persönlichen Hineinreden in die Mathematik zu sprechen, das ist mir unerfindlich. Dagegen möchte ich das folgende bemerken: Es hört sich sehr schön an, wenn man sagt, mit dem Kreis, den ich an die Tafel zeichne, habe der innere Begriff des Kreises absolut nichts zu tun. Das werde ich auch nicht behaupten, daß er damit etwas zu tun habe, weil es mir gar nicht einfällt zu sagen, daß der innere Begriff des Kreises aus Kreide ist. Ich meine, das ist keine sehr tiefe Wahrheit, die damit ausgesprochen wird.",
+      "en": ""
+    },
+    {
+      "id": "b109",
+      "type": "paragraph",
+      "ko": "그러나 추상적 사유에서 현실에 부합하는 사유로 나아갈 때, 사람은 다음과 같이 말해야 합니다. 우리가 내적으로 수학적으로 구성하는 것, 예를 들어 “원 안에 지름을 긋고, 지름의 한 끝점에서 원주 위의 임의의 점으로 선을 긋고, 그 점에서 지름의 다른 끝점으로 또 하나의 선을 그으면, 이 각은 항상 직각이다”라는 정리를 예로 들어 봅시다. 저는 이것을 칠판에 그릴 필요가 전혀 없습니다. 내가 거기서 인식하는 것, 곧 원 안에서 지름을 마주 보고 꼭짓점이 원주 위에 있는 모든 각은 직각이라는 사실은 순수한 내적 체험입니다. 여기 칠판의 원을 사용할 필요가 없습니다.",
+      "de": "Aber wenn man von einem abstrakten Denken zu einem realitätsgemäßen Denken kommt, dann muß man sich das folgende sagen. Nehmen wir einmal etwas, was wir innerlich mathematisch konstruieren, zum Beispiel den Satz: Wenn wir in einem Kreise den Durchmesser ziehen und von dem einen Endpunkt des Durchmessers eine Linie nach einem beliebigen Punkt auf der Kreislinie ziehen und von diesem Punkt eine weitere Linie nach dem anderen Endpunkt des Durchmessers, dann ist dieser Winkel stets ein rechter. Ich brauche das gar nicht auf die Tafel zu zeichnen. Das, was ich da erkenne, nämlich daß in einem Kreis jeder Winkel über dem Durchmesser mit dem Scheitelpunkt auf der Peripherie ein rechter ist, das ist ein rein innerliches Erlebnis. Ich habe nicht nötig, den Kreis hier auf der Tafel zu verwenden.",
+      "en": ""
+    },
+    {
+      "id": "b110",
+      "type": "paragraph",
+      "ko": "(청중의 외침: 그건 사실이 아닙니다! 먼저 눈으로 보아야 나중에 구성할 수 있습니다!)",
+      "de": "Zuruf: Das ist nicht wahr! Erst wenn Sie es auch angeschaut haben, können Sie nachträglich konstruieren!",
+      "en": ""
+    },
+    {
+      "id": "b111",
+      "type": "paragraph",
+      "ko": "그러나 내가 외적으로 칠판에 그리는 것은 의심할 여지 없이 단순한 외적 보조 수단일 뿐입니다.",
+      "de": "Aber es ist doch zweifellos das, was ich äußerlich auf die Tafel hinzeichne, bloß ein äußere Hilfsmittel.",
+      "en": ""
+    },
+    {
+      "id": "b112",
+      "type": "paragraph",
+      "ko": "수학적으로 사유할 수 있는 사람에게, 설령 가장 복잡한 수학적 진리라 하더라도 그러한 수학적 진리들을 순수히 내적 체험 속에서 구성할 수 없다는 것은 전혀 있을 수 없는 일입니다. 그것은 말이 되지 않습니다. 설령 내가 그것을 분필로 그려야만 한다 하더라도, 그것은 여전히 아무런 의미가 없습니다. 그 단순한 이유는, 정리의 실체적 타당성을 이루는 것이 비록 그림 속에서 시각화될 수는 있지만 결코 그 그림 속에 갇혀 있을 필요가 없기 때문입니다. 내가 칠판의 그림을 통해 그 각이 직각임을 시각화하더라도, 이 시각화를 통해 정리의 내적 타당성에 대해 어떤 결정적인 것이 정해지는 것은 아닙니다. 결국 중요한 것은 그것입니다. 내가 먼저 칠판의 그림을 필요로 한다는 말은 전혀 성립할 수 없습니다. 그러나 설령 필요로 한다 하더라도, 그것은 내가 개별 문제의 풀이가 아니라 수학화 일반의 본성에 대해 말한 바에는 전혀 무관합니다. 거기서 중요한 점은 여기서 제기된 것과는 전혀 다른 영역에 놓여 있습니다. 왜냐하면 수학화를 바라보면 우리는 단순히 “우리는 내적 진리들을 체험한다”고 말하지 않을 수 없게 되기 때문입니다.",
+      "de": "Für den, der mathematisch denken kann, ist es ganz ausgeschlossen, daß er solche mathematische Wahrheiten, selbst wenn es sich um die kompliziertesten mathematischen Wahrheiten handelt, nicht auch rein im inneren Erleben konstruieren kann. Davon kann gar keine Rede sein. Selbst wenn ich darauf angewiesen wäre, sie mit Kreide hinzuzeichnen, so würde das noch immer keine Bedeutung haben aus dem einfachen Grunde, weil das, was die substantielle Geltung des Satzes ausmacht, zwar veranschaulicht werden soll in der Zeichnung, aber doch nicht in ihr beschlossen zu sein braucht. Wenn ich mir durch die Zeichnung an der Tafel veranschauliche, daß der Winkel ein rechter ist, so ist durch diese Veranschaulichung doch nicht irgend etwas Bestimmtes für die innere Geltung des Satzes ausgemacht. Und darauf kommt es schließlich an. Es kann durchaus nicht die Rede davon sein, daß ich erst die Zeichnung auf der Tafel brauche. Aber selbst wenn ich sie brauchte, so würde das vollständig irrelevant sein für das, was ich über die Natur des Mathematisierens gesagt habe — nicht des Lösens einzelner Probleme, sondern des Mathematisierens überhaupt. Das, worauf es dabei ankommt, liegt auf einem ganz anderen Gebiete als das, was hier angeführt worden ist, denn wir werden einfach, wenn wir das Mathematisieren ansehen, dahin geführt, daß wir uns sagen müssen, wir erleben innerliche Wahrheiten.",
+      "en": ""
+    },
+    {
+      "id": "b113",
+      "type": "paragraph",
+      "ko": "저 역시 우리가 수학적인 것 속에서 이미 실재들을 체험한다고 말하지 않았습니다. 그러므로 수학적인 것 자체는 현실을 담고 있지 않다는 반론은 전혀 무관합니다. 그러나 형식적인 것 속에서 그것은 철저히 진리들을 담고 있으며, 그것들은 체험될 수도 있습니다. 비록 이것들이 우선 수학적인 것 자체 안에서는 아직 현실을 갖지 않더라도, 어떻게 진리에 도달하고 인식에 도달하는지 그 길이 중요합니다. 그러나 이제 이 수학적 체험이 전혀 다른 영역, 곧 실제 영혼 생활에 수학적인 것의 엄밀함이 적용되는 영역으로 옮겨질 때, 처음에는 수학적·형식적인 것 속에서 체험되던 엄밀함의 성격이 실재 속으로 들여놓아집니다. 그리고 바로 이를 통해서만 나는 수학에서는 단순한 형식적인 것으로 통용되는 것을 실재로 옮겨 놓을 권리를 얻는 것입니다.",
+      "de": "Ich habe ja auch nicht gesagt, daß wir im Mathematischen schon Realitäten erleben. Daher ist es völlig irrelevant, wenn eingewandt wird, daß das Mathematische als solches keine Wirklichkeit enthalte. Aber im Formalen enthält es eben durchaus Wahrheiten, und die können auch erlebt werden. Der Weg ist wichtig, wie man zur Wahrheit und wie man zu Erkenntnissen kommt, wenn diese auch zunächst innerhalb des Mathematischen selbst noch keine Wirklichkeit haben. Aber wenn nun dieses mathematische Erleben auf ein ganz anderes Gebiet übertragen wird, nämlich auf jenes Gebiet, wo nun auf das wirkliche Seelenleben die Exaktheit des Mathematischen angewendet wird, da wird ja der Charakter der Exaktheit, der zunächst im Mathematisch-Formalen erlebt wird, in das Reale hineingetragen. Und erst dadurch bin ich berechtigt, dasjenige, was für die Mathematik als bloß Formales gilt, in die Realität hinüberzutragen.",
+      "en": ""
+    },
+    {
+      "id": "b114",
+      "type": "paragraph",
+      "ko": "저는 우선 어떻게 내면으로부터 진리들에 도달하는지, 그리고 우리가—물론 외적인 방식으로만—겉보기에 비현실적인 것으로 관찰과 실험에 옮겨 놓거나 그것으로 실험을 엮어 내는지를 보여 주었습니다. 그리고 이 형식적 성격이 어떻게 실재적 성격으로 변환되는지도 보여 주었습니다. 그런데도 겉보기에 매우 그럴듯해 보이는 “수학적인 것은 내 안에만 살아 있고, 개념은 내 안에만 살아 있으며 바깥 현실에는 살지 않는다. 수학적으로 탐구되고 다듬어진 것은 그 자체로 현실과 아무 상관이 없다”는 말은 여전히 옳지 않습니다. 자, 원의 개념은 정말로 내 안에만 살아 있습니까?",
+      "de": "Ich habe zunächst gezeigt, wie man von innen zu Wahrheiten kommt, die wir — selbstverständlich nur in äußerlicher Weise — scheinbar als Unwirklichkeiten auf die Beobachtung, auf das Experiment übertragen oder mit denen das Experiment durchwoben wird. Und dann habe ich auch gezeigt, wie dieser formale Charakter sich in einen realen umwandelt. Es gilt dann aber immer noch nicht, was scheinbar so plausibel ist: Was mathematisch ist, das lebt nur in mir; der Begriff lebt nur in mir, er lebt nicht draußen in der Realität. Das mathematisch Erkundete, das mathematisch Erarbeitete hätte als solches mit der Realität nichts zu tun. Nun, lebt der Begriff des Kreises wirklich nur in mir?",
+      "en": ""
+    },
+    {
+      "id": "b115",
+      "type": "paragraph",
+      "ko": "가정해 봅시다—저는 칠판에 원을 그리는 것이 아니라 여기 제 두 손가락을 가지고 있습니다. 이것으로 끈을 잡고 물체를 원운동시켜 이 작은 납 구슬이 원을 그리며 움직이게 합니다. 이제 내가 수학적으로 인식함으로써 이 운동에 대해 인식하는 저 법칙들은 현실과 아무 상관이 없습니까? 저는 끊임없이 바로 수학을 통해 실재 속에서의 거동을 규정하는 방식으로 나아갑니다. 귀납에서 연역으로 넘어갈 때, 저는 먼저 귀납을 통해 규정한 것을 집어넣고 이제 이것을 수학으로 계속 가공하는 방식으로 나아갑니다. 내가 경험적 귀납의 최종 항을 수학 공식에 집어넣고서 그냥 계속 계산해 나갈 때, 나는 내가 연역을 통해 수학적으로 전개하는 것이 현실에 부합하리라고 기대하는 것입니다. 지금 제기된 것과 같은 철학적 논쟁을 통해서가 아니라 바로 이를 통해 수학적인 것이 현실에 대해 비로소 풍요로워지는 것입니다.",
+      "de": "Nehmen Sie an — ich zeichne nicht einen Kreis an die Tafel, sondern ich habe hier meine zwei Finger. Damit halte ich eine Schnur und bringe den Gegenstand in eine kreisförmige Bewegung, so daß dieses Bleikügelchen sich im Kreis bewegt. Jene Gesetze, die ich nun für die Bewegung dadurch erkenne, daß ich sie mathematisch erkenne — haben die nichts zu tun mit der Realität? Ich gehe ja fortwährend so vor, daß ich eben gerade durch Mathematik das Verhalten im Realen bestimme. Ich gehe ja dann so vor, wenn ich von der Induktion zur Deduktion übergehe, daß ich das hineinbringe, was ich zunächst durch Induktion bestimmt habe und dieses nun mit der Mathematik weiterbearbeite. Wenn ich das Endglied einer empirischen Induktion in eine mathematische Formel hineinbringe und dann einfach weiterrechne, dann zähle ich doch darauf, daß dasjenige, was ich durch die Deduktion mathematisch entwickle, der Realität entspricht. Dadurch ist ja erst das Mathematische fruchtbar für die Realität, nicht durch solche philosophische Auseinandersetzungen, wie sie jetzt vorgetragen wurden.",
+      "en": ""
+    },
+    {
+      "id": "b116",
+      "type": "paragraph",
+      "ko": "현실에 대한 수학적인 것의 풍요로움을 봅시다. 예를 들어 누군가가 “나는 계산된 값에 비해 나타나는 불규칙성들을 보고 있으며, 그러므로 계산에 다른 크기들을 대입한다”고 말할 때 그 풍요로움을 쉽게 볼 수 있습니다. 그리하여 그는 우선 순수히 수학적인 길 위에서 하나의 실재를 전제하게 되며, 그 실재는 나중에 실제로 나타납니다—그것은 거기 있는 것입니다. 이처럼 저는 제 경험적 길을 이제 순수히 수학을 통해 계속 이어 감으로써 내적으로 체험된 것을 외부 세계에 적용할 수 있음을 보여 주었습니다. 적어도 저는 그것을 기대합니다. 그리고 감각적·직관적 현실 속에서 어느 지점까지 추적한 실재적 사건이 계산 속에서도 계속 이어진다고 기대할 수 없다면, 제가 방금 말한 바, 곧 수학 속에서 만족을 느낀다는 것 자체가 아예 불가능할 것입니다. 중요한 것은 개념들이 설명된 그대로 진지하게 파악하는 것입니다.",
+      "de": "Sehen wir die Fruchtbarkeit des Mathematischen für die Realität an. Man sieht die Fruchtbarkeit einfach daran, wenn zum Beispiel einer sagt: Ich sche die UnregelmäRigkeiten, die da sind gegenüber dem Ausgerechneten, und deshalb setze ich andere Größen in die Rechnung ein.— Und so kommt er zunächst auf rein mathematischem Wege dazu, eine Realität vorauszusetzen; die Realität stellt sich nachher ein — sie ist da. So habe ich, indem ich meinen empirischen Weg nun rein durch Mathematik fortgesetzt habe, auch die Anwendbarkeit des innerlich Erlebten auf die äußere Welt gezeigt. Wenigstens rechne ich damit. Und wenn man nicht damit rechnen könnte, daß sich das reale Geschehen, das man in der sinnlichanschaulichen Realität bis zu einem gewissen Punkte verfolgt hat, in der Rechnung fortsetzt, so wäre nämlich das überhaupt nicht möglich, was ich gerade meinte: daß man sich befriedigt fühlt in der Mathematik. Es handelt sich darum, daß man die Begriffe ernsthaft auffaßt, so wie sie auseinandergesetzt worden sind.",
+      "en": ""
+    },
+    {
+      "id": "b117",
+      "type": "paragraph",
+      "ko": "이제 제가 도덕적 직관(moralische Intuition)에 대해 말씀드린 점으로 넘어가겠습니다. 강연에서 제가 초감각적 인식의 세 번째 단계로 세운 인투이치온은 가장 마지막에 나타난다고 말씀드린 것을 아마 기억하실 것입니다. 그러나 도덕적 직관은 이미 통상적 의식을 위해서도 나타납니다. 그것은 우리 단계까지 나아온 의식을 위해 초감각적 세계로부터 우선 나타나는 유일한 것입니다. 도덕적 직관은 단순히 더 높은 단계에서 우리의 인식 단계로 아래로 투사된 인투이치온입니다. 저는 강연에서 이를 분명히 시각화해 드렸습니다. 그렇기 때문에 저는 이 도덕적 직관에 대해 나중이 아니라 먼저 말씀드렸습니다. 저는 그것을 출발점으로 지칭했습니다. 그것을 인식하는 법을 배우고 올바로 파악하면, 그다음에 오는 다른 것도 이해할 일정한 주관적 전제 조건을 갖추게 됩니다. 왜냐하면 도덕적 직관을 체험할 때, 평소 실재적인 것과 비교하면 다른 종류의 실재성, 곧 ‘당위-실재성(Soll-Realität)’을 지닌 무언가를 체험하기 때문입니다. 제가 말씀드린 바에 귀 기울이면, 존재(Sein)와 당위(Sollen)의 차이는 이미 도덕적 직관이 우리의 통상적 의식 영역 안으로 뻗어 들어오는 반면, 다른 인투이치온은 아래로 투사되는 것이 아니라 먼저 도달되어야 한다는 사실로부터 쉽게 설명됩니다. 도덕적 직관이 일반 인투이치온의 인식 과정에 대한 단순한 특수 사례라는 말은 전혀 하지 않았으며, 그것은 통상적 의식, 곧 오늘날의 의식 상태에서 우리에게 무언가가 직관적으로 나타나는 첫 번째 사례일 뿐입니다.",
+      "de": "Nun zu dem, was ich über die moralische Intuition gesagt habe. Sie erinnern sich vielleicht, daß ich im Vortrage gesagt habe, die Intuition, die ich als die dritte Stufe der übersinnlichen Erkenntnis aufgestellt habe, trete zuletzt auf. Die moralische Intuition tritt aber auch schon für das gewöhnliche Bewußtsein auf. Sie ist das einzige, was zunächst für ein Bewußtsein, das bis zu unserer Stufe vorgedrungen ist, von der übersinnlichen Welt auftritt. Die moralische Intuition ist einfach eine von einer höheren Stufe auf unsere Erkenntnisstufe herunterprojizierte Intuition. Das habe ich im Vortrage klar veranschaulicht. Deshalb habe ich auch von dieser moralischen Intuition zuerst gesprochen, nicht nachher. Ich habe sie als den Ausgangspunkt bezeichnet. Man lernt sie erkennen; und wenn man sie richtig erfaßt hat, dann hat man eine gewisse subjektive Vorbedingung, das andere auch zu verstehen, was dann nachher kommt. Denn indem man die moralische Intuition erlebt, erlebt man etwas, was, wenn man es vergleicht mit dem, was sonst real ist, eben eine andere Art Realität hat, und das ist die Soll-Realität. Geht man ein auf das, was ich gesagt habe, dann erklärt sich schon der Unterschied des Seins und des Sollens einfach dadurch, daß die moralische Intuition in unsere gewöhnliche Bewußtseinssphäre hereinragt, während die andere Intuition nicht ein Herunterprojizieren ist, sondern erst erreicht werden muß. Davon war gar nicht die Rede, daß etwa die moralische Intuition nur ein Spezialfall wäre für den Erkenntnisprozeß der allgemeinen Intuition, sondern sie ist einfach der erste Fall, wo uns im gewöhnlichen Bewußtsein, im heutigen Bewußtseinszustande, etwas intuitiv auftritt.",
+      "en": ""
+    },
+    {
+      "id": "b118",
+      "type": "paragraph",
+      "ko": "따라서 중요한 것은 여기서 인지학을 위해 전개되는 개념들을 정확히 파악하는 것입니다. 저는 자극을 드리고자 했습니다. 당연히 모든 것을 이처럼 상세하게 설명할 수 없으므로 반론이 가능하다는 점을 저는 충분히 이해하며, 따라서 참석하신 분들의 영혼 속에 여전히 많은 의문 등이 남아 있으리라 전제합니다. 그러나 제가 지금 답변에서 치워 버리고자 한 모든 의문들을 강연 속에서 이미 똑같은 방식으로 다 치워 버렸다면 제 강연이 얼마나 길어졌을지 생각해 보십시오. 첫 번째 안내 강연에서는 인지학뿐만 아니라 모든 영역에서 그런 점을 감안해야 합니다. 오늘 문제가 된 것은 바로 그것입니다. 저는 결코 완결된 것을 드리려 하지 않았으며, 많은 사람들이 인지학적인 것에 전혀 들어가려 하지 않는다는 점도 말씀드려야 하겠습니다. 그러나 저는 인지학이 무엇인지를 가장 잘 인식하는 이들은 종종 처음부터 단번에 거기에 빠져든 이들이 아니라, 바로 가혹한 의문을 통과해 온 이들이 인지학에서 가장 훌륭한 일꾼이 되었음을 발견했습니다.",
+      "de": "Also, es handelt sich darum, daß man die Begriffe, die hier entwickelt werden für Anthroposophie, eben durchaus genau auffaßt. Ich wollte Anregungen geben. Ich begreife durchaus, daß Einwendungen möglich sind, weil man natürlich nicht alles in dieser ausführlichen Weise erklären kann, und so setze ich voraus, daß noch viele Zweifel und so weiter in den Seelen der Anwesenden da sind. Aber denken Sie sich, wie lang mein Vortrag geworden wäre, wenn ich in derselben Weise im Vortrag schon alle die Zweifel weggeräumt hätte, die ich jetzt versuchte, in meiner Antwort wegzuräumen. Damit muß man schon bei einem ersten orientierenden Vortrage rechnen, aber nicht bloß in der Anthroposophie, sondern auf allen Gebieten. Darum hat es sich heute gehandelt. Ich wollte durchaus nichts Abschließendes geben, und ich muß sagen, daß manche Menschen ja durchaus nicht auf das Anthroposophische eingehen wollen. Aber ich habe gefunden, daß die besten Erkenner dessen, was Anthroposophie ist, oftmals nicht diejenigen waren, die gleich von vornherein, auf den ersten Anhieb, auf sie verfallen sind, sondern daß die besten Arbeiter in der Anthroposophie diejenigen geworden sind, die gerade durch herbe Zweifel gegangen sind.",
+      "en": ""
+    },
+    {
+      "id": "b119",
+      "type": "paragraph",
+      "ko": "그러므로 제가 반박에서 다소 날카롭게 말씀드린 것을 증오에서 비롯된 것으로 받아들이지 마십시오. 오히려 근본적으로 저는 제기되는 모든 반론을 기뻐합니다. 왜냐하면 이 반론의 암초들을 넘어섬으로써만 본래 인지학 안으로 들어올 수 있기 때문입니다. 그리고 저는 단번에 돛을 활짝 펴고 들어온 이들보다 거부와 의심의 암초를 넘어 인지학 안으로 들어온 이들에게서 언제나 더 큰 만족을 느껴 왔습니다.",
+      "de": "Deshalb fassen Sie das, was ich mit einer gewissen Schärfe in der Replik gesagt habe, nicht so auf, als wenn es haßerfüllt gemeint wäre, sondern im Grunde genommen freue ich mich über alles, was eingewendet wird, denn nur indem man über diese Klippen des Einwendens hinwegkommt, kommt man eigentlich in die Anthroposophie hinein. Und ich habe immer die größere Befriedigung gehabt über diejenigen, die über die Klippen des Ablehnens, des Zweifelns in die Anthroposophie hineingekommen sind, als über jene, die nun auf den ersten Anhieb mit vollen Segeln hineingegangen sind.",
+      "en": ""
+    },
+    {
+      "id": "b120",
+      "type": "paragraph",
+      "ko": "(열렬한 박수)",
+      "de": "Lebhafter Beifall",
+      "en": ""
+    },
+    {
+      "id": "b121",
+      "type": "paragraph",
+      "ko": "빌헬름(Wilhelm) 씨: 저는 비판을 하려는 것이 아니라, 슈타이너 박사님의 답변이 매우 흥미로울 만한 질문 하나만 드리고자 합니다. 슈타이너 박사님은 신지학을 인지학에 대비시킨 첫 번째 발언자의 비판에 대해, 인지학의 인식 방법은 신지학—특히 옛 신지학—의 방법과는 전혀 다르며, 전체 역사 어디에서도 슈타이너 박사님이 오늘 저녁 제시하신 인식 방법과 유사한 울림을 찾을 수 없다고 답하셨습니다. 그래서 저는 슈타이너 박사님이 『초록빛 얼굴(Das grüne Gesicht)』—매우 강한 신지학적 색채를 띠고 있으며 사실상 이 인식 방법이 작품 전체의 토대를 이루는 책—에 나오는 그 대목들을 아시는지 한 번 여쭙고 싶습니다. 이에 대한 슈타이너 박사님의 입장을 들어 보고 싶습니다.",
+      "de": "Herr Wilhelm: Ich will keine Kritik üben, sondern nur eine Frage stellen, deren Beantwortung durch Herrn Dr. Steiner mir sehr interessant wäre. Herr Dr. Steiner erwiderte auf die Kritik des ersten Redners, der die Theosophie der Anthroposophie gegenüberstellte, daß die Erkenntnismethode der Anthroposophie eine ganz andere sei als die der Theosophie, zumal der alten, und daß in der gesamten Geschichte keinerlei, also an keiner Stelle, irgendein Anklang zu finden sei an die von Herrn Dr. Steiner heute abend gegebene Erkenntnismethode. Da möchte ich nur mal fragen, ob Herr Dr. Steiner diese Stellen im «Grünen Gesicht» kennt — ein Buch, das sehr starken theosophischen Anstrich hat und wo eigentlich diese Erkenntnismethode die Grundlage des ganzen Werkes bildet. Mir wäre es sehr interessant, mal die Stellung des Herrn Dr. Steiner kennenzulernen.",
+      "en": ""
+    },
+    {
+      "id": "b122",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너: 존경하는 청중 여러분! 저는 먼저, 몇 년 전에 출간된 『초록빛 얼굴』 속에 오늘 저녁 제가 말씀드린 바와 유사한 울림이 실제로 발견된다면, 그것은 원칙적으로 인지학으로 거슬러 올라갈 가능성이 있다는 점을 지적합니다. (청중의 외침: 결코 아닙니다!)",
+      "de": "Rudolf Steiner: Meine sehr verehrten Anwesenden! Ich mache zuerst darauf aufmerksam, daß es möglich wäre, wenn sich tatsächlich im «Grünen Gesicht», das vor wenigen Jahren erschienen ist, Anklänge finden würden an das, was ich heute abend gesagt habe, grundsätzlich auf Anthroposophie zurückzuführen. Zuruf: Niemals!",
+      "en": ""
+    },
+    {
+      "id": "b123",
+      "type": "paragraph",
+      "ko": "저는 그저 일반적으로 그것이 서로 모순되지 않으리라고 말했을 뿐이지만, 여기서 “결코 아닙니다!”라는 외침이 나오는 데 대해 저는 전적으로 동의합니다. 왜냐하면 저는 『초록빛 얼굴』에서 인지학적인 것을 전혀 찾지 못하며, 오히려 『초록빛 얼굴』에서 인지학에 대해 말하는 바는 제가 전혀 상관하고 싶지 않은 인식 방법들에 바탕을 두고 있다고 보기 때문입니다. 제가 이에 대해 드릴 말씀은 이것뿐입니다.",
+      "de": "Ich habe nur im allgemeinen gesagt, daß sich das ja nicht widersprechen würde, aber indem hier gerufen wird «Niemals!», bin ich damit vollständig einverstanden, denn ich finde nichts Anthroposophisches im «Grünen Gesicht», sondern ich finde, daß dasjenige, was im «Grünen Gesicht» über die Anthroposophie gesagt wird, auf Erkenntnismethoden beruht, mit denen ich nichts zu tun haben möchte. Das ist das, was ich dazu zu sagen habe.",
+      "en": ""
+    }
+  ]
+}

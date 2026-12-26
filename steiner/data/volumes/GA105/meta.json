@@ -1,0 +1,137 @@
+{
+  "ga": "GA105",
+  "title": {
+    "ko": "우주, 지구 그리고 인간",
+    "de": "Welt, Erde und Mensch",
+    "en": "Cosmos, Earth and Man"
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1908-08-04",
+      "title": {
+        "ko": "제1강",
+        "de": "",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1908-08-05",
+      "title": {
+        "ko": "제2강",
+        "de": "",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1908-08-06",
+      "title": {
+        "ko": "제3강",
+        "de": "",
+        "en": "Lecture III"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1908-08-07",
+      "title": {
+        "ko": "제4강",
+        "de": "",
+        "en": "Lecture IV"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1908-08-08",
+      "title": {
+        "ko": "제5강",
+        "de": "",
+        "en": "Lecture V"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1908-08-10",
+      "title": {
+        "ko": "제6강",
+        "de": "",
+        "en": "Lecture VI"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1908-08-11",
+      "title": {
+        "ko": "제7강",
+        "de": "",
+        "en": "Lecture VII"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1908-08-12",
+      "title": {
+        "ko": "제8강",
+        "de": "",
+        "en": "Lecture VIII"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1908-08-13",
+      "title": {
+        "ko": "제9강",
+        "de": "",
+        "en": "Lecture IX"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1908-08-14",
+      "title": {
+        "ko": "제10강",
+        "de": "",
+        "en": "Lecture X"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1908-08-16",
+      "title": {
+        "ko": "제11강",
+        "de": "",
+        "en": "Lecture XI"
+      }
+    },
+    {
+      "section_id": "front_12",
+      "group": "front",
+      "date": "",
+      "title": {
+        "ko": "초판 서문에서",
+        "de": "",
+        "en": "Aus dem Vorwort zur ersten Buchausgabe"
+      }
+    }
+  ]
+}

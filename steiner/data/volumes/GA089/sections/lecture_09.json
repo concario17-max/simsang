@@ -1,0 +1,473 @@
+{
+  "ga": "GA089",
+  "section_id": "lecture_09",
+  "group": "lecture",
+  "date": "1904-07-03",
+  "location": "",
+  "title": {
+    "ko": "제9강. 진화와 내포",
+    "de": "",
+    "en": "Evolution und Involution"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "진화와 내포",
+      "de": "Evolution und Involution",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[표 헤더 1열] I",
+      "de": "I",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[표 헤더 2열] II",
+      "de": "II",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[표 헤더 3열] III",
+      "de": "III",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[표 헤더 4열] IV",
+      "de": "IV",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[표 헤더 5열] V",
+      "de": "V",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[표 헤더 6열] VI",
+      "de": "VI",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[표 헤더 7열] VII",
+      "de": "VII",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[1행 1열 / 2–7열 빈칸] 1",
+      "de": "1",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[2행 1열] 2",
+      "de": "2",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[2행 2열 / 3–7열 빈칸] 2",
+      "de": "2",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[3행 1열] 3",
+      "de": "3",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[3행 2열] 3",
+      "de": "3",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[3행 3열 / 4–7열 빈칸] 3",
+      "de": "3",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[4행 1열] 4",
+      "de": "4",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[4행 2열] 4",
+      "de": "4",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[4행 3열] 4",
+      "de": "4",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[4행 4열 / 5–7열 빈칸] 4",
+      "de": "4",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[5행 1열] 5",
+      "de": "5",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[5행 2열] 5",
+      "de": "5",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[5행 3열] 5",
+      "de": "5",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[5행 4열] 5",
+      "de": "5",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[5행 5열 / 6–7열 빈칸] 5",
+      "de": "5",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[6행 1열] 6",
+      "de": "6",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[6행 2열] 6",
+      "de": "6",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[6행 3열] 6",
+      "de": "6",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[6행 4열] 6",
+      "de": "6",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[6행 5열] 6",
+      "de": "6",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[6행 6열 / 7열 빈칸] 6",
+      "de": "6",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[7행 1열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[7행 2열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[7행 3열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[7행 4열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[7행 5열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[7행 6열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[7행 7열] 7",
+      "de": "7",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[8행 3열 / 1–2열 빈칸] 8",
+      "de": "8",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[8행 4열] 8",
+      "de": "8",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[8행 5열] 8",
+      "de": "8",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[8행 6열] 8",
+      "de": "8",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[8행 7열] 8",
+      "de": "8",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[9행 4열 / 1–3열 빈칸] 9",
+      "de": "9",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[9행 5열] 9",
+      "de": "9",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "[9행 6열] 9",
+      "de": "9",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "[9행 7열] 9",
+      "de": "9",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[10행 5열 / 1–4열 빈칸] 10",
+      "de": "10",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[10행 6열] 10",
+      "de": "10",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[10행 7열] 10",
+      "de": "10",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[11행 6열 / 1–5열 빈칸] 11",
+      "de": "11",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[11행 7열] 11",
+      "de": "11",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "[12행 6열 / 1–5열 빈칸] 12",
+      "de": "12",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "[12행 7열] 12",
+      "de": "12",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "[13행 7열 / 1–6열 빈칸] 13",
+      "de": "13",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "[ 1 ] 우리가 행성 체계의 발전을 표상하고자 할 때는 다음을 고려해야 합니다. 발전은 모든 존재에 대해 두 가지가 늘 교대하는 방식으로 일어납니다. 곧 진화(Evolution)와 내포(Involution)입니다. 이제 우리는 일곱 존재가 진화하고 내포하는 모습을 표상해야 합니다.",
+      "de": "[ 1 ] Wenn wir uns die Entwickelung eines planetarischen Systems vorstellen, dann müssen wir folgendes berücksichtigen. Die Entwickelung geschieht in der Weise, daß zwei immer abwechseln für jedes Wesen: Evolution und Involution. Nun müssen wir die sieben uns vorstellen sich evolutionierend und involutionierend.",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "[ 2 ] 다음 행성에서는 통치하는 자들 각자가 한 단계 더 나아가야 합니다. 8은 진화된 7입니다. 그들은 계속 발전하면서 다른 자 안으로 발전해 들어갑니다. 7에 도달하면 더 이상 나아갈 수 없습니다. 만약 7이 8이 된다면 그 과정은 이미 있었던 것이 될 것이니, 그것은 첫 번째 것의 반복, 곧 다른 단계에 있는 7에 불과합니다. 우리가 계속 나아가다 보면 사다리 자체가 변하는 것을 보게 됩니다. 우리는 12명의 통치자와 13번째의 잉여 존재를 얻게 됩니다. 이 13번째 존재는 행성 전체를 처음에 있던 상태, 다만 더 높은 상태로 되돌려 놓습니다.",
+      "de": "[ 2 ] Beim nächsten Planeten hat jeder von den Regierenden um eine Stufe weiterzugehen. 8 ist die evolutionierte 7. Indem sie sich weiterentwickeln, entwickeln sie sich in den andern hinein. Beim 7. angekommen kann es nicht weitergehen. Wenn 7 zu 8 würde, würde der Vorgang schon dagewesen sein, es ist nichts als Wiederholung des ersten, 7 auf einer andern Stufe. Indem wir weiterrükken, sehen wir, daß sich die Leiter selbst verändern. Wir kriegen 12 Regenten und einen 13. Überflüssigen. Dieser 13. bringt den ganzen Planeten in einen Zustand, wie er im Anfang war, nur in einen höheren.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "[ 3 ] 우리는 12로 마무리를 지어야 합니다. 그리하여 행성 연쇄의 모든 구성에서 우리는 7명이 아니라 12명의 숭고한 지도령을 갖게 됩니다. 그중 첫 번째 행성에서는 8번째부터가 활동하지 않는 식입니다. (우리의 개념들은 루파-멘탈 세계에 속하며, 이 존재들은 우리의 개념 너머에 있으므로 여기서 나오는 것에 대해 말하는 것이 아니라 무시간적인 관계들에 대해 말하는 것입니다.)",
+      "de": "[ 3 ] Mit 12 müssen wir abschließen. So daß wir in jeder Verfassung einer planetarischen Kette nicht 7, sondern 12 erhabene führende Geister haben. Von denen ist nur beim ersten der 8. nicht in Aktion und so weiter. (Unsere Begriffe gehören der rupisch-mentalen Welt an, diese Wesenheiten liegen jenseits unserer Begriffe, so daß nicht von einem Hervorgehen die Rede ist, sondern von Verhältnissen zeitlos).",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "paragraph",
+      "ko": "[ 4 ] 사람들은 이 존재들을 12명의 통치자로서 상징들, 예를 들어 태양이 통과하는 황도십이궁(Tierkreis)의 상징 속에서 인식했습니다. 대우주의 단계들에 상응하여 소우주적 발전의 의식 고양도 일어납니다. 그리하여 12라는 수는 언제나 기준이 되어 왔고 어디서나 12명의 지도령이 있었습니다. 이스라엘의 12지파, 12사도, 성배의 12기사가 그러합니다. 따라서 대우주적으로나 소우주적으로나 12는 모든 것의 바탕에 놓인 성스러운 수입니다. 7은 활동 중이고 5는 다른 과제를 지닙니다. 물리적 행성에 대해서는 오직 7만 고려 대상이 되므로, 12 가운데서도 오직 인간의 7원리만 가르쳐집니다.",
+      "de": "[ 4 ] Anerkannt hat man diese Wesen als 12 Regenten in Symbolen, zum Beispiel des Tierkreises, durch welche die Sonne geht. Entsprechend den Etappen des Makrokosmos ist auch die Bewußtseinssteigerung der mikrokosmischen Entwickelung. So daß die 12-Zahl immer maßgebend gewesen ist und es 12 führende Geister gegeben hat überall: 12 Stämme Israels, 12 Apostel, 12 Ritter vom Gral. Sowohl makrokosmisch wie mikrokosmisch ist also 12 die heilige Zahl, die allem zugrunde liegt. 7 sind in Aktion, 5 haben andere Aufgaben. Für den physischen Planeten kommen nur 7 in Betracht, daher auch von 12 nur 7 Prinzipien des Menschen gelehrt werden.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "[ 5 ] 멘탈적인 것 너머에 있는 존재들의 멘탈적 연역입니다.",
+      "de": "[ 5 ] Mentale Ableitung von Wesen, die jenseits des Mentalen liegen.",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "paragraph",
+      "ko": "[ 6 ] 진화와 내포가 어떻게 서로 마주 서 있는지에 대한 가장 좋은 개념은 몇 가지 역사적 사례를 들어 봄으로써 얻을 수 있습니다.",
+      "de": "[ 6 ] Wir können uns den besten Begriff machen von dem, wie Evolution und Involution einander gegenüberstehen, indem wir einiges Geschichtliche anführen.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "[ 7 ] 진화와 내포는 언제나 서로 마주 서 있습니다. 그리스 조각을 고찰해 봅시다. 형태가 뚜렷하게 드러나고 본래 본질적인 것은 안에 남습니다. 이제 르네상스 회화를 보십시오. 그리스 조각에서는 색채의 내포와 형태의 진화가 있습니다. 조각으로부터 회화가 발전하게 하면, 우리는 내포 속의 형태와 진화 속의 색채를 보게 됩니다. 이전에 내포 속에 있던 것이 나중에 진화로 넘어갑니다.",
+      "de": "[ 7 ] Evolution und Involution stehen sich immer gegenüber. Betrachten wir die griechische Plastik: Die Form ist ausgeprägt, das eigentlich Wesentliche bleibt innen. Blicken wir nun auf die Malerei der Renaissance. Bei der griechischen Plastik: Involution der Farbe, Evolution der Form. Lassen wir aus der Plastik die Malerei sich entwickeln, so haben wir Form in Involution, Farbe in Evolution. Was früher in Involution war, geht später in Evolution über.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "[ 8 ] 16세기와 더불어 개인적·멘탈적 발전과 학문적 발전의 시대가 시작됩니다. 이에 앞선 시대는 전성기 르네상스의 회화 시대(치마부에 Cimabue 이래)였습니다. 미켈란젤로에게서는 개인적인 카마-마나스적인 것(Kama-Manasisches)이 내포 속에 나타나는 반면, 색채와 조각은 진화 속에 나타납니다. 카마-마나스의 원리가 말을 걸어오지만 자기 자신을 통해서가 아니며, 그것은 내포 속에 있습니다. 발전이 계속 나아가면 새로운 시대에 카마-마나스, 곧 지성이 진화해야 합니다. 그러므로 우리는 학문이라 불리는 것이 회화를 대체하는 것을 봅니다. 인간들이 일종의 그림에서 내려와 스스로 말하기 시작하는 것입니다. 화가들은 일종의 미래를 미리 보았으나 형태와 색채 속에서 보았습니다. [근대의] 인간들은 거기에 내포되어 있던 것을 학문으로 바꾸어 놓았습니다. 미켈란젤로가 부활하게 하면 갈릴레이[1564–1642]가 됩니다. 이처럼 오성이 진화하는 동안 다시금 지혜가 내포되어 있었고 문학(Dichtung) 속에서 진화합니다. 문학은 지혜로운 것의 보존자가 됩니다. 그러므로 마무리는 이론 속의 입문자가 아니라 문학 속의 입문자로 주어집니다. [괴테?]",
+      "de": "[ 8 ] Mit dem 16. Jahrhundert beginnt das Zeitalter der persönlich mentalen und der wissenschaftlichen Entwickelung. Ihm voran ging das Zeitalter der Malerei (seit Cimabue) in der Hochrenaissance. In Michelangelo erscheint das persönliche Kama-Manasische in Involution, dagegen Farbe und Plastik in Evolution. Das Prinzip von Kama-Manas spricht an, aber nicht durch sich selbst, es ist in Involution. Geht die Entwickelung weiter, so muß Kama-Manas, Intelligenz, sich evolvieren in der neuen Zeit. Daher sehen wir, daß das, was sich Wissenschaft nennt, die Malerei ablöst. Die Menschen steigen gleichsam von den Bildern herab und reden selbst. Die Maler haben gleichsam Zukunft vorausgesehen, aber in Form und Farbe. Die Menschen [der Neuzeit] haben in Wissenschaft umgesetzt, was dort involviert ist. Lassen wir Michelangelo auferstehen, so haben wir Galilei [1564-1642]. Während also der Verstand evolutioniert, war wieder involviert die Weisheit und evolviert sich in der Dichtung. Die Dichtung wird Bewahrerin des Weisheitsvollen. Daher ist Abschluß gegeben nicht mit einem Initüierten in der Theorie, sondern in der Dichtung. [Goethe?]",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "paragraph",
+      "ko": "[ 9 ] 그리하여 현재와 관련하여 자신의 사명을 인식하는 사람은 거기에 내포된 지혜를 사유된 지혜로 바꾸어 놓아야 합니다. 이것이 내포와 진화의 교대 주기입니다. 우리는 진화되는 것뿐만 아니라 내포된 것도 함께 고려할 때 비로소 하나의 현상을 올바르게 고찰할 수 있습니다.",
+      "de": "[ 9 ] So daß, wer seine Mission in bezug auf die Gegenwart erkennt, die dort involutionierte Weisheit umsetzen muß in gedachte Weisheit. Das sind die Wechselperioden von Involution und Evolution. Wir können eine Erscheinung erst richtig betrachten, wenn wir nicht nur berücksichtigen, was evolviert wird, sondern auch das Involutionierte.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "[ 10 ] 따라서 행성들의 각 뒤이은 진화 상태는 그에 앞선 내포 상태를 가리킵니다. 오늘날 지구 위에서 오성인 모든 것은 앞선 행성에서는 내포였습니다. 반대로 오늘날 아래로 밀려난 것, 곧 카마-루파(Kama-Rupa)[아스트랄체 또는 욕망체], 즉 감각적 본성은 당시에는 오늘날 카마-마나스[오성 의식]가 하는 것과 똑같은 역할을 진화하며 수행했습니다.",
+      "de": "[ 10 ] Jeder folgende Evolutionszustand der Planeten bezeichnet also einen vorangegangenen Involutionszustand. Alles, was heute auf der Erde Verstand ist, war im vorangegangenen Planeten Involution. Dagegen evolutioniert das, was heute nach unten abgestoßen ist: Kama-Rupa [Astral- oder Begierdenleib], die sinnliche Natur, spielte damals dieselbe Rolle wie heute Kama-Manas [Verstandesbewußtsein].",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "[ 11 ] 모든 피트리들이 정상 상태에 도달했던 것은 아닙니다. 따라서 그들의 가장 높은 원리는 오늘날에도 여전히 카마-루파이며, 그들은 무엇보다 카마-루파를 고귀하게 만드는 것을 추구합니다. 그러므로 우리의 목표 또는 이상이 카마-마나스를 최고 정점까지 고귀하게 만드는 것이라면, 우리는 이 목표가 이 세상에 속한 것이라고 말할 수 없습니다. 그것은 우리에 의해 비로소 진화됩니다. 이 세상에 속한 것은 카마-루파이며, 그것은 이미 주어진 것입니다. 카마-마나스는 이상입니다. 카마-루파를 여전히 이상으로 여기는 자들의 이상은 이 세상에 속한 것입니다.",
+      "de": "[ 11 ] Nicht alle Pitris hatten den Normalzustand erreicht. Deren höchstes Prinzip ist also heute noch Kama-Rupa und die streben vor allem an, Kama-Rupa zu veredeln. Ist also unser Ziel oder Ideal die Veredelung von Kama-Manas bis zum höchsten Gipfel, können wir nicht sagen, daß dieses Ziel von dieser Welt ist; es wird von uns erst evolviert. Was von dieser Welt ist, ist Kama-Rupa, es ist das Gegebene. Kama-Manas ist das Ideal. Deren Ideal ist von dieser Welt, die Kama-Rupa noch als Ideal betrachten.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "[ 12 ] 그러므로 이 지구 위에는 다른 모든 것 외에 두 부류가 있습니다. 곧 자신의 이상을 이 세상에 두지 않은 인간이 있습니다. 그에게 유혹자는 \"이 세상의 기쁨을 붙잡아라\"고 말하는 자들입니다. 자신의 가장 높은 본성이 우리의 낮은 본성과 친연성이 있는 이 존재들을 그리스도교 비전에서는 사탄(Satan) 또는 이 세상의 불법적 군주라 부릅니다. 따라서 태양 주행자(Sonnenläufer)라고도 불리는 인도자로 [나서는] 자가 진정으로 이상을 보여 주려면, 그는 유혹자를 완전히 극복해야 합니다. 그러므로 마지막 진화 단계의 극복이 유혹을 통해 표현된다는 상징적 암시가 나오는 것입니다. 언제나 내포에서 진화로 스스로를 단련해 나오는 존재는 이미 진화한 존재와 싸웁니다. 기사와 용, 지크프리트와 린트부름(Lindwurm)이 그러합니다.",
+      "de": "[ 12 ] Zweierlei ist also auf dieser Erde, neben allem übrigen: der Mensch, der sein Ideal nicht von dieser Welt hat. Versucher sind für ihn die, die ihm sagen: Halte dich an die Freuden dieser Welt. Diese Wesenheiten, deren höchste Natur mit unserer niedrigen verwandt ist, nennt man christlich-esoterisch Satan oder widerrechtlicher Fürst dieser Welt. Will also derjenige, der als Führer [auftritt], den man auch Sonnenläufer nennt, wirklich das Ideal zeigen, muß er vollständig den Versucher überwinden. Daher die sinnbildliche Andeutung, daß die Überwindung der letzten Evolutionsstufe durch die Versuchung dargestellt wird. Immer bekämpft das Wesen, das sich aus der Involution in die Evolution herausarbeitet, das schon evolutionierte Wesen: Ritter und Drachen, Siegfried und Lindwurm.",
+      "en": ""
+    }
+  ]
+}

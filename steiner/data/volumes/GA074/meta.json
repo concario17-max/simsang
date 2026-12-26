@@ -1,0 +1,47 @@
+{
+  "ga": "GA074",
+  "title": {
+    "ko": "토마스 아퀴나스의 철학",
+    "de": "Die Philosophie des Thomas von Aquino",
+    "en": "The Philosophy of Thomas Aquinas"
+  },
+  "date_range": "",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1920-05-22",
+      "title": {
+        "ko": "제1강. 토마스와 아우구스티누스",
+        "de": "",
+        "en": "Lecture I"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1920-05-23",
+      "title": {
+        "ko": "제2강. 토마스주의의 본질",
+        "de": "",
+        "en": "Lecture II"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1920-05-24",
+      "title": {
+        "ko": "제3강. 현대에 있어서 토마스주의의 의의",
+        "de": "",
+        "en": "Lecture III"
+      }
+    }
+  ]
+}

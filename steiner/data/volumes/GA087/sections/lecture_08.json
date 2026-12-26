@@ -1,0 +1,368 @@
+{
+  "ga": "GA087",
+  "section_id": "lecture_08",
+  "group": "lecture",
+  "date": "1901-12-28",
+  "location": "",
+  "title": {
+    "ko": "제8강. 헤라클레스 신화",
+    "de": "",
+    "en": "The Myth of Heracles"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "8. 헤라클레스 신화",
+      "de": "8. Der Herakles-Mythos",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[존경하는 청중 여러분!]",
+      "de": "[Sehr verehrte Anwesende!]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 1 ] 저는 플라톤 이전 수세기 동안의 그리스 정신생활의 발전을 묘사해 보았습니다 — 말하자면 본래적인 그리스 신비주의, 즉 밀의 제도가 흔히 신비주의라 부르는 것으로 이행한 시대를 위한 준비로서 말입니다.",
+      "de": "[ 1 ] Ich habe mir gestattet, die Entwicklung des griechischen Geisteslebens in den Jahrhunderten vor Platon zu schildern — gleichsam als Vorbereitung für die eigentliche griechische Mystik, das heißt für die Zeit, in welcher das Mysterienwesen in das, was man gewöhnlich Mystik nennt, übergegangen ist.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 2 ] 우선 말씀드릴 것은, 기원전 5세기에서 4세기에 속하는 플라톤이 플라톤 이전의 그리스 정신생활이 산출한 모든 것이 합류하는 거대한 합류점처럼 보인다는 점입니다. 그는 기원전 347년에 80세의 나이로 세상을 떠났습니다. 이 생애 안에는 플라톤의 저술을 올바른 방식으로 읽을 줄 아는 자에게 특히 상승적이고 [위대하게] 보일 수밖에 없는 끊임없는 발전이 압축되어 있습니다.",
+      "de": "[ 2 ] Ich bemerke vorläufig, dass Platon, der dem fünften bis vierten Jahrhundert vor Christi Geburt angehört, erscheint wie ein großer Zusammenfluss alles dessen, was das griechische Geistesleben vor Platon hervorgebracht hat. Er ist gestorben als Achtzigjähriger im Jahre 347 vor Christi Geburt. In dieses Leben hat sich zusammengedrängt eine fortlaufende Entwicklung, die demjenigen ganz besonders aufsteigend [und] groß erscheinen muss, der die platonischen Schriften in richtiger Weise zu lesen versteht.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 3 ] 그리스에서의 플라톤의 발전 역사는 그리스의 삶이 가장 기이한 성격을 띠게 되었던 시기에 해당합니다. 우리는 플라톤이 등장했을 때 일종의 분열 또한 나타났으므로, 플라톤 신비주의에서는 그 이후에 형성되어 ‘진리 추구’라 부를 수 있는 [한] 갈래만을 보아야 한다는 점을 분명히 알아야 합니다. [통일된 밀의 제도로부터 떨어져 나온 다른 갈래는 예술이 되었는데], 무엇보다 아이스킬로스의 비극과 소포클레스 및 에우리피데스의 덜 중요한 비극들 속에서 우리 앞에 나타나는 그리스 비극의 형태로 나타났습니다.",
+      "de": "[ 3 ] Platons Geschichte der Entwicklung in Griechenland fiel in eine Zeit, in der das Leben in Griechenland den merkwürdigsten Charakter angenommen hatte. Wir müssen uns klar sein darüber, dass, als Platon auftrat, auch eine Art Spaltung auftrat, sodass wir nur den [einen] Zweig in der platonischen Mystik zu sehen haben, der sich nach ihm ausbildete und den man das «Wahrheitsstreben» nennen kann. [Der andere Zweig, der sich aus dem einheitlichen Mysterienwesen losgelöst hat, ist die Kunst geworden], vor allen Dingen in der Gestalt, welche uns entgegentritt in der griechischen Tragödie, in der Tragödie des Aischylos und in den weniger bedeutenden Tragödien des Sophokles und Euripides.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 플라톤의 [생애]는 이 시기에 해당합니다. 밀의 제도는 단순한 비극으로 얕아졌습니다. 밀의 제도는 예술과 그리스 신비주의가 서로 다른 길 위에서 추구한 바를 분리되지 않은 통일성 안에서 결합하고 있었습니다. 진리와 아름다움 사이, 신비주의와 예술 사이의 그러한 분열은 고대 그리스 밀의 제도 시대에는 아직 존재하지 않았으며, 어느 정도까지는 밀의의 상당 부분이 예술 속으로 피신했음도 보게 될 것입니다. 가장 휘발하기 쉬운 것이 이상적인 것입니다.",
+      "de": "[ 4 ] Platons [Leben] fiel in diese Zeit hinein. Das Mysterienwesen verflachte sich zur bloßen Tragödie. Das Mysterienwesen vereinigte in ungetrennter Einheit dasjenige, was die Kunst und die griechische Mystik auf getrennten Wegen gesucht haben. Eine solche Spaltung zwischen Wahrheit und Schönheit, zwischen Mystik und Kunst war zur Zeit des alten griechischen Mysterienwesens noch nicht vorhanden, und bis zu einem gewissen Grade werden wir auch sehen, dass sich ein großer Teil der Mysterien geflüchtet hat in die Kunst. Das Verflüchtigste ist das Ideale.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "[ 5 ] 예술을 그리스 밀의 제도의 증류 산물로 생겨난 어떤 것으로 파악하지 않는다면, 예술의 개념을 아예 이해하지 못합니다. 그러나 우리는 플라톤 이전 시대의 고대 그리스인들이 밀의 제도라는 말 아래 이 단어의 진정으로 깊은 의미를 이해했던 바를 꿰뚫어 볼 때 비로소 그것을 볼 수 있습니다. 플라톤 이전 시대의 그리스 밀의 제도는 내적인 추구의 목표들로 표현될 수 있는 모든 것을 통합하고 있었습니다. 그리고 표면에서 우리에게 다가오는 것 — 헤라클레이토스 철학까지도 — 은 밀의 제도의 깊이 속으로 들어간 자들이, 그 안으로 들어갈 수 없었던 다른 이들에게 비록 보지는 못하더라도 적어도 예감은 할 수 있도록 던져 준 희석된 산물들에 불과합니다.",
+      "de": "[ 5 ] Man versteht überhaupt den Begriff der Kunst nicht, wenn man sie nicht auffasst als etwas, das entstanden ist als ein Destillationsprodukt des griechischen Mysterienwesens. Das aber können wir erst sehen, wenn wir durchdrungen haben die Bedeutung der alten Griechen der vorplatonischen Zeit, die unter dem Mysterienwesen den wirklich tiefen Sinn des Wortes verstanden haben. Das griechische Mysterienwesen der vorplatonischen Zeit vereinigte alles, was an inneren Strebenszielen zum Ausdruck kommen kann. Und was uns an der Oberfläche entgegentritt — auch die Heraklit’sche Philosophie —, das sind nur verdünnte Produkte derjenigen, welche da in die Tiefen des Mysterienwesens eingedrungen sind, die diese in die anderen hineinwarfen, weil sie nicht eindringen konnten, damit sie wenigstens ahnen, wenn auch nicht sehen konnten.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 6 ] 그리스인들이 추구했던 것은 플라톤 역시 점차 참여하게 된 바입니다. 그것은 흔히 플라톤의 저술 활동 첫 8년간의 저술이라 불리는 저술들 속에서 우리 앞에 나타나는 것입니다.",
+      "de": "[ 6 ] Dasjenige, was die Griechen suchten, ist etwas, dessen Platon auch allmählich teilhaftig geworden ist. Es ist dasjenige, was sich uns darstellt in den Schriften, die man gewöhnlich als die Schriften der ersten acht Jahre der Schriftstellerzeit des Platon bezeichnet.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 7 ] 이 초기 저술 활동 시기의 저술들을 펼쳐 보면, 우리가 순수하게 철학적인 저술들, 윤리적 저술들, 도덕적 저술들을 다루고 있음을 보게 될 것입니다. 그리고 그것이 이른바 ‘소크라테스 철학’의 성격입니다. 소크라테스는 자신이 결코 밀의에 입문한 적이 없음을 대놓고 자랑합니다. 소크라테스의 죽음 이후 플라톤에게는 지극히 중요한 발전이 시작되며, 그것은 플라톤의 가장 중요한 저술인 『티마이오스』에서 절정에 달합니다.",
+      "de": "[ 7 ] Wenn man diese Schriften der ersten Schriftstellerzeit nimmt, dann wird man sehen, dass man es zu tun hat mit rein philosophischen Schriften, mit ethischen Schriften, mit Moralschriften. Und das ist der Charakter der sogenannten ‹sokratischen Philosophie›. Sokrates rühmt sich geradezu, niemals in die Mysterien eingeweiht gewesen zu sein. Nach dem Tode des Sokrates beginnt für Platon eine äußerst wichtige Entwicklung, die dann ihren Gipfelpunkt erreicht in Platons bedeutendster Schrift, in dem «Timaios».",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 8 ] [그리스도교가 그리스 정신생활에 변혁적인 영향을 미치기 전, 그리스 정신생활의 개화기에] 존재했고 플라톤이 통과했던 것, 이 전체 발전 과정을 그리스 정신생활에서는 ‘이니시에이션(입문)’이라고 불렀습니다. 그것은 밀의에 입문하고자 했던 자가 추구한 바입니다. 입문을 받는 것과 입문자가 되는 것은 그리스인들에게 동일한 하나였습니다.",
+      "de": "[ 8 ] Dasjenige, [was in den Zeiten der Blüte des Geisteslebens in Griechenland, bevor das Christentum umgestaltend eingewirkt hat auf das griechische Geistesleben], vorhanden war und Platon durchgemacht hat, diesen ganzen Entwicklungsgang bezeichnete man im griechischen Geistesleben als «Initiation». Sie ist dasjenige, was derjenige angestrebt hat, der sich in die Mysterien hat einweihen lassen wollen. Die Initiation erhalten und Eingeweihter werden, war für die Griechen ein und dasselbe.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "[ 9 ] 이제 제가 여러분 앞에 플라톤 신비주의를 끊임없는 입문의 과정으로 나타날 형태로 전개하고자 한다면, 한 가지를 먼저 전제해야 합니다. 그리스인들이 입문의 본질에 대해 가지고 있던 바가, 입문의 상징적 서술로 고찰되지 않으면 이해될 수 없는 한 기이한 신화 속에 표현되어 있었다는 점을 먼저 말씀드려야 합니다. 그것은 디오니소스 신화와 평행을 이루는 짝이지만, 그럼에도 전혀 다릅니다.",
+      "de": "[ 9 ] Und nun, wenn ich die platonische Mystik vor Ihnen entwickeln will in der Form, in der sie uns erscheinen wird als ein Prozess fortlaufender Initiationen, so muss ich noch etwas vorausschicken. Ich muss vorausschicken, dass das, was die Griechen hatten über das Wesen der Initiation, in einem merkwürdigen Mythos ausgedrückt war, der nicht verstanden werden kann, wenn er nicht als symbolische Darstellung der Initiation betrachtet wird. Er bildet eine Parallele zu dem Dionysos-Mythos, ein Seitenstück dazu; er ist indessen ganz anders.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "[ 10 ] 우리는 알고 있습니다. 디오니소스는 필멸의 여인 세멜레의 아들입니다. 세멜레는 파멸했습니다. 그녀는 제우스에게 그의 천상의 화려함과 영광 속에서 자신에게 나타나 달라고 요구했습니다. 제우스가 이를 허락했기에 그렇게 나타나야만 했고, 그녀는 그의 번개에 맞아 불타 죽었습니다. [제우스가 아직 미숙한 아이를 자신의 허벅지 속에서 성숙시켜 구해 낸 뒤,] 디오니소스는 두 번째로 태어나야만 했고, 그리하여 인간으로 태어났다가 불태워진 뒤 신에게서 태어난 자로 나타납니다.",
+      "de": "[ 10 ] Wir wissen: Dionysos ist der Sohn einer Sterblichen, der Semele. Semele ist zugrunde gegangen. Sie hatte von Zeus verlangt, dass er ihr in seiner Himmelspracht und Herrlichkeit erscheinen solle. Als er ihr dies zugestanden hatte, musste er so erscheinen, und sie wurde von seinem Blitzstrahl getroffen und verbrannt. Der Dionysos musste zum zweiten Male geboren werden, [nachdem ihn Zeus gerettet hatte, indem er das noch unreife Kind im eigenen Oberschenkel bis zur Reife gebracht hatte,] sodass Dionysos, der als Mensch geboren, dann verbrannt wurde und dann als gottgeboren erscheint.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "[ 11 ] 이 디오니소스 신화는 세계 과정, 즉 세계의 생성 과정을 육화한 신의 과정, 신이 겪는 과정, 신이 된 자가 겪는 과정으로 우리에게 보여 줍니다. 이 신화들은 인간이 세계 안에서 어떤 역할을 하는지는 고려하지 않고 세계 과정에 관계된 밀의들이었습니다.",
+      "de": "[ 11 ] Dieser Dionysos-Mythos stellt uns den Weltprozess, den Weltenwerdegang dar als den Prozess des inkarnierten Gottes, als den Prozess, den der Gott durchmacht, den der durchmacht, der Gott geworden ist. Diese Mythen waren Mysterien, welche sich auf den Weltprozess bezogen, ohne dass Rücksicht genommen wird auf dasjenige, was der Mensch innerhalb der Welt für eine Rolle spielt.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "[ 12 ] 이 디오니소스 신화 곁에 마치 짝처럼 또 다른 신화가 서 있습니다. 그것이 헤라클레스 신화입니다. 그것은 우리에게 인간화된 디오니소스 신화처럼 나타납니다. 헤라클레스 역시 필멸의 여인의 아들이었습니다. 그는 실제로 알크메네에게서 태어납니다. 그런데 헤라의 질투로 인해 이 출산이 지연되어 그가 너무 늦게 태어나게 됩니다. 그보다 먼저 에우리스테우스가 태어났고, 헤라클레스는 그에게 장자권을 넘겨주었습니다. 헤라클레스는 둘째로 태어났기 때문에 에우리스테우스의 시중을 들며 잘 알려진 열두 가지 과업을 수행해야 했습니다. 이처럼 우리는 여기서 디오니소스 신화가 인간화된 형태로 다시 우리 앞에 나타나는 것을 봅니다. 둘 다 불이었습니다. 그다음 헤라클레스에 의해 그의 인간적 과업들이 완수되고, 그것을 완수한 뒤에야 비로소 그는 올림포스로 들려 올라갑니다. 그때 그는 불 속으로 사라집니다.",
+      "de": "[ 12 ] Diesem Dionysos-Mythos steht ein anderer Mythos zur Seite, wie ein Seitenstück. Das ist der Herakles-Mythos. Er stellt sich uns dar wie ein vermenschlichter Dionysos-Mythos. Auch Herakles war der Sohn einer Sterblichen: Er wird wirklich von Alkmene geboren. Nun stellt sich heraus, dass diese Geburt durch die Eifersucht der Hera verspätet wird, dass er zu spät geboren wird. Vorher wurde Eurystheus geboren, welchem er das Erstgeburtsrecht abtrat. Herakles musste, weil er in zweiter Linie geboren, im Dienste des Eurystheus seine bekannten zwölf Arbeiten verrichten. Wir sehen also den DionysosMythos in vermenschlichter Gestalt uns hier wieder entgegentreten. Beide also waren Feuer. Es werden dann von Herakles seine menschlichen Arbeiten vollführt, und erst nach Vollführung derselben wird er in den Olymp entrückt. Dann geht er im Feuer auf.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "[ 13 ] 이처럼 헤라클레스는 우리에게 인간화된 디오니소스처럼 나타납니다. 그는 이러한 고난을 면제받은 디오니소스와 대조적으로 모든 고난을 스스로 짊어진 자로 우리에게 나타납니다. 이 열두 가지 과업은 인간이 자신이 도달할 수 있는 가장 높은 단계까지 점차 올라가기 위해 통과해야 하는 인간적 시련들 외에 다른 아무것도 아닙니다. 이 신화 전체는 오직 입문 과정의 상징적 서술로만 이해될 수 있으며, 열두 가지 과업은 인간의 연속적인 열두 가지 영혼 상태를 나타냅니다. 이를 통해 인간은 점차 고양된 의식에, 본래적인 신적 의식의 입구와 획득에 이르게 됩니다.",
+      "de": "[ 13 ] So erscheint uns Herakles wie der vermenschlichte Dionysos. Er erscheint uns als einer, welcher alle Leiden auf sich genommen hat, im Gegensatz zu Dionysos, welchem diese Leiden erspart worden sind. Diese zwölf Arbeiten sind nichts anderes als menschliche Prüfungen, die der Mensch zu bestehen hat, um allmählich aufzusteigen bis zur höchsten Stufe, die er erreichen kann. Dieser ganze Mythos ist nur zu verstehen als eine symbolische Darstellung des Initiationsprozesses, und die zwölf Arbeiten stellen zwölf aufeinanderfolgende Seelenzustände des Menschen dar. Durch diese gelangt der Mensch allmählich zu einem erhöhten Bewusstsein, zum Eingang, zur Erlangung des eigentlichen göttlichen Bewusstseins.",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "[ 14 ] 헤라클레스의 열두 가지 과업이 입문 과정 중에 인간이 겪어야 하는 시련들 외에 다른 아무것도 아님을 이 과업들의 성격이 우리에게 증명해 줍니다. 이 과업들이 시문학에 의해 열두 마리 괴물의 제압으로 나란히 놓인 것처럼 보일 수도 있습니다. 그러나 비교해 보면, 그것이 힘센 인간의 힘겨루기가 아니라 의미 있는 상징적 사안들임을 발견하게 될 것입니다.",
+      "de": "[ 14 ] Dass die zwölf Arbeiten des Herakles nichts anderes sind als Prüfungen, die der Mensch durchzumachen hat im Verlaufe des Initiationsprozesses, das beweist uns die Natur dieser Arbeiten. Es könnte uns ja scheinen, dass diese Arbeiten von der Dichtung nebeneinandergestellt worden sind als die Überwindung von zwölf Ungetümen. ‘Wenn man aber vergleicht, so wird man finden, dass es sich nicht um Kraftproben eines starken Menschen handelt, sondern um sinnvolle symbolische Dinge.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "[ 15 ] 문제 되는 것은 포르키스와 케토 남매 쌍에 의해 산출된 괴물들인데, 이들로부터 본래적인 지상적인 것이 나왔습니다. 폰토스와 결합하여 이들은 불과 지상적인 것 사이에 서서 유동적인 것을 산출하는 신들입니다. 포르키스와 케토의 후손들이 바로 헤라클레스가 제압해야 하는 괴물들입니다. 이 존재들은 극복되어야 하며 벗어 버려야 합니다. 헤라클레스가 싸우는 이 괴물들을 한 번 살펴봅시다.",
+      "de": "[ 15 ] Es handelt sich um Ungetüme, welche hervorgebracht worden sind von dem Geschwisterpaar Phorkis und Keto, aus denen dann das eigentliche Irdische hervorgegangen ist. In Verbindung mit dem Pontus sind es die Gottheiten, welche das Flüssige hervorbringen — zwischen dem Feuer und dem Irdischen stehend. Phorkis’ und Ketos Nachkommen sind die Ungeheuer, welche Herakles zu überwinden hat. Sie müssen überwunden werden, diese Wesenheiten, sie müssen abgestreift werden. Sehen wir uns diese Ungetüme einmal an, gegen welche Herakles kämpft:",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "[ 16 ] [첫째:] ‘네메아의 사자’: 그것은 저 포르키스-케토 남매 쌍의 후손으로 우리에게 나타납니다. 친족 관계를 일일이 드는 것은 별 소용이 없겠지만, 계보학적 구조는 완전히 일치합니다. 여기서 중요한 것은 그 사자가 뚫을 수 없는 가죽을 가지고 있다는 점입니다. 헤라클레스는 그 사자를 목 졸라 죽일 수밖에 없습니다. 그는 그렇게 해서 주인에게 가져갑니다. 그러나 그의 주인은 이제 그를 두려워하게 되어, 헤라클레스는 주인의 명령에 따라 성 바깥에 머물러야 합니다. 뚫을 수 없는 자연의 힘이 뚫을 수 없는 가죽으로 온전히 표현되어 있습니다. 베일을 뚫을 수도, 화살로 관통할 수도 없습니다. 그저 존속하게 두고 그 엄청난 의지의 힘만을 마비시킬 수 있을 뿐입니다. 그러나 그것을 여전히 자기 곁에 하나의 존재로 존속하게 두어야 합니다. 그것은 완전히 죽일 수 없습니다.",
+      "de": "[ 16 ] [Erstens:] Der ‹Nemeische Löwe›: Er stellt sich uns als ein Nachkomme jenes Geschwisterpaares Phorkis — Keto dar. Die Verwandtschaft anzuführen würde zu nichts weiter führen, aber die genealogische Gliederung stimmt vollständig. Das Wichtige dabei ist, dass der Löwe ein undurchdringliches Fell hat. Herakles kann ihn nur erwürgen. Das tut er und bringt ihn seinem Herrn. Sein Herr bekommt aber nun vor ihm Angst, sodass Herakles auf dessen Befehl außerhalb der Stadt bleiben muss. Die undurchdringliche Naturgewalt wird durch das undurchdringliche Fell voll dargestellt. Man kann den Schleier nicht durchdringen, ihn nicht mit Pfeilen durchbohren; man kann ihn nur bestehen lassen, man kann ihm nur seine gewaltigen Willenskräfte lähmen. Man muss ihn aber doch als Wesenheit neben sich bestehen lassen. Er kann nicht völlig getötet werden.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "[ 17 ] 우리는 이 투쟁에서 오직 부분적으로만 승리할 수 있습니다. 우리는 오직 시작만을, 일부분만을 성취할 수 있습니다. 이것이 이 과업에서 중요한 점입니다. 이 투쟁 전체에서 자연의 힘들은 발전의 낮은 단계에서는 우리가 그 목소리를 알아들을 수 없는 말 없는 세력들로 우리에게 나타납니다. 자연은 벙어리 여신으로 우리 앞에 서 있습니다. 우리는 자연을 존속하게 두어야 하며, 오직 부분적으로만 정복할 수 있습니다. 그것이 이 첫 번째 과업에서 우리에게 상징화되어 있습니다.",
+      "de": "[ 17 ] Wir können in diesem Kampfe nur teilweise Sieger bleiben. Wir können nur den Anfang, nur einen Teil erreichen. Das ist das Wichtige bei dieser Arbeit. In dem ganzen Kampfe erscheinen uns die Naturmächte als sprachlose Gewalten, deren Stimme wir nicht erkennen können auf den unteren Stufen der Entwicklung. Die Natur steht als stumme Göttin vor uns. Wir müssen sie bestehen lassen, wir können sie nur teilweise erobern. Das symbolisiert sich uns in dieser ersten Arbeit.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "[ 18 ] [둘째:] 헤라클레스가 수행하는 두 번째 과업은 ‘레르나의 뱀(히드라)’과의 투쟁입니다. 그것은 아홉 개의 머리를 가지고 있는데, 그중 가운데 머리는 불멸입니다. 이 머리들은 잘라 내면 언제나 다시 새로 돋아나는 성질을 가지고 있습니다. 그러므로 이 투쟁은 매우 어렵습니다. 헤라클레스는 이 재생을 오직 횃불로만 극복할 수 있습니다. 여기서 우리에게 의미심장한 무언가가 드러납니다. 그가 불을 다룬다는 것입니다.",
+      "de": "[ 18 ] [Zweitens:] Die zweite Arbeit, welche Herakles unternimmt, ist der Kampf, gegen die ‹Lernäische Schlange›. Sie hat neun Köpfe, von denen der mittlere unsterblich ist. Diese haben die Eigenschaft, dass sie sich immer wieder erneuern, wenn sie abgeschlagen werden. Es ist der Kampf daher ein sehr schwieriger. Herakles kann diese Erneuerung nur durch Feuerbrände überwinden. Da enthüllt sich uns etwas Bedeutsames: Er hantiert mit dem Feuer.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "[ 19 ] 그러나 우리는 이 두 번째 과업에 특별한 사정이 있음을 보게 될 것입니다. 그것은 우리에게 시간적인 것과 영원한 것 사이의 연결 고리로 나타납니다. 가운데의 불멸하는 머리는 그럼에도 영원한 것으로의 본래적인 귀환에 장애물이 됩니다. 그것은 오직 정신성을 통해서만 극복될 수 있습니다. 그러나 지금 헤라클레스는 이 과업을 완수할 수 있는 단계에 있지 않습니다. 우리는 그것이 불을 제대로 다룰 줄 모르는 자의 불장난과 같다는 점을 깨달아야 합니다. 따라서 이 두 번째 과업은 헤라클레스에게 제대로 된 의미를 가질 수 없는 어떤 것처럼 보입니다. 시간적인 것과 영원한 것 사이의 연결 고리가 이토록 일찍 등장한다는 것은 기이합니다.",
+      "de": "[ 19 ] Wir werden aber sehen, dass es mit dieser zweiten Arbeit eine besondere Bewandtnis hat. Sie stellt sich uns dar als ein Verbindungsglied zwischen dem Zeitlichen und dem Ewigen. Der mittlere, unsterbliche Kopf ist dennoch ein Hindernis zur eigentlichen Einkehr ins Ewige. Das kann nur durch Geistigkeit überwunden werden. Nun ist Herakles aber nicht auf der Stufe, auf der er diese Arbeit vollbringen kann. Wir müssen einsehen, dass es ist wie ein Spiel mit dem Feuer von einem, der nicht recht damit zu hantieren versteht. Diese zweite Arbeit scheint also etwas zu sein, was nicht recht von Bedeutung für den Herakles sein kann. Es ist merkwürdig, dass das Verbindungsglied zwischen dem Zeitlichen und dem Ewigen so früh auftritt.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "[ 20 ] [셋째:] 세 번째 과업은 사냥의 처녀 여신 아르테미스에게 바쳐진 ‘케리네이아의 암사슴’을 제압하는 것입니다. 처녀 여신 아르테미스와 평화의 기술들에 대한 암시 속에서 우리는 이것이 상승하는 과정임을 봅니다. 이 암사슴을 [헤라클레스]는 산 채로 잡았습니다. 그는 그것을 오직 산 채로 잡아서 산 채로 고향에 가져가야만 했습니다. 이것은 그가 순수하게 지상적인 영역에서 완수한 과업이었습니다. 그는 불멸하는 것을 둘러싼 투쟁을 멈춥니다. 그는 굳건히 서서 주변을 살피려 애씁니다.",
+      "de": "[ 20 ] [Drittens:] Die dritte Arbeit ist die Überwindung der «‹Kerynitischen Hirschkuh›, welche der Artemis, der jungfräulichen Göttin der Jagd, geheiligt ist. In der Hindeutung auf die jungfräuliche Artemis, auf die Künste des Friedens, sehen wir, dass es ein aufsteigender Prozess ist. Diese Hirschkuh hat [Herakles] lebendig gefangen. Er durfte sie nur lebendig fangen und lebendig nach seiner Heimat bringen. Dies war eine Arbeit, welche er im rein Irdischen vollbringt. Er lässt ab von dem Kampfe um das Unsterbliche. Er bemüht sich, festzustehen und sich umzutun.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "[ 21 ] [넷째:] 이렇게 힘을 얻은 뒤 그는 다른 과업, [즉 ‘에리만토스의 멧돼지’를 산 채로 잡는 과업]에 나섭니다. 그는 그것을 묶어서 미케네로 가져갑니다. 이것은 호전적인 과업입니다. 이것은 그가 호전적인 그리움을 극복한 뒤 다시 내려와야 하며 이제 더 의미 있는 과업에 나설 수 있음을 우리에게 말해 줍니다. 우리는 그가 이제 — 마치 우연히 — 또 다른 일을 해내는 것을 봅니다. 그는 프로메테우스를 대신해 나서야 할 중요한 과제를 지닌 켄타우로스 케이론에게 상처를 입힙니다. 우리는 여기서 프로메테우스 전설이 헤라클레스 전설과 어떻게 연결되는지 봅니다. 우리는 여기서 의지의 요소가 헤라클레스의 본래적 발전 과정과 어떻게 결합하는지 봅니다. 우리는 헤라클레스가 프로메테우스를 고통에서 구원할 바로 그 존재를 만들고 세우는 것을 봅니다. 이처럼 우리는 이 단계에서 헤라클레스가 자기 자신을 극복하고 투쟁을 멈춘 뒤, 새로운 다툼을 통과한 뒤에 이제 노력하는 인류를 위해 무언가를 행하도록 부름받았음을 봅니다. 이 의미가 헤라클레스 전설과 프로메테우스 전설의 결합 근저에 놓여 있습니다.",
+      "de": "[ 21 ] [Viertens:] Nachdem er auf diese Weise Kraft gewonnen hat, geht er an eine andere Arbeit, [nämlich den ‹Erymanthischen Eber› lebendig zu fangen]. Den bringt er gebunden nach Mykene. Das ist eine kriegerische Arbeit. Das will uns sagen, dass, nachdem er die kriegerische Sehnsucht überwunden hat, er wieder herabsteigen muss und jetzt an eine bedeutungsvollere Arbeit gehen kann. Wir sehen, dass er jetzt — wie zufällig — noch etwas anderes vollbringt: Er verwundet den Kentauren Chiron, der die wichtige Aufgabe zu erfüllen hat, für Prometheus einzutreten. Wir sehen, wie sich hier die Prometheus-Sage verknüpft mit der Herakles-Sage. Wir sehen, wie hier das Willenselement in Verbindung tritt mit dem eigentlichen Entwicklungsgang des Herakles. Wir sehen, wie Herakles dasjenige Wesen schafft, bestellt, welches den Prometheus von seinen Qualen erlösen soll. So sehen wir, wie Herakles auf dieser Stufe, nachdem er sich selbst überwunden hat und abgelassen hat von dem Kampfe, nachdem er durch den neuerlichen Streit hindurchgegangen war, jetzt berufen ist, etwas zu tun für die strebende Menschheit. Dieser Sinn liegt der Verbindung der Herakles-Sage mit der Prometheus-Sage zugrunde.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "[ 22 ] [다섯째:] 아우게이아스의 외양간 청소 과업입니다. 밀의에 받아들여지기를 구했던 자들은 일종의 정화, 세례를 자신에게 행하게 해야 했습니다. 이 다섯 번째 과업은 앞의 과업들을 완수한 자가 도달할 수 있습니다. 그것은 본래적인 과업이 아니며 인간에게 저절로 떨어집니다. 그것은 본래적인 헤라클레스 과업이 아닙니다. 두 번째와 다섯 번째 과업은 본래 헤라클레스 과업으로 인정될 수 없습니다. 두 번째는 너무 일찍 영원한 것으로 이끌고, 다섯 번째는 그에게 저절로 떨어진 것입니다. 그러므로 그것들은 일종의 중간 정거장들입니다.",
+      "de": "[ 22 ] [Fünftens:] Die Reinigungsarbeit des Stalles des Augias. Diejenigen, welche die Aufnahme in die Mysterien suchten, mussten eine Art von Reinigung, eine Taufe an sich vornehmen lassen. Diese fünfte Arbeit kann erreichen derjenige, welcher die ersten vollbracht hat. Sie ist keine eigentliche Arbeit, sie fällt dem Menschen von selbst zu. Sie ist keine eigentliche Herakles-Arbeit. Die zweite und die fünfte Arbeit können eigentlich nicht als Herakles-Arbeiten gelten. Die zweite führt zu früh an das Ewige, und die fünfte ist etwas, was ihm von selber zugefallen ist. Es sind also eine Art Zwischenstationen.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "[ 23 ] [여섯째:] 이제 헤라클레스의 특별한 과업은 ‘스팀팔로스의 새들’과 함께 완수하는 과업입니다. 그것은 그가 역시 투쟁을 벌여야 하는 새들입니다. 이 과업에서는 이미 팔라스 아테네가 그를 도우러 옵니다. 우리는 그녀가 누구인지 이미 보았습니다. 그녀는 오디세우스 전설에서도 큰 의미를 지닙니다. 그녀는 지혜, 곧 천상의 지혜의 여신입니다. 이제 정화 이후에 팔라스 아테네가 그의 곁에 서 있습니다. 팔라스 아테네는 — 지식과 대조적으로 — 올바른 지혜입니다.",
+      "de": "[ 23 ] [Sechstens:] Eine besondere Arbeit des Herakles ist nun diejenige, die er mit den ‹Stymphalischen Vögeln› vollbringt. Das sind Vögel, mit denen er ebenfalls den Kampf aufzunehmen hat. Es kommt ihm bei dieser Arbeit bereits die Pallas-Athene zu Hilfe. Wir haben ja gesehen, was sie ist. Sie hat ja bei der Odysseus-Sage eine große Bedeutung. Sie ist die Gottheit der Weisheit, der himmlischen Weisheit. Jetzt nach der Reinigung steht Pallas-Athene an seiner Seite. Pallas-Athene ist — im Gegensatz zum Wissen — die richtige Weisheit.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "[ 24 ] [일곱째:] 새들을 제압하는 것은 발전의 한 단계일 뿐이었습니다. 그러나 오직 아테네의 도움을 받아서만 그는 ‘크레타의 황소’를 산 채로 미케네로 데려올 수 있습니다.",
+      "de": "[ 24 ] [Siebtens:] Die Vögel zu überwinden, war nur eine Stufe der Entwicklung. Aber nur mit Hilfe der Athene ist er imstande, den «Kretischen Stier lebendig nach Mykene zu bringen.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "[ 25 ] 황소는 당시 고대 세계에 널리 퍼져 있던 모든 밀의 제도의 상징으로서, 페르시아에서 소아시아와 이집트를 거쳐 그곳에서 다시 그리스로 퍼져 나간 상징입니다. 그것은 열매 맺는 살아 있는 자연의 상징입니다. 그러므로 우리는 미트라 밀의에서 황소가 기이한 상징, 즉 살아 있는 자연의 상징과 짝을 이루고 있는 것을 봅니다. 황소의 꼬리가 밀 이삭 다발로 끝납니다. 그것은 틀림없이 열매 맺는 살아 있는 자연에 대한 상징적 표현입니다. 그리고 미트라 상징은 헤라클레스의 이 과업 외에 다른 아무것도 나타내지 않습니다. 이것은 헤라클레스의 더 높은 과업으로 나타납니다. ‘네메아의 사자’는 낮은 단계이고, 황소는 높은 단계입니다. 사자는 맹목적이고 둔탁한 자연인 반면, 황소는 생명이 싹트는 자연입니다.",
+      "de": "[ 25 ] Der Stier ist ein Symbol in allem Mysterienwesen, welches dazumal in der alten Welt verbreitet war, ein Symbol, welches überging von Persien durch Kleinasien, Ägypten und dann von da durch Griechenland verbreitet wurde. Es ist ein Symbol für die fruchtbringende lebendige Natur. Daher sehen wir in den Mithras-Mysterien den Stier mit einem merkwürdigen Symbol gepaart, mit einem Symbol der lebendigen Natur. Der Schwanz des Stieres läuft aus in einen Strauß von Weizenähren. Das ist unbedingt die symbolische Darstellung für die fruchtbringende und lebendige Natur. Und die MithrasSymbolik stellt nichts anderes dar als diese Arbeit des Herakles. Diese erscheint als eine höhere Arbeit des Herakles: Der ‹Nemeijische Löwe› ist die niedrigere, der Stier die höhere. Der Stier ist die Natur, aus welcher Leben sprießt, während der Löwe die Natur ist, welche blind, dumpf ist.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "[ 26 ] 이 황소는 포세이돈에게 바쳐졌습니다. 우리는 또한 미트라의 투쟁에 허락된 자들을 위해 이 황소가, 그 위에 한 청년이 올라타 황소의 옆구리에 칼을 꽂는 모습으로 표현됨을 압니다. 개 한 마리가 뛰어듭니다. 아래쪽에는 뱀이 길게 뻗어 있습니다. 황소의 앞뒤에는 두 명의 수행원이 있습니다. 그 청년은 입문의 길 위에 서 있는 자 외에 다른 아무것도 나타내지 않습니다. 한쪽에는 횃불을 높이 든 수행원이 있고, 다른 한쪽에는 횃불을 낮춘 수행원이 있습니다. 그것은 입문의 과정인 삶과 죽음 사이의 과정을 나타냅니다. 위쪽 부분은 올라갔다가 다시 내려가는 태양신의 운행을 나타냅니다. 이것은 아래에서 일어나고 있는 일을 정당하게 정신적인 것으로 나타냅니다. 그것은 디오니소스의 영역에서 상응하는 과정인 반면, 아래쪽 과정은 헤라클레스가 처해 있는 과정입니다. 이 그림 속에는 헤라클레스의 일곱 번째 과업 외에 다른 아무것도 들어 있지 않습니다. 고대 세계 전체의 모든 밀의 표현 속에 이것이 들어 있습니다.",
+      "de": "[ 26 ] Dieser Stier ist dem Poseidon geheiligt. Wir wissen auch, dass dieser Stier dargestellt wird für diejenigen, welche zu den Kämpfen des Mithras zugelassen wurden, als ein Stier, auf welchem ein Jüngling sitzt, der dem Stier sein Schwert in die Seite stößt. Ein Hund springt hinzu. Unterhalb ist eine Schlange, der Länge nach. Vor und hinter dem Stier sind zwei Begleiter. Der Jüngling stellt uns nichts anderes dar als den auf dem Wege der Initiation Begriffenen. Auf der einen Seite hat er einen Begleiter mit einer erhöhten Fackel, auf der anderen Seite einen Begleiter mit einer gesenkten Fackel. Das stellt dar einen Prozess zwischen Leben und Sterben, welches der Prozess der Initiation ist. Die obere Partie stellt uns den dahinfahrenden Sonnengott dar, den aufsteigenden und wieder herabfahrenden. Dieses stellt uns mit Recht als geistig dar, was unten vor sich geht. Das ist der entsprechende Prozess im Reiche des Dionysos, während der untere derjenige ist, in dem Herakles sich befindet. In dem Bilde ist uns nichts anderes enthalten als die siebente Arbeit des Herakles. In allen Mysterien-Darstellungen der ganzen alten Welt ist diese enthalten.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "[ 27 ] [여덟째:] 이제 헤라클레스는 매우 중요한 과업을 완수할 수 있습니다. 그는 인간에게 적대적인 세계를 자신의 가장 높은 단계에서 극복할 수 있습니다. 시련들은 언제나 새롭게 되풀이되며, 이제 극복되어야 할 것은 여덟 번째 과업, 곧 ‘아레스의 아들 디오메데스의 불을 뿜는 말들’을 제압하는 것에서 우리에게 나타납니다. 이 ‘불을 뿜는 말들’은 그것들이 인육을 먹고 자라야 한다는 말을 들을 때 우리에게 즉시 명료해집니다. 더 높은 단계에서 인간에게 적대적인 세력은, 인간이 이미 정신적 극복에서 높은 단계를 성취했을 때에도 여전히 인간에게 시련을 부과할 수 있는 것입니다. 여기서 그는 말들을 직접 끌고 나와 올림포스로 데려가 야수들에게 갈기갈기 찢기게 함으로써 극복합니다. 이제 그는 그다음 시련들을 수행할 능력을 갖추게 됩니다. 우리는 인간이 자신의 발전 과정에서 성취할 수 있는 것이 그에게 점차 완결된 전체로 형성되어 가는 것을 봅니다.",
+      "de": "[ 27 ] [Achtens:] Nun kann Herakles eine ganz wichtige Arbeit vollbringen. Er kann die den Menschen feindliche Welt auf seiner höchsten Stufe überwinden. Die Prüfungen erneuern sich immer wieder von Neuem, und dasjenige, was jetzt zu überwinden ist, das stellt sich uns in der achten Arbeit, der Überwindung der «Feuerspeienden Rosse des Aressohnes Diomedes dar. Diese ‹feuerschnaubenden Rosse› werden uns sofort klar, wenn wir hören, dass sie mit Menschenfleisch gefüttert werden müssen. Die menschenfeindliche Gewalt auf der höheren Stufe ist das, was dem Menschen noch eine Prüfung auferlegen kann, wenn er auch schon eine hohe Stufe in der geistigen Überwindung errungen hat. Er überwindet hier dadurch, dass er die Rosse selber vorführt und sie dann in den Olymp führt, wo sie von wilden Tieren zerrissen werden. Nun ist er fähig, die weiteren Prüfungen zu vollziehen. Wir sehen, wie sich ihm allmählich das, was der Mensch auf seinem Entwicklungsgang erreichen kann, zu einem abgerundeten Ganzen bildet.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "[ 28 ] [아홉째:] 그다음 그는 ‘아마존 여왕의 허리띠’를 차지했습니다. 이것은 우리가 그것과 결합되어 있음으로써 의식의 더 높은 단계들에 도달하는 것을 마치 방해하는 것처럼 작용하는 것을 장악함을 나타냅니다. 우리는 여기서 여성적 요소를 다루고 있습니다. 그는 ‘아마존 여왕의 허리띠’를 장악해야 합니다.",
+      "de": "[ 28 ] [Neuntens:] Den «Gürtel der Amazonenkönigin» hat er darauf erobert. Dieses stellt das Sich-Bemächtigen desjenigen dar, was uns gleichsam hindert, als etwas, womit wir verbunden sind, die höheren Stufen des Bewusstseins zu erlangen. Wir haben es hier mit einem weiblichen Elemente zu tun. Er muss sich des «Gürtels der Amazonenkönigin» bemächtigen.",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "[ 29 ] [열째:] 그다음에는 ‘머리 셋 달린 게리온을 죽이고 [개 오르토스와 목동 에우리티온이 지키던] 그의 소 떼를 끌고 오는 것’이 옵니다. 이것은 훨씬 더 높은 단계에서 사자와 황소의 경우와 동일한 것입니다. 그것은 정신화된 자연력의 극복을 나타냅니다.",
+      "de": "[ 29 ] [Zehntens:] Dann kommt die ‹Tötung des dreiköpfigen Geryon und die Hinwegführung seiner Rinder› [welche von dem Hund Orthos und dem Hirten Eurytion bewacht wurden]. Es ist dies auf einer noch höheren Stufe dasselbe wie mit dem Löwen und dem Stier. Es stellt eine Überwindung der vergeistigten Naturkraft dar.",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "[ 30 ] [열한째:] 그런데 이것은 그가 세계의 이쪽과 저쪽에 헤라클레스의 기둥을 세우기 때문에 우리에게 의미가 있습니다. 이제 그에게 시련의 과정은 두 개의 경계 기둥을 세움으로써 마무리됩니다.",
+      "de": "[ 30 ] [Elftens:] Es ist aber von Bedeutung für uns, weil er auf der einen und der anderen Seite der Welt die Säulen des Herakles errichtet. Der Prüfungsgang schließt sich nun ab für ihn mit der Errichtung der zwei Grenzsäulen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "[ 31 ] 이렇게 보면 헤라클레스는 우리에게 일종의 입문자처럼 보일 수 있습니다. 그러나 두 번째와 다섯 번째 과업에는 석연치 않은 점이 있습니다. ‘아우게이아스의 외양간 청소’와 ‘레르나의 뱀’ 과업에서는 그가 완전한 입문에 도달하지 못했음이 표현됩니다. 그 두 과업은 인정받지 못했습니다.",
+      "de": "[ 31 ] Herakles könnte uns so als eine Art Eingeweihter erscheinen. Die zweite und fünfte Arbeit haben aber etwas Bedenkliches an sich. In den Arbeiten der «Reinigung des Augiasstalles und der ‘Lernäischen Schlang’ drückt sich aber aus, dass er seine vollständige Initiation nicht erreicht hat. Die beiden Arbeiten wurden nicht angenommen.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "[ 32 ] 11 b: 그는 ‘헤스페리데스의 사과들’을 손에 넣어야 했습니다. 그것들은 헤라의 혼수 선물[로서, 가이아가 헤라의 결혼식 때 선물한 것]이며 인식 자체의 상징입니다. 헤라클레스는 그것을 먼저 [네 처녀 헤스페리데스와 포르키스 및 케토의 후손인 용 라돈이 지키고 있는] 헤라의 정원에서 가져와야 합니다. 11 c: 이 길 위에서 그는 프로메테우스를 해방시키고, 11 d: 땅에 닿기만 하면 새로운 힘, 자연력을 얻어 땅으로부터 끊임없이 새로운 힘을 빨아들이는 저 거인 형상 안타이오스를 극복합니다. 이처럼 거의 극복 불가능한 자연의 시련들을 통과한 뒤에야 비로소 헤라클레스는 헤스페리데스의 사과를 가져올 수 있습니다. 자연력[의 극복]은 아직 영구적인 것이 아닙니다. 그는 이 단계에서 이 인식이 끊임없이 갱신되어야 함을 더욱더 분명히 깨달아야 합니다. 이 시련은 언제나 새롭게 수행되어야 합니다. 도달할 수 있는 유일한 것은 안타이오스와 언제나 새롭게 싸워야 한다는 것입니다. 그는 땅에 닿을 때마다 언제나 새로운 힘을 얻을 것입니다. 그러므로 그것은 끊임없는 투쟁입니다.",
+      "de": "[ 32 ] 11 b: «Der Äpfel der Hesperidens hatte er sich zu bemächtigen. Sie waren das Brautgeschenk der Hera, [welche Gaea der Hera bei ihrer Vermählung geschenkt hatte,] das Symbol der Erkenntnis selbst. Herakles muss es sich erst aus dem Garten der Hera hervorholen, [wo sie von vier Jungfrauen, den Hesperiden, und dem Drachen Ladon, einem Abkömmling des Phorkys und der Keto, bewacht wurden]. 11 c: Auf diesem Wege befreit er den Prometheus und 11 d überwindet noch den Antaios, jene Riesengestalt, welche aus der Erde immer neue Kraft saugt, die nur die Erde zu berühren brauchte, um neue Kraft, Naturkraft zu erhalten. Erst nachdem Herakles diese schier unüberwindlichen Naturproben bestanden hat, kann er die Äpfel der Hesperiden holen. Die [Überwindung der] Naturkraft ist noch nicht etwas Bleibendes. Er muss auf dieser Stufe erst recht klar sein, dass diese Erkenntnis fortwährend erneuert werden muss. Diese Prüfung muss immer von Neuem vollzogen werden. Das Einzige, was erreicht werden kann, ist das, dass der Antaios immer von Neuem bekämpft werden muss. Der wird immer bei der Berührung der Erde neue Kraft gewinnen. Es ist also ein fortwährender Kampf.",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "[ 33 ] [열두째:] 헤라클레스는 열두 번째 과업을 완수하기 전에 밀의에 입문합니다. 그것이 우리에게 이야기됩니다. 우리는 여기서 해석할 필요조차 없습니다. 열두 번째 과업을 하기 전에 그는 엘레우시스 밀의에 입문하는 것입니다. 그리고 여기서 그가 무엇을 완수합니까? 그는 저승으로 내려가 테세우스를 해방시키고, 저승에서 케르베로스를 끌어올릴 수 있다는 말로 표현되는 바를 성취합니다. 그에게 저승의 비밀이 명료해집니다. 헤라클레스는 ‘죽음으로써 삶을 극복한다’는 헤라클레이토스의 지혜를 얻습니다. 그는 디오니소스 숭배가 동시에 하데스 숭배라는 헤라클레이토스의 공식을 이해하게 됩니다. 그 안에서 최고의 생명의 신성과 저승의 신 하데스가 하나로 합류합니다. 따라서 그 열매는 이미 오디세우스에게서도 우리에게 다가오는 저승의 도달입니다. 헤라클레스 전설 속에 우리 앞에 놓여 있는 것은 입문 과정의 상징적 서술입니다. 그것이 도무지 갈피를 잡을 수 없을 만큼 이해하기 어렵게 남아 있는 유일한 까닭은, 그것이 본래 그리스 철학의 토양 위에서 자라난 것이 아니라 밀의 제도의 토양 위에서 자라났기 때문입니다.",
+      "de": "[ 33 ] [Zwölftens:] Bevor Herakles die zwölfte Arbeit vollbringt, lässt er sich in die Mysterien einweihen. Das wird uns erzählt. Wir brauchen da nicht zu deuten. Bevor er seine zwölfte Arbeit macht, wird er in die Eleusinischen Mysterien eingeweiht. Und was vollbringt er hier? Er steigt in die Unterwelt, befreit den Theseus und erlangt das, was man bezeichnet mit den Worten: Er kann den Cerberos aus der Unterwelt heraufholen. Ihm wird das Geheimnis der Unterwelt klar. Herakles erlangt die Heraklit’sche Weisheit von der «Überwindung des Lebens mit dem Tode». Er lernt verstehen die Heraklit’sche Formel, in der er sagt: Es wäre die Verehrung des Dionysos gleichzeitig die Verehrung des Hades. In ihr fließt zusammen die höchste Gottheit des Lebens mit dem Gott der Unterwelt, dem Hades. Die Frucht ist also die Erreichung der Unterwelt, etwas, was uns schon bei Odysseus entgegentritt. Es ist die symbolische Darstellung des Initiationsprozesses, die uns in der Herakles-Sage vorliegt. Sie bleibt nur deshalb so unverständlich, sodass man mit ihr nichts Rechtes anzufangen weiß, weil sie nicht eigentlich auf dem Boden der griechischen Philosophie erwachsen ist, sondern auf dem Boden des Mysterienwesens.",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "[ 34 ] 우리가 헤라클레스 전설을 이해한다면, 우리는 모든 민족들, 즉 인도인, 페르시아인, 이집트인들의 상응하는 가르침들도 이해하게 됩니다. 헤라클레스의 밀의는 다른 밀의들 곁에 존재했습니다. 그것들은 모두 우리에게 입문 과정을 보여 주며, 입문 과정은 고대 세계 전체에서 동일합니다. 제가 미트라 전설을 인용한 유일한 이유는 헤라클레스 전설이 고대 전체에 어떻게 살아 있는지, 그리고 그리스 정신생활이 디오니소스 전설 속에서 어떻게 헤라클레스 전설의 더 높은 형태, 즉 아래에 대한 위를 서술하는지 보여 주기 위해서였습니다. [그것은 디오니소스 과정이 다른 과정과 평행하게 진행됨으로써 표현됩니다. 입문자가 세계 과정에서 무심한 존재가 아니라 의미 있는 존재라는 점은 앙겔루스 실레지우스에게서도 나타납니다.]",
+      "de": "[ 34 ] Wenn wir die Sage des Herakles verstehen, so verstehen wir die entsprechenden Lehren bei allen Völkern, bei den Indern, Persern und Ägyptern. Die Mysterien des Herakles haben bestanden neben den Mysterien der anderen. Sie stellen uns alle den Initiationsprozess dar, und der Initiationsprozess ist in der ganzen alten Welt derselbe. Ich habe die Mithras-Sage nur deshalb angeführt, um zu zeigen, wie die Herakles-Sage im ganzen Altertum lebt und wie das griechische Geistesleben in der Dionysos-Sage die höhere Ausbildung der Herakles-Sage darstellt, darstellt das Obere gegenüber dem Unteren. [Das wird dargestellt durch das Parallellaufen des Dionysos-Prozesses mit demjenigen der anderen. Es stellt sich auch dar bei Angelus Silesius, dass der Initiierte nicht etwas im Weltenvorgang Gleichgültiges ist, sondern etwas Bedeutungsvolles.]",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "paragraph",
+      "ko": "[ 35 ] ‘위’와 ‘아래’에 대해서도 그리스 정신세계는 하나의 대응물을 만들어 냈습니다. 디오니소스 안에서 일어나는 일은 ‘정신적 과정’, 곧 ‘위’라고 불렀고, 인간 안에서 일어나는 일은 ‘아래’라고 불렀습니다. 둘 사이를 매개할 목적으로 하나의 표상이 만들어졌는데, 신들의 전령 헤르메스의 형상이 바로 그것입니다. 그는 심부름을 하고 연애편지를 전달하는 등의 일을 하지만, 동시에 깊은 비의적 의미를 지닙니다. 그는 디오니소스적인 것과 헤라클레스적인 것의 매개자로 나타납니다. 그는 제우스와 필멸의 여인의 아들, 즉 제우스와 아르카디아의 동굴에 사는 아틀라스의 딸 마이아의 아들입니다. 마이아와 제우스의 매개, 결합을 통해 ‘위’와 ‘아래’ 사이의 매개가 생겨납니다. 헤르메스는 ‘위’와 ‘아래’ 사이의 매개를 나타내는 본래적인 인간 정신력의 상징입니다.",
+      "de": "[ 35 ] Für das «Oben» und «Unten» hat sich die griechische Geistwelt auch eine Entsprechung geschaffen. Was vorging im Dionysos, bezeichnete man als den «geistigen Prozes», das «Obere; was im Menschen vorging, bezeichnete man als das «Untere. Zum Zwecke der Vermittlung zwischen beiden wurde eine Vorstellung geschaffen, die Gestalt des Hermes, des Götterboten. Er besorgt die Botengänge, besorgt die Liebesbriefe und so weiter, hat aber auch seine tiefe esoterische Bedeutung. Er stellt sich dar als der Vermittler des Dionysischen und des Herakleischen. Er ist der Sohn des Zeus und einer Sterblichen, des Zeus mit einer in den arkadischen Höhlen wohnenden Tochter des Atlas, der Maja. Durch die Vermittlung, Verbindung der Maja mit Zeus entsteht die Vermittlung zwischen dem «Oberen» und «Unteren». Hermes ist das Symbol für die eigentliche menschliche Geisteskraft, welche die Vermittlung zwischen dem «Oben» und «Unten» darstellt.",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "paragraph",
+      "ko": "[ 36 ] 헤르메스 신화 전체는 인간의 인식 추구가 동시에 지상적 본성과 정신적 본성에 속한다는 증거입니다. 이 이중 형태의 인식 추구가 헤르메스 안에 표현되어 있습니다. 그는 ‘영리한 자’, ‘교활한 자’입니다. 이미 어린 시절에 그는 아폴론의 소 떼를 덮쳐 여러 마리의 소를 끌고 갑니다. 어린아이로서의 그의 교활함이 이미 너무나 커서 추격자가 그들의 발자국을 전혀 추적할 수 없을 정도입니다. 그는 소들이 거꾸로 걷도록 이끌고 갑니다. 추격자는 이로 인해 길을 잃습니다. 그럼에도 아폴론은 제우스의 도움을 받아 그 비밀의 해답을 [얻습니다].",
+      "de": "[ 36 ] Der ganze Hermes-Mythos ist der Beweis dafür, dass das menschliche Erkenntnisstreben zugleich der irdischen und der geistigen Natur zukommt. Dieses doppelgestaltige Erkenntnisstreben drückt sich in Hermes aus. Er ist der «Kluge, der ‘Listige’. Schon als Kind überfällt er die Rinderherde des Apollon und schleppt eine Anzahl von Rindern fort. Seine Schlauheit als Kind ist schon so groß, dass der Verfolger ihre Spur gar nicht verfolgen kann. Er führt sie so, dass die Rinder umgekehrt gehen. Der Verfolger wird dadurch irregeführt. Apollon [erlangt] doch mit Hilfe des Zeus die Lösung des Geheimnisses.",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "[ 37 ] 헤르메스는 거북 등껍질로 리라(수금)를 만드는 데 성공합니다. 여기서 우리는 정신력이 인간을 통해 ‘아래’에서 ‘위’로 어떻게 이끄는지 봅니다. 이 거북 등껍질 리라를 그는 소 떼 대신 아폴론에게 줍니다.",
+      "de": "[ 37 ] Hermes ist es gelungen, sich aus einer Schildkrötenschale eine Lyra zu formen. Hier sieht man, wie die Geisteskraft durch den Menschen vom «Unteren» nach dem «Oberen» führt. Diese SchildkrötenschalenLyra gibt er dem Apollon für die Rinderherde.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "[ 38 ] 거기서 우리는 하나의 분리가 일어나는 것을 봅니다. 한편에는 본래적인 인식 추구가 있습니다. — 음악과 예술들은 다른 신들의 전령에게 넘어갔습니다. 아폴론 역시 신들의 전령입니다. 헤르메스와 아폴론은 두 명의 신들의 전령입니다. 헤르메스 안에는 진리 감각이 있고, 아폴론 안에는 아름다움에 대한 감각이 있습니다. 우리는 여기서 상상력의 은사를 다시 아래와 위의 결합으로 봅니다. 이처럼 헤르메스와 아폴론은 아래와 위의 매개자로 우리에게 나타납니다. 그것들은 우리에게 디오니소스적인 것과 헤라클레스적인 것을 결합해 주는 두 힘입니다. 그것들은 원래의 단계에서는 우리에게 통일된 과정으로 존재했던 것을 분리해서 보여 줍니다.",
+      "de": "[ 38 ] Da sehen wir, wie eine Scheidung eintritt: Auf der einen Seite haben wir das eigentliche Erkenntnisstreben. — Die Musik, die Künste sind auf den anderen Götterboten übergegangen; auch Apollon ist ein Götterbote. Hermes und Apollon sind zwei Götterboten. In Hermes haben wir den Wahrheitssinn und in Apollon den Sinn für das Schöne. Die Gabe der Phantasie haben wir hier wieder als eine Verbindung des Unteren mit dem Oberen. So erscheinen uns Hermes und Apollon als Vermittler des Unteren und Oberen. Es sind die zwei Kräfte, welche uns das Dionysische mit dem Herakleischen verbinden. Sie stellen uns dasjenige getrennt dar, was für uns auf der ursprünglichen Stufe als einheitlicher Prozess vorhanden war.",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "paragraph",
+      "ko": "[ 39 ] 이처럼 후대의 밀의 가르침들이 형성되었습니다. 그것들은 진리, 아름다움, 선을 분리되지 않은 채 담고 있던 신화들로부터 비로소 생겨날 수 있었던 후대의 신화들입니다. 밀의 신전들에서 거행되던 축제들이 모든 것을 마치 하나의 줄기 안에 담고 있었을 때에는 ‘헤르메스’와 ‘아폴론’이 있을 수 없었습니다. 그러나 아이스킬로스의 비극들에서처럼 예술적 추구가, 그리고 소크라테스와 플라톤에게서 진리 추구가 솟아오르자, 원래 줄기의 이 두 가지가 나타났습니다. 거기서 우리는 한편으로는 소크라테스와 플라톤에서 출발한 인식 추구를, 다른 한편으로는 기이하게도 인류의 대다수 의식 속에서 — 오늘날까지도 — 결코 진리 추구와 연결되어 있지 않은 예술을 보게 됩니다.",
+      "de": "[ 39 ] So haben sich die späteren Mysterien-Lehren ausgebildet. Das sind die späteren Mythen, die erst entstehen konnten aus denen, welche ungetrennt Wahrheit, Schönheit und Güte enthalten haben. Als die Feste, welche in den Mysterien-Tempeln gefeiert wurden, alles wie in einem Stamme enthalten haben, da konnte es «Hermes und «Apollo» nicht geben. Als aber das Künstlerstreben, wie in den Tragödien des Aischylos, und das Wahrheitsstreben in Sokrates und Platon heraufkam, da traten diese zwei Äste des ursprünglichen Stammes auf. Da haben wir auf der einen Seite das Erkenntnisstreben, das von Sokrates und Platon seinen Ausgang genommen hat, und auf der anderen Seite die Kunst, welche ja merkwürdigerweise niemals — auch bis heute nicht — im Bewusstsein des größten Teiles der Menschheit zusammenhängend war mit dem Wahrheitsstreben.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "[ 40 ] 비로소 18세기에서 19세기로 넘어가는 전환기에 이 두 줄기가 함께 속해 있으며, 어느 하나도 다른 하나 없이는 존속할 수 없고, 진정한 심화는 오직 이 두 줄기가 다시 결합할 때만 가능하다는 인식이 다시 동트기 시작했습니다. 이 결합은 인간 의식의 상당 부분에게는 도달할 수 없는 것으로 여겨집니다. 그러나 이 점에서 우리에게 의미심장한 것이 다가오는 곳은 괴테에게서 찾을 수 있습니다. 괴테가 이 사안들을 얼마나 깊이 들여다보았는지는 다음 말의 내용에서 드러납니다. ‘나는 그리스인들이 자연 자체가 따르는 영원한 법칙들에 따라 행했다고 짐작한다.’",
+      "de": "[ 40 ] Erst um die Wende des achtzehnten zum neunzehnten Jahrhundert ist wiederum die Erkenntnis aufgedämmert, dass diese zwei Stämme zusammengehören, dass keiner von ihnen ohne den anderen bestehen kann und dass wirkliche Vertiefung nur möglich ist, wenn diese beiden Stämme sich wieder vereinigen. Diese Vereinigung kann für einen großen Teil des menschlichen Bewusstseins nicht als erreichbar bezeichnet werden. Wo uns aber in dieser Beziehung Bedeutsames entgegengetreten ist, ist es zu finden bei Goethe. Wie tief Goethe in diese Dinge hineingesehen hat, das kann sich uns aus dem Inhalte folgender Worte ergeben: «Ich habe die Vermutung, dass die Griechen nach den ewigen Gesetzen verfahren, nach denen die Natur selbst verfahren ist.»",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "paragraph",
+      "ko": "[ 41 ] 거기서 [그에게는] 그리스 정신생활이 그로부터 발전해 나온 저 [근원적 광선]의 한 줄기가 동터 오른 것입니다. 그리고 그 결과는 빛나는 지점으로 우리 앞에 다가온 많은 것들이었습니다.",
+      "de": "[ 41 ] Da ist [ihm] aufgedämmert ein Strahl jenes [Urstrahles], aus dem das griechische Geistesleben sich herausentwickelt hat. Und das Ergebnis war manches, was uns als ein leuchtender Punkt entgegengetreten ist.",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "heading",
+      "ko": "질의응답:",
+      "de": "Fragenbeantwortung:",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "질문: 한편으로 플라톤의 신비주의 철학의 성립과 다른 한편으로 비극의 성립은 어떤 관계에 있습니까?",
+      "de": "Frage: Wie verhält es sich mit der Entstehung der mystischen Philosophie des Platon einerseits und der Entstehung der Tragödie auf der anderen Seite?",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "[ 42 ] [답변:] 사람들은 그리스인의 삶 속에서 비극의 성립을 찾았습니다. 바그너 진영에서는 가장 후기의 그리스 시대에도 밀의의 단순한 그림자인 비극에서 무엇이 문제 되었는지에 대한 예감이 여전히 남아 있었음을 분명히 알고 있습니다. 우리는 그것을 아리스토텔레스의 비극과 서사시 묘사에서 봅니다. 그가 이에 대해 쓴 내용은 믿기 어려울 정도로 오해되어 왔습니다. 그가 ‘공포와 연민을 통한 정화’로 무엇을 의미했을지에 대한 추측들로 무수한 책들이 생겨났습니다. 카타르시스를 통해 우리는 공포와 연민으로부터 정화됩니다. 카타르시스를 밀의 지혜, 밀의 제도의 토대 위에서 고찰하지 않는다면 그것이 무엇을 나타내는지 알 수 없습니다. 열정들은 진정시키는 음악을 통해 가라앉혀졌습니다. 그 뒤에야 비로소 배우들이 등장했습니다. 그것이 입문 과정의 첫 번째 단계입니다. 비극은 우리에게 이 과정을 현교적(외적)으로 보여 줍니다. 비극은 그리스 밀의 안에서의 위대한 카타르시스가 그림자처럼 드리워진 것입니다. 이러한 전제를 가지고 아리스토텔레스의 시학, 곧 『시학』을 읽는다면, 아리스토텔레스가 말할 수 있었던 바를 이해할 수 있습니다. 이 배경 없이는 그것은 전혀 가치가 없습니다.",
+      "de": "[ 42 ] [Antwort:] Man hat die Entstehung der Tragödie in der Entstehung der Tragödie im Griechenleben gesucht. Im Wagner’schen Lager ist man sich klar darüber, dass man im spätesten Griechentum noch eine Ahnung davon hatte, um was es sich beim bloßen Schatten der Mysterien, in der Tragödie, gehandelt hat. Das sehen wir aus des Aristoteles’ Beschreibung der Tragödie und des Epos. Das, was er darüber schreibt, ist in unglaublicher Weise missverstanden worden. Eine Unzahl von Büchern ist entstanden mit Vermutungen darüber, was er gemeint haben könnte mit der «Reinigung durch Furcht und Mitleid». Durch die Katharsis werden wir gereinigt von Furcht und Mitleid. Man kann nicht wissen, was die Katharsis darstellt, wenn man sie nicht auf der Grundlage der Mysterienweisheit, des Mysterienwesens betrachtet. Die Leidenschaften wurden beruhigt durch eine Besänftigungsmusik. Dann erst traten die Spieler auf. Das ist die erste Stufe des Initiationsvorganges. Die Tragödie stellt uns exoterisch diesen Vorgang vor. Sie ist die abgeschattete große Katharsis innerhalb der griechischen Mysterien. Wenn man die Dichtkunst, die «Poetik» des Aristoteles mit dieser Voraussetzung liest, dann kann man auch das, was Aristoteles sagen konnte, verstehen. Ohne diesen Hintergrund ist sie ganz wertlos.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "[ 43 ] 이처럼 우리는 실제로 예술이 엄청난 깊이로부터 자라났음을 이해하게 됩니다. 예술은 영원한 어떤 것이 아니라, 진리 추구 곁에 시간적인 어떤 것으로 자리합니다. 예술은 그것에 대해 인간 의식 속에서 진리의 설득력이 사라져 버린 어떤 것으로 우리에게 나타납니다. 그러므로 예술 역시 근본적으로는 진리를 추구하고자 한다는 사실이 전혀 느껴지지 않습니다. 이 의식이 사라져 버렸습니다. [예술에게서] 진리의 핵심이 빼앗겨 버린 것입니다.",
+      "de": "[ 43 ] So begreift man tatsächlich, dass die Kunst herausgewachsen ist aus ungeheuren Tiefen. Sie ist nicht etwas Ewiges; sie stellt sich als etwas Zeitliches neben das Wahrheitsstreben hin. Die Kunst stellt sich uns dar als etwas, demgegenüber dem menschlichen Bewusstsein die überzeugende Kraft der Wahrheit geschwunden ist. Daher wird es gar nicht gefühlt, dass die Kunst im Grunde genommen auch nach Wahrheit streben will. Dieses Bewusstsein ist verloren gegangen. Es ist [ihr] der Wahrheitskern entzogen worden.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "[ 44 ] 다른 한 나무는 플라톤 철학과 필론 철학에서 진리를 향한 새로운 추구로 우리에게 나타납니다. 플라톤 철학에서 우리는 진리 추구라는 일면적인 길 위에서 인식으로 나아가려는 추구를 봅니다. 플라톤이 이데아론에 도달한 것은 지극히 자연스럽습니다. 플라톤에게 세계 과정은 한편으로는 카오스로부터의 발생이었고, 다른 한편으로는 이데아들로부터의 발생이었습니다. 세계 과정은 정신적인 것과 물질적인 것, 즉 이데아들과 카오스의 끊임없는 상호 관통을 통해 성립합니다.",
+      "de": "[ 44 ] Der andere Baum erscheint uns in der platonischen Philosophie, in der philonischen Philosophie als neues Streben zur Wahrheit. In der platonischen Philosophie haben wir ein Streben vor uns, auf dem einseitigen Wege des Wahrheitsstrebens zur Erkenntnis vorzudringen. Es ist ganz natürlich, dass Platon zu der Ideenlehre kam: Der Weltprozess war für Platon auf der einen Seite die Entstehung aus dem Chaos, auf der anderen Seite die Entstehung aus den Ideen. Der Weltprozess besteht durch das fortwährende Durchdringen des Geistigen mit dem Materiellen, der Ideen mit dem Chaos.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "[ 45 ] 데미우르고스, 곧 세계영혼이 첫 번째 산물로 생겨납니다. 그것은 정신의 숨결이 스며든 최초의 물질입니다. 플라톤은 이것을 십자가 형태로 표현합니다. 그리고 이 형태와 플라톤의 이데아 세계가 마땅히 그렇게 불려야 할 로고이(Logoi)의 전체 이데아 세계가 결합되어 있습니다. 이처럼 그것은 순수한 진리를 향한 추구로 나타나고, 그다음 다시 『티마이오스』에서는 진리 그 자체로 나타납니다. 이 진리는 우리에게 새로운 이미지, 곧 ‘세계십자가 위에 펼쳐진 로고스’라는 새로운 상징 아래 표현됩니다. 우리는 거기서 세계십자가와 결합된 로고스를 봅니다.",
+      "de": "[ 45 ] Der Demiurgos, die Weltseele, entsteht als erstes Produkt. Sie ist erste Materie, in die der Hauch des Geistes gedrungen ist. Dieses stellt Platon dar in Kreuzesform. Und mit dieser Form ist verbunden die gesamte Ideenwelt der Logoi, wie die platonische Ideenwelt genannt werden muss. So stellt sie sich dar als Streben nach der reinen Wahrheit und dann wieder im «Timaios» als Wahrheit selber. Diese Wahrheit wird uns dargestellt unter dem neuen Bilde, unter dem neuen Symbol «des auf das Weltenkreuz gespannten Logos. Wir haben da den Logos in Verbindung mit dem Weltenkreuz.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "[ 46 ] 여러분은 이제 원래의 플라톤적 신비주의자 안에 이미, 훗날 그리스도교가 그리스의 정신적 의식을 통과한 뒤 발전한 형태 속에서 […] 단순한 신화에서 참된 신비주의로 심화되어야만 했던 바가 놓여 있었음을 보실 것입니다. 세계십자가에 못 박힌 로고스가 이미 그리스어 안에 존재하고 있는 것입니다.",
+      "de": "[ 46 ] Sie werden jetzt sehen, dass es im ursprünglichen platonischen Mystiker schon lag, dass sich in der Form, in welcher sich später das Christentum entwickelt hat — nachdem es durch ein griechisches Geistesbewusstsein durchgegangen ist —, [...] es sich vertiefen musste vom bloßen Mythos zur wahrhaften Mystik. Es findet sich der am Weltenkreuz gekreuzigte Logos ja im Griechischen vor.",
+      "en": ""
+    }
+  ]
+}

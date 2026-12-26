@@ -1,0 +1,45 @@
+{
+  "ga": "GA091",
+  "section_id": "lecture_67",
+  "group": "lecture",
+  "date": "1906-09-15",
+  "location": "",
+  "title": {
+    "ko": "제67강. 삼각형 각의 의미 (원전 제21강)",
+    "de": "",
+    "en": "21. Bedeutung des Winkels des Dreiecks"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "21. 삼각형 각의 의미",
+      "de": "21. Bedeutung des Winkels des Dreiecks",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "image",
+      "src": "data/volumes/GA091/images/91-4-42.webp",
+      "alt": "삼각형 각의 의미 도판 1 — 삼각형 각의 의미"
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "\\(0\\)은 힘의 중심, 곧 힘이 머물러 있는 출발점이며, \\(a\\)와 \\(b\\)는 이 출발점으로부터 서로 다른 방향으로 방사되는 두 극입니다.",
+      "de": "\\(0\\) ist das Kraftzentrum, der Ausgangspunkt, in dem die Kraft ruht; \\(a\\) und \\(b\\) sind die beiden Pole, die aus diesem Ausgangspunkt ausstrahlen in verschiedenen Richtungen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "우주의 진화(Entwickelung): 거듭제곱(Potenzierung) / 우주의 수축(Einziehen): 거듭제곱근(Radizierung).",
+      "de": "Entwickelung des Weltalls: Potenzierung Einziehen des Weltalls: Radizierung.",
+      "en": ""
+    }
+  ]
+}

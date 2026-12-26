@@ -1,0 +1,86 @@
+{
+  "ga": "GA246",
+  "section_id": "lecture_68",
+  "group": "lecture",
+  "date": "1914-08-15",
+  "location": "",
+  "title": {
+    "ko": "제68강. 사마리아인 강좌 붕대법 강좌 II",
+    "de": "",
+    "en": "68. Samariterkurs Verbandkurs II"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "68. 사마리아인 강좌 붕대법 강좌 II",
+      "de": "68. Samariterkurs Verbandkurs II",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 9. 쇄골 부위의 총상: 거즈, 솜, 넓은 붕대를 사용합니다. 먼저 상처가 있는 어깨 위로, 그리고 반대쪽 팔 아래로 감은 뒤 몸통 둘레로 감습니다(너무 아래로 내려가지 않게 합니다). 붕대를 감는 동안 그 부위(첫 번째 위쪽 갈비뼈 부근, 마치 쇄골 안쪽에 해당하는 곳)의 동맥을 다른 사람이 계속해서 눌러 막고 있어야 합니다.",
+      "de": "[ 1 ] 9. Schusswunden beim Schlüsselbein: Gaze, Watte, breiter Verband. Zuerst über die Schulter, wo die Wunde ist, und unter dem anderen Arm, dann um den Körper herum (nicht zu tief). Während des Verbindens muss die Schlagader daselbst (bei der ersten oberen Rippe, gleichsam im Schlüsselbein) von einer anderen Person fortwährend zugehalten werden.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 또한 먼저 솜 뭉치를 동맥 위에 대고 누른 다음, 위에서 설명한 것과 같은 방식으로 이것을 따로 단단히 묶을 수도 있습니다(다만 약간 더 높게 하고, 몸통 둘레로는 감지 않습니다). 이는 한 사람만 있을 때 취해야 할 방법입니다. 일반적으로는 먼저 혈관을 묶어 지혈한 다음에야 비로소 상처를 감는 것이 가장 좋습니다.",
+      "de": "[ 2 ] Man kann auch zuerst ein Stück Watte auf die Schlagader drücken und dieses extra festbinden in derselben Weise, wie oben angegeben (aber etwas höher, nicht um den Körper herum). Dieses wäre zu tun, wenn nur eine Person anwesend ist. Im Allgemeinen ist es am besten, zuerst die Ader abzubinden und dann erst die Wunde zu verbinden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 10. 갈비뼈 골절: 큰 솜 뭉치와 매우 넓은 붕대를 몸통 중앙 둘레에 감습니다. 그런 다음 어깨 위로 일종의 멜빵을 걸고, 앞뒤로 안전핀을 이용해 붕대에 고정하여(뒤에 핀 하나, 앞에 두 개) 붕대가 미끄러져 내려가지 않도록 합니다.",
+      "de": "[ 3 ] 10. Rippenbruch: Großes Stück Watte, sehr breiter Verband, um den Mittelkörper herumlegen. Dann eine Art Träger über die Schultern, mit Sicherheitsnadeln vorn und hinten an den Verband festgemacht (hinten eine Nadel, vorne zwei), sodass der Verband sich nicht verschieben kann.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-18.webp",
+      "alt": "도판 246-18: 갈비뼈 골절 붕대법 도해"
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "[ 4 ] 11. 쇄골 골절: 반대쪽 쇄골과 비교해 봄으로써 골절 여부를 알아볼 수 있습니다. (오른쪽 쇄골이 부러진 경우) 좁은 붕대를 목 가까이 오른쪽 어깨에 매어 왼쪽 팔 아래로 통과시킵니다. 그 사이에 솜을 대십시오! 삼각건을 오른쪽 어깨 위에 올려놓고 한쪽 끝을 목 쪽의 붕대 아래로 통과시킨 뒤, 나머지 두 끝을 팔 위에서 함께 묶습니다.",
+      "de": "[ 4 ] 11. Gebrochenes Schlüsselbein: Man kann den Bruch erkennen durch Vergleichen mit dem anderen Schlüsselbein. Ein schmaler Verband wird um die rechte Schulter nahe beim Halse geknüpft (wenn es sich um das rechte Schlüsselbein handelt) und unter dem linken Arm durchgezogen. Watte dazwischenlegen! Ein dreieckiges Tuch wird auf die rechte Schulter gelegt, mit einer Spitze unter dem Verband, beim Hals durchgezogen; die beiden anderen Spitzen werden auf dem Arm zusammengeknüpft.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "image",
+      "src": "data/volumes/GA246/images/246-19.webp",
+      "alt": "도판 246-19: 쇄골 골절 붕대법 도해"
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "[ 5 ] 12. 하복부 부상: 내장이 밖으로 빠져나온 경우에는 절대로 손대지 말고 단지 덮어 두기만 해야 합니다. 그렇지 않은 경우에는 부상자를 바닥에 눕히고 단단하고 매우 넓은 붕대를 하복부 둘레에 감습니다. 들어 올릴 때에는 두 다리를 교차시켜 모아 두어야 하며, 결코 다리를 벌려서는 안 됩니다.",
+      "de": "[ 5 ] 12. Unterleibsverletzung: Treten die Eingeweide heraus, dann soll man sie ja nicht berühren, nur zudecken. Sonst wird der Verletzte auf den Boden gelegt und ein fester, sehr breiter Verband um den Unterleib gelegt. Beim Hinaufheben müssen die Beine kreuzweise zusammengehalten werden; sie dürfen durchaus nicht auseinandergehalten werden.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "[ 6 ] 13. 인공호흡: 환자를 눕히고 입을 벌린 뒤 손으로 혀를 입 밖으로 잡아당깁니다. 팔을 위아래로 움직입니다. 팔꿈치 바로 아래를 잡고 가슴에 밀착시켰다가 머리 위로 쭉 뻗습니다. 두 번째 사람이 곁에 있다면, 숨을 내쉴 때 곧 팔꿈치가 다시 몸통에 닿기 직전에 위 부위를 눌러 줍니다. 그사이 혀는 계속 붙잡고 있어야 하며, 물릴 위험이 있으므로 천으로 잡거나 치아 사이에 코르크 마개를 끼워 둡니다(첫 번째 경우에는 최소한 두 사람이 필요합니다). 속도: 한 번 왕복하는 데 4~5초, 즉 상당히 천천히 행합니다. 머리 아래에는 베개를 두지 말고 상체 아래에 두어 머리가 뒤로 젖혀지게 합니다.",
+      "de": "[ 6 ] 13. Künstliche Atmung: Der Patient wird hingelegt, der Mund geöffnet, die Zunge mit der Hand aus dem Mund gezogen. Arme auf und ab bewegen. Die Arme werden knapp unter dem Ellbogen angefasst, an den Brustkorb angedrückt und dann über den Kopf hinaus gestreckt. Ist eine zweite Person anwesend, dann drückt diese auf den Magen beim Ausatmen, das heißt, unmittelbar bevor die Ellbogen wieder den Körper berühren. Die Zunge soll inzwischen festgehalten werden; da die Gefahr des Beißens besteht, soll dies mit einem Tuch geschehen, oder man stecke einen Kork zwischen die Zähne (es wären im ersten Fall mindestens zwei Personen notwendig). Tempo: Vier bis fünf Sekunden für einmaliges Hin- und Herbewegen, das heißt also: ziemlich langsam. Kein Kissen unter den Kopf legen, sondern unter den Oberkörper, dass der Kopf hinten überhängt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "[ 7 ] 14. 실신 처치: 입안에 아무것도 부어 넣지 마십시오. 무릎 아래에 세운 판자 같은 것을 받쳐 다리를 높게 올리고 발을 의자 위에 올려둡니다. 옷을 모두 풀어 줍니다. 방금 설명한 움직임을 행하거나, 천으로 위 부위와 종아리 아래를 문질러 줍니다. 비상시에는 암모니아수 등을 맡게 하고, 그 외에는 기다립니다! 15. 일사병: 환자를 그늘에 눕히고 옷을 풀어 주며, 소금물을 조금 마시게 하거나 적어도 입안에서 녹는다면 소금을 반 숟가락 정도 줍니다. 몸의 자세는 앞의 경우와 반대로 머리를 높게, 발을 낮게 합니다(이는 간질 발작 시에도 권장됩니다). 소금물은 몸, 즉 머리에 바를 수도 있습니다. 또한 레몬즙으로 머리를 문질러 줄 수도 있습니다.",
+      "de": "[ 7 ] 14. Behandlung einer Ohnmacht: Nichts in den Mund gießen oder dergleichen. Beine hochlegen über ein aufgerichtetes Brett unter den Knien oder etwas dergleichen und die Füße auf einen Stuhl. Die Kleider alle öffnen. Es werden entweder die eben beschriebenen Bewegungen gemacht oder mit einem Tuch der Magen und unter den Waden gerieben. Im Notfall etwas riechen lassen, Salmiak und so weiter, im Übrigen abwarten! 15. Sonnenstich: Den Patienten in den Schatten legen, Kleider öffnen, etwas Salzwasser eingeben oder auch etwa einen halben Löffel Salz, wenn es wenigstens im Munde schmilzt. Die Körperstellung umgekehrt wie im vorigen Fall: der Kopf hoch, die Füße tief (dies ist auch bei epileptischen Anfällen zu empfehlen). Das Salzwasser kann auch auf dem Körper appliziert werden, nämlich am Haupt. Auch kann das Haupt mit Zitronensaft eingerieben werden.",
+      "en": ""
+    }
+  ]
+}
