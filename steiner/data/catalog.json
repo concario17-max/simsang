@@ -1005,6 +1005,101 @@
       "cover": "data/volumes/GA058/cover.jpg"
     },
     {
+      "ga": "GA059",
+      "theme": "public",
+      "title": {
+        "ko": "영혼 생활의 변형: 영혼 체험의 길 II",
+        "de": "Metamorphosen des Seelenlebens: Pfade der Seelenerlebnisse II",
+        "en": "Metamorphoses of the Soul II"
+      },
+      "date_range": "1910",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA059/cover.jpg"
+    },
+    {
+      "ga": "GA060",
+      "theme": "public",
+      "title": {
+        "ko": "존재의 큰 물음들에 대한 정신과학의 대답",
+        "de": "Antworten der Geisteswissenschaft auf die großen Fragen des Daseins",
+        "en": "Answers of Spiritual Science to the Great Questions of Existence"
+      },
+      "date_range": "1910–1911",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA060/cover.jpg"
+    },
+    {
+      "ga": "GA061",
+      "theme": "public",
+      "title": {
+        "ko": "정신탐구의 빛으로 본 인류사",
+        "de": "Menschengeschichte im Lichte der Geistesforschung",
+        "en": "Human History in the Light of Spiritual Investigation"
+      },
+      "date_range": "1911–1912",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 16,
+      "exports": {},
+      "cover": "data/volumes/GA061/cover.jpg"
+    },
+    {
+      "ga": "GA062",
+      "theme": "public",
+      "title": {
+        "ko": "정신탐구의 성과",
+        "de": "Ergebnisse der Geistesforschung",
+        "en": "Results of Spiritual Research"
+      },
+      "date_range": "1912–1913",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 14,
+      "exports": {},
+      "cover": "data/volumes/GA062/cover.jpg"
+    },
+    {
+      "ga": "GA063",
+      "theme": "public",
+      "title": {
+        "ko": "삶의 자산으로서의 정신과학",
+        "de": "Geisteswissenschaft als Lebensgut",
+        "en": "Spiritual Science as a Life's Work"
+      },
+      "date_range": "1913–1914",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 12,
+      "exports": {},
+      "cover": "data/volumes/GA063/cover.jpg"
+    },
+    {
       "ga": "GA093",
       "theme": "rosicrucian",
       "title": {
