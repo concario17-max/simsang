@@ -1,0 +1,53 @@
+{
+  "ga": "GA037",
+  "section_id": "front_52",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "강연 휴강 연장 안내 게시문 (1924년 10월 9일)",
+    "de": "AS_Newsletter_12",
+    "en": "AS_Newsletter_12"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "64. 게시문",
+      "de": "64. Aushang",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "괴테아눔 인지학회 회원 여러분께.",
+      "de": "An die Mitglieder der Anthroposophischen Gesellschaft am Goetheanum.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "저의 육체적 건강 상태는 여전히 아주 작은 육체적 노력조차 감당하는 것을 허락하지 않고 있습니다. 따라서 지극히 유감스럽게도 당분간은 아직 강연을 할 수 없습니다. 다시 강연할 수 있게 되면 공지하겠습니다.",
+      "de": "Meine physische Körperverfassung gestattet mir noch immer nicht, auch nur die geringste physische Anstrengung auf mich zu nehmen. Ich kann daher zu meinem allergrößten Bedauern in der nächsten Zeit noch keine Vorträge halten. Ich werde ankündigen, wenn ich wieder werde vortragen können.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "모두에게 따뜻한 인사를 전합니다",
+      "de": "Herzlichen Gruß an alle",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 1924년 10월 9일 괴테아눔 I. 베그만 박사",
+      "de": "Rudolf Steiner 9. Oktober 1924 Goetheanum Dr. I. Wegman",
+      "en": ""
+    }
+  ]
+}

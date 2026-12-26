@@ -1,0 +1,46 @@
+{
+  "ga": "GA037",
+  "section_id": "front_96",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "113. 공지",
+    "de": "Member_Newsletter_34",
+    "en": "Member_Newsletter_34"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "113. 공지",
+      "de": "113. Mitteilung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "《소식지(Nachrichtenblatt)》, 제1년차, 제48호",
+      "de": "Nachrichtenblatt, 1. Jg., Nr. 48",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "회원들이 자신의 생각 속에서 새 건축물과 결합할 수 있도록, 며칠 내로 각국 지부와 독립 모임에 괴테아눔 신축 모형의 도판들이 배포될 예정입니다. 지부장 여러분께서는 재건을 위한 자율적인 기부금을 받고 이 도판들을 지부 회원들에게 나누어 주시기 바랍니다.",
+      "de": "Den Landesgesellschaften und selbstständigen Gruppen gehen dieser Tage Abbildungen des Modells für den Neubau des Goetheanums zur Verteilung zu, damit sich die Mitglieder in ihren Gedanken mit dem Bau verbinden können. Die Zweigleiter werden gebeten, diese Abbildungen den Zweigmitgliedern gegen eine beliebig hohe Spende für den Wiederaufbau abzugeben.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "이 도판들을 학회 외부에서 사용하는 것은 사전에 괴테아눔 이사회와 합의한 경우에만 이루어져야 합니다.",
+      "de": "Eine Verwendung der Bilder außerhalb der Gesellschaft sollte nur nach vorheriger Verständigung mit dem Vorstand am Goetheanum geschehen.",
+      "en": ""
+    }
+  ]
+}

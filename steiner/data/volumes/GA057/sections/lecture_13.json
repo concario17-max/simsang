@@ -1,0 +1,529 @@
+{
+  "ga": "GA057",
+  "section_id": "lecture_13",
+  "group": "lecture",
+  "date": "1909-03-11",
+  "location": "",
+  "title": {
+    "ko": "제13강. 괴테의 『파우스트』에 담긴 수수께끼: 외적 고찰",
+    "de": "",
+    "en": "The Riddle in Faust: Exoteric"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "13. 괴테의 『파우스트』에 담긴 수수께끼: 외적(현교적) 고찰",
+      "de": "13. Die Rätsel in Goethes «Faust» Exoterisch",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "1831년 8월, 괴테는 하나의 꾸러미를 봉인하여 충실한 비서 에커만(Eckermann)에게 건네며 이 봉인된 보물을 출간하도록 유언을 남겼습니다. 이 꾸러미 안에는 포괄적인 의미에서 괴테의 전 생애에 걸친 분투가 담겨 있었기 때문입니다. 거기에는 괴테 사후에야 출간될 예정이었던 『파우스트(Faust)』 제2부가 들어 있었습니다. 괴테는 스스로 자신의 풍요롭고 폭넓으며 인간 존재의 깊이로 파고든 삶의 내용을 이 작품 속에 담아냈다는 자각을 지니고 있었습니다. 그리고 그 순간이 그 자신에게 얼마나 중대했는지는 그가 그 무렵 남긴 말에서 드러납니다. 그는 이렇게 말했습니다. '이제 나는 사실상 내 생애의 과업을 마쳤네. 앞으로 내가 무엇을 더 하든, 아예 아무것도 하지 않든, 그것은 상관없는 일일세!'",
+      "de": "[ 1 ] Es war im August 1831, da siegelte Goethe ein Paket ein und übergab es seinem treuen Sekretär Eckermann und traf die testamentarische Verfügung zur Herausgabe des eingesiegelten Schatzes. Denn dieses Paket enthielt in einem umfassenden Sinne Goethes ganzes Lebensstreben. Es enthielt den zweiten Teil von Goethes «Faust», der erst nach Goethes Tod veröffentlicht werden sollte. Goethe hatte selbst das Bewußtsein, daß er den Inhalt seines reichen, weit verzweigten und in die Tiefen des Menschendaseins gehenden Lebens in dieses Werk hineingelegt hatte; und wie sehr für ihn selbst dieser Augenblick bedeutungsvoll war, das mag aus den Worten hervorgehen, die er in dieser Zeit sprach. Er sagte: Nun habe ich eigentlich mein Lebenswerk abgeschlossen; was ich weiterhin tue, und ob ich überhaupt noch etwas tue, das ist gleichgültig!",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이러한 사실을 영혼에 깊이 새겨 보면, 우리는 스스로에게 이렇게 말하게 됩니다. 한 인간의 삶이 이보다 더 아름답고 조화로운 방식으로 나머지 인류를 위해 결실을 맺기는 쉽지 않을 것이며, 무엇보다 본질적인 점은 그것이 의식적으로 결실을 맺게 되었다는 사실입니다. 그리고 이 시점부터—그의 삶은 이제 일 년도 채 남지 않았습니다—괴테의 삶을 따라가며, 그가 다시 한 번 일메나우(Ilmenau)를 찾아 1783년 9월 7일, 말하자면 젊은 시절에 써 두었던 저 아름다운 시구를 다시 읽었다는 사실을 마음에 떠올려 보면 깊은 전율이 느껴집니다.",
+      "de": "[ 2 ] Wenn man eine solche Tatsache auf die Seele wirken läßt, dann sagt man sich: In schönerer und harmonischerer Weise kann eigentlich nicht leicht ein Menschenleben für die übrige Menschheit fruchtbar gemacht werden, und zwar, was das Wesentliche ist, bewußt fruchtbar gemacht werden. Und es hat etwas tief Erschütterndes, wenn man Goethes Leben von diesem Zeitpunkt an — es dauerte ja nicht mehr ein Jahr — verfolgt und eine solche Tatsache auf sich wirken läßt wie die, daß er dann noch einmal Ilmenau besuchte und jene schönen Verse wieder las, die er am 7. September 1783, also sozusagen in seiner Jugend, geschrieben hatte:",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "quote",
+      "ko": "모든 산봉우리 위에\n고요가 깃들고,\n모든 나뭇가지 끝에는\n숨결 하나 거의 느껴지지 않네.\n숲속의 작은 새들도 침묵하니.\n잠시만 기다려라, 머지않아\n그대 또한 쉬게 되리니.",
+      "de": "Über allen Gipfeln Ist Ruh, In allen Wipfeln Spürest du Kaum einen Hauch; Die Vögelein schweigen im Walde. Warte nur, balde Ruhest du auch.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "그때 우리는 이렇게 생각해 볼 수 있습니다. 이 시구들이 비록 젊은 시절에는 한순간의 정서를 뜻했을지라도, 괴테가 인생의 황혼녘에 감동의 눈물을 흘리며 그것을 다시 읽었을 때, 그것은 새로운 방식으로 괴테의 전체 삶 속에 자리 잡았습니다.",
+      "de": "[ 3 ] Da mag man sich wohl sagen: Mögen diese Verse dazumal in der Jugend auch eine Augenblicksstimmung bedeutet haben, sie ordneten sich dem Gesamtbild Goethes in einer neuen Weise ein, als er sie an seinem Lebensabend unter Tränen der Rührung wieder las.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "괴테의 『파우스트』는 문학적으로나 정신적으로나 참으로 인류에게 남긴 최상급의 유언입니다. 괴테가 1824년부터 다시 정력적으로 『파우스트』 제2부를 집필하여 1831년에 마무리한 이 작품은 괴테의 아주 이른 청년기에 시작된 것이었습니다. 왜냐하면 우리는 괴테가 18세기 70년대 초부터 자신의 영혼 속에서 이른바 파우스트적 정서를 느꼈으며, 이어서 1774년에 『파우스트』의 첫 부분들을 집필하기 시작했음을 알기 때문입니다. 그리고 그는 삶의 중요한 순간마다 거듭해서 자신의 전 존재를 담은 이 시 작품으로 돌아왔습니다.",
+      "de": "[ 4 ] Goethes «Faust» ist wirklich in literarischer und geistiger Beziehung ein Testament allerersten Ranges an die Menschheit. Was Goethe damals 1831 zum Abschluß brachte, nachdem er neuerdings seit dem Jahre 1824 energisch an diesem zweiten Teil des «Faust» gearbeitet hatte, das war seit der frühesten Jugend Goethes begonnen. Denn wir sehen, wie Goethe seit dem Anfang der siebziger Jahre des achtzehnten Jahrhunderts in seiner Seele fühlte, was man die faustische Stimmung nennen könnte, und wie er dann 1774 begann, die ersten Teile seines «Faust» niederzuschreiben. Und in den wichtigen Augenblicken seines Lebens kam er immer wieder auf diese Dichtung seines ganzen Daseins zurück.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "우리 눈앞에 기묘하게 떠오르는 사실이 있습니다. 그가 자신만의 방식으로 큰 세상에 발을 디디며 바이마르로 갈 때 『파우스트』의 첫 부분들을 함께 가져갔습니다. 물론 그것이 그때 바로 출간되지는 않았지만, 바이마르의 궁정 여관인 괴히하우젠 양(Fräulein von Göchhausen)이 당시 괴테가 가져온 『파우스트』를 필사해 둔 사본이 남아 있어, 우리는 괴테가 바이마르에 도착했을 당시의 『파우스트』 원형을 오늘날에도 볼 수 있습니다. 그다음으로 1790년에 『파우스트』가 처음으로 인쇄되어 세상에 나온 형태가 잘 알려져 있으며, 이어서 1808년 괴테 전집 초판에 실린 판본이 있습니다. 괴테가 유언으로 남긴 저 중대한 문서를 포함하여 『파우스트』에 관해 우리가 가진 모든 자료는 괴테의 성장 단계들을 보여 줍니다. 왜냐하면 괴테의 파우스트 창작의 이 네 단계가 그 전체 내적 본질에서 우리에게 얼마나 다르게 다가오며, 그것이 괴테의 전 생애적 분투의 상승을 어떻게 의미하는지를 관찰하는 것은 무한히 흥미롭기 때문입니다.",
+      "de": "[ 5 ] Merkwürdig tritt es uns vor Augen: Er bringt mit nach Weimar, da er nach seiner Art eintritt in die große Welt, die ersten Partien des «Faust». Sie erscheinen da allerdings noch nicht, aber dadurch, daß von einer weimarischen Hofdame, Fräulein von Göchhausen, eine Abschrift von dem damals mitgebrachten «Faust» erhalten geblieben ist, haben wir heute noch die Gestalt des «Faust», wie sie in der Dichtung war, als Goethe in Weimar eintraf. Bekannt ist dann die Gestalt, in welcher der «Faust» im Jahre 1790 zum ersten Male gedruckt an die Öffentlichkeit trat; dann weiterhin die Fassung, die 1808 in der ersten Gesamtausgabe von Goethes Werken erschienen ist. Alles, was wir über den «Faust» haben, einschließlich jenes bedeutungsvollen Dokumentes, das Goethe als sein Testament hinterlassen hat, zeigt uns die verschiedenen Stufen Goetheschen Werdens. Denn es ist unendlich interessant, zu beobachten, wie doch ihrem ganzen inneren Wesen nach diese vier Stufen von Goethes Faust-Schöpfung uns verschieden entgegentreten, wie sie ein Aufsteigen des ganzen Goetheschen Lebensstrebens bedeuten.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "괴테가 바이마르로 가져간 것은 지극히 개인적인 성격의 문학 작품으로, 거기에는 프랑크푸르트 시절, 슈트라스부르크 시절, 그리고 바이마르 초기 시절에 그와 함께했던 정서들, 인식의 단계들, 그리고 인식에 대한 절망이 고스란히 녹아 있습니다. 그것은 인식을 향해 뜨겁게 분투하고 삶 속으로 깊이 감정이입하려 뜨겁게 노력하며, 성실하고 진지하게 분투하는 이가 겪을 수 있는 모든 절망을 체험하여 이 작품 속에 쏟아 부은 한 인간의 작품입니다. 이 모든 것이 『파우스트』의 첫 번째 형태 안에 들어 있습니다. 그리고 1790년에 『파우스트』가 단편(Fragment)으로 출간되었을 때, 그것을 개작하고 다듬은 사람은 영혼 깊은 곳의 동경에 따라 이탈리아의 자연과 이탈리아의 예술 작품들을 바라보며 자신의 모든 분투와 내면 생활을 순화시킨 괴테였습니다. 삶의 폭풍 속에서 이리저리 휘둘리던 한 사람의 개인적 작품이, 이제 일정한 단계까지 순화되어 매우 뚜렷한 삶의 전망을 영혼 앞에 지니게 된 사람의 작품으로 변모한 것입니다.",
+      "de": "[ 6 ] Was Goethe nach Weimar mitgebracht hat, ist ein literarisches Werk ganz persönlichen Charakters, in das er hineingegossen hat die Stimmungen, die Stufen des Erkennens und auch des Verzweifelns an der Erkenntnis, wie sie ihn begleitet haben in seiner Frankfurter Zeit, in der Straßburger Zeit und auch noch in der ersten Weimarer Zeit, ein Werk eines Menschen, der heiß strebt nach Erkenntnis, heiß strebt, sich hineinzufühlen in das Leben, der alles, was ein aufrichtig und ehrlich Strebender an Verzweiflung erleben kann, durchgemacht hat und hineingegossen hat in dieses Werk.Das alles ist in der ersten Gestalt des «Faust» darinnen. Und als der «Faust» 1790 als Fragment erschien, hatte ihn derjenige Goethe umgestaltet und daran gearbeitet, der nach einer tief in seiner Seele liegenden Sehnsucht sein ganzes Streben und inneres Leben abgeklärt hatte durch das Anschauen der italienischen Natur und der italienischen Kunstwerke. Aus dem persönlichen Werke eines in den Lebensstürmen Hin- und Hergeschlagenen ist geworden das Werk eines bis zu einer gewissen Stufe Abgeklärten, der nun eine Perspektive des Lebens vor sich hat, die in sehr bestimmter Art und Weise vor seiner Seele steht.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "그다음에는 괴테가 실러(Schiller)와 결합한 시기가 찾아옵니다. 이 시기는 괴테가 이미 오래전부터 자신 안에 소질로 갖추고 있던 세계, 곧 정신적 주위 세계를 바라보는 정신적 눈이 열린 이가 체험하는 세계를 자신의 내면에서 인식하고 체험하는 법을 배운 시기입니다. 이제 그에게 파우스트라는 인격은 두 세계 사이에 놓인 존재가 됩니다. 즉, 인간이 자신의 정화와 고귀함을 통해 올라가려 분투하는 정신적 세계와, 그를 아래로 끌어내리는 세계 사이에 놓인 존재입니다. 파우스트는 선의 세계와 악의 세계 사이에 놓인 존재가 됩니다. 이전에 우리가 『파우스트』에서 분투하는 한 개인의 인격적 삶을 보았다면, 이제 우리는 선한 세력과 악한 세력이 인간을 두고 벌이는 위대한 투쟁, 곧 세상의 선한 존재들과 악한 존재들이 쟁탈전을 벌이는 가장 고귀한 대상으로서 우주적 투쟁 속에 놓인 인간을 영혼 앞에 마주하게 됩니다. 그리고 『파우스트』의 맨 처음에는 지식에 절망하는 인간이 제시되지만, 이제는 천국과 지옥 사이에 놓인 인간이 우리 앞에 나타나며, 그럼으로써 이 시 작품은 본질적으로 한 단계 더 높은 존재 차원으로 끌어올려집니다. 1808년에 우리 앞에 나타난 『파우스트』의 모습 속에서는 수천 년의 인류 진화가 함께 울려 퍼지는 듯한 느낌을 받습니다. 우리는 고대가 낳은 인간 삶에 대한 가장 장엄한 극적 묘사인 『욥기(Buch Hiob)』를 떠올리지 않을 수 없습니다. 거기서 악령이 인류 사이를 두루 다니다가 신 앞에 나아가고, 신은 그에게 '네가 땅을 두루 돌아다녔는데, 내 종 욥을 유의하여 보았느냐?'라고 말합니다. 거기서 우리에게 울려 퍼지는 것이 『파우스트』라는 시 작품 속에서도 다시 울려 퍼집니다. 「천상의 서곡(Prolog im Himmel)」에서 신은 악한 영성의 사자인 메피스토펠레스와 대화를 나눕니다.",
+      "de": "[ 7 ] Dann kommt die Zeit der Verbindung Goethes mit Schiller, die Zeit, wo Goethe im eigenen Innern erkennen und erleben lernte eine Welt, die lange schon in ihm veranlagt war, eine Welt, von der man sagen kann, daß sie der erlebt, dem die geistigen Augen zum Schauen der geistigen Umwelt aufgegangen sind. Jetzt wird ihm die Persönlichkeit des Faust eine Wesenheit, die hineingestellt ist zwischen zwei Welten: zwischen die Welt desGeistigen, zu dem der Mensch hinaufstrebt durch seine Läuterung, durch seine Veredlung, und diejenige Welt, die ihn herunterzieht. Faust wird eine Wesenheit, die hineingestellt ist zwischen die Welt des Guten und die Welt des Bösen. Während wir vorher im «Faust» das ringende Persönlichkeitsleben des Einzelnen gesehen haben, sehen wir jetzt vor unsere Seele hingerückt einen großen Kampf der guten und der bösen Mächte um den Menschen, der in den Weltenkampf hineingestellt ist als das würdigste Objekt, um das die guten und die bösen Wesenheiten in der Welt kämpfen. Und während uns gleich im Anfange des «Faust» der am Wissen verzweifelnde Mensch hingestellt wird, tritt uns jetzt entgegen der Mensch, der zwischen Himmel und Hölle hineingestellt ist, und damit wird das Gedicht wesentlich um eine Stufe hinaufgehoben zu einem erhöhten Dasein. Da ist es uns, als ob in der Gestalt, in der uns der «Faust» 1808 entgegentritt, Jahrtausende der Menschheitsentwickelung zusammenklingen würden. Da müssen wir denken an die großartigste dramatische Darstellung des Menschenlebens, welche die alte Zeit hervorgebracht hat, an das Buch Hiob — wie da der böse Geist herumgeht in der Menschheit und dann herantritt vor Gott, und der Gott zu ihm sagt: Du hast dich auf der Erde umgetan; hast du achtgegeben auf meinen Knecht Hiob? Was uns da entgegenklingt, wieder ertönt es uns in der Dichtung, die uns im Faust entgegentritt. Im «Prolog im Himmel» unterredet sich der Gott mit Mephistopheles, mit dem Sendling der bösen Geistigkeit:",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "'파우스트를 아느냐?' — '박사 말입니까?' — '내 종이다!'",
+      "de": "[ 8 ] «Kennst du den Faust?» — «Den Doktor?» — «Meinen Knecht!»",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "이처럼 괴테가 자신의 파우스트 수수께끼 전체를 올바른 빛 속에 드러내기 위해 제시한 장면 속에는, 『욥기』에서 우리에게 울려 퍼지는 '내 종 욥을 아느냐?'라는 말씀이 메아리치고 있습니다.",
+      "de": "[ 9 ] So klingt nach in dem, was Goethe hingestellt hat, um sein ganzes Fausträtsel im richtigen Lichte erscheinen zu lassen, was uns im Buche Hiob so entgegentönt: Kennst du meinen Knecht, den Hiob?",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "그 뒤로도 괴테의 풍요로운 삶 전체는 오늘날 세상이 거의 짐작조차 하지 못할 정도로 인간 존재 속으로 더욱 깊이 파고들며 계속 이어집니다. 그리고 이러저러한 작품들 속에서 자신의 영혼을 거쳐 간 바를 다양한 방식으로 표현한 뒤, 그는 1824년에 자신의 전 생애를 되돌아보며 다시 한 번 붓을 들어 이제 큰 세상을 통과하는 파우스트의 여정을 묘사합니다. 그리하여 제2부는 이제 온전히 인간의 내적 영혼 발달을 그린 성격화가 됩니다.",
+      "de": "[ 10 ] Dann geht Goethes ganzes reiches Leben weiter, weiter in einer Vertiefung in das Menschendasein, von der heute die Welt sehr wenig ahnt. Und nachdem er in mannigfaltiger Weise in diesem oder jenem Werke zum Ausdruck brachte, was sich da in seiner Seele durchgelebt hat, geht er dann, rückschauend auf sein ganzes Leben, 1824 noch einmal daran und schildert jetzt Fausts Durchgang durch die große Welt, aber so, daß der zweite Teil jetzt ganz ein Charakterbild innerer menschlicher Seelenentwickelung wird.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "제1부를 돌아보면 우리는 이렇게 말해야 합니다. 거기서 분투하는 한 영혼에 대해 묘사된 것은 무한히 삶에 충실하고 생생합니다. 제1부, 특히 가장 먼저 쓰인 부분들에서 우리에게 다가오는 모든 것은 지극히 깊은 자연의 진실을 담고 있지만, 거기에 울려 퍼지는 여러 요소는 마치 아직 스스로 영혼 속에서 온전히 체험하지 못한 일에 대해 말하는 것처럼 여전히 일종의 이론처럼 들립니다.",
+      "de": "[ 11 ] Blicken wir hin auf den ersten Teil, so müssen wir sagen: Unendlich lebenswahr und lebenswirklich ist das, was da von einer strebenden Seele geschildert wird. Alles, was uns in dem ersten Teil, insbesondere in den zuerst entstandenen Partien entgegentritt, ist von einer tiefen, tiefen Naturwahrheit, aber mancherlei, was da hineinklingt, es klingt uns noch wie eine Art Theorie, wie wenn jemand von Dingen spricht, die er noch nicht selbst in der Seele voll erlebt hat.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "그러나 이제 제2부를 보십시오. 거기서는 모든 것이 자기 영혼의 가장 깊은 내적 체험입니다. 거기에는 인간이 존재의 단계들을 올라가 육체적 세계를 관통하여, 인간의 영혼이 세계의 영성과 결합하고 하나로 녹아들면서도 동시에 공간과 빛, 그리고 자신에게 자유와 존엄과 자립성을 주는 바를 발견하는 세계와 함께 자신을 유지하는 최고 수준의 정신적 체험들이 담겨 있습니다. 이 모든 것이 괴테의 『파우스트』 제2부 안에 가장 고유하고 내밀한 체험으로 담겨 있습니다.",
+      "de": "[ 12 ] Und nun der zweite Teil: Da ist alles innerstes Erlebnis der eigenen Seele. Da sind höchste Erlebnisse geistiger Art, durch die der Mensch die Stufen des Daseins hinansteigt, die physische Welt durchdringt und eindringt da, wo des Menschen Seele sich vereinigt mit der Geistigkeit der Welt, mit ihr zusammenschmilzt und sich erhält mit der Welt, in der sie zugleich Raum und Licht und das findet, was ihr Freiheit, Würde und Selbständigkeit gibt. Alles das ist wie eigenstes, innerstes Erlebnis in diesem zweiten Teil des Goetheschen «Faust» enthalten.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "사람들이 오늘날과는 전혀 다르게 괴테의 『파우스트』를 바라보게 되고, 괴테가 1827년 1월 29일 에커만에게 한 말을 더 잘 이해하게 될 시대가 올 것입니다. '그러나 모든 것이 감각적이어서 무대 위에 올려진다고 생각하면 누구의 눈에도 잘 들어올 걸세. 나는 그 이상을 바라지 않았네. 다수의 관객이 그 외적 현상에서 기쁨을 얻기만 하면, 비의 입문자(Eingeweihter)는 동시에 그 더 높은 의미를 놓치지 않을 테니까...'",
+      "de": "[ 13 ] Es wird die Zeit kommen, wo man Goethes «Faust» noch ganz anders anschauen wird als heute, wo man besser verstehen wird, was Goethe sagen wollte, als er am 29. Januar 1827 zu Eckermann sprach: «Aber doch ist alles sinnlich und wird, auf dem Theater gedacht, jedem gut in die Augen fallen. Und mehr habe ich nicht gewollt. Wenn es nur so ist, daß die Menge der Zuschauer Freude an der Erscheinung hat, dem Eingeweihten wird zugleich der höhere Sinn nicht entgehen...»",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "제1부가 어떤 면에서는 여전히 이론적이고 삶의 바닥까지 내려와 다듬어지지 않은 것처럼 보인다면, 제2부는 세계 문학에서 가장 사실주의적이고 현실의 가장 깊은 곳으로 파고드는 작품 중 하나입니다. 왜냐하면 『파우스트』 제2부의 모든 것은 체험된 것이기 때문입니다. 다만 육체적 눈과 육체적 귀로 체험된 것이 아니라 정신적 눈과 정신적 귀로 체험된 것입니다. 바로 이 점이 제2부가 그토록 이해받지 못한 이유이기도 합니다. 사람들은 정신 연구자에게는, 곧 정신적 세계들 속에서 그것을 체험할 수 있는 사람에게는 외적 육체적 눈이 보고 외적 육체적 귀가 듣는 것보다 훨씬 더 참되고 실재적인 것을 두고 단지 상징이나 알레고리만을 보았습니다. 참으로 이러한 작품에서는 많은 것을 기대할 수 있으며, 이 작품 안에 담긴 것의 일부를 고찰하는 것이 오늘과 내일 강연의 과제입니다. 오늘은 주로 외적인 측면을, 내일은 괴테의 『파우스트』가 어떻게 진정한 의미에서 내적이고 밀교적인(esoterisch) 인생관과 세계관의 형상인지를 서술하고자 합니다. 한 단계씩 우리는 내면으로 파고들어, 괴테가 자신의 삶의 가장 깊은 비밀들을 살아냈던 휘장 뒤편을 들여다보려 합니다.",
+      "de": "[ 14 ] Erscheint uns der erste Teil in mancher Beziehung noch theoretisch, nicht bis zum Leben herunter gearbeitet, der zweite Teil ist eines der realistischsten, eines der am tiefsten in die Wirklichkeit gehenden Werke in der Weltliteratur. Denn alles im zweiten Teil des «Faust» ist erlebt, nur nicht erlebt mit physischen Augen und physischen Ohren, sondern mit geistigen Augen und geistigen Ohren. Das hat auch den Grund gegeben, warum dieser zweite Teil so wenig verstanden worden ist. Man hat Symbole, Allegorien gesehen in dem, was für den Geistesforscher, für den, der es erleben kann in den geistigen Welten, etwas viel Wahreres und Wirklicheres ist als das, was äußere physische Augen sehen und äußere physische Ohren hören. Wahrhaftig, von einem solchen Werke kann man sich viel versprechen, und einiges von dem, was in diesem Werke liegt, zu betrachten, das wird die Aufgabe des heutigen und des morgigen Vortrags sein. Heute soll mehr die äußerliche Seite, morgen mehr dargestellt werden, wie Goethes Faust-Dichtung im wahren Sinne des Wortes ein Bild einer inneren, esoterischen Lebens- und Weltanschauung ist. Stufe um Stufe werden wir versuchen, in das Innere zu dringen und hinter den Vorhang zu schauen, hinter dem Goethe die tiefsten Geheimnisse seines Lebens gelebt hat.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "파우스트적 정서는 괴테가 라이프치히 대학생이었을 때 이미 그 안에 존재했습니다. 우리는 그가 라이프치히 시절에 병을 앓으며 죽음을 마주했음을 압니다. 인간의 영혼을 사로잡을 수 있는 수많은 것들이 그때 괴테의 영혼을 스쳐 지나갔습니다. 그러나 그 밖에도 그 안에서는 여러 가지 일이 일어나고 있었습니다. 그는 외적 학문이 삶을 바라보는 방식을 알게 되었습니다. 그는 바로 라이프치히에서 자신의 본래 전공 학문에는 거의 신경 쓰지 않았고, 다른 여러 학문, 특히 자연과학에 몰두했습니다. 바로 자연과학을 통해 존재의 더 깊은 비밀 속을 들여다볼 수 있다는 굳건한 믿음은 괴테에게서 결코 사라지지 않았지만, 바로 라이프치히 시절에 그는 외적 학문이 말해 주고 제공해 줄 수 있는 것 앞에서 거듭 절망하며 서 있었습니다. 그것은 여러 면에서 개념의 덤불이자 자연에 대한 토막 난 관찰이었습니다. 거기서 그는 자신이 일곱 살 소년 시절에 이미 찾았던 것을 어디에서도 발견할 수 없었습니다. 일곱 살 때 그는 악보대를 가져다가 아버지의 수집품에서 꺼낸 광물과 식물, 기타 지질학적 산물들을 그 위에 올려놓고, 향초와 돋보기를 든 채 아침을 기다렸습니다. 그리고 아침 해의 첫 빛살이 비쳐 들자 돋보기를 들어 태양 광선이 향초에 떨어지게 함으로써, '위대한 자연의 신'에게 바친 제단 위에 존재 자체의 기원과 원천에서 직접 솟아나오는 불꽃이 피어오르게 했습니다. 그러나 괴테가 대학에서 철학과 자연과학, 그리고 인식 추구의 여러 분과에서 마주한 것들은 이러한 존재의 원천에서 얼마나 멀리 떨어져 있었겠습니까! 이 '모든 생명의 원천'은 그 모든 학문적 추구에서 얼마나 멀리 떨어져 있었습니까!",
+      "de": "[ 15 ] Faustische Stimmung war in Goethe ja schon vorhanden, als er Leipziger Student war. Wir wissen, daß er in der Leipziger Zeit durch eine Krankheit dem Tode ins Auge sah. Vieles von dem, was eineMenschenseele ergreifen kann, ist damals durch Goethes Seele gezogen. Aber noch mancherlei anderes war da in ihm vorgegangen. Er hatte die Art und Weise kennengelernt, wie äußere Wissenschaft das Leben ansieht. Er hatte sich ja gerade in Leipzig wenig um seine eigentliche Fachwissenschaft bekümmert; er hatte sich umgetan in mancherlei anderen Wissenschaften, besonders in der Naturwissenschaft. Niemals ist Goethe der feste Glaube abhanden gekommen, daß man gerade durch Naturwissenschaft hineinsehen kann in die tieferen Geheimnisse des Daseins, aber verzweifelnd stand er gerade in der Leipziger Zeit immer wieder vor dem, was die äußere Wissenschaft zu sagen und zu geben hatte. Das war in vieler Hinsicht ein Begriffsgestrüpp, zerstückelte Beobachtung der Natur. Da konnte er nirgends das finden, was er schon als Knabe gesucht hatte, als er als Siebenjähriger ein Notenpult nahm, Mineralien aus seines Vaters Sammlung, Pflanzen und andere, geologische Produkte darauf legte, ein Räucherkerzchen nahm und ein Brennglas, und nun den Morgen abwartete. Und als die ersten Strahlen der Morgensonne hereinfielen, nahm er das Brennglas und ließ die Sonnenstrahlen auf das Räucherkerzchen fallen, und ließ auf diese Weise auf dem Altar, den er dem «großen Gotte der Natur» dargebracht hatte, ein Feuer sich entzünden, das aus den Ursprüngen und den Quellen des Daseins selber herauskommen sollte. Aber wie weit mußten diese Quellen des Daseins entfernt sein von dem, was Goethe in der Philosophie, der Naturwissenschaft und in den verschiedenen Zweigen des Erkenntnisstrebens auf der Hochschule entgegentrat! Wie weit waren diese «Quellen alles Lebens» entfernt von all solchem Streben!",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "그 후 괴테는 프랑크푸르트로 돌아와, 무엇보다도 발달된 영혼 생활을 통해 인간의 내면이 세계를 엮고 살아 움직이는 영성과 하나로 합류하는 체험을 어느 정도 지닌 사려 깊은 사람들과 만나게 됩니다. 그들은 괴테가 '자기 자신의 자아가 정신적 우주로 확장된다'는 말로 표현한 바를 온전한 의미에서 자신 안에 느낀 사람들이었습니다. 이미 그때 프랑크푸르트에서 그에게는 '단순한 개념 추구를 넘어서자! 단순한 감각적 관찰 자료를 넘어서자! 존재의 원천으로 가는 길이 반드시 있을 것이다!'라는 정서가 밀려왔습니다. 그리고 그는 연금술적·신비주의적·신지학적(theosophisch) 문헌이라 부를 수 있는 것들과 접촉하게 되었습니다. 그는 스스로 실제 연금술 실험도 했습니다. 그는 당시 많은 이들이 비슷한 길을 찾던 한 저작, 곧 벨링(Welling)의 『마술-카발라 및 신지학 저작(Opus Mago-Cabalisticum et Theosophicum)』을 알게 된 이야기를 스스로 전합니다. 그것은 당시 존재의 원천을 인식하는 길로 여겨지던 책이었습니다. 그는 차츰 파라켈수스(Paracelsus)와 바실리우스 발렌티누스(Basilius Valentinus)를 알게 되었고, 무엇보다도 그 전체적인 성격상 분투하는 모든 이들에게 깊은 인상을 줄 수밖에 없었던 저작인 『호메로스의 황금 사슬(Aurea Catena Homeri)』을 알게 되었습니다. 그것은 중세 신비주의자들이 바라보았다고 믿은 자연의 서술이었습니다. 괴테가 알게 된 이러한 신비주의적·연금술적·신지학적 저작들은, 오늘날 비슷하게 분투하는 사람이 예컨대 엘리파스 레비(Eliphas Levy)나 비슷한 성향의 저술가들의 책을 손에 들었을 때 받는 것과 같은 인상을 그에게 주었을 것입니다. 아니, 당시에는 그 책들이 괴테에게 훨씬 더 혼란스러운 인상을 주었을 것입니다. 왜냐하면 마술이나 신지학 등을 다룬 여러 저술들의 서술 방식이, 외적 상징들 뒤에 비밀이 숨겨져 있기는 하지만 정작 그 책을 쓴 사람들 자신이 이미 그 비밀을 이해하지 못하고 있었기 때문입니다.",
+      "de": "[ 16 ] Nun kam Goethe nach Frankfurt, kam zusammen mit sinnigen Menschen, die vor allen Dingen durch ein entwickeltes Seelenleben etwas von dem Zusammenfließen des menschlichen Innern mit der durch die Welt webenden und lebenden Geistigkeit besaßen, Menschen, die im vollen Sinne das in sich fühlten, was Goethe mit den Worten ausdrückt: «Das eigene Selbst erweitert sich zu einem geistigen Universum.» Schon damals in Frankfurt überkam ihn die Stimmung: Hinaus über das bloße Begriffsstreben! Hinaus über das bloße sinnliche Beobachtungsmaterial! Es muß einen Weg geben zu den Quellen des Daseins! — Und er kam in Berührung mit dem, was man alchimistische, mystische und theosophische Literatur nennen könnte. Er machte ja auch selbst praktische alchimistische Versuche. Er erzählt selbst, wie er ein Werk kennengelernt hat, in dem mancher damals ähnliche Wege suchte: Wellings «Opus Mago-Cabalisticum et Theosophicum», ein Werk, das damals als ein Weg angesehen wurde, um die Quellen des Daseins zu erkennen. Er lernt nach und nach Paracelsus, Basilius Valentinus kennen, und vor allen Dingen ein Werk, das seiner ganzen Art und Weise nach auf alle Strebenden einen tiefen Eindruck machen mußte, die «Aurea Catena Homeri». Das war eineDarstellung derNatur, wie sie die mittelalterlichen Mystiker zu schauen glaubten. Was da Goethe als solche mystischen, alchimistischen und theosophischen Werke kennenlernte, mußte auf ihn den Eindruck machen, den etwa heute irgendein ähnlich strebender Mensch bekommt, wenn er, meinetwillen, in die Hand nimmt Bücher von Eliphas Levy oder ähnlich gesinnten Geistern. Ja, noch einen viel verwirrenderen Eindruck mußten diese Sachen damals auf Goethe machen, weil die Darstellung der verschiedenen Schriften, die sich mit Magie, Theosophie und so weiter befaßten, eine solche war, daß sich zwar hinter den äußeren Sinnbildern Geheimnisse verbargen, die aber eigentlich schon nicht mehr verstanden waren von denen, welche diese Bücher geschrieben hatten.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "그것을 직접적인 위대함과 의미 그대로 표현할 수 없었기 때문에, 진정한 태고의 지혜이자 한때 인간의 영혼들 속에 살아 있던 것이 온갖 물리학적·화학적 공식이라는 외적이고 본질 없는 겉옷 속에 감싸여 있었습니다. 책에 외적으로 적힌 것만 보는 사람에게 그 책들은 지극히 터무니없는 헛소리라는 인상을 줄 수밖에 없었고, 당시에는 비밀의 배후에 다가가 그 의미를 파고들 길이 거의 없었습니다. 그러나 괴테가 자신의 깊은 인식 추구로부터 예감으로 가득한 정신이었다는 사실을 간과해서는 안 됩니다. 그래서 그가 『호메로스의 황금 사슬』을 펼쳐 첫 페이지를 보았을 때, 영혼에 깊이 작용하는 하나의 기호—서로 얽힌 두 개의 삼각형, 그 모서리들에 신비롭게 그려진 행성들의 기호, 그 주위를 원형으로 감고 있는 날아다니는 용, 그리고 아래쪽에 기묘하게 굳어져 자기 안으로 응고되어 가는 용—를 보았을 때, 그리고 날아다니는 용이 우주 전체로부터 흘러내려 오는 힘들을 고정된 용에게 끊임없이 불어넣는 흐름을 상징하며, 하늘과 땅이 어떻게 연결되어 있는지, 다시 말해 '하늘의 정신적 힘들이 어떻게 대지의 중심으로 쏟아져 들어가는지'를 설명하는 첫 페이지의 글귀를 읽었을 때, 그는 기묘한 감동에 사로잡혔을 것입니다.",
+      "de": "[ 17 ] Weil man es nicht aussprechen konnte in seiner unmittelbaren Größe und Bedeutung, ist dort in ein äußeres wesenloses Gewand, in allerlei physikalische und chemische Formeln gekleidet, was eine wirkliche uralte Weisheit war, was einmal gelebt hat in den Menschenseelen. Für den, der nur das sah, was äußerlich in den Büchern stand, machten sie allerdings den Eindruck des absolutesten Unsinns, und es gab kaum einen Weg damals, hinter die Geheimnisse zu kommen und in denSinn einzudringen. Aber man darf nicht verkennen, daß Goethe aus der Tiefe seines Erkenntnisstrebens heraus ein ahnungsvoller Geist war. Und da mußte es ihn, wenn er aufschlug die «Aurea Catena Homeri» und gleich die erste Seite erblickte, sonderbar anmuten, wenn er da ein tief auf die Seele wirkendes Zeichen sah: zwei ineinander verschlungene Dreiecke, an den Ecken in wunderbarer Weise gezeichnet die Zeichen der Planeten, herumgewunden im Kreise ein fliegender Drache und unten ein merkwürdig festgewordener, sich in sich selbst verfestigender Drache — und wenn er dann die Worte las, die da zu finden waren auf der ersten Seite, wie der flüchtige Drache die Strömung symbolisiert, die da immer dem festen Drachen jene Kräfte einflößt, die vom Weltenall herunterströmen, oder wie Himmel und Erde zusammenhängen, mit andern Worten, wie es dort heißt: «Wie des Himmels Geisteskräfte sich ergießen in der Erde Zentrum.»",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "이러한 신비로운 기호와 말들은 괴테에게 깊은 인상을 주었을 것입니다. 예를 들어 사람들이 '혼돈(Chaos)에서 이른바 보편적 제5원소(universale Quintessenz)까지'라고 부르며 세계의 전 생성 과정을 묘사한 기호들—아직 구별되지 않은 혼돈의 물질에서 시작하여 광물계, 식물계, 동물계를 거쳐 인간에 이르고, 나아가 인간이 점점 더 미세화되며 발전해 나아가는 전망에 이르기까지 기묘하게 맞물린 기호들로 표현된 경이로운 이행 과정—이 그러했습니다.",
+      "de": "[ 18 ] Tief mußten auf Goethe solche geheimnisvolle Zeichen und Worte wirken. Jene zum Beispiel, die den ganzen Werdegang der Welt darstellten, wie man sagte«vom Chaos bis zu dem, was man nennt die universale Quintessenz» — ein merkwürdiger Übergang in sonderbar ineinandergreifenden Zeichen von der chaotischen Materie, die noch unterschiedlos ist, durch das mineralische, pflanzliche und tierische Reich hindurch —, bis hinauf zum Menschen und zu jenen Perspektiven, zu denen sich der Mensch hinentwickelt, in immer weiterer Verfeinerung.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "그러나 더 깊은 의미 속으로 파고들 길은 쉽게 열리지 않았습니다. 그래서 괴테는 당시 프랑크푸르트를 떠나면서 대략 다음과 같이 표현할 수 있는 정서에 휩싸여 있었습니다. '나는 아무것도 찾지 못했다! 자연 연구자들이 내게 줄 수 있는 것은 메마르고 무미건조한 개념들, 진정한 생명의 물기가 깡그리 짜내어진 것들뿐이다. 이제 나는 생명의 비밀 속을 들여다보았다고 주장하는 시대로부터 전해 내려온 여러 문헌들을 뒤적여 보았다. 그러나 그 길은, 그 길은 절망적일 뿐이다!' — 괴테의 영혼은 정말로 종종 이런 정서에 젖어 있었습니다. 물론 그는 가벼운 사변이나 가벼운 철학질, 무분별한 상징화와 감각화로 이 오래된 책들에서 자신에게 그토록 경이로운 예감을 불러일으킨 것에 달려들 성품은 아니었습니다. 그 책들은 자신이 길을 찾을 수 없는 무언가처럼 비밀을 품은 채 그를 바라보고 있었습니다. 괴테의 영혼을 아는 이에게는, 언젠가 정말로 존재의 비밀 속으로 파고들 씨앗이 이미 그때 그 영혼 안에 심겨 있었으나, 그것은 나중에야 비로소 싹을 틔울 운명이었습니다. 그래서 괴테는 존재의 비밀 속으로 들어가기에는 자격이 없는 것처럼, 밀려난 것처럼 느꼈습니다.",
+      "de": "[ 19 ] Aber es gab nicht leicht einen Weg, hineinzudringen in den tieferen Sinn. Und so ging Goethe damals von Frankfurt in einer Stimmung fort, die man etwa so bezeichnen kann: Nichts habe ich gefunden! Was mir die Naturforscher geben können, sind trockene nüchterne Begriffe, etwas, aus dem herausgepreßt ist alles wirkliche Lebenswasser. Jetzt habe ich mich hier herumgetrieben in mancherlei von dem, was uns erhalten ist aus Zeiten, die behauptet haben, hineinzuschauen in die Geheimnisse des Lebens. Aber der Weg, der Weg ist zum Verzweifeln! — So war wirklich manchmal die Stimmung der Goetheschen Seele. Dazu war er freilich nicht angetan, mit einer leichten Spekulation und einem leichten Philosophieren, mit wüstemSymbolisieren und Versinnlichen sich einzulassen auf das, was da so wunderbar ahnungsvoll aus diesen alten Büchern auf ihn wirkte. Sie schauten ihn an mit ihren Geheimnissen wie etwas, zu dem er den Weg nicht finden kann. Es war für den, der Goethes Seele kennt, damals schon der Keim in dieser Seele, wirklich einmal einzudringen in die Geheimnisse des Daseins, aber er sollte erst später sich entfalten. Und so fühlte sich Goethe wie hinweggestoßen, wie unwürdig, um in die Geheimnisse des Daseins hineinzukommen.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "이제 그는 슈트라스부르크로 갔습니다. 거기서 그는 이런저런 면에서 자신의 관심을 끌 수밖에 없는 사람들을 만났습니다. 그는 깊은 신비주의적, '심령적(psychisch)' 소질을 지니고 있었고, 보통 사람들의 영혼 속에 잠들어 있는 고유한 힘들을 계발하여 존재의 숨겨진 측면들을 깊이 들여다본 융-슈틸링(Jung-Stilling)을 알게 되었습니다. 슈트라스부르크에서 그는 비슷한 정서를 겪었으며 절망의 시기에 종종 삶의 완전한 부정에까지 이르렀던 헤르더(Herder)를 알게 되었습니다. 헤르더에게서 괴테는 존재의 권태에 시달리며 대략 다음과 같이 말하는 사람을 알게 되었습니다. '나는 많이 공부했고, 지상에서 인간이 활동하고 분투하는 연관에 대해 여러 가지를 발견했다.' — 그러나 그는 자신에게 '생명의 원천을 향한 내 갈망이 충족된 순간이 단 한 번이라도 있었다!'고는 말할 수 없었습니다. 게다가 그는 병까지 앓고 있었기에 날카로운 비판으로 온갖 것을 부정하려는 경향이 있었습니다. 그럼에도 괴테에게 존재의 수수께끼가 지닌 여러 깊이에 주목하게 해 준 사람은 바로 헤르더였습니다. 괴테는 헤르더에게서 진정으로 파우스트적인 인간을 알게 되었습니다. 그리고 조롱과 비웃음에서 벗어나지 못하는 부정적인 측면은 나중에 친구 메르크(Merck)에게서 알게 되었습니다. 사람들을 도덕적으로 훈계하거나 비판하는 일을 극도로 멀리했던 것으로 알려진 괴테의 어머니조차 메르크에 대해 이렇게 말했습니다. '그래, 저 메르크는 사실 메피스토펠레스를 집에 두고 나오는 법이 없지. 그건 이제 그에게서 익숙한 일이야.' — 괴테는 메르크에게서 삶에서 추구할 만한 많은 것을 부정하는 자를 알게 되었습니다.",
+      "de": "[ 20 ] Nun kam er nach Straßburg. Da traf er Menschen, die von der einen und von der andern Seite ihn interessieren mußten. Er lernte Jung-Stilling kennen, der eine tief mystische, «psychische» Anlage hatte, der durch die Entwickelung eigentümlicher, sonst beim Menschen in der Seele schlummernder Kräfte tiefe Blicke hineingetan hatte in die verborgenen Seiten des Daseins. Kennenlernte er in Straßburg Herder, der ähnliche Stimmungen durchgemacht hatte, und der in den Zeiten der Verzweiflung oftmals bis zur völligen Verneinung des Lebens gekommen war. In Herder lernte Goethe einen Menschen kennen, der am Überdruß des Daseins litt, und der ungefähr folgendes sagte: Ich habe viel studiert, habe mancherlei gefunden über den Zusammenhang des menschlichen Wirkens und des menschlichen Strebens auf der Erde. — Nicht aber konnte er sich sagen: Ich habe auch nur einen einzigen Augenblick gehabt, wo mein Sehnen nach den Quellen des Lebens befriedigt worden wäre! — Krank war er dazu, und so war er geneigt, mit herber Kritik alles mögliche abzusprechen. Dennoch war es Herder, der Goethe aufmerksam machte auf mancherlei Tiefen der Daseinsrätsel. Einen wahrhaft faustischen Menschen lernte Goethe in Herder kennen. Und diejenige Seite des Negierenden, die nicht herauskommt aus dem Spott und dem Hohn, lernte Goethe später in seinem Freunde Merck kennen. Selbst Goethes Mutter, von der wir wissen, wie sie alles Bemoralisieren und Kritisieren der Menschen weit von sich wies, sie sagte von Merck: Ja, dieser Merck kann den Mephistopheles eigentlich niemals zu Hause lassen, das ist man schon an ihm gewohnt. — Einen Verneiner von vielem, was erstrebenswert ist im Leben, lernte Goethe in Merck kennen.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "괴테가 슈트라스부르크에서 사람들에게 받은 이 모든 인상과 대조적으로, 그곳에서 그에게 존재의 여러 수수께끼를 열어 준 것은 바로 자연의 관찰이었습니다. 동시에 우리는 괴테를 비실천적인 사람이 아니라 예리하고 깊이 파고드는 정신을 지닌 사람으로 생각해야 합니다. 잘 알려져 있듯이 괴테는 변호사가 되었습니다. 비록 짧은 기간만 그 일을 했지만, 변호사 시절이나 훗날 바이마르 장관 시절의 괴테의 활동을 아는 사람은 그에게 지극히 실천적인 감각이 있었음을 압니다. 변호사로서 그는 외적으로는 암기한 법전 이상을 많이 알지는 못했지만, 눈앞에 놓인 사안을 빠른 안목으로 판단할 수 있는 사람이었습니다. 그런 사람은 삶의 윤곽도 날카로운 선으로 눈앞에 그려낼 줄 압니다. 이처럼 괴테는 한편으로는 세계에 대해 가장 예리한 개념을 지닐 능력을 갖추고, 다른 한편으로는 충족되지 않은 인식 충동의 고통을 가장 깊이 느끼는 인물로 우리 앞에 나타납니다. 그는 가장 깊은 것을 찾았으나 그것으로부터 거절당한 사람으로 나타납니다. 그리고 여기에 또 다른 일이 더해졌습니다.",
+      "de": "[ 21 ] Gegenüber all diesen Eindrücken, die Goethe von den Menschen in Straßburg empfing, war es die Natur, in deren Betrachtung ihm dort mancherlei Rätsel des Daseins aufgingen. Nun müssen wir uns zu gleicher Zeit Goethe als einen Menschen mit eindringendem, scharfem Geist denken, nicht als einen unpraktischen Menschen. Goethe wurde bekanntlich Advokat. Kurze Zeit nur hat er diese Tätigkeit ausgeübt. Wer aber die Tätigkeit Goethes als Advokat oder später als weimarischer Minister kennt, der weiß, daß ihm ein eminent praktischer Sinn eigen war. Als Advokat wußte er ja rein äußerlich nicht viel mehr als die auswendig gelernten Gesetzbücher, aber er war ein Mensch, der mit schnellem Blick entscheiden konnte über das, was ihm vorlag. Ein solcher Mensch weiß auch die Linien des Lebens mit scharfen Umrissen vor sich hinzuzeichnen. So erscheint uns Goethe mit der Fähigkeit, auf der einen Seite die schärfsten Begriffe über die Welt zu haben, auf der andern Seite in der tiefsten Weise zu empfinden das Leid eines unbefriedigten Erkenntnisdranges. Er erscheint uns als einer, der die tiefsten Dinge suchte und von ihnen zurückgewiesen war. Und dazu kam etwas anderes.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "괴테는 '죄책감을 느낀다는 것이 무엇인지 안다'고 특징지을 수 있는 정서를 알게 되었습니다. 그는 제젠하임(Sesenheim)의 소박한 시골 처녀 프리데리케(Friederike)에게 온갖 희망과 영혼의 정서를 불러일으켜 놓고도 결국 떠나야만 했던 일에 대해 죄책감을 느꼈습니다. 이 모든 것이 괴테의 영혼 속에서 가장 기묘한 방식으로 교차했고, 이 모든 정서로부터 하나의 문학적 인물이 형상화되었습니다. 그 인물은 당시 괴테가 가는 곳마다 마주칠 수 있었던 인물, 곧 16세기 전반에 살았던 기묘한 인물 파우스트의 모습에 바탕을 두고 있었습니다. 이 파우스트는 다양한 민중극과 인형극의 소재가 되었고, 크리스토퍼 말로(Christopher Marlowe)를 통해 문학적 의미도 얻었으며, 당시 레싱(Lessing) 같은 많은 시인들에게 그러했듯 괴테에게도 살아 있는 문제가 되었습니다. 괴테가 자신의 고통과 자신의 정서를 이 파우스트라는 인물에 연결하게 된 까닭은 무엇일까요?",
+      "de": "[ 22 ] Goethe hat diejenige Stimmung kennengelernt, die man kennzeichnen kann: er wußte, was es heißt, sich schuldig fühlen! Schuldig hat er sich gefühlt gegenüber dem einfachen Landmädchen Friederike in Sesenheim, in der er so mancherlei Hoffnungen und Seelenstimmungen erweckt hatte, und die er doch dann verlassen mußte. Alles das kreuzte sich in der merkwürdigsten Art in der SeeleGoethes, und aus all diesen Stimmungen heraus gestaltete sich ihm eine dichterische Figur, die ihren Grund hatte in der Beobachtung derjenigen Gestalt, die ihm dazumal auf Schritt und Tritt entgegentreten konnte: der Gestalt des Faust, jener merkwürdigen Persönlichkeit, die in der ersten Hälfte des sechzehnten Jahrhunderts gelebt hat, jenes Faust, der dann den Gegenstand mannigfaltiger Volksschauspiele und Puppenspiele gebildet hat, der ja auch durch Christopher Marlowe eine literarische Bedeutung erlangt hat, und der in der damaligen Zeit eigentlich für viele Dichter, wie für Lessing zum Beispiel, so auch für Goethe ein lebendiges Problem wurde. Wie kam es denn, daß Goethe sein eigenes Leid und seine eigenen Stimmungen anknüpfte an diese Figur des Faust?",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "전해지는 바에 따르면 파우스트는 역사적으로 많은 것이 결정된 시기인 16세기 전반에 살았습니다. 이 시기를 사람들이 인식의 삶을 영위하던 11세기, 12세기와 비교해 보면 두 시대가 매우 다르다는 것을 알 수 있습니다. 12세기에는 시대가 제공하는 것 속으로 파고든 정신들이 그것을 자기 영혼 안에서 발견할 수 있는 것과 조화시키는 것이 가능했습니다. 그들이 정신적 시선을 세계의 창조적 원천으로서 신적인 높이에 좌정하신 존재에게로 올려 보내고 그에 대한 개념을 형성할 때, 그들은 외적 자연과학에서 알고 있던 것과 그것을 연결할 수 있었습니다. 영혼들이 거기서 알게 된 것은 하나의 계단과 같았습니다. 가장 아래 단계에는 물리학자로서 알게 되는 것이 있고, 그다음 단계에는 존재의 더 높은 비밀, 즉 정신적 눈과 정신적 귀가 도달할 수 있는 존재의 숨겨진 측면에 대해 알게 되는 것이 있으며, 다시 가장 높은 단계에서는 숭고하고 수정처럼 투명하면서도 영혼에 생동감 있게 작용하는 섬세한 개념들 속에서 신적 존재의 단계들이 인식되었고, 이 모든 것이 서로 연결되어 있었습니다.",
+      "de": "[ 23 ] Faust, so wird erzählt, hat gelebt in der ersten Hälfte des sechzehnten Jahrhunderts, einer Zeit, in der sich für die Geschichte vieles entschieden hat. Wenn man diese Zeit vergleicht mit dem elften und zwölften Jahrhundert, wo man ein Erkenntnisleben führte, findet man diese Zeiten sehr verschieden. Im zwölften Jahrhundert war es möglich für diejenigen Geister, die eindrangen in das, was ihnen die Zeit bot, das zu vereinbaren mit dem, was sie in der eigenen Seele finden konnten. Wenn sie den geistigen Blick hinaufsandten zu dem, was in den göttlichen Höhen thronte als das Schöpferische der Welt, und wenn sie sich darüber Begriffe bildeten, so war es für sie möglich, anzuknüpfen an das, was sie aus der äußeren Naturwissenschaft kannten. Wie eine Stufenfolge war es, was die Seelen da kennenlernten: unten, auf der untersten Stufe, das, was man als Physiker kennenlernt, auf der nächsten Stufe das, was man kennenlernt über die höheren Geheimnisse des Daseins, über die verborgene Seite des Daseins, die das geistige Auge und das geistige Ohr zu erreichen vermochte, und wiederum auf den höchsten Stufen wurde erkannt in hehren, in feinen kristalldurchsichtigen Begriffen, die aber lebensvoll und wirksam auf die Seele waren, die Stufen des göttlichen Daseins, und alles hing miteinander zusammen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "오늘날 사람들이 그 시대의 정신들을 보며 어깨를 으쓱하고 내려다볼지 몰라도, 그것은 어디에서도 끊어지지 않는 길이었습니다. 예를 들어 가장 낮은 자연에서 시작하여 신에 대한 직관으로 끝나는 알베르투스 마그누스(Albertus Magnus)의 인식의 길을 보십시오. 거기에는 메마르고 무미건조한 개념들이 아니라 영혼을 따뜻하게 하고 마음을 환하게 밝히는 개념들이 있습니다. 파우스트가 살던 시대에는 그러한 것이 사라지고 없었습니다. 그때는 신학자가 신적 존재의 단계들에 대해 만들어 낸 개념들이 추상적, 즉 사유적으로 도출된 것이기는 했지만 메마르고 무미건조했습니다. 그것은 공부할 수 있고 이성과 오성이 몰두할 수는 있는 개념들이었지만, 이성은 어디에서도 이 개념들을 우리를 둘러싼 살아 있는 존재와 연결할 가능성을 찾지 못했고, 영혼을 빛으로 채우고 마음을 따뜻하게 할 가능성도 찾지 못했습니다. 그리고 정신적 눈과 정신적 귀로 지각되는 것들을 다루던 신비주의, 마술, 신지학이라는 학문은 완전한 쇠퇴기에 접어들었습니다. 무엇보다도 인쇄술 덕분에 이전에는 필사본 속에 감추어져 있던 여러 내용들이 세상에 널리 퍼져 나갔고, 그것을 이해하지 못한 채 그저 흉내 내야 할 무언가로만 여기는 정신들에게 받아들여졌기 때문입니다. 실험실에서는 그것을 가지고 온갖 사기와 헛소리가 벌어졌습니다. 정신적인 방식으로 체험되어야 했고 책에 적힌 것은 다만 깊은 의미를 담은 외적 공식에 불과했던 것을 사람들은 문자 그대로 받아들였습니다. 사람들은 공식과 증류기를 가지고 온갖 짓을 벌였고, 그 결과 이 시대에 신지학, 마술, 오컬티즘이라 불리는 것들은 사기와 협잡이라 불리는 것에 위태로울 정도로 가까워졌습니다.",
+      "de": "[ 24 ] Mag man heute auch achselzuckend auf die Geister jener Zeit herabblicken, es ist ein Weg, der nirgends eine Unterbrechung erleidet. Wenn man zum Beispiel den Erkenntnisweg des Albertus Magnus nimmt, der unten beginnt in der untersten Natur und endet in einem Anschauen Gottes — nicht sind es da Begriffe, die trocken und nüchtern sind, sondern Begriffe, die die Seele warm machen und das Herz durchleuchten. Das war in den Zeiten, in denen Faust lebte, dahin. Da waren die Begriffe, die von einem Theologen geprägt wurden über die Stufen des göttlichen Daseins, zwar auch abstrakt, das heißt gedanklich abgezogen, aber trocken und nüchtern. Es waren Begriffe, die man studieren konnte, in die sich die Vernunft, der Verstand hineinversenken konnten. Nirgends aber fand die Vernunft die Möglichkeit, diese Begriffe anzuknüpfen an das lebendige, um uns herumliegende Dasein, nirgends aber auch die Möglichkeit, die Seele lichtvoll und das Herz warm zu machen. Und dann war es so gekommen, daß die Wissenschaft, die man als Mystik, Magie, Theosophie hatte, und die von den Dingen handelte, die man mit geistigen Augen und geistigen Ohren wahrnimmt, in einem völligen Niedergange begriffen war, vor allen Dingen deshalb, weil durch den Buchdruck mancherlei von dem, was früher in den Handschriften verborgen war, hinausgetragen wurde in die Öffentlichkeit und aufgefaßt wurde von Geistern, die es nicht verstanden, die darin nichts anderes sahen als etwas, was sie nachmachen mußten. Humbug und Unsinn mancherlei wurde damit in den Laboratorien getrieben. Was in einer geistigen Weise hätte erlebt werden sollen, wofür das, was in den Büchern stand, nur äußere Formeln waren, die aber einen tiefen Sinn hatten, das nahm man wörtlich. Man machte allerlei Zeug mit Formeln und in Retorten, und die Folge davon war, daß in dieser Zeit das, was man 'Theosophie, Magie, Okkultismus nennt, bedenklich nahe demjenigen kam, was man Schwindel und Scharlatanerie nennt.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "사실 어떤 면에서 정신적 세계로 올라가는 길은 위험과 결부되어 있어서, 추구가 순수하지 않고 오성과 이성이 정화되지 않았으며 사유 속에서 감각으로부터 자유로운 순수한 개념에 도달하지 못한 본성들은 쉽게 발을 헛디뎌 이 심연 속으로 떨어질 수 있습니다. 그리하여 여전히 무언가를 알고 있거나 뜨거운 열정으로 신비주의자들의 저술을 연구하던 사람들조차 길을 찾지 못하거나, 길을 찾지 못했기 때문에 사기와 협잡에 가까워지는 일이 일어날 수 있었습니다. 그러나 다른 일도 일어날 수 있었습니다. 민중의 수많은 오해 속에서 이러한 추구가 마법으로 매도되어, 자연 속의 정신적 힘을 성실하고 정직하게 탐구하던 슈폰하임의 트리트하임(Tritheim von Sponheim), 네테스하임의 아그리파(Agrippa von Nettesheim) 및 다른 많은 이들이 흑마술사와 사기꾼으로, 옛 종교가 제시한 올바른 길에서 벗어난 자들로 몰리는 일이 벌어진 것입니다.",
+      "de": "[ 25 ] Es ist ja so, daß in einer gewissen Beziehung der Gang in die geistigen Welten hinauf mit Gefahren verknüpft ist, und daß Naturen, deren Streben nicht lauter ist, deren Verstand und Vernunft nicht geläutert ist, die in ihrem Denken nicht zu reinen sinnlichkeitsfreien Begriffen kommen, leicht straucheln, leicht in diesen Abgrund hinein kommen können. Und so konnte es sein, daß diejenigen, die noch etwas wußten oder mit heißem Bemühen die Schriften der Mystiker studierten, den Weg nicht fanden, oder auch, weil sie ihn nicht finden konnten, an den Schwindel, an die Scharlatanerie herankamen. Aber auch das andere konnte eintreten: daß unter vielen Mißverständnissen im Volke dieses Streben als Zauberei verschrien wurde, daß Tritheim von Sponheim, Agrippa von Nettesheim und manche andere, die ehrlich und redlich nach geistigen Kräften in der Natur forschten, als schwarze Zauberer und Schwindler hingestellt wurden, als Menschen, die von der guten Bahn abgewichen waren, welche die alte Religion vorgezeichnet hat.",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "paragraph",
+      "ko": "16세기 파우스트의 삶은 바로 이러한 시대에 놓여 있었습니다. 이 시대는 여러 면에서 낡은 정신적 조류의 저녁노을을 보았지만, 동시에 조르다노 브루노, 갈릴레이(Galilei), 코페르니쿠스(Kopernikus) 같은 별들을 낳은 완전히 새로운 시대의 아침노을이기도 했습니다. 사람들은 여러 시대를 과도기라고 부릅니다. 그러나 모든 시대 가운데 파우스트의 시대만큼 이 이름에 걸맞은 시대는 없습니다.",
+      "de": "[ 26 ] In diese Zeit hinein fiel das Leben des Faust des sechzehnten Jahrhunderts, in eine Zeit, die in manchem die Abendröte einer alten Geistesströmung sah, die aber zugleich auch die Morgenröte war einer ganz neuen Zeit, einer Zeit, die dann solche Sterne hervorbrachte wie Giordano Bruno, Galilei, Kopernikus und so weiter. Man nennt mancherlei Zeiten die Zeiten des Überganges. Von allen Zeiten aber verdient keine so sehr diesen Namen wie die Zeit des Faust.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "우리가 아는 모든 바에 따르면, 파우스트라는 인물은 당시 정신적 세계에 관한 학문이 지닌 불충분함을 깊이 느낀 사람이었습니다. 파우스트 역시 신학을 공부했으나 그것에서 등을 돌렸고, 이제 중세 마술 등의 마지막 잔재 속에서 존재의 원천을 찾고자 했습니다. 그리고 파우스트라는 인물은 정직한 인식 추구와 사기로 넘어가는 경계 사이에서 이리저리 흔들리는 모습으로 파악할 때 가장 잘 이해되므로, 그를 굳이 날카로운 윤곽으로 규정하려 하지 않고 그러한 조명 속에 그대로 두는 편이 낫습니다. 왜냐하면 그 역시 정신적 조류 자체에 의해 실제 모습 그대로 파악된 것이 아니라, 민중 자신 안에 존재하던 모든 분투가 16세기 파우스트라는 인물의 겉옷처럼 덧입혀졌기 때문입니다. 그리하여 그는 전설 속 모습이나 희곡 속에서, 옛 종교의 전통과 신학에서 떨어져 나와—점점 더 편협해져 가던 관점에서 믿어졌듯이—삶에서 결코 선한 결과로 이어질 수 없는 추구에 몸을 맡긴 인간으로 우리 앞에 나타납니다. 16세기에서 18세기에 이르는 시대의 전체 세계관이 민중본(Volksbuch)에 실린 파우스트에 관한 말에 고스란히 표현되어 있습니다. 그는 성서를 '한동안 문 뒤와 벤치 아래에 던져 두고, 그 후로는 더 이상 신학자라 불리기를 원치 않았으며, 세속인이 되어 스스로를 의학 박사라 불렀다.'",
+      "de": "[ 27 ] Nach allem, was wir wissen, war die Faust-Gestalt eine solche, die tief empfand das Unzulängliche des damaligen Studiums über die geistige Welt. Theologie hatte auch Faust studiert, sich abgewendet davon, und suchte nun in dem letzten Rest der mittelalterlichen Magie und ähnlichem nach den Quellen des Daseins. Und weil ja die Gestalt des Faust am besten erfaßt wird so hin- und herschillernd zwischen dem ehrlichen Streben nach Erkenntnis und den Grenzen, die nach der Scharlatanerie hinübergehen, so ist es auch besser, wenn wir ihn in dieser Beleuchtung lassen und nicht einmal versuchen, ihn mit scharfen Konturen zu erfassen. Denn er wurde auch von der geistigen Strömung selbst nicht so erfaßt, wie er wirklich war; sondern all das Streben, das im Volke selbst vorhanden war, wurde jetzt aufgefaßt wie das äußere Kleid dieser Figur des Faust des sechzehnten Jahrhunderts. So tritt er uns entgegen in sagenhafter Gestalt oder im Drama als ein Mensch, der abgefallen war von den alten Überlieferungen der Religion, von der Theologie, der sich ergeben hatte einem Streben — wie man aus einer immer engherziger werdenden Anschauung heraus glaubte —, das nimmermehr zu etwas Gutem im Leben führen konnte. Es drückt sich ja die ganze Weltanschauung der Zeit des sechzehnten bis achtzehnten Jahrhunderts aus in den Worten, die über Faust im Volksbuche standen: Er hat die heilige Schrift «ein weil hinder die Tür und unter die bank gelegt — wollte sich hernacher keinen Theologum mehr nennen lassen, ward ein Weltmensch, nannte sich ein D. Medicinae.»",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "사람들은 이런 말 속에 파우스트에 대해 생각하고 느낀 바를 담아냈습니다. 사람들은 그가 삶의 깊이와 그 기원으로 이끄는 샘물을 자기 가슴속에서 찾고 있었으며, 자신만의 방식으로 낡은 전통으로부터 자유로워지고자 했음을 느꼈습니다. 민중극과 인형극에 남아 있던 이 인물에 관한 전승 역시 파우스트의 외적 모습 외에는 많은 것을 전해 주기에 적합하지 않았습니다. 그러나 파우스트 전승으로 남아 있던 이 모든 것이 괴테에게 작용하여, 괴테는 자기 자신 안에 삶의 분투와 인식 충동으로 살아 있던 바를 이 인물에게 맡길 수 있었습니다. 그리하여 우리는 괴테가 70년대에 파우스트라는 인물 속에서 자기 자신을 대상화하기 시작하는 모습을 보게 됩니다. 충족되지 않은 인식 충동에서 비롯된 모든 불만족과 모든 고통을 그는 이 파우스트라는 인물에 쏟아 넣었습니다. 파우스트의 첫 번째 독백을 살펴보면, 오늘 고찰의 서두에서 우리가 특징지은 바를 온전한 의미에서 보게 됩니다. 우리는 외적 학문에 온전히 몸담았으나 절망하고, 삶에서 완전히 파멸하여 인식 충동에 부딪혀 산산조각 나기 직전에 있는 인물을 봅니다. 우리는 그가 오래된 책들을 집어 드는 모습을 봅니다. 괴테는 그것을 노스트라다무스(Nostradamus)의 책이라고 부르지만, 당시 괴테가 알고 있던 마술 문헌에 정통한 사람이라면 파우스트가 거기서 대우주(Makrokosmos)의 기호를 바라보는 그 책으로 괴테가 무엇을 염두에 두었는지 쉽게 알아볼 수 있습니다. 괴테는 그에 대해 파우스트에게 이렇게 말하게 합니다.",
+      "de": "[ 28 ] In solche Worte legte man das hinein, was man über Faust dachte und fühlte. Man fühlte, daß er in der eigenen Brust den Quell suchte, der zu den Tiefen des Lebens und seinen Ursprüngen führte, daß er in seiner Art von den alten Traditionen sich freimachen wollte. Auch dasjenige, was sich in den Volksschauspielen und Marionettenspielen über diese Gestalt erhalten hatte, war wenig geeignet, viel anderes wiederzugeben als die äußere Gestalt des Faust. Aber auf Goethe wirkte das alles, was als Faust-Überlieferung geblieben war, so, daß er dieser Figur anvertrauen konnte, was in ihm selber als Lebensstreben und Erkenntnisdrang lebte. Und so sehen wir, wie er in den siebziger Jahren damit beginnt, sich selber zu vergegenständlichen in der Faustgestalt. All das Unbefriedigende, all das aus einem unbefriedigten Erkenntnisdrang hervorgehendeLeid lagerte er in dieser Faustfigur ab. Wenn wir den ersten Monolog des Faust betrachten, sehen wir im vollsten Sinne des Wortes, was wir im Eingange der heutigen Betrachtung charakterisiert haben: Wir sehen den Mann, der sich im vollsten Sinne in der äußeren Wissenschaft umgetan hat, der verzweifelt, und der nahe daran ist, am Leben völlig zugrunde zu gehen, am Erkenntnisdrang zu zerschellen. Wir sehen, wie er die alten Bücher ergreift. Goethe nennt es das Buch des Nostradamus, aber wer bewandert ist in der Literatur der Magie, die Goethe damals auch kannte, der wird leicht wiedererkennen, was Goethe mit dem Buche meinte, in welchem Faust das Zeichen des Makrokosmos erblickt. Sagen läßt er ihn darüber:",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "quote",
+      "ko": "하늘의 힘들이 오르내리며\n황금 두레박을 서로 건네주는구나!\n축복의 향기 풍기는 날개로\n하늘에서 대지를 뚫고 내려와,\n조화롭게 온 우주를 울려 퍼지게 하는구나!",
+      "de": "Wie Himmelskräfte auf- und niedersteigen Und sich die goldnen Eimer reichen! Mit segenduftenden Schwingen Vom Himmel durch die Erde dringen, Harmonisch all das All durchklingen!",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "paragraph",
+      "ko": "그리고 이 말에 이어지는 감정의 묘사, 곧 이 책장을 바라볼 때 환희가 그를 관통한다는 대목, 이 모든 것에서 우리는 당시 괴테에게 무엇이 작용했는지를 알아봅니다. 괴테가 서로 얽힌 두 개의 삼각형과 위쪽의 정신적 용과 아래쪽의 육체적 용이라는 저 기묘한 기호—얽힌 삼각형의 모서리마다 행성들의 기호가 적혀 있고 그 힘들이 서로 관통하여, 참으로 황금빛으로 빛나는 행성들이 마치 황금 두레박처럼 눈앞에 펼쳐지고 그 사이로 우주를 조화롭게 울리는 힘들이 흐르는 기호—앞에 섰을 때, 이러한 정서와 표상들이 괴테의 영혼 속으로 쏟아져 들어왔고, 그는 그것을 다시 이토록 진실하게 적어 내려갈 수 있었던 것입니다.",
+      "de": "[ 29 ] Und dann das, was sich wie eine Gefühlsschilderung angliedert an diese Worte, daß es ihn wie mit Wonne durchzieht beim Anblick dieses Blattes, in diesem allem erkennen wir, was auf Goethe in der damaligen Zeit gewirkt hat. Solche Stimmungen und Vorstellungen konnten sich in Goethes Seele ergießen, und er konnte sie wiederum in solcher Wahrheit hinschreiben, wenn er etwa stand vor jenem merkwürdigen Zeichen der zwei ineinandergeschlungenen Dreiecke, und der zwei Drachen, des oberen geistigen und des unteren physischen, wo an den Ecken der verschlungenen Dreiecke die Zeichen der Planeten stehen, deren Kräfte sich durchdringen, so daß man wirklich die goldglänzenden Planeten vor sich hat wie goldene Eimer, zwischen denen die Kräfte fließen, die harmonisch das All durchklingen.",
+      "en": ""
+    },
+    {
+      "id": "b032",
+      "type": "paragraph",
+      "ko": "이런 점을 생각해 보면, 우리는 깊고 정직한 인식 충동을 지닌 괴테의 영혼을 눈앞에 마주하게 되며, 이 모든 것을 굳이 어떤 날카로운 개념에 가두거나 장황하게 사변해야 할지 거의 의심하게 됩니다. 이러한 사실은 그저 영혼 앞에 고스란히 세워 두어, 그런 일에 감수성을 지닌 영혼이 거기서 무한히 많은 것을 얻도록 하고 싶어집니다. 그러나 생애의 나이를 거치며 삶이 어떻게 발달하는지를 아는 사람은, 이러한 깊은 영혼의 투쟁 앞에서 이렇게 말하는 것이 정당함을 압니다. '그렇다, 괴테는 먼저 영혼 속에 씨앗이 심기고, 그 씨앗이 훨씬, 훨씬 나중에야 비로소 익어 열매를 맺을 수 있는 사람 중 하나였다.' 우리는 거기서 말하자면 훗날의 『파우스트』에서 그토록 찬란하게 피어난 것의 씨앗을 봅니다. 그리고 정신과학을 향한 일정한 충동을 지닌 사람이라면 여기서 삶에 대한 여러 가지 교훈도 얻을 수 있을 것입니다.",
+      "de": "[ 30 ] Wenn man so etwas bedenkt, dann hat man Goethes Seele vor sich mit all ihrem tiefen und ehrlichen Erkenntnisdrang, und dann wird man fast daran zweifeln, ob man das alles in irgendwelche scharfe Begriffe bringen und viel darüber spekulieren soll. Man möchte eine solche Tatsache nur vor die Seele stellen, damit eine Seele, die ein Gefühl für solche Dinge hat, unendlich viel davon haben kann. Aber wer das Leben kennt, wie es sich durch die Lebensalter hindurch entwickelt, der weiß, wie solchen tiefen Seelenkämpfen gegenüber es berechtigt ist, zu sagen: Ja, Goethe war einer derer, bei denen zunächst einmal in der Seele veranlagt wird der Keim, der erst viel, viel später reifen und Früchte tragen kann, Wir sehen gleichsam da die Keime zu dem, was dann im späteren «Faust» in so herrlicher Weise aufgegangen ist. Und auch mancherlei Lehren für das Leben mag mancher daraus schöpfen, der einen gewissen Drang hat zur Geisteswissenschaft hin.",
+      "en": ""
+    },
+    {
+      "id": "b033",
+      "type": "paragraph",
+      "ko": "오늘날에는 애석하게도 이러한 추구가 너무나 피상적으로 다루어집니다. 오늘날 사람들은 재빨리 다가왔다가 영혼 속에 개념 몇 가지만 들어오면 금세 다 끝냈다고 여깁니다. 20년, 30년 전 자신의 영혼 속으로 어떤 유동적인 기운이 흘러들어 온 시절, 그 위로 많은 것이 쌓이고 온갖 일이 다가오며 세월과 체험이 뒤따른 시절을 되돌아볼 수 있는 사람, 그리고 30년이 지나서야 비로소 그렇게 영혼에 흘러들어 온 것에 대해 어렴풋이나마 답을 얻을 만큼 무르익었음을 아는 사람만이 거기에 어떤 수수께끼가 있는지를 압니다. 바로 이러한 관점에서 괴테의 삶을 아무리 깊이 고찰해도 지나치지 않으며, 우리는 괴테 자신이 『호메로스의 황금 사슬』 앞에서 느꼈던 정서가 메아리치는 것을 봅니다. 그가 파우스트의 입을 빌려 '얼마나 장엄한 구경거리인가!'라고 외칠 때 그 정서가 표현됩니다. 그렇습니다, 영혼이 이 이미지들이 그 이상 무엇인지 짐작조차 못 하면서도 그 속에 몰입할 때 그것은 거대한 구경거리입니다. 그것은 하나의 구경거리입니다. 그러나 그 예감에만 머물고 마는 것입니까?",
+      "de": "[ 31 ] Heute wird ja ein solches Streben leider viel zu oberflächlich genommen. Heute sieht man die Leute flugs herantreten, und dann sind sie auch bald sehr schnell damit fertig, wenn sie ein paar Begriffe in der Seele haben. Der erst weiß, was für Rätsel da sind, der zurückblicken kann auf die Zeit vor zwanzig, vor dreißig Jahren, wo sich ein Fluidum ihm in die Seele gegossen hat, wo sich dann vieles darüber gelagert hat, wo manches an ihn herangetreten ist, Jahre und Erlebnisse darauf gefolgt sind; und dreißig Jahre nachher erst ist das, was sich ihm so in die Seele gießt, reif, auch nur annähernd eine Antwort darauf zu erhalten. Wir können nicht tief genug gerade von diesem Gesichtspunkte aus Goethes Leben betrachten, und wir sehen, wie nachklingt die Stimmung, die Goethe selber hat empfinden können der «Aurea Catena Homeri», der «goldenen Kette Homers» gegenüber; wir sehen sie ausgedrückt, wenn er in die Worte des Faust ausbricht: «Welch Schauspiel!» Ja, es ist ein gewaltiges Schauspiel, wenn sich die Seele vertieft in diese Bilder, ohne auch nur eine Ahnung davon zu haben, was sie weiter sind. Es ist ein Schauspiel. Aber bleibt es bei der Ahnung?",
+      "en": ""
+    },
+    {
+      "id": "b034",
+      "type": "paragraph",
+      "ko": "그러면 필연적으로 '그러나 아! 한낱 구경거리일 뿐이로구나!'라는 말이 뒤따라 나옵니다. 괴테는 당시 이 깊은 말을 아직 이해하지는 못했지만, 감정적으로는 이미 그때 그의 영혼 속에 '모든 덧없는 것은 한낱 비유일 뿐!'이라는 말이 살아 있었습니다. 그리고 그는 그 기묘한 도형들을 눈앞에 두고 고통스럽게 스스로에게 이렇게 말했을 것입니다.",
+      "de": "[ 32 ] Dann kommen notwendig nach die Worte: «Aber ach! ein Schauspiel nur!» Verstanden hat Goethe diese tiefen Worte damals noch nicht; aber empfindungsgemäß lebte damals schon in seiner Seele jenes: «Alles Vergängliche ist nur ein Gleichnis!» Und wie im Schmerz mochte er sich sagen, wenn er die merkwürdigen Figuren vor sich hatte:",
+      "en": ""
+    },
+    {
+      "id": "b035",
+      "type": "paragraph",
+      "ko": "아무리 정교한 도형을 그려 보았자 그것은 결국 외적인 상징일 뿐이다!",
+      "de": "[ 33 ] Wenn man auch noch so künstliche Figuren zeichnet, sie sind doch äußere Symbole!",
+      "en": ""
+    },
+    {
+      "id": "b036",
+      "type": "quote",
+      "ko": "얼마나 장엄한 구경거리인가! 그러나 아! 한낱 구경거리일 뿐이로구나!",
+      "de": "Welch Schauspiel! Aber ach! ein Schauspiel nur!",
+      "en": ""
+    },
+    {
+      "id": "b037",
+      "type": "quote",
+      "ko": "무한한 자연이여, 그대를 어디서 붙잡으리?",
+      "de": "Wo faß ich dich, unendliche Natur?",
+      "en": ""
+    },
+    {
+      "id": "b038",
+      "type": "paragraph",
+      "ko": "모든 구절이 깊이 느껴진 말입니다. 큰 세계를 모사한 것은 한낱 구경거리일 뿐입니다. 그러나 그는 자연과학의 여러 수수께끼들과 씨름해 왔고, 인간이 스스로에게 '너는 죄를 지었다!'고 말해야만 하는 저 깊은 체험이 인간에게 무엇을 주는지도 알게 되었습니다. 그는 그것을 겪었습니다. 그러므로 그는 직접적인 인간 삶에 더 밀접하게 연결된 다른 기호들을 바라볼 때 더 많은 것을 느낄 수 있으리라 기대할 수 있었습니다. 이러한 정서 역시 『파우스트』에 표현되어 있습니다. 책장이 넘어갑니다. 큰 세계의 기호 대신 작은 세계의 기호인 오각성(Pentagramm)과 그 주위의 것들이 나타나며, 괴테의 영혼 앞에는 올바르게 적용되면 특정한 잠들어 있는 힘들을 올바르게 깨울 수 있는 마법의 단어가 떠오릅니다. 그렇습니다, 괴테는 여기서 특징지어진 것과 같은 것, 곧 인간의 영혼 속에 잠들어 있는 힘들이 존재한다는 사실을 분명히 예감하게 되었습니다. 괴테는 인간이 특정한 상징과 표상을 관조함으로써 자신 안에 잠들어 있는 힘들을 깨워 정신적 세계 속을 들여다볼 수 있음을 알고 있었습니다.",
+      "de": "[ 34 ] Jede Wendung tief empfunden: ein Schauspiel nur das, was die große Welt abbildet. Aber er hatte sich herumgetan in mancherlei Rätseln der Naturwissenschaft, und er hatte kennengelernt, was jenes tiefe Erlebnis dem Menschen gibt, wo er sich sagen muß: «Du bist schuldig geworden!» Er hatte das durchlebt. Da konnte er hoffen, mehr fühlen zu können, wenn er die andern Zeichen beschaute, die mehr an das unmittelbare Menschenleben sich anschließen. Auch diese Stimmung drückt sich im Faust aus. Das Buch wird umgeschlagen. An Stelle des Zeichens der großen Welt tritt das Zeichen der kleinen Welt, das Pentagramm und das, was da herum ist, und vor die Seele Goethes tritt das Zauberwort, durch das, wenn es richtig angewendet wird, gewisse schlummernde Kräfte richtig erweckt werden können. Ja, Goethe hat allerdings eine Ahnung davon bekommen, daß es so etwas gibt, wie es hier charakterisiert worden ist, daß es in der Seele des Menschen schlummernde Kräfte gibt. Goethe wußte, daß der Mensch durch das Anschauen gewisser Symbole und Vorstellungen in sich schlummernde Kräfte erwecken kann, so daß er hineinschauen kann in die geistige Welt.",
+      "en": ""
+    },
+    {
+      "id": "b039",
+      "type": "paragraph",
+      "ko": "인간의 영혼 자체에 가까이 있는 것, 작은 세계의 기호 속에 표현되는 것이라면 자신이 그것에 닿을 수 있으리라 그는 믿을 수 있었습니다. 그는 파우스트로 하여금, 인간이 깊은 내적 명상 속에서 그것에 몸을 맡길 때 실제로 특정한 내적 체험이 일어나게 하는 그 단어를 발음하게 합니다. 그가 파우스트로 하여금 그 단어를 발음하게 하자, 지구를 생동하게 하고 지구 위에서 보편적인 생명과 우주의 흐름으로부터 인간이 생겨나 자라날 수 있게 하는 영인 '대지의 영(Erdgeist)'이 나타납니다. 괴테는 대지의 영의 비밀을 이루는 모든 것을 놀랍도록 간결하게 언어로 압축해 냈습니다. 이 대지의 영은 마치 개개의 인간 영혼과 인간 정신이 인간의 육체에 대해 맺는 관계와 비슷하게 지구 전체와 관계를 맺고 있으며, 말하자면 모든 자연적인 인간의 생성과 성장, 그리고 모든 역사적 생성의 섭정자입니다. 그에게는 눈에 보이는 형체가 없지만, 자신 안에서 정신적 눈을 연 사람 앞에는 그가 나타나며, 그 사람은 그를 바라보고 그러한 대지의 영이 존재한다는 사실을 알게 됩니다. 그가 무엇인지를 괴테는 놀라운 방식으로 특징짓습니다.",
+      "de": "[ 35 ] Was der Menschenseele selber nahesteht, was sich ausdrückt in dem Zeichen der kleinen Welt, von dem konnte er glauben, daß er davon berührt wird. Er läßt seinen Faust das Wort aussprechen, durch das in der Tat, wenn der Mensch sich ihm hingibt in tiefer, innerer Meditation, gewisse innere Erlebnisse auftreten, er läßt es seinen Faust aussprechen, und es erscheint der «Erdgeist», derjenige Geist, der die Erde belebt, und der bewirkt, daß auf der Erde aus dem allgemeinen Lebens- und Weltenstrom der Mensch werden und gedeihen kann. Wunderbar hat es Goethe verstanden, gerade alles das kurz in Worte zusammenzupressen, was die Geheimnisse des Erdgeistes sind, dieses Erdgeistes, der sich etwa ebenso zu der ganzen Erde verhält, wie sich die einzelne Menschenseele, der Menschengeist zu dem physischen Leibe des Menschen verhält; der sozusagen der Regent alles natürlichen Menschenwerdens und -gedeihens und alles geschichtlichen Werdens ist. Er hat keine sichtbare Gestalt, aber wer in sich die geistigen Augen erschließt, dem kann er entgegentreten, der kann ihn schauen, so daß er weiß, es gibt einen solchen Geist der Erde. Was er ist, das charakterisiert uns Goethe in so wunderbarer Art:",
+      "en": ""
+    },
+    {
+      "id": "b040",
+      "type": "quote",
+      "ko": "생명의 물결 속에, 행위의 폭풍 속에\n나는 오르내리며,\n이리저리 엮어 가노라!\n탄생과 무덤,\n영원한 바다,\n변화무쌍한 엮음,\n타오르는 생명,\n이리하여 나는 윙윙거리는 시간의 베틀에서 일하며\n신성의 살아 있는 옷을 짜노라.",
+      "de": "In Lebensfluten, im Tatensturm Wall ich auf und ab, Webe hin und her! Geburt und Grab, Ein ewiges Meer, Ein wechselnd Weben, Ein glühend Leben, So schaff ich am sausenden Webstuhl der Zeit Und wirke der Gottheit lebendiges Kleid.",
+      "en": ""
+    },
+    {
+      "id": "b041",
+      "type": "paragraph",
+      "ko": "이 정식의 모든 단어 속으로 파고들어 보면, 괴테가 특징지은 바가 실제로 자신의 영혼을 발달시켜 그에 상응하는 존재 단계까지 올라간 사람이 체험하는 것임을 알게 될 것입니다. 그러나 여러분 모두가 아는 일이 일어납니다. 파우스트는 거기에 나타난 것을 감당할 수 없으며 감당할 수 있다고 느끼지도 못합니다. 그는 존재의 신비로운 깊이로 가는 길을 알지 못합니다. 그에게 '생명의 물결 속에, 행위의 폭풍 속에' 살아 숨 쉬며 엮어 가는 것은 '끔찍한 환영'일 뿐입니다. 그는 그것을 견디지 못합니다. 그는 고개를 돌리며 다음과 같은 말을 들어야 합니다.",
+      "de": "[ 36 ] Man könnte in jedes Wort dieser Formel eindringen und würde finden, daß das, was Goethe charakterisiert, wirklich derjenige erlebt, der durch Entwickelung seiner Seele bis zu den entsprechenden Daseinsstufen hinaufkommt. Aber es geschieht das, was Sie ja alle kennen: Faust fühlt sich nicht und kann sich nicht fühlen gewachsen dem, was sich da zeigt. Er kennt den Weg nicht zu den geheimnisvollen Tiefen des Daseins. Für ihn ist das, was «in Lebensfluten, im Tatensturm» lebt und webt, ein «schreckliches Gesicht». Er kann es nicht ertragen. Er wendet sich weg und muß hören die Worte:",
+      "en": ""
+    },
+    {
+      "id": "b042",
+      "type": "quote",
+      "ko": "너는 네가 이해하는 영과 같을 뿐,\n나와는 같지 않다!",
+      "de": "Du gleichst dem Geist, den du begreifst, Nicht mir!",
+      "en": ""
+    },
+    {
+      "id": "b043",
+      "type": "paragraph",
+      "ko": "그는 옛 전통에 따라 자신이 '신성의 모상'이라고 믿었는데, 이제는 '너에게조차 미치지 못하는구나!'라고 스스로에게 말해야만 합니다.",
+      "de": "[ 37 ] Er glaubte aus den alten Traditionen heraus, er sei «ein Ebenbild der Gottheit», und jetzt muß er sich sagen: Nicht einmal dir!",
+      "en": ""
+    },
+    {
+      "id": "b044",
+      "type": "paragraph",
+      "ko": "'너는 네가 이해하는 영과 같을 뿐이다.' 사람들이 이 말을 단 한 번이라도 진정으로 느낄 수 있다면! 괴테가 그것을 느꼈다는 사실은 『파우스트』 제1부의 전체 상황이 보여 줍니다. 인간은 자신이 스스로 발달시킨 수준 이상은 아무것도 인식할 수 없습니다. 괴테는 다른 곳에서 '사람이 어떠한가에 따라 그의 신도 그러하다'라고 말한 적이 있습니다. 그리고 이것은 괴테가 아직 존재의 원천으로 가는 길을 찾지 못했다는 자기 고백과도 같으며, 그는 『파우스트』의 바로 이 대목에 그 고백을 담아냈습니다. 바로 이 『파우스트』의 첫 번째 형태를 살펴보면, 괴테 자신이 자기의 세계와 자신이 추구하는 정신적 세계 사이의 연관을 서술하는 데 어려움을 겪고 있음을 알 수 있습니다. 제1부 원형에서는 별다른 전환도 없이 바로 그 뒤에 메피스토펠레스와 학생의 만남이 이어집니다. 메피스토펠레스란 무엇입니까?",
+      "de": "[ 38 ] «Du gleichst dem Geist, den du begreifst.» Wenn die Menschen diesen Ausspruch einmal fühlen könnten! Daß ihn Goethe gefühlt hat, das zeigt die ganze Situation im ersten Teil des «Faust». Der Mensch kann nichts weiter erkennen als das, zu dem er sich selbst entwickelt hat. «Wie einer ist, so ist sein Gott», hat Goethe ein anderes Mal gesagt. Und da ist es wie ein Selbstbekenntnis Goethes, daß er den Weg noch nicht gefunden hat zu den Quellen des Daseins hin, ein Bekenntnis, das er hier an dieser Stelle des «Faust» anknüpft. Wenn wir gerade diese erste Gestalt des «Faust» betrachten, dann sehen wir, wie Goethe selbst Schwierigkeiten hat, den Zusammenhang seiner Welt mit der geistigen Welt, nach der er hinstrebt, darzustellen. Ohne eigentlichen Übergang findet sich im ersten «Faust» gleich dahinter die Begegnung des Mephistopheles mit dem Schüler. Was ist Mephistopheles?",
+      "en": ""
+    },
+    {
+      "id": "b045",
+      "type": "paragraph",
+      "ko": "정신적 세계로 들어가는 길을 아는 사람은, 인간이 정신의 나라로 들어가는 길을 걸을 때, 정신적 세계로 가는 길을 찾을 때 마주치는 두 유혹자 중 하나로 이 메피스토펠레스가 실제로 존재한다는 것을 압니다. 거기에는 인간이 마주치는 두 가지 권세 또는 세력이 있습니다. 하나는 우리가 루시퍼적(luziferisch) 세력이라 부르는 것으로, 인간을 주로 내면적으로, 곧 영혼의 중심에서 사로잡아 그의 열정, 충동, 욕망 등을 한 단계 더 개인적이고 비천한 쪽으로 끌어내립니다. 인간 자신에게 작용하여 인간의 가장 깊은 내면을 사로잡는 모든 것이 루시퍼적인 것입니다. 그러나 인간이 세계를 통과하는 진화 과정에서 한 번 이 루시퍼적 원리에 사로잡힘으로써, 그는 또 다른 원리에 내맡겨지게 되었습니다. 만약 인간이 이 루시퍼적 원리에 결코 사로잡히지 않았더라면, 외적 세계 역시 그에게 단지 물질적인 형태로만 마주 서지는 않았을 것입니다. 그랬다면 외적 세계는 인간이 모든 것 앞에서 애초부터 모든 외적인 것이 정신의 표현이자 인상(Physiognomie)이라고 말할 수 있는 방식으로 인간 앞에 나타났을 것입니다. 인간은 모든 물질적·감각적인 것의 배후에서 정신을 보았을 것입니다. 그러나 루시퍼적 세력의 영향으로 모든 물질적인 것이 치밀해졌기 때문에, 외적 직관 속에도 인간에게 바깥에서 단지 외적 물질이라는 환영만을 속여 보여 주는 것이 섞여 들게 되었습니다. 그것은 인간에게 외적인 것을 마야(Maya)나 환상의 모습으로, 마치 그것이 정신의 외적 인상 표현이 아닌 것처럼 보여 주는 힘입니다.",
+      "de": "[ 39 ] Wer den Weg kennt in die geistigen Welten hinein, der weiß, daß es diesen Mephistopheles wirklich gibt als einen der beiden Versucher, welchen der Mensch begegnet, wenn er den Weg in das geistige Land hinein geht, wenn er den Weg in die geistige Welt sucht. Zwei Gewalten oder Mächte gibt es da, denen der Mensch begegnet. Die eine Gewalt ist die, welche wir die luziferische Gewalt nennen, die den Menschen mehr innerlich ergreift, im Zentrum seiner Seele, und seine Leidenschaften, Triebe, Begierden und so weiter um einen Grad ins Persönliche, ins Unedle hinuntertreibt. Alles, was auf den Menschen selber wirkt, was den Menschen in seinem Innersten ergreift, ist das Luziferische. Dadurch, daß der Mensch aber einmal in seinem Werdegang durch die Welt erfaßt worden ist von diesem luziferischen Prinzip, wurde er einem andern Prinzip ausgeliefert. Wäre der Mensch niemals von diesem luziferischen Prinzip erfaßt worden, dann würde sich ihm die Außenwelt auch niemals in einer bloß materiellen Form entgegenstellen; dann würde die Außenwelt dem Menschen so gegenübertreten, daß sich der Mensch gegenüber allem von vornherein sagen könnte, daß alles Außere ein Ausdruck, eine Physiognomie des Geistes ist. Den Geist würde der Mensch hinter allem materiell Sinnlichen sehen. So aber, weil alles Materielle verdichtet worden ist durch den Einfluß der luziferischen Gewalt, mischte sich in die äußere Anschauung auch das hinein, was dem Menschen im Äußeren nur das Trugbild eines äußerlich Materiellen vorgaukelt; es ist das, was dem Menschen das Äußere in Gestalt der Maya oder der Illusion zeigt, als wenn es nicht der äußere physiognomische Ausdruck des Geistes wäre.",
+      "en": ""
+    },
+    {
+      "id": "b046",
+      "type": "paragraph",
+      "ko": "인간에게 외적 세계를 거짓된 모습으로 보여 주는 이 세력을 가장 먼저 온전한 깊이에서 인식한 사람은 차라투스트라(Zarathustra)였습니다. 차라투스트라는 '아리만(Ahriman)'이라는 이름으로 빛의 신에 맞서는 저 존재를 처음으로 묘사했습니다. 차라투스트라는 이 빛의 신의 적대자를 아리만이라 불렀으며, 차라투스트라의 문화를 계승한 모든 이들에게 아리만은 인간이 본래 투명한 정신적 명료함 속에서 볼 수 있었을 모든 것에 연기와 안개를 섞어 환상으로 만드는 기만적인 존재가 되었습니다. 이를 특히 강하게 표현하고자 할 때 사람들은 인간을 물질의 족쇄에 가두고 물질의 진정한 모습에 대해 거짓말을 하여 인간을 파멸시키는 이 존재를 메피스토펠레스(Mephistopheles)라 불렀습니다. 히브리어에서 '메피츠(mephiz)'는 파멸자를, '토펠(topel)'은 거짓말쟁이를 뜻합니다. 그리고 이 존재는 서양으로 건너와 중세의 메피스토펠레스가 되었습니다. 그래서 파우스트 민중본에서 우리는 파우스트가 이 세력에 맞서 서 있는 모습을 보며, 그것은 거기서 '옛 뱀'이라고도 불립니다.",
+      "de": "[ 40 ] Diese Gewalt, die dem Menschen die äußere Welt in einer unwahren Gestalt zeigt, hat zuerst in der ganzen Tiefe Zarathustra erkannt. Unter dem Namen «Ahriman» hat Zarathustra zuerst jene Gestalt dargestellt, die sich dem Lichtgotte entgegenstellt. Ahriman nennt Zarathustra diesen Gegner der Lichtgottheit, und für alle die, welche an die Kultur des Zarathustra anknüpften, wurde dann Ahriman jene trügende Gestalt, die gegenüber allem, was der Mensch sonst in durchsichtiger geistiger Klarheit sehen würde, das mit einem Rauch und Nebel zur Illusion Durchsetzende ist. Wenn man es besonders schroff ausdrücken wollte, dann nannte man diese Gestalt, denjenigen, der den Menschen verdarb, weil er ihn in die Fessel der Materie zwang und ihn über die wahre Gestalt des Materiellen belog, Mephistopheles. So wurde diese Gestalt im Hebräischen genannt, wobei «mephiz» der Verderber bedeutet, und «topel» der Lügner. Und diese Gestalt ging dann hinüber in das Abendland, in die mittelalterliche Gestalt des Mephistopheles. Da sehen wir in den Faust-Büchern den Faust gegenübergestellt dieser Macht; sie wird ja da auch die «alte Schlange» genannt.",
+      "en": ""
+    },
+    {
+      "id": "b047",
+      "type": "paragraph",
+      "ko": "괴테는 이 메피스토펠레스를 알게 되었습니다. 후대의 파우스트 전승은 루시퍼와 메피스토펠레스의 모습을 더 이상 제대로 구별하지 못했습니다. 16세기 이후의 시대에는 이 존재들에 대해 더 이상 명확한 표상을 갖지 못했기 때문입니다. 사람들은 더 이상 루시퍼와 아리만이 어떻게 다른지 알지 못했고, 그 모든 것이 악마(Teufel)나 사탄(Satan)이라는 하나의 모습으로 합쳐져 버렸습니다. 그리하여 둘은 구별 없이 하나로 합쳐졌고, 사람들은 애초에 정신적 세계에 대해 아무것도 알지 못했기에 특별히 구별하지도 않았습니다. 그러나 괴테에게는 외적 감각과 육체적 뇌를 도구로 사용하는 데 익숙한 인간 오성을 통해 외적 세계에 관한 견해로 매개되는 모든 것이 메피스토펠레스로 다가왔습니다. 평범한 오성의 능력에만 호소하는 인간은 그에게 마치 정신적 세계로 올라가려 분투하는 인간의 또 다른 자아와도 같았습니다.",
+      "de": "[ 41 ] Goethe lernte diesen Mephistopheles kennen. Die spätere Faust-Tradition hat dann die Gestalten des Luzifer und des Mephistopheles nicht mehr ordentlich auseinanderhalten können. Man hat ja in den Zeiten, die auf das sechzehnte Jahrhundert folgten, keine klare Vorstellung mehr von diesen Gestalten gehabt. Man wußte nicht mehr, wie sich Luzifer und Ahriman unterscheiden; das floß alles zusammen in die Gestalt des Teufels oder des Satans. So flossen sie beide ohne Unterschied zusammen, und weil man überhaupt. nichts wußte von der geistigen Welt, so unterschied man nicht besonders. Goethe aber trat alles das entgegen als Mephistopheles, was durch die äußeren Sinne, durch den menschlichen Verstand, der ein physisches Gehirn als Instrument zu brauchen gewohnt ist, als Anschauung über die äußere Welt vermittelt wird. Der Mensch, der nur an diese Fähigkeit des gewöhnlichen Verstandes appelliert, war ihm gleichsam wie ein anderes Ich des in die geistige Welt hinaufstrebenden Menschen.",
+      "en": ""
+    },
+    {
+      "id": "b048",
+      "type": "paragraph",
+      "ko": "그리하여 괴테에게는 메르크나 헤르더에게서처럼 단지 오성에만 호소하는 모든 것이, 선의 세계를 믿지 않거나 그것을 의미 있고 중요하게 여기지 않는 메피스토펠레스라는 인물 속에 놀라운 방식으로 대변되었습니다. 괴테 자신 안에도 정신적 세계를 의심하는 데까지 이를 수 있는 이 두 번째 자아가 있었으며, 괴테는 종종 우리가 메피스토펠레스적 세력이라 부를 수 있는 분열 속에 자신이 놓여 있다고 느꼈습니다. 그는 자신의 영혼 속에서 들끓는 이 악한 세력과 정신적 높이를 향한 영혼의 진실하고 정직한 분투 사이에 자신이 놓여 있다고 느꼈습니다. 괴테는 자기 영혼 안에서 이 두 세력을 느꼈습니다. 그러나 정신적 세계에 대해 어떤 입장을 취해야 할지는 괴테도 아직 알지 못했습니다. 그는 훗날 『파우스트』 제2부에서 그토록 장엄하게 우리 앞에 나타나는 체험에서는 아직 멀리 떨어져 있었습니다.",
+      "de": "[ 42 ] So wurde für Goethe alles, was — wie bei Merck oder Herder — an das bloß Verstandesgemäße appelliert, repräsentiert in einer wunderbaren Weise in der Figur des Mephistopheles, der nicht an eine Welt des Guten glaubt oder sie nicht für bedeutungsvoll und wichtig hält. In Goethe selbst war dieses zweite Ich, das bis zum Zweifeln an der geistigen Welt kommen konnte, und Goethe fühlte sich manchmal hineingestellt in den Zwiespalt, den wir die mephistophelische Macht nennen können. Er fühlte sich hineingestellt zwischen diese böse Macht, die in seiner Seele wühlte, und zwischen das wahrhaft ehrliche Streben seiner Seele nach den geistigen Höhen. Diese zwei Gewalten fühlte Goethe in seiner Seele. Sich zu stellen zur geistigen Welt, das wußte Goethe noch nicht. Er war noch weit entfernt von dem Erleben, das uns dann bei ihm in einer so grandiosen Weise im zweiten Teil des «Faust» entgegentritt.",
+      "en": ""
+    },
+    {
+      "id": "b049",
+      "type": "paragraph",
+      "ko": "정신적 높이를 향해 분투하면서도 메피스토펠레스가 인간에게 꾸며 대는 환영에 사로잡힌 내적 인간 앞에, 『파우스트』 제2부의 「어머니들에게로 가는 길(Gang zu den Müttern)」 장면에서 물질적 외적 학문에 묶인 오성으로 발견할 수 있는 모든 것을 대변하는 메피스토펠레스가 맞서 섭니다. 그는 열쇠를 들고 서 있습니다. 물론 이 학문은 훌륭합니다. 그것은 정신적 세계의 문 앞까지 인도합니다. 그러나 그 안으로 메피스토펠레스는 들어갈 수 없으며, 그는 파우스트가 들어가야 할 곳을 '무(Nichts)'라고 부릅니다. 우리는 메피스토펠레스가 거기서 하는 말 속에서, 오늘날에도 인간의 유물론적 정신이 정신과학으로부터 존재의 근원을 탐구하려는 사람에게 내던지는 말이 고전적이고 장엄한 방식으로 울려 나오는 것을 듣습니다. 사람들은 그에게 이렇게 말합니다. '너는 몽상가이자 공상가다! 우리는 너 같은 몽상가가 사물들의 정신적 토대에 대해 떠드는 소리에 귀 기울이지 않는다. 우리에게는 그것이 아무것도 아니다(무다)!' — 그러면 정신과학자는 파우스트가 메피스토펠레스에게 답한 것처럼 아주 옳게 대답할 수 있습니다. '네 무(無) 속에서 나는 전체(All)를 찾기를 바라노라!'",
+      "de": "[ 43 ] Dem nach den geistigen Höhen strebenden inneren Menschen, der an ein Trugbild gebannt ist in dem, was Mephistopheles den Menschen vorgaukelt, dem stellt sich entgegen im zweiten Teile des «Faust», in der Szene des «Ganges zu den Müttern», Mephistopheles, der Vertreter alles dessen, was man finden kann durch den an die materielle äußere Wissenschaft gebundenen Verstand. Er steht da mit den Schlüsseln. Gewiß, diese Wissenschaft ist gut; sie führt bis zum Tor der geistigen Welt. Hinein aber kann Mephistopheles nicht, und er bezeichnet dasjenige, in das Faust hinein muß, als ein «Nichts». Wir hören aus dem, was Mephistopheles da spricht, heraustönen in klassisch grandioser Weise, was der materialistische Geist der Menschen auch heute demjenigen entgegenwirft, der aus der Geisteswissenschaft heraus die Urgründe des Daseins zu erforschen strebt. Da sagt man ihm: Du bist ein Träumer und Phantast! Wir lassen uns nicht ein auf das, was du, Träumer, uns da von den geistigen Untergründen der Dinge sprichst. Das ist nichts für uns! — Und der Geisteswissenschaftler mag ganz richtig antworten, wie Faust dem Mephistopheles antwortet: «In deinem Nichts hoff ich das All zu finden!»",
+      "en": ""
+    },
+    {
+      "id": "b050",
+      "type": "paragraph",
+      "ko": "그러나 괴테가 '처음으로 파우스트를 거침없이 쏟아 냈던' 젊은 시절의 체험 속에서는 아직 이러한 영혼의 명료함에서 멀리 떨어져 있었습니다. 그때 그는 사실 메피스토펠레스를 어떻게 파우스트에게 다가가게 해야 할지조차 알지 못했습니다. 원형 파우스트(Urfaust)에서 메피스토펠레스는 괴테가 아래로 끌어내리는 세력으로 체험한 그대로 존재하며, 학생 장면에서 조롱을 일삼습니다. 훗날에야 괴테는 메피스토펠레스가 변신하는 모습들로 차츰 파우스트에게 다가가는 매개 과정을 찾아냈습니다.",
+      "de": "[ 44 ] Aber Goethe ist in dem Erleben derjenigen Jugend, wo er «zuerst den Faust herausgebraust hat», noch weit entfernt von einer solchen Klarheit der Seele. Da weiß er noch nicht, wie er eigentlich den Mephistopheles an den Faust herantreten lassen soll. Der Mephistopheles ist im Urfaust da, wie ihn Goethe als herunterziehende Macht erlebt hat, wo er sich spöttisch ergeht in der Schüler-Szene. Erst später hat Goethe die Vermittlung gefunden, wo Mephistopheles in den sich verwandelnden Gestalten nach und nach an Faust herantritt.",
+      "en": ""
+    },
+    {
+      "id": "b051",
+      "type": "paragraph",
+      "ko": "이어서 「아우어바흐의 지하 술집(Auerbachs Keller)」 장면에서 파우스트가 메피스토펠레스에 의해 아래로 끌려 내려가 감각적 쾌락의 소용돌이 속으로 뛰어들 때, 우리는 파우스트를 죄로 이끄는 길의 시작을 봅니다. 1790년에 출간된 단편에는 아직 결말인 감옥 장면이 실리지 않았습니다. 괴테가 그것을 보류해 두었기 때문입니다. 그러나 첫 번째 초고에는 그 충격적인 감옥 장면이 이미 들어 있었습니다. 우리가 '그레트헨 비극(Gretchen-Tragödie)'이라 부르는 그 모든 것 속에 괴테는 '나는 죄를 지었다!'라는 말로 표현되는 자기 삶의 측면을 담아냈습니다. 괴테가 『파우스트』 제1부에서 표현한 것은 바로 '인격(Persönlichkeit)'이라는 단어입니다.",
+      "de": "[ 45 ] Dann sehen wir da, wo Faust heruntergezogen wird durch Mephistopheles in der Szene in «Auerbachs Keller», wo er sich herunterstürzt in den Strudel der Sinnlichkeit, die Bahn beginnen, die Faust zur Schuld führt. In dem 1790 erschienenen Fragment stand noch nicht der Schluß, die Kerker-Szene. Goethe hatte sie zurückbehalten. Aber in dem ersten Fragment stand sie schon, die erschütternde Kerker-Szene. Da hinein, in alles das, was wir die «Gretchen-Tragödie» nennen, hat Goethe die Seite seines Lebens gelegt, die sich ausdrückt in den Worten: Ich bin schuldig geworden! — Was Goethe ausdrückt im ersten Teil des «Faust», ist das Wort «Persönlichkeit».",
+      "en": ""
+    },
+    {
+      "id": "b052",
+      "type": "paragraph",
+      "ko": "이탈리아로 여행을 떠난 괴테에 이르러서야 비로소 그의 영혼에 심긴 씨앗의 일부가 그곳에서 펼쳐질 수 있었습니다. 그는 이탈리아 여행에서 기묘한 길을 발견합니다. 그 길은 한 단계씩 추적할 수 있습니다. 그가 마침내 바이마르의 친구들에게 다음과 같이 편지를 쓸 때를 보십시오. '한 가지 확실한 것은, 고대의 예술가들이 호메로스만큼이나 자연에 대한 큰 지식과 무엇을 표현할 수 있으며 어떻게 표현해야 하는지에 대한 확실한 개념을 지니고 있었다는 점일세. 애석하게도 일류 예술 작품의 수는 너무나 적네. 그러나 그것들을 보기만 해도, 그것을 올바로 인식하고 평안히 세상을 떠나는 것 외에는 더 바랄 것이 없다네. 이 숭고한 예술 작품들은 동시에 인간이 참되고 자연적인 법칙에 따라 산출한 최고의 자연 작품들이네. 자의적이고 공상적인 것은 모두 무너져 내리고, 거기에는 필연성이 있고, 거기에는 신이 있네.' ... '나는 그들(이 예술 작품들의 창조자들)이 자연이 따르며 내가 지금 그 흔적을 쫓고 있는 바로 그 법칙에 따라 작업했으리라고 짐작하네.' — 여기서 그는 자신이 단지 추상적인 동경에 사로잡힌 괴테가 아니라, 헌신적인 태도로 한 걸음씩 존재를 탐구할 준비가 되어 있으며, 체념과 절제 속에서 삶의 수수께끼가 자신에게 열리는 길 위에 서 있음을 보여 줍니다.",
+      "de": "[ 46 ] Erst der Goethe, der nach Italien reiste, kann einen Teil des Keimes, der in seine Seele gelegt ist, da entfalten. Er findet einen merkwürdigen Weg auf seiner italienischen Reise. Stufe für Stufe ist er zu verfolgen. Wenn er zuletzt an seine weimarischen Freunde schreibt: «So viel ist gewiß, die alten Künstler haben ebenso große Kenntnis der Natur und eben einen so sicheren Begriff von dem, was sich vorstellen läßt und wie es vorgestellt werden muß, gehabt als Homer. Leider ist die Anzahl der Kunstwerke der ersten Klasse gar zu klein. Wenn man aber auch diese sieht, so hat man nichts zu wünschen, als sie recht zu erkennen und dann in Frieden hinzufahren. Diese hohen Kunstwerke sind zugleich als die höchsten Naturwerke von Menschen nach wahren und natürlichen Gesetzen hervorgebracht worden. Alles Willkürliche, Eingebildete fällt zusammen: da ist Notwendigkeit, da ist Gott.» ... «Ich habe eine Vermutung, daß sie (die Schöpfer dieser Kunstwerke) nach eben den Gesetzen verfuhren, nach welchen die Natur verfährt und denen ich auf der Spur bin» — da zeigt er, daß er nicht bloß der Goethe ist, der von einer abstrakten Sehnsucht erfüllt ist, sondern daß er bereit ist, in hingebungsvoller Art, Schritt für Schritt, das Dasein zu erforschen, daß er in entsagungsvoller Weise auf dem Wege ist, wo sich ihm die Lebensrätsel enthüllen.",
+      "en": ""
+    },
+    {
+      "id": "b053",
+      "type": "paragraph",
+      "ko": "단지 추상적인 분투만으로 인류의 위대한 정신적 목표에 도달하려 하고, 곧장 삶의 가장 높은 문제들에 달려들며, 개개의 식물과 개개의 동물을 비교하고 뼈와 뼈를 비교할 마음은 없고, 세부 사항들 속에서 정신을 찾기 위해 차분하게 한 걸음씩 세상을 걸어가지 않는 사람들이 아무런 성과도 거두지 못하는 것은 놀라운 일이 아닙니다. 그런 모든 이들에게 추상적 동경은 아무런 결실도 맺지 못합니다. 괴테가 이탈리아 여행에서 어떻게 한 걸음씩 원형 식물(Urpflanze)을 발견하기에 이르는지, 어떻게 돌을 수집하고 부지런한 연구 작업으로 자신을 준비했는지 보십시오. 그는 곧장 '하나가 다른 하나 속으로 어떻게 뻗어 가는가'를 찾지 않고, 자신에게 이렇게 말했습니다. '하나가 다른 하나 안에서 어떻게 작용하고 살아 있는지, 하늘의 힘들이 어떻게 오르내리며 황금 두레박을 서로 건네주는지를 한 번이라도 예감하고 싶다면, 등뼈의 마디 하나가 다른 마디에 어떻게 이어지는지, 뼈 하나가 다른 뼈에 어떻게 맞닿는지, 한 힘이 다른 힘에 어떻게 손을 내미는지를 보아라. 가장 작은 것 속에서 가장 큰 것의 이미지를 찾아라!' — 그리하여 괴테는 이미 이탈리아 여행을 통해 모든 것을 세세하게 관찰하고 가장 작은 것에서 가장 큰 것을 찾는 부지런한 학도가 되었으며, 예술가가 그리스인들의 정신에 따라 곧 '자연 자체가 따르는 법칙에 따라' 작업한다면 그의 작품 속에 자연 자체에서 발견되는 신적인 것이 깃든다고 생각하게 되었습니다. 괴테에게 예술은 '숨겨진 자연 법칙의 현현'입니다. 예술가가 창조하는 것은 더 높은 완성 단계에 있는 자연 작품입니다. 예술은 자연의 연속이자 인간적 완성입니다. 왜냐하면 '인간은 자연의 정점에 서 있으므로 자기 자신을 다시 하나의 온전한 자연으로 바라보며, 그 자연은 자기 안에서 다시 한 번 정점을 산출해야 하기 때문입니다. 인간은 모든 완성미와 덕성으로 자신을 관통시키고, 선택·질서·조화·의미를 불러일으키며, 마침내 예술 작품의 산출에까지 올라감으로써 그 정점으로 자신을 고양시킵니다.'",
+      "de": "[ 47 ] Es ist nicht zu verwundern, wenn die Menschen zu nichts kommen können in bezug auf das große geistige Ziel der Menschheit, das sie nur aus einem abstrakten Streben heraus erreichen wollen; die gleich an die höchsten Probleme des Lebens herangehen; die nicht die Neigung haben, die einzelnen Pflanzen, die einzelnen Tiere zu vergleichen, Knochen mit Knochen zu vergleichen; die nicht Schritt für Schritt gefaßt durch die Welt gehen, um in den Einzelheiten den Geist zu finden: bei all denen wird die abstrakte Sehnsucht auch zu nichts führen. Sehen wir uns Goethe an, wie er auf der italienischen Reise Schritt für Schritt dazu kommt, die Urpflanze zu finden, wie er Steine sammelt, wie er sich in emsiger Forscherarbeit dazu vorbereitet hat, wie er nicht gleich sucht, wie «eins ins andere strebt», sondern wie er sich sagt: Willst du einmal eine Ahnung bekommen, wie «eins in dem andern wirkt und lebt, wie Himmelskräfte auf- und niedersteigen und sich die goldnen Eimer reichen», dann sieh einmal, wie ein Wirbel des Rückenmarks sich an den andern heranreiht, ein Knochen sich an den andern heranlegt, eine Kraft der andern die Hand reicht; suche im Kleinsten das Bild des Größten! — Und Goethe wurde schon durch die italienische Reise ein emsiger Student, der alles im einzelnen beobachtete, der im Kleinsten das Größte suchte und sich sagte: wenn der Künstler im Sinne der Griechen verfährt, nämlich «nach den Gesetzen, nach welchen die Natur selbst verfährt», dann liegt in seinen Werken das Göttliche, das in der Natur selbst zu finden ist. — Für Goethe ist die Kunst «eine Manifestation geheimer Naturgesetze». Was der Künstler schafft, sind Naturwerke auf einer höheren Stufe der Vollkommenheit. Kunst ist Fortsetzung und menschlicher Abschluß der Natur. Denn «indem der Mensch auf den Gipfel der Natur gestellt ist, so sieht er sich wieder als eine ganze Natur an, die in sich abermals einen Gipfel hervorzubringen hat. Dazu steigert er sich, indem er sich mit allen Vollkommenheiten und Tugenden durchdringt, Wahl, Ordnung, Harmonie und Bedeutung aufruft und sich endlich bis zur Produktion des Kunstwerkes erhebt.»",
+      "en": ""
+    },
+    {
+      "id": "b054",
+      "type": "paragraph",
+      "ko": "『이탈리아 기행』에서는 모든 것이 날카로운 윤곽과 순화된 내적 영혼 체험 속에서 괴테 앞에 나타났다고 말할 수 있습니다. 그때 그는 다시 『파우스트』를 집어 들었고, 따로 떨어져 있던 부분들을 연결하려 시도하는 모습을 보입니다. 또한 우리는 그가 이제 북유럽의 자연 속에서 파우스트가 어떤 존재가 될 수 있는지에 대해 객관적으로 깊이 침잠하는 모습도 봅니다. 특히 이탈리아에서 그의 영혼 앞에는 고전적 교양의 터전에서 자라난 인물이 얼마나 다른지가 뚜렷이 떠올랐습니다. 그는 로마에서는 북유럽에 흔한 유령 이야기 같은 것을 얼마나 듣기 어려운지 기이하다고 말합니다. 그리고 우리는 그가 보르게세 별장(Villa Borghese)에서 「마녀의 부엌(Hexenküche)」을 쓰는 모습을 보는데, 마치 이미 전체로부터 한 발 물러선 사람이면서도 한때 자신에게 대지의 영이 무엇이었는지를 다시 떠올리는 사람처럼 보입니다.",
+      "de": "[ 48 ] Man kann sagen, in scharfen Konturen, in abgeklärten inneren Seelenerlebnissen trat alles in der «Italienischen Reise» vor Goethe hin. Da nahm er dann seinen «Faust» wieder auf, und da sehen wir, wie er versucht, die einzelstehenden Glieder zu verbinden. Wir sehen aber auch, wie er sich jetzt objektiv vertieft in das, was Faust werden könnte innerhalb der nordischen Natur. Ihm trat ja besonders in Italien vor die Seele, wie anders eine Gestalt ist, die sich an Stätten klassischer Bildung erhoben hat. Da sagt er, es sei doch merkwürdig, wie wenig man in Rom höre von Gespenstergeschichten, wie sie im Norden vorkommen. Und wir sehen, wie er dann in der Villa Borghese die «Hexenküche» schreibt, wie einer, der sich schon von dem Ganzen losgelöst hat, aber doch wie einer, der sich wieder erinnert an das, was ihm einstmals der Erdgeist war.",
+      "en": ""
+    },
+    {
+      "id": "b055",
+      "type": "paragraph",
+      "ko": "그가 처음 대지의 영에 대해 시를 썼을 때는 파우스트가 '두려움에 웅크리고 물러나는 벌레'처럼 고개를 돌리는 모습으로밖에 묘사할 수 없었습니다. 그러나 아직 이해할 수 없어 고개를 돌린다는 사실조차도 영혼 속에 남아 계속 작용합니다. 괴테 안에서 그것은 계속 작용했습니다. 오직 성급해서 수십 년 뒤 씨앗이 싹틀 때까지 기다리지 못하는 사람들만이 갈피를 잡지 못할 뿐입니다. 그리고 이제 이탈리아에 있는 괴테는 '끔찍한 환영' 앞에서 움츠러든 것조차 영혼 속에서 제 작용을 한다는 사실을 압니다. 이제 다음과 같은 시구들이 탄생합니다.",
+      "de": "[ 49 ] Damals, als er vom Erdgeist zuerst gedichtet hatte, konnte er ihn nur so darstellen, daß sich Faust wegwendet wie ein «furchtsam weggekrümmter Wurm». Aber auch solche Tatsache, daß man sich wegwendet, selbst wenn man es noch nicht begreifen kann, es bleibt doch in der Seele, es wirkt doch weiter. In Goethe hat es weiter gewirkt. Nur die Menschen, die ungeduldig sind und nicht warten können, bis die Keime nach Jahrzehnten aufgehen, nur diese finden sich nicht zurecht. Und jetzt, als Goethe in Italien ist, da weiß er, daß auch ein solches Wegkrümmen vor dem «schrecklichen Gesicht» in der Seele seine Wirkung hat. Jetzt entstehen jene Worte:",
+      "en": ""
+    },
+    {
+      "id": "b056",
+      "type": "quote",
+      "ko": "숭고한 영이여, 그대는 내게 주었소, 내가 구한 모든 것을\n내게 주었소. 그대는 헛되이\n불꽃 속에서 내게 얼굴을 돌리지 않았소.\n그대는 장엄한 자연을 왕국으로 내게 주었고,\n그것을 느끼고 누릴 힘을 주었소. 단지\n차가운 경탄의 방문만을 허락한 것이 아니라,\n마치 친구의 품속을 들여다보듯\n자연의 깊은 가슴속을 들여다보게 해 주었소.\n그대는 살아 있는 것들의 행렬을\n내 앞으로 이끌어 지나가게 하며, 고요한 덤불과\n공기와 물속에 있는 나의 형제들을 알게 해 주었소.\n그리고 숲속에 폭풍이 휘몰아치고 삐걱거리며,\n거대한 전나무가 쓰러져 이웃 가지와\n이웃 줄기들을 으스러뜨리며 쓸어 내리고,\n그 쓰러짐에 언덕이 둔탁하고 공허하게 울릴 때,\n그대는 나를 안전한 동굴로 이끌어\n나 자신을 내게 보여 주며, 내 자신의 가슴속에\n숨겨진 깊은 경이들이 열리게 해 주었소.",
+      "de": "Erhabner Geist, du gabst mir, gabst mir alles, Warum ich bat. Du hast mir nicht umsonst Dein Angesicht im Feuer zugewendet. Gabst mir die herrliche Natur zum Königreich, Kraft, sie zu fühlen, zu genießen. Nicht Kalt staunenden Besuch erlaubst du nur, Vergönnest mir, in ihre tiefe Brust Wie in den Busen eines Freunds zu schauen. Du führst die Reihe der Lebendigen Vor mir vorbei und lehrst mich meine Brüder Im stillen Busch, in Luft und Wasser kennen. Und wenn der Sturm im Walde braust und knarrt, Die Riesenfichte stürzend Nachbaräste Und Nachbarstämme quetschend niederstreift Und ihrem Fall dumpf hohl der Hügel donnert, Dann führst du mich zur sichern Höhle, zeigst Mich dann mir selbst, und meiner eigenen Brust Geheime, tiefe Wunder öffnen sich.",
+      "en": ""
+    },
+    {
+      "id": "b057",
+      "type": "paragraph",
+      "ko": "괴테 앞에는 인간 영혼이 자신의 발달을 통해 정신적 우주로 확장될 수 있는 가능성이 펼쳐져 있습니다. 헌신적이고 차분히 체념할 줄 아는 탐구를 통해 괴테는 이제 한때 대지의 영과 마주했을 때 씨앗으로 스며들었던 열매들을 자기 영혼 앞에 두고 있습니다. 이 열매들이 영혼 속에서 무르익기까지 얼마나 큰 도약이 있었는지를 특히 「숲과 동굴(Wald und Höhle)」의 이 독백이 보여 줍니다. 그것은 당시 그 안에 심긴 씨앗이 결코 헛되이 심긴 것이 아니었음을 보여 줍니다. 이러한 대목들을 담아 1790년에 출간된 『파우스트』 단편은, 그러한 씨앗들이 영혼 속에서 익을 때까지 인내하며 기다리라는 하나의 당부처럼 우리 앞에 다가옵니다. 그리고 이제 우리는 자기 마음의 숨겨진 깊은 경이들이 열리는 '안전한 동굴'로 인도된 뒤, 괴테가 차츰 길을 찾아 나가는 모습을 봅니다. 거기서 그는 더 이상 자신의 고통에만 머물지 않고 전체를 조망하는 시야를 얻습니다. 자신의 고통 위로 솟아올라 대우주 바깥으로 예감 어린 시선을 보내고, 선한 영들과 악한 영들의 투쟁을 바라보며, 그들의 투쟁 무대 위에 서 있는 인간을 볼 수 있는 능력을 얻습니다. 그리하여 1808년 판 『파우스트』에서 그는 「천상의 서곡」을 앞에 내세웁니다.",
+      "de": "[ 50 ] Vor Goethe steht die Möglichkeit der Menschenseele, sich durch ihre eigene Entwickelung zu einem geistigen Universum zu erweitern. Durch ein hingebungsvolles, gelassen resigniertes Suchen hat Goethe die Früchte jetzt vor seiner Seele, die damals keimend sich einschlichen, als er dem Erdgeist entgegentrat. Was es für ein Ruck vorwärts war, bis diese Früchte in der Seele gereift waren, das zeigt uns insbesondere dieser Monolog in «Wald und Höhle»; er zeigt uns, daß die Keime, die damals in ihn gelegt waren, doch nicht vergeblich gelegt waren. Wie eine Mahnung zur Geduld, zum Warten, bis solche Keime in der Seele reifen, tritt uns das Fragment des «Faust» entgegen, das 1790 mit diesen Stellen erschienen ist. Und nun sehen wir, wie Goethe nach und nach den Weg findet, nachdem er geführt worden ist zur «sichern Höhle», wo des eigenen Herzens geheime tiefe Wunder sich geöffnet haben. Da gewinnt er den Überblick, nicht mehr bloß beim eigenen Leid zu bleiben; da gewinnt er die Möglichkeit, sich über die eigenen Schmerzen zu erheben, in den Makrokosmos hinaus den ahnenden Blick zu senden, die Kämpfe der guten und der bösen Geister zu schauen und den Menschen auf dem Schauplatz ihrer Kämpfe zu sehen. Und im «Faust» des Jahres 1808 schickt er voraus den «Prolog im Himmel»:",
+      "en": ""
+    },
+    {
+      "id": "b058",
+      "type": "quote",
+      "ko": "태양은 옛 방식대로 울려 퍼지네,\n형제 천구들과 어울리는 화음의 노래 속에서,\n그리고 미리 정해진 자신의 여정을\n천둥 같은 발걸음으로 완수하네.",
+      "de": "Die Sonne tönt nach alter Weise In Brudersphären Wertgesang, Und ihre vorgeschriebne Reise Vollendet sie mit Donnergang.",
+      "en": ""
+    },
+    {
+      "id": "b059",
+      "type": "paragraph",
+      "ko": "이어서 우리는 대우주의 세력들, 큰 세계의 힘들이 서로 싸우는 모습을 봅니다. 이제 우리는 괴테 영혼의 체험으로부터, 한때 젊은 시절의 괴테 앞에 나타났던 두 마리 용 위에 기묘한 빛이 비치는 것을 보게 됩니다.",
+      "de": "[ 51 ] Wir sehen dann, wie sich die makrokosmischen Mächte, die Kräfte der großen Welt bekämpfen. Wir sehen jetzt aus Erlebnissen der Seele Goethes heraus ein merk würdiges Licht fallen auf die beiden Drachen, die einstmals Goethe in seiner Jugend entgegentraten.",
+      "en": ""
+    },
+    {
+      "id": "b060",
+      "type": "paragraph",
+      "ko": "이 『파우스트』가 그토록 위대한 세계 시편인 까닭은, 그것이 수많은 당부를 담고 있으며 우리에게 황금 같은 말씀을 건네기 때문입니다. '너의 내적 힘들이 펼쳐지기를 신뢰하며 기다려라, 아무리 오래 기다려야 할지라도!' — 『파우스트』의 맨 앞에 놓인 「헌사(Zueignung)」의 시구들 역시 그러한 당부처럼 울려 퍼집니다. 거기서 괴테는 '일찍이 흐린 시선 앞에 나타났던 흔들리는 모습들'이 이제는 명료함으로 가득 채워진 채 돌아오는 것을 되돌아봅니다. 이제 그토록 오래 기다려야 했던 끝에, 그가 처음 『파우스트』의 초고를 보여 주었을 때 그토록 생생하게 공감해 주던 친구들은 이미 세상을 떠났습니다. 그리고 세상을 떠나지 않은 다른 이들은 멀리, 아주 멀리 떨어져 있다고 스스로에게 말해야 했습니다. 괴테는 당시 자신 안에 놓여 있던 씨앗들이 펼쳐지기를 기다려야만 했기에, 이제 다음과 같은 절절한 시구가 우리에게 울려 퍼집니다.",
+      "de": "[ 52 ] Deshalb ist dieser «Faust» ein solches Weltengedicht, weil er so viele Mahnungen enthält, weil er uns sagt — es ist ein goldenes Wort: Warte im Vertrauen auf die Entfaltung deiner inneren Kräfte, und wenn es noch so lange warten heißt! — Wie eine solche Mahnung klingen auch die Worte, die als «Zueignung» vor dem «Faust» stehen, da, wo Goethe zurückblickt zu jenen «schwankenden Gestalten, die früh sich einst dem trüben Blick gezeigt», die aber jetzt von Klarheit durchflossen sind. Jetzt, nachdem er so lange hat warten müssen, sind diejenigen Freunde, die damals so lebendigen Anteil genommen haben, als er ihnen zuerst den «Faust» in der ersten Gestalt entgegenbrachte, schon gestorben. Und die andern, die nicht gestorben waren, von denen mußte er sich sagen, daß sie weit, weit weg sind. Goethe hat warten müssen in der Entfaltung der Keime, die damals in ihm gelegen haben, so daß jetzt die ergreifenden Worte zu uns klingen:",
+      "en": ""
+    },
+    {
+      "id": "b061",
+      "type": "quote",
+      "ko": "내 고통은 알지 못하는 군중에게 울려 퍼지고,\n그들의 갈채조차 내 마음을 불안하게 하네,\n그리고 일찍이 내 노래를 기뻐하던 이들은,\n아직 살아 있더라도 세상에 흩어져 방황하네.",
+      "de": "Mein Leid ertönt der unbekannten Menge, Ihr Beifall selbst macht meinem Herzen bang, Und was sich sonst an meinem Lied erfreuet, Wenn es noch lebt, irrt in der Welt zerstreuet.",
+      "en": ""
+    },
+    {
+      "id": "b062",
+      "type": "paragraph",
+      "ko": "그것은 더 이상 젊은 시절 그와 함께 느꼈던 이들을 향한 것이 아닙니다. 그는 기다려야 했으며, 이 헌사의 마지막 두 행이 그것을 아주 아름답게 표현합니다. 한때 내게 현실이었던 것은 비현실로 사라져 버렸지만, 그중 내게 남아 외적 직관에는 비현실로 보였던 것이 이제는 내게 진실이 되었으며, 이제야 비로소 나는 그것을 진실로 드러나는 형식 속에 부어 넣을 수 있게 되었다는 것입니다.",
+      "de": "[ 53 ] Nicht mehr denen gilt es, die in der Jugend mit ihm gefühlt haben, Er hat warten müssen, wie es die zwei letzten Zeilen dieser Zueignung so schön ausdrücken: Was mir einst wirklich war, es entschwand zur Unwirklichkeit; was aber davon mir geblieben ist und was der äußeren Anschauung als Unwirklichkeit erschien, jetzt ist es mir Wahrheit, jetzt kann ich es erst in die Formen gießen, in denen es als Wahrheit erscheint.",
+      "en": ""
+    },
+    {
+      "id": "b063",
+      "type": "paragraph",
+      "ko": "이처럼 우리는 오늘 우리가 한 것처럼 단지 외적으로만 고찰하더라도 바로 이 시 작품이 우리를 인간 영혼의 깊이로 이끌어 준다는 사실을 보게 됩니다. 『파우스트』는 언제나 다른 부분들 사이에 새 부분들을 끼워 넣는 방식으로 이어져 나갔습니다. 그런 방식으로는 괴테가 그사이 영혼 속에서 체험한 바를 온전히 보여 줄 수 없었습니다. 괴테가 『파우스트』에서 자신의 가장 깊은 영혼 체험을 표현하게 된 데에는 또 다른 이유도 있었습니다.",
+      "de": "[ 54 ] So sehen wir, wie uns gerade dieses Gedicht, auch wenn man es nur äußerlich betrachtet, wie wir es heute taten, in die Tiefen der Menschenseele hineinführt. «Faust» war begonnen in dieser Art von Fortsetzungen, die immer nur Teile zwischen die andern schoben. Da konnte Goethe nicht das zeigen, was er in seiner Seele inzwischen erlebt hatte. Daß Goethe im «Faust» auch seine tiefsten Seelenerlebnisse zum Ausdruck brachte, dazu führte noch etwas anderes.",
+      "en": ""
+    },
+    {
+      "id": "b064",
+      "type": "paragraph",
+      "ko": "괴테가 쓴 『파우스트』의 초기 부분들 가운데에는 헬레나(Helena) 장면도 속합니다. 그러나 그것은 1808년 판 『파우스트』에조차 들어가지 않았습니다. 왜일까요? 당시 괴테가 완성해 놓은 『파우스트』의 틀 속에는 그것이 도저히 녹아들 수 없었기 때문입니다. 괴테가 헬레나를 통해 말하고자 한 것은 존재의 가장 깊은 수수께끼에 대한 너무나 깊은 예감의 표현이었기에, 제1부 전체로도 그것을 담아내기에는 부족했습니다. 노년에 이르러서야 괴테는 자신의 본래적인 내적 생애 과업을 마침내 실제로 형상화할 수 있었습니다.",
+      "de": "[ 55 ] Zu den ersten Partien des «Faust», die Goethe xeschrieben hat, gehört auch die Helena-Szene. Aber wir sehen, daß sie nicht einmal 1808 in den «Faust» hineingekommen ist. Warum nicht? Weil sie so, wie Goethe den «Faust» damals fertig hatte, sich nicht hineingestalten ließ. Was Goethe mit der Helena sagen wollte, war der Ausdruck einer so tiefen Ahnung der tiefsten Rätsel des Daseins, daß der ganze erste Teil nicht ausreichte, um es da hineinzustellen. Erst im hohen Alter war Goethe imstande, nunmehr das, was seine eigentliche innere Lebensarbeit war, auch wirklich zu gestalten.",
+      "en": ""
+    },
+    {
+      "id": "b065",
+      "type": "paragraph",
+      "ko": "이처럼 우리는 「천상의 서곡」에 표현된 대로 그의 시야가 대우주의 세계들에까지 열렸음을 봅니다. 그러나 우리는 또한 괴테가 그 길, 곧 인간을 첫 단계들에서부터 상상적 직관(imaginatives Anschauen)에까지 이끌어 올려, 영혼이 점점 더 깊이 파고들면서 메피스토펠레스가 닫아 두려 하는 정신적 세계의 문들을 부수고 나아가는 영혼 체험의 단계들을 어떻게 묘사할 줄 알았는지도 보고자 합니다. 괴테는 이러한 내적 체험들도 묘사합니다. 그는 영혼이 정신적·비밀학적 수련 속에서 체험할 수 있는 바를 『파우스트』 제2부에서 사실적으로 묘사했기 때문에, 우리는 그 안에서 존재의 가장 깊은 수수께끼, 즉 제대로 인식되기만 하면 웅장한 양식의 서양적 정신과학 선포로 다가오는 바를 보게 됩니다. 사람들은 『바가바드 기타(Bhagavad Gita)』 같은 시편을 『파우스트』 제2부 옆에 나란히 놓고 싶어집니다. 그러한 동양의 경전들에서는 크고 장엄한 지혜가 말하고 있습니다. 거기서는 마치 신들 스스로 인간에게 말을 걸어 자신들이 세계를 창조한 그 지혜를 표현하려는 듯합니다. 물론 그렇습니다. 그러나 이제 『파우스트』 제2부를 바라보면, 우리는 그것이 인간 자신에게 가까이 가져와진 모습을 봅니다. 우리는 외적 감각적 직관에서 정신적 관조의 높이로 스스로를 끌어올리는 분투하는 인간 영혼을 보며, 파우스트가 정신적 세계로 들어가 정신의 합창이 그를 둘러싸는 대목에서 영혼이 진정한 투시(Hellsichtigkeit)로 스스로를 단련해 올라가는 모습을 봅니다.",
+      "de": "[ 56 ] So sehen wir, wie sich ihm der Blick eröffnet hat bis zu den makrokosmischen Welten, wie er sie ausdrückt im «Prolog im Himmel». Wir wollen aber auch noch sehen, wie Goethe den Weg darzustellen weiß, die Stufen der Seelenerlebnisse, die den Menschen führen von den ersten Stufen bis hinauf zum imaginativen Anschauen, wo die Seele, indem sie immer tiefer und tiefer eindringt, die Tore der geistigen Welt sprengt, die Mephistopheles verschließen will. Auch diese inneren Erlebnisse stellt Goethe dar. Weil er dies, was die Seele in geistiger, geheimwissenschaftlicher Schulung erleben kann, realistisch im zweiten Teil des «Faust» darstellt, sehen wir darin die tiefsten Daseinsrätsel, das, was uns geradezu, wenn es erkannt wird, als eine abendländische Verkündigung der Geisteswissenschaft im grandiosen Stil entgegentritt. Man ist versucht, eine solche Dichtung wie etwa die «Bhagavad Gita» neben den zweiten Teil des «Faust» zu stellen. Große, gewaltige Weistümer sprechen aus solchen morgenländischen Schriften. Da ist es, als wenn die Götter selber zu den Menschen sprechen und jene Weisheit zum Ausdruck bringen wollten, aus der sie die Welt gestaltet haben. Gewiß, so ist es. Nun aber, blicken wir auf den zweiten Teil des «Faust», so sehen wir das an den Menschen selbst herangebracht. Wir sehen die strebende Menschenseele, die sich aus der äußeren sinnlichen Anschauung zur Höhe des geistigen Schauens hinauferhebt, sehen, wie sich die Seele zur wahren Hellsichtigkeit hinaufarbeitet, da, wo Faust in die geistige Welt hineintritt und ihn der geistige Chorus umgibt:",
+      "en": ""
+    },
+    {
+      "id": "b066",
+      "type": "quote",
+      "ko": "정신의 귀에는 울려 퍼지며\n이미 새로운 날이 태어나고 있네.\n바위 문들이 삐걱거리며 요란히 열리고,\n포이보스(Phöbus)의 수레바퀴가 요란스레 굴러가네,\n빛이 얼마나 거대한 굉음을 몰고 오는가!\n나팔이 울리고 트롬본이 울려 퍼지니,\n눈은 깜빡이고 귀는 경악하네,\n들어 본 적 없는 소리는 들리지 않는 법.",
+      "de": "Tönend wird für Geistesohren Schon der neue Tag geboren. Felsentore knarren rasselnd, Phöbus Räder rollen prasselnd, Welch Getöse bringt das Licht! Es trommetet, es posaunet, Auge blinzt und Ohr erstaunet, Unerhörtes hört sich nicht.",
+      "en": ""
+    },
+    {
+      "id": "b067",
+      "type": "paragraph",
+      "ko": "그리고 파우스트가 외적으로 눈이 멀어 외적 세계가 그의 지각에서 가라앉으면서도 스스로에게 '오직 내면에서만 밝은 빛이 빛나는구나!'라고 말해야 하는 대목에 이르기까지, 나아가 영혼이 우주 존재의 천구들로 올라가 정신적 세계들을 그 순수함 속에서 만나고 세계의 수수께끼가 영혼에 열리는 대목에 이르기까지 이어집니다. 이것이야말로 우리가 밀교적(esoterisch)이라 불러야 할 길입니다.",
+      "de": "[ 57 ] bis zu der Stelle, wo Faust äußerlich erblindet, so daß die äußere Welt als seine Wahrnehmung versinkt, und er sich doch sagen muß: «Allein im Innern leuchtet helles Licht!», bis zu jener Stelle, wo die Seele sich hinaufarbeitet zu den Sphären des Weltendaseins, wo die geistigen Welten in ihrer Reinheit zu treffen sind, wo die Weltenrätsel sich der Seele enthüllen. Das ist ein Weg, den wir als einen esoterischen bezeichnen müssen.",
+      "en": ""
+    },
+    {
+      "id": "b068",
+      "type": "paragraph",
+      "ko": "괴테의 세계 수수께끼의 외적 삶에서 내적 삶으로 어떻게 들어가는지는 내일 살펴보겠습니다. 내일은 괴테가 자신의 삶과 인식 추구의 모든 동경과 모든 고뇌와 고통에 대해 마침내 확신을 얻게 해 준 다음의 시구를 어떤 깊이에서 말했는지를 살펴보겠습니다.",
+      "de": "[ 58 ] Wie man aus dem äußeren in das innere Leben der Goetheschen Weltenrätsel dringt, das werden wir morgen sehen. Morgen werden wir sehen, aus welchen Tiefen heraus Goethe das Wort gesprochen hat, das ihm endlich Gewißheit gab über alle Sehnsuchten, über alle Leiden und Schmerzen seines Lebens- und Erkenntnisstrebens:",
+      "en": ""
+    },
+    {
+      "id": "b069",
+      "type": "quote",
+      "ko": "끊임없이 분투하며 노력하는 자,\n우리는 그를 구원할 수 있노라.\n게다가 위로부터의 사랑까지\n그에게 함께 참여했다면,\n축복받은 무리가 그를\n진심 어린 환영으로 맞이하리라.",
+      "de": "Wer immer strebend sich bemüht, Den können wir erlösen; Und hat an ihm die Liebe gar Von oben Teil genommen, Begegnet ihm die selige Schar Mit herzlichem Willkommen.",
+      "en": ""
+    },
+    {
+      "id": "b070",
+      "type": "paragraph",
+      "ko": "괴테가 이 존재의 수수께끼를 어떻게 풀고, 영혼 속에 살아 있는 것이 어떻게 자신의 진정한 고향으로 올라갈 수 있는지를 보여 주는 바를 내일 고찰에서 살펴보고자 합니다. 그것은 괴테가 자신의 존재 수수께끼로 제시하고 『파우스트』 제2부의 끝에서 이토록 희망차게 답해 준 바에 대한 해답을 우리에게 줄 것입니다.",
+      "de": "[ 59 ] Wie Goethe diese Daseinsrätsel löst und zeigt, wie das, was in der Seele lebt, hinaufsteigen kann zu seiner wahren Heimat, das soll uns die morgige Betrachtung zeigen. Antwort soll sie uns geben auf das, was Goethe als seine Daseinsrätsel hinstellt, und worüber er uns am Ende des zweiten Teiles des «Faust» so hoffnungsvoll Antwort gibt:",
+      "en": ""
+    },
+    {
+      "id": "b071",
+      "type": "quote",
+      "ko": "영계의 고귀한 구성원이\n악으로부터 구원되었노라.\n끊임없이 분투하며 노력하는 자,\n우리는 그를 구원할 수 있노라.",
+      "de": "Gerettet ist das edle Glied Der Geisterwelt vom Bösen: Wer immer strebend sich bemüht, Den können wir erlösen.",
+      "en": ""
+    },
+    {
+      "id": "b072",
+      "type": "paragraph",
+      "ko": "이로써 그는 우리에게 말해 줍니다. 파우스트는 구원받을 수 있다고 말입니다! 그리고 인간을 단지 물질적인 것 속으로, 그리하여 파멸 속으로 몰아넣는 영들은 결코 승리하지 못할 것입니다.",
+      "de": "[ 60 ] Damit sagt er uns: Faust kann gerettet werden! Und nicht siegen sollen die Geister, die den Menschen hineinbringen in das bloß Materielle und damit in die Vernichtung.",
+      "en": ""
+    }
+  ]
+}

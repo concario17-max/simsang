@@ -1,0 +1,787 @@
+{
+  "ga": "GA036",
+  "title": {
+    "ko": "현대 문화 위기 속의 괴테아눔 이념: 《괴테아눔》 주간지 논설집 (1921–1925)",
+    "de": "Der Goetheanumgedanke inmitten der Kulturkrisis der Gegenwart: Gesammelte Aufsätze 1921–1925",
+    "en": "The Goetheanum Impulse Amidst the Cultural Crisis of the Present"
+  },
+  "date_range": "1921–1925",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "1921-08-21",
+      "title": {
+        "ko": "제1강. 현대의 세계 정세와 새로운 희망의 형성에 대하여",
+        "de": "",
+        "en": "1. Von der Weltlage der Gegenwart und der Gestaltung neuer Hoffnungen"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "1921-08-28",
+      "title": {
+        "ko": "제2강. 세계 문제",
+        "de": "",
+        "en": "2. Die Weltfrage"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "1921-09-04",
+      "title": {
+        "ko": "제3강. 미국과 독일",
+        "de": "",
+        "en": "3. Amerika und Deutschland"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "1921-09-11",
+      "title": {
+        "ko": "제4강. 현대 삶에서 분열시키는 것에 무엇이 맞설 수 있는가?",
+        "de": "",
+        "en": "4. Was kann dem Trennenden im Gegenwartsleben entgegenwirken?"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "1921-10-02",
+      "title": {
+        "ko": "제5강. 윌슨의 유산",
+        "de": "",
+        "en": "5. Wilsons Erbe"
+      }
+    },
+    {
+      "section_id": "lecture_06",
+      "group": "lecture",
+      "date": "1921-10-09",
+      "title": {
+        "ko": "제6강. 실업",
+        "de": "",
+        "en": "6. Arbeitslosigkeit"
+      }
+    },
+    {
+      "section_id": "lecture_07",
+      "group": "lecture",
+      "date": "1921-10-23",
+      "title": {
+        "ko": "제7강. 비스마르크 회고록 제3권을 읽으며 느낀 감정들",
+        "de": "",
+        "en": "7. Gefühle beim Lesen des dritten Bismarck-Bandes"
+      }
+    },
+    {
+      "section_id": "lecture_08",
+      "group": "lecture",
+      "date": "1921-10-30",
+      "title": {
+        "ko": "제8강. 매몰된 정신 인식",
+        "de": "",
+        "en": "25. Die verschüttete Geist-Erkenntnis"
+      }
+    },
+    {
+      "section_id": "lecture_09",
+      "group": "lecture",
+      "date": "1921-11-06",
+      "title": {
+        "ko": "제9강. 세계 문제에서 정신생활을 망각하는 일",
+        "de": "",
+        "en": "8. Das Vergessen des Geisteslebens in den Weltfragen"
+      }
+    },
+    {
+      "section_id": "lecture_10",
+      "group": "lecture",
+      "date": "1921-11-13",
+      "title": {
+        "ko": "제10강. 사회적 유기체의 거짓 삼원화와 참된 삼원화",
+        "de": "",
+        "en": "9. Die Falsche und die wahre Dreigliederung des sozialen Organismus"
+      }
+    },
+    {
+      "section_id": "lecture_11",
+      "group": "lecture",
+      "date": "1921-11-20",
+      "title": {
+        "ko": "제11강. 인지학에 대한 반대 세력은 흔히 어떤 성격을 띠는가?",
+        "de": "",
+        "en": "55. Wie ist die Gegnerschaft gegen Anthroposophie oft geartet?"
+      }
+    },
+    {
+      "section_id": "lecture_12",
+      "group": "lecture",
+      "date": "1921-12-18",
+      "title": {
+        "ko": "제12강. 오늘날 보아야만 하는 것",
+        "de": "",
+        "en": "10. Was man Heute sehen müsste"
+      }
+    },
+    {
+      "section_id": "lecture_13",
+      "group": "lecture",
+      "date": "1921-12-18",
+      "title": {
+        "ko": "제13강. 에밀 부트루",
+        "de": "",
+        "en": "14. Emile Boutroux"
+      }
+    },
+    {
+      "section_id": "lecture_14",
+      "group": "lecture",
+      "date": "1921-12-25",
+      "title": {
+        "ko": "제14강. 인지학, 교육, 학교",
+        "de": "",
+        "en": "60. Anthroposophie, Erziehung, Schule"
+      }
+    },
+    {
+      "section_id": "lecture_15",
+      "group": "lecture",
+      "date": "1922-01-01",
+      "title": {
+        "ko": "제15강. 블라디미르 솔로비요프, 서양과 동양 사이의 중재자",
+        "de": "",
+        "en": "15. Wladimir Solowjoff, Ein Vermittler zwischen West und Ost"
+      }
+    },
+    {
+      "section_id": "lecture_16",
+      "group": "lecture",
+      "date": "1922-01-08",
+      "title": {
+        "ko": "제16강. 세계 파국 속의 오스트리아 참모총장 콘라트",
+        "de": "",
+        "en": "11. Der Österreichische Generalstabschef, Conrad, Innerhalb der Weltkatastrophe"
+      }
+    },
+    {
+      "section_id": "lecture_17",
+      "group": "lecture",
+      "date": "1922-01-15",
+      "title": {
+        "ko": "제17강. 서정시인으로서의 알베르트 슈테펜",
+        "de": "",
+        "en": "47. Albert Steffen als Lyriker"
+      }
+    },
+    {
+      "section_id": "lecture_18",
+      "group": "lecture",
+      "date": "1922-02-19",
+      "title": {
+        "ko": "제18강. '침몰한 정신생활'의 부활을 위한 한 기여",
+        "de": "",
+        "en": "26. Ein Beitrag zur Wiederbelebung des «Versunkenen Geisteslebens»"
+      }
+    },
+    {
+      "section_id": "lecture_19",
+      "group": "lecture",
+      "date": "1922-02-19",
+      "title": {
+        "ko": "제19강. 인지학의 학문성",
+        "de": "",
+        "en": "54. Die Wissenschaftlichkeit der Anthroposophie"
+      }
+    },
+    {
+      "section_id": "lecture_20",
+      "group": "lecture",
+      "date": "1922-02-26",
+      "title": {
+        "ko": "제20강. 세계 위기의 한 관찰자",
+        "de": "",
+        "en": "12. Ein Betrachter der Weltkrisis"
+      }
+    },
+    {
+      "section_id": "lecture_21",
+      "group": "lecture",
+      "date": "1922-03-26",
+      "title": {
+        "ko": "제21강. 제노바 회의, 하나의 '필연성'",
+        "de": "",
+        "en": "13. Die Konferenz von Genua, Eine «Notwendigkeit»"
+      }
+    },
+    {
+      "section_id": "lecture_22",
+      "group": "lecture",
+      "date": "1922-04-02",
+      "title": {
+        "ko": "제22강. 파우스트와 햄릿",
+        "de": "",
+        "en": "30. Faust und Hamlet"
+      }
+    },
+    {
+      "section_id": "lecture_23",
+      "group": "lecture",
+      "date": "1922-04-09",
+      "title": {
+        "ko": "제23강. 직관하는 괴테와 사색하는 실러",
+        "de": "",
+        "en": "31. Goethe, der Schauende, und Schiller, der Sinnende"
+      }
+    },
+    {
+      "section_id": "lecture_24",
+      "group": "lecture",
+      "date": "1922-06-18",
+      "title": {
+        "ko": "제24강. 서양-동양 잠언",
+        "de": "",
+        "en": "16. West-Ost-Aphorismen"
+      }
+    },
+    {
+      "section_id": "lecture_25",
+      "group": "lecture",
+      "date": "1922-06-25",
+      "title": {
+        "ko": "제25강. 또 다른 서양-동양 잠언",
+        "de": "",
+        "en": "17. Weitere West-Ost-Aphorismen"
+      }
+    },
+    {
+      "section_id": "lecture_26",
+      "group": "lecture",
+      "date": "1922-07-02",
+      "title": {
+        "ko": "제26강. 심리학적 잠언",
+        "de": "",
+        "en": "18. Psychologische Aphorismen"
+      }
+    },
+    {
+      "section_id": "lecture_27",
+      "group": "lecture",
+      "date": "1922-07-09",
+      "title": {
+        "ko": "제27강. 프란츠 브렌타노의 《예수의 가르침》",
+        "de": "",
+        "en": "37. «Die Lehre Jesu» von Franz Brentano"
+      }
+    },
+    {
+      "section_id": "lecture_28",
+      "group": "lecture",
+      "date": "1922-07-16",
+      "title": {
+        "ko": "제28강. 인간을 이해하는 일 (브렌타노와 니체)",
+        "de": "",
+        "en": "38. Das Verstehen der Menschen (Brentano und Nietzsche)"
+      }
+    },
+    {
+      "section_id": "lecture_29",
+      "group": "lecture",
+      "date": "1922-07-23",
+      "title": {
+        "ko": "제29강. 언어와 언어정신",
+        "de": "",
+        "en": "64. Sprache und Sprachgeist"
+      }
+    },
+    {
+      "section_id": "lecture_30",
+      "group": "lecture",
+      "date": "1922-07-30",
+      "title": {
+        "ko": "제30강. 프란츠 베르펠의 《거울인간》",
+        "de": "",
+        "en": "50. «Der Spiegelmensch» Von Franz Werfel"
+      }
+    },
+    {
+      "section_id": "lecture_31",
+      "group": "lecture",
+      "date": "1922-08-13",
+      "title": {
+        "ko": "제31강. 현대인과 역사",
+        "de": "",
+        "en": "19. Der gegenwärtige Mensch und die Geschichte"
+      }
+    },
+    {
+      "section_id": "lecture_32",
+      "group": "lecture",
+      "date": "1922-08-13",
+      "title": {
+        "ko": "제32강. 슈펭글러의 《세계사적 전망》",
+        "de": "",
+        "en": "20. Spenglers «Welthistorische Perspektiven»"
+      }
+    },
+    {
+      "section_id": "lecture_33",
+      "group": "lecture",
+      "date": "1922-08-20",
+      "title": {
+        "ko": "제33강. 사유로부터의 도피",
+        "de": "",
+        "en": "21. Die Flucht aus dem Denken"
+      }
+    },
+    {
+      "section_id": "lecture_34",
+      "group": "lecture",
+      "date": "1922-08-27",
+      "title": {
+        "ko": "제34강. 슈펭글러의 인상학적 역사 고찰",
+        "de": "",
+        "en": "22. Spenglers physiognomische Geschichtsbetrachtung"
+      }
+    },
+    {
+      "section_id": "lecture_35",
+      "group": "lecture",
+      "date": "1922-09-03",
+      "title": {
+        "ko": "제35강. 슈펭글러의 정신이 부재한 역사",
+        "de": "",
+        "en": "23. Spenglers geistverlassene Geschichte"
+      }
+    },
+    {
+      "section_id": "lecture_36",
+      "group": "lecture",
+      "date": "1922-09-24",
+      "title": {
+        "ko": "제36강. 도르나흐의 괴테아눔과 그 활동",
+        "de": "",
+        "en": "59. Das Goetheanum in Dornach und seine Arbeit"
+      }
+    },
+    {
+      "section_id": "lecture_37",
+      "group": "lecture",
+      "date": "1922-10-08",
+      "title": {
+        "ko": "제37강. 무신론에 관한 새 책",
+        "de": "",
+        "en": "51. Ein neues Buch über den Atheismus"
+      }
+    },
+    {
+      "section_id": "lecture_38",
+      "group": "lecture",
+      "date": "1922-10-08",
+      "title": {
+        "ko": "제38강. 《종교개혁인가 인지학인가?》라는 책에 대한 소박한 단상적 논평",
+        "de": "",
+        "en": "52. Anspruchslose aphoristische Bemerkungen über das Buch: Reformation oder Anthroposophie?"
+      }
+    },
+    {
+      "section_id": "lecture_39",
+      "group": "lecture",
+      "date": "1922-12-17",
+      "title": {
+        "ko": "제39강. 괴테아눔 프랑스어 강좌 기간 중의 교육학 강연",
+        "de": "",
+        "en": "61. Ein Vortrag über Pädagogik während des Französischen Kurses am Goetheanum"
+      }
+    },
+    {
+      "section_id": "lecture_40",
+      "group": "lecture",
+      "date": "1922-12-24",
+      "title": {
+        "ko": "제40강. 민속 성탄극에 대하여",
+        "de": "",
+        "en": "27. Von den volkstümlichen Weihnachtspielen"
+      }
+    },
+    {
+      "section_id": "lecture_41",
+      "group": "lecture",
+      "date": "1922-12-31",
+      "title": {
+        "ko": "제41강. 우리 민속 성탄극의 공연에 부쳐",
+        "de": "",
+        "en": "28. Zur Aufführung unserer volkstümlichen Weihnachtspiele"
+      }
+    },
+    {
+      "section_id": "lecture_42",
+      "group": "lecture",
+      "date": "1923-01-14",
+      "title": {
+        "ko": "제42강. 괴테아눔의 10년",
+        "de": "",
+        "en": "67. Das Goetheanum in seinen zehn Jahren"
+      }
+    },
+    {
+      "section_id": "lecture_43",
+      "group": "lecture",
+      "date": "1923-03-25",
+      "title": {
+        "ko": "제43강. 괴테와 괴테아눔",
+        "de": "",
+        "en": "68. Goethe und Goetheanum"
+      }
+    },
+    {
+      "section_id": "lecture_44",
+      "group": "lecture",
+      "date": "1923-04-01",
+      "title": {
+        "ko": "제44강. 교육학과 예술",
+        "de": "",
+        "en": "62. Pädagogik und Kunst"
+      }
+    },
+    {
+      "section_id": "lecture_45",
+      "group": "lecture",
+      "date": "1923-04-08",
+      "title": {
+        "ko": "제45강. 교육학과 도덕",
+        "de": "",
+        "en": "63. Pädagogik und Moral"
+      }
+    },
+    {
+      "section_id": "lecture_46",
+      "group": "lecture",
+      "date": "1923-04-22",
+      "title": {
+        "ko": "제46강. 인지학은 공상인가?",
+        "de": "",
+        "en": "56. Ist Anthroposophie Phantastik?"
+      }
+    },
+    {
+      "section_id": "lecture_47",
+      "group": "lecture",
+      "date": "1923-04-29",
+      "title": {
+        "ko": "제47강. 인지학과 관념론",
+        "de": "",
+        "en": "57. Anthroposophie und Idealismus"
+      }
+    },
+    {
+      "section_id": "lecture_48",
+      "group": "lecture",
+      "date": "1923-05-13",
+      "title": {
+        "ko": "제48강. 인지학과 신비주의",
+        "de": "",
+        "en": "58. Anthroposophie und Mystik"
+      }
+    },
+    {
+      "section_id": "lecture_49",
+      "group": "lecture",
+      "date": "1923-06-03",
+      "title": {
+        "ko": "제49강. 어쩌면 시의적절할 개인적 회상",
+        "de": "",
+        "en": "41. Eine vielleicht zeitgemässe persönliche Erinnerung"
+      }
+    },
+    {
+      "section_id": "lecture_50",
+      "group": "lecture",
+      "date": "1923-06-10",
+      "title": {
+        "ko": "제50강. 오늘날 ‘현재’가 얼마나 빠르게 ‘역사’로 변모하는가",
+        "de": "",
+        "en": "42. Wie sich Heute «Gegenwart» Schnell in «Geschichte» Wandelt"
+      }
+    },
+    {
+      "section_id": "lecture_51",
+      "group": "lecture",
+      "date": "1923-06-17",
+      "title": {
+        "ko": "제51강. 현재 정신생활의 필연적 변화",
+        "de": "",
+        "en": "43. Der notwendige Wandel im Geistesleben der Gegenwart"
+      }
+    },
+    {
+      "section_id": "lecture_52",
+      "group": "lecture",
+      "date": "1923-06-24",
+      "title": {
+        "ko": "제52강. 어제의 정신과 오늘의 정신",
+        "de": "",
+        "en": "44. Der Geist von Gestern und der Geist von Heute"
+      }
+    },
+    {
+      "section_id": "lecture_53",
+      "group": "lecture",
+      "date": "1923-07-01",
+      "title": {
+        "ko": "제53강. 문화의 겉보기 전망과 실제 전망",
+        "de": "",
+        "en": "24. Scheinbare und wirkliche Perspektiven der Kultur"
+      }
+    },
+    {
+      "section_id": "lecture_54",
+      "group": "lecture",
+      "date": "1923-07-08",
+      "title": {
+        "ko": "제54강. 수수께끼 제작자로서의 철학자",
+        "de": "",
+        "en": "39. Der Philosoph als Rätselschmied"
+      }
+    },
+    {
+      "section_id": "lecture_55",
+      "group": "lecture",
+      "date": "1923-07-15",
+      "title": {
+        "ko": "제55강. 어느 정신 탐구자의 불충분함",
+        "de": "",
+        "en": "45. Das unzulängliche eines Geist-Suchers"
+      }
+    },
+    {
+      "section_id": "lecture_56",
+      "group": "lecture",
+      "date": "1923-07-22",
+      "title": {
+        "ko": "제56강. 왜 백 년 된 《인간학》을 다시 출간하는가",
+        "de": "",
+        "en": "32. Warum man eine hundert Jahre alte «Anthropologie» wieder veröffentlicht"
+      }
+    },
+    {
+      "section_id": "lecture_57",
+      "group": "lecture",
+      "date": "1923-07-29",
+      "title": {
+        "ko": "제57강. 인류사에서의 정신적 변화에 관하여",
+        "de": "",
+        "en": "33. Etwas von Geistes-Wandelungen in der Menschheitsgeschichte"
+      }
+    },
+    {
+      "section_id": "lecture_58",
+      "group": "lecture",
+      "date": "1923-08-05",
+      "title": {
+        "ko": "제58강. 시문학의 역사는 어떻게 정신을 상실하였는가",
+        "de": "",
+        "en": "46. Wie die Geschichte der Dichtung den Geist verloren hat"
+      }
+    },
+    {
+      "section_id": "lecture_59",
+      "group": "lecture",
+      "date": "1923-08-12",
+      "title": {
+        "ko": "제59강. 베네데토 크로체의 빛 속에 비친 생성하는 괴테",
+        "de": "",
+        "en": "34. Der werdende Goethe im Lichte Benedetto Croces"
+      }
+    },
+    {
+      "section_id": "lecture_60",
+      "group": "lecture",
+      "date": "1923-08-19",
+      "title": {
+        "ko": "제60강. 베네데토 크로체의 빛 속에 비친 괴테 창작의 절정",
+        "de": "",
+        "en": "35. Die schaffenshöhe Goethes im Lichte Benedetto Croces"
+      }
+    },
+    {
+      "section_id": "lecture_61",
+      "group": "lecture",
+      "date": "1923-08-26",
+      "title": {
+        "ko": "제61강. 괴테와 수학",
+        "de": "",
+        "en": "36. Goethe und die Mathematik"
+      }
+    },
+    {
+      "section_id": "lecture_62",
+      "group": "lecture",
+      "date": "1923-09-02",
+      "title": {
+        "ko": "제62강. 철학자의 손",
+        "de": "",
+        "en": "40. Philosophenhände"
+      }
+    },
+    {
+      "section_id": "lecture_63",
+      "group": "lecture",
+      "date": "1923-09-23",
+      "title": {
+        "ko": "제63강. 오이리트미 공연을 위한 도입의 말",
+        "de": "",
+        "en": "65. Einleitende Worte zu einer Eurythmie-Vorstellung"
+      }
+    },
+    {
+      "section_id": "lecture_64",
+      "group": "lecture",
+      "date": "1923-09-30",
+      "title": {
+        "ko": "제64강. 미카엘과 용의 투쟁",
+        "de": "",
+        "en": "69. Der Streit Michaels mit dem Drachen"
+      }
+    },
+    {
+      "section_id": "lecture_65",
+      "group": "lecture",
+      "date": "1923-10-07",
+      "title": {
+        "ko": "제65강. 현대 의식 앞에서의 미카엘 투쟁",
+        "de": "",
+        "en": "70. Der Michaelstreit vor dem Bewusstsein der Gegenwart"
+      }
+    },
+    {
+      "section_id": "lecture_66",
+      "group": "lecture",
+      "date": "1923-10-14",
+      "title": {
+        "ko": "제66강. 괴테의 정신적 환경과 현대",
+        "de": "",
+        "en": "71. Goethes Geistige Umgebung und die Gegenwart"
+      }
+    },
+    {
+      "section_id": "lecture_67",
+      "group": "lecture",
+      "date": "1923-10-21",
+      "title": {
+        "ko": "제67강. 영혼 생활에 관하여 I: 꿈의 어스름 속의 영혼 본질",
+        "de": "",
+        "en": "72. Vom Seelenleben I: Das Seelenwesen im Dämmerdunkel des Traumes"
+      }
+    },
+    {
+      "section_id": "lecture_68",
+      "group": "lecture",
+      "date": "1923-10-28",
+      "title": {
+        "ko": "제68강. 영혼 생활에 관하여 II: 정신 직관의 밝음 속의 영혼 본질",
+        "de": "",
+        "en": "73. Vom Seelenleben II.: Das Seelenwesen in der Helligkeit der Geist-Anschauung"
+      }
+    },
+    {
+      "section_id": "lecture_69",
+      "group": "lecture",
+      "date": "1923-11-04",
+      "title": {
+        "ko": "제69강. 영혼 생활에 관하여 III: 자기 관찰의 길에 선 영혼 본질",
+        "de": "",
+        "en": "74. Vom Seelenleben III: Das Seelenwesen auf dem Wege zur Selbstbeobachtung"
+      }
+    },
+    {
+      "section_id": "lecture_70",
+      "group": "lecture",
+      "date": "1923-11-11",
+      "title": {
+        "ko": "제70강. 영혼 생활에 관하여 IV: 영혼의 용기와 영혼의 불안 속의 영혼 본질",
+        "de": "",
+        "en": "75. Vom Seelenleben IV: Das Seelenwesen in Seelenmut und Seelenangst"
+      }
+    },
+    {
+      "section_id": "lecture_71",
+      "group": "lecture",
+      "date": "1923-11-25",
+      "title": {
+        "ko": "제71강. 시적 열정을 지닌 한 인물이 50년 전에 우리 시대를 예감한 방식",
+        "de": "",
+        "en": "29. Wie eine Dichterisch-Begeisterte Persönlichkeit vor fünfzig Jahren unsere Zeit vorfühlte"
+      }
+    },
+    {
+      "section_id": "lecture_72",
+      "group": "lecture",
+      "date": "1923-12-02",
+      "title": {
+        "ko": "제72강. 정신적인 것은 일상 의식에서 ‘잊혀’ 있으며 다시 기억될 수 있습니다",
+        "de": "",
+        "en": "76. Das Geistige ist dem gewöhnlichen Bewusstsein «Entfallen» und kann wieder erinnert werden"
+      }
+    },
+    {
+      "section_id": "lecture_73",
+      "group": "lecture",
+      "date": "1924-02-10",
+      "title": {
+        "ko": "제73강. 오이리트미 예술",
+        "de": "",
+        "en": "66. Eurythmische Kunst"
+      }
+    },
+    {
+      "section_id": "lecture_74",
+      "group": "lecture",
+      "date": "1924-10-26",
+      "title": {
+        "ko": "제74강. 알로이스 마거의 저술 《신지학과 그리스도교》",
+        "de": "",
+        "en": "53. Alois Magers Schrift «Theosophie und Christentum»"
+      }
+    },
+    {
+      "section_id": "lecture_75",
+      "group": "lecture",
+      "date": "1924-11-02",
+      "title": {
+        "ko": "제75강. 알베르트 슈테펜: 《네 짐승》",
+        "de": "",
+        "en": "48. Albert Steffen: Das Viergetier"
+      }
+    },
+    {
+      "section_id": "lecture_76",
+      "group": "lecture",
+      "date": "1924-12-18",
+      "title": {
+        "ko": "제76강. 괴테아눔의 재건",
+        "de": "",
+        "en": "77. Der Wiederaufbau des Goetheanums"
+      }
+    },
+    {
+      "section_id": "lecture_77",
+      "group": "lecture",
+      "date": "1925-02-22",
+      "title": {
+        "ko": "제77강. 알베르트 슈테펜의 《생명의 나무로의 순례》",
+        "de": "",
+        "en": "49. Albert Steffens «Pilgerfahrt Zum Lebensbaum»"
+      }
+    }
+  ]
+}

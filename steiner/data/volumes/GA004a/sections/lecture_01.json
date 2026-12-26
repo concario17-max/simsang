@@ -1,0 +1,109 @@
+{
+  "ga": "GA004a",
+  "section_id": "lecture_01",
+  "group": "lecture",
+  "date": "01--",
+  "location": "",
+  "title": {
+    "ko": "제1강. 편집자 서문",
+    "de": "Editorische Vorbemerkung",
+    "en": "Editorische Vorbemerkung"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "편집자 서문",
+      "de": "Editorische Vorbemerkung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "편집자 서문 — 루돌프 슈타이너의 저작 《자유의 철학》(Die Philosophie der Freiheit)은 책의 표제지에 기재된 바에 따르면 1894년 베를린의 에밀 펠버(Emil Felber) 출판사에서 출간되었으며, 초판본의 첫 부수들은 이미 그 전해인 1893년 11월에 배포되었습니다. 이 근본적인 저작이 출간된 지 백 주년이 되는 해를 맞이하여, 본 권은 문헌적 보충 자료로서 편찬·간행되었습니다. 이로써 루돌프 슈타이너 유고관리소(Rudolf Steiner-Nachlaßverwaltung) 문서고에 소장되어 있는 《자유의 철학》 관련 모든 문서가 처음으로 공개됩니다. 이 자료들의 의의와 다양성은 본 권을 전집 본문판 및 문고판과 나란히 놓이는 귀중한 연구서로 만들어 줍니다. 독자들은 여기서 마치 저자의 작업실 내부를 들여다보듯, 저자의 치열한 작업 과정에 동참할 수 있게 됩니다.",
+      "de": "EDITORISCHE VORBEMERKUNG Rudolf Steiners Werk «Die Philosophie der Freiheit» erschien, gemäß der Angabe auf dem Buchtitel, 1894 im Verlag Emil Felber, Berlin, wenn auch die ersten Exemplare schon im November des vorangehenden Jahres ausgeliefert wurden. Aus Anlaß des hundertsten Jahres seit dem Erscheinen dieses grundlegenden Werkes wurde der vorliegende Band als dokumentarische Ergänzung zusammengestellt und herausgegeben. Damit werden erstmals alle im Archiv der Rudolf Steiner-Nachlaßverwaltung vorliegenden Dokumente zur «Philosophie der Freiheit» veröffentlicht. Die Bedeutung und Vielfalt der Materialien machen den vorliegenden Band zu einem wertvollen Arbeitsbuch neben der Textausgabe des Werkes in der Gesamtausgabe und im Taschenbuch. Den Lesern wird hier gleichsam der Blick in die Werkstatt des Verfassers ermöglicht, wodurch sie an dessen intensivem Arbeitsprozeß teilhaben können.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "본 권의 구성에 관하여 — 1894년 초판본과 관련하여 아직 보존되어 있는 소수의 육필 원고를 수록한 다음, 가장 중요한 문헌으로서 1918년 《자유의 철학》 개정판을 위한 인쇄 원고(Druckvorlage)를 영인본(Faksimile)으로 수록하였습니다. (여기서 '영인본'이라는 명칭은 애서가적 의미의 '완전 복제본'을 뜻하는 것이 아니라, 단순한 사진제판 방식의 흑백 복제를 의미합니다. 기술적인 이유로 축척은 93%로 설정되었습니다.) 1918년 신판을 위해 루돌프 슈타이너는 1894년판 한 부를 사용하여, 인쇄된 본문 위에 보충, 삭제 및 개작 내용을 자필로 기입하였습니다. 이 인쇄 원고 가운데는 단지 153쪽만이 보존되어 있으며, 이는 내용상 보다 중요한 기입 사항들이 집중되어 있는 103쪽 이후의 부분에 해당합니다. 이에 더하여 1918년판을 위한 여러 초고들과 전승된 서문 일부도 영인본으로 본 권에 수록하였습니다.",
+      "de": "Zur Anordnung des Bandes Nach dem Abdruck der wenigen noch erhaltenen Handschriften zur Ausgabe von 1894 wird als wichtigstes Dokument die Druckvorlagefür die überarbeitete Ausgabe der «Philosophie der Freiheit» von 1918 im Faksimile wiedergegeben. (Die Bezeichnung «Faksimile» bedeutet hier nicht «Vollfaksimile» im bibliophilen Sinne, sondern eine einfache photo mechanische Schwarz-weiß-Wiedergabe. Aus technischen Gründen mußte der Abbildungsmaßstab auf 93% festgelegt werden.) Für die Neuausgabe 1918 verwendete Rudolf Steiner ein Exemplar der Ausgabe von 1894 und fügte seine Ergänzungen, Streichungen und Umarbeitungen handschriftlich in den gedruckten Text ein. Von dieser Druckvorlage sind lediglich 153 Seiten erhalten geblieben; hierbei handelt es sich um den Teil ab Seite 103, in dem sich die inhaltlich bedeutenderen Eintragungen befinden. Zusätzlich sind die verschiedenen Entwürfe und der überlieferte Teil der Vorrede für die Ausgabe 1918 im Faksimile in diesen Band aufgenommen worden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "영인본은 원칙적으로 전사(轉寫)하지 않았습니다. 루돌프 슈타이너의 필체가 잘 판독되기 때문입니다. 모든 육필 원고는 애초에 식자공을 위한 원고로 사용되었으며, 그 목적에 맞게 또렷하게 쓰였습니다.",
+      "de": "Die Faksimiles werden grundsätzlich nicht transkribiert, da Rudolf Steiners Handschrift gut lesbar ist. Sämtliche Handschriften dienten ja als Vorlage für den Setzer und sind für diesen Zweck deutlich geschrieben worden.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너가 본문 위에 종이를 덧붙여 수정한 부분들과, 새로 조판한 뒤 교정쇄에서 추가로 가한 수정 사항들은 영인본의 추록(Nachtrag)에 수록되어 있습니다. 1918년 인쇄 원고의 누락된 앞부분을 보완하기 위해 초판본의 앞부분 역시 여기에 수록하였으며, 이로써 본 권을 통해 1894년판의 완전한 본문에 접근할 수 있게 되었습니다. 즉 1~102쪽은 단순 영인 복제로, 103~242쪽은 루돌프 슈타이너의 자필 보충·삭제·개작이 담긴 영인본으로 제공됩니다. [디지털판 편집자 주: 본 온라인 판에는 544쪽 분량의 GA 4a 가운데 텍스트 문서화 부문 5개 장이 수록되어 있습니다. 1894년 초판 본문(1~102쪽 단순 재인쇄, 103~242쪽 루돌프 슈타이너 자필 수정 영인본)과 권말 서지는 본 온라인 판에 수록되어 있지 않으므로 원본 도서(PDF)를 참조하시기 바랍니다.]",
+      "de": "Die von Rudolf Steiner im Text überklebten Stellen und die Korrekturen, die er noch nach dem Neusatz in den Korrekturbogen vorgenommen hat, finden sich im Nachtrag zu den Faksimiles. Zur Ergänzung des nicht vollständigen Druckmanuskriptes von 1918 ist auch der Anfang der Erstausgabe hier aufgenommen worden, so daß in der vorliegenden Ausgabe der vollständige Text von 1894 zugänglich ist: die Seiten 1-102 als einfacher Reprint, die Seiten 103-242 als Faksimile mit Rudolf Steiners handschriftlichen Ergänzungen, Streichungen und Umarbeitungen. [Hinweis zur digitalen Ausgabe: Diese Online-Ausgabe enthält die fünf Textdokumentationsabschnitte aus dem 544-seitigen Band GA 4a. Der vollständige Text der Erstausgabe von 1894 (S. 1–102 als einfacher Reprint, S. 103–242 als Faksimile mit handschriftlichen Eintragungen Rudolf Steiners) sowie die Bibliographie am Bandende sind in dieser Online-Ausgabe nicht enthalten; bitte konsultieren Sie dafür die gedruckte Originalausgabe bzw. das Original-PDF.]",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "에두아르트 폰 하르트만(Eduard von Hartmann)이 《자유의 철학》에 남긴 난외 주해(Randbemerkungen)는 이전에 슈타이너의 필사본에 근거하여 출간된 바 있으나¹ 본 권에서는 원본에 따른 전면적인 신규 판독을 바탕으로 처음으로 출간됩니다.",
+      "de": "Die Randbemerkungen Eduard von Hartmanns zur «Philosophie der Freiheit», früher nach der Steinerschen Abschrift veröf1, werde fentlichtn im vorliegenden Band erstmals aufgrund einer vollständigen Neuübertragung nach dem Original publiziert.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "그 뒤를 이어 1894년 및 1918년 독일어판 《자유의 철학》에 대한 알려진 모든 서평을 수록하였습니다.",
+      "de": "Darauf werden alle bekannten Rezensionen zur deutschen Ausgabe der «Philosophie der Freiheit» von 1894 und 1918 abgedruckt.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "오랜 예비 작업을 거쳐 본 권에서는 처음으로 루돌프 슈타이너가 전집 전체에서 《자유의 철학》에 관해 언급한 모든 발언을 목록으로 정리하여 제시할 수 있게 되었습니다.",
+      "de": "Aufgrund langer Vorarbeiten können in diesem Band erstmals alle Äußerungen Rudolf Steiners über die «Philosophie der Freiheit» in der Gesamtausgabe in einem Verzeichnis nachgewiesen werden.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "《자유의 철학》의 역사에 관한 연대기(여러 미간행 문헌 포함)와 참고문헌 목록이 본 권을 마무리합니다. 도르나흐, 《자유의 철학》 출간 백 주년 기념일인 1993년 11월 15일",
+      "de": "Eine Chronik zur Geschichte der «Philosophie der Freiheit» mit verschiedenen unveröffentlichten Dokumenten und ein Literaturverzeichnis schließen den Band ab. Dornach, am hundertsten Jahrestag des Erscheinens der «Philosophie der Freiheit», dem 15. November 1993",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "다비트 마르크 호프만(David Marc Hoffmann) — 1 발터 쿠글러(Walter Kugler) 편, 〈《자유의 철학》에 관하여. 에두아르트 폰 하르트만의 논평",
+      "de": "David Marc Hoffmann 1 Walter Kugler (Hrsg.), «Zur Thilosophie der Freiheit'. Kommentare",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "및 난외 주해〉, 《루돌프 슈타이너 전집",
+      "de": "und Randbemerkungen von Eduard von Hartmann», in: Beiträge zur",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "연구 기여(Beiträge zur Rudolf Steiner Gesamtausgabe)》, 제85/86호, 루돌프 슈타이너 출판사,",
+      "de": "Rudolf Steiner Gesamtausgabe, Heft 85/86, Rudolf Steiner Verlag,",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "도르나흐 1984년",
+      "de": "Dornach 1984",
+      "en": ""
+    }
+  ]
+}

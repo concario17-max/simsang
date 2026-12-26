@@ -1,0 +1,242 @@
+{
+  "ga": "GA056",
+  "section_id": "lecture_12",
+  "group": "lecture",
+  "date": "1908-03-26",
+  "location": "",
+  "title": {
+    "ko": "제12강. 태양, 달 그리고 별들",
+    "de": "",
+    "en": "12. Sonne, Mond und Sterne"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "12. 태양, 달 그리고 별들",
+      "de": "12. Sonne, Mond und Sterne",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "인간과 자연의 삶 사이의 밀접한 연관성에 대한 암시들은 거듭 나타납니다. 우리가 자연과학 문헌에서 특정 기간 내 곡물 가격의 변동에 대한 암시를 접하면서 동시에 빙하의 변화나 카스피해 수위의 변화가 언급되는 것을 볼 때, 언뜻 보기에는 이러한 것들을 온전히 진지하게 연관 지을 수 없을 것처럼 보입니다. 그러나 언제나 새로운 연관성들과 그에 대한 확증들이 발견되고 있습니다. 아직도 많은 것이 밝혀질 수 있고 적지 않은 오류들이 배제되어야 하겠지만, 본질적으로 수수께끼처럼 보이는 이 상호작용에 대한 증거는 과학에 의해 제시되었습니다. 이러한 사건들 중 다수는 태양의 활동, 그중에서도 특히 오르내리며 변화하는 태양 흑점의 수와 크기와 연관되어 있습니다. 그 극대기와 극소기는 일정한 규칙성을 띠고 나타납니다. 대략 11과 1/9년마다 각각 그러한 극대기가 확인됩니다. 나아가 오늘날까지 이루어진 관찰들을 비교해 보면, 경우에 따라서는 22.5년의 주기도 고려될 수 있음을 보여 줍니다.",
+      "de": "[ 1 ] Immer wieder tauchen Hinweise auf über den nahen Zusammenhang des Menschen mit dem Naturleben. Wenn wir in naturwissenschaftlichen Schriften Andeutungen begegnen über Schwankungen der Kornpreise innerhalb bestimmter Zeitabschnitte und dabei hingewiesen wird auf die Veränderungen der Gletscher oder des Niveaus des Wassers im Kaspischen Meere, so scheint es auf den ersten Blick, daß man diese Dinge nicht mit vollem Ernst in Zusammenhang bringen könnte. Doch werden immer neue Zusammenhänge sowie auch deren Bestätigungen gefunden. Noch vieles wird man feststellen können und manche Irrtümer werden ausgeschlossen werden müssen, aber im wesentlichen ist von der Wissenschaft der Beweis für die rätselhaft erscheinende Wechselwirkung erbracht. Viele solcher Ereignisse stehen im Zusammenhang mit der Tätigkeit der Sonne, unter anderm auch mit der auf und ab flutenden Zahl und Größe der Sonnenflecken. Ihre Maxima und Minima treten mit einer gewissen Regelmäßigkeit auf. Nach ungefähr \\(11\\frac{1}{9}\\) Jahren läßt sich jeweils ein solches Maximum feststellen. Weiter zeigt ein Vergleich der Beobachtungen, welche bis heute gemacht worden sind, daß eventuell auch mit einer Periode von zweiundzwanzigeinhalb Jahren gerechnet werden könnte.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "태양 흑점 활동으로 인해 야기되는 기후 조건의 변화는 부인할 수 없습니다. 태양 흑점의 극대기는 태양의 열 복사 감소를 초래하는 것으로 보이며, 이는 자연 속에서 큰 변화를 일으킬 수 있습니다. 예컨대 포도주 작황이 좋은 해들은 비록 변동이 있기는 하지만 11년 간격으로 이어졌습니다. 브뤼크너(Brückner)의 35년 주기 기후 변동이 이와 어느 정도 연관될 수 있는지는 아직 과학적으로 확정되지 않았습니다.",
+      "de": "[ 2 ] Wechsel in den klimatischen Verhältnissen, verursacht von der Sonnenfleckentätigkeit, können nicht von der Hand gewiesen werden. Es scheint ein Maximum der Sonnenflecken eine verminderte Wärmeausstrahlung der Sonne zu bedingen, was dann in der Natur große Veränderungen hervorzurufen vermag. So folgten sich zum Beispiel die guten Weinjahre in allerdings schwankenden Abständen von elf Jahren. Wie weit die fünfunddreißigjährige Periode der Brücknerschen Klimaschwankungen damit in Verbindung gebracht werden kann, ist noch nicht wissenschaftlich festgestellt.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "또한 과학이 빙하기로 알고 있으며 네 차례 있었다고 추정하는 것, 즉 지구 표면의 이 거대한 변화들 역시 과학에 의해 태양의 활동 및 태양에 대한 지구 자전축의 위치와 연관 지어집니다.",
+      "de": "[ 3 ] Auch dasjenige, was die Wissenschaft als Eiszeiten kennt, deren sie vier annimmt, diese gewaltigen Veränderungen vom Antlitz der Erde, werden von ihr in Zusammenhang gebracht mit der Tätigkeit der Sonne und der Stellung der Erdachse zu ihr.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "이처럼 우리의 순전히 기계적인 사유에 의해 태양 위의 사건들은 지구의 발전과 연관 지어집니다. 다른 시대에는 이러한 사안들이 오늘날 과학이 우월한 지혜의 감정으로 일축해 버리는 또 다른 방식으로 고찰되었습니다.",
+      "de": "[ 4 ] So werden von unserem rein mechanischen Denken die Ereignisse auf der Sonne mit der Erdenentwickelung in Zusammenhang gebracht. In andern Zeiten wurden diese Dinge in einer anderen Weise betrachtet, die heute von der Wissenschaft mit dem Gefühl überlegener Weisheit abgetan wird.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "그러나 가장 위대한 학자 중 한 사람이자 그토록 신중한 사상가인 아리스토텔레스가 태고의 가르침에 따르면 별들은 신들이라고 말하는 것을 볼 때, 우리는 무엇을 느껴야 합니까? 그 밖에 민간 신앙이 신들에 대해 이야기하는 나머지 모든 것은 가치가 없으며 대중이 덧붙여 지어낸 것이라고 그는 말했습니다.",
+      "de": "[ 5 ] Was müssen wir aber empfinden, wenn wir sehen, wie einer der größten Gelehrten und ein so vorsichtiger Denker wie Aristoteles davon spricht, daß nach uralten Lehren die Gestirne Götter seien. Alles übrige, was sonst die Volksmeinung von den Göttern erzähle, sei unwert und von der Menge hinzugedichtet.",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "아리스토텔레스는 이 가르침에 대해 신중하게 표현했지만, 그것을 존중과 경외심으로 대해야 할 것으로 다루었습니다.",
+      "de": "[ 6 ] Aristoteles hat sich dieser Lehre gegenüber mit Vorsicht ausgedrückt, aber er behandelt sie als etwas, dem man mit Achtung und Ehrfurcht entgegentreten muß.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "오늘날의 자연과학자가 어깨를 으쓱하며 내려다보는 이러한 태고의 지혜의 여운은, 점성술이라 불리는 것 속에도 훼손되고 어리석은 형태로 남아 있지만, 그럼에도 인류의 원초적 지혜로 거슬러 올라갑니다. 그러한 원초적 지혜가 무엇으로 이루어져 있는지 분명히 밝히기는 쉽지 않습니다. 오늘날 인간은 별들과 자신의 지구를 우주 공간을 떠도는 순전히 물리적인 천체로만 봅니다. 그는 이 다른 천체들이 인간의 운명에 어떤 의미를 가질 수 있다고 생각하는 것은 유치한 표상일 것이라고 말할 것입니다. 그러나 당시 사람들은 인간을 나머지 세계와 마주 세울 때 다르게 느꼈습니다. 그들은 그때 뼈와 근육과 감각기관을 생각한 것이 아니라, 인간 안에 살아 있는 감정과 감수성을 생각했습니다. 그들에게 별들은 정신적·신적 존재들의 몸이었고, 그들은 자신들이 그 존재들의 정신으로 관통되어 흐르고 있다고 느꼈습니다.",
+      "de": "[ 7 ] Ein solcher Nachklang uralter Weisheit, auf den der heutige Naturforscher mit Achselzucken herabsieht, hat sich auch in dem, was man Astrologie nennt, in verstümmelter, törichter Weise erhalten, führt aber dennoch zurück auf die Urweisheit der Menschheit. Es ist nicht leicht, klarzumachen, woraus solche Urweisheit besteht. Heute sieht der Mensch in den Sternen und in seiner Erde rein physische Körper, wandernd durch den Weltenraum. Er wird sagen, daß es eine kindische Vorstellung wäre, zu denken, daß diese andern Weltenkörper für die Geschicke der Menschen etwas bedeuten könnten. Damals fühlte man eben anders, wenn man den Menschen der übrigen Welt gegenüberstellte. Nicht an Knochen, Muskeln und Sinne dachte man dabei, sondern an die Gefühle und Empfindungen, die in ihm lebten. Die Sterne waren ihm die Körper von geistig-göttlichen Wesenheiten, und er fühlte sich durchströmt von ihrem Geist.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "paragraph",
+      "ko": "오늘날 인간이 태양계 안에서 기계적 힘들이 작용하고 있음을 인식한다면, 당시 인간은 별에서 별로 영혼적·정신적 힘들이 작용하는 것을 보았습니다. 순전히 수학적인 작용이 아니라, 순전히 정신적인 힘들에 기반한 별에서 별로의 작용을 위대한 입문자(Eingeweihte)들은 가르쳤습니다.",
+      "de": "[ 8 ] Wenn heute der Mensch erkennt, daß mechanische Kräfte im Sonnensystem wirksam sind, so sah er damals seelisch-geistige Kräfte von Stern zu Stern wirken. Nicht rein mathematische, sondern auf rein geistige Kräfte gebaute Wirkungen von Stern zu Stern haben die großen Eingeweihten gelehrt.",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "이러한 세계 감정이 우리의 유물론적 색채를 띤 세계관 속에서 변화한 것은 충분히 이해할 수 있지만, 오직 지난 50년간의 견해만이 모든 시대에 타당하다고 믿는 사람만이 유물론적이 아니라 정신적인 세계 경험 속에 살아 있던 것에 대한 예감에 스스로를 닫아걸 수 있습니다. 이는 지구를 창조의 중심에 두는 견해에도 마찬가지로 적용됩니다.",
+      "de": "[ 9 ] Es ist wohl begreiflich, daß dieses Weltgefühl sich verwandelt hat in unserer materialistisch gefärbten Weltanschauung, aber nur wer glaubt, daß bloß die Anschauung der letzten fünfzig Jahre für alle Zeiten gilt, kann sich verschließen vor der Ahnung von dem, was in dem nicht materialistischen, sondern geistigen Erfahren der Welt lebte. Das gilt auch von der Anschauung, welche die Erde in den Mittelpunkt der Schöpfung stellt.",
+      "en": ""
+    },
+    {
+      "id": "b010",
+      "type": "paragraph",
+      "ko": "그리스도가 지상에서 걸으신 일에 대해서도 오늘날에는, 이 지구는 다른 별들 사이의 한 알의 모래알에 불과하므로 끔찍한 자기 과대평가에 사로잡혀 있지 않은 사람이라면 하필 이 보잘것없는 지구에 신적 존재가 내려왔다는 것을 받아들이거나 생각할 수 없다고 주장됩니다. 이러한 변화가 무(無)에서 이루어진 것은 아닙니다. 당시 사람들은 무엇보다도 우주 공간의 정신적 내용을 자신 안에 받아들이기 위해 위를 올려다보았으며, 물리적 공간을 지배하는 데에는 아직 멀리 나아가지 못했습니다. 유물론적 세계관의 대두와 함께 물리적 세계가 비로소 가장 넓은 범위로 정복되었습니다. 우리는 여기서 비판을 하려는 것이 아니라, 이 변화가 어떻게 이루어졌는지를 파악하고자 합니다. 그것은 이미 오래전부터 준비되어 있었지만, 특히 19세기에 놀라운 진보를 이루었습니다.",
+      "de": "[ 10 ] Gegenüber dem Wandeln des Christus auf Erden wird heute ausgeführt, daß diese Erde nur ein Sandkorn sei unter den anderen Sternen, und es daher nicht anzunehmen und denkbar sei für den, der nicht in fürchterlicher Selbstüberschätzung befangen wäre, daß gerade auf diese unbedeutende Erde ein göttliches Wesen herabgestiegen sei. Nicht aus dem Nichts hat sich dieser Wandel vollzogen. Damals blickten die Menschen empor, um vor allem den geistigen Gehalt des Weltenraumes in sich aufzunehmen, und hatten es noch nicht weit gebracht in der Beherrschung des physischen Raumes. Mit dem Aufkommen der materialistischen Weltanschauung ist die physische Welt erst im weitesten Umkreis erobert worden. Wir wollen hier nicht Kritik üben, sondern begreifen, wie sich diese Wandlung vollzog. Angebahnt war sie schon lange, aber gerade im 19. Jahrhundert hat sie wunderbare Fortschritte gemacht.",
+      "en": ""
+    },
+    {
+      "id": "b011",
+      "type": "paragraph",
+      "ko": "근대 세계관은 칸트(Kant)와 그의 추종자들에게서 수정처럼 투명하게 우리 앞에 나타납니다. 이들이 태양계의 형성에 대해 그린 상(像)은 널리 알려져 있습니다. 천체의 형성을 시각화하기 위해 물이나 알코올이 담긴 그릇에 기름 한 방울을 붓습니다. 이것을 회전 운동시킵니다. 그러면 크고 작은 구형의 부분들이 분리되어 나옵니다. 여기서 이 기름 입자들이 그러하듯, 저곳에서도 세계들이 수증기와 불의 성운, 즉 원시 우주 성운에서 떨어져 나왔다는 것입니다.",
+      "de": "[ 11 ] Kristallklar tritt uns die moderne Weltanschauung in Kant und seinen Anhängern entgegen. Das Bild, welches diese sich von der Entstehung des Sonnensystems gemacht haben, ist allgemein bekannt: Um die Herausbildung eines Weltkörpers zu veranschaulichen, gießt man in ein Gefäß mit Wasser oder Weingeist einen Tropfen Öl. Diesen bringt man in eine rotierende Bewegung. Dadurch trennen sich kleinere und größere kugelförmige Teile ab. So wie hier diese Ölteilchen, so hätten sich dort die Welten aus dem Dunst und Feuernebel, dem Urweltnebel losgelöst.",
+      "en": ""
+    },
+    {
+      "id": "b012",
+      "type": "paragraph",
+      "ko": "19세기에 자연과학과 천문학의 경탄할 만한 진보가 칸트와 라플라스(Laplace)의 세계상을 수정하고 변화시켜 발전시켰지만, 그 기본 골격은 본질적으로 동일하게 남아 있다는 점만 언급하면 충분합니다. 키르히호프(Kirchhoff)와 분젠(Bunsen)의 위대한 발견인 스펙트럼 분석 역시, 이를 통해 다른 천체들에서도 우리 지구를 구성하는 광물성 물질들이 다수 검출될 수 있었으므로, 이를 확증하는 것처럼 보입니다. 태양 자체에서도 알려진 모든 원소의 3분의 2 이상이 확인되었습니다. 이 세계상을 가장 능숙하게 발전시킨 인물 중 한 사람이 다음과 같은 문장을 말한 것은 매우 특징적이며 사람들이 보통 생각하는 것보다 훨씬 더 의미심장합니다. 즉 우주 구조의 형태를 추적해 보면, 움직이는 시계가 태엽이 감겨 있음을 가리키는 것과 유사한 필연성으로 원시 성운이 이러한 방식으로 형성되었음이 드러난다는 것입니다.",
+      "de": "[ 12 ] Ich brauche nur zu erwähnen, daß im 19. Jahrhundert die bewundernswerten Fortschritte der Naturwissenschaft und der Sternenkunde das Weltbild von Kant und auch Laplace korrigiert und verändert fortgeführt haben, die Grundzüge aber sind im wesentlichen dieselben geblieben. Auch die große Entdeckung von Kirchhoff und Bunsen, die Spektralanalyse, scheint dieses zu bestätigen, indem durch sie auf den anderen Weltenkörpern eine große Zahl von jenen mineralischen Stoffen nachgewiesen werden konnte, welche unsere Erde zusammensetzen. Auf der Sonne selbst hat man über zwei Drittel aller bekannten Elemente ermittelt. Es ist sehr charakteristisch und bedeutsamer, als man gewöhnlich glaubt, daß einer der kundigsten Fortgestalter dieses Weltbildes den Satz ausgesprochen hat: Wenn man die Gestalt des Weltengebäudes verfolge, ergebe es sich, daß der Urnebel in dieser Weise sich gestaltet habe, mit einer Notwendigkeit ähnlich der, daß eine gehende Uhr darauf hinweise, daß sie aufgezogen sei.",
+      "en": ""
+    },
+    {
+      "id": "b013",
+      "type": "paragraph",
+      "ko": "방금 언급한 그 실험을 통해 원시 성운으로부터 천체들이 생겨나는 과정을 감각적으로 그려 볼 수 있습니다. 그러나 논리적 사유는 모든 사물을 끝까지 사유할 것을 요구합니다. 그러면 사람들이 한 가지, 그것도 바로 가장 중요한 것을 잊어버렸음이 드러납니다. 그 작은 구슬들은 도대체 무엇에 의해 뭉쳐져 떨어져 나옵니까? 실험자가 수행하는 운동에 의해서입니다! 그런데 이 실험의 결과를 천체 형성 가설에 적용할 때 실험자는 잊혀집니다. 그렇게 증명된 세계상에서는 이 '사소한 일'을 완전히 지나쳐 버립니다. 실험자에 대한 물음은 아예 알고 싶어 하지도 않습니다. 오늘날 자연과학의 반대자가 되지 않고도 이 물음을 스스로에게 제기할 수 있습니다. 자연과학적 사유의 토대 위에 온전히 서 있으면서도 그 불편한 실험자를 잊지 않을 수 있습니다. 그는 모든 것 뒤에 서 있는 정신, 즉 정신과학의 엄밀한 연구 결과들이 보여 줄 수 있듯이 감각 세계의 현상들 속에서 자신의 본질을 계시하는 정신적 존재들의 총합입니다. 정신과학은 오늘날의 과학이 연구해 낸 것 중 아무것도 부정할 필요가 없습니다. 정신과학은 엄격하고 객관적인 관찰, 실험, 그리고 사유로부터 얻어진 것인 한, 그 결과들을 남김없이 인정합니다. 정신과학은 오직 감각 세계에만 향해진 그러한 연구들의 필연성을 인정합니다. 그러나 동시에 정신이 모든 물질의 토대이며 물질은 정신적 존재들의 외적 표현이라는 점이 인류에게 제시되어야 할 때가 왔음을 알고 있습니다.",
+      "de": "[ 13 ] Versinnlichen kann man sich durch jenes erwähnte Experiment das Hervorgehen der Weltenkörper aus dem Urnebel. Das logische Denken fordert aber, alle Dinge bis zu Ende zu denken. Da stellt es sich dann heraus, daß man eines vergessen hat, und zwar gerade das Wichtigste. Wodurch ballen sich die Kügelchen eigentlich ab? Durch die Bewegung, die der Experimentator ausführt! Bei der Anwendung der Resultate dieses Experiments auf die Hypothese von der Entstehung der Weltkörper wird er aber vergessen. Über diese «Kleinigkeit» geht man bei dem so bewiesenen Weltbilde ganz hinweg. Von einer Frage nach dem Experimentator will man nichts wissen. Ohne Gegner der heutigen Naturwissenschaft zu sein, kann man sich diese Frage vorlegen. Man kann ganz auf dem Boden naturwissenschaftlichen Denkens stehen und doch den unbequemen Experimentator nicht vergessen. Er ist der Geist, welcher hinter allem steht, die Summe der geistigen Wesenheiten, welche in den Erscheinungen der Welt der Sinne ihr Wesen offenbaren, wie es die Ergebnisse exakter Forschung der Geisteswissenschaft zeigen können. Die Geisteswissenschaft braucht nichts von dem zu verneinen, was die heutige Wissenschaft erforscht hat. Sie gibt deren Ergebnisse restlos zu, insofern diese aus strengem und sachlichem Beobachten, Experimentieren und Denken gewonnen sind. Sie anerkennt die Notwendigkeit solcher, nur auf die Sinneswelt gerichteter Forschungen. Aber sie weiß auch, daß die Zeit gekommen ist, wo die Menschheit darauf hingewiesen werden muß, daß der Geist der Grund aller Materie ist und diese der äußere Ausdruck der geistigen Wesenheiten.",
+      "en": ""
+    },
+    {
+      "id": "b014",
+      "type": "paragraph",
+      "ko": "정신과학은 인력과 척력의 기계적 과정만을 고찰하는 것이 아니라, 이에 상응하는 정신적 힘들을 탐구합니다. 정신과학의 방법에 따라 우선 식물에 대한 살아 있는 상(像)을 얻기 위해서는 다음과 같이 나아가야 합니다.",
+      "de": "[ 14 ] Die Geisteswissenschaft betrachtet nicht nur die mechanischen Prozesse von Anziehung und Abstoßung, sie untersucht das, was diesem an geistigen Kräften entspricht. Um nach ihrer Methode ein lebendiges Bild zunächst von der Pflanze zu gewinnen, muß man folgendermaßen vorgehen:",
+      "en": ""
+    },
+    {
+      "id": "b015",
+      "type": "paragraph",
+      "ko": "식물은 뿌리를 아래로, 줄기를 위로 향합니다. 우리는 두 가지 힘이 활동하는 것을 봅니다. 그중 하나는 지구의 중심으로 향하게 하고, 두 번째 힘은 식물을 지구의 손아귀에서 빼내려 합니다. 단지 외적인 눈으로만 식물을 보지 않는 사람은, 뿌리와 꽃이 이 두 힘의 표현을 나타내고 있음을 발견할 것입니다. 초감각적인 더 높은 인력과 척력이 여기서 활동하고 있습니다. 전자는 지구로부터 나오며, 다른 하나는 태양으로부터 아래로 비추어 내립니다. 만일 식물이 오직 태양의 힘에만 마주 서 있다면, 지구로부터 작용하는 억제하는 힘이 결여되어 식물은 성급하게 발육하여 잎에 잎을 돋아내다가 시들어 버릴 것입니다. 이처럼 식물은 우리에게 태양과 지구의 힘의 결과이자 표현이 됩니다. 우리는 식물을 더 이상 고립된 구조물로 보지 않습니다. 식물은 마치 머리카락이 인간 유기체의 일부인 것처럼, 전체 지구 유기체의 한 지체인 존재로 우리 앞에 나타납니다. 지구는 살아 있는 전체가 되며, 인간이 영혼적·정신적인 것의 표현인 것처럼 살아 있는 것, 정신적인 것의 현현이 됩니다.",
+      "de": "[ 15 ] Die Pflanze richtet ihre Wurzel nach unten, ihren Stengel nach oben. Wir sehen zwei Kräfte tätig, von denen die eine sich dem Mittelpunkt der Erde zuordnet, die zweite sie ihren Fangarmen zu entreißen sucht. Derjenige, welcher nicht bloß mit dem äußeren Auge die Pflanze betrachtet, wird finden, wie Wurzel und Blüte den Ausdruck dieser beiden Kräfte darstellen. Übersinnliche höhere Anziehungsund Abstoßungskräfte sind hier tätig. Die ersteren kommen aus der Erde, während die andern von der Sonne herniederstrahlen. Stände die Pflanze nur den Sonnenkräften allein gegenüber, würde sie sich überstürzen in ihrer Entwickelung, Blatt auf Blatt hervortreiben und verkümmern, fehlte die eine, die aus der Erde wirkende, hemmende Kraft. So wird uns die Pflanze das Resultat, der Ausdruck der Kräfte von Sonne und Erde. Wir sehen sie nicht mehr als ein abgesondertes Gebilde. Sie erscheint uns als ein Wesen, das ein Glied des gesamten Erdenorganismus ist, wie das Haar ein Teil des menschlichen Organismus. Die Erde wird ein lebendiges Ganzes, eine Manifestation des Lebendigen, des Geistigen, wie der Mensch der Ausdruck ist des SeelischGeistigen.",
+      "en": ""
+    },
+    {
+      "id": "b016",
+      "type": "paragraph",
+      "ko": "동물은 더 독립적이며, 식물이나 머리카락처럼 단지 한 유기체의 일부가 아닙니다. 동물의 부분적인 독립성은 동물혼에 의해 영혼을 부여받았기 때문입니다. 이 동물혼은 개별적인 영혼인 인간 영혼과 달리 집단혼입니다. 동물은 그 집단혼의 계시이며, 손가락이 전체 유기체에 대해 맺는 관계와 같습니다. 그로 인해 동물은 지구 유기체의 영역에 덜 묶여 있습니다.",
+      "de": "[ 16 ] Das Tier ist unabhängiger, nicht wie Pflanze und Haar nur ein Teil eines Organismus. Seine teilweise Unabhängigkeit verdankt es seiner Beseeltheit durch die Tierseele. Diese ist, im Gegensatz zur Menschenseele, welche eine individuelle Seele ist, eine Gruppenseele. Das Tier ist deren Offenbarung und verhält sich zu ihr wie der Finger zum ganzen Organismus. Dadurch ist das Tier weniger gebunden im Bereich des Erdorganismus.",
+      "en": ""
+    },
+    {
+      "id": "b017",
+      "type": "paragraph",
+      "ko": "이를 이해하기 위해서는, 정신 연구가 인력과 척력 속에서, 칸트-라플라스 세계상이 그 후의 모든 수정과 보완과 함께 중력(Gravitation)으로 알고 있는 행성 운동을 야기하는 힘들에 정신계에서 상응하는 것의 지상적 모상(模像)을 인식한다는 점을 유념해야 합니다. 중력과 그 귀결들은 사물에 대한 감각적 관찰의 사실들로 나타납니다. 물리적으로 지각 가능한 현상을 일으키고 지탱하는 그것의 정신적 원형(Urbild) 역시 엄밀한 정신 연구를 통해 드러나는 하나의 사실입니다. 동물 집단혼들은 자신의 행성을 공전하며, 그로 인해 동물계는 행성으로부터 독립적입니다. 각 행성은 자신이 속한 태양계와 자신의 식물계를 공유합니다. 그러나 각 행성은 고유한 공전력을 지니며, 그로 인해 동물계를 품을 수 있는 한 고유한 동물계를 지닙니다.",
+      "de": "[ 17 ] Um das zu verstehen, muß man bedenken, daß die Geistesforschung in den Anziehungs- und Abstoßungskräften die irdischen Abbilder erkennt für dasjenige, was im Geistigen diesen die Planetenbewegungen verursachenden Kräften entspricht, welche das Kant-Laplacesche Weltbild, mit allen seinen späteren Modifikationen und Zusätzen, kennt als Gravitation. Diese sowie ihre Konsequenzen ergeben sich als Tatsachen der sinnlichen Beobachtung der Dinge. Deren geistiges Urbild, welches die physisch wahrnehmbare Erscheinung bewirkt und trägt, ist ebenso eine Tatsache, die sich der exakten geistigen Forschung ergibt. Die Tiergruppenseelen umkreisen ihren Planeten, und dadurch ist das Tierreich vom Planeten unabhängig. Jeder Planet hat seine Pflanzenwelt mit dem Sonnensystem gemeinsam, mit dem er zusammenhängt. Aber jeder Planet hat seine eigenen Umlaufskräfte und dadurch sein eigenes Tierreich, soweit er der Tierwelt fähig ist.",
+      "en": ""
+    },
+    {
+      "id": "b018",
+      "type": "paragraph",
+      "ko": "이제 인간을 고찰할 때, 우리는 매우 의미심장한 한 사실에 주목해야 합니다. 배아(Embryo)로서 인간은 달의 영향 아래에 놓여 있습니다. 인간의 배아가 발육하는 데에는 열 태음월(달의 달)이 걸립니다. 인간이 아직 독립된 존재로 나타나지 않은 동안 그를 지배하는 것은 달의 힘입니다. 창조적으로 작용하여 꽃과 열매로 나아가게 하는 식물의 힘은 태양의 힘입니다. 인간의 신체는 형태에 관한 한 달에 의존합니다. 이 형태를 부여하는 힘들은 태양의 힘들과 일정한 연관성을 맺습니다. 태양과 달은 인간 발전에 필수적인 생명과 형태의 대립으로 나타납니다. 만일 고착시키는 달의 힘만 작용한다면 모든 추가적인 발전이 배제되고 일종의 목질화(Verholzung)가 일어날 것이며, 반면 태양의 힘만 작용한다면 연소(Verbrennung)에 이르게 되었을 것입니다. 달에서 비추는 빛은 단지 반사된 태양빛이 아니라 형태 형성의 힘입니다. 태양에서 오는 빛은 단지 빛이 아니라 생명을 향한 힘, 성급하게 몰아치는 생명을 향한 힘이어서, [인간이 오직 태양의 힘에만 노출된다면] 태어나자마자 이미 늙어 버릴 것입니다. 인간의 형태는 달의 결과이며, 인간의 생명은 태양의 결과입니다.",
+      "de": "[ 18 ] Betrachtet man nun den Menschen, so muß man auf eine Tatsache aufmerksam machen, die tief bedeutsam ist. Als Embryo untersteht der Mensch dem Mondeneinfluß. Zehn Mondenmonate braucht der Menschenkeim zu seiner Entwickelung. Mondenkräfte sind es, die ihn beherrschen, solange er noch nicht als selbständiges Wesen auftritt. Die Pflanzenkräfte, die als schaffende wirken, zur Blüte und Frucht drängen, sind Sonnenkräfte. Der menschliche Körper ist abhängig vom Monde, soweit es die Form betrifft. Diese formgebenden Kräfte treten in einen gewissen Zusammenhang mit den Sonnenkräften. Sonne und Mond stellen sich dar als der zur menschlichen Entwickelung notwendige Gegensatz von Leben und Form. Wären nur die beharrenden Mondenkräfte wirksam, würde jede weitere Entwickelung ausgeschlossen werden und eine Art Verholzung eintreten, während die Sonnenkräfte allein zur Verbrennung geführt hätten. Das Licht, das vom Monde strahlt, ist nicht nur reflektiertes Sonnenlicht, sondern es sind Kräfte der Formenbildung. Das Licht von der Sonne ist nicht nur Licht, sondern Kraft zum Leben, zu überstürzendem Leben, so daß der Mensch schon alt wäre gleich nach seiner Geburt[, wenn er ihm allein ausgesetzt wäre]. Die menschliche Form ist das Ergebnis des Mondes, sein Leben das der Sonne.",
+      "en": ""
+    },
+    {
+      "id": "b019",
+      "type": "paragraph",
+      "ko": "스펙트럼 분석은 태양의 광물적·화학적 성분은 인식할 수 있지만, 지구로 쏟아져 내리는 정신적 생명력은 인식할 수 없습니다. 망원경을 통해서는 달에서 오직 굳어 버린 천체만을 볼 뿐, 형태를 형성하는 정신적 힘은 보지 못할 것입니다. 태양 속에서 자연과학자는 물론 작열하는 가스 덩어리, 넘실대는 운동, 뒤섞여 출렁이는 금속들, 태양 흑점과 홍염을 인식하겠지만, 생명의 과정을 주관하는 정신적 존재의 몸은 인식하지 못할 것입니다. 이것은 이제 막 발전의 시작 단계에 있으며 영역마다 하나씩 정복해 나가야 할 새로운 연구의 한 장입니다. 그러나 이러한 사안들은 지극히 중요합니다.",
+      "de": "[ 19 ] Die Spektralanalyse kann die mineralisch-chemischen Bestandteile der Sonne erkennen, nicht die geistigen Lebenskräfte, die herunterströmen auf die Erde. Durch das Fernrohr wird man im Monde nur den starrgewordenen Weltkörper sehen, nicht die formbildende geistige Kraft. In der Sonne wird der Naturforscher wohl glühende Gasmassen, flutende Bewegung, durcheinanderwogende Metalle, Sonnenflecken und Protuberanzen erkennen, nicht aber den Leib einer geistigen Wesenheit, die Regentin der Vorgänge des Lebens. Das ist ein Kapitel einer neuen Forschung, die erst im Anfange ihrer Entwickelung steht, sich erst Gebiet auf Gebiet erobern muß. Aber diese Dinge sind von höchster Bedeutung.",
+      "en": ""
+    },
+    {
+      "id": "b020",
+      "type": "paragraph",
+      "ko": "괴테는 빛 속에서 단지 기계적·물리적 과정 이상의 것을 본 최초의 근대 자연과학자 중 한 사람이지만, 그로 인해 성과를 거두지는 못했습니다. 수년 전 프랑크푸르트 암 마인의 자유고등학회(Freies Hochstift)에서 괴테 탄생 기념일을 맞아 행한 강연에서 저는 이미, 쇼펜하우어(Schopenhauer)가 괴테를 기념하는 사람들이 괴테의 색채론에 대해 중대하고 분개할 만한 불의를 저지르고 있다고 쓰라리게 탄식한 바 있음을 지적했습니다. 오늘날 학자들은 이에 대해 마지못해 이야기할 뿐입니다. 물리학자에게 괴테의 색채론은 순전히 물리학적이 되어 버린 색채론에 비추어 볼 때 아름다운 시적 사상이기는 하지만 불가능한 사상입니다. 그러나 정신과학은 이에 대해 전혀 다른 입장을 취합니다. 그리고 언젠가 괴테의 색채론을 올바르게 이해할 때가 무르익으면, 사람들은 빛이 단지 일곱 가지 기본 색채나 물질적 진동으로만 이루어진 것이 아니라, 우리에게 지상적 빛인 것 뒤에 태양으로부터 쏟아져 내리는 생명이 놓여 있음을 깨닫게 될 것입니다. 그때 사람들은 괴테가 무지개의 색채들을 가리켜 그것들이 '빛의 행위'라고 말했을 때 무엇을 뜻했는지도 이해하게 될 것입니다.",
+      "de": "[ 20 ] Goethe ist einer der ersten modernen Naturforscher, welcher im Lichte mehr als nur mechanisch-physikalische Prozesse gesehen hat, ohne damit Erfolg zu ernten. In einem Vortrage im Freien Hochstifte in Frankfurt am Main habe ich schon vor Jahren darauf hingewiesen, anläßlich einer Geburtstagsfeier Goethes, daß Schopenhauer es bitter beklagt hat, daß diejenigen, die Goethe feierten, ihm schweres und empörendes Unrecht täten in bezug auf seine Farbenlehre. Heute sprechen die Gelehrten nur widerstrebend darüber. Für den Physiker ist sie ein schöner dichterischer, aber unmöglicher Gedanke in Anbetracht der rein physikalisch gewordenen Farbenlehre. Die Geisteswissenschaft steht aber ganz anders dazu. Und wenn einst die Zeit reif sein wird, Goethes Farbenlehre richtig zu verstehen, wird man auch einsehen, daß das Licht nicht nur aus sieben Grundfarben, aus materiellen Schwingungen besteht, sondern daß hinter dem, was uns irdisches Licht ist, das von der Sonne herunterströmende Leben liegt. Dann wird man auch verstehen, was Goethe gemeint hat, wenn er von den Farben des Regenbogens sagt, daß sie die Taten des Lichtes sind.",
+      "en": ""
+    },
+    {
+      "id": "b021",
+      "type": "paragraph",
+      "ko": "별들과 태양과 달로부터는 단지 빛줄기뿐만 아니라 정신적인 생명의 흐름이 우리에게 쏟아져 내립니다. 물리적인 빛만을 보는 한 이를 이해할 수 없을 것입니다. 왜냐하면 정신적인 것은 오직 예술적 상상력으로 예감되고, 감각적·초감각적 직관 속에서 상(像)으로 체험되며, 정신 연구를 통해 경험될 수 있기 때문입니다.",
+      "de": "[ 21 ] Von den Sternen, von Sonne und Mond strömen nicht nur Lichtstrahlen, sondern geistige Lebensströme auf uns hernieder. Solange man nur das physische Licht sieht, wird man dies nicht verstehen können, denn Geistiges kann nur mit künstlerischer Phantasie erahnt, im sinnlich-übersinnlichen Schauen als Bild erlebt, durch Geistesforschung erfahren werden.",
+      "en": ""
+    },
+    {
+      "id": "b022",
+      "type": "paragraph",
+      "ko": "인간은 다층적인 구성체를 지닌 존재입니다. 인간이 잠을 잘 때 침대에 누워 쉬는 것은 오직 그의 육체와 에테르체뿐입니다. 아스트랄체와 자아는 하위 구성체들로부터 분리되어 정신계로 올라갑니다. 그곳에서 인간은 낮 동안 태양과 달로부터 받는 것보다 더 숭고한 힘들을 받아들입니다.",
+      "de": "[ 22 ] Der Mensch ist eine vielgliedrige Wesenheit. Wenn er schläft, ruhen im Bette nur sein physischer und sein Ätherleib. Der Astralleib mit dem Ich trennen sich von den niedern Gliedern und heben sich heraus in die geistige Welt. In ihr empfängt er Kräfte, erhabener als sie der Mensch während des Tages von Sonne und Mond erhält.",
+      "en": ""
+    },
+    {
+      "id": "b023",
+      "type": "paragraph",
+      "ko": "아스트랄체는 아스트랄계의 훨씬 더 가벼운 실체성 속에 편입되어 있기 때문에, 별들의 세계가 아스트랄체에 더 강하게 영향을 미칠 수 있습니다. 깨어 있을 때 물리적 힘들이 육체에 작용하는 것처럼, 이제 가까이 그리고 멀리 있는 별들의 세계가 아스트랄체에 작용합니다. 왜냐하면 인간은 별들의 공간과 동일한 우주 정신으로부터, 우주 전체로부터 태어났기 때문입니다.",
+      "de": "[ 23 ] Weil der Astralleib hineingegliedert ist in die viel leichtere Substantialität der astralen Welt, kann die Sternenwelt ihn stärker beeinflussen. Wie im Wachen die physischen Kräfte auf den physischen Leib wirken, so wirkt nun die nähere und weitere Sternenwelt auf den Astralleib, denn der Mensch ist herausgeboren aus dem Weltenall, aus demselben Weltengeiste wie der Sternenraum.",
+      "en": ""
+    },
+    {
+      "id": "b024",
+      "type": "paragraph",
+      "ko": "우리가 이처럼 태양과 달과 별들을 올려다볼 때, 우리는 그곳에서 어떤 힘들이 작용하는지 이해할 수 있으며, 우주 공간 속의 정신적인 것을 인식하는 법을 배우게 됩니다. 인간과 닮은 우주 신을 예감하는 것이 아니라, 우주 성운 뒤에 있는 정신적 힘들을 예감할 수 있으며, 그리하여 비로소 세계들이 어떻게 생겨나는지를 깨달을 수 있습니다.",
+      "de": "[ 24 ] Wenn wir so emporblicken zu Sonne, Mond und Sternen, können wir verstehen, welche Kräfte dort wirken, lernen erkennen das Geistige im Weltenraum. Nicht einen menschenähnlichen Weltengott können wir erahnen, die geistigen Kräfte hinter dem Weltennebel dagegen können wir erahnen und so erst einsehen, wie die Welten entstehen.",
+      "en": ""
+    },
+    {
+      "id": "b025",
+      "type": "paragraph",
+      "ko": "우리는 작용하는 힘들의 배후에서 이끌어 가는 존재들의 힘을 체험하기 시작합니다.",
+      "de": "[ 25 ] Wir fangen an, hinter den wirkenden Kräften zu erleben die Kräfte leitender Wesenheiten.",
+      "en": ""
+    },
+    {
+      "id": "b026",
+      "type": "paragraph",
+      "ko": "실러(Schiller) 역시 물리적인 별들의 세계만을 연구하는 천문학자들을 향해 이렇게 외쳤을 때 그와 같이 생각했습니다.",
+      "de": "[ 26 ] So dachte auch Schiller, wenn er den Astronomen, die nur die physische Sternenwelt erforschten, zurief:",
+      "en": ""
+    },
+    {
+      "id": "b027",
+      "type": "quote",
+      "ko": "성운과 태양들에 대해 나에게 그리 많이 떠들지 말라!\n자연이 단지 그대들에게 셀 거리를 준다고 해서 위대한가?\n그대들의 대상은 물론 공간 속에서 가장 숭고한 것이로되,\n그러나 벗들이여, 공간 속에는 숭고함이 깃들어 있지 않노라.",
+      "de": "Schwatzet mir nicht so viel von Nebelflecken und Sonnen! Ist die Natur nur groß, weil sie zu zählen euch gibt? Euer Gegenstand ist der erhabenste freilich im Raume; Aber, Freunde, im Raum wohnt das Erhabene nicht.",
+      "en": ""
+    },
+    {
+      "id": "b028",
+      "type": "paragraph",
+      "ko": "우리가 외적인 힘만을 고찰한다면 숭고함을 발견하지 못합니다. 그러나 우리가 정신적인 것을 찾고, 헤아릴 수 없는 별들의 세계로부터 우리 자신에게로 돌아온다면, 우리는 우리 내면에서 우주 공간을 관통하여 흐르는 정신적 생명의 마치 한 방울과도 같은 것을 볼 수 있습니다.",
+      "de": "[ 27 ] Wenn wir nur die äußeren Kräfte betrachten, finden wir das Erhabene nicht. Aber wenn wir das Geistige suchen, und von der unermeßlichen Sternenwelt zu uns selbst zurückkehren, so vermögen wir in unserm Innern gleichsam einen Tropfen des geistigen Lebens zu sehen, das den Weltenraum durchflutet.",
+      "en": ""
+    },
+    {
+      "id": "b029",
+      "type": "paragraph",
+      "ko": "우리가 그러한 마음가짐으로 천체들을 마주할 때, 우리는 괴테의 말씀을 더 잘 이해하게 됩니다. \"아, 그 수많은 수천만 개의 태양들이 인간의 눈에 비치지 않고 결국 한 인간의 마음을 기쁘게 하지 못한다면, 그 모든 것이 다 무엇이겠는가?\"",
+      "de": "[ 28 ] Wenn wir mit einer solchen Gesinnung den Himmelskörpern gegenüberstehen, verstehen wir besser Goethes Wort: Ach, was wären sie alle, die tausend Millionen Sonnen, wenn sie sich nicht spiegelten im Menschenauge und zuletzt nicht eines Menschen Herz erfreuten?",
+      "en": ""
+    },
+    {
+      "id": "b030",
+      "type": "paragraph",
+      "ko": "그것은 오만하게 들릴 수도 있지만, 우리가 그것을 올바르게 이해하고 올바르게 파악한다면 오히려 겸허한 말입니다. 왜냐하면 우리가 생명의 흐름이 흘러나오는 태양을 올려다보면, 그 힘은 너무나 강력하여 달의 힘에 의해 중화되지 않는다면 우리가 견뎌 낼 수 없을 것이기 때문입니다. 이처럼 우리는 우주 속에서 정신을 보지만, 동시에 우리 안에 우주 속의 정신을 지각할 수 있는 기관들을 지니고 있음을 압니다. 그러면 우리는 마치 우리가 직접 쳐다볼 수는 없지만 그 광채가 떨어지는 폭포에 반사되는 태양이 비치는 것처럼, 그 정신이 우리의 기관들 속에 비치게 합니다. 이는 괴테가 파우스트를 다시 지상의 삶으로 되돌려 놓은 뒤 그에게 하게 한 다음의 말 속에도 표현되어 있습니다.",
+      "de": "[ 29 ] Vermessen könnte es klingen, und es ist doch demütig, wenn wir es recht verstehen, recht erfassen. Denn, sehen wir empor zur Sonne, von der Lebensströme ausgehen, so [wirkt sie so] mächtig, daß wir sie nicht aushalten könnten, wenn sie nicht paralysiert würden durch die Mondenkräfte. So sehen wir im Weltenall den Geist, wissen aber, daß wir in uns Organe besitzen, mit denen wir den Geist im Weltenall wahrnehmen können. Dann lassen wir ihn so in den Organen spiegeln, wie sich die Sonne spiegelt, in die wir auch nicht unmittelbar sehen können, aber deren Glanz sich widerspiegelt im fallenden Wassersturz, so wie es auch in Goethes Worten zum Ausdruck kommt da, wo er Faust sagen läßt, nachdem er ihn wieder zum Erdenleben zurückgeführt hat:",
+      "en": ""
+    },
+    {
+      "id": "b031",
+      "type": "quote",
+      "ko": "그러니 태양은 내 등 뒤에 머물라!\n바위 벼랑을 뚫고 포효하는 저 폭포를\n나는 커져 가는 황홀경으로 바라보노라.\n낙차에서 낙차로 천 갈래, 다시 수만 갈래\n물줄기로 쏟아져 내리며,\n하늘 높이 물거품에 물거품을 뿜어 올리네.\n그러나 얼마나 장엄한가, 이 폭풍에서 솟아나와\n다채로운 무지개의 변하는 영속성이 아치를 그리네 ...\n때로는 선명히 그려지고, 때로는 허공에 녹아들며,\n사방에 향기롭고 서늘한 물보라를 흩뿌리네!\n그것이 인간의 노력을 비추어 주노라.\n그것을 깊이 사유하라, 그러면 더 정확히 깨달으리니:\n다채로운 반영(反映) 속에서 우리는 생명을 지니노라.",
+      "de": "So bleibe denn die Sonne mir im Rücken! Den Wassersturz, das Felsenriff durchbrausend, Ihn schau’ ich an mit wachsendem Entzücken. Von Sturz zu Sturze wälzt er jetzt in tausend, Dann abertausend Ströme sich ergießend, Hoch in die Lüfte Schaum an Schäume sausend. Allein wie herrlich, diesem Sturm ersprießend, Wölbt sich des bunten Bogens Wechseldauer ... Bald rein gezeichnet, bald in Luft zerfließend, Umher verbreitend duftig kühle Schauer! Der spiegelt ab das menschliche Bestreben. Ihm sinne nach, und du begreifst genauer: Am farbigen Abganz haben wir das Leben.",
+      "en": ""
+    }
+  ]
+}

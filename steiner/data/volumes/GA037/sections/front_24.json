@@ -1,0 +1,53 @@
+{
+  "ga": "GA037",
+  "section_id": "front_24",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "133. 발행 주기에 관하여",
+    "de": "Additions_13",
+    "en": "Additions_13"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "133. 발행 주기에 관하여",
+      "de": "133. Zu den Erscheinungszeiträumen",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "『루치퍼-그노시스(Luzifer - Gnosis)』 [삽입 전단]",
+      "de": "Luzifer - Gnosis [Beilagezettel]",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "독자 여러분께!",
+      "de": "An die Leser!",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "안타깝게도 이번 호의 발행이 너무나 오랫동안 지연되었습니다. 그 원인은 그동안 편집자가 다양한 활동으로 매우 바빴기 때문입니다. 편집자의 그 다른 활동들 역시 이 잡지가 헌신하고 있는 바로 그 대의에 봉사하고 있다는 점을 헤아려 주신다면, 독자 여러분께서도 이 지연을 너그러이 양해해 주실 것입니다. 다음 호들은 바라건대 덜 오래 기다리시게 될 것입니다.",
+      "de": "Leider ist das Erscheinen dieses Heftes allzu lange verzögert worden. Die Ursache liegt darin, dass in der Zwischenzeit der Herausgeber durch seine mannigfaltige Tätigkeit sehr in Anspruch genommen war. Die Leser werden die Verzögerung entschuldigen, wenn sie bedenken, dass ja auch die andersartige Tätigkeit des Herausgebers derselben Sache dient, welcher die Zeitschrift gewidmet ist. Die nächsten Hefte werden hoffentlich weniger lange auf sich warten lassen.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 박사.",
+      "de": "Dr. Rudolf Steiner.",
+      "en": ""
+    }
+  ]
+}

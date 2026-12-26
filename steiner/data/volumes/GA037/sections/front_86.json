@@ -1,0 +1,46 @@
+{
+  "ga": "GA037",
+  "section_id": "front_86",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "103. 이사회의 공지",
+    "de": "Member_Newsletter_24",
+    "en": "Member_Newsletter_24"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "103. 이사회의 공지",
+      "de": "103. Mitteilungen des Vorstandes",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "1924년 4월 27일 괴테아눔 인지학회 이사회 회의에서, 젊은이들을 위한 특별 회원 자격을 신설하기로 결의하였습니다. 이 자격은 1년간의 시범 기간을 거친 뒤 1년 후에 정식 회원 자격으로 전환됩니다.",
+      "de": "In der Sitzung des Vorstandes der Anthroposophischen Gesellschaft am Goetheanum vom 27. April 1924 wurde beschlossen, eine besondere Mitgliedschaft für junge Persönlichkeiten zu errichten, die probeweise ein Jahr dauern und nach einem Jahre in eine definitive übergehen soll.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "미성년자의 경우 이 회원 자격은 부모 또는 후견인의 동의가 있을 때에만 승인될 수 있습니다. 또한 입회 신청자가 발도르프학교를 졸업하였거나 이와 유사한 전제 조건을 갖춘 경우에 승인됩니다.",
+      "de": "Diese Mitgliedschaft kann bei Minderjährigen nur bewilligt werden, wenn Eltern oder Vormünder einverstanden sind. Sie wird bewilligt, wenn der Aufnahmebewerber die Waldorfschule absolviert hat oder ähnliche Vorbedingungen aufweist.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "괴테아눔 인지학회 이사회로서 우리는 이로써 루이스 베어베크(Louis Werbeck) 씨를 함부르크 지역의 학문적·예술적 사안을 담당하는 우리의 대표자로 위임합니다. 우리는 그가 이 영역에 속하는 모든 조치를 우리와의 합의하에 취할 권한이 있음을 인정합니다.",
+      "de": "Als Vorstand der Anthroposophischen Gesellschaft am Goetheanum autorisieren wir hierdurch Herrn Louis Werbeck als unseren Delegierten für wissenschaftliche und künstlerische Angelegenheiten im Gebiete von Hamburg. Wir erkennen ihn für befugt an, alle in diesen Kreis fallenden Anordnungen im Einverständnisse mit uns zu treffen.",
+      "en": ""
+    }
+  ]
+}

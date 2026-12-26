@@ -1,0 +1,46 @@
+{
+  "ga": "GA037",
+  "section_id": "front_19",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "128. 예비적 안내",
+    "de": "Additions_08",
+    "en": "Additions_08"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "128. 예비적 안내",
+      "de": "128. Vorbemerkung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "M. 콜린스(M. Collins)의 소설 『플리타(Flita)』 번역자의 주석에 붙인 예비적 안내, 『루치퍼-그노시스(Luzifer - Gnosis)』 제21호 게재",
+      "de": "zu Anmerkungen des Übersetzers von M. Collins Roman «Flita», in: Luzifer - Gnosis, Nr. 21",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "신지학회(Theosophical Society) 회원들이 영어에서 번역함. 수크비아 출판사(Sucviaverlag). 베르크슈트라세의 유겐하임(Jugenheim an der Bergstraße).",
+      "de": "Aus dem Englischen übersetzt von Mitgliedern der Theosophical Society. Sucviaverlag. Jugenheim an der Bergstraße.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "제가 직접 이 소설에 대해 말씀드리기 전에, 번역자 중 한 분이 저에게 건네준 다음의 글을 여기에 전하고자 합니다. 그에 이어서 저 자신의 서평을 싣도록 하겠습니다.",
+      "de": "Bevor ich selbst etwas über diesen Roman sage, soll hier das Folgende mitgeteilt werden, das mir einer der Übersetzer überlassen hat. Daran anschließend gebe ich dann die eigene Besprechung.",
+      "en": ""
+    }
+  ]
+}

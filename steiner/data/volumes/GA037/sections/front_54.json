@@ -1,0 +1,39 @@
+{
+  "ga": "GA037",
+  "section_id": "front_54",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "알베르트 슈테펜 40세 생일 축하 모임 게시문",
+    "de": "AS_Newsletter_14",
+    "en": "AS_Newsletter_14"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "66. 게시문",
+      "de": "66. Aushang",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "괴테아눔의 우리 벗들에게,",
+      "de": "An unsere Freunde am Goetheanum,",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "벗들께서 12월 10일 수요일에 알베르트 슈테펜의 마흔 번째 생일을 기리기 위해 괴테아눔에 모이기를 원하고 있습니다. 저는 그 모임에 직접 참석할 수는 없으나, 정신적으로는 온전히 함께할 것입니다. 왜냐하면 저의 마음은 슈테펜의 평생 업적에 대한 경탄과 인정으로 가득하며, 우리가 그를 우리의 사람이라 부를 수 있다는 따뜻한 정신적 기쁨으로 충만해 있기 때문입니다. 모임은 수요일 오후 5시, 목공소 강연장에서 열릴 예정입니다.",
+      "de": "Freunde wünschen, am Mittwoch, 10. Dezember, zu Ehren von Albert Steffens vierzigstem Geburtstag sich am Goetheanum zu versammeln. Ich kann nicht persönlich bei der Versammlung sein; aber ich werde im Geiste voll anwesend sein, denn mein Herz ist in bewundernder Anerkennung bei Steffens Lebenswerk; und es ist voll warmer Geistesfreude davon erfüllt, dass wir ihn den Unsern nennen dürfen. Die Versammlung soll stattfinden Mittwoch, 5 Uhr, im Vortragssaale der Schreinerei.",
+      "en": ""
+    }
+  ]
+}

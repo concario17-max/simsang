@@ -1,0 +1,39 @@
+{
+  "ga": "GA037",
+  "section_id": "front_85",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "인지학회 행정에 관하여 (V)",
+    "de": "Member_Newsletter_23",
+    "en": "Member_Newsletter_23"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "102. 인지학회 행정에 관하여",
+      "de": "102. Zur Verwaltung der Anthroposophischen Gesellschaft",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "각 국가학회의 사무총장 또는 이사회 앞으로 신규 입회 회원을 위한 새로운 입회신청서 양식이 곧 발송됩니다. 이 양식을 각 지부 지도자들에게 배부해 주시기 바랍니다.",
+      "de": "Den Generalsekretären bzw. Vorständen der Landesgesellschaften gehen demnächst neue Vordrucke von Aufnahmeanträgen für neu eintretende Mitglieder zu. Wir bitten, diese Vordrucke an die Zweigleiter zu verteilen.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "인지학회에 회원으로 입회하고자 하는 분은 본인이 이 입회신청서를 작성하고 지부 지도자의 서명을 받아 해당 국가학회 사무국으로 제출해야 합니다. 국가학회의 사무총장 또는 이사회가 그분의 입회를 승인하면, 본인이 서명한 회원증을 도르나흐의 보편 학회로 보내고 그곳에서 슈타이너 박사의 부서가 이루어집니다. 입회신청서는 국가학회에 보관됩니다.",
+      "de": "Wenn jemand als Mitglied in die Anthroposophische Gesellschaft einzutreten wünscht, so wäre dieser Aufnahmeantrag von der betreffenden Persönlichkeit auszufüllen und - vom Zweigleiter unterzeichnet - an das Sekretariat der betreffenden Landesgesellschaft einzusenden. Wenn der Generalsekretär bzw. Vorstand der Landesgesellschaft die Aufnahme dieser Persönlichkeit befürwortet, so sendet er eine von ihm unterzeichnete Mitgliedskarte an die allgemeine Gesellschaft in Dornach, wo dann die Gegenzeichnung durch Herrn Dr. Steiner erfolgt. Der Aufnahmeantrag verbleibt bei der Landesgesellschaft.",
+      "en": ""
+    }
+  ]
+}

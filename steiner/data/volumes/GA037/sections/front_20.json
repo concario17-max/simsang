@@ -1,0 +1,39 @@
+{
+  "ga": "GA037",
+  "section_id": "front_20",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "129. 편집자의 주석",
+    "de": "Additions_09",
+    "en": "Additions_09"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "129. 편집자의 주석",
+      "de": "129. Anmerkung des Herausgebers",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "『루치퍼-그노시스(Luzifer-Gnosis)』, 제31호",
+      "de": "Luzifer-Gnosis, Nr. 31",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이 논문에 대해 다양한 이의와 의구심 등이 뒤따를 수 있다는 점은 충분히 이해할 수 있습니다. 여러 오해를 미연에 방지하기 위해 편집자는 다음 호에서 몇 가지 논평을 덧붙이고자 합니다. 사안의 성격상 이 논평은 다소 상세해야 하므로, 단순한 주석으로 처리하지 않고 제32호에 독립된 짧은 논문으로 싣도록 하겠습니다.",
+      "de": "Es ist begreiflich, dass sich an diesen Aufsatz mannigfache Einwendungen, Zweifel usw. schließen können. Um manchem Missverständnis vorzubeugen, wird der Herausgeber in dem nächsten Hefte einige Bemerkungen sich erlauben. Da diese der Natur der Sache nach etwas ausführlich sein müssen, so sollen sie nicht in einer Anmerkung abgetan, sondern No. 32 in einem selbstständigen kleinen Aufsatz gebracht werden.",
+      "en": ""
+    }
+  ]
+}

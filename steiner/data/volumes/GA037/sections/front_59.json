@@ -1,0 +1,53 @@
+{
+  "ga": "GA037",
+  "section_id": "front_59",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "오이리트미 공연 관객 회원들에게 보내는 게시문",
+    "de": "AS_Newsletter_19",
+    "en": "AS_Newsletter_19"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "71. 게시문",
+      "de": "71. Aushang",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "오늘 오이리트미 공연을 찾으신 회원 여러분께!",
+      "de": "An die Mitglieder, welche die heutige Eurythmievorstellung besuchen!",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "헤겔이 벗 횔덜린에게 바친 시 「엘레우시스(Eleusis)」가 이번 공연에 포함된 데에는 인지학 활동의 초창기에 관한 뜻깊은 기억들이 얽혀 있습니다. 마리 폰 지버스(마리 슈타이너)가 이미 그 활동의 첫해에 낭송했던 바로 이 시를 통해, 언어조형 예술을 위한 우리의 공동 작업이 시작되었습니다. 지금 우리가 인지학의 발전 속에서 이 예술과 관련하여 매우 중요한 지점에 서 있기에, 저는 이 사실을 상기하며 여전히 육체적으로 함께하지 못함을 아쉬워하면서 오늘 공연을 찾으신 우리 회원 여러분께 지극히 따뜻한 생각을 전하고자 합니다.",
+      "de": "Mit der Einfügung des Gedichtes Eleusis das Hegel an seinen Freund Hölderlin gerichtet hat, sind bedeutsame Erinnerungen an die ersten Zeiten des anthroposophischen Wirkens verknüpft. An diesem Gedicht, das Marie von Sivers (Marie Steiner) schon im ersten Jahr dieses Wirkens rezitierte, begann unsere gemeinsame Arbeit für die Kunst der Wortgestaltung. Da wir jetzt in einem so wichtigen Punkte in Bezug auf diese Kunst innerhalb der anthroposophischen Entwicklung stehen, wollte ich, an diese Tatsache erinnernd, und bedauernd, dass ich noch immer physisch abwesend sein muss, unseren die heutige Vorstellung besuchenden Mitgliedern die allerherzlichsten Gedanken senden.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "저의 따뜻한 인사에, 저로 인해 자리를 함께하지 못하고 있는 사랑하는 벗 I. 베그만 박사도 마음을 보탭니다.",
+      "de": "Meiner herzlichen Begrüßung schließt sich meine liebe Freundin, Dr. I. Wegman, die ja durch mich ferngehalten wird, an.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "지극한 마음을 담아 루돌프 슈타이너 드림",
+      "de": "In aller Herzlichkeit Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

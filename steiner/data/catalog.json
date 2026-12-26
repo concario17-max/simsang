@@ -100,6 +100,25 @@
       "cover": "data/volumes/GA004/cover.webp"
     },
     {
+      "ga": "GA004a",
+      "theme": "foundations",
+      "title": {
+        "ko": "《자유의 철학》 문서집",
+        "de": "Dokumente zur «Philosophie der Freiheit»",
+        "en": "Documents on the Philosophy of Freedom"
+      },
+      "date_range": "1894–1921",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 5,
+      "exports": {},
+      "cover": "data/volumes/GA004a/cover.webp"
+    },
+    {
       "ga": "GA005",
       "theme": "foundations",
       "title": {
@@ -676,6 +695,82 @@
       "cover": "data/volumes/GA033/cover.jpg"
     },
     {
+      "ga": "GA034",
+      "theme": "articles",
+      "title": {
+        "ko": "루치퍼-그노시스 (1903–1908)",
+        "de": "Luzifer-Gnosis 1903–1908",
+        "en": "Lucifer-Gnosis 1903–1908"
+      },
+      "date_range": "1903–1908",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 102,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA034/cover.jpg"
+    },
+    {
+      "ga": "GA035",
+      "theme": "articles",
+      "title": {
+        "ko": "철학과 인지학: 논설집 (1904–1923)",
+        "de": "Philosophie und Anthroposophie: Gesammelte Aufsätze 1904–1923",
+        "en": "Philosophy and Anthroposophy"
+      },
+      "date_range": "1904–1923",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 17,
+      "lecture_count": 0,
+      "exports": {},
+      "cover": "data/volumes/GA035/cover.jpg"
+    },
+    {
+      "ga": "GA036",
+      "theme": "articles",
+      "title": {
+        "ko": "현대 문화 위기 속의 괴테아눔 이념: 《괴테아눔》 주간지 논설집 (1921–1925)",
+        "de": "Der Goetheanumgedanke inmitten der Kulturkrisis der Gegenwart: Gesammelte Aufsätze 1921–1925",
+        "en": "The Goetheanum Impulse Amidst the Cultural Crisis of the Present"
+      },
+      "date_range": "1921–1925",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 77,
+      "exports": {},
+      "cover": "data/volumes/GA036/cover.jpg"
+    },
+    {
+      "ga": "GA037",
+      "theme": "articles",
+      "title": {
+        "ko": "신지학회·인지학회 소식지 및 보고서",
+        "de": "Mitteilungen und Berichte aus der Theosophischen und Anthroposophischen Gesellschaft",
+        "en": "Newsletters and Reports"
+      },
+      "date_range": "1902–1925",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 138,
+      "lecture_count": 11,
+      "exports": {},
+      "cover": "data/volumes/GA037/cover.jpg"
+    },
+    {
       "ga": "GA040",
       "theme": "lectures",
       "title": {
@@ -793,6 +888,44 @@
       "cover": "data/volumes/GA043/cover.jpg"
     },
     {
+      "ga": "GA053",
+      "theme": "public",
+      "title": {
+        "ko": "인간의 기원과 목표: 정신과학의 근본 개념",
+        "de": "Ursprung und Ziel des Menschen: Grundbegriffe der Geisteswissenschaft",
+        "en": "The Origin and Purpose of Humanity"
+      },
+      "date_range": "1904–1905",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 23,
+      "exports": {},
+      "cover": "data/volumes/GA053/cover.jpg"
+    },
+    {
+      "ga": "GA054",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "세계 수수께끼와 인지학",
+        "de": "Die Welträtsel und die Anthroposophie",
+        "en": "World-Riddles and Theosophy"
+      },
+      "date_range": "1905–1906",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 22,
+      "exports": {},
+      "cover": "data/volumes/GA054/cover.jpg"
+    },
+    {
       "ga": "GA055",
       "theme": "lectures",
       "title": {
@@ -813,6 +946,63 @@
         "pdf": "data/volumes/GA055/exports/GA055_초감각적_인식과_현대_삶_완역본.pdf"
       },
       "cover": "data/volumes/GA055/cover.jpg"
+    },
+    {
+      "ga": "GA056",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "영혼과 정신의 인식",
+        "de": "Die Erkenntnis der Seele und des Geistes",
+        "en": "Knowledge of Soul and Spirit"
+      },
+      "date_range": "1907–1908",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 15,
+      "exports": {},
+      "cover": "data/volumes/GA056/cover.jpg"
+    },
+    {
+      "ga": "GA057",
+      "theme": "public_lectures",
+      "title": {
+        "ko": "정신을 어디서 어떻게 찾는가?",
+        "de": "Wo und wie findet man den Geist?",
+        "en": "Where and How Does One Find the Spirit?"
+      },
+      "date_range": "1908–1909",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 18,
+      "exports": {},
+      "cover": "data/volumes/GA057/cover.jpg"
+    },
+    {
+      "ga": "GA058",
+      "theme": "public",
+      "title": {
+        "ko": "영혼 생활의 변형: 영혼 체험의 길 I",
+        "de": "Metamorphosen des Seelenlebens: Pfade der Seelenerlebnisse I",
+        "en": "Metamorphoses of the Soul I"
+      },
+      "date_range": "1909",
+      "languages": [
+        "ko",
+        "de",
+        "en"
+      ],
+      "front_count": 0,
+      "lecture_count": 9,
+      "exports": {},
+      "cover": "data/volumes/GA058/cover.jpg"
     },
     {
       "ga": "GA093",

@@ -1,0 +1,60 @@
+{
+  "ga": "GA037",
+  "section_id": "front_22",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "131. 잡지의 발행 형식에 관하여",
+    "de": "Additions_11",
+    "en": "Additions_11"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "131. 잡지의 발행 형식에 관하여",
+      "de": "131. Zum Erscheinungsbild der Zeitschrift",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "『루치퍼-그노시스(Luzifer - Gnosis)』, 제34호",
+      "de": "Luzifer - Gnosis, Nr. 34",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "독자 여러분께!",
+      "de": "An die Leser!",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "잡지 『루치퍼-그노시스』의 외적인 면에서는 각 호가 자유로운 간격으로 발행되어 특정 월별 날짜에 구속되지 않는다는 변화가 생겼습니다. 따라서 표지에도 호수만 기재되어 있을 뿐 월(月)은 표시되지 않습니다. 구독료는 특정 기간이 아니라 12호(또는 6호나 3호)를 기준으로 이해하셔야 합니다. 언제든지 일정 권수의 호에 대해 구독을 신청하실 수 있습니다.",
+      "de": "In Bezug auf das Äußere der Zeitschrift «Luzifer - Gnosis» ist die Veränderung eingetreten, dass die Hefte in freien Zwischenräumen erscheinen, sich also nicht an ein Monatsdatum binden. Deshalb wird man auch nur die Nummer auf dem Hefte, nicht aber einen Monat verzeichnet finden. Der Abonnementspreis ist für 12 (respektive 6 oder 3) Hefte zu verstehen, nicht für eine bestimmte Zeit. Man kann jederzeit abonnieren, also für eine bestimmte Anzahl Hefte.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "앞으로 두 호 사이의 간격이 「자유롭게」 정해진다 하더라도, 일반적으로 그 간격이 한 달을 넘지 않도록 주의를 기울일 것입니다.",
+      "de": "Wenn auch die Zwischenzeit zwischen zwei Heften in Zukunft eine «freie» sein soll, so wird doch Sorge getragen werden, dass im Allgemeinen der Abstand einen Monat nicht überschreite.",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 박사, 베를린 W., 모츠슈트라세(Motzstraße) 17.",
+      "de": "Dr. Rudolf Steiner, Berlin W., Motzstraße 17.",
+      "en": ""
+    }
+  ]
+}

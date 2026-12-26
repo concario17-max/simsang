@@ -1,0 +1,39 @@
+{
+  "ga": "GA037",
+  "section_id": "front_98",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "75. 루돌프 슈타이너 박사 저작의 번역",
+    "de": "Scholl_01",
+    "en": "Scholl_01"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "75. 루돌프 슈타이너 박사 저작의 번역",
+      "de": "75. Übersetzungen Der Werke Von Dr. R. Steiner",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "저의 저술 중 하나가 여러 사람에 의해 동시에 영어로 번역되는 일이 여러 차례 발생하였습니다. 이러한 중복 작업을 방지하기 위해, 저는 이 목적을 위한 영국 내 저의 대리인으로 막스 기지(Max Gysi, Belsize Lodge, Belsize Lane, London N.W.) 씨를 임명하였습니다. 저의 저작 중 하나를 영어로 번역하고자 하시는 모든 분께서는 그 의사를 기지 씨에게 알려 주시기 바라며, 그는 어떠한 문의에도 기꺼이 답해 드릴 것입니다.",
+      "de": "Es ist verschiedentlich vorgekommen, dass eine meiner Schriften von mehreren Personen gleichzeitig ins Englische übersetzt worden ist. Um dem vorzubeugen, dass solche doppelte Arbeit vorgenommen wird, habe ich als meinen Vertreter in England zu diesem Zweck Herrn Max Gysi, Belsize Lodge, Belsize Lane, London N.W. ernannt und bitte alle diejenigen, welche beabsichtigen, eins meiner Werke ins Englische zu übersetzen, ihre Absicht Herrn Gysi mitzuteilen, der zu jeder Auskunft bereit ist.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 박사",
+      "de": "Dr. Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "ga": "GA037",
+  "section_id": "front_60",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "낭송 발표회 안내 게시문 (1925년 2월)",
+    "de": "AS_Newsletter_20",
+    "en": "AS_Newsletter_20"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "72. 게시문",
+      "de": "72. Aushang",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "언어 및 음악 예술부",
+      "de": "Sektion für redende und musikalische Künste",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "1925년 2월 17일 화요일 저녁 8시에 옛 시와 새 시를 함께 선보이는 낭송 발표회가 열립니다. 합창 시편들이 새로운 방식으로 낭송될 것입니다. 주요 내용은 프리드리히 돌딩거 박사의 시 작품들입니다. 낭송에는 에드빈 프로뵈제와 케테 하커 및 언어조형 강좌의 다른 수강생들이 출연합니다.",
+      "de": "Am Dienstag, 17. Februar 1925, abends 8 Uhr, wird eine Rezitations-Darbietung mit älteren und neueren Gedichten stattfinden. Es werden Chor-Dichtungen in neuer Art gesprochen werden. Den Hauptinhalt bilden Dichtungen Dr. Friedrich Doldingers. Rezitatorisch werden auftreten Edwin Froböse und Käthe Hacker und andere Teilnehmer am Kurs für Sprachgestaltung.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "마리 슈타이너 I. 베그만 박사 루돌프 슈타이너",
+      "de": "Marie Steiner Dr. I. Wegman Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

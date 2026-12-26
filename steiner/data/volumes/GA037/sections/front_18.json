@@ -1,0 +1,39 @@
+{
+  "ga": "GA037",
+  "section_id": "front_18",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "127. 주석",
+    "de": "Additions_07",
+    "en": "Additions_07"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "127. 주석",
+      "de": "127. Anmerkung",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "O. 키퍼(Dr. O. Kiefer) 박사의 논문 「플로티노스의 현자 이상」에 붙인 주석, 『루치퍼-그노시스(Luzifer - Gnosis)』 제13호 게재",
+      "de": "zum Artikel «Plotins Ideal des Weisen» von Dr. O. Kiefer, in: Luzifer - Gnosis, Nr. 13",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "이번 호와 이전 호에 실린 플로티노스(Plotin)의 세계관에 관한 저자의 서술에 대해서는 다음 호에서 몇 가지 논평이 이어질 것입니다. 이에 대해서는 전혀 다른 관점에서도 고찰할 수 있습니다. 루돌프 슈타이너",
+      "de": "Im nächsten Hefte sollen einige Bemerkungen folgen über die Ausführungen des Verfassers in Bezug auf Plotins Weltanschauung in diesem und im vorigen Heft. Man kann diese noch von einem ganz anderen Gesichtspunkte ansehen. Rudolf Steiner",
+      "en": ""
+    }
+  ]
+}

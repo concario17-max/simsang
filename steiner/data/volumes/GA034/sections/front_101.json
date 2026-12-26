@@ -1,0 +1,53 @@
+{
+  "ga": "GA034",
+  "section_id": "front_101",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "98. 소식: 도서 안내",
+    "de": "98. Mitteilungen: Hinweise auf Bücher",
+    "en": "98. Mitteilungen: Hinweise auf Bücher"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "98. 소식: 도서 안내",
+      "de": "98. Mitteilungen: Hinweise auf Bücher",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "[ 1 ] 방금 출간되었습니다: 에두아르 쉬레(Edouard Schuré)의 《위대한 입문자들(Die großen Eingeweihten)》. 마리 폰 지버스(Marie v. Sivers)의 공인 번역. 라이프치히 막스 알트만(Max Altmann) 출판사 간행. 이 책은 신지학회 베를린 베전트 분회(주소: 베를린 모츠슈트라세 17번지, 마리 폰 지버스 양)를 통해서도 구입할 수 있습니다. 가격은 가제본 5마르크, 양장본 6마르크입니다.",
+      "de": "[ 1 ] Soeben ist erschienen: «Die großen Eingeweihten» von Edouard Schuré. Autorisierte Übersetzung von Marie v. Sivers. Leipzig, Verlag von Max Altmann. Das Buch kann auch bezogen werden durch den Berliner Besant-Zweig der Theosophischen Gesellschaft, Adresse Frl. Marie v. Sivers, Berlin, Motzstraße 17. Es kostet ungebunden 5 Mark, gebunden 6 Mark.",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[ 2 ] 루돌프 슈타이너 박사의 《신지학(Theosophie)》 초판은 이미 절판되었습니다. 현재 제2판이 준비 중이며, 곧 라이프치히의 막스 알트만 출판사에서 출간될 예정입니다. 따라서 이 책은 조만간 다시 구입하실 수 있게 됩니다.",
+      "de": "[ 2 ] Die «Theosophie» von Dr. Rudolf Steiner ist in erster Auflage bereits vergriffen. Es wird soeben eine zweite Auflage veranstaltet, die in Kürze im Verlage von Max Altmann in Leipzig erscheinen wird. Das Buch wird also allerbaldigst wieder zu haben sein.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "[ 3 ] 이제 곧 이 책의 속편도 《비밀학(Geheimwissenschaft)》이라는 제목으로 출간될 것입니다. 저자의 부득이하고도 끊임없는 강연 활동 때문에 이 책의 출간이 이토록 오랫동안 지연되었습니다. 그러나 이제는 어떤 일이 있어도 세상에 선보이고자 합니다.",
+      "de": "[ 3 ] Nunmehr wird auch in kürzester Zeit die Fortsetzung dieses Buches unter dem Titel «Geheimwissenschaft» erscheinen. Nur die unbedingt notwendige ununterbrochene Vortragstätigkeit des Verfassers hat das Erscheinen dieses Buches so lange verzögert. Nun aber soll es unter allen Umständen der Öffentlichkeit übergeben werden.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "[ 4 ] 중요한 저서 《위대한 입문자들》에 대한 아름다운 보완작으로 에두아르 쉬레의 희곡 《루치퍼의 아이들(Die Kinder des Lucifer)》이 있습니다. 마리 폰 지버스의 공인 번역이며, 루돌프 슈타이너 박사의 서문이 실려 있습니다. 이 책 역시 베를린 모츠슈트라세 17번지 폰 지버스 양을 통해서나 라이프치히 막스 알트만 출판사를 통해 구입할 수 있습니다. 가격은 3마르크입니다.",
+      "de": "[ 4 ] Eine schöne Ergänzung zu dem wichtigen Buche «Die großen Eingeweihten» bildet Edouard Schurés Drama «Die Kinder des Lucifer». Autorisierte Übersetzung von Marie v. Sivers. Mit einem Vorwort von Dr.Rudolf Steiner. Es kann ebenfalls durch Fräulein von Sivers, Berlin, Motzstraße 17, bezogen werden, sowie durch die Verlagshandlung Max Altmann in Leipzig. Es kostet 3 Mark.",
+      "en": ""
+    }
+  ]
+}

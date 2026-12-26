@@ -1,0 +1,88 @@
+{
+  "ga": "GA037",
+  "section_id": "front_39",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "148. 퀴르슈너 소형 백과사전 수록 항목",
+    "de": "Additions_28",
+    "en": "Additions_28"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "148. 퀴르슈너 소형 백과사전 수록 항목",
+      "de": "148. Lexikonartikel aus Kürschners Taschen-Konversationslexikon",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "heading",
+      "ko": "결정 (Kristall)",
+      "de": "Kristall",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "[광물] 평면들로 둘러싸여 있습니다. 6개의 결정계로 구분합니다. 한 결정계의 기본 형태는 그 면들이 축의 끝점들을 지나는 형태입니다.",
+      "de": "[Mineral] v. ebenen Flächen begrenzt. Untersch. 6 Systeme. Grundgestalt e. KSyst. jene, deren Flächen dch d Endpkte d Achsen gehen.",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "1) 등축정계(Tesserales System): 서로 수직인 같은 길이의 3축을 기준으로 합니다. 완면상(전등축정, holoedrisch) 형태들은 3축 방향에 따라 완전한 대칭을 지닌 형태들입니다. 기본 형태는 8개의 정삼각형으로 둘러싸인 정팔면체(도판 XIX 그림 1)입니다. 마름모십이면체(그림 3)는 12개의 동일한 마름모로 둘러싸여 있습니다. 육면체(정육면체)(그림 2)는 6개의 동일한 정사각형으로 둘러싸여 있습니다. 사육면체(Tetrakishexaeder)(그림 4)는 24개의 이등변삼각형으로 둘러싸여 있으며, 정육면체의 각 면 위에 사각뿔이 얹힌 형태입니다. 삼팔면체(Triakisoktaeder)(그림 5)(각뿔팔면체)는 24개의 이등변삼각형으로 둘러싸여 있으며, 팔면체의 각 면 위에 삼각뿔이 얹힌 형태입니다. 이십사면체(Ikositetraeder)(그림 6)는 24개의 연꼴(델토이드)로 둘러싸여 있으며, 육팔면체(Hexakisoktaeder)(그림 7)(48면체)는 48개의 부등변삼각형으로 둘러싸여 있습니다. 모든 완전한 형태는 기하학적으로 동일하지만 위치가 다른(양, 음) 2개의 반쪽 형태로 분할될 수 있습니다. 사면체적 반쪽 형태는 번갈아 놓인 팔분면의 면들을 확장하여 얻습니다. 이에 따라 팔면체는 2개의 사면체(그림 8 및 9)로, 삼팔면체는 2개의 연꼴십이면체(그림 11)로, 이십사면체는 2개의 삼각십이면체(그림 10)로, 육팔면체는 2개의 육사면체(그림 12)로 분할됩니다. 십이면체적 반쪽 형태는 사육면체와 육팔면체에서 번갈아 놓인 면들을 서로 교차할 때까지 확장하여 얻으며, 오각십이면체(그림 13)와 편육팔면체(Dyakisoktaeder)(그림 14)가 됩니다. 복합형(Kombinationen): 같은 결정계의 형태들에 속하는 면들이 함께 나타나는 결정으로, 예를 들어 정육면체의 꼭짓점들이 팔면체 위치의 면들에 의해 깎여 있거나 사면체의 6개 꼭짓점이 다시 사면체 면들에 의해 깎인 경우입니다(그림 15~18).",
+      "de": "1) Tesserales S. Af 3 gleichlang afeinand. senkr. stehd. Achsen bezog. Plenotesserale (holoedrische) Gestalten sd jene, w. nch d. 3 Achsenrichtgn vollkommene Symmetrie besitzen. Grundgestalt d. Oktaeder (Taf. XIX Fig. 1) begrenzt v. 8 gleichseit. Dreiecken. Rhomben-Dodekaeder (Fig. 3) begr. v. 12 gleich. Rhomben. Hexaeder (Würfel) (Fig. 2) begr. v. 6 gleich. Quadrat. Tetrakis Hexaeder (Fig. 4) begr. v. 24 gleichschenklig. Dreieck. Gest. ist e. Würf. a. dess. Seiten j.e. 4seitige Pyramide afgesetzt ist. Triakisoktaeder (Fig. 5) (Pyramidenokt.), begr. v. 24 gleichschenkl. Dreiecken. Oktaeder mt a.j. Seite afgesetzt. 3seit. Pyr.; Ikositetaeder (Fig 6) begr. v. 24 Deltoiden; Hexakisoktaeder (Fig. 7) (Tetracontaoct) begr. v. 48 ungleichseit. Dreieck. Jede vollständ. Gestalt ist in 2 geometrisch gleiche, dch Stellg verschied. (positiv, negativ) Hälften zerlegb Tetraedische Hälft. erhält man dch Ausdehnung d. Flächen d. abwechs. Oktanten. Es zerfällt: Oktaeder in 2 Tetraeder (Fig. 8 u. 9) Triakisokt. in 2 Deltoiddodekaeder (Fig. 11), das Ikositetr i. 2 Trigondodekaeder (Fg. 10). Das Hexakisokt. in 2 Hexakistetraed. (Fig. 12). Dodekaedrische Hälften a.d Tetrakishexaeder u. Hexakisoktaed. dch Ausdehng d abwechs Flächen bis z. ihrem Schnitt: Pentagondodekaeder (Fig. 13), Dyakisoktaed. (Fig. 14). Kombinationen. Krist. an denen Fläch. v. Gestalt dess Systems vorkomm., zB. wenn d. Ecken d Würfels dch Fläch. mt d. Lage d Oktaeders abgestumpft sind od.d. 6 Ecken d Tetraeder wied. dch TetFläch. (Fig 15/18).",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "2) 정방정계(Tetragonales System): 서로 수직인 3축을 기준으로 하며, 그중 2축은 길이가 같습니다. 8개의 이등변삼각형으로 둘러싸인 각뿔(기본 형태)(그림 19)과 정사각형 단면을 가진 각주(정사각형의 경계면을 저면 피나코이드라 부릅니다)(그림 20)가 있습니다. 복정방각뿔은 8개의 삼각형 각각 대신 2개씩이 나타날 때 생기며, 복정방각주도 이와 유사합니다(그림 21, 22). 제2종 각뿔(Deuteropyramide)과 제2종 각주(Deuteroprisma)는 각뿔의 밑면 변이나 각주의 단면이 축의 끝점을 지나지 않고 축에 평행할 때 생깁니다(그림 23, 24). 반면상 형태로는 정방 쐐기형(정방각뿔의 절반)(그림 25)이 있습니다.",
+      "de": "2) Tetragonales S. bzog a. 3 afeinand. senkr. Achs. 2 gleich lang. Pyramide v. 8 gleichschenk Dreieck begr. (Grundgest.) (Fig. 19) Prisma mt quadrats. Querschnitt (d. quadrats. Grenzfl. heißt basisch. Pinakoid) (Fg. 20). Ditetrag. Pyr. entst. wenn statt jeder d. 8 Dreiecks. 2 auftret. Analog d. Ditet. Prisma (Fig 21, 22). Deuteropyr. u. Deuteroprisma entst. wenn d. Seit. d. Basis d. Pyr. od. d. Querschnitt d. Prisma ncht dch d. Endpkte d Achsen geh. sond. z. dens. parallel sd. (Fig. 23, 24) hemiedrische Gestalten: Tetrat. sphenoid (Hälfte d. tetpyr.) (Fig. 25).",
+      "en": ""
+    },
+    {
+      "id": "b005",
+      "type": "paragraph",
+      "ko": "3) 사방정계(Rhombisches System): 길이가 서로 다르고 상호 수직인 3축을 기준으로 합니다. 그중 하나를 주축으로 삼고, 나머지 둘 가운데 긴 축을 장축(Makroachse), 짧은 축을 단축(Brachyachse)이라 합니다. 기본 형태는 각뿔(그림 28)과 각주(그림 29)입니다. 장축 지붕면(Makrodoma)은 장축에 평행한 4개의 면을 가진 각주로서, 양쪽이 단축에 평행한 면(단축 피나코이드)으로 닫혀 있습니다(그림 30). 단축 지붕면(Brachydoma)은 단축에 대해 이와 동일한 형태입니다(그림 31).",
+      "de": "3) Rhomb. S. bezog. a. 3 ungleich. u. einand. senkr. Achs. D.e. wird as Hauptachse gewählt, dann v.d. and. d. läng. Makroachse, d. kürz. Brachyachse grundgest. Pyr (Fg 28) Prism (Fig 29). Makrodoma Prism m. 4 z. Makroachs. parall. Fläch. beiderseits abgeschl. d.z. Brachyachs. parall. Fläch (Brachypinakoid) (Fg 30). Brachydoma dass. i. Bezg a Brachyachse (Fg 31).",
+      "en": ""
+    },
+    {
+      "id": "b006",
+      "type": "paragraph",
+      "ko": "4) 단사정계(Monoklinisches System): 길이가 다른 3축을 기준으로 하며, 그중 2축은 비스듬한 각도로 기울어져 있고 다른 2쌍은 수직입니다. 비스듬한 두 축 가운데 하나가 주축, 두 번째 비스듬한 축이 경사축(Klinoachse), 두 축 모두에 수직인 세 번째 축이 직교축(Orthoachse)입니다. 기본 형태는 8개의 부등변삼각형으로 둘러싸인 각뿔(그림 34), 각주(그림 35), 경사축에 평행한 4개의 면으로 이루어진 경사 지붕면(Klinodoma)(그림 36), 직교 지붕면(Orthodoma)(그림 37)입니다. 5) 삼사정계(Triklinisches System): 서로 비스듬한 각도로 기울어진 3축을 기준으로 합니다. 하나는 주축이고 나머지 둘은 장축과 단축입니다. 기본 형태는 각뿔(그림 39)이며, 나머지는 사방정계와 유사합니다.",
+      "de": "4) Monoklinisch. S bez. a. 3 ungl. Achs. 2 unt. schief. Wink. geneigt, 2 and. senkr. E.d. beid. schief. Hauptachs. 2. schief. Klinoachse, d. 3. af beid. senkr. Orthoachs. Grundgest. Pyr. begr. v. 8 ungleichs. Dreieck. (Fg. 34) Prisma (Fig. 35) Klinodoma (4 z. Kl. achs. par. Fläch. (36) Orthodoma (F. 37). 5) Triklinisch. S. bez. a. 3 u. schief. Wink. gem. Achs. Eine Hptachse d. beiden and. Makro-, Brachyachs. Ggst. Pyr. (Fg 39) d. übrig. analog d. rhomb $.",
+      "en": ""
+    },
+    {
+      "id": "b007",
+      "type": "paragraph",
+      "ko": "6) 육방정계(Hexagonales System): 60도의 각도로 서로 교차하는 같은 길이의 3축과, 이 축들에 수직이며 더 길거나 짧은 제4축(주축)을 가집니다. 기본 형태는 정육각형을 밑면으로 하는 육방각뿔(그림 41)과 각주(그림 42)입니다. 복육방 형태들은 사방정계에서와 상응합니다. 제2종 각뿔과 제2종 각주는 일반 각뿔에 대해 30도 회전된 위치에 있으며, 면들이 축을 자르지 않고 축에 평행합니다. 육방각뿔의 번갈아 놓인 면들을 확장하면 6개의 동일한 마름모로 둘러싸인 마름모면체(Rhomboeder)(그림 45)가 됩니다. 복육방각뿔은 반쪽 형태로 12개의 부등변삼각형으로 둘러싸인 부등변삼각형 십이면체(Skalenoeder)를 이룹니다. 쌍정(Zwillinge)은 두 결정 개체의 법칙적인 연정(유착)으로 생깁니다. 특히 유명한 것은 2개의 단사정계 각주가 유착되어 생기는 카를스바트 쌍정(장석)입니다. 결정 군집(Kristalldruse)은 ‘Druse’ 항목을 참조하십시오. 결정질(Kristallinisch): 결정들이 불완전한 [광물].",
+      "de": "6) Hexagonal. S. 3 glch. Achs., d. sich unt Wink. v 60 Gr. schneid. d. 4. grö.. od. klein. a.d. beid. and. senkr (Hauptachse). Grundgest. hex. Pyr. Bas. e. regelm. 6eck. (Fig. 41). Prisma (Fig. 42). D. dihex Gestalt. entsprech. wie b. rhomb. Syst. Deuteropyr. u. Deuteroprism. e., gegen d. gewöhnl. Pyr. um 30° verwend. Stellg. Fläch. schneid. nicht d. Achs., sond. sind dazu parall. D. abwechs. Fläch. d. hex. Pyr. erweit. geb. Rhomboeder (Fig. 45). B. 6 gleich. Rhomb. begr. Die dihex. Pyr. gibt a. halb. Gest. Skalenoeder. B. 12 ungleichs. Dreieck begr. Zwillinge entsteh. d. gesetzmäß Verwachsg zw. Krist Individ. Bes. bek. d. Karlsbader Zw. dch Verwachs. 2 monokl. Prisma (Fldspth) Kr Druse s Druse: Kristallin. [Mineral] dess. K-e. unvollk.",
+      "en": ""
+    },
+    {
+      "id": "b008",
+      "type": "heading",
+      "ko": "광물 (Mineral)",
+      "de": "Mineral",
+      "en": ""
+    },
+    {
+      "id": "b009",
+      "type": "paragraph",
+      "ko": "무기적이며 고체(드물게 액체)인 균질한 자연물로서, 유기적 존재의 생명 과정에 의해서도, 인간의 자의에 의해서도 생기지 않은 것입니다. 분류: 원소(금속, 비금속), 광석(황화광, 산화광, 염류광; 황화광은 다시 황철광류, 휘광류, 섬아연광류로 나뉩니다), 암석류(경석류, 장석류, 비석류, 천매암류, 활석류), 할로겐화물, 유기기원광물(Phytogenide).",
+      "de": "unorg,, fest., selt. flüss. homogener Naturkörper, wed. dch d. Lebensprozess org. Wesen, noch dch menschl. Willkür entstand. Eintlg: Elemente (Metalle, Ame-) Erze (sulfidische, oxydische, salinische; sulf. wieder i. Kiese, Glanze, Blenden), Steine (Sklerite, Felsite, Zeolithe, Phyllite, Steatite), Haloide, Psytogenide.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ga": "GA037",
+  "section_id": "front_49",
+  "group": "front",
+  "date": "",
+  "location": "",
+  "title": {
+    "ko": "부활절 게시문",
+    "de": "AS_Newsletter_09",
+    "en": "AS_Newsletter_09"
+  },
+  "languages": [
+    "ko",
+    "de"
+  ],
+  "blocks": [
+    {
+      "id": "b000",
+      "type": "heading",
+      "ko": "61. 게시문, 부활절",
+      "de": "61. Aushang, Ostern",
+      "en": ""
+    },
+    {
+      "id": "b001",
+      "type": "paragraph",
+      "ko": "기록보관소는 특정한 전문 연구를 수행하는 분들을 위해 다음과 같이 개방됩니다.",
+      "de": "Das Archiv wird für diejenigen, die ein bestimmtes Fachstudium betreiben, geöffnet sein:",
+      "en": ""
+    },
+    {
+      "id": "b002",
+      "type": "paragraph",
+      "ko": "매일(일요일 제외) 10시~12시",
+      "de": "Täglich (außer Sonntag) von 10-12",
+      "en": ""
+    },
+    {
+      "id": "b003",
+      "type": "paragraph",
+      "ko": "문의는 브레데 박사 양에게 해 주십시오.",
+      "de": "Anfragen zu richten an Frl. Dr. Vreede.",
+      "en": ""
+    },
+    {
+      "id": "b004",
+      "type": "paragraph",
+      "ko": "루돌프 슈타이너 I. 베그만 박사.",
+      "de": "Rudolf Steiner Dr. I. Wegman.",
+      "en": ""
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "ga": "GA004a",
+  "title": {
+    "ko": "《자유의 철학》 문서집",
+    "de": "Dokumente zur «Philosophie der Freiheit»",
+    "en": "Documents on the Philosophy of Freedom"
+  },
+  "date_range": "1894–1921",
+  "languages": [
+    "ko",
+    "de",
+    "en"
+  ],
+  "exports": {},
+  "sections": [
+    {
+      "section_id": "lecture_01",
+      "group": "lecture",
+      "date": "01--",
+      "title": {
+        "ko": "제1강. 편집자 서문",
+        "de": "Editorische Vorbemerkung",
+        "en": "Editorische Vorbemerkung"
+      }
+    },
+    {
+      "section_id": "lecture_02",
+      "group": "lecture",
+      "date": "02--",
+      "title": {
+        "ko": "제2강. 에두아르트 폰 하르트만의 난외 주해",
+        "de": "Randbemerkungen von Eduard von Hartmann",
+        "en": "Randbemerkungen von Eduard von Hartmann"
+      }
+    },
+    {
+      "section_id": "lecture_03",
+      "group": "lecture",
+      "date": "03--",
+      "title": {
+        "ko": "제3강. 광고 및 동시대 서평 (1893–1921)",
+        "de": "Anzeigen und Rezensionen 1893–1921",
+        "en": "Anzeigen und Rezensionen 1893–1921"
+      }
+    },
+    {
+      "section_id": "lecture_04",
+      "group": "lecture",
+      "date": "04--",
+      "title": {
+        "ko": "제4강. 《자유의 철학》 소연대기",
+        "de": "Kleine Chronik zur «Philosophie der Freiheit»",
+        "en": "Kleine Chronik zur «Philosophie der Freiheit»"
+      }
+    },
+    {
+      "section_id": "lecture_05",
+      "group": "lecture",
+      "date": "05--",
+      "title": {
+        "ko": "제5강. 루돌프 슈타이너의 《자유의 철학》 관련 언급 목록",
+        "de": "Verzeichnis der Äußerungen Rudolf Steiners über seine «Philosophie der Freiheit»",
+        "en": "Verzeichnis der Äußerungen Rudolf Steiners über seine «Philosophie der Freiheit»"
+      }
+    }
+  ]
+}
